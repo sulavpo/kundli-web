@@ -31,14 +31,38 @@
 
   <title>kundali</title>
   <link rel="manifest" href="manifest.json">
+  <style>
+    .orbit { position: relative; width: 120px; height: 64px; margin: 0 auto 8px; }
+    .orbit::before { content: ""; position: absolute; left: 55px; top: 27px; width: 10px; height: 10px;
+      border-radius: 50%; background: #fff3d0; box-shadow: 0 0 16px 6px #ffd27a; }
+    /* Squash a spinning circle into a tilted orbit. */
+    .orbit i { position: absolute; left: 0; top: -28px; width: 120px; height: 120px; transform: scaleY(.53); }
+    .orbit b { display: block; width: 100%; height: 100%; box-sizing: border-box; border-radius: 50%;
+      border: 1px solid rgba(255,210,122,.35); animation: spin 3s linear infinite; }
+    .orbit b::after { content: ""; position: absolute; left: 50%; top: -5px; width: 9px; height: 9px;
+      margin-left: -4px; border-radius: 50%; background: #ffd27a; box-shadow: 0 0 8px 2px #ffd27a; }
+    .orbit i:nth-child(2) { transform: scale(.72, .38); }
+    .orbit i:nth-child(2) b { animation-duration: 1.5s; }
+    .orbit i:nth-child(3) { transform: scale(.45, .24); }
+    .orbit i:nth-child(3) b { animation-duration: 1s; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .orbit b { animation: none; } }
+  </style>
 </head>
-<body>
-  <div id="boot" style="font-family:sans-serif;text-align:center;padding:40vh 24px 0;color:#555">
+<body style="margin:0;background:#1e145a">
+  <div id="boot" style="position:fixed;inset:0;background:#1e145a;font-family:sans-serif;text-align:center;color:#fff">
+    <picture>
+      <source media="(orientation: landscape)" srcset="assets/assets/splash/landscape.jpg">
+      <img src="assets/assets/splash/portrait.jpg" alt="Kundali" style="width:100%;height:100%;object-fit:cover">
+    </picture>
+    <div style="position:absolute;left:0;right:0;bottom:0;padding:16px 24px;background:linear-gradient(transparent,rgba(30,20,90,.92) 45%)">
+    <div class="orbit" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i></div>
     Loading Kundali… (first load ~8 MB)
-    <p id="inapp" style="display:none;color:#b00;font-weight:bold">
+    <p id="inapp" style="display:none;color:#ffd27a;font-weight:bold">
       This in-app browser can't run Kundali. Tap ⋯ or the share icon and choose
       "Open in Safari" / "Open in browser".
     </p>
+    </div>
   </div>
   <script>
     if (/Instagram|FBAN|FBAV|Messenger/i.test(navigator.userAgent))
