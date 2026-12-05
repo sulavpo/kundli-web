@@ -17,51 +17,57 @@
   <base href="/kundli-web/">
 
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
+  <meta name="description" content="Vedic birth charts and Nepali panchang.">
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="kundali">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <meta name="apple-mobile-web-app-title" content="Kundali">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png?v=2">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon.png?v=2"/>
 
-  <title>kundali</title>
+  <title>Kundali</title>
   <link rel="manifest" href="manifest.json">
   <style>
-    .orbit { position: relative; width: 120px; height: 64px; margin: 0 auto 8px; }
-    .orbit::before { content: ""; position: absolute; left: 55px; top: 27px; width: 10px; height: 10px;
-      border-radius: 50%; background: #fff3d0; box-shadow: 0 0 16px 6px #ffd27a; }
-    /* Squash a spinning circle into a tilted orbit. */
-    .orbit i { position: absolute; left: 0; top: -28px; width: 120px; height: 120px; transform: scaleY(.53); }
-    .orbit b { display: block; width: 100%; height: 100%; box-sizing: border-box; border-radius: 50%;
-      border: 1px solid rgba(255,210,122,.35); animation: spin 3s linear infinite; }
-    .orbit b::after { content: ""; position: absolute; left: 50%; top: -5px; width: 9px; height: 9px;
-      margin-left: -4px; border-radius: 50%; background: #ffd27a; box-shadow: 0 0 8px 2px #ffd27a; }
-    .orbit i:nth-child(2) { transform: scale(.72, .38); }
-    .orbit i:nth-child(2) b { animation-duration: 1.5s; }
-    .orbit i:nth-child(3) { transform: scale(.45, .24); }
-    .orbit i:nth-child(3) b { animation-duration: 1s; }
-    @keyframes spin { to { transform: rotate(360deg); } }
-    @media (prefers-reduced-motion: reduce) { .orbit b { animation: none; } }
+    /* Boot page: a framed manuscript leaf while Flutter loads. */
+    #boot { position: fixed; inset: 0; background: #F4E8CE; color: #29231D;
+      font-family: "Noto Serif Devanagari", Georgia, serif; display: flex;
+      align-items: center; justify-content: center; text-align: center; }
+    #boot .leaf { position: absolute; inset: 16px; border: 2px solid #9D302B;
+      outline: 0.7px solid #9D302B; outline-offset: -6px; }
+    #boot .inv { color: #9D302B; font-size: 18px; margin-bottom: 28px; }
+    #boot svg { width: 120px; height: 120px; }
+    #boot svg path { fill: none; stroke: #9D302B; stroke-width: 1.4;
+      stroke-dasharray: 700; stroke-dashoffset: 700; animation: draw 2.4s ease-out forwards; }
+    #boot svg .lagna { fill: #B38A49; opacity: 0; animation: fade .6s 2.2s forwards; stroke: none; }
+    #boot h1 { font-size: 38px; margin: 26px 0 4px; font-weight: 700; }
+    #boot .note { color: #80664B; font-size: 14px; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes fade { to { opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) {
+      #boot svg path { animation: none; stroke-dashoffset: 0; }
+      #boot svg .lagna { animation: none; opacity: .35; } }
   </style>
 </head>
-<body style="margin:0;background:#1e145a">
-  <div id="boot" style="position:fixed;inset:0;background:#1e145a;font-family:sans-serif;text-align:center;color:#fff">
-    <picture>
-      <source media="(orientation: landscape)" srcset="assets/assets/splash/landscape.jpg">
-      <img src="assets/assets/splash/portrait.jpg" alt="Kundali" style="width:100%;height:100%;object-fit:cover">
-    </picture>
-    <div style="position:absolute;left:0;right:0;bottom:0;padding:16px 24px;background:linear-gradient(transparent,rgba(30,20,90,.92) 45%)">
-    <div class="orbit" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i></div>
-    Loading Kundali… (first load ~8 MB)
-    <p id="inapp" style="display:none;color:#ffd27a;font-weight:bold">
-      This in-app browser can't run Kundali. Tap ⋯ or the share icon and choose
-      "Open in Safari" / "Open in browser".
-    </p>
+<body style="margin:0;background:#F4E8CE">
+  <div id="boot">
+    <div class="leaf" aria-hidden="true"></div>
+    <div>
+      <div class="inv">॥ श्री गणेशाय नमः ॥</div>
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <polygon class="lagna" points="50,2 74,26 50,50 26,26"/>
+        <path d="M2 2H98V98H2Z M2 2L98 98 M98 2L2 98 M50 2L98 50L50 98L2 50Z"/>
+      </svg>
+      <h1>कुण्डली</h1>
+      <div class="note">लोड हुँदैछ… · Loading… (first load ~8 MB)</div>
+      <p id="inapp" style="display:none;color:#9D302B;font-weight:bold;max-width:320px;margin:16px auto">
+        This in-app browser can't run Kundali. Tap ⋯ or the share icon and choose
+        "Open in Safari" / "Open in browser".
+      </p>
     </div>
   </div>
   <script>
