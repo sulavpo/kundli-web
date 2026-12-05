@@ -3,7 +3,7 @@
     "short_name": "Kundali",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#F4E8CE",
+    "background_color": "#651D26",
     "theme_color": "#F4E8CE",
     "description": "Vedic birth charts and Nepali panchang.",
     "orientation": "portrait-primary",

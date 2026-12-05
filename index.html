@@ -33,19 +33,19 @@
   <title>Kundali</title>
   <link rel="manifest" href="manifest.json">
   <style>
-    /* Boot page: a framed manuscript leaf while Flutter loads. */
-    #boot { position: fixed; inset: 0; background: #F4E8CE; color: #29231D;
+    /* Boot page: the kundali book's maroon cover, matching the splash. */
+    #boot { position: fixed; inset: 0; background: #651D26; color: #F8F0DD;
       font-family: "Noto Serif Devanagari", Georgia, serif; display: flex;
       align-items: center; justify-content: center; text-align: center; }
-    #boot .leaf { position: absolute; inset: 16px; border: 2px solid #9D302B;
-      outline: 0.7px solid #9D302B; outline-offset: -6px; }
-    #boot .inv { color: #9D302B; font-size: 18px; margin-bottom: 28px; }
+    #boot .leaf { position: absolute; inset: 16px; border: 1.6px solid #E8BF74;
+      outline: 0.7px solid rgba(232,191,116,.6); outline-offset: -6px; }
+    #boot .inv { color: #E8BF74; font-size: 18px; margin-bottom: 28px; }
     #boot svg { width: 120px; height: 120px; }
-    #boot svg path { fill: none; stroke: #9D302B; stroke-width: 1.4;
+    #boot svg path { fill: none; stroke: #E8BF74; stroke-width: 1.4;
       stroke-dasharray: 700; stroke-dashoffset: 700; animation: draw 2.4s ease-out forwards; }
-    #boot svg .lagna { fill: #B38A49; opacity: 0; animation: fade .6s 2.2s forwards; stroke: none; }
+    #boot svg .lagna { fill: #E8BF74; opacity: 0; animation: fade .6s 2.2s forwards; stroke: none; }
     #boot h1 { font-size: 38px; margin: 26px 0 4px; font-weight: 700; }
-    #boot .note { color: #80664B; font-size: 14px; }
+    #boot .note { color: rgba(248,240,221,.75); font-size: 14px; }
     @keyframes draw { to { stroke-dashoffset: 0; } }
     @keyframes fade { to { opacity: .35; } }
     @media (prefers-reduced-motion: reduce) {
@@ -53,7 +53,7 @@
       #boot svg .lagna { animation: none; opacity: .35; } }
   </style>
 </head>
-<body style="margin:0;background:#F4E8CE">
+<body style="margin:0;background:#651D26">
   <div id="boot">
     <div class="leaf" aria-hidden="true"></div>
     <div>
@@ -64,7 +64,7 @@
       </svg>
       <h1>कुण्डली</h1>
       <div class="note">लोड हुँदैछ… · Loading… (first load ~8 MB)</div>
-      <p id="inapp" style="display:none;color:#9D302B;font-weight:bold;max-width:320px;margin:16px auto">
+      <p id="inapp" style="display:none;color:#E8BF74;font-weight:bold;max-width:320px;margin:16px auto">
         This in-app browser can't run Kundali. Tap ⋯ or the share icon and choose
         "Open in Safari" / "Open in browser".
       </p>
