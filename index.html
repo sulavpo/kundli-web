@@ -36,19 +36,17 @@
   <title>Kundali</title>
   <link rel="manifest" href="manifest.json">
   <style>
-    /* Boot page: the kundali book's maroon cover, matching the splash. */
-    #boot { position: fixed; inset: 0; z-index: 1; background: #651D26; color: #F8F0DD;
-      font-family: "Noto Serif Devanagari", Georgia, serif; display: flex;
+    /* Boot page: black sky and gold, as the globe the app starts on. */
+    #boot { position: fixed; inset: 0; z-index: 1; background: #000; color: #F3EDE0;
+      font-family: Georgia, serif; display: flex;
       align-items: center; justify-content: center; text-align: center; }
-    #boot .leaf { position: absolute; inset: 16px; border: 1.6px solid #E8BF74;
-      outline: 0.7px solid rgba(232,191,116,.6); outline-offset: -6px; }
-    #boot .inv { color: #E8BF74; font-size: 18px; margin-bottom: 28px; }
+    #boot .inv { color: #DDB765; font-size: 18px; margin-bottom: 28px; }
     #boot svg { width: 120px; height: 120px; }
-    #boot svg path { fill: none; stroke: #E8BF74; stroke-width: 1.4;
+    #boot svg path { fill: none; stroke: #DDB765; stroke-width: 1.4;
       stroke-dasharray: 700; stroke-dashoffset: 700; animation: draw 2.4s ease-out forwards; }
-    #boot svg .lagna { fill: #E8BF74; opacity: 0; animation: fade .6s 2.2s forwards; stroke: none; }
+    #boot svg .lagna { fill: #DDB765; opacity: 0; animation: fade .6s 2.2s forwards; stroke: none; }
     #boot h1 { font-size: 38px; margin: 26px 0 4px; font-weight: 700; }
-    #boot .note { color: rgba(248,240,221,.75); font-size: 14px; }
+    #boot .note { color: #B9B6AB; font-size: 14px; }
     @keyframes draw { to { stroke-dashoffset: 0; } }
     @keyframes fade { to { opacity: .35; } }
     @media (prefers-reduced-motion: reduce) {
@@ -56,9 +54,8 @@
       #boot svg .lagna { animation: none; opacity: .35; } }
   </style>
 </head>
-<body style="margin:0;background:#651D26">
+<body style="margin:0;background:#000">
   <div id="boot">
-    <div class="leaf" aria-hidden="true"></div>
     <div>
       <div class="inv">॥ श्री गणेशाय नमः ॥</div>
       <svg viewBox="0 0 100 100" aria-hidden="true">
@@ -66,8 +63,8 @@
         <path d="M2 2H98V98H2Z M2 2L98 98 M98 2L2 98 M50 2L98 50L50 98L2 50Z"/>
       </svg>
       <h1>कुण्डली</h1>
-      <div class="note">लोड हुँदैछ… · Loading… (first load ~3 MB)</div>
-      <p id="inapp" style="display:none;color:#E8BF74;font-weight:bold;max-width:320px;margin:16px auto">
+      <div class="note">लोड हुँदैछ… · Loading… (first load ~6 MB)</div>
+      <p id="inapp" style="display:none;color:#DDB765;font-weight:bold;max-width:320px;margin:16px auto">
         This in-app browser can't run Kundali. Tap ⋯ or the share icon and choose
         "Open in Safari" / "Open in browser".
       </p>
