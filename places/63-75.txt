@@ -1,0 +1,642 @@
+		Curitiba		BR	18					-25.42778	-49.27306	America/Sao_Paulo	1948626
+culiacan		Culiacán		MX	25					24.80209	-107.39421	America/Mazatlan	808416
+cucuta		Cúcuta		CO	21					7.90745	-72.5049	America/Bogota	777106
+		Cuenca		EC	02					-2.8953	-78.9963	America/Guayaquil	636996
+cuiaba		Cuiabá		BR	14					-15.59611	-56.09667	America/Cuiaba	618124
+		Cuttack		IN	21					20.46497	85.87927	Asia/Kolkata	610189
+cuautitlan izcalli		Cuautitlán Izcalli		MX	15					19.64388	-99.21598	America/Mexico_City	555163
+cuauhtemoc		Cuauhtémoc		MX	09					19.44506	-99.14612	America/Mexico_City	531831
+		Cusco		PE	08					-13.53188	-71.96701	America/Lima	428450
+cumana		Cumaná		VE	19					10.4639	-64.17859	America/Caracas	405626
+cuito		Cuíto		AO	02					-12.38333	16.93333	Africa/Luanda	355423
+		Cuernavaca		MX	17					18.9261	-99.23075	America/Mexico_City	338650
+		Curug		ID	33					-6.26583	106.55639	Asia/Jakarta	191406
+cua		Cúa		VE	15					10.16245	-66.88248	America/Caracas	182558
+cuautitlan		Cuautitlán		MX	15					19.66536	-99.17883	America/Mexico_City	178847
+		Cuddalore		IN	25					11.75617	79.76693	Asia/Kolkata	173636
+cuauhtemoc		Cuauhtémoc		MX	06					28.4063	-106.86667	America/Chihuahua	168482
+		Cuautla		MX	17					18.81302	-98.95513	America/Mexico_City	157336
+cubatao		Cubatão		BR	27					-23.895	-46.42528	America/Sao_Paulo	114870
+		Cursino		BR	27					-23.63143	-46.62072	America/Sao_Paulo	103171
+curico		Curicó		CL	11					-34.98279	-71.23943	America/Santiago	102438
+		Cuamba		MZ	07					-14.80306	36.53722	Africa/Maputo	91780
+		Cubal		AO	01					-13.03865	14.2455	Africa/Luanda	90367
+		Cukai		MY	13					4.25	103.41667	Asia/Kuala_Lumpur	82425
+		Curvelo		BR	15					-18.75639	-44.43083	America/Sao_Paulo	80665
+cung kiem		Cung Kiệm		VN	24					21.18697	106.16076	Asia/Ho_Chi_Minh	80000
+		Curepipe		MU	17					-20.31628	57.52594	Indian/Mauritius	78618
+cu chi		Củ Chi		VN	79					10.97333	106.49325	Asia/Ho_Chi_Minh	75000
+		Cumbum		IN	25					9.73647	77.2847	Asia/Kolkata	68090
+cubuk		Çubuk		TR	68					40.23861	33.03222	Europe/Istanbul	62602
+		Cupertino		US	CA					37.323	-122.03218	America/Los_Angeles	60572
+		Cupang		PH	NCR					14.43409	121.03619	Asia/Manila	57482
+		Cuneo		IT	12					44.39071	7.54828	Europe/Rome	55980
+		Cuango-Luzamba		AO	17					-9.14583	18.04453	Africa/Luanda	55000
+		Cuenca		ES	54					40.06667	-2.13333	Europe/Madrid	54898
+cua nam		Cửa Nam		VN	01					21.02115	105.85231	Asia/Bangkok	52750
+		Cuxhaven		DE	06					53.86828	8.69902	Europe/Berlin	52677
+		Cumbernauld		GB	SCT					55.94685	-3.99051	Europe/London	50530
+		Cuyahoga Falls		US	OH					41.13394	-81.48456	America/New_York	49146
+		Cuijiaji		CN	25					36.62528	119.71333	Asia/Shanghai	47651
+cutral-co		Cutral-Có		AR	15					-38.93424	-69.23052	America/Argentina/Salta	47380
+		Curup		ID	03					-3.4703	102.5207	Asia/Jakarta	46245
+cumra		Çumra		TR	71					37.5732	32.77446	Europe/Istanbul	45657
+		Cutler Bay		US	FL					25.5783	-80.3377	America/New_York	45425
+		Currais Novos		BR	22					-6.26083	-36.51778	America/Fortaleza	44905
+		Cuscatancingo		SV	10					13.72702	-89.18161	America/El_Salvador	44369
+cuimba		Cuímba		AO	16					-6.12085	14.62086	Africa/Luanda	41878
+		Cuilapa		GT	18					14.27537	-90.29865	America/Guatemala	41359
+curuca		Curuçá		BR	16					-0.72889	-47.84806	America/Belem	41262
+		Curitibanos		BR	26					-27.28278	-50.58444	America/Sao_Paulo	40045
+		Culver City		US	CA					34.02112	-118.39647	America/Los_Angeles	39717
+custodia		Custódia		BR	30					-8.0875	-37.64306	America/Recife	39609
+		Cumanayagua		CU	08					22.15247	-80.20354	America/Havana	38687
+curuzu cuatia		Curuzú Cuatiá		AR	06					-29.79145	-58.0499	America/Argentina/Cordoba	36390
+		Curralinho		BR	16					-1.81361	-49.79528	America/Belem	34994
+		Cumberland		US	RI					41.96677	-71.43284	America/New_York	34843
+curumani		Curumaní		CO	10					9.19992	-73.54274	America/Bogota	34838
+		Cuatro Caminos		ES	29					40.44682	-3.70347	Europe/Madrid	34753
+		Curridabat		CR	08					9.9139	-84.03595	America/Costa_Rica	34586
+curaca		Curaçá		BR	05					-8.99028	-39.90944	America/Bahia	34180
+		Cullinan		ZA	06					-25.67088	28.52364	Africa/Johannesburg	34087
+curtea de arges		Curtea de Argeş		RO	03					45.13422	24.67409	Europe/Bucharest	32178
+		Curanilahue		CL	06					-37.47793	-73.34495	America/Santiago	32000
+		Cururupu		BR	13					-1.82833	-44.86833	America/Fortaleza	31558
+		Culleredo		ES	58					43.28788	-8.38858	Europe/Madrid	30221
+		Cutler Ridge		US	FL					25.58066	-80.34672	America/New_York	26831
+		Culemborg		NL	03					51.955	5.22778	Europe/Amsterdam	26826
+		Cuilo		AO	17					-8.23619	19.52566	Africa/Luanda	26577
+		Cueto		CU	12					20.64855	-75.92967	America/Havana	26527
+		Cumanacoa		VE	19					10.25056	-63.91938	America/Caracas	25858
+		Cuautlancingo		MX	21					19.08995	-98.27319	America/Mexico_City	25104
+		Cugir		RO	01					45.83651	23.36998	Europe/Bucharest	24734
+		Cudahy		US	CA					33.96057	-118.18535	America/Los_Angeles	24311
+		Cupira		BR	30					-8.61667	-35.95	America/Recife	24301
+		Cullera		ES	60					39.16667	-0.25	Europe/Madrid	24121
+		Cumaribo		CO	31					4.44552	-69.79897	America/Bogota	23990
+		Culion		PH	41					11.8904	120.0222	Asia/Manila	23213
+		Curchorem		IN	33					15.26349	74.10875	Asia/Kolkata	22730
+		Cumbum		IN	02					15.58171	79.11059	Asia/Kolkata	22653
+		Cumaru do Norte		BR	16					-7.825	-50.77278	America/Belem	22359
+		Cunha		BR	27					-23.07444	-44.95972	America/Sao_Paulo	22110
+		Cuenca		PH	40					13.902	121.0521	Asia/Manila	21558
+cubuklu		Çubuklu		TR	34					41.10419	29.08331	Europe/Istanbul	20698
+cuprija		Ćuprija		RS	SE					43.9275	21.37	Europe/Belgrade	20585
+cuite		Cuité		BR	17					-6.48361	-36.15361	America/Fortaleza	20334
+		Cumberland		US	MD					39.65287	-78.76252	America/New_York	20130
+		Cuemba		AO	02					-12.15	18.08333	Africa/Luanda	19995
+cunduacan		Cunduacán		MX	27					18.06557	-93.17302	America/Mexico_City	19824
+		Custoias		PT	11					41.1053	-7.32097	Europe/Lisbon	19406
+		Cusano		IT	09					45.55187	9.18373	Europe/Rome	18904
+		Cuautepec		MX	13					20.0356	-98.30982	America/Mexico_City	18835
+		Cuiyun		CN	33					29.68817	106.58852	Asia/Shanghai	18636
+		Cubal do Lumbo		AO	01					-12.31261	14.1265	Africa/Luanda	18451
+curacavi		Curacaví		CL	12					-33.39762	-71.12708	America/Santiago	18378
+		Cudahy		US	WI					42.95974	-87.86147	America/Chicago	18353
+		Cutler		US	FL					25.6151	-80.31061	America/New_York	18117
+curionopolis		Curionópolis		BR	16					-6.10167	-49.59806	America/Belem	17846
+		Culpeper		US	VA					38.47318	-77.99666	America/New_York	17557
+		Cucuyagua		HN	05					14.64777	-88.87385	America/Tegucigalpa	16707
+		Cuncolim		IN	33					15.1773	73.99392	Asia/Kolkata	16623
+		Curti		IN	33					15.41667	74.01667	Asia/Kolkata	16385
+curundu		Curundú		PA	08					8.97092	-79.54612	America/Panama	16361
+		Cumaru		BR	30					-8.00611	-35.69722	America/Recife	16252
+		Cunco		CL	04					-38.93181	-72.03151	America/Santiago	15628
+		Cugnaux		FR	76					43.53635	1.34428	Europe/Paris	15393
+		Cullman		US	AL					34.17482	-86.84361	America/Chicago	15350
+		Cuchi		AO	CBG					-14.64978	16.89929	Africa/Luanda	15000
+		Cujubim		BR	24					-9.36278	-62.58528	America/Porto_Velho	14863
+		Cusset		FR	84					46.13452	3.45639	Europe/Paris	14562
+		Cutlerville		US	MI					42.84086	-85.66364	America/Detroit	14370
+curua		Curuá		BR	16					-1.88806	-55.11667	America/Santarem	14117
+cueramaro		Cuerámaro		MX	11					20.62586	-101.67173	America/Mexico_City	13948
+		Cubelles		ES	56					41.20772	1.67267	Europe/Madrid	13711
+cuitlahuac		Cuitláhuac		MX	30					18.81429	-96.72281	America/Mexico_City	13651
+curiuva		Curiúva		BR	18					-24.0325	-50.45833	America/Sao_Paulo	13647
+		Cuevas del Almanzora		ES	51					37.29678	-1.88218	Europe/Madrid	13025
+		Curtorim		IN	33					15.27563	74.02158	Asia/Kolkata	12886
+curacautin		Curacautín		CL	04					-38.44064	-71.88923	America/Santiago	12837
+cuilapam de guerrero		Cuilápam de Guerrero		MX	20					16.99626	-96.78003	America/Mexico_City	12360
+		Cunit		ES	56					41.19829	1.63645	Europe/Madrid	12279
+		Cudworth		GB	ENG					53.57131	-1.41595	Europe/London	11903
+cua lo		Cửa Lô		VN	40					18.81667	105.71667	Asia/Ho_Chi_Minh	11884
+		Cunhinga		AO	02					-12.23333	16.78333	Africa/Luanda	11812
+curiti		Curití		CO	26					6.60519	-73.06809	America/Bogota	11653
+curimata		Curimatá		BR	20					-10.03639	-44.30611	America/Fortaleza	11270
+		Cusseta		US	GA					32.30543	-84.7727	America/New_York	11267
+		Cumaral		CO	19					4.2708	-73.48669	America/Bogota	11263
+cucujaes		Cucujães		PT	02					40.87413	-8.50687	Europe/Lisbon	11087
+cunha pora		Cunha Porã		BR	26					-26.89361	-53.16806	America/Sao_Paulo	10953
+		Cuyotenango		GT	20					14.54006	-91.57179	America/Guatemala	10825
+		Cumayeri		TR	93					40.87389	30.95091	Europe/Istanbul	10695
+		Cubulco		GT	02					15.10452	-90.62871	America/Guatemala	10681
+cuatro cienegas de carranza		Cuatro Ciénegas de Carranza		MX	07					26.98542	-102.06386	America/Monterrey	10309
+		Cuajinicuilapa		MX	12					16.47102	-98.41388	America/Mexico_City	10282
+		Cuitzeo del Porvenir		MX	16					19.96912	-101.14053	America/Mexico_City	10239
+		Cuesmes		BE	WAL					50.43624	3.92323	Europe/Brussels	9992
+		Cuango Calumbo		AO	15					-7.67712	15.10682	Africa/Luanda	9977
+cuencame de ceniceros		Cuencamé de Ceniceros		MX	10					24.87116	-103.69731	America/Monterrey	9848
+cumpana		Cumpăna		RO	14					44.11667	28.56667	Europe/Bucharest	9731
+		Curtici		RO	02					46.35	21.3	Europe/Bucharest	9615
+cuellar		Cuéllar		ES	55					41.40155	-4.31474	Europe/Madrid	9588
+		Cunday		CO	28					4.06004	-74.69212	America/Bogota	9544
+		Curillo		CO	08					1.03327	-75.91907	America/Bogota	9539
+		Cupar		GB	SCT					56.31876	-3.01204	Europe/London	9270
+curug		Čurug		RS	VO					45.47221	20.06861	Europe/Belgrade	9231
+		Currumbin Waters		AU	04					-28.15442	153.47282	Australia/Brisbane	9023
+		Cumnock		GB	SCT					55.45445	-4.26644	Europe/London	8920
+		Cuers		FR	93					43.23754	6.07178	Europe/Paris	8869
+cukurca		Çukurca		TR	70					37.24806	43.61361	Europe/Istanbul	8843
+cuauhtemoc		Cuauhtémoc		MX	08					19.32886	-103.60199	America/Mexico_City	8602
+		Cuyapo		PH	03					15.78194	120.66472	Asia/Manila	8595
+cuorgne		Cuorgnè		IT	12					45.39341	7.65015	Europe/Rome	8581
+		Cuacnopalan		MX	21					18.81758	-97.51116	America/Mexico_City	8516
+		Cul de Sac		SX	00					18.04852	-63.06513	America/Lower_Princes	8467
+cunen		Cunén		GT	14					15.33626	-91.02776	America/Guatemala	8400
+		Cuapiaxtla		MX	29					19.29588	-97.7688	America/Mexico_City	8398
+		Cutrofiano		IT	13					40.12616	18.2026	Europe/Rome	8056
+		Cudalbi		RO	18					45.78333	27.7	Europe/Bucharest	8055
+		Cunningham		GB	ENG					51.74307	-0.3127	Europe/London	8000
+		Cuggiono		IT	09					45.50683	8.8155	Europe/Rome	7997
+		Cumhuriyet Mahallesi		TR	88					39.91764	44.04926	Europe/Istanbul	7996
+		Cutro		IT	03					39.03484	16.98658	Europe/Rome	7977
+		Cumberland Hill		US	RI					41.97454	-71.467	America/New_York	7934
+		Cushing		US	OK					35.98506	-96.76697	America/Chicago	7867
+		Cullompton		GB	ENG					50.8553	-3.39268	Europe/London	7800
+		Cuichapa		MX	30					17.93889	-94.28	America/Mexico_City	7697
+		Cubati		BR	17					-6.86579	-36.35085	America/Fortaleza	7580
+		Curno		IT	09					45.68876	9.60872	Europe/Rome	7575
+		Culianin		PH	03					14.91511	120.89847	Asia/Manila	7565
+		Cuyo		PH	41					10.8525	121.00861	Asia/Manila	7549
+cuautlapan		Cuautlapán		MX	30					18.87747	-97.02291	America/Mexico_City	7549
+		Cumbal		CO	20					0.90875	-77.79145	America/Bogota	7529
+		Curral de Dentro		BR	15					-15.9375	-41.84444	America/Sao_Paulo	7406
+		Cut-cut Primero		PH	03					15.48277	120.58604	Asia/Manila	7143
+		Cuapiaxtla de Madero		MX	21					18.91544	-97.82382	America/Mexico_City	7139
+		Cuero		US	TX					29.09387	-97.28916	America/Chicago	7115
+		Curti		IT	04					41.07616	14.28039	Europe/Rome	7073
+		Cuincy		FR	32					50.37933	3.05301	Europe/Paris	7048
+		Cumhuriyet		TR	35					38.47934	27.09881	Europe/Istanbul	6834
+		Cubas		ES	29					40.189	-3.83526	Europe/Madrid	6807
+		Curuan		PH	09					7.20528	122.23306	Asia/Manila	6775
+		Currambine		AU	08					-31.73306	115.74766	Australia/Perth	6771
+		Cuitegi		BR	17					-6.89333	-35.52333	America/Fortaleza	6730
+		Culcheth		GB	ENG					53.4511	-2.52104	Europe/London	6708
+		Curarrehue		CL	04					-39.36019	-71.58748	America/Santiago	6624
+		Currimundi		AU	04					-26.76925	153.12237	Australia/Brisbane	6565
+		Currie		GB	SCT					55.8964	-3.30845	Europe/London	6500
+		Cumberland		CA	01					53.61094	-113.5534	America/Edmonton	6411
+		Cuambog		PH	11					7.30861	125.84806	Asia/Manila	6383
+cuite de mamanguape		Cuité de Mamanguape		BR	17					-6.91472	-35.25194	America/Fortaleza	6251
+		Culaba		PH	08					11.65778	124.5425	Asia/Manila	6231
+		Cullowhee		US	NC					35.31371	-83.17653	America/New_York	6228
+		Cuatro Vientos		ES	29					40.371	-3.77372	Europe/Madrid	6122
+		Cut Off		US	LA					29.54272	-90.33814	America/Chicago	5976
+		Culianan		PH	09					6.98028	122.14667	Asia/Manila	5915
+		Cuetzalan		MX	21					20.01766	-97.52277	America/Mexico_City	5785
+cuanala		Cuanalá		MX	21					19.10917	-98.32788	America/Mexico_City	5728
+		Cumming		US	GA					34.20732	-84.14019	America/New_York	5718
+		Cuitzeo (La Estancia)		MX	14					20.34278	-102.78389	America/Mexico_City	5603
+		Cunewalde		DE	13					51.1	14.51667	Europe/Berlin	5601
+cuauhtemoc		Cuauhtémoc		MX	28					22.54501	-98.15139	America/Monterrey	5563
+		Cumiana		IT	12					44.97629	7.37761	Europe/Rome	5498
+cullar-vega		Cúllar-Vega		ES	51					37.15361	-3.67072	Europe/Madrid	5487
+		Cumberland		US	IN					39.77615	-85.9572	America/Indiana/Indianapolis	5467
+		Cuntis		ES	58					42.63396	-8.56256	Europe/Madrid	5398
+		Cumhuriyet		TR	84					40.59964	43.09572	Europe/Istanbul	5378
+		Cullinan West		HK	KSS					22.32702	114.15409	Asia/Hong_Kong	5276
+		Curral de Cima		BR	17					-6.71694	-35.26944	America/Fortaleza	5254
+		Currans Hill		AU	02					-34.04311	150.77301	Australia/Sydney	5251
+		Cumadcad		PH	05					12.98056	123.78917	Asia/Manila	5203
+		Curcani		RO	41					44.2	26.58333	Europe/Bucharest	5167
+		Curtin		AU	01					-35.32464	149.07763	Australia/Sydney	5160
+cuengues		Çüngüş		TR	21					38.20798	39.28554	Europe/Istanbul	5103
+		Cumbitara		CO	20					1.64786	-77.57819	America/Bogota	5096
+		Cudillero		ES	34					43.56217	-6.14589	Europe/Madrid	5078
+		Cucq		FR	32					50.47733	1.62018	Europe/Paris	5050
+		Cuyamel		HN	06					15.66505	-88.19478	America/Tegucigalpa	5022
+		Cutler		US	CA					36.52328	-119.28678	America/Los_Angeles	5000
+curvelandia		Curvelândia		BR	14					-15.6025	-57.92278	America/Cuiaba	4967
+		Cumbarjua		IN	33					15.51598	73.94678	Asia/Kolkata	4917
+		Cullalabo del Sur		PH	02					17.10267	121.70394	Asia/Manila	4907
+cutzamala de pinzon		Cutzamala de Pinzón		MX	12					18.4664	-100.57878	America/Mexico_City	4895
+		Cuba		PT	03					38.16544	-7.8924	Europe/Lisbon	4878
+		Currais		BR	20					-9.01391	-44.39892	America/Fortaleza	4854
+		Cuanajo		MX	16					19.48546	-101.50879	America/Mexico_City	4758
+		Current River		CA	08					48.46948	-89.18734	America/Toronto	4744
+cuquio		Cuquío		MX	14					20.92757	-103.02393	America/Mexico_City	4682
+curtisoara		Curtişoara		RO	29					44.5	24.33333	Europe/Bucharest	4583
+		Cutias		BR	03					0.98611	-50.80222	America/Belem	4461
+		Cumhuriyet		TR	04					39.71743	43.05842	Europe/Istanbul	4455
+		Cuxton		GB	ENG					51.3743	0.45688	Europe/London	4438
+		Curralinhos		BR	20					-5.6187	-42.82842	America/Fortaleza	4413
+		Culasi		PH	06					11.42721	122.05601	Asia/Manila	4385
+		Cuihuangkou		CN	28					39.52583	117.18056	Asia/Shanghai	4334
+curtesti		Curteşti		RO	07					47.71667	26.65	Europe/Bucharest	4331
+		Culiacancito		MX	25					24.82492	-107.53444	America/Mazatlan	4309
+cuza voda		Cuza Vodă		RO	41					44.26667	27.26667	Europe/Bucharest	4296
+		Cuffley		GB	ENG					51.70799	-0.11209	Europe/London	4282
+		Culloden		GB	SCT					57.48699	-4.1415	Europe/London	4240
+		Cuto del Porvenir		MX	16					19.87126	-101.14418	America/Mexico_City	4147
+		Culasi		PH	06					11.07917	122.98194	Asia/Manila	4123
+		Cucuyulapa		MX	27					17.99089	-93.25591	America/Mexico_City	4120
+		Cupra Marittima		IT	10					43.01905	13.86171	Europe/Rome	4107
+		Cursi		IT	13					40.14847	18.31605	Europe/Rome	4013
+		Culverstone Green		GB	ENG					51.34085	0.34686	Europe/London	4001
+		Cuparaque		BR	15					-18.96944	-41.09917	America/Sao_Paulo	3983
+		Cuevas de San Marcos		ES	51					37.26666	-4.41432	Europe/Madrid	3955
+		Cuesta Blanca		MX	21					18.84536	-97.46753	America/Mexico_City	3946
+		Culciu Mic		RO	32					47.76147	23.03382	Europe/Bucharest	3941
+		Cuges-les-Pins		FR	93					43.27607	5.69955	Europe/Paris	3919
+		Custonaci		IT	15					38.07931	12.68571	Europe/Rome	3910
+		Cuicatlan		MX	20					17.80272	-96.95939	America/Mexico_City	3908
+		Cumbe		BR	28					-10.355	-37.18306	America/Maceio	3824
+		Curtis Bay		US	MD					39.22677	-76.58802	America/New_York	3759
+		Cumberland		CA	02					49.61634	-125.03613	America/Vancouver	3753
+		Cujmir		RO	26					44.20667	22.92667	Europe/Bucharest	3733
+cupseni		Cupşeni		RO	25					47.55	23.93333	Europe/Bucharest	3727
+		Cuzama		MX	31					20.74202	-89.31732	America/Merida	3721
+		Cumhuriyet		TR	08					41.48141	41.53027	Europe/Istanbul	3711
+		Cumhuriyet		TR	04					39.24077	42.86042	Europe/Istanbul	3682
+		Cupello		IT	01					42.06936	14.67054	Europe/Rome	3670
+		Cuthbert		US	GA					31.77127	-84.78937	America/New_York	3670
+		Cuisillos		MX	14					20.60938	-103.77604	America/Mexico_City	3663
+		Culmore		GB	NIR					55.05	-7.26667	Europe/London	3645
+		Cupramontana		IT	10					43.44975	13.11312	Europe/Rome	3617
+		Cuijk		NL	06					51.73083	5.87917	Europe/Amsterdam	3610
+		Cullcuyre		PE	08					-14.09272	-71.33119	America/Lima	3593
+		Cuautepec		MX	12					16.74945	-99.00289	America/Mexico_City	3567
+		Culaman		PH	11					5.96028	125.65861	Asia/Manila	3523
+		Cuartero		PH	06					11.3407	122.6694	Asia/Manila	3519
+		Cults		GB	SCT					57.11667	-2.16667	Europe/London	3500
+		Cuckfield		GB	ENG					51.01073	-0.14068	Europe/London	3500
+		Cuccurano		IT	10					43.79311	12.95927	Europe/Rome	3469
+		Cuautlacingo		MX	15					19.69333	-98.78477	America/Mexico_City	3428
+		Cucciago		IT	09					45.73928	9.09294	Europe/Rome	3395
+		Cuba		US	MO					38.06282	-91.40348	America/Chicago	3374
+		Cuentepec		MX	17					18.86121	-99.32526	America/Mexico_City	3371
+		Cutchogue		US	NY					41.01066	-72.48509	America/New_York	3349
+		Cumhuriyet		TR	55					41.2035	36.6884	Europe/Istanbul	3298
+		Cuesta Blanca		AR	05					-31.48658	-64.5715	America/Argentina/Cordoba	3200
+		Cugand		FR	52					47.06353	-1.25463	Europe/Paris	3189
+		Cuichapa		MX	30					18.7715	-96.8689	America/Mexico_City	3171
+cuanacaxtitlan		Cuanacaxtitlán		MX	12					16.79957	-98.63973	America/Mexico_City	3122
+		Cutten		US	CA					40.76985	-124.14284	America/Los_Angeles	3108
+cuauhtemoc		Cuauhtémoc		MX	05					16.31449	-93.21049	America/Mexico_City	3084
+		Culloden		US	WV					38.42009	-82.05542	America/New_York	3061
+		Custines		FR	44					48.79127	6.14461	Europe/Paris	3056
+		Cuacuila		MX	21					20.17205	-98.0315	America/Mexico_City	3050
+		Cukalat		AL	40					40.73028	19.79056	Europe/Tirane	3045
+		Cuveglio		IT	09					45.90608	8.73333	Europe/Rome	3040
+		Currumbin		AU	04					-28.13649	153.48158	Australia/Brisbane	3026
+		Cumpas		MX	26					29.9948	-109.78037	America/Hermosillo	3003
+		Cut Bank		US	MT					48.63304	-112.32616	America/Denver	3002
+cuauhtemoc		Cuauhtémoc		MX	10					24.2905	-103.8087	America/Monterrey	2998
+		Cuarta Brigada		MX	11					20.62194	-101.28001	America/Mexico_City	2973
+		Culacling		PH	05					13.7815	122.8767	Asia/Manila	2965
+		Cumari		BR	29					-18.26306	-48.15111	America/Sao_Paulo	2927
+		Cura Carpignano		IT	09					45.21247	9.25565	Europe/Rome	2916
+		Cuarte de Huerva		ES	52					41.59466	-0.93268	Europe/Madrid	2913
+cuza voda		Cuza Vodă		RO	18					45.59595	27.79267	Europe/Bucharest	2898
+		Cuchicuato		MX	11					20.66064	-101.46205	America/Mexico_City	2896
+		Culoz		FR	84					45.84886	5.78537	Europe/Paris	2893
+		Cumuatillo		MX	16					20.14921	-102.62169	America/Mexico_City	2891
+		Culit		PH	13					8.94722	125.35694	Asia/Manila	2881
+		Cugliate-Fabiasco		IT	09					45.94568	8.81863	Europe/Rome	2873
+curtuiseni		Curtuișeni		RO	05					47.54633	22.20263	Europe/Bucharest	2839
+		Culburra Beach		AU	02					-34.92788	150.75766	Australia/Sydney	2784
+		Cuaxomulco		MX	29					19.35264	-98.0967	America/Mexico_City	2755
+cuza voda		Cuza Vodă		RO	14					44.28773	28.31005	Europe/Bucharest	2742
+		Cunzai		CN	30					22.52558	114.02508	Asia/Shanghai	2721
+curatele		Curăţele		RO	05					46.7	22.41667	Europe/Bucharest	2670
+		Cunardo		IT	09					45.93428	8.80773	Europe/Rome	2651
+		Currajong		AU	04					-19.27566	146.77918	Australia/Brisbane	2630
+cuauhtemoc (campo cinco)		Cuauhtémoc (Campo Cinco)		MX	26					27.43333	-110.01667	America/Hermosillo	2629
+cuautitlan		Cuautitlán		MX	14					19.45189	-104.35846	America/Mexico_City	2597
+		Cullingworth		GB	ENG					53.82444	-1.8973	Europe/London	2596
+		Curinga		IT	03					38.82811	16.31344	Europe/Rome	2590
+		Cuca		RO	18					45.73333	27.88333	Europe/Bucharest	2580
+		Cungrea		RO	29					44.66667	24.38333	Europe/Bucharest	2542
+		Cumhuriyet Mahallesi		TR	84					40.4653	42.78337	Europe/Istanbul	2521
+		Cullybackey		GB	NIR					54.88875	-6.34701	Europe/London	2502
+		Cumberland Center		US	ME					43.79647	-70.25894	America/New_York	2499
+		Cuise-la-Motte		FR	32					49.38642	3.00588	Europe/Paris	2478
+		Culasian		PH	08					11.30694	124.61056	Asia/Manila	2475
+		Curwensville		US	PA					40.97561	-78.52502	America/New_York	2474
+cuautinchan		Cuautinchán		MX	21					18.95463	-98.01566	America/Mexico_City	2454
+		Cumberland Park		AU	05					-34.97204	138.5867	Australia/Adelaide	2428
+		Curl Curl		AU	02					-33.76886	151.28888	Australia/Sydney	2418
+		Cuauchichinola		MX	17					18.66389	-99.37583	America/Mexico_City	2383
+		Cusago		IT	09					45.44997	9.03744	Europe/Rome	2379
+		Curry		PH	05					13.6	123.3	Asia/Manila	2358
+		Cut		RO	28					46.88258	26.41928	Europe/Bucharest	2333
+		Cuetzala del Progreso		MX	12					18.13401	-99.83239	America/Mexico_City	2319
+		Cuca		RO	03					44.95	24.51667	Europe/Bucharest	2315
+cucuieti		Cucuieți		RO	04					46.32731	26.55504	Europe/Bucharest	2296
+		Curral Velho		BR	17					-7.58111	-38.19833	America/Fortaleza	2292
+		Cubarral		CO	19					3.79536	-73.84063	America/Bogota	2280
+		Culubasa		PH	03					15.14431	120.65223	Asia/Manila	2268
+cuauhtemoc		Cuauhtémoc		MX	20					17.10149	-94.88532	America/Mexico_City	2264
+		Cualedro		ES	58					41.98897	-7.59464	Europe/Madrid	2254
+		Cuiyachapa		MX	30					19.04501	-97.17372	America/Mexico_City	2248
+		Cuevas		PH	13					8.01917	126.09417	Asia/Manila	2243
+		Cumhuriyet		TR	84					40.33303	42.5843	Europe/Istanbul	2221
+		Cuamio		MX	16					20.03322	-101.14993	America/Mexico_City	2180
+		Cuci		RO	27					46.46667	24.15	Europe/Bucharest	2171
+		Cumberland		US	WI					45.53218	-92.01935	America/Chicago	2146
+		Cuglieri		IT	14					40.18804	8.56806	Europe/Rome	2141
+		Cupilco		MX	27					18.23776	-93.1273	America/Merida	2136
+cumali		Cumalı		TR	07					36.9121	31.06816	Europe/Istanbul	2135
+cumuapa 1ra. seccion		Cumuapa 1ra. Sección		MX	27					17.98519	-93.13806	America/Mexico_City	2128
+cuexcomatitlan		Cuexcomatitlán		MX	14					20.4281	-103.36189	America/Mexico_City	2117
+		Cuisiat		FR	84					46.30021	5.38809	Europe/Paris	2108
+		Cumberland		US	KY					36.97815	-82.9885	America/New_York	2103
+		Cubiri de Portelas		MX	25					25.78651	-108.26044	America/Mazatlan	2088
+		Cuzdrioara		RO	13					47.16667	23.91667	Europe/Bucharest	2076
+		Cupareo		MX	11					20.22852	-101.01845	America/Mexico_City	2061
+		Cuba City		US	WI					42.60555	-90.42985	America/Chicago	2055
+		Cundletown		AU	02					-31.8941	152.52141	Australia/Sydney	2054
+		Cuevas del Campo		ES	51					37.60755	-2.92938	Europe/Madrid	2040
+		Cumhuriyet		TR	88					40.04068	43.66822	Europe/Istanbul	2031
+		Cuch Holoch		MX	31					20.43572	-90.09765	America/Merida	2017
+		Culp Creek		US	OR					43.70346	-122.84757	America/Los_Angeles	2000
+cuzaplac		Cuzăplac		RO	31					46.96667	23.2	Europe/Bucharest	1999
+		Cuijiamatou		CN	28					39.07472	117.30056	Asia/Shanghai	1990
+cunhatai		Cunhataí		BR	26					-26.96944	-53.09333	America/Sao_Paulo	1968
+		Custer		US	SD					43.76665	-103.59881	America/Denver	1952
+		Cucutilla		CO	21					7.53941	-72.77238	America/Bogota	1950
+		Cubzac-les-Ponts		FR	75					44.97117	-0.45364	Europe/Paris	1937
+		Cucuron		FR	93					43.77298	5.43858	Europe/Paris	1927
+		Cuatzoquitengo		MX	12					17.28822	-98.61523	America/Mexico_City	1920
+		Cuyoaco		MX	21					19.60192	-97.62024	America/Mexico_City	1903
+		Curra		AU	04					-26.06667	152.58333	Australia/Brisbane	1895
+		Currumbin Valley		AU	04					-28.20805	153.39424	Australia/Brisbane	1864
+		Cuverville		FR	28					49.18998	-0.26474	Europe/Paris	1860
+		Cuevas del Becerro		ES	51					36.87537	-5.04488	Europe/Madrid	1859
+		Curry Rivel		GB	ENG					51.02306	-2.86753	Europe/London	1844
+cuevas de vinroma		Cuevas de Vinromá		ES	60					40.30976	0.12084	Europe/Madrid	1822
+		Cuadros		ES	55					42.71163	-5.63828	Europe/Madrid	1810
+cualac		Cualác		MX	12					17.74311	-98.66021	America/Mexico_City	1794
+		Cully		CH	VD					46.48892	6.72945	Europe/Zurich	1793
+		Cuaxuxpa		MX	21					18.46211	-97.03556	America/Mexico_City	1772
+		Cudjoe Key		US	FL					24.67153	-81.49842	America/New_York	1763
+		Cuiseaux		FR	27					46.49473	5.38931	Europe/Paris	1762
+cuautotolapan (san jose)		Cuautotolapan (San José)		MX	21					18.43299	-97.12091	America/Mexico_City	1732
+		Cuasso al Piano		IT	09					45.89454	8.87951	Europe/Rome	1727
+		Cuatolol		MX	13					21.12026	-98.82563	America/Mexico_City	1717
+		Cuilco		GT	08					15.40719	-91.94667	America/Guatemala	1713
+cucunuba		Cucunubá		CO	33					5.24958	-73.7661	America/Bogota	1699
+		Cuinchy		FR	32					50.5175	2.7488	Europe/Paris	1696
+		Cucerdea		RO	27					46.4	24.26667	Europe/Bucharest	1680
+		Curral das Freiras		PT	10					32.72029	-16.96993	Atlantic/Madeira	1673
+		Cuffies		FR	32					49.40358	3.32119	Europe/Paris	1649
+		Curtin		FR	84					45.64353	5.48982	Europe/Paris	1644
+		Cuonetzingo		MX	12					17.52722	-99.26583	America/Mexico_City	1644
+		Cuisery		FR	27					46.55696	4.99797	Europe/Paris	1638
+		Cureggio		IT	12					45.67487	8.45973	Europe/Rome	1630
+		Cumberland Head		US	NY					44.71643	-73.40263	America/New_York	1627
+		Curahuara de Carangas		BO	05					-17.84265	-68.40877	America/La_Paz	1613
+		Cucharas		MX	30					21.61741	-97.66186	America/Mexico_City	1611
+		Cuaracurio		MX	16					20.06102	-101.14774	America/Mexico_City	1605
+		Cumpich		MX	04					20.18612	-89.97081	America/Merida	1587
+cukuroba		Çukuroba		TR	90					36.76444	37.1425	Europe/Istanbul	1585
+		Cuvin		RO	02					46.17001	21.5936	Europe/Bucharest	1579
+cuyali		Cuyalí		HN	07					13.88333	-86.55	America/Tegucigalpa	1572
+cuza voda		Cuza Vodă		RO	08					44.92513	27.73273	Europe/Bucharest	1558
+		Cumhuriyet		TR	04					39.63387	43.3788	Europe/Istanbul	1548
+		Cublac		FR	75					45.14488	1.30609	Europe/Paris	1540
+		Cuttoli-Corticchiato		FR	94					41.98333	8.91667	Europe/Paris	1533
+		Cuba		US	NY					42.21757	-78.27529	America/New_York	1529
+		Curtice		US	OH					41.61838	-83.36771	America/New_York	1526
+		Cugy		CH	FR					46.81479	6.88888	Europe/Zurich	1523
+		Cumbalum		AU	02					-28.8225	153.5284	Australia/Sydney	1495
+		Culebra		PR	049					18.30301	-65.30099	America/Puerto_Rico	1486
+		Cuyuxtlahuac		MX	12					17.4811	-98.3442	America/Mexico_City	1480
+		Cuevas Bajas		ES	51					37.23526	-4.48714	Europe/Madrid	1476
+cussac-fort-medoc		Cussac-Fort-Médoc		FR	75					45.11667	-0.73333	Europe/Paris	1473
+		Cuendo		MX	15					19.80028	-99.94778	America/Mexico_City	1473
+		Cuvio		IT	09					45.89618	8.73413	Europe/Rome	1470
+		Cussac-sur-Loire		FR	84					44.98807	3.88416	Europe/Paris	1469
+cubara		Cubará		CO	36					7.00578	-72.10568	America/Bogota	1466
+		Cucuteni		RO	23					47.28333	26.93333	Europe/Bucharest	1454
+		Cullen		GB	SCT					57.69045	-2.81818	Europe/London	1450
+		Cucuruzu		RO	42					44.0802	25.73242	Europe/Bucharest	1443
+		Culver		US	OR					44.52568	-121.2131	America/Los_Angeles	1442
+		Cusuna		HN	03					15.85	-85.23333	America/Tegucigalpa	1441
+		Cubillos del Sil		ES	55					42.62519	-6.5636	Europe/Madrid	1431
+		Cuaxoxpan		MX	21					19.80806	-97.34583	America/Mexico_City	1421
+		Culcairn		AU	02					-35.66669	147.03845	Australia/Sydney	1420
+		Cunlhat		FR	84					45.63198	3.55927	Europe/Paris	1418
+		Cucaita		CO	36					5.54373	-73.45433	America/Bogota	1417
+		Cunettone-Villa		IT	09					45.58789	10.51756	Europe/Rome	1412
+		Cuauhtamingo		MX	30					19.76472	-97.31417	America/Mexico_City	1409
+culico 2da. seccion		Cúlico 2da. Sección		MX	27					18.14116	-93.13222	America/Mexico_City	1408
+		Cuzieu		FR	84					45.60764	4.25761	Europe/Paris	1403
+		Cusy		FR	84					45.76603	6.02825	Europe/Paris	1402
+		Culver		US	IN					41.21893	-86.42306	America/Indiana/Indianapolis	1396
+		Cut		RO	01					45.93972	23.66719	Europe/Bucharest	1391
+		Cumhuriyet		TR	35					38.07222	26.92054	Europe/Istanbul	1386
+cuauhtemoc		Cuauhtémoc		MX	21					19.22306	-97.33833	America/Mexico_City	1382
+		Cushing		US	ME					44.01925	-69.23977	America/New_York	1374
+		Cuxpala		MX	14					20.55972	-103.64442	America/Mexico_City	1369
+cucuieti		Cucuieți		RO	04					46.5898	26.52875	Europe/Bucharest	1363
+		Cuba		US	IL					42.18391	-88.19091	America/Chicago	1361
+		Cuerva		ES	54					39.66374	-4.21085	Europe/Madrid	1349
+		Cumbres III		MX	01					21.92222	-102.2375	America/Mexico_City	1337
+cuauhtempan (san andres cuauhtempan)		Cuauhtempan (San Andrés Cuauhtempan)		MX	17					18.97472	-98.94639	America/Mexico_City	1320
+		Cuncunul		MX	31					20.64045	-88.2965	America/Merida	1314
+		Curtea		RO	36					45.81667	22.3	Europe/Bucharest	1310
+		Cuzap		RO	05					47.20288	22.41523	Europe/Bucharest	1309
+		Cucuchucho		MX	16					19.58322	-101.63119	America/Mexico_City	1302
+cuauhtemoc		Cuauhtémoc		MX	05					16.55	-93.71611	America/Mexico_City	1300
+		Cuejdiu		RO	28					46.9904	26.29455	Europe/Bucharest	1295
+		Currie Barracks		CA	01					51.01791	-114.12229	America/Edmonton	1275
+		Cuchulumtic		MX	05					16.77722	-92.70417	America/Mexico_City	1275
+		Cuapinolito (Azulillo)		MX	20					15.82194	-96.31833	America/Mexico_City	1259
+		Cuautla		MX	14					20.20139	-104.4075	America/Mexico_City	1253
+		Cumuato		MX	16					20.25734	-102.59024	America/Mexico_City	1252
+		Cuatro Caminos		MX	21					18.4913	-97.12901	America/Mexico_City	1236
+		Cunnamulla		AU	04					-28.06766	145.68439	Australia/Brisbane	1235
+		Cussac		FR	75					45.70677	0.84974	Europe/Paris	1234
+		Cuadrilla de Dolores		MX	15					19.14	-100.06944	America/Mexico_City	1234
+		Cuciulata		RO	09					45.94389	25.27541	Europe/Bucharest	1230
+cukurbag		Çukurbağ		TR	04					39.11384	43.01628	Europe/Istanbul	1229
+		Cunac		FR	76					43.92846	2.22052	Europe/Paris	1227
+		Cushendall		GB	NIR					55.08033	-6.06291	Europe/London	1226
+		Cuba		US	IL					40.49282	-90.19068	America/Chicago	1222
+		Cumbre de Barranca Honda		MX	12					16.73167	-98.33667	America/Mexico_City	1219
+		Curtarolo		IT	20					45.52366	11.83691	Europe/Rome	1215
+		Cutelinho		CV	19					15.13814	-23.52902	Atlantic/Cape_Verde	1208
+		Cugnasco		CH	TI					46.17473	8.91684	Europe/Zurich	1202
+		Cuesta de Laja		MX	30					18.29333	-95.22111	America/Mexico_City	1195
+		Cuatro Caminos		MX	16					18.98775	-102.10294	America/Mexico_City	1194
+		Curgies		FR	32					50.32975	3.60299	Europe/Paris	1184
+		Cuesta Amarilla		MX	30					18.34667	-95.23389	America/Mexico_City	1176
+cukurkoey		Çukurköy		TR	21					38.45257	40.33979	Europe/Istanbul	1170
+cupuan del rio		Cupuán del Río		MX	16					18.77806	-102.18778	America/Mexico_City	1167
+		Cultus Lake		CA	02					49.06667	-121.96667	America/Vancouver	1164
+		Cuexpala		MX	21					18.6272	-98.55842	America/Mexico_City	1153
+		Curgy		FR	27					46.98714	4.38452	Europe/Paris	1149
+		Curimeo		MX	16					20.0206	-101.69542	America/Mexico_City	1143
+		Cuapaxtitla		MX	13					21.13267	-98.55209	America/Mexico_City	1129
+		Cullen		US	LA					32.96903	-93.45073	America/Chicago	1125
+		Curdworth		GB	ENG					52.53382	-1.73687	Europe/London	1115
+		Cublize		FR	84					46.0181	4.37738	Europe/Paris	1112
+		Cuffy		FR	24					46.96275	3.05238	Europe/Paris	1107
+		Cuauhtamazaco		MX	21					20.025	-97.48722	America/Mexico_City	1107
+		Cut and Shoot		US	TX					30.33327	-95.35799	America/Chicago	1105
+		Cul-des-Sarts		BE	WAL					49.96248	4.45427	Europe/Brussels	1100
+		Cuautempan		MX	21					19.9138	-97.79498	America/Mexico_City	1094
+cuza voda		Cuza Vodă		RO	08					45.39017	27.44838	Europe/Bucharest	1083
+		Cusercoli		IT	05					44.04514	12.0074	Europe/Rome	1076
+		Cuauhtenango		MX	12					17.54698	-99.20584	America/Mexico_City	1072
+		Curtisville		US	PA					40.64229	-79.85089	America/New_York	1064
+		Cubulcut		RO	05					47.3227	22.18648	Europe/Bucharest	1062
+		Culmea		RO	14					44.25759	28.46643	Europe/Bucharest	1059
+cuazahuatl		Cuazáhuatl		MX	13					21.01624	-98.88643	America/Mexico_City	1049
+cuparataro		Cuparátaro		MX	16					19.85084	-101.08815	America/Mexico_City	1038
+		Curtina		UY	18					-32.15	-56.11667	America/Montevideo	1037
+		Cuartel la Mesa (El Asoleadero)		MX	16					19.56972	-100.28694	America/Mexico_City	1034
+		Cuareim		UY	01					-30.22519	-57.56802	America/Montevideo	1025
+		Culhat		FR	84					45.86259	3.33676	Europe/Paris	1024
+		Cuto de la Esperanza		MX	16					19.73083	-101.34028	America/Mexico_City	1019
+cuxac-cabardes		Cuxac-Cabardès		FR	76					43.37081	2.28324	Europe/Paris	1016
+		Cuautotola		MX	21					20.06841	-97.79806	America/Mexico_City	1016
+		Cuadrilla Vieja		MX	15					19.51205	-99.98692	America/Mexico_City	1015
+cucueti		Cucueți		RO	35					44.18432	24.94826	Europe/Bucharest	1010
+		Cusano Mutri		IT	04					41.33624	14.51013	Europe/Rome	1010
+		Cumbem		CV	15					15.09124	-23.6685	Atlantic/Cape_Verde	1006
+cuyutlan		Cuyutlán		MX	08					18.9192	-104.06969	America/Mexico_City	1002
+		Cuceglio		IT	12					45.35853	7.81588	Europe/Rome	959
+		Cuddington		GB	ENG					53.24488	-2.61879	Europe/London	843
+		Cuchumbaya		PE	18					-16.751	-70.68593	America/Lima	683
+		Culla		ES	60					40.3365	-0.16569	Europe/Madrid	677
+		Currie		AU	06					-39.92976	143.85385	Australia/Hobart	659
+cutar		Cútar		ES	51					36.83134	-4.22739	Europe/Madrid	638
+		Cucurpe		MX	26					30.33073	-110.70534	America/Hermosillo	588
+		Cubillas de Rueda		ES	55					42.65626	-5.17528	Europe/Madrid	581
+		Cuevas del Valle		ES	55					40.29418	-5.00938	Europe/Madrid	570
+		Cunevo		IT	17					46.28641	11.03457	Europe/Rome	568
+		Cullhuas		PE	12					-12.22282	-75.17179	America/Lima	559
+		Cuccaro Vetere		IT	04					40.16404	15.30677	Europe/Rome	539
+cucunati		Cucunatí		PA	05					8.57906	-78.25579	America/Panama	537
+		Cuasso al Monte		IT	09					45.91478	8.87923	Europe/Rome	524
+		Cusca		PE	02					-8.51313	-77.86471	America/Lima	494
+		Curino		IT	12					45.62717	8.23622	Europe/Rome	475
+		Curpahuasi		PE	03					-14.06355	-72.6703	America/Lima	424
+		Cuenca		PE	09					-12.43317	-75.03866	America/Lima	422
+		Cugnoli		IT	01					42.30692	13.9349	Europe/Rome	416
+		Cumignano sul Naviglio		IT	09					45.35459	9.83621	Europe/Rome	414
+		Cutigliano		IT	16					44.10059	10.75617	Europe/Rome	399
+		Cumberland		US	VA					37.49598	-78.24527	America/New_York	393
+		Cubillos		ES	55					41.57436	-5.7392	Europe/Madrid	392
+		Cubells		ES	56					41.85062	0.959	Europe/Madrid	389
+		Cuispes		PE	01					-5.91667	-77.93333	America/Lima	364
+		Cunico		IT	12					45.0405	8.09554	Europe/Rome	363
+cumacay		Cumaçay		TR	04					39.91524	43.18653	Europe/Istanbul	341
+		Cuccaro Monferrato		IT	12					44.99365	8.45754	Europe/Rome	324
+		Cupi		PE	21					-14.9056	-70.86659	America/Lima	317
+		Curcuris		IT	14					39.74625	8.83154	Europe/Rome	313
+		Curon Venosta		IT	17					46.80832	10.54265	Europe/Rome	308
+		Cubillas de Santa Marta		ES	55					41.83358	-4.61463	Europe/Madrid	292
+		Cuenca de Campos		ES	55					42.05927	-5.05539	Europe/Madrid	256
+		Cusio		IT	09					45.99089	9.60175	Europe/Rome	252
+		Cusino		IT	09					46.07489	9.15264	Europe/Rome	238
+cuitiva		Cuítiva		CO	36					5.58007	-72.96687	America/Bogota	233
+		Cubo de la Solana		ES	55					41.60224	-2.42179	Europe/Madrid	225
+		Cubel		ES	52					41.09604	-1.63729	Europe/Madrid	191
+		Cubillas de los Oteros		ES	55					42.37199	-5.50877	Europe/Madrid	185
+		Cuevas de Provanco		ES	55					41.54209	-3.96203	Europe/Madrid	174
+		Cuevas Labradas		ES	52					40.4535	-1.05008	Europe/Madrid	170
+		Cuya		CL	16					-19.16062	-70.17953	America/Santiago	166
+		Curiglia		IT	09					46.06065	8.80484	Europe/Rome	160
+		Cubo de Benavente		ES	55					42.1249	-6.16342	Europe/Madrid	153
+		Curibaya		PE	23					-17.38135	-70.3345	America/Lima	135
+		Cuelgamures		ES	55					41.30738	-5.65769	Europe/Madrid	132
+cuevas de almuden		Cuevas de Almudén		ES	52					40.71342	-0.82958	Europe/Madrid	123
+		Cubo de Bureba		ES	55					42.64011	-3.20626	Europe/Madrid	119
+cueva de agreda		Cueva de Ágreda		ES	55					41.7631	-1.88818	Europe/Madrid	102
+		Curiel de Duero		ES	55					41.64327	-4.1011	Europe/Madrid	93
+cucalon		Cucalón		ES	52					41.08608	-1.21475	Europe/Madrid	88
+		Cubillas de Cerrato		ES	55					41.79844	-4.4672	Europe/Madrid	76
+		Cubillo del Campo		ES	55					42.16854	-3.61025	Europe/Madrid	74
+		Cusihuiriachi		MX	06					28.23832	-106.83298	America/Chihuahua	63
+		Cubillo		ES	55					41.12138	-3.90878	Europe/Madrid	59
+		Cubilla		ES	55					41.74905	-2.93717	Europe/Madrid	59
+		Cuevas de San Clemente		ES	55					42.13009	-3.5684	Europe/Madrid	56
+		Cueva del Hierro		ES	54					40.58258	-2.03612	Europe/Madrid	50
+		Cubla		ES	52					40.20978	-1.07917	Europe/Madrid	49
+		Cursolo		IT	12					46.09858	8.56822	Europe/Rome	46
+cukarica		Čukarica		RS	SE					44.7825	20.42028	Europe/Belgrade	0
+		Cutuile		AO	CUB					-15.11873	20.99865	Africa/Luanda	0
+		Cunjamba		AO	CUB					-15.37155	20.13923	Africa/Luanda	0
+cung son		Củng Sơn		VN	66					13.04998	108.97895	Asia/Ho_Chi_Minh	0
+		Currimao		PH	01					18.0182	120.4876	Asia/Manila	0
+		Cuifeng		CN	24					36.84517	111.78172	Asia/Shanghai	0
+		Cuntan		CN	33					29.60248	106.57055	Asia/Shanghai	0
+		Cuihua		CN	29					27.73766	103.85738	Asia/Shanghai	0
+cuenga dia samba		Cünga diá Samba		AO	15					-8.09635	14.95233	Africa/Luanda	0
+		Culamagia		AO	12					-9.8038	16.8967	Africa/Luanda	0
+		Cuilo Pombo		AO	15					-7.20344	15.72256	Africa/Luanda	0
+		Cuilo Futa		AO	15					-6.42505	15.72873	Africa/Luanda	0
+		Cuale		AO	12					-8.3542	16.15998	Africa/Luanda	0
+		Cumbres Mayores		ES	51					38.06194	-6.64565	Europe/Madrid	0
+cuzcurrita de rio tiron		Cuzcurrita de Río Tirón		ES	27					42.54151	-2.96421	Europe/Madrid	0
+		Curtis		ES	58					43.12374	-8.14818	Europe/Madrid	0
+		Cudhi Zall		AL	42					41.50944	19.84583	Europe/Tirane	0
+		Cuvango		AO	09					-14.46571	16.29246	Africa/Luanda	0
+		Cuvelai		AO	07					-15.66359	15.80314	Africa/Luanda	0
+		Cutenda		AO	09					-14.3709	15.07324	Africa/Luanda	0
+		Cutato		AO	CBG					-14.37334	16.49315	Africa/Luanda	0
+		Cutato		AO	02					-12.38463	16.43717	Africa/Luanda	0
+		Cusse		AO	09					-13.51029	15.18492	Africa/Luanda	0
+		Cunjo		AO	06					-11.15782	14.56367	Africa/Luanda	0
+		Cumbira		AO	08					-12.17928	15.14446	Africa/Luanda	0
+cuito cuanavale		Cuíto Cuanavale		AO	CUB					-15.16549	19.17405	Africa/Luanda	0
+		Cuima		AO	08					-13.24588	15.63664	Africa/Luanda	0
+		Cucumbi		AO	18					-10.27971	19.05018	Africa/Luanda	0
+		Cuanza		AO	02					-11.99387	17.65971	Africa/Luanda	0
+		Cuangar		AO	CBG					-17.61055	18.62157	Africa/Luanda	0
+curral novo do piaui		Curral Novo do Piauí		BR	20					-7.83297	-40.90082	America/Fortaleza	0
+		Curiapo		VE	09					8.58057	-60.99778	America/Caracas	0
+curbati		Curbatí		VE	05					8.45443	-70.55441	America/Caracas	0
+cupira		Cúpira		VE	15					10.16128	-65.70013	America/Caracas	0
+		Cuellaje		EC	11					0.39824	-78.52654	America/Guayaquil	0
+		Cuyabeno		EC	22					-0.26501	-75.89186	America/Guayaquil	0
+		Curtincapa		EC	08					-3.73102	-79.54934	America/Guayaquil	0
+cumbaya		Cumbayá		EC	18					-0.19874	-78.43013	America/Guayaquil	0
+		Cumbaratza		EC	20					-3.99422	-78.86671	America/Guayaquil	0
+cumanda		Cumandá		EC	06					-2.20497	-79.1358	America/Guayaquil	0
+cubijies		Cubijíes		EC	06					-1.64471	-78.58815	America/Guayaquil	0
+		Cube		EC	09					0.57364	-79.64418	America/Guayaquil	0
+curbarado		Curbaradó		CO	11					7.15778	-76.97111	America/Bogota	0
+		Cutervo		PE	06					-6.36667	-78.85	America/Lima	0
+		Cusco		PE	22					-7.25556	-76.47555	America/Lima	0
+		Curgos		PE	13					-7.85972	-77.94333	America/Lima	0
+		Cumba		PE	01					-5.93306	-78.66278	America/Lima	0
+		Cujillo		PE	06					-6.11667	-78.53333	America/Lima	0
+		Cuipo		PA	04					9.08048	-80.05391	America/Panama	0
+		Cuango		PA	04					9.56872	-79.31065	America/Panama	0
+cunumbuqui		Cuñumbuqui		PE	22					-6.51111	-76.48	America/Lima	0
+cuchillo co		Cuchillo Có		AR	11					-38.33368	-64.64225	America/Argentina/Salta	0
+		Cuyocuyo		PE	21					-14.47139	-69.53722	America/Lima	0
+		Cusipata		PE	08					-13.90662	-71.50284	America/Lima	0
+		Curasco		PE	03					-14.06169	-72.56745	America/Lima	0
+		Curahuasi		PE	03					-13.55	-72.7	America/Lima	0
+		Currituck		US	NC					36.44988	-76.01548	America/New_York	0
+		Curug		ID	33					-5.9813	106.0193	Asia/Jakarta	0
+		Cuilo Camboso		AO	15					-5.91615	16.51271	Africa/Luanda	0
+		Cuarnens		CH	VD					46.62545	6.43713	Europe/Zurich	0
+		Cunga Palanga		AO	12					-10.36719	17.04237	Africa/Luanda	0
+		Customs Office		NP	1	Morang	मोरङ	Koshi	कोशी	26.40323	87.27109	Asia/Kathmandu	0
+		Customs Office		NP	1	Morang	मोरङ	Koshi	कोशी	26.4209	87.38378	Asia/Kathmandu	0
+		Customs office		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.45272	86.79687	Asia/Kathmandu	0
+		Custom Office		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.46408	87.10047	Asia/Kathmandu	0
+		Custom Office		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.41817	87.14119	Asia/Kathmandu	0
+		Customs Office		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.58981	87.07534	Asia/Kathmandu	0
+		Customs Office		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.52394	87.08247	Asia/Kathmandu	0
+		Cuatro de Diciembre		EC	14					-0.25046	-79.48814	America/Guayaquil	0
+cu lao dung		Cù Lao Dung		VN	92					9.593	106.206	Asia/Ho_Chi_Minh	0
+		Cuyuja		EC	23					-0.41475	-78.02634	America/Guayaquil	0
+curimana		Curimaná		PE	25					-8.4341	-75.15296	America/Lima	0
+		Cunje		AO	02					-12.34199	16.9542	Africa/Luanda	0

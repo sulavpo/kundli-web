@@ -1,0 +1,375 @@
+		Jeddah		SA	14					21.49012	39.18624	Asia/Riyadh	4697000
+		Jepara		ID	07					-6.5924	110.671	Asia/Jakarta	1257912
+		Jerusalem		IL	06					31.76904	35.21633	Asia/Jerusalem	971800
+		Jeonju		KR	03					35.82483	127.14796	Asia/Seoul	638421
+		Jeju City		KR	01					33.50972	126.52194	Asia/Seoul	488844
+		Jember		ID	08					-8.17211	113.69953	Asia/Jakarta	298585
+		Jersey City		US	NJ					40.72816	-74.07764	America/New_York	264290
+		Jessore		BD	82					23.16971	89.21371	Asia/Dhaka	243987
+		Jerez de la Frontera		ES	51					36.68645	-6.13606	Europe/Madrid	212879
+		Jebel Ali		AE	03					25.00255	55.10811	Asia/Dubai	210000
+		Jeongeup		KR	03					35.60004	126.91699	Asia/Seoul	139876
+jequie		Jequié		BR	05					-13.85875	-40.08512	America/Bahia	127475
+		Jetpur		IN	09					21.75482	70.62347	Asia/Kolkata	118302
+		Jena		DE	15					50.92878	11.5899	Europe/Berlin	104712
+jeremie		Jérémie		HT	14					18.65	-74.11667	America/Port-au-Prince	97503
+		Jeypore		IN	21					18.8563	82.5716	Asia/Kolkata	84830
+jelenia gora		Jelenia Góra		PL	72					50.89973	15.72899	Europe/Warsaw	77366
+		Jega		NG	40					12.22336	4.37971	Africa/Lagos	73495
+		Jesus Maria		PE	15					-12.06982	-77.04495	America/Lima	66171
+		Jelutong		MY	09					5.38998	100.31885	Asia/Kuala_Lumpur	63507
+		Jelgava		LV	11					56.65	23.71278	Europe/Riga	54834
+		Jette		BE	BRU					50.87309	4.33419	Europe/Brussels	52490
+		Jendouba		TN	06					36.50114	8.78024	Africa/Tunis	51408
+jesus menendez		Jesús Menéndez		CU	13					21.16153	-76.4777	America/Havana	51002
+		Jerada		MA	02					34.31	-2.16	Africa/Casablanca	47507
+		Jeffersonville		US	IN					38.27757	-85.73718	America/Kentucky/Louisville	46960
+jedeida		Jedeïda		TN	39					36.83111	9.92417	Africa/Tunis	45000
+jerez de garcia salinas		Jerez de García Salinas		MX	32					22.6497	-102.98979	America/Mexico_City	43064
+jesus maria		Jesús María		MX	01					21.96111	-102.34333	America/Mexico_City	43012
+		Jefferson City		US	MO					38.5767	-92.17352	America/Chicago	42595
+		Jeremoabo		BR	05					-10.076	-38.34725	America/Bahia	37626
+		Jekulo		ID	07					-6.8057	110.9262	Asia/Jakarta	37521
+jelilyuezi		Jelilyüzi		CN	13					43.9749	81.53555	Asia/Urumqi	37238
+		Jesi		IT	10					43.52142	13.24368	Europe/Rome	36985
+jesus maria		Jesús María		AR	05					-30.98153	-64.09424	America/Argentina/Cordoba	36343
+		Jerantut		MY	06					3.936	102.3626	Asia/Kuala_Lumpur	33606
+		Jetafe		PH	07					10.14722	124.15389	Asia/Manila	33485
+		Jeffreys Bay		ZA	05					-34.04526	24.92146	Africa/Johannesburg	32477
+		Jelebu		SG						1.37953	103.76286	Asia/Singapore	29960
+		Jewar		IN	36					28.122	77.55734	Asia/Kolkata	29316
+		Jeffersontown		US	KY					38.19424	-85.5644	America/Kentucky/Louisville	26946
+		Jevargi		IN	19					17.01394	76.77317	Asia/Kolkata	25686
+		Jenjarum		MY	12					2.8724	101.49484	Asia/Kuala_Lumpur	24857
+		Jequitinhonha		BR	15					-16.43389	-41.00333	America/Sao_Paulo	24007
+jesus del monte		Jesús del Monte		MX	15					19.375	-99.29444	America/Mexico_City	23150
+		Jebba		NG	30					9.11972	4.8236	Africa/Lagos	21488
+jekabpils		Jēkabpils		LV	10					56.49903	25.85735	Europe/Riga	21014
+		Jenks		US	OK					36.02287	-95.96833	America/Chicago	20740
+		Jenzan		KR	14					36.24083	128.2975	Asia/Seoul	20673
+		Jericho		PS	WE					31.86667	35.45	Asia/Hebron	19783
+		Jessore Cantonment		BD	82					23.18369	89.17639	Asia/Dhaka	18872
+		Jenipapo dos Vieiras		BR	13					-5.37139	-45.63639	America/Fortaleza	17076
+jedrzejow		Jędrzejów		PL	84					50.63945	20.30454	Europe/Warsaw	16792
+		Jenison		US	MI					42.90725	-85.79198	America/Detroit	16538
+		Jelcz Laskowice		PL	72					51.02134	17.31649	Europe/Warsaw	15340
+		Jelcz		PL	72					51.02102	17.32095	Europe/Warsaw	15308
+		Jebel		TM	02					39.63101	54.23758	Asia/Ashgabat	15056
+		Jennings		US	MO					38.71922	-90.26039	America/Chicago	14819
+		Jetalsar		IN	09					21.70891	70.57695	Asia/Kolkata	14771
+jejuri		Jejūri		IN	16					18.27658	74.16008	Asia/Kolkata	14515
+		Jefferson Valley-Yorktown		US	NY					41.31797	-73.80066	America/New_York	14142
+		Jever		DE	06					53.57343	7.90039	Europe/Berlin	13937
+		Jericho		US	NY					40.79204	-73.53985	America/New_York	13567
+		Jertih		MY	13					5.7336	102.4897	Asia/Kuala_Lumpur	13526
+		Jesenice		SI	H4					46.4324	14.06232	Europe/Ljubljana	13255
+		Jequeri		BR	15					-20.45583	-42.66583	America/Sao_Paulo	12419
+		Jessheim		NO	01					60.14151	11.17515	Europe/Oslo	12365
+jem'at oulad 'abbou		Jem’at Oulad ’Abbou		MA	06					33.1148	-7.9336	Africa/Casablanca	12338
+		Jensen Beach		US	FL					27.25449	-80.22977	America/New_York	11707
+jesus gomez portugal (margaritas)		Jesús Gómez Portugal (Margaritas)		MX	01					21.99917	-102.29139	America/Mexico_City	11589
+jeronimo monteiro		Jerônimo Monteiro		BR	08					-20.78944	-41.395	America/Sao_Paulo	11575
+		Jefferson Hills		US	PA					40.29118	-79.93199	America/New_York	11360
+		Jemeppe-sur-Meuse		BE	WAL					50.61701	5.49849	Europe/Brussels	11312
+		Jefferson		US	LA					29.96604	-90.15313	America/Chicago	11193
+		Jerome		US	ID					42.72407	-114.51865	America/Boise	11184
+		Jessen		DE	14					51.79337	12.95762	Europe/Berlin	11065
+		Jeumont		FR	32					50.29658	4.10108	Europe/Paris	10964
+		Jemappes		BE	WAL					50.44914	3.89096	Europe/Brussels	10809
+		Jesenice		CZ	88					49.96814	14.5135	Europe/Prague	10625
+jesenik		Jeseník		CZ	84					50.22937	17.20464	Europe/Prague	10324
+		Jerez de los Caballeros		ES	57					38.32063	-6.7726	Europe/Madrid	10237
+		Jefferson		US	GA					34.11705	-83.57239	America/New_York	10195
+		Jennings		US	LA					30.22243	-92.65708	America/Chicago	10180
+		Jerissa		TN	14					35.84509	8.63028	Africa/Tunis	9807
+		Jesup		US	GA					31.60785	-81.88634	America/New_York	9633
+jequia da praia		Jequiá da Praia		BR	02					-10.01095	-36.02509	America/Maceio	9625
+		Jeyranbatan		AZ	01					40.54194	49.66073	Asia/Baku	9600
+		Jeannette		US	PA					40.32812	-79.61532	America/New_York	9335
+		Jerrabomberra		AU	02					-35.38441	149.20248	Australia/Sydney	9240
+		Jeffries Point		US	MA					42.36538	-71.03283	America/New_York	8823
+jesus gomez portugal		Jesús Gómez Portugal		MX	01					21.9988	-102.29087	America/Mexico_City	8579
+		Jefferson City		US	TN					36.12231	-83.4924	America/New_York	8504
+		Jerseyville		US	IL					39.12005	-90.32845	America/Chicago	8469
+		Jetpur		IN	09					22.34472	73.84093	Asia/Kolkata	8446
+jesuitas		Jesuítas		BR	18					-24.385	-53.3875	America/Sao_Paulo	8330
+jesus maria		Jesús María		MX	14					20.60744	-102.21974	America/Mexico_City	8249
+		Jena		IN	38					23.67621	86.01809	Asia/Kolkata	8143
+		Jefferson		US	WI					43.00556	-88.80733	America/Chicago	7941
+		Jersey Village		US	TX					29.88772	-95.563	America/Chicago	7900
+jerico		Jericó		CO	02					5.79211	-75.78601	America/Bogota	7750
+jerecuaro		Jerécuaro		MX	11					20.15112	-100.51052	America/Mexico_City	7748
+jerico		Jericó		BR	17					-6.55361	-37.80861	America/Fortaleza	7516
+jean-medecin		Jean-Médecin		FR	93					43.70042	7.2672	Europe/Paris	7452
+jelin		Jelīn		IR	37					36.85425	54.53792	Asia/Tehran	7417
+		Jennings Lodge		US	OR					45.39123	-122.61259	America/Los_Angeles	7315
+		Jegunovce		MK	D5					42.07243	21.12314	Europe/Skopje	7313
+		Jemna		TN	31					33.57778	9.01472	Africa/Tunis	7209
+		Jepelacio		PE	22					-6.11667	-76.95	America/Lima	7150
+		Jessup		US	MD					39.14927	-76.77525	America/New_York	7137
+		Jenbach		AT	07					47.39173	11.77245	Europe/Vienna	7120
+		Jesteburg		DE	06					53.30966	9.95262	Europe/Berlin	7066
+jesus de otoro		Jesús de Otoro		HN	10					14.48775	-87.98181	America/Tegucigalpa	6988
+jenah		Jenāḩ		IR	11					27.02016	54.28398	Asia/Tehran	6910
+		Jettingen-Scheppach		DE	02					48.3896	10.4381	Europe/Berlin	6865
+jeronimos		Jerónimos		ES	29					40.41375	-3.68514	Europe/Madrid	6825
+jesus maria garza		Jesús María Garza		MX	05					16.39669	-93.29368	America/Mexico_City	6724
+jequitai		Jequitaí		BR	15					-17.23556	-44.44556	America/Sao_Paulo	6484
+		Jeceaba		BR	15					-20.53411	-43.99192	America/Sao_Paulo	6197
+		Jemeppe-sur-Sambre		BE	WAL					50.46543	4.6655	Europe/Brussels	6127
+		Jenipapo de Minas		BR	15					-17.08278	-42.25833	America/Sao_Paulo	6100
+jetiba		Jetibá		BR	08					-20.02069	-40.68145	America/Sao_Paulo	5883
+jequitiba		Jequitibá		BR	15					-19.23556	-44.02778	America/Sao_Paulo	5883
+		Jedlicze		PL	80					49.71749	21.64886	Europe/Warsaw	5629
+		Jeanerette		US	LA					29.91104	-91.66345	America/Chicago	5527
+		Jean-Rabel		HT	03					19.85379	-73.19131	America/Port-au-Prince	5419
+		Jebilat		KE	42					-0.69356	35.07132	Africa/Nairobi	5373
+jezowe		Jeżowe		PL	80					50.37486	22.12749	Europe/Warsaw	5358
+		Jebel		RO	36					45.55556	21.21361	Europe/Bucharest	5298
+		Jelah		BA	01					44.654	17.95897	Europe/Sarajevo	5291
+		Jestetten		DE	01					47.65	8.56667	Europe/Berlin	5171
+jesuania		Jesuânia		BR	15					-21.99778	-45.29111	America/Sao_Paulo	5138
+jedlina-zdroj		Jedlina-Zdrój		PL	72					50.72005	16.34645	Europe/Warsaw	5062
+		Jerago Con Orago		IT	09					45.70467	8.79593	Europe/Rome	4910
+jegalia		Jegălia		RO	41					44.3	27.63333	Europe/Bucharest	4751
+		Jerumenha		BR	20					-7.08778	-43.50972	America/Fortaleza	4497
+		Jessup		US	PA					41.46869	-75.56213	America/New_York	4495
+		Jenkintown		US	PA					40.09594	-75.12517	America/New_York	4431
+		Jerez		GT	11					14.09083	-89.7511	America/Guatemala	4421
+		Jefferson		US	GA					33.4493	-83.31155	America/New_York	4411
+		Jezerski		BA	01					44.98172	16.09447	Europe/Sarajevo	4361
+		Jedelienne		TN	02					35.59316	9.05987	Africa/Tunis	4352
+		Jemnice		CZ	80					49.01898	15.56994	Europe/Prague	4311
+		Jevnaker		NO	01					60.23979	10.38709	Europe/Oslo	4308
+		Jersey Shore		US	PA					41.20202	-77.26442	America/New_York	4279
+		Jefferson		US	IA					42.01526	-94.37747	America/Chicago	4204
+jesus del monte		Jesús del Monte		MX	16					19.65179	-101.1519	America/Mexico_City	4182
+		Jebha		MA	01					35.20549	-4.66524	Africa/Casablanca	4102
+jelesnia		Jeleśnia		PL	83					49.64246	19.32701	Europe/Warsaw	4098
+		Jermuk		AM	10					39.83948	45.67112	Asia/Yerevan	4095
+		Jelling		DK	21					55.75588	9.4258	Europe/Copenhagen	4038
+		Jegenstorf		CH	BE					47.04802	7.50787	Europe/Zurich	4027
+jesus carranza		Jesús Carranza		MX	30					17.43526	-95.02637	America/Mexico_City	4023
+		Jelka		SK	07					48.14545	17.51126	Europe/Bratislava	3998
+		Jeriquara		BR	27					-20.31111	-47.58917	America/Sao_Paulo	3863
+		Jedburgh		GB	SCT					55.47997	-2.552	Europe/London	3860
+		Jejkowice		PL	83					50.10814	18.46767	Europe/Warsaw	3753
+		Jemgum		DE	06					53.2692	7.38517	Europe/Berlin	3735
+		Jedlnia-Letnisko		PL	78					51.43074	21.33536	Europe/Warsaw	3692
+jessnitz		Jeßnitz		DE	14					51.68307	12.29992	Europe/Berlin	3667
+		Jemielnica		PL	79					50.54573	18.37807	Europe/Warsaw	3500
+		Jersey Farm		GB	ENG					51.77	-0.29551	Europe/London	3500
+		Jewett City		US	CT					41.60677	-71.98091	America/New_York	3441
+		Jena		US	LA					31.68323	-92.13374	America/Chicago	3417
+		Jeziorany		PL	85					53.97578	20.74639	Europe/Warsaw	3382
+		Jevenstedt		DE	10					54.23455	9.66413	Europe/Berlin	3332
+		Jefferson		US	OR					44.71957	-123.01037	America/Los_Angeles	3247
+		Jesewitz		DE	13					51.42276	12.56312	Europe/Berlin	3174
+jelsava		Jelšava		SK	01					48.62908	20.24141	Europe/Bratislava	3168
+		Jesmond		AU	02					-32.90275	151.69072	Australia/Sydney	3100
+		Jefferson		US	OH					41.73867	-80.76981	America/New_York	3041
+		Jedovnice		CZ	78					49.34453	16.75595	Europe/Prague	2999
+jesus maria		Jesús María		MX	22					20.62223	-100.25615	America/Mexico_City	2978
+		Jetzendorf		DE	02					48.43333	11.41667	Europe/Berlin	2919
+		Jerzu		IT	14					39.79289	9.51785	Europe/Rome	2851
+jevicko		Jevíčko		CZ	86					49.6322	16.71125	Europe/Prague	2822
+jesus nazareno		Jesús Nazareno		MX	21					18.87667	-97.62306	America/Mexico_City	2821
+		Jesup		US	IA					42.47554	-92.06379	America/Chicago	2671
+		Jesberg		DE	05					51.0	9.15	Europe/Berlin	2655
+jesus maria		Jesús María		MX	18					22.25102	-104.51776	America/Mazatlan	2638
+		Jemison		US	AL					32.95985	-86.74665	America/Chicago	2619
+jesus		Jesús		PY	11					-27.05598	-55.7413	America/Asuncion	2530
+		Jefferson		US	ME					44.20674	-69.45254	America/New_York	2483
+jerico		Jericó		MX	05					16.28803	-92.96669	America/Merida	2467
+		Jengen		DE	02					47.99934	10.72575	Europe/Berlin	2433
+jerico		Jericó		HN	03					15.95	-85.96667	America/Tegucigalpa	2364
+		Jennersdorf		AT	01					46.93848	16.14158	Europe/Vienna	2358
+jenaqerd		Jenāqerd		IR	32					38.29725	48.12352	Asia/Tehran	2348
+		Jewells		AU	02					-33.01386	151.68308	Australia/Sydney	2346
+jesus maria		Jesús María		MX	25					25.08945	-107.45231	America/Mazatlan	2330
+		Jerichow		DE	14					52.49982	12.02967	Europe/Berlin	2289
+		Jellico		US	TN					36.58786	-84.12687	America/New_York	2262
+		Jerzmanowice		PL	77					50.21267	19.74672	Europe/Warsaw	2230
+		Jedwabne		PL	81					53.28554	22.30353	Europe/Warsaw	2204
+jerzmanowo-jarnoltow-strachowice-osiniec		Jerzmanowo-Jarnołtów-Strachowice-Osiniec		PL	72					51.12278	16.8635	Europe/Warsaw	2202
+jesupolis		Jesúpolis		BR	29					-15.95139	-49.37389	America/Sao_Paulo	2123
+		Jelenec		SK	04					48.37844	18.22351	Europe/Bratislava	2116
+		Jefferson		US	MD					39.36205	-77.53165	America/New_York	2111
+		Jeti		IN	36					26.34401	80.87395	Asia/Kolkata	2108
+		Jenkins		US	KY					37.17344	-82.63099	America/New_York	2103
+		Jermyn		US	PA					41.53091	-75.54546	America/New_York	2096
+		Jemelle		BE	WAL					50.16315	5.26709	Europe/Brussels	2050
+		Jefferson		US	TX					32.75736	-94.34519	America/Chicago	2048
+jesus maria		Jesús María		MX	24					23.15488	-102.19253	America/Mexico_City	1979
+		Jesenice		HR	15					43.46158	16.60197	Europe/Zagreb	1978
+		Jean Lafitte		US	LA					29.73604	-90.12674	America/Chicago	1972
+jelenca		Jelenča		RS	SE					44.727	19.735	Europe/Belgrade	1950
+		Jevremovac		RS	SE					44.72172	19.66364	Europe/Belgrade	1940
+jesenik nad odrou		Jeseník nad Odrou		CZ	85					49.61194	17.90526	Europe/Prague	1898
+		Jembke		DE	06					52.50026	10.76458	Europe/Berlin	1886
+jezdovec		Ježdovec		HR	21					45.7727	15.85218	Europe/Zagreb	1844
+jenstejn		Jenštejn		CZ	88					50.15266	14.6118	Europe/Prague	1826
+jesus maria		Jesús María		MX	15					19.41767	-99.99674	America/Mexico_City	1821
+		Jersbek		DE	10					53.74091	10.22419	Europe/Berlin	1804
+jednorozec		Jednorożec		PL	78					53.14116	21.05161	Europe/Warsaw	1800
+jezow sudecki		Jeżów Sudecki		PL	72					50.93507	15.74306	Europe/Warsaw	1800
+		Jemez Pueblo		US	NM					35.61422	-106.72832	America/Denver	1788
+jezewo		Jeżewo		PL	73					53.51061	18.49437	Europe/Warsaw	1753
+		Jelsa		HR	15					43.16139	16.69306	Europe/Zagreb	1753
+		Jeffersonville		US	KY					37.97369	-83.84186	America/New_York	1704
+jedlinsk		Jedlińsk		PL	78					51.514	21.11577	Europe/Warsaw	1700
+		Jerome		US	IL					39.76755	-89.68066	America/Chicago	1651
+		Jesenice		CZ	88					50.09703	13.46948	Europe/Prague	1635
+		Jezzeh		IR	07					28.95633	53.21562	Asia/Tehran	1620
+		Jefferson		US	NC					36.4204	-81.47344	America/New_York	1606
+		Jereh		IR	07					29.24615	51.97839	Asia/Tehran	1589
+		Jeuk		BE	VLG					50.73499	5.20992	Europe/Brussels	1543
+jerica		Jérica		ES	60					39.91667	-0.56667	Europe/Madrid	1542
+		Jesenwang		DE	02					48.16667	11.13333	Europe/Berlin	1480
+		Jermenovci		RS	VO					45.18635	21.0455	Europe/Belgrade	1454
+		Jensen		AU	04					-19.2457	146.65289	Australia/Brisbane	1445
+		Jehay		BE	WAL					50.5731	5.32382	Europe/Brussels	1404
+jezow		Jeżów		PL	74					51.81376	19.96877	Europe/Warsaw	1400
+jesus carranza (rancho de jesus)		Jesús Carranza (Rancho de Jesús)		MX	15					18.94528	-99.63056	America/Mexico_City	1382
+jenec		Jeneč		CZ	88					50.0873	14.21482	Europe/Prague	1353
+		Jericho		US	VT					44.50394	-72.99763	America/New_York	1329
+		Jerte		ES	57					40.22271	-5.75011	Europe/Madrid	1312
+		Jelsi		IT	11					41.51704	14.7979	Europe/Rome	1310
+		Jerxheim		DE	06					52.08172	10.89844	Europe/Berlin	1279
+		Jenoi		GM	02					13.48333	-15.56667	Africa/Banjul	1254
+jesus del monte		Jesús del Monte		MX	11					20.91498	-101.74143	America/Mexico_City	1230
+jesus huitznahuac		Jesús Huitznahuac		MX	29					19.34251	-98.12807	America/Mexico_City	1216
+		Jenesano		CO	36					5.38541	-73.36364	America/Bogota	1200
+		Jebel Tiskaouine		MA	08					31.02722	-5.11643	Africa/Casablanca	1197
+		Jecopaco		MX	26					27.19824	-109.76956	America/Hermosillo	1196
+		Jeffersonville		US	OH					39.65367	-83.56381	America/New_York	1192
+		Jewett		US	TX					31.36157	-96.14413	America/Chicago	1192
+		Jewell		US	IA					42.30693	-93.64022	America/Chicago	1188
+		Jenlain		FR	32					50.31164	3.62872	Europe/Paris	1184
+jeanmenil		Jeanménil		FR	44					48.3356	6.68769	Europe/Paris	1169
+jevisovice		Jevišovice		CZ	78					48.98736	15.98992	Europe/Prague	1162
+		Jerusalem		NZ	F3					-39.55	175.06667	Pacific/Auckland	1155
+jerusalen		Jerusalén		MX	05					17.36806	-92.06083	America/Mexico_City	1151
+		Jezero		BA	02					44.86456	17.39427	Europe/Sarajevo	1144
+jetut		Jetūţ		IR	22					29.3568	51.1465	Asia/Tehran	1143
+		Jenaz		CH	GR					46.92892	9.71275	Europe/Zurich	1130
+		Jedwabno		PL	85					53.5299	20.72657	Europe/Warsaw	1125
+		Jehnice		CZ	78					49.27172	16.59528	Europe/Prague	1112
+		Jenin		PL	76					52.69647	15.09796	Europe/Warsaw	1100
+		Jefferson Heights		US	NY					42.23398	-73.88235	America/New_York	1094
+		Jefferson		US	NH					44.41895	-71.47453	America/New_York	1071
+jerez del marquesado		Jérez del Marquesado		ES	51					37.18382	-3.15961	Europe/Madrid	1065
+		Jebsheim		FR	44					48.12375	7.47578	Europe/Paris	1065
+		Jegun		FR	76					43.7573	0.45889	Europe/Paris	1063
+		Jeffersonville		US	GA					32.68765	-83.34656	America/New_York	1050
+		Jerrishoe		DE	10					54.6567	9.36918	Europe/Berlin	1040
+jesus tepactepec		Jesús Tepactepec		MX	29					19.22917	-98.31417	America/Mexico_City	1035
+		Jelisavac		HR	10					45.52889	18.15611	Europe/Zagreb	1024
+		Jerilderie		AU	02					-35.35757	145.72962	Australia/Sydney	1022
+		Jerome		US	PA					40.20896	-78.98364	America/New_York	1017
+jedlova		Jedlová		CZ	86					49.661	16.30608	Europe/Prague	1010
+		Jerzens		AT	07					47.1512	10.74686	Europe/Vienna	975
+jerico		Jericó		CO	36					6.14592	-72.5708	America/Bogota	865
+		Jetmore		US	KS					38.08446	-99.89346	America/Chicago	852
+jesus maria		Jesús María		CO	26					5.87715	-73.78097	America/Bogota	823
+		Jeziorzany		PL	75					51.60245	22.27667	Europe/Warsaw	780
+jerusalen		Jerusalén		CO	33					4.56309	-74.69519	America/Bogota	697
+		Jedenspeigen		AT	03					48.49807	16.87225	Europe/Vienna	653
+		Jezero		BA	02					44.34954	17.1688	Europe/Sarajevo	581
+		Jeziora Wielkie		PL	73					52.53043	18.26803	Europe/Warsaw	560
+		Jelenje		HR	12					45.38611	14.45111	Europe/Zagreb	395
+		Jenne		IT	07					41.88882	13.16959	Europe/Rome	371
+		Jesenice		HR	19					44.23	15.5775	Europe/Zagreb	151
+		Jezzine		LB	06					33.54167	35.58444	Asia/Beirut	0
+		Jepon		ID	07					-6.9726	111.4795	Asia/Jakarta	0
+		Jepara		ID	15					-5.16948	105.70441	Asia/Jakarta	0
+		Jenggawah		ID	08					-8.2661	113.6479	Asia/Jakarta	0
+		Jeneponto		ID	38					-5.6765	119.7484	Asia/Makassar	0
+		Jelbuk		ID	08					-8.0825	113.75917	Asia/Jakarta	0
+		Jebus		ID	35					-1.74302	105.45527	Asia/Jakarta	0
+		Jeongok		KR	13					38.02596	127.07021	Asia/Seoul	0
+		Jeffreyston		GB	WLS					51.725	-4.7675	Europe/London	0
+		Jemielno		PL	72					51.52434	16.54326	Europe/Warsaw	0
+jesus maria		Jesús María		EC	10					-2.56825	-79.54587	America/Guayaquil	0
+jesus		Jesús		PE	06					-7.2497	-78.38035	America/Lima	0
+		Jeberos		PE	16					-5.28333	-76.28333	America/Lima	0
+		Jete		ES	51					36.79691	-3.6672	Europe/Madrid	0
+		Jemreni		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07436	80.43267	Asia/Kathmandu	0
+		Jelgada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13358	80.41564	Asia/Kathmandu	0
+		Jemirchaur		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.01337	81.57611	Asia/Kathmandu	0
+		Jethangaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.81323	82.69076	Asia/Kathmandu	0
+		Jelbang		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.94695	82.72686	Asia/Kathmandu	0
+		Jemure		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.96016	82.61618	Asia/Kathmandu	0
+		Jelwan		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.89412	82.13364	Asia/Kathmandu	0
+		Jewalpate		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66461	80.44199	Asia/Kathmandu	0
+		Jersyat		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.10176	85.02442	Asia/Kathmandu	0
+		Jelas		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.02878	82.90482	Asia/Kathmandu	0
+		Jelpatle		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.31432	83.20084	Asia/Kathmandu	0
+		Jethkhalagaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16461	81.02472	Asia/Kathmandu	0
+		Jemirswara		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.91221	84.6558	Asia/Kathmandu	0
+		Jedanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.12925	84.70991	Asia/Kathmandu	0
+		Jewa		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.74951	82.00684	Asia/Kathmandu	0
+		Jewa		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.76006	82.01639	Asia/Kathmandu	0
+		Jegda		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.3257	83.15113	Asia/Kathmandu	0
+		Jemire		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.11385	84.52634	Asia/Kathmandu	0
+		Jeude		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5033	80.52247	Asia/Kathmandu	0
+		Jeude		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50038	80.53016	Asia/Kathmandu	0
+		Jebalgada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5562	80.37185	Asia/Kathmandu	0
+		Jebali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59216	80.40898	Asia/Kathmandu	0
+		Jeltung		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.5677	83.38194	Asia/Kathmandu	0
+		Jem		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.39016	83.32251	Asia/Kathmandu	0
+		Jewalkatya		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48332	80.37662	Asia/Kathmandu	0
+		Jebalkatya		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48642	80.37121	Asia/Kathmandu	0
+		Jenjen Gorom		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.03852	85.05106	Asia/Kathmandu	0
+		Jebrang		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87656	85.36082	Asia/Kathmandu	0
+		Jese		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.38805	86.44699	Asia/Kathmandu	0
+		Jerung		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.20153	86.36624	Asia/Kathmandu	0
+		Jerung		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.19344	86.44682	Asia/Kathmandu	0
+		Jerung		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85461	83.7256	Asia/Kathmandu	0
+		Jebale		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.12423	87.86008	Asia/Kathmandu	0
+		Jebhale		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.13162	87.86627	Asia/Kathmandu	0
+		Jemale		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.21514	87.78593	Asia/Kathmandu	0
+		Jebundanda		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.06298	82.92486	Asia/Kathmandu	0
+		Jetharahiya		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.86762	85.31085	Asia/Kathmandu	0
+		Jebjabang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37936	82.66334	Asia/Kathmandu	0
+		Jelbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3811	82.74526	Asia/Kathmandu	0
+		Jebang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.17592	82.58328	Asia/Kathmandu	0
+		Jedbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.25494	82.60259	Asia/Kathmandu	0
+		Jedbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.24751	82.59725	Asia/Kathmandu	0
+		Jelbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.27941	82.55695	Asia/Kathmandu	0
+		Jewale		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.54523	82.53227	Asia/Kathmandu	0
+		Jebale		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.54933	82.50264	Asia/Kathmandu	0
+		Jepa		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.505	82.54298	Asia/Kathmandu	0
+		Jemneta		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.47811	82.69853	Asia/Kathmandu	0
+		Jekul		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.27343	82.77179	Asia/Kathmandu	0
+		Jeleni		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.2821	82.03735	Asia/Kathmandu	0
+		Jethi Bahurani Chuli		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.88315	81.0425	Asia/Kathmandu	0
+		Jethal		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.7056	85.92737	Asia/Kathmandu	0
+		Jera		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49374	81.75884	Asia/Kathmandu	0
+		Jera		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50265	81.76496	Asia/Kathmandu	0
+		Jekunggakharka		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.92988	81.63034	Asia/Kathmandu	0
+		Jebale		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44134	81.75485	Asia/Kathmandu	0
+		Jebale		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44307	81.73379	Asia/Kathmandu	0
+		Jetharibada		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48583	81.63926	Asia/Kathmandu	0
+		Jerimpani		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.91967	81.34254	Asia/Kathmandu	0
+		Jethari		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.17362	81.4436	Asia/Kathmandu	0
+		Jetis		ID	08					-6.9122	111.6263	Asia/Jakarta	0
+		Jenamas		ID	13					-2.4464	114.908	Asia/Makassar	0
+jebran		Jebrāṅ		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87581	85.3572	Asia/Kathmandu	0
+jebran		Jebrāṅ		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87417	85.356	Asia/Kathmandu	0
+jerun		Jeruṅ		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.19245	86.4451	Asia/Kathmandu	0
+jerun		Jeruṅ		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.20009	86.36337	Asia/Kathmandu	0
+		Jeljale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.14228	86.27204	Asia/Kathmandu	0
+		Jembrana Subdistrict		ID	02					-8.31492	114.57586	Asia/Makassar	0
+jelban		Jelbāṅ		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.9444	82.72458	Asia/Kathmandu	0
+		Jeongnyang		KR	20					35.08337	127.77696	Asia/Seoul	0
+jebale		Jebāle		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.87768	81.27203	Asia/Kathmandu	0
+jelban		Jelbāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37938	82.74322	Asia/Kathmandu	0
+jelban		Jelbāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.27853	82.55467	Asia/Kathmandu	0
+jedban		Jedbāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.24997	82.5998	Asia/Kathmandu	0
+jebundada		Jebunḍā̃ḍā		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.06064	82.92256	Asia/Kathmandu	0
+jebale		Jebāle		NP	6			Karnali Pradesh	कर्णाली	29.44036	81.74219	Asia/Kathmandu	0
+jethkholagau		Jeṭhkholāgāũ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.16413	81.02565	Asia/Kathmandu	0
+jeltun		Jeltuṅ		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.5665	83.38199	Asia/Kathmandu	0
+jebala		Jebalā		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55858	80.51686	Asia/Kathmandu	0
+jeban		Jebāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.17461	82.58027	Asia/Kathmandu	0

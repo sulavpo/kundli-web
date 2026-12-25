@@ -1,0 +1,135 @@
+		Tlalnepantla		MX	15					19.54005	-99.19538	America/Mexico_City	653410
+		Tlaquepaque		MX	14					20.64121	-103.29342	America/Mexico_City	650123
+		Tlalpan		MX	09					19.29513	-99.16206	America/Mexico_City	574577
+tlahuac		Tláhuac		MX	09					19.28689	-99.00507	America/Mexico_City	305076
+		Tlemcen		DZ	15					34.87833	-1.315	Africa/Algiers	173531
+		Tlaxcala		MX	29					19.31777	-98.23846	America/Mexico_City	84670
+		Tlokweng		BW	09					-24.66861	25.97111	Africa/Gaborone	55508
+		Tlapa de Comonfort		MX	12					17.54626	-98.58239	America/Mexico_City	46975
+		Tlapacoyan		MX	30					19.96268	-97.21141	America/Mexico_City	35338
+tlajomulco de zuniga		Tlajomulco de Zúñiga		MX	14					20.47421	-103.44654	America/Mexico_City	30273
+		Tlaquiltenango		MX	17					18.63315	-99.16282	America/Mexico_City	18334
+tlaltenango de sanchez roman		Tlaltenango de Sánchez Román		MX	32					21.78129	-103.30436	America/Mexico_City	16396
+		Tlokoeng		ZA	05					-30.69268	28.5061	Africa/Johannesburg	15884
+		Tlaxco		MX	29					19.61442	-98.11997	America/Mexico_City	14806
+tlalmanalco de velazquez		Tlalmanalco de Velázquez		MX	15					19.20535	-98.80215	America/Mexico_City	14786
+		Tlaxcoapan		MX	13					20.09207	-99.22167	America/Mexico_City	14241
+		Tlacolula de Matamoros		MX	20					16.95525	-96.47764	America/Mexico_City	13821
+tlaltizapan		Tlaltizapán		MX	17					18.6836	-99.12008	America/Mexico_City	10563
+		Tlaixpan		MX	21					18.91217	-97.73818	America/Mexico_City	10513
+		Tlatlauquitepec		MX	21					19.84765	-97.49718	America/Mexico_City	9720
+		Tlahualilo de Zaragoza		MX	10					26.10743	-103.44259	America/Monterrey	9517
+		Tlapehuala		MX	12					18.24045	-100.53923	America/Mexico_City	9331
+		Tlacotepec		MX	21					18.68193	-97.65602	America/Mexico_City	8908
+		Tlumach		UA	06					48.86519	25.00385	Europe/Kyiv	8886
+		Tlalixtac de Cabrera		MX	20					17.07066	-96.64657	America/Mexico_City	8881
+		Tlahuelilpan		MX	13					20.13083	-99.23031	America/Mexico_City	8498
+		Tlayacapan		MX	17					18.95556	-98.98111	America/Mexico_City	7989
+		Tlacotalpan		MX	30					18.61333	-95.6589	America/Mexico_City	7600
+		Tlachichuca		MX	21					19.11485	-97.41915	America/Mexico_City	7574
+		Tlanalapa		MX	13					19.8176	-98.6033	America/Mexico_City	7518
+tluszcz		Tłuszcz		PL	78					52.43058	21.43561	Europe/Warsaw	7482
+		Tlacotepec		MX	12					17.78918	-99.97807	America/Mexico_City	6848
+		Tlapanaloya		MX	15					19.93358	-99.09747	America/Mexico_City	6466
+		Tlamacazapa		MX	12					18.49678	-99.5015	America/Mexico_City	6234
+		Tlaltenango		MX	21					19.17165	-98.34072	America/Mexico_City	5995
+		Tlatenchi		MX	17					18.59639	-99.18639	America/Mexico_City	5555
+		Tlet El Hanchane		MA	07					31.52207	-9.43594	Africa/Casablanca	5421
+		Tlanchinol		MX	13					20.9895	-98.65943	America/Mexico_City	5199
+		Tlacotepec		MX	17					18.81396	-98.75067	America/Mexico_City	5087
+tlyustenkhabl'		Tlyustenkhabl’		RU	01					44.982	39.09773	Europe/Moscow	4964
+		Tlanepantla		MX	21					18.8631	-97.88701	America/Mexico_City	4707
+		Tlabung		IN	31					22.91201	92.49799	Asia/Kolkata	4554
+		Tlaltetela		MX	30					19.31421	-96.90105	America/Mexico_City	4528
+		Tlacote el Bajo		MX	22					20.66292	-100.50676	America/Mexico_City	4396
+		Tlacoachistlahuaca		MX	12					16.81068	-98.30029	America/Mexico_City	4359
+		Tlalchapa		MX	12					18.40881	-100.47599	America/Mexico_City	4067
+		Tlancualpican		MX	21					18.43333	-98.7	America/Mexico_City	4024
+		Tlacojalpan		MX	30					18.23096	-95.94682	America/Mexico_City	4006
+		Tlalnepantla		MX	17					19.00837	-98.99756	America/Mexico_City	3872
+		Tlachaloya		MX	15					19.44854	-99.6624	America/Mexico_City	3563
+tlmace		Tlmače		SK	04					48.28926	18.53152	Europe/Bratislava	3542
+tlalpujahua de rayon		Tlalpujahua de Rayón		MX	16					19.80489	-100.17459	America/Mexico_City	3530
+		Tlilapan		MX	30					18.8056	-97.09867	America/Mexico_City	3476
+tlucna		Tlučná		CZ	87					49.72425	13.23534	Europe/Prague	3427
+		Tlalixcoyan		MX	30					18.80222	-96.06056	America/Mexico_City	3335
+tlamaco (san geronimo tlamaco)		Tlamaco (San Gerónimo Tlamaco)		MX	13					20.03472	-99.22917	America/Mexico_City	3285
+		Tlaxcalilla		MX	13					20.37946	-99.81197	America/Mexico_City	3274
+		Tlazazalca		MX	16					19.97175	-102.0565	America/Mexico_City	3228
+		Tlamixtlahuacan		MX	12					17.50306	-99.22583	America/Mexico_City	3031
+		Tlatempan		MX	29					19.33167	-98.20306	America/Mexico_City	2837
+		Tlacamilco		MX	21					19.0759	-97.9164	America/Mexico_City	2819
+		Tlokh		RU	17					42.672	46.46829	Europe/Moscow	2739
+tlapanala		Tlapanalá		MX	21					18.69585	-98.53561	America/Mexico_City	2727
+		Tlapacoyan		MX	30					18.45667	-95.40056	America/Mexico_City	2648
+		Tlacotepec (San Mateo)		MX	21					20.06028	-97.84917	America/Mexico_City	2554
+		Tlalminulpa		MX	13					20.07593	-99.22236	America/Mexico_City	2486
+		Tlalnepantla		MX	24					21.18	-98.84611	America/Mexico_City	2478
+tlumacov		Tlumačov		CZ	90					49.25351	17.49559	Europe/Prague	2468
+tlacotepec de jose manzo		Tlacotepec de José Manzo		MX	21					19.27194	-98.48472	America/Mexico_City	2403
+tlacotepec de mejia		Tlacotepec de Mejía		MX	30					19.18946	-96.83805	America/Mexico_City	2401
+		Tlacolula		MX	30					21.09141	-97.95964	America/Mexico_City	2328
+		Tlalixtaquilla		MX	12					17.5748	-98.36923	America/Mexico_City	2240
+		Tlacuitlapa		MX	15					19.12159	-99.41735	America/Mexico_City	2234
+		Tlaxmalac		MX	12					18.36101	-99.41402	America/Mexico_City	2217
+		Tlatempa		MX	21					19.94484	-97.93526	America/Mexico_City	2189
+		Tlatlauquitepec		MX	12					17.54769	-98.82608	America/Mexico_City	2188
+		Tlet Sidi Bouguedra		MA	07					32.25507	-8.98067	Africa/Casablanca	2127
+		Tlalchiyahualica		MX	13					20.9723	-98.39885	America/Mexico_City	2122
+		Tlazala de Fabela		MX	15					19.55681	-99.41607	America/Mexico_City	2002
+		Tlet Ighoud		MA	07					31.86011	-8.88214	Africa/Casablanca	1993
+		Tlaxcalantongo		MX	21					20.31397	-97.87199	America/Mexico_City	1948
+tlamanca de hernandez		Tlamanca de Hernández		MX	21					19.95597	-97.81489	America/Mexico_City	1937
+		Tlacomulco		MX	13					20.15301	-98.12027	America/Mexico_City	1932
+		Tlyarata		RU	17					42.10552	46.35416	Europe/Moscow	1898
+		Tlaxinga (Clatzinga)		MX	12					17.52106	-99.19331	America/Mexico_City	1884
+		Tlacomulco		MX	15					19.12111	-99.4475	America/Mexico_City	1814
+		Tlaltepango		MX	21					20.14531	-97.87723	America/Mexico_City	1756
+		Tlaxco (Santiago Tlaxco)		MX	21					20.05788	-97.96249	America/Mexico_City	1695
+		Tlacuilotepec		MX	21					20.32574	-98.06867	America/Mexico_City	1685
+		Tlacotepec		MX	21					18.40389	-96.8508	America/Mexico_City	1659
+		Tlaltempanapa		MX	12					17.73611	-99.17722	America/Mexico_City	1517
+		Tlachichila		MX	32					21.5572	-102.78564	America/Mexico_City	1514
+		Tlacoapa		MX	12					17.26361	-98.74861	America/Mexico_City	1486
+		Tlamatoca		MX	30					19.09308	-96.93689	America/Mexico_City	1479
+		Tlacolulan		MX	30					19.66687	-97.00194	America/Mexico_City	1453
+		Tlaxcalixtlahuaca		MX	12					16.98131	-98.77819	America/Mexico_City	1441
+		Tlaxpanaloya		MX	21					20.22589	-98.12036	America/Mexico_City	1429
+		Tlaltetelco (San Miguel Tlaltetelco)		MX	17					18.95222	-98.88806	America/Mexico_City	1424
+tlaltecahuacan		Tlaltecahuacán		MX	15					19.57883	-98.88086	America/Mexico_City	1423
+		Tlalconteno		MX	30					19.44828	-97.24658	America/Mexico_City	1418
+		Tlaola		MX	21					20.13861	-97.92306	America/Mexico_City	1406
+		Tlatzala		MX	12					17.61491	-98.54993	America/Mexico_City	1387
+		Tlachichilco		MX	30					20.62123	-98.199	America/Mexico_City	1386
+		Tlacoaxtla		MX	12					17.55485	-99.20081	America/Mexico_City	1369
+		Tlacuitapan		MX	14					21.19829	-102.12416	America/Mexico_City	1351
+		Tlixco		MX	21					18.27389	-96.99972	America/Mexico_City	1329
+		Tlayehualancingo		MX	21					20.03301	-97.82661	America/Mexico_City	1320
+		Tlaquiltepec		MX	12					17.73161	-98.54716	America/Mexico_City	1307
+		Tlanepantla		MX	21					19.21748	-97.13404	America/Mexico_City	1293
+		Tlapala		MX	30					19.2616	-96.91819	America/Mexico_City	1292
+		Tlahuapa		MX	12					17.375	-98.3375	America/Mexico_City	1292
+		Tlanipatla		MX	12					17.80806	-99.45139	America/Mexico_City	1276
+		Tlaxco		MX	21					20.42345	-98.02917	America/Mexico_City	1272
+		Tlamanca		MX	21					19.67457	-97.6964	America/Mexico_City	1226
+		Tlacuilolapan		MX	30					17.97778	-94.26306	America/Mexico_City	1217
+		Tlaxocoyucan		MX	13					20.22859	-98.49046	America/Mexico_City	1188
+		Tlaltenanguito		MX	15					19.49928	-99.58292	America/Mexico_City	1168
+tluchowo		Tłuchowo		PL	73					52.74715	19.46563	Europe/Warsaw	1159
+		Tlatilpa		MX	30					18.73389	-97.14417	America/Mexico_City	1078
+		Tlatzala		MX	30					18.72861	-97.14111	America/Mexico_City	1057
+		Tlanalapan		MX	21					19.25084	-97.27604	America/Mexico_City	1050
+		Tlacuilola		MX	24					21.2375	-98.86806	America/Mexico_City	1045
+tlalcozotitlan		Tlalcozotitlán		MX	12					17.88325	-99.13041	America/Mexico_City	1029
+		Tlahuelompa (San Francisco Tlahuelompa)		MX	13					20.65082	-98.57522	America/Mexico_City	1015
+		Tlacpac		MX	13					20.14889	-98.21694	America/Mexico_City	1008
+		Tlamaya Grande		MX	21					20.14689	-97.80313	America/Mexico_City	1008
+		Tlaminca		MX	15					19.13571	-99.43999	America/Mexico_City	1007
+		Tlalnelhuayocan		MX	30					19.56681	-96.97534	America/Mexico_City	957
+		Tlaquilpa		MX	30					18.6102	-97.11852	America/Mexico_City	775
+		Tlatlaya		MX	15					18.61782	-100.20768	America/Mexico_City	572
+		Tlma		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.93298	81.67368	Asia/Kathmandu	0
+		Tlliyapatti		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.83566	80.41202	Asia/Kathmandu	0
+		Tllobesi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20352	84.18816	Asia/Kathmandu	0
+		Tlogowungu		ID	07					-6.70685	111.01411	Asia/Jakarta	0
+		Tlahuiltepa		MX	13					20.92373	-98.95013	America/Mexico_City	0

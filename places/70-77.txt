@@ -1,0 +1,7 @@
+		Pweto		CD	14					-8.46604	28.90079	Africa/Lubumbashi	38298
+		Pwllheli		GB	WLS					52.8899	-4.41451	Europe/London	4076
+		Pwake		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.93892	82.14155	Asia/Kathmandu	0
+		Pwang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.68045	82.6516	Asia/Kathmandu	0
+		Pwang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.68728	82.65275	Asia/Kathmandu	0
+		Pwargaun		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.65312	85.47121	Asia/Kathmandu	0
+pwan		Pwāṅ		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.68301	82.65021	Asia/Kathmandu	0

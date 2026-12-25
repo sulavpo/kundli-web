@@ -1,0 +1,59 @@
+		Hyderabad		IN	40					17.38405	78.45636	Asia/Kolkata	6993262
+		Hyderabad		PK	05					25.39689	68.37718	Asia/Karachi	1921275
+		Hyesan		KP	13					41.40167	128.17778	Asia/Pyongyang	192680
+		Hyesan-dong		KP	13					41.3953	128.18727	Asia/Pyongyang	97794
+		Hyosha		CD	11					0.69781	29.51863	Africa/Lubumbashi	74502
+hyuga		Hyūga		JP	25					32.42272	131.64093	Asia/Tokyo	60037
+hyeres		Hyères		FR	93					43.12038	6.12857	Europe/Paris	50487
+		Hyvinge		FI	01					60.63333	24.86667	Europe/Helsinki	43515
+		Hyde		GB	ENG					53.45131	-2.07943	Europe/London	35895
+		Hyde Park		US	MA					42.25565	-71.1245	America/New_York	31845
+		Hyde Park		US	IL					41.7942	-87.59394	America/Chicago	26893
+		Hythe		GB	ENG					50.86004	-1.40162	Europe/London	20526
+		Hyattsville		US	MD					38.95594	-76.94553	America/New_York	18501
+		Hybla Valley		US	VA					38.74761	-77.08303	America/New_York	15801
+		Hythe		GB	ENG					51.0715	1.08421	Europe/London	14604
+		Hyannis		US	MA					41.65289	-70.2828	America/New_York	14120
+		Hyde Park		GB	ENG					51.51606	-0.17299	Europe/London	10319
+		Hyrum		US	UT					41.6341	-111.85217	America/Denver	7962
+		Hyde Park		US	UT					41.79882	-111.81911	America/Denver	4375
+		Hyon		BE	WAL					50.43805	3.96031	Europe/Brussels	4071
+		Hyltebruk		SE	06					56.99892	13.23958	Europe/Stockholm	3992
+hyzne		Hyżne		PL	80					49.91769	22.18131	Europe/Warsaw	3900
+		Hyhky		FI	06					61.50616	23.69133	Europe/Helsinki	3700
+		Hypoluxo		US	FL					26.56646	-80.05337	America/New_York	2719
+		Hyde Park		US	PA					40.37732	-75.92521	America/New_York	2528
+		Hyllinge		SE	27					56.1	12.85	Europe/Stockholm	2287
+		Hylkje		NO	46					60.51028	5.35444	Europe/Oslo	2277
+hyskov		Hýskov		CZ	88					49.99072	14.05055	Europe/Prague	2042
+		Hyrynsalmi		FI	18					64.66667	28.53333	Europe/Helsinki	1998
+		Hyde Park		US	NY					41.78482	-73.93319	America/New_York	1908
+		Hyde Park		AU	05					-34.95467	138.60107	Australia/Adelaide	1632
+		Hybe		SK	08					49.04439	19.82895	Europe/Bratislava	1548
+		Hyeranyony		BY	03					54.1159	25.5773	Europe/Minsk	1500
+		Hyde		US	PA					41.00256	-78.46252	America/New_York	1399
+		Hyde Park		AU	04					-19.27691	146.79653	Australia/Brisbane	1399
+		Hydesville		US	CA					40.54763	-124.09727	America/Los_Angeles	1237
+		Hyde Heath		GB	ENG					51.69336	-0.65437	Europe/London	1047
+		Hyriavi Iskivtsi		UA	18					50.42631	33.3105	Europe/Kyiv	1040
+		Hyde Park		US	VT					44.59394	-72.61651	America/New_York	492
+		Hyden		US	KY					37.16093	-83.37324	America/New_York	351
+		Hysham		US	MT					46.29277	-107.23423	America/Denver	304
+		Hyannis		US	NE					42.00054	-101.76184	America/Denver	192
+		Hyeonpung		KR	15					35.69557	128.44608	Asia/Seoul	0
+		Hyllestad		NO	46					61.17109	5.29603	Europe/Oslo	0
+		Hysgjokaj		AL	44					40.97167	19.78972	Europe/Tirane	0
+		Hyapse Lagna		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.80147	81.99737	Asia/Kathmandu	0
+		Hyasara		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.08511	81.37589	Asia/Kathmandu	0
+		Hya Gupha		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.07831	81.54094	Asia/Kathmandu	0
+		Hyangjakot		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.3015	83.88905	Asia/Kathmandu	0
+		Hyanglu		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.55532	81.80562	Asia/Kathmandu	0
+		Hyanchudi		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.49693	81.80476	Asia/Kathmandu	0
+		Hyakule		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.8196	85.23285	Asia/Kathmandu	0
+		Hyakule		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.30424	86.40281	Asia/Kathmandu	0
+		Hyakbari		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.74871	83.6674	Asia/Kathmandu	0
+		Hyang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.26796	82.50884	Asia/Kathmandu	0
+		Hyapla		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.58469	82.62701	Asia/Kathmandu	0
+		Hyatrung		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.21837	87.593	Asia/Kathmandu	0
+hyan		Hyāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.26615	82.50592	Asia/Kathmandu	0
+hyanjakot		Hyāṅjākoṭ		NP	4			Gandaki Pradesh	गण्डकी	28.29903	83.88922	Asia/Kathmandu	0

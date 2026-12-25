@@ -1,0 +1,2176 @@
+		Vienna		AT	09					48.20849	16.37208	Europe/Vienna	1691468
+virar		Virār		IN	16					19.45591	72.81136	Asia/Kolkata	1222390
+		Vijayawada		IN	02					16.50745	80.6466	Asia/Kolkata	1143232
+		Visakhapatnam		IN	02					17.68009	83.20161	Asia/Kolkata	1063178
+		Victoria		HK	HCW					22.2875	114.14417	Asia/Hong_Kong	956800
+		Viana		AO	20					-8.90553	13.37499	Africa/Luanda	865863
+		Vientiane		LA	24					17.96667	102.6	Asia/Vientiane	840940
+		Vinh		VN	40					18.67337	105.69232	Asia/Bangkok	790000
+		Villa Nueva		GT	07					14.52512	-90.58544	America/Guatemala	618397
+		Vilnius		LT	65					54.68916	25.2798	Europe/Vilnius	542366
+		Victoria de Durango		MX	10					24.02032	-104.65756	America/Monterrey	518709
+		Virginia Beach		US	VA					36.85293	-75.97799	America/New_York	454808
+		Vinnytsya		UA	23					49.2322	28.46871	Europe/Kyiv	430091
+viet tri		Việt Trì		VN	25					21.32274	105.40198	Asia/Bangkok	415280
+vitoria da conquista		Vitória da Conquista		BR	05					-14.86611	-40.83944	America/Bahia	396613
+		Vila Velha		BR	08					-20.32972	-40.2925	America/Sao_Paulo	394930
+		Vitebsk		BY	07					55.1904	30.2049	Europe/Minsk	358927
+		Villahermosa		MX	27					17.98625	-92.93928	America/Merida	353577
+vina del mar		Viña del Mar		CL	01					-33.02457	-71.55183	America/Santiago	334248
+		Vijayapura		IN	19					16.82442	75.71537	Asia/Kolkata	327427
+		Villavicencio		CO	19					4.13238	-73.62564	America/Bogota	321717
+vitoria		Vitória		BR	08					-20.31944	-40.33778	America/Sao_Paulo	312656
+		Vigo		ES	58					42.23282	-8.72264	Europe/Madrid	293642
+		Victoria		CA	02					48.4359	-123.35155	America/Vancouver	289625
+villa nicolas romero		Villa Nicolás Romero		MX	15					19.62585	-99.31574	America/Mexico_City	281799
+		Vila Flor		AO	20					-8.98007	13.30781	Africa/Luanda	256066
+viamao		Viamão		BR	23					-30.08111	-51.02333	America/Sao_Paulo	231996
+		Vizianagaram		IN	02					18.11692	83.41148	Asia/Kolkata	228720
+viet yen		Việt Yên		VN	24					21.26667	106.13333	Asia/Ho_Chi_Minh	205900
+vinh chau		Vĩnh Châu		VN	92					9.32439	105.98006	Asia/Ho_Chi_Minh	183918
+		Vila Andrade		BR	27					-23.62623	-46.72828	America/Sao_Paulo	168669
+		Vidisha		IN	35					23.52604	77.81092	Asia/Kolkata	155951
+		Villa Canales		GT	07					14.48285	-90.53425	America/Guatemala	155423
+viransehir		Viranşehir		TR	63					37.22349	39.75519	Europe/Istanbul	154163
+villeray-saint-michel-parc-extension		Villeray–Saint-Michel–Parc-Extension		CA	10					45.55869	-73.60535	America/Toronto	144814
+		Vila Curuca		BR	27					-23.51	-46.41566	America/Sao_Paulo	140673
+vinh long		Vĩnh Long		VN	86					10.25369	105.9722	Asia/Ho_Chi_Minh	137870
+		Vila Jacui		BR	27					-23.50262	-46.46156	America/Sao_Paulo	134189
+vitoria de santo antao		Vitória de Santo Antão		BR	30					-8.11806	-35.29139	America/Recife	134084
+		Villa Mercedes		CL	06					-37.40421	-71.97949	America/Santiago	131936
+		Villeurbanne		FR	84					45.76601	4.8795	Europe/Paris	131445
+		Visalia		US	CA					36.33023	-119.29206	America/Los_Angeles	130104
+		Vila Mariana		BR	27					-23.58833	-46.63464	America/Sao_Paulo	127286
+		Villaverde		ES	29					40.35	-3.7	Europe/Madrid	126802
+		Vilkhivskyi		UA	14					48.54327	39.28201	Europe/Kyiv	126340
+		Virginia		ZA	03					-28.10391	26.86593	Africa/Johannesburg	122502
+		Victorville		US	CA					34.53611	-117.29116	America/Los_Angeles	122225
+vinh yen		Vĩnh Yên		VN	25					21.30891	105.60489	Asia/Bangkok	119128
+		Vila Medeiros		BR	27					-23.48874	-46.57762	America/Sao_Paulo	114839
+		Villa Lugano		AR	07					-34.67907	-58.47263	America/Argentina/Buenos_Aires	114000
+		Vihari		PK	04					30.0445	72.3556	Asia/Karachi	112840
+		Vicenza		IT	20					45.54672	11.5475	Europe/Rome	111980
+		Vilhena		BR	24					-12.74056	-60.14583	America/Porto_Velho	109651
+		Vila Maria		BR	27					-23.51408	-46.58625	America/Sao_Paulo	108543
+		Vila Prudente		BR	27					-23.59255	-46.57278	America/Sao_Paulo	105590
+		Ville-Marie		CA	10					45.49899	-73.57046	America/Toronto	104944
+		Vila Matilde		BR	27					-23.53936	-46.51788	America/Sao_Paulo	103558
+		Viseu		PT	22					40.66165	-7.90905	Europe/Lisbon	103502
+		Vista		US	CA					33.20004	-117.24254	America/Los_Angeles	100890
+		Villa de Cura		VE	04					10.03863	-67.48938	America/Caracas	99669
+vinh thanh		Vĩnh Thạnh		VN	92					10.22263	105.39841	Asia/Ho_Chi_Minh	98399
+		Villupuram		IN	25					11.93975	79.49244	Asia/Kolkata	97380
+		Villa Alemana		CL	01					-33.04823	-71.3729	America/Santiago	97320
+		Vicente Pires		BR	07					-15.81009	-48.03077	America/Sao_Paulo	96871
+		Villa Mercedes		AR	19					-33.67571	-65.45783	America/Argentina/San_Luis	96781
+villa maria		Villa María		AR	05					-32.40751	-63.24016	America/Argentina/Cordoba	92453
+		Vila Formosa		BR	27					-23.56786	-46.54599	America/Sao_Paulo	92186
+vinh tuy		Vĩnh Tuy		VN	01					21.0	105.88333	Asia/Bangkok	86618
+		Victorias		PH	06					10.90154	123.0705	Asia/Manila	86510
+		Viacha		BO	04					-16.65	-68.3	America/La_Paz	86218
+virappanchathiram		Vīrappanchathiram		IN	25					11.35314	77.71253	Asia/Kolkata	84453
+		Villingen-Schwenningen		DE	01					48.06226	8.49358	Europe/Berlin	81770
+		Vijalpor		IN	09					20.92212	72.90945	Asia/Kolkata	81245
+		Vitry-sur-Seine		FR	11					48.78716	2.40332	Europe/Paris	81001
+		Visnagar		IN	09					23.69855	72.5521	Asia/Kolkata	76753
+		Vinhedo		BR	27					-23.02972	-46.97528	America/Sao_Paulo	76540
+vicosa		Viçosa		BR	15					-20.75389	-42.88194	America/Sao_Paulo	76430
+		Viersen		DE	07					51.25435	6.39441	Europe/Berlin	76153
+		Virac		PH	05					13.5848	124.2374	Asia/Manila	75135
+		Virudhachalam		IN	25					11.51497	79.32824	Asia/Kolkata	73585
+		Viana		BR	08					-20.39028	-40.49611	America/Sao_Paulo	73423
+		Virudunagar		IN	25					9.58509	77.95787	Asia/Kolkata	73273
+		Vila Nova de Gaia		PT	17					41.12401	-8.61241	Europe/Lisbon	70811
+		Vikindu		TZ	02					-7.00667	39.29849	Africa/Dar_es_Salaam	70000
+		Vidradnyi		UA	12					50.43194	30.42231	Europe/Kyiv	69800
+		Villa Carlos Paz		AR	05					-31.4183	-64.49008	America/Argentina/Cordoba	69451
+		Victoria		US	TX					28.80527	-97.0036	America/Chicago	67574
+vicalvaro		Vicálvaro		ES	29					40.4	-3.6	Europe/Madrid	66439
+		Viladecans		ES	56					41.31405	2.01427	Europe/Madrid	66168
+vilanova i la geltru		Vilanova i la Geltrú		ES	56					41.22392	1.72511	Europe/Madrid	65890
+		Villa de Vallecas		ES	29					40.36695	-3.60146	Europe/Madrid	65162
+		Villasis		PH	01					15.90167	120.58833	Asia/Manila	65086
+		Villa del Rosario		CO	21					7.83389	-72.47417	America/Bogota	64951
+viraraghavapuram		Vīrarāghavapuram		IN	25					13.07306	80.10778	Asia/Kolkata	64698
+		Villa Elisa		PY	06					-25.3676	-57.59274	America/Asuncion	64099
+		Vinukonda		IN	02					16.0531	79.73964	Asia/Kolkata	62550
+		Villeneuve-d'Ascq		FR	32					50.61669	3.16664	Europe/Paris	62400
+		Viareggio		IT	16					43.86693	10.2502	Europe/Rome	62169
+vicosa do ceara		Viçosa do Ceará		BR	06					-3.56222	-41.09222	America/Fortaleza	61410
+villa poeta jose galvez barrenechea		Villa Poeta José Gálvez Barrenechea		PE	15					-12.21312	-76.90522	America/Lima	61000
+		Vineland		US	NJ					39.48623	-75.02573	America/New_York	60818
+		Villa Vicente Guerrero		MX	29					19.12123	-98.16572	America/Mexico_City	60001
+		Vinhomes Ocean Park		VN	01					20.9948	105.9465	Asia/Bangkok	60000
+		Villach		AT	02					46.61028	13.85583	Europe/Vienna	58882
+		Vinto		BO	02					-17.39141	-66.31681	America/La_Paz	58739
+		Viseu		BR	16					-1.19667	-46.14	America/Belem	58692
+		Vigevano		IT	09					45.31407	8.85437	Europe/Rome	57970
+		Villa Hayes		PY	16					-25.093	-57.52725	America/Asuncion	57217
+viramgam		Viramgām		IN	09					23.12564	72.05014	Asia/Kolkata	55821
+		Videira		BR	26					-27.00833	-51.15167	America/Sao_Paulo	55466
+		Villa Bruzual		VE	18					9.33186	-69.11968	America/Caracas	55244
+		Viljoenskroon		ZA	03					-27.20841	26.94855	Africa/Johannesburg	54955
+vikarabad		Vikārābād		IN	40					17.3381	77.90441	Asia/Kolkata	53143
+		Vila Guilherme		BR	27					-23.50918	-46.60577	America/Sao_Paulo	52587
+		Victoria		PH	41					13.17722	121.27806	Asia/Manila	52215
+		Vidnoye		RU	47					55.5523	37.70885	Europe/Moscow	51721
+		Viana		BR	13					-3.22028	-45.00361	America/Fortaleza	51442
+		Vittoria		IT	15					36.95151	14.52788	Europe/Rome	50852
+		Vigia		BR	16					-0.85833	-48.14167	America/Belem	50832
+		Vila-real		ES	60					39.9383	-0.10087	Europe/Madrid	50577
+virapandi		Vīrapāndi		IN	25					11.06247	77.35076	Asia/Kolkata	50301
+		Villa Francisca		DO	34					18.48278	-69.88914	America/Santo_Domingo	50185
+		Vinhomes Smart City		VN	01					21.0045	105.7404	Asia/Ho_Chi_Minh	50000
+		Vinhomes Times City		VN	01					20.9945	105.8677	Asia/Bangkok	50000
+		Villarrica		CL	04					-39.28569	-72.2279	America/Santiago	49184
+		Viedma		AR	16					-40.81519	-63.0004	America/Argentina/Salta	48940
+		Vigan		PH	01					17.57472	120.38694	Asia/Manila	48545
+		Vite		IN	16					17.27343	74.53792	Asia/Kolkata	48289
+		Villejuif		FR	11					48.7939	2.35992	Europe/Paris	48048
+		Vista Alegre		ES	29					40.38432	-3.74575	Europe/Madrid	47427
+		Vikramasingapuram		IN	25					8.71477	77.39032	Asia/Kolkata	47241
+		Viterbo		IT	07					42.41937	12.1056	Europe/Rome	47134
+		Vitina		XK	10097357					42.32139	21.35833	Europe/Belgrade	46959
+		Vila Leopoldina		BR	27					-23.52927	-46.73437	America/Sao_Paulo	46875
+		Victoria-Downtown		CA	02					48.4277	-123.36104	America/Vancouver	46309
+		Vincennes		FR	11					48.8486	2.43769	Europe/Paris	45923
+		Vinzons		PH	05					14.1737	122.9066	Asia/Manila	45173
+visharam		Vishāram		IN	25					12.91808	79.27756	Asia/Kolkata	44786
+villa constitucion		Villa Constitución		AR	21					-33.22795	-60.32994	America/Argentina/Cordoba	44271
+villa angela		Villa Ángela		AR	03					-27.57679	-60.71114	America/Argentina/Cordoba	43511
+		Villa de Mayo		AR	01					-34.5108	-58.68059	America/Argentina/Buenos_Aires	43405
+		Vilankulo		MZ	03					-22.0	35.31667	Africa/Maputo	43183
+		Virei		AO	13					-15.727	12.94961	Africa/Luanda	42607
+		Viborg		DK	18					56.45319	9.40201	Europe/Copenhagen	41239
+		Villarrica		PY	10					-25.74946	-56.43518	America/Asuncion	41157
+		Villa Altagracia		DO	33					18.67297	-70.17095	America/Santo_Domingo	40027
+		Vic		ES	56					41.93012	2.25486	Europe/Madrid	39844
+		Villamontes		BO	09					-21.26235	-63.46903	America/La_Paz	39800
+		Visconde do Rio Branco		BR	15					-21.01028	-42.84056	America/Sao_Paulo	39160
+		Vichuga		RU	21					57.2145	41.92555	Europe/Moscow	39071
+		Vitrolles		FR	93					43.46	5.24861	Europe/Paris	38591
+vilafranca del penedes		Vilafranca del Penedès		ES	56					41.34618	1.69713	Europe/Madrid	38425
+vilagarcia de arousa		Vilagarcía de Arousa		ES	58					42.59631	-8.76426	Europe/Madrid	37576
+		Villaflores		MX	05					16.23377	-93.27006	America/Mexico_City	37237
+		Villepinte		FR	11					48.96203	2.53253	Europe/Paris	37114
+		Villeta		PY	06					-25.50691	-57.56633	America/Asuncion	36985
+		Vilvoorde		BE	VLG					50.92814	4.42938	Europe/Brussels	36955
+		Vilappil		IN	13					8.52218	77.04001	Asia/Kolkata	36212
+		Viana do Castelo		PT	20					41.69323	-8.83287	Europe/Lisbon	36148
+villamaria		Villamaría		CO	37					5.04509	-75.51249	America/Bogota	35302
+		Villena		ES	60					38.6373	-0.86568	Europe/Madrid	35222
+		Victoria Falls		ZW	06					-17.93285	25.83066	Africa/Harare	35215
+vijapur		Vijāpur		IN	09					23.5623	72.74848	Asia/Kolkata	35118
+		Vijayapura		IN	19					13.29724	77.80184	Asia/Kolkata	34866
+		Vidin		BG	63					43.99159	22.88236	Europe/Sofia	34797
+		Villiappally		IN	13					11.62495	75.62875	Asia/Kolkata	34502
+		Victoriaville		CA	10					46.05007	-71.96579	America/Toronto	34426
+		Villianur		IN	22					11.91393	79.75568	Asia/Kolkata	34383
+		Victoria		HN	18					14.93761	-87.39354	America/Tegucigalpa	34215
+		Villa Santa Rita		AR	07					-34.61082	-58.481	America/Argentina/Buenos_Aires	34000
+		Villajoyosa		ES	60					38.50754	-0.23346	Europe/Madrid	33797
+villa bisono		Villa Bisonó		DO	25					19.56378	-70.87582	America/Santo_Domingo	33137
+villefranche-sur-saone		Villefranche-sur-Saône		FR	84					45.98967	4.71961	Europe/Paris	32994
+vitoria do mearim		Vitória do Mearim		BR	13					-3.46222	-44.87056	America/Fortaleza	32861
+victor rosales		Víctor Rosales		MX	32					22.94889	-102.70222	America/Mexico_City	32721
+		Viernheim		DE	05					49.54033	8.5782	Europe/Berlin	32620
+		Vinces		EC	13					-1.55637	-79.75249	America/Guayaquil	32497
+		Victoria		CL	04					-38.23291	-72.33292	America/Santiago	32448
+		Villa de San Antonio		HN	04					14.32594	-87.61351	America/Tegucigalpa	32419
+		Vienne		FR	84					45.52569	4.87484	Europe/Paris	32293
+		Villaguay		AR	08					-31.86767	-59.02701	America/Argentina/Cordoba	32027
+		Vilavoorkkal		IN	13					8.48093	77.02204	Asia/Kolkata	31761
+		Viby		DK	18					56.12259	10.15145	Europe/Copenhagen	31756
+		Villanueva		CO	32					5.28333	-71.96667	America/Bogota	31727
+		Villanueva		HN	06					15.31476	-87.99383	America/Tegucigalpa	31571
+		Vitorino Freire		BR	13					-4.28805	-45.24611	America/Fortaleza	31522
+		Villa Regina		AR	16					-39.09631	-67.08374	America/Argentina/Salta	31209
+viry-chatillon		Viry-Châtillon		FR	11					48.67211	2.39318	Europe/Paris	31131
+		Victoria-Fraserview		CA	02					49.21667	-123.06667	America/Vancouver	31065
+vilangudi		Vilāngudi		IN	25					9.94578	78.09352	Asia/Kolkata	30884
+		Villeneuve-Saint-Georges		FR	11					48.73219	2.44925	Europe/Paris	30881
+ville-emard		Ville-Émard		CA	10					45.44979	-73.6015	America/Toronto	30440
+		Villenave-d'Ornon		FR	75					44.77935	-0.56707	Europe/Paris	30347
+villazon		Villazón		BO	07					-22.08659	-65.59422	America/La_Paz	30253
+		Villiers-sur-Marne		FR	11					48.831	2.54844	Europe/Paris	30252
+vila galvao		Vila Galvão		BR	27					-23.4717	-46.57923	America/Sao_Paulo	29968
+		Vierzon		FR	24					47.22186	2.0684	Europe/Paris	29876
+villa general san martin		Villa General San Martín		AR	18					-31.43963	-68.5205	America/Argentina/San_Juan	29789
+		Vijayapuram		IN	13					9.59123	76.56124	Asia/Kolkata	29248
+		Vihti		FI	01					60.41699	24.31965	Europe/Helsinki	28864
+		Villa Consuelo		DO	34					18.48333	-69.9	America/Santo_Domingo	28621
+vinaros		Vinaròs		ES	60					40.47033	0.47559	Europe/Madrid	28273
+		Vinkovci		HR	18					45.28833	18.80472	Europe/Zagreb	28111
+		Villa Dolores		AR	05					-31.94504	-65.19025	America/Argentina/Cordoba	28009
+		Villemomble		FR	11					48.88333	2.5	Europe/Paris	28001
+vicuna		Vicuña		CL	07					-30.03541	-70.71274	America/Santiago	27771
+		Vila do Conde		PT	17					41.35326	-8.74516	Europe/Lisbon	27642
+villaviciosa de odon		Villaviciosa de Odón		ES	29					40.3581	-3.9043	Europe/Madrid	27596
+vicencia		Vicência		BR	30					-7.65694	-35.32667	America/Recife	27151
+vinales		Viñales		CU	01					22.61892	-83.70694	America/Havana	27129
+villagran		Villagrán		MX	11					20.51364	-100.99636	America/Mexico_City	27079
+		Villiers-le-Bel		FR	11					49.00875	2.39819	Europe/Paris	27028
+		Vichy		FR	84					46.12709	3.42577	Europe/Paris	27019
+		Vigneux-sur-Seine		FR	11					48.70291	2.41357	Europe/Paris	26692
+		Villarrobledo		ES	54					39.26992	-2.60119	Europe/Madrid	26642
+		Vileyka		BY	05					54.4914	26.9111	Europe/Minsk	26015
+		Villa Nueva		AR	05					-32.43289	-63.24811	America/Argentina/Cordoba	25961
+		Villeneuve-sur-Lot		FR	75					44.40854	0.70415	Europe/Paris	25869
+		Villanueva de la Serena		ES	57					38.97655	-5.7974	Europe/Madrid	25759
+		Viswanatham		IN	25					9.42952	77.80032	Asia/Kolkata	25555
+		Vilapicina i la Torre Llobeta		ES	56					41.42861	2.1741	Europe/Madrid	25522
+		Vilyuchinsk		RU	92					52.93196	158.40585	Asia/Kamchatka	25204
+		Victoria		AR	08					-32.61841	-60.15478	America/Argentina/Cordoba	25139
+		Villaricca		IT	04					40.92006	14.19339	Europe/Rome	25074
+		Vineyard		US	CA					38.46449	-121.34692	America/Los_Angeles	24836
+		Vittorio Veneto		IT	20					45.98026	12.30065	Europe/Rome	24789
+		Vincentown		US	NJ					39.934	-74.74849	America/New_York	24664
+vi thanh		Vị Thanh		VN	92					9.78449	105.47012	Asia/Ho_Chi_Minh	24477
+		Victoria		PH	40					14.2277	121.3292	Asia/Manila	24456
+vicosa		Viçosa		BR	02					-9.37139	-36.24083	America/Maceio	24423
+		Vilankurichi		IN	25					11.07147	77.01729	Asia/Kolkata	24235
+		Villeparisis		FR	11					48.94208	2.61463	Europe/Paris	23931
+virakeralam		Vīrakeralam		IN	25					11.00772	76.91262	Asia/Kolkata	23841
+		Visby		SE	05					57.64089	18.29602	Europe/Stockholm	23402
+		Villa Gesell		AR	01					-37.26394	-56.97304	America/Argentina/Buenos_Aires	23257
+		Vicksburg		US	MS					32.35265	-90.87788	America/Chicago	23131
+vibora		Víbora		CU	02					23.09387	-82.37191	America/Havana	23118
+vibora park		Víbora Park		CU	02					23.08105	-82.35448	America/Havana	23000
+		Victoria		SC	26					-4.62001	55.45501	Indian/Mahe	22881
+vicar		Vícar		ES	51					36.83155	-2.64273	Europe/Madrid	22853
+		Vimercate		IT	09					45.61545	9.36801	Europe/Rome	22727
+		Visitacion Valley		US	CA					37.71715	-122.40433	America/Los_Angeles	22534
+		Vikhorevka		RU	20					56.12128	101.17767	Asia/Irkutsk	22500
+villa ortuzar		Villa Ortúzar		AR	07					-34.57973	-58.46829	America/Argentina/Buenos_Aires	22500
+vilcun		Vilcún		CL	04					-38.66875	-72.22565	America/Santiago	22499
+		Vignola		IT	05					44.48383	11.01096	Europe/Rome	22397
+		Vilnohirsk		UA	04					48.48416	34.01708	Europe/Kyiv	22079
+		Villeneuve-la-Garenne		FR	11					48.93935	2.31478	Europe/Paris	22036
+		Villa Park		US	IL					41.88975	-87.98895	America/Chicago	21969
+		Villa Allende		AR	05					-31.29368	-64.2977	America/Argentina/Cordoba	21683
+		Virugambakkam		IN	25					13.04632	80.19131	Asia/Kolkata	21376
+vilkpede		Vilkpėdė		LT	65					54.66969	25.2477	Europe/Vilnius	21346
+		Vilar		PT	02					40.62731	-8.63225	Europe/Lisbon	21227
+vinnamala		Vinnamāla		IN	02					13.90738	79.90855	Asia/Kolkata	20924
+		Vila-seca		ES	56					41.11118	1.14764	Europe/Madrid	20866
+viru		Virú		PE	13					-8.41554	-78.75201	America/Lima	20774
+		Vilassar de Mar		ES	56					41.50507	2.39227	Europe/Madrid	20764
+		Villiers		ZA	03					-27.03026	28.60061	Africa/Johannesburg	20745
+		Villeta		CO	33					5.00886	-74.47226	America/Bogota	20689
+		Viratnagar		IN	24					27.43538	76.18297	Asia/Kolkata	20568
+villa de san diego de ubate		Villa de San Diego de Ubaté		CO	33					5.30933	-73.81575	America/Bogota	20485
+		Viadana		IT	09					44.93553	10.51898	Europe/Rome	20013
+		Vinhomes Royal City		VN	01					21.0028	105.8151	Asia/Ho_Chi_Minh	20000
+		Vianen		NL	09					51.9925	5.09167	Europe/Amsterdam	19931
+		Vila Rica		BR	14					-10.01167	-51.11639	America/Cuiaba	19827
+		Villefontaine		FR	84					45.61278	5.15058	Europe/Paris	19749
+visavadar		Vīsāvadar		IN	09					21.33954	70.74966	Asia/Kolkata	19515
+		Vibo Valentia		IT	03					38.67618	16.10094	Europe/Rome	19263
+		Villa Ocampo		AR	21					-28.48726	-59.35421	America/Argentina/Cordoba	19101
+		Villa Paula de Sarmiento		AR	18					-31.4933	-68.53838	America/Argentina/San_Juan	19092
+		Villabate		IT	15					38.07789	13.44275	Europe/Rome	19031
+		Vilar de Andorinho		PT	17					41.10574	-8.58622	Europe/Lisbon	18944
+		Villa Rica		CO	09					2.5142	-76.84939	America/Bogota	18761
+		Villanueva		CO	17					10.60768	-72.97901	America/Bogota	18699
+		Vila Franca de Xira		PT	14					38.95525	-8.98966	Europe/Lisbon	18355
+villa del prado 2da seccion		Villa del Prado 2da Sección		MX	02					32.42389	-116.97167	America/Tijuana	18226
+		Vinica		MK	B4					41.8812	22.51074	Europe/Skopje	18218
+		Vitryani Hory		UA	12					50.51138	30.43657	Europe/Kyiv	18200
+villa yapacani		Villa Yapacaní		BO	08					-17.4	-63.83333	America/La_Paz	18187
+		Visaginas		LT	64					55.59678	26.43984	Europe/Vilnius	18024
+		Vincennes		US	IN					38.67727	-87.52863	America/Chicago	18012
+		Visoko		BA	01					43.98889	18.17806	Europe/Sarajevo	17890
+		Vittal		IN	19					12.76325	75.09896	Asia/Kolkata	17618
+		Villeneuve-le-Roi		FR	11					48.73684	2.40081	Europe/Paris	17575
+		Victoria Village		CA	08					43.72849	-79.31487	America/Toronto	17510
+		Villa del Rosario		AR	05					-31.55416	-63.53562	America/Argentina/Cordoba	17496
+		Villa Sarmiento		AR	01					-34.63364	-58.57047	America/Argentina/Buenos_Aires	17481
+		Viradouro		BR	27					-20.87306	-48.29694	America/Sao_Paulo	17414
+		Viljandi		EE	20					58.36319	25.59159	Europe/Tallinn	17407
+vila bela da santissima trindade		Vila Bela da Santíssima Trindade		BR	14					-15.00806	-59.95056	America/Cuiaba	17384
+vitre		Vitré		FR	53					48.12279	-1.20983	Europe/Paris	17266
+vitry-le-francois		Vitry-le-François		FR	44					48.72472	4.58439	Europe/Paris	17250
+		Virajpet		IN	19					12.19644	75.80512	Asia/Kolkata	17246
+		Vimodrone		IT	09					45.51461	9.28772	Europe/Rome	17072
+vise		Visé		BE	WAL					50.7376	5.69907	Europe/Brussels	17054
+		Villaquilambre		ES	55					42.64685	-5.55835	Europe/Madrid	17013
+		Vila Real		PT	21					41.3001	-7.7432	Europe/Lisbon	17001
+		Vinateros		ES	29					40.40525	-3.64249	Europe/Madrid	16885
+villanueva de la canada		Villanueva de la Cañada		ES	29					40.44689	-4.00428	Europe/Madrid	16804
+		Vilshofen		DE	02					48.62695	13.19222	Europe/Berlin	16695
+virnur		Vīrnūr		IN	25					11.84433	77.8473	Asia/Kolkata	16665
+		Vienna		US	VA					38.90122	-77.26526	America/New_York	16522
+		Viveiro		ES	58					43.66228	-7.59344	Europe/Madrid	16238
+		Viroflay		FR	11					48.80078	2.16181	Europe/Paris	16137
+		Vialonga		PT	14					38.87206	-9.07805	Europe/Lisbon	16088
+		Viewpark		GB	SCT					55.82737	-4.0573	Europe/London	16020
+		Vicente Guerrero		MX	10					23.73267	-103.98247	America/Monterrey	15982
+		Vincent		US	CA					34.50055	-118.11646	America/Los_Angeles	15922
+		Vincent		US	CA					34.09836	-117.92383	America/Los_Angeles	15922
+villers-les-nancy		Villers-lès-Nancy		FR	44					48.67333	6.15283	Europe/Paris	15899
+		Villafranca di Verona		IT	20					45.35405	10.84462	Europe/Rome	15895
+		Vijayapuri North		IN	40					16.58534	79.32046	Asia/Kolkata	15887
+		Vidyavihar		IN	24					28.36812	75.58398	Asia/Kolkata	15644
+vitoria do xingu		Vitória do Xingu		BR	16					-2.88	-52.01	America/Santarem	15607
+viseu de sus		Vişeu de Sus		RO	25					47.7079	24.42953	Europe/Bucharest	15349
+		Villukuri		IN	25					8.2226	77.37323	Asia/Kolkata	15304
+		Villa Independencia		MX	30					20.05523	-97.05214	America/Mexico_City	15297
+		Vilattikulam		IN	25					9.13227	78.16635	Asia/Kolkata	15277
+		Virum		DK	17					55.79488	12.45103	Europe/Copenhagen	15200
+		Villa Hidalgo		MX	14					21.67616	-102.58803	America/Mexico_City	15182
+		Viikki		FI	01					60.22183	25.02386	Europe/Helsinki	15177
+		Villanova		IT	07					41.96357	12.75633	Europe/Rome	15117
+		Vidigal		BR	21					-22.99483	-43.23989	America/Sao_Paulo	15112
+		Villanueva del Pardillo		ES	29					40.49014	-3.96383	Europe/Madrid	15087
+		Vicaria		IT	04					40.86151	14.27328	Europe/Rome	15062
+		Vilnyansk		UA	26					47.94768	35.44034	Europe/Kyiv	15044
+		Villa Presidente Frei		CL	12					-33.46069	-70.58024	America/Santiago	15000
+		Villa Rica		US	GA					33.73205	-84.91911	America/New_York	14904
+		Villa Unida		PA	08					9.19176	-79.62368	America/Panama	14854
+vilar do paraiso		Vilar do Paraíso		PT	17					41.08974	-8.6211	Europe/Lisbon	14727
+		Villa Alegre		CL	11					-35.67296	-71.7443	America/Santiago	14695
+		Victoria Point		AU	04					-27.58329	153.31172	Australia/Brisbane	14669
+		Vire		FR	28					48.83849	-0.88929	Europe/Paris	14603
+		Villa La Tesoriera		IT	12					45.07776	7.63835	Europe/Rome	14540
+		Villaviciosa		ES	34					43.48126	-5.43574	Europe/Madrid	14430
+		Villeneuve-Loubet		FR	93					43.6579	7.12233	Europe/Paris	14354
+vilavur		Vilavūr		IN	25					8.26692	77.30522	Asia/Kolkata	14320
+		Villa de El Carmen Tequexquitla		MX	29					19.32426	-97.6535	America/Mexico_City	14249
+		Vilalba		ES	58					43.29806	-7.6813	Europe/Madrid	14226
+		Vicovu de Sus		RO	34					47.93333	25.68333	Europe/Bucharest	14077
+		Villefranche-de-Rouergue		FR	76					44.35166	2.03702	Europe/Paris	14030
+vianopolis		Vianópolis		BR	29					-16.74194	-48.51639	America/Sao_Paulo	13977
+		Villa de Zaachila		MX	20					16.95048	-96.74934	America/Mexico_City	13959
+		Villa del Campo		MX	02					32.5075	-116.73833	America/Tijuana	13906
+		Vigonza		IT	20					45.43484	11.97465	Europe/Rome	13798
+		Vicente Guerrero		MX	20					16.93306	-96.70139	America/Mexico_City	13794
+villa juarez		Villa Juárez		MX	26					27.12981	-109.83707	America/Hermosillo	13770
+		Villa San Giovanni		IT	03					38.21991	15.63689	Europe/Rome	13747
+vila valerio		Vila Valério		BR	08					-18.99778	-40.38917	America/Sao_Paulo	13728
+		Vigentina		IT	09					45.45028	9.19279	Europe/Rome	13686
+		Victoria Park		HK	HEA					22.28464	114.19051	Asia/Hong_Kong	13521
+		Virovitica		HR	17					45.83448	17.38555	Europe/Zagreb	13486
+		Village of Campton Hills		US	IL					41.9366	-88.3975	America/Chicago	13483
+villeneuve-les-avignon		Villeneuve-lès-Avignon		FR	76					43.96773	4.79258	Europe/Paris	13451
+		Villasanta		IT	09					45.60634	9.30797	Europe/Rome	13424
+villa union		Villa Unión		MX	25					23.18992	-106.21947	America/Mazatlan	13404
+		Villafranca de los Barros		ES	57					38.56144	-6.3381	Europe/Madrid	13356
+vikasnagar		Vikāsnagar		IN	39					30.46944	77.77275	Asia/Kolkata	13055
+		Vice		PE	20					-5.41667	-80.78333	America/Lima	12915
+		Vico Equense		IT	04					40.65977	14.43386	Europe/Rome	12820
+		Villanueva		CO	35					10.44361	-75.27306	America/Bogota	12791
+		Villacidro		IT	14					39.45734	8.74105	Europe/Rome	12768
+vilanova del cami		Vilanova del Camí		ES	56					41.57165	1.63751	Europe/Madrid	12649
+viota		Viotá		CO	33					4.43713	-74.52157	America/Bogota	12589
+villamartin		Villamartín		ES	51					36.85979	-5.64485	Europe/Madrid	12526
+		Viterbo		CO	37					5.06262	-75.87189	America/Bogota	12432
+		Villa Tulumaya		AR	13					-32.72145	-68.59578	America/Argentina/Mendoza	12373
+		Vinchia		IN	09					22.21027	71.37967	Asia/Kolkata	12355
+		Villa Santiago Cuautlalpan		MX	15					19.43216	-98.90272	America/Mexico_City	12336
+		Villanueva		MX	32					22.35451	-102.88366	America/Mexico_City	12269
+villa lazaro cardenas		Villa Lázaro Cárdenas		MX	21					20.46193	-97.70024	America/Mexico_City	12253
+		Vipingo		KE	23					-3.81466	39.81282	Africa/Nairobi	12183
+		Villa Berthet		AR	03					-27.28567	-60.41579	America/Argentina/Cordoba	12029
+		Villetaneuse		FR	11					48.95833	2.34167	Europe/Paris	12025
+vikravandi		Vikravāndi		IN	25					12.0369	79.54595	Asia/Kolkata	12022
+		Villa Adriana		IT	07					41.95499	12.77216	Europe/Rome	12008
+		Vitka		UA	05					48.03778	37.79167	Europe/Kyiv	12000
+		Villiersdorp		ZA	11					-33.99121	19.29219	Africa/Johannesburg	11986
+		Videle		RO	35					44.27806	25.52444	Europe/Bucharest	11813
+		Virgem da Lapa		BR	15					-16.80444	-42.34306	America/Sao_Paulo	11804
+villa vasquez		Villa Vásquez		DO	15					19.7411	-71.4464	America/Santo_Domingo	11642
+		View Royal		CA	02					48.45793	-123.45261	America/Vancouver	11575
+		Villas		US	FL					26.55035	-81.8687	America/New_York	11569
+vila real de santo antonio		Vila Real de Santo António		PT	09					37.195	-7.41766	Europe/Lisbon	11560
+		Vicente Guerrero		MX	02					30.73054	-115.98871	America/Tijuana	11455
+		Ville-d'Avray		FR	11					48.82358	2.19311	Europe/Paris	11431
+		Vienenburg		DE	06					51.95242	10.56374	Europe/Berlin	11417
+		Vilsbiburg		DE	02					48.45296	12.35604	Europe/Berlin	11416
+		Villacarrillo		ES	51					38.1156	-3.0848	Europe/Madrid	11294
+vitoria do jari		Vitória do Jari		BR	03					-0.80668	-52.45322	America/Belem	11291
+		Virton		BE	WAL					49.56824	5.53259	Europe/Brussels	11259
+villa cuauhtemoc		Villa Cuauhtémoc		MX	15					19.41663	-99.55859	America/Mexico_City	11241
+		Vieste		IT	13					41.88209	16.17139	Europe/Rome	11227
+		Vinzili		RU	78					56.95938	65.7708	Asia/Yekaterinburg	11219
+		Vinohrady		CZ	78					49.20655	16.66317	Europe/Prague	11202
+		Villarrubia de los Ojos		ES	54					39.22085	-3.60802	Europe/Madrid	11191
+		Villa Media Agua		AR	18					-31.9831	-68.42499	America/Argentina/San_Juan	11187
+		Villa Nueva		AR	13					-32.89737	-68.7871	America/Argentina/Mendoza	11104
+		Village Park		US	HI					21.39806	-158.03028	Pacific/Honolulu	11099
+		Villas de la Hacienda [Fraccionamiento]		MX	14					20.53111	-103.38278	America/Mexico_City	11078
+		View Park-Windsor Hills		US	CA					33.99551	-118.34835	America/Los_Angeles	11075
+		Vicente Noble		DO	03					18.38443	-71.18009	America/Santo_Domingo	11060
+		Vize		TR	39					41.57629	27.76732	Europe/Istanbul	11027
+		Vidor		US	TX					30.1316	-94.01545	America/Chicago	10945
+viralimalai		Virālimalai		IN	25					10.60226	78.54711	Asia/Kolkata	10883
+viraganur		Vīraganūr		IN	25					11.47613	78.73553	Asia/Kolkata	10854
+		Villa Corzo		MX	05					16.18457	-93.26806	America/Mexico_City	10841
+		Villa de San Francisco		HN	08					14.16667	-86.96667	America/Tegucigalpa	10816
+visselhoevede		Visselhövede		DE	06					52.98605	9.58096	Europe/Berlin	10808
+vieux-conde		Vieux-Condé		FR	32					50.45944	3.56738	Europe/Paris	10773
+		Viera East		US	FL					28.26234	-80.71449	America/New_York	10757
+villa union		Villa Unión		MX	10					23.9753	-104.04462	America/Monterrey	10753
+		Vista Hermosa de Negrete		MX	16					20.27297	-102.47426	America/Mexico_City	10752
+		Vilanova de Arousa		ES	58					42.564	-8.82797	Europe/Madrid	10719
+		Villa Carcina		IT	09					45.63329	10.19556	Europe/Rome	10695
+		Vidalia		US	GA					32.21769	-82.41346	America/New_York	10679
+villacanas		Villacañas		ES	54					39.62367	-3.33813	Europe/Madrid	10645
+		Vienna		US	WV					39.32702	-81.54846	America/New_York	10573
+		Victoria Hills		CA	08					43.44072	-80.52086	America/Toronto	10533
+		Villa de Reyes		MX	24					21.80309	-100.93418	America/Mexico_City	10383
+vila nova dos martirios		Vila Nova dos Martírios		BR	13					-5.18438	-48.13997	America/Fortaleza	10362
+		Vincent Square		GB	ENG					51.49292	-0.13179	Europe/London	10327
+virginopolis		Virginópolis		BR	15					-18.82278	-42.70389	America/Sao_Paulo	10314
+		Victoria		RO	09					45.72968	24.7028	Europe/Bucharest	10247
+		Virpur		IN	09					23.1892	73.47987	Asia/Kolkata	10238
+villa gonzalez		Villa González		DO	25					19.54057	-70.78853	America/Santo_Domingo	10177
+		Vinovo		IT	12					44.94674	7.63252	Europe/Rome	10173
+villers-cotterets		Villers-Cotterêts		FR	32					49.25311	3.09003	Europe/Paris	10068
+villanueva de cordoba		Villanueva de Córdoba		ES	51					38.32277	-4.62873	Europe/Madrid	10057
+		Villa Literno		IT	04					41.00942	14.07612	Europe/Rome	10027
+villars-sur-glane		Villars-sur-Glâne		CH	FR					46.79054	7.11717	Europe/Zurich	10021
+		Villebon-sur-Yvette		FR	11					48.70594	2.24019	Europe/Paris	9983
+		Vilyuysk		RU	63					63.75136	121.63292	Asia/Yakutsk	9948
+		Villa Zaragoza		MX	24					22.03716	-100.73088	America/Mexico_City	9915
+		Villa Hidalgo		MX	18					21.74119	-105.23149	America/Mazatlan	9908
+		Villepreux		FR	11					48.82815	1.9976	Europe/Paris	9895
+		Villerupt		FR	44					49.46715	5.93202	Europe/Paris	9763
+		Vinings		US	GA					33.86483	-84.46437	America/New_York	9734
+		Vitorino		BR	18					-26.26506	-52.78068	America/Sao_Paulo	9706
+		Vila Eduardo Mondlane		MZ	02					-22.07917	31.67861	Africa/Maputo	9665
+		Vitali		PH	09					7.37111	122.28861	Asia/Manila	9653
+		Visrampuree		IN	37					20.07912	81.77195	Asia/Kolkata	9641
+		Vinogradovo		RU	47					55.94668	37.5384	Europe/Moscow	9600
+		Villers-la-Ville		BE	WAL					50.57953	4.53398	Europe/Brussels	9592
+		Villa Guerrero		MX	15					18.96147	-99.6408	America/Mexico_City	9509
+vila nova de famalicao		Vila Nova de Famalicão		PT	04					41.40797	-8.51978	Europe/Lisbon	9496
+		Villas		US	NJ					39.02872	-74.93851	America/New_York	9483
+		Vilkaviskis		LT	59					54.65167	23.03222	Europe/Vilnius	9444
+		Viktring		AT	02					46.59194	14.26917	Europe/Vienna	9407
+		Villa Elisa		AR	08					-32.1632	-58.40082	America/Argentina/Cordoba	9334
+villa canas		Villa Cañás		AR	21					-34.00406	-61.60685	America/Argentina/Cordoba	9328
+		Villeneuve-Tolosane		FR	76					43.52316	1.34102	Europe/Paris	9258
+		Villa Zempoala		MX	30					19.44422	-96.40773	America/Mexico_City	9249
+		Villa Jaragua		DO	02					18.49077	-71.48377	America/Santo_Domingo	9248
+		Visbek		DE	06					52.83632	8.31123	Europe/Berlin	9164
+		Vinhais		PT	05					41.83509	-7.00501	Europe/Lisbon	9066
+vilar		Vilār		IN	25					10.73126	79.15541	Asia/Kolkata	9028
+vicuna mackenna		Vicuña Mackenna		AR	05					-33.91823	-64.39066	America/Argentina/Cordoba	8994
+		Villecresnes		FR	11					48.72002	2.5394	Europe/Paris	8978
+		Vinsady		RU	70					44.08083	42.96528	Europe/Moscow	8949
+		Viale		AR	08					-31.86819	-60.00755	America/Argentina/Cordoba	8939
+		Villablino		ES	55					42.93932	-6.31943	Europe/Madrid	8919
+vila pavao		Vila Pavão		BR	08					-18.615	-40.61139	America/Sao_Paulo	8911
+virginia		Virgínia		BR	15					-22.33333	-45.09167	America/Sao_Paulo	8908
+		Vicam		MX	26					27.64307	-110.29459	America/Hermosillo	8837
+		Villalba		IT	07					41.95387	12.72938	Europe/Rome	8831
+		Vignate		IT	09					45.49939	9.37719	Europe/Rome	8800
+		Villa Avila Camacho		MX	21					20.38593	-97.87989	America/Mexico_City	8780
+villa del carbon		Villa del Carbón		MX	15					19.72792	-99.46359	America/Mexico_City	8778
+vicentinopolis		Vicentinópolis		BR	29					-17.735	-49.805	America/Sao_Paulo	8768
+		Villanueva del Arzobispo		ES	51					38.16842	-3.00742	Europe/Madrid	8716
+		Villars		FR	84					45.46785	4.35539	Europe/Paris	8709
+		Victoria		US	MN					44.85857	-93.66163	America/Chicago	8676
+		Vista Alegre		PA	13					8.92923	-79.69964	America/Panama	8673
+		Viechtach		DE	02					49.08001	12.88566	Europe/Berlin	8653
+		Virginia		US	MN					47.52326	-92.53657	America/Chicago	8587
+		Victoria Park		AU	08					-31.97619	115.90525	Australia/Perth	8493
+		Villacher Vorstadt		AT	02					46.62368	14.28892	Europe/Vienna	8421
+		Victor Raul		PE	13					-8.40469	-78.82276	America/Lima	8369
+		Victoria West		CA	02					48.43188	-123.38214	America/Vancouver	8365
+villeneuve-les-maguelone		Villeneuve-lès-Maguelone		FR	76					43.53222	3.86047	Europe/Paris	8343
+		Vidra		RO	43					44.26056	26.16972	Europe/Bucharest	8322
+vila vicosa		Vila Viçosa		PT	08					38.7777	-7.41793	Europe/Lisbon	8319
+		Vigonovo-Fontanafredda		IT	06					45.98927	12.54707	Europe/Rome	8283
+		Vilavancode		IN	25					8.3129	77.2048	Asia/Kolkata	8277
+		Victoria West		ZA	08					-31.40364	23.11461	Africa/Johannesburg	8254
+		Vinton		US	VA					37.28097	-79.89698	America/New_York	8231
+		Villanova		US	PA					40.03733	-75.34908	America/New_York	8213
+		Villach-Innere Stadt		AT	02					46.61275	13.84638	Europe/Vienna	8189
+		Vicente Guerrero		MX	27					18.38932	-92.89549	America/Merida	8188
+		Vieille Chapelle		FR	93					43.245	5.378	Europe/Paris	8181
+		Vittuone		IT	09					45.48792	8.95141	Europe/Rome	8146
+		Vitez		BA	01					44.15424	17.79009	Europe/Sarajevo	8140
+		Villafranca Tirrena		IT	15					38.23952	15.43885	Europe/Rome	8124
+		Vista Alegre do Alto		BR	27					-21.17056	-48.62917	America/Sao_Paulo	8109
+		Villalbilla		ES	29					40.43044	-3.29904	Europe/Madrid	8055
+		Vijaypur		IN	12					32.56532	75.01859	Asia/Kolkata	8044
+		Vimperk		CZ	79					49.05857	13.78286	Europe/Prague	8043
+		Vimmerby		SE	09					57.66588	15.85515	Europe/Stockholm	8037
+		Viertola		FI	01					60.295	25.023	Europe/Helsinki	7974
+		Vizille		FR	84					45.07819	5.77074	Europe/Paris	7962
+		Visp		CH	VS					46.2937	7.88149	Europe/Zurich	7948
+		Vidauban		FR	93					43.42721	6.43185	Europe/Paris	7931
+		Vigliano Biellese		IT	12					45.56317	8.10509	Europe/Rome	7898
+		Village Green-Green Ridge		US	PA					39.86363	-75.42548	America/New_York	7822
+		Villa Sandino		NI	04					12.0483	-84.99362	America/Managua	7799
+vilachcheri		Vilāchcheri		IN	25					9.89368	78.06034	Asia/Kolkata	7787
+		Vieux-Habitants		GP	GP					16.05866	-61.76667	America/Guadeloupe	7728
+virinchipuram		Virinchīpuram		IN	25					12.92343	79.02186	Asia/Kolkata	7699
+		Virudampattu		IN	25					12.95945	79.14436	Asia/Kolkata	7662
+villa de san nicolas coatepec de las bateas		Villa de San Nicolás Coatepec de las Bateas		MX	15					19.13609	-99.4303	America/Mexico_City	7604
+		Villa Corona		MX	14					20.41564	-103.66416	America/Mexico_City	7603
+		Villa de Arista		MX	24					22.64252	-100.84808	America/Mexico_City	7575
+		Villa Luvianos		MX	15					18.92	-100.29833	America/Mexico_City	7546
+		Vigerslev		DK	17					55.66288	12.48357	Europe/Copenhagen	7526
+		Villa La Angostura		AR	15					-40.76173	-71.64631	America/Argentina/Salta	7526
+		Villa Guardia		IT	09					45.77505	9.02321	Europe/Rome	7483
+		VI kaupunginosa		FI	02					60.45486	22.27043	Europe/Helsinki	7475
+		Villa Hills		US	KY					39.06339	-84.593	America/New_York	7468
+		Villa Rica		PE	19					-10.73944	-75.26972	America/Lima	7448
+		Villongo		IT	09					45.66939	9.93076	Europe/Rome	7436
+		Vidra		RO	40					45.91667	26.9	Europe/Bucharest	7423
+		Villanueva		PH	10					8.58889	124.77556	Asia/Manila	7415
+villa del rio		Villa del Río		ES	51					37.98108	-4.29003	Europe/Madrid	7407
+		Villard-Bonnot		FR	84					45.2346	5.88323	Europe/Paris	7400
+		Villmar		DE	05					50.39287	8.1931	Europe/Berlin	7334
+		Vila Nova da Barquinha		PT	18					39.46081	-8.43588	Europe/Lisbon	7322
+vila nova de foz coa		Vila Nova de Foz Côa		PT	11					41.08194	-7.14146	Europe/Lisbon	7312
+		Villa de Soto		AR	05					-30.85524	-64.98496	America/Argentina/Cordoba	7303
+		Vielsalm		BE	WAL					50.28407	5.91502	Europe/Brussels	7291
+villarejo de salvanes		Villarejo de Salvanés		ES	29					40.16663	-3.27277	Europe/Madrid	7291
+		Villa de Etla		MX	20					17.20615	-96.7989	America/Mexico_City	7285
+		Vico del Gargano		IT	13					41.89661	15.95682	Europe/Rome	7284
+		Ville Platte		US	LA					30.68797	-92.27152	America/Chicago	7264
+		Villa del Prado		ES	29					40.27852	-4.30534	Europe/Madrid	7253
+		Villemoisson-sur-Orge		FR	11					48.66632	2.33657	Europe/Paris	7250
+		Vijayapuri		IN	25					11.2453	77.50066	Asia/Kolkata	7222
+villa comaltitlan		Villa Comaltitlán		MX	05					15.21292	-92.57606	America/Merida	7201
+		Vicente Camalote		MX	20					18.51385	-96.52825	America/Mexico_City	7164
+viraganur		Viraganūr		IN	25					9.9036	78.15524	Asia/Kolkata	7121
+		Villa del Totoral		AR	05					-30.81667	-63.71667	America/Argentina/Cordoba	7110
+		Villefranche-sur-Mer		FR	93					43.70392	7.31088	Europe/Paris	7105
+		Village Saint George		US	LA					30.36214	-91.06733	America/Chicago	7104
+villanueva de castellon		Villanueva de Castellón		ES	60					39.07741	-0.51167	Europe/Madrid	7095
+villa juarez		Villa Juárez		MX	10					25.49203	-103.59389	America/Monterrey	7069
+		Vidyayevo		RU	49					69.31914	32.80488	Europe/Moscow	7062
+		Ville-la-Grand		FR	84					46.203	6.2501	Europe/Paris	7033
+villagarzon		Villagarzón		CO	22					1.0375	-76.62667	America/Bogota	7015
+		Vishnyeva		BY	03					54.7102	26.5228	Europe/Minsk	7000
+		Villa Castelli		IT	13					40.58293	17.47468	Europe/Rome	6982
+		Vilino		UA	11					44.8456	33.67161	Europe/Simferopol	6960
+		Vikulovo		RU	78					56.81718	70.60569	Asia/Yekaterinburg	6952
+		Vineuil		FR	24					47.5838	1.37601	Europe/Paris	6950
+		Vif		FR	84					45.05654	5.67204	Europe/Paris	6942
+		Vigasio		IT	20					45.3178	10.94371	Europe/Rome	6918
+villa alberto andres alvarado aramburo		Villa Alberto Andrés Alvarado Arámburo		MX	03					27.64444	-113.38472	America/Mazatlan	6902
+		Viagrande		IT	15					37.61032	15.09794	Europe/Rome	6880
+		Viola		US	NY					41.13648	-74.08236	America/New_York	6868
+		Villanueva		MX	21					19.06085	-97.71935	America/Mexico_City	6866
+		Villa Borjas		AR	18					-31.8121	-68.32829	America/Argentina/San_Juan	6850
+		Vilholi		IN	16					19.92328	73.71726	Asia/Kolkata	6798
+		Vizinga		RU	34					61.07321	50.07756	Europe/Moscow	6788
+		Vinnytski Khutory		UA	23					49.20689	28.55482	Europe/Kyiv	6770
+		Viewbank		AU	07					-37.73991	145.09323	Australia/Melbourne	6769
+		Villa Azueta		MX	30					18.07418	-95.71225	America/Mexico_City	6754
+		Vilamarxant		ES	60					39.56916	-0.62453	Europe/Madrid	6730
+villaverde del rio		Villaverde del Río		ES	51					37.58919	-5.87443	Europe/Madrid	6703
+		Vilshany		UA	07					50.0544	35.88233	Europe/Kyiv	6682
+		Viera West		US	FL					28.24504	-80.7338	America/New_York	6641
+		Villadossola		IT	12					46.0708	8.26709	Europe/Rome	6633
+visina		Vişina		RO	16					44.58333	25.33333	Europe/Bucharest	6604
+		Villasor		IT	14					39.3813	8.9427	Europe/Rome	6598
+		Victoria		MT	46					36.04473	14.24118	Europe/Malta	6596
+vinca		Vinča		RS	SE					44.75907	20.61747	Europe/Belgrade	6580
+		Villa Madero		MX	16					19.39177	-101.27871	America/Mexico_City	6577
+		Villa Verucchio		IT	05					44.0051	12.43575	Europe/Rome	6576
+		Victorica		AR	11					-36.21654	-65.43709	America/Argentina/Salta	6565
+		Vilseck		DE	02					49.6148	11.80261	Europe/Berlin	6560
+		Vitulazio		IT	04					41.16302	14.21341	Europe/Rome	6550
+villa garcia		Villa García		MX	32					22.16244	-101.95488	America/Mexico_City	6535
+		Villa Mariano Matamoros		MX	29					19.32659	-98.37827	America/Mexico_City	6527
+		Villemandeur		FR	24					47.98701	2.71802	Europe/Paris	6498
+		Vida Mejor I		MX	05					14.86972	-92.30778	America/Mexico_City	6460
+		Villa di Serio		IT	09					45.7226	9.73522	Europe/Rome	6404
+		Vieille Ville		FR	93					43.69678	7.27747	Europe/Paris	6396
+		Viganello		CH	TI					46.01342	8.96879	Europe/Zurich	6375
+		Vista Hermosa		MX	15					19.51616	-99.22335	America/Mexico_City	6344
+		Vicentina		BR	11					-22.40917	-54.43556	America/Campo_Grande	6336
+		Villa Santa Rosa		AR	18					-31.74484	-68.31435	America/Argentina/San_Juan	6332
+		Viziru		RO	08					45.01667	27.7	Europe/Bucharest	6305
+		Vinga		RO	02					46.01667	21.2	Europe/Bucharest	6283
+		Vigodarzere		IT	20					45.45751	11.88555	Europe/Rome	6278
+		Vill'Albese		IT	09					45.79684	9.18859	Europe/Rome	6242
+		Villers-Saint-Paul		FR	32					49.28885	2.48968	Europe/Paris	6216
+villa d'alme		Villa d'Almè		IT	09					45.74843	9.61702	Europe/Rome	6208
+vitkov		Vítkov		CZ	85					49.77445	17.74941	Europe/Prague	6202
+		Villaseta		IT	15					37.29877	13.55919	Europe/Rome	6192
+		Vidal Ramos		BR	26					-27.39194	-49.35583	America/Sao_Paulo	6189
+villa gonzalez ortega		Villa González Ortega		MX	32					22.51312	-101.91395	America/Mexico_City	6181
+		Virrat		FI	06					62.24759	23.78004	Europe/Helsinki	6165
+		Villatora		IT	20					45.38768	11.96736	Europe/Rome	6154
+		Village of Oak Creek (Big Park)		US	AZ					34.7809	-111.76227	America/Phoenix	6147
+		Villa Cortese		IT	09					45.56666	8.88712	Europe/Rome	6145
+		Vito		PH	06					10.9031	123.5154	Asia/Manila	6141
+		Vinkivtsi		UA	09					49.03403	27.23135	Europe/Kyiv	6127
+		Vityazevo		RU	38					45.0013	37.28211	Europe/Moscow	6104
+		Villa El Salvador		AR	18					-31.45328	-68.40392	America/Argentina/San_Juan	6103
+visegrad		Višegrad		BA	02					43.7826	19.29256	Europe/Sarajevo	6087
+		Vila Cova		PT	17					41.32412	-8.15709	Europe/Lisbon	6081
+		Vijayanagar		IN	09					23.9975	73.28553	Asia/Kolkata	6078
+		Viqueque		TL	VI					-8.8575	126.36472	Asia/Dili	6078
+		Villawood		AU	02					-33.88434	150.98027	Australia/Sydney	6067
+		Villers-le-Bouillet		BE	WAL					50.57708	5.25945	Europe/Brussels	6059
+villa de maria		Villa de María		AR	05					-29.90651	-63.7226	America/Argentina/Cordoba	6035
+		Villa Minetti		AR	21					-28.62231	-61.62725	America/Argentina/Cordoba	6022
+virapandiyanpattanam		Vīrapāndiyanpattanam		IN	25					8.51899	78.11832	Asia/Kolkata	6015
+		Vila Nova da Telha		PT	17					41.25677	-8.66587	Europe/Lisbon	6004
+		Vila da Lixa		PT	17					41.3228	-8.14735	Europe/Lisbon	6000
+vinh tuong		Vĩnh Tường		VN	25					21.2165	105.51249	Asia/Bangkok	6000
+		Vikramgad		IN	16					19.79716	73.09485	Asia/Kolkata	5991
+		Villalonga		AR	01					-39.91748	-62.61888	America/Argentina/Buenos_Aires	5987
+		Villa Alta		MX	29					19.29263	-98.4011	America/Mexico_City	5974
+		Vizzini		IT	15					37.16188	14.75712	Europe/Rome	5967
+		Villa Park		US	CA					33.81446	-117.81311	America/Los_Angeles	5964
+		Vicovu de Jos		RO	34					47.9	25.73333	Europe/Bucharest	5956
+		Vidigueira		PT	03					38.20995	-7.8005	Europe/Lisbon	5932
+		Villa General Belgrano		AR	05					-31.97828	-64.55627	America/Argentina/Cordoba	5888
+villapinzon		Villapinzón		CO	33					5.21617	-73.5949	America/Bogota	5874
+visnjevac		Višnjevac		HR	10					45.56861	18.61389	Europe/Zagreb	5870
+		Viriat		FR	84					46.25484	5.21567	Europe/Paris	5850
+		Vila Nova da Telha		PT	17					41.0717	-8.64146	Europe/Lisbon	5848
+		Vi		SE	24					62.43333	17.41667	Europe/Stockholm	5841
+		Villa Ojo de Agua		AR	22					-29.50281	-63.69497	America/Argentina/Cordoba	5832
+		Villa di Briano		IT	04					41.00001	14.16073	Europe/Rome	5824
+		Villabona		ES	59					43.1854	-2.05304	Europe/Madrid	5822
+vila propicio		Vila Propício		BR	29					-15.45694	-48.88861	America/Sao_Paulo	5815
+		Vieira de Leiria		PT	13					39.86945	-8.93238	Europe/Lisbon	5807
+villa de acambay de ruiz castaneda		Villa de Acambay de Ruíz Castañeda		MX	15					19.95641	-99.84353	America/Mexico_City	5807
+vishnevogorsk		Vishnëvogorsk		RU	13					55.9913	60.6579	Asia/Yekaterinburg	5800
+		Vitinia		IT	07					41.79124	12.4081	Europe/Rome	5799
+		Viitasaari		FI	13					63.06667	25.86667	Europe/Helsinki	5787
+viisoara		Viişoara		RO	13					46.55	23.91667	Europe/Bucharest	5786
+		Vine Grove		US	KY					37.81007	-85.98135	America/New_York	5760
+		Villa de Cos		MX	32					23.294	-102.34665	America/Mexico_City	5759
+		Vittel		FR	44					48.20085	5.94843	Europe/Paris	5728
+		Villa Emilio Carranza		MX	30					19.9702	-96.61162	America/Mexico_City	5727
+		Vila do Bispo		PT	09					37.08317	-8.91144	Europe/Lisbon	5717
+		Villa Riva		DO	06					19.18069	-69.91319	America/Santo_Domingo	5700
+villa san agustin		Villa San Agustín		AR	18					-30.63464	-67.4679	America/Argentina/San_Juan	5682
+		Vinita		US	OK					36.63869	-95.15413	America/Chicago	5643
+		Villeneuve-sur-Yonne		FR	27					48.08247	3.29688	Europe/Paris	5627
+vigia del fuerte		Vigía del Fuerte		CO	02					6.58933	-76.89599	America/Bogota	5624
+		Viken		SE	27					56.15063	12.57429	Europe/Stockholm	5610
+		Villa Progreso		MX	22					20.64241	-99.83562	America/Mexico_City	5604
+		Vicopisano		IT	16					43.69305	10.58359	Europe/Rome	5593
+		Villemur-sur-Tarn		FR	76					43.86708	1.50281	Europe/Paris	5580
+vieux-montreal		Vieux-Montréal		CA	10					45.50621	-73.54164	America/Toronto	5549
+		Vilela		PT	21					41.22511	-7.60338	Europe/Lisbon	5540
+		Villmergen		CH	AG					47.35009	8.24762	Europe/Zurich	5489
+		Viiala		FI	06					61.21023	23.76738	Europe/Helsinki	5472
+		Villanueva del Ariscal		ES	51					37.39623	-6.14077	Europe/Madrid	5471
+		Villamuriel de Cerrato		ES	55					41.94935	-4.51584	Europe/Madrid	5437
+		Vilne		UA	04					47.63788	34.81667	Europe/Kyiv	5432
+		Viscount Alexander Park		CA	08					45.45273	-75.6312	America/Toronto	5430
+		Villa de Arriaga		MX	24					21.90917	-101.38223	America/Mexico_City	5426
+		Vilppula		FI	06					62.02121	24.50483	Europe/Helsinki	5422
+villas de alcala		Villas de Alcalá		MX	19					25.91528	-100.18528	America/Monterrey	5405
+		Vielha		ES	56					42.70196	0.79556	Europe/Madrid	5385
+		Vic-en-Bigorre		FR	76					43.38682	0.05471	Europe/Paris	5375
+		Villa Hernandarias		AR	08					-31.23097	-59.98464	America/Argentina/Cordoba	5375
+		Vitor Meireles		BR	26					-26.88217	-49.83486	America/Sao_Paulo	5370
+		Vipiteno		IT	17					46.89313	11.42961	Europe/Rome	5356
+villa union		Villa Unión		MX	07					28.22228	-100.72624	America/Monterrey	5350
+		Vidago		PT	21					41.64013	-7.57175	Europe/Lisbon	5300
+		Vintar		PH	01					18.2284	120.6475	Asia/Manila	5263
+		Viby		DK	20					55.54872	12.02391	Europe/Copenhagen	5227
+		Villa El Carmen		NI	10					11.98009	-86.50571	America/Managua	5219
+villanueva del rio y minas		Villanueva del Río y Minas		ES	51					37.65502	-5.71369	Europe/Madrid	5213
+		Viherlaakso		FI	01					60.22877	24.74078	Europe/Helsinki	5206
+viseu de jos		Vişeu de Jos		RO	25					47.72558	24.36613	Europe/Bucharest	5201
+		Villas de Irapuato		MX	11					20.68722	-101.40528	America/Mexico_City	5199
+		Villafranca de los Caballeros		ES	54					39.42824	-3.36079	Europe/Madrid	5181
+		Vila Nova de Paiva		PT	22					40.85291	-7.72791	Europe/Lisbon	5176
+		Villa Huidobro		AR	05					-34.83826	-64.58686	America/Argentina/Cordoba	5155
+		Vinton		US	IA					42.16861	-92.02351	America/Chicago	5148
+		Villa Union		MX	07					28.21667	-100.71667	America/Monterrey	5147
+		Villa de Leyva		CO	36					5.63413	-73.52438	America/Bogota	5103
+		Vigneux-de-Bretagne		FR	52					47.32545	-1.73732	Europe/Paris	5095
+villabe		Villabé		FR	11					48.58949	2.45096	Europe/Paris	5090
+		Villadose		IT	20					45.07219	11.89899	Europe/Rome	5086
+		Villa Pigna		IT	10					42.83324	13.63446	Europe/Rome	5077
+		Villennes-sur-Seine		FR	11					48.94137	1.99137	Europe/Paris	5070
+		Villanueva del Trabuco		ES	51					37.02832	-4.33891	Europe/Madrid	5067
+		Villanuova sul Clisi		IT	09					45.59938	10.45275	Europe/Rome	5067
+		Villa Raspa		IT	01					42.45542	14.18457	Europe/Rome	5059
+		Vila Franca do Campo		PT	23					37.71603	-25.43225	Atlantic/Azores	5035
+		Vithal Udyognagar INA		IN	09					22.53396	72.92538	Asia/Kolkata	5035
+viisoara		Viişoara		RO	28					46.93333	26.23333	Europe/Bucharest	5014
+		Vincendo		RE	RE					-21.37104	55.67013	Indian/Reunion	5000
+vila mea		Vila Meã		PT	17					41.25116	-8.18397	Europe/Lisbon	5000
+		Villa Berna		AR	05					-31.91419	-64.73249	America/Argentina/Cordoba	5000
+vila praia de ancora		Vila Praia de Âncora		PT	20					41.81098	-8.85255	Europe/Lisbon	4987
+		Violet		US	LA					29.89576	-89.89784	America/Chicago	4973
+		Viarmes		FR	11					49.13082	2.37074	Europe/Paris	4961
+		Vilches		ES	51					38.20695	-3.51025	Europe/Madrid	4929
+		Vias		FR	76					43.312	3.4185	Europe/Paris	4906
+		Villanueva de la Torre		ES	54					40.58216	-3.29764	Europe/Madrid	4892
+villa juarez		Villa Juárez		MX	01					22.09445	-102.06985	America/Mexico_City	4888
+vieiropolis		Vieirópolis		BR	17					-6.54417	-38.27778	America/Fortaleza	4864
+		Vilafant		ES	56					42.24668	2.9382	Europe/Madrid	4818
+		Villa Aglipay		PH	03					15.46605	120.45273	Asia/Manila	4800
+		Vimy		FR	32					50.37243	2.81034	Europe/Paris	4797
+		Viadutos		BR	23					-27.56944	-52.02028	America/Sao_Paulo	4769
+		Vi		SE	24					62.3	17.16667	Europe/Stockholm	4757
+		Villages of Oriole		US	FL					26.4623	-80.15282	America/New_York	4755
+		Vista Hermosa		PA	08					9.11521	-79.35914	America/Panama	4742
+		Vidigulfo		IT	09					45.29245	9.23498	Europe/Rome	4735
+		Victoria		CO	37					5.31648	-74.91101	America/Bogota	4723
+		Vichte		BE	VLG					50.83868	3.40129	Europe/Brussels	4721
+		Vinderei		RO	38					46.15	27.8	Europe/Bucharest	4716
+		Villa Cura Brochero		AR	05					-31.70642	-65.01864	America/Argentina/Cordoba	4707
+		Vitry-en-Artois		FR	32					50.3266	2.97999	Europe/Paris	4692
+		Villa Giardino		AR	05					-31.0503	-64.49678	America/Argentina/Cordoba	4679
+		Vicente Dutra		BR	23					-27.16194	-53.40528	America/Sao_Paulo	4665
+		Villastellone		IT	12					44.92201	7.7436	Europe/Rome	4629
+		Villa Hidalgo		MX	32					22.35408	-101.71306	America/Mexico_City	4617
+		Vilshanka		UA	10					48.23421	30.87285	Europe/Kyiv	4596
+		Vic-le-Comte		FR	84					45.64296	3.24607	Europe/Paris	4590
+		Villars-les-Dombes		FR	84					46.00208	5.03248	Europe/Paris	4587
+		Villa Magna		MX	16					19.68361	-101.32667	America/Mexico_City	4577
+		Vieux Fort		LC	10					13.71667	-60.95	America/St_Lucia	4574
+		Villalba		PR	149					18.12718	-66.49212	America/Puerto_Rico	4555
+virgolandia		Virgolândia		BR	15					-18.47583	-42.30667	America/Sao_Paulo	4552
+		Visciano		IT	04					40.9238	14.58237	Europe/Rome	4550
+vingaker		Vingåker		SE	18					59.0433	15.87374	Europe/Stockholm	4548
+		Villamayor		ES	55					40.99939	-5.69579	Europe/Madrid	4538
+		Villa d'Adda		IT	09					45.71398	9.46165	Europe/Rome	4530
+		Vievis		LT	65					54.77258	24.81129	Europe/Vilnius	4521
+		Victor Harbor		AU	05					-35.55042	138.62154	Australia/Adelaide	4520
+		Vizovice		CZ	90					49.22287	17.85455	Europe/Prague	4518
+		Viehofen		AT	03					48.229	15.643	Europe/Vienna	4507
+		Village of ALAMRAH		YE	25					13.74318	43.72992	Asia/Aden	4500
+villa licenciado jesus teran (calvillito)		Villa Licenciado Jesús Terán (Calvillito)		MX	01					21.82528	-102.18778	America/Mexico_City	4481
+		Vila do Maio		CV	04					15.13823	-23.21158	Atlantic/Cape_Verde	4472
+		Villa Emiliano Zapata		MX	30					19.36353	-96.65776	America/Mexico_City	4469
+		Villanova		IT	20					45.4889	11.97471	Europe/Rome	4467
+		Vilonia		US	AR					35.08398	-92.20793	America/Chicago	4439
+		Viitivka		UA	23					48.42257	29.54497	Europe/Kyiv	4434
+		Villers-le-Lac		FR	27					47.06319	6.66699	Europe/Paris	4423
+		Villanueva de Algaidas		ES	51					37.1835	-4.45032	Europe/Madrid	4421
+		Vila Maria		BR	23					-28.53472	-52.15361	America/Sao_Paulo	4413
+		Vizcachane		PE	04					-15.80861	-71.20111	America/Lima	4407
+		Villerest		FR	84					45.99539	4.03463	Europe/Paris	4397
+		Vila Nova de Milfontes		PT	03					37.72377	-8.78278	Europe/Lisbon	4393
+		Villaverla		IT	20					45.64939	11.49176	Europe/Rome	4391
+		Vila Verde		PT	04					41.64729	-8.43715	Europe/Lisbon	4389
+		Vijfhuizen		NL	07					52.35083	4.67778	Europe/Amsterdam	4385
+		Vitina		BA	01					43.2375	17.48389	Europe/Sarajevo	4384
+		VII kaupunginosa		FI	02					60.45073	22.25917	Europe/Helsinki	4372
+		Vivegnis		BE	WAL					50.69243	5.64757	Europe/Brussels	4369
+		Viroqua		US	WI					43.55692	-90.88874	America/Chicago	4362
+		Villeneuve		CH	VD					46.39869	6.92654	Europe/Zurich	4349
+		Villa Rosa		IT	01					42.85059	13.92015	Europe/Rome	4349
+		Villas de la Loma		MX	16					19.69	-101.29944	America/Mexico_City	4336
+		Vignanello		IT	07					42.37879	12.27845	Europe/Rome	4326
+		Vieques		PR	087					18.42495	-65.83294	America/Puerto_Rico	4325
+		Vickers Park		CA	08					48.37501	-89.26126	America/Toronto	4317
+		Victoria		RO	23					47.28333	27.58333	Europe/Bucharest	4305
+videbaek		Videbæk		DK	18					56.0876	8.62852	Europe/Copenhagen	4299
+vila cha		Vila Chã		PT	02					40.86667	-8.46667	Europe/Lisbon	4295
+		Villard-de-Lans		FR	84					45.07156	5.55637	Europe/Paris	4287
+		Vistahermosa		CO	19					3.12428	-73.75156	America/Bogota	4282
+villa jimenez		Villa Jiménez		MX	16					19.92306	-101.74694	America/Mexico_City	4249
+		Vierkirchen		DE	02					48.36667	11.46667	Europe/Berlin	4216
+		Vila Boa		BR	29					-15.03833	-47.05944	America/Sao_Paulo	4215
+vizantea-manastireasca		Vizantea-Mânăstirească		RO	40					45.98333	26.78333	Europe/Bucharest	4201
+		Villa de Don Fadrique		ES	54					39.61505	-3.21915	Europe/Madrid	4200
+		Victory Heights		CA	02					49.23549	-122.8998	America/Vancouver	4186
+		Vilarinho		PT	17					41.35955	-8.33123	Europe/Lisbon	4177
+		Villarosa		IT	15					37.58753	14.17089	Europe/Rome	4164
+		Villahermosa		CO	28					5.03067	-75.11607	America/Bogota	4155
+		Vighignolo		IT	09					45.49542	9.04308	Europe/Rome	4134
+		Vihiers		FR	52					47.1458	-0.5346	Europe/Paris	4118
+		Vidalia		US	LA					31.56544	-91.42595	America/Chicago	4112
+villanova mondovi		Villanova Mondovì		IT	12					44.34804	7.76752	Europe/Rome	4101
+		Viga		PH	05					13.8719	124.3091	Asia/Manila	4089
+villa alhue		Villa Alhué		CL	12					-34.03268	-71.10033	America/Santiago	4085
+		Villares de la Reina		ES	55					41.00832	-5.64881	Europe/Madrid	4079
+		Vineland		CA	08					43.15132	-79.39449	America/Toronto	4074
+		Vijes		CO	29					3.69873	-76.44202	America/Bogota	4070
+		Vizela		PT	17					41.38242	-8.24887	Europe/Lisbon	4066
+		Vito		MX	13					19.99014	-99.19898	America/Mexico_City	4056
+		Villa Basilio Nievas		AR	18					-31.55	-68.73333	America/Argentina/San_Juan	4038
+		Viejo Daan Banua		PH	06					10.90354	123.0597	Asia/Manila	4036
+		Villas de la Laguna		MX	15					19.83611	-99.09	America/Mexico_City	4024
+		Vila Frescainha		PT	04					41.53846	-8.63971	Europe/Lisbon	4018
+		Villa General Guemes		AR	09					-24.7553	-59.4894	America/Argentina/Cordoba	4000
+		Villalonga		ES	60					38.88566	-0.20795	Europe/Madrid	3996
+		Villers-Bretonneux		FR	32					49.86844	2.51688	Europe/Paris	3996
+vinsloev		Vinslöv		SE	27					56.1	13.91667	Europe/Stockholm	3989
+		Villa Paranacito		AR	08					-33.71381	-58.65844	America/Argentina/Cordoba	3988
+		Villachuato		MX	16					20.14813	-101.63382	America/Mexico_City	3986
+		Villeneuve-de-la-Raho		FR	76					42.63696	2.91683	Europe/Paris	3973
+		Vimoutiers		FR	28					48.92772	0.19835	Europe/Paris	3964
+		Villiers-sur-Orge		FR	11					48.65953	2.30002	Europe/Paris	3956
+		Villamalea		ES	54					39.36667	-1.58333	Europe/Madrid	3955
+		Villa Madero		MX	04					19.52833	-90.69917	America/Merida	3954
+		Victoria de Cortazar		MX	11					20.33473	-101.03185	America/Mexico_City	3950
+		Village Shires		US	PA					40.20316	-74.97045	America/New_York	3949
+		Viator		ES	51					36.89006	-2.42695	Europe/Madrid	3945
+		Victoria		RO	08					44.81667	27.61667	Europe/Bucharest	3942
+		Vila Nova/Lombo Tanque		CV	11					16.88831	-24.98288	Atlantic/Cape_Verde	3940
+		Villar Perosa		IT	12					44.91849	7.24821	Europe/Rome	3930
+villedieu-les-poeles		Villedieu-les-Poêles		FR	28					48.83333	-1.21667	Europe/Paris	3927
+		Vigarano Mainarda		IT	05					44.84079	11.49354	Europe/Rome	3910
+		Vigone		IT	12					44.84236	7.49774	Europe/Rome	3907
+vidosi		Vidoši		BA	01					43.77139	17.02833	Europe/Sarajevo	3905
+		Vila Nova De Cacela		PT	09					37.17391	-7.53169	Europe/Lisbon	3902
+viisoara		Viişoara		RO	38					46.38333	27.88333	Europe/Bucharest	3894
+		Village Green		US	NY					43.1334	-76.31299	America/New_York	3891
+		Villenoy		FR	11					48.94112	2.8602	Europe/Paris	3887
+		Villa Isabela		DO	18					19.81564	-71.06056	America/Santo_Domingo	3887
+		Villa Guerrero		MX	14					21.98295	-103.59512	America/Mexico_City	3869
+		Vila Nova do Sul		BR	23					-30.34389	-53.88278	America/Sao_Paulo	3863
+		Vietri sul Mare		IT	04					40.6702	14.72661	Europe/Rome	3852
+		Vitim		RU	63					59.44326	112.56993	Asia/Yakutsk	3843
+		Villa Rosario		PA	13					8.77972	-79.87351	America/Panama	3843
+		Vicksville		KY	00					19.37754	-81.41637	America/Cayman	3831
+		Villa Victoria		MX	15					19.4403	-99.99625	America/Mexico_City	3827
+		Vinay		FR	84					45.20832	5.40646	Europe/Paris	3818
+		Violetbank D		ZA	07					-24.73697	31.01595	Africa/Johannesburg	3815
+		Virmond		BR	18					-25.38111	-52.19944	America/Sao_Paulo	3811
+villanueva de gallego		Villanueva de Gállego		ES	52					41.76917	-0.8235	Europe/Madrid	3809
+vii dwor		VII Dwór		PL	82					54.39299	18.57428	Europe/Warsaw	3808
+		Villamediana de Iregua		ES	27					42.42658	-2.41943	Europe/Madrid	3807
+villafranca de cordoba		Villafranca de Córdoba		ES	51					37.96257	-4.54547	Europe/Madrid	3799
+		Vic-Fezensac		FR	76					43.75873	0.30319	Europe/Paris	3799
+		Villanova d'Asti		IT	12					44.94299	7.93671	Europe/Rome	3798
+		Villamanrique de la Condesa		ES	51					37.24481	-6.30665	Europe/Madrid	3779
+		Vienna		US	GA					32.09156	-83.79545	America/New_York	3777
+		Vildbjerg		DK	18					56.2	8.76667	Europe/Copenhagen	3773
+		Villareal		PH	08					11.5659	124.9281	Asia/Manila	3765
+		Vistas del Maguey [Fraccionamiento]		MX	14					20.52806	-102.52333	America/Mexico_City	3765
+		Vine Hill		US	CA					38.00853	-122.09608	America/Los_Angeles	3761
+		Viken		SE	23					64.72587	20.91548	Europe/Stockholm	3753
+		Viuz-en-Sallaz		FR	84					46.14673	6.40781	Europe/Paris	3749
+		Vizbegovo		MK	F6					42.03639	21.40944	Europe/Skopje	3748
+		Vicchio		IT	16					43.93413	11.46004	Europe/Rome	3747
+		Villaputzu		IT	14					39.44058	9.57564	Europe/Rome	3737
+		Villa de la Paz		MX	24					23.67616	-100.71167	America/Mexico_City	3734
+		Villafranca del Bierzo		ES	55					42.60601	-6.81069	Europe/Madrid	3733
+		Villaggio Snia		IT	12					45.12004	7.70959	Europe/Rome	3733
+		Violaines		FR	32					50.5416	2.7886	Europe/Paris	3716
+		Villanueva		CO	26					6.67169	-73.17421	America/Bogota	3707
+		Viskafors		SE	28					57.62941	12.8489	Europe/Stockholm	3701
+		Villefranche-de-Lauragais		FR	76					43.4004	1.71697	Europe/Paris	3701
+		Vieiras		BR	15					-20.86583	-42.24361	America/Sao_Paulo	3700
+		Vichadero		UY	13					-31.77794	-54.69183	America/Montevideo	3698
+		Viereth-Trunstadt		DE	02					49.92222	10.77716	Europe/Berlin	3684
+		Villanueva de Alcardete		ES	54					39.67321	-3.01445	Europe/Madrid	3658
+		Vila Flores		BR	23					-28.86278	-51.53333	America/Sao_Paulo	3646
+		Vista Serrana		BR	17					-6.73833	-37.56667	America/Fortaleza	3641
+		Villar del Arzobispo		ES	60					39.73333	-0.81667	Europe/Madrid	3626
+		Vivian		US	LA					32.87153	-93.9874	America/Chicago	3626
+		Vicovaro		IT	07					42.01924	12.90001	Europe/Rome	3617
+		Viviers		FR	84					44.4828	4.68895	Europe/Paris	3616
+		Villa URBI del Rey		MX	15					19.84132	-99.25719	America/Mexico_City	3616
+		Viesca		MX	07					25.33939	-102.80511	America/Monterrey	3610
+villeneuve-les-beziers		Villeneuve-lès-Béziers		FR	76					43.31491	3.28003	Europe/Paris	3607
+		Villa General Mitre		AR	22					-29.14175	-62.65455	America/Argentina/Cordoba	3605
+viskovo		Viškovo		HR	12					45.37572	14.384	Europe/Zagreb	3602
+viperesti		Vipereşti		RO	11					45.23333	26.46667	Europe/Bucharest	3600
+		Villa d'Agri		IT	02					40.35426	15.8277	Europe/Rome	3595
+		Vilya		RU	51					55.24556	42.20889	Europe/Moscow	3584
+		Villanueva del Fresno		ES	57					38.376	-7.16753	Europe/Madrid	3582
+		Vilhelmina		SE	23					64.62417	16.65596	Europe/Stockholm	3572
+		Villa Don Bosco		AR	18					-31.55256	-68.33852	America/Argentina/San_Juan	3571
+		Villers-Semeuse		FR	44					49.74201	4.74697	Europe/Paris	3547
+		Vigonovo		IT	20					45.38691	12.00642	Europe/Rome	3535
+		Villa Atuel		AR	13					-34.83011	-67.92287	America/Argentina/Mendoza	3531
+		Vieillevigne		FR	52					46.97152	-1.43446	Europe/Paris	3529
+vila velha de rodao		Vila Velha de Ródão		PT	06					39.65646	-7.6767	Europe/Lisbon	3521
+		Vidor		IT	20					45.86659	12.04517	Europe/Rome	3509
+		Vila Nova		CV	14					14.9328	-23.51069	Atlantic/Cape_Verde	3504
+		Vista Hermosa		MX	14					19.69346	-103.34018	America/Mexico_City	3490
+		Villa del Rosario		AR	08					-30.7957	-57.91234	America/Argentina/Cordoba	3488
+villa juarez		Villa Juárez		MX	24					22.32617	-100.26689	America/Mexico_City	3474
+		Vila de Rei		PT	06					39.67604	-8.14577	Europe/Lisbon	3452
+		Villafranca Padovana		IT	20					45.49189	11.7935	Europe/Rome	3452
+		Ville Haute		LU	LU					49.61173	6.12648	Europe/Luxembourg	3449
+		Villeneuve		FR	93					44.94488	6.56545	Europe/Paris	3444
+		Viktringer Vorstadt		AT	02					46.61773	14.30931	Europe/Vienna	3436
+		Villaescusa		ES	39					42.96262	-4.16706	Europe/Madrid	3434
+		Villasana de Mena		ES	55					43.10017	-3.28253	Europe/Madrid	3427
+vistha		Visthá		MX	22					20.44703	-99.97664	America/Mexico_City	3421
+		Vir		SI	G7					46.15325	14.60741	Europe/Ljubljana	3415
+		Villa Santiago		MX	17					18.97972	-99.18528	America/Mexico_City	3408
+		Virden		US	IL					39.50089	-89.76787	America/Chicago	3407
+		Villalba del Alcor		ES	51					37.39731	-6.47461	Europe/Madrid	3406
+		Victor Verster		ZA	11					-33.84088	18.99893	Africa/Johannesburg	3387
+		Vineyards		US	FL					26.22373	-81.72798	America/New_York	3375
+		Vilkhivtsi		UA	25					48.10658	23.74842	Europe/Kyiv	3374
+		Viewegs Garten		DE	06					52.25847	10.5381	Europe/Berlin	3374
+		Villanueva de la Reina		ES	51					38.00432	-3.91603	Europe/Madrid	3373
+vintila voda		Vintilă Vodă		RO	11					45.46667	26.71667	Europe/Bucharest	3367
+		Viry		FR	84					46.11291	6.03808	Europe/Paris	3365
+		Vivier-au-Court		FR	44					49.73326	4.82939	Europe/Paris	3357
+		Villanueva del Rosario		ES	51					36.99679	-4.36535	Europe/Madrid	3356
+		Vinton		US	LA					30.19076	-93.58127	America/Chicago	3355
+vieremae		Vieremä		FI	11					63.75	27.01667	Europe/Helsinki	3353
+		Villavieja		ES	60					39.85	-0.18333	Europe/Madrid	3352
+		Villaines-la-Juhel		FR	52					48.34486	-0.27962	Europe/Paris	3320
+visina		Vişina		RO	29					43.86667	24.45	Europe/Bucharest	3311
+		Villeneuve		FR	93					43.89421	5.86272	Europe/Paris	3309
+villaviciosa de cordoba		Villaviciosa de Córdoba		ES	51					38.08333	-5.01667	Europe/Madrid	3298
+		Villa Aldama		MX	30					19.64861	-97.22333	America/Mexico_City	3291
+villarejo de orbigo		Villarejo de Órbigo		ES	55					42.44559	-5.90462	Europe/Madrid	3280
+		Vinon-sur-Verdon		FR	93					43.72484	5.81168	Europe/Paris	3275
+		Vihanti		FI	17					64.48472	24.99157	Europe/Helsinki	3270
+		Village-Neuf		FR	44					47.60682	7.56964	Europe/Paris	3267
+		Villaba		PH	08					11.2135	124.3921	Asia/Manila	3266
+		Vigliano-Bettolino		IT	09					45.43272	9.34422	Europe/Rome	3266
+		Vissenbjerg		DK	21					55.38482	10.13784	Europe/Copenhagen	3265
+vitoria das missoes		Vitória das Missões		BR	23					-28.35111	-54.49639	America/Sao_Paulo	3260
+		Vinogradnyy		RU	38					45.0561	37.32125	Europe/Moscow	3250
+		Villafranca Piemonte		IT	12					44.78824	7.50788	Europe/Rome	3247
+		Vikersund		NO	04					59.96838	9.99107	Europe/Oslo	3232
+		Vicksburg		US	MI					42.12005	-85.53278	America/Detroit	3230
+		Villingendorf		DE	01					48.2	8.58333	Europe/Berlin	3226
+viseu de mijloc		Vișeu de Mijloc		RO	25					47.71562	24.40661	Europe/Bucharest	3223
+		Villa Bartolomea		IT	20					45.15461	11.3538	Europe/Rome	3221
+		Village Sodesucre		CI	87					9.60594	-5.27871	Africa/Abidjan	3221
+		Vindinge		DK	20					55.62298	12.1387	Europe/Copenhagen	3219
+		Vilkhivtsi-Lazy		UA	25					48.12813	23.69231	Europe/Kyiv	3215
+vitanesti		Vităneşti		RO	35					44.0	25.41667	Europe/Bucharest	3214
+		Vicente Guerrero		MX	04					19.57865	-89.60179	America/Merida	3198
+		Vineyard		US	UT					40.29704	-111.7467	America/Denver	3195
+		Viile Satu Mare		RO	32					47.66667	22.95	Europe/Bucharest	3178
+		Vila Flor		BR	22					-6.31444	-35.07722	America/Fortaleza	3174
+vila dos remedios		Vila dos Remédios		BR	30					-3.84205	-32.4107	America/Noronha	3167
+		Vincentia		AU	02					-35.06825	150.6748	Australia/Sydney	3150
+		Villelaure		FR	93					43.71075	5.43422	Europe/Paris	3132
+		Villamassargia		IT	14					39.27484	8.6411	Europe/Rome	3119
+		Vizzolo Predabissi		IT	09					45.35587	9.34815	Europe/Rome	3118
+		Vieux-Thann		FR	44					47.804	7.12067	Europe/Paris	3114
+		Virden		CA	03					49.8508	-100.93262	America/Winnipeg	3114
+		Virklund		DK	18					56.13218	9.55582	Europe/Copenhagen	3113
+		Villa Tapia		DO	19					19.30084	-70.42199	America/Santo_Domingo	3113
+vintu de jos		Vințu de Jos		RO	01					45.99462	23.48612	Europe/Bucharest	3113
+		Vicarello		IT	16					43.61238	10.46515	Europe/Rome	3106
+		Vinderup		DK	18					56.48176	8.77991	Europe/Copenhagen	3103
+		Villamar		MX	16					20.02033	-102.59561	America/Mexico_City	3095
+viggiu		Viggiù		IT	09					45.87096	8.90861	Europe/Rome	3091
+villa de almoloya de juarez		Villa de Almoloya de Juárez		MX	15					19.36973	-99.75866	America/Mexico_City	3091
+		Villarrica		CO	28					3.93502	-74.60036	America/Bogota	3081
+		Villafrati		IT	15					37.90646	13.48486	Europe/Rome	3076
+		Villarta de San Juan		ES	54					39.23785	-3.42333	Europe/Madrid	3073
+		Villafranca in Lunigiana		IT	16					44.29844	9.95347	Europe/Rome	3070
+		Vista Hermosa		PA	03					8.52687	-80.37486	America/Panama	3063
+		Vivonne		FR	75					46.4299	0.26406	Europe/Paris	3053
+		Vilkhovets		UA	01					49.03626	30.8877	Europe/Kyiv	3048
+		Vir		HR	19					44.30306	15.08528	Europe/Zagreb	3045
+		Villers-Bocage		FR	28					49.0796	-0.65412	Europe/Paris	3025
+viznah		Vīznah		IR	08					38.25919	48.87841	Asia/Tehran	3022
+		Villarpando		DO	01					18.6586	-71.03916	America/Santo_Domingo	3016
+		Villaconejos		ES	29					40.10139	-3.48258	Europe/Madrid	3010
+		Villasmundo		IT	15					37.25132	15.09087	Europe/Rome	3008
+vinh loc		Vĩnh Lộc		VN	42					18.44949	105.72107	Asia/Bangkok	3008
+villa juarez		Villa Juárez		MX	18					21.68917	-105.38972	America/Mazatlan	3000
+		Villasimius		IT	14					39.14481	9.51823	Europe/Rome	2999
+		Virginia Water		GB	ENG					51.40343	-0.56651	Europe/London	2999
+		Vitigudino		ES	55					41.00912	-6.43404	Europe/Madrid	2961
+		Vilshana		UA	01					49.21708	31.2177	Europe/Kyiv	2956
+visnove		Višňové		SK	08					49.16083	18.78427	Europe/Bratislava	2951
+viso del marques		Viso del Marqués		ES	54					38.52208	-3.56348	Europe/Madrid	2946
+		Villa Trinidad		AR	21					-30.21522	-61.87634	America/Argentina/Cordoba	2945
+		Villemoustaussou		FR	76					43.25251	2.36397	Europe/Paris	2943
+		Virgil		CA	08					43.21682	-79.13288	America/Toronto	2937
+vila nova do piaui		Vila Nova do Piauí		BR	20					-7.13556	-40.94	America/Fortaleza	2935
+		Villanterio		IT	09					45.2178	9.361	Europe/Rome	2932
+		Vista Santa Rosa		US	CA					33.6278	-116.21806	America/Los_Angeles	2926
+		Viligili		MV	34					0.75906	73.43296	Indian/Maldives	2925
+		Vik		NO	46					61.05712	6.57806	Europe/Oslo	2899
+		Villarrubia		ES	51					37.85	-4.9	Europe/Madrid	2893
+		Viguzzolo		IT	12					44.90567	8.91968	Europe/Rome	2892
+		Victoria		HN	18					15.50381	-87.82625	America/Tegucigalpa	2884
+		Victor Vlad Delamarina		RO	36					45.64056	21.89278	Europe/Bucharest	2879
+		Villa Emiliano Zapata		MX	14					20.1661	-102.99209	America/Mexico_City	2869
+		Vista Alegre Norte		AR	15					-38.73425	-68.17115	America/Argentina/Salta	2857
+		Villarrubia de Santiago		ES	54					39.98555	-3.36898	Europe/Madrid	2852
+villa constitucion		Villa Constitución		UY	15					-31.06913	-57.84946	America/Montevideo	2846
+		Vinchina		AR	12					-28.75964	-68.20692	America/Argentina/La_Rioja	2834
+		Ville-Marie		CA	10					47.33345	-79.43297	America/Toronto	2831
+		Villa del Dique		AR	05					-32.17628	-64.45694	America/Argentina/Cordoba	2829
+visani		Vişani		RO	08					45.15	27.28333	Europe/Bucharest	2819
+		Vilamoura		PT	09					37.08728	-8.11701	Europe/Lisbon	2819
+vinicne		Viničné		SK	02					48.27188	17.30227	Europe/Bratislava	2816
+		Virje		HR	06					46.06722	16.99	Europe/Zagreb	2811
+villa ygatimi		Villa Ygatimí		PY	19					-24.12371	-55.64418	America/Asuncion	2809
+		Villa Hidalgo		MX	24					22.45049	-100.67827	America/Mexico_City	2800
+villamayor de gallego		Villamayor de Gállego		ES	52					41.68584	-0.7723	Europe/Madrid	2800
+		Vighizzolo		IT	09					45.43524	10.35507	Europe/Rome	2798
+		Virolahti		FI	08					60.51667	27.68306	Europe/Helsinki	2796
+		Villa Mugueta		AR	21					-33.31129	-61.05515	America/Argentina/Cordoba	2789
+		Villamar		IT	14					39.61884	8.95877	Europe/Rome	2788
+violi charaki		Violí Charáki		GR	ESYE43					35.35864	24.43857	Europe/Athens	2785
+vista gaucha		Vista Gaúcha		BR	23					-27.2891	-53.70297	America/Sao_Paulo	2783
+		Villafranca		ES	32					42.27933	-1.74628	Europe/Madrid	2780
+		Victor Graeff		BR	23					-28.56174	-52.74653	America/Sao_Paulo	2780
+vila cha de ourique		Vila Chã de Ourique		PT	18					39.17219	-8.76658	Europe/Lisbon	2771
+		Villamayor de Santiago		ES	54					39.73072	-2.92357	Europe/Madrid	2766
+		Virginal-Samme		BE	WAL					50.64037	4.20579	Europe/Brussels	2763
+		Vic-la-Gardiole		FR	76					43.4908	3.7975	Europe/Paris	2760
+		Villarosa		PH	15					15.55	120.75	Asia/Manila	2759
+		Victor		US	NY					42.98256	-77.40888	America/New_York	2759
+villeveque		Villevêque		FR	52					47.56095	-0.42383	Europe/Paris	2751
+villa diaz ordaz		Villa Díaz Ordaz		MX	20					16.99631	-96.43266	America/Mexico_City	2747
+villany		Villány		HU	02					45.86889	18.45389	Europe/Budapest	2738
+		Villavieja		CO	16					3.22052	-75.21864	America/Bogota	2730
+		Victoria		PH	08					12.44722	124.31111	Asia/Manila	2718
+		Vista Alegre		PH	06					9.9984	122.7663	Asia/Manila	2709
+		Vibraye		FR	52					48.05963	0.7353	Europe/Paris	2707
+		Viimsi		EE	01					59.50502	24.84807	Europe/Tallinn	2703
+		Villa del Carmen		UY	05					-33.23943	-56.00936	America/Montevideo	2703
+vilani		Viļāni		LV	24					56.55253	26.92449	Europe/Riga	2696
+		Villenauxe-la-Grande		FR	44					48.58333	3.55	Europe/Paris	2695
+		Villeneuve-de-Berg		FR	84					44.55699	4.50215	Europe/Paris	2693
+		Villelongue-de-la-Salanque		FR	76					42.72657	2.98219	Europe/Paris	2690
+		Villeneuve-la-Guyard		FR	27					48.34093	3.06176	Europe/Paris	2684
+		Villa Atamisqui		AR	22					-28.49644	-63.81733	America/Argentina/Cordoba	2683
+vitomiresti		Vitomireşti		RO	29					44.86667	24.4	Europe/Bucharest	2678
+		Vinstra		NO	34					61.59496	9.75134	Europe/Oslo	2678
+		Villano Beach		US	FL					29.93858	-81.30202	America/New_York	2678
+		Vista Alegre		BR	23					-27.36694	-53.49028	America/Sao_Paulo	2660
+		Virginia		IE	U					53.83389	-7.07556	Europe/Dublin	2648
+		Villa Ridge		US	MO					38.47255	-90.8868	America/Chicago	2636
+		Vieux-Charmont		FR	27					47.5219	6.83738	Europe/Paris	2634
+		Villers-sur-Mer		FR	28					49.32264	0.00027	Europe/Paris	2622
+		Vimpeli		FI	14					63.16187	23.81922	Europe/Helsinki	2603
+		Villanueva de la Fuente		ES	54					38.69463	-2.69637	Europe/Madrid	2602
+villa nicolas bravo		Villa Nicolás Bravo		MX	12					18.21474	-100.54887	America/Mexico_City	2601
+		Villanueva		PH	01					15.79841	120.54654	Asia/Manila	2592
+villiers-saint-frederic		Villiers-Saint-Fréderic		FR	11					48.81667	1.88333	Europe/Paris	2587
+		Villagrande Strisaili		IT	14					39.95929	9.50943	Europe/Rome	2579
+		Vinalesa		ES	60					39.53333	-0.36667	Europe/Madrid	2576
+		Virginia		HN	13					14.01667	-88.56667	America/Tegucigalpa	2574
+		Vila Cova		PT	04					41.55107	-8.71645	Europe/Lisbon	2564
+		Victoria		MX	11					21.21187	-100.21654	America/Mexico_City	2564
+		Vicari		IT	15					37.82371	13.56889	Europe/Rome	2563
+		Villefranche-sur-Cher		FR	24					47.3	1.76667	Europe/Paris	2553
+		Villa de las Rosas		AR	05					-31.94714	-65.05213	America/Argentina/Cordoba	2535
+vizal santo nino		Vizal Santo Niño		PH	03					15.02924	120.90505	Asia/Manila	2529
+		Villa Valeria		AR	05					-34.34141	-64.92068	America/Argentina/Cordoba	2525
+		Vilafranca de Bonany		ES	07					39.56894	3.08815	Europe/Madrid	2521
+vilia		Vília		GR	ESYE31					38.16716	23.33659	Europe/Athens	2514
+vinas del sol		Viñas del Sol		MX	02					32.62694	-115.54667	America/Tijuana	2509
+		Villa Hidalgo		MX	05					16.30457	-93.15466	America/Mexico_City	2502
+		Villars-sur-Ollon		CH	VD					46.29832	7.05631	Europe/Zurich	2500
+		Vila Assis		BR	22					-5.23783	-35.58586	America/Fortaleza	2500
+		Villeveyrac		FR	76					43.5009	3.60616	Europe/Paris	2499
+		Villasequilla de Yepes		ES	54					39.87582	-3.7311	Europe/Madrid	2496
+		Vidardo		IT	09					45.25667	9.40241	Europe/Rome	2496
+		Villa Grove		US	IL					39.86281	-88.16227	America/Chicago	2495
+		Villa de Ramos		MX	24					22.83045	-101.91079	America/Mexico_City	2494
+		Vittoriosa		MT	03					35.89157	14.51765	Europe/Malta	2489
+		Virginia Gardens		US	FL					25.81038	-80.30227	America/New_York	2487
+		Vigo		PH	41					13.82666	120.17922	Asia/Manila	2482
+		Viscri		RO	09					46.05522	25.09389	Europe/Bucharest	2476
+		Villa Chalcatongo de Hidalgo		MX	20					17.03247	-97.57057	America/Mexico_City	2447
+		Villa Morelos		MX	16					20.00383	-101.4128	America/Mexico_City	2446
+		Vilgertshofen		DE	02					47.95	10.91667	Europe/Berlin	2445
+		Vinerea		RO	01					45.88632	23.35289	Europe/Bucharest	2440
+		Villahermosa		PH	05					13.0458	123.7133	Asia/Manila	2428
+		Villahermosa		ES	54					38.75023	-2.87066	Europe/Madrid	2422
+		Villa Pedergnano		IT	09					45.58528	9.99381	Europe/Rome	2418
+		Villamor		PH	12					6.7038	124.52009	Asia/Manila	2409
+		Vilsheim		DE	02					48.44882	12.10686	Europe/Berlin	2404
+		Vindeln		SE	23					64.20175	19.71945	Europe/Stockholm	2403
+		Vitry-sur-Orne		FR	44					49.26595	6.11074	Europe/Paris	2403
+		Violetville		US	MD					39.26761	-76.67441	America/New_York	2403
+		Vistino		RU	42					59.77558	28.47708	Europe/Moscow	2400
+		Villedieu-sur-Indre		FR	24					46.84598	1.53975	Europe/Paris	2400
+		Viggiano		IT	02					40.34213	15.89964	Europe/Rome	2397
+		Villa de Guadalupe		MX	10					25.51444	-103.48917	America/Monterrey	2376
+visinesti		Vişineşti		RO	16					45.1	25.55	Europe/Bucharest	2372
+		Villahermosa Yaluma		MX	05					16.33366	-92.07771	America/Mexico_City	2368
+		Villanova Monteleone		IT	14					40.50264	8.47115	Europe/Rome	2363
+		Villatobas		ES	54					39.90187	-3.32386	Europe/Madrid	2356
+		Vindeby		DK	21					55.04489	10.61309	Europe/Copenhagen	2355
+vipperod		Vipperød		DK	20					55.66768	11.73967	Europe/Copenhagen	2345
+		Villebarou		FR	24					47.62344	1.32252	Europe/Paris	2341
+		Vinkeveen		NL	09					52.21507	4.93372	Europe/Amsterdam	2340
+		Vikingstad		SE	16					58.38304	15.43201	Europe/Stockholm	2335
+		Villeneuve-Saint-Germain		FR	32					49.37976	3.35952	Europe/Paris	2331
+		Vizal San Pablo		PH	03					15.06247	120.90021	Asia/Manila	2322
+		Villa del Conte		IT	20					45.58475	11.85942	Europe/Rome	2320
+		Vincent		AU	04					-19.28341	146.76463	Australia/Brisbane	2310
+		Viesville		BE	WAL					50.49088	4.40852	Europe/Brussels	2307
+		Villa Florida		PY	12					-26.41065	-57.12104	America/Asuncion	2305
+		Villar Dora		IT	12					45.11465	7.38352	Europe/Rome	2305
+		Villeneuve-de-Marsan		FR	75					43.89287	-0.3069	Europe/Paris	2301
+		Vista Heights		CA	01					51.07398	-114.0144	America/Edmonton	2300
+		Vita-Lytovska		UA	12					50.32629	30.55079	Europe/Kyiv	2300
+viisoara		Viişoara		RO	07					48.16667	26.73333	Europe/Bucharest	2298
+		Villa Nueva		HN	08					14.03169	-87.14132	America/Tegucigalpa	2295
+		Victoria		NZ	E8					-38.14235	176.25093	Pacific/Auckland	2290
+		Vilkija		LT	57					55.04609	23.58552	Europe/Vilnius	2289
+		Villafranca d'Asti		IT	12					44.91539	8.02658	Europe/Rome	2289
+		Villablanca		ES	51					37.30239	-7.34413	Europe/Madrid	2286
+		Vintrosa		SE	15					59.25	14.95	Europe/Stockholm	2285
+		Villar del Rey		ES	57					39.1331	-6.84762	Europe/Madrid	2279
+		Villanova		IT	05					44.49995	11.43109	Europe/Rome	2276
+vitanesti		Vitănești		RO	29					44.5273	24.69585	Europe/Bucharest	2273
+		Villaspeciosa		IT	14					39.31142	8.92584	Europe/Rome	2269
+villers-outreaux		Villers-Outréaux		FR	32					50.0359	3.29947	Europe/Paris	2261
+		Villaz		FR	84					45.95127	6.19447	Europe/Paris	2259
+		Villa Isla		PH	03					15.7703	120.8666	Asia/Manila	2256
+		Victoria		GD	05					12.19021	-61.70677	America/Grenada	2256
+		Vieux-Berquin		FR	32					50.69489	2.64444	Europe/Paris	2255
+viisoara		Viişoara		RO	35					43.78333	25.16667	Europe/Bucharest	2242
+		Viriato		PH	08					12.29031	124.35333	Asia/Manila	2241
+villedieu-la-blouere		Villedieu-la-Blouère		FR	52					47.14738	-1.06286	Europe/Paris	2236
+vizarron de montes		Vizarrón de Montes		MX	22					20.8325	-99.72014	America/Mexico_City	2235
+		Villafranca del Cid		ES	60					40.42885	-0.25775	Europe/Madrid	2227
+		Vignacourt		FR	32					50.01236	2.19743	Europe/Paris	2223
+		Viernau		DE	15					50.66225	10.55778	Europe/Berlin	2209
+		Vianden		LU	VD					49.935	6.20889	Europe/Luxembourg	2203
+		Vinnitsy		RU	42					60.62867	34.77302	Europe/Moscow	2200
+villa de garcia marquez		Villa de García Márquez		MX	14					20.43114	-102.49508	America/Mexico_City	2199
+		Vilablareix		ES	56					41.95746	2.77377	Europe/Madrid	2194
+		Villa		IT	09					46.2039	10.13385	Europe/Rome	2194
+		Villa Raverio		IT	09					45.69189	9.26239	Europe/Rome	2194
+		Vieselbach		DE	15					50.99887	11.14523	Europe/Berlin	2187
+		Vincey		FR	44					48.33749	6.33134	Europe/Paris	2181
+visina noua		Vișina Nouă		RO	29					43.87434	24.4182	Europe/Bucharest	2171
+		Villanova d'Albenga		IT	08					44.04725	8.14336	Europe/Rome	2171
+		Villanueva de la Jara		ES	54					39.43333	-1.93333	Europe/Madrid	2166
+		Villa Bustos		AR	12					-29.28636	-67.02067	America/Argentina/La_Rioja	2165
+		Virginia		AU	04					-27.38333	153.06667	Australia/Brisbane	2161
+		Vintileasca		RO	40					45.608	26.706	Europe/Bucharest	2155
+		Vinassan		FR	76					43.20443	3.07463	Europe/Paris	2152
+		Villa Musone		IT	10					43.44624	13.60312	Europe/Rome	2150
+		Villa Manzano		AR	16					-38.68062	-68.21602	America/Argentina/Salta	2150
+		Villa Santina		IT	06					46.41368	12.92445	Europe/Rome	2145
+		Villarrasa		ES	51					37.38849	-6.60641	Europe/Madrid	2142
+		Vita		IT	15					37.86886	12.82755	Europe/Rome	2139
+vinarice		Vinařice		CZ	88					50.17585	14.09106	Europe/Prague	2137
+		Viehhausen		AT	05					47.78333	12.98333	Europe/Vienna	2136
+		Vicoforte		IT	12					44.36393	7.86264	Europe/Rome	2130
+		Villarbasse		IT	12					45.04514	7.46842	Europe/Rome	2128
+		Viljakkala		FI	06					61.70601	23.26688	Europe/Helsinki	2125
+		Villadecanes		ES	55					42.57973	-6.75971	Europe/Madrid	2124
+		Vincent		US	AL					33.38455	-86.41192	America/Chicago	2120
+		Vineyard Haven		US	MA					41.45398	-70.6012	America/New_York	2114
+		Victory Lakes		US	NJ					39.63317	-74.966	America/New_York	2111
+viforata		Viforâta		RO	16					44.96011	25.45796	Europe/Bucharest	2109
+		Villefranque		FR	75					43.43742	-1.45289	Europe/Paris	2104
+		Villeneuve		FR	76					44.43729	2.03148	Europe/Paris	2098
+		Vista Center		US	NJ					40.15928	-74.31792	America/New_York	2095
+		Vigrestad		NO	14					58.57103	5.68182	Europe/Oslo	2090
+		Virginia		AU	03					-12.51895	131.02844	Australia/Darwin	2088
+		Villa Potenza		IT	10					43.32149	13.42649	Europe/Rome	2086
+		Villa Ascasubi		AR	05					-32.16274	-63.89237	America/Argentina/Cordoba	2081
+vila langaro		Vila Lângaro		BR	23					-28.10722	-52.14417	America/Sao_Paulo	2079
+		Vilufushi		MV	46					2.50306	73.30859	Indian/Maldives	2077
+		Villapiana Lido		IT	03					39.81203	16.4882	Europe/Rome	2076
+		Villanova		IT	05					44.448	12.05007	Europe/Rome	2069
+		Vilar de Figos		PT	04					41.47555	-8.65382	Europe/Lisbon	2066
+vikyrovice		Vikýřovice		CZ	84					49.97792	17.01234	Europe/Prague	2064
+		Vivy		FR	52					47.32567	-0.05573	Europe/Paris	2054
+villalon de campos		Villalón de Campos		ES	55					42.09994	-5.0344	Europe/Madrid	2051
+		Villapark		NL	06					51.44144	5.49385	Europe/Amsterdam	2050
+		Villa San Giuseppe		IT	10					42.86862	13.74481	Europe/Rome	2050
+		Vieux-Genappe		BE	WAL					50.60846	4.44097	Europe/Brussels	2048
+		Villa Lagarina		IT	17					45.91843	11.03303	Europe/Rome	2048
+		Villanueva de la Vera		ES	57					40.12998	-5.4625	Europe/Madrid	2046
+		Villar Focchiardo		IT	12					45.11244	7.23841	Europe/Rome	2037
+villa burruyacu		Villa Burruyacú		AR	24					-26.50047	-64.74367	America/Argentina/Tucuman	2037
+		Vireux-Wallerand		FR	44					50.08196	4.73017	Europe/Paris	2034
+visnjicevo		Višnjićevo		RS	VO					44.96731	19.28993	Europe/Belgrade	2030
+		Viga		PH	08					12.5162	125.0528	Asia/Manila	2024
+		Victoria		SV	02					13.95	-88.63333	America/El_Salvador	2023
+		Villers-sous-Saint-Leu		FR	32					49.21235	2.39485	Europe/Paris	2020
+		Vicente Guerrero		MX	05					16.67999	-93.26132	America/Mexico_City	2009
+		Villaggio Leumann		IT	12					45.07109	7.56009	Europe/Rome	2000
+		Vicente Guerrero		MX	05					16.43879	-92.71237	America/Mexico_City	1997
+		Vieil-Aklodj		CI	82					5.4188	-4.3519	Africa/Abidjan	1992
+		Villa Ceccolini		IT	10					43.86481	12.83605	Europe/Rome	1989
+		Vigarano Pieve		IT	05					44.86126	11.5095	Europe/Rome	1988
+vigano		Viganò		IT	09					45.72468	9.32494	Europe/Rome	1985
+		Vitorchiano		IT	07					42.46565	12.17151	Europe/Rome	1982
+		Vilaflor		ES	53					28.15623	-16.63592	Atlantic/Canary	1981
+		Villaggio del Pino-Le Ginestre		IT	15					37.58292	15.00377	Europe/Rome	1980
+		Vignole Borbera		IT	12					44.70819	8.89026	Europe/Rome	1979
+		Vinton		US	TX					31.95121	-106.60249	America/Denver	1973
+		Viry-Noureuil		FR	32					49.63214	3.24322	Europe/Paris	1972
+		Vitulano		IT	04					41.17419	14.64821	Europe/Rome	1970
+		Victor		US	ID					43.6027	-111.11133	America/Boise	1961
+		Vigolzone		IT	05					44.91394	9.66852	Europe/Rome	1958
+		Vista Alegre Sur		AR	15					-38.77303	-68.13549	America/Argentina/Salta	1958
+viol		Viöl		DE	10					54.57051	9.17959	Europe/Berlin	1956
+		Villas Fundadores [Fraccionamiento]		MX	22					20.37778	-99.90944	America/Mexico_City	1956
+viono		Vioño		ES	39					43.3639	-3.96923	Europe/Madrid	1948
+vieksniai		Viekšniai		LT	63					56.23598	22.51667	Europe/Vilnius	1938
+		Villa Independencia		AR	18					-31.62467	-68.31407	America/Argentina/San_Juan	1938
+vic-sur-cere		Vic-sur-Cère		FR	84					44.98011	2.62505	Europe/Paris	1936
+		Villa d'Ogna		IT	09					45.90469	9.93085	Europe/Rome	1935
+villa dominguez		Villa Domínguez		AR	08					-31.98629	-58.96163	America/Argentina/Cordoba	1925
+		Villa Rumipal		AR	05					-32.18941	-64.4792	America/Argentina/Cordoba	1922
+		Villa Ciambra		IT	15					38.06129	13.32	Europe/Rome	1919
+		Villa de Santiago Chazumba		MX	20					18.18897	-97.67982	America/Mexico_City	1918
+		Vignoux-sur-Barangeon		FR	24					47.20068	2.17258	Europe/Paris	1915
+		Villadiego		ES	55					42.51589	-4.00958	Europe/Madrid	1907
+		Villamanta		ES	29					40.29858	-4.1088	Europe/Madrid	1901
+		Viloco		BO	04					-16.95	-67.55	America/La_Paz	1900
+		Viane		BE	VLG					50.74232	3.92478	Europe/Brussels	1892
+		Ville-sur-Haine		BE	WAL					50.47657	4.06425	Europe/Brussels	1888
+		Vinita Park		US	MO					38.69005	-90.34262	America/Chicago	1886
+		Vietri di Potenza		IT	02					40.60027	15.50787	Europe/Rome	1869
+villers-l'eveque		Villers-l'Évêque		BE	WAL					50.70454	5.4396	Europe/Brussels	1861
+		Vilkhivka		UA	25					48.26513	23.06739	Europe/Kyiv	1857
+		Villa Sola de Vega		MX	20					16.51844	-96.9781	America/Mexico_City	1846
+villa hidalgo yalalag		Villa Hidalgo Yalálag		MX	20					17.18543	-96.17871	America/Mexico_City	1844
+visegrad		Visegrád		HU	16					47.78526	18.9709	Europe/Budapest	1841
+		Villar del Olmo		ES	29					40.33468	-3.23399	Europe/Madrid	1835
+		Vireux-Molhain		FR	44					50.07874	4.72426	Europe/Paris	1833
+		Villandro - Villanders		IT	17					46.63082	11.53708	Europe/Rome	1830
+vinca		Vinça		FR	76					42.64456	2.52784	Europe/Paris	1826
+		Vic-sur-Aisne		FR	32					49.40609	3.11223	Europe/Paris	1824
+		Villa Iris		AR	01					-38.17172	-63.23553	America/Argentina/Buenos_Aires	1824
+vicosa		Viçosa		BR	22					-5.99444	-37.94444	America/Fortaleza	1822
+		Villair-Amerique		IT	19					45.74793	7.38982	Europe/Rome	1820
+		Vitry-aux-Loges		FR	24					47.93333	2.26667	Europe/Paris	1819
+villers-ecalles		Villers-Écalles		FR	28					49.54136	0.91942	Europe/Paris	1817
+		Vislanda		SE	12					56.78333	14.45	Europe/Stockholm	1813
+		Village of the Branch		US	NY					40.85621	-73.18733	America/New_York	1811
+		Virginia		AU	05					-34.6663	138.56027	Australia/Adelaide	1802
+visniovca		Vişniovca		MD	65					46.3326	28.44797	Europe/Chisinau	1800
+		Vilnius Quarter		UA	13					51.52931	30.75371	Europe/Kyiv	1800
+vilaion		Vilaión		ES	34					43.44859	-6.70534	Europe/Madrid	1795
+		Viana de Cega		ES	55					41.52927	-4.75245	Europe/Madrid	1794
+vitoria brasil		Vitória Brasil		BR	27					-20.19667	-50.48444	America/Sao_Paulo	1794
+vieciunai		Viečiūnai		LT	56					54.055	24.055	Europe/Vilnius	1788
+vittsjoe		Vittsjö		SE	27					56.34366	13.66081	Europe/Stockholm	1787
+		Vigolo Vattaro		IT	17					46.00523	11.1979	Europe/Rome	1779
+		Vishnyakovskiye Dachi		RU	47					55.7647	38.13334	Europe/Moscow	1773
+		Vipava		SI	E1					45.84594	13.96226	Europe/Ljubljana	1771
+		Virserum		SE	09					57.31667	15.58333	Europe/Stockholm	1769
+		Villeneuve-le-Comte		FR	11					48.81413	2.82953	Europe/Paris	1764
+villevaude		Villevaudé		FR	11					48.91751	2.65228	Europe/Paris	1760
+		Villa San Pietro		IT	14					39.03554	8.99695	Europe/Rome	1756
+		Vishennoye		UA	11					45.14509	34.59691	Europe/Simferopol	1753
+villie-morgon		Villié-Morgon		FR	84					46.16227	4.68069	Europe/Paris	1748
+		Villaturiel		ES	55					42.51819	-5.48615	Europe/Madrid	1748
+		Visano		IT	09					45.31684	10.37092	Europe/Rome	1744
+		Villejust		FR	11					48.68304	2.2361	Europe/Paris	1742
+		Vicques		CH	JU					47.35	7.41342	Europe/Zurich	1741
+viviers-les-montagnes		Viviers-lès-Montagnes		FR	76					43.55458	2.17654	Europe/Paris	1738
+		Viile		RO	18					45.80691	27.94748	Europe/Bucharest	1731
+		Visan		FR	93					44.31468	4.95033	Europe/Paris	1727
+		Vinningen		DE	08					49.15635	7.55191	Europe/Berlin	1723
+		Vionnaz		CH	VS					46.31101	6.90062	Europe/Zurich	1719
+		Villanova Monferrato		IT	12					45.18111	8.47813	Europe/Rome	1717
+		Villacarriedo		ES	39					43.22851	-3.81057	Europe/Madrid	1711
+		Vibble		SE	05					57.60452	18.25601	Europe/Stockholm	1709
+		Vinchiaturo		IT	11					41.49282	14.592	Europe/Rome	1705
+		Villaurbana		IT	14					39.88505	8.77831	Europe/Rome	1701
+		Visim		RU	71					57.6488	59.5014	Asia/Yekaterinburg	1699
+		Villanueva de Tapia		ES	51					37.18276	-4.33383	Europe/Madrid	1695
+		Villalba de los Barros		ES	57					38.61294	-6.50914	Europe/Madrid	1691
+viva mexico		Viva México		MX	05					14.91109	-92.32669	America/Merida	1691
+		Vix		FR	52					46.36431	-0.85959	Europe/Paris	1690
+		Villalba		IT	15					37.65457	13.84452	Europe/Rome	1689
+		Vieira do Minho		PT	04					41.63292	-8.14252	Europe/Lisbon	1687
+		Villa de las Flores		MX	30					20.57639	-97.43361	America/Mexico_City	1687
+		Vilne		UA	17					45.98339	29.04914	Europe/Kyiv	1685
+ville		Villé		FR	44					48.3427	7.3026	Europe/Paris	1685
+		Villas del Campo		MX	15					19.18028	-99.61222	America/Mexico_City	1685
+		Villamorelos		MX	05					16.48	-93.92778	America/Mexico_City	1677
+		Victoria		US	VA					36.99487	-78.22722	America/New_York	1677
+		Villiers-sur-Morin		FR	11					48.86099	2.87773	Europe/Paris	1673
+		Villa Talea de Castro		MX	20					17.35992	-96.24969	America/Mexico_City	1673
+		Village-Sodefel		CI	87					9.62172	-5.31548	Africa/Abidjan	1673
+		Villaralbo		ES	55					41.49224	-5.68359	Europe/Madrid	1672
+		Villanueva del Duque		ES	51					38.38333	-5.0	Europe/Madrid	1669
+		Virginia Park		CA	05					47.59846	-52.6917	America/St_Johns	1667
+villafames		Villafamés		ES	60					40.11667	-0.05	Europe/Madrid	1660
+		Villesse		IT	06					45.86526	13.4438	Europe/Rome	1659
+		Victoria		CA	05					47.76659	-53.23138	America/St_Johns	1658
+		Vilcha		UA	07					50.24625	36.94173	Europe/Kyiv	1658
+violes		Violès		FR	93					44.16176	4.95483	Europe/Paris	1657
+		Vicofertile		IT	05					44.78557	10.262	Europe/Rome	1654
+		Villa Guerrero		MX	22					20.697	-99.76076	America/Mexico_City	1651
+		Vilna Tereshkivka		UA	18					49.18079	33.40123	Europe/Kyiv	1648
+		Vienna		US	IL					37.41533	-88.89784	America/Chicago	1647
+		Vinosady		SK	02					48.31142	17.29042	Europe/Bratislava	1645
+		Vienne-en-Val		FR	24					47.80036	2.1346	Europe/Paris	1642
+		Villeblevin		FR	27					48.32446	3.08038	Europe/Paris	1636
+viisoara		Viişoara		RO	27					46.28333	24.6	Europe/Bucharest	1635
+		Vieux Badien		CI	82					5.36534	-4.61798	Africa/Abidjan	1625
+		Vitrival		BE	WAL					50.39282	4.65769	Europe/Brussels	1624
+		Vista Hermosa		MX	20					17.79639	-97.75694	America/Mexico_City	1623
+		Viviers-du-Lac		FR	84					45.65	5.9	Europe/Paris	1622
+vima mica		Vima Mică		RO	25					47.4	23.71667	Europe/Bucharest	1621
+		Villa Poma		IT	09					45.00238	11.1145	Europe/Rome	1621
+villacastin		Villacastín		ES	55					40.7796	-4.41357	Europe/Madrid	1619
+		Villa Montemorelos		MX	10					23.99132	-104.47988	America/Monterrey	1617
+vidce		Vidče		CZ	90					49.44151	18.09473	Europe/Prague	1614
+		Vimines		FR	84					45.5464	5.86523	Europe/Paris	1611
+		Villalpando		ES	55					41.86517	-5.41231	Europe/Madrid	1611
+vinne		Vinné		SK	03					48.80965	21.96757	Europe/Bratislava	1608
+		Villanova del Ghebbo Canton		IT	20					45.05933	11.64314	Europe/Rome	1604
+		Villaseca de la Sagra		ES	54					39.96185	-3.88291	Europe/Madrid	1602
+		Villersexel		FR	27					47.5507	6.43273	Europe/Paris	1601
+		Villemoirieu		FR	84					45.71884	5.22586	Europe/Paris	1600
+		Vic-sur-Seille		FR	44					48.78195	6.53079	Europe/Paris	1600
+		Viamonte		AR	05					-33.74614	-63.09737	America/Argentina/Cordoba	1598
+		Vikno		UA	03					48.57129	25.97244	Europe/Kyiv	1592
+vinuela		Viñuela		ES	51					36.86307	-4.14124	Europe/Madrid	1591
+		Villata		IT	12					45.3865	8.43279	Europe/Rome	1590
+		Vista Alegre do Prata		BR	23					-28.80812	-51.78744	America/Sao_Paulo	1590
+		Villemeux-sur-Eure		FR	24					48.67259	1.4647	Europe/Paris	1586
+viani		Vianí		CO	33					4.87384	-74.56244	America/Bogota	1586
+villa concepcion del tio		Villa Concepción del Tío		AR	05					-31.32212	-62.81399	America/Argentina/Cordoba	1585
+		Vita-Poshtova		UA	13					50.319	30.38084	Europe/Kyiv	1584
+		Viviez		FR	76					44.55678	2.21649	Europe/Paris	1582
+		Vis		HR	15					43.06194	16.18306	Europe/Zagreb	1582
+vilaca		Vilaça		PT	04					41.51787	-8.48357	Europe/Lisbon	1580
+		Villa Mercedes		AR	18					-30.10836	-68.70321	America/Argentina/San_Juan	1580
+viisoara		Viișoara		RO	14					44.07758	28.19424	Europe/Bucharest	1575
+		Vicente Guerrero		MX	27					17.51271	-92.92183	America/Mexico_City	1572
+		Vicente Guerrero		MX	13					20.17133	-99.0558	America/Mexico_City	1568
+		Villa Urquiza		AR	08					-31.64757	-60.37516	America/Argentina/Cordoba	1566
+		Virazeil		FR	75					44.50695	0.21993	Europe/Paris	1557
+villeneuve-de-riviere		Villeneuve-de-Rivière		FR	76					43.12082	0.66626	Europe/Paris	1552
+		Villaguattera		IT	20					45.44409	11.81767	Europe/Rome	1550
+		Vilminore di Scalve		IT	09					45.99819	10.09376	Europe/Rome	1547
+		Vidzy		BY	07					55.39641	26.63202	Europe/Minsk	1546
+		Vilasantar		ES	58					43.07106	-8.12163	Europe/Madrid	1546
+		Vineuil-Saint-Firmin		FR	32					49.20024	2.49567	Europe/Paris	1545
+		Vitrianka		UA	03					48.54084	27.24763	Europe/Kyiv	1542
+		Villar de Rena		ES	57					39.07651	-5.81074	Europe/Madrid	1540
+		Vils		AT	07					47.55	10.63333	Europe/Vienna	1535
+		Victory Gardens		US	NJ					40.87593	-74.54238	America/New_York	1532
+		Viiala		FI	06					61.47631	23.85641	Europe/Helsinki	1530
+		Villar-Saint-Pancrace		FR	93					44.87318	6.62669	Europe/Paris	1528
+		Villa Mantero		AR	08					-32.39837	-58.74607	America/Argentina/Cordoba	1526
+		Villanova		IT	10					43.73926	12.93529	Europe/Rome	1521
+		Via Lippia		IT	18					43.08611	12.48106	Europe/Rome	1521
+		Vinci		IT	16					43.78133	10.92365	Europe/Rome	1519
+		Villa Hermosa (Las Pozas)		MX	12					17.63361	-101.46639	America/Mexico_City	1519
+		Villegailhenc		FR	76					43.26901	2.35479	Europe/Paris	1517
+		Virginia		US	IL					39.95116	-90.21234	America/Chicago	1516
+		Villamanrique		ES	54					38.54636	-2.99729	Europe/Madrid	1506
+vila punau		Vila Punaú		BR	22					-5.36332	-35.41539	America/Fortaleza	1500
+		Viimsi		EE	01					59.50086	24.86254	Europe/Tallinn	1500
+vitezna		Vítězná		CZ	82					50.48694	15.79812	Europe/Prague	1499
+		Vieux-Boucau-les-Bains		FR	75					43.78644	-1.40413	Europe/Paris	1498
+		Vitznau		CH	LU					47.01014	8.4842	Europe/Zurich	1496
+		Villanova		IT	01					42.38251	14.12338	Europe/Rome	1493
+villa de los ninos		Villa de los Niños		MX	14					20.40667	-103.54167	America/Mexico_City	1490
+		Vicente Guerrero		MX	21					20.12322	-97.65417	America/Mexico_City	1486
+		Viddalba		IT	14					40.91259	8.89009	Europe/Rome	1483
+		Villapiana		IT	03					39.84573	16.45528	Europe/Rome	1480
+		Villaggio del Sole		IT	09					45.61398	9.10725	Europe/Rome	1477
+viesite		Viesīte		LV	10					56.34751	25.55514	Europe/Riga	1473
+		Villnachern		CH	AG					47.47098	8.15975	Europe/Zurich	1473
+		Villa San Justo		AR	08					-32.44569	-58.43541	America/Argentina/Cordoba	1473
+		Vigeland		NO	42					58.08437	7.30497	Europe/Oslo	1471
+		Vimeiro		PT	14					39.17768	-9.31702	Europe/Lisbon	1470
+villa reduccion		Villa Reducción		AR	05					-33.20105	-63.86234	America/Argentina/Cordoba	1467
+		Vignolo		IT	12					44.36364	7.47208	Europe/Rome	1459
+		Villers-Bocage		FR	32					49.9981	2.31683	Europe/Paris	1457
+		Vilce		LV	12					56.42032	23.54781	Europe/Riga	1455
+		Villanova		IT	09					45.64027	9.39187	Europe/Rome	1455
+vigneulles-les-hattonchatel		Vigneulles-lès-Hattonchâtel		FR	44					48.98152	5.70464	Europe/Paris	1453
+		Villa Fontana		IT	05					44.49455	11.60885	Europe/Rome	1453
+		Villanueva de San Juan		ES	51					37.04955	-5.1754	Europe/Madrid	1450
+		Villiers-en-Lieu		FR	44					48.66785	4.89755	Europe/Paris	1448
+		Vilkhivchyk		UA	25					48.12813	23.7362	Europe/Kyiv	1448
+		Vista Hermosa (Cuasinada)		MX	22					20.36861	-100.0125	America/Mexico_City	1448
+villa gregorio garcia		Villa Gregorio García		MX	10					25.75299	-103.35221	America/Monterrey	1446
+		Vignale Riotorto		IT	16					42.97998	10.68471	Europe/Rome	1445
+		Viver		ES	60					39.91667	-0.6	Europe/Madrid	1442
+		Visperterminen		CH	VS					46.25899	7.90192	Europe/Zurich	1440
+		Vignole-Olmi		IT	16					43.86696	10.99045	Europe/Rome	1440
+		Vinkt		BE	VLG					51.00864	3.47878	Europe/Brussels	1434
+		Vierset-Barse		BE	WAL					50.48373	5.29816	Europe/Brussels	1434
+		Villers-le-Temple		BE	WAL					50.5086	5.37077	Europe/Brussels	1431
+viva cardenas		Viva Cárdenas		MX	05					16.8357	-93.19333	America/Mexico_City	1431
+		Villimpenta		IT	09					45.14111	11.0317	Europe/Rome	1426
+		Villa d'Asolo		IT	20					45.77193	11.89981	Europe/Rome	1419
+		Vila		AD	03					42.53176	1.56654	Europe/Andorra	1418
+		Villanovafranca		IT	14					39.64442	9.00244	Europe/Rome	1416
+		Vinalmont		BE	WAL					50.56329	5.23155	Europe/Brussels	1416
+		Vidim		RU	20					56.4088	103.1106	Asia/Irkutsk	1415
+		Vissenaken		BE	VLG					50.83846	4.90489	Europe/Brussels	1414
+		Villebernier		FR	52					47.25417	-0.03104	Europe/Paris	1407
+		Villa Rotaria		MX	12					17.19444	-100.66917	America/Mexico_City	1404
+vierumaeki		Vierumäki		FI	01					60.35918	25.03741	Europe/Helsinki	1401
+		Villaralto		ES	51					38.45	-4.98333	Europe/Madrid	1398
+		Villotta		IT	06					45.86336	12.75418	Europe/Rome	1397
+		Vian		US	OK					35.49843	-94.96967	America/Chicago	1396
+villoria		Villoría		ES	55					40.99435	-5.37363	Europe/Madrid	1390
+		Villabassa		IT	17					46.73781	12.17266	Europe/Rome	1390
+		Vijzelstraatbuurt		NL	07					52.36367	4.89228	Europe/Amsterdam	1390
+		Villafranca Sicula		IT	15					37.58761	13.29048	Europe/Rome	1383
+		Vicente Guerrero		MX	05					16.66028	-93.58306	America/Mexico_City	1383
+		Villigen		CH	AG					47.52682	8.21486	Europe/Zurich	1381
+vinicne sumice		Viničné Šumice		CZ	78					49.21358	16.82541	Europe/Prague	1381
+		Victoria		RO	07					47.61018	27.1673	Europe/Bucharest	1380
+		Villers-sur-Coudun		FR	32					49.48308	2.80457	Europe/Paris	1377
+		Viereck		DE	12					53.54898	14.04001	Europe/Berlin	1375
+		Villers-la-Montagne		FR	44					49.47175	5.82522	Europe/Paris	1373
+		Villarotta		IT	05					44.92517	10.74382	Europe/Rome	1372
+		Villa Hidalgo		MX	26					30.16202	-109.3209	America/Hermosillo	1372
+		Villapinta		IT	09					46.17508	9.6795	Europe/Rome	1371
+		Villa Estense		IT	20					45.17465	11.67022	Europe/Rome	1369
+		Violay		FR	84					45.85335	4.35951	Europe/Paris	1366
+		Vilkhovatyi		UA	25					48.01245	24.17047	Europe/Kyiv	1365
+		Villanubla		ES	55					41.69877	-4.84173	Europe/Madrid	1365
+		Villafalletto		IT	12					44.54624	7.54069	Europe/Rome	1364
+		Villa Hermosa		MX	12					16.93861	-99.33	America/Mexico_City	1358
+		Viesly		FR	32					50.15345	3.46236	Europe/Paris	1355
+		Villa Insurgentes (El Calabazal)		MX	32					23.74306	-103.8425	America/Mexico_City	1355
+		Viriville		FR	84					45.31579	5.20376	Europe/Paris	1354
+vilaxoan		Vilaxoán		ES	58					42.58353	-8.79353	Europe/Madrid	1354
+vistuk		Vištuk		SK	02					48.33343	17.39945	Europe/Bratislava	1353
+		Virey-le-Grand		FR	27					46.83333	4.86667	Europe/Paris	1350
+		Vignacastrisi		IT	13					40.01604	18.40704	Europe/Rome	1350
+		Viechtwang		AT	04					47.91531	13.96345	Europe/Vienna	1349
+		Villers-Perwin		BE	WAL					50.52783	4.47968	Europe/Brussels	1347
+viisoara		Viişoara		RO	05					47.38333	22.45	Europe/Bucharest	1344
+		Villagonzalo		ES	57					38.86329	-6.19665	Europe/Madrid	1344
+visnova		Višňová		CZ	83					50.96663	15.02495	Europe/Prague	1344
+		Villiers-en-Plaine		FR	75					46.40886	-0.53726	Europe/Paris	1343
+villagran		Villagrán		MX	28					24.47276	-99.49056	America/Monterrey	1343
+		Vigardolo		IT	20					45.60599	11.58856	Europe/Rome	1341
+		Viiratsi		EE	20					58.36	25.63722	Europe/Tallinn	1332
+		Villanova		IT	05					44.68893	10.91743	Europe/Rome	1331
+		Virojoki		FI	08					60.5794	27.70354	Europe/Helsinki	1328
+		Villa Madero		MX	12					18.41049	-100.44865	America/Mexico_City	1325
+		Villefranche-d'Allier		FR	84					46.39652	2.85717	Europe/Paris	1319
+		Villaggio Residenziale		IT	09					45.52826	9.46737	Europe/Rome	1319
+		Vigy		FR	44					49.20443	6.29906	Europe/Paris	1317
+		Vicente Guerrero		MX	26					27.53786	-109.97744	America/Hermosillo	1317
+		Vigatto		IT	05					44.71999	10.33037	Europe/Rome	1313
+		Villereversure		FR	84					46.18521	5.38262	Europe/Paris	1306
+		Vinco		US	PA					40.40507	-78.85558	America/New_York	1305
+		Villevieille		FR	76					43.78795	4.09756	Europe/Paris	1304
+		Vignot		FR	44					48.77418	5.60904	Europe/Paris	1303
+		Viikinranta		FI	01					60.21894	24.98728	Europe/Helsinki	1303
+villedomer		Villedômer		FR	24					47.54651	0.88775	Europe/Paris	1301
+		Villa		IT	09					45.71824	10.27906	Europe/Rome	1301
+		Vilkhuvatka		UA	07					50.1865	37.51511	Europe/Kyiv	1294
+ville-sous-la-ferte		Ville-sous-la-Ferté		FR	44					48.1206	4.78957	Europe/Paris	1293
+		Viikin Tiedepuisto		FI	01					60.22498	25.01408	Europe/Helsinki	1292
+		Vijlen		NL	05					50.78833	5.96528	Europe/Amsterdam	1290
+		Viinikka		FI	06					61.48793	23.78214	Europe/Helsinki	1290
+		Viersel		BE	VLG					51.18769	4.64918	Europe/Brussels	1289
+		Villa Caldari		IT	01					42.29566	14.36157	Europe/Rome	1289
+		Vilovatovo		RU	45					56.1724	46.60134	Europe/Moscow	1288
+villereal		Villeréal		FR	75					44.63746	0.74306	Europe/Paris	1285
+		Villers-Pol		FR	32					50.2846	3.61449	Europe/Paris	1284
+		Vinalhaven		US	ME					44.04814	-68.8317	America/New_York	1284
+		Villers-Poterie		BE	WAL					50.35379	4.54885	Europe/Brussels	1283
+		Villenbach		DE	02					48.50887	10.61468	Europe/Berlin	1283
+		Vianne		FR	75					44.1972	0.32056	Europe/Paris	1280
+		Villa Hidalgo (El Cubo)		MX	12					18.16167	-100.315	America/Mexico_City	1278
+		Vicomoscano		IT	09					44.97476	10.45045	Europe/Rome	1275
+		Villiers-le-Morhier		FR	24					48.62018	1.56349	Europe/Paris	1271
+		Villa Vicentina		IT	06					45.81378	13.39332	Europe/Rome	1270
+		Vilallonga dels Monts		FR	76					42.52557	2.90434	Europe/Paris	1265
+		Vidovci		HR	11					45.3325	17.71472	Europe/Zagreb	1264
+		Villette-de-Vienne		FR	84					45.59049	4.91528	Europe/Paris	1263
+		Villa Escolar		AR	09					-26.62272	-58.66983	America/Argentina/Cordoba	1261
+villamanan		Villamañán		ES	55					42.32198	-5.58195	Europe/Madrid	1252
+		Vinneuf		FR	27					48.34795	3.14013	Europe/Paris	1251
+		Vienna Bend		US	LA					31.73239	-93.041	America/Chicago	1251
+		Villa San Giovanni in Tuscia		IT	07					42.27882	12.05346	Europe/Rome	1251
+		Villaudric		FR	76					43.83044	1.43166	Europe/Paris	1250
+		Vilkhivka		UA	07					49.98769	36.51372	Europe/Kyiv	1244
+		Vitis		AT	03					48.75964	15.18259	Europe/Vienna	1244
+		Vicente Herrera		MX	30					20.57736	-97.34922	America/Mexico_City	1233
+		Villa Santa Maria		IT	01					41.9513	14.35148	Europe/Rome	1229
+		Victoria		US	KS					38.85279	-99.1476	America/Chicago	1226
+		Vilenka		RU	62					54.2693	38.91663	Europe/Moscow	1224
+		Vishow		BY	06					53.9805	29.9925	Europe/Minsk	1224
+		Vigeois		FR	75					45.37934	1.51731	Europe/Paris	1223
+		Vierpolders		NL	11					51.87917	4.17917	Europe/Amsterdam	1215
+		Villiers-sur-Loir		FR	24					47.80507	0.99774	Europe/Paris	1215
+		Villepinte		FR	76					43.28216	2.08702	Europe/Paris	1214
+villa union		Villa Unión		MX	30					18.85396	-96.98106	America/Mexico_City	1213
+		Vistarino		IT	09					45.21077	9.30825	Europe/Rome	1209
+viuz-la-chiesaz		Viuz-la-Chiésaz		FR	84					45.81203	6.06645	Europe/Paris	1208
+		Villers-en-Cauchies		FR	32					50.22574	3.40362	Europe/Paris	1208
+		Villa		IT	12					44.74606	7.90066	Europe/Rome	1208
+		Vicq		FR	32					50.40738	3.60348	Europe/Paris	1207
+		Villa Minozzo		IT	05					44.3648	10.46545	Europe/Rome	1206
+		Vicente Guerrero		MX	30					17.49554	-94.71896	America/Mexico_City	1203
+viros		Virós		GR	ESYE22					39.5834	19.8827	Europe/Athens	1201
+		Villa Sara		UY	19					-33.2534	-54.41947	America/Montevideo	1199
+		Vila Seca		PT	04					41.50031	-8.68525	Europe/Lisbon	1197
+viisoara		Viișoara		RO	16					44.88116	25.4273	Europe/Bucharest	1196
+		Vineyard		AU	02					-33.64995	150.85259	Australia/Sydney	1196
+		Villisca		US	IA					40.92971	-94.97609	America/Chicago	1194
+		Vikarbyn		SE	10					60.91667	15.01667	Europe/Stockholm	1193
+villa cuauhtemoc		Villa Cuauhtémoc		MX	21					19.77839	-98.09719	America/Mexico_City	1193
+		Vignoc		FR	53					48.24793	-1.78219	Europe/Paris	1190
+		Vidnava		CZ	84					50.37234	17.18626	Europe/Prague	1190
+		Villeneuve-sur-Bellot		FR	11					48.86203	3.34143	Europe/Paris	1183
+		Vinderhoute		BE	VLG					51.08764	3.64158	Europe/Brussels	1182
+		Vion		FR	52					47.81909	-0.23925	Europe/Paris	1181
+		Villecroze		FR	93					43.58223	6.27587	Europe/Paris	1180
+		Villa Las Pirquitas		AR	02					-28.2799	-65.73211	America/Argentina/Catamarca	1179
+villabragima		Villabrágima		ES	55					41.82178	-5.11546	Europe/Madrid	1176
+		Villegouge		FR	75					44.96714	-0.30763	Europe/Paris	1173
+vinez		Vinež		HR	04					45.09806	14.10694	Europe/Zagreb	1172
+viisoara		Viișoara		RO	04					46.28325	26.66187	Europe/Bucharest	1171
+		Villafranca		IT	08					44.03297	8.10525	Europe/Rome	1168
+		Villada		ES	55					42.25111	-4.96708	Europe/Madrid	1165
+		Vila Verde dos Francos		PT	14					39.15489	-9.11512	Europe/Lisbon	1162
+vieille-eglise		Vieille-Église		FR	32					50.92823	2.07671	Europe/Paris	1162
+		Vitteaux		FR	27					47.39732	4.5419	Europe/Paris	1161
+		Villa Tulumba		AR	05					-30.39546	-64.12232	America/Argentina/Cordoba	1161
+		Villeneuve-d'Olmes		FR	76					42.90767	1.82109	Europe/Paris	1159
+vid sjogv		Við Sjógv		FO	OS					62.11967	-6.75005	Atlantic/Faroe	1158
+		Villardompardo		ES	51					37.83735	-4.00051	Europe/Madrid	1157
+		Vieille-Brioude		FR	84					45.2647	3.40479	Europe/Paris	1157
+		Vierlanden		ZA	11					-33.81229	18.65727	Africa/Johannesburg	1157
+		Viadana		IT	09					45.37189	10.33632	Europe/Rome	1157
+		Vidais		PT	13					39.36886	-9.04916	Europe/Lisbon	1155
+villiers-le-bacle		Villiers-le-Bâcle		FR	11					48.72819	2.11925	Europe/Paris	1154
+villeneuve-la-riviere		Villeneuve-la-Rivière		FR	76					42.69376	2.8014	Europe/Paris	1154
+		Villalpardo		ES	54					39.46667	-1.63333	Europe/Madrid	1153
+		Villa Morelos		MX	03					24.93	-111.62806	America/Mazatlan	1153
+		Vineuil		FR	24					46.90038	1.63543	Europe/Paris	1149
+		Villa Elisa		DO	15					19.6856	-71.27007	America/Santo_Domingo	1143
+vilaka		Viļaka		LV	03					57.18458	27.6722	Europe/Riga	1139
+		Villasabariego		ES	55					42.53288	-5.41322	Europe/Madrid	1139
+visnove		Višňové		CZ	78					48.98241	16.15025	Europe/Prague	1138
+		Viborillas		MX	22					20.60778	-100.18598	America/Mexico_City	1138
+		Vitove		UA	01					49.10619	32.75104	Europe/Kyiv	1138
+vintirov		Vintířov		CZ	81					50.23382	12.71748	Europe/Prague	1132
+		Villeneuve-les-Sablons		FR	32					49.23753	2.07782	Europe/Paris	1130
+villamanin		Villamanín		ES	55					42.93864	-5.65669	Europe/Madrid	1129
+		Villiers-Saint-Georges		FR	11					48.64998	3.40754	Europe/Paris	1128
+		Villanova Tulo		IT	14					39.77995	9.21424	Europe/Rome	1126
+		Viile Tecii		RO	06					46.93333	24.48333	Europe/Bucharest	1125
+		Vilshany		UA	25					48.33863	23.61407	Europe/Kyiv	1125
+villagordo del jucar		Villagordo del Júcar		ES	54					39.3	-2.06667	Europe/Madrid	1125
+		Villa Soriano		UY	17					-33.39811	-58.32177	America/Montevideo	1124
+		Virtasalmi		FI	10					62.12695	27.46276	Europe/Helsinki	1123
+		Villeneuve-la-Comptal		FR	76					43.28692	1.9212	Europe/Paris	1122
+		Vilanova de Bellpuig		ES	56					41.61379	0.96432	Europe/Madrid	1121
+viisoara		Viișoara		RO	06					47.10332	24.44949	Europe/Bucharest	1120
+		Villandry		FR	24					47.34019	0.5105	Europe/Paris	1118
+		Virgen		AT	07					47.00367	12.45741	Europe/Vienna	1117
+		Villevocance		FR	84					45.22481	4.58827	Europe/Paris	1117
+		Viano		IT	05					44.54516	10.62435	Europe/Rome	1117
+		Villa di Chiavenna		IT	09					46.33069	9.48114	Europe/Rome	1116
+		Vicq-sur-Breuilh		FR	75					45.64628	1.38153	Europe/Paris	1115
+		Vielmur-sur-Agout		FR	76					43.61667	2.1	Europe/Paris	1112
+		Villagonzalo-Pedernales		ES	55					42.30145	-3.73539	Europe/Madrid	1110
+		Viverone		IT	12					45.42726	8.04942	Europe/Rome	1110
+		Villafufre		ES	39					43.26557	-3.8937	Europe/Madrid	1109
+		Villasalto		IT	14					39.49209	9.39023	Europe/Rome	1108
+		Villamagna		IT	01					42.32984	14.23689	Europe/Rome	1107
+		Ville-sous-Anjou		FR	84					45.37274	4.85081	Europe/Paris	1106
+		Vigny		FR	11					49.07902	1.92806	Europe/Paris	1106
+		Viking		CA	01					53.09606	-111.77527	America/Edmonton	1106
+		Vicente Guerrero (San Javier)		MX	13					19.94991	-98.90135	America/Mexico_City	1105
+		Villanueva de Duero		ES	55					41.51946	-4.86671	Europe/Madrid	1103
+		Villanova del Battista		IT	04					41.11897	15.15839	Europe/Rome	1102
+		Villassio		IT	09					45.86313	9.84466	Europe/Rome	1102
+		Vigliatore 2		IT	15					38.12221	15.13066	Europe/Rome	1101
+		Villes-sur-Auzon		FR	93					44.05669	5.2343	Europe/Paris	1100
+		Virle Piemonte		IT	12					44.86369	7.57033	Europe/Rome	1099
+		Villefranche-d'Albigeois		FR	76					43.89635	2.33022	Europe/Paris	1098
+		Villaz-Saint-Pierre		CH	FR					46.72074	6.95638	Europe/Zurich	1093
+		Villa Lempa		IT	01					42.79345	13.64433	Europe/Rome	1090
+		Vilovo		RS	VO					45.24859	20.15521	Europe/Belgrade	1089
+		Villa Hidalgo		MX	05					15.10655	-92.3748	America/Mexico_City	1089
+		Vielle-Saint-Girons		FR	75					43.95	-1.3	Europe/Paris	1087
+villey-saint-etienne		Villey-Saint-Étienne		FR	44					48.73254	5.97851	Europe/Paris	1084
+villeneuve-les-bouloc		Villeneuve-lès-Bouloc		FR	76					43.76904	1.42561	Europe/Paris	1083
+		Vidalengo		IT	09					45.52235	9.64128	Europe/Rome	1083
+		Vitigliano		IT	13					40.03951	18.4117	Europe/Rome	1081
+		Villaganzerla		IT	20					45.43612	11.61859	Europe/Rome	1081
+		Vigonzone		IT	09					45.2735	9.3098	Europe/Rome	1081
+villanueva de valdegovia		Villanueva de Valdegovía		ES	59					42.84777	-3.09883	Europe/Madrid	1080
+		Vimory		FR	24					47.94786	2.68701	Europe/Paris	1079
+		Villebois		FR	84					45.84822	5.4331	Europe/Paris	1078
+		Villarino de los Aires		ES	55					41.27102	-6.46847	Europe/Madrid	1078
+		Villefagnan		FR	75					46.01344	0.07924	Europe/Paris	1077
+		Villa Ocampo		MX	10					26.44133	-105.50637	America/Monterrey	1076
+		Vinsobres		FR	84					44.33328	5.06204	Europe/Paris	1070
+		Villachiara		IT	09					45.35445	9.93081	Europe/Rome	1068
+		Viennay		FR	75					46.69048	-0.24412	Europe/Paris	1067
+		Villanueva del Campo		ES	55					41.98492	-5.4066	Europe/Madrid	1065
+		Villa Roulet		AR	14					-26.44328	-54.63924	America/Argentina/Cordoba	1064
+vilajuiga		Vilajuïga		ES	56					42.32533	3.09302	Europe/Madrid	1057
+		Vische		IT	12					45.33566	7.94482	Europe/Rome	1057
+		Villenouvelle		FR	76					43.43568	1.66281	Europe/Paris	1050
+		Villa San Filippo		IT	10					43.25981	13.59337	Europe/Rome	1050
+		Vinnytske		UA	11					44.98129	33.7392	Europe/Simferopol	1048
+		Virieu-le-Grand		FR	84					45.84766	5.65146	Europe/Paris	1044
+		Villebret		FR	84					46.26683	2.63862	Europe/Paris	1044
+		Villavieja de Yeltes		ES	55					40.87573	-6.46792	Europe/Madrid	1043
+		Villa Carmen		PA	13					8.80337	-79.86791	America/Panama	1043
+		Villaggio Montegrappa		IT	20					45.54643	11.61428	Europe/Rome	1043
+		Viktoriia		UA	18					50.24131	32.28416	Europe/Kyiv	1042
+		Villabruna-Umin		IT	20					46.05675	11.927	Europe/Rome	1040
+villilae		Villilä		FI	06					61.4942	23.61563	Europe/Helsinki	1040
+viersani		Vierșani		RO	19					44.87875	23.5312	Europe/Bucharest	1039
+		Vigo di Fassa		IT	17					46.41898	11.67418	Europe/Rome	1036
+villadangos del paramo		Villadangos del Páramo		ES	55					42.51672	-5.76737	Europe/Madrid	1035
+		Vinninga		SE	28					58.45	13.26667	Europe/Stockholm	1033
+		Villetelle		FR	76					43.73194	4.13666	Europe/Paris	1033
+		Vinni		EE	08					59.29583	26.43222	Europe/Tallinn	1032
+		Villargondran		FR	84					45.26427	6.37668	Europe/Paris	1030
+vimbodi		Vimbodí		ES	56					41.40069	1.05056	Europe/Madrid	1030
+vilemov		Vilémov		CZ	80					49.81566	15.53584	Europe/Prague	1029
+		Viile		RO	14					44.162	27.75769	Europe/Bucharest	1028
+		Villar de Olalla		ES	54					40.01496	-2.19561	Europe/Madrid	1028
+		Virieu		FR	84					45.48404	5.47586	Europe/Paris	1027
+		Villatuerta		ES	32					42.66022	-1.99247	Europe/Madrid	1026
+		Vintileanca		RO	11					44.985	26.58005	Europe/Bucharest	1024
+		Villeneuve		FR	84					46.02096	4.83591	Europe/Paris	1024
+		Vinuesa		ES	55					41.91032	-2.76483	Europe/Madrid	1022
+		Viciomaggio		IT	16					43.43218	11.77323	Europe/Rome	1021
+		Viveash		AU	08					-31.87861	115.99661	Australia/Perth	1021
+		Vieille-Toulouse		FR	76					43.52366	1.4423	Europe/Paris	1020
+villa tejupam de la union		Villa Tejúpam de la Unión		MX	20					17.6625	-97.47083	America/Mexico_City	1020
+		Vieru		RO	42					43.88787	25.80974	Europe/Bucharest	1019
+		Villaquejida		ES	55					42.145	-5.59699	Europe/Madrid	1019
+		Villammare		IT	04					40.07747	15.59401	Europe/Rome	1019
+		Vista Hermosa		MX	30					17.92361	-95.06083	America/Mexico_City	1019
+vikesa		Vikeså		NO	14					58.63759	6.09133	Europe/Oslo	1017
+vilemov		Vilémov		CZ	80					49.53578	15.38347	Europe/Prague	1014
+villagarcia de la torre		Villagarcía de la Torre		ES	57					38.3	-6.08333	Europe/Madrid	1011
+viisoara		Viișoara		RO	40					46.0516	27.09593	Europe/Bucharest	1010
+		Villa Victoria		MX	16					18.75826	-103.36851	America/Mexico_City	1010
+		Vintere		RO	05					46.76883	22.14652	Europe/Bucharest	1009
+		Villemolaque		FR	76					42.58899	2.83815	Europe/Paris	1008
+vilemov		Vilémov		CZ	89					50.99054	14.33531	Europe/Prague	1008
+vizuresti		Vizurești		RO	16					44.6404	25.8074	Europe/Bucharest	1007
+		Viladrau		ES	56					41.84746	2.39019	Europe/Madrid	1005
+		Villanova		IT	06					46.13226	12.97084	Europe/Rome	1005
+		Vigano San Martino		IT	09					45.72608	9.89616	Europe/Rome	1004
+		Vineland		US	MN					46.16357	-93.75747	America/Chicago	1001
+		Villanova Canavese		IT	12					45.24355	7.55212	Europe/Rome	1001
+		Villanova		IT	05					45.02597	9.99865	Europe/Rome	1000
+		Vishnyovka		UA	11					45.95966	33.95289	Europe/Simferopol	995
+		Villa Santa Lucia		IT	07					41.51217	13.76929	Europe/Rome	994
+		Villarramiel		ES	55					42.04301	-4.91215	Europe/Madrid	991
+		Vilcabamba		PE	03					-14.07783	-72.62508	America/Lima	991
+		Vilavila		PE	21					-15.18849	-70.65982	America/Lima	990
+		Viljevo		HR	10					45.75139	18.06306	Europe/Zagreb	987
+		Villoruela		ES	55					41.0086	-5.39381	Europe/Madrid	983
+		Villa de Guadalupe		MX	24					23.37384	-100.75703	America/Mexico_City	971
+		Vinica		HR	16					46.33611	16.14944	Europe/Zagreb	965
+villamontan de la valduerna		Villamontán de la Valduerna		ES	55					42.30962	-5.99656	Europe/Madrid	962
+		Villanueva de Perales		ES	29					40.34541	-4.09891	Europe/Madrid	960
+		Villalvernia		IT	12					44.81387	8.85532	Europe/Rome	953
+		Villarquemado		ES	52					40.5175	-1.265	Europe/Madrid	943
+villagarcia del llano		Villagarcía del Llano		ES	54					39.31667	-1.83333	Europe/Madrid	939
+		Villavallelonga		IT	01					41.87104	13.62098	Europe/Rome	936
+		Villazala		ES	55					42.36146	-5.856	Europe/Madrid	928
+viskovci		Viškovci		HR	10					45.345	18.46222	Europe/Zagreb	920
+		Vignone		IT	12					45.96118	8.56372	Europe/Rome	919
+		Villaperuccio		IT	14					39.11183	8.67004	Europe/Rome	911
+		Villa Latina		IT	07					41.61522	13.83591	Europe/Rome	909
+		Vibonati		IT	04					40.09921	15.58357	Europe/Rome	904
+		Vittorito		IT	01					42.12703	13.8167	Europe/Rome	898
+		Vilamalla		ES	56					42.2172	2.97009	Europe/Madrid	885
+		Villabuena del Puente		ES	55					41.38074	-5.40787	Europe/Madrid	874
+		Villalbilla de Burgos		ES	55					42.34757	-3.78101	Europe/Madrid	866
+		Villamejil		ES	55					42.56205	-6.02514	Europe/Madrid	862
+		Vitanje		SI	E2					46.38335	15.29715	Europe/Ljubljana	859
+		Virginia City		US	NV					39.30963	-119.64962	America/Los_Angeles	855
+villares de orbigo		Villares de Órbigo		ES	55					42.46955	-5.91002	Europe/Madrid	843
+		Vilabertran		ES	56					42.28255	2.98144	Europe/Madrid	842
+		Villa-Agnedo		IT	17					46.05421	11.52839	Europe/Rome	832
+		Villarta		ES	54					39.45	-1.65	Europe/Madrid	831
+		Villanueva de los Castillejos		ES	51					37.4994	-7.29118	Europe/Madrid	827
+		Visone		IT	12					44.66184	8.50075	Europe/Rome	826
+		Villanueva de Bogas		ES	54					39.72347	-3.65743	Europe/Madrid	816
+		Viadanica		IT	09					45.68468	9.96146	Europe/Rome	816
+		Villareggia		IT	12					45.30885	7.97724	Europe/Rome	814
+		Villar Pellice		IT	12					44.80893	7.15978	Europe/Rome	809
+		Vico nel Lazio		IT	07					41.77822	13.34279	Europe/Rome	809
+		Villaumbrales		ES	55					42.08873	-4.61384	Europe/Madrid	796
+		Visso		IT	10					42.93351	13.08051	Europe/Rome	793
+		Villar del Buey		ES	55					41.33024	-6.18935	Europe/Madrid	790
+		Vicolungo		IT	12					45.47522	8.46124	Europe/Rome	789
+villagomez		Villagómez		CO	33					5.27372	-74.19614	America/Bogota	779
+viznar		Víznar		ES	51					37.23149	-3.55382	Europe/Madrid	776
+		Villandro		IT	17					46.63086	11.53808	Europe/Rome	773
+		Vilademuls		ES	56					42.1389	2.88819	Europe/Madrid	772
+		Vilabella		ES	56					41.24779	1.33019	Europe/Madrid	772
+		Villa		IT	09					46.33059	9.48426	Europe/Rome	772
+		Villapalacios		ES	54					38.575	-2.63384	Europe/Madrid	770
+		Vidovec		HR	16					46.28333	16.24111	Europe/Zagreb	769
+vistea de jos		Viștea de Jos		RO	09					45.79582	24.7238	Europe/Bucharest	768
+		Visco		IT	06					45.89194	13.34861	Europe/Rome	767
+		Vichten		LU	RD					49.80306	6.0	Europe/Luxembourg	764
+		Villanueva de las Torres		ES	51					37.55719	-3.08868	Europe/Madrid	752
+		Villar del Pedroso		ES	57					39.70631	-5.19583	Europe/Madrid	747
+		Villa-Borgo		IT	12					44.69865	7.93486	Europe/Rome	743
+		Vilviestre del Pinar		ES	55					41.95033	-3.07803	Europe/Madrid	742
+		Villarejo de Fuentes		ES	54					39.78809	-2.6968	Europe/Madrid	736
+		Vischongo		PE	05					-13.5891	-73.99503	America/Lima	736
+villalobon		Villalobón		ES	55					42.03037	-4.5034	Europe/Madrid	734
+		Villagrande		IT	01					42.29533	13.29999	Europe/Rome	734
+		Villamaina		IT	04					40.97144	15.08855	Europe/Rome	733
+		Vilque		PE	21					-15.76667	-70.25859	America/Lima	731
+		Villamuelas		ES	54					39.81784	-3.73461	Europe/Madrid	729
+		Villamarzana		IT	20					45.01457	11.69225	Europe/Rome	728
+		Villamiel de Toledo		ES	54					39.96482	-4.12627	Europe/Madrid	725
+		Villargordo del Cabriel		ES	60					39.53333	-1.43333	Europe/Madrid	719
+		Villanova d'Ardenghi		IT	09					45.17049	9.04078	Europe/Rome	716
+villagaton		Villagatón		ES	55					42.63413	-6.16184	Europe/Madrid	701
+		Villafranca de Ebro		ES	52					41.57473	-0.65039	Europe/Madrid	692
+		Villanovaforru		IT	14					39.63196	8.86979	Europe/Rome	674
+		Villaluenga de la Vega		ES	55					42.52386	-4.76489	Europe/Madrid	671
+		Vinchos		PE	05					-13.24193	-74.35433	America/Lima	669
+		Villamanrique de Tajo		ES	29					40.06617	-3.23668	Europe/Madrid	664
+visnjan - visignano		Višnjan - Visignano		HR	04					45.27639	13.72083	Europe/Zagreb	664
+		Villalba de la Sierra		ES	54					40.23437	-2.08929	Europe/Madrid	659
+		Villalba del Rey		ES	54					40.34653	-2.63902	Europe/Madrid	658
+		Villazanzo de Valderaduey		ES	55					42.53592	-4.96462	Europe/Madrid	657
+		Villetta Barrea		IT	01					41.77646	13.93892	Europe/Rome	652
+		Villaobispo de Otero		ES	55					42.50065	-6.05809	Europe/Madrid	649
+		Vignale Monferrato		IT	12					45.00996	8.39703	Europe/Rome	639
+		Vivaro		IT	06					46.07656	12.77912	Europe/Rome	634
+		Villares del Saz		ES	54					39.84109	-2.50427	Europe/Madrid	630
+villafafila		Villafáfila		ES	55					41.84692	-5.61527	Europe/Madrid	629
+		Villa Pesqueira		MX	26					29.11835	-109.96672	America/Hermosillo	629
+		Vighizzolo d'Este		IT	20					45.17629	11.62471	Europe/Rome	626
+		Villamayor de Calatrava		ES	54					38.78763	-4.13774	Europe/Madrid	618
+		Villa del Campo		ES	57					40.14223	-6.42679	Europe/Madrid	615
+		Villa Hidalgo		MX	10					26.25091	-104.91395	America/Monterrey	614
+		Villarroya de la Sierra		ES	52					41.46346	-1.7835	Europe/Madrid	612
+		Villalcampo		ES	55					41.52229	-6.04801	Europe/Madrid	612
+		Villamiel		ES	57					40.18635	-6.78425	Europe/Madrid	611
+		Vilminore		IT	09					45.99795	10.09531	Europe/Rome	610
+		Villaharta		ES	51					38.13333	-4.9	Europe/Madrid	606
+		Villaromagnano		IT	12					44.84965	8.88775	Europe/Rome	604
+		Viehhofen		AT	05					47.36667	12.73333	Europe/Vienna	603
+		Villalba de Duero		ES	55					41.68243	-3.74443	Europe/Madrid	603
+		Villaverde de Medina		ES	55					41.30687	-5.02625	Europe/Madrid	598
+		Vienna		US	MO					38.18671	-91.94711	America/Chicago	597
+		Villefranche		IT	19					45.74064	7.41598	Europe/Rome	593
+		Videm		SI	20					45.84979	14.69429	Europe/Ljubljana	590
+		Villaminaya		ES	54					39.71197	-3.87055	Europe/Madrid	589
+		Vigo di Ton		IT	17					46.26531	11.08798	Europe/Rome	585
+		Villalago		IT	01					41.93514	13.83868	Europe/Rome	581
+		Vinaixa		ES	56					41.43333	0.98333	Europe/Madrid	574
+		Villamantilla		ES	29					40.33846	-4.12986	Europe/Madrid	567
+		Vilaplana		ES	56					41.228	1.03325	Europe/Madrid	564
+villarrin de campos		Villarrín de Campos		ES	55					41.79522	-5.63898	Europe/Madrid	563
+		Villanueva de la Sierra		ES	57					40.20163	-6.40611	Europe/Madrid	563
+		Villamor de los Escuderos		ES	55					41.25244	-5.57485	Europe/Madrid	557
+		Villanueva de las Manzanas		ES	55					42.47264	-5.48043	Europe/Madrid	556
+		Villanova Solaro		IT	12					44.72994	7.57443	Europe/Rome	552
+		Villa		IT	17					46.77977	11.69047	Europe/Rome	542
+viracacha		Viracachá		CO	36					5.43637	-73.29606	America/Bogota	541
+		Vicalvi		IT	07					41.67809	13.70813	Europe/Rome	539
+		Villanueva de Sigena		ES	52					41.71576	-0.00897	Europe/Madrid	533
+		Villalba de los Alcores		ES	55					41.86361	-4.86063	Europe/Madrid	530
+		Vilvestre		ES	55					41.10636	-6.72725	Europe/Madrid	527
+		Vignola		IT	09					46.08815	9.27456	Europe/Rome	521
+villafrechos		Villafrechós		ES	55					41.8929	-5.21859	Europe/Madrid	520
+		Villardeciervos		ES	55					41.94206	-6.28647	Europe/Madrid	514
+		Villarejo-Periesteban		ES	54					39.87231	-2.44145	Europe/Madrid	511
+		Vilque Chico		PE	21					-15.21462	-69.68855	America/Lima	511
+		Villagrande		IT	05					43.84136	12.35994	Europe/Rome	510
+		Villastar		ES	52					40.28102	-1.15139	Europe/Madrid	503
+		Vitis		PE	15					-12.22394	-75.80804	America/Lima	503
+		Villalfonsina		IT	01					42.16038	14.56932	Europe/Rome	498
+		Villaluenga del Rosario		ES	51					36.69644	-5.38601	Europe/Madrid	495
+		Villanuova		IT	09					45.44245	9.8669	Europe/Rome	495
+		Villasbuenas de Gata		ES	57					40.17879	-6.62641	Europe/Madrid	491
+		Villar San Costanzo		IT	12					44.48473	7.38223	Europe/Rome	490
+		Villaconejos de Trabaque		ES	54					40.40064	-2.31956	Europe/Madrid	486
+villabanez		Villabáñez		ES	55					41.63097	-4.52192	Europe/Madrid	485
+		Viggianello		IT	02					39.97227	16.08521	Europe/Rome	484
+		Vigolo		IT	09					45.71642	10.02634	Europe/Rome	482
+villar de canas		Villar de Cañas		ES	54					39.7786	-2.56428	Europe/Madrid	481
+		Villamayor de Campos		ES	55					41.8987	-5.35963	Europe/Madrid	477
+		Villa Basilica		IT	16					43.92572	10.64518	Europe/Rome	477
+		Villarejo del Valle		ES	55					40.28638	-4.99674	Europe/Madrid	476
+viu		Viù		IT	12					45.23785	7.37333	Europe/Rome	476
+		Viarigi		IT	12					44.98055	8.35714	Europe/Rome	476
+		Viveros		ES	54					38.7726	-2.57449	Europe/Madrid	475
+		Videm pri Ptuju		SI	N2					46.36867	15.90628	Europe/Ljubljana	471
+		Villalmanzo		ES	55					42.0484	-3.74195	Europe/Madrid	464
+		Villanova del Sillaro		IT	09					45.23797	9.48186	Europe/Rome	459
+		Villademor de la Vega		ES	55					42.26964	-5.56808	Europe/Madrid	458
+		Visoko		HR	16					46.09028	16.325	Europe/Zagreb	454
+		Villa Santo Stefano		IT	07					41.51683	13.31046	Europe/Rome	451
+		Vinebre		ES	56					41.18464	0.58945	Europe/Madrid	448
+		Vistrorio		IT	12					45.44147	7.76781	Europe/Rome	442
+		Villalar de los Comuneros		ES	55					41.54966	-5.1381	Europe/Madrid	436
+		Villoldo		ES	55					42.24782	-4.59592	Europe/Madrid	432
+villahermosa del rio		Villahermosa del Río		ES	60					40.20268	-0.4199	Europe/Madrid	432
+		Vico Canavese		IT	12					45.49342	7.77887	Europe/Rome	430
+		Villanueva de las Cruces		ES	51					37.62783	-7.02359	Europe/Madrid	417
+		Vistabella del Maestrazgo		ES	60					40.29617	-0.29435	Europe/Madrid	416
+		Viguera		ES	27					42.30934	-2.53334	Europe/Madrid	416
+		Villaseco de los Reyes		ES	55					41.16262	-6.18426	Europe/Madrid	415
+		Villanueva de San Carlos		ES	54					38.62173	-3.90903	Europe/Madrid	414
+		Villariezo		ES	55					42.26965	-3.73272	Europe/Madrid	414
+villagarcia de campos		Villagarcía de Campos		ES	55					41.78032	-5.19242	Europe/Madrid	414
+		Villaverde y Pasaconsol		ES	54					39.77099	-2.26552	Europe/Madrid	413
+		Viktorsberg		AT	08					47.30092	9.67484	Europe/Vienna	411
+		Villanueva de Oscos		ES	34					43.31144	-6.98645	Europe/Madrid	411
+villanua		Villanúa		ES	52					42.6797	-0.53769	Europe/Madrid	411
+		Villa Lourdes		PA	07					7.80985	-80.4723	America/Panama	410
+		Villaverde de Guadalimar		ES	54					38.45525	-2.51782	Europe/Madrid	408
+		Villaviudas		ES	55					41.96227	-4.342	Europe/Madrid	406
+		Vinadio		IT	12					44.30759	7.17628	Europe/Rome	405
+villota del paramo		Villota del Páramo		ES	55					42.55234	-4.84893	Europe/Madrid	402
+		Villoslada de Cameros		ES	27					42.11383	-2.67413	Europe/Madrid	398
+		Villa Rendena		IT	17					46.0627	10.7125	Europe/Rome	397
+		Villafranca de Duero		ES	55					41.4331	-5.30192	Europe/Madrid	394
+		Villaflores		ES	55					41.08397	-5.23436	Europe/Madrid	390
+		Viloria		ES	55					41.44604	-4.38356	Europe/Madrid	389
+		Villalengua		ES	52					41.43548	-1.84125	Europe/Madrid	388
+		Vilcanchos		PE	05					-13.61167	-74.53194	America/Lima	388
+viento frio		Viento Frío		PA	04					9.58263	-79.4069	America/Panama	387
+		Villa Mainero		MX	28					24.56004	-99.61611	America/Monterrey	386
+		Vik		NO	09					65.31254	12.16734	Europe/Oslo	381
+		Vinchio		IT	12					44.81095	8.32094	Europe/Rome	377
+villabrazaro		Villabrázaro		ES	55					42.05394	-5.72748	Europe/Madrid	376
+		Villanova Marchesana		IT	20					44.99231	11.96675	Europe/Rome	373
+		Villeneuve		IT	19					45.70201	7.20682	Europe/Rome	372
+		Villa Sant'Angelo		IT	01					42.27043	13.5371	Europe/Rome	372
+villalazan		Villalazán		ES	55					41.49414	-5.5891	Europe/Madrid	368
+		Villafranca del Campo		ES	52					40.69545	-1.34722	Europe/Madrid	365
+		Villa Sant'Antonio		IT	14					39.85915	8.90153	Europe/Rome	364
+		Villel		ES	52					40.23463	-1.18611	Europe/Madrid	361
+		Villamandos		ES	55					42.18058	-5.59397	Europe/Madrid	356
+villanazar		Villanázar		ES	55					41.97398	-5.78043	Europe/Madrid	355
+		Villar del Humo		ES	54					39.86667	-1.63333	Europe/Madrid	354
+		Villaescusa		ES	55					41.20617	-5.46406	Europe/Madrid	353
+		Villar de Ciervo		ES	55					40.73772	-6.7385	Europe/Madrid	349
+villamesias		Villamesías		ES	57					39.24568	-5.87307	Europe/Madrid	348
+		Viticuso		IT	07					41.52475	13.97027	Europe/Rome	348
+		Vilanova de Sau		ES	56					41.947	2.3844	Europe/Madrid	342
+		Villahoz		ES	55					42.07587	-3.9129	Europe/Madrid	340
+		Villa Verde		IT	14					39.79551	8.82114	Europe/Rome	335
+		Vitomarci		SI	M4					46.5275	15.93944	Europe/Ljubljana	329
+		Vilanant		ES	56					42.25471	2.88923	Europe/Madrid	327
+		Villanova Truschedu		IT	14					39.98842	8.75177	Europe/Rome	323
+		Vidracco		IT	12					45.43066	7.75742	Europe/Rome	321
+		Villar de Peralonso		ES	55					41.03223	-6.22284	Europe/Madrid	318
+villangomez		Villangómez		ES	55					42.17961	-3.77419	Europe/Madrid	315
+		Villamoronta		ES	55					42.40337	-4.69899	Europe/Madrid	313
+villabuena de alava		Eskuernaga / Villabuena de Álava		ES	59					42.54787	-2.66552	Europe/Madrid	311
+		Villanueva de Azoague		ES	55					41.97607	-5.664	Europe/Madrid	310
+		Viandar de la Vera		ES	57					40.12191	-5.53593	Europe/Madrid	306
+		Villa del Bosco		IT	12					45.61669	8.27776	Europe/Rome	302
+		Villa d'Oneta		IT	09					45.87074	9.81929	Europe/Rome	302
+		Vilamacolum		ES	56					42.19618	3.05662	Europe/Madrid	299
+villanueva de alcoron		Villanueva de Alcorón		ES	54					40.67956	-2.25145	Europe/Madrid	296
+		Villarboit		IT	12					45.43775	8.33694	Europe/Rome	295
+		Villavicencio de los Caballeros		ES	55					42.05893	-5.23566	Europe/Madrid	294
+		Vilca		PE	09					-12.47745	-75.18336	America/Lima	293
+		Villalba de la Lampreana		ES	55					41.74327	-5.64094	Europe/Madrid	292
+		Vista Alegre		PE	01					-6.15139	-77.30056	America/Lima	291
+		Villalobos		ES	55					41.94567	-5.47517	Europe/Madrid	288
+		Vigo di Cadore		IT	20					46.49904	12.47111	Europe/Rome	288
+		Villanueva de Gumiel		ES	55					41.73778	-3.62658	Europe/Madrid	285
+		Villasrubias		ES	55					40.33822	-6.6392	Europe/Madrid	281
+		Villa-Nabian		IT	19					45.6897	7.7047	Europe/Rome	280
+		Villa		IT	12					44.71895	7.94139	Europe/Rome	280
+villar de domingo garcia		Villar de Domingo García		ES	54					40.23732	-2.29136	Europe/Madrid	272
+		Vione		IT	09					46.24808	10.44842	Europe/Rome	272
+		Villasbuenas		ES	55					41.06263	-6.59662	Europe/Madrid	269
+		Villar de la Yegua		ES	55					40.72554	-6.70364	Europe/Madrid	269
+		Villadepera		ES	55					41.547	-6.13305	Europe/Madrid	269
+vizinada		Vižinada		HR	04					45.32944	13.75861	Europe/Zagreb	269
+vinac		Viñac		PE	15					-12.93111	-75.77861	America/Lima	266
+		Villavaliente		ES	54					39.12646	-1.45712	Europe/Madrid	264
+		Villette		IT	12					46.13188	8.53422	Europe/Rome	264
+		Villaveza del Agua		ES	55					41.91922	-5.67871	Europe/Madrid	262
+		Villar de Torre		ES	27					42.37133	-2.86411	Europe/Madrid	259
+		Villarrubio		ES	54					39.94511	-2.89431	Europe/Madrid	254
+		Villaherreros		ES	55					42.38964	-4.46254	Europe/Madrid	254
+		Villalube		ES	55					41.61005	-5.54545	Europe/Madrid	250
+		Vingt Cinq		MU	21					-10.38803	56.61795	Indian/Mauritius	250
+		Villafruela		ES	55					41.91647	-3.91371	Europe/Madrid	248
+		Villatoro		ES	55					40.55609	-5.11262	Europe/Madrid	247
+		Villanueva de los Caballeros		ES	55					41.75916	-5.24786	Europe/Madrid	244
+villarrabe		Villarrabé		ES	55					42.4209	-4.78445	Europe/Madrid	242
+		Villar de Plasencia		ES	57					40.13773	-6.0279	Europe/Madrid	242
+		Villasandino		ES	55					42.37072	-4.10975	Europe/Madrid	235
+		Villa San Secondo		IT	12					45.00513	8.13462	Europe/Rome	234
+		Villagonzalo de Tormes		ES	55					40.89221	-5.49664	Europe/Madrid	233
+		Villalba de Guardo		ES	55					42.72229	-4.82328	Europe/Madrid	232
+		Villa Celiera		IT	01					42.38184	13.8586	Europe/Rome	231
+		Vigliano d'Asti		IT	12					44.83405	8.22914	Europe/Rome	230
+		Vinzaglio		IT	12					45.32309	8.51979	Europe/Rome	229
+		Villamediana		ES	55					42.05024	-4.36115	Europe/Madrid	228
+		Videmala		ES	55					41.61299	-6.04056	Europe/Madrid	225
+		Viale		IT	12					45.00015	8.04993	Europe/Rome	225
+		Villar del Cobo		ES	52					40.39475	-1.67332	Europe/Madrid	224
+vialfre		Vialfrè		IT	12					45.38076	7.81822	Europe/Rome	224
+		Vivaro Romano		IT	07					42.10095	13.00589	Europe/Rome	223
+		Villanueva del Conde		ES	55					40.51039	-6.0121	Europe/Madrid	222
+		Villel de Mesa		ES	54					41.12616	-1.99072	Europe/Madrid	221
+		Villaturde		ES	55					42.37769	-4.67085	Europe/Madrid	220
+		Villafeliche		ES	52					41.19509	-1.50983	Europe/Madrid	219
+		Villasarracino		ES	55					42.41207	-4.49633	Europe/Madrid	218
+		Villamayor de los Montes		ES	55					42.10565	-3.76542	Europe/Madrid	218
+		Villar de la Encina		ES	54					39.63725	-2.52155	Europe/Madrid	217
+		Villamol		ES	55					42.42766	-5.04832	Europe/Madrid	216
+		Villarmayor		ES	55					41.01514	-5.97151	Europe/Madrid	212
+		Villarluengo		ES	52					40.64842	-0.53066	Europe/Madrid	212
+		Villardefrades		ES	55					41.72358	-5.25513	Europe/Madrid	212
+villavaquerin		Villavaquerín		ES	55					41.66357	-4.46287	Europe/Madrid	211
+villalcazar de sirga		Villalcázar de Sirga		ES	55					42.31662	-4.54278	Europe/Madrid	209
+villaverde de guarena		Villaverde de Guareña		ES	55					41.06406	-5.52492	Europe/Madrid	203
+		Villaseco de los Gamitos		ES	55					41.03621	-6.11323	Europe/Madrid	203
+		Virginia City		US	MT					45.29381	-111.94609	America/Denver	199
+		Villatoya		ES	54					39.33333	-1.3	Europe/Madrid	197
+		Villavieja del Lozoya		ES	29					41.00396	-3.6687	Europe/Madrid	197
+		Villavendimio		ES	55					41.57812	-5.34287	Europe/Madrid	197
+		Villarreal de Huerva		ES	52					41.19034	-1.28983	Europe/Madrid	197
+		Villa General Roca		AR	19					-32.66589	-66.4508	America/Argentina/San_Luis	196
+		Viola		IT	12					44.29081	7.96491	Europe/Rome	191
+		Villadeati		IT	12					45.07225	8.16793	Europe/Rome	188
+		Villarroya de los Pinares		ES	52					40.52917	-0.669	Europe/Madrid	187
+		Visiedo		ES	52					40.68558	-1.09709	Europe/Madrid	186
+		Villar de Gallimazo		ES	55					40.95367	-5.28819	Europe/Madrid	186
+		Vilopriu		ES	56					42.1	3.0	Europe/Madrid	183
+		Villalba de los Llanos		ES	55					40.8002	-5.9758	Europe/Madrid	182
+villamartin de don sancho		Villamartín de Don Sancho		ES	55					42.56943	-5.06056	Europe/Madrid	180
+		Villarta-Quintana		ES	27					42.42998	-3.0484	Europe/Madrid	179
+villar del rio		Villar del Río		ES	55					42.07574	-2.35082	Europe/Madrid	175
+villaquiran de los infantes		Villaquirán de los Infantes		ES	55					42.22744	-4.00864	Europe/Madrid	175
+villan de tordesillas		Villán de Tordesillas		ES	55					41.59311	-4.92214	Europe/Madrid	174
+		Villalba de Rioja		ES	27					42.60967	-2.88687	Europe/Madrid	174
+		Villamoratiel de las Matas		ES	55					42.39755	-5.30064	Europe/Madrid	172
+		Villafranca de la Sierra		ES	55					40.49806	-5.23005	Europe/Madrid	172
+		Vilamaniscle		ES	56					42.37522	3.06755	Europe/Madrid	170
+vilarino		Vilariño		ES	58					42.16667	-7.18333	Europe/Madrid	169
+villanueva de campean		Villanueva de Campeán		ES	55					41.35447	-5.7702	Europe/Madrid	167
+		Vilanova de Prades		ES	56					41.3485	0.95667	Europe/Madrid	167
+		Villanueva del Campillo		ES	55					40.57646	-5.18002	Europe/Madrid	165
+vidra		Vidrà		ES	56					42.12285	2.30977	Europe/Madrid	165
+		Villanueva del Aceral		ES	55					41.04095	-4.85419	Europe/Madrid	164
+		Villares de Yeltes		ES	55					40.86594	-6.413	Europe/Madrid	162
+		Villanueva de las Peras		ES	55					41.93478	-5.97942	Europe/Madrid	161
+		Villaverde del Monte		ES	55					42.16075	-3.81421	Europe/Madrid	160
+		Villa Santa Lucia degli Abruzzi		IT	01					42.33286	13.77792	Europe/Rome	159
+		Villardiegua de la Ribera		ES	55					41.53543	-6.18327	Europe/Madrid	158
+villaferruena		Villaferrueña		ES	55					42.0983	-5.85802	Europe/Madrid	154
+		Villalbarba		ES	55					41.60389	-5.21281	Europe/Madrid	152
+		Villaga		IT	20					45.40273	11.53468	Europe/Rome	151
+		Vicoli		IT	01					42.34095	13.89688	Europe/Rome	148
+		Villodrigo		ES	55					42.14436	-4.09527	Europe/Madrid	146
+		Villar de los Navarros		ES	52					41.15949	-1.04199	Europe/Madrid	145
+		Villafuerte		ES	55					41.73431	-4.32365	Europe/Madrid	145
+villamayor de monjardin		Villamayor de Monjardín		ES	32					42.62937	-2.10503	Europe/Madrid	144
+		Villaflor		ES	55					40.75865	-4.87379	Europe/Madrid	143
+villanueva de gomez		Villanueva de Gómez		ES	55					40.88269	-4.7165	Europe/Madrid	142
+		Villabraz		ES	55					42.24658	-5.44593	Europe/Madrid	141
+		Villa del Rey		ES	57					39.65955	-6.82122	Europe/Madrid	139
+		Villa Collemandina		IT	16					44.15855	10.3976	Europe/Rome	139
+		Villeguillo		ES	55					41.2529	-4.57951	Europe/Madrid	137
+		Villameriel		ES	55					42.52822	-4.47572	Europe/Madrid	137
+		Villalba de Perejil		ES	52					41.32742	-1.54833	Europe/Madrid	130
+		Villaveza de Valverde		ES	55					41.94516	-5.84849	Europe/Madrid	129
+villamartin de campos		Villamartín de Campos		ES	55					42.01598	-4.66414	Europe/Madrid	129
+		Villaescusa de Roa		ES	55					41.72727	-4.0172	Europe/Madrid	129
+		Villarmentero de Esgueva		ES	55					41.68515	-4.54636	Europe/Madrid	127
+		Villanueva de San Mancio		ES	55					41.92842	-5.012	Europe/Madrid	125
+villanueva de argano		Villanueva de Argaño		ES	55					42.38045	-3.93353	Europe/Madrid	124
+		Villar del Pozo		ES	54					38.8501	-3.96405	Europe/Madrid	121
+		Villardondiego		ES	55					41.58483	-5.37707	Europe/Madrid	120
+		Villalbilla de Gumiel		ES	55					41.80621	-3.62584	Europe/Madrid	120
+vinuelas		Viñuelas		ES	54					40.79229	-3.34036	Europe/Madrid	117
+villahan		Villahán		ES	55					42.05031	-4.13104	Europe/Madrid	117
+		Villaciervos		ES	55					41.76227	-2.62678	Europe/Madrid	116
+		Villa Faraldi		IT	08					43.96843	8.08965	Europe/Rome	115
+		Villalgordo del Marquesado		ES	54					39.68245	-2.50885	Europe/Madrid	114
+		Villar de Samaniego		ES	55					41.11667	-6.43333	Europe/Madrid	114
+		Villaco		ES	55					41.74022	-4.26817	Europe/Madrid	113
+		Villegas		ES	55					42.46866	-4.01759	Europe/Madrid	112
+		Villalonso		ES	55					41.59767	-5.29769	Europe/Madrid	111
+		Viniegra de Abajo		ES	27					42.15055	-2.8893	Europe/Madrid	110
+vigui		Viguí		PA	10					8.3399	-81.49752	America/Panama	110
+		Villasexmir		ES	55					41.63943	-5.0647	Europe/Madrid	108
+villanuno de valdavia		Villanuño de Valdavia		ES	55					42.50775	-4.51887	Europe/Madrid	108
+		Villahermosa del Campo		ES	52					41.10942	-1.24692	Europe/Madrid	107
+		Villamalur		ES	60					39.96667	-0.4	Europe/Madrid	105
+		Villovieco		ES	55					42.29478	-4.48122	Europe/Madrid	105
+		Villanueva del Rebollar		ES	55					42.24114	-4.74288	Europe/Madrid	105
+		Villaverde-Mogina		ES	55					42.16041	-4.05024	Europe/Madrid	104
+		Villanueva de Cameros		ES	27					42.16719	-2.6504	Europe/Madrid	104
+		Viganella		IT	12					46.05173	8.19374	Europe/Rome	103
+		Villar del Salz		ES	52					40.682	-1.49967	Europe/Madrid	102
+		Villacid de Campos		ES	55					42.0825	-5.12498	Europe/Madrid	102
+		Villafrades de Campos		ES	55					42.07853	-4.97125	Europe/Madrid	101
+villardiga		Villárdiga		ES	55					41.8195	-5.46439	Europe/Madrid	100
+		Vidayanes		ES	55					41.91011	-5.57424	Europe/Madrid	100
+		Vita		ES	55					40.81178	-5.00583	Europe/Madrid	96
+		Villadoz		ES	52					41.16234	-1.288	Europe/Madrid	95
+		Villasayas		ES	55					41.35291	-2.61011	Europe/Madrid	94
+		Villar de Fallaves		ES	55					41.92503	-5.34039	Europe/Madrid	94
+		Vierlas		ES	52					41.92708	-1.68123	Europe/Madrid	94
+		Villasila de Valdavia		ES	55					42.53192	-4.55884	Europe/Madrid	91
+villamayor de trevino		Villamayor de Treviño		ES	55					42.46048	-4.11923	Europe/Madrid	91
+		Villalobar de Rioja		ES	27					42.49123	-2.96404	Europe/Madrid	91
+villagomez la nueva		Villagómez la Nueva		ES	55					42.15592	-5.14208	Europe/Madrid	85
+		Villagalijo		ES	55					42.34872	-3.19203	Europe/Madrid	85
+villacarralon		Villacarralón		ES	55					42.18999	-5.04324	Europe/Madrid	85
+vivel del rio martin		Vivel del Río Martín		ES	52					40.87091	-0.93889	Europe/Madrid	84
+villalcon		Villalcón		ES	55					42.29287	-4.85527	Europe/Madrid	84
+		Villaconancio		ES	55					41.87174	-4.22379	Europe/Madrid	84
+		Villamuriel de Campos		ES	55					41.9469	-5.20717	Europe/Madrid	83
+		Villarroya del Campo		ES	52					41.14309	-1.32416	Europe/Madrid	82
+		Villaprovedo		ES	55					42.51674	-4.39645	Europe/Madrid	82
+vinegra de morana		Viñegra de Moraña		ES	55					40.85074	-4.92115	Europe/Madrid	81
+		Villavellid		ES	55					41.69218	-5.2763	Europe/Madrid	81
+		Villanova Biellese		IT	12					45.48156	8.19432	Europe/Rome	81
+		Villavelayo		ES	27					42.13084	-2.98565	Europe/Madrid	80
+		Villanueva de Jiloca		ES	52					41.07625	-1.3896	Europe/Madrid	80
+		Villa de Ves		ES	54					39.2	-1.23333	Europe/Madrid	78
+		Villaverde de Rioja		ES	27					42.32051	-2.8137	Europe/Madrid	78
+		Villazopeque		ES	55					42.19845	-4.01688	Europe/Madrid	77
+		Villaseca de Uceda		ES	54					40.81827	-3.34904	Europe/Madrid	77
+villarejo de montalban		Villarejo de Montalbán		ES	54					39.76913	-4.57314	Europe/Madrid	76
+		Villalaco		ES	55					42.15569	-4.2594	Europe/Madrid	74
+		Viana de Duero		ES	55					41.53406	-2.46099	Europe/Madrid	73
+		Villa Biscossi		IT	09					45.09066	8.78715	Europe/Rome	73
+		Villar de Corneja		ES	55					40.47462	-5.43307	Europe/Madrid	72
+		Villacidaler		ES	55					42.22168	-4.97668	Europe/Madrid	72
+		Villaeles de Valdavia		ES	55					42.56556	-4.58318	Europe/Madrid	71
+		Villoruebo		ES	55					42.16874	-3.44159	Europe/Madrid	70
+		Villanueva de Viver		ES	60					40.05	-0.65	Europe/Madrid	68
+		Villaldemiro		ES	55					42.24719	-3.98534	Europe/Madrid	68
+		Vidra		RO	01					46.36758	22.88811	Europe/Bucharest	65
+villaescusa la sombria		Villaescusa la Sombría		ES	55					42.41518	-3.4184	Europe/Madrid	65
+		Villatuelda		ES	55					41.81499	-3.88054	Europe/Madrid	63
+		Viloria de Rioja		ES	55					42.42608	-3.10056	Europe/Madrid	61
+		Villamuera de la Cueza		ES	55					42.25843	-4.6886	Europe/Madrid	61
+		Villaverde de Montejo		ES	55					41.52225	-3.65452	Europe/Madrid	56
+		Villaseca de Henares		ES	54					40.9606	-2.79775	Europe/Madrid	56
+		Villanueva de Teba		ES	55					42.6489	-3.16313	Europe/Madrid	56
+		Villageriz		ES	55					42.11884	-5.95554	Europe/Madrid	56
+vizcainos		Vizcaínos		ES	55					42.10359	-3.26698	Europe/Madrid	54
+		Villar del Ala		ES	55					41.91638	-2.56651	Europe/Madrid	54
+villaquiran de la puebla		Villaquirán de la Puebla		ES	55					42.28287	-4.10037	Europe/Madrid	54
+		Villores		ES	60					40.67478	-0.20023	Europe/Madrid	52
+		Villarmuerto		ES	55					41.0562	-6.36294	Europe/Madrid	51
+		Villares de Jadraque		ES	54					41.10169	-3.02558	Europe/Madrid	51
+		Villanueva del Rebollar de la Sierra		ES	52					40.89108	-1.00837	Europe/Madrid	51
+villalan de campos		Villalán de Campos		ES	55					42.01484	-5.23642	Europe/Madrid	51
+		Villar del Infantado		ES	54					40.45514	-2.47905	Europe/Madrid	50
+		Villabaruz de Campos		ES	55					42.01099	-4.99624	Europe/Madrid	50
+		Villanueva de Argecilla		ES	54					40.90257	-2.91431	Europe/Madrid	48
+		Villamiroglio		IT	12					45.13455	8.17103	Europe/Rome	47
+		Viniegra de Arriba		ES	27					42.09513	-2.83304	Europe/Madrid	45
+		Villanueva de la Condesa		ES	55					42.14914	-5.0955	Europe/Madrid	45
+		Villalba de la Loma		ES	55					42.17472	-5.19023	Europe/Madrid	45
+		Viana de Jadraque		ES	54					41.02577	-2.76966	Europe/Madrid	42
+		Villarejo		ES	27					42.37417	-2.88712	Europe/Madrid	41
+		Villaseca de Arciel		ES	55					41.6243	-2.16176	Europe/Madrid	39
+		Villamiel de la Sierra		ES	55					42.19124	-3.41771	Europe/Madrid	39
+		Vizmanos		ES	55					42.02342	-2.40869	Europe/Madrid	36
+		Villar del Campo		ES	55					41.78881	-2.14955	Europe/Madrid	36
+		Villodre		ES	55					42.21161	-4.24484	Europe/Madrid	34
+villarejo de la penuela		Villarejo de la Peñuela		ES	54					40.08745	-2.40996	Europe/Madrid	34
+		Vistabella		ES	52					41.2185	-1.15358	Europe/Madrid	33
+		Vindel		ES	54					40.58743	-2.3806	Europe/Madrid	30
+vilena		Vileña		ES	55					42.62227	-3.32293	Europe/Madrid	29
+		Ville Sur Sarre		IT	19					45.73339	7.25857	Europe/Rome	28
+		Villanueva de Carazo		ES	55					41.98275	-3.32428	Europe/Madrid	24
+		Villamedianilla		ES	55					42.1607	-4.14592	Europe/Madrid	23
+		Vizzola Ticino		IT	09					45.62615	8.69651	Europe/Rome	23
+		Villanueva de Gormaz		ES	55					41.4674	-3.06223	Europe/Madrid	22
+		Villaespasa		ES	55					42.09991	-3.40436	Europe/Madrid	21
+		Vignola		IT	17					46.04436	11.27738	Europe/Rome	20
+		Villa Fornace		IT	09					44.97194	9.25215	Europe/Rome	19
+		Villasdardo		ES	55					41.00449	-6.16303	Europe/Madrid	18
+		Villarmentero de Campos		ES	55					42.29777	-4.49992	Europe/Madrid	16
+		Villarroya		ES	27					42.13053	-2.06896	Europe/Madrid	9
+vinkkilae		Vinkkilä		FI	02					60.68333	21.71667	Europe/Helsinki	0
+		Viitivtsi		UA	23					49.62205	27.89454	Europe/Kyiv	0
+		Vilshanka		UA	27					50.01948	28.14347	Europe/Kyiv	0
+		Vilshana		UA	21					50.8201	34.02267	Europe/Kyiv	0
+		Vithkuq		AL	46					40.525	20.5825	Europe/Tirane	0
+		Vithkuq		AL	45					40.20472	20.25944	Europe/Tirane	0
+vinh thuan		Vĩnh Thuận		VN	91					9.50802	105.25747	Asia/Ho_Chi_Minh	0
+vinh thanh		Vĩnh Thạnh		VN	52					14.10884	108.78381	Asia/Ho_Chi_Minh	0
+vinh loc		Vĩnh Lộc		VN	38					20.05438	105.61567	Asia/Bangkok	0
+vinh binh		Vĩnh Bình		VN	82					10.34498	106.58056	Asia/Ho_Chi_Minh	0
+		Villaviciosa		PH	15					17.4379	120.6262	Asia/Manila	0
+		Villa Verde		PH	02					16.59888	121.18774	Asia/Manila	0
+		Victoria		PH	03					15.5775	120.6822	Asia/Manila	0
+		Viangxai		LA	03					20.40677	104.22379	Asia/Vientiane	0
+		Vila Flor		PT	05					41.30904	-7.15378	Europe/Lisbon	0
+		Vila Baleira		PT	10					33.05919	-16.33371	Atlantic/Madeira	0
+		Viana do Alentejo		PT	08					38.33458	-8.0044	Europe/Lisbon	0
+		Villarta de los Montes		ES	57					39.21386	-4.79227	Europe/Madrid	0
+villanueva de mesia		Villanueva de Mesía		ES	51					37.21454	-4.01404	Europe/Madrid	0
+villanueva de la concepcion		Villanueva de la Concepción		ES	51					36.93027	-4.53041	Europe/Madrid	0
+vidareidi		Viðareiði		FO	NO					62.35999	-6.5313	Atlantic/Faroe	0
+		Vizela		PT	04					41.39096	-8.26389	Europe/Lisbon	0
+		Vimioso		PT	05					41.58473	-6.52767	Europe/Lisbon	0
+		Vila Pouca de Aguiar		PT	21					41.50018	-7.64383	Europe/Lisbon	0
+		Vila Nova de Cerveira		PT	20					41.94118	-8.7423	Europe/Lisbon	0
+vinas		Viñas		ES	55					41.7733	-6.47117	Europe/Madrid	0
+		Vimianzo		ES	58					43.10988	-9.03351	Europe/Madrid	0
+vilobi d'onyar		Vilobí d'Onyar		ES	56					41.88333	2.75	Europe/Madrid	0
+vilobi del penedes		Vilobí del Penedès		ES	56					41.38333	1.65	Europe/Madrid	0
+villaselan		Villaselán		ES	55					42.56105	-5.0482	Europe/Madrid	0
+		Vilalba dels Arcs		ES	56					41.11667	0.41667	Europe/Madrid	0
+villafranca de ordizia		Ordizia		ES	59					43.0541	-2.17632	Europe/Madrid	0
+		Vila-sacra		ES	56					42.26578	3.01839	Europe/Madrid	0
+		Vilanova d'Escornalbou		ES	56					41.11667	0.93333	Europe/Madrid	0
+		Viladasens		ES	56					42.08333	2.93333	Europe/Madrid	0
+		Viladecavalls		ES	56					41.55	1.95	Europe/Madrid	0
+		Vilada		ES	56					42.13695	1.93162	Europe/Madrid	0
+		Vidreres		ES	56					41.78333	2.78333	Europe/Madrid	0
+		Viana		ES	32					42.51552	-2.37123	Europe/Madrid	0
+vikoyri		Vikøyri		NO	46					61.08707	6.57914	Europe/Oslo	0
+		Villanueva		NI	03					12.96353	-86.81517	America/Managua	0
+		Vilcabamba		EC	12					-4.26077	-79.22265	America/Guayaquil	0
+		Viche		EC	09					0.65848	-79.54084	America/Guayaquil	0
+villa la union		Villa La Unión		EC	06					-1.70179	-78.77346	America/Guayaquil	0
+		Villa Rica		CO	09					3.17484	-76.46197	America/Bogota	0
+		Villa Caro		CO	21					7.91427	-72.97144	America/Bogota	0
+		Villanueva		CO	32					4.61208	-72.92761	America/Bogota	0
+villa union		Villa Unión		AR	22					-29.41362	-62.7904	America/Argentina/Cordoba	0
+villa union		Villa Unión		AR	12					-29.31654	-68.22745	America/Argentina/La_Rioja	0
+		Villa Krause		AR	18					-31.56667	-68.53333	America/Argentina/San_Juan	0
+		Villa Castelli		AR	12					-29.01447	-68.22339	America/Argentina/La_Rioja	0
+		Villa Aberastain		AR	18					-31.65805	-68.57953	America/Argentina/San_Juan	0
+		Villa Serrano		BO	01					-19.12489	-64.32343	America/La_Paz	0
+		Villa Charcas		BO	01					-20.72278	-64.88478	America/La_Paz	0
+vitor		Vítor		PE	04					-16.46576	-71.93541	America/Lima	0
+		Vitarte		PE	15					-12.03333	-76.93333	America/Lima	0
+		Viraco		PE	04					-15.65694	-72.52528	America/Lima	0
+		Viques		PE	12					-12.15967	-75.23236	America/Lima	0
+		Vilcabamba		PE	19					-10.47806	-76.4475	America/Lima	0
+vishnevka		Vishnëvka		RU	29					54.41235	86.39728	Asia/Novokuznetsk	0
+		Vila		PT	20					42.0304	-8.1588	Europe/Lisbon	0
+		Vik		NO	04					60.07706	10.27908	Europe/Oslo	0
+		Viengxay		LA	03					20.34222	104.34464	Asia/Vientiane	0
+		Viengthong		LA	03					20.32792	103.40856	Asia/Vientiane	0
+		Vista Alegre		AO	15					-7.60598	15.76108	Africa/Luanda	0
+		Vico		IT	06					46.42419	12.58398	Europe/Rome	0
+		Vila Santa Maria		BR	04					-2.38021	-56.98966	America/Manaus	0
+vinh tru		Vĩnh Trụ		VN	37					20.5602	106.02812	Asia/Bangkok	0
+vinh an		Vĩnh An		VN	75					11.08901	107.03516	Asia/Ho_Chi_Minh	0
+vinh hung		Vĩnh Hưng		VN	80					10.89067	105.78495	Asia/Ho_Chi_Minh	0
+		Villa La Mata		DO	21					19.01667	-70.26661	America/Santo_Domingo	0
+		Villanova		ES	52					42.54702	0.46183	Europe/Madrid	0
+		Vilarnaz		ES	58					42.4005	-7.86306	Europe/Madrid	0
+		Viti Vivali		AO	09					-14.43747	14.04122	Africa/Luanda	0
+		Vicco		PE	19					-10.84109	-76.23606	America/Lima	0
+vitoria do jari		Vitória do Jari		BR	03					-0.92641	-52.42399	America/Belem	0
+		Viracochan		PE	05					-12.59414	-74.33079	America/Lima	0
+		Virginniyoc		PE	08					-15.00875	-71.64317	America/Lima	0
+		Villa Kintiarina		PE	08					-12.91861	-73.52824	America/Lima	0
+		Villa Virgen		PE	08					-13.00222	-73.51272	America/Lima	0
+		Villa Alto Camilaca		PE	23					-17.24321	-70.38859	America/Lima	0
+		Viangombe		AO	01					-13.032	14.12639	Africa/Luanda	0
+		Vissati		AO	CBG					-14.20704	16.74095	Africa/Luanda	0
+		Villa Choferes del Chaco Sub-urbano		PY	24					-22.47246	-60.05325	America/Asuncion	0
+		Via Monti Lessini		IT	20					45.43481	11.04211	Europe/Rome	0

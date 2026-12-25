@@ -1,0 +1,182 @@
+		Zunyi		CN	18					27.68667	106.90722	Asia/Shanghai	2037775
+zuerich		Zürich		CH	ZH					47.36667	8.55	Europe/Zurich	415367
+		Zumpango		MX	15					19.7967	-99.09946	America/Mexico_City	280455
+zuglo		Zugló		HU	05					47.51758	19.10549	Europe/Budapest	130000
+		Zushi		JP	19					35.29483	139.57812	Asia/Tokyo	60055
+zuerich (kreis 11)		Zürich (Kreis 11)		CH	ZH					47.42326	8.52166	Europe/Zurich	54260
+zuerich (kreis 3)		Zürich (Kreis 3)		CH	ZH					47.35785	8.50296	Europe/Zurich	46018
+zuerich (kreis 9)		Zürich (Kreis 9)		CH	ZH					47.38245	8.47993	Europe/Zurich	44878
+zuenoula		Zuénoula		CI	96					7.43027	-6.05054	Africa/Abidjan	44097
+		Zugdidi		GE	71					42.5084	41.86796	Asia/Tbilisi	40067
+zuerich (kreis 10)		Zürich (Kreis 10)		CH	ZH					47.40773	8.5005	Europe/Zurich	36216
+		Zutphen		NL	03					52.13833	6.20139	Europe/Amsterdam	36188
+		Zuwarah		LY	67					32.9312	12.08199	Africa/Tripoli	33887
+zuerich (kreis 7)		Zürich (Kreis 7)		CH	ZH					47.37328	8.58038	Europe/Zurich	33820
+		Zug		CH	ZG					47.17242	8.51745	Europe/Zurich	30542
+zuerich (kreis 6)		Zürich (Kreis 6)		CH	ZH					47.39223	8.54381	Europe/Zurich	29951
+		Zunheboto		IN	20					25.96667	94.51667	Asia/Kolkata	29499
+zuerich (kreis 2)		Zürich (Kreis 2)		CH	ZH					47.33756	8.5211	Europe/Zurich	29215
+zuerich (kreis 9) / altstetten		Zürich (Kreis 9) / Altstetten		CH	ZH					47.38946	8.48533	Europe/Zurich	28307
+zuerich (kreis 12)		Zürich (Kreis 12)		CH	ZH					47.40372	8.57608	Europe/Zurich	28189
+zuerich (kreis 4) / aussersihl		Zürich (Kreis 4) / Aussersihl		CH	ZH					47.37752	8.52127	Europe/Zurich	27273
+		Zuitai		CN	15					33.33083	105.60467	Asia/Shanghai	27027
+zumpango del rio		Zumpango del Río		MX	12					17.65437	-99.52725	America/Mexico_City	24719
+		Zungeru		NG	31					9.80726	6.15238	Africa/Lagos	24447
+		Zuru		NG	40					11.43522	5.23494	Africa/Lagos	24338
+zuerich (kreis 3) / sihlfeld		Zürich (Kreis 3) / Sihlfeld		CH	ZH					47.37382	8.51164	Europe/Zurich	20977
+zuelpich		Zülpich		DE	07					50.69447	6.65414	Europe/Berlin	20208
+zuerich (kreis 6) / unterstrass		Zürich (Kreis 6) / Unterstrass		CH	ZH					47.3953	8.53721	Europe/Zurich	20045
+		Zubia		ES	51					37.11906	-3.584	Europe/Madrid	18995
+zuerich (kreis 11) / oerlikon		Zürich (Kreis 11) / Oerlikon		CH	ZH					47.40823	8.54258	Europe/Zurich	17922
+		Zuhres		UA	05					48.01428	38.26599	Europe/Kyiv	17871
+zuerich (kreis 11) / seebach		Zürich (Kreis 11) / Seebach		CH	ZH					47.42181	8.54779	Europe/Zurich	17851
+zuerich (kreis 11) / affoltern		Zürich (Kreis 11) / Affoltern		CH	ZH					47.41814	8.5122	Europe/Zurich	17241
+zuerich (kreis 10) / hoengg		Zürich (Kreis 10) / Höngg		CH	ZH					47.40313	8.4971	Europe/Zurich	17117
+		Zuunmod		MN	18					47.70693	106.95276	Asia/Ulaanbaatar	16953
+zuerich (kreis 9) / albisrieden		Zürich (Kreis 9) / Albisrieden		CH	ZH					47.37398	8.49007	Europe/Zurich	16480
+		Zumarraga		PH	08					11.6388	124.8417	Asia/Manila	16279
+zuerich (kreis 2) / wollishofen		Zürich (Kreis 2) / Wollishofen		CH	ZH					47.3401	8.53134	Europe/Zurich	16073
+zuerich (kreis 10) / wipkingen		Zürich (Kreis 10) / Wipkingen		CH	ZH					47.39503	8.52529	Europe/Zurich	15718
+zuerich (kreis 8)		Zürich (Kreis 8)		CH	ZH					47.3548	8.56097	Europe/Zurich	15519
+zuerich (kreis 3) / alt-wiedikon		Zürich (Kreis 3) / Alt-Wiedikon		CH	ZH					47.36201	8.51497	Europe/Zurich	14931
+		Zubin Potok		XK	10097358					42.91444	20.68972	Europe/Belgrade	14900
+		Zulte		BE	VLG					50.91954	3.44859	Europe/Brussels	14670
+		Zunil		GT	13					14.78463	-91.48345	America/Guatemala	14118
+zuerich (kreis 4) / hard		Zürich (Kreis 4) / Hard		CH	ZH					47.38311	8.50942	Europe/Zurich	12976
+		Zuidwijk		NL	11					51.87532	4.48514	Europe/Amsterdam	12490
+		Zuyevka		RU	33					58.40244	51.13227	Europe/Kirov	11953
+zuerich (kreis 5)		Zürich (Kreis 5)		CH	ZH					47.38767	8.52152	Europe/Zurich	11737
+zuendorf		Zündorf		DE	07					50.86781	7.04714	Europe/Berlin	11671
+zuerich (kreis 12) / hirzenbach		Zürich (Kreis 12) / Hirzenbach		CH	ZH					47.40187	8.58633	Europe/Zurich	11335
+zurrieq		Żurrieq		MT	68					35.8296	14.47588	Europe/Malta	10962
+zuerich (kreis 12) / schwamendingen-mitte		Zürich (Kreis 12) / Schwamendingen-Mitte		CH	ZH					47.4063	8.57242	Europe/Zurich	10476
+zuerich (kreis 4) / langstrasse		Zürich (Kreis 4) / Langstrasse		CH	ZH					47.37767	8.52854	Europe/Zurich	10386
+		Zubova Polyana		RU	46					54.07813	42.83645	Europe/Moscow	10119
+zuerich (kreis 7) / hottingen		Zürich (Kreis 7) / Hottingen		CH	ZH					47.37011	8.56306	Europe/Zurich	9934
+zuerich (kreis 3) / friesenberg		Zürich (Kreis 3) / Friesenberg		CH	ZH					47.36372	8.50417	Europe/Zurich	9909
+zuerich (kreis 6) / oberstrass		Zürich (Kreis 6) / Oberstrass		CH	ZH					47.38917	8.5504	Europe/Zurich	9906
+zuerich (kreis 5) / gewerbeschule		Zürich (Kreis 5) / Gewerbeschule		CH	ZH					47.38481	8.53011	Europe/Zurich	9891
+		Zumarraga		ES	59					43.08858	-2.31408	Europe/Madrid	9834
+		Zuchwil		CH	SO					47.20173	7.56649	Europe/Zurich	9268
+zupanja		Županja		HR	18					45.0775	18.6975	Europe/Zagreb	9153
+zuerich (kreis 7) / witikon		Zürich (Kreis 7) / Witikon		CH	ZH					47.35751	8.59105	Europe/Zurich	9099
+zuromin		Żuromin		PL	78					53.06611	19.90894	Europe/Warsaw	9019
+		Zumaia		ES	59					43.29469	-2.25341	Europe/Madrid	8751
+zuerich (kreis 2) / enge		Zürich (Kreis 2) / Enge		CH	ZH					47.3605	8.53127	Europe/Zurich	8253
+		Zuhres-2		UA	05					48.01957	38.29797	Europe/Kyiv	8000
+		Zubtsov		RU	77					56.17533	34.58935	Europe/Moscow	7397
+		Zuidhorn		NL	04					53.24667	6.40278	Europe/Amsterdam	7075
+zuerich (kreis 7) / fluntern		Zürich (Kreis 7) / Fluntern		CH	ZH					47.38013	8.56133	Europe/Zurich	7009
+		Zutendaal		BE	VLG					50.93306	5.5753	Europe/Brussels	6962
+		Zuid-Scharwoude		NL	07					52.68667	4.80833	Europe/Amsterdam	6880
+		Zundert		NL	06					51.47167	4.65556	Europe/Amsterdam	6835
+zuerich (kreis 7) / hirslanden		Zürich (Kreis 7) / Hirslanden		CH	ZH					47.3624	8.56755	Europe/Zurich	6769
+zukowo		Żukowo		PL	82					54.3422	18.36476	Europe/Warsaw	6494
+		Zusmarshausen		DE	02					48.40014	10.59917	Europe/Berlin	6384
+		Zuni Pueblo		US	NM					35.07253	-108.85064	America/Denver	6302
+		Zuya		UA	11					45.05418	34.32152	Europe/Simferopol	6230
+zuerich (kreis 1)		Zürich (Kreis 1)		CH	ZH					47.37055	8.54177	Europe/Zurich	6185
+		Zuera		ES	52					41.86775	-0.78984	Europe/Madrid	6098
+		Zuogaimanma		CN	15					34.99744	103.04864	Asia/Shanghai	5879
+		Zuni		IT	04					41.21722	14.13082	Europe/Rome	5856
+		Zuiderburen		NL	02					53.1734	5.84271	Europe/Amsterdam	5790
+zubri		Zubří		CZ	90					49.46603	18.09249	Europe/Prague	5603
+zuerich (kreis 8) / muehlebach		Zürich (Kreis 8) / Mühlebach		CH	ZH					47.35727	8.55744	Europe/Zurich	5570
+zuerich (kreis 12) / saatlen		Zürich (Kreis 12) / Saatlen		CH	ZH					47.41127	8.5648	Europe/Zurich	5209
+zuerich (kreis 8) / seefeld		Zürich (Kreis 8) / Seefeld		CH	ZH					47.35462	8.55537	Europe/Zurich	4998
+		Zuolan		CN	33					32.14789	108.45112	Asia/Shanghai	4968
+zuerich (kreis 8) / weinegg		Zürich (Kreis 8) / Weinegg		CH	ZH					47.3525	8.57011	Europe/Zurich	4951
+		Zubutli-Miatli		RU	17					43.202	46.809	Europe/Moscow	4918
+zuekokore		Zuékokoré		CI	94					6.56831	-4.28911	Africa/Abidjan	4718
+		Zuun		BE	VLG					50.7902	4.27711	Europe/Brussels	4709
+zurawica		Żurawica		PL	80					49.82348	22.78925	Europe/Warsaw	4702
+		Zuidoostbeemster		NL	07					52.51667	4.94583	Europe/Amsterdam	4520
+zumpahuacan		Zumpahuacán		MX	15					18.91642	-99.56568	America/Mexico_City	4450
+		Zumikon		CH	ZH					47.33158	8.62271	Europe/Zurich	4424
+		Zuzwil		CH	SG					47.47452	9.11196	Europe/Zurich	4226
+zumpahuacan		Zumpahuacán		MX	15					18.84067	-99.58595	America/Mexico_City	4056
+		Zubra		UA	15					49.76397	24.05079	Europe/Kyiv	4046
+		Zuid-Berghuizen		NL	15					52.30083	6.93333	Europe/Amsterdam	3970
+		Zuogaiduoma		CN	15					35.05587	103.12599	Asia/Shanghai	3940
+zuerich (kreis 4) / werd		Zürich (Kreis 4) / Werd		CH	ZH					47.37178	8.52584	Europe/Zurich	3911
+		Zuidlaren		NL	01					53.09417	6.68194	Europe/Amsterdam	3905
+		Zugliano-Terenzano-Cargnacco		IT	06					46.0075	13.21694	Europe/Rome	3687
+		Zumbrota		US	MN					44.29413	-92.66908	America/Chicago	3365
+zuerich (kreis 10) / ruetihof		Zürich (Kreis 10) / Rütihof		CH	ZH					47.41444	8.47928	Europe/Zurich	3326
+		Zuyivka		UA	05					48.06014	38.24902	Europe/Kyiv	3269
+		Zugliano		IT	20					45.7298	11.52399	Europe/Rome	3209
+		Zudilovo		RU	04					53.4927	83.8937	Asia/Barnaul	3144
+zuerich (kreis 1) / rathaus		Zürich (Kreis 1) / Rathaus		CH	ZH					47.37161	8.54501	Europe/Zurich	3091
+		Zurumbeneo		MX	16					19.70028	-101.01073	America/Mexico_City	3086
+zubrzyca gorna		Zubrzyca Górna		PL	77					49.56174	19.64973	Europe/Warsaw	2987
+zuerich (kreis 2) / unter-leimbach		Zürich (Kreis 2) / Unter-Leimbach		CH	ZH					47.33362	8.51433	Europe/Zurich	2778
+		Zunilito		GT	20					14.61264	-91.5098	America/Guatemala	2745
+		Zuid-Beijerland		NL	11					51.75083	4.36806	Europe/Amsterdam	2740
+		Zuienkerke		BE	VLG					51.26511	3.15506	Europe/Brussels	2736
+		Zunzgen		CH	BL					47.44925	7.80789	Europe/Zurich	2632
+zujar		Zújar		ES	51					37.54285	-2.84197	Europe/Madrid	2597
+		Zubrohlava		SK	08					49.44544	19.5117	Europe/Bratislava	2354
+zurowa		Żurowa		PL	77					49.82636	21.16894	Europe/Warsaw	2321
+		Zurgena		ES	51					37.34218	-2.03985	Europe/Madrid	2317
+		Zuidbroek		NL	04					53.16333	6.86111	Europe/Amsterdam	2255
+		Zurndorf		AT	01					47.98314	17.00315	Europe/Vienna	2247
+		Zubovo		RU	85					60.3181	36.9709	Europe/Moscow	2209
+		Zuzenhausen		DE	01					49.29636	8.82254	Europe/Berlin	2083
+zububah		Zubūbah		PS	WE					32.54346	35.22274	Asia/Hebron	2063
+		Zumbi		BR	21					-22.82248	-43.17626	America/Sao_Paulo	2016
+		Zuce		RS	SE					44.69806	20.55524	Europe/Belgrade	2001
+zurabad		Zūrābād		IR	42					36.73534	57.34241	Asia/Tehran	1946
+		Zuberec		SK	08					49.26164	19.61473	Europe/Bratislava	1928
+zuerich (kreis 2) / mittel-leimbach		Zürich (Kreis 2) / Mittel-Leimbach		CH	ZH					47.32538	8.51391	Europe/Zurich	1891
+zuerich (kreis 5) / escher-wyss		Zürich (Kreis 5) / Escher-Wyss		CH	ZH					47.39052	8.51292	Europe/Zurich	1846
+zupcany		Župčany		SK	05					49.01205	21.15874	Europe/Bratislava	1799
+		Zutkerque		FR	32					50.85303	2.06818	Europe/Paris	1749
+		Zungri		IT	03					38.65668	15.98409	Europe/Rome	1741
+		Zubrzyca Dolna		PL	77					49.52688	19.67342	Europe/Warsaw	1690
+		Zuydcoote		FR	32					51.06096	2.49338	Europe/Paris	1660
+		Zuiderkerkbuurt		NL	07					52.36944	4.89854	Europe/Amsterdam	1600
+		Zubrets		UA	22					48.98943	25.29125	Europe/Kyiv	1567
+		Zurow		DE	12					53.86429	11.61434	Europe/Berlin	1421
+		Zugliget		HU	16					47.51	18.971	Europe/Budapest	1364
+		Zuivtsi		UA	18					50.17696	33.75273	Europe/Kyiv	1307
+		Zumpango		MX	29					19.5577	-98.22407	America/Mexico_City	1304
+zuerich (kreis 1) / lindenhof		Zürich (Kreis 1) / Lindenhof		CH	ZH					47.37188	8.54036	Europe/Zurich	1298
+		Zusamaltheim		DE	02					48.53104	10.63562	Europe/Berlin	1290
+zujince		Žujince		RS	SE					42.31568	21.70212	Europe/Belgrade	1284
+zuessow		Züssow		DE	12					53.97709	13.54855	Europe/Berlin	1274
+zurawiczki		Żurawiczki		PL	80					50.0137	22.49949	Europe/Warsaw	1247
+		Zuilichem		NL	03					51.80917	5.13611	Europe/Amsterdam	1245
+		Zuoz		CH	GR					46.60206	9.95965	Europe/Zurich	1209
+zuerich (kreis 11) / schwandenholz		Zürich (Kreis 11) / Schwandenholz		CH	ZH					47.42476	8.52125	Europe/Zurich	1145
+		Zumpango		MX	12					17.93361	-98.68328	America/Mexico_City	1144
+zuerich (kreis 12) / auzelg		Zürich (Kreis 12) / Auzelg		CH	ZH					47.41511	8.57014	Europe/Zurich	1143
+		Zuccoli		AU	03					-12.50727	131.00694	Australia/Darwin	1133
+zulova		Žulová		CZ	84					50.30933	17.09871	Europe/Prague	1128
+zuerich (kreis 1) / city		Zürich (Kreis 1) / City		CH	ZH					47.37269	8.53576	Europe/Zurich	1089
+		Zuenda		CI	90					7.69915	-5.59069	Africa/Abidjan	1078
+zudan		Zūdān		IR	28					32.44083	51.57866	Asia/Tehran	1063
+		Zubivka		UA	18					50.01565	33.69863	Europe/Kyiv	1057
+zuzemberk		Žužemberk		SI	N8					45.83376	14.92804	Europe/Ljubljana	1053
+		Zurita		ES	39					43.34337	-3.99532	Europe/Madrid	1032
+		Zuheros		ES	51					37.54332	-4.31531	Europe/Madrid	827
+		Zungoli		IT	04					41.12766	15.20255	Europe/Rome	757
+		Zumaglia		IT	12					45.59386	8.08942	Europe/Rome	690
+		Zuglio		IT	06					46.4583	13.02589	Europe/Rome	455
+		Zubiena		IT	12					45.49266	7.99552	Europe/Rome	345
+		Zumpano		IT	03					39.31053	16.29269	Europe/Rome	343
+		Zuclo		IT	17					46.0343	10.75107	Europe/Rome	326
+		Zubieta		ES	32					43.12473	-1.74219	Europe/Madrid	292
+		Zuccarello		IT	08					44.10973	8.11814	Europe/Rome	279
+		Zugarramurdi		ES	32					43.26964	-1.54113	Europe/Madrid	227
+		Zucaina		ES	60					40.11667	-0.41667	Europe/Madrid	196
+zuniga		Zúñiga		ES	32					42.69247	-2.29982	Europe/Madrid	191
+zuneda		Zuñeda		ES	55					42.60501	-3.22632	Europe/Madrid	61
+zumberak		Žumberak		HR	20					45.76711	15.41483	Europe/Zagreb	9
+		Zurmat		AF	36					33.43778	69.02774	Asia/Kabul	0
+		Zuitou		CN	26					34.06219	107.31266	Asia/Shanghai	0
+		Zunhua		CN	10					40.18645	117.95898	Asia/Shanghai	0
+		Zurmi		NG	57					12.77675	6.78404	Africa/Lagos	0
+		Zufre		ES	51					37.83333	-6.33333	Europe/Madrid	0
+zuna		Zuña		EC	15					-2.18781	-78.35907	America/Guayaquil	0
+		Zumbahua		EC	07					-0.96098	-78.89839	America/Guayaquil	0
+		Zurite		PE	08					-13.45472	-72.25556	America/Lima	0

@@ -1,0 +1,157 @@
+		Iguatemi		BR	27					-23.61277	-46.42667	America/Sao_Paulo	149700
+		Igboho		NG	32					8.83784	3.75628	Africa/Lagos	136764
+		Igarassu		BR	30					-7.83417	-34.90639	America/Recife	123017
+		Iguala de la Independencia		MX	12					18.34479	-99.53768	America/Mexico_City	118468
+igdir		Iğdır		TR	88					39.92371	44.045	Europe/Istanbul	101700
+		Iguatu		BR	06					-6.35944	-39.29861	America/Fortaleza	98064
+		Igbo-Ora		NG	32					7.43383	3.28788	Africa/Lagos	92719
+		Iga		JP	23					34.75797	136.13468	Asia/Tokyo	88895
+		Igede-Ekiti		NG	54					7.6685	5.12627	Africa/Lagos	87282
+		Igbo-Ukwu		NG	25					6.01798	7.02027	Africa/Lagos	75224
+		Igbara-Odo		NG	54					7.50251	5.06258	Africa/Lagos	74121
+		Iganga		UG	E					0.60917	33.46861	Africa/Kampala	65500
+igarape miri		Igarapé Miri		BR	16					-1.975	-48.95972	America/Belem	64831
+igarape		Igarapé		BR	15					-20.07028	-44.30167	America/Sao_Paulo	45847
+		Igunga		TZ	17					-4.28333	33.88333	Africa/Dar_es_Salaam	45000
+		Igualada		ES	56					41.58098	1.6172	Europe/Madrid	38918
+		Igangan		NG	32					7.6807	3.18413	Africa/Lagos	36447
+igarape-acu		Igarapé-Açu		BR	16					-1.12889	-47.62	America/Belem	35797
+		Igatpuri		IN	16					19.69522	73.5626	Asia/Kolkata	35461
+		Igrejinha		BR	23					-29.57444	-50.79028	America/Sao_Paulo	32808
+		Iguape		BR	27					-24.70806	-47.55528	America/Sao_Paulo	30989
+		Iguaba Grande		BR	21					-22.83917	-42.22889	America/Sao_Paulo	29577
+iguai		Iguaí		BR	05					-14.75639	-40.08917	America/Bahia	26963
+		Igarapava		BR	27					-20.03833	-47.74694	America/Sao_Paulo	26212
+		Igaci		BR	02					-9.53694	-36.63361	America/Maceio	25613
+		Igurusi		TZ	09					-8.85	33.85	Africa/Dar_es_Salaam	25000
+		Igbeti		NG	32					8.74921	4.13113	Africa/Lagos	24690
+igaracu do tiete		Igaraçu do Tietê		BR	27					-22.50917	-48.55778	America/Sao_Paulo	23106
+		Igugunu		TZ	16					-4.56667	34.63333	Africa/Dar_es_Salaam	22810
+		Iglesias		IT	14					39.3092	8.5372	Europe/Rome	22659
+		Igra		RU	80					57.5549	53.0544	Europe/Samara	22033
+		Igreja Nova		BR	02					-10.12528	-36.66194	America/Maceio	21372
+		Igusa		JP	34					35.96667	139.46667	Asia/Tokyo	19378
+		Igbor		NG	26					7.45123	8.60805	Africa/Lagos	17666
+		Igusa		JP	40					35.72718	139.61758	Asia/Tokyo	17284
+igapora		Igaporã		BR	05					-13.77333	-42.71417	America/Bahia	15650
+		Ighram		DZ	18					36.46295	4.50532	Africa/Algiers	15030
+		Igarra		NG	37					7.29366	6.10432	Africa/Lagos	14647
+igarape do meio		Igarapé do Meio		BR	13					-3.63945	-45.18894	America/Fortaleza	13974
+		Iglino		RU	08					54.82689	56.41209	Asia/Yekaterinburg	13958
+		Iguatemi		BR	11					-23.68028	-54.56111	America/Campo_Grande	13808
+iglas		Iglās		IN	36					27.711	77.93967	Asia/Kolkata	13746
+igrapiuna		Igrapiúna		BR	05					-13.82639	-39.14222	America/Bahia	13091
+		Iguaraci		BR	30					-7.83528	-37.51528	America/Recife	11081
+		Igaratinga		BR	15					-19.95528	-44.70917	America/Sao_Paulo	10830
+igarata		Igaratá		BR	27					-23.20444	-46.15611	America/Sao_Paulo	10605
+igarape grande		Igarapé Grande		BR	13					-4.66303	-44.85586	America/Fortaleza	10231
+		Igurubi		TZ	17					-4.0	33.7	Africa/Dar_es_Salaam	10083
+		Igny		FR	11					48.74437	2.22428	Europe/Paris	9968
+		Igrim		RU	32					63.1906	64.4162	Asia/Yekaterinburg	9545
+igoumenitsa		Igoumenítsa		GR	ESYE21					39.50342	20.26728	Europe/Athens	9496
+		Ighram Laalam		MA	05					32.52378	-6.14977	Africa/Casablanca	9467
+		Igabi		NG	23					10.80603	7.71443	Africa/Lagos	8840
+		Igarka		RU	91					67.4655	86.6027	Asia/Krasnoyarsk	7470
+		Ignacio Zaragoza		MX	29					19.29228	-97.92122	America/Mexico_City	6916
+		Igis		CH	GR					46.94531	9.57218	Europe/Zurich	6828
+		Iguatama		BR	15					-20.17444	-45.71139	America/Sao_Paulo	6826
+		Ighiu		RO	01					46.15	23.51667	Europe/Bucharest	6294
+		Igpit		PH	10					8.51083	124.58667	Asia/Manila	5753
+		Igersheim		DE	01					49.49444	9.81694	Europe/Berlin	5700
+		Igaracy		BR	17					-7.18056	-38.14861	America/Fortaleza	5648
+		Igbessa		NG	16					6.52725	3.13369	Africa/Lagos	5619
+iguaracu		Iguaraçu		BR	18					-23.19694	-51.8275	America/Sao_Paulo	5338
+		Ignalina		LT	64					55.34063	26.16049	Europe/Vilnius	5106
+		Ignacio de la Llave		MX	30					18.7258	-95.98696	America/Mexico_City	4646
+		Igensdorf		DE	02					49.62322	11.23137	Europe/Berlin	4645
+		Ighram		MA	09					30.08928	-8.46023	Africa/Casablanca	4485
+		Igreja		CV	13					15.03333	-24.33333	Atlantic/Cape_Verde	4084
+		Igalo		ME	08					42.46007	18.50647	Europe/Podgorica	3754
+		Ignacio Zaragoza		MX	06					29.64272	-107.76372	America/Chihuahua	3518
+		Igang		PH	06					10.916	122.6388	Asia/Manila	3468
+		Iggesund		SE	03					61.64219	17.07477	Europe/Stockholm	3419
+		Ignacio Allende		MX	27					18.38299	-92.84418	America/Mexico_City	3408
+		Iguig		PH	02					17.7506	121.73645	Asia/Manila	3274
+		Ignit		PH	11					6.70083	125.29194	Asia/Manila	3238
+		Igmaya-an		PH	06					10.54986	123.2206	Asia/Manila	3164
+		Igan		MY	11					2.82281	111.70794	Asia/Kuching	2989
+		Igualapa		MX	12					16.74464	-98.47656	America/Mexico_City	2856
+		Ignatovka		RU	81					53.94787	47.6536	Europe/Ulyanovsk	2853
+igder-e pa'in		Īgder-e Pā’īn		IR	37					37.2718	55.28522	Asia/Tehran	2825
+		Ignacio Allende		MX	10					24.47474	-103.99799	America/Monterrey	2588
+		Iggingen		DE	01					48.83167	9.87894	Europe/Berlin	2545
+		Ignacio Allende		MX	15					19.34521	-99.36108	America/Mexico_City	2525
+		Ignacio Zaragoza		MX	05					14.74069	-92.17058	America/Mexico_City	2464
+		Igls		AT	07					47.23127	11.41018	Europe/Vienna	2444
+ignacio ramirez		Ignacio Ramírez		MX	10					24.50697	-104.08701	America/Monterrey	2432
+		Igbon		PH	06					11.2142	123.1655	Asia/Manila	2367
+		Ignacio Zaragoza		MX	13					20.01487	-99.32032	America/Mexico_City	2337
+		Ignacio Zaragoza		MX	30					19.71222	-97.225	America/Mexico_City	2329
+		Ignacio Zaragoza		MX	27					18.40139	-92.95944	America/Mexico_City	2327
+		Igcocolo		PH	06					10.68966	122.3193	Asia/Manila	2297
+		Ig		SI	37					45.95891	14.52811	Europe/Ljubljana	2262
+		Igstadt		DE	05					50.08187	8.32873	Europe/Berlin	2239
+		Ignacio Zaragoza		MX	23					20.88167	-87.525	America/Cancun	2213
+		Iguatu		BR	18					-24.71694	-53.08417	America/Sao_Paulo	2144
+		Iggensbach		DE	02					48.73014	13.14229	Europe/Berlin	2132
+		Igloolik		CA	14					69.37771	-81.79991	America/Iqaluit	2049
+		Igel		DE	08					49.71033	6.55498	Europe/Berlin	2003
+ignacio perez		Ignacio Pérez		MX	22					20.52043	-100.11233	America/Mexico_City	1773
+ignacio ramirez		Ignacio Ramírez		MX	05					16.11085	-93.87317	America/Mexico_City	1689
+		Ignacio Zaragoza (El Morro)		MX	05					16.59944	-93.35083	America/Mexico_City	1675
+iguena		Igüeña		ES	55					42.72853	-6.27738	Europe/Madrid	1633
+ignacio lopez rayon		Ignacio López Rayón		MX	05					14.622	-92.18667	America/Mexico_City	1573
+		Igoville		FR	28					49.3199	1.14832	Europe/Paris	1549
+		Ignacio Zaragoza		MX	29					19.56892	-98.3782	America/Mexico_City	1512
+		Iglesia		AR	18					-30.41103	-69.2238	America/Argentina/San_Juan	1485
+		Ignacio Manuel Altamirano		MX	21					19.36722	-98.58306	America/Mexico_City	1406
+igdir		İğdir		TR	37					41.83792	33.61687	Europe/Istanbul	1404
+		Ignacio Allende		MX	05					16.52556	-92.99222	America/Mexico_City	1396
+		Ignacio Zaragoza		MX	32					23.94409	-103.41717	America/Mexico_City	1386
+		Ignacio Zaragoza		MX	20					17.53556	-95.89361	America/Mexico_City	1357
+ighisu nou		Ighișu Nou		RO	33					46.11121	24.3492	Europe/Bucharest	1328
+ignacio gutierrez gomez		Ignacio Gutiérrez Gómez		MX	27					18.24705	-93.39764	America/Merida	1307
+		Ignacio Zaragoza		MX	05					17.41054	-92.03182	America/Mexico_City	1303
+igris		Igriș		RO	36					46.11313	20.78496	Europe/Bucharest	1269
+		Ignacio Zaragoza		MX	05					17.29	-92.93806	America/Mexico_City	1222
+igdir		İğdir		TR	32					36.9067	34.6432	Europe/Istanbul	1216
+		Ignace		CA	08					49.41633	-91.65902	America/Winnipeg	1206
+		Iguila		CI	92					7.72474	-3.22641	Africa/Abidjan	1205
+ignacio allende (concepcion)		Ignacio Allende (Concepción)		MX	21					20.01055	-97.63448	America/Mexico_City	1175
+		Ignacio Bastida (Santa Catarina Tlayca)		MX	17					18.94028	-99.01444	America/Mexico_City	1164
+		Ignacio Zaragoza		MX	32					22.33853	-101.82458	America/Mexico_City	1161
+igesti		Igești		RO	40					45.82043	27.18253	Europe/Bucharest	1129
+		Ignacio Zaragoza		MX	05					16.02787	-92.588	America/Mexico_City	1127
+		Igoiu		RO	39					45.04824	23.80835	Europe/Bucharest	1118
+		Igney		FR	44					48.27358	6.39664	Europe/Paris	1107
+		Ighiel		RO	01					46.1468	23.47968	Europe/Bucharest	1055
+		Ignacio Zaragoza		MX	05					16.37213	-93.13417	America/Mexico_City	1055
+		Igualeja		ES	51					36.63208	-5.12188	Europe/Madrid	1052
+ignacio zaragoza 1ra. seccion		Ignacio Zaragoza 1ra. Sección		MX	27					18.33157	-93.33508	America/Mexico_City	1052
+		Igon		FR	75					43.15992	-0.23217	Europe/Paris	1026
+		Ignacio Zaragoza		MX	10					25.1363	-103.38394	America/Monterrey	1019
+		Ignacio Zaragoza		MX	21					19.27889	-97.19944	America/Mexico_City	1004
+ignesti		Igneşti		RO	02					46.4	22.16667	Europe/Bucharest	809
+		Igea		ES	27					42.06777	-2.01094	Europe/Madrid	726
+igries		Igriés		ES	52					42.21443	-0.43201	Europe/Madrid	396
+iguzquiza		Igúzquiza		ES	32					42.64545	-2.08551	Europe/Madrid	369
+		Iglesias		ES	55					42.29807	-3.98932	Europe/Madrid	153
+		Iglesiarrubia		ES	55					41.97383	-3.84701	Europe/Madrid	60
+		Igliano		IT	12					44.44294	8.01334	Europe/Rome	19
+igneada		İğneada		TR	39					41.87444	27.98389	Europe/Istanbul	0
+igdir		İğdir		TR	37					41.22617	33.13699	Europe/Istanbul	0
+igdir		İğdir		TR	60					40.26633	35.62645	Europe/Istanbul	0
+		Igbaras		PH	06					10.71565	122.2657	Asia/Manila	0
+		Iguobazuwa		NG	37					6.56585	5.35455	Africa/Lagos	0
+		Igumale		NG	26					6.79792	7.96794	Africa/Lagos	0
+		Igbokoda		NG	48					6.34842	4.81135	Africa/Lagos	0
+		Igbekebo		NG	48					6.35894	4.8652	Africa/Lagos	0
+		Igbara-Oke		NG	48					7.41172	5.05805	Africa/Lagos	0
+		Iguidi		MA	09					30.83826	-7.90294	Africa/Casablanca	0
+		Igantzi		ES	32					43.22526	-1.70048	Europe/Madrid	0
+		Iguaba		BR	05					-10.28501	-37.92673	America/Bahia	0
+		Igueben		NG	37					6.60183	6.24276	Africa/Lagos	0
+		Igna		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.68963	82.43672	Asia/Kathmandu	0
+		Igaun		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.14954	81.61275	Asia/Kathmandu	0
+igau		Īgāũ		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.14808	81.61264	Asia/Kathmandu	0
+igade		Igaḍe		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.17472	80.97985	Asia/Kathmandu	0

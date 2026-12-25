@@ -1,0 +1,22 @@
+		Lhasa		CN	14					29.65	91.1	Asia/Shanghai	867900
+		Lhoka		CN	14					29.24301	91.77239	Asia/Shanghai	353700
+		Lhokseumawe		ID	01					5.1801	97.1507	Asia/Jakarta	200876
+lhuenzhub		Lhünzhub		CN	14					29.8931	91.26166	Asia/Shanghai	50596
+		Lherm		FR	76					43.4297	1.22157	Europe/Paris	2887
+		Lhenice		CZ	79					48.99479	14.1498	Europe/Prague	2127
+		Lhenice		CZ	89					50.57539	13.8656	Europe/Prague	2123
+		Lhanbryde		GB	SCT					57.63529	-3.21839	Europe/London	1970
+		Lhuentse		BT	11					27.66787	91.18393	Asia/Thimphu	1935
+		Lhoong		ID	01					5.26667	95.25	Asia/Jakarta	0
+		Lhoknga		ID	01					5.47691	95.24538	Asia/Jakarta	0
+		Lhokkruet		ID	01					4.8797	95.401	Asia/Jakarta	0
+		Lhogaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.5759	84.70498	Asia/Kathmandu	0
+		Lhakpa		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.33242	84.89959	Asia/Kathmandu	0
+		Lhakyor		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.66161	83.60321	Asia/Kathmandu	0
+		Lhaktung Dovan		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.23152	83.91842	Asia/Kathmandu	0
+		Lhatuk		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.81153	83.84582	Asia/Kathmandu	0
+		Lhapra		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.58858	86.59815	Asia/Kathmandu	0
+		Lhanbo		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.90646	86.85953	Asia/Kathmandu	0
+		Lhumphes		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88829	84.18401	Asia/Kathmandu	0
+		Lhan		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.00395	82.67536	Asia/Kathmandu	0
+lhogau		Lhogāũ		NP	4			Gandaki Pradesh	गण्डकी	28.57417	84.69937	Asia/Kathmandu	0

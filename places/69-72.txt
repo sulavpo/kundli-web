@@ -1,0 +1,202 @@
+		Irkutsk		RU	20					52.29566	104.29076	Asia/Irkutsk	623869
+		Irbid		JO	18					32.55556	35.85	Asia/Amman	569068
+		Irapuato		MX	11					20.671	-101.35577	America/Mexico_City	380941
+		Irvine		US	CA					33.66946	-117.82311	America/Los_Angeles	256927
+		Irving		US	TX					32.81402	-96.94889	America/Chicago	236607
+		Iringa		TZ	04					-7.76667	35.7	Africa/Dar_es_Salaam	202490
+		Iruma		JP	34					35.818	139.368	Asia/Tokyo	147166
+		Irewe		NG	05					6.41692	3.14058	Africa/Lagos	139494
+irakleion		Irákleion		GR	ESYE43					35.32787	25.14341	Europe/Athens	137154
+		Iranshahr		IR	04					27.20245	60.68476	Asia/Tehran	131232
+		Iriga City		PH	05					13.4324	123.4115	Asia/Manila	115306
+irece		Irecê		BR	05					-11.30417	-41.85583	America/Bahia	74507
+		Irpin		UA	13					50.52201	30.24037	Europe/Kyiv	65167
+		Irun		ES	59					43.33904	-1.78938	Europe/Madrid	61983
+		Irvington		US	NJ					40.73232	-74.23487	America/New_York	61323
+		Irati		BR	18					-25.46722	-50.65111	America/Sao_Paulo	59250
+		Irving Park		US	IL					41.95336	-87.73645	America/Chicago	56520
+		Irondequoit		US	NY					43.2134	-77.57972	America/New_York	51692
+irakleio		Irákleio		GR	ESYE31					38.05282	23.76523	Europe/Athens	49642
+		Iranduba		BR	04					-3.28472	-60.18611	America/Manaus	49011
+		Iriba		TD	02					15.11667	22.25	Africa/Ndjamena	47972
+		Irbit		RU	71					57.66863	63.07072	Asia/Yekaterinburg	41647
+		Irvine		GB	SCT					55.6194	-4.65508	Europe/London	34130
+iramallur		Iramallūr		IN	13					10.0619	76.57168	Asia/Kolkata	33829
+		Irituia		BR	16					-1.77111	-47.43806	America/Belem	32595
+		Irimbiliyam		IN	13					10.86242	76.09218	Asia/Kolkata	30635
+irinjalakuda		Irinjālakuda		IN	13					10.34238	76.21124	Asia/Kolkata	29208
+irara		Irará		BR	05					-12.05	-38.76667	America/Bahia	28043
+		Iradan		KG	09					40.26667	72.1	Asia/Bishkek	26200
+		Iringal		IN	13					11.55929	75.61663	Asia/Kolkata	25894
+irugur		Irugūr		IN	25					11.01782	77.06285	Asia/Kolkata	25691
+iraucuba		Irauçuba		BR	06					-3.74611	-39.78333	America/Fortaleza	24305
+		Iraquara		BR	05					-12.24861	-41.61944	America/Bahia	23879
+		Iroopara		IN	13					8.60747	76.91494	Asia/Kolkata	23113
+iracemapolis		Iracemápolis		BR	27					-22.58056	-47.51861	America/Sao_Paulo	21967
+		Iriona		HN	03					15.96777	-85.09323	America/Tegucigalpa	21207
+		Irosin		PH	05					12.70013	124.03221	Asia/Manila	20716
+		Iryango		UG	W					-0.96667	30.6	Africa/Kampala	20000
+		Irlam		GB	ENG					53.44253	-2.42323	Europe/London	19442
+iriveri		Irivēri		IN	13					11.85586	75.47362	Asia/Kolkata	17231
+		Iracema		BR	06					-5.81194	-38.30583	America/Fortaleza	14326
+irikkur		Irikkūr		IN	13					11.98668	75.55007	Asia/Kolkata	13820
+		Irupi		BR	08					-20.34528	-41.64111	America/Sao_Paulo	13710
+		Irondale		US	AL					33.53816	-86.70721	America/Chicago	12423
+		Iringappuram		IN	13					10.61032	76.0525	Asia/Kolkata	12343
+		Irmo		US	SC					34.08598	-81.18315	America/New_York	12056
+		Ironton		US	OH					38.53675	-82.68294	America/New_York	10900
+irineopolis		Irineópolis		BR	26					-26.23861	-50.79972	America/Sao_Paulo	10285
+		Irino		JP	20					33.01667	133.0	Asia/Tokyo	10262
+		Irani		BR	26					-27.02472	-51.90167	America/Sao_Paulo	10195
+		Iretama		BR	18					-24.42389	-52.10583	America/Sao_Paulo	10098
+		Iracema		BR	25					2.18222	-61.04111	America/Boa_Vista	10023
+		Irmino		UA	14					48.59905	38.58824	Europe/Kyiv	9270
+		Irtyshsk		KZ	11					53.33365	75.45775	Asia/Almaty	9216
+		Irshava		UA	25					48.31227	23.04065	Europe/Kyiv	9163
+		Irigny		FR	84					45.67313	4.82243	Europe/Paris	8869
+		Irvine Health and Science Complex		US	CA					33.65803	-117.76525	America/Los_Angeles	8644
+		Iramaia		BR	05					-13.28556	-40.95111	America/Bahia	8197
+		Irymple		AU	07					-34.23537	142.17101	Australia/Melbourne	7700
+		Irongmara		IN	03					24.689	92.74221	Asia/Kolkata	7685
+		Iron Mountain		US	MI					45.82023	-88.06596	America/Menominee	7504
+		Irthlingborough		GB	ENG					52.32674	-0.61129	Europe/London	7502
+irai		Iraí		BR	23					-27.19361	-53.25056	America/Sao_Paulo	7482
+		Irondale		US	GA					33.48067	-84.35881	America/New_York	7446
+irai de minas		Iraí de Minas		BR	15					-18.98389	-47.46139	America/Sao_Paulo	7180
+		Irapuru		BR	27					-21.57083	-51.345	America/Sao_Paulo	7085
+irapua		Irapuã		BR	27					-21.27944	-49.40889	America/Sao_Paulo	6867
+		Irvington		US	NY					41.03922	-73.86823	America/New_York	6607
+		Irshansk		UA	27					50.75317	28.72119	Europe/Kyiv	6346
+		Ironwood		CA	02					49.12609	-123.09512	America/Vancouver	6236
+		Iriya		JP	40					35.72104	139.78691	Asia/Tokyo	6226
+		Irajuba		BR	05					-13.25139	-40.08444	America/Bahia	6101
+		Irobo		CI	82					5.29358	-4.79603	Africa/Abidjan	6026
+iramuco		Irámuco		MX	11					19.96212	-100.92378	America/Mexico_City	5954
+		Ira		CI	82					5.35403	-4.65894	Africa/Abidjan	5558
+irba		Irbā		IN	38					23.45528	85.44045	Asia/Kolkata	5210
+		Ironwood		US	MI					46.45467	-90.17101	America/Menominee	5002
+		Irsina		IT	02					40.75015	16.23816	Europe/Rome	4888
+		Irig		RS	VO					45.0523	19.84448	Europe/Belgrade	4848
+		Irbeyskoye		RU	91					55.64989	95.46219	Asia/Krasnoyarsk	4681
+		Iroquois Point		US	HI					21.32776	-157.98301	Pacific/Honolulu	4553
+		Irvington		US	MD					39.28288	-76.68608	America/New_York	4548
+		Irtyshskiy		RU	78					58.33333	68.13333	Asia/Yekaterinburg	4434
+		Irchester		GB	ENG					52.28108	-0.6451	Europe/London	4419
+		Iroquois Falls		CA	08					48.76688	-80.68307	America/Toronto	4232
+		Irahuan		PH	41					9.80798	118.69191	Asia/Manila	4141
+		Irgakly		RU	70					44.36111	44.75556	Europe/Moscow	3997
+		Iraceminha		BR	26					-26.8225	-53.27444	America/Sao_Paulo	3986
+		Iraga		PH	02					17.7015	121.6546	Asia/Manila	3937
+		Irirum		PH	41					12.61603	120.93061	Asia/Manila	3926
+iriefla		Iriéfla		CI	96					7.68645	-5.85026	Africa/Abidjan	3903
+		Irwin		US	PA					40.32451	-79.70115	America/New_York	3859
+irakleia		Irákleia		GR	ESYE12					41.18217	23.28243	Europe/Athens	3786
+irateke		Iratéké		CI	76					4.7077	-7.25869	Africa/Abidjan	3313
+		Irtyshskiy		RU	54					54.81426	73.58722	Asia/Omsk	3284
+		Irschenberg		DE	02					47.83333	11.91667	Europe/Berlin	3079
+		Irkliyevskaya		RU	38					45.85635	39.65381	Europe/Moscow	3068
+		Irimbo		MX	16					19.6999	-100.47879	America/Mexico_City	3019
+		Irpa Irpa		BO	02					-17.71667	-66.26667	America/La_Paz	2968
+		Iron River		US	MI					46.09273	-88.64235	America/Menominee	2904
+		Irho La		CI	93					5.45611	-3.84831	Africa/Abidjan	2811
+		Irsta		SE	25					59.6	16.7	Europe/Stockholm	2809
+		Iraray		PH	41					8.99361	118.05111	Asia/Manila	2790
+		Iregszemcse		HU	21					46.69286	18.18581	Europe/Budapest	2772
+		Iraya		PH	05					13.25	123.51667	Asia/Manila	2727
+		Irsta		SE	21					59.7	16.93333	Europe/Stockholm	2534
+		Irxleben		DE	14					52.16689	11.48064	Europe/Berlin	2489
+		Irabin de Baixo		TL	VI					-8.74861	126.69694	Asia/Dili	2454
+		Irvine		US	KY					37.70064	-83.97381	America/New_York	2416
+		Irogogoua		CI	96					6.41233	-6.5761	Africa/Abidjan	2412
+		Irsch		DE	08					49.7262	6.69806	Europe/Berlin	2400
+		Iracema do Oeste		BR	18					-24.42833	-53.35472	America/Sao_Paulo	2343
+		Irganay		RU	17					42.6465	46.91154	Europe/Moscow	2336
+iratosu		Iratoşu		RO	02					46.31667	21.2	Europe/Bucharest	2325
+		Irgoli		IT	14					40.40999	9.63135	Europe/Rome	2307
+		Irchwitz		DE	15					50.64574	12.21775	Europe/Berlin	2285
+		Iribafla		CI	96					6.73042	-6.11757	Africa/Abidjan	2219
+		Irzniq		XK	10096859					42.52	20.34722	Europe/Belgrade	2200
+		Irasan		PH	09					8.526	123.206	Asia/Manila	2170
+		Ira		US	NY					43.22146	-76.55633	America/New_York	2145
+		Irati		BR	26					-26.65639	-52.89222	America/Sao_Paulo	2069
+iranabad		Īrānābād		IR	32					39.584	47.9588	Asia/Tehran	2051
+irindekoro		Irindékoro		CI	87					9.4629	-4.6254	Africa/Abidjan	2011
+		Iruya		AR	17					-22.79189	-65.21703	America/Argentina/Salta	2009
+		Irkliiv		UA	01					49.51893	32.33364	Europe/Kyiv	1916
+irin		Īrīn		IR	26					35.57822	51.21409	Asia/Tehran	1822
+		Irapeo		MX	16					19.69228	-101.05748	America/Mexico_City	1817
+		Irrigon		US	OR					45.89569	-119.49141	America/Los_Angeles	1800
+		Irvinestown		GB	NIR					54.46667	-7.63333	Europe/London	1765
+		Irolo		MX	13					19.7352	-98.59776	America/Mexico_City	1759
+		Ironbridge		GB	ENG					52.62795	-2.48465	Europe/London	1595
+		Irsch		DE	08					49.60487	6.59547	Europe/Berlin	1538
+		Iracoubo		GF	GF					5.47952	-53.20524	America/Cayenne	1536
+irodouer		Irodouër		FR	53					48.24947	-1.95002	Europe/Paris	1523
+		Iralaya		HN	09					15.0	-83.23333	America/Tegucigalpa	1520
+		Irwindale		US	CA					34.10695	-117.93534	America/Los_Angeles	1437
+		Irsha		RU	91					55.9273	94.7999	Asia/Krasnoyarsk	1436
+iraj		Īraj		IR	43					37.12364	57.40649	Asia/Tehran	1421
+		Irwin		US	SC					34.69376	-80.82229	America/New_York	1405
+		Ironton		US	MO					37.59727	-90.62734	America/Chicago	1392
+		Irsee		DE	02					47.90815	10.57177	Europe/Berlin	1345
+		Irianikro		CI	81					6.85138	-4.80678	Africa/Abidjan	1335
+		Irrel		DE	08					49.84539	6.45705	Europe/Berlin	1324
+		Iraan		US	TX					30.91405	-101.89791	America/Chicago	1287
+iraklion		Iráklion		GR	ESYE12					40.7568	23.0356	Europe/Athens	1278
+		Irishtown-Summerside		CA	05					48.98331	-57.9817	America/St_Johns	1260
+		Irricana		CA	01					51.32372	-113.60475	America/Edmonton	1216
+		Irvington		US	KY					37.88034	-86.28386	America/Chicago	1184
+		Irlbach		DE	02					48.84128	12.75135	Europe/Berlin	1165
+		Irchonwelz		BE	WAL					50.62066	3.7508	Europe/Brussels	1137
+		Irura		ES	59					43.16651	-2.06746	Europe/Madrid	1125
+		Irchenrieth		DE	02					49.62286	12.22495	Europe/Berlin	1117
+iresti		Irești		RO	40					45.92993	26.94393	Europe/Bucharest	1100
+		Irmstett		FR	44					48.58801	7.47837	Europe/Paris	1096
+		Ironbark		AU	07					-36.75478	144.26378	Australia/Melbourne	1093
+		Irvillac		FR	53					48.37032	-4.21292	Europe/Paris	1064
+		Irrsdorf		AT	05					47.96667	13.28333	Europe/Vienna	1062
+irassuenou		Irassuénou		CI	90					7.71508	-5.30867	Africa/Abidjan	1030
+		Iratzio		MX	16					19.64583	-101.41194	America/Mexico_City	1003
+irmaksirti		Irmaksırtı		TR	55					41.22894	36.59177	Europe/Istanbul	1002
+		Irdning		AT	06					47.50529	14.10155	Europe/Vienna	794
+		Irwinton		US	GA					32.81126	-83.17265	America/New_York	562
+		Irschen		AT	02					46.75694	13.02528	Europe/Vienna	430
+		Iray		PE	04					-15.85356	-72.62974	America/Lima	305
+iraneta		Irañeta		ES	32					42.92287	-1.94595	Europe/Madrid	169
+		Irma		IT	09					45.77129	10.28457	Europe/Rome	113
+		Irueste		ES	54					40.61206	-2.89072	Europe/Madrid	61
+		Iruelos		ES	55					41.14135	-6.32808	Europe/Madrid	54
+		Irarututiga		ID	39					-2.5368	133.4423	Asia/Jayapura	0
+		Iresa-Adu		NG	32					8.08747	4.39264	Africa/Lagos	0
+		Iragbiji		NG	42					7.904	4.68705	Africa/Lagos	0
+		Irurtzun		ES	32					42.91667	-1.83333	Europe/Madrid	0
+		Irixoa		ES	58					43.2847	-8.05916	Europe/Madrid	0
+		Irig		RS	VO					45.10111	19.85833	Europe/Belgrade	0
+		Irapa		VE	19					10.57006	-62.58204	America/Caracas	0
+		Irrua		NG	37					6.73634	6.21984	Africa/Lagos	0
+		Irju		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.8244	84.87006	Asia/Kathmandu	0
+		Irangtar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77609	84.82622	Asia/Kathmandu	0
+		Irang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77378	84.80377	Asia/Kathmandu	0
+		Irjan		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.72897	81.97991	Asia/Kathmandu	0
+		Irautar		NP	1	Jhapa	झापा	Koshi	कोशी	26.79516	88.0979	Asia/Kathmandu	0
+		Irkang		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.0696	83.70202	Asia/Kathmandu	0
+		Iribang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.49788	82.52108	Asia/Kathmandu	0
+		Irja		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.64663	82.23478	Asia/Kathmandu	0
+		Irkhu		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.75708	85.74884	Asia/Kathmandu	0
+iran		Irāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77418	84.80329	Asia/Kathmandu	0
+irantar		Iraṅṭār		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77851	84.81553	Asia/Kathmandu	0
+irlun		Irluṅ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.82039	84.70186	Asia/Kathmandu	0
+irphi		Irphi̇̄		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.90784	81.68875	Asia/Kathmandu	0
+irja		Irjā		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.72712	81.9781	Asia/Kathmandu	0
+iriban		Iribāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.49632	82.51816	Asia/Kathmandu	0
+irkan		Irkāṅ		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.06904	83.69921	Asia/Kathmandu	0
+		Irrigation canals-Gaghar Sub Watershed-Badimuhan ,Marin 5		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25092	85.78911	Asia/Kathmandu	0
+		Irrigation canals-Dhungajor Sub Watershed-kamalamai 1 Darbetar Chisapani		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25295	85.84051	Asia/Kathmandu	0
+		Irrigation canals-Dhungajor Sub Watershed-Jalewa kanapa 1		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24564	85.84628	Asia/Kathmandu	0
+		Irrigation canals-Jalkeni Sakhauri Sub Watershed-Dhanaman khola Hariharpurgadi 4		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25646	85.52898	Asia/Kathmandu	0
+		Irrigation canals-Phulbari Sub Watershed-Paari Jute paani , Marin 4		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24573	85.71978	Asia/Kathmandu	0
+		Irrigation canals-Jalkeni Sakhauri Sub Watershed-Tamajor Khola.. Hariharpurgadi 5		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28317	85.56701	Asia/Kathmandu	0
+		Irrigation canals-Kyan Sub Watershed-Patharahiphat irrigation system Hariharpurgadi 8		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16146	85.58541	Asia/Kathmandu	0
+		Irrigation canals-Phulbari Sub Watershed-Betini sichai kulo Marin 5		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25211	85.75912	Asia/Kathmandu	0
+		Irrigation canals-Simle Sub Watershed-Simle khola Ghanglekh 1		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.3016	85.86285	Asia/Kathmandu	0
+		Irrigation canals-Simle Sub Watershed-khani khola Ghyanglekh 1		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.31139	85.856	Asia/Kathmandu	0

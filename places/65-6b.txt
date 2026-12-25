@@ -1,0 +1,179 @@
+		Ekibastuz		KZ	11					51.72371	75.32287	Asia/Almaty	121470
+ekpe		Ekpé		BJ	16					6.39209	2.53725	Africa/Porto-Novo	75313
+		Ekpoma		NG	37					6.743	6.14029	Africa/Lagos	59618
+		Ekangala		ZA	06					-25.668	28.73	Africa/Johannesburg	58099
+		Eket		NG	21					4.64231	7.92438	Africa/Lagos	25569
+		Ekazhevo		RU	19					43.21222	44.82306	Europe/Moscow	25549
+		Ekondo Titi		CM	09					4.603	9.0404	Africa/Douala	23975
+		Ekeren		BE	VLG					51.28087	4.41813	Europe/Brussels	23300
+ekenaes		Ekenäs		FI	01					59.97359	23.43389	Europe/Helsinki	14377
+		Ekuvukeni		ZA	02					-28.46752	30.15513	Africa/Johannesburg	14331
+ekeroe		Ekerö		SE	26					59.291	17.81212	Europe/Stockholm	11505
+eksjoe		Eksjö		SE	08					57.66643	14.97205	Europe/Stockholm	10157
+		Ekma		IN	34					26.05407	86.61206	Asia/Kolkata	10072
+ekhtiarabad		Ekhtīārābād		IR	29					30.32683	56.92033	Asia/Tehran	9840
+		Eklahare		IN	16					19.98013	73.88231	Asia/Kolkata	9376
+		Eklahra		IN	35					22.20355	78.68929	Asia/Kolkata	7975
+		Ekangar Sarai		IN	34					25.2234	85.22978	Asia/Kolkata	6672
+ekinoezue		Ekinözü		TR	46					38.05974	37.18786	Europe/Istanbul	6298
+		Eksaarde		BE	VLG					51.14876	3.96814	Europe/Brussels	6005
+		Eksel		BE	VLG					51.15184	5.3906	Europe/Brussels	5804
+ekali		Ekáli		GR	ESYE31					38.11035	23.83505	Europe/Athens	5574
+		Ekulindeni		ZA	07					-26.04605	31.02317	Africa/Johannesburg	5416
+		Eke		BE	VLG					50.95929	3.6396	Europe/Brussels	5168
+		Ekerem		TM	02					38.06616	53.84091	Asia/Ashgabat	3972
+		Ekenrooi		NL	06					51.39656	5.48624	Europe/Amsterdam	3970
+		Ekeby		SE	27					56.0	12.96667	Europe/Stockholm	3292
+eksochi		Eksochí		GR	ESYE21					39.68744	20.8224	Europe/Athens	2975
+		Ekongo		NA	33					-17.56667	17.21667	Africa/Windhoek	2650
+		Ekota		CA	01					53.45	-113.44167	America/Edmonton	2563
+ekaengen		Ekängen		SE	16					58.46667	15.63333	Europe/Stockholm	2485
+		Ekmul		MX	31					20.9654	-89.34877	America/Merida	2168
+		Ekkassa		LK	34					6.11667	81.0	Asia/Colombo	1784
+ekenaessjoen		Ekenässjön		SE	08					57.49175	15.02226	Europe/Stockholm	1563
+		Ekeby-Almby		SE	15					59.26	15.33	Europe/Stockholm	1531
+		Ekinyolu		TR	12					38.90725	40.57401	Europe/Istanbul	1432
+		Ekpedz		MX	31					20.31704	-88.43015	America/Merida	1374
+		Ekimchan		RU	05					53.06867	132.93974	Asia/Yakutsk	1177
+ekshaerad		Ekshärad		SE	22					60.17275	13.49647	Europe/Stockholm	1020
+		Ekalaka		US	MT					45.88889	-104.55273	America/Denver	345
+		Ektin		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.19775	87.88631	Asia/Kathmandu	0
+		Ekeremor		NG	52					5.05805	5.78048	Africa/Lagos	0
+		Eklobhati		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.81828	83.77384	Asia/Kathmandu	0
+		Ekrate		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.11903	87.00796	Asia/Kathmandu	0
+		Ekumma		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.33628	87.07727	Asia/Kathmandu	0
+		Ekhodhara		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.00967	87.00293	Asia/Kathmandu	0
+		Ekhuwakholagaun		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.97323	87.01235	Asia/Kathmandu	0
+		Ekthara		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30874	80.51613	Asia/Kathmandu	0
+		Eklegada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08022	80.40673	Asia/Kathmandu	0
+		Ekchhapre		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03566	80.41704	Asia/Kathmandu	0
+		Ekpategaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.95895	81.71257	Asia/Kathmandu	0
+		Eklesalla		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.84762	81.83331	Asia/Kathmandu	0
+		Ekdoriya		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.93034	81.76688	Asia/Kathmandu	0
+		Ekalghoruwa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.04532	82.36357	Asia/Kathmandu	0
+		Ekali		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.09685	82.17324	Asia/Kathmandu	0
+		Eklesalla		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.98381	82.65099	Asia/Kathmandu	0
+		Eklekhuti		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.14966	82.22248	Asia/Kathmandu	0
+		Ekrate		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.23278	82.24304	Asia/Kathmandu	0
+		Eklekhali		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.73997	80.43107	Asia/Kathmandu	0
+		Ekaltar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.97149	84.78572	Asia/Kathmandu	0
+		Eklephant		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76825	85.0444	Asia/Kathmandu	0
+		Ekle		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.04172	84.89579	Asia/Kathmandu	0
+		Ekletar		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.85902	87.33033	Asia/Kathmandu	0
+		Ekalebar		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.95727	85.95236	Asia/Kathmandu	0
+		Ekrahi		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.68572	86.08579	Asia/Kathmandu	0
+		Eklejamuna		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.90254	86.34093	Asia/Kathmandu	0
+		Eklesalla		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.88881	86.36142	Asia/Kathmandu	0
+		Ekrate		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.5792	86.11905	Asia/Kathmandu	0
+		Eklebari		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.595	86.09656	Asia/Kathmandu	0
+		Eksalla		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26849	81.30603	Asia/Kathmandu	0
+		Eklephat		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.86425	84.75447	Asia/Kathmandu	0
+		Ekleswanra		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.16253	84.71008	Asia/Kathmandu	0
+		Eklebote		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.41193	84.89872	Asia/Kathmandu	0
+		Eknasgaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.99757	83.57367	Asia/Kathmandu	0
+		Eksingaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.00347	83.46194	Asia/Kathmandu	0
+		Ekle pipal		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.93769	83.4245	Asia/Kathmandu	0
+		Ektappa		NP	1	Ilam	इलाम	Koshi	कोशी	26.94619	87.77584	Asia/Kathmandu	0
+		Ekrate		NP	1	Ilam	इलाम	Koshi	कोशी	26.81114	88.00287	Asia/Kathmandu	0
+		Ekdore Patan		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.95807	82.06434	Asia/Kathmandu	0
+		Ekpate		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.19319	83.55212	Asia/Kathmandu	0
+		Ekbighebasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.50633	87.97107	Asia/Kathmandu	0
+		Ekal Baruwa		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.62495	81.09014	Asia/Kathmandu	0
+		Ekchhane		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.28453	83.13003	Asia/Kathmandu	0
+		Ekal Baruwa		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.60587	81.08361	Asia/Kathmandu	0
+		Ekal Gharuwa		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.62827	81.09177	Asia/Kathmandu	0
+		Eklekharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22831	83.45022	Asia/Kathmandu	0
+		Ekalakhet		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.23947	83.9376	Asia/Kathmandu	0
+		Ekhate		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.17819	83.94248	Asia/Kathmandu	0
+		Eklekuna		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.16104	84.09416	Asia/Kathmandu	0
+		Eklehet		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.24745	84.11296	Asia/Kathmandu	0
+		Ekrata		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.16976	83.60769	Asia/Kathmandu	0
+		Eklekhet		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.56448	85.56715	Asia/Kathmandu	0
+		Ekpakhe		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.01105	86.80544	Asia/Kathmandu	0
+		Ekrate		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.39538	86.82492	Asia/Kathmandu	0
+		Ekantakuna		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.67232	85.31111	Asia/Kathmandu	0
+		Ekdara		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.70245	85.76674	Asia/Kathmandu	0
+		Ekrahiya		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.66996	85.86793	Asia/Kathmandu	0
+		Ekghare		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	27.07132	85.83518	Asia/Kathmandu	0
+		Eklekhet		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.37259	85.17439	Asia/Kathmandu	0
+		Ekledamar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.54268	85.1763	Asia/Kathmandu	0
+		Ekledanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.39956	85.30521	Asia/Kathmandu	0
+		Ekle Bhattee		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.81857	83.77615	Asia/Kathmandu	0
+		Eklesalla		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.43863	83.36293	Asia/Kathmandu	0
+		Ekrategaun		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.47632	83.52389	Asia/Kathmandu	0
+		Ekaltar		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.74621	84.36236	Asia/Kathmandu	0
+		Ekle		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.7745	85.1399	Asia/Kathmandu	0
+		Eklala		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.67287	80.72572	Asia/Kathmandu	0
+		Ekletar		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.87168	83.85407	Asia/Kathmandu	0
+		Ekrate		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.24918	87.97396	Asia/Kathmandu	0
+		Ekrate		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.25588	87.96878	Asia/Kathmandu	0
+		Ektin		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.19963	87.89239	Asia/Kathmandu	0
+		Ekrate Bhanjyang		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.86321	87.5903	Asia/Kathmandu	0
+		Ekhang		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.19255	87.90387	Asia/Kathmandu	0
+		Eksumba		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.15095	87.84637	Asia/Kathmandu	0
+		Ekchepa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.18773	87.74334	Asia/Kathmandu	0
+		Ektangga		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.16341	84.847	Asia/Kathmandu	0
+		Ekdarwa		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.10425	84.79174	Asia/Kathmandu	0
+		Ekrate		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.24119	82.95709	Asia/Kathmandu	0
+		Eklesalla		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.20386	83.01219	Asia/Kathmandu	0
+		Ekchote		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.02919	82.78856	Asia/Kathmandu	0
+		Ekang		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.53976	86.34089	Asia/Kathmandu	0
+		Ekamphedi		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.60155	86.29034	Asia/Kathmandu	0
+		Ekle Pokhari		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.65411	82.30714	Asia/Kathmandu	0
+		Ekauli		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.59974	82.29826	Asia/Kathmandu	0
+		Ekla		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.42805	83.31983	Asia/Kathmandu	0
+		Eklebar		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.19045	82.12444	Asia/Kathmandu	0
+		Ekuwa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.6301	87.33528	Asia/Kathmandu	0
+		Ekuwa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.62679	87.35102	Asia/Kathmandu	0
+		Ekuwa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.62091	87.31411	Asia/Kathmandu	0
+		Ekuwa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.64513	87.30682	Asia/Kathmandu	0
+		Ekuwa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.62839	87.31806	Asia/Kathmandu	0
+		Ekadashitol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.00645	85.41492	Asia/Kathmandu	0
+		Ekhatiya		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.02395	86.16887	Asia/Kathmandu	0
+		Eklebesi		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.76946	85.58618	Asia/Kathmandu	0
+		Ekle		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.7648	85.89907	Asia/Kathmandu	0
+		Ekratiya		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.75438	86.52236	Asia/Kathmandu	0
+		Ekrate		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.36451	86.66539	Asia/Kathmandu	0
+		Ekamba		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.64424	87.22275	Asia/Kathmandu	0
+		Ekamba		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.64096	87.22396	Asia/Kathmandu	0
+		Ekkaistol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.62256	87.17893	Asia/Kathmandu	0
+		Ekrate		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.43418	81.69583	Asia/Kathmandu	0
+		Ekrate		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.38937	81.79066	Asia/Kathmandu	0
+		Ekrate		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.17821	83.81894	Asia/Kathmandu	0
+		Ekpakhe		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.1614	83.76937	Asia/Kathmandu	0
+		Ekleswanra		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94979	83.91519	Asia/Kathmandu	0
+		Ekbar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.0415	83.78281	Asia/Kathmandu	0
+		Eklakhet		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.13302	83.92122	Asia/Kathmandu	0
+		Ekananda Gupha		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09988	83.74079	Asia/Kathmandu	0
+		Ekrahe		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.14595	83.83375	Asia/Kathmandu	0
+		Eklephant		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.9316	84.48201	Asia/Kathmandu	0
+		Eklekhet		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05567	84.06243	Asia/Kathmandu	0
+		Eklekhet		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.09559	84.09583	Asia/Kathmandu	0
+		Eklethar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01286	84.08879	Asia/Kathmandu	0
+		Eklesal		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.06634	84.44469	Asia/Kathmandu	0
+		Ekube		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.30137	87.77303	Asia/Kathmandu	0
+		Ekhedin		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.33221	87.87608	Asia/Kathmandu	0
+		Ekbanse		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.34405	87.52073	Asia/Kathmandu	0
+		Eku		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.38933	87.58074	Asia/Kathmandu	0
+		Ek Nambar Bajar		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.12214	81.58383	Asia/Kathmandu	0
+		Ekim		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.44819	87.90174	Asia/Kathmandu	0
+		Ekpakhe		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.46592	87.92547	Asia/Kathmandu	0
+		Ekle		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.2217	87.6122	Asia/Kathmandu	0
+		Ekleanptol		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.80482	87.01706	Asia/Kathmandu	0
+		Ekakauniya		NP	2	Bara	बारा	Madhesh	मधेश	27.02233	84.94263	Asia/Kathmandu	0
+		Ekkaisa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.195	81.46505	Asia/Kathmandu	0
+		Ekudol		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.48222	85.31824	Asia/Kathmandu	0
+ekledamar		Ekledamār		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.54041	85.17367	Asia/Kathmandu	0
+ekan		Ekāṅ		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.53826	86.33715	Asia/Kathmandu	0
+ekleaptol		Ekleā̃pṭol		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.80337	87.01565	Asia/Kathmandu	0
+ekleswara		Ekleswā̃rā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94963	83.91275	Asia/Kathmandu	0
+eklephat		Eklephā̃ṭ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.93004	84.47725	Asia/Kathmandu	0
+ektanga		Ekṭaṅgā		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.16121	84.84497	Asia/Kathmandu	0
+ekhan		Ekhāṅ		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.1896	87.90179	Asia/Kathmandu	0
+eklephat		Eklephā̃ṭ		NP	1			Koshi	कोशी	27.76686	85.04115	Asia/Kathmandu	0
+ekbase		Ekbā̃se		NP	1			Koshi	कोशी	27.34129	87.51578	Asia/Kathmandu	0
+eklegada		Eklegaḍā		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62477	80.41215	Asia/Kathmandu	0
+		Eksalle		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26761	81.30192	Asia/Kathmandu	0
+ekrate		Ekrāte		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.16899	83.60499	Asia/Kathmandu	0
+		Eklekhet		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.24562	84.11058	Asia/Kathmandu	0
+		Ekhephini		ZA	05					-30.96815	27.59278	Africa/Johannesburg	0

@@ -1,0 +1,170 @@
+		Qingdao		CN	25					36.06488	120.38042	Asia/Shanghai	7172451
+		Qingyang		CN	15					35.70976	107.64455	Asia/Shanghai	2125400
+		Qingyuan		CN	30					23.7	113.03333	Asia/Shanghai	1738424
+		Qinzhou		CN	16					21.98247	108.65061	Asia/Shanghai	1296300
+		Qingpu		CN	23					31.15394	121.11408	Asia/Shanghai	1271424
+		Qiqihar		CN	08					47.33922	123.96154	Asia/Shanghai	882364
+		Qinhuangdao		CN	10					39.94104	119.58936	Asia/Shanghai	759718
+		Qingshan		CN	20					40.66306	109.88167	Asia/Shanghai	719255
+		Qionghai		CN	31					19.2425	110.46417	Asia/Shanghai	528238
+		Qitaihe		CN	08					45.768	130.9953	Asia/Shanghai	345033
+		Qibao		CN	23					31.15267	121.35688	Asia/Shanghai	283352
+		Qina		EG	23					26.16418	32.72671	Africa/Cairo	252883
+		Qingzhou		CN	25					36.69667	118.47972	Asia/Shanghai	236406
+		Qianjiang		CN	12					30.421	112.8919	Asia/Shanghai	179079
+		Qianjiang		CN	33					29.53284	108.77478	Asia/Shanghai	143727
+		Qiaotou		CN	06					36.935	101.67361	Asia/Shanghai	114712
+		Qingnian		CN	25					36.84092	115.71087	Asia/Shanghai	110046
+		Qincheng		CN	03					27.2127	116.53008	Asia/Shanghai	99987
+		Qiongshan		CN	31					20.00864	110.35384	Asia/Shanghai	87657
+		Qiaoguan		CN	25					36.56444	118.88389	Asia/Shanghai	82467
+		Qinggang		CN	33					29.4677	106.23618	Asia/Shanghai	78582
+		Qiuji		CN	04					33.8	118.0	Asia/Shanghai	76343
+		Qingquan		CN	12					30.45113	115.25593	Asia/Shanghai	76154
+		Qipan		CN	04					34.24469	118.22113	Asia/Shanghai	66419
+		Qionghu		CN	11					28.84122	112.35505	Asia/Shanghai	66145
+		Qiantang		CN	33					30.18424	106.3165	Asia/Shanghai	65894
+		Qingyang		CN	25					37.49583	121.25806	Asia/Shanghai	65622
+		Qinggang		CN	08					46.69833	126.0921	Asia/Shanghai	64182
+		Qingshuping		CN	11					27.38083	112.02056	Asia/Shanghai	62800
+		Qiryat Ata		IL	04					32.81149	35.11323	Asia/Jerusalem	62585
+		Qingfu		CN	32					28.43701	104.51622	Asia/Shanghai	56650
+		Qinnan		CN	04					33.25306	119.91333	Asia/Shanghai	55975
+		Qishan		CN	01					29.84431	117.71937	Asia/Shanghai	55500
+		Qingxichang		CN	33					28.40417	108.90442	Asia/Shanghai	53552
+		Qishan		CN	04					34.63333	116.8	Asia/Shanghai	51750
+		Qiryat Motsqin		IL	04					32.83706	35.0776	Asia/Jerusalem	51488
+qing'an		Qing’an		CN	04					33.96944	117.88056	Asia/Shanghai	48234
+qillin		Qillīn		EG	21					31.0475	30.85487	Africa/Cairo	48233
+		Qianliu		CN	29					22.9	100.2	Asia/Shanghai	48090
+		Qiryat Bialik		IL	04					32.8275	35.08583	Asia/Jerusalem	47073
+		Qisha		CN	16					21.57503	108.47898	Asia/Shanghai	44561
+		Qingshanquan		CN	04					34.41639	117.36306	Asia/Shanghai	44314
+		Qiryat Yam		IL	04					32.84966	35.06973	Asia/Jerusalem	41957
+		Qina		CN	29					26.30938	100.62513	Asia/Shanghai	36823
+qiamdasht		Qīāmdasht		IR	26					35.5237	51.6505	Asia/Tehran	36446
+qidar		Qīdar		IR	36					36.11472	48.59111	Asia/Tehran	34921
+		Qingxi		CN	33					29.79712	107.45755	Asia/Shanghai	29285
+		Qingshizui		CN	06					37.46667	101.43333	Asia/Shanghai	28561
+qiryat mal'akhi		Qiryat Mal’akhi		IL	01					31.72888	34.74632	Asia/Jerusalem	27959
+		Qibray		UZ	14					41.38972	69.465	Asia/Tashkent	27750
+		Qinglian		CN	33					31.19061	109.23686	Asia/Shanghai	26969
+		Qilian		CN	06					38.18056	100.24028	Asia/Shanghai	25603
+		Qiryat HaYovel		IL	06					31.76667	35.16667	Asia/Jerusalem	25000
+		Qiryat Shmona		IL	03					33.21204	35.57044	Asia/Jerusalem	24437
+qift		Qifţ		EG	23					25.99845	32.81808	Africa/Cairo	24010
+qir moav		Qīr Moāv		JO	19					31.18248	35.69999	Asia/Amman	22581
+		Qingnian		CN	33					28.86504	106.83814	Asia/Shanghai	22162
+		Qiaotou		CN	15					33.10763	104.81168	Asia/Shanghai	21273
+		Qitang		CN	33					29.77851	106.28512	Asia/Shanghai	21185
+		Qingping		CN	33					29.97696	106.52057	Asia/Shanghai	21160
+qir		Qīr		IR	07					28.4825	53.0346	Asia/Tehran	20010
+		Qingfeng		CN	33					29.33938	105.82676	Asia/Shanghai	19627
+qiryat tiv'on		Qiryat Tiv‘on		IL	04					32.71217	35.12505	Asia/Jerusalem	19158
+		Qiemo		CN	13					38.13387	85.52992	Asia/Urumqi	18893
+		Qianhu		CN	15					34.80472	105.57778	Asia/Shanghai	18501
+		Qingyang		CN	33					29.52743	107.20071	Asia/Shanghai	16197
+		Qinglong		CN	33					30.77977	109.25641	Asia/Shanghai	15335
+		Qingshui		CN	29					24.93872	98.45974	Asia/Shanghai	14986
+		Qishan		CN	15					34.23323	105.39512	Asia/Shanghai	14945
+		Qianhai Bay Area		CN	30					22.53612	113.88744	Asia/Shanghai	14239
+		Qingsheng		CN	33					29.31834	105.51096	Asia/Shanghai	13636
+		Qinting		CN	15					34.73319	106.35373	Asia/Shanghai	13478
+		Qia'erbage		CN	13					38.34239	77.30534	Asia/Shanghai	12972
+		Qiaotou		CN	15					34.1387	105.032	Asia/Shanghai	12649
+		Qiziltepa		UZ	07					40.03306	64.85	Asia/Samarkand	12200
+		Qibah		SA	08					27.40285	44.3277	Asia/Riyadh	11506
+qiryat 'eqron		Qiryat ‘Eqron		IL	02					31.86119	34.82275	Asia/Jerusalem	11283
+		Qiushan		CN	15					34.35521	104.89759	Asia/Shanghai	10310
+		Qingjiang		CN	33					29.28343	105.47343	Asia/Shanghai	9928
+		Qinglong		CN	33					30.16683	107.7847	Asia/Shanghai	9327
+		Qiancheng		CN	11					27.18501	109.76543	Asia/Shanghai	9260
+		Qingliu		CN	33					29.59105	105.32734	Asia/Shanghai	9172
+		Qinglong		CN	33					29.77774	106.13682	Asia/Shanghai	9087
+		Qiaozi		CN	33					29.41221	108.39123	Asia/Shanghai	8773
+qiryat ye'arim		Qiryat Ye‘arim		IL	06					31.803	35.102	Asia/Jerusalem	7839
+		Qixing		CN	33					30.68041	107.48195	Asia/Shanghai	7804
+		Qidu		CN	07					26.76528	119.54722	Asia/Shanghai	7770
+		Qiaotou		CN	33					30.10927	108.25795	Asia/Shanghai	7744
+		Qingguang		CN	28					39.19883	117.03314	Asia/Shanghai	7448
+		Qingyuan		CN	33					28.94983	107.35707	Asia/Shanghai	7407
+qirah		Qīrah		LY	78					27.58595	14.35375	Africa/Tripoli	6997
+		Qilong		CN	33					29.35499	107.22094	Asia/Shanghai	6249
+		Qiaotou Community		CN	30					22.68659	113.8052	Asia/Shanghai	6018
+		Qihama		CN	15					33.38132	101.98551	Asia/Shanghai	5658
+		Qingquan		CN	33					28.79868	108.38561	Asia/Shanghai	5459
+		Qiongkulecun		CN	13					38.09342	85.53773	Asia/Urumqi	5455
+		Qibyah		PS	WE					31.97734	35.00984	Asia/Hebron	4761
+qirnadah		Qirnādah		LY	63					32.73174	21.9035	Africa/Tripoli	4206
+		Qiandengyingcun		CN	25					36.13889	120.57417	Asia/Shanghai	4140
+		Qizilcha		UZ	07					40.7107	66.13671	Asia/Samarkand	3400
+		Qiagai		CN	15					34.84496	103.45913	Asia/Shanghai	3353
+		Qiaojiang		CN	11					27.93722	110.67639	Asia/Shanghai	3290
+		Qibu		CN	07					26.5075	119.545	Asia/Shanghai	3110
+		Qinglang		CN	18					27.12472	108.73278	Asia/Shanghai	2895
+		Qiaogu		CN	28					39.3125	117.72472	Asia/Shanghai	2635
+		Qigang		CN	30					22.63973	113.82571	Asia/Shanghai	2392
+		Qingshancun		CN	25					36.15406	120.68323	Asia/Shanghai	2233
+		Qingxi		CN	11					26.43114	110.35489	Asia/Shanghai	1910
+		Qidron		IL	02					31.81405	34.79714	Asia/Jerusalem	1732
+		Qimeng		CN	18					26.48472	108.99944	Asia/Shanghai	1362
+		Qilong		CN	30					22.60072	113.89647	Asia/Shanghai	1294
+qirah		Qīrah		PS	WE					32.12214	35.17173	Asia/Hebron	1131
+		Qingjiangqiao		CN	11					26.60444	110.98528	Asia/Shanghai	1090
+		Qishn		YE	03					15.42409	51.67836	Asia/Aden	0
+		Qila Saifullah		PK	02					30.70077	68.35984	Asia/Karachi	0
+		Qila Abdullah		PK	02					30.72803	66.66117	Asia/Karachi	0
+		Qiangqinxue		CN	14					29.26667	89.9	Asia/Shanghai	0
+		Qinghe		CN	13					46.668	90.38032	Asia/Shanghai	0
+		Qiziltepa Shahri		UZ	07					40.0254	64.82885	Asia/Samarkand	0
+		Qinglong		CN	18					28.26291	108.11234	Asia/Shanghai	0
+		Qianyou		CN	26					33.6775	109.12333	Asia/Shanghai	0
+		Qihe		CN	25					36.80244	116.75757	Asia/Shanghai	0
+		Qingyuan		CN	15					35.13674	104.2221	Asia/Shanghai	0
+		Qincheng		CN	15					34.58028	105.72722	Asia/Shanghai	0
+		Qili		CN	01					30.19906	117.47799	Asia/Shanghai	0
+		Qingquan		CN	15					38.79312	101.08868	Asia/Shanghai	0
+		Qi Xian		CN	09					34.55492	114.76995	Asia/Shanghai	0
+		Qiongxi		CN	32					32.79272	102.54293	Asia/Shanghai	0
+		Qinhe		CN	24					36.50139	112.32472	Asia/Shanghai	0
+		Qinyang		CN	09					35.09061	112.92805	Asia/Shanghai	0
+		Qinting		CN	03					27.12412	113.94902	Asia/Shanghai	0
+		Qingyuan		CN	24					37.61748	112.32583	Asia/Shanghai	0
+		Qingzhou		CN	10					38.57872	116.82799	Asia/Shanghai	0
+		Qingkou		CN	04					34.84828	119.10835	Asia/Shanghai	0
+		Qinghuazhen		CN	09					35.17152	113.06536	Asia/Shanghai	0
+		Qingfeng		CN	09					35.90394	115.1046	Asia/Shanghai	0
+		Qilidian		CN	04					32.18206	119.40084	Asia/Shanghai	0
+		Qiaozhuang		CN	32					32.59026	105.23343	Asia/Shanghai	0
+		Qiaoxu		CN	16					22.95616	109.76072	Asia/Shanghai	0
+		Qiaowa		CN	32					27.93079	101.27781	Asia/Shanghai	0
+		Qianqiu		CN	09					34.7423	111.872	Asia/Shanghai	0
+		Qianling		CN	11					28.71187	109.64597	Asia/Shanghai	0
+		Qingyang		CN	24					36.20712	113.41721	Asia/Shanghai	0
+		Qingyuan		CN	10					38.76884	115.48467	Asia/Shanghai	0
+		Qingpingjie		CN	09					34.53734	113.37265	Asia/Shanghai	0
+		Qianxi		CN	10					40.14363	118.30084	Asia/Shanghai	0
+		Qitai		CN	20					41.54944	113.53389	Asia/Shanghai	0
+		Qinglong		CN	10					40.40329	118.94604	Asia/Shanghai	0
+qing'an		Qing’an		CN	08					46.87784	127.50114	Asia/Shanghai	0
+		Qiezihe		CN	08					45.78274	131.06009	Asia/Shanghai	0
+qian'an		Qian’an		CN	05					45.00655	124.01634	Asia/Shanghai	0
+qian'an		Qian’an		CN	10					40.00563	118.69729	Asia/Shanghai	0
+		Qianfeng		CN	32					30.50002	106.88817	Asia/Shanghai	0
+		Qindu		CN	26					34.34186	108.70824	Asia/Shanghai	0
+		Qianyang Chengguanzhen		CN	26					34.64209	107.13019	Asia/Shanghai	0
+		Qianquan		CN	12					30.87126	114.37258	Asia/Shanghai	0
+		Qianfeng		CN	24					37.84942	112.52081	Asia/Shanghai	0
+		Qinhong		CN	04					32.01135	118.79655	Asia/Shanghai	0
+		Qianjin		CN	08					46.81198	130.36692	Asia/Shanghai	0
+		Qinjiang		CN	03					26.32994	116.33467	Asia/Shanghai	0
+		Qingyuan		CN	11					28.1172	112.99846	Asia/Shanghai	0
+		Qintang		CN	16					23.13053	109.44818	Asia/Shanghai	0
+		Qinnanqu		CN	16					21.94291	108.65369	Asia/Shanghai	0
+		Qinbeiqu		CN	16					22.00501	108.63491	Asia/Shanghai	0
+		Qinnan		CN	16					21.94168	108.65368	Asia/Shanghai	0
+		Qingxiu		CN	16					22.78884	108.49214	Asia/Shanghai	0
+		Qixing		CN	16					25.255	110.31371	Asia/Shanghai	0
+		Qiaoxi		CN	10					38.02381	114.4462	Asia/Shanghai	0
+		Qibin		CN	09					35.73947	114.28598	Asia/Shanghai	0
+		Qingdeli		CN	13					44.90257	82.07629	Asia/Shanghai	0

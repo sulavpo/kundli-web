@@ -1,0 +1,6 @@
+		Fjerritslev		DK	19					57.08822	9.26622	Europe/Copenhagen	3300
+fjaeras kyrkby		Fjärås kyrkby		SE	06					57.45913	12.17508	Europe/Stockholm	2385
+		Fjugesta		SE	15					59.17375	14.87227	Europe/Stockholm	2160
+fjaelkinge		Fjälkinge		SE	27					56.04364	14.27562	Europe/Stockholm	1832
+		Fjellfoten		NO	01					60.08967	11.47222	Europe/Oslo	1029
+		Fjerdingby		NO	01					59.92626	11.06527	Europe/Oslo	0

@@ -1,0 +1,1757 @@
+leon de los aldama		León de los Aldama		MX	11					21.12183	-101.68253	America/Mexico_City	1579803
+		Leshan		CN	32					29.56227	103.76386	Asia/Shanghai	662814
+		Leeds		GB	ENG					53.79648	-1.54785	Europe/London	536280
+		Leipzig		DE	13					51.33962	12.37129	Europe/Berlin	504971
+		Lekki		NG	05					6.44632	3.47717	Africa/Lagos	401272
+		Leicester		GB	ENG					52.6386	-1.13169	Europe/London	368600
+		Lexington		US	KY					37.98869	-84.47772	America/New_York	320347
+		Lexington-Fayette		US	KY					38.0498	-84.45855	America/New_York	314488
+		Lengshuijiang		CN	11					27.68806	111.42944	Asia/Shanghai	198299
+leganes		Leganés		ES	29					40.32718	-3.7635	Europe/Madrid	188425
+		Le Havre		FR	28					49.49346	0.10785	Europe/Paris	185972
+		Lembang		ID	30					-6.81167	107.6175	Asia/Jakarta	183130
+		Legaspi		PH	05					13.14125	123.74073	Asia/Manila	179481
+		Leverkusen		DE	07					51.0303	6.98432	Europe/Berlin	162738
+leon		León		NI	08					12.43527	-86.87862	America/Managua	144538
+		Le Mans		FR	52					48.0021	0.20251	Europe/Paris	144515
+levis		Lévis		CA	10					46.80326	-71.17793	America/Toronto	143414
+		Le Vieux-Longueuil		CA	10					45.53721	-73.50773	America/Toronto	135218
+leogane		Léogâne		HT	11					18.5111	-72.63343	America/Port-au-Prince	134190
+		Leiyang		CN	11					26.40238	112.85908	Asia/Shanghai	129116
+		Leiria		PT	13					39.74362	-8.80705	Europe/Lisbon	128640
+		Les Cayes		HT	12					18.19199	-73.74948	America/Port-au-Prince	125799
+leon		León		ES	55					42.60003	-5.57032	Europe/Madrid	124772
+		Leeuwarden		NL	02					53.20271	5.80973	Europe/Amsterdam	124481
+		Lecheng		CN	30					25.128	113.35041	Asia/Shanghai	124268
+		Leiden		NL	11					52.15833	4.49306	Europe/Amsterdam	119713
+		Leninsk-Kuznetsky		RU	29					54.6567	86.1737	Asia/Novokuznetsk	109023
+		Legnica		PL	72					51.21006	16.1619	Europe/Warsaw	106033
+		Le Plateau-Mont-Royal		CA	10					45.52833	-73.58081	America/Toronto	105813
+		Lewisville		US	TX					33.04623	-96.99417	America/Chicago	104039
+		Lethbridge		CA	01					49.69999	-112.81856	America/Edmonton	103197
+		Leme		BR	27					-22.18556	-47.39028	America/Sao_Paulo	101537
+		Leuven		BE	VLG					50.87959	4.70093	Europe/Brussels	101032
+		League City		US	TX					29.50745	-95.09493	America/Chicago	98312
+		Lee's Summit		US	MO					38.91084	-94.38217	America/Chicago	95094
+		Leskovac		RS	SE					42.99806	21.94611	Europe/Belgrade	94758
+		Lere		NG	23					10.38584	8.57286	Africa/Lagos	93290
+		Lefortovo		RU	48					55.76667	37.7	Europe/Moscow	91000
+		Lengshuitan		CN	11					26.4111	111.59559	Asia/Shanghai	88935
+		Le Kram		TN	36					36.83578	10.31641	Africa/Tunis	88302
+		Lerik		AZ	31					38.77388	48.41497	Asia/Baku	87000
+		Lehigh Acres		US	FL					26.62535	-81.6248	America/New_York	86784
+		Le Sud-Ouest		CA	10					45.47187	-73.58986	America/Toronto	86347
+		Les Corts		ES	56					41.38712	2.13007	Europe/Madrid	82270
+		Le Tampon		RE	RE					-21.2766	55.51766	Indian/Reunion	81943
+		Lecce		IT	13					40.35481	18.17244	Europe/Rome	80695
+		Lelystad		NL	16					52.50833	5.475	Europe/Amsterdam	79811
+		Lerdo		MX	10					25.53611	-103.52485	America/Monterrey	79669
+les rivieres		Les Rivières		CA	10					46.81847	-71.272	America/Toronto	77000
+		Le Bardo		TN	36					36.81058	10.13481	Africa/Tunis	71961
+lencois paulista		Lençóis Paulista		BR	27					-22.59861	-48.80028	America/Sao_Paulo	68990
+		Leninogorsk		RU	73					54.5971	52.45124	Europe/Moscow	66263
+		Lesosibirsk		RU	91					58.23544	92.48351	Asia/Krasnoyarsk	65945
+		Leszno		PL	86					51.84034	16.57494	Europe/Warsaw	63565
+		Levallois-Perret		FR	11					48.89389	2.28864	Europe/Paris	62178
+		Leander		US	TX					30.57881	-97.85307	America/Chicago	59202
+		Lehi		US	UT					40.39162	-111.85077	America/Denver	58486
+		Legnano		IT	09					45.59788	8.91506	Europe/Rome	57589
+		Lesnoy		RU	71					57.6198	63.0784	Asia/Yekaterinburg	55100
+		Leytonstone		GB	ENG					51.56856	0.00768	Europe/London	54696
+		Les Abymes		GP	GP					16.273	-61.50507	America/Guadeloupe	53514
+		Levittown		US	PA					40.15511	-74.82877	America/New_York	52983
+		Lenexa		US	KS					38.95362	-94.73357	America/Chicago	52490
+		Levoberezhnyy		RU	48					55.86477	37.47342	Europe/Moscow	52000
+		Levittown		US	NY					40.72593	-73.51429	America/New_York	51881
+leo		Léo		BF	06					11.10033	-2.10654	Africa/Ouagadougou	51743
+		Leesburg		US	VA					39.11566	-77.5636	America/New_York	51209
+		Leopoldina		BR	15					-21.53194	-42.64306	America/Sao_Paulo	51145
+		Legionowo		PL	78					52.40149	20.92664	Europe/Warsaw	50786
+		Letlhabile		ZA	10					-25.48238	27.83925	Africa/Johannesburg	49718
+		Leonberg		DE	01					48.8	9.01667	Europe/Berlin	49480
+		Leidsche Rijn		NL	09					52.09497	5.04613	Europe/Amsterdam	49307
+		Leticia		CO	01					-4.21079	-69.93944	America/Bogota	48144
+		Le Blanc-Mesnil		FR	11					48.93872	2.46138	Europe/Paris	48077
+lecherias		Lecherías		VE	02					10.19167	-64.69207	America/Caracas	47778
+		Lecco		IT	09					45.85589	9.39704	Europe/Rome	46580
+		Lehrte		DE	06					52.37193	9.97919	Europe/Berlin	43920
+		Leigh		GB	ENG					53.49642	-2.51973	Europe/London	43626
+		Leatherhead		GB	ENG					51.29652	-0.3338	Europe/London	43544
+		Le Cannet		FR	93					43.57662	7.01912	Europe/Paris	43353
+		Leighton Buzzard		GB	ENG					51.91722	-0.65802	Europe/London	42727
+		Lebowakgomo		ZA	09					-24.31457	29.50078	Africa/Johannesburg	42040
+		Lemgo		DE	07					52.02786	8.89901	Europe/Berlin	41943
+		Lesozavodsk		RU	59					45.47171	133.39827	Asia/Vladivostok	41778
+		Leominster		US	MA					42.52509	-71.75979	America/New_York	41569
+		Leinfelden-Echterdingen		DE	01					48.69406	9.16809	Europe/Berlin	41185
+		Le Lamentin		MQ	MQ					14.61341	-60.99964	America/Martinique	40581
+		Leslie		ZA	07					-26.36737	28.9189	Africa/Johannesburg	39514
+		Lequn		CN	30					22.57764	113.87385	Asia/Shanghai	39271
+		Letpandan		MM	16					17.78664	95.75076	Asia/Yangon	38936
+		Leningradskaya		RU	38					46.32143	39.38551	Europe/Moscow	38712
+		Leuben		DE	13					51.01122	13.82029	Europe/Berlin	38353
+		Lens		FR	32					50.43302	2.82791	Europe/Paris	38265
+		Lepaera		HN	13					14.77876	-88.5902	America/Tegucigalpa	37876
+		Leblon		BR	21					-22.98444	-43.22315	America/Sao_Paulo	37709
+		Leyland		GB	ENG					53.69786	-2.68758	Europe/London	37614
+		Leh		IN	41					34.16504	77.58402	Asia/Kolkata	37475
+		Letlhakane		BW	01					-21.41494	25.59263	Africa/Gaborone	36404
+		Lewiston		US	ME					44.10035	-70.21478	America/New_York	36202
+		Leavenworth		US	KS					39.31111	-94.92246	America/Chicago	35980
+		Leamington		CA	08					42.05009	-82.59981	America/Toronto	35730
+lebork		Lębork		PL	82					54.53921	17.75012	Europe/Warsaw	35161
+		Le Plateau		SN	01					14.66222	-17.43972	Africa/Dakar	34713
+		Leawood		US	KS					38.96667	-94.6169	America/Chicago	34579
+		Letchworth Garden City		GB	ENG					51.97938	-0.22664	Europe/London	33990
+		Leer		DE	06					53.23157	7.461	Europe/Berlin	33886
+		Lebaksiu		ID	07					-7.0496	109.1441	Asia/Jakarta	33606
+		Le Port		RE	RE					-20.93752	55.29415	Indian/Reunion	33336
+lere		Léré		TD	20					9.6447	14.2151	Africa/Ndjamena	32721
+		Lenbe		HT	09					19.70603	-72.40336	America/Port-au-Prince	32645
+		Lewiston		US	ID					46.41655	-117.01766	America/Los_Angeles	32544
+		Les Mureaux		FR	11					48.99173	1.90972	Europe/Paris	32134
+		Le Perreux-sur-Marne		FR	11					48.85	2.5	Europe/Paris	32015
+		Leku		ET	SI					6.87309	38.44425	Africa/Addis_Ababa	31700
+		Lebohang		ZA	07					-26.37945	28.92112	Africa/Johannesburg	31553
+		Lewiston Orchards		US	ID					46.38044	-116.97543	America/Los_Angeles	31422
+		Lexington		US	MA					42.44732	-71.2245	America/New_York	31394
+		Leioa		ES	59					43.32686	-2.98884	Europe/Madrid	31197
+		Lend		AT	06					47.08256	15.41589	Europe/Vienna	31147
+		Levice		SK	04					48.21563	18.60705	Europe/Bratislava	30556
+		Lebanon		US	TN					36.20811	-86.2911	America/Chicago	30262
+		Lewe		MM	18					19.63606	96.10998	Asia/Yangon	30208
+		Lewoleba		ID	18					-8.3723	123.418	Asia/Makassar	30151
+		Leonovo		RU	48					55.85	37.65	Europe/Moscow	30000
+		Leninskiye Gory		RU	47					55.7	37.56667	Europe/Moscow	30000
+		Levittown		PR	137					18.44995	-66.18156	America/Puerto_Rico	29785
+		Leusden		NL	09					52.1325	5.43194	Europe/Amsterdam	29215
+		Leighton Hill		HK	HWC					22.2761	114.18398	Asia/Hong_Kong	29160
+		Le Chesnay		FR	11					48.8222	2.12213	Europe/Paris	29154
+		Le Gosier		GP	GP					16.20618	-61.49306	America/Guadeloupe	28698
+leppaevaara		Leppävaara		FI	01					60.21283	24.81348	Europe/Helsinki	28409
+		Lennestadt		DE	07					51.11721	8.06707	Europe/Berlin	28102
+		Leichlingen		DE	07					51.10628	7.01873	Europe/Berlin	28078
+		Leifeng		CN	11					28.2	112.84611	Asia/Shanghai	28014
+le kremlin-bicetre		Le Kremlin-Bicêtre		FR	11					48.81471	2.36073	Europe/Paris	27867
+		Leandro N. Alem		AR	14					-27.60376	-55.32365	America/Argentina/Cordoba	27287
+		Leimen		DE	01					49.34737	8.68733	Europe/Berlin	27142
+		Lerum		SE	28					57.77051	12.26904	Europe/Stockholm	26913
+		Lemon Grove		US	CA					32.74255	-117.03142	America/Los_Angeles	26709
+		Le Grand-Quevilly		FR	28					49.40076	1.04582	Europe/Paris	26522
+		Lebrija		ES	51					36.92077	-6.07529	Europe/Madrid	26434
+		Lei Tung		HK	HSO					22.24052	114.15757	Asia/Hong_Kong	26350
+		Leisure City		US	FL					25.49539	-80.42922	America/New_York	26324
+		Leiderdorp		NL	11					52.15833	4.52917	Europe/Amsterdam	25966
+		Lepe		ES	51					37.25482	-7.20433	Europe/Madrid	25886
+		Les Ulis		FR	11					48.68167	2.16944	Europe/Paris	25785
+		Lemoore		US	CA					36.30078	-119.78291	America/Los_Angeles	25647
+		Le Creusot		FR	27					46.80714	4.41632	Europe/Paris	25590
+		Lebanon		US	PA					40.34093	-76.41135	America/New_York	25534
+lempaeaelae		Lempäälä		FI	06					61.31667	23.75	Europe/Helsinki	25036
+		Le Bouscat		FR	75					44.86488	-0.59864	Europe/Paris	24232
+		Lentini		IT	15					37.28556	14.99737	Europe/Rome	24102
+		Lebedyn		UA	21					50.58228	34.48258	Europe/Kyiv	23892
+		Lesnoy		RU	71					58.63944	59.7896	Asia/Yekaterinburg	23834
+		Le Robert		MQ	MQ					14.67751	-60.94228	America/Martinique	23814
+		Lensk		RU	63					60.72383	114.93447	Asia/Yakutsk	23694
+		Lermontov		RU	70					44.1072	42.97798	Europe/Moscow	23369
+lebedyan'		Lebedyan’		RU	43					53.01532	39.14458	Europe/Moscow	22970
+		Lennox		US	CA					33.93807	-118.35258	America/Los_Angeles	22753
+		Le Puy-en-Velay		FR	84					45.04366	3.88523	Europe/Paris	22718
+		Lerma de Villada		MX	15					19.28606	-99.51143	America/Mexico_City	22713
+		Lengerich		DE	07					52.18601	7.85937	Europe/Berlin	22697
+		Le Moule		GP	GP					16.33164	-61.34656	America/Guadeloupe	22692
+		Le Petit-Quevilly		FR	28					49.41338	1.06155	Europe/Paris	22691
+		Lehragaga		IN	23					29.94265	75.80144	Asia/Kolkata	22588
+		Letterkenny		IE	U					54.95	-7.73333	Europe/Dublin	22549
+		Le Plessis-Robinson		FR	11					48.78889	2.27078	Europe/Paris	22510
+		Leutkirch		DE	01					47.82672	10.0205	Europe/Berlin	22362
+		Lebu		CL	06					-37.60825	-73.65356	America/Santiago	22345
+le mee-sur-seine		Le Mée-sur-Seine		FR	11					48.53157	2.62829	Europe/Paris	22058
+		Leesburg		US	FL					28.81082	-81.87786	America/New_York	21993
+leczna		Łęczna		PL	75					51.30121	22.88135	Europe/Warsaw	21719
+letnany		Letňany		CZ	52					50.13333	14.51667	Europe/Prague	21702
+		Legnago		IT	20					45.19365	11.30227	Europe/Rome	21646
+		Lenger		KZ	10					42.18152	69.88582	Asia/Almaty	21238
+		Lephalale		ZA	09					-23.66607	27.74477	Africa/Johannesburg	21133
+		Les Lilas		FR	11					48.87992	2.42057	Europe/Paris	21124
+		Lebedinovka		KG	02					42.88454	74.67819	Asia/Bishkek	21118
+		Leerdam		NL	09					51.89333	5.09167	Europe/Amsterdam	20758
+		Lebanon		US	OH					39.43534	-84.20299	America/New_York	20623
+		Levanger		NO	21					63.74644	11.29963	Europe/Oslo	20171
+		Lents		US	OR					45.47984	-122.56731	America/Los_Angeles	20156
+		Lexington		US	SC					33.98154	-81.23621	America/New_York	20138
+		Lealman		US	FL					27.82114	-82.67927	America/New_York	19879
+		Les Pennes-Mirabeau		FR	93					43.41012	5.30838	Europe/Paris	19871
+		Levin		NZ	F3					-40.63333	175.275	Pacific/Auckland	19789
+		Les Pavillons-sous-Bois		FR	11					48.90683	2.50648	Europe/Paris	19730
+le francois		Le François		MQ	MQ					14.61513	-60.90311	America/Martinique	19682
+		Leek		NL	04					53.1625	6.37639	Europe/Amsterdam	19651
+		Lebach		DE	09					49.41122	6.90988	Europe/Berlin	19468
+		Legazpi		ES	29					40.38884	-3.68715	Europe/Madrid	19468
+		Leek		GB	ENG					53.10434	-2.02207	Europe/London	19385
+		Lexington		US	NC					35.82403	-80.25338	America/New_York	19326
+		Leposaviq		XK	10097358					43.10389	20.80278	Europe/Belgrade	19000
+		Lerdo de Tejada		MX	30					18.62936	-95.51968	America/Mexico_City	18715
+lezhe		Lezhë		AL	48					41.78361	19.64361	Europe/Tirane	18695
+le plessis-trevise		Le Plessis-Trévise		FR	11					48.81074	2.57363	Europe/Paris	18618
+		Lei Tung Estate		HK	HSO					22.24115	114.15523	Asia/Hong_Kong	18575
+		Lelydorp		SR	19					5.7	-55.23333	America/Paramaribo	18223
+leca da palmeira		Leça da Palmeira		PT	17					41.191	-8.70027	Europe/Lisbon	17996
+		Leland		US	NC					34.25628	-78.04471	America/New_York	17924
+		Lenoir		US	NC					35.91402	-81.53898	America/New_York	17888
+		Leer		SS	06					8.30306	30.14056	Africa/Juba	17827
+le pre-saint-gervais		Le Pré-Saint-Gervais		FR	11					48.88549	2.40422	Europe/Paris	17786
+		Les Clayes-sous-Bois		FR	11					48.82206	1.98677	Europe/Paris	17776
+		Lessines		BE	WAL					50.71104	3.83579	Europe/Brussels	17687
+		Le Roux		ZA	11					-33.89058	19.10328	Africa/Johannesburg	17432
+		Les Coteaux		CA	10					45.28338	-74.23254	America/Toronto	17396
+		Lebbeke		BE	VLG					51.00464	4.13457	Europe/Brussels	17372
+		Lewes		GB	ENG					50.87398	0.0088	Europe/London	17297
+lerida		Lérida		CO	28					4.86242	-74.90977	America/Bogota	17197
+		Leaside-Bennington		CA	08					43.7038	-79.36607	America/Toronto	16828
+		Lede		BE	VLG					50.96626	3.98594	Europe/Brussels	16813
+		Lemont		US	IL					41.67364	-88.00173	America/Chicago	16788
+le vesinet		Le Vésinet		FR	11					48.89281	2.13308	Europe/Paris	16740
+		Lemay		US	MO					38.53339	-90.27928	America/Chicago	16645
+		Le Camas		FR	93					43.29469	5.39415	Europe/Paris	16585
+		Le Pecq		FR	11					48.89317	2.10371	Europe/Paris	16534
+		Lebanon		US	OR					44.53651	-122.90703	America/Los_Angeles	16324
+ledziny		Lędziny		PL	83					50.14264	19.13149	Europe/Warsaw	16305
+leopoldshohe		Leopoldshöhe		DE	07					52.01246	8.69834	Europe/Berlin	16219
+		Le Pontet		FR	93					43.96119	4.86008	Europe/Paris	16182
+		Les Sables-d'Olonne		FR	52					46.49687	-1.7847	Europe/Paris	16105
+leca do bailio		Leça do Bailio		PT	17					41.21201	-8.63422	Europe/Lisbon	16103
+		Leeudoringstad		ZA	10					-27.23712	26.23514	Africa/Johannesburg	16042
+		Lembeni		TZ	06					-3.78333	37.61667	Africa/Dar_es_Salaam	16008
+		Lebanon		US	IN					40.04837	-86.46917	America/Indiana/Indianapolis	15892
+		les Escaldes		AD	08					42.50729	1.53414	Europe/Andorra	15853
+		Les Herbiers		FR	52					46.87095	-1.0156	Europe/Paris	15664
+		Le Hochet		MU	16					-20.13859	57.53013	Indian/Mauritius	15662
+		les Roquetes		ES	56					41.44809	2.17519	Europe/Madrid	15633
+		Lee On		HK	NST					22.42635	114.24133	Asia/Hong_Kong	15621
+		Leduc		CA	01					53.26682	-113.55201	America/Edmonton	15561
+leczyca		Łęczyca		PL	74					52.05959	19.19972	Europe/Warsaw	15528
+		Leteri		IN	35					24.05979	77.40858	Asia/Kolkata	15519
+		Leixlip		IE	L					53.36583	-6.49556	Europe/Dublin	15504
+		Les Moulins		FR	93					43.67523	7.20456	Europe/Paris	15476
+		Leuwiliang		ID	30					-7.11694	107.50194	Asia/Jakarta	15275
+		Ledyard		US	CT					41.43982	-72.01424	America/New_York	15212
+		Les Olives		FR	93					43.32393	5.4584	Europe/Paris	15181
+		Leninsk		RU	84					48.70311	45.19611	Europe/Volgograd	15167
+		Le Plateau		CA	10					45.43514	-75.7803	America/Toronto	15000
+		Lebanon		US	MO					37.6806	-92.66379	America/Chicago	14688
+		Lere		NG	46					9.71052	9.34029	Africa/Lagos	14620
+		Lee		GB	ENG					51.45556	0.00515	Europe/London	14573
+		Lenyenye		ZA	09					-23.97056	30.26965	Africa/Johannesburg	14496
+		Leichhardt		AU	02					-33.88341	151.15625	Australia/Sydney	14373
+		Leova		MD	79					46.48195	28.25298	Europe/Chisinau	14301
+		Leyton		GB	ENG					51.55956	-0.00777	Europe/London	14184
+		Leopoldsburg		BE	VLG					51.11667	5.25	Europe/Brussels	14149
+		Leirvik		NO	46					59.77977	5.50051	Europe/Oslo	14126
+		Levada		UA	18					49.5692	34.58061	Europe/Kyiv	13990
+levoca		Levoča		SK	05					49.02173	20.59212	Europe/Bratislava	13979
+lezajsk		Leżajsk		PL	80					50.26257	22.41932	Europe/Warsaw	13958
+		Levelland		US	TX					33.58732	-102.37796	America/Chicago	13914
+		Leninkent		RU	17					42.96895	47.35202	Europe/Moscow	13912
+		Leicester Forest East		GB	ENG					52.62497	-1.21827	Europe/London	13846
+		Leonforte		IT	15					37.64197	14.39766	Europe/Rome	13781
+		Leinefelde-Worbis		DE	15					51.38796	10.3262	Europe/Berlin	13740
+		Leini		IT	12					45.18275	7.71422	Europe/Rome	13644
+		Leverano		IT	13					40.28852	17.9965	Europe/Rome	13643
+		Lebanon		US	NH					43.64229	-72.25176	America/New_York	13579
+		Lewisville		US	NC					36.09708	-80.41922	America/New_York	13567
+		Le Chambon-Feugerolles		FR	84					45.39145	4.32149	Europe/Paris	13371
+		Le Raincy		FR	11					48.89916	2.52298	Europe/Paris	13246
+		Lea Hill		US	WA					47.32621	-122.18151	America/Los_Angeles	13182
+		Lenggeng		MY	05					2.8558	101.9424	Asia/Kuala_Lumpur	13081
+		Lengede		DE	06					52.20487	10.30775	Europe/Berlin	12993
+les ponts-de-ce		Les Ponts-de-Cé		FR	52					47.42315	-0.52477	Europe/Paris	12915
+		Lenggong		MY	07					5.10633	100.96792	Asia/Kuala_Lumpur	12722
+		Le Bourget		FR	11					48.93405	2.43584	Europe/Paris	12690
+		Lees		GB	ENG					53.53794	-2.07302	Europe/London	12630
+		Leme		BR	21					-22.9621	-43.16831	America/Sao_Paulo	12479
+		Leopold		AU	07					-38.19001	144.46825	Australia/Melbourne	12389
+		Le Pradet		FR	93					43.10545	6.0235	Europe/Paris	12343
+		Lessiri		CI	76					5.90971	-6.48897	Africa/Abidjan	11993
+		Le Pont-de-Claix		FR	84					45.12321	5.69782	Europe/Paris	11963
+		Leeds		US	AL					33.54816	-86.54443	America/Chicago	11936
+		Le Relecq-Kerhuon		FR	53					48.40817	-4.39676	Europe/Paris	11911
+		Lehre		DE	06					52.32793	10.66899	Europe/Berlin	11777
+		Lenvik		NO	18					69.44318	18.15643	Europe/Oslo	11679
+		Lexington Park		US	MD					38.26679	-76.45384	America/New_York	11626
+lencois		Lençóis		BR	05					-12.56306	-41.39	America/Bahia	11499
+		Lewisburg		US	TN					35.44924	-86.78889	America/Chicago	11480
+lebon regis		Lebon Régis		BR	26					-26.92889	-50.69528	America/Sao_Paulo	11472
+		Levski		BG	50					43.36667	25.13333	Europe/Sofia	11467
+		Les Avirons		RE	RE					-21.24063	55.33685	Indian/Reunion	11434
+lexeibaun		Lexeiba Un		MR	04					16.22506	-13.14089	Africa/Nouakchott	11417
+		Levokumskoye		RU	70					44.82194	44.66056	Europe/Moscow	11377
+		Lewis Center		US	OH					40.1984	-83.01018	America/New_York	11261
+		Lei Cheng Uk Estate		HK	KSS					22.33937	114.15921	Asia/Hong_Kong	11259
+		Leon Valley		US	TX					29.49523	-98.61863	America/Chicago	11174
+		Leiwang		CN	15					34.05084	105.14418	Asia/Shanghai	11143
+		Le Portel		FR	32					50.70559	1.57574	Europe/Paris	11100
+		Leicester		US	MA					42.24593	-71.90868	America/New_York	11064
+		Le Gros-Morne		MQ	MQ					14.7	-61.0	America/Martinique	11025
+		Lentate sul Seveso		IT	09					45.67637	9.11774	Europe/Rome	10981
+		Le Cabot		FR	93					43.25884	5.41729	Europe/Paris	10942
+		Leominster		GB	ENG					52.22583	-2.74491	Europe/London	10938
+		Leeming		AU	08					-32.07511	115.86613	Australia/Perth	10883
+		Leutenbach		DE	01					48.88791	9.39267	Europe/Berlin	10717
+		Leingarten		DE	01					49.14639	9.11694	Europe/Berlin	10579
+lejanias		Lejanías		CO	19					3.52762	-74.02335	America/Bogota	10576
+		Lenzburg		CH	AG					47.38853	8.17503	Europe/Zurich	10569
+		Letychiv		UA	09					49.3801	27.61889	Europe/Kyiv	10335
+		Le Locle		CH	NE					47.05619	6.74913	Europe/Zurich	10216
+		Leno		IT	09					45.3693	10.21675	Europe/Rome	10172
+		Lexington		US	NE					40.78084	-99.7415	America/Chicago	10075
+		Lemmer		NL	02					52.84618	5.70912	Europe/Amsterdam	10050
+		Lentvaris		LT	65					54.64364	25.05162	Europe/Vilnius	10004
+		Lembar		ID	17					-8.7264	116.0744	Asia/Makassar	10000
+		Leesten		NL	03					52.1279	6.23217	Europe/Amsterdam	10000
+		Legian		ID	02					-8.70415	115.17028	Asia/Makassar	10000
+		Leones		AR	05					-32.65828	-62.29773	America/Argentina/Cordoba	9971
+		Leninskiy		RU	76					54.28734	37.4571	Europe/Moscow	9834
+		Leers		FR	32					50.68217	3.24429	Europe/Paris	9823
+		Le Grand-Saconnex		CH	GE					46.23188	6.12091	Europe/Zurich	9781
+		Leeuwfontein-C		ZA	07					-25.17046	28.90361	Africa/Johannesburg	9773
+		Leumeah		AU	02					-34.05	150.83333	Australia/Sydney	9767
+		Le Mars		US	IA					42.79416	-96.16558	America/Chicago	9761
+		Les Caillols		FR	93					43.30221	5.44811	Europe/Paris	9742
+		Lescar		FR	75					43.33358	-0.43458	Europe/Paris	9710
+		Leverstock Green		GB	ENG					51.74818	-0.43263	Europe/London	9700
+		Les Andelys		FR	28					49.24557	1.41168	Europe/Paris	9655
+		Le Passage		FR	75					44.2014	0.60347	Europe/Paris	9434
+		Lenggries		DE	02					47.68271	11.57474	Europe/Berlin	9432
+lebamba		Lébamba		GA	04					-2.21213	11.46978	Africa/Libreville	9287
+		Les Chartreux		FR	93					43.31112	5.4048	Europe/Paris	9273
+		Leonia		US	NJ					40.86149	-73.98819	America/New_York	9219
+		Leiba		CN	15					33.79086	105.03795	Asia/Shanghai	9217
+		Leidong		CN	18					25.91396	109.34042	Asia/Shanghai	9188
+		Lent		NL	03					51.86167	5.86667	Europe/Amsterdam	9160
+		Le Merlan		FR	93					43.33875	5.40773	Europe/Paris	9112
+		Lenoir City		US	TN					35.7973	-84.25603	America/New_York	9091
+		Lewisville		CA	04					46.10437	-64.7532	America/Moncton	9060
+		Lexiu		CN	15					34.74136	103.09018	Asia/Shanghai	9057
+lezignan-corbieres		Lézignan-Corbières		FR	76					43.20085	2.75745	Europe/Paris	9042
+leppaevirta		Leppävirta		FI	11					62.49009	27.78262	Europe/Helsinki	8974
+		Leven		GB	SCT					56.2	-3.0	Europe/London	8960
+		Lev Tolstoy		RU	43					53.20993	39.45431	Europe/Moscow	8955
+		Lebrija		CO	26					7.11317	-73.2178	America/Bogota	8949
+leognan		Léognan		FR	75					44.72901	-0.60052	Europe/Paris	8890
+		Le Haillan		FR	75					44.87161	-0.67691	Europe/Paris	8880
+		Lepa		PH	01					15.88438	120.45089	Asia/Manila	8877
+		Ledbury		GB	ENG					52.03639	-2.42635	Europe/London	8862
+lekoni		Lékoni		GA	02					-1.58431	14.25905	Africa/Libreville	8810
+		Lerici		IT	08					44.07587	9.91121	Europe/Rome	8793
+		Leisure World		US	MD					39.1023	-77.06898	America/New_York	8749
+leopoldo de bulhoes		Leopoldo de Bulhões		BR	29					-16.61917	-48.74361	America/Sao_Paulo	8745
+lesnica-ratyn-pustki		Leśnica-Ratyń-Pustki		PL	72					51.14228	16.84773	Europe/Warsaw	8724
+		Lesnoy		RU	47					56.06667	37.91667	Europe/Moscow	8689
+lefkada		Lefkáda		GR	ESYE22					38.83036	20.70442	Europe/Athens	8673
+		Leninskiy		KZ	11					52.25346	76.78211	Asia/Almaty	8646
+		Leeton		AU	02					-34.55105	146.40483	Australia/Sydney	8634
+		Le Teil		FR	84					44.54531	4.68223	Europe/Paris	8620
+		Leavesden Green		GB	ENG					51.69482	-0.40718	Europe/London	8600
+		Lenzie		GB	SCT					55.92762	-4.15399	Europe/London	8580
+		Le Beausset		FR	93					43.19822	5.80267	Europe/Paris	8568
+		Leibnitz		AT	06					46.78161	15.53836	Europe/Vienna	8533
+le taillan-medoc		Le Taillan-Médoc		FR	75					44.90429	-0.66997	Europe/Paris	8505
+		Le Muy		FR	93					43.4728	6.56637	Europe/Paris	8474
+		Ledeberg		BE	VLG					51.03859	3.74458	Europe/Brussels	8454
+lesigny		Lésigny		FR	11					48.74374	2.61518	Europe/Paris	8421
+		Lenti		HU	24					46.62403	16.53863	Europe/Budapest	8399
+		Lei Yue Mun		CN	30					22.51872	113.89708	Asia/Shanghai	8372
+		Levuka		FJ	02					-18.06667	179.31667	Pacific/Fiji	8360
+		Letlhakeng		BW	06					-24.09442	25.02977	Africa/Gaborone	8343
+		Le Lorrain		MQ	MQ					14.83257	-61.05553	America/Martinique	8341
+		Les Angles		FR	76					43.95452	4.76645	Europe/Paris	8318
+		Lempdes		FR	84					45.77097	3.19356	Europe/Paris	8315
+		Lerma		MX	04					19.80404	-90.60088	America/Merida	8281
+		Lewistown		US	PA					40.59924	-77.57138	America/New_York	8271
+		Leoben		AT	06					47.379	15.094	Europe/Vienna	8264
+		Lehurutshe		ZA	10					-25.4812	25.96508	Africa/Johannesburg	8252
+		Les Anglais		HT	12					18.3054	-74.21968	America/Port-au-Prince	8247
+		Lelanga		IN	37					22.39197	83.58078	Asia/Kolkata	8208
+		Leiva		CO	20					1.93497	-77.30634	America/Bogota	8201
+		Lesmurdie		AU	08					-32.00199	116.04821	Australia/Perth	8142
+		Lengenfeld		DE	13					50.5694	12.36408	Europe/Berlin	8141
+		Lequile		IT	13					40.30583	18.14022	Europe/Rome	8137
+		Legacy		CA	01					50.85603	-114.00486	America/Edmonton	8000
+		Lezhnevo		RU	21					56.77508	40.89174	Europe/Moscow	7977
+		Le Roeulx		BE	WAL					50.50365	4.11163	Europe/Brussels	7968
+		Lesmo		IT	09					45.64858	9.30735	Europe/Rome	7959
+		Lenningen		DE	01					48.55048	9.47674	Europe/Berlin	7955
+		Le Luc		FR	93					43.39453	6.31253	Europe/Paris	7953
+		Le Marin		MQ	MQ					14.47158	-60.86989	America/Martinique	7943
+		Le Krib		TN	22					36.32802	9.13613	Africa/Tunis	7841
+lefka		Léfka		CY	04					35.11199	32.84997	Asia/Nicosia	7835
+		Lexington		US	TN					35.6509	-88.39338	America/Chicago	7822
+		Levashi		RU	17					42.43224	47.3237	Europe/Moscow	7817
+		Le Vauclin		MQ	MQ					14.5454	-60.83831	America/Martinique	7812
+		Lembeek		BE	VLG					50.7157	4.21832	Europe/Brussels	7689
+le cres		Le Crès		FR	76					43.64763	3.9388	Europe/Paris	7621
+		Leck		DE	10					54.76667	8.98333	Europe/Berlin	7593
+		Les Grands Carmes		FR	93					43.30038	5.37275	Europe/Paris	7577
+		Le Coteau		FR	84					46.01919	4.0923	Europe/Paris	7571
+		Leninaul		RU	17					43.09138	46.57434	Europe/Moscow	7503
+		Lendinara		IT	20					45.08301	11.60318	Europe/Rome	7475
+		Ledjean		CI	78					6.92867	-7.10539	Africa/Abidjan	7462
+		Lemoore Station		US	CA					36.26326	-119.90476	America/Los_Angeles	7438
+		Le Canet		FR	93					43.32611	5.3723	Europe/Paris	7431
+		Le Plessis-Bouchard		FR	11					49.0	2.23333	Europe/Paris	7420
+		Lengshuiguan		CN	33					29.38155	107.14378	Asia/Shanghai	7345
+		Lengnau		CH	BE					47.18155	7.36814	Europe/Zurich	7336
+		Lesnoy		RU	62					54.2125	40.4713	Europe/Moscow	7335
+		Lemvig		DK	18					56.54856	8.31019	Europe/Copenhagen	7330
+		Lexington		CA	08					43.49736	-80.49121	America/Toronto	7330
+		Les Baumettes		FR	93					43.22641	5.41642	Europe/Paris	7299
+		Lexington		US	VA					37.78402	-79.44282	America/New_York	7262
+		Lekeitio		ES	59					43.36417	-2.50492	Europe/Madrid	7254
+		Lee-on-the-Solent		GB	ENG					50.80169	-1.20174	Europe/London	7224
+		Leyte		PH	08					11.36687	124.48239	Asia/Manila	7223
+		Leola		US	PA					40.08787	-76.18495	America/New_York	7214
+		Lerala		BW	01					-22.78797	27.76503	Africa/Gaborone	7204
+letavertes		Létavértes		HU	10					47.38333	21.9	Europe/Budapest	7157
+		Lesneven		FR	53					48.57157	-4.31745	Europe/Paris	7144
+		Lemwerder		DE	06					53.16281	8.61495	Europe/Berlin	7125
+		Letovice		CZ	78					49.54709	16.57357	Europe/Prague	7124
+		Les Trois-Bassins		RE	RE					-21.1	55.3	Indian/Reunion	7114
+		Leuze		BE	WAL					50.6	3.6	Europe/Brussels	7095
+		Le Chapitre		FR	93					43.30053	5.38433	Europe/Paris	7080
+		Le Thor		FR	93					43.92943	4.99543	Europe/Paris	7055
+		Le Blanc		FR	24					46.63371	1.06272	Europe/Paris	7026
+leguevin		Léguevin		FR	76					43.60028	1.23236	Europe/Paris	6976
+		Leisnig		DE	13					51.15743	12.9279	Europe/Berlin	6968
+		Leuna		DE	14					51.31783	12.01589	Europe/Berlin	6929
+		Lesnoy		RU	33					59.781	52.12838	Europe/Kirov	6915
+		Le Mesnil-Saint-Denis		FR	11					48.74485	1.95594	Europe/Paris	6915
+lebyazh'ye		Lebyazh’ye		RU	40					55.27361	66.49472	Asia/Yekaterinburg	6900
+		Leitchfield		US	KY					37.48005	-86.29386	America/Chicago	6873
+leleble		Léléblé		CI	82					6.23311	-5.22341	Africa/Abidjan	6870
+le peage-de-roussillon		Le Péage-de-Roussillon		FR	84					45.3738	4.79727	Europe/Paris	6869
+		Leforest		FR	32					50.43866	3.0648	Europe/Paris	6843
+		Leninskoye		RU	89					47.94275	132.61924	Asia/Vladivostok	6827
+		Leipheim		DE	02					48.45004	10.22278	Europe/Berlin	6822
+		Legnaro		IT	20					45.34238	11.96482	Europe/Rome	6813
+		Lerwick		GB	SCT					60.15339	-1.14427	Europe/London	6760
+		Lemberge		BE	VLG					50.97629	3.77054	Europe/Brussels	6726
+		Legden		DE	07					52.03333	7.1	Europe/Berlin	6725
+les sorinieres		Les Sorinières		FR	52					47.14744	-1.53004	Europe/Paris	6698
+		Lercara Friddi		IT	15					37.74657	13.60391	Europe/Rome	6687
+		Lentsweletau		BW	06					-24.24863	25.85215	Africa/Gaborone	6653
+letcani		Leţcani		RO	23					47.18333	27.41667	Europe/Bucharest	6642
+		Les Aygalades		FR	93					43.35711	5.37116	Europe/Paris	6629
+		Lettelingen		BE	WAL					50.68333	4.08333	Europe/Brussels	6611
+		Le Rheu		FR	53					48.1019	-1.79565	Europe/Paris	6601
+		Lemsahl-Mellingstedt		DE	04					53.68998	10.09648	Europe/Berlin	6554
+		Leegebruch		DE	11					52.7234	13.19304	Europe/Berlin	6541
+lehliu-gara		Lehliu-Gară		RO	41					44.43333	26.85	Europe/Bucharest	6538
+		Le Mesnil-le-Roi		FR	11					48.93825	2.12554	Europe/Paris	6515
+		Leiston		GB	ENG					52.20611	1.57757	Europe/London	6495
+		Leval-Trahegnies		BE	WAL					50.4213	4.22556	Europe/Brussels	6473
+		Leinburg		DE	02					49.45167	11.31	Europe/Berlin	6446
+		Leedon Park		SG	00					1.31694	103.79417	Asia/Singapore	6440
+		Lesquin		FR	32					50.58232	3.119	Europe/Paris	6424
+		Lehavim		IL	01					31.37284	34.81619	Asia/Jerusalem	6415
+		Lei King Wan		HK	HEA					22.28389	114.22328	Asia/Hong_Kong	6389
+		Leersum		NL	09					52.01167	5.42778	Europe/Amsterdam	6385
+		Le Grazie di Ancona		IT	10					43.60081	13.51529	Europe/Rome	6385
+		Le Mesnil-Esnard		FR	28					49.41319	1.14521	Europe/Paris	6380
+		Le Soler		FR	76					42.68185	2.79305	Europe/Paris	6377
+		Le Grau-du-Roi		FR	76					43.53881	4.13559	Europe/Paris	6368
+leylan		Leylān		IR	33					37.01099	46.2065	Asia/Tehran	6356
+		Lemhaya		MA	03					33.97716	-5.251	Africa/Casablanca	6354
+		Leesville		US	LA					31.14352	-93.261	America/Chicago	6333
+		Lennox Head		AU	02					-28.79131	153.59201	Australia/Sydney	6315
+le poire-sur-vie		Le Poiré-sur-Vie		FR	52					46.76868	-1.50911	Europe/Paris	6273
+		Lengshui		CN	33					30.12988	108.54631	Asia/Shanghai	6234
+		Les Essarts-le-Roi		FR	11					48.71673	1.90089	Europe/Paris	6213
+		Le Perray-en-Yvelines		FR	11					48.69441	1.85643	Europe/Paris	6206
+		Letohrad		CZ	86					50.0358	16.49879	Europe/Prague	6195
+		Levico Terme		IT	17					46.01217	11.30427	Europe/Rome	6171
+		Le Pharo		FR	93					43.2914	5.35829	Europe/Paris	6153
+		Lespezi		RO	23					47.36667	26.7	Europe/Bucharest	6138
+		Leun		DE	05					50.55129	8.35836	Europe/Berlin	6116
+		Leksand		SE	10					60.7303	14.99994	Europe/Stockholm	6107
+le treport		Le Tréport		FR	28					50.05979	1.37583	Europe/Paris	6062
+ledec nad sazavou		Ledeč nad Sázavou		CZ	80					49.69517	15.27772	Europe/Prague	6048
+		Leordeni		RO	03					44.78333	25.11667	Europe/Bucharest	6019
+		Lewin Brzeski		PL	79					50.7487	17.61688	Europe/Warsaw	6000
+		Lesina		IT	13					41.86125	15.35322	Europe/Rome	5954
+		Le Palais-sur-Vienne		FR	75					45.8639	1.32313	Europe/Paris	5944
+lechinta		Lechinţa		RO	06					47.01667	24.35	Europe/Bucharest	5939
+leondarion		Leondárion		GR	ESYE31					37.987	23.85518	Europe/Athens	5929
+		Les Arcs		FR	93					43.46328	6.47876	Europe/Paris	5910
+		Le Lavandou		FR	93					43.137	6.366	Europe/Paris	5902
+le pian-medoc		Le Pian-Médoc		FR	75					44.95519	-0.67017	Europe/Paris	5897
+		Lecanto		US	FL					28.85165	-82.4876	America/New_York	5882
+		Lenah Valley		AU	06					-42.87146	147.27514	Australia/Hobart	5880
+		Lewistown		US	MT					47.06247	-109.42824	America/Denver	5874
+		Lezo		ES	59					43.32142	-1.89739	Europe/Madrid	5867
+		Lesnikovo		RU	40					55.28222	65.3175	Asia/Yekaterinburg	5864
+		Lee Acres		US	NM					35.14866	-106.64697	America/Denver	5858
+		Lee Acres		US	NM					36.69889	-108.03674	America/Denver	5858
+lekana		Lékana		CG	08					-2.32528	14.6	Africa/Brazzaville	5828
+		Lesogorsk		RU	20					56.0458	99.5136	Asia/Irkutsk	5809
+		Lemta		TN	16					35.66667	10.88333	Africa/Tunis	5790
+lejamani		Lejamaní		HN	04					14.36681	-87.7072	America/Tegucigalpa	5781
+		Lewisburg		US	PA					40.96453	-76.88441	America/New_York	5774
+		Leona Vicario		MX	23					20.9897	-87.20224	America/Cancun	5731
+		Les Avanchets		CH	GE					46.22168	6.10814	Europe/Zurich	5730
+		Lesko		PL	80					49.4701	22.33042	Europe/Warsaw	5700
+lebyazh'ye		Lebyazh’ye		RU	42					59.96182	29.4149	Europe/Moscow	5696
+		Le Touquet-Paris-Plage		FR	32					50.52432	1.58571	Europe/Paris	5696
+		Lendak		SK	05					49.23441	20.35646	Europe/Bratislava	5689
+		Lebanon		US	KY					37.56979	-85.25274	America/New_York	5680
+les trois-ilets		Les Trois-Îlets		MQ	MQ					14.53912	-61.03354	America/Martinique	5657
+		Levokumka		RU	70					44.23167	43.15	Europe/Moscow	5651
+lefkimmi		Lefkímmi		GR	ESYE22					39.42336	20.07094	Europe/Athens	5647
+		Leader		CU	02					23.03333	-82.25	America/Havana	5612
+		Lenauheim		RO	36					45.87194	20.79944	Europe/Bucharest	5605
+		Lettere		IT	04					40.70491	14.54494	Europe/Rome	5605
+		Leutershausen		DE	02					49.29869	10.41189	Europe/Berlin	5592
+leomidouo		Léomidouo		CI	92					9.03536	-2.90439	Africa/Abidjan	5519
+		Le Trait		FR	28					49.46895	0.81634	Europe/Paris	5506
+		Le Morne-Rouge		MQ	MQ					14.7761	-61.13564	America/Martinique	5469
+		Lebanon		US	ME					43.39453	-70.85089	America/New_York	5446
+		Le Pouliguen		FR	52					47.27187	-2.43319	Europe/Paris	5438
+lentaevaenniemi		Lentävänniemi		FI	06					61.52801	23.70575	Europe/Helsinki	5433
+		Leongatha		AU	07					-38.47607	145.94685	Australia/Melbourne	5408
+lesparre-medoc		Lesparre-Médoc		FR	75					45.30709	-0.93793	Europe/Paris	5406
+		Leu		RO	17					44.18333	24.0	Europe/Bucharest	5404
+		Lendelede		BE	VLG					50.88626	3.23747	Europe/Brussels	5393
+		Les Arnavaux		FR	93					43.33506	5.37969	Europe/Paris	5378
+		Lesznowola		PL	78					52.09095	20.93479	Europe/Warsaw	5374
+		Leszczyny		PL	83					49.79872	19.06251	Europe/Warsaw	5355
+lelouma		Lélouma		GN	L					11.42383	-12.68183	Africa/Conakry	5337
+		Le Loroux-Bottereau		FR	52					47.23797	-1.34963	Europe/Paris	5326
+		Leninskoye		RU	33					58.31552	47.0884	Europe/Kirov	5323
+		Lehighton		US	PA					40.8337	-75.7138	America/New_York	5314
+		Lebachhara		IN	26					23.39568	91.73381	Asia/Kolkata	5273
+		Le Mont-sur-Lausanne		CH	VD					46.55815	6.63145	Europe/Zurich	5270
+		Lenina		RU	38					46.06667	39.78333	Europe/Moscow	5259
+		Le Teich		FR	75					44.63389	-1.02437	Europe/Paris	5237
+		Leusden-Zuid		NL	09					52.1175	5.40556	Europe/Amsterdam	5210
+		Leon		PH	06					10.78085	122.3894	Asia/Manila	5172
+		Lezoux		FR	84					45.82689	3.37924	Europe/Paris	5170
+leua		Léua		AO	14					-11.65753	20.44772	Africa/Luanda	5168
+le poinconnet		Le Poinçonnet		FR	24					46.7641	1.7179	Europe/Paris	5120
+		Les Trois-Lucs		FR	93					43.31371	5.46248	Europe/Paris	5117
+		Lenzkirch		DE	01					47.86832	8.20211	Europe/Berlin	5111
+		Leffrinckoucke		FR	32					51.03457	2.46452	Europe/Paris	5095
+		Lensahn		DE	10					54.21652	10.88326	Europe/Berlin	5085
+		Lentilly		FR	84					45.81873	4.66304	Europe/Paris	5079
+		Leopoldsdorf		AT	03					48.11557	16.39126	Europe/Vienna	5078
+		Le Cendre		FR	84					45.7224	3.18711	Europe/Paris	5072
+		Lesnoy Gorodok		RU	47					55.63893	37.20829	Europe/Moscow	5056
+le puy-sainte-reparade		Le Puy-Sainte-Réparade		FR	93					43.66393	5.43493	Europe/Paris	5041
+		Lemmon Valley		US	NV					39.63602	-119.84325	America/Los_Angeles	5040
+		Leidersbach		DE	02					49.90139	9.22167	Europe/Berlin	4997
+		Lenchwe Le Tau		BW	06					-24.38333	25.85	Africa/Gaborone	4992
+		Le Piol		FR	93					43.70539	7.2533	Europe/Paris	4984
+		Letschin		DE	11					52.64379	14.36007	Europe/Berlin	4973
+		Letnyaya Stavka		RU	70					45.42819	43.4442	Europe/Moscow	4969
+le chatelet-en-brie		Le Châtelet-en-Brie		FR	11					48.50695	2.79163	Europe/Paris	4968
+leresti		Lereşti		RO	03					45.33333	25.06667	Europe/Bucharest	4960
+		Le Boulou		FR	76					42.52424	2.83336	Europe/Paris	4952
+		Lesogorsk		RU	20					56.0495	99.4414	Asia/Irkutsk	4933
+		Lehndorf		DE	06					52.27625	10.47924	Europe/Berlin	4933
+		Leobersdorf		AT	03					47.92796	16.21651	Europe/Vienna	4915
+		Le Quesnoy		FR	32					50.24797	3.63656	Europe/Paris	4897
+		Letea Veche		RO	04					46.55	26.95	Europe/Bucharest	4893
+		Le Redon		FR	93					43.24604	5.42889	Europe/Paris	4888
+		Leporano Marina		IT	13					40.3786	17.3096	Europe/Rome	4887
+		Le Moyne		CA	10					45.50008	-73.49361	America/Toronto	4855
+		Lengefeld		DE	13					50.71911	13.1929	Europe/Berlin	4834
+		Leshukonskoye		RU	06					64.89985	45.76165	Europe/Moscow	4813
+		Leura		AU	02					-33.71667	150.33333	Australia/Sydney	4802
+		Lethbridge Park		AU	02					-33.73716	150.80042	Australia/Sydney	4760
+		Lexington		US	OH					40.67867	-82.58239	America/New_York	4731
+les avenieres		Les Avenières		FR	84					45.63632	5.56144	Europe/Paris	4710
+lesnica		Lešnica		RS	SE					44.6525	19.31	Europe/Belgrade	4678
+		Leonding		AT	04					48.27965	14.2533	Europe/Vienna	4657
+lesna		Leśna		PL	72					51.02431	15.26413	Europe/Warsaw	4648
+		Lely Resort		US	FL					26.08093	-81.69786	America/New_York	4646
+		Le Port-Marly		FR	11					48.89016	2.11139	Europe/Paris	4640
+		Lemoyne		US	PA					40.2412	-76.89414	America/New_York	4636
+		Le Cap d'Agde		FR	76					43.27796	3.51357	Europe/Paris	4600
+		Lexington		US	MO					39.18473	-93.87994	America/Chicago	4598
+lebyazh'ye		Lebyazh’ye		RU	04					53.24361	83.65333	Asia/Barnaul	4595
+		Le Croisic		FR	52					47.29276	-2.51797	Europe/Paris	4593
+leves		Lèves		FR	24					48.47065	1.48194	Europe/Paris	4575
+		Leanyer		AU	03					-12.36667	130.9	Australia/Darwin	4557
+		Lectoure		FR	76					43.93431	0.62116	Europe/Paris	4544
+		Letenye		HU	24					46.43301	16.72583	Europe/Budapest	4527
+		Lee		US	NH					43.12314	-71.01145	America/New_York	4500
+		Les Essarts		FR	52					46.77401	-1.22953	Europe/Paris	4483
+		Lermontovka		RU	30					47.14603	134.33889	Asia/Vladivostok	4479
+		Leffe		IT	09					45.79793	9.88426	Europe/Rome	4474
+		Le Houlme		FR	28					49.50972	1.03537	Europe/Paris	4468
+		Lebanon		US	IL					38.60394	-89.80732	America/Chicago	4467
+		Le Lude		FR	52					47.64648	0.15664	Europe/Paris	4465
+		Les Camoins		FR	93					43.30607	5.51745	Europe/Paris	4459
+		Leefdaal		BE	VLG					50.84759	4.58936	Europe/Brussels	4457
+		Lebedyn		UA	01					48.9628	31.52575	Europe/Kyiv	4402
+		Leisure Village		US	NJ					40.04262	-74.18486	America/New_York	4400
+		Lesmahagow		GB	SCT					55.63668	-3.88736	Europe/London	4380
+		Leeheim		DE	05					49.85667	8.43944	Europe/Berlin	4350
+		Leme do Prado		BR	15					-17.08333	-42.6925	America/Sao_Paulo	4341
+		Lechinkay		RU	22					43.56472	43.43278	Europe/Moscow	4334
+		Le Ban Saint-Martin		FR	44					49.1225	6.15111	Europe/Paris	4332
+		Lemberg		DE	08					49.17309	7.65111	Europe/Berlin	4317
+		Lech		KH	03					12.41642	104.75247	Asia/Phnom_Penh	4292
+		Le Roy		US	NY					42.97839	-77.98418	America/New_York	4288
+		Leutersdorf		DE	13					50.95	14.65	Europe/Berlin	4284
+		Le Landeron		CH	NE					47.05702	7.07052	Europe/Zurich	4278
+		Le Bourget-du-Lac		FR	84					45.65362	5.8549	Europe/Paris	4263
+		Lexington Park		US	PA					40.05344	-75.04628	America/New_York	4244
+		Le Barp		FR	75					44.60784	-0.77318	Europe/Paris	4230
+		Les Crottes		FR	93					43.32302	5.36809	Europe/Paris	4223
+		Leisure Village East		US	NJ					40.03012	-74.16431	America/New_York	4217
+		Leland		US	MS					33.40539	-90.8976	America/Chicago	4188
+		Le Pellerin		FR	52					47.19863	-1.75466	Europe/Paris	4147
+		Levanto		IT	08					44.17424	9.6167	Europe/Rome	4135
+le may-sur-evre		Le May-sur-Èvre		FR	52					47.13653	-0.89273	Europe/Paris	4125
+		Le Castellet		FR	93					43.20291	5.77657	Europe/Paris	4114
+		Le Versoud		FR	84					45.21988	5.86502	Europe/Paris	4092
+		Le Rove		FR	93					43.36987	5.25112	Europe/Paris	4084
+		Le Chenit		CH	VD					46.60688	6.23062	Europe/Zurich	4062
+		Lennoxtown		GB	SCT					55.97263	-4.20001	Europe/London	4060
+		Leone		AS	050					-14.34389	-170.785	Pacific/Pago_Pago	4050
+		Leskolovo		RU	42					60.26341	30.45462	Europe/Moscow	4039
+		Le Thillot		FR	44					47.87941	6.76279	Europe/Paris	4032
+le plessis-pate		Le Plessis-Pâté		FR	11					48.61078	2.32318	Europe/Paris	4031
+		Level Green		US	PA					40.3934	-79.72032	America/New_York	4020
+		Legrada		PH	09					7.6333	123.3045	Asia/Manila	4016
+		Le Sueur		US	MN					44.46135	-93.91524	America/Chicago	3999
+		Le Claire		US	IA					41.59864	-90.34346	America/Chicago	3982
+		Leubsdorf		DE	13					50.8	13.16667	Europe/Berlin	3981
+		Le Cannet-des-Maures		FR	93					43.39236	6.33966	Europe/Paris	3980
+		Leuville-sur-Orge		FR	11					48.6173	2.26685	Europe/Paris	3952
+		Lewisburg		US	WV					37.80179	-80.44563	America/New_York	3949
+		Le Neubourg		FR	28					49.15048	0.9102	Europe/Paris	3947
+		Leopoldov		SK	07					48.44575	17.76458	Europe/Bratislava	3946
+		Legana		AU	06					-41.36572	147.04584	Australia/Hobart	3926
+		Lestrem		FR	32					50.61987	2.68646	Europe/Paris	3925
+		Leiblfing		DE	02					48.77565	12.51793	Europe/Berlin	3919
+lege		Legé		FR	52					46.88523	-1.59876	Europe/Paris	3916
+		Lens		BE	WAL					50.55696	3.89946	Europe/Brussels	3902
+		Lethem		GY	19					3.3726	-59.79967	America/Guyana	3893
+		Leichhardt		AU	04					-27.62279	152.73373	Australia/Brisbane	3893
+		Le Thillay		FR	11					49.00659	2.47218	Europe/Paris	3887
+leglise		Léglise		BE	WAL					49.79985	5.53652	Europe/Brussels	3865
+		Le Val		FR	93					43.43928	6.07335	Europe/Paris	3850
+		Leonie Hill		SG						1.29819	103.83226	Asia/Singapore	3850
+lednicke rovne		Lednické Rovne		SK	06					49.0665	18.28479	Europe/Bratislava	3844
+		Leo-Cedarville		US	IN					41.21255	-85.01664	America/Indiana/Indianapolis	3842
+		Levens		FR	93					43.85948	7.22583	Europe/Paris	3835
+le barcares		Le Barcarès		FR	76					42.78773	3.03656	Europe/Paris	3831
+		Lesignano de'Bagni		IT	05					44.64346	10.30039	Europe/Rome	3825
+		Leuken		NL	05					51.25288	5.7346	Europe/Amsterdam	3805
+		Leuteboro		PH	41					13.061	121.37472	Asia/Manila	3802
+		Le Cheylard		FR	84					44.90623	4.42406	Europe/Paris	3774
+		Leon Postigo		PH	09					8.1551	122.9311	Asia/Manila	3771
+leopolis		Leópolis		BR	18					-23.08	-50.75111	America/Sao_Paulo	3752
+lehota pod vtacnikom		Lehota pod Vtáčnikom		SK	06					48.69138	18.59944	Europe/Bratislava	3751
+leba		Łeba		PL	82					54.76099	17.55547	Europe/Warsaw	3744
+		Le Revest-les-Eaux		FR	93					43.17612	5.92667	Europe/Paris	3733
+lechaina		Lechainá		GR	ESYE23					37.93333	21.26667	Europe/Athens	3714
+		Lesnyye Polyany		RU	47					55.96667	37.86667	Europe/Moscow	3695
+		Leederville		AU	08					-31.93628	115.8419	Australia/Perth	3686
+		Lembeke		BE	VLG					51.19487	3.63333	Europe/Brussels	3679
+		Levashovo		RU	66					60.10369	30.20683	Europe/Moscow	3665
+		Leonardtown		US	MD					38.29124	-76.63579	America/New_York	3633
+leylek pinar		Leylek Pınar		TR	04					39.72073	43.05871	Europe/Istanbul	3620
+leptokarya		Leptokaryá		GR	ESYE12					40.06032	22.5612	Europe/Athens	3612
+		Le Vaudreuil		FR	28					49.25407	1.2096	Europe/Paris	3612
+		Le Cellier		FR	52					47.31964	-1.34716	Europe/Paris	3596
+		Leinhausen		DE	06					52.39854	9.67054	Europe/Berlin	3592
+		Leisuretowne		US	NJ					39.89234	-74.7021	America/New_York	3582
+		Le Roy		US	IL					40.35198	-88.76424	America/Chicago	3582
+		Le Rouret		FR	93					43.67873	7.01521	Europe/Paris	3575
+		Leknes		NO	09					68.14746	13.61151	Europe/Oslo	3556
+		Lenwood		US	CA					34.87665	-117.10393	America/Los_Angeles	3543
+		Leucate		FR	76					42.91056	3.02944	Europe/Paris	3539
+lefkonas		Lefkónas		GR	ESYE12					41.10029	23.49658	Europe/Athens	3534
+		Le Breuil		FR	27					46.80654	4.46953	Europe/Paris	3529
+		Letnitsa		BG	46					43.31167	25.07333	Europe/Sofia	3528
+		Leigh		NZ	E7					-36.28333	174.81667	Pacific/Auckland	3525
+les noes-pres-troyes		Les Noës-près-Troyes		FR	44					48.30358	4.04552	Europe/Paris	3502
+		Lens		CH	VS					46.28298	7.44976	Europe/Zurich	3497
+		Leisure Village West-Pine Lake Park		US	NJ					40.00416	-74.26629	America/New_York	3493
+		Leende		NL	06					51.35083	5.55417	Europe/Amsterdam	3490
+		Levikha		RU	71					57.58361	59.90028	Asia/Yekaterinburg	3452
+		Lely		US	FL					26.10065	-81.72842	America/New_York	3451
+		Lebus		DE	11					52.42719	14.53235	Europe/Berlin	3447
+		Leppington		AU	02					-33.96983	150.79675	Australia/Sydney	3432
+		Le Fenouiller		FR	52					46.71949	-1.90037	Europe/Paris	3430
+		Lejre		DK	20					55.60461	11.97477	Europe/Copenhagen	3429
+		Lemnia		RO	15					46.05	26.26667	Europe/Bucharest	3416
+		Leernes		BE	WAL					50.39812	4.33239	Europe/Brussels	3414
+		Les Pieux		FR	28					49.51286	-1.80714	Europe/Paris	3413
+		Level Park-Oak Park		US	MI					42.36418	-85.2665	America/Detroit	3409
+		Lezennes		FR	32					50.61553	3.11354	Europe/Paris	3404
+		Lepoglava		HR	16					46.21056	16.03556	Europe/Zagreb	3400
+		Leuk		CH	VS					46.31736	7.63412	Europe/Zurich	3386
+lengyeltoti		Lengyeltóti		HU	17					46.67013	17.64398	Europe/Budapest	3380
+leasso		Léasso		CI	97					7.73237	-5.92087	Africa/Abidjan	3378
+		Levata		IT	09					45.12518	10.76794	Europe/Rome	3377
+		Lepai		MY	02					6.08333	100.36667	Asia/Kuala_Lumpur	3362
+		Le Bourg-d'Oisans		FR	84					45.05483	6.03366	Europe/Paris	3352
+lekikro		Lékikro		CI	81					7.16394	-4.10865	Africa/Abidjan	3345
+		Lebanon		US	VA					36.90094	-82.08013	America/New_York	3342
+leon guzman		León Guzmán		MX	10					25.5007	-103.65911	America/Monterrey	3335
+		Leoberto Leal		BR	26					-27.50694	-49.28694	America/Sao_Paulo	3330
+		Let Pan Gwa		MM	17					16.76191	96.06709	Asia/Yangon	3309
+lebel-sur-quevillon		Lebel-sur-Quévillon		CA	10					49.05018	-76.98273	America/Toronto	3289
+		Lewisporte		CA	05					49.24343	-55.06196	America/St_Johns	3288
+le folgoet		Le Folgoët		FR	53					48.56381	-4.33829	Europe/Paris	3286
+		Lenart v Slovenskih Goricah		SI	I3					46.57676	15.83172	Europe/Ljubljana	3285
+		Lengpui		IN	31					23.83179	92.6262	Asia/Kolkata	3282
+lesoumaso		Lèsoumaso		CI	97					8.71645	-6.27072	Africa/Abidjan	3274
+		Leeu-Gamka		ZA	11					-32.77423	21.9786	Africa/Johannesburg	3267
+		Le Casine-Perignano-Spinelli		IT	16					43.6	10.58333	Europe/Rome	3263
+		Leszno		PL	78					52.25799	20.59121	Europe/Warsaw	3253
+		Levate		IT	09					45.62518	9.62415	Europe/Rome	3253
+		Lemery		PH	06					11.2258	122.9275	Asia/Manila	3240
+		Leda		AU	08					-32.26766	115.7993	Australia/Perth	3233
+lepseny		Lepsény		HU	08					46.99036	18.24357	Europe/Budapest	3224
+lebeny		Lébény		HU	09					47.73574	17.39076	Europe/Budapest	3221
+		Legau		DE	02					47.85628	10.12981	Europe/Berlin	3215
+		Lesogorskiy		RU	42					61.04549	28.92938	Europe/Moscow	3208
+lecousse		Lécousse		FR	53					48.36732	-1.21809	Europe/Paris	3202
+		Leandro Ferreira		BR	15					-19.71806	-45.025	America/Sao_Paulo	3199
+lefkonoiko		Lefkónoiko		CY	01					35.2598	33.73189	Asia/Famagusta	3187
+		Le Bosc-Roger-en-Roumois		FR	28					49.28333	0.93333	Europe/Paris	3151
+		Lebur Bit ? I		IN	02					14.50407	80.08263	Asia/Kolkata	3148
+		Lennec		PH	03					15.6835	120.7338	Asia/Manila	3142
+		Letnik		RU	61					46.011	41.2657	Europe/Moscow	3141
+		Leitring		AT	06					46.77957	15.55915	Europe/Vienna	3132
+		Lendava		SI	I4					46.56494	16.45091	Europe/Ljubljana	3129
+les mees		Les Mées		FR	93					44.02961	5.97635	Europe/Paris	3126
+		Le Plessis-Belleville		FR	32					49.09501	2.75614	Europe/Paris	3120
+		Lewisham		AU	02					-33.89719	151.14883	Australia/Sydney	3113
+		Lesslie		US	SC					34.8907	-80.95647	America/New_York	3112
+		Lexy		FR	44					49.49996	5.72985	Europe/Paris	3107
+		Lehrberg		DE	02					49.34568	10.51101	Europe/Berlin	3104
+		Lehnice		SK	07					48.05577	17.46337	Europe/Bratislava	3075
+		Lepley		RU	46					54.3092	42.8599	Europe/Moscow	3074
+		Leysin		CH	VD					46.34183	7.01151	Europe/Zurich	3066
+		Leslie		GB	SCT					56.2	-3.21667	Europe/London	3050
+		Les Rousses		FR	27					46.48412	6.0633	Europe/Paris	3048
+		Le Coudray		FR	24					48.42115	1.50057	Europe/Paris	3045
+		Lernanist		AM	05					40.46676	44.79249	Asia/Yerevan	3037
+le faouet		Le Faouët		FR	53					48.03299	-3.49048	Europe/Paris	3032
+		Leggiuno		IT	09					45.87588	8.62063	Europe/Rome	3022
+leonidio		Leonídio		GR	ESYE25					37.16679	22.85773	Europe/Athens	3020
+		Leysdown-on-Sea		GB	ENG					51.3973	0.92156	Europe/London	3019
+		Lettomanoppello		IT	01					42.24336	14.03843	Europe/Rome	3019
+		Lewes		US	DE					38.77456	-75.13935	America/New_York	3010
+		Lewiston		AU	05					-34.60449	138.59125	Australia/Adelaide	3009
+		Lead		US	SD					44.35221	-103.7652	America/Denver	2999
+		Les Houches		FR	84					45.89267	6.80637	Europe/Paris	2985
+le boupere		Le Boupère		FR	52					46.7957	-0.92641	Europe/Paris	2985
+		Letka		RU	34					59.60111	49.42321	Europe/Moscow	2984
+		Leesburg		US	GA					31.73212	-84.17074	America/New_York	2983
+		Lenzing		AT	04					47.97326	13.60846	Europe/Vienna	2981
+lesu		Leşu		RO	06					47.31667	24.75	Europe/Bucharest	2961
+		Le Coudray-Montceaux		FR	11					48.56376	2.50013	Europe/Paris	2956
+		Le Touvet		FR	84					45.35909	5.95283	Europe/Paris	2955
+		Lehliu		RO	41					44.46667	26.81667	Europe/Bucharest	2953
+le nouvion-en-thierache		Le Nouvion-en-Thiérache		FR	32					50.01625	3.78509	Europe/Paris	2951
+lendekro		Lendékro		CI	81					7.77413	-4.01688	Africa/Abidjan	2950
+		Levelek		HU	18					47.96282	21.98537	Europe/Budapest	2948
+lemfoerde		Lemförde		DE	06					52.46554	8.37591	Europe/Berlin	2936
+		Le Bugue		FR	75					44.91847	0.92714	Europe/Paris	2928
+		Les Abrets		FR	84					45.54466	5.58021	Europe/Paris	2924
+		Le Chambon-sur-Lignon		FR	84					45.06097	4.30241	Europe/Paris	2923
+		Levroux		FR	24					46.9786	1.61243	Europe/Paris	2916
+		Levent		TR	34					41.08116	29.01772	Europe/Istanbul	2911
+		Le Tignet		FR	93					43.63979	6.84625	Europe/Paris	2909
+lesnica		Leśnica		PL	79					50.43083	18.18684	Europe/Warsaw	2897
+		Lespignan		FR	76					43.27364	3.17193	Europe/Paris	2895
+		Les Lucs-sur-Boulogne		FR	52					46.84414	-1.49392	Europe/Paris	2892
+		Lemi		FI	09					61.06244	27.80571	Europe/Helsinki	2885
+		Le Rughe		IT	07					42.06885	12.37624	Europe/Rome	2879
+lebre		Lébré		CI	96					6.32826	-6.31162	Africa/Abidjan	2866
+		Lessebo		SE	12					56.75185	15.26969	Europe/Stockholm	2857
+		Lenola		IT	07					41.40485	13.45934	Europe/Rome	2855
+legowo		Łęgowo		PL	82					54.22641	18.64277	Europe/Warsaw	2850
+		Le Pouzin		FR	84					44.75173	4.74798	Europe/Paris	2849
+		Leest		NL	06					51.60983	5.54312	Europe/Amsterdam	2840
+		Lesce		SI	A3					46.36111	14.15778	Europe/Ljubljana	2835
+		Le Pont-de-Beauvoisin		FR	84					45.53694	5.67333	Europe/Paris	2829
+		Le Bar-sur-Loup		FR	93					43.7	6.98333	Europe/Paris	2805
+		Leobendorf		AT	03					48.38333	16.31667	Europe/Vienna	2802
+		Lena		US	IL					42.37946	-89.82234	America/Chicago	2800
+letownia		Łętownia		PL	77					49.69745	19.87109	Europe/Warsaw	2800
+		Lewarde		FR	32					50.34173	3.16782	Europe/Paris	2798
+		Les Fins		FR	27					47.07764	6.63002	Europe/Paris	2797
+		Lever		PT	17					41.06681	-8.47575	Europe/Lisbon	2794
+		Le Bignon		FR	52					47.09854	-1.49103	Europe/Paris	2793
+		Le Molay-Littry		FR	28					49.24265	-0.87238	Europe/Paris	2790
+		Les Salles-du-Gardon		FR	76					44.20675	4.03469	Europe/Paris	2789
+		Lecelles		FR	32					50.46779	3.40096	Europe/Paris	2788
+		Leschenault		AU	08					-33.24519	115.7251	Australia/Perth	2772
+		Leest		BE	VLG					51.03319	4.4153	Europe/Brussels	2758
+		Leonardo		US	NJ					40.41733	-74.06208	America/New_York	2757
+		Leona Vicario		MX	31					20.90944	-89.60111	America/Merida	2754
+		Les Vans		FR	84					44.40522	4.13198	Europe/Paris	2743
+		Lesaka		ES	32					43.25	-1.7	Europe/Madrid	2741
+		Lee Ridge		CA	01					53.46944	-113.44583	America/Edmonton	2741
+		Leorda		RO	07					47.81667	26.45	Europe/Bucharest	2734
+		Let Khaik		MM	17					16.52224	96.07016	Asia/Yangon	2731
+		Les Mamelles		SC	29					-4.64584	55.46795	Indian/Mahe	2719
+		Leones East		PH	01					16.3633	120.3919	Asia/Manila	2713
+		Leveri		FI	17					65.00431	25.46467	Europe/Helsinki	2711
+lehon		Léhon		FR	53					48.44432	-2.04578	Europe/Paris	2708
+		Letojanni		IT	15					37.8805	15.30735	Europe/Rome	2699
+		Letsheng		BW	01					-22.66384	27.2239	Africa/Gaborone	2696
+		Lengerich		DE	06					52.55381	7.53164	Europe/Berlin	2679
+		Le Landreau		FR	52					47.20443	-1.30546	Europe/Paris	2674
+lekhaio		Lékhaio		GR	ESYE25					37.93279	22.85002	Europe/Athens	2672
+		Lenzen		DE	11					53.09176	11.47453	Europe/Berlin	2664
+		Lengdorf		DE	02					48.25737	12.04973	Europe/Berlin	2648
+		Lerma		ES	55					42.02609	-3.75978	Europe/Madrid	2647
+		Le Palais		FR	53					47.3463	-3.15583	Europe/Paris	2645
+		Leadville		US	CO					39.25082	-106.29252	America/Denver	2644
+		Leimersheim		DE	08					49.12421	8.34531	Europe/Berlin	2624
+		Letnica		PL	82					54.39207	18.64749	Europe/Warsaw	2622
+		Lenzerheide		CH	GR					46.72215	9.55905	Europe/Zurich	2610
+		Leporano		IT	13					40.38218	17.33426	Europe/Rome	2598
+		Lewiston		US	NY					43.17256	-79.03588	America/New_York	2596
+		Le Pallet		FR	52					47.13842	-1.33609	Europe/Paris	2574
+		Leitendorf		AT	06					47.36667	15.08333	Europe/Vienna	2568
+		Le Grand-Lemps		FR	84					45.39646	5.4201	Europe/Paris	2566
+leknica		Łęknica		PL	76					51.54148	14.73584	Europe/Warsaw	2565
+level		Levél		HU	09					47.8944	17.2039	Europe/Budapest	2563
+		Leger		CA	01					53.45796	-113.57629	America/Edmonton	2559
+		Le Plan-de-la-Tour		FR	93					43.33333	6.55	Europe/Paris	2558
+		Lenguazaque		CO	33					5.30711	-73.71152	America/Bogota	2555
+		Lemon Tree Passage		AU	02					-32.73047	152.03859	Australia/Sydney	2554
+		Leith-Hatfield		US	PA					39.87744	-79.73133	America/New_York	2546
+les revoires		Les Révoires		MC	00					43.73422	7.41306	Europe/Monaco	2545
+		Ledenice		CZ	79					48.93329	14.61886	Europe/Prague	2544
+		Leordina		RO	25					47.78333	24.25	Europe/Bucharest	2537
+leanyfalu		Leányfalu		HU	16					47.71778	19.08585	Europe/Budapest	2534
+		Ledmozero		RU	28					64.25444	32.02789	Europe/Moscow	2526
+		Leutenberg		DE	15					50.56354	11.45619	Europe/Berlin	2521
+		Le Cailar		FR	76					43.6759	4.23616	Europe/Paris	2517
+		Lens-sur-Geer		BE	WAL					50.72162	5.35086	Europe/Brussels	2516
+		Le Conquet		FR	53					48.36053	-4.77086	Europe/Paris	2516
+		Leeston		NZ	E9					-43.76667	172.3	Pacific/Auckland	2490
+		Leisure Knoll		US	NJ					40.01901	-74.29209	America/New_York	2490
+		Le Crotoy		FR	32					50.216	1.625	Europe/Paris	2481
+		Lesnovka		UA	11					45.1535	33.61889	Europe/Simferopol	2476
+		Lepanto		PH	07					9.6845	123.4026	Asia/Manila	2472
+		Lechlade		GB	ENG					51.69403	-1.69128	Europe/London	2469
+		Leonay		AU	02					-33.76542	150.64806	Australia/Sydney	2467
+		Leganes		PH	06					10.78722	122.58917	Asia/Manila	2464
+		Leffinge		BE	VLG					51.17576	2.87576	Europe/Brussels	2464
+		Le Center		US	MN					44.38941	-93.73023	America/Chicago	2459
+		Leuze		BE	WAL					50.54635	4.9063	Europe/Brussels	2454
+		Leval		FR	32					50.18106	3.83093	Europe/Paris	2450
+		Lechbruck		DE	02					47.70162	10.79493	Europe/Berlin	2442
+leppaekorpi		Leppäkorpi		FI	01					60.36266	25.09346	Europe/Helsinki	2440
+		Lespinasse		FR	76					43.71206	1.38462	Europe/Paris	2435
+		Leven		GB	ENG					53.89028	-0.31783	Europe/London	2433
+		Lexington Hills		US	CA					37.16467	-121.97301	America/Los_Angeles	2421
+le bois-plage-en-re		Le Bois-Plage-en-Ré		FR	75					46.18622	-1.39238	Europe/Paris	2401
+		Lesve		BE	WAL					50.37705	4.77785	Europe/Brussels	2399
+lencloitre		Lencloître		FR	75					46.81434	0.32796	Europe/Paris	2397
+		Leopoldsdorf im Marchfelde		AT	03					48.22261	16.68858	Europe/Vienna	2391
+		Le Tholonet		FR	93					43.52176	5.51115	Europe/Paris	2383
+		Leutasch		AT	07					47.3689	11.14404	Europe/Vienna	2380
+lezoudoukou		Lézoudoukou		CI	95					5.49419	-5.27375	Africa/Abidjan	2378
+		Les Rosiers-sur-Loire		FR	52					47.3516	-0.22502	Europe/Paris	2365
+		Lernagog		AM	03					40.24011	43.87102	Asia/Yerevan	2359
+lentfohrden		Lentföhrden		DE	10					53.87318	9.88611	Europe/Berlin	2332
+		Le Grand-Bornand		FR	84					45.94211	6.43077	Europe/Paris	2331
+		Lervik		NO	13					59.27119	10.7461	Europe/Oslo	2331
+		Les Brouzils		FR	52					46.88701	-1.32179	Europe/Paris	2311
+		Leibertingen		DE	01					48.04263	9.01308	Europe/Berlin	2307
+		Les Marches		FR	84					45.50042	6.00381	Europe/Paris	2304
+		Leeswood		GB	WLS					53.13347	-3.09466	Europe/London	2282
+		Le Cheylas		FR	84					45.37064	5.99277	Europe/Paris	2276
+		Lennox		US	SD					43.35415	-96.892	America/Chicago	2272
+		Leunen		NL	05					51.51	5.97917	Europe/Amsterdam	2270
+		Lemont		US	PA					40.81062	-77.81833	America/New_York	2270
+		Lebanon South		US	PA					40.32804	-76.40644	America/New_York	2270
+		Lenk		CH	BE					46.45826	7.44298	Europe/Zurich	2268
+		Les Irois		HT	14					18.4049	-74.4528	America/Port-au-Prince	2265
+		Lezama		ES	59					43.02799	-2.97257	Europe/Madrid	2261
+		Lewistown		US	IL					40.3931	-90.15484	America/Chicago	2261
+		Leiri		FI	09					61.05583	28.17787	Europe/Helsinki	2260
+		Les Clouzeaux		FR	52					46.63035	-1.5094	Europe/Paris	2257
+		Levant		US	ME					44.86924	-68.93476	America/New_York	2257
+		Les Epesses		FR	52					46.88287	-0.90011	Europe/Paris	2255
+lery		Léry		FR	28					49.28585	1.20768	Europe/Paris	2244
+		Leinzell		DE	01					48.84941	9.8775	Europe/Berlin	2241
+		Leesville		US	SC					33.91653	-81.51344	America/New_York	2235
+lezat-sur-leze		Lézat-sur-Lèze		FR	76					43.27622	1.34664	Europe/Paris	2233
+le louroux beconnais		Le Louroux Béconnais		FR	52					47.52148	-0.88559	Europe/Paris	2225
+		Leezen		DE	12					53.66265	11.49874	Europe/Berlin	2222
+		Lentigione-Sorbolo a Mane		IT	05					44.86667	10.48333	Europe/Rome	2218
+		Leivi		IT	08					44.35344	9.31074	Europe/Rome	2218
+		Lehota		SK	04					48.31157	17.98948	Europe/Bratislava	2212
+		Leignon		BE	WAL					50.26861	5.11045	Europe/Brussels	2206
+		Leuchars		GB	SCT					56.38174	-2.88253	Europe/London	2200
+		Lenham		GB	ENG					51.23705	0.71892	Europe/London	2197
+		Leytron		CH	VS					46.1866	7.2078	Europe/Zurich	2194
+		Letca		RO	31					47.33333	23.45	Europe/Bucharest	2185
+		Leyburn		GB	ENG					54.31004	-1.83041	Europe/London	2183
+		Lejone		LS	00					-29.10853	28.48807	Africa/Maseru	2178
+		Lezay		FR	75					46.26494	-0.00909	Europe/Paris	2176
+		Le Mesnil-en-Thelle		FR	32					49.1783	2.28573	Europe/Paris	2170
+		Lednice		CZ	78					48.79992	16.80339	Europe/Prague	2170
+lekawica		Łękawica		PL	83					49.72209	19.26496	Europe/Warsaw	2169
+		Lexington		US	OK					35.01479	-97.33558	America/Chicago	2161
+		Le Bois-d'Oingt		FR	84					45.91718	4.58259	Europe/Paris	2161
+lesna		Lešná		CZ	90					49.52055	17.93004	Europe/Prague	2159
+		Lenkivtsi		UA	03					48.50738	26.75856	Europe/Kyiv	2158
+		Le Buisson-de-Cadouin		FR	75					44.85	0.91667	Europe/Paris	2143
+		Les Landes-Genusson		FR	52					46.96378	-1.1194	Europe/Paris	2138
+		Le Dorat		FR	75					46.21451	1.0816	Europe/Paris	2134
+		Leconfield		GB	ENG					53.8773	-0.45729	Europe/London	2127
+lelow		Lelów		PL	83					50.68335	19.62562	Europe/Warsaw	2127
+		Le Plessis-Grammoire		FR	52					47.49935	-0.4302	Europe/Paris	2123
+		Les Forges		FR	44					48.17747	6.38846	Europe/Paris	2113
+		Les Touches		FR	52					47.44249	-1.43097	Europe/Paris	2111
+		Lespezi		RO	04					46.66493	26.76882	Europe/Bucharest	2108
+		Lechaschau		AT	07					47.48804	10.70652	Europe/Vienna	2108
+		Lewenberg		DE	12					53.64591	11.40767	Europe/Berlin	2106
+		Lehesten		DE	15					50.98333	11.58333	Europe/Berlin	2103
+		Leinola		FI	06					61.48617	23.90093	Europe/Helsinki	2095
+lesna		Leśna		PL	83					49.67041	19.12763	Europe/Warsaw	2093
+lepenou		Lepenoú		GR	ESYE23					38.70839	21.2897	Europe/Athens	2090
+		Lepaterique		HN	08					14.06667	-87.46667	America/Tegucigalpa	2090
+		Levier		FR	27					46.95302	6.12059	Europe/Paris	2085
+		Leeds		US	ME					44.3034	-70.1195	America/New_York	2080
+		Lerchenfeld		AT	03					48.41234	15.63183	Europe/Vienna	2080
+les eglisottes-et-chalaures		Les Églisottes-et-Chalaures		FR	75					45.09811	-0.03893	Europe/Paris	2073
+		Leechburg		US	PA					40.62701	-79.6056	America/New_York	2069
+		Lexington		US	IL					40.64142	-88.7834	America/Chicago	2059
+		Lee		US	MA					42.30425	-73.24816	America/New_York	2051
+		Lexington		US	MN					45.14247	-93.16328	America/Chicago	2049
+		Leninskiy		RU	63					58.57141	125.43918	Asia/Yakutsk	2043
+		Leeudoorn Mine		ZA	06					-26.44244	27.57278	Africa/Johannesburg	2043
+		Lesa		IT	12					45.82066	8.55964	Europe/Rome	2037
+		Leipsic		US	OH					41.09838	-83.98467	America/New_York	2032
+le grand-luce		Le Grand-Lucé		FR	52					47.86523	0.4688	Europe/Paris	2023
+		Level Plains		US	AL					31.29962	-85.77799	America/Chicago	2023
+		Legefeld		DE	15					50.9329	11.29446	Europe/Berlin	2017
+		Les Allues		FR	84					45.43255	6.55558	Europe/Paris	2015
+		Lezzeno		IT	09					45.94411	9.18488	Europe/Rome	2012
+		Lelekovice		CZ	78					49.29144	16.57874	Europe/Prague	2009
+		Le Sourn		FR	53					48.04273	-2.9891	Europe/Paris	2008
+		Le Longeron		FR	52					47.01845	-1.05763	Europe/Paris	2004
+		Leavenworth		US	WA					47.59623	-120.66148	America/Los_Angeles	2002
+		Lesnoye		RU	04					52.46926	85.25547	Asia/Barnaul	2000
+		Lernapat		AM	06					40.81538	44.39344	Asia/Yerevan	1994
+		Lehrensteinsfeld		DE	01					49.13111	9.32722	Europe/Berlin	1986
+lesga'		Les̄gā’		IR	09					34.99038	48.54441	Asia/Tehran	1973
+		Leavittsburg		US	OH					41.24783	-80.87703	America/New_York	1973
+		Leonard		US	TX					33.37955	-96.24748	America/Chicago	1970
+		Les Roches-de-Condrieu		FR	84					45.45281	4.76718	Europe/Paris	1968
+		Le Theil-Bocage		FR	28					48.88333	-0.71667	Europe/Paris	1955
+les martres-d'artiere		Les Martres-d'Artière		FR	84					45.83333	3.26667	Europe/Paris	1953
+lelesti		Leleşti		RO	19					45.1	23.2	Europe/Bucharest	1951
+		Leezdorf		DE	06					53.54787	7.29574	Europe/Berlin	1950
+les hautes-rivieres		Les Hautes-Rivières		FR	44					49.88595	4.84186	Europe/Paris	1945
+		Lehututu		BW	04					-23.915	21.83	Africa/Gaborone	1942
+		Le Tallud		FR	75					46.63068	-0.29759	Europe/Paris	1939
+		Le Russey		FR	27					47.16055	6.72912	Europe/Paris	1936
+		Le Gua		FR	75					45.72628	-0.944	Europe/Paris	1936
+les cotes-d'arey		Les Côtes-d'Arey		FR	84					45.4564	4.8666	Europe/Paris	1927
+		Le Fuilet		FR	52					47.28345	-1.1131	Europe/Paris	1925
+		Leudelange		LU	ES					49.56833	6.06528	Europe/Luxembourg	1924
+		Les Aix-d'Angillon		FR	24					47.19652	2.56506	Europe/Paris	1920
+		Lebanon Junction		US	KY					37.83451	-85.7319	America/New_York	1917
+		Lequeitio		MX	07					25.84631	-103.27897	America/Monterrey	1914
+ledana		Ledaña		ES	54					39.36667	-1.7	Europe/Madrid	1913
+		Ledinci		RS	VO					45.18697	19.80554	Europe/Belgrade	1912
+		Leiferde		DE	06					52.20445	10.50842	Europe/Berlin	1911
+le pechereau		Le Pêchereau		FR	24					46.57677	1.54743	Europe/Paris	1906
+		Leetonia		US	OH					40.87728	-80.75536	America/New_York	1904
+		Leon		US	IA					40.73972	-93.74772	America/Chicago	1903
+le monastere		Le Monastère		FR	76					44.34165	2.57956	Europe/Paris	1900
+		Le Lardin-Saint-Lazare		FR	75					45.13333	1.21667	Europe/Paris	1900
+		Leacaman		MX	21					20.09861	-97.64306	America/Mexico_City	1897
+		Leutesdorf		DE	08					50.45	7.38333	Europe/Berlin	1894
+		Lesnoye		RU	77					58.28603	35.52359	Europe/Moscow	1887
+		Lendrum Place		CA	01					53.49499	-113.52207	America/Edmonton	1887
+		Leesport		US	PA					40.44704	-75.96632	America/New_York	1883
+		Leimbach		DE	15					50.81667	10.2	Europe/Berlin	1881
+		Le Thuit-Signol		FR	28					49.26487	0.9391	Europe/Paris	1873
+		Leachville		US	AR					35.93591	-90.25788	America/Chicago	1868
+		Leslie		US	MI					42.45143	-84.43247	America/Detroit	1866
+		Le Meux		FR	32					49.36718	2.74374	Europe/Paris	1860
+		Les Grandes-Ventes		FR	28					49.78544	1.22921	Europe/Paris	1859
+		Ledesma		ES	55					41.08829	-6.00178	Europe/Madrid	1853
+		Les Attaques		FR	32					50.90962	1.92961	Europe/Paris	1851
+		les Borges del Camp		ES	56					41.16667	1.01667	Europe/Madrid	1842
+		Le Gua		FR	84					45.01667	5.61667	Europe/Paris	1839
+		Le Syndicat		FR	44					48.01733	6.68436	Europe/Paris	1837
+		Le Monastier-sur-Gazeille		FR	84					44.93333	4.0	Europe/Paris	1835
+		Lepanto		US	AR					35.61119	-90.32982	America/Chicago	1834
+		Lenno		IT	09					45.97298	9.19084	Europe/Rome	1833
+		Lemland		AX	212					60.07178	20.08472	Europe/Mariehamn	1829
+levignac		Lévignac		FR	76					43.66626	1.19398	Europe/Paris	1827
+levis-saint-nom		Lévis-Saint-Nom		FR	11					48.71667	1.95	Europe/Paris	1826
+		Leliegracht en omgeving		NL	07					52.37546	4.8872	Europe/Amsterdam	1825
+		Leleasca		RO	29					44.78333	24.43333	Europe/Bucharest	1819
+		Les Ancizes		FR	84					45.92524	2.81265	Europe/Paris	1819
+lerin		Lerín		ES	32					42.48318	-1.97184	Europe/Madrid	1807
+		Les Accates		FR	93					43.29989	5.49726	Europe/Paris	1804
+		Lessay		FR	28					49.21703	-1.53089	Europe/Paris	1800
+		les Planes d'Hostoles		ES	56					42.05669	2.54093	Europe/Madrid	1800
+		Lembach		FR	44					49.00362	7.78986	Europe/Paris	1799
+		Leadville North		US	CO					39.2576	-106.30138	America/Denver	1794
+		Les Gonds		FR	75					45.71542	-0.61711	Europe/Paris	1779
+		Leutenbach		DE	02					49.7095	11.17224	Europe/Berlin	1775
+		Lewisburg		US	OH					39.84616	-84.53967	America/New_York	1770
+		Leeuwergem		BE	VLG					50.888	3.831	Europe/Brussels	1769
+		Lewiston		US	UT					41.97576	-111.85634	America/Denver	1768
+		Lenughi		AM	03					40.12512	43.96393	Asia/Yerevan	1765
+		Lenhovda		SE	12					57.0	15.28333	Europe/Stockholm	1762
+les molieres		Les Molières		FR	11					48.67306	2.06959	Europe/Paris	1756
+		Leonstein		AT	04					47.89666	14.23124	Europe/Vienna	1751
+		Leese		DE	06					52.50484	9.11546	Europe/Berlin	1749
+		Le Vigen		FR	75					45.75178	1.28856	Europe/Paris	1748
+		Lemu		FI	02					60.56667	21.96667	Europe/Helsinki	1738
+		Lesnyye Polyany		RU	33					59.00314	52.41802	Europe/Kirov	1731
+		Les Mages		FR	76					44.22875	4.16633	Europe/Paris	1730
+		Lecce Nei Marsi		IT	01					41.93436	13.6843	Europe/Rome	1730
+		Leninskoye		UA	11					45.26844	34.05023	Europe/Simferopol	1725
+		Leubsdorf		DE	08					50.55	7.3	Europe/Berlin	1724
+		Lesna		IT	12					45.05418	7.62031	Europe/Rome	1723
+		Lewisville		US	WA					45.80984	-122.52315	America/Los_Angeles	1722
+		Lem Cachorro		CV	14					14.93229	-23.50644	Atlantic/Cape_Verde	1719
+lezardrieux		Lézardrieux		FR	53					48.7853	-3.1084	Europe/Paris	1708
+		Le Faou		FR	53					48.29456	-4.17927	Europe/Paris	1703
+		Leninsk		RU	13					54.90306	59.8675	Asia/Yekaterinburg	1701
+		Lety		CZ	88					49.921	14.2552	Europe/Prague	1701
+leki gorne		Łęki Górne		PL	80					49.97386	21.17426	Europe/Warsaw	1700
+		Lewisport		US	KY					37.937	-86.90221	America/Chicago	1698
+		Lekenik		HR	14					45.58556	16.21139	Europe/Zagreb	1697
+		Lezuza		ES	54					38.9497	-2.35419	Europe/Madrid	1696
+		Leverett		US	MA					42.45203	-72.50148	America/New_York	1692
+		Lester Prairie		US	MN					44.88385	-94.04164	America/Chicago	1686
+		Ledbetter		US	KY					37.04756	-88.47699	America/Chicago	1683
+		Leezen		DE	10					53.86532	10.25438	Europe/Berlin	1677
+		Leens		NL	04					53.36	6.37917	Europe/Amsterdam	1675
+		Lenox		US	MA					42.35648	-73.28483	America/New_York	1675
+		Leninskoye		UA	11					45.25373	35.91969	Europe/Simferopol	1671
+		Lebanon		US	NJ					40.64177	-74.836	America/New_York	1671
+		Le Temple-de-Bretagne		FR	52					47.32868	-1.79143	Europe/Paris	1665
+		Le Grand		US	CA					37.22855	-120.24823	America/Los_Angeles	1659
+		Leerkrans		ZA	08					-28.406	21.52342	Africa/Johannesburg	1657
+le val-saint-pere		Le Val-Saint-Père		FR	28					48.66177	-1.37653	Europe/Paris	1656
+lenguezan		Lenguézan		CI	81					7.69978	-3.93292	Africa/Abidjan	1651
+		Letham		GB	SCT					56.62683	-2.7706	Europe/London	1650
+le bourgneuf-la-foret		Le Bourgneuf-la-Forêt		FR	52					48.16418	-0.97064	Europe/Paris	1650
+		Lermontovo		RU	57					52.99277	43.66141	Europe/Moscow	1649
+		Le Thoronet		FR	93					43.45174	6.30391	Europe/Paris	1649
+		Le Porge		FR	75					44.87307	-1.09251	Europe/Paris	1641
+		Le Fousseret		FR	76					43.2818	1.06585	Europe/Paris	1640
+		Le Grazie		IT	08					44.06699	9.83392	Europe/Rome	1628
+		Le Perrier		FR	52					46.82002	-1.99338	Europe/Paris	1625
+		Letzlingen		DE	14					52.44664	11.48637	Europe/Berlin	1622
+lecluse		Lécluse		FR	32					50.27671	3.04045	Europe/Paris	1622
+		Le Noirmont		CH	JU					47.22464	6.95784	Europe/Zurich	1617
+		Le Drennec		FR	53					48.5344	-4.37243	Europe/Paris	1614
+		Leifear		IE	U					54.83194	-7.48361	Europe/Dublin	1613
+		Les Matelles		FR	76					43.73044	3.80912	Europe/Paris	1610
+		Lexington		US	MS					33.11318	-90.05314	America/Chicago	1609
+		Leona Valley		US	CA					34.61832	-118.28813	America/Los_Angeles	1607
+		Le Bousquet-d'Orb		FR	76					43.6925	3.16595	Europe/Paris	1601
+		Leut		BE	VLG					50.99107	5.73624	Europe/Brussels	1599
+		Lernavan		AM	06					40.7882	44.16024	Asia/Yerevan	1597
+		Leuth		NL	03					51.83917	5.99167	Europe/Amsterdam	1595
+leonarisso		Leonárisso		CY	01					35.46892	34.13886	Asia/Famagusta	1593
+		Le Tholy		FR	44					48.08229	6.74351	Europe/Paris	1592
+leblebitasi		Leblebitaşı		TR	21					37.62706	39.97951	Europe/Istanbul	1586
+leki dukielskie		Łęki Dukielskie		PL	80					49.59959	21.67663	Europe/Warsaw	1585
+		Leasingham		GB	ENG					53.02573	-0.42606	Europe/London	1584
+		Ledegem		BE	VLG					50.85785	3.12409	Europe/Brussels	1582
+		Leshan		XK	10097361					42.32778	20.78111	Europe/Belgrade	1575
+leon		Léon		FR	75					43.87752	-1.30309	Europe/Paris	1573
+		Lewiston		US	MN					43.98441	-91.86932	America/Chicago	1571
+		Lech		AT	08					47.20797	10.14184	Europe/Vienna	1568
+		Le Plessis-Brion		FR	32					49.46419	2.89096	Europe/Paris	1568
+lenguedougou		Lenguédougou		CI	97					8.98841	-6.24312	Africa/Abidjan	1562
+		Leninskoye		RU	42					60.22021	29.84711	Europe/Moscow	1560
+		Les Mathes		FR	75					45.7175	-1.14838	Europe/Paris	1560
+		Leilani Estates		US	HI					19.46972	-154.91778	Pacific/Honolulu	1560
+		Leipalingis		LT	56					54.09091	23.8587	Europe/Vilnius	1552
+		Leabrook		AU	05					-34.92976	138.65862	Australia/Adelaide	1546
+leissling		Leißling		DE	14					51.1826	11.90954	Europe/Berlin	1541
+		Les Loges-en-Josas		FR	11					48.76377	2.14002	Europe/Paris	1539
+		Les Ormes		FR	75					46.97211	0.60608	Europe/Paris	1537
+		Lebiazhe		UA	07					49.8041	36.90321	Europe/Kyiv	1534
+		Les Cases d'Alcanar		ES	56					40.55359	0.53022	Europe/Madrid	1530
+		Legend Lake		US	WI					44.89095	-88.54406	America/Chicago	1525
+leczyce		Łęczyce		PL	82					54.59405	17.85931	Europe/Warsaw	1524
+		Leland Grove		US	IL					39.777	-89.67927	America/Chicago	1523
+		Le Pouget		FR	76					43.59197	3.5245	Europe/Paris	1521
+		Les Deux Alpes		FR	84					45.0116	6.12548	Europe/Paris	1520
+		Leers-Nord		BE	WAL					50.68748	3.27023	Europe/Brussels	1514
+		Le Val-Saint-Germain		FR	11					48.56601	2.06471	Europe/Paris	1513
+		Leblanc		CA	10					48.26683	-74.34914	America/Toronto	1513
+		Lemberg		FR	44					49.00199	7.37889	Europe/Paris	1511
+		Le Roux		BE	WAL					50.38877	4.62404	Europe/Brussels	1510
+		Leubnitz		DE	13					50.72313	12.3566	Europe/Berlin	1509
+		Lelu		FM	01					5.33359	163.02248	Pacific/Kosrae	1509
+leki dolne		Łęki Dolne		PL	80					49.97386	21.24739	Europe/Warsaw	1500
+		Ledeberg		BE	VLG					50.84356	4.09112	Europe/Brussels	1500
+		Les Montils		FR	24					47.49499	1.29775	Europe/Paris	1498
+		Leoti		US	KS					38.47974	-101.35877	America/Chicago	1484
+		Le Fleix		FR	75					44.87499	0.25122	Europe/Paris	1480
+		Lehmkuhlen		DE	10					54.23333	10.36667	Europe/Berlin	1472
+		Le Fauga		FR	76					43.39666	1.29413	Europe/Paris	1472
+		Lehmen		DE	08					50.28333	7.45	Europe/Berlin	1470
+		Lebec		US	CA					34.84164	-118.86482	America/Los_Angeles	1468
+		Lehesten		DE	15					50.47427	11.45215	Europe/Berlin	1467
+		Lengfelden		AT	05					47.85	13.05	Europe/Vienna	1463
+		Leiwen		DE	08					49.81667	6.88333	Europe/Berlin	1460
+		Les Geneveys-sur-Coffrane		CH	NE					47.01528	6.8513	Europe/Zurich	1458
+		Leulumoega		WS	01					-13.82297	-171.96127	Pacific/Apia	1458
+		Le Mayet-de-Montagne		FR	84					46.07091	3.66665	Europe/Paris	1457
+letownia		Łętownia		PL	80					50.32481	22.23401	Europe/Warsaw	1450
+		Lempdes-sur-Allagnon		FR	84					45.38333	3.28333	Europe/Paris	1450
+		Lentiai		IT	20					46.04504	12.02053	Europe/Rome	1448
+		Les Magnils-Reigniers		FR	52					46.48333	-1.21667	Europe/Paris	1443
+		Lessolo		IT	12					45.47794	7.81576	Europe/Rome	1443
+		LeChee		US	AZ					35.03224	-110.75291	America/Phoenix	1443
+		LeChee		US	AZ					36.86211	-111.44063	America/Phoenix	1443
+		Lernantsk		AM	06					40.79532	44.27435	Asia/Yerevan	1442
+les cedres		Les Cèdres		CA	10					45.31009	-74.05926	America/Toronto	1434
+		Le Mas-d'Agenais		FR	75					44.41108	0.21739	Europe/Paris	1431
+		Leukerbad		CH	VS					46.37943	7.62687	Europe/Zurich	1427
+		Lepelstraat		NL	06					51.54833	4.27639	Europe/Amsterdam	1425
+leimatu'a		Leimātu'a		TO	03					-18.59964	-173.98121	Pacific/Tongatapu	1425
+		Le Teilleul		FR	28					48.53758	-0.87304	Europe/Paris	1422
+		Letca Veche		RO	42					44.19911	25.68681	Europe/Bucharest	1417
+		Lengenfeld		AT	03					48.47187	15.5987	Europe/Vienna	1412
+		Leonardville		NA	35					-23.50462	18.7912	Africa/Windhoek	1411
+lerouville		Lérouville		FR	44					48.79261	5.54063	Europe/Paris	1408
+lencze		Leńcze		PL	77					49.89895	19.73539	Europe/Warsaw	1408
+		Leliukhivka		UA	18					49.35215	34.2973	Europe/Kyiv	1407
+		Le Fief-Sauvin		FR	52					47.22143	-1.04214	Europe/Paris	1407
+le champ-saint-pere		Le Champ-Saint-Père		FR	52					46.50835	-1.34633	Europe/Paris	1404
+		Les Riceys		FR	44					47.9939	4.36986	Europe/Paris	1401
+		Lessona		IT	12					45.58693	8.19433	Europe/Rome	1392
+		Lewiston		US	MI					44.8839	-84.30557	America/Detroit	1392
+		Lernakert		AM	07					40.5625	43.9389	Asia/Yerevan	1389
+		Lengkuas		MY	02					6.02782	100.38185	Asia/Kuala_Lumpur	1389
+		Lentigny		FR	84					45.99391	3.97918	Europe/Paris	1388
+		Letonice		CZ	78					49.17726	16.95913	Europe/Prague	1385
+		Levada		IT	20					45.73442	12.47128	Europe/Rome	1385
+		Lenox		US	IA					40.88165	-94.56191	America/Chicago	1385
+leupoldsgrun		Leupoldsgrün		DE	02					50.3	11.8	Europe/Berlin	1382
+		Lengenwang		DE	02					47.7	10.6	Europe/Berlin	1375
+le trevoux		Le Trévoux		FR	53					47.89474	-3.64169	Europe/Paris	1374
+		Le Pertre		FR	53					48.03373	-1.03735	Europe/Paris	1374
+le mesnil-en-vallee		Le Mesnil-en-Vallée		FR	52					47.36551	-0.93485	Europe/Paris	1364
+		Lesage		US	WV					38.50647	-82.29848	America/New_York	1358
+		Legorreta		ES	59					43.08464	-2.15017	Europe/Madrid	1357
+lembach im muehlkreis		Lembach im Mühlkreis		AT	04					48.49517	13.89513	Europe/Vienna	1354
+les echelles		Les Échelles		FR	84					45.44058	5.74866	Europe/Paris	1345
+		Les Alluets-le-Roi		FR	11					48.91379	1.9181	Europe/Paris	1344
+		Les Escoumins		CA	10					48.35191	-69.40724	America/Toronto	1339
+		Le Sequestre		FR	76					43.91076	2.11804	Europe/Paris	1336
+		Le Verdon-sur-Mer		FR	75					45.54627	-1.06158	Europe/Paris	1334
+		Leinster		AU	08					-27.92028	120.6967	Australia/Perth	1334
+le vieil-bauge		Le Vieil-Baugé		FR	52					47.53193	-0.11888	Europe/Paris	1333
+		Les Gets		FR	84					46.15522	6.66492	Europe/Paris	1331
+		Lemoine Point		CA	08					44.23154	-76.59932	America/Toronto	1330
+		Le Puy-Notre-Dame		FR	52					47.12512	-0.23492	Europe/Paris	1326
+ledi		Lédi		CI	92					8.24954	-3.1245	Africa/Abidjan	1320
+		Le Grand-Bourg		FR	75					46.16021	1.64493	Europe/Paris	1312
+		Lembras		FR	75					44.88468	0.52363	Europe/Paris	1309
+		Le Minihic-sur-Rance		FR	53					48.57659	-2.01221	Europe/Paris	1303
+		Legnickie Pole		PL	72					51.14419	16.24208	Europe/Warsaw	1301
+		Leuchtenberg		DE	02					49.59737	12.2584	Europe/Berlin	1299
+		Les Peintures		FR	75					45.06899	-0.09752	Europe/Paris	1298
+lenesice		Lenešice		CZ	89					50.37516	13.7659	Europe/Prague	1298
+		Leesburg		US	OH					39.34506	-83.55297	America/New_York	1294
+lere		Léré		FR	24					47.46867	2.86981	Europe/Paris	1290
+		Leibstadt		CH	AG					47.5879	8.17611	Europe/Zurich	1287
+		Levet		FR	24					46.92605	2.40732	Europe/Paris	1284
+		Leonidovo		RU	64					49.28712	142.87205	Asia/Sakhalin	1283
+		Les Ponts-de-Martel		CH	NE					46.99735	6.73059	Europe/Zurich	1278
+		Les Breuleux		CH	JU					47.21099	7.00792	Europe/Zurich	1277
+		Le Vigan-en-Quercy		FR	76					44.74146	1.43884	Europe/Paris	1276
+		Le Forna		IT	07					40.92475	12.96896	Europe/Rome	1268
+		Leonora		AU	08					-28.88509	121.33074	Australia/Perth	1267
+		Le Doulieu		FR	32					50.68194	2.71741	Europe/Paris	1267
+lecinena		Leciñena		ES	52					41.79868	-0.61174	Europe/Madrid	1267
+		Leuca		IT	13					39.79949	18.35815	Europe/Rome	1263
+		Leudeville		FR	11					48.56591	2.32676	Europe/Paris	1256
+lebushe		Lëbushë		XK	10096859					42.56306	20.29083	Europe/Belgrade	1250
+		Le Thou		FR	75					46.08424	-0.91732	Europe/Paris	1249
+		Lent		FR	84					46.12027	5.19352	Europe/Paris	1248
+lestina		Leština		CZ	84					49.86879	16.92748	Europe/Prague	1246
+		Letterston		GB	WLS					51.92757	-4.99141	Europe/London	1245
+		Lena		NO	34					60.67391	10.81317	Europe/Oslo	1245
+		Les Abricots		HT	14					18.64901	-74.30786	America/Port-au-Prince	1245
+		Lehtisaari		FI	01					60.17972	24.85167	Europe/Helsinki	1243
+le champ-pres-froges		Le Champ-près-Froges		FR	84					45.28045	5.93977	Europe/Paris	1242
+		Lepan		MX	31					20.7127	-89.49701	America/Merida	1240
+		Le Theil-de-Bretagne		FR	53					47.91994	-1.42973	Europe/Paris	1237
+		Le Pin-en-Mauges		FR	52					47.25357	-0.89917	Europe/Paris	1237
+		Leadwood		US	MO					37.86727	-90.59318	America/Chicago	1236
+		Lemmon		US	SD					45.94083	-102.15932	America/Denver	1232
+ledenon		Lédenon		FR	76					43.91554	4.50956	Europe/Paris	1225
+		Leeupoort		ZA	09					-24.91651	27.73154	Africa/Johannesburg	1214
+		Leerbeek		BE	VLG					50.77788	4.11936	Europe/Brussels	1214
+		Lem Ferreira		CV	14					14.92181	-23.50224	Atlantic/Cape_Verde	1214
+		Lebedinyy		RU	63					58.48844	125.49415	Asia/Yakutsk	1213
+		Les Ageux		FR	32					49.31667	2.6	Europe/Paris	1211
+		Lesichovo		BG	48					42.35626	24.1119	Europe/Sofia	1206
+		Letur		ES	54					38.36626	-2.10206	Europe/Madrid	1206
+		Letterhoutem		BE	VLG					50.92768	3.8797	Europe/Brussels	1206
+letca noua		Letca Nouă		RO	42					44.23496	25.74262	Europe/Bucharest	1205
+		Levashevo		RU	88					57.64451	40.52401	Europe/Moscow	1204
+		Lens-Saint-Remy		BE	WAL					50.65077	5.1319	Europe/Brussels	1204
+		Les Authieux-sur-le-Port-Saint-Ouen		FR	28					49.341	1.13465	Europe/Paris	1203
+		Le Pin		FR	84					45.45582	5.50497	Europe/Paris	1202
+lesnica		Leśnica		PL	77					49.40092	20.06001	Europe/Warsaw	1200
+		Le Houga		FR	76					43.77487	-0.18061	Europe/Paris	1200
+lewin klodzki		Lewin Kłodzki		PL	72					50.40559	16.29101	Europe/Warsaw	1200
+		Leumnitz		DE	15					50.88015	12.10744	Europe/Berlin	1199
+		Leetsdale		US	PA					40.56312	-80.20839	America/New_York	1199
+		Leithaprodersdorf		AT	01					47.93348	16.47915	Europe/Vienna	1193
+		Lewiston		US	CA					40.70737	-122.80752	America/Los_Angeles	1193
+		Lespezi		RO	40					46.16027	27.24065	Europe/Bucharest	1192
+		Le Donjon		FR	84					46.35058	3.79269	Europe/Paris	1191
+		Lepetykha		UA	16					47.32739	33.05024	Europe/Kyiv	1190
+		Ledeuix		FR	75					43.21653	-0.62048	Europe/Paris	1190
+		Lecompte		US	LA					31.09463	-92.40041	America/Chicago	1189
+		Le Garric		FR	76					44.0097	2.16243	Europe/Paris	1188
+le foeil		Le Fœil		FR	53					48.42825	-2.91506	Europe/Paris	1186
+		Lenartov		SK	05					49.31043	21.02144	Europe/Bratislava	1182
+le breil-sur-merize		Le Breil-sur-Mérize		FR	52					48.00778	0.47669	Europe/Paris	1181
+		Lewisville		US	AR					33.35846	-93.57768	America/Chicago	1181
+		Lexington		US	TX					30.4191	-97.01165	America/Chicago	1181
+		Le Crest		FR	84					45.68666	3.12735	Europe/Paris	1178
+		Leirsund		NO	01					59.99682	11.08746	Europe/Oslo	1177
+lezigneux		Lézigneux		FR	84					45.56589	4.06542	Europe/Paris	1174
+		Leke		BE	VLG					51.10022	2.89098	Europe/Brussels	1173
+		Les Bons		AD	03					42.53873	1.58649	Europe/Andorra	1171
+		Les Brenets		CH	NE					47.06774	6.70478	Europe/Zurich	1169
+		Leuzigen		CH	BE					47.17458	7.45775	Europe/Zurich	1167
+		Lenape Heights		US	PA					40.76423	-79.5206	America/New_York	1167
+		Lemsid		EH	00					26.53914	-13.83876	Africa/El_Aaiun	1161
+		Lelefiru		PG	02					-8.08444	146.062	Pacific/Port_Moresby	1159
+lengbe kouassiblekro		Lengbé Kouassiblékro		CI	81					7.32408	-4.63825	Africa/Abidjan	1158
+		Le Pizou		FR	75					45.02514	0.06223	Europe/Paris	1156
+		Lehe		DE	10					54.34143	9.02374	Europe/Berlin	1155
+		Lepuix		FR	27					47.7605	6.81434	Europe/Paris	1155
+le chatelet		Le Châtelet		FR	24					46.64247	2.28229	Europe/Paris	1147
+		Les Moutiers-en-Retz		FR	52					47.06375	-1.999	Europe/Paris	1145
+le menil		Le Ménil		FR	44					47.90477	6.78209	Europe/Paris	1142
+		Lenhausen		DE	07					51.20023	7.96751	Europe/Berlin	1140
+leivonmaeki		Leivonmäki		FI	13					61.91198	26.12796	Europe/Helsinki	1138
+le vieux-marche		Le Vieux-Marché		FR	53					48.6	-3.45	Europe/Paris	1138
+lezignan-la-cebe		Lézignan-la-Cèbe		FR	76					43.49399	3.43672	Europe/Paris	1138
+		Le Pin		FR	11					48.91523	2.62841	Europe/Paris	1137
+		Lemos		ST	02					0.29922	6.69847	Africa/Sao_Tome	1136
+les cheres		Les Chères		FR	84					45.8896	4.74261	Europe/Paris	1133
+		Les Loges		FR	28					49.6986	0.28403	Europe/Paris	1131
+		Leitzkau		DE	14					52.05818	11.95203	Europe/Berlin	1130
+		Lexington		US	MI					43.26808	-82.53076	America/Detroit	1128
+		Les Contamines-Montjoie		FR	84					45.82164	6.72865	Europe/Paris	1127
+		Leidsebuurt-Noordoost		NL	07					52.36312	4.885	Europe/Amsterdam	1120
+		Ledenitzen		AT	02					46.56639	13.96139	Europe/Vienna	1118
+		Leonessa		IT	07					42.56855	12.95996	Europe/Rome	1118
+		Le Bic		CA	10					48.37549	-68.69415	America/Toronto	1115
+		Leicester		US	VT					43.86673	-73.10789	America/New_York	1114
+		Lewis Point		CA	09					46.25202	-63.16059	America/Halifax	1108
+les medecins		Les Médecins		FR	93					43.35417	5.45483	Europe/Paris	1107
+		Les Fourgs		FR	27					46.83455	6.39953	Europe/Paris	1105
+		Le Vaud		CH	VD					46.47753	6.23603	Europe/Zurich	1104
+		Les Bois		CH	JU					47.17715	6.90498	Europe/Zurich	1104
+		Le Castella		IT	03					38.9101	17.02216	Europe/Rome	1102
+le monetier-les-bains		Le Monêtier-les-Bains		FR	93					44.97604	6.50898	Europe/Paris	1101
+		Leonville		US	LA					30.47047	-91.97845	America/Chicago	1101
+		Lermontovo		RU	38					44.3038	38.7572	Europe/Moscow	1100
+		Leymen		FR	44					47.49632	7.48517	Europe/Paris	1099
+		Le Vivier-sur-Mer		FR	53					48.6024	-1.77536	Europe/Paris	1097
+lema		Léma		CI	78					7.69832	-7.61275	Africa/Abidjan	1096
+lestelle-betharram		Lestelle-Bétharram		FR	75					43.13035	-0.2095	Europe/Paris	1094
+		Le Mesnil-sur-Oger		FR	44					48.94708	4.02263	Europe/Paris	1094
+		Le Luart		FR	52					48.06969	0.58661	Europe/Paris	1093
+		Le Langon		FR	52					46.43792	-0.95005	Europe/Paris	1090
+ledignan		Lédignan		FR	76					43.98857	4.10683	Europe/Paris	1090
+leki		Łęki		PL	80					49.80996	21.66023	Europe/Warsaw	1088
+le perreon		Le Perréon		FR	84					46.06316	4.60045	Europe/Paris	1085
+		Lelkowo		PL	85					54.32458	20.2248	Europe/Warsaw	1080
+		Le Grand-Pressigny		FR	24					46.92017	0.8038	Europe/Paris	1080
+		Levindale		US	MD					39.35296	-76.66466	America/New_York	1077
+		Leeuwen		NL	05					51.21032	5.99862	Europe/Amsterdam	1075
+		Lermoos		AT	07					47.40358	10.8807	Europe/Vienna	1075
+		Lestans		IT	06					46.15793	12.88872	Europe/Rome	1075
+lezan		Lézan		FR	76					44.01272	4.05053	Europe/Paris	1073
+		Lebam		CI	95					6.30595	-6.21033	Africa/Abidjan	1068
+		Le Pin		FR	75					46.86281	-0.6551	Europe/Paris	1066
+		Le Broc		FR	93					43.80878	7.16882	Europe/Paris	1063
+		Les Artigues-de-Lussac		FR	75					44.97182	-0.13958	Europe/Paris	1060
+		Leonberg		DE	02					49.94708	12.2852	Europe/Berlin	1051
+		Le Manoir		FR	28					49.31355	1.20455	Europe/Paris	1051
+		Lernahovit		AM	06					41.1619	44.36979	Asia/Yerevan	1049
+leirvik		Leirvík		FO	OS					62.20992	-6.69284	Atlantic/Faroe	1048
+		Lehen		AT	05					47.87083	13.01722	Europe/Vienna	1046
+		Leone-Santa Elisabetta		IT	17					46.73166	11.64944	Europe/Rome	1041
+		Levadki		UA	11					44.87083	34.04278	Europe/Simferopol	1036
+		Leimuiden		NL	11					52.22417	4.66944	Europe/Amsterdam	1035
+		Lempster		US	NH					43.23841	-72.21064	America/New_York	1034
+leicesti		Leicești		RO	03					45.09586	24.86108	Europe/Bucharest	1028
+le gavre		Le Gâvre		FR	52					47.52061	-1.74815	Europe/Paris	1026
+		Legen		SI	C2					46.50651	15.14424	Europe/Ljubljana	1026
+levidion		Levídion		GR	ESYE25					37.68269	22.29586	Europe/Athens	1025
+		Le Malzieu-Ville		FR	76					44.8556	3.33013	Europe/Paris	1023
+leskovec pri krskem		Leskovec pri Krškem		SI	54					45.93566	15.47184	Europe/Ljubljana	1021
+		Lentekhi		GE	70					42.78888	42.72228	Asia/Tbilisi	1020
+		Le Breuil-sur-Couze		FR	84					45.4686	3.2631	Europe/Paris	1020
+		Leek Wootton		GB	ENG					52.31782	-1.57933	Europe/London	1017
+		Leesburg		US	AL					34.17982	-85.76136	America/Chicago	1014
+		Lecka		PL	80					49.8786	22.01368	Europe/Warsaw	1013
+		Leyme		FR	76					44.78537	1.90045	Europe/Paris	1013
+		Leyment		FR	84					45.9239	5.29241	Europe/Paris	1011
+		Lesbury		GB	ENG					55.39832	-1.6283	Europe/London	1007
+		Le Sappey-en-Chartreuse		FR	84					45.26235	5.77476	Europe/Paris	1007
+		Les Loges-Marchis		FR	28					48.54132	-1.08754	Europe/Paris	1004
+les champs-geraux		Les Champs-Géraux		FR	53					48.41649	-1.97148	Europe/Paris	1004
+		Le Poujol-sur-Orb		FR	76					43.57954	3.06044	Europe/Paris	1003
+		Le Brusquet		FR	93					44.16126	6.30925	Europe/Paris	1003
+le plessis-mace		Le Plessis-Macé		FR	52					47.54304	-0.67436	Europe/Paris	1001
+		Leskovik		AL	46					40.15139	20.59722	Europe/Tirane	939
+		Ledoy		PE	22					-7.12934	-76.64908	America/Lima	922
+		Lendorf		AT	02					46.83528	13.43028	Europe/Vienna	920
+		Lermontovo		AM	06					40.75843	44.63401	Asia/Yerevan	908
+lesna podlaska		Leśna Podlaska		PL	75					52.13317	23.02786	Europe/Warsaw	900
+		Lestizza		IT	06					45.95656	13.14221	Europe/Rome	882
+		Leakesville		US	MS					31.15574	-88.5578	America/Chicago	880
+		Legrad		HR	06					46.2975	16.85667	Europe/Zagreb	862
+		Lenta		IT	12					45.55691	8.38402	Europe/Rome	816
+lecera		Lécera		ES	52					41.20491	-0.71133	Europe/Madrid	766
+		Les		ES	56					42.81076	0.7105	Europe/Madrid	755
+		Leiben		AT	03					48.24628	15.2746	Europe/Vienna	749
+leka opatowska		Łęka Opatowska		PL	86					51.21231	18.1071	Europe/Warsaw	727
+		Leland		NO	09					66.06406	12.94325	Europe/Oslo	718
+		Leitersdorf im Raabtal		AT	06					46.94182	15.93365	Europe/Vienna	699
+lestijaervi		Lestijärvi		FI	16					63.53333	24.65	Europe/Helsinki	653
+		Leitzersdorf		AT	03					48.41918	16.24513	Europe/Vienna	648
+		Lerma		IT	12					44.63577	8.71323	Europe/Rome	628
+		Lend		AT	05					47.29856	13.05176	Europe/Vienna	603
+		Lentella		IT	01					41.99576	14.67692	Europe/Rome	580
+		Ledrada		ES	55					40.46878	-5.72038	Europe/Madrid	570
+		Leutschach		AT	06					46.66722	15.46889	Europe/Vienna	557
+		Leisach		AT	07					46.8125	12.74861	Europe/Vienna	557
+		Leskova Dolina		SI	I7					45.62139	14.46056	Europe/Ljubljana	539
+		Letino		IT	04					41.45302	14.25542	Europe/Rome	538
+		Lei		IT	14					40.30641	8.91858	Europe/Rome	537
+		Lenna		IT	09					45.94273	9.67876	Europe/Rome	516
+		Lelese		RO	21					45.73333	22.7	Europe/Bucharest	505
+leshnje		Leshnjë		AL	40					40.53694	20.31333	Europe/Tirane	496
+		Levanto		PE	01					-6.30833	-77.89861	America/Lima	485
+		Leava		WF	98612					-14.29333	-178.15833	Pacific/Wallis	480
+		Leni		IT	15					38.55534	14.82497	Europe/Rome	450
+leki szlacheckie		Łęki Szlacheckie		PL	74					51.18774	19.79796	Europe/Warsaw	450
+		Lesegno		IT	12					44.4011	7.96943	Europe/Rome	450
+		Leola		US	SD					45.72275	-98.94094	America/Chicago	440
+		Leakey		US	TX					29.72884	-99.76145	America/Chicago	424
+		Lequio Tanaro		IT	12					44.55994	7.88214	Europe/Rome	418
+		Letux		ES	52					41.25512	-0.80269	Europe/Madrid	416
+		Levone		IT	12					45.31665	7.60632	Europe/Rome	415
+		Leogang		AT	05					47.43906	12.76109	Europe/Vienna	377
+		Leland		US	MI					45.02305	-85.75981	America/Detroit	377
+		Leaburu		ES	59					43.12188	-2.0543	Europe/Madrid	365
+		Lettopalena		IT	01					42.00251	14.15652	Europe/Rome	362
+		Lenningen		LU	RM					49.60045	6.36719	Europe/Luxembourg	338
+lentegi		Lentegí		ES	51					36.83613	-3.67426	Europe/Madrid	330
+		Lemna		IT	09					45.85808	9.15986	Europe/Rome	282
+		Leiva		ES	27					42.50281	-3.04701	Europe/Madrid	273
+		Leliceni		RO	20					46.34713	25.84782	Europe/Bucharest	270
+lezaun		Lezáun		ES	32					42.77739	-1.99385	Europe/Madrid	257
+		Leganiel		ES	54					40.16568	-2.94966	Europe/Madrid	244
+		Leza		ES	59					42.56552	-2.63324	Europe/Madrid	229
+		Lexington		US	GA					33.86984	-83.11182	America/New_York	227
+levanjska varos		Levanjska Varoš		HR	10					45.31556	18.18361	Europe/Zagreb	216
+lecevica		Lećevica		HR	15					43.64191	16.34954	Europe/Zagreb	177
+		Ledsham		GB	ENG					53.76322	-1.30857	Europe/London	162
+		Lequio Berria		IT	12					44.60584	8.09814	Europe/Rome	158
+		Legarda		ES	32					42.71183	-1.76846	Europe/Madrid	125
+		Ledanca		ES	54					40.86881	-2.8434	Europe/Madrid	124
+		Legaria		ES	32					42.64924	-2.17392	Europe/Madrid	123
+		Ledigos		ES	55					42.3548	-4.8648	Europe/Madrid	92
+		Lemie		IT	12					45.22866	7.29248	Europe/Rome	91
+		Lerga		ES	32					42.56781	-1.5011	Europe/Madrid	75
+		Leones Arriba		PA	06					7.77035	-80.85126	America/Panama	71
+leza de rio leza		Leza de Río Leza		ES	27					42.32952	-2.40606	Europe/Madrid	69
+		Leones Arriba		PA	10					7.75415	-81.11556	America/Panama	69
+lechon		Lechón		ES	52					41.08633	-1.28483	Europe/Madrid	57
+		Leache		ES	32					42.60718	-1.40728	Europe/Madrid	48
+		Levice		IT	12					44.53824	8.15504	Europe/Rome	30
+		Ledesma de la Cogolla		ES	27					42.32032	-2.719	Europe/Madrid	25
+leipsoi		Leipsoí		GR	ESYE42					37.28333	26.76667	Europe/Athens	0
+		Levent		TR	44					38.43704	37.85425	Europe/Istanbul	0
+lebyazh'ye		Lebyazh’ye		RU	33					57.40968	49.53059	Europe/Kirov	0
+lel'chitsy		Lel’chitsy		BY	02					51.78613	28.32824	Europe/Minsk	0
+		Lesky		UA	01					49.33104	32.21971	Europe/Kyiv	0
+		Lenkivtsi		UA	09					50.01329	27.06464	Europe/Kyiv	0
+		Lenias		AL	43					40.76667	20.39139	Europe/Tirane	0
+		Lekas		AL	46					40.60222	20.5125	Europe/Tirane	0
+		Lebane		RS	SE					42.92389	21.7375	Europe/Belgrade	0
+		Levakant		TJ	02					37.87136	68.92233	Asia/Dushanbe	0
+		Lete		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.63503	83.60521	Asia/Kathmandu	0
+lekhparajul		Lekhparājul		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.43525	81.63655	Asia/Kathmandu	0
+		Leningradskoye		KZ	16					53.53319	71.54252	Asia/Almaty	0
+		Lewolaga		ID	18					-8.4196	122.8094	Asia/Makassar	0
+		Leuwidamar		ID	33					-6.5125	106.1934	Asia/Jakarta	0
+		Letung		ID	40					2.98861	105.70694	Asia/Jakarta	0
+		Lenteng		ID	08					-7.02804	113.78428	Asia/Jakarta	0
+		Lengkong		ID	30					-7.1315	106.6926	Asia/Jakarta	0
+		Lenangguar		ID	17					-8.7356	117.3653	Asia/Makassar	0
+		Lemito		ID	34					0.5424	121.5713	Asia/Makassar	0
+		Lemahputih		ID	30					-7.0099	108.1698	Asia/Jakarta	0
+		Lelogama		ID	18					-9.7114	123.954	Asia/Makassar	0
+		Leles		ID	30					-7.1099	107.8986	Asia/Jakarta	0
+		Lela		ID	18					-8.7289	122.1726	Asia/Makassar	0
+		Leksula		ID	28					-3.7731	126.538	Asia/Jayapura	0
+		Lekebai		ID	18					-8.712	122.0762	Asia/Makassar	0
+		Ledokombo		ID	08					-8.1346	113.8752	Asia/Jakarta	0
+		Lebakwangi		ID	30					-7.0173	108.6016	Asia/Jakarta	0
+		Lemery		PH	40					13.8809	120.91389	Asia/Manila	0
+		Lebak		PH	12					6.64389	124.06583	Asia/Manila	0
+		Leping		CN	24					37.61469	113.66499	Asia/Shanghai	0
+		Leshou		CN	10					38.18956	116.11984	Asia/Shanghai	0
+		Leiyang		CN	01					30.12043	116.68292	Asia/Shanghai	0
+		Leye		CN	16					24.80071	106.55801	Asia/Shanghai	0
+		Lechang		CN	24					35.64201	111.46722	Asia/Shanghai	0
+		Leping		CN	03					28.96817	117.11653	Asia/Shanghai	0
+		Leling		CN	25					37.73472	117.22028	Asia/Shanghai	0
+		Leizhou		CN	30					20.91932	110.07885	Asia/Shanghai	0
+		Lempokasi		ID	38					-3.4557	120.3661	Asia/Makassar	0
+lemboa		Lêmboa		AO	15					-6.84977	14.91941	Africa/Luanda	0
+		Lemba		AO	12					-8.77452	17.2435	Africa/Luanda	0
+		Lemu		NG	31					9.39637	6.02791	Africa/Lagos	0
+		Leigh-on-Sea		GB	ENG					51.54297	0.64905	Europe/London	0
+		Leigh		GB	ENG					51.61667	-1.9	Europe/London	0
+		Ledston		GB	ENG					53.75254	-1.34355	Europe/London	0
+		Ledsham		GB	ENG					53.26667	-2.96667	Europe/London	0
+		Lea		GB	ENG					51.9	-2.5	Europe/London	0
+		Le Vigan		FR	76					43.99106	3.60648	Europe/Paris	0
+		Lezayre		IM	9782176					54.31667	-4.41667	Europe/Isle_of_Man	0
+		Leintz-Gatzaga		ES	59					42.98684	-2.56851	Europe/Madrid	0
+		Leitza		ES	32					43.08333	-1.91667	Europe/Madrid	0
+legazpia		Legazpi		ES	59					43.05319	-2.33689	Europe/Madrid	0
+		Lekunberri		ES	32					43.0005	-1.89257	Europe/Madrid	0
+		les Llosses		ES	56					42.15	2.11667	Europe/Madrid	0
+		Leknes		NO	21					65.1	11.7	Europe/Oslo	0
+		Levan		AL	44					40.67611	19.48972	Europe/Tirane	0
+		Lekbibaj		AL	47					42.29472	19.93167	Europe/Tirane	0
+		Lekaj		AL	50					41.11444	19.60972	Europe/Tirane	0
+lepi		Lépi		AO	08					-12.87461	15.39322	Africa/Luanda	0
+		Leleque		AR	04					-42.41295	-71.07115	America/Argentina/Catamarca	0
+		Leticia		PE	12					-11.37728	-75.75198	America/Lima	0
+		Leicheng		CN	30					20.91558	110.08371	Asia/Shanghai	0
+		Lesja		NO	34					62.11837	8.86424	Europe/Oslo	0
+		Leinesfjorden		NO	09					67.77548	15.01545	Europe/Oslo	0
+		Lekharka		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.16063	87.20615	Asia/Kathmandu	0
+		Lekharka		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.13256	86.94156	Asia/Kathmandu	0
+		Lewartar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.87423	84.60306	Asia/Kathmandu	0
+		Lebarnagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.5764	84.24615	Asia/Kathmandu	0
+		Lebarnagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.5725	84.25348	Asia/Kathmandu	0
+		Legi		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36356	80.61258	Asia/Kathmandu	0
+		Letam		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33192	80.3878	Asia/Kathmandu	0
+		Lek		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.17194	80.47916	Asia/Kathmandu	0
+		Leti		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26202	80.74048	Asia/Kathmandu	0
+		Leti		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27008	80.38544	Asia/Kathmandu	0
+		Lekuda		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23596	80.38473	Asia/Kathmandu	0
+		Leste		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.93568	81.59989	Asia/Kathmandu	0
+		Lekhdandagaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.93187	81.56462	Asia/Kathmandu	0
+		Lek Chhadena		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14749	81.43041	Asia/Kathmandu	0
+		Lekhalgaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.80621	81.61379	Asia/Kathmandu	0
+		Lekgaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.96436	81.16386	Asia/Kathmandu	0
+		Lektoli		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.91855	81.78995	Asia/Kathmandu	0
+		Letar		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.14103	82.20116	Asia/Kathmandu	0
+		Lewase		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.89484	82.6905	Asia/Kathmandu	0
+		Lekhyapa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.04218	82.66149	Asia/Kathmandu	0
+		Lekh		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.10336	82.524	Asia/Kathmandu	0
+		Letar		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.04928	82.45437	Asia/Kathmandu	0
+		Leththe		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.74495	80.45869	Asia/Kathmandu	0
+		Lek		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.76965	80.40494	Asia/Kathmandu	0
+		Lewari		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.03436	83.06398	Asia/Kathmandu	0
+		Lekh		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94434	81.39639	Asia/Kathmandu	0
+		Lek		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.72349	80.51534	Asia/Kathmandu	0
+		Lekgaun		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.71317	80.54144	Asia/Kathmandu	0
+		Lek Gaun		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.02086	83.1468	Asia/Kathmandu	0
+		Lethya		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.74187	80.43863	Asia/Kathmandu	0
+		Lekhamaldung		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.71824	85.01632	Asia/Kathmandu	0
+		Lebang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7596	84.83028	Asia/Kathmandu	0
+		Lebengchet		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.16408	85.02188	Asia/Kathmandu	0
+		Leutiphedi		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.9048	87.31286	Asia/Kathmandu	0
+		Lekseretol		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.96445	87.36086	Asia/Kathmandu	0
+		Leutitar		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.8809	87.3554	Asia/Kathmandu	0
+		Leguwaguth		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.12155	87.28499	Asia/Kathmandu	0
+		Leguwaghat		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.14274	87.27385	Asia/Kathmandu	0
+		Leksirang		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.8925	87.30109	Asia/Kathmandu	0
+		Lekbala		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.88368	87.30227	Asia/Kathmandu	0
+		Ledikate		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.05819	83.21029	Asia/Kathmandu	0
+		Lektol		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.67939	86.04088	Asia/Kathmandu	0
+		Lekkharka		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.72602	86.06522	Asia/Kathmandu	0
+		Lekkharka		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.57669	86.17013	Asia/Kathmandu	0
+		Leparma		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.89344	82.98652	Asia/Kathmandu	0
+		Lek Kauradi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38972	80.92188	Asia/Kathmandu	0
+		Leg		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34971	81.00688	Asia/Kathmandu	0
+		Lekthata		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25437	80.97134	Asia/Kathmandu	0
+		Lek Pagari		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.24002	80.99646	Asia/Kathmandu	0
+		Lekkot		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16732	80.95705	Asia/Kathmandu	0
+		Lek		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25041	81.02238	Asia/Kathmandu	0
+		Lengaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05586	80.87969	Asia/Kathmandu	0
+		Lekh		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.24182	80.80896	Asia/Kathmandu	0
+		Lekhapakha		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.99481	84.73414	Asia/Kathmandu	0
+		Lekharka		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.28795	84.77504	Asia/Kathmandu	0
+		Lekhani		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23678	83.50883	Asia/Kathmandu	0
+		Lekswanra		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.13687	84.72854	Asia/Kathmandu	0
+		Lekbari		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.9208	84.6123	Asia/Kathmandu	0
+		Lek Barai		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.80312	81.93629	Asia/Kathmandu	0
+		Lek Chhyagi		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.81029	81.91152	Asia/Kathmandu	0
+		Lek Maja		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.92579	81.86818	Asia/Kathmandu	0
+		Lek		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.94217	81.84211	Asia/Kathmandu	0
+		Lek kuti		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.79486	81.9852	Asia/Kathmandu	0
+		Lekpuma		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.78631	81.99888	Asia/Kathmandu	0
+		Lek		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.00587	81.78237	Asia/Kathmandu	0
+		Lek Hepka		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.03797	81.78837	Asia/Kathmandu	0
+		Lek Dinga		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.04323	81.78453	Asia/Kathmandu	0
+		Lek Tangin		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.04655	81.82227	Asia/Kathmandu	0
+		Leklotpata Goth		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.68301	81.81696	Asia/Kathmandu	0
+		Lek Mekhala		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.78282	82.09706	Asia/Kathmandu	0
+		Lek		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.79637	81.85321	Asia/Kathmandu	0
+		Lepchachaur		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.85392	82.21332	Asia/Kathmandu	0
+		Lebartol		NP	1	Ilam	इलाम	Koshi	कोशी	26.77057	87.87659	Asia/Kathmandu	0
+		Lechumba		NP	1	Ilam	इलाम	Koshi	कोशी	26.84408	87.80041	Asia/Kathmandu	0
+		Lebuk		NP	1	Ilam	इलाम	Koshi	कोशी	26.85638	88.03314	Asia/Kathmandu	0
+		Lekjurka		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.93296	81.97494	Asia/Kathmandu	0
+		Lewa		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.74804	82.03973	Asia/Kathmandu	0
+		Lewa		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.75241	82.0371	Asia/Kathmandu	0
+		Lerabari		NP	1	Jhapa	झापा	Koshi	कोशी	26.43401	88.05899	Asia/Kathmandu	0
+		Ledi		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.40093	82.12999	Asia/Kathmandu	0
+		Lekhpor		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.38758	82.04286	Asia/Kathmandu	0
+		Leti Langna		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.23555	82.40112	Asia/Kathmandu	0
+		Lewabans		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.89687	80.89413	Asia/Kathmandu	0
+		Letekhali		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.88362	81.01257	Asia/Kathmandu	0
+		Lekhlekh		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.69531	81.21177	Asia/Kathmandu	0
+		Lekgela		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.09595	81.70254	Asia/Kathmandu	0
+		Lekhari		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.18101	83.3889	Asia/Kathmandu	0
+		Lek Jhanpe		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.4031	81.89802	Asia/Kathmandu	0
+		Lek Malkot		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.17277	81.52506	Asia/Kathmandu	0
+		Lebang		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.32828	83.10325	Asia/Kathmandu	0
+		Lekhkot		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2951	81.20869	Asia/Kathmandu	0
+		Legana		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.53453	82.90795	Asia/Kathmandu	0
+		Lekkuna		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.32403	83.83882	Asia/Kathmandu	0
+		Lewade		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.28733	83.87633	Asia/Kathmandu	0
+		Lekhnath Chok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.17581	84.05284	Asia/Kathmandu	0
+		Lewade		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.14373	84.01785	Asia/Kathmandu	0
+		Leprosy Hospital		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.19384	83.99267	Asia/Kathmandu	0
+		Lenguri		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.27185	83.35472	Asia/Kathmandu	0
+		Lekadihi		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.6193	85.59223	Asia/Kathmandu	0
+		Lekali		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.59864	85.68721	Asia/Kathmandu	0
+		Lekalibesi		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.59379	85.68222	Asia/Kathmandu	0
+		Lekhpani		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.48966	85.68379	Asia/Kathmandu	0
+		Lekpa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.21481	86.75258	Asia/Kathmandu	0
+		Lekgaun		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.28695	86.79918	Asia/Kathmandu	0
+		Lekkharka		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.24871	86.70323	Asia/Kathmandu	0
+		Lewa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.32456	86.74889	Asia/Kathmandu	0
+		Lewa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.33237	86.75045	Asia/Kathmandu	0
+		Lek Katra		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.36909	83.03933	Asia/Kathmandu	0
+		Lekhanchi		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.10126	86.89059	Asia/Kathmandu	0
+		Lekdanda		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.55093	85.27526	Asia/Kathmandu	0
+		Lele		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.57356	85.33875	Asia/Kathmandu	0
+		Letephant		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.25748	84.37138	Asia/Kathmandu	0
+		Leurani		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.1681	84.51876	Asia/Kathmandu	0
+		Leuri		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.77297	85.84173	Asia/Kathmandu	0
+		Leti Dobato		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56708	80.63263	Asia/Kathmandu	0
+		Lewat		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.46063	84.96542	Asia/Kathmandu	0
+		Lekhpani		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.48479	84.96185	Asia/Kathmandu	0
+		Lekhgaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.5858	85.13168	Asia/Kathmandu	0
+		Lendanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.41907	85.20368	Asia/Kathmandu	0
+		Lekpanrang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.50727	85.07796	Asia/Kathmandu	0
+		Lekhalitol		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.6335	85.04244	Asia/Kathmandu	0
+		Lekhgaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01512	81.30827	Asia/Kathmandu	0
+		Ledar		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.74166	83.97602	Asia/Kathmandu	0
+		Letan Bazar		NP	1	Morang	मोरङ	Koshi	कोशी	26.73706	87.5092	Asia/Kathmandu	0
+		Lekhdanda		NP	1	Morang	मोरङ	Koshi	कोशी	26.82677	87.58817	Asia/Kathmandu	0
+		Lechango		NP	1	Morang	मोरङ	Koshi	कोशी	26.84048	87.45812	Asia/Kathmandu	0
+		Lekgune		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38185	80.78183	Asia/Kathmandu	0
+		Lehara		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.54156	82.23378	Asia/Kathmandu	0
+		Lembeebuk		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.83513	83.80064	Asia/Kathmandu	0
+		Lekphant		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.45417	83.56221	Asia/Kathmandu	0
+		Lek		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.53582	83.66334	Asia/Kathmandu	0
+		Lekgaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49022	80.34279	Asia/Kathmandu	0
+		Lede		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.73432	84.42232	Asia/Kathmandu	0
+		Lewada		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.50038	83.74986	Asia/Kathmandu	0
+		Lepak		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.8042	84.12213	Asia/Kathmandu	0
+		Lepak		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.79418	84.12265	Asia/Kathmandu	0
+		Leththekot		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66542	80.5715	Asia/Kathmandu	0
+		Lekaijar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50384	80.42172	Asia/Kathmandu	0
+		Leba		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.22536	86.5285	Asia/Kathmandu	0
+		Leti		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.43383	86.3781	Asia/Kathmandu	0
+		Leti		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.43969	86.26294	Asia/Kathmandu	0
+		Leti		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.43219	86.26193	Asia/Kathmandu	0
+		Lekharka		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.33232	86.60408	Asia/Kathmandu	0
+		Lemdhem		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.80891	83.69718	Asia/Kathmandu	0
+		Lek		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53568	80.54949	Asia/Kathmandu	0
+		Lekhmalang		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82878	84.00664	Asia/Kathmandu	0
+		Lekhgaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.87314	87.60835	Asia/Kathmandu	0
+		Lekhgaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.88667	87.60706	Asia/Kathmandu	0
+		Legata		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.02634	87.62442	Asia/Kathmandu	0
+		Legata		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.02661	87.62757	Asia/Kathmandu	0
+		Lekgaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.0547	87.80481	Asia/Kathmandu	0
+		Lekam		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.664	80.75568	Asia/Kathmandu	0
+		Lek		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42623	80.28177	Asia/Kathmandu	0
+		Lespar		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.31683	83.67413	Asia/Kathmandu	0
+		Lekhachhar		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.28539	83.04183	Asia/Kathmandu	0
+		Lekma		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.67343	80.61751	Asia/Kathmandu	0
+		Lek		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66478	80.60097	Asia/Kathmandu	0
+		Lede		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.95123	82.91926	Asia/Kathmandu	0
+		Ledemela		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.18553	83.01778	Asia/Kathmandu	0
+		Ledemela		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.1834	83.02368	Asia/Kathmandu	0
+		Lek		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44453	80.45113	Asia/Kathmandu	0
+		Leta		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32839	80.31568	Asia/Kathmandu	0
+		Lekh		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.11139	82.95404	Asia/Kathmandu	0
+		Lekkharka		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.50071	86.27309	Asia/Kathmandu	0
+		Lekkharka		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.50527	86.26866	Asia/Kathmandu	0
+		Lek		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44412	80.39295	Asia/Kathmandu	0
+		Lekharka		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.5437	85.94154	Asia/Kathmandu	0
+		Lek		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46827	80.807	Asia/Kathmandu	0
+		Lek Halniya		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46233	80.79762	Asia/Kathmandu	0
+		Lek Rajyuda		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46668	80.81497	Asia/Kathmandu	0
+		Lek Kotkhet Chama		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4655	80.80841	Asia/Kathmandu	0
+		Lek Chama		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45979	80.809	Asia/Kathmandu	0
+		Lek Neulali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45586	80.82155	Asia/Kathmandu	0
+		Lek Toter		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45508	80.83785	Asia/Kathmandu	0
+		Lek Bagali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45467	80.84917	Asia/Kathmandu	0
+		Lek		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.18587	82.77088	Asia/Kathmandu	0
+		Lekjaya		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.45089	82.62705	Asia/Kathmandu	0
+		Lekjaya		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.45422	82.60604	Asia/Kathmandu	0
+		Lendhara		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.48133	82.57726	Asia/Kathmandu	0
+		Lek		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.26118	82.70391	Asia/Kathmandu	0
+		Lekh		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.46676	82.42821	Asia/Kathmandu	0
+		Lek		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.23698	82.83163	Asia/Kathmandu	0
+		Leta		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.74866	82.33768	Asia/Kathmandu	0
+		Leurebari		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.60573	82.3448	Asia/Kathmandu	0
+		Lekam		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41325	80.85844	Asia/Kathmandu	0
+		Lekh Syamje		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.67426	82.61145	Asia/Kathmandu	0
+		Ledawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.67112	83.33984	Asia/Kathmandu	0
+		Lekh		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.48924	82.40702	Asia/Kathmandu	0
+		Lekhgaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.33535	82.00539	Asia/Kathmandu	0
+		Lekhsalam		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.26302	82.40446	Asia/Kathmandu	0
+		Lekhgaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.40301	82.24193	Asia/Kathmandu	0
+		Lekh Takura		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.40172	82.25947	Asia/Kathmandu	0
+		Lebrang		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.38338	87.26183	Asia/Kathmandu	0
+		Lebrang		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.38562	87.24705	Asia/Kathmandu	0
+		Leluwa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.43208	87.21867	Asia/Kathmandu	0
+		Lebartol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.99374	85.68185	Asia/Kathmandu	0
+		Lekdanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09085	86.30866	Asia/Kathmandu	0
+		Lekhkharka		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27053	85.91224	Asia/Kathmandu	0
+		Lekhtol		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17666	85.52351	Asia/Kathmandu	0
+		Leki		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55276	81.23159	Asia/Kathmandu	0
+		Lewarekhet		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.17249	81.28469	Asia/Kathmandu	0
+		Lekgaun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56003	81.02172	Asia/Kathmandu	0
+		Lekkharka		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.90063	85.64232	Asia/Kathmandu	0
+		Lekhani		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.53573	86.58011	Asia/Kathmandu	0
+		Lenjikharka		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.53487	86.81085	Asia/Kathmandu	0
+		Lelepu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.56987	86.39344	Asia/Kathmandu	0
+		Lenjikharka		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.5991	86.73053	Asia/Kathmandu	0
+		Leldum		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.57177	86.72064	Asia/Kathmandu	0
+		Lewa		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.48205	86.6752	Asia/Kathmandu	0
+		Leblu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.38737	86.57473	Asia/Kathmandu	0
+		Leduwadevigaun		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.81113	87.30412	Asia/Kathmandu	0
+		Leduwa Jhodapata		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.80729	87.30685	Asia/Kathmandu	0
+		Lekkhet		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.85906	81.43832	Asia/Kathmandu	0
+		Lek Hattikhal		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.37447	81.76671	Asia/Kathmandu	0
+		Lehada		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.63	81.77049	Asia/Kathmandu	0
+		Lek Surma		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.46959	81.92134	Asia/Kathmandu	0
+		Lekgaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.71397	81.42889	Asia/Kathmandu	0
+		Lekgaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.6649	81.55734	Asia/Kathmandu	0
+		Lekh Gotheri		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.50807	81.63421	Asia/Kathmandu	0
+		Lekgotheri		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.49858	81.64031	Asia/Kathmandu	0
+		Lekhgaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.52391	81.80796	Asia/Kathmandu	0
+		Lekhgaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.50041	81.8018	Asia/Kathmandu	0
+		Lek Jhigni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.39062	81.79018	Asia/Kathmandu	0
+		Lekgaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.34176	81.94232	Asia/Kathmandu	0
+		Lek Badakhulli		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.38664	81.8247	Asia/Kathmandu	0
+		Lepchekharka		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.91634	81.65513	Asia/Kathmandu	0
+		Lekhgaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.5989	81.41087	Asia/Kathmandu	0
+		Lek		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.11129	83.72551	Asia/Kathmandu	0
+		Leda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02812	83.83083	Asia/Kathmandu	0
+		Lewa		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99176	83.93566	Asia/Kathmandu	0
+		Lekhandhunga		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.03445	83.8018	Asia/Kathmandu	0
+		Lek Goth		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53152	81.44062	Asia/Kathmandu	0
+		Lek		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.8255	84.34799	Asia/Kathmandu	0
+		Lestar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.83619	84.49527	Asia/Kathmandu	0
+		Lewase		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.99201	84.21077	Asia/Kathmandu	0
+		Lekswanra		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.80952	84.35703	Asia/Kathmandu	0
+		Lekabari		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.10704	84.33805	Asia/Kathmandu	0
+		Lek Beksha		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59325	81.72879	Asia/Kathmandu	0
+		Lekuwa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.35717	87.56067	Asia/Kathmandu	0
+		Lepchung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.51807	87.79282	Asia/Kathmandu	0
+		Lestigaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10563	81.20086	Asia/Kathmandu	0
+		Lewadin		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.40132	87.53143	Asia/Kathmandu	0
+		Lechuwa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.42563	87.51529	Asia/Kathmandu	0
+		Leksiri		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.03921	87.49044	Asia/Kathmandu	0
+		Lekpani Pokhari		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.12919	86.38793	Asia/Kathmandu	0
+		Lekhgaun		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.05557	86.5419	Asia/Kathmandu	0
+		Lemlem		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.86136	87.10961	Asia/Kathmandu	0
+		Lelintol		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.19464	81.68007	Asia/Kathmandu	0
+		Lesad		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23136	81.24195	Asia/Kathmandu	0
+les franqueses del valles		Les Franqueses del Vallès		ES	56					41.61929	2.29829	Europe/Madrid	0
+		Ledeunu		ID	18					-10.6058	121.6106	Asia/Makassar	0
+		Lessel		NG	26					7.12729	9.01981	Africa/Lagos	0
+		Lengshui		CN	16					24.3258	111.178	Asia/Shanghai	0
+lendenwabari		Leṅdeṅwābāri̇̄		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	28.12717	86.18984	Asia/Kathmandu	0
+lebenchet		Lebeṅchet		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.16229	85.01754	Asia/Kathmandu	0
+		Le Hocq		JE	3237072					49.16823	-2.06178	Europe/Jersey	0
+lekgau		Lekgāũ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.28605	86.79583	Asia/Kathmandu	0
+		Leleni		ML	06					12.38944	-5.24528	Africa/Bamako	0
+		Leuk Daek		KH	07					11.1751	105.2292	Asia/Phnom_Penh	0
+leksiran		Leksirāṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.89162	87.29616	Asia/Kathmandu	0
+leban		Lebāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7578	84.82704	Asia/Kathmandu	0
+lekhdada		Lekhḍā̃ḍā		NP	1	Morang	मोरङ	Koshi	कोशी	26.82468	87.58727	Asia/Kathmandu	0
+lekswara		Lekswārā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.80853	84.3582	Asia/Kathmandu	0
+les clees		Les Clées		CH	VD					46.7321	6.46266	Europe/Zurich	0
+lebran		Lebrāṅ		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.38424	87.24438	Asia/Kathmandu	0
+lekgau		Lekgāũ		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.05362	87.80165	Asia/Kathmandu	0
+lewabas		Lewābā̃s		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.89608	80.89294	Asia/Kathmandu	0
+lekgau		Lekgāũ		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.96272	81.16244	Asia/Kathmandu	0
+lekhdadagau		Lekhḍā̃ḍāgāũ		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.93079	81.56387	Asia/Kathmandu	0
+lekgau		Lekgāũ		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.71211	81.42561	Asia/Kathmandu	0
+lekgau		Lekgāũ		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.66423	81.5575	Asia/Kathmandu	0
+lekhgau		Lekhgāũ		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.5977	81.40811	Asia/Kathmandu	0
+lekhgau		Lekhgāũ		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.4992	81.79982	Asia/Kathmandu	0
+lekgau		Lekgāũ		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.33986	81.94225	Asia/Kathmandu	0
+lekhgau		Lekhgāũ		NP	1			Koshi	कोशी	27.05305	86.53963	Asia/Kathmandu	0
+		Lemmi		IN	30					27.14665	93.24643	Asia/Kolkata	0
+lekgau		Lekgāũ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.71241	80.53923	Asia/Kathmandu	0
+lek jhape		Lek Jhā̃pe		NP	6			Karnali Pradesh	कर्णाली	29.40062	81.89981	Asia/Kathmandu	0
+letan bajar		Leṭāṅ Bajār		NP	1			Koshi	कोशी	26.73538	87.5025	Asia/Kathmandu	0
+		Lelep		NP	1			Koshi	कोशी	27.52813	87.79797	Asia/Kathmandu	0
+lepchun		Lepchuṅ		NP	1			Koshi	कोशी	27.51554	87.79038	Asia/Kathmandu	0
+letephat		Letephā̃ṭ		NP	4			Gandaki Pradesh	गण्डकी	28.25717	84.36933	Asia/Kathmandu	0
+lek gau		Lek Gāū̃		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.01953	83.14526	Asia/Kathmandu	0
+lestigad		Lesṭigāḍ		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10374	81.20109	Asia/Kathmandu	0
+leonidas plaza gutierrez		Leonidas Plaza Gutiérrez		EC	14					-0.62754	-80.42504	America/Guayaquil	0
+lembibuk		Lembi̇̄buk		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.83471	83.79743	Asia/Kathmandu	0
+lekgau		Lekgāũ		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55777	81.01691	Asia/Kathmandu	0
+lekhtapa		Lekhtāpā		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.04123	82.65838	Asia/Kathmandu	0
+leban		Lebāṅ		NP	5			Lumbini Province	लुम्बिनी	28.32658	83.09992	Asia/Kathmandu	0
+ledemro		Ledemrõ		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.2059	84.28841	Asia/Kathmandu	0
+lekswara		Lekswā̃rā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.13495	84.72455	Asia/Kathmandu	0
+lekgau		Lekgāũ		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48809	80.3413	Asia/Kathmandu	0
+letam		Leṭam		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35787	80.47484	Asia/Kathmandu	0
+		Lekh		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13655	82.52555	Asia/Kathmandu	0

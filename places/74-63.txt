@@ -1,0 +1,23 @@
+		Tczew		PL	82					54.09242	18.77787	Europe/Warsaw	60133
+		Tchaourou		BJ	10					8.88649	2.59753	Africa/Porto-Novo	43862
+		Tchibanga		GA	05					-2.93323	10.98178	Africa/Libreville	36108
+tcheboa		Tchéboa		CM	13					9.02871	13.1848	Africa/Douala	35199
+		Tchamba		TG	22					9.03333	1.41667	Africa/Lome	25668
+tchollire		Tcholliré		CM	13					8.4022	14.1698	Africa/Douala	23187
+tchin tabaraden		Tchin Tabaradèn		NE	06					15.8969	5.7985	Africa/Niamey	20704
+tchirozerine		Tchirozérine		NE	01					17.22096	7.7614	Africa/Niamey	12953
+tchetaly		Tchétaly		CI	76					6.17923	-7.07116	Africa/Abidjan	11659
+tchebloguhe		Tchébloguhé		CI	96					6.69015	-6.48741	Africa/Abidjan	2989
+		Tchinkoula		CI	78					6.12211	-7.48855	Africa/Abidjan	2889
+tchintchebe		Tchintchébé		CI	94					5.31097	-3.5572	Africa/Abidjan	2245
+tchedjelet		Tchédjélet		CI	95					6.13101	-6.04099	Africa/Abidjan	2052
+		Tchula		US	MS					33.1829	-90.22286	America/Chicago	2006
+tchigouela		Tchigouéla		CI	77					9.14193	-7.69015	Africa/Abidjan	1661
+tchimou-assekro		Tchimou-Assékro		CI	90					7.84132	-5.06196	Africa/Abidjan	1455
+		Tchikapika		CG	13					-1.26444	16.18028	Africa/Brazzaville	1306
+tchamatche		Tchamatché		CI	76					5.28356	-6.05983	Africa/Abidjan	1202
+		Tchassanankaha		CI	87					9.59821	-5.25094	Africa/Abidjan	1134
+		Tchimokro		CI	81					7.32559	-3.60843	Africa/Abidjan	1108
+tczow		Tczów		PL	78					51.326	21.44677	Europe/Warsaw	620
+		Tchicuaqueia		AO	09					-14.61603	14.30164	Africa/Luanda	0
+		Tchimporo-Yonde		AO	07					-16.32056	16.69633	Africa/Luanda	0

@@ -1,0 +1,43 @@
+		Zliten		LY	72					32.46739	14.56874	Africa/Tripoli	203790
+		Zlatoust		RU	13					55.17182	59.65471	Asia/Yekaterinburg	191366
+zlin		Zlín		CZ	90					49.22645	17.67065	Europe/Prague	72973
+		Zlatopil		UA	07					49.37646	36.21848	Europe/Kyiv	28510
+zlotow		Złotów		PL	86					53.36346	17.04082	Europe/Warsaw	18395
+zlotoryja		Złotoryja		PL	72					51.12637	15.91979	Europe/Warsaw	15564
+zlocieniec		Złocieniec		PL	87					53.53286	16.01132	Europe/Warsaw	13337
+		Zlote Lany		PL	83					49.81426	19.07172	Europe/Warsaw	12865
+zlate moravce		Zlaté Moravce		SK	04					48.38553	18.40063	Europe/Bratislava	11803
+		Zlatni Pyasatsi		BG	61					43.285	28.0418	Europe/Sofia	9760
+zlicin		Zlíčín		CZ	52					50.06182	14.28965	Europe/Prague	9042
+		Zlatna		RO	01					46.10633	23.23162	Europe/Bucharest	8393
+		Zlatograd		BG	57					41.3795	25.09605	Europe/Sofia	7331
+		Zlatitsa		BG	58					42.71667	24.13333	Europe/Sofia	5786
+zlotniki		Złotniki		PL	72					51.13769	16.88923	Europe/Warsaw	5373
+		Zlynka		RU	10					52.42679	31.73859	Europe/Moscow	5260
+		Zlatopil		UA	10					48.82189	31.6539	Europe/Kyiv	5200
+		Zlynka		UA	10					48.48418	31.5383	Europe/Kyiv	4981
+zlate hory		Zlaté Hory		CZ	84					50.2638	17.39602	Europe/Prague	3933
+zlate klasy		Zlaté Klasy		SK	07					48.11667	17.41667	Europe/Bratislava	3580
+zloczew		Złoczew		PL	74					51.41719	18.60363	Europe/Warsaw	3439
+		Zliv		CZ	79					49.06608	14.36613	Europe/Prague	3426
+		Zletovo		MK	83					41.98861	22.23611	Europe/Skopje	3340
+		Zlatar		HR	07					46.09417	16.07083	Europe/Zagreb	2825
+zloty stok		Złoty Stok		PL	72					50.44472	16.87586	Europe/Warsaw	2758
+		Zlataritsa		BG	62					43.05	25.9	Europe/Sofia	2468
+zlotniki kujawskie		Złotniki Kujawskie		PL	73					52.89943	18.14564	Europe/Warsaw	2400
+zlatunoaia		Zlătunoaia		RO	07					47.65026	27.00743	Europe/Bucharest	2386
+		Zlatibor		RS	SE					43.729	19.70029	Europe/Belgrade	2344
+		Zlonice		CZ	88					50.2875	14.09214	Europe/Prague	2232
+zlutice		Žlutice		CZ	81					50.09192	13.16297	Europe/Prague	2187
+		Zlechov		CZ	90					49.07396	17.37938	Europe/Prague	1607
+		Zlazne		UA	19					50.93194	26.21581	Europe/Kyiv	1593
+zlonin		Zlonín		CZ	88					50.21573	14.50775	Europe/Prague	1421
+		Zlatar bistrica		HR	07					46.04972	16.08611	Europe/Zagreb	1393
+zlatniky-hodkovice		Zlatníky-Hodkovice		CZ	88					49.96672	14.47614	Europe/Prague	1392
+zlatarei		Zlătărei		RO	39					44.63057	24.25788	Europe/Bucharest	1387
+zlota		Złota		PL	77					49.88059	20.69326	Europe/Warsaw	1368
+zleby		Žleby		CZ	88					49.88958	15.48853	Europe/Prague	1267
+zlota		Złota		PL	84					50.3816	20.59361	Europe/Warsaw	1200
+zlutava		Žlutava		CZ	90					49.19976	17.49037	Europe/Prague	1148
+zlotniki		Złotniki		PL	86					52.49407	16.84496	Europe/Warsaw	1100
+zlawies wielka		Zławieś Wielka		PL	73					53.09562	18.32897	Europe/Warsaw	682

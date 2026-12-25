@@ -1,0 +1,1792 @@
+		Guangzhou		CN	30					23.11667	113.25	Asia/Shanghai	18676605
+		Guiyang		CN	18					26.58333	106.71667	Asia/Shanghai	4506134
+		Guayaquil		EC	10					-2.19616	-79.88621	America/Guayaquil	2723665
+		Gujranwala		PK	04					32.15567	74.18705	Asia/Karachi	2511118
+		Guilin		CN	16					25.28022	110.29639	Asia/Shanghai	1572300
+		Guadalajara		MX	14					20.67738	-103.34749	America/Mexico_City	1385629
+		Guankou		CN	11					28.15861	113.62709	Asia/Shanghai	1380000
+		Guarulhos		BR	27					-23.46278	-46.53333	America/Sao_Paulo	1345364
+		Gustavo Adolfo Madero		MX	09					19.49392	-99.11075	America/Mexico_City	1185772
+		Guigang		CN	16					23.11603	109.59472	Asia/Shanghai	1086327
+		Guatemala City		GT	07					14.64072	-90.51327	America/Guatemala	994938
+		Guli		CN	02					28.88162	120.03308	Asia/Shanghai	964203
+		Guwahati		IN	03					26.1844	91.7458	Asia/Kolkata	962334
+		Gurugram		IN	10					28.4601	77.02635	Asia/Kolkata	886519
+guang'an		Guang’an		CN	32					30.47413	106.63696	Asia/Shanghai	858159
+		Guadalupe		MX	19					25.67663	-100.25907	America/Monterrey	673616
+		Guntur		IN	02					16.29974	80.45729	Asia/Kolkata	670073
+		Gujrat		PK	04					32.5742	74.07542	Asia/Karachi	574240
+		Guangyuan		CN	32					32.44201	105.823	Asia/Shanghai	516424
+		Guyuan		CN	21					36.00667	106.28083	Asia/Shanghai	411854
+		Gujangbagh		CN	13					37.10927	79.93433	Asia/Urumqi	408894
+		Gumi		KR	14					36.1136	128.336	Asia/Seoul	404691
+guediawaye		Guédiawaye		SN	01					14.77446	-17.40212	Africa/Dakar	329659
+gundupalaiyam		Gundupālaiyam		IN	22					11.94096	79.80294	Asia/Kolkata	300104
+guaruja		Guarujá		BR	27					-23.99306	-46.25639	America/Sao_Paulo	294871
+		Gunpo		KR	13					37.3675	126.94694	Asia/Seoul	286485
+guantanamo		Guantánamo		CU	10					20.14444	-75.20917	America/Havana	272801
+		Gunsan		KR	03					35.97861	126.71139	Asia/Seoul	264656
+		Guarenas		VE	15					10.47027	-66.61934	America/Caracas	248588
+		Gucun		CN	23					31.34933	121.39341	Asia/Shanghai	240185
+		Guatire		VE	15					10.474	-66.54241	America/Caracas	227666
+		Gusau		NG	57					12.17024	6.66412	Africa/Lagos	226857
+		Gunan		CN	33					29.0231	106.648	Asia/Shanghai	208010
+		Guacara		VE	07					10.22609	-67.877	America/Caracas	198883
+		Guri-si		KR	13					37.5986	127.1394	Asia/Seoul	195236
+		Guarapuava		BR	18					-25.39048	-51.46541	America/Sao_Paulo	189630
+		Guixi		CN	33					30.33355	107.34545	Asia/Shanghai	188980
+		Guna		IN	35					24.64691	77.3113	Asia/Kolkata	180935
+		Gulu		UG	N					2.77457	32.29899	Africa/Kampala	177400
+		Guadalupe		MX	32					22.74678	-102.5188	America/Mexico_City	170029
+gurue		Gurúè		MZ	09					-15.46694	36.97778	Africa/Maputo	168971
+		Guyong		PH	03					14.8361	120.97844	Asia/Manila	155391
+		Guangshui		CN	12					31.6199	113.9978	Asia/Shanghai	154771
+		Guelph		CA	08					43.54594	-80.25599	America/Toronto	143740
+		Gunungsitoli		ID	26					1.2888	97.6143	Asia/Jakarta	136707
+		Guarapari		BR	08					-20.67182	-40.50196	America/Sao_Paulo	136311
+		Guelmim		MA	10					28.98696	-10.05738	Africa/Casablanca	129200
+		Guntakal		IN	02					15.17112	77.36244	Asia/Kolkata	126270
+guara		Guará		BR	07					-15.80976	-47.97202	America/Sao_Paulo	125703
+		Guelma		DZ	23					36.46214	7.42608	Africa/Algiers	120004
+		Guiguinto		PH	03					14.83333	120.88333	Asia/Manila	118173
+gudivada		Gudivāda		IN	02					16.43547	80.99555	Asia/Kolkata	118167
+guaratingueta		Guaratinguetá		BR	27					-22.81639	-45.1925	America/Sao_Paulo	118044
+		Gulin		CN	32					28.04223	105.81038	Asia/Shanghai	116527
+		Guadalajara de Buga		CO	29					3.901	-76.29826	America/Bogota	114316
+		Guanabacoa		CU	02					23.12518	-82.30067	America/Havana	112964
+		Guanare		VE	18					9.03934	-69.73364	America/Caracas	112286
+		Gulshan		BD	81					23.78971	90.41043	Asia/Dhaka	110213
+		Guaianases		BR	27					-23.54333	-46.41083	America/Sao_Paulo	109316
+		Guercif		MA	03					34.22568	-3.35361	Africa/Casablanca	99238
+guaiba		Guaíba		BR	23					-30.11389	-51.325	America/Sao_Paulo	98239
+		Guanhu		CN	04					34.42528	117.99528	Asia/Shanghai	97705
+guetersloh		Gütersloh		DE	07					51.90693	8.37853	Europe/Berlin	96180
+		Gudiyatham		IN	25					12.94601	78.87377	Asia/Kolkata	93973
+		Guadalajara		ES	54					40.62862	-3.16185	Europe/Madrid	93470
+		Guliston		UZ	16					40.49536	68.77542	Asia/Tashkent	90398
+		Guidonia Montecelio		IT	07					41.99362	12.72238	Europe/Rome	89165
+		Gusong		CN	32					28.3133	105.2377	Asia/Shanghai	87882
+		Gurupi		BR	31					-11.72917	-49.06861	America/Araguaina	87545
+		Gubkin		RU	09					51.28375	37.5351	Europe/Moscow	87000
+		Guozhen		CN	26					34.36591	107.35904	Asia/Shanghai	85415
+		Guanambi		BR	05					-14.22333	-42.78139	America/Bahia	84928
+		Gununo		ET	56					6.92471	37.65263	Africa/Addis_Ababa	84510
+		Guider		CM	13					9.9333	13.94671	Africa/Douala	81608
+		Guaynabo		PR	061					18.35745	-66.111	America/Puerto_Rico	81360
+gueiguee		Güigüe		VE	07					10.08344	-67.77799	America/Caracas	80627
+		Gueckedou		GN	N					8.56744	-10.1336	Africa/Conakry	79140
+gualeguaychu		Gualeguaychú		AR	08					-33.00777	-58.51836	America/Argentina/Cordoba	78676
+		Gurdaspur		IN	23					32.03933	75.40318	Asia/Kolkata	77928
+gudur		Gūdūr		IN	02					14.15093	79.8521	Asia/Kolkata	74851
+		Gucheng Chengguanzhen		CN	12					32.26604	111.63476	Asia/Shanghai	74038
+guamuchil		Guamúchil		MX	25					25.4587	-108.07732	America/Mazatlan	72500
+		Guanajuato		MX	11					21.01858	-101.2591	America/Mexico_City	72237
+		Guildford		GB	ENG					51.23536	-0.57427	Europe/London	71873
+		Gulfport		US	MS					30.36742	-89.09282	America/Chicago	71856
+		Guasave		MX	25					25.56792	-108.46949	America/Mazatlan	71196
+		Guiping		CN	16					23.39483	110.07434	Asia/Shanghai	71066
+gueira de melena		Güira de Melena		CU	AR					22.79688	-82.50651	America/Havana	69879
+		Gujar Khan		PK	04					33.25411	73.30433	Asia/Karachi	69374
+gueines		Güines		CU	MA					22.83837	-82.02673	America/Havana	68935
+		Guiglo		CI	78					6.54368	-7.4935	Africa/Abidjan	68113
+		Gukovo		RU	61					48.05133	39.93048	Europe/Moscow	66079
+		Gushikawa		JP	47					26.35937	127.86735	Asia/Tokyo	65251
+		Guildford		CA	02					49.19167	-122.8	America/Vancouver	64985
+		Guasdualito		VE	03					7.24241	-70.73235	America/Caracas	64608
+		Guanyin		CN	32					29.09926	104.39416	Asia/Shanghai	63606
+gus'-khrustal'nyy		Gus’-Khrustal’nyy		RU	83					55.61171	40.65023	Europe/Moscow	62746
+		Gubat		PH	05					12.92056	124.12306	Asia/Manila	61095
+		Gushu		CN	01					31.56055	118.48147	Asia/Shanghai	60335
+		Gucheng		CN	25					36.95347	118.76246	Asia/Shanghai	60149
+		Guerara		DZ	45					32.79211	4.49949	Africa/Algiers	58572
+		Guarabira		BR	17					-6.85472	-35.49	America/Fortaleza	57484
+		Guiren		CN	04					33.66972	118.18889	Asia/Shanghai	57446
+		Guapimirim		BR	21					-22.53722	-42.98194	America/Sao_Paulo	54300
+		Gummersbach		DE	07					51.02608	7.56473	Europe/Berlin	53131
+gulariya		Gulariyā		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.2058	81.34532	Asia/Kathmandu	53107
+guaxupe		Guaxupé		BR	15					-21.30528	-46.71278	America/Sao_Paulo	52078
+gumla		Gumlā		IN	38					23.04268	84.54429	Asia/Kolkata	51264
+		Guanshan		CN	04					33.79833	117.86639	Asia/Shanghai	51086
+		Gurlan		UZ	05					41.84123	60.39268	Asia/Samarkand	50900
+		Guanzhuang		CN	25					36.26333	119.19389	Asia/Shanghai	50826
+guengoeren merter		Güngören Merter		TR	34					41.00711	28.88795	Europe/Istanbul	50000
+		Gudalur		IN	25					11.52073	76.48141	Asia/Kolkata	49535
+		Guangshun		CN	33					29.37483	105.52653	Asia/Shanghai	49388
+		Gupi		CN	04					34.11389	117.88278	Asia/Shanghai	48748
+		Guemar		DZ	43					33.48529	6.79693	Africa/Algiers	48413
+		Gumia		IN	38					23.7975	85.82523	Asia/Kolkata	48141
+		Gudalur		IN	25					9.67826	77.24951	Asia/Kolkata	47419
+gulaothi		Gulāothi		IN	36					28.58938	77.79318	Asia/Kolkata	46647
+guajara mirim		Guajará Mirim		BR	24					-10.78356	-65.33552	America/Porto_Velho	46556
+		Guaramirim		BR	26					-26.47306	-49.00278	America/Sao_Paulo	45797
+		Gudong		CN	29					25.34165	98.48297	Asia/Shanghai	45528
+		Guxian		CN	25					36.7341	120.22558	Asia/Shanghai	44533
+guduvancheri		Gūduvāncheri		IN	25					12.84519	80.06055	Asia/Kolkata	44098
+		Guandu		CN	33					30.95589	109.84697	Asia/Shanghai	42766
+		Gumel		NG	39					12.6269	9.38807	Africa/Lagos	42742
+		Guangtong		CN	29					25.16861	101.74861	Asia/Shanghai	42306
+		Guaraciaba do Norte		BR	06					-4.16694	-40.7475	America/Fortaleza	42053
+		Gutao		CN	24					37.2025	112.17806	Asia/Shanghai	42000
+		Guindalera		ES	29					40.43633	-3.66658	Europe/Madrid	41964
+gujo		Gujō		JP	09					35.73691	136.95852	Asia/Tokyo	41858
+		Guaduas		CO	33					5.06692	-74.59499	America/Bogota	41838
+		Guye		CN	10					39.74083	118.45069	Asia/Shanghai	41484
+guimaraes		Guimarães		PT	04					41.44443	-8.29619	Europe/Lisbon	40604
+gursahaiganj		Gursahāiganj		IN	36					27.11518	79.73174	Asia/Kolkata	40214
+		Guarda		PT	11					40.53754	-7.26631	Europe/Lisbon	40126
+gueiria		Güiria		VE	19					10.57721	-62.29841	America/Caracas	40000
+guaimaro		Guáimaro		CU	05					21.05383	-77.3494	America/Havana	39358
+guaira		Guaíra		BR	27					-20.31833	-48.31056	America/Sao_Paulo	39279
+guemueshane		Gümüşhane		TR	69					40.46001	39.47176	Europe/Istanbul	39214
+		Gummi		NG	57					12.14484	5.11776	Africa/Lagos	38744
+		Guayacanes		DO	24					18.42495	-69.4576	America/Santo_Domingo	37889
+		Guariba		BR	27					-21.36	-48.22833	America/Sao_Paulo	37498
+		Guanarito		VE	18					8.69625	-69.20832	America/Caracas	37219
+		Guojia		CN	15					34.97276	105.55838	Asia/Shanghai	37008
+guayaramerin		Guayaramerín		BO	03					-10.8258	-65.3581	America/La_Paz	36008
+gul'kevichi		Gul’kevichi		RU	38					45.35383	40.69465	Europe/Moscow	34953
+		Guxi		CN	33					30.33026	105.87208	Asia/Shanghai	34633
+		Guaratuba		BR	18					-25.88278	-48.57472	America/Sao_Paulo	34100
+		Guledagudda		IN	19					16.05025	75.78997	Asia/Kolkata	33851
+		Guskhara		IN	28					23.49276	87.73484	Asia/Kolkata	33780
+gurupa		Gurupá		BR	16					-1.405	-51.64	America/Belem	33755
+guaira		Guaíra		BR	18					-24.08204	-54.24622	America/Sao_Paulo	33310
+		Gualeguay		AR	08					-33.14091	-59.31257	America/Argentina/Cordoba	33120
+		Guofu		CN	33					28.85	106.60139	Asia/Shanghai	32831
+		Gudermes		RU	12					43.35082	46.10095	Europe/Moscow	32769
+		Guimba		PH	03					15.6605	120.7683	Asia/Manila	32306
+guanhaes		Guanhães		BR	15					-18.775	-42.9325	America/Sao_Paulo	32244
+		Guyancourt		FR	11					48.77334	2.07393	Europe/Paris	31989
+guolemude		Guōlèmùdé		CN	06					36.4293	94.82463	Asia/Shanghai	31941
+		Guojia		CN	33					31.29528	108.48104	Asia/Shanghai	31394
+guaranta do norte		Guarantã do Norte		BR	14					-9.95051	-54.90822	America/Cuiaba	31328
+		Guararema		BR	27					-23.415	-46.035	America/Sao_Paulo	31236
+guestrow		Güstrow		DE	12					53.7972	12.17337	Europe/Berlin	31217
+		Gurnee		US	IL					42.3703	-87.90202	America/Chicago	31056
+		Guararapes		BR	27					-21.26083	-50.64278	America/Sao_Paulo	31043
+		Gumdag		TM	02					39.20237	54.58746	Asia/Ashgabat	30884
+		Guder		ET	51					8.97054	37.76117	Africa/Addis_Ababa	30600
+		Guamo		CO	28					4.03078	-74.9701	America/Bogota	30516
+guerpinar		Gürpınar		TR	34					40.992	28.603	Europe/Istanbul	29411
+guacui		Guaçuí		BR	08					-20.77556	-41.67944	America/Sao_Paulo	29358
+		Gunupur		IN	21					19.0804	83.80879	Asia/Kolkata	28870
+		Guanzhuang		CN	33					28.50781	109.01139	Asia/Shanghai	28805
+		Gusev		RU	23					54.59222	22.19972	Europe/Kaliningrad	28690
+		Gutin		ET	51					9.56561	36.63569	Africa/Addis_Ababa	28300
+gundlupet		Gundlupēt		IN	19					11.81004	76.69027	Asia/Kolkata	28105
+		Guasipati		VE	06					7.47702	-61.89666	America/Caracas	27988
+		Guangcun		CN	31					19.64186	109.3545	Asia/Shanghai	27803
+		Guerou		MR	03					17.07754	-12.03869	Africa/Nouakchott	27590
+gulabpura		Gulābpura		IN	24					25.90448	74.66025	Asia/Kolkata	27215
+		Guabo		EC	08					-3.24401	-79.82874	America/Guayaquil	26635
+		Gubakha		RU	90					58.83862	57.55325	Asia/Yekaterinburg	26605
+gurbete		Gurbetē		ET	46					11.35599	36.95449	Africa/Addis_Ababa	26500
+guaiuba		Guaiúba		BR	06					-4.03972	-38.63722	America/Fortaleza	26290
+guepaouo		Guépaouo		CI	95					6.47268	-5.70615	Africa/Abidjan	26111
+		Guadalupe		CR	08					9.94805	-84.05665	America/Costa_Rica	26005
+gueroymak		Güroymak		TR	13					38.5758	42.01558	Europe/Istanbul	25826
+		Gueznaia		MA	01					35.70211	-5.89044	Africa/Casablanca	25771
+guarai		Guaraí		BR	31					-8.83417	-48.51028	America/Araguaina	25681
+		Guadalupe		PE	13					-7.25	-79.48333	America/Lima	25376
+		Guamal		CO	38					9.14334	-74.22384	America/Bogota	25312
+guapore		Guaporé		BR	23					-28.84556	-51.89028	America/Sao_Paulo	25268
+		Guanajay		CU	AR					22.92615	-82.68686	America/Havana	25258
+gursarai		Gursarāi		IN	36					25.61677	79.18053	Asia/Kolkata	25191
+gur'yevsk		Gur’yevsk		RU	29					54.28409	85.94806	Asia/Novokuznetsk	25000
+		Guandu		CN	33					30.08101	106.42897	Asia/Shanghai	24913
+		Guastatoya		GT	05					14.85442	-90.06991	America/Guatemala	24831
+		Guama		VE	22					10.26638	-68.81986	America/Caracas	24570
+		Guidiguis		CM	12					10.13366	14.70748	Africa/Douala	24554
+		Guabiruba		BR	26					-27.08595	-48.96765	America/Sao_Paulo	24543
+guersu		Gürsu		TR	16					40.21876	29.19487	Europe/Istanbul	24510
+		Gusinoozyorsk		RU	11					51.28333	106.5	Asia/Irkutsk	24083
+		Guanba		CN	33					28.80194	106.80589	Asia/Shanghai	23898
+		Guidan Roumdji		NE	04					13.6576	6.69567	Africa/Niamey	23718
+guiberoua		Guibéroua		CI	95					6.23869	-6.17147	Africa/Abidjan	23371
+		Guelendeng		TD	16					10.91762	15.55011	Africa/Ndjamena	23320
+		Guanlong		CN	30					22.58777	113.94398	Asia/Shanghai	23100
+guihulngan		Guihulñgan		PH	07					10.11947	123.27287	Asia/Manila	22931
+		Gunjur		GM	05					13.20194	-16.73389	Africa/Banjul	22741
+		Guilford		US	CT					41.28899	-72.68176	America/New_York	22498
+		Gumaca		PH	40					13.921	122.1002	Asia/Manila	22496
+		Gulu		CN	33					31.3301	109.43991	Asia/Shanghai	22331
+		Gualaco		HN	15					15.02521	-86.07076	America/Tegucigalpa	22327
+		Gulebage		CN	13					38.41269	77.23028	Asia/Urumqi	22255
+		Guaranda		EC	03					-1.59106	-78.99903	America/Guayaquil	22199
+		Guiset East		PH	01					16.06667	120.68333	Asia/Manila	21994
+guapiacu		Guapiaçu		BR	27					-20.795	-49.22028	America/Sao_Paulo	21711
+		Guben		DE	11					51.94993	14.7055	Europe/Berlin	21608
+		Guayama		PR	057					17.98413	-66.11378	America/Puerto_Rico	21575
+guruvayur		Guruvāyūr		IN	13					10.5943	76.0411	Asia/Kolkata	21416
+		Guocun		CN	33					30.56618	108.16933	Asia/Shanghai	21326
+		Guiseley		GB	ENG					53.87561	-1.71232	Europe/London	21000
+		Gunnaur		IN	36					28.23995	78.43994	Asia/Kolkata	20980
+		Guidonia		IT	07					41.99232	12.71876	Europe/Rome	20943
+		Gustavsberg		SE	26					59.32684	18.38975	Europe/Stockholm	20774
+gurmatkal		Gurmatkāl		IN	19					16.86773	77.39088	Asia/Kolkata	20614
+guia de isora		Guía de Isora		ES	53					28.21154	-16.77947	Atlantic/Canary	20536
+		Gubkinskiy		RU	87					64.434	76.50261	Asia/Yekaterinburg	20463
+guinguineo		Guinguinéo		SN	10					14.2695	-15.94508	Africa/Dakar	20340
+guezon		Guézon		CI	78					6.74177	-7.11742	Africa/Abidjan	20057
+guezon		Guézon		CI	78					6.56696	-7.70203	Africa/Abidjan	20057
+guenzburg		Günzburg		DE	02					48.45599	10.27695	Europe/Berlin	19737
+		Gua Musang		MY	03					4.88441	101.96857	Asia/Kuala_Lumpur	19731
+guacari		Guacarí		CO	29					3.76388	-76.33201	America/Bogota	19637
+		Gulou		CN	33					30.17599	106.17168	Asia/Shanghai	19447
+gualan		Gualán		GT	22					15.11952	-89.35721	America/Guatemala	19354
+		Gujan-Mestras		FR	75					44.636	-1.06815	Europe/Paris	19184
+guaranesia		Guaranésia		BR	15					-21.29917	-46.8025	America/Sao_Paulo	19150
+guapiles		Guápiles		CR	06					10.21682	-83.78483	America/Costa_Rica	19092
+		Guaratinga		BR	05					-16.58197	-39.78117	America/Bahia	19049
+		Gummidipundi		IN	25					13.40765	80.10879	Asia/Kolkata	18891
+guazacapan		Guazacapán		GT	18					14.07417	-90.41667	America/Guatemala	18855
+guergentepe		Gürgentepe		TR	52					40.78995	37.60073	Europe/Istanbul	18771
+		Guadix		ES	51					37.29932	-3.13922	Europe/Madrid	18718
+		Gulu		CN	33					29.83885	106.7426	Asia/Shanghai	18669
+guara		Guará		BR	27					-20.42833	-47.82417	America/Sao_Paulo	18606
+		Gubbi		IN	19					13.31216	76.94102	Asia/Kolkata	18446
+		Guisa		CU	09					20.25606	-76.53914	America/Havana	18408
+		Guchang		CN	33					29.48684	105.58863	Asia/Shanghai	18327
+		Guangpu		CN	33					29.33567	106.14521	Asia/Shanghai	18002
+guessabo		Guéssabo		CI	96					6.73668	-6.95487	Africa/Abidjan	17944
+guimar		Güimar		ES	53					28.31122	-16.41276	Atlantic/Canary	17662
+guru har sahai		Guru Har Sahāi		IN	23					30.70862	74.40407	Asia/Kolkata	17192
+		Gualaceo		EC	02					-2.89418	-78.77907	America/Guayaquil	17122
+		Gubadag		TM	03					42.07948	59.94964	Asia/Ashgabat	17118
+		Guapiara		BR	27					-24.185	-48.53278	America/Sao_Paulo	17071
+		Guisborough		GB	ENG					54.53478	-1.05606	Europe/London	16979
+guajara		Guajará		BR	04					-7.54583	-72.58361	America/Eirunepe	16937
+		Gubin		PL	76					51.94956	14.72837	Europe/Warsaw	16629
+		Guane		CU	01					22.20397	-84.0885	America/Havana	16548
+guerande		Guérande		FR	52					47.32829	-2.42934	Europe/Paris	16523
+		Guadalupe Victoria		MX	10					24.44676	-104.12336	America/Monterrey	16506
+		Gunzenhausen		DE	02					49.11663	10.75971	Europe/Berlin	16477
+		Guardamar del Segura		ES	60					38.09031	-0.65556	Europe/Madrid	16329
+		Gurun		MY	02					5.81717	100.47381	Asia/Kuala_Lumpur	15964
+		Guadalupe		CO	16					2.0248	-75.75589	America/Bogota	15913
+gueret		Guéret		FR	75					46.17185	1.87166	Europe/Paris	15853
+		Gura Humorului		RO	34					47.55	25.9	Europe/Bucharest	15728
+		Gulgam		IN	12					34.55005	74.21729	Asia/Kolkata	15587
+guamare		Guamaré		BR	22					-5.1075	-36.32028	America/Fortaleza	15295
+		Guochuan		CN	15					34.6838	105.81	Asia/Shanghai	15276
+gueyo		Guéyo		CI	76					5.6882	-6.0712	Africa/Abidjan	15080
+guarei		Guareí		BR	27					-23.37278	-48.18417	America/Sao_Paulo	15013
+		Guayos		CU	14					22.04888	-79.46104	America/Havana	15000
+		Guajiquiro		HN	12					14.11667	-87.83333	America/Tegucigalpa	14959
+		Guiljungan		PH	06					9.9805	122.6742	Asia/Manila	14876
+		Guitry		CI	95					5.51952	-5.24038	Africa/Abidjan	14836
+		Guadarrama		ES	29					40.6727	-4.08949	Europe/Madrid	14800
+		Guanyang		CN	33					31.34219	109.90523	Asia/Shanghai	14762
+guemueshacikoey		Gümüşhacıköy		TR	05					40.87306	35.21472	Europe/Istanbul	14734
+		Gurh		IN	35					24.50265	81.50037	Asia/Kolkata	14608
+		Guachochi		MX	06					26.82037	-107.0713	America/Chihuahua	14513
+		Gussago		IT	09					45.58358	10.15717	Europe/Rome	14502
+		Gubbio		IT	18					43.34996	12.57309	Europe/Rome	14378
+		Guarne		CO	02					6.28046	-75.44354	America/Bogota	14270
+guapo		Guapó		BR	29					-16.83056	-49.53194	America/Sao_Paulo	14207
+gurinhem		Gurinhém		BR	17					-7.12389	-35.42444	America/Fortaleza	14127
+		Guia		ES	53					28.13974	-15.63294	Atlantic/Canary	14031
+		Guamal		CO	19					3.88043	-73.76566	America/Bogota	13857
+guapi		Guapí		CO	09					2.57082	-77.88542	America/Bogota	13853
+		Guar Chempedak		MY	02					5.85846	100.45928	Asia/Kuala_Lumpur	13781
+guape		Guapé		BR	15					-20.76167	-45.9175	America/Sao_Paulo	13772
+gul'cha		Gul’cha		KG	08					40.3138	73.44418	Asia/Bishkek	13755
+		Guipavas		FR	53					48.43411	-4.40197	Europe/Paris	13755
+gutierrez zamora		Gutiérrez Zamora		MX	30					20.45347	-97.08588	America/Mexico_City	13651
+		Guntur		IN	40					17.9962	79.64449	Asia/Kolkata	13183
+		Guansheng		CN	33					29.57779	105.43754	Asia/Shanghai	13103
+		Guerrero Negro		MX	03					27.96005	-114.05589	America/Mazatlan	13054
+		Guayape		HN	15					14.71667	-86.83333	America/Tegucigalpa	12907
+		Guaimaca		HN	08					14.53333	-86.81667	America/Tegucigalpa	12899
+gueruen		Gürün		TR	58					38.72225	37.27097	Europe/Istanbul	12715
+		Guano		EC	06					-1.60689	-78.63726	America/Guayaquil	12659
+		Guohe		CN	15					33.35113	105.14871	Asia/Shanghai	12585
+		Gua		IN	38					22.21361	85.38774	Asia/Kolkata	12554
+		Guebwiller		FR	44					47.91667	7.2	Europe/Paris	12548
+		Gushu		CN	30					22.59398	113.83911	Asia/Shanghai	12495
+		Guihing Proper		PH	11					6.68444	125.3525	Asia/Manila	12466
+		Guanglu		CN						39.17522	122.3779	Asia/Shanghai	12449
+guelnar		Gülnar		TR	32					36.34148	33.39921	Europe/Istanbul	12385
+		Gulfport		US	FL					27.74836	-82.70343	America/New_York	12322
+guaraniacu		Guaraniaçu		BR	18					-25.10083	-52.87806	America/Sao_Paulo	12217
+guimaraes		Guimarães		BR	13					-2.13306	-44.60111	America/Fortaleza	11997
+gudur		Gūdūr		IN	19					15.93911	75.91405	Asia/Kolkata	11969
+gueifaes		Gueifães		PT	17					41.21667	-8.6	Europe/Lisbon	11964
+		Guymon		US	OK					36.6828	-101.48155	America/Chicago	11921
+gugan		Gūgān		IR	33					37.7831	45.904	Asia/Tehran	11742
+		Guspini		IT	14					39.53954	8.63502	Europe/Rome	11704
+		Guastalla		IT	05					44.91172	10.66186	Europe/Rome	11682
+		Guttenberg		US	NJ					40.79205	-74.00375	America/New_York	11665
+		Gumare		BW	11					-19.36917	22.16167	Africa/Gaborone	11572
+		Gualcince		HN	13					14.11667	-88.55	America/Tegucigalpa	11564
+		Gundelfingen		DE	01					48.04246	7.8657	Europe/Berlin	11563
+gur'yevsk		Gur’yevsk		RU	23					54.77323	20.60521	Europe/Kaliningrad	11474
+guezon-tahouake		Guézon-Tahouaké		CI	78					7.0761	-7.18719	Africa/Abidjan	11438
+		Guoliang		CN	33					29.76569	105.92205	Asia/Shanghai	11392
+		Guilherand-Granges		FR	84					44.93278	4.87372	Europe/Paris	11365
+		Gujba		NG	44					11.49959	11.93396	Africa/Lagos	11359
+		Guthrie		US	OK					35.87894	-97.42532	America/Chicago	11270
+guaicara		Guaiçara		BR	27					-21.62194	-49.79861	America/Sao_Paulo	11239
+		Guangxing		CN	33					29.05577	106.55549	Asia/Shanghai	11222
+		Guntupalle		IN	02					16.56794	80.54758	Asia/Kolkata	11187
+		Gulf Shores		US	AL					30.24604	-87.70082	America/Chicago	11131
+		Guadalupe		PH	07					10.1165	123.6072	Asia/Manila	11121
+		Guillena		ES	51					37.54262	-6.05626	Europe/Madrid	11109
+		Gucheng		CN	15					34.48111	105.16528	Asia/Shanghai	11096
+		Guadalupe		PH	06					10.45447	123.3732	Asia/Manila	11053
+		Guiuan		PH	08					11.03088	125.72342	Asia/Manila	11041
+		Guazapa		SV	10					13.87694	-89.17306	America/El_Salvador	10995
+		Gulf Gate Estates		US	FL					27.25173	-82.51471	America/New_York	10911
+		Gudlavalleru		IN	02					16.35	81.05	Asia/Kolkata	10902
+		Gutlong Gaon		IN	03					26.6534	92.81613	Asia/Kolkata	10900
+		Guaraciaba		BR	26					-26.59917	-53.51806	America/Sao_Paulo	10796
+		Gulpilhares		PT	17					41.07634	-8.63744	Europe/Lisbon	10660
+		Guiratinga		BR	14					-16.34534	-53.76177	America/Cuiaba	10532
+		Guaraci		BR	27					-20.49861	-48.94472	America/Sao_Paulo	10350
+		Gubacsipuszta		HU	05					47.43117	19.14119	Europe/Budapest	10250
+		Guanting		CN	15					33.81652	104.53227	Asia/Shanghai	10064
+		Guadalupe Victoria		MX	21					19.2911	-97.3429	America/Mexico_City	10035
+		Gudauri		GE	69					42.47797	44.47616	Asia/Tbilisi	10000
+		Guia Lopes da Laguna		BR	11					-21.45778	-56.11417	America/Campo_Grande	9940
+		Guildwood		CA	08					43.75262	-79.19486	America/Toronto	9917
+		Guidel-Plage		FR	53					47.76768	-3.5218	Europe/Paris	9800
+guajara		Guajará		BR	04					-2.96667	-57.66667	America/Manaus	9774
+		Gunnedah		AU	02					-30.98065	150.25838	Australia/Sydney	9761
+		Guaraciaba		BR	15					-20.57083	-43.0075	America/Sao_Paulo	9753
+		Gualdo Tadino		IT	18					43.22941	12.77862	Europe/Rome	9748
+guelsehir		Gülşehir		TR	50					38.74594	34.62524	Europe/Istanbul	9740
+		Guangming		CN	30					22.56171	113.90463	Asia/Shanghai	9612
+guerin-kouka		Guérin-Kouka		TG	23					9.69056	0.61139	Africa/Lome	9570
+		Guagua		PH	03					14.9653	120.6325	Asia/Manila	9519
+		Gunningsville		CA	04					46.0739	-64.77304	America/Moncton	9479
+		Gudibanda		IN	19					13.67099	77.70414	Asia/Kolkata	9441
+		Gufeng		CN	07					26.90833	118.98194	Asia/Shanghai	9390
+		Guitrozon		CI	78					6.75012	-7.3714	Africa/Abidjan	9336
+		Gunbarrel		US	CO					40.06335	-105.17107	America/Denver	9263
+guifoes		Guifões		PT	17					41.19748	-8.66899	Europe/Lisbon	9231
+guanica		Guánica		PR	055					17.97163	-66.90795	America/Puerto_Rico	9224
+		Gunong		MY	02					6.19011	100.34135	Asia/Kuala_Lumpur	9200
+		Guntramsdorf		AT	03					48.04687	16.31384	Europe/Vienna	9179
+guarambare		Guarambaré		PY	06					-25.49096	-57.45567	America/Asuncion	9065
+		Guoye		CN	15					33.64738	104.43562	Asia/Shanghai	9063
+		Gudensberg		DE	05					51.17706	9.36748	Europe/Berlin	9032
+		Guingamp		FR	53					48.56259	-3.15289	Europe/Paris	9023
+		Gurabo		PR	063					18.2544	-65.97294	America/Puerto_Rico	8973
+		Gullegem		BE	VLG					50.84301	3.20466	Europe/Brussels	8888
+gueinope		Güinope		HN	07					13.88333	-86.93333	America/Tegucigalpa	8794
+		Gudauta		GE	02					43.10191	40.62245	Asia/Tbilisi	8752
+		Gupo		CN	15					34.625	105.27861	Asia/Shanghai	8661
+		Gundardehi		IN	37					20.94617	81.28924	Asia/Kolkata	8614
+		Guarita		HN	13					14.18333	-88.81667	America/Tegucigalpa	8509
+		Gueugnon		FR	27					46.60357	4.06286	Europe/Paris	8486
+guimarania		Guimarânia		BR	15					-18.84389	-46.79306	America/Sao_Paulo	8478
+guatambu		Guatambú		BR	26					-27.13194	-52.78722	America/Sao_Paulo	8425
+		Guanqing		CN	33					28.61946	108.68674	Asia/Shanghai	8415
+gulubovo		Gŭlŭbovo		BG	59					42.13333	25.85	Europe/Sofia	8400
+		Guntersville		US	AL					34.35823	-86.29446	America/Chicago	8385
+		Gupitan		PH	11					7.77583	125.64056	Asia/Manila	8235
+		Guanshan		TW	04					23.04778	121.16278	Asia/Taipei	8160
+		Guajeru		BR	05					-14.54722	-41.94028	America/Bahia	8050
+gueoul		Guéoul		SN	13					15.48333	-16.35	Africa/Dakar	8003
+		Gubden		RU	17					42.56808	47.56579	Europe/Moscow	7997
+guezelcamli		Güzelçamlı		TR	09					37.71333	27.22778	Europe/Istanbul	7981
+		Guardo		ES	55					42.78966	-4.84823	Europe/Madrid	7920
+		Gundelfingen		DE	02					48.55347	10.37223	Europe/Berlin	7889
+		Guamiranga		BR	18					-25.19139	-50.80472	America/Sao_Paulo	7856
+		Guiricema		BR	15					-21.00778	-42.71778	America/Sao_Paulo	7778
+		Guinkin		CI	78					6.5667	-7.72277	Africa/Abidjan	7731
+		Guarani		BR	15					-21.35222	-43.04694	America/Sao_Paulo	7714
+		Gundelsheim		DE	01					49.2833	9.16037	Europe/Berlin	7551
+		Guinticgan		PH	06					11.5641	123.1236	Asia/Manila	7452
+guaracai		Guaraçaí		BR	27					-21.02833	-51.20667	America/Sao_Paulo	7441
+guaraquecaba		Guaraqueçaba		BR	18					-25.30667	-48.32889	America/Sao_Paulo	7430
+guarani das missoes		Guarani das Missões		BR	23					-28.14083	-54.55806	America/Sao_Paulo	7415
+guenange		Guénange		FR	44					49.29945	6.20535	Europe/Paris	7409
+		Guissona		ES	56					41.78333	1.3	Europe/Madrid	7390
+		Guilers		FR	53					48.42702	-4.55978	Europe/Paris	7328
+guatapara		Guatapará		BR	27					-21.49608	-48.03491	America/Sao_Paulo	7320
+		Guadalupe		US	CA					34.97164	-120.57184	America/Los_Angeles	7318
+guyom		Gūyom		IR	07					29.82299	52.39455	Asia/Tehran	7297
+		Guimbal		PH	06					10.6633	122.3228	Asia/Manila	7232
+		Guhua		CN	33					28.89003	107.33568	Asia/Shanghai	7221
+		Gurjaani		GE	67					41.74384	45.80246	Asia/Tbilisi	7217
+		Gulf Hills		US	MS					30.43048	-88.84225	America/Chicago	7144
+		Guichen		FR	53					47.96813	-1.79576	Europe/Paris	7142
+		Guidoval		BR	15					-21.15194	-42.79667	America/Sao_Paulo	7131
+		Guanmian		CN	33					31.55171	108.67039	Asia/Shanghai	7127
+		Guateque		CO	36					5.00619	-73.47274	America/Bogota	7069
+		Guirim		IN	33					15.57552	73.80722	Asia/Kolkata	7057
+guacimo		Guácimo		CR	06					10.2129	-83.68793	America/Costa_Rica	7022
+guarena		Guareña		ES	57					38.85952	-6.09987	Europe/Madrid	7006
+		Guanzhou		CN	33					28.41559	109.01843	Asia/Shanghai	6978
+guillermo zuniga		Guillermo Zúñiga		MX	28					24.01982	-99.1927	America/Monterrey	6961
+gudari		Gudāri		IN	21					19.34762	83.78128	Asia/Kolkata	6931
+		Gunghasa		IN	38					23.8618	86.17772	Asia/Kolkata	6845
+		Guadalix de la Sierra		ES	29					40.78496	-3.69347	Europe/Madrid	6813
+		Gualtar		PT	04					41.56502	-8.38549	Europe/Lisbon	6761
+guiembe		Guiembé		CI	87					9.23298	-5.71277	Africa/Abidjan	6751
+		Gueltat Zemmour		MA	11					25.14276	-12.37168	Africa/Casablanca	6740
+		Gulbene		LV	09					57.17767	26.75291	Europe/Riga	6722
+		Gulma		NG	40					12.64231	4.35545	Africa/Lagos	6719
+gueenes		Güeñes		ES	59					43.21252	-3.09497	Europe/Madrid	6681
+guereda		Guéréda		TD	02					14.51667	22.08333	Africa/Ndjamena	6598
+guairaca		Guairaçá		BR	18					-22.93444	-52.68556	America/Sao_Paulo	6587
+		Guadalupe		PA	13					8.86064	-79.81184	America/Panama	6561
+		Guarda-Mor		BR	15					-17.77083	-47.09833	America/Sao_Paulo	6539
+		Guilmaro		BJ	08					10.56583	1.72444	Africa/Porto-Novo	6516
+guehiebli		Guéhiébli		CI	78					6.89479	-7.43139	Africa/Abidjan	6504
+		Gun Bay		KY	00					19.31077	-81.09202	America/Cayman	6483
+gugesti		Gugeşti		RO	40					45.56667	27.13333	Europe/Bucharest	6478
+		Gulong		CN	33					29.70472	106.00383	Asia/Shanghai	6442
+guaranta		Guarantã		BR	27					-21.895	-49.58972	America/Sao_Paulo	6427
+		Guzeltepe		TR	35					38.50335	27.07283	Europe/Istanbul	6399
+		Gundelen		RU	22					43.5975	43.17194	Europe/Moscow	6363
+guhala		Guhāla		IN	24					27.69079	75.63612	Asia/Kolkata	6343
+		Gulf Breeze		US	FL					30.35714	-87.16386	America/Chicago	6323
+		Guer		FR	53					47.90404	-2.12031	Europe/Paris	6308
+		Guaitarilla		CO	20					1.13103	-77.54815	America/Bogota	6280
+		Gurghiu		RO	27					46.76667	24.85	Europe/Bucharest	6277
+		Gunglo Zia		CI	78					6.82062	-7.24392	Africa/Abidjan	6252
+		Guaymate		DO	12					18.58793	-68.97867	America/Santo_Domingo	6224
+guglingen		Güglingen		DE	01					49.06642	9.00175	Europe/Berlin	6198
+guessiguie un		Guéssiguié Un		CI	82					5.73853	-4.2355	Africa/Abidjan	6186
+gujan		Gūjān		IR	03					32.24563	50.54189	Asia/Tehran	6179
+		Guadalupe		US	AZ					33.37088	-111.96292	America/Phoenix	6177
+		Guadalupe Victoria		MX	30					19.55472	-96.96056	America/Mexico_City	6114
+		Gungahlin		AU	01					-35.18674	149.13619	Australia/Sydney	6094
+		Gunnison		US	CO					38.54582	-106.92532	America/Denver	6076
+gura vaii		Gura Văii		RO	04					46.33333	26.73333	Europe/Bucharest	6075
+		Guise		FR	32					49.90055	3.62801	Europe/Paris	6033
+		Guitiriz		ES	58					43.18169	-7.89656	Europe/Madrid	6033
+guged		Gūged		IR	28					33.47558	50.35249	Asia/Tehran	6012
+		Gustavia		BL	00					17.89618	-62.84978	America/St_Barthelemy	5988
+		Gun Barrel City		US	TX					32.33459	-96.15136	America/Chicago	5985
+gueneysu		Güneysu		TR	53					40.9813	40.60465	Europe/Istanbul	5976
+gura vitioarei		Gura Viţioarei		RO	30					45.15	26.03333	Europe/Bucharest	5947
+gueduel		Güdül		TR	68					40.21051	32.24552	Europe/Istanbul	5929
+		Guadalupe y Calvo		MX	06					26.09392	-106.96389	America/Chihuahua	5816
+		Gugark		AM	06					40.8046	44.54025	Asia/Yerevan	5809
+guendogmus		Gündoğmuş		TR	07					36.81107	32.00004	Europe/Istanbul	5792
+		Guantou		CN	07					26.13593	119.56162	Asia/Shanghai	5790
+		Gulod		PH	40					14.3449	121.2177	Asia/Manila	5764
+		Gustine		US	CA					37.25772	-120.99882	America/Los_Angeles	5756
+		Guisguis		PH	40					13.8738	121.5189	Asia/Manila	5741
+		Gulf Park Estates		US	MS					30.39187	-88.76114	America/Chicago	5719
+		Guaramiranga		BR	06					-4.26333	-38.93306	America/Fortaleza	5654
+gudur		Gūdūr		IN	40					17.49174	78.82302	Asia/Kolkata	5647
+guede		Guédé		SN	14					16.53839	-14.80412	Africa/Dakar	5600
+		Guadassuar		ES	60					39.18663	-0.47859	Europe/Madrid	5568
+guerbuez		Gürbüz		TR	21					38.37911	40.36248	Europe/Istanbul	5550
+		Guanzate		IT	09					45.72758	9.01984	Europe/Rome	5548
+guinteguela		Guintéguéla		CI	97					8.29044	-7.30927	Africa/Abidjan	5543
+		Guanaja		HN	11					16.44186	-85.88717	America/Tegucigalpa	5538
+guaimbe		Guaimbê		BR	27					-21.91	-49.89667	America/Sao_Paulo	5512
+gueoule		Guéoulé		CI	78					7.59893	-7.90071	Africa/Abidjan	5488
+		Guxhagen		DE	05					51.2	9.48333	Europe/Berlin	5433
+guatape		Guatapé		CO	02					6.23429	-75.16335	America/Bogota	5389
+gura sutii		Gura Şuţii		RO	16					44.75	25.51667	Europe/Bucharest	5355
+guines		Guînes		FR	32					50.86708	1.87025	Europe/Paris	5342
+		Guayabal		CO	28					5.03103	-74.88683	America/Bogota	5339
+		Guatajiagua		SV	08					13.66667	-88.2	America/El_Salvador	5273
+guatrache		Guatraché		AR	11					-37.67073	-63.53576	America/Argentina/Salta	5271
+		Gumrak		RU	84					48.78255	44.3824	Europe/Volgograd	5227
+		Guijuelo		ES	55					40.55757	-5.67067	Europe/Madrid	5221
+		Guayanilla		PR	059					18.01913	-66.79184	America/Puerto_Rico	5213
+		Gundorovskiy		RU	61					46.78047	41.8968	Europe/Moscow	5210
+gurinhata		Gurinhatã		BR	15					-19.21333	-49.78639	America/Sao_Paulo	5192
+		Gunpuram		IN	40					18.61089	78.19409	Asia/Kolkata	5182
+		Guanabo		CU	02					23.16831	-82.13737	America/Havana	5087
+guichon		Guichón		UY	11					-32.35846	-57.19778	America/Montevideo	5051
+		Guaraciama		BR	15					-17.01389	-43.67306	America/Sao_Paulo	5051
+		Guesnain		FR	32					50.35	3.15	Europe/Paris	4987
+guemene-penfao		Guémené-Penfao		FR	52					47.63043	-1.8327	Europe/Paris	4963
+		Guildford West		AU	02					-33.84939	150.96475	Australia/Sydney	4935
+		Gubaan		PH	09					7.9748	123.564	Asia/Manila	4881
+		Guagnano		IT	13					40.40123	17.94902	Europe/Rome	4881
+		Guglionesi		IT	11					41.92093	14.916	Europe/Rome	4844
+gurab zarmikh		Gūrāb Zarmīkh		IR	08					37.29325	49.23756	Asia/Tehran	4840
+guenguerge		Güngürge		TR	83					37.21542	37.46921	Europe/Istanbul	4794
+		Guardiagrele		IT	01					42.19406	14.21939	Europe/Rome	4789
+		Guidizzolo		IT	09					45.32056	10.57801	Europe/Rome	4782
+		Guaraci		BR	18					-22.97306	-51.64972	America/Sao_Paulo	4748
+		Guzhan		CN	15					34.69461	103.2966	Asia/Shanghai	4717
+		Guessihio		CI	95					6.10722	-6.00722	Africa/Abidjan	4692
+		Guindulman		PH	07					9.7629	124.4878	Asia/Manila	4686
+		Guardia Sanframondi		IT	04					41.2564	14.59851	Europe/Rome	4671
+		Guapirama		BR	18					-23.51611	-50.03972	America/Sao_Paulo	4626
+		Gualaquiza		EC	15					-3.40352	-78.58148	America/Guayaquil	4611
+		Gurbuki		RU	17					42.61128	47.60067	Europe/Moscow	4592
+gueya		Guéya		CI	78					6.55368	-7.95722	Africa/Abidjan	4587
+guecluekonak		Güçlükonak		TR	80					37.46957	41.90593	Europe/Istanbul	4549
+		Guerneville		US	CA					38.50186	-122.99611	America/Los_Angeles	4534
+guarani		Guaraní		AR	14					-27.52323	-55.16077	America/Argentina/Cordoba	4530
+guntersleben		Güntersleben		DE	02					49.86972	9.905	Europe/Berlin	4472
+		Gutach im Breisgau		DE	01					48.11667	7.98333	Europe/Berlin	4429
+gurahont		Gurahonţ		RO	02					46.26667	22.35	Europe/Bucharest	4427
+guetuzon ii		Guétuzon II		CI	96					6.75146	-6.92283	Africa/Abidjan	4380
+guatica		Guática		CO	24					5.31563	-75.7978	America/Bogota	4368
+		Guinabsan		PH	13					8.8975	125.41611	Asia/Manila	4358
+guimeyo		Guiméyo		CI	76					5.83072	-6.30877	Africa/Abidjan	4327
+		Gumalang		PH	11					7.20833	125.40361	Asia/Manila	4313
+		Guaribas		BR	20					-9.39547	-43.69293	America/Bahia	4276
+guzolandia		Guzolândia		BR	27					-20.64972	-50.66194	America/Sao_Paulo	4246
+guacheta		Guachetá		CO	33					5.38425	-73.68617	America/Bogota	4245
+guesten		Güsten		DE	14					51.79637	11.61246	Europe/Berlin	4218
+		Guia		PT	09					37.12959	-8.29963	Europe/Lisbon	4173
+		Guinsadan		PH	15					16.9642	120.868	Asia/Manila	4114
+		Gumtow		DE	11					52.98015	12.25446	Europe/Berlin	4093
+guarani de goias		Guarani de Goiás		BR	29					-13.93583	-46.48028	America/Sao_Paulo	4085
+		Guadalupe		PH	07					11.00444	124.01389	Asia/Manila	4061
+		Guipos		PH	09					7.7161	123.3219	Asia/Manila	4050
+		Gunnislake		GB	ENG					50.52441	-4.21333	Europe/London	4044
+		Guachucal		CO	20					0.96093	-77.73161	America/Bogota	4014
+guemuesgoeze		Gümüşgöze		TR	31					36.14785	36.13284	Europe/Istanbul	3925
+		Gumpoldskirchen		AT	03					48.04538	16.2771	Europe/Vienna	3899
+		Guayabo Dulce		DO	29					18.65	-69.28333	America/Santo_Domingo	3897
+		Guinsang-an		PH	12					6.46499	124.68491	Asia/Manila	3847
+		Gura Teghii		RO	11					45.48333	26.41667	Europe/Bucharest	3835
+		Guinea Grass		BZ	04					17.96704	-88.59837	America/Belize	3821
+		Guadalupe Cachi		MX	15					19.60111	-99.825	America/Mexico_City	3812
+guemenedou		Guéménédou		CI	95					6.21385	-6.02202	Africa/Abidjan	3798
+		Gulripshi		GE	02					42.93057	41.10257	Asia/Tbilisi	3797
+		Gunskirchen		AT	04					48.13333	13.95	Europe/Vienna	3778
+		Gurur		IN	37					20.68124	81.40086	Asia/Kolkata	3775
+guezelyurt		Güzelyurt		TR	75					38.27722	34.37194	Europe/Istanbul	3748
+		Gundershoffen		FR	44					48.90648	7.66096	Europe/Paris	3710
+		Guntersblum		DE	08					49.7975	8.34556	Europe/Berlin	3702
+		Gumian		PH	40					14.71006	121.61867	Asia/Manila	3695
+		Guinlo		PH	41					10.8009	119.4383	Asia/Manila	3676
+		Gulyantsi		BG	50					43.64109	24.69368	Europe/Sofia	3589
+		Guatacalca		MX	27					18.16661	-92.97838	America/Mexico_City	3585
+		Gulfview Heights		AU	05					-34.79545	138.66937	Australia/Adelaide	3575
+		Guadalupe		MX	30					18.81723	-96.92536	America/Mexico_City	3569
+gueriafla		Guériafla		CI	96					7.42289	-5.82871	Africa/Abidjan	3560
+		Gulpen		NL	05					50.81583	5.88889	Europe/Amsterdam	3560
+gura raului		Gura Râului		RO	33					45.73333	23.98333	Europe/Bucharest	3546
+		Guasca		CO	33					4.86601	-73.87748	America/Bogota	3540
+		Gusevskiy		RU	83					55.66199	40.56267	Europe/Moscow	3473
+		Gualtieri		IT	05					44.89736	10.6286	Europe/Rome	3461
+		Gualaca		PA	02					8.53006	-82.29971	America/Panama	3453
+guhagar		Guhāgar		IN	16					17.48415	73.19289	Asia/Kolkata	3425
+gura bicului		Gura Bîcului		MD	59					46.92981	29.45984	Europe/Chisinau	3401
+		Guzdak		AZ	01					40.37444	49.68194	Asia/Baku	3400
+		Guadalupe		PH	13					8.58278	125.70806	Asia/Manila	3381
+guelyazi		Gülyazı		TR	80					37.38974	42.98922	Europe/Istanbul	3372
+		Guadalupe Tlachco		MX	29					19.32852	-98.11044	America/Mexico_City	3350
+		Gundelsheim		DE	02					49.93708	10.9199	Europe/Berlin	3292
+		Guipry		FR	53					47.82529	-1.8422	Europe/Paris	3281
+		Guinglo		CI	78					6.89055	-7.48794	Africa/Abidjan	3252
+guarare		Guararé		PA	07					7.8198	-80.2809	America/Panama	3243
+gurjao		Gurjão		BR	17					-7.24852	-36.49358	America/Fortaleza	3242
+		Gunnison		US	UT					39.15524	-111.81826	America/Denver	3238
+		Gusinoye Ozero		RU	11					51.11444	106.26139	Asia/Irkutsk	3208
+		Guilvinec		FR	53					47.79731	-4.28462	Europe/Paris	3201
+		Guzanli		AZ	03					40.15911	47.16527	Asia/Baku	3200
+gueneren		Güneren		TR	63					36.73417	39.08861	Europe/Istanbul	3185
+		Gudja		MT	16					35.85055	14.50593	Europe/Malta	3184
+		Gubskaya		RU	38					44.31639	40.63583	Europe/Moscow	3178
+guin houye		Guin Houyé		CI	78					7.24613	-8.24044	Africa/Abidjan	3155
+guarara		Guarará		BR	15					-21.73194	-43.0375	America/Sao_Paulo	3149
+		Guisguis		PH	03					15.7928	119.9766	Asia/Manila	3128
+gura calitei		Gura Caliţei		RO	40					45.58333	27.01667	Europe/Bucharest	3111
+gurzang		Gūrzang		IR	11					27.0962	57.0257	Asia/Tehran	3089
+gura ocnitei		Gura Ocniței		RO	16					44.94166	25.56846	Europe/Bucharest	3073
+		Guiamapleu		CI	78					6.65357	-8.32742	Africa/Abidjan	3072
+		Guyam Malaki		PH	40					14.1525	120.86111	Asia/Manila	3050
+		Gulivoire Park		US	IN					41.61338	-86.24528	America/Indiana/Indianapolis	3033
+		Guiguidou		CI	95					5.77128	-5.05354	Africa/Abidjan	3024
+		Guadalupe		MX	06					31.38886	-106.10511	America/Ciudad_Juarez	3022
+guamini		Guaminí		AR	01					-37.01381	-62.41858	America/Argentina/Buenos_Aires	3001
+guenthersleben-wechmar		Günthersleben-Wechmar		DE	15					50.89413	10.76979	Europe/Berlin	2999
+		Guadalupe		PH	07					9.7236	123.4018	Asia/Manila	2987
+guarroman		Guarromán		ES	51					38.18282	-3.68697	Europe/Madrid	2955
+		Guadalupe Victoria		MX	18					21.67972	-105.3275	America/Mazatlan	2932
+guanacevi		Guanaceví		MX	10					25.93212	-105.95534	America/Monterrey	2908
+		Gurkovo		BG	59					42.66667	25.8	Europe/Sofia	2889
+gundsomagle		Gundsømagle		DK	20					55.73565	12.15158	Europe/Copenhagen	2877
+		Guiling		PH	01					15.84295	120.61513	Asia/Manila	2873
+		Guaquitepec		MX	05					16.98017	-92.28795	America/Mexico_City	2868
+		Guizreu		CI	78					7.65907	-8.14087	Africa/Abidjan	2862
+		Guinacotan		PH	05					14.1569	122.868	Asia/Manila	2861
+guayata		Guayatá		CO	36					4.96417	-73.4875	America/Bogota	2857
+gueejar-sierra		Güéjar-Sierra		ES	51					37.15994	-3.43863	Europe/Madrid	2849
+		Guanagazapa		GT	06					14.22598	-90.64332	America/Guatemala	2842
+		Guiddam		PH	02					18.33493	121.46617	Asia/Manila	2834
+		Guadalupe Zaragoza		MX	21					19.35833	-98.5375	America/Mexico_City	2820
+		Gulliver		AU	04					-19.28814	146.77691	Australia/Brisbane	2797
+		Gussola		IT	09					45.01165	10.34894	Europe/Rome	2789
+guecelard		Guécélard		FR	52					47.87626	0.12928	Europe/Paris	2734
+		Guinayangan, Fourth District of Quezon		PH	40					13.9002	122.44808	Asia/Manila	2732
+		Guayalejo		MX	30					22.38306	-98.48306	America/Mexico_City	2723
+guessing		Güssing		AT	01					47.05936	16.32431	Europe/Vienna	2719
+		Gulod		PH	40					13.87514	120.63359	Asia/Manila	2705
+		Guisser		MA	06					32.76645	-7.49818	Africa/Casablanca	2698
+gurband		Gūrband		IR	11					27.3264	56.9795	Asia/Tehran	2692
+		Guasila		IT	14					39.5598	9.04404	Europe/Rome	2687
+		Guruyan		PH	05					12.73889	123.93917	Asia/Manila	2675
+		Guignen		FR	53					47.92092	-1.86298	Europe/Paris	2645
+		Guignes		FR	11					48.63333	2.8	Europe/Paris	2639
+guadalupe septien		Guadalupe Septién		MX	22					20.52715	-100.11372	America/Mexico_City	2635
+		Gutad		PH	03					14.9274	120.4894	Asia/Manila	2623
+		Guananico		DO	18					19.72693	-70.92294	America/Santo_Domingo	2620
+		Guntown		US	MS					34.44316	-88.65978	America/Chicago	2608
+		Guijalo		PH	05					13.7373	123.868	Asia/Manila	2604
+		Gullhaug		NO	20					59.5013	10.25224	Europe/Oslo	2604
+		Guenrouet		FR	52					47.51939	-1.95679	Europe/Paris	2601
+		Gunja		HR	18					44.88766	18.82575	Europe/Zagreb	2600
+		Guindarohan		PH	07					10.26111	123.76556	Asia/Manila	2599
+		Guilford Center		US	CT					41.28156	-72.67619	America/New_York	2597
+guegon		Guégon		FR	53					47.93788	-2.56491	Europe/Paris	2587
+		Gunn		AU	03					-12.48765	130.99322	Australia/Darwin	2583
+guetzkow		Gützkow		DE	12					53.72388	13.10758	Europe/Berlin	2582
+		Gunib		RU	17					42.38689	46.961	Europe/Moscow	2576
+		Guachipas		AR	17					-25.52247	-65.50932	America/Argentina/Salta	2576
+		Gullane		GB	SCT					56.03652	-2.82829	Europe/London	2570
+		Gueral		PT	04					41.45859	-8.62946	Europe/Lisbon	2568
+		Gualchos		ES	51					36.74467	-3.39079	Europe/Madrid	2559
+		Guiscriff		FR	53					48.04974	-3.64491	Europe/Paris	2554
+gug tappeh		Gūg Tappeh		IR	01					37.0023	46.004	Asia/Tehran	2548
+		Guaytalpa		MX	27					18.21546	-93.03163	America/Merida	2544
+guatimozin		Guatimozín		AR	05					-33.46371	-62.43822	America/Argentina/Cordoba	2524
+		Gulgong		AU	02					-32.36253	149.53201	Australia/Sydney	2512
+gualmatan		Gualmatán		CO	20					0.91992	-77.56738	America/Bogota	2510
+		Gura Vadului		RO	30					45.05	26.46667	Europe/Bucharest	2508
+		Guirang		PH	08					11.35	125.11667	Asia/Manila	2504
+		Guinoaliuan		PH	06					11.6576	122.3851	Asia/Manila	2503
+guerigny		Guérigny		FR	27					47.08703	3.20182	Europe/Paris	2486
+		Guadalupe Victoria		MX	30					20.16729	-96.91458	America/Mexico_City	2481
+		Guiong		PH	14					6.41861	122.02583	Asia/Manila	2477
+		Guichainville		FR	28					49.00139	1.19305	Europe/Paris	2473
+gueepsa		Güepsa		CO	26					6.02505	-73.57313	America/Bogota	2471
+		Guiwanon		PH	07					11.1975	123.708	Asia/Manila	2433
+		Guimbo		CI	81					6.89292	-4.3468	Africa/Abidjan	2418
+guenyurdu		Günyurdu		TR	32					37.0	35.1	Europe/Istanbul	2416
+guehou		Guéhou		CI	95					5.97037	-5.32193	Africa/Abidjan	2411
+		Guillestre		FR	93					44.6595	6.64948	Europe/Paris	2409
+		Guderup		DK	21					54.98978	9.87174	Europe/Copenhagen	2406
+		Guardamiglio		IT	09					45.10742	9.68481	Europe/Rome	2392
+gus'-zheleznyy		Gus’-Zheleznyy		RU	62					55.05811	41.16556	Europe/Moscow	2381
+		Guayabal		PR	075					18.08135	-66.50128	America/Puerto_Rico	2377
+		Guadalupe Victoria		MX	25					24.2994	-107.27088	America/Mazatlan	2362
+guezem		Guézem		CI	95					6.26489	-6.19138	Africa/Abidjan	2360
+		Gumaus		PH	05					14.3103	122.7229	Asia/Manila	2346
+		Guardavalle Marina		IT	03					38.47957	16.57656	Europe/Rome	2346
+		Guadalupe Victoria		MX	12					16.75611	-98.18167	America/Mexico_City	2342
+		Guintubhan		PH	06					10.2074	122.9627	Asia/Manila	2330
+		Guin		US	AL					33.96566	-87.91475	America/Chicago	2322
+		Guaimitas		HN	18					15.5	-87.71667	America/Tegucigalpa	2321
+		Gura Foii		RO	16					44.75	25.28333	Europe/Bucharest	2319
+gueidepleu		Guéidepleu		CI	78					6.72561	-8.23572	Africa/Abidjan	2291
+		Guiguia		CI	95					5.97732	-5.92709	Africa/Abidjan	2282
+		Guindapunan		PH	08					11.30278	124.70583	Asia/Manila	2279
+		Guadalupe de Atlas		MX	01					22.26703	-102.0318	America/Mexico_City	2259
+		Guadalupe Victoria		MX	28					24.0823	-98.23258	America/Monterrey	2258
+		Gunness		GB	ENG					53.5908	-0.72834	Europe/London	2253
+		Guadalupe		ES	57					39.4508	-5.32588	Europe/Madrid	2252
+		Guajayvi		PY	17					-24.53333	-56.40392	America/Asuncion	2247
+		Guignicourt		FR	32					49.43714	3.96755	Europe/Paris	2226
+gueltepe		Gültepe		TR	07					36.81741	31.37846	Europe/Istanbul	2226
+		Guibodangan		PH	07					10.11521	123.49376	Asia/Manila	2209
+		Gutach		DE	01					48.24844	8.21293	Europe/Berlin	2202
+		Guisijan		PH	06					11.0932	122.0461	Asia/Manila	2196
+		Gurb		ES	56					41.95419	2.23537	Europe/Madrid	2196
+		Guba		PH	07					10.3131	123.2667	Asia/Manila	2195
+		Guadalupe Santa Ana		MX	21					18.0914	-98.12079	America/Mexico_City	2195
+		Guadalupe Victoria		MX	13					20.03254	-98.26722	America/Mexico_City	2194
+		Guaporema		BR	18					-23.34306	-52.77861	America/Sao_Paulo	2191
+guaraita		Guaraíta		BR	29					-15.61417	-50.02389	America/Sao_Paulo	2188
+		Guadalupe		CO	26					6.2464	-73.41833	America/Bogota	2181
+guelveren		Gülveren		TR	72					37.48822	41.49412	Europe/Istanbul	2162
+		Guarinos		BR	29					-14.73167	-49.70167	America/Sao_Paulo	2161
+guenyazi		Günyazı		TR	31					36.23307	36.11702	Europe/Istanbul	2154
+		Guiniculalay		PH	09					7.65611	123.39139	Asia/Manila	2147
+		Gumlog		US	GA					34.49177	-83.09654	America/New_York	2146
+		Gurdon		US	AR					33.92094	-93.15406	America/Chicago	2144
+		Guiclan		FR	53					48.55065	-3.96177	Europe/Paris	2138
+		Guilford		US	PA					39.91541	-77.60105	America/New_York	2138
+gunyo poniente (san jose gunyo)		Gunyo Poniente (San José Gunyo)		MX	15					20.11149	-99.83861	America/Mexico_City	2138
+guerard		Guérard		FR	11					48.82086	2.95969	Europe/Paris	2134
+gueican		Güicán		CO	36					6.46554	-72.41539	America/Bogota	2101
+		Gumdale		AU	04					-27.49188	153.15315	Australia/Brisbane	2083
+guendogdu		Gündoğdu		TR	07					36.92928	30.70984	Europe/Istanbul	2082
+		Guinisiliban		PH	10					9.09639	124.78278	Asia/Manila	2074
+gueneri		Güneri		TR	81					37.44934	35.77131	Europe/Istanbul	2073
+		Guaro		ES	51					36.6563	-4.83433	Europe/Madrid	2068
+		Gueset		PH	03					15.95	120.63333	Asia/Manila	2067
+		Guandu		CN	18					28.56833	106.10255	Asia/Shanghai	2064
+guezon-gbean		Guézon-Gbéan		CI	78					7.29348	-7.30629	Africa/Abidjan	2044
+		Guayabetal		CO	33					4.21472	-73.81719	America/Bogota	2017
+		Guadahortuna		ES	51					37.55711	-3.39859	Europe/Madrid	2004
+guellue		Güllü		TR	64					38.27114	29.10451	Europe/Istanbul	2000
+gulmac		Gulmaç		TM	02					39.05832	55.93576	Asia/Ashgabat	1998
+		Guerville		FR	11					48.94388	1.73429	Europe/Paris	1990
+		Guilford		US	MD					39.33483	-76.61802	America/New_York	1990
+		Guyra		AU	02					-30.2168	151.66785	Australia/Sydney	1989
+		Guildford		AU	08					-31.9	115.96667	Australia/Perth	1986
+		Guabito		PA	01					9.49437	-82.61152	America/Panama	1978
+		Guardavalle		IT	03					38.5051	16.50669	Europe/Rome	1971
+		Guadalupe Minerva		MX	13					20.12583	-98.71389	America/Mexico_City	1969
+		Guarani d'Oeste		BR	27					-20.07472	-50.33944	America/Sao_Paulo	1968
+		Gulmarg		IN	12					34.05363	74.38188	Asia/Kolkata	1965
+guennde		Guenndé		CI	92					7.8554	-3.09155	Africa/Abidjan	1952
+guevejar		Güevéjar		ES	51					37.25759	-3.59691	Europe/Madrid	1943
+		Guilford Siding		US	PA					39.86537	-77.61249	America/New_York	1939
+guisseny		Guissény		FR	53					48.63418	-4.4091	Europe/Paris	1938
+guerbulak		Gürbulak		TR	04					39.4167	44.35419	Europe/Istanbul	1925
+		Gunzwil		CH	LU					47.21072	8.17932	Europe/Zurich	1925
+guemez		Güémez		MX	28					23.91862	-99.0062	America/Monterrey	1925
+gutenzell-hurbel		Gutenzell-Hürbel		DE	01					48.11667	9.98333	Europe/Berlin	1922
+		Guatavita		CO	33					4.93658	-73.83314	America/Bogota	1920
+guinglo-gbean		Guinglo-Gbéan		CI	78					7.27103	-7.32255	Africa/Abidjan	1915
+		Gusterath		DE	08					49.7	6.71667	Europe/Berlin	1909
+		Guadalupe Victoria		MX	05					16.62693	-93.33474	America/Mexico_City	1876
+gusoeni		Guşoeni		RO	39					44.73333	24.11667	Europe/Bucharest	1870
+		Guttenberg		US	IA					42.78582	-91.09957	America/Chicago	1861
+		Guyton		US	GA					32.3363	-81.3915	America/New_York	1856
+guwlymayak		Guwlymaýak		TM	02					40.24698	52.74096	Asia/Ashgabat	1853
+guezelsu		Güzelsu		TR	13					38.75859	42.19184	Europe/Istanbul	1851
+		Guadalupe Etla		MX	20					17.17268	-96.81022	America/Mexico_City	1851
+		Guachinango		MX	14					20.57576	-104.38152	America/Mexico_City	1847
+guianle		Guianlé		CI	78					7.33822	-7.59795	Africa/Abidjan	1842
+		Guibouo		CI	96					6.51283	-6.69075	Africa/Abidjan	1827
+gutierrez zamora		Gutiérrez Zamora		MX	30					19.72417	-97.215	America/Mexico_City	1809
+guasimas (de belem)		Guásimas (De Belem)		MX	26					27.88583	-110.58167	America/Hermosillo	1804
+		Guiscard		FR	32					49.6566	3.05127	Europe/Paris	1802
+guemueskaya		Gümüşkaya		TR	02					37.42302	38.1737	Europe/Istanbul	1800
+		Guraidhoo		MV	46					2.32473	73.31846	Indian/Maldives	1800
+		Guraidhoo		MV	38					3.90045	73.46623	Indian/Maldives	1800
+		Guadalupe Victoria		MX	05					16.405	-92.5525	America/Mexico_City	1767
+guadalupe enriquez		Guadalupe Enríquez		MX	21					18.89374	-97.58759	America/Mexico_City	1757
+		Guadalupe Totoltepec		MX	15					19.34833	-99.56417	America/Mexico_City	1755
+		Gulia		RO	34					47.41203	26.60854	Europe/Bucharest	1750
+		Guinguerini		CI	87					9.53333	-6.6	Africa/Abidjan	1748
+gurrea de gallego		Gurrea de Gállego		ES	52					42.01541	-0.7615	Europe/Madrid	1742
+		Guadamur		ES	54					39.81178	-4.14885	Europe/Madrid	1737
+		Guttau		DE	13					51.25904	14.56132	Europe/Berlin	1736
+		Guidomandri Marina		IT	15					38.04528	15.46303	Europe/Rome	1735
+		Guadalupe		CO	02					6.81449	-75.24063	America/Bogota	1734
+guediboua		Guédiboua		CI	96					6.73463	-6.52825	Africa/Abidjan	1725
+		Guasavito		MX	25					25.55258	-108.43505	America/Mazatlan	1721
+		Gurgy		FR	27					47.86712	3.56341	Europe/Paris	1718
+		Gundagai		AU	02					-35.06352	148.10365	Australia/Sydney	1715
+guenselsdorf		Günselsdorf		AT	03					47.94395	16.26062	Europe/Vienna	1707
+		Guimbo Ndolikro		CI	81					7.22389	-4.55944	Africa/Abidjan	1690
+		Guadalupe		MX	05					14.98059	-92.33876	America/Mexico_City	1687
+		Guengat		FR	53					48.0421	-4.2055	Europe/Paris	1686
+		Gubacs		HU	05					47.43105	19.0945	Europe/Budapest	1680
+		Gusinje		ME	22					42.56194	19.83389	Europe/Podgorica	1673
+		Gundersheim		DE	08					49.69611	8.2025	Europe/Berlin	1668
+		Gudow		DE	10					53.55556	10.77021	Europe/Berlin	1668
+		Gunter		US	TX					32.86873	-95.62968	America/Chicago	1666
+		Gulmarrad		AU	02					-29.487	153.23341	Australia/Sydney	1658
+		Guatapanal		DO	27					19.50705	-70.91713	America/Santo_Domingo	1657
+		Guedjigbeu I		CI	96					6.78827	-6.77324	Africa/Abidjan	1651
+		Gullbrandstorp		SE	06					56.7	12.73333	Europe/Stockholm	1642
+guezelyali		Güzelyalı		TR	17					40.04158	26.34304	Europe/Istanbul	1641
+gurbanesti		Gurbăneşti		RO	41					44.38333	26.7	Europe/Bucharest	1640
+		Gudo Visconti		IT	09					45.37407	9.00014	Europe/Rome	1638
+		Guaca		CO	26					6.87621	-72.85594	America/Bogota	1637
+		Guiglia		IT	05					44.42432	10.96125	Europe/Rome	1635
+		Guggisberg		CH	BE					46.76756	7.32946	Europe/Zurich	1628
+		Guayameo		MX	12					18.30438	-101.26154	America/Mexico_City	1627
+guenesli		Güneşli		TR	75					38.14509	33.50245	Europe/Istanbul	1621
+		Gura Padinii		RO	29					43.75704	24.31615	Europe/Bucharest	1620
+guadalupe cote		Guadalupe Coté		MX	15					19.61075	-99.98499	America/Mexico_City	1617
+gura vaii		Gura Văii		RO	26					44.66732	22.55646	Europe/Bucharest	1613
+		Gundinci		HR	02					45.15833	18.49139	Europe/Zagreb	1610
+guitres		Guîtres		FR	75					45.04143	-0.18644	Europe/Paris	1607
+		Gunzgen		CH	SO					47.31375	7.83102	Europe/Zurich	1604
+guire		Guiré		CI	76					5.5165	-6.58983	Africa/Abidjan	1587
+		Guarumal		PA	02					8.34787	-82.52977	America/Panama	1575
+gullspang		Gullspång		SE	28					58.98615	14.09644	Europe/Stockholm	1568
+		Gunjur Kuta		GM	04					13.53333	-14.11667	Africa/Banjul	1566
+		Guipel		FR	53					48.29824	-1.72141	Europe/Paris	1557
+		Guijo de Galisteo		ES	57					40.09383	-6.41007	Europe/Madrid	1547
+guenyazi		Günyazı		TR	70					37.29017	44.5982	Europe/Istanbul	1543
+guemou		Guémou		CI	87					9.42925	-6.56007	Africa/Abidjan	1542
+		Guadalupe Victoria		MX	05					15.6068	-92.06332	America/Mexico_City	1541
+		Gulian		CN	08					52.95186	122.34126	Asia/Shanghai	1540
+		Guermantes		FR	11					48.85303	2.70495	Europe/Paris	1537
+guenzach		Günzach		DE	02					47.82491	10.43547	Europe/Berlin	1522
+		Guadalupe Sarabia		MX	21					19.53096	-97.42752	America/Mexico_City	1519
+		Guaymango		SV	01					13.75028	-89.84222	America/El_Salvador	1517
+		Guadalupe Victoria		MX	21					19.55972	-97.66	America/Mexico_City	1517
+gura suhasului		Gura Suhașului		RO	39					45.08803	24.29886	Europe/Bucharest	1513
+		Guthrie Center		US	IA					41.67721	-94.5033	America/Chicago	1513
+gurabjir-e sahra		Gūrābjīr-e Şaḩrā		IR	08					37.44555	49.63109	Asia/Tehran	1507
+		Guayabal		DO	09					18.5981	-71.64184	America/Santo_Domingo	1504
+		Gundremmingen		DE	02					48.5	10.4	Europe/Berlin	1502
+		Guran		RU	20					54.76127	100.64399	Asia/Irkutsk	1500
+		Guern		FR	53					48.03044	-3.09196	Europe/Paris	1500
+		Guibobli		CI	78					6.61108	-8.21224	Africa/Abidjan	1497
+guekpe		Guékpé		CI	78					7.20211	-7.39358	Africa/Abidjan	1492
+		Guadalupe		MX	11					21.71699	-100.97672	America/Mexico_City	1485
+		Guadalupe Libertad		MX	21					19.18789	-97.38744	America/Mexico_City	1476
+gualtieri sicamino		Gualtieri Sicaminò		IT	15					38.16267	15.31699	Europe/Rome	1475
+		Guilden Sutton		GB	ENG					53.20809	-2.82984	Europe/London	1467
+		Guilliers		FR	53					48.04271	-2.40505	Europe/Paris	1453
+		Gueux		FR	44					49.25048	3.91024	Europe/Paris	1453
+		Guerlesquin		FR	53					48.5173	-3.58895	Europe/Paris	1451
+		Gudurica		RS	VO					45.16816	21.44264	Europe/Belgrade	1448
+		Guthrie		US	KY					36.64838	-87.16639	America/Chicago	1437
+		Gualjoco		HN	16					14.9599	-88.23735	America/Tegucigalpa	1432
+gueyeguhe		Guéyéguhé		CI	96					6.60505	-6.85223	Africa/Abidjan	1420
+		Guabiju		BR	23					-28.54083	-51.69028	America/Sao_Paulo	1417
+guevercinlik		Güvercinlik		TR	48					37.13706	27.58186	Europe/Istanbul	1416
+guezanenoufla		Guézanénoufla		CI	96					6.82103	-5.7775	Africa/Abidjan	1416
+		Gueydan		US	LA					30.02604	-92.50847	America/Chicago	1396
+		Gunter		US	TX					33.44789	-96.74749	America/Chicago	1394
+		Gutenstetten		DE	02					49.61667	10.63333	Europe/Berlin	1393
+gukjeh		Gūkjeh		IR	37					37.50984	55.53769	Asia/Tehran	1381
+		Guingleu		CI	78					7.03658	-8.26408	Africa/Abidjan	1379
+		Guadalupe de Rivera		MX	11					20.60563	-101.46798	America/Mexico_City	1375
+gura ialomitei		Gura Ialomiței		RO	22					44.71608	27.7531	Europe/Bucharest	1372
+guethary		Guéthary		FR	75					43.42419	-1.60901	Europe/Paris	1370
+guemar		Guémar		FR	44					48.18869	7.39706	Europe/Paris	1370
+		Guadalupe Victoria		MX	06					31.53424	-107.73794	America/Ciudad_Juarez	1369
+		Guadalupe		MX	19					24.89438	-99.47238	America/Monterrey	1367
+		Gurba		RO	02					46.46756	21.78789	Europe/Bucharest	1350
+guttingen		Güttingen		CH	TG					47.60349	9.28742	Europe/Zurich	1336
+guk tappeh		Gūk Tappeh		IR	32					39.3348	48.2294	Asia/Tehran	1335
+		Guienzoukro		CI	90					7.92246	-5.49834	Africa/Abidjan	1335
+guendogan		Gündoğan		TR	10					40.17048	27.63072	Europe/Istanbul	1328
+		Gunjur		GM	07					13.52278	-16.02778	Africa/Banjul	1327
+guelluebahce		Güllübahçe		TR	09					37.66575	27.32038	Europe/Istanbul	1324
+guendes		Gündeş		TR	70					37.30695	43.44689	Europe/Istanbul	1323
+guetenbach		Gütenbach		DE	01					48.05	8.15	Europe/Berlin	1322
+		Gura Vulcanei		RO	16					45.02442	25.39596	Europe/Bucharest	1320
+		Guasticce		IT	16					43.59805	10.40865	Europe/Rome	1320
+guenindi		Günindi		TR	84					40.20519	43.2577	Europe/Istanbul	1313
+gueyede		Guéyédé		CI	78					6.55356	-8.54326	Africa/Abidjan	1313
+		Guinzano		IT	09					45.25678	9.15869	Europe/Rome	1310
+guenin		Guénin		FR	53					47.90731	-2.98032	Europe/Paris	1304
+		Guaymitas		MX	26					27.11028	-109.43833	America/Hermosillo	1301
+		Guarizama		HN	15					14.91667	-86.33333	America/Tegucigalpa	1300
+		Gumbrechtshoffen		FR	44					48.9058	7.62915	Europe/Paris	1299
+		Guarbecque		FR	32					50.61162	2.48895	Europe/Paris	1299
+guehouye		Guéhouyé		CI	78					6.80515	-8.27746	Africa/Abidjan	1291
+gulzow		Gülzow		DE	10					53.44232	10.49076	Europe/Berlin	1289
+guemene-sur-scorff		Guémené-sur-Scorff		FR	53					48.06791	-3.20456	Europe/Paris	1289
+gumtali		Gumtāli		IN	23					31.0691	75.63705	Asia/Kolkata	1285
+		Gunung Kendil		ID	07					-7.33167	110.40417	Asia/Jakarta	1273
+		Guadalupe Hidalgo		MX	29					19.22611	-98.1875	America/Mexico_City	1270
+guevecli		Güveçli		TR	12					38.84702	40.52446	Europe/Istanbul	1268
+		Gulishah Kach		PK	03					32.67087	70.33917	Asia/Karachi	1261
+		Guttecoven		NL	05					51.015	5.81806	Europe/Amsterdam	1260
+		Guadalupe Victoria		MX	05					14.80405	-92.2511	America/Mexico_City	1251
+		Guacamaya		HN	16					15.02044	-88.15025	America/Tegucigalpa	1250
+		Guruieni		RO	35					44.05845	25.39656	Europe/Bucharest	1248
+		Gutenberg		DE	14					51.5471	11.97181	Europe/Berlin	1246
+		Gurbediu		RO	05					46.79379	21.8648	Europe/Bucharest	1245
+		Guderhandviertel		DE	06					53.54919	9.6096	Europe/Berlin	1239
+gumboele		Gumböle		FI	01					60.21948	24.61684	Europe/Helsinki	1237
+		Gura Putnei		RO	34					47.89951	25.5951	Europe/Bucharest	1236
+guadalcazar		Guadalcázar		ES	51					37.75738	-4.94387	Europe/Madrid	1234
+guelpinar		Gülpınar		TR	17					39.53278	26.12056	Europe/Istanbul	1232
+		Guewenheim		FR	44					47.75283	7.09253	Europe/Paris	1229
+		Guadalupe Hidalgo		MX	20					17.1495	-96.81109	America/Mexico_City	1228
+		Gustav Adolf		SE	27					56.01667	14.25	Europe/Stockholm	1224
+guecuenkaya		Gücünkaya		TR	75					38.3845	34.13333	Europe/Istanbul	1222
+		Guilsfield		GB	WLS					52.69634	-3.15712	Europe/London	1220
+guester		Güster		DE	10					53.53851	10.67607	Europe/Berlin	1216
+		Guinglo-Ville		CI	78					7.18774	-7.40883	Africa/Abidjan	1214
+		Gulden Bodem		NL	03					51.99428	5.8908	Europe/Amsterdam	1210
+guadalcazar		Guadalcázar		MX	24					22.61804	-100.39936	America/Mexico_City	1209
+		Guardea		IT	18					42.6237	12.29928	Europe/Rome	1203
+		Guernsey		US	WY					42.26969	-104.74163	America/Denver	1195
+gustavo diaz ordaz		Gustavo Díaz Ordaz		MX	25					25.26723	-108.09559	America/Mazatlan	1193
+		Guadalupe Texcalac		MX	29					19.43839	-98.07806	America/Mexico_City	1188
+		Gutenswil		CH	ZH					47.38387	8.71763	Europe/Zurich	1188
+		Gusenburg		DE	08					49.63333	6.9	Europe/Berlin	1187
+guenthersdorf		Günthersdorf		DE	14					51.3457	12.17175	Europe/Berlin	1179
+gugesti		Gugești		RO	38					46.76342	27.9005	Europe/Bucharest	1178
+		Gugging		AT	03					48.31385	16.24852	Europe/Vienna	1173
+		Guiapleu		CI	78					7.29437	-7.67469	Africa/Abidjan	1173
+guharan		Gūharān		IR	11					26.595	57.8966	Asia/Tehran	1170
+		Guillac		FR	53					47.91096	-2.46651	Europe/Paris	1170
+		Guenzou		CI	77					10.10742	-7.83834	Africa/Abidjan	1167
+guereins		Guéreins		FR	84					46.10346	4.77275	Europe/Paris	1165
+		Guillermo Prieto		MX	30					18.16026	-94.27748	America/Mexico_City	1163
+		Gurgurnica		MK	12					41.84508	21.10538	Europe/Skopje	1159
+		Guarcino		IT	07					41.79917	13.31439	Europe/Rome	1157
+		Guadalupe Victoria		MX	24					22.16333	-101.07	America/Mexico_City	1153
+		Gusum		SE	16					58.2688	16.49894	Europe/Stockholm	1149
+		Guadalupe Victoria		MX	20					16.89627	-95.84981	America/Mexico_City	1147
+guandaro		Guándaro		MX	16					20.19282	-101.87418	America/Mexico_City	1143
+		Guadalupe de Lerma		MX	14					20.34077	-102.3609	America/Mexico_City	1140
+guataqui		Guataquí		CO	33					4.51573	-74.78935	America/Bogota	1139
+		Gundaroo		AU	02					-35.03333	149.25	Australia/Sydney	1134
+		Gunbalanya		AU	03					-12.32474	133.05087	Australia/Darwin	1121
+		Guardialfiera		IT	11					41.80423	14.79293	Europe/Rome	1115
+		Guadacorte		ES	51					36.19283	-5.4307	Europe/Madrid	1113
+guezelsu		Güzelsu		TR	02					37.87782	38.91901	Europe/Istanbul	1109
+gura caluiu		Gura Căluiu		RO	29					44.45903	24.03547	Europe/Bucharest	1108
+guzow		Guzów		PL	78					52.11626	20.33672	Europe/Warsaw	1108
+guelecler		Güleçler		TR	74					37.95334	42.53892	Europe/Istanbul	1102
+guadalupe calderon		Guadalupe Calderón		MX	21					18.96611	-97.85833	America/Mexico_City	1100
+		Gutau		AT	04					48.41724	14.61285	Europe/Vienna	1097
+gubacsidulo		Gubacsidűlő		HU	05					47.44904	19.09419	Europe/Budapest	1096
+		Guadalupe del Monte		MX	11					20.55717	-100.6406	America/Mexico_City	1094
+guatimape		Guatimapé		MX	10					24.8071	-104.92026	America/Monterrey	1083
+		Guanajuatillo		MX	32					22.71376	-102.14281	America/Mexico_City	1083
+		Guadalupe Victoria		MX	21					19.10444	-97.60556	America/Mexico_City	1082
+		Guadalupe de Paso Blanco		MX	11					20.7541	-101.40294	America/Mexico_City	1068
+gueney		Güney		TR	15					37.49685	29.55496	Europe/Istanbul	1067
+gurak sadat		Gūrak Sādāt		IR	22					28.9458	51.0528	Asia/Tehran	1066
+		Guadalupe Morelos		MX	21					19.02556	-97.80417	America/Mexico_City	1058
+		Guadalupe Victoria		MX	14					21.70106	-101.61778	America/Mexico_City	1057
+		Gulia		RO	16					44.54687	25.87304	Europe/Bucharest	1056
+guadalupe de tambula		Guadalupe de Támbula		MX	11					20.86586	-100.57616	America/Mexico_City	1056
+		Guisande		PT	04					41.48264	-8.44564	Europe/Lisbon	1053
+guayabal de siquima		Guayabal de Síquima		CO	33					4.87739	-74.46744	America/Bogota	1051
+		Guigoven		BE	VLG					50.83925	5.40039	Europe/Brussels	1048
+gutierrez zamora		Gutiérrez Zamora		MX	30					21.36762	-97.7992	America/Mexico_City	1046
+		Guadalupe Victoria		MX	06					28.33299	-105.42791	America/Chihuahua	1045
+guckingen		Gückingen		DE	08					50.39091	8.00726	Europe/Berlin	1041
+		Guiaguien		CI	78					7.16742	-8.045	Africa/Abidjan	1040
+guielle		Guiellé		CI	78					6.58955	-8.37482	Africa/Abidjan	1035
+		Guadalupe Grijalva		MX	05					15.69976	-92.16394	America/Mexico_City	1034
+guixe		Guixé		MX	20					16.46991	-96.70271	America/Mexico_City	1033
+		Guadalupe Victoria		MX	30					19.54171	-97.27811	America/Mexico_City	1028
+		Gunnebo		SE	09					57.71667	16.53333	Europe/Stockholm	1022
+		Gura Beliei		RO	30					45.21064	25.64946	Europe/Bucharest	1019
+		Guadalupe Buenavista		MX	15					19.61215	-100.12819	America/Mexico_City	1016
+		Guazzino		IT	16					43.21276	11.78209	Europe/Rome	1004
+		Gutenberg		DE	08					49.88333	7.8	Europe/Berlin	1001
+		Guerrero		MX	07					28.30884	-100.37877	America/Monterrey	959
+		Guamaggiore		IT	14					39.56849	9.07391	Europe/Rome	944
+guavata		Guavatá		CO	26					5.95502	-73.70018	America/Bogota	943
+guettenbach		Güttenbach		AT	01					47.1571	16.2923	Europe/Vienna	898
+		Guttaring		AT	02					46.88536	14.51071	Europe/Vienna	878
+		Guardistallo		IT	16					43.31408	10.62944	Europe/Rome	859
+		Gurk		AT	02					46.87389	14.29167	Europe/Vienna	857
+		Guarda Veneta		IT	20					44.98188	11.80178	Europe/Rome	845
+guaca arriba		Guacá Arriba		PA	02					8.53952	-82.49408	America/Panama	834
+		Guntersdorf		AT	03					48.65	16.05	Europe/Vienna	806
+gutierrez		Gutiérrez		CO	33					4.25472	-74.0025	America/Bogota	772
+		Guacamayas		CO	36					6.46243	-72.50465	America/Bogota	772
+		Guarene		IT	12					44.74004	8.03514	Europe/Rome	756
+gueney		Güney		TR	20					38.15444	29.06778	Europe/Istanbul	753
+		Guijo de Granadilla		ES	57					40.19351	-6.16339	Europe/Madrid	674
+		Guisando		ES	55					40.22225	-5.1395	Europe/Madrid	635
+guezeloluk		Güzeloluk		TR	32					36.79444	34.08274	Europe/Istanbul	618
+guapota		Guapotá		CO	26					6.30798	-73.3202	America/Bogota	564
+		Guardia Perticara		IT	02					40.36167	16.09845	Europe/Rome	559
+		Guarumal		PA	10					7.79886	-81.25846	America/Panama	477
+		Guardiaregia		IT	11					41.43436	14.54344	Europe/Rome	453
+		Gutenbrunn		AT	03					48.3652	15.11899	Europe/Vienna	452
+		Guilmi		IT	01					41.99653	14.47882	Europe/Rome	432
+guijo de santa barbara		Guijo de Santa Bárbara		ES	57					40.1541	-5.65414	Europe/Madrid	429
+		Guayabito		PA	12					8.53956	-81.48209	America/Panama	420
+		Gualdo Cattaneo		IT	18					42.91228	12.55666	Europe/Rome	413
+		Guardia Piemontese		IT	03					39.46572	15.9997	Europe/Rome	410
+		Gurasada		RO	21					45.95483	22.59491	Europe/Bucharest	395
+		Guadasequies		ES	60					38.92539	-0.48585	Europe/Madrid	385
+		Gualdo		IT	10					43.06585	13.34328	Europe/Rome	371
+guimera		Guimerà		ES	56					41.5645	1.18528	Europe/Madrid	370
+		Guardia Lombardi		IT	04					40.95177	15.20878	Europe/Rome	370
+		Gutenstein		AT	03					47.876	15.88881	Europe/Vienna	355
+guarare arriba		Guararé Arriba		PA	07					7.80798	-80.35919	America/Panama	350
+guendogdu		Gündoğdu		TR	17					40.26408	27.09288	Europe/Istanbul	344
+		Gualta		ES	56					42.02953	3.10312	Europe/Madrid	338
+		Guazzora		IT	12					45.01392	8.84822	Europe/Rome	308
+		Guardabosone		IT	12					45.70187	8.24932	Europe/Rome	307
+		Gundersdorf		AT	06					46.95	15.23333	Europe/Vienna	296
+		Guadalaviar		ES	52					40.38824	-1.71803	Europe/Madrid	273
+		Guildhall		US	VT					44.56506	-71.55981	America/New_York	256
+		Guijo de Coria		ES	57					40.10098	-6.46383	Europe/Madrid	254
+		Gurro		IT	12					46.08498	8.56772	Europe/Rome	229
+guzman		Guzmán		PA	03					8.52264	-80.58554	America/Panama	228
+		Guzmango		PE	06					-7.385	-78.89636	America/Lima	222
+		Guayabal		PA	02					8.61788	-82.57915	America/Panama	220
+		Guadramiro		ES	55					41.01703	-6.49369	Europe/Madrid	191
+guevem		Güvem		TR	68					40.59069	32.66111	Europe/Istanbul	186
+		Gusendos de los Oteros		ES	55					42.37818	-5.43088	Europe/Madrid	173
+		Guthrie		US	TX					33.62064	-100.32289	America/Chicago	160
+		Guabal		PA	02					8.57466	-82.5373	America/Panama	147
+gutierre-munoz		Gutierre-Muñoz		ES	55					40.98295	-4.63839	Europe/Madrid	119
+guijo de avila		Guijo de Ávila		ES	55					40.53078	-5.6397	Europe/Madrid	109
+guezelsu		Güzelsu		TR	07					36.89622	31.85504	Europe/Istanbul	106
+		Guirguillano		ES	32					42.71725	-1.87798	Europe/Madrid	96
+		Guayabito		PA	13					8.54994	-80.01271	America/Panama	89
+gudar		Gúdar		ES	52					40.44107	-0.72048	Europe/Madrid	80
+		Guaza de Campos		ES	55					42.13365	-4.90949	Europe/Madrid	69
+	गुल्मी	Gulmi	गुल्मी	NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.06754	83.24625	Asia/Kathmandu	0
+guenesli		Güneşli		TR	38					38.90253	35.62743	Europe/Istanbul	0
+guezelsu		Güzelsu		TR	65					38.31032	43.79906	Europe/Istanbul	0
+guezelbag		Güzelbağ		TR	07					36.73411	31.89789	Europe/Istanbul	0
+guerpinar		Gürpınar		TR	65					38.32372	43.40991	Europe/Istanbul	0
+guere		Güre		TR	64					38.65111	29.16694	Europe/Istanbul	0
+guenyuezue		Günyüzü		TR	26					39.38345	31.80995	Europe/Istanbul	0
+guemuessu		Gümüşsu		TR	20					38.23927	29.98651	Europe/Istanbul	0
+guemueskent		Gümüşkent		TR	50					38.82556	34.53212	Europe/Istanbul	0
+guemuesakar		Gümüşakar		TR	24					39.79382	38.67297	Europe/Istanbul	0
+guelluek		Güllük		TR	48					37.23972	27.60028	Europe/Istanbul	0
+guecuek		Gücük		TR	46					38.1936	37.4812	Europe/Istanbul	0
+gueneysinir		Güneysınır		TR	71					37.26944	32.72898	Europe/Istanbul	0
+guelagac		Gülağaç		TR	75					38.39576	34.34576	Europe/Istanbul	0
+guevenc		Güvenç		TR	31					36.68538	36.42312	Europe/Istanbul	0
+gura vaii		Gura Văii		RO	04					46.27234	26.82604	Europe/Bucharest	0
+guelyali		Gülyalı		TR	52					40.96153	38.04937	Europe/Istanbul	0
+guezelkent		Güzelkent		TR	57					41.94843	34.3945	Europe/Istanbul	0
+gueneyce		Güneyce		TR	53					40.82095	40.47035	Europe/Istanbul	0
+gundogdu		Gündoğdu		TR	53					41.05319	40.60664	Europe/Istanbul	0
+guemuesova		Gümüşova		TR	93					40.84694	30.94111	Europe/Istanbul	0
+guemuescay		Gümüşçay		TR	17					40.28228	27.28205	Europe/Istanbul	0
+guemues		Gümüş		TR	05					40.84018	35.17195	Europe/Istanbul	0
+guzarah		Guz̄arah		AF	11					34.21223	62.21235	Asia/Kabul	0
+		Gunung Tua		ID	26					1.51274	99.62628	Asia/Jakarta	0
+		Guma		CN	13					37.59929	78.27545	Asia/Shanghai	0
+gurjakhani		Gurjākhāni̇̄		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.58862	83.2355	Asia/Kathmandu	0
+gurudham		Gurudhām		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.79844	86.34916	Asia/Kathmandu	0
+gumbun		Gumbuṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.03368	85.00768	Asia/Kathmandu	0
+		Gum		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.54072	82.15726	Asia/Kathmandu	0
+gulmi tamghas	तम्घास	Gulmi̇̄ Tamghās	तम्घास	NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.06754	83.24625	Asia/Kathmandu	0
+		Gulmikot		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.00194	83.28016	Asia/Kathmandu	0
+gulariya-krisnapur		Gulariyā-Kriṣṇapur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.83114	80.48791	Asia/Kathmandu	0
+		Gudel		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.50263	86.85106	Asia/Kathmandu	0
+guani		Guāni		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08341	81.11317	Asia/Kathmandu	0
+		Guandou		CN	01					31.37829	118.39759	Asia/Shanghai	0
+		Gunungwungkal		ID	07					-6.5662	110.9891	Asia/Jakarta	0
+		Gunung Sugih		ID	15					-4.9753	105.21396	Asia/Jakarta	0
+		Gunungmenang		ID	32					-3.1799	104.03347	Asia/Jakarta	0
+		Gunungmegang Dalam		ID	32					-3.44968	103.8699	Asia/Jakarta	0
+		Gunungkencana		ID	33					-6.5721	106.0742	Asia/Jakarta	0
+		Gunungbatubesar		ID	12					-2.6211	116.2931	Asia/Makassar	0
+		Gunem		ID	07					-6.807	111.4656	Asia/Jakarta	0
+		Gulukguluk		ID	08					-7.0546	113.6754	Asia/Jakarta	0
+		Gutalac		PH	09					7.9825	122.40472	Asia/Manila	0
+		Guinobatan		PH	05					13.1913	123.5987	Asia/Manila	0
+		Gutian		CN	07					26.58701	118.73581	Asia/Shanghai	0
+		Guhan		CN	24					36.53547	113.02528	Asia/Shanghai	0
+		Guanghe Chengguanzhen		CN	15					35.48153	103.57604	Asia/Shanghai	0
+		Guwei		CN	24					34.71034	110.6571	Asia/Shanghai	0
+		Guanshan		CN	24					37.8081	113.597	Asia/Shanghai	0
+		Guantao		CN	10					36.5405	115.28132	Asia/Shanghai	0
+		Gujiang		CN	24					35.49399	111.55334	Asia/Shanghai	0
+		Guangze		CN	07					27.54347	117.33161	Asia/Shanghai	0
+		Guzhen Chengguanzhen		CN	01					33.31056	117.31056	Asia/Shanghai	0
+		Guyang		CN	11					28.61385	109.93253	Asia/Shanghai	0
+		Gushi Chengguanzhen		CN	09					32.16208	115.66989	Asia/Shanghai	0
+		Guoyang Chengguanzhen		CN	01					33.5055	116.2308	Asia/Shanghai	0
+		Gulaobei		CN	12					30.51941	111.42664	Asia/Shanghai	0
+		Gulang		CN	15					37.46657	102.89428	Asia/Shanghai	0
+		Guiyang Chengguanzhen		CN	11					25.73333	112.74589	Asia/Shanghai	0
+		Guishan		CN	29					24.05027	102.00018	Asia/Shanghai	0
+		Guidong Chengguanzhen		CN	11					26.07903	113.94062	Asia/Shanghai	0
+		Guancheng		CN	25					36.48031	115.4351	Asia/Shanghai	0
+		Guangzong		CN	10					37.07378	115.13927	Asia/Shanghai	0
+		Guanyang		CN	16					25.4916	111.15541	Asia/Shanghai	0
+		Guangshan		CN	09					32.0107	114.89998	Asia/Shanghai	0
+		Guangrao		CN	25					37.05286	118.3991	Asia/Shanghai	0
+		Guangping		CN	10					36.47896	114.9431	Asia/Shanghai	0
+		Guangming		CN	32					28.3102	102.41189	Asia/Shanghai	0
+gu'an		Gu’an		CN	10					39.43662	116.3034	Asia/Shanghai	0
+		Guryongpo		KR	14					35.98994	129.55377	Asia/Seoul	0
+		Gununganyar		ID	08					-7.3409	112.7821	Asia/Jakarta	0
+		Gubengairlangga		ID	08					-7.2729	112.7573	Asia/Jakarta	0
+		Guyuk		NG	35					9.90663	11.92753	Africa/Lagos	0
+		Guri		NG	39					12.7281	10.41989	Africa/Lagos	0
+		Gulak		NG	35					10.8053	13.45824	Africa/Lagos	0
+		Gudumbali		NG	27					12.94284	13.17831	Africa/Lagos	0
+		Gubio		NG	27					12.49749	12.78089	Africa/Lagos	0
+		Guadalupe		ST	02					0.37917	6.6375	Africa/Sao_Tome	0
+		Guadalmez		ES	54					38.72665	-4.97104	Europe/Madrid	0
+		Guadalcanal		ES	51					38.1	-5.81667	Europe/Madrid	0
+		Guenfouda		MA	02					34.48361	-2.04562	Africa/Casablanca	0
+		Gurnard		GB	ENG					50.76057	-1.32411	Europe/London	0
+guntin		Guntín		ES	58					42.88702	-7.69259	Europe/Madrid	0
+		Guils de Cerdanya		ES	56					42.4474	1.88012	Europe/Madrid	0
+guardiola de bergueda		Guardiola de Berguedà		ES	56					42.2349	1.87716	Europe/Madrid	0
+gurra e vogel		Gurra e Vogël		AL	41					41.53611	19.99083	Europe/Tirane	0
+		Guri i Zi		AL	49					42.045	19.57472	Europe/Tirane	0
+		Gungue		AO	09					-13.73366	15.40872	Africa/Luanda	0
+		Gungo		AO	06					-11.81338	14.14867	Africa/Luanda	0
+		Guadalupe		BR	20					-6.79092	-43.57064	America/Fortaleza	0
+guaruja do sul		Guarujá do Sul		BR	26					-26.38482	-53.52589	America/Sao_Paulo	0
+		Guernica		AR	01					-34.9162	-58.38111	America/Argentina/Buenos_Aires	0
+		Guerra		DO	37					18.55892	-69.70103	America/Santo_Domingo	0
+		Guara		CU	MA					22.81	-82.20306	America/Havana	0
+		Guayabal		VE	12					8.00077	-67.39732	America/Caracas	0
+		Guaraque		VE	14					8.15405	-71.73562	America/Caracas	0
+		Guanta		VE	02					10.23453	-64.59708	America/Caracas	0
+		Guadarrama		VE	05					8.53508	-68.04923	America/Caracas	0
+guambalo		Guambaló		EC	19					-1.38807	-78.53221	America/Guayaquil	0
+		Guaytacama		EC	07					-0.82498	-78.64158	America/Guayaquil	0
+guizhaguina		Guizhaguiña		EC	08					-3.69333	-79.55152	America/Guayaquil	0
+		Guayquichuma		EC	12					-3.82259	-79.57445	America/Guayaquil	0
+		Guasuntos		EC	06					-2.2324	-78.81334	America/Guayaquil	0
+		Guasaganda Centro		EC	07					-0.80287	-79.16001	America/Guayaquil	0
+		Guanujo		EC	03					-1.56046	-79.00888	America/Guayaquil	0
+guanazan		Guanazán		EC	08					-3.45935	-79.4921	America/Guayaquil	0
+		Guanando		EC	06					-1.54566	-78.54385	America/Guayaquil	0
+		Guamote		EC	06					-1.93499	-78.71043	America/Guayaquil	0
+		Gualel		EC	12					-3.77022	-79.3756	America/Guayaquil	0
+		Guale		EC	14					-1.63004	-80.23922	America/Guayaquil	0
+		Guadalupe		EC	20					-3.84664	-78.88896	America/Guayaquil	0
+		Guaranda		CO	27					8.46746	-74.53617	America/Bogota	0
+guachene		Guachené		CO	09					3.13333	-76.3927	America/Bogota	0
+guachaves		Guachavés		CO	20					1.2224	-77.67766	America/Bogota	0
+		Guadalupito		PE	13					-8.95028	-78.62278	America/Lima	0
+		Guanay		BO	04					-15.49756	-67.88332	America/La_Paz	0
+		Guadalupe		PE	11					-13.986	-75.77281	America/Lima	0
+		Gunbuk		KR	05					36.33055	127.53366	Asia/Seoul	0
+		Gunseo		KR	05					36.27887	127.52689	Asia/Seoul	0
+		Gunbuk		KR	17					36.1678	127.5274	Asia/Seoul	0
+		Gufu		CN	12					31.36208	110.72918	Asia/Shanghai	0
+		Guguk		ID	24					-0.1389	100.5526	Asia/Jakarta	0
+		Gunung Talang		ID	24					-0.90566	100.62709	Asia/Jakarta	0
+guece		Güce		TR	28					40.8932	38.7982	Europe/Istanbul	0
+		Gudang		ID	30					-7.307	107.7967	Asia/Jakarta	0
+		Gununglimbangan		ID	30					-7.1016	107.9841	Asia/Jakarta	0
+		Gurni		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16137	81.19022	Asia/Kathmandu	0
+		Guphadanda		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.3487	87.03138	Asia/Kathmandu	0
+		Gurdhum		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.03159	87.16674	Asia/Kathmandu	0
+		Guphagaun		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.30207	87.05722	Asia/Kathmandu	0
+		Gutu		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.77063	81.58072	Asia/Kathmandu	0
+		Guthgaun		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.16478	87.01552	Asia/Kathmandu	0
+		Gurungaun		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.37902	87.07936	Asia/Kathmandu	0
+		Guranse		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.09517	87.07858	Asia/Kathmandu	0
+		Guratang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.06507	87.09045	Asia/Kathmandu	0
+		Guinche		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.05584	87.1537	Asia/Kathmandu	0
+		Gulaphbag		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.65441	84.39045	Asia/Kathmandu	0
+		Gunathala		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0777	81.35216	Asia/Kathmandu	0
+		Gurdas		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.75331	84.55164	Asia/Kathmandu	0
+		Gunjanagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.64666	84.30697	Asia/Kathmandu	0
+		Gunbang		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.6826	84.70524	Asia/Kathmandu	0
+		Gundi		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.70088	84.7711	Asia/Kathmandu	0
+		Gutibata		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.24668	81.2131	Asia/Kathmandu	0
+		Guriya		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37886	80.6026	Asia/Kathmandu	0
+		Guiladi		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1873	81.09926	Asia/Kathmandu	0
+		Guransegado		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18256	81.1161	Asia/Kathmandu	0
+		Gujallek		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27445	80.55017	Asia/Kathmandu	0
+		Gudada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30327	80.43587	Asia/Kathmandu	0
+		Gunpal		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35363	80.5165	Asia/Kathmandu	0
+		Gunpal		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35748	80.52032	Asia/Kathmandu	0
+		Guyeli		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3299	80.52554	Asia/Kathmandu	0
+		Guwadi		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37517	80.47598	Asia/Kathmandu	0
+		Gurina		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19431	81.07233	Asia/Kathmandu	0
+		Guptigada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06468	80.30378	Asia/Kathmandu	0
+		Guptigada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07071	80.30246	Asia/Kathmandu	0
+		Gulsu		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20316	81.37079	Asia/Kathmandu	0
+		Guganyaula		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32889	80.63005	Asia/Kathmandu	0
+		Gurina		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32133	80.66993	Asia/Kathmandu	0
+		Guyalkhet		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30978	80.70477	Asia/Kathmandu	0
+		Gurauli		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35876	80.55776	Asia/Kathmandu	0
+		Gumekharka		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40083	80.56986	Asia/Kathmandu	0
+		Gurunghat		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.85459	81.81639	Asia/Kathmandu	0
+		Guyalchaur		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.75941	81.87599	Asia/Kathmandu	0
+		Gurase Ban		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.9341	81.92185	Asia/Kathmandu	0
+		Gueli		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.78397	81.73785	Asia/Kathmandu	0
+		Guranse		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.68654	81.74421	Asia/Kathmandu	0
+		Gurjedanda		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.80253	81.7135	Asia/Kathmandu	0
+		Gurase		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.89589	81.82525	Asia/Kathmandu	0
+		Gurjeni		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.96806	81.72903	Asia/Kathmandu	0
+		Gurun Tol		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.93571	81.68484	Asia/Kathmandu	0
+		Gudeanp Chautara		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.8711	81.67262	Asia/Kathmandu	0
+		Guyaldadim		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.83499	81.83484	Asia/Kathmandu	0
+		Guranse		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.69827	81.62555	Asia/Kathmandu	0
+		Guranse		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.69292	81.62845	Asia/Kathmandu	0
+		Guyalsain		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.07302	81.4981	Asia/Kathmandu	0
+		Gurundhara		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.92593	83.17273	Asia/Kathmandu	0
+		Guransdhara		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.92485	83.17979	Asia/Kathmandu	0
+		Gurunkholagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.78175	82.4695	Asia/Kathmandu	0
+		Gurunkholagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.77052	82.46604	Asia/Kathmandu	0
+		Gurungkholagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.69909	82.45854	Asia/Kathmandu	0
+		Gurung naka		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.68346	82.44955	Asia/Kathmandu	0
+		Gurjihawa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.84815	82.54001	Asia/Kathmandu	0
+		Gurunkhuti		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.93926	82.42076	Asia/Kathmandu	0
+		Gurje		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.0885	82.45948	Asia/Kathmandu	0
+		Gurau		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.14447	82.45009	Asia/Kathmandu	0
+		Guraghari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.00813	82.51155	Asia/Kathmandu	0
+		Guraseni		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.99006	82.6713	Asia/Kathmandu	0
+		Guruwagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.99873	82.45513	Asia/Kathmandu	0
+		Guruwagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.99149	82.44966	Asia/Kathmandu	0
+		Gurgai		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.98794	82.44632	Asia/Kathmandu	0
+		Gunachaur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.09272	82.60462	Asia/Kathmandu	0
+		Gulariya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.03522	82.47827	Asia/Kathmandu	0
+		Guruwa Ghaderi		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.07463	82.48991	Asia/Kathmandu	0
+		Guthagni		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.87772	83.21634	Asia/Kathmandu	0
+		Gumkholi		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.67204	80.41244	Asia/Kathmandu	0
+		Guna		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.89824	80.62946	Asia/Kathmandu	0
+		Gulsen		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.95709	81.39424	Asia/Kathmandu	0
+		Guthgaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.91056	84.83851	Asia/Kathmandu	0
+		Guwabari		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76362	85.05352	Asia/Kathmandu	0
+		Gumdi		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.04603	84.95898	Asia/Kathmandu	0
+		Guchhibang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.81429	84.63312	Asia/Kathmandu	0
+		Guthi		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.93531	84.97578	Asia/Kathmandu	0
+		Gurungaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.97099	84.94449	Asia/Kathmandu	0
+		Guntesh		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.71115	84.84813	Asia/Kathmandu	0
+		Gurunggaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.06597	84.85388	Asia/Kathmandu	0
+		Gurdum		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.69751	85.13516	Asia/Kathmandu	0
+		Gurunggaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.74995	84.89438	Asia/Kathmandu	0
+		Gurunggaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.73844	84.88492	Asia/Kathmandu	0
+		Guheli		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.06826	83.11341	Asia/Kathmandu	0
+		Guthitar		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.96543	87.32673	Asia/Kathmandu	0
+		Gurunggaun		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.87089	87.57433	Asia/Kathmandu	0
+		Guthikhet		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.97971	87.17398	Asia/Kathmandu	0
+		Guranse		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.94154	87.20226	Asia/Kathmandu	0
+		Gurudum		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.9259	87.21848	Asia/Kathmandu	0
+		Gurdumdanda		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.99273	87.33326	Asia/Kathmandu	0
+		Gurdumtar		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.87739	87.35899	Asia/Kathmandu	0
+		Guranse		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.04583	87.34892	Asia/Kathmandu	0
+		Gurunggaun		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.06149	87.37281	Asia/Kathmandu	0
+		Guthgaun		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.98973	87.41064	Asia/Kathmandu	0
+		Gurbachhan		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.90891	86.30843	Asia/Kathmandu	0
+		Gundahi		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.93757	86.16235	Asia/Kathmandu	0
+		Gumastatol		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	27.01751	85.93397	Asia/Kathmandu	0
+		Guphle		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.54544	86.13271	Asia/Kathmandu	0
+		Gurunggaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.61506	86.06553	Asia/Kathmandu	0
+		Gurunggaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.61452	86.02002	Asia/Kathmandu	0
+		Gurungchhap		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.55404	86.11963	Asia/Kathmandu	0
+		Gujipa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.7639	86.15762	Asia/Kathmandu	0
+		Gumu		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.73349	86.12305	Asia/Kathmandu	0
+		Gumu		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.73527	86.1316	Asia/Kathmandu	0
+		Gumukhola Bajar		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.71336	86.14844	Asia/Kathmandu	0
+		Gujarpa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.74499	86.08857	Asia/Kathmandu	0
+		Gulmeshwar		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.52271	86.10781	Asia/Kathmandu	0
+		Gumjyang		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.97403	83.35141	Asia/Kathmandu	0
+		Gunchaur		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.98969	83.33538	Asia/Kathmandu	0
+		Gumba		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.1519	82.85994	Asia/Kathmandu	0
+		Gumbagaon		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.8758	82.99199	Asia/Kathmandu	0
+		Guliyula		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.91089	82.96616	Asia/Kathmandu	0
+		Gurase		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.89825	83.09489	Asia/Kathmandu	0
+		Gumba		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.00224	82.86321	Asia/Kathmandu	0
+		Gujail		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03131	80.80384	Asia/Kathmandu	0
+		Gurungkholagaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98092	80.90955	Asia/Kathmandu	0
+		Gum		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09198	80.77862	Asia/Kathmandu	0
+		Guyalgada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06278	80.78284	Asia/Kathmandu	0
+		Guthuri		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19872	80.8914	Asia/Kathmandu	0
+		Guthuri		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19776	80.89801	Asia/Kathmandu	0
+		Gueli		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09284	80.64249	Asia/Kathmandu	0
+		Guranse		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08899	80.63332	Asia/Kathmandu	0
+		Gurgudeli		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07575	80.86648	Asia/Kathmandu	0
+		Gunad		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05525	80.70687	Asia/Kathmandu	0
+		Gurudigaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.24248	80.84029	Asia/Kathmandu	0
+		Guinada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02665	80.99544	Asia/Kathmandu	0
+		Guinada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0323	80.99838	Asia/Kathmandu	0
+		Guntar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.08278	84.49233	Asia/Kathmandu	0
+		Guntar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.08154	84.50107	Asia/Kathmandu	0
+		Gumlung		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.46706	84.96418	Asia/Kathmandu	0
+		Gumba		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.49006	84.97136	Asia/Kathmandu	0
+		gurungaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.97336	84.50155	Asia/Kathmandu	0
+		Gurunggaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.93252	84.66814	Asia/Kathmandu	0
+		Gumda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.20288	84.8303	Asia/Kathmandu	0
+		Gumdang		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.57158	84.73402	Asia/Kathmandu	0
+		Gurdum		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.94208	84.62721	Asia/Kathmandu	0
+		Gumjed		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.37945	84.899	Asia/Kathmandu	0
+		Gumba		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.39074	84.90575	Asia/Kathmandu	0
+		Gurung Gaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.08724	83.2137	Asia/Kathmandu	0
+		Gurbagaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.1416	83.23151	Asia/Kathmandu	0
+		Gungtungaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.01999	83.38869	Asia/Kathmandu	0
+		Gurjang		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.15981	83.31795	Asia/Kathmandu	0
+		Gundhara		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.1539	83.30465	Asia/Kathmandu	0
+		Gungung		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.99545	83.52232	Asia/Kathmandu	0
+		Gumba		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.03787	81.8257	Asia/Kathmandu	0
+		Gumba		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.0366	81.73119	Asia/Kathmandu	0
+		Gumbayok		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.24384	81.59256	Asia/Kathmandu	0
+		Gumba Yari		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.11421	81.42074	Asia/Kathmandu	0
+		Gusa Lagna		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.72476	81.9207	Asia/Kathmandu	0
+		Gum		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.39769	82.9988	Asia/Kathmandu	0
+		Gusa		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.75414	81.91891	Asia/Kathmandu	0
+		Gumba		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.99154	81.84165	Asia/Kathmandu	0
+		Gurungtar		NP	1	Ilam	इलाम	Koshi	कोशी	26.84458	87.66161	Asia/Kathmandu	0
+		Gunmune		NP	1	Ilam	इलाम	Koshi	कोशी	26.81373	87.88619	Asia/Kathmandu	0
+		Gurunggaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.77368	87.92576	Asia/Kathmandu	0
+		Gurunggaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.86558	87.73314	Asia/Kathmandu	0
+		Gurunggaun		NP	1	Ilam	इलाम	Koshi	कोशी	27.03559	88.00132	Asia/Kathmandu	0
+		Guranse		NP	1	Ilam	इलाम	Koshi	कोशी	27.02861	88.0763	Asia/Kathmandu	0
+		Guranse		NP	1	Ilam	इलाम	Koshi	कोशी	26.8408	87.98344	Asia/Kathmandu	0
+		Gurungaun		NP	1	Ilam	इलाम	Koshi	कोशी	27.06649	87.95016	Asia/Kathmandu	0
+		Gurase		NP	1	Ilam	इलाम	Koshi	कोशी	27.10023	87.98252	Asia/Kathmandu	0
+		Gupti		NP	1	Ilam	इलाम	Koshi	कोशी	26.9333	88.03344	Asia/Kathmandu	0
+		Gurunggaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.94943	88.03774	Asia/Kathmandu	0
+		Gurunggaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.95287	87.88792	Asia/Kathmandu	0
+		Guarna		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.85025	81.91678	Asia/Kathmandu	0
+		Gumauri		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.87366	82.1897	Asia/Kathmandu	0
+		Guwalsina		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.90061	82.03633	Asia/Kathmandu	0
+		Guwalmuni		NP	1	Jhapa	झापा	Koshi	कोशी	26.48744	87.77311	Asia/Kathmandu	0
+		Guwaltol		NP	1	Jhapa	झापा	Koshi	कोशी	26.60508	88.08713	Asia/Kathmandu	0
+		Guwabari		NP	1	Jhapa	झापा	Koshi	कोशी	26.59632	88.01929	Asia/Kathmandu	0
+		Gurunchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.60067	87.7123	Asia/Kathmandu	0
+		Guja		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.36807	83.18053	Asia/Kathmandu	0
+		Gundruke		NP	1	Jhapa	झापा	Koshi	कोशी	26.7594	87.9626	Asia/Kathmandu	0
+		Guruntol		NP	1	Jhapa	झापा	Koshi	कोशी	26.56765	87.82037	Asia/Kathmandu	0
+		Guruntol		NP	1	Jhapa	झापा	Koshi	कोशी	26.64515	87.76144	Asia/Kathmandu	0
+		Gunibhid		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.29576	81.96946	Asia/Kathmandu	0
+		Gumtha		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.1511	81.9774	Asia/Kathmandu	0
+		Gulara		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64921	81.09501	Asia/Kathmandu	0
+		Gulareni]		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.65671	81.11398	Asia/Kathmandu	0
+		Gulhaniya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.74015	80.83545	Asia/Kathmandu	0
+		Gumatadi		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93401	80.95349	Asia/Kathmandu	0
+		Gudda		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98135	80.76139	Asia/Kathmandu	0
+		Gurungdhara		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.14493	83.49695	Asia/Kathmandu	0
+		Gunamare		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.72909	81.21575	Asia/Kathmandu	0
+		Gunagaun		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.10047	81.72282	Asia/Kathmandu	0
+		Gublagada		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.19353	81.53037	Asia/Kathmandu	0
+		Guthu		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.17501	81.85097	Asia/Kathmandu	0
+		Gularpatti		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.70578	80.46845	Asia/Kathmandu	0
+		Gunyalphanta		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.87568	80.39926	Asia/Kathmandu	0
+		Gulariya-Krishnapur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.83512	80.4842	Asia/Kathmandu	0
+		Gulariya-Krishnapur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.82649	80.48415	Asia/Kathmandu	0
+		Gumba Chok		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.6197	80.48472	Asia/Kathmandu	0
+		Gulari		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.46979	83.17311	Asia/Kathmandu	0
+		Gulari		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.61827	82.89761	Asia/Kathmandu	0
+		Gugauli		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.63437	82.77623	Asia/Kathmandu	0
+		Guta		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32877	81.18699	Asia/Kathmandu	0
+		Gulari		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.50073	83.21089	Asia/Kathmandu	0
+		Gulari		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.52205	82.84586	Asia/Kathmandu	0
+		Gurchihawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.51486	82.82339	Asia/Kathmandu	0
+		Gupha		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.22628	83.96633	Asia/Kathmandu	0
+		Gurnggaun		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.239	84.01092	Asia/Kathmandu	0
+		Gujjikharka		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.4376	83.87797	Asia/Kathmandu	0
+		Guhe		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.3484	83.8678	Asia/Kathmandu	0
+		Gupteshwar Mahadev		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18969	83.9625	Asia/Kathmandu	0
+		Gurung Chhachok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.2703	84.07124	Asia/Kathmandu	0
+		Gurujudhara		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.68825	85.24525	Asia/Kathmandu	0
+		Gurujupauwa		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.73436	85.23093	Asia/Kathmandu	0
+		Gumba		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.78492	85.3845	Asia/Kathmandu	0
+		Gumba		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.74426	85.36557	Asia/Kathmandu	0
+		Gumba		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.72541	85.36119	Asia/Kathmandu	0
+		Guhyeshwari		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.71225	85.35677	Asia/Kathmandu	0
+		Gurungtol		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.78151	85.43477	Asia/Kathmandu	0
+		Gumbudanda		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.53288	85.50565	Asia/Kathmandu	0
+		Gumbadanda		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.53017	85.50768	Asia/Kathmandu	0
+		Gumdi Bhanjyang		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.60806	85.80649	Asia/Kathmandu	0
+		Guwadi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.16578	83.61028	Asia/Kathmandu	0
+		Gunsi Dobhang		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.51396	85.81548	Asia/Kathmandu	0
+		Gupti		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.52607	85.73715	Asia/Kathmandu	0
+		Gurungther		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23363	83.53218	Asia/Kathmandu	0
+		Gumbagaun		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.49727	85.5903	Asia/Kathmandu	0
+		Gurdum		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.1639	86.47663	Asia/Kathmandu	0
+		Gurungaun		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.22493	86.72699	Asia/Kathmandu	0
+		Gurungaun		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.21213	86.91162	Asia/Kathmandu	0
+		Gurunggaun		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.18211	86.88682	Asia/Kathmandu	0
+		Guhele		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.31813	86.69852	Asia/Kathmandu	0
+		Guthgaun		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.02895	86.84847	Asia/Kathmandu	0
+		Gurase		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.19687	86.63004	Asia/Kathmandu	0
+		Gulelikot		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.34741	83.05454	Asia/Kathmandu	0
+		Gultem		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.36307	86.88313	Asia/Kathmandu	0
+		Gurungdel		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.34546	86.85726	Asia/Kathmandu	0
+		Gurdum		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.45644	85.34867	Asia/Kathmandu	0
+		Gulindaha		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.60277	85.35658	Asia/Kathmandu	0
+		Gurudumdada		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.48276	85.43421	Asia/Kathmandu	0
+		Guransbari		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.51124	85.27586	Asia/Kathmandu	0
+		Gurunggaun		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.52126	85.33795	Asia/Kathmandu	0
+		Gumarang		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.45101	85.40469	Asia/Kathmandu	0
+		Gumba		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.13812	84.23725	Asia/Kathmandu	0
+		Guila		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44443	80.35322	Asia/Kathmandu	0
+		Gunchodanda		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.16582	84.60924	Asia/Kathmandu	0
+		Gurung  Manjyang		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.18113	84.47035	Asia/Kathmandu	0
+		Gurusad		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49561	80.51806	Asia/Kathmandu	0
+		Guragaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58461	80.62732	Asia/Kathmandu	0
+		Guragaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58659	80.62101	Asia/Kathmandu	0
+		Gurunkholagaun		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	27.11121	85.80867	Asia/Kathmandu	0
+		Gurunkholagaun		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	27.13461	85.81475	Asia/Kathmandu	0
+		Gulariya		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.8596	85.7191	Asia/Kathmandu	0
+		Gurudum		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.42602	85.1231	Asia/Kathmandu	0
+		Guranse		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.37456	85.43008	Asia/Kathmandu	0
+		Guranse		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.37929	85.42447	Asia/Kathmandu	0
+		Gulphendanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.49719	85.16717	Asia/Kathmandu	0
+		Guphadol		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.64502	85.20494	Asia/Kathmandu	0
+		Gulidimbathali		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.31179	85.40713	Asia/Kathmandu	0
+		Guineta		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53508	80.74635	Asia/Kathmandu	0
+		Guwabari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.39505	85.12906	Asia/Kathmandu	0
+		Gurdundanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.37819	85.09276	Asia/Kathmandu	0
+		Guinada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54145	80.37938	Asia/Kathmandu	0
+		Gunrang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.56736	84.79902	Asia/Kathmandu	0
+		Gurabirta		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.42939	84.98804	Asia/Kathmandu	0
+		Gurdum		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.27166	85.44796	Asia/Kathmandu	0
+		Gumane		NP	1	Morang	मोरङ	Koshi	कोशी	26.81623	87.43895	Asia/Kathmandu	0
+		Gurujyutol		NP	1	Morang	मोरङ	Koshi	कोशी	26.49758	87.4089	Asia/Kathmandu	0
+		Gupti		NP	1	Morang	मोरङ	Koshi	कोशी	26.75605	87.58059	Asia/Kathmandu	0
+		Guwabari		NP	1	Morang	मोरङ	Koshi	कोशी	26.76204	87.50516	Asia/Kathmandu	0
+		Guruntoli		NP	1	Morang	मोरङ	Koshi	कोशी	26.60873	87.61819	Asia/Kathmandu	0
+		Gurasetoli		NP	1	Morang	मोरङ	Koshi	कोशी	26.59355	87.61444	Asia/Kathmandu	0
+		Gurdum		NP	1	Morang	मोरङ	Koshi	कोशी	26.82093	87.63908	Asia/Kathmandu	0
+		Gune		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38374	80.79169	Asia/Kathmandu	0
+		Gurgaun		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.60924	81.87451	Asia/Kathmandu	0
+		Gumdanda		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.5956	81.82626	Asia/Kathmandu	0
+		Gulma		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.66202	81.91242	Asia/Kathmandu	0
+		Gumbakang		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.91173	83.81385	Asia/Kathmandu	0
+		Gurgaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56057	80.45877	Asia/Kathmandu	0
+		Gumba		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.82262	83.86531	Asia/Kathmandu	0
+		Guithe		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.5167	83.65488	Asia/Kathmandu	0
+		Gurjaghat		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.49913	83.15619	Asia/Kathmandu	0
+		Gurjaghat		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.49601	83.15842	Asia/Kathmandu	0
+		Gurja		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.67575	83.27378	Asia/Kathmandu	0
+		Gulmigaun		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.57434	83.89006	Asia/Kathmandu	0
+		Gujar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48618	80.57172	Asia/Kathmandu	0
+		Gurura		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47185	80.59746	Asia/Kathmandu	0
+		Gurali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48228	80.57953	Asia/Kathmandu	0
+		Gurukholagaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52401	80.48526	Asia/Kathmandu	0
+		Gutol		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.97298	85.09129	Asia/Kathmandu	0
+		Gurungaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.84174	85.09823	Asia/Kathmandu	0
+		Gudthok		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.90402	85.28514	Asia/Kathmandu	0
+		Gurkeli		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55554	80.5091	Asia/Kathmandu	0
+		Gunsa		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.03139	85.09085	Asia/Kathmandu	0
+		Gurje		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.82583	85.32924	Asia/Kathmandu	0
+		Gurunggaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.82351	85.31943	Asia/Kathmandu	0
+		Gurundanda		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.89702	85.21459	Asia/Kathmandu	0
+		Guranse		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.38509	86.28586	Asia/Kathmandu	0
+		Gurungtol		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.262	86.48644	Asia/Kathmandu	0
+		Gumha		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.91019	83.52634	Asia/Kathmandu	0
+		Guha Thana		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81926	83.34043	Asia/Kathmandu	0
+		Gupha		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.90002	83.51953	Asia/Kathmandu	0
+		Gundratung		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81917	83.45996	Asia/Kathmandu	0
+		Gunga		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.91918	83.59068	Asia/Kathmandu	0
+		Guila		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41989	80.4384	Asia/Kathmandu	0
+		Gupti		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.18201	87.98437	Asia/Kathmandu	0
+		Gurungtar		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.18763	87.95163	Asia/Kathmandu	0
+		Gurungaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.25624	87.88776	Asia/Kathmandu	0
+		Guranse		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.04854	87.80166	Asia/Kathmandu	0
+		Gumbadanda		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.05149	87.80688	Asia/Kathmandu	0
+		Guraidanda		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.15444	83.69957	Asia/Kathmandu	0
+		Gurungaun		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.08599	83.64282	Asia/Kathmandu	0
+		Guntekhet		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.32475	83.63016	Asia/Kathmandu	0
+		Gurungaun		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.02093	83.6773	Asia/Kathmandu	0
+		Gupteshwar		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.23022	83.67524	Asia/Kathmandu	0
+		Gumsungaun		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.02157	83.65507	Asia/Kathmandu	0
+		Gulariya		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.18513	84.88232	Asia/Kathmandu	0
+		Gulariya		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.10572	84.70165	Asia/Kathmandu	0
+		Gulariya		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.10038	84.70224	Asia/Kathmandu	0
+		Gumbalain		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.26283	84.68284	Asia/Kathmandu	0
+		Gulbariya		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.138	84.81301	Asia/Kathmandu	0
+		Gurumpa		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.14724	82.77483	Asia/Kathmandu	0
+		Guthadi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42262	80.49196	Asia/Kathmandu	0
+		Gurungdanda		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.95235	82.85535	Asia/Kathmandu	0
+		Gurunggaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13526	82.86908	Asia/Kathmandu	0
+		Gurigaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.12501	82.90844	Asia/Kathmandu	0
+		Gurigaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13155	82.90737	Asia/Kathmandu	0
+		Guti Kaseri		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.07867	82.88261	Asia/Kathmandu	0
+		Gunekharka		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.336	80.33126	Asia/Kathmandu	0
+		Gupha		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.54653	85.98665	Asia/Kathmandu	0
+		Gumdel		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.62064	86.43045	Asia/Kathmandu	0
+		Gunsal		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.54194	85.89137	Asia/Kathmandu	0
+		Gunsigaun		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.53179	85.83024	Asia/Kathmandu	0
+		Guruje		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.45862	86.02966	Asia/Kathmandu	0
+		Gurungaun		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	27.9792	85.25435	Asia/Kathmandu	0
+		Gumbadanda		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.00808	85.21788	Asia/Kathmandu	0
+		Guisa		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.01328	85.3001	Asia/Kathmandu	0
+		Guranse		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.19504	82.77475	Asia/Kathmandu	0
+		Gumthal		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.38733	82.61023	Asia/Kathmandu	0
+		Gurau		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.14968	82.45316	Asia/Kathmandu	0
+		Guwakholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37118	82.89966	Asia/Kathmandu	0
+		Gumbangdanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36618	82.87249	Asia/Kathmandu	0
+		Guwakholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3777	82.8998	Asia/Kathmandu	0
+		Guthukholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39027	82.85124	Asia/Kathmandu	0
+		Gurungdera		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.31751	82.8345	Asia/Kathmandu	0
+		Gurpajung		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.40838	82.7355	Asia/Kathmandu	0
+		Guhebari		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.31163	82.76205	Asia/Kathmandu	0
+		Guranse		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.41656	82.37917	Asia/Kathmandu	0
+		Guela		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47122	80.61104	Asia/Kathmandu	0
+		Guraseni		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.30259	82.60287	Asia/Kathmandu	0
+		Gunam		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.23911	82.53856	Asia/Kathmandu	0
+		Gurdung		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.50114	82.74563	Asia/Kathmandu	0
+		Gurdung		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.50077	82.75085	Asia/Kathmandu	0
+		Gurdung		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.5038	82.74485	Asia/Kathmandu	0
+		Gurase		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.47805	82.77217	Asia/Kathmandu	0
+		Guranse		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.69924	82.50617	Asia/Kathmandu	0
+		Gudumdanda		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.72518	82.3774	Asia/Kathmandu	0
+		Gudumdanda		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.72484	82.36984	Asia/Kathmandu	0
+		Gurigha		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.64952	82.78828	Asia/Kathmandu	0
+		Guribang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.7079	82.70776	Asia/Kathmandu	0
+		Gurjeni Goth		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.75606	82.70314	Asia/Kathmandu	0
+		Gurtalgaun		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.67515	82.23021	Asia/Kathmandu	0
+		Gumilja		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.53924	82.67433	Asia/Kathmandu	0
+		Gulumpa		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.52024	82.65514	Asia/Kathmandu	0
+		Gurungsi		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.51964	82.67838	Asia/Kathmandu	0
+		Gurungsidanda		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.51652	82.67608	Asia/Kathmandu	0
+		Gunamgaun		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.51872	82.70897	Asia/Kathmandu	0
+		Guyalpani		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22861	81.18134	Asia/Kathmandu	0
+		Gudu		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.68786	82.69638	Asia/Kathmandu	0
+		Guphachaur		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.60934	82.71979	Asia/Kathmandu	0
+		Guibang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.69149	82.94571	Asia/Kathmandu	0
+		Guthina		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10563	81.27501	Asia/Kathmandu	0
+		Gurina		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56082	80.86652	Asia/Kathmandu	0
+		Gujuldhunga		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.6537	82.45973	Asia/Kathmandu	0
+		Gulriha		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.37585	83.27287	Asia/Kathmandu	0
+		Gujarpurwa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.5026	83.50691	Asia/Kathmandu	0
+		Gunaiya Danda		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.56514	83.43805	Asia/Kathmandu	0
+		Gurung Tola		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.63745	83.59297	Asia/Kathmandu	0
+		Gurwaniya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.50334	83.37801	Asia/Kathmandu	0
+		Gunda		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.51557	83.33214	Asia/Kathmandu	0
+		Gurwaliya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.6138	83.34138	Asia/Kathmandu	0
+		Gulariya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.45161	83.32182	Asia/Kathmandu	0
+		Gurwaliya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.62552	83.35168	Asia/Kathmandu	0
+		Gulriha		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.58718	83.31007	Asia/Kathmandu	0
+		Guide		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.48809	82.12873	Asia/Kathmandu	0
+		Guhekholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.50998	82.03731	Asia/Kathmandu	0
+		Gurungaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.34696	81.81992	Asia/Kathmandu	0
+		Gunta		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.25403	82.17041	Asia/Kathmandu	0
+		Gunamare		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.43307	82.0513	Asia/Kathmandu	0
+		Gurdase		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.51305	82.18672	Asia/Kathmandu	0
+		Gurdase		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.49899	82.19185	Asia/Kathmandu	0
+		Gurena		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61686	81.15151	Asia/Kathmandu	0
+		Guphatar		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.34878	87.30971	Asia/Kathmandu	0
+		Guthigumba		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.76477	87.42465	Asia/Kathmandu	0
+		Guthgaun		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.28087	87.21179	Asia/Kathmandu	0
+		Guwabari		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.40111	87.20947	Asia/Kathmandu	0
+		Guileta		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53411	80.75704	Asia/Kathmandu	0
+		Gurungaun		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.61915	87.38952	Asia/Kathmandu	0
+		Guwartol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.77634	86.56883	Asia/Kathmandu	0
+		Gulariyatol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.78482	85.45016	Asia/Kathmandu	0
+		Gunarwa		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.91315	85.47113	Asia/Kathmandu	0
+		Gundritol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.00653	85.67038	Asia/Kathmandu	0
+		Gudgudi Odar		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.83862	81.2645	Asia/Kathmandu	0
+		Guidung		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.09724	85.77886	Asia/Kathmandu	0
+		Gujarat		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.04554	86.25235	Asia/Kathmandu	0
+		Guranse		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.14936	86.24263	Asia/Kathmandu	0
+		Guranse		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27389	85.84532	Asia/Kathmandu	0
+		Guri		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59524	80.85182	Asia/Kathmandu	0
+		Gurjidanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.32886	85.46911	Asia/Kathmandu	0
+		Gurungtol		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09606	85.99501	Asia/Kathmandu	0
+		Gugaun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47106	81.03323	Asia/Kathmandu	0
+		Gurumchhap		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16924	86.21087	Asia/Kathmandu	0
+		Gupti		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.07958	86.15498	Asia/Kathmandu	0
+		Gurungtol		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25401	85.53343	Asia/Kathmandu	0
+		Gurji		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.30061	85.43869	Asia/Kathmandu	0
+		Guranse		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.32232	85.78822	Asia/Kathmandu	0
+		Guntada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16523	81.30615	Asia/Kathmandu	0
+		Gurdum		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.74086	85.79549	Asia/Kathmandu	0
+		Gunsakot		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.92677	85.67067	Asia/Kathmandu	0
+		Gurunggaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.81574	85.49051	Asia/Kathmandu	0
+		Gurunggaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.80985	85.4835	Asia/Kathmandu	0
+		Gumtasee		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	28.01525	85.53897	Asia/Kathmandu	0
+		Gupha		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.84161	85.62753	Asia/Kathmandu	0
+		Gupha Rajdaltol		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.84106	85.62022	Asia/Kathmandu	0
+		Gurumarang		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.63617	85.84637	Asia/Kathmandu	0
+		Gumba		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.90544	85.88738	Asia/Kathmandu	0
+		Gurungaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.89963	85.48795	Asia/Kathmandu	0
+		Gurelthum		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51117	81.08894	Asia/Kathmandu	0
+		Gunsa		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.71372	85.8479	Asia/Kathmandu	0
+		Gudigaun		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.74401	86.47884	Asia/Kathmandu	0
+		Gurenu		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45211	81.00055	Asia/Kathmandu	0
+		Gulariya		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.68549	86.23865	Asia/Kathmandu	0
+		Gudun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42596	81.19168	Asia/Kathmandu	0
+		Gurudham		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.79764	86.35127	Asia/Kathmandu	0
+		Gulariya		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.83226	86.38908	Asia/Kathmandu	0
+		Guranse		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.57893	86.44776	Asia/Kathmandu	0
+		Gumela		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.75411	86.71272	Asia/Kathmandu	0
+		Guransekharka		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.54456	86.92873	Asia/Kathmandu	0
+		Gumba		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.54776	86.4094	Asia/Kathmandu	0
+		Gumbadanda		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.61238	86.71821	Asia/Kathmandu	0
+		Gupti		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.42702	86.52055	Asia/Kathmandu	0
+		Gugurti		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.36879	86.59806	Asia/Kathmandu	0
+		Gurunge		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.38318	86.61333	Asia/Kathmandu	0
+		Gumda		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.48562	86.7845	Asia/Kathmandu	0
+		Gujelaltol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.44394	87.23334	Asia/Kathmandu	0
+		Gurungtol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.44345	87.18215	Asia/Kathmandu	0
+		Gurungchhap		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.84028	87.27551	Asia/Kathmandu	0
+		Guranschok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.66073	87.28355	Asia/Kathmandu	0
+		Gurungtol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.43095	87.15502	Asia/Kathmandu	0
+		Guwartol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.61198	87.18367	Asia/Kathmandu	0
+		Gurungtol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.56682	87.18225	Asia/Kathmandu	0
+		Gujargare		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.68905	81.63044	Asia/Kathmandu	0
+		Gurethanti		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.62793	82.01384	Asia/Kathmandu	0
+		Gumlagasun		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40422	81.33768	Asia/Kathmandu	0
+		Gumi		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.49652	81.84589	Asia/Kathmandu	0
+		Gutu		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.84393	81.32289	Asia/Kathmandu	0
+		Guptipur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.59869	81.64472	Asia/Kathmandu	0
+		Gunaphala		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.4538	81.94805	Asia/Kathmandu	0
+		Guyalghari		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.69018	81.52096	Asia/Kathmandu	0
+		Guranse		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.50601	81.60586	Asia/Kathmandu	0
+		Guelaghari		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.4802	81.81455	Asia/Kathmandu	0
+		Gurgaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.38072	81.94447	Asia/Kathmandu	0
+		Gurunggaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.38317	81.83793	Asia/Kathmandu	0
+		Guphakholagaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.59368	81.82166	Asia/Kathmandu	0
+		Gumba		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.81923	81.74185	Asia/Kathmandu	0
+		Guranse		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.64024	81.36034	Asia/Kathmandu	0
+		Guptipur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.55591	81.59741	Asia/Kathmandu	0
+		Guna		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.19384	83.84329	Asia/Kathmandu	0
+		Gumardi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.03038	83.86233	Asia/Kathmandu	0
+		Gurja		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98657	83.94346	Asia/Kathmandu	0
+		Guthi Bhanjyang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94054	83.64023	Asia/Kathmandu	0
+		Gunikholagaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.11658	83.88363	Asia/Kathmandu	0
+		Gudu		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40261	81.29592	Asia/Kathmandu	0
+		Gurasti		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09404	83.83375	Asia/Kathmandu	0
+		Guiban		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40487	81.32747	Asia/Kathmandu	0
+		Gurumgdigaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96203	83.59165	Asia/Kathmandu	0
+		Gudupatal		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.39567	81.26932	Asia/Kathmandu	0
+		Gurmut		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46026	81.44854	Asia/Kathmandu	0
+		Guruthape		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09451	81.37932	Asia/Kathmandu	0
+		Gumlek		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.86817	84.25411	Asia/Kathmandu	0
+		Gurdum		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.06648	84.03195	Asia/Kathmandu	0
+		Gunjara		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.9756	84.17837	Asia/Kathmandu	0
+		Gurunggaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.99337	84.23294	Asia/Kathmandu	0
+		Guwandanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92597	84.33163	Asia/Kathmandu	0
+		Gurung Byagan		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05221	84.13772	Asia/Kathmandu	0
+		Gudi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.94509	84.31696	Asia/Kathmandu	0
+		Gurunggaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.94716	84.14835	Asia/Kathmandu	0
+		Gurungaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.08277	84.20024	Asia/Kathmandu	0
+		Guideli		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46593	81.60694	Asia/Kathmandu	0
+		Guheli		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.34084	87.64775	Asia/Kathmandu	0
+		Guruwagaun		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.18698	81.60902	Asia/Kathmandu	0
+		Gulphe		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.22987	87.55367	Asia/Kathmandu	0
+		Gupha Bajar		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.28953	87.51971	Asia/Kathmandu	0
+		Gularidanda		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.01506	81.90898	Asia/Kathmandu	0
+		Guruwagaun		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.11416	81.63207	Asia/Kathmandu	0
+		Gudkelose		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.83204	87.06262	Asia/Kathmandu	0
+		Gurase		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.92868	86.61643	Asia/Kathmandu	0
+		Gudrumdanda		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.94009	86.43308	Asia/Kathmandu	0
+		Gurunchauri		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.81213	87.03688	Asia/Kathmandu	0
+		Guntegairitol		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.83122	86.61251	Asia/Kathmandu	0
+		Guntedanda		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.83081	86.61886	Asia/Kathmandu	0
+		Guruwakholagun		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.06641	81.87187	Asia/Kathmandu	0
+		Guruwagaun		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.16628	81.77883	Asia/Kathmandu	0
+		Gunupurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.12194	81.69816	Asia/Kathmandu	0
+		Gunapur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.24101	81.6271	Asia/Kathmandu	0
+		Gunapur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.24321	81.62277	Asia/Kathmandu	0
+		Gulari		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.0698	81.75823	Asia/Kathmandu	0
+		Gulampurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.01396	81.63001	Asia/Kathmandu	0
+		Guranspur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.10535	81.52509	Asia/Kathmandu	0
+		Gurudayalpur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.19522	81.53477	Asia/Kathmandu	0
+		Gulariya		NP	2	Bara	बारा	Madhesh	मधेश	26.85481	85.0385	Asia/Kathmandu	0
+		Gulariyatol		NP	2	Bara	बारा	Madhesh	मधेश	27.09751	85.00452	Asia/Kathmandu	0
+		Gularpurwa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.44188	81.13324	Asia/Kathmandu	0
+		Gulara		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.38624	81.12942	Asia/Kathmandu	0
+		Gujarana		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.2636	81.3105	Asia/Kathmandu	0
+		Guleria		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.2057	81.34301	Asia/Kathmandu	0
+		Gulara		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.32035	81.4041	Asia/Kathmandu	0
+		Guptipur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.46139	81.20585	Asia/Kathmandu	0
+		Guwari		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.45646	81.16099	Asia/Kathmandu	0
+		Guruwagaun		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.28945	81.32492	Asia/Kathmandu	0
+		Gubhrepurwa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.14388	81.48694	Asia/Kathmandu	0
+		Gundigaun		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.69768	85.45011	Asia/Kathmandu	0
+		Gundugaun		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.65141	85.41341	Asia/Kathmandu	0
+		Gunchadol		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.65411	85.42901	Asia/Kathmandu	0
+		Gupakan		ID	08					-6.9997	112.5089	Asia/Jakarta	0
+		Guyang		CN	04					32.13538	119.44209	Asia/Shanghai	0
+		Gulou		CN	22					40.36997	116.83352	Asia/Shanghai	0
+		Gucheng		CN	02					28.84856	121.1161	Asia/Shanghai	0
+		Guoyuan Xincun		CN	28					39.22187	117.13018	Asia/Shanghai	0
+		Guay		ID	36					-2.5033	139.8099	Asia/Jayapura	0
+		Guitang		CN	11					28.13996	113.04246	Asia/Shanghai	0
+		Guangzhoulu		CN	15					38.49915	102.16809	Asia/Shanghai	0
+		Guruafin		ID	29					0.10144	127.43402	Asia/Jayapura	0
+		Gulou		CN	25					36.44414	115.96418	Asia/Shanghai	0
+		Gumudi		CN	13					43.95486	87.67309	Asia/Shanghai	0
+		Guangrao		CN	25					37.25969	118.46345	Asia/Shanghai	0
+		Guindaha		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.60139	85.35442	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.51891	85.33545	Asia/Kathmandu	0
+gundthok		Gunḍthok		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.90226	85.28143	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.81917	85.31417	Asia/Kathmandu	0
+guruntol		Guruṅtol		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.77957	85.4319	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.81363	85.48315	Asia/Kathmandu	0
+gumtasi		Gumţāsi̇̄		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	28.01404	85.53867	Asia/Kathmandu	0
+guarati		Guarati̇̄		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.79475	85.70581	Asia/Kathmandu	0
+guruntol		Guruṅṭol		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25274	85.53339	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.6133	86.0155	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.61402	86.06151	Asia/Kathmandu	0
+guidun		Guiḍuṅ		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.09468	85.77595	Asia/Kathmandu	0
+guruntol		Guruṅṭol		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09419	85.99308	Asia/Kathmandu	0
+guruntol		Guruṅṭol		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.26217	86.47971	Asia/Kathmandu	0
+gulmaran		Gulmarāṅ		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.45041	85.40172	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.06361	84.85401	Asia/Kathmandu	0
+gueibale		Güibale		PA	12					8.51398	-81.35948	America/Panama	0
+gurundel		Guruṅdel		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.34647	86.85559	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	1	Ilam	इलाम	Koshi	कोशी	26.94718	88.03521	Asia/Kathmandu	0
+guruntol		Guruṅṭol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.56451	87.17875	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	1	Ilam	इलाम	Koshi	कोशी	26.77152	87.92862	Asia/Kathmandu	0
+gurase		Gurā̃se		NP	1	Ilam	इलाम	Koshi	कोशी	26.84071	87.98332	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.86869	87.57487	Asia/Kathmandu	0
+guthgau		Guṭhgāū		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.98755	87.40916	Asia/Kathmandu	0
+gurase		Gurā̃se		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.93997	87.199	Asia/Kathmandu	0
+gudigau		Gudigāũ		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.74167	86.4727	Asia/Kathmandu	0
+guntedada		Gunṭeḍā̃ḍā		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.82913	86.61787	Asia/Kathmandu	0
+guruwa goth		Guruwā Goṭh		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.9756	82.357	Asia/Kathmandu	0
+gurunkholagau		Guruṅkholāgāũ		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.69611	82.45689	Asia/Kathmandu	0
+gungun		Gunguṅ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.9939	83.52077	Asia/Kathmandu	0
+gunja		Guṅjā		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.91987	83.58963	Asia/Kathmandu	0
+gurungdigau		Guruṅgdi̇̄gāũ		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95912	83.58944	Asia/Kathmandu	0
+guruntar		Guruṅṭār		NP	1	Ilam	इलाम	Koshi	कोशी	26.84325	87.65878	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	1	Ilam	इलाम	Koshi	कोशी	26.86331	87.73157	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	1	Ilam	इलाम	Koshi	कोशी	26.95256	87.88424	Asia/Kathmandu	0
+guruntol		Guruṅṭol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.42858	87.15149	Asia/Kathmandu	0
+guruntol		Guruṅṭol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.44162	87.17945	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.94663	84.1476	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.99236	84.23014	Asia/Kathmandu	0
+guwandada		Guwānḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92516	84.33362	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.22392	86.72239	Asia/Kathmandu	0
+gurase		Gurā̃se		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.06299	86.50998	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.93169	84.66544	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.18178	86.88552	Asia/Kathmandu	0
+guthgau		Guṭhgāũ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.0283	86.84597	Asia/Kathmandu	0
+		Gujeong		KR	06					37.71904	128.8799	Asia/Seoul	0
+gurungau		Guruṅgāũ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.06039	87.36679	Asia/Kathmandu	0
+gurase		Gurā̃se		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.04349	87.34573	Asia/Kathmandu	0
+gunban		Gunbāṅ		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.68238	84.70434	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.74275	84.88816	Asia/Kathmandu	0
+gurungau		Guruṅgaũ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.74801	84.89208	Asia/Kathmandu	0
+gunran		Guṅrāṅ		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.56729	84.79381	Asia/Kathmandu	0
+guraubirta		Guraubi̇̄rtā		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.42905	84.98565	Asia/Kathmandu	0
+guphadada		Guphāḍā̃ḍā		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.34819	87.02856	Asia/Kathmandu	0
+guphagau		Guphāgāũ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.30036	87.05169	Asia/Kathmandu	0
+guthgau		Guṭhgāũ		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.27852	87.20904	Asia/Kathmandu	0
+guthgau		Guṭhgāũ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.16528	87.00967	Asia/Kathmandu	0
+guratan		Gurātāṅ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.06414	87.0862	Asia/Kathmandu	0
+gurase		Gurā̃se		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.09305	87.07517	Asia/Kathmandu	0
+guiche		Gui̇̃che		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.05493	87.1486	Asia/Kathmandu	0
+guruntar		Guruṅṭār		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.18705	87.94795	Asia/Kathmandu	0
+gumbadada		Gumbāḍā̃ḍā		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.04977	87.80151	Asia/Kathmandu	0
+gurase		Gurā̃se		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.04742	87.79878	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	1	Ilam	इलाम	Koshi	कोशी	27.06377	87.94567	Asia/Kathmandu	0
+gurunkholagau		Guruṅkholāgāū		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.97971	80.90767	Asia/Kathmandu	0
+gudwap chautara		Guḍwā̃p Chautārā		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.87001	81.67063	Asia/Kathmandu	0
+gurase		Gurā̃se		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.63865	81.35897	Asia/Kathmandu	0
+guyelaghari		Guyẽlāghāri̇̄		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.68876	81.51909	Asia/Kathmandu	0
+gurase		Gurā̃se		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.69468	81.62617	Asia/Kathmandu	0
+gurase		Gurā̃se		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.68563	81.74506	Asia/Kathmandu	0
+gurase		Gurā̃se		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.50338	81.60449	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.38123	81.83601	Asia/Kathmandu	0
+gurgau		Gurgāũ		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.3797	81.94267	Asia/Kathmandu	0
+guraspur		Gurā̃spur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.10392	81.52253	Asia/Kathmandu	0
+guruwakholagau		Guruwākholāgāũ		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.06505	81.86934	Asia/Kathmandu	0
+gurethati		Gureṭhā̃ṭi̇̄		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.62751	82.01701	Asia/Kathmandu	0
+gudumdada		Gudumḍā̃ḍā		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.72269	82.37184	Asia/Kathmandu	0
+gurase		Gurā̃se		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.69827	82.5031	Asia/Kathmandu	0
+gurase		Gurā̃se		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.41389	82.37883	Asia/Kathmandu	0
+gurundera		Guruṅḍerā		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.31547	82.83155	Asia/Kathmandu	0
+gumbandada		Gumbāṅḍā̃ḍā		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36352	82.87015	Asia/Kathmandu	0
+gundale		Guṇḍale		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.19103	82.1603	Asia/Kathmandu	0
+gurase		Gurā̃se		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.19398	82.77333	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13393	82.86589	Asia/Kathmandu	0
+guriban		Guri̇̄bāṅ		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.70669	82.70565	Asia/Kathmandu	0
+		Gunnam		KR	16					35.24032	126.4528	Asia/Seoul	0
+		Gunseo		KR	16					35.25851	126.47516	Asia/Seoul	0
+		Gurim		KR	03					35.4536	127.10232	Asia/Seoul	0
+gurase		Gurā̃se		NP	1	Ilam	इलाम	Koshi	कोशी	27.02721	88.07406	Asia/Kathmandu	0
+gumibhid		Gumi̇̄bhiḍ		NP	6			Karnali Pradesh	कर्णाली	29.29356	81.97118	Asia/Kathmandu	0
+gumdan		Gumdāṅ		NP	4			Gandaki Pradesh	गण्डकी	28.57012	84.73119	Asia/Kathmandu	0
+gumjyan		Gumjyāṅ		NP	6			Karnali Pradesh	कर्णाली	28.97028	83.35093	Asia/Kathmandu	0
+gumbadada		Gumbāḍā̃ḍā		NP	1			Koshi	कोशी	27.61387	86.71479	Asia/Kathmandu	0
+gumlun		Gumluṅ		NP	4			Gandaki Pradesh	गण्डकी	28.46665	84.96295	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	1			Koshi	कोशी	27.84046	85.09417	Asia/Kathmandu	0
+gurgau		Gurgāũ		NP	6			Karnali Pradesh	कर्णाली	29.60868	81.87135	Asia/Kathmandu	0
+gurasegado		Gurā̃segaḍo		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.18237	81.11216	Asia/Kathmandu	0
+guarepani		Guarepāni̇̄		NP	6			Karnali Pradesh	कर्णाली	29.00032	81.47942	Asia/Kathmandu	0
+gudariya		Gudari̇̄yā		NP	5			Lumbini Province	लुम्बिनी	27.45693	83.87917	Asia/Kathmandu	0
+		Guangyang		CN	10					39.52126	116.70213	Asia/Shanghai	0
+gundi		Gunḍi		NP	5			Lumbini Province	लुम्बिनी	27.50194	83.33187	Asia/Kathmandu	0
+gurun gau		Guruṅ Gāū̃		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.08481	83.21398	Asia/Kathmandu	0
+gumbagau		Gumbāgāũ		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.87222	82.99316	Asia/Kathmandu	0
+gurunsi		Guruṅsi̇̄		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.51843	82.67649	Asia/Kathmandu	0
+gurunsidada		Guruṅsi̇̄ḍā̃ḍā		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.51548	82.6755	Asia/Kathmandu	0
+guiban		Guibāṅ		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.69224	82.94411	Asia/Kathmandu	0
+gurundada		Guruṅḍā̃ḍā		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.95136	82.85399	Asia/Kathmandu	0
+gurgau		Gurgāũ		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55882	80.45672	Asia/Kathmandu	0
+gumlagau		Gumlāgāũ		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40349	81.33918	Asia/Kathmandu	0
+gurjan		Gurjaṅ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.15932	83.31404	Asia/Kathmandu	0
+guntungau		Guṅtuṅgāũ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.01816	83.38657	Asia/Kathmandu	0
+guela		Guelā		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.24132	80.37521	Asia/Kathmandu	0
+		Gugau		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46972	81.03533	Asia/Kathmandu	0
+gurunthar		Guruṅthar		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23345	83.53202	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.23747	84.00855	Asia/Kathmandu	0
+gurun manjyan		Guruṅ Mañjyāṅ		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.18025	84.47347	Asia/Kathmandu	0
+gurase		Gurā̃se		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08802	80.63056	Asia/Kathmandu	0
+		Gum		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2129	80.90997	Asia/Kathmandu	0
+gurungau		Guruṅgāũ		NP	1	Ilam	इलाम	Koshi	कोशी	27.03428	88.00007	Asia/Kathmandu	0
+guthichaur		Guṭhi̇̄chaur		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.21617	82.30896	Asia/Kathmandu	0
+		Gumudi		CN	13					43.96319	87.62558	Asia/Shanghai	0
+		Guancheng		CN	09					34.74081	113.67601	Asia/Shanghai	0
+		Gulou		CN	09					34.79281	114.34073	Asia/Shanghai	0

@@ -1,0 +1,1427 @@
+		Rio de Janeiro		BR	21					-22.90642	-43.18223	America/Sao_Paulo	6747815
+		Riyadh		SA	10					24.68773	46.72185	Asia/Riyadh	4205961
+		Riga		LV	25					56.946	24.10589	Europe/Riga	742572
+ribeirao preto		Ribeirão Preto		BR	27					-21.1775	-47.81028	America/Sao_Paulo	698642
+		Rizhao		CN	25					35.41414	119.52908	Asia/Shanghai	661943
+		Rio Branco		BR	01					-9.97472	-67.81	America/Rio_Branco	419452
+ribeirao das neves		Ribeirão das Neves		BR	15					-19.76694	-44.08667	America/Sao_Paulo	346971
+		Riverside		US	CA					33.95335	-117.39616	America/Los_Angeles	317261
+		Riobamba		EC	06					-1.66506	-78.65887	America/Guayaquil	264048
+		Rishon LeTsiyyon		IL	02					31.97102	34.78939	Asia/Jerusalem	259275
+		Richards Bay		ZA	02					-28.78301	32.03768	Africa/Johannesburg	252968
+		Rivne		UA	19					50.62036	26.23695	Europe/Kyiv	243873
+		Rio Verde		BR	29					-17.79806	-50.92806	America/Sao_Paulo	241494
+		Richmond		US	VA					37.55376	-77.46026	America/New_York	226610
+		Richmond		CA	02					49.17003	-123.13683	America/Vancouver	209937
+		Richmond Hill		CA	08					43.87111	-79.43725	America/Toronto	202022
+		Rio Claro		BR	27					-22.41139	-47.56139	America/Sao_Paulo	201418
+		Rio Grande		BR	23					-32.035	-52.09861	America/Sao_Paulo	198935
+		Riohacha		CO	17					11.54444	-72.90722	America/Bogota	188014
+		Rio das Ostras		BR	21					-22.52694	-41.945	America/Sao_Paulo	168099
+rio cuarto		Río Cuarto		AR	05					-33.13044	-64.35272	America/Argentina/Cordoba	157010
+		Rimini		IT	05					44.05755	12.56528	Europe/Rome	148688
+		Rio Pequeno		BR	27					-23.57139	-46.75887	America/Sao_Paulo	131631
+		Rionegro		CO	02					6.15515	-75.37371	America/Bogota	128153
+		Rize		TR	53					41.02083	40.52194	Europe/Istanbul	119828
+		Rishra		IN	28					22.72394	88.34563	Asia/Kolkata	117014
+ribeirao pires		Ribeirão Pires		BR	27					-23.71056	-46.41333	America/Sao_Paulo	115559
+riviere-des-prairies-pointe-aux-trembles		Rivière-des-Prairies–Pointe-aux-Trembles		CA	10					45.64064	-73.58463	America/Toronto	113868
+		Richardson		US	TX					32.94818	-96.72972	America/Chicago	110815
+		Richmond		US	CA					37.93576	-122.34775	America/Los_Angeles	109708
+		Rijeka		HR	12					45.32673	14.44241	Europe/Zagreb	107964
+		Riacho Fundo II		BR	07					-15.8981	-48.04671	America/Sao_Paulo	105210
+		Rialto		US	CA					34.1064	-117.37032	America/Los_Angeles	103132
+		Riberalta		BO	03					-11.01026	-66.05257	America/La_Paz	99070
+		Richmond Hill		US	NY					40.69983	-73.83125	America/New_York	98984
+		Rio Largo		BR	02					-9.47833	-35.85333	America/Maceio	97435
+rio gallegos		Río Gallegos		AR	20					-51.6253	-69.25229	America/Argentina/Rio_Gallegos	95796
+		Rio Rancho		US	NM					35.23338	-106.66447	America/Denver	87521
+		Rivera		UY	13					-30.90534	-55.55076	America/Montevideo	84775
+		Richard-Toll		SN	14					16.4625	-15.70083	Africa/Dakar	73147
+		Rio do Sul		BR	26					-27.21417	-49.64306	America/Sao_Paulo	72006
+		Riverview		US	FL					27.86614	-82.32648	America/New_York	71050
+ritto		Rittō		JP	35					35.02745	135.99971	Asia/Tokyo	70312
+		Ridgewood		US	NY					40.7001	-73.90569	America/New_York	69317
+		Rivas-Vaciamadrid		ES	29					40.32605	-3.51089	Europe/Madrid	68405
+rishikesh		Rishīkesh		IN	39					30.10778	78.29255	Asia/Kolkata	66390
+		Rio Bonito		BR	21					-22.70861	-42.60972	America/Sao_Paulo	59113
+ribnita		Rîbniţa		MD	58					47.76817	29.01	Europe/Chisinau	55455
+		Rio de Mouro		PT	14					38.76613	-9.32804	Europe/Lisbon	54695
+		Richland		US	WA					46.28569	-119.28446	America/Los_Angeles	54248
+		Ribeira do Pombal		BR	05					-10.83444	-38.53583	America/Bahia	53956
+rio tercero		Río Tercero		AR	05					-32.17675	-64.11295	America/Argentina/Cordoba	53389
+		Rioverde		MX	24					21.93115	-99.99488	America/Mexico_City	53128
+rio grande		Río Grande		AR	23					-53.78773	-67.70975	America/Argentina/Ushuaia	52681
+		Ridder		KZ	15					50.34524	83.51562	Asia/Almaty	52664
+		Rio Tinto		PT	17					41.17872	-8.55953	Europe/Lisbon	49966
+		Rivoli		IT	12					45.07073	7.51465	Europe/Rome	48629
+		Rijswijk		NL	11					52.03634	4.32501	Europe/Amsterdam	47299
+		Ridderkerk		NL	11					51.8725	4.60278	Europe/Amsterdam	45189
+		Rio Grande da Serra		BR	27					-23.74417	-46.39833	America/Sao_Paulo	44170
+		Rizhuang		CN	25					36.95083	120.38306	Asia/Shanghai	43758
+		Rimouski		CA	10					48.44879	-68.52396	America/Toronto	42240
+		Riverton		US	UT					40.52189	-111.9391	America/Denver	41900
+		Rio Real		BR	05					-11.48472	-37.93278	America/Bahia	40976
+rio blanco		Río Blanco		MX	30					18.83036	-97.156	America/Mexico_City	40611
+		Riacho Fundo		BR	07					-15.88378	-48.01634	America/Sao_Paulo	39552
+		Rio Negrinho		BR	26					-26.25444	-49.51833	America/Sao_Paulo	39261
+		Rieti		IT	07					42.40476	12.85735	Europe/Rome	39068
+rincon de la victoria		Rincón de la Victoria		ES	51					36.71715	-4.27583	Europe/Madrid	38666
+		Ripollet		ES	56					41.49686	2.15739	Europe/Madrid	38347
+		Rio Brilhante		BR	11					-21.80194	-54.54639	America/Campo_Grande	38186
+		Richfield		US	MN					44.8833	-93.283	America/Chicago	36216
+		Risalpur Cantonment		PK	03					34.06048	71.99276	Asia/Karachi	36074
+		Rifu		JP	24					38.33092	140.97691	Asia/Tokyo	36014
+		Richmond West		US	FL					25.6105	-80.42971	America/New_York	35884
+		Richmond		US	IN					39.82894	-84.89024	America/Indiana/Indianapolis	35854
+		Rio Claro		TT	03					10.30594	-61.17556	America/Port_of_Spain	35650
+		Riacho de Santana		BR	05					-13.60917	-42.93889	America/Bahia	35593
+		Rivadavia		AR	13					-33.19097	-68.4622	America/Argentina/Mendoza	34830
+		Rishton		UZ	03					40.35667	71.28472	Asia/Tashkent	34800
+		Rio Pardo		BR	23					-29.98972	-52.37806	America/Sao_Paulo	34654
+		Rio Negro		BR	18					-26.10583	-49.7975	America/Sao_Paulo	34411
+		Risod		IN	16					19.97671	76.78799	Asia/Kolkata	34136
+		Rio Preto da Eva		BR	04					-2.69795	-59.70172	America/Manaus	34106
+		Riviera Beach		US	FL					26.77534	-80.0581	America/New_York	34005
+		Richmond		US	KY					37.74786	-84.29465	America/New_York	33533
+ribeirao		Ribeirão		BR	30					-8.51444	-35.37778	America/Recife	33507
+riachao do jacuipe		Riachão do Jacuípe		BR	05					-11.80694	-39.38556	America/Bahia	33386
+rio grande		Río Grande		MX	32					23.82733	-103.03408	America/Mexico_City	32944
+		Riccione		IT	05					43.99942	12.65689	Europe/Rome	32744
+		Rio Branco do Sul		BR	18					-25.19	-49.31417	America/Sao_Paulo	32517
+		Richmond		ZA	02					-29.87196	30.27235	Africa/Johannesburg	32445
+rio bueno		Río Bueno		CL	17					-40.33494	-72.95564	America/Santiago	31366
+		Rio das Pedras		BR	27					-22.84333	-47.60611	America/Sao_Paulo	31328
+ribaue		Ribáuè		MZ	06					-14.94473	38.32362	Africa/Maputo	30241
+		Rietberg		DE	07					51.80924	8.42841	Europe/Berlin	30055
+		Rivas		NI	15					11.43977	-85.82749	America/Managua	30000
+		Riesa		DE	13					51.30777	13.29168	Europe/Berlin	29373
+		Ridgecrest		US	CA					35.62246	-117.6709	America/Los_Angeles	28780
+riihimaeki		Riihimäki		FI	05					60.73769	24.77726	Europe/Helsinki	28610
+		Richmond		AU	07					-37.81819	145.00176	Australia/Melbourne	28587
+		Rich		MA	08					32.25644	-4.50152	Africa/Casablanca	28382
+		Rio Pardo de Minas		BR	15					-15.60972	-42.53972	America/Sao_Paulo	28271
+		Rillieux-la-Pape		FR	84					45.81667	4.9	Europe/Paris	28076
+rincon de romos		Rincón de Romos		MX	01					22.22923	-102.32245	America/Mexico_City	27988
+		Rijssen		NL	15					52.30667	6.51806	Europe/Amsterdam	27740
+		Ribeira		ES	58					42.73809	-8.44106	Europe/Madrid	27518
+		Rios Rosas		ES	29					40.44239	-3.69773	Europe/Madrid	27163
+rio abajo		Río Abajo		PA	08					9.02397	-79.49361	America/Panama	26607
+rio de teapa		Río de Teapa		MX	27					17.77473	-92.90217	America/Merida	26500
+		Rizal		PH	03					15.7118	121.1061	Asia/Manila	26201
+rio guayabal de yateras		Río Guayabal de Yateras		CU	10					20.36667	-75.01667	America/Havana	25753
+		Ridgewood		US	NJ					40.97926	-74.11653	America/New_York	25621
+		Rinteln		DE	06					52.18604	9.07917	Europe/Berlin	25602
+riyad al khabra'		Riyāḑ al Khabrā’		SA	08					26.06672	43.55344	Asia/Riyadh	25588
+		Rickmansworth		GB	ENG					51.63898	-0.47718	Europe/London	25413
+		Ris-Orangis		FR	11					48.6511	2.41406	Europe/Paris	25082
+		Rioja		PE	22					-6.05675	-77.16651	America/Lima	25057
+		Riverside		US	OH					39.77978	-84.1241	America/New_York	24972
+		Rio Tinto		BR	17					-6.80306	-35.08056	America/Fortaleza	24581
+		Ridgeland		US	MS					32.42848	-90.13231	America/Chicago	24351
+		Riverbank		US	CA					37.73604	-120.93549	America/Los_Angeles	24122
+rio cauto		Río Cauto		CU	09					20.55981	-76.91665	America/Havana	23737
+		Ribas do Rio Pardo		BR	11					-20.44306	-53.75917	America/Campo_Grande	23150
+		Riedstadt		DE	05					49.83411	8.49621	Europe/Berlin	23146
+		Ringsted		DK	20					55.4426	11.79011	Europe/Copenhagen	23086
+		Rivera		CO	16					2.77717	-75.25642	America/Bogota	22877
+rio chico		Río Chico		VE	15					10.31899	-65.97751	America/Caracas	22830
+		Riley Park		CA	02					49.24303	-123.09319	America/Vancouver	22555
+riachao das neves		Riachão das Neves		BR	05					-11.74611	-44.91	America/Bahia	22334
+rio segundo		Río Segundo		AR	05					-31.6501	-63.91165	America/Argentina/Cordoba	22171
+		Ribarroja del Turia		ES	60					39.54595	-0.57069	Europe/Madrid	21992
+		Rixensart		BE	WAL					50.71229	4.52529	Europe/Brussels	21616
+		Rittenhouse		US	PA					39.94845	-75.17212	America/New_York	21582
+		Riacho das Almas		BR	30					-8.13389	-35.85639	America/Recife	21490
+		Richmond		GB	ENG					51.46171	-0.30633	Europe/London	21469
+rimavska sobota		Rimavská Sobota		SK	01					48.38284	20.02239	Europe/Bratislava	21434
+		Ripley		GB	ENG					53.03333	-1.4	Europe/London	21097
+ribeirao da ilha		Ribeirão da Ilha		BR	26					-27.69934	-48.53219	America/Sao_Paulo	21000
+		Riverview		CA	04					46.05455	-64.81597	America/Moncton	20584
+		Risca		GB	WLS					51.60799	-3.10081	Europe/London	20443
+		Rio Formoso		BR	30					-8.66877	-35.16277	America/Recife	20388
+riachao		Riachão		BR	13					-7.36194	-46.61722	America/Fortaleza	20334
+rio grande		Río Grande		DO	18					19.66667	-70.76667	America/Santo_Domingo	20154
+		Riom		FR	84					45.89362	3.11264	Europe/Paris	20142
+		Riehen		CH	BS					47.57884	7.64683	Europe/Zurich	20000
+		Richmond		NZ	TAS					-41.33333	173.18333	Pacific/Auckland	19950
+		Rio Verde de Mato Grosso		BR	11					-18.91806	-54.84417	America/Campo_Grande	19818
+		Richha		IN	36					28.69467	79.52284	Asia/Kolkata	19459
+		Riversdale		ZA	11					-34.09345	21.25725	Africa/Johannesburg	19382
+		Rinkeby		SE	26					59.38708	17.92754	Europe/Stockholm	19349
+		Rio Bananal		BR	08					-19.265	-40.33333	America/Sao_Paulo	19274
+		Rijokri		IN	07					28.51387	77.1151	Asia/Kolkata	19148
+		Ringwood		AU	07					-37.81667	145.23333	Australia/Melbourne	19144
+		Rioblanco		CO	28					3.52973	-75.64525	America/Bogota	19090
+		Rio Rico		US	AZ					31.47148	-110.97648	America/Phoenix	18962
+		Riosucio		CO	37					5.42126	-75.70271	America/Bogota	18950
+ribeirao branco		Ribeirão Branco		BR	27					-24.22083	-48.76556	America/Sao_Paulo	18627
+riviere-du-loup		Rivière-du-Loup		CA	10					47.82699	-69.54243	America/Toronto	18586
+riachao do dantas		Riachão do Dantas		BR	28					-11.06889	-37.725	America/Maceio	18313
+		Ribat Al Khayr		MA	03					33.81518	-4.40717	Africa/Casablanca	18278
+		Rikuzen-Takata		JP	16					39.02032	141.65418	Asia/Tokyo	18262
+		Rio Maria		BR	16					-7.31056	-50.04833	America/Belem	18201
+		Rio Claro		BR	21					-22.72306	-44.13556	America/Sao_Paulo	17950
+		Ribera		IT	15					37.49773	13.26676	Europe/Rome	17664
+		Rio Pomba		BR	15					-21.27472	-43.17917	America/Sao_Paulo	17443
+		Riva del Garda		IT	17					45.88577	10.84117	Europe/Rome	17331
+ricany		Říčany		CZ	88					49.99168	14.65427	Europe/Prague	17314
+ribeiropolis		Ribeirópolis		BR	28					-10.53944	-37.41667	America/Maceio	17033
+rio blanco		Río Blanco		NI	12					12.93435	-85.22354	America/Managua	17018
+rio ceballos		Río Ceballos		AR	05					-31.1697	-64.3175	America/Argentina/Cordoba	16632
+		Rijau		NG	31					11.10389	5.25556	Africa/Lagos	16613
+		Ripon		GB	ENG					54.13579	-1.52826	Europe/London	16363
+		Rijen		NL	06					51.59083	4.91944	Europe/Amsterdam	16230
+rio colorado		Río Colorado		AR	16					-38.99081	-64.09574	America/Argentina/Salta	16132
+		Rissen		DE	04					53.58306	9.75708	Europe/Berlin	16051
+		Riverdale		US	GA					33.57261	-84.41326	America/New_York	15989
+		River Atuwara		NG	16					6.68194	3.14306	Africa/Lagos	15937
+		Riemst		BE	VLG					50.80995	5.60131	Europe/Brussels	15809
+		Riegelsberg		DE	09					49.3	6.93333	Europe/Berlin	15647
+rio do antonio		Rio do Antônio		BR	05					-14.41139	-42.07556	America/Bahia	15448
+		Rio Azul		BR	18					-25.73278	-50.79639	America/Sao_Paulo	15336
+		Ribnitz-Damgarten		DE	12					54.2422	12.45666	Europe/Berlin	15333
+		Ribeira de Frades		PT	07					40.20503	-8.47929	Europe/Lisbon	15315
+		River Falls		US	WI					44.86136	-92.62381	America/Chicago	15269
+		Ripon		US	CA					37.74159	-121.12438	America/Los_Angeles	15151
+		Rio Linda		US	CA					38.69101	-121.44857	America/Los_Angeles	15106
+		Rive-de-Gier		FR	84					45.52755	4.61589	Europe/Paris	14852
+		Rio Piracicaba		BR	15					-19.92917	-43.17417	America/Sao_Paulo	14631
+		Ribeira do Amparo		BR	05					-11.04722	-38.43333	America/Bahia	14612
+rio branco		Río Branco		UY	03					-32.59802	-53.38583	America/Montevideo	14604
+rio paranaiba		Rio Paranaíba		BR	15					-19.19361	-46.24722	America/Sao_Paulo	14532
+		Ringim		NG	39					12.15143	9.16216	Africa/Lagos	14463
+rio de oro		Río de Oro		CO	10					8.29223	-73.3849	America/Bogota	14408
+		Rio Grande City		US	TX					26.37979	-98.8203	America/Chicago	14404
+rio		Río		GR	ESYE23					38.29558	21.78504	Europe/Athens	14219
+		Ritterhude		DE	06					53.18289	8.7355	Europe/Berlin	14192
+		Ringwood		GB	ENG					50.84541	-1.78871	Europe/London	14084
+rio bonito do iguacu		Rio Bonito do Iguaçu		BR	18					-25.49116	-52.52616	America/Sao_Paulo	13929
+		Richton Park		US	IL					41.48448	-87.70338	America/Chicago	13695
+		Rixheim		FR	44					47.7497	7.40203	Europe/Paris	13608
+		Riverdale		US	IL					41.63337	-87.6331	America/Chicago	13536
+		River Ridge		US	LA					29.9602	-90.21563	America/Chicago	13494
+rio grande		Río Grande		PR	119					18.38023	-65.83127	America/Puerto_Rico	13467
+riviere-pilote		Rivière-Pilote		MQ	MQ					14.48738	-60.90257	America/Martinique	13359
+		Ridge		US	NY					40.89399	-72.89594	America/New_York	13336
+		Riverhead		US	NY					40.91704	-72.66204	America/New_York	13299
+		Ridgefield Park		US	NJ					40.85704	-74.02153	America/New_York	13102
+ribeirao do pinhal		Ribeirão do Pinhal		BR	18					-23.4075	-50.35667	America/Sao_Paulo	12948
+rio grande		Río Grande		MX	20					16.01108	-97.43557	America/Mexico_City	12943
+		Ricklingen		DE	06					52.34608	9.72629	Europe/Berlin	12917
+riscani		Rîşcani		MD	84					47.94829	27.56669	Europe/Chisinau	12893
+		Rio de Contas		BR	05					-13.5853	-41.81624	America/Bahia	12878
+		Rio Casca		BR	15					-20.22611	-42.65083	America/Sao_Paulo	12789
+		Riedisheim		FR	44					47.74847	7.36716	Europe/Paris	12724
+		Riviera Beach		US	MD					39.16678	-76.50802	America/New_York	12677
+		Rionero in Vulture		IT	02					40.92328	15.6711	Europe/Rome	12670
+		Rio Vermelho		BR	15					-18.29361	-43.00917	America/Sao_Paulo	12641
+		Ringwood		US	NJ					41.11343	-74.24543	America/New_York	12448
+		Riverview		US	MI					42.17421	-83.17937	America/Detroit	12181
+		Rialma		BR	29					-15.315	-49.58444	America/Sao_Paulo	12165
+		Richmond		US	TX					29.58218	-95.76078	America/Chicago	12138
+		Rio Maior		PT	18					39.33732	-8.93906	Europe/Lisbon	12064
+		Riverwood		AU	02					-33.94725	151.04973	Australia/Sydney	12059
+		Rielasingen-Worblingen		DE	01					47.73465	8.84013	Europe/Berlin	11953
+		Richmond Hill		US	GA					31.93827	-81.30344	America/New_York	11935
+		Ried im Innkreis		AT	04					48.21123	13.48855	Europe/Vienna	11903
+		Rianxo		ES	58					42.64977	-8.81763	Europe/Madrid	11769
+		Riposto		IT	15					37.73183	15.20576	Europe/Rome	11719
+		River Edge		US	NJ					40.92871	-74.03986	America/New_York	11668
+		Rio do Pires		BR	05					-13.12778	-42.29194	America/Bahia	11663
+		Riccarton		NZ	E9					-43.52833	172.59013	Pacific/Auckland	11650
+rio primero		Río Primero		AR	05					-31.3339	-63.61856	America/Argentina/Cordoba	11574
+		Richfield		US	WI					43.25612	-88.19398	America/Chicago	11530
+		Riquier		FR	93					43.70507	7.28714	Europe/Paris	11512
+		Riesi		IT	15					37.28079	14.08317	Europe/Rome	11503
+		Ridgefield		US	NJ					40.83427	-74.00875	America/New_York	11373
+		River Forest		US	IL					41.89781	-87.81395	America/Chicago	11199
+		Riehl		DE	07					50.96686	6.97572	Europe/Berlin	11188
+		Rio Novo do Sul		BR	08					-20.8625	-40.93639	America/Sao_Paulo	11069
+		Ripoll		ES	56					42.20064	2.19033	Europe/Madrid	11057
+		Ripanj		RS	SE					44.63864	20.52136	Europe/Belgrade	11000
+ribeirao bonito		Ribeirão Bonito		BR	27					-22.06667	-48.17611	America/Sao_Paulo	10989
+		Rivarolo Canavese		IT	12					45.32829	7.7211	Europe/Rome	10978
+		Rivervale		AU	08					-31.95546	115.91306	Australia/Perth	10897
+		Riverton		US	WY					43.02496	-108.3801	America/Denver	10873
+		Rio dos Cedros		BR	26					-26.73833	-49.27417	America/Sao_Paulo	10865
+riviere du rempart		Rivière du Rempart		MU	19					-20.10306	57.68472	Indian/Mauritius	10825
+		Ricaurte		CO	33					4.28075	-74.76469	America/Bogota	10788
+		Ringwood East		AU	07					-37.81667	145.25	Australia/Melbourne	10764
+		Riorges		FR	84					46.04378	4.04255	Europe/Paris	10763
+		Rio do Fogo		BR	22					-5.27278	-35.38306	America/Fortaleza	10672
+ribeirao claro		Ribeirão Claro		BR	18					-23.19417	-49.75806	America/Sao_Paulo	10645
+		Rijkevorsel		BE	VLG					51.34795	4.76053	Europe/Brussels	10606
+riolandia		Riolândia		BR	27					-19.98083	-49.68194	America/Sao_Paulo	10575
+		Richmond Heights		US	OH					41.55283	-81.51012	America/New_York	10469
+ribeirao cascalheira		Ribeirão Cascalheira		BR	14					-12.94167	-51.82417	America/Cuiaba	10431
+		Rivalta di Torino		IT	12					45.03268	7.52042	Europe/Rome	10411
+		Riedlingen		DE	01					48.15455	9.47558	Europe/Berlin	10394
+rincon de tamayo		Rincón de Tamayo		MX	11					20.42348	-100.75555	America/Mexico_City	10324
+		Rio Acima		BR	15					-20.0875	-43.78944	America/Sao_Paulo	10261
+		River Grove		US	IL					41.92586	-87.83589	America/Chicago	10219
+		Richterswil		CH	ZH					47.20622	8.69686	Europe/Zurich	10189
+		River Valley		SG						1.29606	103.83608	Asia/Singapore	10070
+		Ritchie		ZA	08					-29.03801	24.60278	Africa/Johannesburg	9960
+riviere des anguilles		Rivière des Anguilles		MU	20					-20.493	57.563	Indian/Mauritius	9927
+ringkobing		Ringkøbing		DK	18					56.09006	8.24402	Europe/Copenhagen	9894
+		Ripa-Pozzi-Querceta-Ponterosso		IT	16					43.97806	10.20372	Europe/Rome	9859
+rio segundo		Río Segundo		CR	01					10.2398	-84.3171	America/Costa_Rica	9853
+		Rincon		US	GA					32.29603	-81.23539	America/New_York	9843
+ribeirao do largo		Ribeirão do Largo		BR	05					-15.45917	-40.74111	America/Bahia	9740
+		Ringwood North		AU	07					-37.8	145.23333	Australia/Melbourne	9565
+		Rifle		US	CO					39.5347	-107.78312	America/Denver	9563
+		Rio de Loba		PT	22					40.66596	-7.87781	Europe/Lisbon	9529
+		River Vale		US	NJ					40.99538	-74.01208	America/New_York	9497
+		Ribadeo		ES	58					43.53704	-7.04095	Europe/Madrid	9343
+		Rio das Flores		BR	21					-22.1675	-43.58556	America/Sao_Paulo	9264
+rinopolis		Rinópolis		BR	27					-21.72583	-50.72222	America/Sao_Paulo	9259
+riofrio		Riofrío		CO	29					4.15751	-76.2884	America/Bogota	9236
+		Rio Del Mar		US	CA					36.96828	-121.90023	America/Los_Angeles	9216
+		Riverbend		CA	01					50.975	-114.01389	America/Edmonton	9205
+		Richelieu		MU	12					-20.19324	57.45952	Indian/Mauritius	9178
+		Riverdale		US	NY					40.90056	-73.90639	America/New_York	9174
+		Riggs Park		US	DC					38.95428	-76.99414	America/New_York	9125
+rincao		Rincão		BR	27					-21.58694	-48.07083	America/Sao_Paulo	9098
+		Riverwood		CA	02					49.25579	-122.73579	America/Vancouver	9008
+rio san juan		Río San Juan		DO	14					19.64385	-70.07635	America/Santo_Domingo	8983
+		Rio Tuba		PH	41					8.50613	117.43169	Asia/Manila	8944
+		Rinconada de Los Andes		CL	01					-32.83316	-70.68841	America/Santiago	8839
+		Rivesaltes		FR	76					42.76929	2.87378	Europe/Paris	8836
+		Riverside		US	IL					41.83503	-87.82284	America/Chicago	8835
+		Riacho dos Machados		BR	15					-16.00611	-43.04944	America/Sao_Paulo	8756
+		Riachuelo		BR	28					-10.72833	-37.18722	America/Maceio	8748
+ribeirao		Ribeirão		PT	04					41.36081	-8.56774	Europe/Lisbon	8735
+		Riverdale		US	UT					41.17689	-112.00383	America/Denver	8666
+		Richmond Heights		US	FL					25.63149	-80.36894	America/New_York	8541
+		Rimbach		DE	05					49.625	8.76306	Europe/Berlin	8537
+		Rio Novo		BR	15					-21.47703	-43.12589	America/Sao_Paulo	8518
+		Riacho dos Cavalos		BR	17					-6.43778	-37.65111	America/Fortaleza	8493
+		Richmond Heights		US	MO					38.62866	-90.31956	America/Chicago	8481
+		Riverside		US	CT					41.03371	-73.57818	America/New_York	8416
+		Richmond		GB	ENG					54.4036	-1.73434	Europe/London	8413
+		Ribe		DK	21					55.33051	8.76966	Europe/Copenhagen	8403
+		Rice Lake		US	WI					45.50607	-91.73823	America/Chicago	8391
+		Rio Vista		US	CA					38.16389	-121.69583	America/Los_Angeles	8348
+		Ringlet		MY	06					4.4155	101.3836	Asia/Kuala_Lumpur	8242
+		Ribeirinha		CV	11					16.88814	-24.97553	Atlantic/Cape_Verde	8205
+		Ringsend		IE	L					53.34194	-6.22639	Europe/Dublin	8202
+		Richmond West		CA	03					49.78319	-97.1659	America/Winnipeg	8190
+		Ripley		US	TN					35.74536	-89.5298	America/Chicago	8176
+		Rinconada		MX	30					19.3565	-96.56798	America/Mexico_City	8173
+rio viejo		Río Viejo		CO	35					8.58863	-73.83972	America/Bogota	8125
+riasi		Riāsi		IN	12					33.08115	74.83242	Asia/Kolkata	8101
+		Richland Hills		US	TX					32.81596	-97.22807	America/Chicago	8098
+		Rijnsburg		NL	11					52.19	4.44167	Europe/Amsterdam	7990
+		Rio do Oeste		BR	26					-27.1925	-49.79667	America/Sao_Paulo	7747
+		River Oaks		US	TX					32.77707	-97.39446	America/Chicago	7724
+		Rimpar		DE	02					49.85692	9.95705	Europe/Berlin	7718
+		Ripon		US	WI					43.8422	-88.83594	America/Chicago	7700
+		Ridgefield		US	CT					41.28148	-73.49818	America/New_York	7645
+		Richfield		US	UT					38.77247	-112.08409	America/Denver	7592
+		Rizal		PH	05					12.97722	123.91417	Asia/Manila	7577
+rio bravo		Río Bravo		GT	20					14.40042	-91.31713	America/Guatemala	7568
+		River Rouge		US	MI					42.27337	-83.13437	America/Detroit	7546
+ribeirao grande		Ribeirão Grande		BR	27					-24.09917	-48.36528	America/Sao_Paulo	7450
+		Ribamar Fiquene		BR	13					-5.93028	-47.38444	America/Fortaleza	7420
+		Riachuelo		BR	22					-5.815	-35.825	America/Fortaleza	7389
+		River Gbeh		LR	22					5.21194	-7.66806	Africa/Monrovia	7313
+		Riverdale Park		US	MD					38.96344	-76.93164	America/New_York	7305
+		Riverstone		AU	02					-33.68333	150.86667	Australia/Sydney	7191
+		Riosucio		CO	11					7.44348	-77.11964	America/Bogota	7163
+		Rivolta d'Adda		IT	09					45.46962	9.51251	Europe/Rome	7154
+		Rimiez		FR	93					43.74054	7.27422	Europe/Paris	7100
+		Richland		US	MS					32.23904	-90.15842	America/Chicago	7087
+		Ridley Park		US	PA					39.88122	-75.3238	America/New_York	7035
+risama		Risāmā		IN	16					21.36453	80.37108	Asia/Kolkata	6925
+		Riti		NG	43					7.90844	9.61688	Africa/Lagos	6875
+riviere-salee		Rivière-Salée		NC	02					-22.23144	166.46421	Pacific/Noumea	6873
+		Riachinho		BR	15					-16.23	-45.99167	America/Sao_Paulo	6863
+		Rignano Flaminio		IT	07					42.2055	12.48068	Europe/Rome	6822
+		Riano		IT	07					42.09347	12.51462	Europe/Rome	6784
+rio viejo primera seccion		Río Viejo Primera Sección		MX	27					17.93913	-92.98022	America/Mexico_City	6726
+		Rimus		PH	01					16.8764	120.3966	Asia/Manila	6670
+rio turbio		Río Turbio		AR	20					-51.53587	-72.33673	America/Argentina/Rio_Gallegos	6650
+		Ripky		UA	02					51.80165	31.08578	Europe/Kyiv	6643
+		Rishton		GB	ENG					53.76806	-2.41444	Europe/London	6625
+		Rittman		US	OH					40.97811	-81.78208	America/New_York	6580
+		Richboro		US	PA					40.21511	-75.01072	America/New_York	6563
+		Rideau Heights		CA	08					44.25841	-76.48622	America/Toronto	6555
+		Riverside		US	MD					39.27252	-76.60688	America/New_York	6523
+		Riverside		US	MD					39.17344	-76.88525	America/New_York	6507
+		Ringe		DK	21					55.23828	10.4786	Europe/Copenhagen	6474
+		Ridgefield		US	WA					45.81511	-122.7426	America/Los_Angeles	6455
+		Rinkan		JP	19					35.49836	139.44886	Asia/Tokyo	6453
+		Rio do Campo		BR	26					-26.94889	-50.14139	America/Sao_Paulo	6452
+		Riverside		US	MD					39.47372	-76.24134	America/New_York	6425
+		Riverton		US	WA					47.48427	-122.29457	America/Los_Angeles	6407
+		Riedenberg		DE	01					48.737	9.214	Europe/Berlin	6342
+		Riverside		AU	06					-41.42105	147.05086	Australia/Hobart	6303
+		Riviersonderend		ZA	11					-34.14981	19.91429	Africa/Johannesburg	6284
+		Rio das Antas		BR	26					-26.89861	-51.07444	America/Sao_Paulo	6253
+rincon de nicolas romero (cedros tercera manzana)		Rincón de Nicolás Romero (Cedros Tercera Manzana)		MX	16					19.41361	-100.2975	America/Mexico_City	6213
+ribeiro goncalves		Ribeiro Gonçalves		BR	20					-7.55833	-45.24222	America/Fortaleza	6164
+		Rives		FR	84					45.35326	5.50084	Europe/Paris	6067
+		Rindge		US	NH					42.7512	-72.0098	America/New_York	6049
+rio hondo		Río Hondo		GT	22					15.04505	-89.58523	America/Guatemala	5997
+		Ribeira Brava		PT	10					32.67483	-17.06288	Atlantic/Madeira	5932
+rincon		Rincón		DO	30					19.11938	-70.40632	America/Santo_Domingo	5909
+		Ribeira de Pena		PT	21					41.52147	-7.80237	Europe/Lisbon	5887
+		Richmond		US	MI					42.8092	-82.75576	America/Detroit	5864
+		Ries		AT	06					47.08315	15.485	Europe/Vienna	5819
+rio grande do piaui		Rio Grande do Piauí		BR	20					-7.77599	-43.13538	America/Fortaleza	5801
+rio frio de juarez		Río Frío de Juárez		MX	15					19.35418	-98.67067	America/Mexico_City	5774
+		Rijmenam		BE	VLG					51.0016	4.58405	Europe/Brussels	5755
+		Ribadesella		ES	34					43.46145	-5.05955	Europe/Madrid	5730
+		Riebeek-Kasteel		ZA	11					-33.38445	18.89953	Africa/Johannesburg	5704
+		Riedenburg		DE	02					48.96383	11.6888	Europe/Berlin	5689
+		Riudoms		ES	56					41.13333	1.05	Europe/Madrid	5679
+		Richland		US	NY					43.56951	-76.0477	America/New_York	5661
+		Rib Mountain		US	WI					44.91275	-89.6754	America/Chicago	5651
+rio hato		Río Hato		PA	03					8.3794	-80.16621	America/Panama	5615
+rianu		Riañu		ES	34					43.32805	-5.71838	Europe/Madrid	5600
+		Riversul		BR	27					-23.82856	-49.4332	America/Sao_Paulo	5599
+		Richmond		US	MO					39.27862	-93.97689	America/Chicago	5595
+rincon chamula		Rincón Chamula		MX	05					17.20811	-92.939	America/Merida	5592
+		Rio Manso		BR	15					-20.26528	-44.30778	America/Sao_Paulo	5568
+		Riverton		AU	08					-32.03468	115.89856	Australia/Perth	5547
+		Rironi		KE	22					-1.15116	36.63555	Africa/Nairobi	5544
+		Rillaar		BE	VLG					50.97376	4.89177	Europe/Brussels	5518
+		Richlands		US	VA					37.09317	-81.79373	America/New_York	5504
+		Riachos		PT	18					39.44472	-8.5142	Europe/Lisbon	5463
+		Rio Espera		BR	15					-20.85528	-43.47444	America/Sao_Paulo	5429
+		Risaralda		CO	37					5.16436	-75.76686	America/Bogota	5421
+		Richmond		AU	02					-33.59956	150.75142	Australia/Sydney	5418
+		Ripley		US	MS					34.72982	-88.95062	America/Chicago	5357
+		Riedering		DE	02					47.83874	12.20778	Europe/Berlin	5315
+		Rivne		UA	10					48.24274	31.75808	Europe/Kyiv	5296
+		Richmond		CA	01					51.03056	-114.11389	America/Edmonton	5250
+		River Park		US	FL					27.31421	-80.34727	America/New_York	5222
+rizokarpaso		Rizokárpaso		CY	01					35.59719	34.37916	Asia/Famagusta	5215
+		Riebeek West		ZA	11					-33.35045	18.87019	Africa/Johannesburg	5211
+		Richelieu		CA	10					45.44336	-73.24602	America/Toronto	5208
+		Ribeira Grande		PT	23					38.51667	-28.7	Atlantic/Azores	5198
+		Ristiina		FI	10					61.50579	27.24643	Europe/Helsinki	5171
+		Rio Saliceto		IT	05					44.81147	10.80414	Europe/Rome	5167
+		Rio Preto		BR	15					-22.08917	-43.82778	America/Sao_Paulo	5141
+		Ribadumia		ES	58					42.51667	-8.75	Europe/Madrid	5069
+		Ribadavia		ES	58					42.28804	-8.14362	Europe/Madrid	5028
+		Richland Center		US	WI					43.33471	-90.38679	America/Chicago	5013
+ritapolis		Ritápolis		BR	15					-21.02563	-44.32373	America/Sao_Paulo	4994
+ribeauville		Ribeauvillé		FR	44					48.1951	7.31938	Europe/Paris	4961
+		Rizal		PH	40					14.10944	121.3936	Asia/Manila	4959
+		Riantec		FR	53					47.71167	-3.31005	Europe/Paris	4945
+		Rimbo		SE	26					59.75	18.36667	Europe/Stockholm	4882
+		Rio Fortuna		BR	26					-28.13111	-49.10528	America/Sao_Paulo	4847
+		Ricardo Palma		PE	15					-11.91978	-76.6561	America/Lima	4842
+		Rio Negro		BR	11					-19.44944	-54.98694	America/Campo_Grande	4841
+		Rio Bravo		US	TX					27.36419	-99.48004	America/Chicago	4818
+rio meao		Rio Meão		PT	02					40.95775	-8.57818	Europe/Lisbon	4802
+		Rio Sono		BR	31					-9.34361	-47.90194	America/Araguaina	4798
+		Ridge Wood Heights		US	FL					27.28727	-82.51315	America/New_York	4795
+		Riqueza		BR	26					-27.06694	-53.32167	America/Sao_Paulo	4768
+riachao do poco		Riachão do Poço		BR	17					-7.15222	-35.26389	America/Fortaleza	4738
+		Rio Communities		US	NM					34.64959	-106.73403	America/Denver	4723
+riachao do bacamarte		Riachão do Bacamarte		BR	17					-7.24806	-35.66278	America/Fortaleza	4690
+rio grande		Río Grande		PE	11					-14.516	-75.19933	America/Lima	4689
+ribeirao do sul		Ribeirão do Sul		BR	27					-22.78417	-49.93361	America/Sao_Paulo	4677
+		Rivanazzano		IT	09					44.92908	9.01368	Europe/Rome	4671
+		Ripponden		GB	ENG					53.67449	-1.94183	Europe/London	4665
+riviere-rouge		Rivière-Rouge		CA	10					46.41679	-74.86596	America/Toronto	4645
+		Riboque		ST	02					0.33525	6.72318	Africa/Sao_Tome	4640
+		Rio do Prado		BR	15					-16.60833	-40.56972	America/Sao_Paulo	4639
+		Richmond		NZ	E9					-43.50833	172.65013	Pacific/Auckland	4620
+		River Heights		CA	11					52.16254	-106.63422	America/Regina	4614
+risor		Risør		NO	42					58.72057	9.23422	Europe/Oslo	4609
+ribeirao corrente		Ribeirão Corrente		BR	27					-20.45694	-47.59028	America/Sao_Paulo	4608
+		Ridgewood		AU	08					-31.6615	115.72261	Australia/Perth	4529
+		Ridge Manor		US	FL					28.5075	-82.17036	America/New_York	4513
+		Rio Branco		BR	14					-15.24083	-58.11556	America/Cuiaba	4489
+		Rietz Neuendorf		DE	11					52.22758	14.17463	Europe/Berlin	4473
+		Riozinho		BR	23					-29.64111	-50.4525	America/Sao_Paulo	4473
+		Rijsenhout		NL	07					52.25833	4.71389	Europe/Amsterdam	4400
+		Riederich		DE	01					48.56029	9.26883	Europe/Berlin	4395
+		River Road		US	NC					35.50683	-76.99078	America/New_York	4394
+		Ridkivtsi		UA	03					48.33902	26.07342	Europe/Kyiv	4376
+		Rietkuil		ZA	07					-25.93401	29.81168	Africa/Johannesburg	4355
+riberac		Ribérac		FR	75					45.2478	0.33827	Europe/Paris	4333
+		Riolo Terme		IT	05					44.27609	11.72722	Europe/Rome	4332
+		Riverdale		US	NJ					40.99399	-74.30348	America/New_York	4273
+		Riviera		CH	TI					46.13085	8.71715	Europe/Zurich	4262
+		Riec-sur-Belon		FR	53					47.83333	-3.7	Europe/Paris	4230
+		Ritchie		CA	01					53.51276	-113.4795	America/Edmonton	4194
+		Riacho Frio		BR	20					-10.12528	-44.9525	America/Fortaleza	4165
+		Rijsbergen		NL	06					51.5175	4.69722	Europe/Amsterdam	4140
+		Riacho de Santana		BR	22					-6.26333	-38.31556	America/Fortaleza	4127
+		Rizziconi		IT	03					38.40994	15.95974	Europe/Rome	4108
+		Riversdale		JM	10					18.16586	-76.96417	America/Jamaica	4085
+ribeirao vermelho		Ribeirão Vermelho		BR	15					-21.19056	-45.06194	America/Sao_Paulo	4080
+		Riva		US	MD					38.95206	-76.57802	America/New_York	4076
+ribeira do piaui		Ribeira do Piauí		BR	20					-7.69153	-42.71313	America/Fortaleza	4055
+		Richmond		CA	08					45.1834	-75.83266	America/Toronto	4055
+		Rifaina		BR	27					-20.08056	-47.42139	America/Sao_Paulo	4049
+		Riachinho		BR	31					-6.4375	-48.13833	America/Araguaina	4039
+		Rigby		US	ID					43.67241	-111.91497	America/Boise	4029
+rio florido		Río Florido		MX	32					23.34539	-102.99052	America/Mexico_City	4005
+		Ridgeland		US	SC					32.48074	-80.98039	America/New_York	3999
+		Riverhills		AU	04					-27.55928	152.91106	Australia/Brisbane	3982
+rianapolis		Rianápolis		BR	29					-15.44694	-49.51	America/Sao_Paulo	3980
+		Ribeira Grande		PT	23					37.82175	-25.52141	Atlantic/Azores	3968
+		Rians		FR	93					43.60691	5.75696	Europe/Paris	3929
+		Ridgehaven		AU	05					-34.82126	138.70467	Australia/Adelaide	3926
+		Ridgway		US	PA					41.42034	-78.72864	America/New_York	3896
+		Rickenbach		DE	01					47.61895	7.97873	Europe/Berlin	3875
+		Rio Quente		BR	29					-17.77417	-48.7725	America/Sao_Paulo	3864
+		Rizal		PH	08					11.17639	124.57944	Asia/Manila	3835
+		Richwood		US	TX					29.05608	-95.40994	America/Chicago	3830
+		Rizal		PH	06					10.8807	123.4178	Asia/Manila	3823
+rio branco do ivai		Rio Branco do Ivaí		BR	18					-24.32417	-51.3125	America/Sao_Paulo	3808
+		Riccia		IT	11					41.48314	14.83181	Europe/Rome	3784
+rio negro		Río Negro		CL	14					-40.79644	-73.21546	America/Santiago	3779
+		Rivergaro		IT	05					44.915	9.60443	Europe/Rome	3762
+		Rilhac-Rancon		FR	75					45.89813	1.3179	Europe/Paris	3751
+		Richfield		US	OH					41.23978	-81.63818	America/New_York	3702
+		Riverhead		NZ	E7					-36.75	174.6	Pacific/Auckland	3700
+		Ringgold		US	GA					34.91591	-85.10912	America/New_York	3700
+		Risdon Park		AU	05					-33.19661	137.99399	Australia/Adelaide	3691
+		Riachuelo		AR	06					-27.58191	-58.74497	America/Argentina/Cordoba	3668
+		Rialto		IE	L					53.33625	-6.29718	Europe/Dublin	3652
+		Riverwoods		US	IL					42.16753	-87.89701	America/Chicago	3643
+rio verde arriba		Río Verde Arriba		DO	30					19.31583	-70.56643	America/Santo_Domingo	3613
+		Rigaud		CA	10					45.47927	-74.30238	America/Toronto	3613
+		River Cess		LR	18					5.45683	-9.58167	Africa/Monrovia	3606
+		Ribnica		SI	L1					45.73861	14.7275	Europe/Ljubljana	3604
+		Risum-Lindholm		DE	10					54.75802	8.86906	Europe/Berlin	3581
+		Riacho He-He		AR	09					-25.36097	-58.27731	America/Argentina/Cordoba	3566
+		Riegel		DE	01					48.15111	7.74915	Europe/Berlin	3544
+rincon de soto		Rincón de Soto		ES	27					42.23475	-1.85214	Europe/Madrid	3544
+		Richlands		AU	04					-27.59616	152.95321	Australia/Brisbane	3544
+		Rivignano		IT	06					45.87575	13.0419	Europe/Rome	3541
+riviere-du-nord		Rivière-du-Nord		CA	04					47.72309	-65.1839	America/Moncton	3530
+		Rimpeso		PH	14					7.02389	124.10028	Asia/Manila	3494
+ricardo flores magon		Ricardo Flores Magón		MX	05					16.39397	-92.69618	America/Mexico_City	3483
+rio lindo		Río Lindo		HN	06					15.0462	-87.98632	America/Tegucigalpa	3479
+		Rimsting		DE	02					47.88078	12.33713	Europe/Berlin	3476
+		Richwood		US	LA					32.44876	-92.08486	America/Chicago	3474
+		Rio Crespo		BR	24					-9.705	-62.89972	America/Porto_Velho	3471
+		Riverton		US	IL					39.84422	-89.53954	America/Chicago	3462
+		Richwood		US	NJ					39.72261	-75.16546	America/New_York	3459
+		Rivery		FR	32					49.90328	2.32235	Europe/Paris	3454
+		Richmond		US	WI					42.71473	-88.74927	America/Chicago	3449
+		Riba de Ave		PT	04					41.39648	-8.38685	Europe/Lisbon	3425
+		Ribaforada		ES	32					41.99814	-1.51272	Europe/Madrid	3412
+		Rising Sun-Lebanon		US	DE					39.09977	-75.50488	America/New_York	3391
+		Riese Pio X		IT	20					45.72858	11.91801	Europe/Rome	3389
+		Rio Dell		US	CA					40.4993	-124.10644	America/Los_Angeles	3387
+		River View Park		US	PA					40.39259	-75.95882	America/New_York	3380
+		Riverview		AU	02					-33.82465	151.16243	Australia/Sydney	3366
+		Richwiller		FR	44					47.77995	7.28067	Europe/Paris	3362
+		Rinchnach		DE	02					48.94956	13.20102	Europe/Berlin	3348
+		Ribeira Bote		CV	11					16.88407	-24.98404	Atlantic/Cape_Verde	3347
+		Rignano sull'Arno		IT	16					43.72145	11.45183	Europe/Rome	3343
+		Rickling		DE	10					54.00529	10.16977	Europe/Berlin	3328
+		Richville		US	OH					40.75117	-81.4779	America/New_York	3324
+		Richfield		CA	01					53.46806	-113.45833	America/Edmonton	3299
+		Richterswil / Richterswil (Dorfkern)		CH	ZH					47.20323	8.70516	Europe/Zurich	3292
+		Ribera del Fresno		ES	57					38.55177	-6.23768	Europe/Madrid	3291
+riz		Rīz		IR	22					28.0525	52.0725	Asia/Tehran	3282
+		Ristinarkku		FI	06					61.48986	23.8496	Europe/Helsinki	3275
+		Riva Presso Chieri		IT	12					44.98338	7.87313	Europe/Rome	3272
+		Ripley		US	WV					38.8187	-81.71069	America/New_York	3255
+		Ridala		EE	07					58.87667	23.61528	Europe/Tallinn	3245
+		Richmond		AU	05					-34.94199	138.56322	Australia/Adelaide	3245
+		Rietavas		LT	63					55.72708	21.92343	Europe/Vilnius	3234
+		Richmond		CA	10					45.66677	-72.1491	America/Toronto	3232
+rieden an der koetz		Rieden an der Kötz		DE	02					48.38499	10.25711	Europe/Berlin	3213
+		Rio Bom		BR	18					-23.76222	-51.41056	America/Sao_Paulo	3197
+		Rieste		DE	06					52.48479	8.01146	Europe/Berlin	3196
+rigica		Riđica		RS	VO					45.99088	19.10635	Europe/Belgrade	3186
+		Richnava		SK	03					48.92653	20.92146	Europe/Bratislava	3174
+		Ringmer		GB	ENG					50.89264	0.05472	Europe/London	3165
+		Riverdale		US	CA					36.43106	-119.85958	America/Los_Angeles	3153
+		Riverside		US	MO					39.1775	-94.61301	America/Chicago	3150
+		River Bend		US	NC					35.06905	-77.1469	America/New_York	3149
+		Ribeira		BR	27					-24.65694	-49.00889	America/Sao_Paulo	3132
+		Rieni		RO	05					46.57485	22.44584	Europe/Bucharest	3125
+		Rivett		AU	01					-35.34709	149.0379	Australia/Sydney	3110
+rio alejandro		Río Alejandro		PA	04					9.3735	-79.78901	America/Panama	3084
+		Rietschen		DE	13					51.4	14.78333	Europe/Berlin	3072
+		Rid		IN	24					26.70117	74.53856	Asia/Kolkata	3064
+		Rijsoord		NL	11					51.85083	4.59583	Europe/Amsterdam	3045
+		Riverview		AU	04					-27.6	152.85	Australia/Brisbane	3039
+		Ridgemark		US	CA					36.81246	-121.36577	America/Los_Angeles	3016
+		Riverview		US	MO					38.27586	-93.06964	America/Chicago	3014
+		Rietvlei		ZA	05					-30.5105	29.82637	Africa/Johannesburg	3006
+		Rila		BG	45					42.12625	23.13283	Europe/Sofia	3002
+		Ridgetown		CA	08					42.43536	-81.88733	America/Toronto	3002
+		Ribeira Grande		CV	07					17.1825	-25.065	Atlantic/Cape_Verde	3000
+		Ried		DE	02					48.47698	11.2606	Europe/Berlin	2987
+		Rieden		DE	02					49.32361	11.94205	Europe/Berlin	2983
+		Rieumes		FR	76					43.41231	1.11763	Europe/Paris	2980
+		Rincones de la Hacienda		MX	13					20.12	-98.40167	America/Mexico_City	2967
+richardmenil		Richardménil		FR	44					48.59334	6.16917	Europe/Paris	2958
+		Richardson		AU	01					-35.42787	149.11377	Australia/Sydney	2956
+		Ribeira Seca		PT	23					37.81667	-25.53333	Atlantic/Azores	2950
+		Riverside		US	MO					38.28672	-90.38012	America/Chicago	2946
+		Rivierenkwartier		NL	03					52.18914	5.97665	Europe/Amsterdam	2940
+rio mayo		Río Mayo		AR	04					-45.68618	-70.25664	America/Argentina/Catamarca	2939
+riachao		Riachão		BR	17					-6.54333	-35.62889	America/Fortaleza	2927
+		Riverside		US	NY					40.911	-72.655	America/New_York	2911
+		Richmond		NZ	F8					-46.40842	168.36009	Pacific/Auckland	2910
+riom-es-montagnes		Riom-ès-Montagnes		FR	84					45.28206	2.65973	Europe/Paris	2902
+rio medio [granja]		Río Medio [Granja]		MX	30					19.20972	-96.20889	America/Mexico_City	2895
+		Richgrove		US	CA					35.79662	-119.10788	America/Los_Angeles	2882
+		Risdon Vale		AU	06					-42.81242	147.35654	Australia/Hobart	2870
+		Riale		IT	05					44.48333	11.23333	Europe/Rome	2869
+		Rizal		PH	40					13.95	122.28333	Asia/Manila	2866
+		Rising Sun		US	MD					39.69789	-76.06273	America/New_York	2859
+		Ribeira Brava		CV	22					16.61583	-24.29833	Atlantic/Cape_Verde	2851
+		Rinxent		FR	32					50.80714	1.72899	Europe/Paris	2848
+		Rizal		PH	13					8.92917	125.39861	Asia/Manila	2836
+rio dos indios		Rio dos Índios		BR	23					-27.30028	-52.84083	America/Sao_Paulo	2835
+		Riverview		US	MO					38.74783	-90.2115	America/Chicago	2835
+		Rio dos Bois		BR	31					-9.345	-48.53528	America/Araguaina	2833
+		Rizal		PH	02					16.71861	121.55528	Asia/Manila	2815
+		Rizal		PH	40					13.8765	121.159	Asia/Manila	2796
+		Rizal		PH	05					12.8864	124.1343	Asia/Manila	2764
+rincon de lopez		Rincón de López		MX	08					19.05359	-103.93307	America/Mexico_City	2756
+		Riverton		US	NJ					40.0115	-75.01489	America/New_York	2748
+		Riversdale		CA	11					52.12504	-106.67867	America/Regina	2744
+rinconada de los angeles		Rinconada de los Ángeles		MX	13					20.02611	-98.71139	America/Mexico_City	2738
+		Rieux		FR	53					47.59809	-2.10857	Europe/Paris	2736
+		Rizal		PH	13					9.7804	125.4643	Asia/Manila	2727
+		Riede		DE	06					52.96667	8.95	Europe/Berlin	2716
+		Rickenbach bei Wil		CH	TG					47.44856	9.04902	Europe/Zurich	2714
+riogordo		Ríogordo		ES	51					36.91727	-4.29318	Europe/Madrid	2701
+		Riacho da Cruz		BR	22					-5.93639	-37.94639	America/Fortaleza	2701
+ribeiraozinho		Ribeirãozinho		BR	14					-16.48907	-52.6943	America/Cuiaba	2697
+		Rizos de la Joya (Rizos del Saucillo)		MX	11					21.14861	-101.76194	America/Mexico_City	2694
+		Ribeirinha		PT	23					38.66203	-27.18093	Atlantic/Azores	2684
+		Rishiri Town		JP	12					45.15928	141.19629	Asia/Tokyo	2684
+		Rio Mau		PT	17					41.40422	-8.67994	Europe/Lisbon	2681
+		Rio Grande		US	NJ					39.01456	-74.88156	America/New_York	2670
+		Ribeira de Craquinha		CV	11					16.87029	-24.97972	Atlantic/Cape_Verde	2659
+		Rietheim-Weilheim		DE	01					48.01667	8.76667	Europe/Berlin	2649
+		Ricla		ES	52					41.5058	-1.40468	Europe/Madrid	2623
+		Ricaurte		CO	20					1.21474	-77.99801	America/Bogota	2617
+		Ritopek		RS	SE					44.73849	20.65499	Europe/Belgrade	2613
+		Rio Tavares		BR	26					-27.64529	-48.47486	America/Sao_Paulo	2600
+		Rilievo		IT	15					37.91638	12.54058	Europe/Rome	2592
+		Richmond		US	UT					41.92271	-111.81356	America/Denver	2580
+		Rimbey		CA	01					52.6334	-114.23532	America/Edmonton	2567
+		Rieseby		DE	10					54.5414	9.81689	Europe/Berlin	2561
+richebourg-l'avoue		Richebourg-l'Avoué		FR	32					50.56999	2.74884	Europe/Paris	2560
+rincon de centeno		Rincón de Centeno		MX	11					20.66133	-100.88489	America/Mexico_City	2560
+		Ridgecrest		US	FL					27.8975	-82.80529	America/New_York	2558
+rincon de parangueo		Rincón de Parangueo		MX	11					20.42176	-101.25179	America/Mexico_City	2553
+ristimaeki		Ristimäki		FI	06					61.50377	23.64187	Europe/Helsinki	2545
+		Rikubetsu		JP	12					43.47095	143.7458	Asia/Tokyo	2528
+		Riethoven		NL	06					51.35417	5.3875	Europe/Amsterdam	2515
+		Ringgenberg		CH	BE					46.70114	7.89445	Europe/Zurich	2514
+		Rinconada de Malloa		CL	08					-34.43975	-70.94183	America/Santiago	2508
+		Riozzo		IT	09					45.34622	9.32168	Europe/Rome	2505
+		Riva Ligure		IT	08					43.83883	7.87935	Europe/Rome	2496
+		Rio Doce		BR	15					-20.24472	-42.89583	America/Sao_Paulo	2484
+		Ripa		IT	07					41.88068	12.48073	Europe/Rome	2477
+		Rinconada la Loma [Fraccionamiento]		MX	14					20.45417	-103.21917	America/Mexico_City	2476
+ricardo flores magon		Ricardo Flores Magón		MX	30					20.51444	-97.495	America/Mexico_City	2475
+rio blanquito		Río Blanquito		HN	06					15.72756	-87.90151	America/Tegucigalpa	2458
+		Riverview		US	DE					39.0265	-75.51076	America/New_York	2456
+		Rio Hondo		US	TX					26.23535	-97.58193	America/Chicago	2445
+		Ribolla		IT	16					42.97087	11.03555	Europe/Rome	2438
+		Rizal		PH	06					10.68333	122.63333	Asia/Manila	2428
+rio laja		Río Laja		MX	11					21.20323	-100.92303	America/Mexico_City	2416
+		Richebourg		FR	32					50.58333	2.73333	Europe/Paris	2407
+		Rion-des-Landes		FR	75					43.93449	-0.92388	Europe/Paris	2401
+		River John		CA	07					45.75015	-63.04866	America/Halifax	2399
+		Rio Rufino		BR	26					-27.86056	-49.77917	America/Sao_Paulo	2397
+		Riva San Vitale		CH	TI					45.90123	8.97167	Europe/Zurich	2390
+rio lajas		Río Lajas		PR	051					18.39467	-66.26767	America/Puerto_Rico	2349
+		River Springs		CA	02					49.28333	-122.76667	America/Vancouver	2325
+		Rietz		AT	07					47.28593	11.03075	Europe/Vienna	2313
+		Riverside		US	AL					33.60621	-86.20442	America/Chicago	2300
+		Richwood		US	OH					40.42645	-83.29686	America/New_York	2281
+		Richelieu		FR	24					47.01389	0.32406	Europe/Paris	2263
+ribeira de juliao		Ribeira de Julião		CV	11					16.8631	-24.98392	Atlantic/Cape_Verde	2261
+		Ripiceni		RO	07					47.95	27.13333	Europe/Bucharest	2259
+		Rimforsa		SE	16					58.13624	15.6865	Europe/Stockholm	2259
+		Rieux-Minervois		FR	76					43.28221	2.58691	Europe/Paris	2221
+rio lagartos		Río Lagartos		MX	31					21.59448	-88.15767	America/Merida	2218
+		Riccall		GB	ENG					53.83331	-1.0573	Europe/London	2216
+		Riddes		CH	VS					46.17276	7.2236	Europe/Zurich	2213
+		Ribari		RS	SE					44.70961	19.42472	Europe/Belgrade	2206
+		Rising Sun		US	IN					38.9495	-84.85384	America/New_York	2205
+rieschweiler-muehlbach		Rieschweiler-Mühlbach		DE	08					49.23333	7.5	Europe/Berlin	2201
+		Rizal		PH	06					11.4454	122.8607	Asia/Manila	2178
+riviere du poste		Rivière du Poste		MU	20					-20.42417	57.56694	Indian/Mauritius	2170
+ribbesbuttel		Ribbesbüttel		DE	06					52.43435	10.50997	Europe/Berlin	2156
+rio chancala		Río Chancalá		MX	05					17.33454	-91.6843	America/Mexico_City	2156
+		Ringelai		DE	02					48.81336	13.4713	Europe/Berlin	2151
+		Rieneck		DE	02					50.09349	9.64797	Europe/Berlin	2147
+		Ribemont		FR	32					49.7954	3.45893	Europe/Paris	2135
+		Riverbend		US	WA					47.46649	-121.75039	America/Los_Angeles	2132
+		Rieux-Volvestre		FR	76					43.25784	1.1964	Europe/Paris	2130
+		Richky		UA	21					51.12226	34.49399	Europe/Kyiv	2126
+		Risdon Park South		AU	05					-33.21104	137.99498	Australia/Adelaide	2125
+rio de medina		Río de Medina		MX	32					23.50072	-103.01694	America/Mexico_City	2118
+		Rissing		PH	01					16.8752	120.4345	Asia/Manila	2117
+		Rivara		IT	12					45.33042	7.649	Europe/Rome	2115
+		Ringsheim		DE	01					48.24765	7.77823	Europe/Berlin	2112
+ricany		Říčany		CZ	78					49.21497	16.39362	Europe/Prague	2088
+		Risan		ME	10					42.515	18.69556	Europe/Podgorica	2083
+rios		Riós		ES	58					41.97457	-7.28234	Europe/Madrid	2074
+		Rickinghall		GB	ENG					52.33649	0.99272	Europe/London	2073
+		Rivarolo Mantovano		IT	09					45.07272	10.43713	Europe/Rome	2059
+rio abajo		Río Abajo		HN	08					14.16927	-87.20515	America/Tegucigalpa	2055
+		Riaza		ES	55					41.27826	-3.47787	Europe/Madrid	2054
+		Ribeira da Barca		CV	15					15.13737	-23.75945	Atlantic/Cape_Verde	2048
+		Richmond		JM	13					18.25478	-76.88799	America/Jamaica	2046
+		Riezlern		AT	08					47.35778	10.18759	Europe/Vienna	2043
+		Ridgetop		US	TN					36.39505	-86.77944	America/Chicago	2042
+risnovce		Rišňovce		SK	04					48.36857	17.89328	Europe/Bratislava	2039
+		Riola Sardo		IT	14					39.99361	8.54127	Europe/Rome	2033
+		Ribes de Freser		ES	56					42.30417	2.16757	Europe/Madrid	2033
+		Rieder		DE	14					51.73333	11.16667	Europe/Berlin	2026
+		Rieupeyroux		FR	76					44.30752	2.23611	Europe/Paris	2025
+ribeirao dos indios		Ribeirão dos Índios		BR	27					-21.83807	-51.602	America/Sao_Paulo	2025
+		Rimbach		DE	02					49.23333	12.88333	Europe/Berlin	2022
+		Ridgeway		US	AK					60.53194	-151.08528	America/Anchorage	2022
+		Riverdale		CA	01					53.54367	-113.47023	America/Edmonton	2004
+		Riggisberg		CH	BE					46.81028	7.48014	Europe/Zurich	2001
+rio grande		Río Grande		MX	16					20.34417	-102.00556	America/Mexico_City	1995
+ricardo flores magon		Ricardo Flores Magón		MX	25					25.74056	-108.99583	America/Mazatlan	1993
+		Richemont		FR	44					49.27723	6.16372	Europe/Paris	1986
+		Richwood		US	WV					38.22484	-80.53314	America/New_York	1980
+rincon de guayabitos		Rincón de Guayabitos		MX	18					21.02403	-105.26779	America/Mazatlan	1979
+		Rignano Garganico		IT	13					41.67934	15.58835	Europe/Rome	1972
+riacho de santo antonio		Riacho de Santo Antônio		BR	17					-7.69278	-36.15694	America/Fortaleza	1955
+		River Heights		US	UT					41.7216	-111.82133	America/Denver	1941
+rio chiquito		Río Chiquito		MX	20					17.61975	-95.93673	America/Mexico_City	1940
+		Rimschweiler		DE	08					49.2188	7.37571	Europe/Berlin	1930
+		Riverstone Terraces		NZ	G2					-41.10827	175.0402	Pacific/Auckland	1930
+		Rignac		FR	76					44.40874	2.28971	Europe/Paris	1918
+riaille		Riaillé		FR	52					47.51917	-1.29598	Europe/Paris	1916
+		Riverside		US	PA					40.95536	-76.62885	America/New_York	1912
+		Ricse		HU	04					48.32565	21.97069	Europe/Budapest	1907
+rivieres		Rivières		FR	75					45.75311	0.36104	Europe/Paris	1905
+rio piedras		Río Piedras		AR	17					-25.31433	-64.91038	America/Argentina/Salta	1900
+		Richmond		US	IL					42.47585	-88.30593	America/Chicago	1900
+		Riaz		CH	FR					46.64224	7.06183	Europe/Zurich	1894
+rittersgruen		Rittersgrün		DE	13					50.48031	12.79336	Europe/Berlin	1889
+		Rivedoux-Plage		FR	75					46.15854	-1.27093	Europe/Paris	1885
+		Rideau Park		CA	01					53.47899	-113.5047	America/Edmonton	1883
+		Rinn		AT	07					47.25	11.5	Europe/Vienna	1877
+rimoc		Rimóc		HU	14					48.03695	19.5301	Europe/Budapest	1874
+		Ripa Teatina		IT	01					42.36603	14.24441	Europe/Rome	1867
+		Rijswijk		NL	06					51.7975	5.025	Europe/Amsterdam	1862
+		Ridgeville		US	SC					33.09572	-80.31537	America/New_York	1836
+		Ripalta Nuova		IT	09					45.33203	9.69244	Europe/Rome	1828
+		Richland		US	MO					37.85698	-92.40434	America/Chicago	1826
+rio da conceicao		Rio da Conceição		BR	31					-11.40028	-46.88333	America/Araguaina	1822
+		Rio Verde		US	AZ					33.72254	-111.67569	America/Phoenix	1811
+		Riscle		FR	76					43.65695	-0.08764	Europe/Paris	1808
+		Riez		FR	93					43.8181	6.09268	Europe/Paris	1787
+rincon de jaimes		Rincón de Jaimes		MX	15					18.89844	-100.16536	America/Mexico_City	1786
+		Riudellots de la Selva		ES	56					41.89327	2.80452	Europe/Madrid	1770
+		Ripi		IT	07					41.61366	13.424	Europe/Rome	1769
+		Richmond		US	ME					44.0873	-69.79893	America/New_York	1760
+		Ripon		CA	10					45.7834	-75.09929	America/Toronto	1735
+		Ripalimosani		IT	11					41.61064	14.66306	Europe/Rome	1731
+		Ripley		US	OH					38.74563	-83.84492	America/New_York	1721
+		Riardo		IT	04					41.26197	14.15045	Europe/Rome	1717
+		Riola		ES	60					39.2	-0.33333	Europe/Madrid	1706
+		Ridgely		US	TN					36.2634	-89.48785	America/Chicago	1706
+		Ripatransone		IT	10					43.00015	13.76203	Europe/Rome	1695
+riotorto		Ríotorto		ES	58					43.343	-7.26083	Europe/Madrid	1693
+		Ridgewood South		CA	03					49.84539	-97.30283	America/Winnipeg	1690
+		Richlands		US	NC					34.89933	-77.54663	America/New_York	1689
+		Riverton		NZ	F8					-46.35	168.01667	Pacific/Auckland	1680
+		Rieux		FR	32					49.3	2.51667	Europe/Paris	1677
+		Ritzville		US	WA					47.12755	-118.37999	America/Los_Angeles	1665
+ricardo flores magon		Ricardo Flores Magón		MX	28					22.45302	-97.90695	America/Monterrey	1649
+ricardo flores magon		Ricardo Flores Magón		MX	21					20.19224	-97.61961	America/Mexico_City	1642
+		Richmond		US	MA					42.37314	-73.36761	America/New_York	1632
+		Rinkabyholm		SE	09					56.64972	16.26667	Europe/Stockholm	1631
+		Riedlingsdorf		AT	01					47.35	16.13333	Europe/Vienna	1619
+		Ridgely		US	MD					38.94789	-75.88438	America/New_York	1615
+		River Hills		US	WI					43.17418	-87.92425	America/Chicago	1607
+		Rijpwetering		NL	11					52.1925	4.58333	Europe/Amsterdam	1605
+		Riscone		IT	17					46.77685	11.95149	Europe/Rome	1602
+		Rioz		FR	27					47.42521	6.06598	Europe/Paris	1581
+		Richmond Lakes		CA	03					49.76999	-97.16611	America/Winnipeg	1580
+ribita		Ribiţa		RO	21					46.18333	22.76667	Europe/Bucharest	1579
+		Riedholz		CH	SO					47.23158	7.56829	Europe/Zurich	1576
+		Rions		FR	75					44.66385	-0.35221	Europe/Paris	1571
+		Richland		US	PA					40.35926	-76.25828	America/New_York	1560
+		Richmond		US	IL					40.36087	-89.36898	America/Chicago	1557
+		Richelle		BE	WAL					50.71396	5.69564	Europe/Brussels	1551
+		Ripponlea		AU	07					-37.878	144.995	Australia/Melbourne	1532
+		Riestedt		DE	14					51.49496	11.36023	Europe/Berlin	1526
+		Rind		AM	10					39.76111	45.17792	Asia/Yerevan	1510
+		Ripacandida		IT	02					40.91256	15.72597	Europe/Rome	1508
+		Rivne		UA	17					46.01753	29.1398	Europe/Kyiv	1505
+riopar		Riópar		ES	54					38.5	-2.45	Europe/Madrid	1504
+		Ristinummi		FI	15					63.09192	21.72297	Europe/Helsinki	1500
+		Riga Quarter		UA	13					51.52807	30.75288	Europe/Kyiv	1500
+rincon		Rincón		PR	117					18.34023	-67.2499	America/Puerto_Rico	1499
+		Richland		US	GA					32.08793	-84.66742	America/New_York	1496
+rincon de cedenos (rincon de dolores)		Rincón de Cedeños (Rincón de Dolores)		MX	16					19.67806	-100.57639	America/Mexico_City	1494
+		Ricote		ES	31					38.15338	-1.36557	Europe/Madrid	1492
+		Riva		IT	12					44.89252	7.38189	Europe/Rome	1492
+		River Heads		AU	04					-25.41551	152.91315	Australia/Brisbane	1486
+rizomylos		Rizómylos		GR	ESYE14					39.42763	22.74717	Europe/Athens	1482
+		Richmond		AU	06					-42.73554	147.43833	Australia/Hobart	1474
+ricardo flores magon		Ricardo Flores Magón		MX	10					24.46281	-104.52975	America/Monterrey	1467
+		Ringstead		GB	ENG					52.36528	-0.5549	Europe/London	1461
+		Rishpon		IL	02					32.20068	34.82413	Asia/Jerusalem	1458
+		Rieulay		FR	32					50.37856	3.25284	Europe/Paris	1458
+		Ried		IT	17					46.92993	11.52414	Europe/Rome	1440
+		Rio de la Soledad		MX	13					20.115	-98.71194	America/Mexico_City	1436
+		Richmond		US	MN					45.45413	-94.51833	America/Chicago	1435
+		Rizo de Oro		MX	05					15.97075	-92.48283	America/Mexico_City	1434
+rio blanco		Río Blanco		MX	05					16.20501	-91.63429	America/Mexico_City	1433
+		Ringgold		US	LA					32.32849	-93.27989	America/Chicago	1432
+		Richtenberg		DE	12					54.20131	12.89409	Europe/Berlin	1429
+		Rio Salso-Case Bernardi		IT	10					43.83439	12.69031	Europe/Rome	1425
+		Rivotorto		IT	18					43.04406	12.62069	Europe/Rome	1425
+		Rivoni		ZA	07					-24.7375	31.0298	Africa/Johannesburg	1424
+		Rietbron		ZA	05					-32.90194	23.15084	Africa/Johannesburg	1418
+		Richibucto		CA	04					46.68073	-64.88044	America/Moncton	1411
+		Rio Mau		PT	17					41.05542	-8.36891	Europe/Lisbon	1407
+rio blanco		Río Blanco		PR	103					18.21829	-65.7885	America/Puerto_Rico	1406
+rio chiquito		Río Chiquito		HN	06					15.63407	-88.24136	America/Tegucigalpa	1405
+		Ribeira Funda		CV	08					16.76218	-22.94605	Atlantic/Cape_Verde	1405
+		Rimogne		FR	44					49.84075	4.53941	Europe/Paris	1404
+rieux-en-cambresis		Rieux-en-Cambrésis		FR	32					50.20069	3.35232	Europe/Paris	1397
+		Rib		IN	09					22.12068	70.74613	Asia/Kolkata	1392
+		River West Park		CA	03					49.86666	-97.31834	America/Winnipeg	1390
+rio pico		Río Pico		AR	04					-44.17905	-71.36847	America/Argentina/Catamarca	1386
+		Rinconada		MX	24					22.25332	-100.94974	America/Mexico_City	1382
+rio limpio		Río Limpio		DO	11					19.24513	-71.53077	America/Santo_Domingo	1376
+ricco		Riccò		IT	05					44.7005	10.12095	Europe/Rome	1375
+rio duque		Río Duque		PA	04					9.26117	-79.67858	America/Panama	1374
+		Ried im Traunkreis		AT	04					48.02581	14.07452	Europe/Vienna	1368
+rio sereno		Río Sereno		PA	02					8.81952	-82.86044	America/Panama	1368
+		Rice		US	MN					45.75191	-94.22027	America/Chicago	1361
+		Richford		US	VT					44.99699	-72.67124	America/New_York	1361
+		Ribaute-les-Tavernes		FR	76					44.03724	4.08046	Europe/Paris	1359
+ritka		Řitka		CZ	88					49.89451	14.29923	Europe/Prague	1357
+		Rijkhoven		BE	VLG					50.83294	5.51497	Europe/Brussels	1349
+rio bravo		Río Bravo		MX	07					28.31212	-100.91722	America/Monterrey	1349
+rincon del cano		Rincón del Cano		MX	11					21.05927	-100.24141	America/Mexico_City	1343
+		Rich Hill		US	MO					38.09642	-94.36106	America/Chicago	1336
+		Ripley		GB	ENG					51.29907	-0.49164	Europe/London	1334
+		Rioja		ES	51					36.94508	-2.46302	Europe/Madrid	1331
+		Richky		UA	15					50.27725	23.64704	Europe/Kyiv	1319
+		Ribesalbes		ES	60					40.01667	-0.26667	Europe/Madrid	1316
+		Richlandtown		US	PA					40.4701	-75.32046	America/New_York	1312
+rincon de curungueo		Rincón de Curungueo		MX	16					19.48666	-100.34913	America/Mexico_City	1310
+		Rittersdorf		DE	08					50.0	6.5	Europe/Berlin	1307
+		Rieden		DE	08					50.4	7.18333	Europe/Berlin	1307
+		Ried in der Riedmark		AT	04					48.27114	14.52796	Europe/Vienna	1306
+		Rio Terrace		CA	01					53.50831	-113.58812	America/Edmonton	1305
+		Ripe		IT	10					43.66906	13.10586	Europe/Rome	1304
+		Ribeira Afonso		ST	02					0.196	6.701	Africa/Sao_Tome	1300
+		Riseley		GB	ENG					52.25213	-0.47928	Europe/London	1286
+		Rison		US	AR					33.95843	-92.19015	America/Chicago	1282
+		Ried im Zillertal		AT	07					47.3	11.86667	Europe/Vienna	1280
+rio pachine		Río Pachiñe		MX	20					16.9687	-95.06533	America/Mexico_City	1275
+		Riquewihr		FR	44					48.16672	7.29707	Europe/Paris	1271
+		Ried im Oberinntal		AT	07					47.05	10.65	Europe/Vienna	1261
+		Riviere-Bleue		CA	10					47.43407	-69.04283	America/Toronto	1261
+		Rivarolo del Re		IT	09					45.03116	10.47253	Europe/Rome	1259
+		Rivers		CA	03					50.03081	-100.24029	America/Winnipeg	1257
+riolobos		Ríolobos		ES	57					39.92074	-6.30397	Europe/Madrid	1248
+		Ria-Sirach		FR	76					42.61667	2.4	Europe/Paris	1246
+		Richfield Springs		US	NY					42.85341	-74.98543	America/New_York	1225
+		Rieden		DE	02					47.95	10.65	Europe/Berlin	1222
+rio rita		Río Rita		PA	04					9.30854	-79.79096	America/Panama	1222
+		Rio Marina		IT	16					42.81395	10.426	Europe/Rome	1220
+		Ricca		IT	12					44.66127	8.04527	Europe/Rome	1220
+		Richterswil / Dorfkern		CH	ZH					47.20715	8.70607	Europe/Zurich	1216
+rio seco puente de doria		Río Seco Puente de Doria		MX	13					20.21094	-98.50077	America/Mexico_City	1215
+		Riotord		FR	84					45.23159	4.40208	Europe/Paris	1210
+rincao		Rincão		CV	15					15.06115	-23.76475	Atlantic/Cape_Verde	1210
+rio esteban		Río Esteban		HN	03					15.83333	-86.3	America/Tegucigalpa	1208
+rincon verde		Rincón Verde		MX	15					19.49639	-99.29083	America/Mexico_City	1204
+		Riaske		UA	18					49.18263	34.91201	Europe/Kyiv	1203
+rio jordan		Río Jordán		MX	05					17.24611	-91.93306	America/Mexico_City	1197
+		Rinnatya		IL	02					32.04444	34.92774	Asia/Jerusalem	1195
+		Rimetea		RO	01					46.45	23.56667	Europe/Bucharest	1191
+		Ricigliano		IT	04					40.66803	15.4779	Europe/Rome	1191
+		Riddle		US	OR					42.95095	-123.36423	America/Los_Angeles	1191
+rihaniya		Riẖaniya		IL	03					33.04904	35.48815	Asia/Jerusalem	1188
+rio canas abajo		Río Cañas Abajo		PR	075					18.0383	-66.46767	America/Puerto_Rico	1185
+		Riegsee		DE	02					47.69867	11.23391	Europe/Berlin	1164
+ristijaervi		Ristijärvi		FI	18					64.5	28.21667	Europe/Helsinki	1162
+rincon del porvenir		Rincón del Porvenir		MX	24					22.32306	-101.17639	America/Mexico_City	1162
+riviere		Rivière		FR	32					50.23316	2.692	Europe/Paris	1160
+rizomata		Rizómata		GR	ESYE12					40.35061	22.21079	Europe/Athens	1157
+		Rivalta Bormida		IT	12					44.70975	8.55175	Europe/Rome	1152
+		Rio di Pusteria		IT	17					46.79658	11.66754	Europe/Rome	1151
+rio seco 2da. seccion (santiaguito)		Río Seco 2da. Sección (Santiaguito)		MX	27					18.1375	-93.27583	America/Mexico_City	1148
+		Richmond		US	NH					42.75481	-72.27175	America/New_York	1147
+		Richterswil / Burghalde		CH	ZH					47.20973	8.69133	Europe/Zurich	1137
+		Rijnsaterwoude		NL	11					52.19583	4.67083	Europe/Amsterdam	1130
+		Riol		DE	08					49.79301	6.79211	Europe/Berlin	1129
+		Riace Marina		IT	03					38.39186	16.53033	Europe/Rome	1128
+		Riverdale Park		US	CA					37.61	-121.041	America/Los_Angeles	1128
+rio verde		Río Verde		MX	19					24.901	-99.544	America/Monterrey	1125
+		Rillington		GB	ENG					54.15779	-0.69494	Europe/London	1114
+		Riethnordhausen		DE	15					51.08333	11.0	Europe/Berlin	1111
+		Ridleyton		AU	05					-34.8928	138.57159	Australia/Adelaide	1111
+rincon de barrabas		Rincón de Barrabás		MX	30					19.0058	-96.53565	America/Mexico_City	1110
+rizo		Rizó		GR	ESYE12					40.73331	22.13674	Europe/Athens	1106
+		Ribeira Seca		PT	23					37.722	-25.41791	Atlantic/Azores	1106
+rio campo		Río Campo		GQ	08					2.33812	9.82212	Africa/Malabo	1105
+		Rikitea		PF	03					-23.12322	-134.96858	Pacific/Gambier	1103
+rindoe		Rindö		SE	26					59.39688	18.39434	Europe/Stockholm	1100
+		Rinsumageast		NL	02					53.29695	5.94931	Europe/Amsterdam	1100
+		Rickert		DE	10					54.33217	9.66515	Europe/Berlin	1094
+		Riudecols		ES	56					41.169	0.97625	Europe/Madrid	1093
+		Riedenberg		DE	02					50.31993	9.861	Europe/Berlin	1090
+		Riefensberg		AT	08					47.50137	9.95838	Europe/Vienna	1086
+		Ribeirao Manuel		CV	15					15.1077	-23.7053	Atlantic/Cape_Verde	1086
+		Rilly-la-Montagne		FR	44					49.16553	4.04568	Europe/Paris	1081
+ricco del golfo		Riccò del Golfo		IT	08					44.1541	9.76414	Europe/Rome	1072
+		Rinconadas del Venado I		MX	13					20.06361	-98.76333	America/Mexico_City	1072
+rincon de aguirre		Rincón de Aguirre		MX	15					18.89947	-100.13659	America/Mexico_City	1072
+rio grande		Río Grande		PA	03					8.43189	-80.48699	America/Panama	1070
+		Riomaggiore		IT	08					44.09979	9.73869	Europe/Rome	1067
+rincon de los reyes		Rincón de los Reyes		MX	21					19.19444	-97.16056	America/Mexico_City	1067
+		Richton		US	MS					31.34934	-88.94005	America/Chicago	1066
+		Ricengo		IT	09					45.40567	9.72396	Europe/Rome	1065
+ribeirao chiqueiro		Ribeirão Chiqueiro		CV	17					15.00597	-23.52438	Atlantic/Cape_Verde	1064
+rio de jesus		Río de Jesús		PA	10					7.9839	-81.16141	America/Panama	1060
+		Riisipere		EE	01					59.11417	24.31056	Europe/Tallinn	1058
+		Riepsdorf		DE	10					54.22611	10.97242	Europe/Berlin	1054
+rio bonito		Río Bonito		HN	04					14.76667	-87.88333	America/Tegucigalpa	1054
+		Ricardo		US	TX					27.42143	-97.85111	America/Chicago	1048
+		Riverside		US	IA					41.47974	-91.58128	America/Chicago	1045
+		Rio		US	WI					43.44776	-89.23984	America/Chicago	1044
+		Rinconadas del Bosque		MX	11					20.08528	-101.19833	America/Mexico_City	1044
+		Ringleben		DE	15					51.36667	11.21667	Europe/Berlin	1043
+rincon de buena vista		Rincón de Buena Vista		MX	30					18.75556	-96.86861	America/Mexico_City	1041
+rincon de los pirules		Rincón de los Pirules		MX	15					19.73601	-100.03325	America/Mexico_City	1026
+		Ribeira Seca		PT	23					38.6	-27.98333	Atlantic/Azores	1025
+		Rians		FR	24					47.17875	2.61359	Europe/Paris	1020
+		Riesel		US	TX					31.47489	-96.92333	America/Chicago	1019
+		Ripalta Arpina		IT	09					45.30187	9.72896	Europe/Rome	1019
+rincon moreno		Rincón Moreno		MX	20					16.22902	-95.31387	America/Mexico_City	1018
+riviere		Rivière		FR	75					43.67958	-1.15164	Europe/Paris	1015
+		Rinconadas de San Francisco		MX	13					20.06611	-98.76806	America/Mexico_City	1011
+		Ribeira da Prata		CV	20					15.22948	-23.74534	Atlantic/Cape_Verde	1009
+riofrio de aliste		Ríofrío de Aliste		ES	55					41.81724	-6.17741	Europe/Madrid	1008
+rincon de guadalupe		Rincón de Guadalupe		MX	15					19.27314	-99.99653	America/Mexico_City	1004
+		Ringling		US	OK					34.17843	-97.59253	America/Chicago	1002
+		Riboque Santana		ST	02					0.24745	6.7369	Africa/Sao_Tome	1001
+		Riego de la Vega		ES	55					42.39138	-5.98102	Europe/Madrid	993
+		Rifiano		IT	17					46.70287	11.18057	Europe/Rome	958
+		Rivarossa		IT	12					45.24954	7.71953	Europe/Rome	919
+		Ritzing		AT	01					47.61316	16.49546	Europe/Vienna	902
+rio congo		Río Congo		PA	13					8.96733	-79.76017	America/Panama	898
+		Rionero Sannitico		IT	11					41.71219	14.13917	Europe/Rome	879
+		Riparbella		IT	16					43.36417	10.59799	Europe/Rome	834
+rio blanco		Río Blanco		GT	17					15.0382	-91.68463	America/Guatemala	829
+		Rio nell'Elba		IT	16					42.81169	10.40085	Europe/Rome	782
+		Rifreddo		IT	12					44.65073	7.34642	Europe/Rome	770
+		Riva di Solto		IT	09					45.77418	10.03941	Europe/Rome	749
+		Rivello		IT	02					40.07821	15.75798	Europe/Rome	738
+ricran		Ricrán		PE	12					-11.54263	-75.52339	America/Lima	735
+		Riofreddo		IT	07					42.05875	12.99661	Europe/Rome	730
+rincon		Rincón		PA	02					8.46603	-82.28104	America/Panama	692
+		Rindal		NO	21					63.05547	9.21151	Europe/Oslo	649
+		Rivisondoli		IT	01					41.87023	14.06671	Europe/Rome	647
+		Riegersburg		AT	06					47.0	15.93028	Europe/Vienna	646
+		Rive d'Arcano		IT	06					46.12722	13.03222	Europe/Rome	638
+		Rivoli Veronese		IT	20					45.57249	10.81178	Europe/Rome	626
+		Rielves		ES	54					39.96206	-4.193	Europe/Madrid	586
+		Riace		IT	03					38.41828	16.48121	Europe/Rome	585
+		Ricadi		IT	03					38.62517	15.86674	Europe/Rome	574
+		Rivalta		IT	20					45.65714	10.89336	Europe/Rome	538
+riano		Riaño		ES	55					42.97705	-5.00352	Europe/Madrid	531
+		Ripalta Guerina		IT	09					45.30607	9.70396	Europe/Rome	509
+		Rive		IT	12					45.21364	8.41701	Europe/Rome	467
+		Ribatejada		ES	29					40.6642	-3.38976	Europe/Madrid	437
+		Ripabottoni		IT	11					41.68996	14.80866	Europe/Rome	427
+		Ridgmont		GB	ENG					52.01532	-0.57871	Europe/London	411
+		Ribnica na Pohorju		SI	L2					46.535	15.27278	Europe/Ljubljana	404
+		Rivamonte Agordino		IT	20					46.25226	12.02303	Europe/Rome	399
+		Ricaldone		IT	12					44.73235	8.46814	Europe/Rome	395
+		Riolunato		IT	05					44.23102	10.6531	Europe/Rome	385
+		Rigolato		IT	06					46.55393	12.84619	Europe/Rome	372
+rincon hondo		Rincón Hondo		PA	06					7.84213	-80.60296	America/Panama	359
+		Rivarone		IT	12					44.97686	8.71565	Europe/Rome	351
+		Rivalba		IT	12					45.11669	7.88811	Europe/Rome	334
+rio blanco		Río Blanco		PE	03					-13.43487	-73.82236	America/Lima	307
+		Rivodutri		IT	07					42.51684	12.85595	Europe/Rome	228
+		Riodeva		ES	52					40.11667	-1.15	Europe/Madrid	193
+		Ribas de Campos		ES	55					42.15249	-4.51649	Europe/Madrid	177
+		Riba de Saelices		ES	54					40.91145	-2.29715	Europe/Madrid	177
+		Ripe San Ginesio		IT	10					43.14202	13.36724	Europe/Rome	161
+		Riumors		ES	56					42.22726	3.0419	Europe/Madrid	154
+		Rittana		IT	12					44.35103	7.39843	Europe/Rome	149
+		Riva Valdobbia		IT	12					45.83097	7.95661	Europe/Rome	146
+		Rillo		ES	52					40.72233	-0.99623	Europe/Madrid	121
+		Ribnik		HR	05					45.57743	15.35043	Europe/Zagreb	98
+		Riberos de la Cueza		ES	55					42.27881	-4.72503	Europe/Madrid	88
+		Rimasco		IT	12					45.86025	8.06412	Europe/Rome	85
+riaguas de san bartolome		Riaguas de San Bartolomé		ES	55					41.4264	-3.48893	Europe/Madrid	78
+rio hondo		Río Hondo		PA	07					7.71429	-80.35734	America/Panama	76
+		Rillo de Gallo		ES	54					40.86635	-1.9374	Europe/Madrid	73
+		Riocavado de la Sierra		ES	55					42.15209	-3.19759	Europe/Madrid	72
+rio grande		Río Grande		PA	10					7.71907	-81.33423	America/Panama	71
+		Rialto		IT	08					44.22653	8.26135	Europe/Rome	66
+		Ribota		ES	55					41.36477	-3.42964	Europe/Madrid	50
+		Rima		IT	12					45.88542	7.99864	Europe/Rome	33
+		Rimella		IT	12					45.90807	8.18222	Europe/Rome	15
+		Ribordone		IT	12					45.43255	7.50231	Europe/Rome	15
+rihab		Riḩāb		YE	23					14.22762	44.18814	Asia/Aden	0
+riqab		Riqāb		YE	08					14.88597	43.46491	Asia/Aden	0
+riebini		Riebiņi		LV	22					56.3428	26.79995	Europe/Riga	0
+		Rivne		UA	24					51.2359	23.8156	Europe/Kyiv	0
+		Rivungo		AO	CUB					-16.33422	22.03579	Africa/Luanda	0
+		Rikitgaib		ID	01					4.1447	97.0572	Asia/Jakarta	0
+ridi bajar		Riḍi̇̄ Bajār		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.93695	83.43574	Asia/Kathmandu	0
+		Rimi		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.13166	82.57272	Asia/Kathmandu	0
+rijaban		Rijābāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.42277	82.45817	Asia/Kathmandu	0
+ridikot		Riḍi̇̄koṭ		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21093	81.22178	Asia/Kathmandu	0
+rihar		Rihār		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.90892	82.33488	Asia/Kathmandu	0
+		Riung		ID	18					-8.4213	121.0256	Asia/Makassar	0
+		Rizal		PH	02					17.8486	121.3466	Asia/Manila	0
+		Rizal		PH	41					12.46667	120.96667	Asia/Manila	0
+		Rifeng		CN	03					27.29728	116.91107	Asia/Shanghai	0
+		Rindingallo		ID	38					-2.8979	119.8138	Asia/Makassar	0
+		Riyom		NG	49					9.63681	8.75694	Africa/Lagos	0
+		Ririwai		NG	29					10.74025	8.74128	Africa/Lagos	0
+		Rimin Gado		NG	29					11.9672	8.2476	Africa/Lagos	0
+		Rimi		NG	24					12.8503	7.70974	Africa/Lagos	0
+		Ribah		NG	40					11.39637	5.48631	Africa/Lagos	0
+		Rislane		MA	02					34.76987	-2.46034	Africa/Casablanca	0
+		Riah		MA	06					33.15122	-7.37504	Africa/Casablanca	0
+		Ringway		GB	ENG					53.35	-2.28333	Europe/London	0
+		Rimswell		GB	ENG					53.74079	-0.01742	Europe/London	0
+		Ridlington		GB	ENG					52.61337	-0.756	Europe/London	0
+		Rivilla de Barajas		ES	55					40.9021	-4.98836	Europe/Madrid	0
+		Riudecanyes		ES	56					41.13333	0.96667	Europe/Madrid	0
+		Riudarenes		ES	56					41.81667	2.71667	Europe/Madrid	0
+		Riells i Viabrea		ES	56					41.78333	2.51667	Europe/Madrid	0
+		Rito		AO	CBG					-16.69198	19.08834	Africa/Luanda	0
+		Ringoma		AO	02					-12.39902	17.54367	Africa/Luanda	0
+rio caribe		Río Caribe		VE	19					10.6977	-63.10871	America/Caracas	0
+rio verde		Río Verde		EC	09					1.07282	-79.41255	America/Guayaquil	0
+riochico		Ríochico		EC	14					-0.99506	-80.41655	America/Guayaquil	0
+		Ricaurte		EC	02					-2.86198	-78.96435	America/Guayaquil	0
+		Ricaurte		EC	13					-1.57147	-79.46772	America/Guayaquil	0
+		Ricaurte		EC	14					-0.58257	-80.04133	America/Guayaquil	0
+rio grande		Río Grande		PA	12					8.61713	-81.3033	America/Panama	0
+		Rivadavia		AR	18					-31.53245	-68.59731	America/Argentina/San_Juan	0
+		Rivadavia		AR	17					-24.18552	-62.88535	America/Argentina/Salta	0
+		Rinconada		AR	10					-22.44084	-66.16724	America/Argentina/Jujuy	0
+rio negro		Río Negro		PE	12					-11.20916	-74.65917	America/Lima	0
+		Riu de Cerdanya		ES	56					42.34541	1.82631	Europe/Madrid	0
+		Ritapiret		ID	18					-8.6718	122.1746	Asia/Makassar	0
+		Ringebu		NO	34					61.52965	10.13889	Europe/Oslo	0
+		Rissa		NO	21					63.58368	9.95989	Europe/Oslo	0
+		Rikhetar		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.19351	87.17591	Asia/Kathmandu	0
+		Riththa		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11083	81.43812	Asia/Kathmandu	0
+		Ritthabote		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.31092	87.13287	Asia/Kathmandu	0
+		Rimchim		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.23907	86.98204	Asia/Kathmandu	0
+		Rigdipakha		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.78663	84.636	Asia/Kathmandu	0
+		Richarang		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.65969	84.76443	Asia/Kathmandu	0
+		Rigadagaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34539	80.52201	Asia/Kathmandu	0
+		Rithagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20816	81.23992	Asia/Kathmandu	0
+		Rithagaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29396	80.68338	Asia/Kathmandu	0
+		Rigmare		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19419	80.49093	Asia/Kathmandu	0
+		Rithagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19183	81.07426	Asia/Kathmandu	0
+		Rigdisainkharka		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28981	81.38313	Asia/Kathmandu	0
+		Riththa		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.90526	81.6788	Asia/Kathmandu	0
+		Riththagaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.98224	81.58919	Asia/Kathmandu	0
+		Riththa		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.97263	81.34234	Asia/Kathmandu	0
+		Rijalkalla		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.85618	81.53959	Asia/Kathmandu	0
+		Riju		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.82698	81.60359	Asia/Kathmandu	0
+		Rijudokhra		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.82	81.59801	Asia/Kathmandu	0
+		Rimekhet		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.86187	81.63794	Asia/Kathmandu	0
+		Rithe Patal		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.02433	81.49512	Asia/Kathmandu	0
+		Ribhan		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.024	82.66903	Asia/Kathmandu	0
+		Rihar		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.90996	82.3351	Asia/Kathmandu	0
+		Rihardera		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.9022	82.33339	Asia/Kathmandu	0
+		Ril		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.73382	80.7599	Asia/Kathmandu	0
+		Ritha		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.67895	80.47581	Asia/Kathmandu	0
+		Ristabote		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7624	84.9506	Asia/Kathmandu	0
+		Rijalthok		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77369	85.06008	Asia/Kathmandu	0
+		Rimbankhara		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.73414	84.69692	Asia/Kathmandu	0
+		Ripchhap		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.83823	84.99968	Asia/Kathmandu	0
+		Ringaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.94532	85.01247	Asia/Kathmandu	0
+		Rip		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.9861	84.93671	Asia/Kathmandu	0
+		Rimaldihi		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.94744	85.00418	Asia/Kathmandu	0
+		Ritthabote		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.74159	84.95034	Asia/Kathmandu	0
+		Richetgaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.18536	85.04561	Asia/Kathmandu	0
+		Rithaka Rukh		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.98079	83.2385	Asia/Kathmandu	0
+		Rigaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.09101	84.98788	Asia/Kathmandu	0
+		Richet		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.11501	85.00368	Asia/Kathmandu	0
+		Rijyambu		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.14453	85.05629	Asia/Kathmandu	0
+		Riyalthok		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.88733	84.92209	Asia/Kathmandu	0
+		Ringbutol		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.90412	87.23674	Asia/Kathmandu	0
+		Ripenichhap		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.95457	87.31053	Asia/Kathmandu	0
+		Ritepata		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0445	81.35933	Asia/Kathmandu	0
+		Rikhu		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.88618	86.23878	Asia/Kathmandu	0
+		Ritthabot		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.51002	86.11592	Asia/Kathmandu	0
+		Rimi		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11732	81.37622	Asia/Kathmandu	0
+		Ridin Aul		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.02977	82.56079	Asia/Kathmandu	0
+		Riding		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.03755	82.5465	Asia/Kathmandu	0
+		Rigmagaun		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.17233	82.93103	Asia/Kathmandu	0
+		Rike		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.14523	82.93129	Asia/Kathmandu	0
+		Riwa		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.88848	82.96917	Asia/Kathmandu	0
+		Rikkwa		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.86276	82.97705	Asia/Kathmandu	0
+		Rikhana		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33335	80.91611	Asia/Kathmandu	0
+		Risedi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02796	80.77667	Asia/Kathmandu	0
+		Rithakatte		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.17944	80.91352	Asia/Kathmandu	0
+		Ringetola		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.097	81.06815	Asia/Kathmandu	0
+		Riutola		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2456	81.00433	Asia/Kathmandu	0
+		Rithaula		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14262	81.06618	Asia/Kathmandu	0
+		Rikha		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06365	80.91424	Asia/Kathmandu	0
+		Rithabhuwa		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26286	80.85117	Asia/Kathmandu	0
+		Rinkot		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26965	81.07289	Asia/Kathmandu	0
+		Rithagaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27912	81.06042	Asia/Kathmandu	0
+		Rithara		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13184	80.69171	Asia/Kathmandu	0
+		Ritha		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00548	80.99715	Asia/Kathmandu	0
+		Rikhada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30577	81.02073	Asia/Kathmandu	0
+		Ripgaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.01303	84.71796	Asia/Kathmandu	0
+		Rithepani		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.03169	84.72439	Asia/Kathmandu	0
+		Ripgaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.05701	84.6008	Asia/Kathmandu	0
+		Ripche		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.47004	84.97543	Asia/Kathmandu	0
+		Ribukharka		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.55546	85.02108	Asia/Kathmandu	0
+		Rimnonkharka		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.53691	85.03509	Asia/Kathmandu	0
+		Ripthok		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.98221	84.50132	Asia/Kathmandu	0
+		Richoktar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.81199	84.83252	Asia/Kathmandu	0
+		Richok		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.78856	84.81466	Asia/Kathmandu	0
+		Ripthok		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.94199	84.69868	Asia/Kathmandu	0
+		Rithabot		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.13285	84.72614	Asia/Kathmandu	0
+		Ritthabot		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.11969	84.74427	Asia/Kathmandu	0
+		Ripgaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.19688	83.21263	Asia/Kathmandu	0
+		Ritamadi		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.03878	83.43549	Asia/Kathmandu	0
+		Ritaudigaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.0273	83.43812	Asia/Kathmandu	0
+		Rimthum		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.05215	83.40573	Asia/Kathmandu	0
+		Rimuwa		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.00359	83.44524	Asia/Kathmandu	0
+		Rimuwa		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.99664	83.44611	Asia/Kathmandu	0
+		Ridi Bajar		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.93928	83.43736	Asia/Kathmandu	0
+		Rithagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26307	81.16056	Asia/Kathmandu	0
+		Rip		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.80241	81.86505	Asia/Kathmandu	0
+		Ripgadgaun		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.81156	81.85797	Asia/Kathmandu	0
+		Rilma		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.68975	81.86461	Asia/Kathmandu	0
+		Rinubang		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.43217	82.9525	Asia/Kathmandu	0
+		Rinam		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.39278	83.02377	Asia/Kathmandu	0
+		Rithabote		NP	1	Ilam	इलाम	Koshi	कोशी	26.93978	87.99222	Asia/Kathmandu	0
+		Rijwala		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.88461	82.02665	Asia/Kathmandu	0
+		Risan		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.70849	82.202	Asia/Kathmandu	0
+		Ritip		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.18489	83.60291	Asia/Kathmandu	0
+		Rimna		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.69644	82.27476	Asia/Kathmandu	0
+		Riththapani		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.71691	82.22305	Asia/Kathmandu	0
+		Rija		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.93121	82.15906	Asia/Kathmandu	0
+		Ripe		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.79376	82.09846	Asia/Kathmandu	0
+		Rita		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.70897	81.98413	Asia/Kathmandu	0
+		Ribka		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.73712	81.90744	Asia/Kathmandu	0
+		Risina		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.70251	81.87631	Asia/Kathmandu	0
+		Risina		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.69851	81.87022	Asia/Kathmandu	0
+		Rinam		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.318	83.17953	Asia/Kathmandu	0
+		Rinambesi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.31526	83.17599	Asia/Kathmandu	0
+		Ritthabot		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.36828	83.19242	Asia/Kathmandu	0
+		Riya		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.39091	82.17314	Asia/Kathmandu	0
+		Ripi		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.17932	81.98111	Asia/Kathmandu	0
+		Rini		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.32236	82.22054	Asia/Kathmandu	0
+		Ringne		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94425	80.5759	Asia/Kathmandu	0
+		Riuriu		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.92681	80.56641	Asia/Kathmandu	0
+		Rithekholagaun		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98396	80.77832	Asia/Kathmandu	0
+		Rima Jiulo		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.34707	81.78898	Asia/Kathmandu	0
+		Rigi		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.11369	81.60249	Asia/Kathmandu	0
+		Riskot		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.23449	81.60111	Asia/Kathmandu	0
+		Ringnepani		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.2164	81.56879	Asia/Kathmandu	0
+		Richha		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.67904	80.36866	Asia/Kathmandu	0
+		Richhaha		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.68051	80.37623	Asia/Kathmandu	0
+		Richhagaun		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.6858	80.371	Asia/Kathmandu	0
+		Richha Town		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.68822	80.36639	Asia/Kathmandu	0
+		Rismi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.20424	83.36944	Asia/Kathmandu	0
+		Rithepani		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.17486	84.03883	Asia/Kathmandu	0
+		Ribhan		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.32635	83.91396	Asia/Kathmandu	0
+		Rima		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01445	81.26215	Asia/Kathmandu	0
+		Righa		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.20331	83.32555	Asia/Kathmandu	0
+		Rima		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01958	81.27018	Asia/Kathmandu	0
+		Rithe		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.67066	85.74297	Asia/Kathmandu	0
+		Rithabot		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.0977	83.59504	Asia/Kathmandu	0
+		Ritthabote		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.21469	86.69079	Asia/Kathmandu	0
+		Ritungchhung		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.01137	86.95255	Asia/Kathmandu	0
+		Rila		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.95262	86.89624	Asia/Kathmandu	0
+		Riglang		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.39424	83.21891	Asia/Kathmandu	0
+		Ribang		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.40181	83.18504	Asia/Kathmandu	0
+		Riban		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.39796	83.18238	Asia/Kathmandu	0
+		Rijalgaun		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.2368	86.80991	Asia/Kathmandu	0
+		Ribdaula		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.30165	86.94152	Asia/Kathmandu	0
+		Ribdung		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.36634	86.71709	Asia/Kathmandu	0
+		Ringkha		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.34965	86.82108	Asia/Kathmandu	0
+		Rithabote		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.05562	86.90721	Asia/Kathmandu	0
+		Riyang		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.37175	86.86678	Asia/Kathmandu	0
+		Riska		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.38105	86.86934	Asia/Kathmandu	0
+		Ribu		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.12931	86.79539	Asia/Kathmandu	0
+		Ringindanda		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.48801	85.36984	Asia/Kathmandu	0
+		Rithe		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.52873	85.25253	Asia/Kathmandu	0
+		Ringtang		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.29249	84.39319	Asia/Kathmandu	0
+		Rimidanda		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.10689	84.51172	Asia/Kathmandu	0
+		Rithebot		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.13766	84.56678	Asia/Kathmandu	0
+		Ritthegaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.52731	85.02331	Asia/Kathmandu	0
+		Ripalo		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02661	81.33132	Asia/Kathmandu	0
+		Rigtoli		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55076	80.41862	Asia/Kathmandu	0
+		Riyansi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55984	80.4017	Asia/Kathmandu	0
+		Rikhali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5908	80.51195	Asia/Kathmandu	0
+		Risha		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58391	80.5996	Asia/Kathmandu	0
+		Rim		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62093	80.55638	Asia/Kathmandu	0
+		Ringuwa		NP	1	Morang	मोरङ	Koshi	कोशी	26.63996	87.54432	Asia/Kathmandu	0
+		Ringuwa Gairitol		NP	1	Morang	मोरङ	Koshi	कोशी	26.63003	87.55667	Asia/Kathmandu	0
+		Riguwachok		NP	1	Morang	मोरङ	Koshi	कोशी	26.63713	87.55355	Asia/Kathmandu	0
+		Riga		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.53073	81.79917	Asia/Kathmandu	0
+		Rikhiya		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.53283	81.85031	Asia/Kathmandu	0
+		Rigda		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.60912	82.2627	Asia/Kathmandu	0
+		Ringjok		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.57223	82.3246	Asia/Kathmandu	0
+		Riusa		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.56517	82.36385	Asia/Kathmandu	0
+		Riba		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.52994	82.20248	Asia/Kathmandu	0
+		Rinrakya		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.54506	81.93021	Asia/Kathmandu	0
+		Rikhiya Bagar		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.51851	81.85821	Asia/Kathmandu	0
+		Rim		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.40998	83.64138	Asia/Kathmandu	0
+		Ritung		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.42127	83.34239	Asia/Kathmandu	0
+		Risinge Chautari		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.40698	83.5918	Asia/Kathmandu	0
+		Ritthe		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.7942	84.01151	Asia/Kathmandu	0
+		Ritthe		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.78664	84.01161	Asia/Kathmandu	0
+		Rithepani		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.68044	84.1488	Asia/Kathmandu	0
+		Rimalghat		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93298	85.15919	Asia/Kathmandu	0
+		Ritthechaur		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.90407	85.27821	Asia/Kathmandu	0
+		Ringa		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50989	80.41848	Asia/Kathmandu	0
+		Rip		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93516	85.09311	Asia/Kathmandu	0
+		Ritthetar		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.77198	85.16278	Asia/Kathmandu	0
+		Rikhaunna		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56191	80.48497	Asia/Kathmandu	0
+		Rimaldanda		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93148	85.32805	Asia/Kathmandu	0
+		Riththa		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41137	80.51987	Asia/Kathmandu	0
+		Rip		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.28905	86.59535	Asia/Kathmandu	0
+		Ripal		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.45193	86.39699	Asia/Kathmandu	0
+		Ripini		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.29384	86.47882	Asia/Kathmandu	0
+		Rikdum		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.1874	86.48906	Asia/Kathmandu	0
+		Ripukola		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.88678	83.46181	Asia/Kathmandu	0
+		Ringdi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81638	83.90143	Asia/Kathmandu	0
+		Rithapani		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.74136	83.80283	Asia/Kathmandu	0
+		Rikhoda		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58602	80.65003	Asia/Kathmandu	0
+		Ripdha Gupha		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.88173	83.4729	Asia/Kathmandu	0
+		Ritung		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.804	83.45114	Asia/Kathmandu	0
+		Rijalgaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.26346	87.73278	Asia/Kathmandu	0
+		Riuriye		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.15418	83.73812	Asia/Kathmandu	0
+		Rithabot		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.05931	83.56952	Asia/Kathmandu	0
+		Riche		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.08224	83.65403	Asia/Kathmandu	0
+		Ripbari		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.02456	83.60697	Asia/Kathmandu	0
+		Richi		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13141	82.80815	Asia/Kathmandu	0
+		Riman		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.09921	82.81289	Asia/Kathmandu	0
+		Rithekholagaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.06937	82.70392	Asia/Kathmandu	0
+		Ritha Chaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.0184	82.71561	Asia/Kathmandu	0
+		Ripapakha		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13908	82.96147	Asia/Kathmandu	0
+		Ritdada		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13237	82.60793	Asia/Kathmandu	0
+		Riththe		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.41323	86.04549	Asia/Kathmandu	0
+		Rika		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5253	80.61904	Asia/Kathmandu	0
+		Rimu		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.64159	86.4377	Asia/Kathmandu	0
+		Ringa		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4386	80.37577	Asia/Kathmandu	0
+		Riste		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.56108	85.85025	Asia/Kathmandu	0
+		Ritthabote		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.36952	86.03035	Asia/Kathmandu	0
+		Ringga		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44149	80.37296	Asia/Kathmandu	0
+		Ritthabote		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.27438	86.15484	Asia/Kathmandu	0
+		Rithabote		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27125	86.0895	Asia/Kathmandu	0
+		Rippakha		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	27.98958	85.22048	Asia/Kathmandu	0
+		Rimche		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.15925	85.42057	Asia/Kathmandu	0
+		Rikhichaur		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46652	80.79925	Asia/Kathmandu	0
+		Rintikot		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37176	82.63431	Asia/Kathmandu	0
+		Rintikot		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3776	82.6323	Asia/Kathmandu	0
+		Risbang Dhuri		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.35323	82.61343	Asia/Kathmandu	0
+		Risbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.34408	82.60712	Asia/Kathmandu	0
+		Riche		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.16578	82.42615	Asia/Kathmandu	0
+		Ripukotdanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3446	82.73815	Asia/Kathmandu	0
+		Richi		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.32141	82.50084	Asia/Kathmandu	0
+		Richi		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.2888	82.82807	Asia/Kathmandu	0
+		Rithedanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.21564	82.55455	Asia/Kathmandu	0
+		Riyale		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.20086	82.42231	Asia/Kathmandu	0
+		Rijha		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33228	82.437	Asia/Kathmandu	0
+		Richadanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36356	82.52649	Asia/Kathmandu	0
+		Rimsak		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33526	82.5759	Asia/Kathmandu	0
+		Rithangna		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.28137	82.52032	Asia/Kathmandu	0
+		Risedi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43061	80.60265	Asia/Kathmandu	0
+		Rimalgaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.45491	82.55879	Asia/Kathmandu	0
+		Rimul		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.45581	82.54179	Asia/Kathmandu	0
+		Rirup		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.47688	82.75317	Asia/Kathmandu	0
+		Riga		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.45153	82.78249	Asia/Kathmandu	0
+		Ritha		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.76348	82.3559	Asia/Kathmandu	0
+		Rivikhor		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.53558	82.57794	Asia/Kathmandu	0
+		Risalkoi		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.67688	82.85188	Asia/Kathmandu	0
+		Ribangchaur		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.69099	82.71157	Asia/Kathmandu	0
+		Rijbang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.64123	82.7879	Asia/Kathmandu	0
+		Rikachheda Bhanjyang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.56355	82.78046	Asia/Kathmandu	0
+		Risal		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.53456	82.65205	Asia/Kathmandu	0
+		Ritheng		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.58178	82.43033	Asia/Kathmandu	0
+		Rikhegaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.27241	82.19714	Asia/Kathmandu	0
+		Rikhe Bagar		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.2878	82.19627	Asia/Kathmandu	0
+		Rigate		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.28566	82.26839	Asia/Kathmandu	0
+		Rim		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.27701	82.36417	Asia/Kathmandu	0
+		Riyale		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.27122	82.37129	Asia/Kathmandu	0
+		Rithabot		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.19089	82.38961	Asia/Kathmandu	0
+		Rimali Jyula		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.29076	82.35075	Asia/Kathmandu	0
+		Ridak		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.80355	87.45361	Asia/Kathmandu	0
+		Riyamma		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.46265	87.06525	Asia/Kathmandu	0
+		Riyamma		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.45899	87.07031	Asia/Kathmandu	0
+		Rithe Tole		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61455	81.29858	Asia/Kathmandu	0
+		Rikrike		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.31253	85.61578	Asia/Kathmandu	0
+		Riththe		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.38517	85.94306	Asia/Kathmandu	0
+		Riu		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53708	81.03866	Asia/Kathmandu	0
+		Ritthe		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.06007	86.18899	Asia/Kathmandu	0
+		Rithemela		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5135	81.18809	Asia/Kathmandu	0
+		Ribarma		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	28.00343	85.62623	Asia/Kathmandu	0
+		Ribarma		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	28.00015	85.62764	Asia/Kathmandu	0
+		Ripheltol		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.875	85.59455	Asia/Kathmandu	0
+		Ribal		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.98735	85.53262	Asia/Kathmandu	0
+		Ribarma		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.97194	85.53007	Asia/Kathmandu	0
+		Ripar		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.79728	85.98002	Asia/Kathmandu	0
+		Risin Lisankhu		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.64372	85.87678	Asia/Kathmandu	0
+		Ritthabot		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.74229	85.89316	Asia/Kathmandu	0
+		Rindanda		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.57877	86.41434	Asia/Kathmandu	0
+		Risti		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.55457	86.38685	Asia/Kathmandu	0
+		Ridu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.37277	86.6096	Asia/Kathmandu	0
+		Ringmu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.58902	86.61022	Asia/Kathmandu	0
+		Rikhalo Goth		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58301	81.27238	Asia/Kathmandu	0
+		Risindi		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58432	81.28886	Asia/Kathmandu	0
+		Rilu		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.57612	81.29785	Asia/Kathmandu	0
+		Rithapata		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5488	81.18609	Asia/Kathmandu	0
+		Ringnesoti		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.82655	81.34618	Asia/Kathmandu	0
+		Rigneswati (Jogighat)		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.58523	81.51444	Asia/Kathmandu	0
+		Ribra		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47375	81.74453	Asia/Kathmandu	0
+		Rikhya		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.68528	81.81473	Asia/Kathmandu	0
+		Ritha		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32036	81.2953	Asia/Kathmandu	0
+		Rithabot		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.50572	82.00471	Asia/Kathmandu	0
+		Rithabot		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.50014	82.00133	Asia/Kathmandu	0
+		Rila		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41066	81.40308	Asia/Kathmandu	0
+		Rila		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40561	81.3931	Asia/Kathmandu	0
+		Rila		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41921	81.39735	Asia/Kathmandu	0
+		Riju		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02619	83.84856	Asia/Kathmandu	0
+		Riju Dobata		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02084	83.84564	Asia/Kathmandu	0
+		Riyale		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.01783	83.84074	Asia/Kathmandu	0
+		Ripdi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94677	83.47493	Asia/Kathmandu	0
+		Risado		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09122	81.36193	Asia/Kathmandu	0
+		Rip		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94389	83.66478	Asia/Kathmandu	0
+		Rip		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95804	83.78741	Asia/Kathmandu	0
+		Rimaltar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.11822	83.77912	Asia/Kathmandu	0
+		Rindiphat		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.08373	83.82345	Asia/Kathmandu	0
+		Rimalphedi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09726	83.77135	Asia/Kathmandu	0
+		Rimi		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11582	81.37309	Asia/Kathmandu	0
+		Rip		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.03066	83.74415	Asia/Kathmandu	0
+		Rip		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95153	83.72428	Asia/Kathmandu	0
+		Rina Lek		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45125	81.43068	Asia/Kathmandu	0
+		Rip		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99421	83.73589	Asia/Kathmandu	0
+		Riyale		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98785	83.73284	Asia/Kathmandu	0
+		Rijaldi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.86619	84.28877	Asia/Kathmandu	0
+		Ripthok		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90502	84.44246	Asia/Kathmandu	0
+		Rip		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04517	84.42742	Asia/Kathmandu	0
+		Ritthabote		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.02651	84.41863	Asia/Kathmandu	0
+		Rip		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04534	84.43526	Asia/Kathmandu	0
+		Ritthabote		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.0111	84.42124	Asia/Kathmandu	0
+		Ritha Bhanjyang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00152	84.02074	Asia/Kathmandu	0
+		Rip		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.10665	84.41422	Asia/Kathmandu	0
+		Rimalgaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.07392	84.08398	Asia/Kathmandu	0
+		Rithepani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98758	84.32626	Asia/Kathmandu	0
+		Risthung		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00161	84.1999	Asia/Kathmandu	0
+		Rimaldedanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98938	84.19408	Asia/Kathmandu	0
+		Rinjale		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90628	84.32069	Asia/Kathmandu	0
+		Risingthan		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.80365	84.3603	Asia/Kathmandu	0
+		Rithepani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01275	84.12163	Asia/Kathmandu	0
+		Rip		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.94173	84.29329	Asia/Kathmandu	0
+		Risin Patang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96081	84.12545	Asia/Kathmandu	0
+		Rising Patan		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96499	84.12044	Asia/Kathmandu	0
+		Rithi Jeuda		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43757	81.47632	Asia/Kathmandu	0
+		Ritthe		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.20855	87.60846	Asia/Kathmandu	0
+		Rihardanda		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.05653	81.83558	Asia/Kathmandu	0
+		Risku		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.94423	86.4401	Asia/Kathmandu	0
+		Rihar		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.12993	81.66713	Asia/Kathmandu	0
+		Rigeli		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.11473	86.57999	Asia/Kathmandu	0
+		Rithatoli		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29483	81.26965	Asia/Kathmandu	0
+		Riphala		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03718	81.32345	Asia/Kathmandu	0
+		Rithagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22269	81.29255	Asia/Kathmandu	0
+		Rionegro		CO	26					7.26456	-73.15012	America/Bogota	0
+		Ritaebang		ID	18					-8.5308	122.8836	Asia/Makassar	0
+		Rimo		ID	01					2.35944	97.96083	Asia/Jakarta	0
+rigau		Rigāũ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.08944	84.98595	Asia/Kathmandu	0
+rio luis		Río Luís		PA	10					8.68267	-81.21948	America/Panama	0
+ribdun		Ribduṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.36387	86.71596	Asia/Kathmandu	0
+rinkha		Riṅkhā		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.34869	86.81875	Asia/Kathmandu	0
+riyan		Riyāṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.37036	86.8615	Asia/Kathmandu	0
+rincon de los sauces		Rincón de Los Sauces		AR	15					-37.39844	-68.92874	America/Argentina/Salta	0
+rinbutol		Riṅbuṭol		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.90121	87.23352	Asia/Kathmandu	0
+		Rikuzentakata		JP	16					39.03759	141.60004	Asia/Tokyo	0
+ripkhola		Ripkholā		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.88561	83.46141	Asia/Kathmandu	0
+rindi		Riṅdi̇̄		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81656	83.90024	Asia/Kathmandu	0
+rittegau		Riṭṭegāũ		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.52473	85.02105	Asia/Kathmandu	0
+rimaledada		Rimaleḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98822	84.19114	Asia/Kathmandu	0
+risinthan		Risinthān		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.80152	84.35819	Asia/Kathmandu	0
+ritunchhun		Rituṅchhuṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.00901	86.94807	Asia/Kathmandu	0
+rinnesoti		Riṅnesoti̇̄		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.82662	81.34378	Asia/Kathmandu	0
+rigneswati		Rigneswati̇̄		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.58398	81.51537	Asia/Kathmandu	0
+rihardada		Rihārḍā̃ḍā		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.05463	81.83452	Asia/Kathmandu	0
+rithen		Riṭheṅ		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.57949	82.42855	Asia/Kathmandu	0
+richadada		Richāḍā̃ḍā		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36081	82.52527	Asia/Kathmandu	0
+rithanna		Riṭhāṅnā		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.27964	82.51802	Asia/Kathmandu	0
+risban		Risbāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.34322	82.60529	Asia/Kathmandu	0
+rizguwa		Rizguwā		NP	1			Koshi	कोशी	26.63899	87.54153	Asia/Kathmandu	0
+		Riyadh		SD	29					15.5834	32.5677	Africa/Khartoum	0
+rinmu		Riṅmu		NP	1			Koshi	कोशी	27.58735	86.60402	Asia/Kathmandu	0
+rigmagau		Rigmagāũ		NP	6			Karnali Pradesh	कर्णाली	29.16984	82.93677	Asia/Kathmandu	0
+riniok		Riṅiok		NP	6			Karnali Pradesh	कर्णाली	29.57052	82.32198	Asia/Kathmandu	0
+ridin		Riḍiṅ		NP	6			Karnali Pradesh	कर्णाली	29.0352	82.55069	Asia/Kathmandu	0
+rijalgau		Rijālgāũ		NP	1			Koshi	कोशी	27.26156	87.72795	Asia/Kathmandu	0
+rimi		Rimi̇̄		NP	6			Karnali Pradesh	कर्णाली	29.71455	82.09409	Asia/Kathmandu	0
+ritha		Riṭhā		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.60464	81.74568	Asia/Kathmandu	0
+rintan		Riṅtāṅ		NP	4			Gandaki Pradesh	गण्डकी	28.28983	84.39064	Asia/Kathmandu	0
+riachao		Riachão		BR	17					-6.54085	-35.66095	America/Fortaleza	0
+ritun		Rituṅ		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.8023	83.44974	Asia/Kathmandu	0
+risalakoi		Risalākoi		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.67365	82.85017	Asia/Kathmandu	0
+rikhola kharka		Rikholā Kharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.45495	82.98401	Asia/Kathmandu	0
+		Rig Kharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.47462	82.90154	Asia/Kathmandu	0
+rigneta		Rigneṭā		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.48114	82.88596	Asia/Kathmandu	0
+riyasi		Riyā̃si̇̄		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55753	80.40093	Asia/Kathmandu	0
+		Rio Quente		BR	29					-17.80856	-48.76069	America/Sao_Paulo	0
+ripgau		Ripgāũ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.19468	83.211	Asia/Kathmandu	0
+rithala		Riṭhālā		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48202	81.11961	Asia/Kathmandu	0
+riglan		Riglāṅ		NP	5			Lumbini Province	लुम्बिनी	28.39221	83.21697	Asia/Kathmandu	0
+ritun		Rituṅ		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.42043	83.34057	Asia/Kathmandu	0
+rimalthar		Rimālthar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.11624	83.78006	Asia/Kathmandu	0
+rimidada		Rimi̇̄ḍā̃ḍā		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.10453	84.51284	Asia/Kathmandu	0
+ripgau		Ripgāũ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.05551	84.5975	Asia/Kathmandu	0
+		Ritu		CN	14					33.38423	79.72982	Asia/Shanghai	0
+		Riverbank protection/ degraded land restoration through bamboo including vetiver/plantation/fencing/bioengineering		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24606	85.80984	Asia/Kathmandu	0
+		Riverbank protection-Dhungajor Sub Watershed-Kafletar kanapa 1		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.26297	85.82348	Asia/Kathmandu	0
+		Riverbank protection-Dhungajor Sub Watershed-Hatibanda khahare Kamalamai 1		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24853	85.83519	Asia/Kathmandu	0
+		Riverbank protection-Gaghar Sub Watershed-Beltar khola kanapa 1		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.21838	85.81224	Asia/Kathmandu	0
+		Riverbank protection-Gaghar Sub Watershed-Ghagar khola Marin 5		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24223	85.79294	Asia/Kathmandu	0
+		Riverbank protection-Gaghar Sub Watershed-Goth khola Tindoman kanapa 1		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.18981	85.80073	Asia/Kathmandu	0
+		Riverbank protection-Gaghar Sub Watershed-Sirutar , Kanapa 1		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20993	85.81396	Asia/Kathmandu	0
+		Riverbank protection-Jalkeni Sakhauri Sub Watershed-Dhanaman khola Hariharpurgadi 4		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25646	85.52898	Asia/Kathmandu	0
+		Riverbank protection-Jalkeni Sakhauri Sub Watershed-Tamajor Khola, Hariharpurgadi 5		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28317	85.56701	Asia/Kathmandu	0
+		Riverbank protection-Jalkeni Sakhauri Sub Watershed-Chatiwan (Sindure Khola) Marin 2		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28046	85.60278	Asia/Kathmandu	0
+		Riverbank protection-Jalkeni Sakhauri Sub Watershed-Mahadeb syantan phat, Tamajor , Hariharpurgadi 5		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28253	85.56534	Asia/Kathmandu	0
+		Riverbank protection-Jalkeni Sakhauri Sub Watershed-Bagauli khola simalpur Hariharpurgadi 4		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27153	85.54689	Asia/Kathmandu	0
+		Riverbank protection-Jalkeni Sakhauri Sub Watershed-Thulo garduha, Marin 2		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27024	85.67751	Asia/Kathmandu	0
+		Riverbank protection-Jalkeni Sakhauri Sub Watershed-Sindure Khola Marin 2 (Barkhe)		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2797	85.60386	Asia/Kathmandu	0
+		Riverbank protection-Kyan Sub Watershed-Bimire Chauri Hariharpurgadi 7		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16598	85.58607	Asia/Kathmandu	0
+		Riverbank protection-Kyan Sub Watershed-Dhoka khola Marin 3		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20288	85.65202	Asia/Kathmandu	0
+		Riverbank protection-Kyan Sub Watershed-Patharahi Khola Nayabasti Hariharpurgadi 7		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.15743	85.58822	Asia/Kathmandu	0
+		Riverbank protection-Kyan Sub Watershed-Ragedoban Hariharpurgadi 6		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.18145	85.53618	Asia/Kathmandu	0
+		Riverbank protection-Kyan Sub Watershed-Hariharpurgadi 8 Waiba kholsi moktan tol		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17976	85.57614	Asia/Kathmandu	0
+		Riverbank protection-Kyan Sub Watershed-Patharahi khola Hariharpurgadi 8		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.15995	85.58581	Asia/Kathmandu	0
+		Riverbank protection-Phulbari Sub Watershed-Betini kholsi Marin 5		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24939	85.7501	Asia/Kathmandu	0
+		Riverbank protection-Phulbari Sub Watershed-Lamidamar Marin 4 (Kaltan tole)		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22396	85.73584	Asia/Kathmandu	0
+		Riverbank protection-Phulbari Sub Watershed-Badala kholsi Marin 5 Lower Part		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23936	85.77837	Asia/Kathmandu	0
+		Riverbank protection-Phulbari Sub Watershed-Badala kholsi Marin 5 (Upper part)		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23936	85.77837	Asia/Kathmandu	0
+		Riverbank protection-Phulbari Sub Watershed-Dhakdhake, Marin 4		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24438	85.72283	Asia/Kathmandu	0
+		Riverbank protection-Kyan Sub Watershed-Deuta khola Marin 3		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20309	85.61908	Asia/Kathmandu	0
+		Riverbank protection-Simle Sub Watershed-Simle khola, Ghyanglekh 1		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.31441	85.85301	Asia/Kathmandu	0
+		Riverbank protection-Simle Sub Watershed-Bhimsintar Ghyanglekh 1		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.30406	85.85742	Asia/Kathmandu	0
+		Riverbank protection-Simle Sub Watershed-sulsule pakha Ghyanglekh 1		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.30395	85.85852	Asia/Kathmandu	0
+		Riverbank protection-Simle Sub Watershed-Tin Ghare, Ghanglekh 1		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.31374	85.84806	Asia/Kathmandu	0

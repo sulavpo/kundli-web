@@ -1,0 +1,987 @@
+		Tripoli		LY	77					32.88743	13.18733	Africa/Tripoli	1302947
+		Trujillo		PE	13					-8.11599	-79.02998	America/Lima	1067700
+		Trabzon		TR	61					41.005	39.72694	Europe/Istanbul	244083
+		Tri-Cities		US	WA					46.2454	-119.19617	America/Los_Angeles	244036
+		Tripoli		LB	09					34.43352	35.84415	Asia/Beirut	229398
+		Trondheim		NO	21					63.43049	10.39506	Europe/Oslo	216518
+		Trieste		IT	06					45.64953	13.77678	Europe/Rome	204338
+trang bang		Trảng Bàng		VN	80					11.02987	106.35751	Asia/Ho_Chi_Minh	161831
+tra vinh		Trà Vinh		VN	86					9.94719	106.34225	Asia/Ho_Chi_Minh	160310
+trois-rivieres		Trois-Rivières		CA	10					46.34515	-72.5477	America/Toronto	144472
+tres lagoas		Três Lagoas		BR	11					-20.78765	-51.70338	America/Campo_Grande	143523
+		Trindade		BR	29					-16.64944	-49.48889	America/Sao_Paulo	142431
+		Trento		IT	17					46.06787	11.12108	Europe/Rome	120709
+troparevo		Troparëvo		RU	48					55.65625	37.48496	Europe/Moscow	118000
+		Trincomalee		LK	37					8.5778	81.2289	Asia/Colombo	108420
+		Trier		DE	08					49.75565	6.63935	Europe/Berlin	100129
+		Trelew		AR	04					-43.24895	-65.30505	America/Argentina/Catamarca	97915
+		Trenton		US	NJ					40.21705	-74.74294	America/New_York	89620
+		Tracy		US	CA					37.73987	-121.42618	America/Los_Angeles	87075
+		Treviso		IT	20					45.66673	12.2416	Europe/Rome	85760
+		Trinidad		BO	03					-14.83223	-64.90335	America/La_Paz	84259
+		Troy		US	MI					42.60559	-83.14993	America/Detroit	83280
+		Troitsk		RU	13					54.09224	61.56756	Asia/Yekaterinburg	82338
+tres rios		Três Rios		BR	21					-22.11667	-43.20917	America/Sao_Paulo	82142
+tres coracoes		Três Corações		BR	15					-21.69694	-45.25333	America/Sao_Paulo	80032
+		Trujillo Alto		PR	139					18.35467	-66.00739	America/Puerto_Rico	75243
+		Troisdorf		DE	07					50.80901	7.14968	Europe/Berlin	74749
+		Triyuga		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.7919	86.699	Asia/Kathmandu	71405
+		Trujillo		VE	21					9.36587	-70.43659	America/Caracas	71362
+		Tripunittura		IN	13					9.94283	76.33331	Asia/Kolkata	69390
+		Trapani		IT	15					38.0176	12.53617	Europe/Rome	67531
+		Trang		TH	65					7.55633	99.61141	Asia/Bangkok	66713
+		Trnava		SK	07					48.37773	17.58603	Europe/Bratislava	62806
+trikala		Tríkala		GR	ESYE14					39.55493	21.76837	Europe/Athens	61653
+		Troyes		FR	44					48.30073	4.08524	Europe/Paris	60785
+		Trinidad		CU	14					21.79956	-79.98349	America/Havana	60206
+trencin		Trenčín		SK	06					48.89452	18.04436	Europe/Bratislava	58278
+trang bom		Trảng Bom		VN	75					10.95358	107.00589	Asia/Ho_Chi_Minh	57560
+tres pontas		Três Pontas		BR	15					-21.36667	-45.5125	America/Sao_Paulo	56940
+		Trairi		BR	06					-3.27778	-39.26889	America/Fortaleza	56291
+tran van thoi		Trần Văn Thời		VN	96					9.07713	104.97914	Asia/Ho_Chi_Minh	55897
+		Trani		IT	13					41.27733	16.41011	Europe/Rome	53981
+		Trichardt		ZA	07					-26.49155	29.22878	Africa/Johannesburg	52776
+tramandai		Tramandaí		BR	23					-29.98472	-50.13361	America/Sao_Paulo	52632
+		Tres Arroyos		AR	01					-38.37694	-60.27563	America/Argentina/Buenos_Aires	52199
+		Treptow		DE	16					52.49376	13.44469	Europe/Berlin	50000
+		Troy		US	NY					42.72841	-73.69179	America/New_York	49906
+		Trstenik		RS	SE					43.61694	21.0025	Europe/Belgrade	49043
+trollhaettan		Trollhättan		SE	28					58.28365	12.28864	Europe/Stockholm	48573
+tremembe		Tremembé		BR	27					-22.95833	-45.54944	America/Sao_Paulo	47714
+tromso		Tromsø		NO	18					69.6489	18.95508	Europe/Oslo	41915
+		Tres Cantos		ES	29					40.60092	-3.70806	Europe/Madrid	41896
+		Trikonavattam		IN	13					8.88987	76.66588	Asia/Kolkata	41609
+		Triprangod		IN	13					10.84225	75.94856	Asia/Kolkata	41167
+		Trowbridge		GB	ENG					51.31889	-2.20861	Europe/London	40952
+		Trenque Lauquen		AR	01					-35.97334	-62.73275	America/Argentina/Buenos_Aires	39975
+		Troitsk		RU	48					55.48498	37.30736	Europe/Moscow	37591
+		Truganina		AU	07					-37.81667	144.75	Australia/Melbourne	36305
+		Trumbull		US	CT					41.24287	-73.20067	America/New_York	36018
+		Tremblay-en-France		FR	11					48.94956	2.5684	Europe/Paris	35591
+trekhgornyy		Trëkhgornyy		RU	13					54.81716	58.44753	Asia/Yekaterinburg	34500
+trebic		Třebíč		CZ	80					49.21492	15.88166	Europe/Prague	34476
+trinec		Třinec		CZ	85					49.67763	18.67078	Europe/Prague	33523
+		Trebinje		BA	02					42.71197	18.34362	Europe/Sarajevo	33178
+		Trindade		BR	30					-7.76194	-40.26778	America/Recife	32257
+		Tracuateua		BR	16					-1.07611	-46.90306	America/Belem	31257
+		Travnik		BA	01					44.22637	17.66583	Europe/Sarajevo	31127
+trau quy		Trâu Quỳ		VN	01					21.01951	105.93694	Asia/Bangkok	30051
+		Triunfo		BR	23					-29.94333	-51.71806	America/Sao_Paulo	29856
+		Trutnov		CZ	82					50.56101	15.9127	Europe/Prague	29337
+		Trelleborg		SE	27					55.37514	13.15691	Europe/Stockholm	29316
+		Trenggalek		ID	08					-8.0764	111.70641	Asia/Jakarta	29083
+tres marias		Três Marias		BR	15					-18.20639	-45.24167	America/Sao_Paulo	28895
+		Trappes		FR	11					48.77413	2.01781	Europe/Paris	28367
+		Truskavets		UA	15					49.28067	23.50365	Europe/Kyiv	28287
+		Traipu		BR	02					-9.97056	-37.00333	America/Maceio	27826
+trittala		Trittāla		IN	13					10.80303	76.12885	Asia/Kolkata	27796
+tristan suarez		Tristán Suárez		AR	01					-34.88982	-58.56761	America/Argentina/Buenos_Aires	27746
+		Traralgon		AU	07					-38.19528	146.5415	Australia/Melbourne	26907
+		Triggiano		IT	13					41.06549	16.92501	Europe/Rome	26811
+tripoli		Trípoli		GR	ESYE25					37.50959	22.37883	Europe/Athens	26561
+		Tralee		IE	M					52.27042	-9.70264	Europe/Dublin	26079
+		Treinta y Tres		UY	19					-33.231	-54.38577	America/Montevideo	25890
+		Troy		US	OH					40.0395	-84.20328	America/New_York	25659
+tres passos		Três Passos		BR	23					-27.45556	-53.93194	America/Sao_Paulo	25436
+		Traun		AT	04					48.22086	14.23833	Europe/Vienna	25345
+		Treviglio		IT	09					45.52081	9.59102	Europe/Rome	24937
+tres de maio		Três de Maio		BR	23					-27.77333	-54.24	America/Sao_Paulo	24916
+		Tres Isletas		AR	03					-26.34067	-60.43207	America/Argentina/Cordoba	24747
+		Trafalgar		ES	29					40.43285	-3.70113	Europe/Madrid	24621
+tres coroas		Três Coroas		BR	23					-29.51694	-50.77778	America/Sao_Paulo	24420
+		Triolet		MU	16					-20.0576	57.55025	Indian/Mauritius	24361
+		Trotwood		US	OH					39.79728	-84.31133	America/New_York	24096
+		Troitskaya		RU	19					43.30664	44.98395	Europe/Moscow	23745
+		Trucuk		ID	07					-7.71833	110.65889	Asia/Jakarta	23584
+trangsund		Trångsund		SE	26					59.23333	18.13333	Europe/Stockholm	23110
+		Truro		GB	ENG					50.26526	-5.05436	Europe/London	23041
+trikarpur south		Trikarpūr South		IN	13					12.11649	75.18517	Asia/Kolkata	22991
+		Trinidad		UY	06					-33.5165	-56.89957	America/Montevideo	22897
+		Tremont		US	NY					40.84954	-73.90569	America/New_York	22870
+trebisov		Trebišov		SK	03					48.62858	21.71954	Europe/Bratislava	22851
+tram chim		Tràm Chim		VN	82					10.67001	105.56469	Asia/Ho_Chi_Minh	22725
+		Trizidela do Vale		BR	13					-4.57194	-44.62083	America/Fortaleza	22484
+		Triparappu		IN	25					8.39479	77.26588	Asia/Kolkata	22401
+		Trat		TH	49					12.24364	102.51514	Asia/Bangkok	21590
+		Traunreut		DE	02					47.96269	12.59231	Europe/Berlin	21244
+		Troyan		BG	46					42.89427	24.71589	Europe/Sofia	21162
+		Trussville		US	AL					33.61983	-86.60888	America/Chicago	21023
+		Trofa		PT	17					41.33729	-8.5596	Europe/Lisbon	20692
+		Trezzano sul Naviglio		IT	09					45.42212	9.06342	Europe/Rome	20001
+		Tropicana Indah		MY	12					3.14165	101.59089	Asia/Kuala_Lumpur	20000
+tres barras		Três Barras		BR	26					-26.10639	-50.32222	America/Sao_Paulo	19746
+		Trostyanets		UA	21					50.48478	34.96567	Europe/Kyiv	19544
+		Trecate		IT	12					45.43399	8.7364	Europe/Rome	19430
+		Troy		US	AL					31.80877	-85.96995	America/Chicago	18853
+		Trzebinia		PL	77					50.15931	19.46966	Europe/Warsaw	18828
+		Trudovoye		RU	59					43.30268	132.07888	Asia/Vladivostok	18484
+		Traunstein		DE	02					47.86825	12.64335	Europe/Berlin	18422
+		Trenton		US	MI					42.13949	-83.17826	America/Detroit	18380
+		Tromsdalen		NO	18					69.65	19.01667	Europe/Oslo	18291
+trikarpur north		Trikarpūr North		IN	13					12.14579	75.17475	Asia/Kolkata	18210
+		Tres de Mayo		MX	17					18.86861	-99.20833	America/Mexico_City	17966
+tral		Trāl		IN	12					33.92708	75.11585	Asia/Kolkata	17844
+		Tres Valles		MX	30					18.23915	-96.13569	America/Mexico_City	17299
+traiguen		Traiguén		CL	04					-38.2496	-72.67027	America/Santiago	17164
+		Tradate		IT	09					45.70843	8.90763	Europe/Rome	17154
+		Trentola-Ducenta		IT	04					40.97517	14.1749	Europe/Rome	17056
+trung phung		Trung Phụng		VN	01					21.0	105.83333	Asia/Bangkok	16998
+		Trzcianka		PL	86					53.04063	16.45629	Europe/Warsaw	16914
+		Trajpar		IN	09					22.81567	70.86653	Asia/Kolkata	16637
+		Troutdale		US	OR					45.53929	-122.38731	America/Los_Angeles	16631
+		Trinity-Bellwoods		CA	08					43.64791	-79.40849	America/Toronto	16556
+		Truckee		US	CA					39.32796	-120.18325	America/Los_Angeles	16299
+		Tremedal		BR	05					-14.97583	-41.41083	America/Bahia	16189
+		Trubchevsk		RU	10					52.58031	33.76574	Europe/Moscow	16100
+		Trudivskyi		UA	05					47.94699	37.55806	Europe/Kyiv	16000
+		Trento		PH	13					8.04583	126.06361	Asia/Manila	15916
+trairao		Trairão		BR	16					-4.57444	-55.94361	America/Santarem	15242
+		Traverse City		US	MI					44.76306	-85.62063	America/Detroit	15218
+		Trbovlje		SI	D3					46.1541	15.05178	Europe/Ljubljana	15163
+		Triunfo		BR	30					-7.83806	-38.10167	America/Recife	15141
+		Trindade		BR	26					-27.58612	-48.52335	America/Sao_Paulo	15100
+		Trossingen		DE	01					48.07667	8.64409	Europe/Berlin	15040
+		Troon		GB	SCT					55.54359	-4.66335	Europe/London	14950
+		Tredegar		GB	WLS					51.77251	-3.24679	Europe/London	14855
+		Trou aux Biches		MU	16					-20.03301	57.55033	Indian/Mauritius	14706
+tranas		Tranås		SE	08					58.03717	14.9782	Europe/Stockholm	14550
+tracunhaem		Tracunhaém		BR	30					-7.80472	-35.24	America/Recife	14439
+		Troja		CZ	52					50.11659	14.42458	Europe/Prague	14303
+		Trepuzzi		IT	13					40.40535	18.07625	Europe/Rome	14141
+		Trancoso		MX	32					22.73566	-102.36588	America/Mexico_City	14021
+travemuende		Travemünde		DE	10					53.96304	10.8709	Europe/Berlin	13902
+		Trinitapoli		IT	13					41.35654	16.08924	Europe/Rome	13885
+		Tryavna		BG	41					42.86667	25.5	Europe/Sofia	13818
+		Tremelo		BE	VLG					50.99231	4.70807	Europe/Brussels	13721
+		Tricase		IT	13					39.93018	18.35421	Europe/Rome	13702
+		Tremestieri Etneo		IT	15					37.56494	15.07863	Europe/Rome	13657
+		Treuchtlingen		DE	02					48.95473	10.90833	Europe/Berlin	13141
+trikur		Trikūr		IN	13					10.46141	76.27345	Asia/Kolkata	13093
+		Tranovaho		MG	52					-25.3	44.96667	Indian/Antananarivo	13000
+		Trastevere		IT	07					41.88333	12.46667	Europe/Rome	12962
+		Truro		CA	07					45.36685	-63.26538	America/Halifax	12954
+		Trebur		DE	05					49.92639	8.40732	Europe/Berlin	12897
+		Travagliato		IT	09					45.52391	10.08013	Europe/Rome	12828
+		Triel-sur-Seine		FR	11					48.97818	2.00743	Europe/Paris	12574
+		Treharris		GB	WLS					51.66457	-3.30725	Europe/London	12352
+		Trenton		US	OH					39.48089	-84.45772	America/New_York	12281
+		Trzebnica		PL	72					51.31076	17.06331	Europe/Warsaw	12212
+		Travilah		US	MD					39.069	-77.26304	America/New_York	12159
+		Trimbak		IN	16					19.93268	73.52907	Asia/Kolkata	12056
+trieu khuc		Triều Khúc		VN	01					20.98059	105.80228	Asia/Bangkok	12000
+		Tring		GB	ENG					51.79471	-0.65824	Europe/London	11929
+		Tranent		GB	SCT					55.94439	-2.95412	Europe/London	11910
+tranekaer		Tranekær		DK	21					54.9976	10.84381	Europe/Copenhagen	11841
+trai khoai		Trại Khoai		VN	01					21.13174	105.34479	Asia/Ho_Chi_Minh	11833
+		Trezzo sull'Adda		IT	09					45.60523	9.51417	Europe/Rome	11782
+		Trophy Club		US	TX					32.9979	-97.18362	America/Chicago	11759
+trelaze		Trélazé		FR	52					47.44629	-0.46652	Europe/Paris	11740
+		Trinidad		CO	32					5.40849	-71.66196	America/Bogota	11734
+		Trostberg an der Alz		DE	02					48.02802	12.55804	Europe/Berlin	11676
+		Troy		US	MO					38.97949	-90.9807	America/Chicago	11542
+		Trapiche		PH	06					10.68417	122.43222	Asia/Manila	11539
+tres barras do parana		Três Barras do Paraná		BR	18					-25.42166	-53.18304	America/Sao_Paulo	11165
+tres cachoeiras		Três Cachoeiras		BR	23					-29.45556	-49.92444	America/Sao_Paulo	11115
+		Troitskiy		RU	71					57.06028	63.74811	Asia/Yekaterinburg	11081
+		Trinity		US	FL					28.18085	-82.68177	America/New_York	10907
+		Troitskoye		RU	04					52.9826	84.68031	Asia/Barnaul	10887
+		Trofarello		IT	12					44.98238	7.74688	Europe/Rome	10763
+		Trajano de Morais		BR	21					-22.06333	-42.06639	America/Sao_Paulo	10652
+		Trou du Nord		HT	10					19.61668	-72.02442	America/Port-au-Prince	10569
+tres rios		Tres Ríos		CR	02					9.90692	-83.98789	America/Costa_Rica	10430
+trahe		Trahé		CI	76					4.71577	-7.17566	Africa/Abidjan	10426
+tra mhor		Trá Mhór		IE	M					52.16235	-7.15244	Europe/Dublin	10381
+trzebiatow		Trzebiatów		PL	87					54.06147	15.26475	Europe/Warsaw	10322
+		Trecastagni		IT	15					37.61543	15.07796	Europe/Rome	10135
+		Trogir		HR	15					43.5125	16.25167	Europe/Zagreb	10107
+		Troy		US	IL					38.72921	-89.88315	America/Chicago	10036
+		Troitskoye		RU	24					46.41303	44.25788	Europe/Moscow	10025
+		Tra Que Vegetable Village		VN	48					15.90223	108.33884	Asia/Ho_Chi_Minh	10000
+triandria		Triandría		GR	ESYE12					40.622	22.97	Europe/Athens	9986
+		Triunfo		BR	17					-6.56667	-38.6	America/Fortaleza	9892
+		Trets		FR	93					43.44818	5.68328	Europe/Paris	9734
+		Trujillo		HN	03					15.91741	-85.95263	America/Tegucigalpa	9646
+		Trim		IE	L					53.555	-6.79167	Europe/Dublin	9563
+		Trescine		IT	04					41.02256	14.62039	Europe/Rome	9509
+		Trujillo		ES	57					39.45786	-5.88203	Europe/Madrid	9317
+		Trabia		IT	15					38.0042	13.63393	Europe/Rome	9276
+		Treviolo		IT	09					45.67368	9.61195	Europe/Rome	9266
+		Trebbin		DE	11					52.21675	13.22496	Europe/Berlin	9199
+		Treuen		DE	13					50.54247	12.30339	Europe/Berlin	9189
+		Troina / Draginai		IT	15					37.78437	14.59605	Europe/Rome	9081
+		Troya		CI	78					6.25218	-7.49524	Africa/Abidjan	9014
+		Trudobelikovskiy		RU	38					45.26853	38.15376	Europe/Moscow	9013
+trois-rivieres		Trois-Rivières		GP	GP					15.97595	-61.64492	America/Guadeloupe	8812
+treze tilias		Treze Tílias		BR	26					-27.00167	-51.40639	America/Sao_Paulo	8787
+truong son		Trường Sơn		VN	42					18.38333	105.73333	Asia/Ho_Chi_Minh	8757
+		Treuenbrietzen		DE	11					52.09754	12.87258	Europe/Berlin	8675
+trorod		Trørød		DK	17					55.83946	12.54432	Europe/Copenhagen	8576
+		Trescore Balneario		IT	09					45.69409	9.84173	Europe/Rome	8479
+		Trawaininkro		CI	76					6.06286	-6.88054	Africa/Abidjan	8472
+		Trebisacce		IT	03					39.87128	16.5342	Europe/Rome	8465
+		Trecase		IT	04					40.76941	14.43773	Europe/Rome	8446
+		Troitsko-Pechorsk		RU	34					62.71934	56.17172	Europe/Moscow	8414
+		Tres Lomas		AR	01					-36.45912	-62.86243	America/Argentina/Buenos_Aires	8405
+trebon		Třeboň		CZ	79					49.00364	14.77065	Europe/Prague	8249
+		Tremonton		US	UT					41.71187	-112.16551	America/Denver	8227
+		Triangle		US	VA					38.54679	-77.33665	America/New_York	8188
+		Trinidad		US	CO					37.16946	-104.50054	America/Denver	8153
+		Treorchy		GB	WLS					51.65958	-3.50587	Europe/London	8105
+		Trail		CA	02					49.09983	-117.70223	America/Vancouver	7920
+		Trebaseleghe		IT	20					45.59295	12.04392	Europe/Rome	7901
+		Trzemeszno		PL	86					52.56139	17.82311	Europe/Warsaw	7840
+		Tribeca		US	NY					40.71538	-74.00931	America/New_York	7811
+		Trofaiach		AT	06					47.42524	15.00681	Europe/Vienna	7728
+		Trittau		DE	10					53.61043	10.40575	Europe/Berlin	7688
+		Trostyanets		UA	23					48.50915	29.22742	Europe/Kyiv	7584
+		Trooz		BE	WAL					50.57026	5.69521	Europe/Brussels	7559
+		Trn		BA	02					44.85829	17.23583	Europe/Sarajevo	7553
+		Tropical Gardens		KY	00					19.29124	-81.34894	America/Cayman	7534
+		Treze de Maio		BR	26					-28.55889	-49.14778	America/Sao_Paulo	7362
+		Tranbjerg		DK	18					56.09519	10.13605	Europe/Copenhagen	7307
+		Trombudo Central		BR	26					-27.29917	-49.79028	America/Sao_Paulo	7274
+		Tranqueras		UY	13					-31.2	-55.75	America/Montevideo	7235
+		Trigueros		ES	51					37.38606	-6.8268	Europe/Madrid	7221
+		Trumann		US	AR					35.67369	-90.50733	America/Chicago	7145
+		Troitske		UA	14					49.91202	38.28421	Europe/Kyiv	7144
+		Trignac		FR	52					47.31779	-2.18918	Europe/Paris	7132
+trinidad de copan		Trinidad de Copán		HN	05					14.94567	-88.7422	America/Tegucigalpa	7031
+trstena		Trstená		SK	08					49.36101	19.61249	Europe/Bratislava	7019
+		Tres Postes		EC	10					-1.98745	-79.60451	America/Guayaquil	7000
+trevoux		Trévoux		FR	84					45.94281	4.77143	Europe/Paris	6957
+		Trino		IT	12					45.19538	8.29621	Europe/Rome	6953
+		Tremseh		SY	10					35.27181	36.50395	Asia/Damascus	6927
+		Trust Feed		ZA	02					-29.39967	30.54276	Africa/Johannesburg	6901
+		Treasure Island		US	FL					27.76919	-82.76899	America/New_York	6887
+trelissac		Trélissac		FR	75					45.19619	0.78256	Europe/Paris	6867
+		Trebujena		ES	51					36.87075	-6.17586	Europe/Madrid	6806
+tres fronteiras		Três Fronteiras		BR	27					-20.235	-50.89028	America/Sao_Paulo	6804
+		Trazegnies		BE	WAL					50.46379	4.3329	Europe/Brussels	6798
+tregunc		Trégunc		FR	53					47.85557	-3.85271	Europe/Paris	6775
+trilofos		Trílofos		GR	ESYE12					40.46898	22.9718	Europe/Athens	6727
+		Trinity		US	NC					35.89458	-79.99087	America/New_York	6669
+		Trancas		AR	24					-26.23136	-65.28093	America/Argentina/Tucuman	6658
+		Trochtelfingen		DE	01					48.30843	9.24491	Europe/Berlin	6638
+trzacka rastela		Tržačka Raštela		BA	01					44.97597	15.78489	Europe/Sarajevo	6617
+		Troia		IT	13					41.36428	15.3173	Europe/Rome	6614
+		Traiskirchen		AT	03					48.01485	16.29324	Europe/Vienna	6608
+treillieres		Treillières		FR	52					47.33117	-1.62684	Europe/Paris	6572
+tremembe		Tremembé		BR	27					-23.45852	-46.62683	America/Sao_Paulo	6563
+tra my		Trà My		VN	48					15.33965	108.22065	Asia/Ho_Chi_Minh	6559
+		Tropea		IT	03					38.67449	15.89505	Europe/Rome	6489
+		Troitskaya		RU	38					45.13493	38.12544	Europe/Moscow	6479
+		Trunovskoye		RU	70					45.48778	42.13583	Europe/Moscow	6459
+		Trompsburg		ZA	03					-30.03363	25.78041	Africa/Johannesburg	6395
+		Trevelin		AR	04					-43.0858	-71.46386	America/Argentina/Catamarca	6395
+trith-saint-leger		Trith-Saint-Léger		FR	32					50.31667	3.48333	Europe/Paris	6357
+		Trissino		IT	20					45.55994	11.37678	Europe/Rome	6255
+		Troitskiy		RU	09					51.35885	37.5253	Europe/Moscow	6236
+		Trimbach		CH	SO					47.36561	7.8868	Europe/Zurich	6220
+		Trebukhiv		UA	13					50.48432	30.90304	Europe/Kyiv	6207
+		Treffurt		DE	15					51.13691	10.23361	Europe/Berlin	6206
+tres marias		Tres Marías		MX	17					19.05401	-99.2442	America/Mexico_City	6160
+		Trasacco		IT	01					41.95742	13.5327	Europe/Rome	6144
+		Truth or Consequences		US	NM					33.1284	-107.25281	America/Denver	6079
+		Trinity Beach		AU	04					-16.78876	145.69682	Australia/Brisbane	6057
+		Traben-Trarbach		DE	08					49.95076	7.11562	Europe/Berlin	6018
+trebes		Trèbes		FR	76					43.21028	2.44175	Europe/Paris	5972
+		Trapeang Chan		KH	03					12.47191	104.41047	Asia/Phnom_Penh	5931
+		Trenton		US	MO					40.0789	-93.61661	America/Chicago	5896
+		Trujillo		CO	29					4.21296	-76.319	America/Bogota	5874
+		Trial Farm		BZ	04					18.10124	-88.56584	America/Belize	5850
+		Trosa		SE	18					58.89621	17.54812	Europe/Stockholm	5836
+trest		Třešť		CZ	80					49.29092	15.48211	Europe/Prague	5801
+		Trouville-sur-Mer		FR	28					49.36595	0.08004	Europe/Paris	5751
+		Trendelburg		DE	05					51.57408	9.42095	Europe/Berlin	5749
+trusesti		Truşeşti		RO	07					47.76667	27.01667	Europe/Bucharest	5748
+		Trooper		US	PA					40.14983	-75.40185	America/New_York	5744
+		Tremp		ES	56					42.16703	0.89487	Europe/Madrid	5639
+trebechovice pod orebem		Třebechovice pod Orebem		CZ	82					50.20097	15.99223	Europe/Prague	5611
+		Trafaria		PT	19					38.67222	-9.23268	Europe/Lisbon	5603
+		Tricesimo		IT	06					46.16058	13.21566	Europe/Rome	5590
+		Trakai		LT	65					54.63783	24.93433	Europe/Vilnius	5530
+		Triftern		DE	02					48.39468	13.00627	Europe/Berlin	5419
+		Traversetolo		IT	05					44.64244	10.38036	Europe/Rome	5406
+		Transua		CI	92					7.55004	-3.01431	Africa/Abidjan	5333
+		Tranby		NO	04					59.8085	10.26114	Europe/Oslo	5322
+		Triberg		DE	01					48.13175	8.23317	Europe/Berlin	5275
+		Tracyton		US	WA					47.60898	-122.65514	America/Los_Angeles	5233
+trifesti		Trifeşti		RO	23					47.45	27.51667	Europe/Bucharest	5232
+		Triesen		LI	09					47.10752	9.52815	Europe/Vaduz	5230
+		Trans-en-Provence		FR	93					43.50326	6.48641	Europe/Paris	5209
+		Trenzano		IT	09					45.47728	10.01066	Europe/Rome	5189
+		Troyitske		UA	17					46.54168	30.02346	Europe/Kyiv	5178
+		Trappenkamp		DE	10					54.03988	10.21496	Europe/Berlin	5113
+		Trilport		FR	11					48.95685	2.95076	Europe/Paris	5080
+tremosna		Třemošná		CZ	87					49.81584	13.39499	Europe/Prague	5052
+trifesti		Trifeşti		RO	28					46.91667	26.81667	Europe/Bucharest	5018
+		Tritenii de Jos		RO	13					46.58333	24.0	Europe/Bucharest	5008
+		Tres Palos		MX	12					16.82976	-99.77841	America/Mexico_City	5001
+		Tretiy Zanasyp		UA	18					49.08078	33.45547	Europe/Kyiv	5000
+		Travelers Rest		US	SC					34.96762	-82.44345	America/New_York	4994
+		Trevi		IT	18					42.87769	12.74938	Europe/Rome	4906
+		Tricarico		IT	02					40.61458	16.14259	Europe/Rome	4771
+tres palmeiras		Três Palmeiras		BR	23					-27.61472	-52.84361	America/Sao_Paulo	4716
+		Trudarmeyskiy		RU	29					54.132	86.4098	Asia/Novokuznetsk	4711
+trhove sviny		Trhové Sviny		CZ	79					48.84231	14.63924	Europe/Prague	4705
+troizina		Troizína		GR	ESYE31					37.49727	23.36295	Europe/Athens	4668
+		Traian		RO	04					46.63333	27.03333	Europe/Bucharest	4662
+		Trezzano Rosa		IT	09					45.58228	9.48567	Europe/Rome	4632
+		Trinidad de Viguera		MX	20					17.13059	-96.75025	America/Mexico_City	4608
+		Troitskoye		RU	47					55.3	38.53333	Europe/Moscow	4548
+trikomo		Tríkomo		CY	01					35.28628	33.89167	Asia/Famagusta	4490
+		Trentwood		US	WA					47.69656	-117.21076	America/Los_Angeles	4450
+		Tres Picos		MX	05					15.88209	-93.52867	America/Mexico_City	4403
+		Trodica		IT	10					43.27458	13.59369	Europe/Rome	4397
+		Trevallyn		AU	06					-41.44246	147.10484	Australia/Hobart	4353
+trung loc		Trung Lộc		VN	42					18.42402	105.73203	Asia/Bangkok	4318
+		Tribuswinkel		AT	03					48.00623	16.27075	Europe/Vienna	4295
+		Trapeang Sala Khang Lech		KH	21					10.71711	104.60013	Asia/Phnom_Penh	4294
+traganon		Traganón		GR	ESYE25					37.89789	21.31245	Europe/Athens	4276
+		Trinidad		HN	16					15.14237	-88.23321	America/Tegucigalpa	4276
+		Tragano		GR	ESYE23					37.67212	21.41497	Europe/Athens	4276
+		Trebsen		DE	13					51.28898	12.75496	Europe/Berlin	4244
+		Triuggio		IT	09					45.66144	9.26691	Europe/Rome	4226
+		Trusetal		DE	15					50.78333	10.41667	Europe/Berlin	4208
+		Triengen		CH	LU					47.23573	8.07652	Europe/Zurich	4193
+		Trent Woods		US	NC					35.0821	-77.08634	America/New_York	4189
+		Tramelan		CH	BE					47.22298	7.10287	Europe/Zurich	4186
+		Tras Cerros		HN	16					15.3	-88.66667	America/Tegucigalpa	4174
+		Trenton		US	TN					35.98062	-88.94145	America/Chicago	4134
+		Tramonti		IT	04					40.69154	14.6449	Europe/Rome	4125
+trachoni		Trachóni		CY						34.65756	32.96534	Asia/Famagusta	4113
+		Triptis		DE	15					50.73567	11.87015	Europe/Berlin	4097
+		Trapeang Sala Khang Kaeut		KH	21					10.70395	104.6197	Asia/Phnom_Penh	4087
+		Triebes		DE	15					50.68489	12.02042	Europe/Berlin	4081
+		Traitsching		DE	02					49.15	12.65	Europe/Berlin	4074
+trevani		Trévani		YT	97610					-12.73437	45.19861	Indian/Mayotte	4022
+		Troitskoye		RU	68					43.76219	44.68415	Europe/Moscow	4007
+transfiguracion		Transfiguración		MX	15					19.57655	-99.41471	America/Mexico_City	4002
+		Trivero-Prativero-Ponzone		IT	12					45.66047	8.17402	Europe/Rome	3970
+trivieres		Trivières		BE	WAL					50.44827	4.14511	Europe/Brussels	3960
+		Tresigallo-Final di Rero		IT	05					44.81598	11.89472	Europe/Rome	3942
+trencianske teplice		Trenčianske Teplice		SK	06					48.91063	18.16691	Europe/Bratislava	3931
+		Tri-City		US	OR					42.98456	-123.31173	America/Los_Angeles	3931
+		Trzin		SI	M8					46.13637	14.56167	Europe/Ljubljana	3925
+		Troitsk		RU	54					55.70128	72.23369	Asia/Omsk	3911
+		Tregear		AU	02					-33.74562	150.79294	Australia/Sydney	3908
+		Tresses		FR	75					44.8488	-0.4638	Europe/Paris	3907
+		Trstice		SK	07					48.01446	17.80843	Europe/Bratislava	3876
+		Troistorrents		CH	VS					46.2289	6.91589	Europe/Zurich	3873
+		Treasure Lake		US	PA					41.17339	-78.71586	America/New_York	3861
+		Tramagal		PT	18					39.45	-8.25	Europe/Lisbon	3821
+		Trusan		MY	11					4.78486	115.27463	Asia/Kuching	3796
+		Treviso		BR	26					-28.51556	-49.4575	America/Sao_Paulo	3782
+		Trafalgar		AU	07					-38.20906	146.15347	Australia/Melbourne	3774
+trnovec bartolovecki		Trnovec Bartolovečki		HR	16					46.29472	16.39889	Europe/Zagreb	3750
+		Trochu		CI	82					6.03244	-4.73518	Africa/Abidjan	3750
+		Tranmere		AU	05					-34.9055	138.66212	Australia/Adelaide	3701
+		Traian		RO	08					45.18333	27.73333	Europe/Bucharest	3684
+trzic		Tržič		SI	D5					46.36357	14.31046	Europe/Ljubljana	3670
+		Trumau		AT	03					47.99348	16.34268	Europe/Vienna	3640
+trebeurden		Trébeurden		FR	53					48.76929	-3.56814	Europe/Paris	3617
+		Tregnago		IT	20					45.51397	11.16421	Europe/Rome	3601
+		Trazo		ES	58					43.01667	-8.53333	Europe/Madrid	3592
+		Troyeshchyna		UA	12					50.51962	30.58691	Europe/Kyiv	3580
+		Trappe		US	PA					40.19899	-75.47629	America/New_York	3553
+		Trevose		US	PA					40.146	-74.985	America/New_York	3550
+trencianska turna		Trenčianska Turná		SK	06					48.85141	18.01974	Europe/Bratislava	3519
+		Trevignano Romano		IT	07					42.1602	12.23775	Europe/Rome	3515
+		Troianul		RO	35					44.0	25.0	Europe/Bucharest	3502
+		Trebnje		SI	D4					45.90424	15.02238	Europe/Ljubljana	3477
+		Trige		DK	18					56.25291	10.1484	Europe/Copenhagen	3476
+		Trembleur		BE	WAL					50.69544	5.72604	Europe/Brussels	3465
+		Tres Zapotes		MX	30					18.46713	-95.43817	America/Mexico_City	3464
+		Traisen		AT	03					48.04	15.609	Europe/Vienna	3453
+		Troy		US	NC					35.35847	-79.89449	America/New_York	3427
+		Trenel		AR	11					-35.69833	-64.13329	America/Argentina/Salta	3426
+		Trierweiler		DE	08					49.76231	6.55987	Europe/Berlin	3424
+		Traian		RO	29					44.01667	24.45	Europe/Bucharest	3419
+trencianske stankovce		Trenčianske Stankovce		SK	06					48.83976	17.98513	Europe/Bratislava	3402
+		Tromello		IT	09					45.2089	8.87054	Europe/Rome	3393
+		Triunfo Potiguar		BR	22					-5.86694	-37.18861	America/Fortaleza	3376
+		Troarn		FR	28					49.17835	-0.18169	Europe/Paris	3361
+trivalea-mosteni		Trivalea-Moşteni		RO	35					44.26667	25.23333	Europe/Bucharest	3359
+		Trinity		JE	3237530					49.23408	-2.09272	Europe/Jersey	3355
+		Tresserve		FR	84					45.6761	5.89906	Europe/Paris	3303
+trung son		Trung Sơn		VN	46					16.32497	107.16051	Asia/Ho_Chi_Minh	3295
+tremosnice		Třemošnice		CZ	86					49.86912	15.58002	Europe/Prague	3273
+		Tribano		IT	20					45.20912	11.83639	Europe/Rome	3246
+		Trinidad		PH	07					10.07955	124.34324	Asia/Manila	3225
+		Tranemo		SE	28					57.48333	13.35	Europe/Stockholm	3224
+		Travedona Monate		IT	09					45.80427	8.67143	Europe/Rome	3222
+		Treeton		GB	ENG					53.38564	-1.35189	Europe/London	3189
+		Tracadie-Sheila		CA	04					47.51444	-64.91806	America/Moncton	3184
+		Traian		RO	22					44.7635	27.34337	Europe/Bucharest	3178
+		Troitskoye		RU	64					46.92025	142.63759	Asia/Sakhalin	3176
+		Trafford		US	PA					40.38562	-79.75893	America/New_York	3144
+		Trokpadrou		CI	78					7.32196	-7.47078	Africa/Abidjan	3124
+		Trombas		BR	29					-13.50861	-48.74	America/Sao_Paulo	3120
+		Trois Pistoles		CA	10					48.11667	-69.16667	America/Toronto	3115
+		Trokolimpleu		CI	78					7.36866	-8.12606	Africa/Abidjan	3108
+		Tran		BG	49					42.83528	22.65167	Europe/Sofia	3102
+		Tribiano		IT	09					45.41323	9.37693	Europe/Rome	3095
+		Trippstadt		DE	08					49.35935	7.7748	Europe/Berlin	3085
+		Trzebownisko		PL	80					50.07829	22.03712	Europe/Warsaw	3084
+		Trafford Park		GB	ENG					53.46879	-2.31194	Europe/London	3060
+		Trinity Park		AU	04					-16.80684	145.70549	Australia/Brisbane	3052
+		Trouy		FR	24					47.01153	2.36018	Europe/Paris	3030
+		Trott Park		AU	05					-35.07576	138.54189	Australia/Adelaide	3028
+		Trashi Yangtse		BT	24					27.6116	91.498	Asia/Thimphu	3025
+treguier		Tréguier		FR	53					48.78469	-3.23196	Europe/Paris	3011
+trementines		Trémentines		FR	52					47.12333	-0.78745	Europe/Paris	3009
+		Trypillia		UA	13					50.11802	30.78141	Europe/Kyiv	3000
+		Trabuco Canyon		US	CA					33.66252	-117.59033	America/Los_Angeles	3000
+		Tronzano Vercellese		IT	12					45.34226	8.17368	Europe/Rome	2997
+		Tres Algarrobos		AR	01					-35.1956	-62.77423	America/Argentina/Buenos_Aires	2993
+trainou		Traînou		FR	24					47.97353	2.10399	Europe/Paris	2964
+		Trimdon		GB	ENG					54.69878	-1.42881	Europe/London	2958
+		Troyebratskiy		KZ	13					54.44306	66.07982	Asia/Qostanay	2951
+		Trianon		NC	02					-22.2871	166.44913	Pacific/Noumea	2944
+		Tribsees		DE	12					54.09556	12.75683	Europe/Berlin	2942
+trelon		Trélon		FR	32					50.05805	4.102	Europe/Paris	2941
+tres ranchos		Três Ranchos		BR	29					-18.35389	-47.7825	America/Sao_Paulo	2921
+		Trappeto		IT	15					38.06875	13.03794	Europe/Rome	2916
+		Trinity Ville		JM	14					17.96076	-76.51427	America/Jamaica	2895
+		Trawniki		PL	75					51.13633	22.99816	Europe/Warsaw	2893
+		Trmice		CZ	89					50.64286	13.99449	Europe/Prague	2862
+		Trinidad		PY	11					-27.13103	-55.70584	America/Asuncion	2837
+		Trimmis		CH	GR					46.90075	9.5612	Europe/Zurich	2831
+		Trescore Cremasco		IT	09					45.40298	9.62278	Europe/Rome	2826
+		Trongsa		BT	21					27.5026	90.50716	Asia/Thimphu	2805
+tres forquilhas		Três Forquilhas		BR	23					-29.53694	-50.06444	America/Sao_Paulo	2760
+		Trinity		US	TX					30.94519	-95.3755	America/Chicago	2752
+		Traismauer		AT	03					48.35	15.73333	Europe/Vienna	2750
+		Trudfront		RU	07					45.9346	47.66929	Europe/Astrakhan	2721
+traisteni		Trăisteni		RO	30					45.33857	25.72767	Europe/Bucharest	2711
+		Trecella		IT	09					45.51498	9.47905	Europe/Rome	2704
+trnovec nad vahom		Trnovec nad Váhom		SK	04					48.1493	17.93104	Europe/Bratislava	2692
+		Trenton		US	IL					38.6056	-89.68204	America/Chicago	2667
+		Trigg		AU	08					-31.86939	115.7571	Australia/Perth	2664
+		Trestieni		RO	42					44.50449	25.75789	Europe/Bucharest	2651
+troyel'ga		Troyel’ga		RU	90					57.4642	56.5362	Asia/Yekaterinburg	2650
+		Triesenberg		LI	10					47.11815	9.54197	Europe/Vaduz	2643
+		Trosna		RU	56					52.44482	35.78014	Europe/Moscow	2627
+		Transporte		MX	10					25.63599	-103.54179	America/Monterrey	2624
+tres arroios		Três Arroios		BR	23					-27.49806	-52.14889	America/Sao_Paulo	2591
+troestau		Tröstau		DE	02					50.01667	11.95	Europe/Berlin	2583
+		Treize-Septiers		FR	52					46.985	-1.23029	Europe/Paris	2561
+		Travis Ranch		US	TX					32.80356	-96.47347	America/Chicago	2556
+		Troutman		US	NC					35.70069	-80.88813	America/New_York	2544
+		Trafla-Gottron		CI	96					7.50372	-6.37661	Africa/Abidjan	2538
+		Trois-Ponts		BE	WAL					50.37128	5.87146	Europe/Brussels	2533
+		Truchtersheim		FR	44					48.66313	7.60752	Europe/Paris	2517
+trzebiez		Trzebież		PL	87					53.6597	14.51577	Europe/Warsaw	2500
+truong loc		Trường Lộc		VN	42					18.46586	105.69331	Asia/Bangkok	2493
+		Trogleu		CI	78					7.07449	-8.28178	Africa/Abidjan	2470
+trzcinsko zdroj		Trzcińsko Zdrój		PL	87					52.96487	14.60667	Europe/Warsaw	2466
+		Tranca		PH	40					14.11815	121.05741	Asia/Manila	2445
+		Traona		IT	09					46.14737	9.53256	Europe/Rome	2441
+		Trieben		AT	06					47.48574	14.48744	Europe/Vienna	2408
+		Trenton		CA	07					45.61548	-62.63743	America/Halifax	2407
+		Trzcinica		PL	80					49.74301	21.4175	Europe/Warsaw	2400
+		Trafessou		CI	97					7.75305	-5.88224	Africa/Abidjan	2396
+		Tramutola		IT	02					40.31858	15.78753	Europe/Rome	2388
+		Trebbo		IT	05					44.55629	11.31901	Europe/Rome	2379
+		Treffiagat		FR	53					47.80351	-4.26354	Europe/Paris	2376
+tregastel		Trégastel		FR	53					48.81667	-3.5	Europe/Paris	2341
+		Trzciel		PL	76					52.36504	15.87306	Europe/Warsaw	2335
+		Treis-Karden		DE	08					50.17174	7.30218	Europe/Berlin	2332
+		Tre Torri		IT	09					45.47628	9.15608	Europe/Rome	2322
+		Troyitske		UA	17					47.6394	30.29025	Europe/Kyiv	2314
+		Trzciana		PL	80					50.0719	21.8385	Europe/Warsaw	2300
+		Treia		IT	10					43.3085	13.31036	Europe/Rome	2299
+		Treffort-Cuisiat		FR	84					46.26667	5.36667	Europe/Paris	2287
+trelivan		Trélivan		FR	53					48.4335	-2.11749	Europe/Paris	2286
+		Trichiana		IT	20					46.0813	12.14091	Europe/Rome	2250
+		Trenton		US	GA					34.87202	-85.50913	America/New_York	2238
+		Trivignano		IT	20					45.53197	12.18687	Europe/Rome	2227
+		Trosnyk		UA	25					48.09527	22.94851	Europe/Kyiv	2222
+tropaia		Trópaia		GR	ESYE25					37.73235	21.95895	Europe/Athens	2217
+		Traian Vuia		RO	36					45.8	22.06667	Europe/Bucharest	2215
+trzemesnia		Trzemeśnia		PL	77					49.82752	20.02207	Europe/Warsaw	2200
+trhova hradska		Trhová Hradská		SK	07					47.98995	17.76109	Europe/Bratislava	2198
+		Troinex		CH	GE					46.16313	6.14745	Europe/Zurich	2192
+		Trevignano		IT	20					45.7367	12.06719	Europe/Rome	2179
+		Trowbridge Park		US	MI					46.5566	-87.43736	America/Detroit	2176
+		Tremont		US	IL					40.52754	-89.4926	America/Chicago	2175
+		Trudovoye		UA	11					44.99133	34.20311	Europe/Simferopol	2173
+		Traian		RO	35					43.76667	25.0	Europe/Bucharest	2170
+		Tran		PH	12					6.72028	124.055	Asia/Manila	2167
+		Tryduby		UA	16					48.07558	30.41274	Europe/Kyiv	2157
+		Trinity		US	AL					34.60676	-87.08835	America/Chicago	2157
+		Trucksville		US	PA					41.30397	-75.93214	America/New_York	2152
+		Travesseiro		BR	23					-29.29417	-52.05528	America/Sao_Paulo	2152
+trabki		Trąbki		PL	78					51.94792	21.59929	Europe/Warsaw	2141
+trhoviste		Trhovište		SK	03					48.69822	21.80465	Europe/Bratislava	2133
+		Tretiy Severnyy		RU	71					60.20861	59.96111	Asia/Yekaterinburg	2128
+tremeven		Tréméven		FR	53					47.89818	-3.53208	Europe/Paris	2125
+		Truro		US	MA					41.99344	-70.04975	America/New_York	2123
+		Tracy		US	MN					44.23329	-95.61918	America/Chicago	2117
+		Travancore		AU	07					-37.78076	144.93545	Australia/Melbourne	2116
+		Trojanovice		CZ	85					49.52039	18.238	Europe/Prague	2114
+		Tressange		FR	44					49.40271	5.98084	Europe/Paris	2067
+		Trenton		US	FL					29.61329	-82.81762	America/New_York	2066
+		Trausdorf an der Wulka		AT	01					47.8135	16.5576	Europe/Vienna	2064
+		Trevi		IT	07					41.90464	12.49176	Europe/Rome	2063
+		Trzebunia		PL	77					49.79146	19.84715	Europe/Warsaw	2059
+		Tryokhizbenka		UA	14					48.75739	38.96507	Europe/Kyiv	2054
+		Truskolasy		PL	83					50.86692	18.82705	Europe/Warsaw	2044
+		Treponti		IT	20					45.36727	11.70905	Europe/Rome	2044
+		Trosly-Breuil		FR	32					49.4	2.96667	Europe/Paris	2039
+		Trail Creek		US	IN					41.69837	-86.8592	America/Chicago	2029
+trinita d'agultu e vignola		Trinità d'Agultu e Vignola		IT	14					40.98377	8.91562	Europe/Rome	2026
+		Transacqua		IT	17					46.17367	11.83279	Europe/Rome	2021
+		Trivolzio		IT	09					45.25846	9.04275	Europe/Rome	2020
+		Trykraty		UA	16					47.71678	31.4064	Europe/Kyiv	2009
+		Troubky		CZ	84					49.43215	17.34914	Europe/Prague	1993
+		Trexlertown		US	PA					40.54815	-75.60574	America/New_York	1988
+traslovslage		Träslövsläge		SE	06					57.05417	12.27899	Europe/Stockholm	1985
+		Trieux		FR	44					49.32462	5.93049	Europe/Paris	1977
+		Trodrou		CI	78					7.26366	-7.28347	Africa/Abidjan	1972
+		Tres Mezquites		MX	16					20.26205	-101.62686	America/Mexico_City	1966
+		Troup		US	TX					32.1446	-95.1205	America/Chicago	1966
+travaco siccomario		Travacò Siccomario		IT	09					45.14906	9.15965	Europe/Rome	1949
+		Tresques		FR	76					44.10744	4.5868	Europe/Paris	1937
+		Tregasio		IT	09					45.67771	9.28806	Europe/Rome	1935
+		Tromabo		CI	81					6.72055	-4.7079	Africa/Abidjan	1926
+		Trecasali		IT	05					44.93747	10.27279	Europe/Rome	1917
+		Trilj		HR	15					43.61833	16.72417	Europe/Zagreb	1906
+tremsbuttel		Tremsbüttel		DE	10					53.74384	10.31024	Europe/Berlin	1891
+		Tresivio		IT	09					46.17569	9.94255	Europe/Rome	1876
+		Truccazzano		IT	09					45.48455	9.4695	Europe/Rome	1864
+		Tricht		NL	03					51.89083	5.26806	Europe/Amsterdam	1850
+		Troubelice		CZ	84					49.81731	17.081	Europe/Prague	1846
+		Trainer		US	PA					39.82761	-75.41436	America/New_York	1844
+		Troy		US	TX					31.20684	-97.30278	America/Chicago	1843
+		Trevorton		US	PA					40.7812	-76.67302	America/New_York	1834
+		Trumansburg		US	NY					42.54229	-76.66606	America/New_York	1828
+		Troubsko		CZ	78					49.16951	16.51078	Europe/Prague	1822
+		Trunkelsberg		DE	02					48.0	10.21667	Europe/Berlin	1810
+		Truyes		FR	24					47.27299	0.85179	Europe/Paris	1808
+		Trestina		IT	18					43.36597	12.23701	Europe/Rome	1806
+		Trivento		IT	11					41.77004	14.54613	Europe/Rome	1804
+		Trion		US	GA					34.54397	-85.31051	America/New_York	1785
+		Train		DE	02					48.73333	11.83333	Europe/Berlin	1777
+		Tracy-le-Mont		FR	32					49.47225	3.00939	Europe/Paris	1772
+tremuson		Trémuson		FR	53					48.52399	-2.84962	Europe/Paris	1763
+		Trukhaniv		UA	15					49.05833	23.64062	Europe/Kyiv	1761
+		Trasmiras		ES	58					42.0254	-7.61735	Europe/Madrid	1752
+		Trio Village		BZ	06					16.51529	-88.63577	America/Belize	1726
+		Trebarwith		GB	ENG					50.64108	-4.75035	Europe/London	1725
+trebenice		Třebenice		CZ	89					50.47632	13.99005	Europe/Prague	1723
+		Trzebinia		PL	83					49.65024	19.22264	Europe/Warsaw	1721
+		Tryon		US	NC					35.33986	-81.32203	America/New_York	1721
+		Tremont		US	PA					40.62842	-76.38718	America/New_York	1716
+		Tronville-en-Barrois		FR	44					48.71977	5.27808	Europe/Paris	1712
+		Tronca		IT	03					39.24617	17.10582	Europe/Rome	1711
+		Triebel		DE	13					50.37153	12.12118	Europe/Berlin	1705
+		Trebgast		DE	02					50.06667	11.55	Europe/Berlin	1704
+		Trana		IT	12					45.03862	7.421	Europe/Rome	1701
+		Trinity		KN	15					17.30037	-62.77584	America/St_Kitts	1692
+		Triulzo Superiore		IT	09					45.42726	9.24961	Europe/Rome	1687
+		Trabiju		BR	27					-22.04167	-48.33556	America/Sao_Paulo	1682
+		Trigolo		IT	09					45.32997	9.81415	Europe/Rome	1676
+		Trept		FR	84					45.68742	5.31843	Europe/Paris	1670
+		Tramoyes		FR	84					45.87599	4.96502	Europe/Paris	1663
+		Traer		US	IA					42.1936	-92.46547	America/Chicago	1655
+trzebieszow		Trzebieszów		PL	75					51.99006	22.55502	Europe/Warsaw	1651
+		Trinity Bay North		CA	05					48.5221	-53.0713	America/St_Johns	1649
+		Tranmere		AU	06					-42.92179	147.41701	Australia/Hobart	1639
+		Trogen		DE	02					50.36667	11.95	Europe/Berlin	1636
+		Tryon		US	NC					35.20817	-82.23845	America/New_York	1632
+		Traunkirchen		AT	04					47.84462	13.78939	Europe/Vienna	1624
+		Troiandove		UA	17					46.89371	30.85753	Europe/Kyiv	1623
+		Trogen		CH	AR					47.40782	9.46498	Europe/Zurich	1618
+		Trempealeau		US	WI					44.00552	-91.44209	America/Chicago	1615
+		Tragliatella Campitello		IT	07					42.01334	12.252	Europe/Rome	1608
+		Trekanten		SE	09					56.7	16.11667	Europe/Stockholm	1599
+		Tribunj		HR	13					43.75547	15.74444	Europe/Zagreb	1594
+		Tretiy Mikrorayon		UA	26					47.57576	35.36161	Europe/Kyiv	1591
+		Tremont		US	ME					44.25369	-68.35141	America/New_York	1590
+		Trybukhivtsi		UA	22					49.04601	25.44693	Europe/Kyiv	1586
+		Trimsaran		GB	WLS					51.71988	-4.24168	Europe/London	1584
+		Tranou		CI	82					6.23035	-4.41526	Africa/Abidjan	1575
+		Tremblay		FR	53					48.42216	-1.47555	Europe/Paris	1571
+troenninge		Trönninge		SE	06					56.61667	12.93333	Europe/Stockholm	1569
+trsice		Tršice		CZ	84					49.54237	17.42483	Europe/Prague	1559
+		Trecenta		IT	20					45.02937	11.45931	Europe/Rome	1555
+		Trouillas		FR	76					42.61108	2.80815	Europe/Paris	1552
+trefflean		Treffléan		FR	53					47.68154	-2.6139	Europe/Paris	1544
+		Tricot		FR	32					49.5608	2.58789	Europe/Paris	1542
+trie-chateau		Trie-Château		FR	32					49.2854	1.82129	Europe/Paris	1539
+		Tragwein		AT	04					48.33314	14.62237	Europe/Vienna	1534
+		Traiguera		ES	60					40.52511	0.29023	Europe/Madrid	1531
+		Trubschachen		CH	BE					46.92228	7.8452	Europe/Zurich	1530
+		Trabada		ES	58					43.44475	-7.19527	Europe/Madrid	1528
+		Tring-Jonction		CA	10					46.27294	-70.99543	America/Toronto	1526
+		Trossin		DE	13					51.61667	12.81667	Europe/Berlin	1519
+		Troyitske		UA	16					47.3349	31.73802	Europe/Kyiv	1518
+trebotov		Třebotov		CZ	88					49.97244	14.29127	Europe/Prague	1516
+		Treia		DE	10					54.51566	9.31607	Europe/Berlin	1514
+		Trudove		UA	17					45.61865	29.39804	Europe/Kyiv	1505
+		Trub		CH	BE					46.94168	7.87996	Europe/Zurich	1503
+		Treignac		FR	75					45.53696	1.7952	Europe/Paris	1500
+		Transito Tular		MX	27					18.33849	-93.40283	America/Mexico_City	1500
+		Trentinara		IT	04					40.39998	15.11545	Europe/Rome	1491
+triandaiika		Triandaíika		GR	ESYE23					38.6553	21.38315	Europe/Athens	1484
+tres garantias		Tres Garantías		MX	25					25.88546	-108.71837	America/Mazatlan	1474
+		Tres Estrellas		MX	15					19.58718	-100.02286	America/Mexico_City	1467
+		Trzciana		PL	77					49.84485	20.37415	Europe/Warsaw	1462
+		Troisvierges		LU	CL					50.12111	6.00028	Europe/Luxembourg	1457
+tredrez-locquemeau		Trédrez-Locquémeau		FR	53					48.7	-3.56667	Europe/Paris	1456
+		Troy		US	PA					40.91506	-78.2164	America/New_York	1454
+		Trablice		PL	78					51.35249	21.12877	Europe/Warsaw	1447
+		Troense		DK	21					55.03324	10.64361	Europe/Copenhagen	1442
+		Truskaw		PL	78					52.30124	20.78244	Europe/Warsaw	1440
+		Tracy City		US	TN					35.26036	-85.73608	America/Chicago	1440
+		Tristach		AT	07					46.81611	12.78972	Europe/Vienna	1437
+trevol		Trévol		FR	84					46.62924	3.30599	Europe/Paris	1435
+		Trafla		CI	96					7.63333	-6.51667	Africa/Abidjan	1433
+		Trenton		US	ME					44.43897	-68.37002	America/New_York	1424
+		Tronconal		MX	21					18.805	-98.48361	America/Mexico_City	1424
+		Trudovoye		UA	11					45.23797	33.75836	Europe/Simferopol	1423
+trevou-treguignec		Trévou-Tréguignec		FR	53					48.81398	-3.35876	Europe/Paris	1421
+trinita		Trinità		IT	12					44.5073	7.75637	Europe/Rome	1421
+		Tri-Lakes		US	IN					41.24588	-85.44192	America/Indiana/Indianapolis	1421
+		Trinwillershagen		DE	12					54.25048	12.62312	Europe/Berlin	1418
+trabki wielkie		Trąbki Wielkie		PL	82					54.17062	18.54003	Europe/Warsaw	1407
+		Trabitz		DE	02					49.8	11.9	Europe/Berlin	1406
+		Trzebiel		PL	76					51.63496	14.81609	Europe/Warsaw	1400
+		Trejos		MX	14					20.79291	-103.19407	America/Mexico_City	1398
+trstin		Trstín		SK	07					48.52684	17.4657	Europe/Bratislava	1395
+		Trip		RO	32					47.9245	23.37648	Europe/Bucharest	1387
+		Tres de Mayo		AR	13					-32.68047	-68.63923	America/Argentina/Mendoza	1384
+treve		Trévé		FR	53					48.21191	-2.79404	Europe/Paris	1382
+		Trapiche del Rosario		MX	30					19.54306	-96.74111	America/Mexico_City	1379
+trelevern		Trélévern		FR	53					48.80851	-3.37176	Europe/Paris	1374
+		Trecchina		IT	02					40.02611	15.77585	Europe/Rome	1373
+		Trebitz		DE	14					51.58615	11.91965	Europe/Berlin	1368
+		Treuddyn		GB	WLS					53.1148	-3.12003	Europe/London	1360
+		Trillo		ES	54					40.70086	-2.59265	Europe/Madrid	1353
+		Triscina		IT	15					37.58717	12.78912	Europe/Rome	1353
+		Treyvaux		CH	FR					46.72796	7.13769	Europe/Zurich	1349
+		Trautskirchen		DE	02					49.4581	10.59361	Europe/Berlin	1348
+		Trujillanos		ES	57					38.95233	-6.25759	Europe/Madrid	1347
+		Trun		FR	28					48.84268	0.03268	Europe/Paris	1345
+		Tripoli		US	IA					42.80804	-92.25823	America/Chicago	1342
+		Trulben		DE	08					49.13916	7.5437	Europe/Berlin	1338
+		Troyitsko-Safonove		UA	16					47.67612	32.86596	Europe/Kyiv	1335
+		Trebatice		SK	07					48.59654	17.75154	Europe/Bratislava	1331
+tryncza		Tryńcza		PL	80					50.16087	22.55008	Europe/Warsaw	1325
+		Troy		US	TN					36.33868	-89.16396	America/Chicago	1318
+		Tregarth		GB	WLS					53.19012	-4.0878	Europe/London	1307
+		Traian		RO	37					45.02876	28.23518	Europe/Bucharest	1306
+		Trimdon Grange		GB	ENG					54.71414	-1.42611	Europe/London	1304
+		Trzciana		PL	80					50.30771	21.33725	Europe/Warsaw	1300
+		Trohempleu		CI	78					7.23303	-8.18712	Africa/Abidjan	1296
+trinita d'agultu		Trinità d'Agultu		IT	14					40.98589	8.91377	Europe/Rome	1287
+treon		Tréon		FR	24					48.67709	1.32668	Europe/Paris	1285
+travesia		Travesía		HN	06					15.86267	-87.90471	America/Tegucigalpa	1283
+		Trapiche de Abra		MX	14					20.53958	-103.81977	America/Mexico_City	1280
+		Trins		AT	07					47.08333	11.41667	Europe/Vienna	1277
+		Tritenii de Sus		RO	13					46.60544	23.99849	Europe/Bucharest	1272
+		Troy		US	PA					41.78591	-76.78801	America/New_York	1269
+		Tre Fontane		IT	15					37.56989	12.72423	Europe/Rome	1263
+		Trevenzuolo		IT	20					45.26974	10.93386	Europe/Rome	1262
+trhovy stepanov		Trhový Štěpánov		CZ	88					49.71147	15.01356	Europe/Prague	1260
+		Tremezzo		IT	09					45.98423	9.21613	Europe/Rome	1247
+		Trun		CH	GR					46.74292	8.98716	Europe/Zurich	1243
+trencianske jastrabie		Trenčianske Jastrabie		SK	06					48.80129	18.10852	Europe/Bratislava	1242
+		Trnovlje pri Celju		SI	11					46.25667	15.29528	Europe/Ljubljana	1234
+		Tres Capones		AR	14					-28.00431	-55.60935	America/Argentina/Cordoba	1234
+		Travers		CH	NE					46.94018	6.67595	Europe/Zurich	1233
+trecesson		Trécesson		CA	10					48.65241	-78.30063	America/Toronto	1232
+		Tres Cerros		MX	05					16.91556	-92.47278	America/Mexico_City	1228
+		Tremignon		IT	20					45.52076	11.80577	Europe/Rome	1224
+		Trestiana		RO	38					46.2	27.65	Europe/Bucharest	1223
+		Troy		US	NH					42.82397	-72.18119	America/New_York	1221
+		Trinity Gardens		AU	05					-34.91438	138.64141	Australia/Adelaide	1219
+trsic		Tršić		RS	SE					44.49502	19.2649	Europe/Belgrade	1214
+		Tregaron		GB	WLS					52.2195	-3.93295	Europe/London	1213
+		Trambileno		IT	17					45.8689	11.07338	Europe/Rome	1212
+trigueres		Triguères		FR	24					47.93975	2.9857	Europe/Paris	1210
+		Trizay		FR	75					45.88216	-0.89702	Europe/Paris	1201
+trabki		Trąbki		PL	77					49.96226	20.1424	Europe/Warsaw	1200
+		Troissereux		FR	32					49.47998	2.04485	Europe/Paris	1198
+		Trei Sate		RO	27					46.47572	24.89855	Europe/Bucharest	1189
+		Treasure Cay		BS	46					26.67691	-77.28581	America/Nassau	1187
+		Tres Esquinas		CO	28					3.86512	-74.70906	America/Bogota	1181
+		Trassem		DE	08					49.57849	6.5254	Europe/Berlin	1178
+tremery		Trémery		FR	44					49.2461	6.22369	Europe/Paris	1172
+		Trincheras		MX	26					30.39779	-111.53079	America/Hermosillo	1166
+		Trangie		AU	02					-32.03147	147.98344	Australia/Sydney	1162
+		Trzcinica		PL	86					51.16707	18.00453	Europe/Warsaw	1158
+		Triginto		IT	09					45.40223	9.32512	Europe/Rome	1153
+		Trafalgar		US	IN					39.41616	-86.15082	America/Indiana/Indianapolis	1150
+		Trittenheim		DE	08					49.82471	6.89929	Europe/Berlin	1146
+		Traplice		CZ	90					49.13088	17.43622	Europe/Prague	1139
+		Trpinja		HR	18					45.41917	18.89917	Europe/Zagreb	1130
+		Treppo Grande		IT	06					46.19988	13.1535	Europe/Rome	1129
+trikala		Tríkala		GR	ESYE12					40.59814	22.55733	Europe/Athens	1124
+		Trnava		CZ	90					49.29603	17.84191	Europe/Prague	1118
+		Trarivi		IT	05					43.93672	12.544	Europe/Rome	1116
+		Trapiche Viejo		MX	30					18.84306	-96.94556	America/Mexico_City	1112
+		Trykhaty		UA	16					47.13985	31.82077	Europe/Kyiv	1110
+		Trentham		AU	07					-37.38876	144.32164	Australia/Melbourne	1110
+		Trebendorf		DE	13					51.528	14.573	Europe/Berlin	1106
+		Treixedo		PT	22					40.43246	-8.09428	Europe/Lisbon	1104
+tranovice		Třanovice		CZ	85					49.71242	18.52876	Europe/Prague	1101
+		Treibach		AT	02					46.86667	14.46667	Europe/Vienna	1093
+trelex		Trélex		CH	VD					46.41538	6.20813	Europe/Zurich	1092
+trange		Trangé		FR	52					48.02627	0.11	Europe/Paris	1091
+tres bocas 1ra. seccion		Tres Bocas 1ra. Sección		MX	27					17.93231	-93.87444	America/Mexico_City	1086
+		Troviggiano		IT	10					43.37868	13.25022	Europe/Rome	1085
+		Traian		RO	28					46.83335	26.57655	Europe/Bucharest	1079
+		Travanca		PT	07					40.32357	-8.18687	Europe/Lisbon	1079
+troulloi		Troúlloi		CY	03					35.03263	33.61551	Asia/Nicosia	1078
+		Trogui		CI	78					7.17819	-8.01363	Africa/Abidjan	1078
+troebsdorf		Tröbsdorf		DE	15					50.98326	11.27893	Europe/Berlin	1074
+		Tr'Hy		VN	48					15.79595	107.36554	Asia/Ho_Chi_Minh	1074
+trie-sur-baise		Trie-sur-Baïse		FR	76					43.32114	0.37064	Europe/Paris	1072
+tri sekery		Tři Sekery		CZ	81					49.94216	12.61663	Europe/Prague	1071
+		Truman		US	MN					43.82773	-94.43719	America/Chicago	1069
+trinle		Trinlé		CI	78					7.20704	-7.6166	Africa/Abidjan	1069
+		Trapivka		UA	17					45.794	29.69931	Europe/Kyiv	1068
+		Trachselwald		CH	BE					47.01699	7.73639	Europe/Zurich	1068
+tredarzec		Trédarzec		FR	53					48.78694	-3.20065	Europe/Paris	1068
+		Trojas		HN	18					15.35	-86.7	America/Tegucigalpa	1068
+		Trollenhagen		DE	12					53.60706	13.29103	Europe/Berlin	1064
+		Trespaderne		ES	55					42.80221	-3.38989	Europe/Madrid	1059
+		Trijueque		ES	54					40.77426	-2.99253	Europe/Madrid	1055
+		Trechtingshausen		DE	08					50.01031	7.84709	Europe/Berlin	1053
+		Traian		RO	28					46.9914	26.90438	Europe/Bucharest	1045
+		Trunding		AU	04					-12.63422	141.86963	Australia/Brisbane	1042
+		Trappstadt		DE	02					50.3188	10.56995	Europe/Berlin	1037
+		Treggiaia		IT	16					43.62305	10.67325	Europe/Rome	1034
+		Treffelstein		DE	02					49.42246	12.61574	Europe/Berlin	1033
+		Triaize		FR	52					46.39265	-1.19785	Europe/Paris	1028
+		Trappe		US	MD					38.65845	-76.058	America/New_York	1025
+		Trausnitz		DE	02					49.52114	12.26249	Europe/Berlin	1021
+		Tronconal		MX	30					19.5647	-96.86269	America/Mexico_City	1014
+		Treznea		RO	31					47.1	23.11667	Europe/Bucharest	1012
+tresboeuf		Tresbœuf		FR	53					47.88274	-1.54665	Europe/Paris	1011
+		Tressin		FR	32					50.6175	3.19354	Europe/Paris	1008
+		Tresnuraghes		IT	14					40.25235	8.52092	Europe/Rome	1004
+		Tredozio		IT	05					44.07958	11.7414	Europe/Rome	1004
+		Tribes Hill		US	NY					42.95535	-74.28513	America/New_York	1003
+		Troy		US	ME					44.66479	-69.24088	America/New_York	1001
+		Trefnant		GB	WLS					53.22526	-3.4203	Europe/London	993
+		Troy		US	KS					39.78305	-95.08997	America/Chicago	988
+		Tramatza		IT	14					40.00292	8.64944	Europe/Rome	968
+		Trautmannsdorf an der Leitha		AT	03					48.02357	16.63266	Europe/Vienna	966
+		Triei		IT	14					40.03498	9.63995	Europe/Rome	960
+		Traspinedo		ES	55					41.57509	-4.47569	Europe/Madrid	948
+		Trivignano Udinese		IT	06					45.94601	13.34019	Europe/Rome	944
+		Trinidad Zaachila		MX	20					16.92125	-96.76447	America/Mexico_City	934
+		Tratalias		IT	14					39.10347	8.57858	Europe/Rome	927
+trzebiechow		Trzebiechów		PL	76					52.02113	15.7362	Europe/Warsaw	920
+		Trenta		IT	03					39.28541	16.32093	Europe/Rome	900
+		Trovo		IT	09					45.28296	9.03545	Europe/Rome	879
+		Travesio		IT	06					46.19667	12.8674	Europe/Rome	875
+		Trashigang		BT	19					27.3331	91.55424	Asia/Thimphu	872
+		Tretten		NO	34					61.31423	10.30066	Europe/Oslo	859
+		Trevi nel Lazio		IT	07					41.86258	13.24793	Europe/Rome	851
+trevelez		Trevélez		ES	51					37.00037	-3.26545	Europe/Madrid	839
+		Tranebjerg		DK	18					55.8326	10.59723	Europe/Copenhagen	839
+		Trofors		NO	09					65.53335	13.40631	Europe/Oslo	835
+		Tribune		US	KS					38.46974	-101.75267	America/Denver	793
+		Trautmannsdorf in Oststeiermark		AT	06					46.8753	15.88451	Europe/Vienna	759
+		Trzebielino		PL	82					54.19996	17.08726	Europe/Warsaw	744
+		Tres Quebradas		PA	07					7.84018	-80.4074	America/Panama	715
+		Travo		IT	05					44.86321	9.5443	Europe/Rome	708
+		Tricerro		IT	12					45.2357	8.32746	Europe/Rome	691
+		Troszyn		PL	78					53.03115	21.73083	Europe/Warsaw	688
+trojanow		Trojanów		PL	78					51.69225	21.81112	Europe/Warsaw	686
+		Trodena		IT	17					46.32181	11.34982	Europe/Rome	658
+		Truchas		ES	55					42.26093	-6.43605	Europe/Madrid	647
+		Tres		IT	17					46.32179	11.09654	Europe/Rome	644
+		Treglio		IT	01					42.26184	14.42315	Europe/Rome	642
+		Trawsfynydd		GB	WLS					52.90212	-3.92289	Europe/London	628
+		Trivigno		IT	02					40.58015	15.98857	Europe/Rome	625
+		Trpanj		HR	03					43.0075	17.275	Europe/Zagreb	594
+		Trenton		US	NE					40.17555	-101.01294	America/Chicago	561
+		Treppo Carnico		IT	06					46.53323	13.04292	Europe/Rome	555
+		Trattenbach		AT	03					47.6	15.86667	Europe/Vienna	545
+		Traves		IT	12					45.26795	7.43081	Europe/Rome	545
+		Tribogna		IT	08					44.41655	9.19557	Europe/Rome	538
+		Trnava		HR	10					45.26139	18.25306	Europe/Zagreb	524
+		Traboch		AT	06					47.37705	14.98647	Europe/Vienna	478
+		Trasaghis		IT	06					46.28164	13.07545	Europe/Rome	469
+		Trontano		IT	12					46.12248	8.33322	Europe/Rome	465
+		Trequanda		IT	16					43.18749	11.66818	Europe/Rome	452
+		Tresjuncos		ES	54					39.70087	-2.75502	Europe/Madrid	438
+trzydnik duzy		Trzydnik Duży		PL	75					50.84887	22.13359	Europe/Warsaw	394
+		Tricio		ES	27					42.40223	-2.71912	Europe/Madrid	373
+		Trnovska Vas		SI	M7					46.52019	15.88657	Europe/Ljubljana	367
+		Tripi		IT	15					38.04673	15.0967	Europe/Rome	365
+		Trevico		IT	04					41.04808	15.23292	Europe/Rome	356
+		Trebbio		IT	09					45.71289	10.46137	Europe/Rome	349
+		Trigueros del Valle		ES	55					41.83049	-4.65179	Europe/Madrid	343
+		Treglwang		AT	06					47.47458	14.59083	Europe/Vienna	342
+		Trescasas		ES	55					40.96442	-4.0359	Europe/Madrid	305
+		Treiso		IT	12					44.68974	8.08814	Europe/Rome	293
+		Trenton		US	NC					35.0671	-77.35274	America/New_York	287
+		Trisobbio		IT	12					44.66063	8.58621	Europe/Rome	280
+		Triora		IT	08					43.99309	7.76369	Europe/Rome	272
+		Trabanca		ES	55					41.23278	-6.38484	Europe/Madrid	267
+troessing		Trössing		AT	06					46.81667	15.81667	Europe/Vienna	257
+		Trivigliano		IT	07					41.77572	13.2723	Europe/Rome	254
+		Trefacio		ES	55					42.12165	-6.65407	Europe/Madrid	251
+		Tramonti di Sopra		IT	06					46.31023	12.78994	Europe/Rome	239
+		Trinidad		PE	06					-7.34911	-79.02993	America/Lima	233
+		Treviana		ES	27					42.55901	-3.05032	Europe/Madrid	228
+		Traversella		IT	12					45.50907	7.74938	Europe/Rome	212
+		Trezzone		IT	09					46.17159	9.35184	Europe/Rome	202
+		Tramonti di Sotto		IT	06					46.28475	12.79644	Europe/Rome	198
+		Trarego		IT	12					46.03435	8.66998	Europe/Rome	197
+		Treville		IT	12					45.09685	8.35954	Europe/Rome	180
+		Tremenico		IT	09					46.07592	9.36602	Europe/Rome	176
+		Trasobares		ES	52					41.64308	-1.64192	Europe/Madrid	175
+		Trebesing		AT	02					46.88639	13.51028	Europe/Vienna	174
+trahuetten		Trahütten		AT	06					46.825	15.15694	Europe/Vienna	173
+		Tronzano Lago Maggiore		IT	09					46.08871	8.7331	Europe/Rome	171
+		Tryon		US	NE					41.55277	-100.95765	America/Chicago	157
+		Trebbio		IT	10					43.03685	13.15394	Europe/Rome	152
+		Trasquera		IT	12					46.21338	8.21271	Europe/Rome	149
+		Tramacastilla		ES	52					40.43059	-1.57466	Europe/Madrid	136
+		Tribaldos		ES	54					39.97264	-2.89809	Europe/Madrid	124
+		Tramaced		ES	52					41.97318	-0.29752	Europe/Madrid	116
+		Tramacastiel		ES	52					40.18842	-1.24081	Europe/Madrid	115
+tronchon		Tronchón		ES	52					40.62091	-0.39833	Europe/Madrid	108
+		Tresana		IT	16					44.25425	9.91288	Europe/Rome	99
+		Trausella		IT	12					45.48996	7.76312	Europe/Rome	86
+		Triollo		ES	55					42.92456	-4.6813	Europe/Madrid	82
+		Trasmoz		ES	52					41.82599	-1.72279	Europe/Madrid	65
+		Trezzo Tinella		IT	12					44.67704	8.10754	Europe/Rome	55
+		Tremedal de Tormes		ES	55					41.07423	-6.18164	Europe/Madrid	36
+		Triebendorf		AT	06					47.11667	14.23333	Europe/Vienna	2
+troodos		Tróodos		CY	05					34.92344	32.8805	Asia/Nicosia	0
+		Troitske		UA	04					48.41015	35.86819	Europe/Kyiv	0
+		Tregan		AL	43					41.02472	20.07833	Europe/Tirane	0
+trebisht-mucine		Trebisht-Muçinë		AL	41					41.41111	20.53556	Europe/Tirane	0
+trebinje		Trebinjë		AL	46					40.91333	20.55306	Europe/Tirane	0
+trgoviste		Trgovište		RS	SE					42.36417	22.0825	Europe/Belgrade	0
+trishuli bajar		Trishuli̇̄ Bajār		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.92255	85.14899	Asia/Kathmandu	0
+tribeni ghat		Tribeni̇̄ Ghāt		NP	5			Lumbini Province	लुम्बिनी	27.45305	83.92935	Asia/Kathmandu	0
+tribeni ghat		Tribeni Ghāt		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.93717	86.29335	Asia/Kathmandu	0
+tribeni		Tribeṇi		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.91513	87.15867	Asia/Kathmandu	0
+tripurakot		Tripurākoṭ		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.02598	82.78641	Asia/Kathmandu	0
+tri ton		Tri Tôn		VN	91					10.4202	105.00073	Asia/Ho_Chi_Minh	0
+tra on		Trà Ôn		VN	86					9.96261	105.92168	Asia/Ho_Chi_Minh	0
+tra cu		Trà Cú		VN	86					9.69774	106.25834	Asia/Ho_Chi_Minh	0
+tra bong		Trà Bồng		VN	51					15.25569	108.51722	Asia/Ho_Chi_Minh	0
+		Tron		TH	10					17.48181	100.11281	Asia/Bangkok	0
+		Trakan Phut Phon		TH	75					15.61183	105.02147	Asia/Bangkok	0
+		Troitskoye		RU	30					49.44131	136.54778	Asia/Vladivostok	0
+		Trindade		ST	02					0.29667	6.68139	Africa/Sao_Tome	0
+		Trasierra		ES	57					38.18333	-6.0	Europe/Madrid	0
+		Trewen		GB	ENG					50.61667	-4.46667	Europe/London	0
+		Trelech		GB	WLS					51.94444	-4.5	Europe/London	0
+		Treherbert		GB	WLS					51.67139	-3.52972	Europe/London	0
+		Tregoney		GB	ENG					50.2674	-4.91647	Europe/London	0
+		Trancoso		PT	11					40.78329	-7.35016	Europe/Lisbon	0
+		Tresviso		ES	39					43.25753	-4.66768	Europe/Madrid	0
+		Trabazos		ES	55					41.74793	-6.49094	Europe/Madrid	0
+		Trabadelo		ES	55					42.64874	-6.88	Europe/Madrid	0
+		Treungen		NO	17					59.02064	8.5202	Europe/Oslo	0
+		Trnovo		BA	02					43.6658	18.44593	Europe/Sarajevo	0
+		Trindade do Sul		BR	23					-27.52104	-52.89495	America/Sao_Paulo	0
+		Trompeteros		PE	16					-3.81417	-75.05833	America/Lima	0
+		Tres Unidos		PE	22					-6.80694	-76.22944	America/Lima	0
+troim		Trøim		NO	04					60.86114	8.56537	Europe/Oslo	0
+		Triwa		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.68765	84.7475	Asia/Kathmandu	0
+		Tripura Sundari		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28665	80.58091	Asia/Kathmandu	0
+		Tribenighat		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31283	80.67655	Asia/Kathmandu	0
+		Trikule		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.77477	81.73175	Asia/Kathmandu	0
+		Tribhuwan Park		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.04742	82.4875	Asia/Kathmandu	0
+		Traphic Road		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.03439	82.49188	Asia/Kathmandu	0
+		Trikat		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.73108	80.47031	Asia/Kathmandu	0
+		Tripurasundari		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.94229	84.7824	Asia/Kathmandu	0
+		Trishule		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.04963	87.33172	Asia/Kathmandu	0
+		Trishule		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.59267	86.21599	Asia/Kathmandu	0
+		Tripura Thuma		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.33002	82.72854	Asia/Kathmandu	0
+		Trip		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.82796	83.40144	Asia/Kathmandu	0
+		Tripurakot		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.0275	82.7909	Asia/Kathmandu	0
+		Tribenighat		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07696	80.59661	Asia/Kathmandu	0
+		Tribeni		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37595	81.13214	Asia/Kathmandu	0
+		Tribeni		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37775	81.13813	Asia/Kathmandu	0
+		Tribeni		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.86175	84.56078	Asia/Kathmandu	0
+		Tribenichok Hulak		NP	1	Ilam	इलाम	Koshi	कोशी	26.90595	87.6984	Asia/Kathmandu	0
+		Tribeni Chok		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.69909	80.59141	Asia/Kathmandu	0
+		Tripanna Nambar Basti		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.6507	80.69726	Asia/Kathmandu	0
+		Trishuli Bajar		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.79338	80.26236	Asia/Kathmandu	0
+		Tripureshwar		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93856	80.36033	Asia/Kathmandu	0
+		Tribeni Chok		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.97824	80.18254	Asia/Kathmandu	0
+		Tribhuwanbasti		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.63187	80.46072	Asia/Kathmandu	0
+		Tribhuwanbasti		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64317	80.45478	Asia/Kathmandu	0
+		Trilokpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.51107	82.84651	Asia/Kathmandu	0
+		Tripureshwor		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.69529	85.313	Asia/Kathmandu	0
+		Tribhuwan International Airport		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.70225	85.35909	Asia/Kathmandu	0
+		Tripathitol		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.60216	85.69973	Asia/Kathmandu	0
+		Tribeni		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.16437	83.4299	Asia/Kathmandu	0
+		Trichipa		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.92962	86.8464	Asia/Kathmandu	0
+		Tripeni		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.60584	85.41451	Asia/Kathmandu	0
+		Trikhandi		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.49247	85.26344	Asia/Kathmandu	0
+		Tribeni Tol		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.23465	84.37882	Asia/Kathmandu	0
+		Tribeni  Dobhan		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.17591	84.61324	Asia/Kathmandu	0
+		Trishulidanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.40563	85.43024	Asia/Kathmandu	0
+		Trishulidanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.40025	85.41575	Asia/Kathmandu	0
+		Trikali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.57011	80.76826	Asia/Kathmandu	0
+		Trishule		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.37558	85.10458	Asia/Kathmandu	0
+		Trishuli		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.37864	85.10417	Asia/Kathmandu	0
+		Trijuga		NP	1	Morang	मोरङ	Koshi	कोशी	26.65091	87.32788	Asia/Kathmandu	0
+		Tribenichok		NP	1	Morang	मोरङ	Koshi	कोशी	26.65437	87.39357	Asia/Kathmandu	0
+		Tribhuvanchok		NP	1	Morang	मोरङ	Koshi	कोशी	26.48589	87.61657	Asia/Kathmandu	0
+		Treegaun		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.85159	83.78601	Asia/Kathmandu	0
+		Tribhuni		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.60971	84.10578	Asia/Kathmandu	0
+		Tribhuwantar		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.61512	84.10349	Asia/Kathmandu	0
+		Tribhuwantartandi		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.61902	84.09377	Asia/Kathmandu	0
+		Trishuli Bajar		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.92514	85.15349	Asia/Kathmandu	0
+		Trishuli Koloni		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.92252	85.14379	Asia/Kathmandu	0
+		Tritiya Bajar		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.15406	87.81132	Asia/Kathmandu	0
+		Tribeni		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.03736	83.66144	Asia/Kathmandu	0
+		Trisule		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.40533	86.20403	Asia/Kathmandu	0
+		Tribeni		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.35554	85.98439	Asia/Kathmandu	0
+		Trangbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33108	82.89042	Asia/Kathmandu	0
+		Trangbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.31774	82.89216	Asia/Kathmandu	0
+		Trisule		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.61653	82.38558	Asia/Kathmandu	0
+		Tribeni		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.98863	82.578	Asia/Kathmandu	0
+		Trising		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.60352	82.52507	Asia/Kathmandu	0
+		Tribhuwan Chok		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.68708	83.4694	Asia/Kathmandu	0
+		Tribhuwan Park		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.70073	83.46982	Asia/Kathmandu	0
+		Trilokpur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.45738	83.40119	Asia/Kathmandu	0
+		Tribeni		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.54849	82.3435	Asia/Kathmandu	0
+		Triveni		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.57053	82.22425	Asia/Kathmandu	0
+		Triveni		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.57051	82.21512	Asia/Kathmandu	0
+		Tribenighat		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.29335	82.25991	Asia/Kathmandu	0
+		Trishule		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.27384	87.31037	Asia/Kathmandu	0
+		Trikaul		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57435	86.8594	Asia/Kathmandu	0
+		Trikaul		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.5824	86.88296	Asia/Kathmandu	0
+		Trikaul		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.58603	86.87767	Asia/Kathmandu	0
+		Tribhuwannagar		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.8597	85.58894	Asia/Kathmandu	0
+		Trinetratol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.71492	87.11949	Asia/Kathmandu	0
+		Trikhandi		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.56769	87.03793	Asia/Kathmandu	0
+		Triyasi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99933	83.78675	Asia/Kathmandu	0
+		Tribeni		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.14283	83.74753	Asia/Kathmandu	0
+		Tribeni		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.14258	83.75144	Asia/Kathmandu	0
+		Tribeni		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.29338	87.69944	Asia/Kathmandu	0
+		Tribeni		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.28962	87.83854	Asia/Kathmandu	0
+		Tribeni		NP	2	Bara	बारा	Madhesh	मधेश	27.0163	84.93256	Asia/Kathmandu	0
+		Trimuris		ID	36					-1.9582	137.8366	Asia/Jayapura	0
+trieu son		Triệu Sơn		VN	38					19.81913	105.60392	Asia/Bangkok	0
+		Trienggadeng		ID	01					5.2402	96.2018	Asia/Jakarta	0
+troi		Trới		VN	22					21.03141	106.99101	Asia/Bangkok	0
+tran cao		Trần Cao		VN	33					20.72952	106.17971	Asia/Bangkok	0
+troi		Trôi		VN	01					21.06953	105.70646	Asia/Bangkok	0
+		Trostianets		UA	15					49.54983	24.00699	Europe/Kyiv	0
+		Trapeang Prasat		KH	27					14.18689	104.35533	Asia/Phnom_Penh	0
+		Tram Kak		KH	19					11.01173	104.67631	Asia/Phnom_Penh	0
+trikaul goitahi		Trikaul Goitāhi̇̄		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.58452	86.8737	Asia/Kathmandu	0
+trisin		Trisiṅ		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.60106	82.52374	Asia/Kathmandu	0
+tranban		Ṭrāṅbāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.32327	82.886	Asia/Kathmandu	0
+trairao		Trairão		BR	16					-4.70019	-55.99513	America/Santarem	0
+		Tres de Diciembre		PE	12					-12.10975	-75.24567	America/Lima	0
+tripura sybdari		Tripurā Sybdari̇̄		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28532	80.57935	Asia/Kathmandu	0
+		Training Need Assessment by Consultancy, MaWRiN Project, PMU Office		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.21243	85.91589	Asia/Kathmandu	0
+		Travesseiro		BR	23					-29.31989	-52.06475	America/Sao_Paulo	0

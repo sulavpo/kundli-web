@@ -1,0 +1,129 @@
+		Udaipur		IN	24					24.58584	73.71346	Asia/Kolkata	451100
+		Udupi		IN	19					13.33467	74.74617	Asia/Kolkata	165000
+		Udon Thani		TH	76					17.41567	102.78589	Asia/Bangkok	130531
+udgir		Udgīr		IN	16					18.39258	77.11756	Asia/Kolkata	103550
+		Udine		IT	06					46.0693	13.23715	Europe/Rome	100170
+		Udhampur		IN	12					32.92431	75.13573	Asia/Kolkata	84015
+		Udumalaippettai		IN	25					10.58806	77.24779	Asia/Kolkata	61133
+		Uddevalla		SE	28					58.34784	11.9424	Europe/Stockholm	34781
+		Uden		NL	06					51.66083	5.61944	Europe/Amsterdam	34601
+		Udaipur		IN	26					23.53333	91.48333	Asia/Kolkata	32758
+		Udomlya		RU	77					57.87597	35.00702	Europe/Moscow	32373
+		Udaipur		IN	24					27.72297	75.47178	Asia/Kolkata	30264
+		Udaipurwati		IN	24					27.73011	75.47161	Asia/Kolkata	29236
+		Udangudi		IN	25					8.42918	78.02968	Asia/Kolkata	19738
+		Udaipura		IN	35					23.07434	78.51108	Asia/Kolkata	18236
+		Udalguri		IN	03					26.75367	92.10215	Asia/Kolkata	15935
+		Udachny		RU	63					66.42989	112.4021	Asia/Yakutsk	15266
+		Udi		NG	47					6.31592	7.42086	Africa/Lagos	14998
+		Udayendram		IN	25					12.6962	78.62273	Asia/Kolkata	13837
+udel'naya		Udel’naya		RU	47					55.636	38.045	Europe/Moscow	13357
+		Udala		IN	21					21.57811	86.56676	Asia/Kolkata	13152
+udaiyarpalaiyam		Udaiyārpālaiyam		IN	25					11.18733	79.29331	Asia/Kolkata	12688
+udiyavara		Udiyāvara		IN	19					13.30247	74.73869	Asia/Kolkata	11854
+		Udayagiri		IN	21					20.12416	84.36869	Asia/Kolkata	11302
+		Udono		JP	23					33.737	136.01113	Asia/Tokyo	10321
+		Udpura		IN	24					24.73355	75.97514	Asia/Kolkata	10051
+		Uduma		IN	13					12.43585	75.01811	Asia/Kolkata	8115
+		Udenhout		NL	06					51.60917	5.14306	Europe/Amsterdam	7650
+udesti		Udeşti		RO	34					47.56667	26.41667	Europe/Bucharest	7177
+		Uddingston		GB	SCT					55.81971	-4.08362	Europe/London	5610
+		Udobnaya		RU	38					44.1932	41.5529	Europe/Moscow	5519
+udel'naya		Udel’naya		RU	42					60.01636	30.31815	Europe/Moscow	5000
+		Udiana		IN	03					26.46089	91.60598	Asia/Kolkata	4644
+		UDistrict		CA	02					49.03142	-122.29425	America/Vancouver	3775
+		Udarnyy		RU	46					54.3409	42.8611	Europe/Moscow	3581
+		Uddiawan		PH	02					16.55888	121.15124	Asia/Manila	3112
+		Udimskiy		RU	06					61.14171	45.91443	Europe/Moscow	2594
+		Uda		RO	03					44.91667	24.56667	Europe/Bucharest	2567
+		Uder		DE	15					51.36243	10.0721	Europe/Berlin	2509
+		Udligenswil		CH	LU					47.09005	8.40335	Europe/Zurich	2252
+		Udobne		UA	17					46.37836	30.04545	Europe/Kyiv	1947
+		Udupu		RO	35					44.39657	25.14488	Europe/Bucharest	1904
+		Uddel		NL	03					52.25917	5.78056	Europe/Amsterdam	1865
+		Udachne		UA	05					48.24099	36.99243	Europe/Kyiv	1699
+		Uda		RO	23					47.33645	26.57165	Europe/Bucharest	1624
+		Udy		UA	07					50.39082	36.05548	Europe/Kyiv	1402
+		Udim		IL	02					32.26485	34.84548	Asia/Jerusalem	1379
+		Udhailiyah		SA	06					25.14081	49.2996	Asia/Riyadh	1350
+		Udenheim		DE	08					49.86472	8.17167	Europe/Berlin	1327
+		Uda-Paciurea		RO	35					43.87979	24.72379	Europe/Bucharest	1253
+udavske		Udavské		SK	05					48.97559	21.96514	Europe/Bratislava	1221
+udersdorf		Üdersdorf		DE	08					50.15	6.8	Europe/Berlin	1176
+		Udenhausen		DE	05					51.46385	9.46335	Europe/Berlin	1150
+		Udarnyy		RU	27					44.34917	42.50528	Europe/Moscow	1142
+udalah		Ūdalah		PS	WE					32.15363	35.27646	Asia/Hebron	1123
+		Uda-Clocociov		RO	35					43.88791	24.71437	Europe/Bucharest	1102
+udlice		Údlice		CZ	89					50.4406	13.45738	Europe/Prague	1039
+		Udanin		PL	72					51.0374	16.45469	Europe/Warsaw	982
+		Uderns		AT	07					47.31667	11.86667	Europe/Vienna	848
+		Udbina		HR	08					44.53056	15.76556	Europe/Zagreb	738
+	उदयपुर	Udayapur	उदयपुर	NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.79167	86.69923	Asia/Kathmandu	0
+udenisht		Udënisht		AL	46					40.96333	20.63917	Europe/Tirane	0
+udaypur gadhi		Udaypur Gaḍhi̇̄		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.93779	86.52286	Asia/Kathmandu	0
+udain		Udāi̇̄n		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.16957	81.76212	Asia/Kathmandu	0
+udharapur		Uḍharāpur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.1264	81.53552	Asia/Kathmandu	0
+		Udaypur		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.38551	87.127	Asia/Kathmandu	0
+		Udaypur		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.36638	87.11685	Asia/Kathmandu	0
+		Udaypur		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.38059	87.12277	Asia/Kathmandu	0
+		Udun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06152	80.32517	Asia/Kathmandu	0
+		Udain		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.78934	80.41353	Asia/Kathmandu	0
+		Udaha		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.6462	86.12844	Asia/Kathmandu	0
+		Udina		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04558	80.98236	Asia/Kathmandu	0
+		Udena		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21024	80.89763	Asia/Kathmandu	0
+		Udinadhunga		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.08257	84.61448	Asia/Kathmandu	0
+		Udina		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.07074	83.133	Asia/Kathmandu	0
+		Udaune		NP	1	Ilam	इलाम	Koshi	कोशी	27.02602	87.85809	Asia/Kathmandu	0
+		Ude		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.74818	82.22092	Asia/Kathmandu	0
+		Udabdangi		NP	1	Jhapa	झापा	Koshi	कोशी	26.60257	88.10713	Asia/Kathmandu	0
+		Udasi		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.74833	80.73192	Asia/Kathmandu	0
+		Udasi		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.74414	80.73358	Asia/Kathmandu	0
+		Udunga		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.99966	80.53787	Asia/Kathmandu	0
+		Udunga		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00259	80.53892	Asia/Kathmandu	0
+		Udasipur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.70803	80.82581	Asia/Kathmandu	0
+		Udayapur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.70808	83.16663	Asia/Kathmandu	0
+		Udayapur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.5654	82.9008	Asia/Kathmandu	0
+		Udayapur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.58142	82.90629	Asia/Kathmandu	0
+		Udayapur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.58522	82.91292	Asia/Kathmandu	0
+		Udulke		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.2609	84.11479	Asia/Kathmandu	0
+		Udhaune		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.35289	85.6772	Asia/Kathmandu	0
+		Udindhuga		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.17297	83.60953	Asia/Kathmandu	0
+		Udi		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.16019	84.59726	Asia/Kathmandu	0
+		Udipur		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.17548	84.42955	Asia/Kathmandu	0
+		Udaypur		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.83344	84.15263	Asia/Kathmandu	0
+		Udaypur		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.21476	86.46537	Asia/Kathmandu	0
+		Udenikharka		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.92703	83.55517	Asia/Kathmandu	0
+		Udik		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.02197	82.93558	Asia/Kathmandu	0
+		Udaypurkot		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.05635	82.74171	Asia/Kathmandu	0
+		Udin dhungga		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.95488	82.85908	Asia/Kathmandu	0
+		Udhune		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.35924	82.65082	Asia/Kathmandu	0
+		Udindhunga		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.29406	82.82474	Asia/Kathmandu	0
+		Udhindhunga		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.44813	82.39214	Asia/Kathmandu	0
+		Udindhunga		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.59295	82.53754	Asia/Kathmandu	0
+		Udine		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.77447	82.52777	Asia/Kathmandu	0
+		Udayapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.51701	83.46708	Asia/Kathmandu	0
+		Udapali		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.57715	81.30713	Asia/Kathmandu	0
+		Udayatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.8102	87.25758	Asia/Kathmandu	0
+		Udi		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49704	80.86831	Asia/Kathmandu	0
+		Udokholagaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.66044	81.57885	Asia/Kathmandu	0
+		Udokholagaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.65634	81.58335	Asia/Kathmandu	0
+		Udiyachaur		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97607	83.71326	Asia/Kathmandu	0
+		Udsing		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.95317	83.98379	Asia/Kathmandu	0
+		Udhyaune		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.15392	87.41046	Asia/Kathmandu	0
+		Udhauwapurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.0303	81.64176	Asia/Kathmandu	0
+		Udhodanda		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.00584	86.64445	Asia/Kathmandu	0
+		Udaypur Gadhi		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.94071	86.5222	Asia/Kathmandu	0
+		Udgado		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2934	81.30817	Asia/Kathmandu	0
+		Udain		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.17154	81.76179	Asia/Kathmandu	0
+		Udain		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.16669	81.76061	Asia/Kathmandu	0
+		Udharpur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.15111	81.67015	Asia/Kathmandu	0
+		Udharapur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.12549	81.53852	Asia/Kathmandu	0
+		Udharapur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.12674	81.53348	Asia/Kathmandu	0
+		Udayapur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.03805	81.64951	Asia/Kathmandu	0
+		Uday Chok		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.23227	81.33918	Asia/Kathmandu	0
+		Udayapur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.41152	81.1742	Asia/Kathmandu	0
+udabdagi		Udabḍā̃gi̇̄		NP	1	Jhapa	झापा	Koshi	कोशी	26.60184	88.10483	Asia/Kathmandu	0
+udsin		Udsiṅ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.95303	83.98437	Asia/Kathmandu	0
+udhodada		Ũdhoḍā̃ḍā		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.00528	86.6405	Asia/Kathmandu	0
+		Udaypur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.41095	81.17196	Asia/Kathmandu	0
+udai		Uḍai̇̃		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.78837	80.41046	Asia/Kathmandu	0

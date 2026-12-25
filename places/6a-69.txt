@@ -1,0 +1,719 @@
+		Jinan		CN	25					36.66833	116.99722	Asia/Shanghai	8352574
+		Jieyang		CN	30					23.5418	116.36581	Asia/Shanghai	1899394
+		Jilin		CN	05					43.84652	126.5608	Asia/Shanghai	1895865
+		Jiading		CN	23					31.38575	121.24465	Asia/Shanghai	1886100
+		Jiangmen		CN	30					22.58333	113.08333	Asia/Shanghai	1795459
+		Jiangyin		CN	04					31.91102	120.26302	Asia/Shanghai	1779515
+		Jinzhou		CN	19					41.10778	121.14167	Asia/Shanghai	1524362
+		Jinhua		CN	02					29.10678	119.64421	Asia/Shanghai	1463990
+		Jinjiang		CN	07					24.81978	118.57415	Asia/Shanghai	1416151
+		Jining		CN	25					35.405	116.58139	Asia/Shanghai	1241012
+		Jinzhong		CN	24					37.68403	112.75471	Asia/Shanghai	1226617
+		Jiaxing		CN	02					30.7522	120.75	Asia/Shanghai	1180000
+		Jiujiang		CN	03					29.70475	116.00206	Asia/Shanghai	1164268
+		Jingzhou		CN	12					30.35028	112.19028	Asia/Shanghai	1052282
+jing'an		Jing’an		CN	23					31.22	121.41583	Asia/Shanghai	936500
+		Jiaozuo		CN	09					35.23925	113.23914	Asia/Shanghai	865413
+		Jiaojiang		CN	02					28.69844	121.47331	Asia/Shanghai	826100
+		Jinshan		CN	23					30.83556	121.29373	Asia/Shanghai	822776
+		Jingmen		CN	12					31.03361	112.20472	Asia/Shanghai	632954
+		Jiaozhou		CN	25					36.28389	120.00333	Asia/Shanghai	619266
+		Jiamusi		CN	08					46.79711	130.31118	Asia/Shanghai	549549
+ji'an		Ji’an		CN	03					27.11716	114.97927	Asia/Shanghai	538699
+		Jianshui		CN	29					24.2774	101.224	Asia/Shanghai	490000
+		Jijiga		ET	52					9.35	42.8	Africa/Addis_Ababa	483000
+		Jincheng		CN	24					35.50222	112.83278	Asia/Shanghai	476945
+		Jingdezhen		CN	03					29.2947	117.20789	Asia/Shanghai	473561
+		Jiuquan		CN	15					39.74318	98.51736	Asia/Shanghai	428346
+		Jixi		CN	08					45.29322	130.96217	Asia/Shanghai	403759
+		Jizhou		CN	10					37.55054	115.56871	Asia/Shanghai	362013
+		Jining		CN	20					41.0275	113.10583	Asia/Shanghai	258757
+		Jimma		ET	51					7.67344	36.83441	Africa/Addis_Ababa	250900
+		Jimeta		NG	35					9.27949	12.45819	Africa/Lagos	248148
+		Jiyuan		CN	09					35.08912	112.58815	Asia/Shanghai	242143
+		Jiayuguan		CN	15					39.81121	98.28618	Asia/Shanghai	231853
+		Jinchang		CN	15					38.50062	102.19379	Asia/Shanghai	228561
+		Jingling		CN	12					30.65	113.1	Asia/Shanghai	224871
+		Jiexiu		CN	24					37.02444	111.9125	Asia/Shanghai	222100
+		Jinzhou		CN	19					39.1	121.71667	Asia/Shanghai	215386
+		Jiutepec		MX	17					18.88139	-99.17778	America/Mexico_City	215357
+		Jijiang		CN	33					29.28993	106.25001	Asia/Shanghai	196787
+		Jinshanlu		CN	13					47.8505	88.13286	Asia/Urumqi	190064
+jing'an		Jing’an		CN	30					22.21072	113.29218	Asia/Shanghai	186000
+		Jizzax		UZ	15					40.13351	67.82956	Asia/Samarkand	179200
+		Jiutai		CN	05					44.15127	125.82975	Asia/Shanghai	175115
+jind		Jīnd		IN	10					29.31577	76.31502	Asia/Kolkata	167592
+		Jieshou		CN	01					33.26338	115.36108	Asia/Shanghai	141993
+ji parana		Ji Paraná		BR	24					-10.88528	-61.95167	America/Porto_Velho	140101
+		Jieshi		CN	30					22.81027	115.83058	Asia/Shanghai	137444
+		Jiashan		CN	02					30.84918	120.92583	Asia/Shanghai	137112
+		Jiagedaqi		CN	20					50.41667	124.11667	Asia/Shanghai	137105
+		Jiawang		CN	04					34.43278	117.44194	Asia/Shanghai	133861
+		Jijel		DZ	24					36.821	5.76352	Africa/Algiers	131513
+jiroft		Jīroft		IR	29					28.67806	57.74056	Asia/Tehran	130429
+		Jiazi		CN	30					22.87932	116.07318	Asia/Shanghai	130298
+		Jiangyou		CN	32					31.76667	104.71667	Asia/Shanghai	127225
+		Jinfeng		CN	03					28.2385	116.60054	Asia/Shanghai	127076
+		Jingzhi		CN	25					36.31	119.3875	Asia/Shanghai	126703
+		Jiupu		CN	19					41.06667	122.95	Asia/Shanghai	123843
+		Jiaohe		CN	05					43.72133	127.33473	Asia/Shanghai	123018
+		Jianchang		CN	03					27.55831	116.63978	Asia/Shanghai	109108
+		Jizan		SA	17					16.88917	42.55111	Asia/Riyadh	105198
+		Jishu		CN	05					44.31667	126.8	Asia/Shanghai	103988
+		Jishou		CN	11					28.31925	109.73346	Asia/Shanghai	102332
+		Jiudian		CN	25					36.9918	120.20412	Asia/Shanghai	97604
+		Jinniu		CN	29					25.80062	100.57435	Asia/Shanghai	96883
+		Jinsha		CN	04					32.08982	121.07355	Asia/Shanghai	95647
+		Jiayue		CN	25					36.02361	119.17611	Asia/Shanghai	93228
+		Jinja		UG	E					0.43902	33.20317	Africa/Kampala	93061
+		Jirapa		GH	11					10.53689	-2.70155	Africa/Accra	91279
+		Jiangshan		CN	25					36.67806	120.52917	Asia/Shanghai	86642
+		Jinxiang		CN	02					27.43265	120.60625	Asia/Shanghai	84231
+		Jinshi		CN	11					29.60487	111.87012	Asia/Shanghai	82906
+		Jishui		CN	09					33.73333	115.4	Asia/Shanghai	77540
+		Jiangzhuang		CN	25					36.49444	119.79417	Asia/Shanghai	72453
+		Jimo		CN	25					36.38972	120.46222	Asia/Shanghai	70733
+		Jiangyan		CN	04					32.50611	120.14278	Asia/Shanghai	70375
+		Jiehu		CN	25					35.54278	118.455	Asia/Shanghai	69245
+		Jinjiang		CN	31					19.73782	110.00928	Asia/Shanghai	68720
+jiang'an		Jiang’an		CN	32					28.73335	105.0683	Asia/Shanghai	67776
+ji'an		Ji’an		CN	05					41.12818	126.19455	Asia/Shanghai	67673
+jidd hafs		Jidd Ḩafş		BH	16					26.21861	50.54778	Asia/Bahrain	66588
+		Jietou		CN	29					25.4274	98.65324	Asia/Shanghai	65843
+		Jitra		MY	02					6.26812	100.42167	Asia/Kuala_Lumpur	63489
+		Jinggou		CN	25					36.28176	119.55185	Asia/Shanghai	62917
+		Jianguang		CN	03					28.19377	115.7836	Asia/Shanghai	61469
+		Jiangbei		CN	33					29.7283	106.63506	Asia/Shanghai	60466
+		Jiangkou		CN	07					25.48694	119.19834	Asia/Shanghai	59902
+jian'ou		Jian’ou		CN	07					27.04146	118.31897	Asia/Shanghai	59187
+		Jixian		CN	08					46.72594	131.13308	Asia/Shanghai	59160
+		Jidong		CN	08					45.256	131.11637	Asia/Shanghai	58520
+		Jing'an		CN	04					34.49621	116.92249	Asia/Shanghai	57825
+		Jinji		CN	16					23.22806	110.82611	Asia/Shanghai	56816
+		Jinotega		NI	07					13.09103	-86.00234	America/Managua	55000
+		Jinka		ET	56					5.65	36.65	Africa/Addis_Ababa	54400
+		Jinding		CN	29					26.43903	99.44061	Asia/Shanghai	53667
+		Jinhua		CN	29					26.538	99.91715	Asia/Shanghai	53523
+		Jitai		CN	25					36.75724	118.73866	Asia/Shanghai	52144
+		Jihlava		CZ	80					49.3961	15.59124	Europe/Prague	50108
+		Jinjiang		CN	03					28.40051	116.89983	Asia/Shanghai	49245
+		Jiawang Zhen		CN	04					34.42202	117.46764	Asia/Shanghai	49005
+		Jielong		CN	33					29.24946	106.77663	Asia/Shanghai	48018
+		Jieshi		CN	33					29.38958	106.60783	Asia/Shanghai	47636
+		Jiushan		CN	25					36.19611	118.465	Asia/Shanghai	44420
+jintur		Jintūr		IN	16					19.61186	76.6874	Asia/Kolkata	44291
+		Jilib		SO	08					0.48829	42.78535	Africa/Mogadishu	43694
+		Jingguan		CN	33					29.89545	106.5639	Asia/Shanghai	43674
+jiwanpur		Jīwanpur		IN	36					28.71448	77.28489	Asia/Kolkata	43054
+		Jiangping		CN	16					21.6	108.15	Asia/Shanghai	42985
+jiguani		Jiguaní		CU	09					20.36839	-76.42905	America/Havana	41106
+jisr ash shughur		Jisr ash Shughūr		SY	12					35.81418	36.31983	Asia/Damascus	39311
+		Jinzhongzi		CN	25					36.33457	119.25807	Asia/Shanghai	39054
+		Jiachuan		CN	32					32.20907	106.21494	Asia/Shanghai	38421
+		Jinshan		CN	15					34.81139	105.43444	Asia/Shanghai	37727
+		Jincheng		TW	01					24.43415	118.31712	Asia/Taipei	37507
+		Jipijapa		EC	14					-1.34841	-80.57913	America/Guayaquil	35901
+		Jiulongshan		CN	33					31.19445	108.25094	Asia/Shanghai	32696
+		Jiangzhuang		CN	04					34.49167	117.39722	Asia/Shanghai	31991
+		Jiuxian		CN	33					29.86203	106.20288	Asia/Shanghai	31499
+		Jinan-gun		KR	03					35.79167	127.42528	Asia/Seoul	31273
+		Jinhu		TW	01					24.43944	118.42111	Asia/Taipei	30826
+		Jingui		CN	21					38.5	106.41667	Asia/Shanghai	29796
+		Jinotepe		NI	02					11.84828	-86.19916	America/Managua	29507
+		Jinqiao		CN	23					31.27092	121.59331	Asia/Shanghai	28000
+jiladiguda		Jilādiguda		IN	40					17.332	78.52553	Asia/Kolkata	27461
+		Jiasi		CN	33					29.11569	106.44691	Asia/Shanghai	27327
+		Jiangxi		CN	15					33.99934	105.19994	Asia/Shanghai	27098
+		Jiwani		PK	02					25.04852	61.74573	Asia/Karachi	25332
+		Jiahanbage		CN	13					37.19652	79.70572	Asia/Shanghai	24524
+		Jiagao		CN	33					30.88922	109.17596	Asia/Shanghai	24407
+jiquilpan de juarez		Jiquilpan de Juárez		MX	16					19.99173	-102.71843	America/Mexico_City	24233
+		Jiuhe		CN	29					26.76269	99.99185	Asia/Shanghai	23680
+		Jiaoshi		CN	33					29.71607	107.5976	Asia/Shanghai	23454
+		Jirapur		IN	35					24.0214	76.3764	Asia/Kolkata	21724
+		Jinlong		CN	33					29.5136	106.06062	Asia/Shanghai	21665
+		Jiangnan		CN	33					29.79313	107.03715	Asia/Shanghai	21509
+jimaguayu		Jimaguayú		CU	05					21.24194	-77.82574	America/Havana	21169
+ji'an		Ji’an		CN	33					29.15897	105.74703	Asia/Shanghai	20978
+		Jiangkou		CN	33					29.23964	107.87876	Asia/Shanghai	20829
+		Jining		IN	30					28.21633	94.85389	Asia/Kolkata	20684
+jindrichuv hradec		Jindřichův Hradec		CZ	79					49.14404	15.00301	Europe/Prague	20369
+		Jijoca de Jericoacoara		BR	06					-2.895	-40.44917	America/Fortaleza	20087
+		Jiangluo		CN	15					33.90139	105.82194	Asia/Shanghai	19204
+		Jiaogong		CN	15					33.56547	104.64637	Asia/Shanghai	19083
+		Jirkov		CZ	89					50.49979	13.44769	Europe/Prague	19067
+		Jiaping		CN	33					28.99165	106.34842	Asia/Shanghai	18883
+		Jiuchao		CN	18					26.09083	108.76528	Asia/Shanghai	18314
+		Jianlong		CN	33					29.3586	106.18522	Asia/Shanghai	18151
+		Jiuchi		CN	33					30.79834	108.37089	Asia/Shanghai	17705
+		Jiayi		CN	13					36.85481	81.63545	Asia/Shanghai	17612
+		Jianshan		CN	33					31.43396	108.89533	Asia/Shanghai	17334
+jiraba		Jirāba		BD	81					23.91072	90.32154	Asia/Dhaka	17168
+		Jigani		IN	19					12.78612	77.63855	Asia/Kolkata	17036
+		Jiangjia		CN	33					29.39306	106.81917	Asia/Shanghai	16518
+		Jifeng		CN	15					33.65526	105.65786	Asia/Shanghai	16273
+jicin		Jičín		CZ	82					50.43723	15.35162	Europe/Prague	16052
+jisr ez zarqa		Jisr ez Zarqā		IL	04					32.53684	34.9127	Asia/Jerusalem	15824
+		Jibia		NG	24					13.09378	7.22624	Africa/Lagos	14424
+		Jinqiao		CN	33					29.04826	106.88515	Asia/Shanghai	14212
+		Jindaoxia		CN	33					30.00528	106.65187	Asia/Shanghai	13752
+		Jiujing		CN	29					22.44681	99.97521	Asia/Shanghai	13716
+		Jindayris		SY	09					36.39496	36.6889	Asia/Damascus	13661
+jiquirica		Jiquiriça		BR	05					-13.25667	-39.57222	America/Bahia	13629
+jibek joly		Jıbek joly		KZ	01					43.37484	76.62436	Asia/Almaty	13616
+		Jinfeng		CN	33					31.19358	108.56146	Asia/Shanghai	13355
+		Jinji		CN	15					34.6497	105.89992	Asia/Shanghai	13250
+		Jinjang		MY	14					3.20881	101.65623	Asia/Kuala_Lumpur	13000
+		Jimboomba		AU	04					-27.83118	153.02737	Australia/Brisbane	12981
+		Jiangchi		CN	33					29.91369	108.02711	Asia/Shanghai	12131
+		Jilava		RO	43					44.33333	26.07806	Europe/Bucharest	12023
+jilotepec de molina enriquez		Jilotepec de Molina Enríquez		MX	15					19.95194	-99.53278	America/Mexico_City	11828
+		Jindai		CN	33					30.60177	107.69789	Asia/Shanghai	11644
+jiran		Jīran		IN	35					24.30871	74.89087	Asia/Kolkata	11518
+		Jibou		RO	31					47.25896	23.25651	Europe/Bucharest	11183
+		Jinshan		CN	33					29.66575	105.88206	Asia/Shanghai	11034
+		Jijia		CN	33					29.63201	105.53491	Asia/Shanghai	10941
+		Jimbolia		RO	36					45.79139	20.71722	Europe/Bucharest	10860
+jitauna		Jitaúna		BR	05					-14.01274	-39.89833	America/Bahia	10808
+		Jinshan		CN	33					28.93096	107.10437	Asia/Shanghai	10609
+		Jiachuan		CN	15					34.70222	105.92974	Asia/Shanghai	10587
+jitwarpur nizamat		Jitwārpur Nizāmat		IN	34					25.8489	85.80057	Asia/Kolkata	10568
+		Jianping		CN	33					31.0449	109.92485	Asia/Shanghai	10464
+		Jiangzi		CN	14					28.92026	89.59956	Asia/Shanghai	10000
+		Jialing		CN	15					33.69927	106.19629	Asia/Shanghai	9957
+		Jiquipilas		MX	05					16.66806	-93.64667	America/Mexico_City	9894
+jiraun kasba		Jiraūn Kasba		IN	35					25.12104	78.65597	Asia/Kolkata	9426
+jitwarpur chauth		Jitwārpur Chauth		IN	34					25.84986	85.80742	Asia/Kolkata	9267
+		Jiquilisco		SV	14					13.31667	-88.58333	America/El_Salvador	9129
+		Jiajinlong		CN	30					22.54731	113.90618	Asia/Shanghai	9126
+		Jinxi		CN	33					29.39217	108.68697	Asia/Shanghai	8940
+		Jilotzingo		MX	15					19.86889	-99.06194	America/Mexico_City	8523
+		Jilong		CN	33					29.72284	108.00519	Asia/Shanghai	8470
+		Jiangkou		CN	15					34.05846	105.09996	Asia/Shanghai	8363
+		Jiahe		CN	15					34.09187	104.37974	Asia/Shanghai	8258
+		Jieshoucun		TW	01					26.15485	119.95159	Asia/Taipei	7657
+		Jinonice		CZ	52					50.05042	14.37835	Europe/Prague	7556
+jiyugaoka		Jiyūgaoka		JP	40					35.61099	139.66782	Asia/Tokyo	7503
+		Jiribam		IN	17					24.80427	93.12148	Asia/Kolkata	7343
+		Jiangtai		CN	15					34.08932	104.407	Asia/Shanghai	7094
+		Jindong		CN	33					29.20335	108.84728	Asia/Shanghai	7070
+		Jinjing		CN	07					24.575	118.59722	Asia/Shanghai	6990
+		Jikamshi		NG	24					12.17328	7.77424	Africa/Lagos	6923
+		Jiazhou		CN	30					22.57121	113.8954	Asia/Shanghai	6923
+		Jimbaran		ID	10					-7.95	110.76667	Asia/Jakarta	6778
+		Jimena de la Frontera		ES	51					36.43517	-5.45387	Europe/Madrid	6681
+		Jimenez		PH	10					8.3365	123.8383	Asia/Manila	6662
+		Jiegan		CN	15					33.28934	105.09552	Asia/Shanghai	6592
+jimani		Jimaní		DO	09					18.48775	-71.85148	America/Santo_Domingo	6567
+		Jindabyne		AU	02					-36.41745	148.62254	Australia/Sydney	6547
+		Jima Abajo		DO	30					19.13292	-70.37607	America/Santo_Domingo	6299
+		Jilma		TN	33					35.27311	9.42385	Africa/Tunis	5887
+		Jilemnice		CZ	83					50.6089	15.50653	Europe/Prague	5777
+		Jijila		RO	37					45.3	28.15	Europe/Bucharest	5770
+		Jiushixia		CN	30					22.51787	114.05479	Asia/Shanghai	5712
+		Jianjiang		CN	07					26.54972	119.755	Asia/Shanghai	5540
+		Jindong		CN	15					33.90604	106.3087	Asia/Shanghai	5470
+jilikul		Jilikŭl		TJ	02					37.49167	68.53106	Asia/Dushanbe	5434
+jilove		Jílové		CZ	89					50.76082	14.10383	Europe/Prague	5307
+jilove u prahy		Jílové u Prahy		CZ	88					49.89545	14.49333	Europe/Prague	5262
+		Jicaltepec Autopan		MX	15					19.37167	-99.64083	America/Mexico_City	5228
+		Jindalee		AU	04					-27.53446	152.93843	Australia/Brisbane	5198
+		Jiangpan		CN	15					33.77872	104.36459	Asia/Shanghai	5149
+		Jiuxiangling		CN	30					22.58788	113.95103	Asia/Shanghai	5001
+jinniyah		Jinnīyah		SY	04					36.31869	38.91419	Asia/Damascus	5000
+		Jiana Veche		RO	26					44.39083	22.66861	Europe/Bucharest	4966
+		Jicang		CN	15					34.71737	102.82502	Asia/Shanghai	4650
+		Jim Thorpe		US	PA					40.87592	-75.73241	America/New_York	4641
+		Jitotol		MX	05					17.06748	-92.86022	America/Mexico_City	4427
+		Jianshan		CN	15					33.02803	104.85526	Asia/Shanghai	4413
+jicaltepec cuexcontitlan		Jicaltepec Cuexcontitlán		MX	15					19.37306	-99.6275	America/Mexico_City	4318
+		Jimbaran		ID	07					-7.15639	110.46972	Asia/Jakarta	4317
+		Jiawa Airikecun		CN	13					38.16839	85.50975	Asia/Urumqi	4235
+		Jiquilillo		NI	03					12.74593	-87.4516	America/Managua	4142
+		Jielong		CN	33					29.59624	107.89467	Asia/Shanghai	4112
+		Jiabong		PH	08					11.7625	124.95194	Asia/Manila	4076
+		Jina		RO	33					45.78333	23.68333	Europe/Bucharest	4013
+jirikov		Jiříkov		CZ	89					50.99514	14.5691	Europe/Prague	3926
+		Jilotepec		MX	30					19.61184	-96.95169	America/Mexico_City	3871
+		Jinhe		CN	11					27.71694	109.60472	Asia/Shanghai	3790
+		Jilavele		RO	22					44.76667	26.53333	Europe/Bucharest	3747
+		Jiming		CN	33					31.71335	108.59846	Asia/Shanghai	3701
+jirlau		Jirlău		RO	08					45.16667	27.16667	Europe/Bucharest	3397
+		Jirny		CZ	88					50.11578	14.69923	Europe/Prague	3280
+jish		Jīsh		IL	03					33.02216	35.44655	Asia/Jerusalem	3243
+		Jimalalud		PH	07					9.9797	123.1999	Asia/Manila	3212
+		Jicolapa		MX	21					19.96596	-97.97345	America/Mexico_City	3151
+		Jiufen		TW	03					25.10957	121.84424	Asia/Taipei	3100
+		Jiaoju		CN	30					22.51018	113.89958	Asia/Shanghai	3085
+		Jinping		CN	33					31.20842	109.93537	Asia/Shanghai	2954
+		Jiangbian		CN	30					22.77542	113.80999	Asia/Shanghai	2943
+		Jibao-an		PH	06					10.78333	122.5	Asia/Manila	2677
+		Jim Brown		ZA	07					-24.98016	31.08813	Africa/Johannesburg	2552
+		Jince		CZ	88					49.78624	13.97867	Europe/Prague	2524
+		Jingfeng		CN	07					24.97441	118.96486	Asia/Shanghai	2500
+		Jindalee		AU	08					-31.64938	115.69496	Australia/Perth	2492
+		Jibert		RO	09					46.0	25.06667	Europe/Bucharest	2469
+		Jinling		CN	33					29.99265	108.4951	Asia/Shanghai	2374
+jinocany		Jinočany		CZ	88					50.03275	14.26868	Europe/Prague	2350
+jirandeh		Jīrandeh		IR	08					36.70008	49.79176	Asia/Tehran	2320
+jit		Jīt		PS	WE					32.21431	35.17081	Asia/Hebron	2243
+		Jindera		AU	02					-35.95474	146.88852	Australia/Sydney	2184
+		Jiblea Veche		RO	39					45.2436	24.35163	Europe/Bucharest	2171
+jiu-paroseni		Jiu-Paroșeni		RO	21					45.36175	23.26044	Europe/Bucharest	2153
+jinsafut		Jinşāfūţ		PS	WE					32.17916	35.13038	Asia/Hebron	2089
+		Jistebnice		CZ	79					49.48553	14.5276	Europe/Prague	2048
+		Jiuwei		CN	30					22.6504	113.85684	Asia/Shanghai	2040
+		Jiangwakou		CN	28					39.5225	117.7025	Asia/Shanghai	2018
+		Jiquipilco		MX	15					19.55761	-99.60824	America/Mexico_City	1938
+jian		Jīān		IR	07					30.01699	52.28266	Asia/Tehran	1905
+jimenez		Jiménez		MX	27					18.16043	-92.93336	America/Mexico_City	1899
+		Jiamaying		CN	25					37.20806	115.95	Asia/Shanghai	1836
+		Jiquilpan		MX	14					19.77996	-103.77711	America/Mexico_City	1789
+		Jingili		AU	03					-12.38895	130.87281	Australia/Darwin	1787
+		Jimbaran		ID	02					-8.79093	115.16006	Asia/Makassar	1785
+jicome		Jicomé		DO	27					19.64955	-70.94927	America/Santo_Domingo	1725
+		Jitia		RO	40					45.58333	26.71667	Europe/Bucharest	1717
+		Jitoucun		CN	07					26.47681	119.60517	Asia/Shanghai	1700
+jifna		Jifnā		PS	WE					31.96192	35.21338	Asia/Hebron	1693
+jimenez del teul		Jiménez del Teul		MX	32					23.25416	-103.79856	America/Mexico_City	1662
+		Jinshiqiao		CN	11					27.58425	110.93634	Asia/Shanghai	1630
+		Jilliby		AU	02					-33.22605	151.41684	Australia/Sydney	1624
+jimenez		Jiménez		MX	10					25.83134	-103.35677	America/Monterrey	1568
+jilotlan de los dolores		Jilotlán de los Dolores		MX	14					19.371	-103.01941	America/Mexico_City	1519
+		Jiangshi		CN	11					27.12333	109.73778	Asia/Shanghai	1510
+jindrichov		Jindřichov		CZ	85					50.25184	17.51903	Europe/Prague	1504
+		Jimena		ES	51					37.84157	-3.4771	Europe/Madrid	1496
+jistebnik		Jistebník		CZ	85					49.754	18.13063	Europe/Prague	1461
+		Jiangkouxu		CN	11					27.69417	109.73583	Asia/Shanghai	1450
+		Jilotzingo		MX	21					20.0325	-97.9025	America/Mexico_City	1427
+jicayan de tovar		Jicayán de Tovar		MX	12					17.12662	-98.23649	America/Mexico_City	1397
+		Jirov		RO	26					44.67098	23.08693	Europe/Bucharest	1378
+		Jirnsum		NL	02					53.07753	5.79254	Europe/Amsterdam	1375
+jicaro galan		Jícaro Galán		HN	17					13.53167	-87.43889	America/Tegucigalpa	1370
+jichisu de jos		Jichişu de Jos		RO	13					47.11667	23.8	Europe/Bucharest	1305
+		Jieni		RO	29					43.95095	24.59349	Europe/Bucharest	1300
+jitzamuri		Jitzámuri		MX	25					26.21546	-109.26385	America/Mazatlan	1259
+		Jiquinlaca		HN	10					14.00595	-88.35162	America/Tegucigalpa	1248
+		Jimramov		CZ	80					49.63719	16.22632	Europe/Prague	1207
+jimenez		Jiménez		MX	07					29.06975	-100.67895	America/Monterrey	1160
+		Jicarero		MX	17					18.6144	-99.22343	America/Mexico_City	1151
+		Jinzhu		CN	33					29.96107	108.4593	Asia/Shanghai	1145
+		Jiangfang		CN	11					26.50158	110.3464	Asia/Shanghai	1120
+jiquilpan (estacion bonanza)		Jiquilpan (Estación Bonanza)		MX	05					15.34194	-92.7475	America/Mexico_City	1119
+		Jidvei		RO	01					46.21667	24.1	Europe/Bucharest	1113
+		Jitonhueca		MX	26					27.06167	-109.605	America/Hermosillo	1112
+jindrichov		Jindřichov		CZ	84					50.1011	16.99438	Europe/Prague	1091
+jidostita		Jidoștița		RO	26					44.71582	22.59311	Europe/Bucharest	1043
+		Jifarong		GM	02					13.3	-15.86667	Africa/Banjul	1038
+		Jieznas		LT	57					54.59937	24.17593	Europe/Vilnius	1032
+		Jiefang		CN	30					22.60018	113.8414	Asia/Shanghai	1003
+		Jiana		RO	26					44.40184	22.71278	Europe/Bucharest	839
+jimera de libar		Jimera de Líbar		ES	51					36.65119	-5.27412	Europe/Madrid	431
+		Jivia		PE	10					-10.02389	-76.67917	America/Lima	405
+		Jilili		PE	20					-4.5827	-79.79713	America/Lima	351
+		Jircan		PE	10					-9.24659	-76.71786	America/Lima	282
+		Jirueque		ES	54					40.96431	-2.90289	Europe/Madrid	87
+jihanah		Jiḩānah		YE	16					15.22628	44.48244	Asia/Aden	0
+		Jiblah		YE	23					13.92162	44.14668	Asia/Aden	0
+		Jiajuedibu		CN	14					30.93333	88.63333	Asia/Shanghai	0
+		Jinta		CN	15					39.98333	98.86667	Asia/Shanghai	0
+		Jiding		CN	14					29.36667	88.25	Asia/Shanghai	0
+jiwadanda		Jiwādanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.13508	84.69956	Asia/Kathmandu	0
+	जिरी	Jiri	जिरी	NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.63545	86.22998	Asia/Kathmandu	0
+		Jibu		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.65452	82.53984	Asia/Kathmandu	0
+		Jimsar		CN	13					43.99747	89.18976	Asia/Shanghai	0
+		Jiahe Chengguanzhen		CN	11					25.55936	112.36352	Asia/Shanghai	0
+		Jiangpu		CN	04					32.06149	118.62399	Asia/Shanghai	0
+		Jicheng		CN	24					37.06359	112.95769	Asia/Shanghai	0
+		Jiulong		CN	32					30.53534	106.44902	Asia/Shanghai	0
+		Jingxi		CN	16					23.13711	106.41316	Asia/Shanghai	0
+		Jinxi		CN	01					30.43226	116.29217	Asia/Shanghai	0
+		Jianning		CN	07					26.83448	116.83848	Asia/Shanghai	0
+		Jiyuanlu		CN	09					34.80823	113.28626	Asia/Shanghai	0
+		Jishan		CN	01					30.92149	118.33017	Asia/Shanghai	0
+		Jiannan		CN	32					31.34355	104.19588	Asia/Shanghai	0
+		Jize		CN	10					36.91969	114.86989	Asia/Shanghai	0
+		Jiyang		CN	25					36.97515	117.16904	Asia/Shanghai	0
+		Jichang		CN	24					36.10111	110.67333	Asia/Shanghai	0
+		Jiuchenggong		CN	26					34.67868	107.78758	Asia/Shanghai	0
+		Jifeng		CN	24					35.61347	110.95854	Asia/Shanghai	0
+		Jinyuan		CN	24					37.72694	112.47083	Asia/Shanghai	0
+		Jinxiu		CN	16					24.13344	110.18453	Asia/Shanghai	0
+		Jinzhou		CN	10					38.02867	115.03799	Asia/Shanghai	0
+		Jinshi		CN	11					26.41796	110.80017	Asia/Shanghai	0
+		Jinshan		CN	29					25.11508	102.09833	Asia/Shanghai	0
+		Jinping		CN	15					35.31435	107.02923	Asia/Shanghai	0
+		Jinping		CN	29					24.43374	100.81989	Asia/Shanghai	0
+		Jinping		CN	29					24.03054	104.22702	Asia/Shanghai	0
+		Jinhe		CN	29					22.76667	103.25	Asia/Shanghai	0
+		Jingyang		CN	26					32.51667	107.88333	Asia/Shanghai	0
+		Jingyang		CN	01					30.29194	118.5425	Asia/Shanghai	0
+		Jingzhou		CN	10					37.69098	116.25447	Asia/Shanghai	0
+		Jingchuan		CN	01					30.68916	118.40431	Asia/Shanghai	0
+		Jingping		CN	24					39.52	112.28389	Asia/Shanghai	0
+		Jingning Chengguanzhen		CN	15					35.52036	105.72301	Asia/Shanghai	0
+		Jingjiang		CN	04					32.01417	120.2625	Asia/Shanghai	0
+		Jinghai		CN	28					38.93373	116.92699	Asia/Shanghai	0
+		Jinggan		CN	26					34.53	108.83417	Asia/Shanghai	0
+		Jingchuan Chengguanzhen		CN	15					35.33194	107.36111	Asia/Shanghai	0
+jin'e		Jin’e		CN	32					29.34313	105.28443	Asia/Shanghai	0
+		Jinchuan		CN	32					31.47551	102.05884	Asia/Shanghai	0
+		Jinchuan		CN	03					27.76036	115.3885	Asia/Shanghai	0
+		Jincheng		CN	32					30.99712	105.88191	Asia/Shanghai	0
+		Jincheng		CN	32					28.26648	103.56838	Asia/Shanghai	0
+		Jincheng		CN	29					25.50147	102.40058	Asia/Shanghai	0
+		Jinbi		CN	29					25.70855	101.33679	Asia/Shanghai	0
+jin'an		Jin’an		CN	32					32.63941	103.59683	Asia/Shanghai	0
+		Jiekou		CN	30					23.54992	113.58099	Asia/Shanghai	0
+		Jiaxiang		CN	25					35.40827	116.35238	Asia/Shanghai	0
+		Jiaxian		CN	09					33.96833	113.20806	Asia/Shanghai	0
+		Jiaocheng		CN	30					24.65732	116.16709	Asia/Shanghai	0
+		Jiaokui		CN	29					27.59414	104.00478	Asia/Shanghai	0
+		Jiancheng		CN	32					30.39097	104.54912	Asia/Shanghai	0
+		Jianjun		CN	26					34.69139	108.13972	Asia/Shanghai	0
+		Jiangna		CN	29					23.6092	104.37312	Asia/Shanghai	0
+		Jiangkou		CN	32					31.56506	107.09736	Asia/Shanghai	0
+		Jiangkou		CN	30					23.43916	111.4974	Asia/Shanghai	0
+jiang'an qu		Jiang’an Qu		CN	12					30.6089	114.30683	Asia/Shanghai	0
+		Jiading		CN	03					25.39215	114.92201	Asia/Shanghai	0
+		Jiangle		CN	07					26.74234	117.46459	Asia/Shanghai	0
+		Jinchang		CN	24					38.49808	112.9236	Asia/Shanghai	0
+		Jinjam		KR	19					36.30029	127.31719	Asia/Seoul	0
+		Jido		KR	16					35.06132	126.20753	Asia/Seoul	0
+		Jinshan		CN	20					41.91667	118.66667	Asia/Shanghai	0
+		Jingyu		CN	05					42.38734	126.80969	Asia/Shanghai	0
+		Jingpeng		CN	20					43.25	117.51667	Asia/Shanghai	0
+		Jinshan		CN	20					41.03349	110.05205	Asia/Shanghai	0
+		Jimbe		PE	02					-9.01312	-78.13776	America/Lima	0
+		Jingurudo		PA	11					7.87747	-78.08388	America/Panama	0
+		Jiantang		CN	29					27.82244	99.76929	Asia/Shanghai	0
+		Jianghai		CN	30					22.57518	113.11904	Asia/Shanghai	0
+		Jincheng		CN	04					31.74422	119.57416	Asia/Shanghai	0
+		Jinjiazhuang		CN	01					31.72012	118.48953	Asia/Shanghai	0
+		Jinghu		CN	01					31.34758	118.36829	Asia/Shanghai	0
+		Jinling		CN	26					34.36925	107.14997	Asia/Shanghai	0
+		Jishi		CN	06					35.84613	102.48171	Asia/Shanghai	0
+		Jimigaun		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.18945	87.0721	Asia/Kathmandu	0
+		Jimkhet		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1698	81.15224	Asia/Kathmandu	0
+		Jimigaun		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.31327	87.17446	Asia/Kathmandu	0
+		Jimigaun		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.44425	87.09788	Asia/Kathmandu	0
+		Jimigaun		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.11434	87.17927	Asia/Kathmandu	0
+		Jiunerawa		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19083	81.42776	Asia/Kathmandu	0
+		Jignerawa		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18925	81.4363	Asia/Kathmandu	0
+		Jiwanpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.43604	84.38075	Asia/Kathmandu	0
+		Jivanpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.46864	84.30199	Asia/Kathmandu	0
+		Jimling		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67375	84.70106	Asia/Kathmandu	0
+		Jivanpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.57869	84.5837	Asia/Kathmandu	0
+		Jitpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.57641	84.19828	Asia/Kathmandu	0
+		Jitpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.54496	84.54503	Asia/Kathmandu	0
+		Jitpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.57801	84.67827	Asia/Kathmandu	0
+		Jirauna		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.66296	84.49607	Asia/Kathmandu	0
+		Jirauna		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.66661	84.50213	Asia/Kathmandu	0
+		Jirauna		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.6577	84.50725	Asia/Kathmandu	0
+		Jinlaug		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.72849	84.66115	Asia/Kathmandu	0
+		Jiloda		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31997	80.59818	Asia/Kathmandu	0
+		Jimroda		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27126	80.66934	Asia/Kathmandu	0
+		Jimroda		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18399	80.5257	Asia/Kathmandu	0
+		Jijoda		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32525	80.54989	Asia/Kathmandu	0
+		Jiunechur		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.86898	81.69724	Asia/Kathmandu	0
+		Jirkunauli		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.81364	81.75895	Asia/Kathmandu	0
+		Jilenge		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.72095	81.66704	Asia/Kathmandu	0
+		Jilane		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.68248	81.66751	Asia/Kathmandu	0
+		Jiba		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.78607	81.61631	Asia/Kathmandu	0
+		Jiruwa		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.92422	81.17048	Asia/Kathmandu	0
+		Jitpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.02342	82.34528	Asia/Kathmandu	0
+		Jitpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13574	82.33968	Asia/Kathmandu	0
+		Jitpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.09702	82.40562	Asia/Kathmandu	0
+		Jinnagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.08717	82.33985	Asia/Kathmandu	0
+		Jimirpata		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.93307	82.55832	Asia/Kathmandu	0
+		Jitpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.83717	82.66199	Asia/Kathmandu	0
+		Jiunpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.03161	82.50782	Asia/Kathmandu	0
+		Jiuje		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.70551	80.43779	Asia/Kathmandu	0
+		Jimbalgaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76061	85.1392	Asia/Kathmandu	0
+		Jiwanpur		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75681	85.15561	Asia/Kathmandu	0
+		Jitpur Bahuntol		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.11596	87.31668	Asia/Kathmandu	0
+		Jitpurdanda Bajar		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.11281	87.32327	Asia/Kathmandu	0
+		Jimigaun		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.13011	87.28296	Asia/Kathmandu	0
+		Jimigaun		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.86727	87.34595	Asia/Kathmandu	0
+		Jibastol		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.87338	85.93617	Asia/Kathmandu	0
+		Jiraidanda		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	27.01426	85.9239	Asia/Kathmandu	0
+		Jilu		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.65292	86.07093	Asia/Kathmandu	0
+		Jimudthum		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.99224	83.14335	Asia/Kathmandu	0
+		Jiri Bajar		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.63849	86.23427	Asia/Kathmandu	0
+		Jitpur		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.63055	85.99899	Asia/Kathmandu	0
+		Jitpur		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.63118	86.00577	Asia/Kathmandu	0
+		Jiratnum		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.86585	83.11678	Asia/Kathmandu	0
+		Jimi		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.07415	82.46611	Asia/Kathmandu	0
+		Jimi		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.08359	82.48434	Asia/Kathmandu	0
+		Jimichaur		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.07859	82.4824	Asia/Kathmandu	0
+		Jigimura		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.095	82.43957	Asia/Kathmandu	0
+		Jijoda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26735	80.78668	Asia/Kathmandu	0
+		Jimilkatte		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02285	80.99706	Asia/Kathmandu	0
+		Jijikot		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08996	80.65403	Asia/Kathmandu	0
+		Jimaljauda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09587	81.02034	Asia/Kathmandu	0
+		Jimal Tol		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.17572	84.64876	Asia/Kathmandu	0
+		Jimi		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.01316	83.3285	Asia/Kathmandu	0
+		Jiula		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.00313	81.77053	Asia/Kathmandu	0
+		Jimana		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.61701	81.75508	Asia/Kathmandu	0
+		Jimana		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.62015	81.74524	Asia/Kathmandu	0
+		Jilu		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.77956	81.85062	Asia/Kathmandu	0
+		Jirikhimti		NP	1	Ilam	इलाम	Koshi	कोशी	26.76493	88.10997	Asia/Kathmandu	0
+		Jirmale		NP	1	Ilam	इलाम	Koshi	कोशी	26.81052	88.14173	Asia/Kathmandu	0
+		Jirmale		NP	1	Ilam	इलाम	Koshi	कोशी	26.79909	88.14772	Asia/Kathmandu	0
+		Jimmikhand		NP	1	Ilam	इलाम	Koshi	कोशी	26.86097	87.96937	Asia/Kathmandu	0
+		Jil		NP	1	Ilam	इलाम	Koshi	कोशी	26.93704	88.07814	Asia/Kathmandu	0
+		Jitpure Bajar		NP	1	Ilam	इलाम	Koshi	कोशी	26.90877	87.8519	Asia/Kathmandu	0
+		Jimire		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.13137	83.63061	Asia/Kathmandu	0
+		Jintala		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.89551	82.17961	Asia/Kathmandu	0
+		Jitkanda		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.78631	81.94006	Asia/Kathmandu	0
+		Jitauna		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.82579	82.11562	Asia/Kathmandu	0
+		Jirait		NP	1	Jhapa	झापा	Koshi	कोशी	26.68085	87.69228	Asia/Kathmandu	0
+		Jirajtol		NP	1	Jhapa	झापा	Koshi	कोशी	26.58608	87.75282	Asia/Kathmandu	0
+		Jimale		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.29789	82.30756	Asia/Kathmandu	0
+		Jiangaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.43495	82.09073	Asia/Kathmandu	0
+		Jilaute		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.91453	80.88793	Asia/Kathmandu	0
+		Jimite		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.89661	80.86449	Asia/Kathmandu	0
+		Jire Tola		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.96032	80.73682	Asia/Kathmandu	0
+		Jirapani		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.68492	81.23207	Asia/Kathmandu	0
+		Jimjedi		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.18872	81.6279	Asia/Kathmandu	0
+		Jindar		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.29577	81.77259	Asia/Kathmandu	0
+		Jimuwa		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02191	80.13511	Asia/Kathmandu	0
+		Jimuwa Chok		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01475	80.13901	Asia/Kathmandu	0
+		Jimiregada		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06021	80.20867	Asia/Kathmandu	0
+		Jitpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.69568	83.1827	Asia/Kathmandu	0
+		Jigana		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.55457	82.88845	Asia/Kathmandu	0
+		Jiginihawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.4734	83.16159	Asia/Kathmandu	0
+		Jitpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.68868	83.18043	Asia/Kathmandu	0
+		Jimi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.21037	83.26021	Asia/Kathmandu	0
+		Jinuwa Purba		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.73106	83.12104	Asia/Kathmandu	0
+		Jinuwa Pashchim		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.73568	83.1157	Asia/Kathmandu	0
+		Jitpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.5379	82.9179	Asia/Kathmandu	0
+		Jibredhunga		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.13559	84.02625	Asia/Kathmandu	0
+		Jilek		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.23944	83.88281	Asia/Kathmandu	0
+		Jimire		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.16568	83.58569	Asia/Kathmandu	0
+		Jimerbari		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.40489	83.98048	Asia/Kathmandu	0
+		Jimire		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20028	84.12121	Asia/Kathmandu	0
+		Jimiregaun		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.16025	83.97992	Asia/Kathmandu	0
+		Jitpurphedi		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.78216	85.28722	Asia/Kathmandu	0
+		Jimire		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.16914	83.60086	Asia/Kathmandu	0
+		Jiredi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.25984	83.53814	Asia/Kathmandu	0
+		Jiredi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.2526	83.5333	Asia/Kathmandu	0
+		Jimigaun		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.99145	86.81742	Asia/Kathmandu	0
+		Jiri		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.38092	83.04382	Asia/Kathmandu	0
+		Jiatar		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.10661	84.29206	Asia/Kathmandu	0
+		Jitakot		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.14289	84.2997	Asia/Kathmandu	0
+		Jita		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.13252	84.30574	Asia/Kathmandu	0
+		Jita Saptadhara		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.12858	84.3072	Asia/Kathmandu	0
+		Jimdu		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.33725	84.34251	Asia/Kathmandu	0
+		Jitaurephant		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.20364	84.47333	Asia/Kathmandu	0
+		Jireswanra		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.21047	84.48571	Asia/Kathmandu	0
+		Jitai		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.40539	84.4009	Asia/Kathmandu	0
+		Jimargaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.46693	85.12925	Asia/Kathmandu	0
+		Jiukuda		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58078	80.60386	Asia/Kathmandu	0
+		Jimadanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.63365	84.96357	Asia/Kathmandu	0
+		Jimadanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.44052	84.99263	Asia/Kathmandu	0
+		Jibre		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.54128	85.21627	Asia/Kathmandu	0
+		Jitpur Bhanjyang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.43139	85.17971	Asia/Kathmandu	0
+		Jirke		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.57739	84.83176	Asia/Kathmandu	0
+		Jitdamar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.36508	85.26316	Asia/Kathmandu	0
+		Jitpurkot		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.44278	85.18233	Asia/Kathmandu	0
+		Jitpur		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.43544	85.18982	Asia/Kathmandu	0
+		Jinjang		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.78695	84.0369	Asia/Kathmandu	0
+		Jirayat		NP	1	Morang	मोरङ	Koshi	कोशी	26.5482	87.43301	Asia/Kathmandu	0
+		Jirayat		NP	1	Morang	मोरङ	Koshi	कोशी	26.54494	87.42935	Asia/Kathmandu	0
+		Jitpur		NP	1	Morang	मोरङ	Koshi	कोशी	26.58241	87.42183	Asia/Kathmandu	0
+		Jimdartol		NP	1	Morang	मोरङ	Koshi	कोशी	26.60007	87.51696	Asia/Kathmandu	0
+		Jirayat Rampur		NP	1	Morang	मोरङ	Koshi	कोशी	26.58673	87.40775	Asia/Kathmandu	0
+		Jirattol		NP	1	Morang	मोरङ	Koshi	कोशी	26.46814	87.31839	Asia/Kathmandu	0
+		Jirikhimti		NP	1	Morang	मोरङ	Koshi	कोशी	26.65945	87.54261	Asia/Kathmandu	0
+		Jima		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.62271	81.97288	Asia/Kathmandu	0
+		Jim		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.53279	81.92493	Asia/Kathmandu	0
+		Jiuka		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.52773	81.88515	Asia/Kathmandu	0
+		Jimire		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.38088	83.47152	Asia/Kathmandu	0
+		Jirbangkharka		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.63215	83.44294	Asia/Kathmandu	0
+		Jirbang		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.62488	83.45199	Asia/Kathmandu	0
+		Jitpur		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.52301	83.66461	Asia/Kathmandu	0
+		Jiling Bahundanda		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.85054	85.1097	Asia/Kathmandu	0
+		Jiling Dwarethok		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.84783	85.11316	Asia/Kathmandu	0
+		Jiling Thapagaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.8417	85.10866	Asia/Kathmandu	0
+		Jimpakha		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.4328	86.28775	Asia/Kathmandu	0
+		Jili		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.44777	86.26571	Asia/Kathmandu	0
+		Jir Bhanjang		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89213	83.56355	Asia/Kathmandu	0
+		Jimaha		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.21365	87.89723	Asia/Kathmandu	0
+		Jimahandanda		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.20597	87.89548	Asia/Kathmandu	0
+		Jingjuwa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.02486	87.71991	Asia/Kathmandu	0
+		Jimkot		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.60112	80.49018	Asia/Kathmandu	0
+		Jimire		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.09602	83.60756	Asia/Kathmandu	0
+		Jimrot		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.17126	83.75353	Asia/Kathmandu	0
+		Jimire		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.23096	83.73967	Asia/Kathmandu	0
+		Jitakot Maidan		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.17701	83.71441	Asia/Kathmandu	0
+		Jirekholagaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52903	80.57654	Asia/Kathmandu	0
+		Jitpur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.17715	84.72493	Asia/Kathmandu	0
+		Jirabhawani		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.19101	84.7044	Asia/Kathmandu	0
+		Jinggana		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.13177	84.87145	Asia/Kathmandu	0
+		Jiunya		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38568	80.33082	Asia/Kathmandu	0
+		Jimitada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25498	81.26209	Asia/Kathmandu	0
+		Jidu		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.53661	86.31547	Asia/Kathmandu	0
+		Jitaki Jawad		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50664	80.64223	Asia/Kathmandu	0
+		Jibjibe		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	27.99596	85.22849	Asia/Kathmandu	0
+		Jigadwa Belbichhawa		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.87357	85.27679	Asia/Kathmandu	0
+		Jigadawa		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.0305	85.25998	Asia/Kathmandu	0
+		Jibang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.14403	82.53798	Asia/Kathmandu	0
+		Jingkhang Kharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3955	82.87702	Asia/Kathmandu	0
+		Jingkhang Kharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39416	82.91518	Asia/Kathmandu	0
+		Jinarbang Kharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39773	82.87077	Asia/Kathmandu	0
+		Jimpobang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37585	82.75445	Asia/Kathmandu	0
+		Jimpobang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3777	82.75315	Asia/Kathmandu	0
+		Jinabang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43835	82.42213	Asia/Kathmandu	0
+		Jiuribang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.2789	82.52469	Asia/Kathmandu	0
+		Jibang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.32919	82.53269	Asia/Kathmandu	0
+		Jimreni		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.29244	82.60537	Asia/Kathmandu	0
+		Jitemare		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.48887	82.42063	Asia/Kathmandu	0
+		Jigridanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.30968	82.88287	Asia/Kathmandu	0
+		Jibang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.46757	82.53168	Asia/Kathmandu	0
+		Jinglup		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.48104	82.6789	Asia/Kathmandu	0
+		Jipsin		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.71438	82.44948	Asia/Kathmandu	0
+		Jimri		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.82841	82.50631	Asia/Kathmandu	0
+		Jingri		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.67506	82.45109	Asia/Kathmandu	0
+		Jibang		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.55993	82.44384	Asia/Kathmandu	0
+		Jib Dhunga		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.65903	82.54872	Asia/Kathmandu	0
+		Jimjakharka		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.69141	82.90803	Asia/Kathmandu	0
+		Jignihawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.45166	83.37439	Asia/Kathmandu	0
+		Jitpur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.56552	83.28538	Asia/Kathmandu	0
+		Jitgadhi		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.69316	83.45143	Asia/Kathmandu	0
+		Jihawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.51265	83.57398	Asia/Kathmandu	0
+		Jiginiya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.38909	83.30093	Asia/Kathmandu	0
+		Jigina		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.38395	83.29606	Asia/Kathmandu	0
+		Jitwapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.49783	83.23808	Asia/Kathmandu	0
+		Jitpur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.52981	83.47161	Asia/Kathmandu	0
+		Jibchyane		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56488	81.05496	Asia/Kathmandu	0
+		Jitpur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.56947	83.43859	Asia/Kathmandu	0
+		Jitpur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.56452	83.42978	Asia/Kathmandu	0
+		Jingele		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.50789	82.40022	Asia/Kathmandu	0
+		Jimali		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.49516	82.23939	Asia/Kathmandu	0
+		Jila		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.20341	81.99098	Asia/Kathmandu	0
+		Jitathana		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.29296	82.2444	Asia/Kathmandu	0
+		Jitathana		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.29067	82.23939	Asia/Kathmandu	0
+		Jimigaun		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.24464	87.38756	Asia/Kathmandu	0
+		Jitado		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61339	80.80592	Asia/Kathmandu	0
+		Jitpur		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57292	86.65403	Asia/Kathmandu	0
+		Jimmaltol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.76982	86.55747	Asia/Kathmandu	0
+		Jimdartol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.11638	85.62908	Asia/Kathmandu	0
+		Jiyatol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.96266	85.62244	Asia/Kathmandu	0
+		Jirayat		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.07718	85.49446	Asia/Kathmandu	0
+		Jima		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.73099	81.36277	Asia/Kathmandu	0
+		Jinggarwa		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.88639	85.66798	Asia/Kathmandu	0
+		Jiyajor		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.09684	85.49439	Asia/Kathmandu	0
+		Jiyajor		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.10735	85.64599	Asia/Kathmandu	0
+		Jitpur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.26164	86.09822	Asia/Kathmandu	0
+		Jitpur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	26.96145	86.28654	Asia/Kathmandu	0
+		Jitpur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.32668	85.50697	Asia/Kathmandu	0
+		Jinakhu		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.08878	86.24579	Asia/Kathmandu	0
+		Jimire		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25747	85.89345	Asia/Kathmandu	0
+		Jinnada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55956	81.22224	Asia/Kathmandu	0
+		Jimkot		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46268	81.1428	Asia/Kathmandu	0
+		Jitpur		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.72723	85.75593	Asia/Kathmandu	0
+		Jibli		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50339	81.0682	Asia/Kathmandu	0
+		Jiyaltol		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.67555	85.81983	Asia/Kathmandu	0
+		Jijhaul		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.63409	86.3855	Asia/Kathmandu	0
+		Jiwa		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.83121	86.24771	Asia/Kathmandu	0
+		Jiwa		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.84218	86.25814	Asia/Kathmandu	0
+		Jignan Goth		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.88636	86.81274	Asia/Kathmandu	0
+		Jibli		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.35747	86.57599	Asia/Kathmandu	0
+		Jimbir		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.38424	86.56402	Asia/Kathmandu	0
+		Jimichok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.80957	87.27857	Asia/Kathmandu	0
+		Jirayat Kamad		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.62918	87.14136	Asia/Kathmandu	0
+		Jirat		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.62022	87.1324	Asia/Kathmandu	0
+		Jitpur		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.73699	87.15114	Asia/Kathmandu	0
+		Jirattol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.59831	87.10801	Asia/Kathmandu	0
+		Jirogawa		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.44639	87.16365	Asia/Kathmandu	0
+		Jiruwa		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.92635	81.15491	Asia/Kathmandu	0
+		Jiruwa		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.91887	81.1605	Asia/Kathmandu	0
+		Jiunari  Tal		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.84211	81.29998	Asia/Kathmandu	0
+		Jimirbot		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.17168	83.8397	Asia/Kathmandu	0
+		Jiure		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02888	84.01303	Asia/Kathmandu	0
+		Jimire		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.0565	83.71109	Asia/Kathmandu	0
+		Jimire		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02474	83.77178	Asia/Kathmandu	0
+		Jimuha		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.92884	83.70286	Asia/Kathmandu	0
+		Jilang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.97716	84.03447	Asia/Kathmandu	0
+		Jilli		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46389	81.50225	Asia/Kathmandu	0
+		Jilli		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46509	81.49619	Asia/Kathmandu	0
+		Jitpur		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88741	84.0944	Asia/Kathmandu	0
+		Jitakot		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.87691	84.06449	Asia/Kathmandu	0
+		Jijuwan		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.414	81.72424	Asia/Kathmandu	0
+		Jigaun		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.20385	81.59863	Asia/Kathmandu	0
+		Jigaun		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.2031	81.61238	Asia/Kathmandu	0
+		Jigaun		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.19606	81.60772	Asia/Kathmandu	0
+		Jirikhimti		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.16242	87.51735	Asia/Kathmandu	0
+		Jiraittol		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.7783	86.91655	Asia/Kathmandu	0
+		Jire		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.99539	86.61091	Asia/Kathmandu	0
+		Jimmigaun		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.10656	86.65702	Asia/Kathmandu	0
+		Jitpur		NP	2	Bara	बारा	Madhesh	मधेश	27.00816	85.02356	Asia/Kathmandu	0
+		Jitpur		NP	2	Bara	बारा	Madhesh	मधेश	27.13294	84.96076	Asia/Kathmandu	0
+		Jitpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.32927	81.32015	Asia/Kathmandu	0
+		Jimado		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.24593	81.25848	Asia/Kathmandu	0
+		Jigiriya		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.19084	81.40493	Asia/Kathmandu	0
+		Jitpur		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.68774	85.4835	Asia/Kathmandu	0
+		Jimigaun		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.16355	87.08473	Asia/Kathmandu	0
+		Jizhou		CN	03					27.14409	114.99596	Asia/Shanghai	0
+		Jiefanglu		CN	01					31.70886	118.50905	Asia/Shanghai	0
+		Jingshan		CN	22					39.92528	116.40411	Asia/Shanghai	0
+		Jinrongjie		CN	22					39.91222	116.35615	Asia/Shanghai	0
+		Jimai		CN	06					33.75155	99.64821	Asia/Shanghai	0
+		Jianhua		CN	08					47.35773	123.95977	Asia/Shanghai	0
+		Jiao		CN	08					46.80712	130.31944	Asia/Shanghai	0
+		Jiguan		CN	08					45.30275	130.97412	Asia/Shanghai	0
+		Jiayin		CN	08					48.88698	130.39413	Asia/Shanghai	0
+		Jinjeop		KR	13					37.72722	127.18992	Asia/Seoul	0
+		Jibenggang		CN	14					29.6583	91.1276	Asia/Shanghai	0
+jimmikhad		Jimmikhā̃d		NP	1	Ilam	इलाम	Koshi	कोशी	26.85911	87.96842	Asia/Kathmandu	0
+jimigau		Jimigāũ		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.99002	86.81578	Asia/Kathmandu	0
+jir bhanjyan		Jir Bhañjyāṅ		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89165	83.56065	Asia/Kathmandu	0
+jimigau		Jimigāū		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.86528	87.34325	Asia/Kathmandu	0
+jiratol		Jirāṭol		NP	1	Jhapa	झापा	Koshi	कोशी	26.58429	87.75018	Asia/Kathmandu	0
+jilan		Jilāṅ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.97678	84.03173	Asia/Kathmandu	0
+jiunedada		Jiuneḍā̃ḍā		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.90547	84.77844	Asia/Kathmandu	0
+jimigau		Jimigāũ		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.24184	87.3841	Asia/Kathmandu	0
+jinlau		Jiṅlāu		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.72896	84.66014	Asia/Kathmandu	0
+jimlin		Jimliṅ		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67172	84.69934	Asia/Kathmandu	0
+jimadada		Jimāḍā̃ḍā		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.63256	84.95979	Asia/Kathmandu	0
+		Jinwol		KR	16					34.9791	127.75807	Asia/Seoul	0
+		Jinsang		KR	16					35.02117	127.71976	Asia/Seoul	0
+jimadada		Jimāḍā̃ḍā		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.43928	84.98949	Asia/Kathmandu	0
+jingana		Jingānā		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.1303	84.86866	Asia/Kathmandu	0
+jimigau		Jimi̇̄gāũ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.44122	87.09581	Asia/Kathmandu	0
+jimigau		Jimi̇̄gāũ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.31172	87.17113	Asia/Kathmandu	0
+jimigau		Jimi̇̄gāũ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.16388	87.08762	Asia/Kathmandu	0
+jimigau		Jimi̇̄gāũ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.18786	87.06975	Asia/Kathmandu	0
+jimigau		Jimi̇̄gāũ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.11234	87.1738	Asia/Kathmandu	0
+jinjuwa		Jiṅjuwā		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.02209	87.72095	Asia/Kathmandu	0
+jimahadada		Jimāhā̃ḍā̃ḍā		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.20435	87.89302	Asia/Kathmandu	0
+jimigau		Jimigāũ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.12902	87.27897	Asia/Kathmandu	0
+jitkada		Jitkā̃ḍā		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.78537	81.93821	Asia/Kathmandu	0
+jigau		Ji̇̄gāũ		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.20083	81.60718	Asia/Kathmandu	0
+jingale		Jiṅgale		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.50576	82.39791	Asia/Kathmandu	0
+jiban		Jibāṅ		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.5573	82.44228	Asia/Kathmandu	0
+jinaban		Jinābāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43601	82.4214	Asia/Kathmandu	0
+jiban		Jibāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.46664	82.53219	Asia/Kathmandu	0
+jinlup		Jiṅlup		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.47929	82.67712	Asia/Kathmandu	0
+jiban		Jibāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.32787	82.52974	Asia/Kathmandu	0
+		Jiangzhou		CN	16					22.41162	107.34213	Asia/Shanghai	0
+		Jiangnan		CN	16					22.78392	108.26914	Asia/Shanghai	0
+		Jianshan		CN	08					46.645	131.15079	Asia/Shanghai	0
+jilin thapagau		Jiliṅ Thāpāgāũ		NP	1			Koshi	कोशी	27.83986	85.10442	Asia/Kathmandu	0
+jilin bahunldada		Jiliṅ Bāhunlḍā̃ḍā		NP	1			Koshi	कोशी	27.84825	85.10725	Asia/Kathmandu	0
+jijuwa		Jijuwā̃		NP	6			Karnali Pradesh	कर्णाली	29.41462	81.72434	Asia/Kathmandu	0
+jiagau		Jiãgāũ		NP	6			Karnali Pradesh	कर्णाली	29.43044	82.08998	Asia/Kathmandu	0
+		Jiuzhou		CN	10					38.20744	117.02536	Asia/Shanghai	0
+		Jiangyuan		CN	05					42.05636	126.58564	Asia/Shanghai	0
+		Jingxiu		CN	10					38.87682	115.45388	Asia/Shanghai	0
+		Jiun		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.99494	82.79207	Asia/Kathmandu	0
+jila kharka		Jilā Kharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.47823	82.97425	Asia/Kathmandu	0
+jinkhan kharka		Jiṅkhaṅ Kharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39253	82.9129	Asia/Kathmandu	0
+jinkhan kharka		Jiṅkhaṅ Kharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39273	82.87481	Asia/Kathmandu	0
+jiban		Jibāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.14199	82.53624	Asia/Kathmandu	0
+jitakot		Jitākoṭ		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.17583	83.71195	Asia/Kathmandu	0
+jitatar		Jitāṭār		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.10543	84.29143	Asia/Kathmandu	0
+		Jianxi		CN	09					34.65878	112.3866	Asia/Shanghai	0
+		Jing		CN	13					44.59939	82.89307	Asia/Shanghai	0
+		Jiefang		CN	09					35.23753	113.21723	Asia/Shanghai	0

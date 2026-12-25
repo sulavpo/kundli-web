@@ -1,0 +1,2124 @@
+		Shanghai		CN	23					31.22222	121.45806	Asia/Shanghai	24874500
+		Shenzhen		CN	30					22.54554	114.0683	Asia/Shanghai	17494398
+		Shenyang		CN	19					41.79222	123.43278	Asia/Shanghai	9070093
+		Shijiazhuang		CN	10					38.04139	114.47861	Asia/Shanghai	5758403
+		Shantou		CN	30					23.35489	116.67876	Asia/Shanghai	3838900
+		Shiyan		CN	12					32.6475	110.77806	Asia/Shanghai	3460000
+		Shaoxing		CN	02					30.00237	120.57864	Asia/Shanghai	2300000
+		Shangqiu		CN	09					34.4143	115.65613	Asia/Shanghai	1859723
+		Sharjah		AE	06					25.3342	55.41221	Asia/Dubai	1800000
+		Shiraz		IR	07					29.61031	52.53113	Asia/Tehran	1249942
+shubra al khaymah		Shubrā al Khaymah		EG	12					30.12511	31.25053	Africa/Cairo	1240289
+		Shymkent		KZ	1537272					42.30988	69.60042	Asia/Almaty	1200000
+		Shangrao		CN	03					28.45179	117.94287	Asia/Shanghai	1116486
+		Shaoguan		CN	30					24.8	113.58333	Asia/Shanghai	1028460
+		Shivaji Nagar		IN	16					18.53017	73.85263	Asia/Kolkata	1000000
+		Sholapur		IN	16					17.67152	75.91044	Asia/Kolkata	997281
+		Shangyu		CN	02					30.01556	120.87111	Asia/Shanghai	839747
+		Shaoyang		CN	11					27.23818	111.46214	Asia/Shanghai	753194
+		Shah Alam		MY	12					3.08507	101.53281	Asia/Kuala_Lumpur	740750
+		Shizuishan		CN	21					38.98082	106.3892	Asia/Shanghai	739400
+		Shizuoka		JP	37					34.98333	138.38333	Asia/Tokyo	693389
+		Shuangyashan		CN	08					46.67686	131.13273	Asia/Shanghai	600000
+		Shekhupura		PK	04					31.71287	73.98556	Asia/Karachi	591424
+		Shihezi		CN	13					44.3023	86.03694	Asia/Urumqi	572772
+		Sheffield		GB	ENG					53.38297	-1.4659	Europe/London	556500
+		Shangluo		CN	26					33.86667	109.93056	Asia/Shanghai	531696
+		Sha Tin		HK	NST					22.38333	114.18333	Asia/Hong_Kong	495200
+		Shanwei		CN	30					22.78199	115.3475	Asia/Shanghai	491766
+		Shouguang		CN	25					36.88	118.7375	Asia/Shanghai	473620
+		Shyamnagar		IN	28					22.83333	88.36667	Asia/Kolkata	441956
+		Shuozhou		CN	24					39.31583	112.4225	Asia/Shanghai	433700
+		Sham Shui Po		HK	KSS					22.33023	114.15945	Asia/Hong_Kong	431090
+		Shinagawa		JP	05					33.63627	133.00572	Asia/Tokyo	422488
+		Shibganj		BD	83					25.00146	89.32266	Asia/Dhaka	378701
+		Shinjuku		JP	40					35.69115	139.70854	Asia/Tokyo	349385
+		Shivamogga		IN	19					13.93157	75.56791	Asia/Kolkata	322650
+shahjanpur		Shāhjānpur		IN	36					27.88165	79.90918	Asia/Kolkata	320434
+shahriar		Shahrīār		IR	26					35.65884	51.05775	Asia/Tehran	309607
+shibin al kawm		Shibīn al Kawm		EG	09					30.55258	31.00904	Africa/Cairo	267945
+		Shimonoseki		JP	45					33.95548	130.93713	Asia/Tokyo	265684
+		Shiqi		CN	30					22.51682	113.38521	Asia/Shanghai	257472
+		Shijie		CN	30					23.09546	113.79195	Asia/Shanghai	246960
+		Shahkot		PK	04					31.5709	73.48531	Asia/Karachi	244868
+		Shibuya		JP	40					35.6589	139.70665	Asia/Tokyo	230609
+shrirampur		Shrīrāmpur		IN	28					22.75278	88.34222	Asia/Kolkata	226317
+		Shakhty		RU	61					47.71916	40.21603	Europe/Moscow	221312
+		Shevchenkivskyi		UA	07					50.02021	36.22468	Europe/Kyiv	220660
+		Shevchenkivskyi		UA	12					50.46408	30.46576	Europe/Kyiv	220077
+		Shagamu		NG	16					6.8485	3.64633	Africa/Lagos	214558
+		Shashamane		ET	51					7.2	38.6	Africa/Addis_Ababa	208400
+		Shikarpur		PK	05					27.95558	68.63823	Asia/Karachi	204938
+		Shreveport		US	LA					32.52515	-93.75018	America/Chicago	187593
+		Shangri-La		CN	29					27.82511	99.70779	Asia/Shanghai	186400
+		Shahuwadi		IN	16					16.90993	73.94654	Asia/Kolkata	180322
+		Shulin		TW	03					24.99085	121.42199	Asia/Taipei	180044
+		Shivpuri		IN	35					25.42378	77.66223	Asia/Kolkata	179977
+		Shimla		IN	11					31.10442	77.16662	Asia/Kolkata	173503
+shahin shahr		Shāhīn Shahr		IR	28					32.85788	51.5529	Asia/Tehran	173329
+		Shahrud		IR	25					36.41819	54.97628	Asia/Tehran	165000
+		Shomolu		NG	05					6.53891	3.3742	Africa/Lagos	154390
+		Shujaabad		PK	04					29.88092	71.29344	Asia/Karachi	151115
+shantipur		Shāntipur		IN	28					23.24723	88.43302	Asia/Kolkata	149983
+shunan		Shūnan		JP	45					34.08053	131.82564	Asia/Tokyo	149632
+		Shevchenko		UA	18					49.5645	34.53873	Europe/Kyiv	147600
+		Shillong		IN	18					25.56892	91.88313	Asia/Kolkata	143229
+		Shahrisabz		UZ	08					39.05778	66.83417	Asia/Samarkand	142700
+		Shimotoda		JP	34					35.815	139.6853	Asia/Tokyo	140899
+		Shengavit		AM	11					40.1557	44.4779	Asia/Yerevan	140600
+		Shuizhai		CN	30					23.92961	115.76499	Asia/Shanghai	140493
+		Shanhaiguan		CN	10					40.00119	119.75395	Asia/Shanghai	140000
+		Shinyanga		TZ	15					-3.66393	33.42118	Africa/Dar_es_Salaam	139727
+		Shiqiao		CN	30					22.9464	113.35769	Asia/Shanghai	135308
+shahreza		Shahreẕā		IR	28					32.00877	51.86407	Asia/Tehran	134952
+		Shenglilu		CN	33					29.35048	105.8775	Asia/Shanghai	134218
+		Shangzhi		CN	08					45.20562	128.00242	Asia/Shanghai	131006
+		Shuangcheng		CN	08					45.3798	126.30711	Asia/Shanghai	130710
+		Sherbrooke		CA	10					45.40008	-71.89908	America/Toronto	129447
+		Shahr-e Kord		IR	03					32.32612	50.8572	Asia/Tehran	129153
+		Shuanglonghu		CN	33					29.71617	106.60684	Asia/Shanghai	128563
+		Shache		CN	13					38.41667	77.24056	Asia/Urumqi	128145
+		Shajing		CN	30					22.74628	113.81903	Asia/Shanghai	127089
+		Shakargarh		PK	04					32.26361	75.16008	Asia/Karachi	126742
+		Shahecheng		CN	10					36.93833	114.50583	Asia/Shanghai	125132
+		Sheepshead Bay		US	NY					40.59122	-73.94458	America/New_York	122534
+shahr-e sadra		Shahr-e Ṣadrā		IR	07					29.79972	52.50215	Asia/Tehran	122226
+		Shahdad Kot		PK	05					27.84726	67.90679	Asia/Karachi	120687
+		Shaoshan		CN	11					27.91667	112.51667	Asia/Shanghai	118000
+		Shunyi		CN	22					40.12175	116.64783	Asia/Shanghai	117623
+		Shahre Jadide Andisheh		IR	26					35.6803	51.0193	Asia/Tehran	116062
+		Shahdadpur		PK	05					25.92539	68.6228	Asia/Karachi	113342
+		Shchyolkovo		RU	47					55.92497	37.97218	Europe/Moscow	113000
+		Shaowu		CN	07					27.34089	117.4831	Asia/Shanghai	112585
+		Shilong		CN	30					23.11444	113.84722	Asia/Shanghai	109733
+		Shaping		CN	30					22.77019	112.95776	Asia/Shanghai	107589
+		Sherpur		BD	H					25.01881	90.01751	Asia/Dhaka	107419
+shahzadpur		Shāhzādpur		BD	83					24.17687	89.5988	Asia/Dhaka	102420
+		Shabqadar		PK	03					34.21599	71.5548	Asia/Karachi	102340
+		Shuifu		CN	29					28.63215	104.40783	Asia/Shanghai	102143
+		Shchukino		RU	48					55.8	37.45	Europe/Moscow	102000
+shushtar		Shūshtar		IR	15					32.04972	48.84843	Asia/Tehran	101878
+shahrak-e pardisan		Shahrak-e Pardīsān		IR	39					34.55734	50.80201	Asia/Tehran	100000
+shikohabad		Shikohābād		IN	36					27.108	78.58661	Asia/Kolkata	99678
+shamli		Shāmli		IN	36					29.4497	77.30959	Asia/Kolkata	97966
+		Shibata		JP	29					37.95	139.33333	Asia/Tokyo	96236
+		Shimada		JP	37					34.81667	138.18333	Asia/Tokyo	95719
+shkoder		Shkodër		AL	49					42.06828	19.51258	Europe/Tirane	95553
+		Shenjiamen		CN	02					29.95763	122.29802	Asia/Shanghai	95433
+		Shuangliao		CN	05					43.51067	123.50069	Asia/Shanghai	93666
+		Shahdol		IN	35					23.29356	81.3619	Asia/Kolkata	89289
+		Shrirampur		IN	16					19.62201	74.65699	Asia/Kolkata	89282
+		Shwebo		MM	10					22.56925	95.69818	Asia/Yangon	88914
+		Shevchenkivskyi		UA	14					48.56346	39.33216	Europe/Kyiv	87516
+		Shizilu		CN	25					35.17111	118.82889	Asia/Shanghai	86749
+shirvan		Shīrvān		IR	43					37.39669	57.92952	Asia/Tehran	82790
+shikokuchuo		Shikokuchūō		JP	05					33.9754	133.54895	Asia/Tokyo	82754
+		Shiwan		CN	30					23.00107	113.077	Asia/Shanghai	82031
+		Shanting		CN	25					35.07528	117.45778	Asia/Shanghai	80843
+		Sha Tin Wai		HK	NST					22.37756	114.19753	Asia/Hong_Kong	80000
+		Shadrinsk		RU	40					56.08616	63.63816	Asia/Yekaterinburg	79479
+		Shitanjing		CN	21					39.23417	106.34389	Asia/Shanghai	78765
+		Shap Pat Heung		HK	NYL					22.4248	114.03581	Asia/Hong_Kong	77775
+		Shulan		CN	05					44.41134	126.94827	Asia/Shanghai	77420
+shush		Shūsh		IR	15					32.1942	48.2436	Asia/Tehran	77148
+		Shirpur		IN	16					21.34821	74.88035	Asia/Kolkata	76905
+		Shrewsbury		GB	ENG					52.71009	-2.75208	Europe/London	76782
+		Shiki		JP	34					35.83333	139.58333	Asia/Tokyo	76445
+		Shibukawa		JP	10					36.48333	139.0	Asia/Tokyo	76098
+shirbin		Shirbīn		EG	01					31.19688	31.5243	Africa/Cairo	76081
+		Shouxian		CN	04					34.84648	116.45884	Asia/Shanghai	76030
+		Shangmei		CN	11					27.74278	111.29556	Asia/Shanghai	75233
+		Shancheng		CN	25					34.79528	116.08167	Asia/Shanghai	74459
+		Shelby		US	MI					42.67087	-83.03298	America/Detroit	74099
+shibin al qanatir		Shibīn al Qanāţir		EG	12					30.31269	31.32018	Africa/Cairo	73711
+shahabad		Shāhābād		IN	36					27.6431	79.9402	Asia/Kolkata	73606
+		Shostka		UA	21					51.86434	33.47283	Europe/Kyiv	73197
+		Shixing		CN	30					24.94824	114.06572	Asia/Shanghai	72996
+		Shumen		BG	54					43.27064	26.92286	Europe/Sofia	72342
+		Sheopur		IN	35					25.66472	76.69616	Asia/Kolkata	71951
+		Shakhtarsk		UA	05					48.05657	38.43826	Europe/Kyiv	71700
+		Shangsi		CN	16					22.15627	107.97953	Asia/Shanghai	71468
+		Shahrixon		UZ	01					40.71331	72.05706	Asia/Tashkent	71400
+		Shenzhen City Centre		CN	30					22.53589	114.0771	Asia/Shanghai	70826
+		Sherwood Park		CA	01					53.51684	-113.3187	America/Edmonton	70618
+		Shiguai		CN	20					40.70583	110.28556	Asia/Shanghai	70357
+		Shankou		CN	16					21.6	109.71667	Asia/Shanghai	70153
+		Shima		CN	33					28.98773	105.92441	Asia/Shanghai	69881
+shajapur		Shājāpur		IN	35					23.42637	76.27775	Asia/Kolkata	69263
+		Sheki		AZ	48					41.19194	47.17056	Asia/Baku	68400
+		Shima		CN	07					24.44647	117.81216	Asia/Shanghai	68375
+		Shuangfengqiao		CN	33					29.71859	106.62712	Asia/Shanghai	67717
+		Shorkot		PK	03					31.91023	70.87757	Asia/Karachi	67439
+		Shiojiri		JP	26					36.1	137.96667	Asia/Tokyo	67241
+		Shajing Town		CN	30					22.73846	113.80755	Asia/Shanghai	67093
+		Shaozhuang		CN	25					36.74701	118.31655	Asia/Shanghai	66728
+		Shangkou		CN	25					36.96556	118.88306	Asia/Shanghai	65770
+		Shawnee		US	KS					39.04167	-94.72024	America/Chicago	65046
+		Shikang		CN	16					21.76667	109.31667	Asia/Shanghai	64818
+		Sheptytskyi		UA	15					50.39403	24.23935	Europe/Kyiv	64297
+		Shendi		SD	53					16.6915	33.4341	Africa/Khartoum	63746
+		Shimodate		JP	14					36.3	139.98333	Asia/Tokyo	63666
+		Shanwang		CN	25					36.5454	118.711	Asia/Shanghai	63195
+		Shizhai		CN	04					34.80556	116.63889	Asia/Shanghai	62956
+		Sheikhpura		IN	34					25.13994	85.84096	Asia/Kolkata	62927
+		Shiroi		JP	04					35.8	140.06667	Asia/Tokyo	62441
+		Shuikou		CN	30					23.98372	115.89581	Asia/Shanghai	62321
+		Shulyavka		UA	12					50.45356	30.4531	Europe/Kyiv	62200
+		Shuangyang		CN	05					43.52259	125.65948	Asia/Shanghai	62137
+shahada		Shāhāda		IN	16					21.54538	74.47106	Asia/Kolkata	61376
+		Shuya		RU	21					56.84864	41.3869	Europe/Moscow	60705
+shchekino		Shchëkino		RU	76					54.00734	37.50647	Europe/Moscow	60700
+		Shimotsuke		JP	38					36.41323	139.86622	Asia/Tokyo	60274
+		Shegaon		IN	16					20.7932	76.69921	Asia/Kolkata	59672
+		Shirakawa		JP	08					37.11954	140.26211	Asia/Tokyo	59491
+		Shwegu		MM	04					24.22673	96.79085	Asia/Yangon	58696
+		Shiqiaozi		CN	25					36.16167	119.26306	Asia/Shanghai	58538
+		Shibuzi		CN	25					36.12389	119.10278	Asia/Shanghai	58333
+		Shenliu		CN	11					29.41369	112.16435	Asia/Shanghai	57769
+		Shanhecun		CN	08					45.71131	128.58029	Asia/Shanghai	57550
+		Sherkot		IN	36					29.32704	78.57429	Asia/Kolkata	57361
+shibirghan		Shibirghān		AF	31					36.66757	65.7529	Asia/Kabul	55641
+		Shoreline		US	WA					47.75565	-122.34152	America/Los_Angeles	55439
+shijonawate		Shijōnawate		JP	32					34.73333	135.68333	Asia/Tokyo	55177
+		Sharifabad		PK	04					33.4341	73.36276	Asia/Karachi	55027
+		Shilin		CN	29					24.81878	103.33237	Asia/Shanghai	55000
+		Shella		IN	18					25.17861	91.63952	Asia/Kolkata	54039
+		Shiquan		CN	26					33.04083	108.23639	Asia/Shanghai	53422
+shahpur		Shāhpur		IN	19					16.69605	76.8422	Asia/Kolkata	53366
+shahabad		Shāhābād		IN	19					17.1307	76.94361	Asia/Kolkata	52952
+		Sherman Oaks		US	CA					34.15112	-118.44925	America/Los_Angeles	52677
+		Shiogama		JP	24					38.31667	141.03333	Asia/Tokyo	52662
+		Shiraoka		JP	34					36.01839	139.66034	Asia/Tokyo	52214
+shahr-e babak		Shahr-e Bābak		IR	29					30.1165	55.1186	Asia/Tehran	51620
+shorapur		Shorāpur		IN	19					16.521	76.75738	Asia/Kolkata	51398
+shujalpur		Shujālpur		IN	35					23.40673	76.7098	Asia/Kolkata	51225
+		Shuijiang		CN	33					29.2476	107.28443	Asia/Shanghai	50918
+		Shanji		CN	04					34.20472	117.59556	Asia/Shanghai	50617
+sheladiz		Shelādiz		IQ	08					37.0326	43.77616	Asia/Baghdad	50000
+		Shuanghe		CN	33					29.32074	105.56942	Asia/Shanghai	49411
+sh'iariah		Sh'īarīah		SD	60					12.43883	25.58112	Africa/Khartoum	48966
+		Sheboygan		US	WI					43.75083	-87.71453	America/Chicago	48797
+		Shtip		MK	98					41.74583	22.19583	Europe/Skopje	48279
+		Shiyan		CN	33					30.08345	107.17221	Asia/Shanghai	48193
+shinas		Shināş		OM	11					24.7426	56.46698	Asia/Muscat	48009
+		Shuangfu		CN	33					29.41359	106.27014	Asia/Shanghai	47962
+		Shima		JP	23					34.33333	136.83333	Asia/Tokyo	47774
+		Shakiso		ET	51					5.76494	38.91006	Africa/Addis_Ababa	47500
+		Shelekhov		RU	20					52.21591	104.09934	Asia/Irkutsk	47459
+		Shunhe		CN	04					34.84184	116.55722	Asia/Shanghai	47330
+		Shchuchinsk		KZ	03					52.93592	70.18895	Asia/Almaty	47290
+		Shido		JP	17					34.32333	134.17333	Asia/Tokyo	47003
+		Shaji		CN	04					33.9	118.13333	Asia/Shanghai	46696
+		Shime		JP	07					33.58699	130.48676	Asia/Tokyo	46377
+		Shijiao		CN	33					28.92444	106.75611	Asia/Shanghai	46097
+		Shuanggou		CN	04					34.03528	117.57806	Asia/Shanghai	45697
+		Shertallai		IN	13					9.68581	76.33996	Asia/Kolkata	45474
+		Shebekino		RU	09					50.41342	36.92537	Europe/Moscow	45194
+		Shangyun		CN	29					23.05191	99.82838	Asia/Shanghai	44918
+		Shinden		JP	34					35.99971	139.62486	Asia/Tokyo	44841
+		Shuitu		CN	33					29.78221	106.4974	Asia/Shanghai	44551
+		Shinshiro		JP	01					34.9	137.5	Asia/Tokyo	44355
+		Shuanglong		CN	32					28.45208	104.34491	Asia/Shanghai	44055
+shefar'am		Shefar‘am		IL	03					32.80583	35.16895	Asia/Jerusalem	43858
+		Shyorongi		RW	13					-1.85439	29.96238	Africa/Kigali	43744
+		Shihao		CN	33					28.54082	106.68069	Asia/Shanghai	43680
+shoranur		Shōranūr		IN	13					10.76181	76.27078	Asia/Kolkata	43533
+		Shimabara		JP	27					32.78333	130.36667	Asia/Tokyo	43338
+		Sharypovo		RU	91					55.54004	89.20062	Asia/Krasnoyarsk	42773
+shahabad		Shāhābād		IN	10					30.16776	76.87046	Asia/Kolkata	42607
+		Shimo-tsuma		JP	14					36.18333	139.96667	Asia/Tokyo	42521
+shone		Shonē		ET	55					7.13333	37.95	Africa/Addis_Ababa	41900
+shadegan		Shādegān		IR	15					30.64924	48.66497	Asia/Tehran	41733
+		Shiji		CN	04					34.2	118.48333	Asia/Shanghai	41652
+		Shakhtinsk		KZ	12					49.70713	72.59321	Asia/Almaty	41602
+shahin dezh		Shāhīn Dezh		IR	01					36.6793	46.5669	Asia/Tehran	41442
+		Shirone		JP	29					37.76354	139.02199	Asia/Tokyo	41406
+		Shamkhir		AZ	51					40.82975	46.0178	Asia/Baku	41300
+		Shelton		US	CT					41.31649	-73.09316	America/New_York	41296
+shubrakhit		Shubrākhīt		EG	03					31.02795	30.71493	Africa/Cairo	41233
+shinjo		Shinjō		JP	44					38.75861	140.30083	Asia/Tokyo	41140
+		Shepetivka		UA	09					50.18118	27.06517	Europe/Kyiv	40802
+		Sherman		US	TX					33.63566	-96.60888	America/Chicago	40667
+sherghati		Sherghāti		IN	34					24.5595	84.79162	Asia/Kolkata	40666
+		Shiwan		CN	16					21.75	109.2	Asia/Shanghai	40330
+		Shamakhi		AZ	50					40.63141	48.64137	Asia/Baku	40300
+		Shwenatha		MM	17					16.98837	96.16219	Asia/Yangon	39989
+		Shakopee		US	MN					44.79802	-93.5269	America/Chicago	39981
+		Shuanghuai		CN	33					30.18416	106.5558	Asia/Shanghai	39907
+		Shu		KZ	17					43.60507	73.76221	Asia/Almaty	39785
+		Shepherds Bush		GB	ENG					51.505	-0.2211	Europe/London	39724
+		Shichuan		CN	33					29.76584	106.82284	Asia/Shanghai	39645
+		Shili		CN	15					33.95182	105.29247	Asia/Shanghai	38961
+		Sharm el-Sheikh		EG	26					27.91582	34.32995	Africa/Cairo	38478
+		Shinshicho		ET	55					7.20556	37.77778	Africa/Addis_Ababa	38400
+		Shawinigan		CA	10					46.56675	-72.74913	America/Toronto	38211
+		Shahbazpur		IN	34					26.30511	87.28865	Asia/Kolkata	38000
+		Shahe		CN	30					22.55226	113.97912	Asia/Shanghai	37722
+		Shetou		TW	04					23.89804	120.58831	Asia/Taipei	36565
+sheyban		Sheybān		IR	15					31.40794	48.7946	Asia/Tehran	36374
+		Sheraro		ET	53					14.40076	37.93399	Africa/Addis_Ababa	36100
+		Shikaripura		IN	19					14.2698	75.35643	Asia/Kolkata	36015
+		Shirdi		IN	16					19.76616	74.47738	Asia/Kolkata	36004
+		Shibganj		BD	83					24.68501	88.15638	Asia/Dhaka	35961
+		Shimen		CN	33					29.10037	106.03304	Asia/Shanghai	35665
+shiso		Shisō		JP	13					34.98107	134.56398	Asia/Tokyo	35639
+		Sholinganallur		IN	25					12.88996	80.23127	Asia/Kolkata	35602
+		Shidui		CN	25					36.39333	119.30861	Asia/Shanghai	35367
+		Shumerlya		RU	16					55.5005	46.41288	Europe/Moscow	35220
+shu'fat		Shu‘fāţ		PS	WE					31.81651	35.22745	Asia/Hebron	35000
+		Shtime		XK	10096138					42.43306	21.03972	Europe/Belgrade	35000
+shahabad		Shāhābād		IN	36					28.56681	79.00956	Asia/Kolkata	34962
+shikarpur		Shikārpūr		IN	36					28.28072	78.01411	Asia/Kolkata	34649
+shahpura		Shāhpura		IN	24					27.3912	75.95956	Asia/Kolkata	33895
+		Shrewsbury		US	MA					42.29593	-71.71285	America/New_York	33893
+		Shuangjiang		CN	33					30.21754	105.7452	Asia/Shanghai	33771
+		Shuanghekou		CN	33					30.75398	108.36958	Asia/Shanghai	33715
+shobara		Shōbara		JP	11					34.85	133.01667	Asia/Tokyo	33633
+		Shetan		CN	33					29.98924	107.61521	Asia/Shanghai	33452
+		Shiroishi		JP	24					38.00333	140.61833	Asia/Tokyo	33330
+		Shuangfeng		CN	33					30.02333	106.42963	Asia/Shanghai	33282
+		Shawei		CN	30					22.51996	114.03378	Asia/Shanghai	32980
+shingu		Shingū		JP	07					33.71399	130.4313	Asia/Tokyo	32927
+		Shimoda		JP	20					32.94584	132.98635	Asia/Tokyo	32694
+shaqlawah		Shaqlāwah		IQ	11					36.40422	44.32563	Asia/Baghdad	32599
+		Shamshabad		IN	40					17.25186	78.41835	Asia/Kolkata	32583
+		Shimada		JP	21					32.75684	130.79043	Asia/Tokyo	32510
+		Shaodian		CN	04					34.13333	118.43333	Asia/Shanghai	32448
+		Shaqra		SA	10					25.24019	45.25104	Asia/Riyadh	32215
+		Shunzhou		CN	29					26.6212	100.55426	Asia/Shanghai	32074
+		Shepparton		AU	07					-36.38047	145.39867	Australia/Melbourne	32067
+		Shirley		GB	ENG					52.41074	-1.81952	Europe/London	32000
+		Shafi Pur Ranhola		IN	07					28.65729	77.04001	Asia/Kolkata	31944
+		Sharqpur Sharif		PK	04					31.46116	74.10091	Asia/Karachi	31855
+		Shek Lei		HK	NKT					22.36613	114.13982	Asia/Hong_Kong	31788
+		Shawnee		US	OK					35.32729	-96.9253	America/Chicago	31286
+shrigonda		Shrīgonda		IN	16					18.61527	74.69895	Asia/Kolkata	31134
+		Shambu		ET	51					9.56667	37.1	Africa/Addis_Ababa	31100
+shamsabad		Shamsābād		IN	36					27.01718	78.12358	Asia/Kolkata	31009
+		Shuangtang		CN	04					34.36529	118.47472	Asia/Shanghai	30958
+		Shaping		CN	33					30.47463	107.43587	Asia/Shanghai	30928
+		Sholinghur		IN	25					13.1181	79.42025	Asia/Kolkata	30856
+		Shagang		CN	16					21.66667	109.03333	Asia/Shanghai	30710
+		Sherwood		US	AR					34.81509	-92.22432	America/Chicago	30517
+		Shibushi		JP	18					31.476	131.10114	Asia/Tokyo	30231
+		Shangpa		CN	29					26.91948	98.95158	Asia/Shanghai	30129
+		Shatura		RU	47					55.57259	39.53417	Europe/Moscow	30069
+shurash		Shūrash		IQ	05					35.51562	44.84266	Asia/Baghdad	29960
+		Shiyeli		KZ	14					44.17057	66.73376	Asia/Qyzylorda	29832
+shar'ya		Shar’ya		RU	37					58.36848	45.51622	Europe/Moscow	29800
+		Shahrak-e Qods		IR	26					35.75936	51.37601	Asia/Tehran	29774
+shahbazpur town		Shāhbāzpur Town		BD	84					24.05296	91.17193	Asia/Dhaka	29757
+shindand		Shīnḏanḏ		AF	11					33.30294	62.1474	Asia/Kabul	29264
+shahpura		Shāhpura		IN	24					25.62094	74.92487	Asia/Kolkata	29259
+		Shuanglong		CN	33					29.95972	107.20356	Asia/Shanghai	29213
+		Shahhat		LY	63					32.8043	21.86605	Africa/Tripoli	29206
+		Shizhi		CN	33					30.05304	107.79426	Asia/Shanghai	29085
+		Shiqiao		CN	15					34.15389	105.12972	Asia/Shanghai	29050
+		Shelek		KZ	01					43.59623	78.25745	Asia/Almaty	29032
+		Shwe Lin Ban		MM	17					16.89659	96.06801	Asia/Yangon	28711
+		Shipley		GB	ENG					53.83333	-1.76667	Europe/London	28544
+		Shiggaon		IN	19					14.99053	75.22499	Asia/Kolkata	28207
+		Sheohar		IN	34					26.51393	85.29341	Asia/Kolkata	28116
+		Shcherbinka		RU	48					55.498	37.5579	Europe/Moscow	28065
+		Shangi		RW	14					-2.4036	29.0059	Africa/Kigali	28064
+		Sheoganj		IN	24					25.13915	73.06784	Asia/Kolkata	28053
+		Shanwa		TZ	31					-3.16667	33.76667	Africa/Dar_es_Salaam	28000
+		Shirley		US	NY					40.80149	-72.8676	America/New_York	27854
+		Shaker Heights		US	OH					41.47394	-81.53707	America/New_York	27646
+		Shakhtarske		UA	04					48.3479	36.39637	Europe/Kyiv	27573
+shingu		Shingū		JP	43					33.73333	135.98333	Asia/Tokyo	27491
+		Shalqar		KZ	04					47.83154	59.61926	Asia/Aqtobe	27399
+		Shakaskraal		ZA	02					-29.44931	31.21532	Africa/Johannesburg	27345
+		Shalkar		KZ	06					48.03333	48.9	Asia/Atyrau	27072
+		Shovot		UZ	05					41.65817	60.29451	Asia/Samarkand	26950
+		Shuikou		CN	18					25.91278	109.31361	Asia/Shanghai	26827
+		Shenkottai		IN	25					8.97741	77.24633	Asia/Kolkata	26823
+		Shuanglu		CN	33					29.48543	105.7629	Asia/Shanghai	26582
+		Shofirkon Shahri		UZ	02					40.12	64.50139	Asia/Samarkand	26527
+shahganj		Shāhganj		IN	36					26.04965	82.68423	Asia/Kolkata	26510
+		Shoreview		US	MN					45.07913	-93.14717	America/Chicago	26477
+		Shituo		CN	33					29.71613	107.13564	Asia/Shanghai	26144
+shaykh miskin		Shaykh Miskīn		SY	06					32.82666	36.16052	Asia/Damascus	25920
+		Sham Tseng		HK	NTW					22.36667	114.05	Asia/Hong_Kong	25893
+		Shimo-furano		JP	12					43.35	142.38333	Asia/Tokyo	25872
+shahrak-e taleqani		Shahrak-e Ţāleqānī		IR	15					30.835	50.19873	Asia/Tehran	25808
+		Shanghuang		CN	33					31.32047	109.48416	Asia/Shanghai	25648
+		Shek Kip Mei Estate		HK	KSS					22.33412	114.16531	Asia/Hong_Kong	25561
+shahedshahr		Shāhedshahr		IR	26					35.5729	51.085	Asia/Tehran	25544
+showt		Showţ		IR	01					39.2192	44.77	Asia/Tehran	25381
+		Shardara		KZ	10					41.25832	67.96991	Asia/Almaty	25356
+shamsabad		Shamsābād		IN	36					27.5371	79.43796	Asia/Kolkata	25266
+shrirangapattana		Shrīrangapattana		IN	19					12.42264	76.68439	Asia/Kolkata	25061
+		Shali		RU	12					43.14806	45.90194	Europe/Moscow	25000
+sho'rchi		Sho‘rchi		UZ	12					37.99944	67.7875	Asia/Samarkand	25000
+		Shiraguppi		IN	16					16.61875	74.70907	Asia/Kolkata	25000
+		Shahe		CN	33					30.82819	108.35033	Asia/Shanghai	24915
+		Shelui		TZ	16					-4.36667	34.2	Africa/Dar_es_Salaam	24817
+		Short Pump		US	VA					37.65042	-77.61249	America/New_York	24729
+shamgarh		Shāmgarh		IN	35					24.18817	75.63903	Asia/Kolkata	24637
+		Shwegyin		MM	16					17.92118	96.87676	Asia/Yangon	24579
+		Shuangshi		CN	33					29.40031	105.83781	Asia/Shanghai	24315
+		Shandan		CN	15					34.75106	104.83134	Asia/Shanghai	24235
+		Shendi		ET	28					10.64061	36.94684	Africa/Addis_Ababa	23900
+		Shoham		IL	02					31.9987	34.94624	Asia/Jerusalem	23592
+		Shivpur Charcha		IN	37					23.32888	82.52809	Asia/Kolkata	23514
+shishgarh		Shīshgarh		IN	36					28.72928	79.31469	Asia/Kolkata	23471
+		Shirahama		JP	43					33.68333	135.35	Asia/Tokyo	23325
+		Shurugwi		ZW	02					-19.67016	30.00589	Africa/Harare	23304
+shirahamacho-usazakiminami		Shirahamachō-usazakiminami		JP	13					34.78333	134.71667	Asia/Tokyo	23180
+		Shahriston		TJ	03					39.77447	68.80929	Asia/Dushanbe	22903
+		Sheno		ET	51					9.32936	39.29337	Africa/Addis_Ababa	22900
+		Shima		CN	33					29.63116	105.83065	Asia/Shanghai	22820
+		Shibao		CN	15					34.10786	105.31585	Asia/Shanghai	22621
+		Sholavandan		IN	25					10.0216	77.96087	Asia/Kolkata	22578
+		Shuen Wan		HK	NTP					22.46767	114.20812	Asia/Hong_Kong	22465
+shizunai-furukawacho		Shizunai-furukawachō		JP	12					42.33389	142.36694	Asia/Tokyo	22436
+shakhun'ya		Shakhun’ya		RU	51					57.67603	46.61171	Europe/Moscow	22400
+		Shabestar		IR	33					38.1804	45.7028	Asia/Tehran	22181
+shobu		Shōbu		JP	34					36.06667	139.6	Asia/Tokyo	22156
+		Shigang		CN	33					31.13611	109.36432	Asia/Shanghai	22126
+		Shendurjana		IN	16					21.52488	78.2835	Asia/Kolkata	21748
+		Shibetsu		JP	12					43.65899	145.13197	Asia/Tokyo	21744
+shahrak-e 'ala'in		Shahrak-e ‘Alā’īn		IR	26					35.58231	51.45559	Asia/Tehran	21594
+		Shawan		CN	15					33.62736	104.5637	Asia/Shanghai	21551
+		Shimanovsk		RU	05					52.00318	127.67622	Asia/Yakutsk	21466
+		Shahpur Chakar		PK	05					26.15411	68.65013	Asia/Karachi	21446
+		Shangchong		CN	18					26.25318	108.65785	Asia/Shanghai	21425
+		Shimoda		JP	37					34.67652	138.94456	Asia/Tokyo	21402
+		Shelbyville		US	TN					35.48341	-86.46027	America/Chicago	21317
+		Sheksna		RU	85					59.20998	38.51066	Europe/Moscow	21197
+shazand		Shāzand		IR	34					33.93132	49.40629	Asia/Tehran	21181
+shin'ichi		Shin’ichi		JP	11					34.55543	133.27297	Asia/Tokyo	21030
+		Shuren		CN	33					29.98661	107.73923	Asia/Shanghai	21009
+		Shigu		CN	29					26.86852	99.95628	Asia/Shanghai	21006
+		Shama Junction		GH	09					5.01806	-1.66437	Africa/Accra	20946
+		Shonai		JP	44					38.84846	139.90308	Asia/Tokyo	20940
+showa		Shōwa		JP	46					35.62792	138.53514	Asia/Tokyo	20909
+		Shisui		JP	04					35.71667	140.26667	Asia/Tokyo	20745
+		Shek O		HK	HSO					22.23344	114.25121	Asia/Hong_Kong	20683
+		Shanghe		CN	33					30.16036	105.93403	Asia/Shanghai	20654
+		Sheung Shui		HK	NNO					22.51667	114.11667	Asia/Hong_Kong	20514
+		Shilong		CN	33					29.28222	106.89806	Asia/Shanghai	20431
+sharifabad		Sharīfābād		IR	38					36.21167	50.14999	Asia/Tehran	20347
+		Shelby		US	NC					35.29235	-81.53565	America/New_York	20189
+		Shiozawa		JP	29					37.03757	138.84867	Asia/Tokyo	20178
+		Shemonaikha		KZ	15					50.62899	81.91092	Asia/Almaty	20087
+		Shilongba		CN	29					26.57927	101.36325	Asia/Shanghai	20074
+		Shimosuwa		JP	26					36.0713	138.08201	Asia/Tokyo	20055
+shahpur		Shāhpur		IN	35					21.23742	76.22558	Asia/Kolkata	19719
+		Shui Chuen O		HK	NST					22.37161	114.19778	Asia/Hong_Kong	19719
+		Shusha		AZ	55					39.76006	46.74989	Asia/Baku	19400
+		Shitan		CN	33					30.06896	106.50291	Asia/Shanghai	19375
+		Sherwood		US	OR					45.35651	-122.8401	America/Los_Angeles	19283
+		Shchigry		RU	41					51.87598	36.90535	Europe/Moscow	19198
+		Shehera		IN	09					22.95084	73.63118	Asia/Kolkata	19175
+		Shoreham-by-Sea		GB	ENG					50.83413	-0.27431	Europe/London	19175
+		Shaoyun		CN	33					29.98458	105.98421	Asia/Shanghai	19174
+		Shelbyville		US	IN					39.52144	-85.77692	America/Indiana/Indianapolis	19133
+		Shimokizukuri		JP	03					40.81609	140.37539	Asia/Tokyo	18907
+		Shirati		TZ	08					-1.13333	33.98333	Africa/Dar_es_Salaam	18904
+shahpur		Shāhpur		IN	36					29.3501	77.5516	Asia/Kolkata	18874
+		Shushenskoye		RU	91					53.32361	91.93614	Asia/Krasnoyarsk	18770
+shadipur julana		Shādīpur Julāna		IN	10					29.12368	76.40516	Asia/Kolkata	18755
+		Shekou		CN	30					22.49359	113.9156	Asia/Shanghai	18730
+		Shuanglong		CN	33					31.19494	109.88054	Asia/Shanghai	18646
+		Shumikha		RU	40					55.22874	63.28552	Asia/Yekaterinburg	18499
+		Shenandoah		US	LA					30.4013	-91.00094	America/Chicago	18399
+		Shafter		US	CA					35.50051	-119.27178	America/Los_Angeles	18336
+		Shaoyu		CN	15					34.06408	105.3651	Asia/Shanghai	18327
+		Sherrelwood		US	CO					39.83776	-105.00137	America/Denver	18287
+		Shimoigusa		JP	40					35.72147	139.62196	Asia/Tokyo	18269
+shobudahama		Shōbudahama		JP	24					38.28443	141.06167	Asia/Tokyo	18132
+		Shek Kip Mei		HK	KSS					22.33146	114.16799	Asia/Hong_Kong	18078
+		Sheridan		US	WY					44.79719	-106.95618	America/Denver	17873
+		Shibetsu		JP	12					44.17137	142.39517	Asia/Tokyo	17858
+shahpur		Shāhpur		IN	34					25.60293	84.40412	Asia/Kolkata	17767
+		Shiraoi		JP	12					42.55	141.35	Asia/Tokyo	17759
+		Shaw		US	DC					38.91206	-77.02137	America/New_York	17639
+		Shirhatti		IN	19					15.23352	75.57996	Asia/Kolkata	17610
+		Shioiri		JP	17					34.15607	133.8515	Asia/Tokyo	17401
+		Shajing Residential District		CN	30					22.73177	113.81185	Asia/Shanghai	17093
+		Shaktinagar		IN	19					16.36491	77.35863	Asia/Kolkata	17088
+		Shenzhenwan		CN						22.48707	113.93962	Asia/Shanghai	16921
+		Shuangjiang		CN	18					25.96667	108.92417	Asia/Shanghai	16773
+		Shorewood		US	IL					41.52003	-88.20173	America/Chicago	16747
+		Shimobuchi		JP	28					34.38617	135.7871	Asia/Tokyo	16728
+		Shpola		UA	01					49.01291	31.3926	Europe/Kyiv	16674
+		Shintomi		JP	25					32.06317	131.48693	Asia/Tokyo	16564
+		Shopian		IN	12					33.71723	74.83413	Asia/Kolkata	16360
+		Shuzenji		JP	37					34.97008	138.92187	Asia/Tokyo	16328
+shahgarh		Shāhgarh		IN	35					24.31365	79.11806	Asia/Kolkata	16300
+		Shizukuishi		JP	16					39.69414	140.98442	Asia/Tokyo	16263
+		Shahr Sultan		PK	04					29.57517	71.02209	Asia/Karachi	16166
+		Shilovo		RU	62					54.32005	40.87958	Europe/Moscow	16159
+shahrak-e mohandesi-ye zera'i		Shahrak-e Mohandesī-ye Zerā‘ī		IR	44					35.772	50.956	Asia/Tehran	16104
+		Shiwan		CN	33					29.61475	105.89463	Asia/Shanghai	16103
+shahi		Shāhi		IN	36					28.55023	79.31761	Asia/Kolkata	16064
+		Shahrak		AF	09					34.10737	64.3052	Asia/Kabul	15967
+		Shan Chaung		MM	17					16.86034	96.09011	Asia/Yangon	15934
+		Shively		US	KY					38.20007	-85.82274	America/Kentucky/Louisville	15713
+shimo'ochiai		Shimo’ochiai		JP	40					35.72018	139.702	Asia/Tokyo	15583
+		Shushary		RU	66					59.80917	30.38167	Europe/Moscow	15503
+shal		Shāl		IR	38					35.89814	49.76906	Asia/Tehran	15290
+		Shelbyville		US	KY					38.21201	-85.22357	America/New_York	15253
+		Shihui		CN	33					29.57177	108.61017	Asia/Shanghai	15205
+		Shchuchyn		BY	03					53.6014	24.7465	Europe/Minsk	15127
+		Shrivardhan		IN	16					18.05318	73.0011	Asia/Kolkata	15123
+		Shadwell		GB	ENG					51.51135	-0.05663	Europe/London	15110
+		Shanto		ET	56					7.02355	37.86084	Africa/Addis_Ababa	15020
+		Shokat as-Sufi		PS	GZ					31.25864	34.28244	Asia/Gaza	15000
+		Shek Pai Wan Estate		HK	HSO					22.2493	114.15812	Asia/Hong_Kong	14927
+		Shelar		IN	16					19.32216	73.0677	Asia/Kolkata	14899
+shahba		Shahbā		SY	05					32.85237	36.62847	Asia/Damascus	14784
+		Shklov		BY	06					54.21298	30.28724	Europe/Minsk	14738
+		Shatian		CN	16					21.51941	109.65567	Asia/Shanghai	14686
+		Shichinohe		JP	03					40.69111	141.15472	Asia/Tokyo	14556
+shahkot		Shāhkot		IN	23					31.08173	75.33708	Asia/Kolkata	14488
+		Shani		NG	27					10.21824	12.06059	Africa/Lagos	14305
+		Shirley		GB	ENG					51.37762	-0.04961	Europe/London	14296
+shukugo		Shukugō		JP	27					33.13585	129.89051	Asia/Tokyo	14291
+		Shuanglu		CN	33					29.86429	107.77483	Asia/Shanghai	14275
+		Shankill		IE	L					53.22611	-6.12444	Europe/Dublin	14257
+		Shahpur		PK	04					32.2682	72.46884	Asia/Karachi	14153
+		Shidi		CN	33					28.75265	109.19227	Asia/Shanghai	14152
+		Shijak		AL	42					41.34556	19.56722	Europe/Tirane	14138
+		Shankargarh		IN	36					25.182	81.61769	Asia/Kolkata	14137
+		Shilka		RU	93					51.85136	116.02854	Asia/Chita	14132
+		Shergarh		IN	36					28.65128	79.36815	Asia/Kolkata	14076
+		Shiyu		CN	33					29.77161	106.09342	Asia/Shanghai	14050
+		Shumanay		UZ	09					42.64281	58.91345	Asia/Samarkand	14000
+		Shivaji Nagar		IN	16					20.12646	79.03365	Asia/Kolkata	13877
+		Shijiba		CN	15					33.06694	104.45282	Asia/Shanghai	13791
+		Sharonville		US	OH					39.26811	-84.41327	America/New_York	13774
+shahpura		Shāhpura		IN	35					23.13663	79.66402	Asia/Kolkata	13601
+		Sharon		US	PA					41.23311	-80.4934	America/New_York	13562
+shahpur		Shāhpur		IN	38					24.03125	84.05428	Asia/Kolkata	13513
+		Shepshed		GB	ENG					52.7657	-1.29021	Europe/London	13505
+		Shaktinagar		IN	09					22.19961	69.65915	Asia/Kolkata	13463
+		Shau Kei Wan		HK	HEA					22.27771	114.22864	Asia/Hong_Kong	13442
+		Shazi		CN	33					30.02781	108.40788	Asia/Shanghai	13338
+		Shorewood		US	WI					43.08918	-87.88758	America/Chicago	13311
+		Shi Yomi		IN	30					28.52999	94.37322	Asia/Kolkata	13310
+		Shakhan		KZ	12					49.81958	72.65407	Asia/Almaty	13273
+		Sheerness		GB	ENG					51.44042	0.76252	Europe/London	13249
+		Short Hills		US	NJ					40.74788	-74.32543	America/New_York	13165
+shahpur		Shāhpur		IN	35					23.89371	79.05074	Asia/Kolkata	13066
+		Shahritus		TJ	02					37.26206	68.13849	Asia/Dushanbe	13042
+		Shuiyang		CN	15					33.74844	106.10278	Asia/Shanghai	13029
+		Shadow Hills		US	CA					34.26195	-118.35175	America/Los_Angeles	13000
+		Shaliuhe		CN	06					37.326	100.13439	Asia/Shanghai	12964
+		Shiloh		US	IL					38.56144	-89.89732	America/Chicago	12961
+shahpur		Shāhpur		IN	09					22.15611	70.77068	Asia/Kolkata	12867
+		Shimura		JP	40					35.77596	139.69037	Asia/Tokyo	12853
+		Shuangjinhui		CN	30					22.68552	113.79331	Asia/Shanghai	12822
+		Shuanghekou		CN	33					29.61861	106.91833	Asia/Shanghai	12739
+		Shirwal		IN	16					18.15059	73.97788	Asia/Kolkata	12703
+		Shimen		TW	03					25.29035	121.56623	Asia/Taipei	12645
+		Shelbourne		CA	02					48.45299	-123.32903	America/Vancouver	12525
+		Shalateen		EG	02					23.13235	35.59094	Africa/Cairo	12443
+shalatin		Shalātīn		EG	02					23.13905	35.59821	Africa/Cairo	12421
+		Shuanglongchang		CN	33					30.13224	107.72071	Asia/Shanghai	12372
+		Shek Wai Kok		HK	NTW					22.37546	114.12411	Asia/Hong_Kong	12198
+shlissel'burg		Shlissel’burg		RU	42					59.9473	31.03845	Europe/Moscow	12115
+		Shepherdsville		US	KY					37.9884	-85.71579	America/New_York	11967
+		Shetpe		KZ	09					44.13922	52.15305	Asia/Aqtau	11836
+shitab diara		Shitāb Diāra		IN	34					25.75628	84.61331	Asia/Kolkata	11800
+sharafat		Sharāfat		IR	15					32.0877	48.7684	Asia/Tehran	11757
+		Shatou Residential		CN	30					22.52834	114.04304	Asia/Shanghai	11738
+		Shiida		JP	07					33.65341	131.05797	Asia/Tokyo	11737
+		Shubarkuduk		KZ	04					49.14391	56.48196	Asia/Aqtobe	11733
+		Shaydon		TJ	03					40.66992	70.3502	Asia/Dushanbe	11705
+shahapur		Shāhāpur		IN	16					19.45231	73.32572	Asia/Kolkata	11623
+		Shalushka		RU	22					43.5325	43.56611	Europe/Moscow	11577
+		Shady Hills		US	FL					28.41	-82.54288	America/New_York	11523
+		Shailer Park		AU	04					-27.6498	153.17753	Australia/Brisbane	11517
+		Shipunovo		RU	04					52.21731	82.26747	Asia/Barnaul	11431
+		Shellmont		CA	02					49.13478	-123.09631	America/Vancouver	11420
+		Shagonar		RU	79					51.534	92.93164	Asia/Krasnoyarsk	11415
+		Shaba		CN	33					29.48152	108.63864	Asia/Shanghai	11414
+		Shchastya		UA	14					48.73784	39.23047	Europe/Kyiv	11411
+shahr-e emam		Shahr-e Emām		IR	15					32.22767	48.42596	Asia/Tehran	11393
+shichijo		Shichijō		JP	39					34.11945	134.40556	Asia/Tokyo	11384
+shirud		Shīrūd		IR	35					36.85035	50.80322	Asia/Tehran	11377
+shamsabad		Shamsābād		IN	35					23.81495	77.49567	Asia/Kolkata	11329
+		Shitan		CN	33					29.17611	106.88528	Asia/Shanghai	11295
+		Shiloh		US	OH					39.81867	-84.22855	America/New_York	11272
+		Shivatkar		IN	16					18.10157	74.21419	Asia/Kolkata	11228
+		Shiloh		US	PA					39.97815	-76.79719	America/New_York	11218
+		Shiloh		US	PA					41.04172	-78.2914	America/New_York	11217
+		Shixia		CN	15					33.7834	105.38769	Asia/Shanghai	11072
+shin'imazato		Shin’imazato		JP	32					34.66161	135.54788	Asia/Tokyo	10986
+		Shimogamo		JP	31					34.86223	133.81175	Asia/Tokyo	10886
+		Shirebrook		GB	ENG					53.20333	-1.21336	Europe/London	10885
+		Shimen		CN	15					33.48597	104.73824	Asia/Shanghai	10862
+		Show Low		US	AZ					34.25421	-110.02983	America/Phoenix	10860
+shamsabad		Shamsābād		IR	15					32.29844	48.42913	Asia/Tehran	10858
+shi'an		Shi’an		CN	33					30.59028	107.97657	Asia/Shanghai	10857
+		Sholakkorgan		KZ	10					43.76453	69.17856	Asia/Almaty	10836
+		Shcholkine		UA	11					45.42985	35.8225	Europe/Simferopol	10593
+		Shakawe		BW	11					-18.36536	21.84219	Africa/Gaborone	10589
+shukat as sufi		Shūkat aş Şūfī		PS	GZ					31.25997	34.2826	Asia/Gaza	10566
+		Shibayama		JP	03					40.61199	141.33496	Asia/Tokyo	10447
+		Shepton Mallet		GB	ENG					51.18972	-2.54722	Europe/London	10369
+		Shakhovskaya		RU	47					56.03082	35.50638	Europe/Moscow	10353
+		Shamva		ZW	03					-17.31159	31.57561	Africa/Harare	10317
+shapur jan		Shāpūr Jān		IR	07					29.53231	52.46682	Asia/Tehran	10280
+		Shannon		IE	M					52.70389	-8.86417	Europe/Dublin	10256
+		Shekhpura		IN	34					26.14387	85.39071	Asia/Kolkata	10204
+		Shasta Lake		US	CA					40.68043	-122.37084	America/Los_Angeles	10159
+		Shuniah		CA	08					48.46318	-89.20744	America/Toronto	10118
+		Shayu		CN	33					30.24283	106.36733	Asia/Shanghai	10117
+		Sheregesh		RU	29					52.9209	87.9869	Asia/Novokuznetsk	10114
+		Shaba		CN	15					33.73115	105.56412	Asia/Shanghai	10107
+		Shepperton		GB	ENG					51.39546	-0.44889	Europe/London	10106
+shakhtersk		Shakhtërsk		RU	64					49.16804	142.11571	Asia/Sakhalin	10100
+		Sherlovaya Gora		RU	93					50.53378	116.31831	Asia/Chita	10081
+		Sholokhovskiy		RU	61					48.28071	41.04592	Europe/Moscow	10062
+		Shchemylivka		UA	18					49.07551	33.39964	Europe/Kyiv	10000
+		Shixi		CN	33					29.33522	107.03929	Asia/Shanghai	9982
+		Shildon		GB	ENG					54.62997	-1.64295	Europe/London	9976
+		Shangde		CN	15					32.90727	104.76958	Asia/Shanghai	9905
+shahjahanpur		Shāhjahānpur		IN	24					27.99736	76.44914	Asia/Kolkata	9837
+		Shwe Kokko		MM	05					16.82082	98.53085	Asia/Yangon	9837
+		Shelton		US	WA					47.21509	-123.10071	America/Los_Angeles	9834
+		Shuanghe		CN	33					29.54932	107.71841	Asia/Shanghai	9826
+		Shimizu		JP	12					43.00611	142.88472	Asia/Tokyo	9784
+sholur		Shōlūr		IN	25					11.48515	76.65557	Asia/Kolkata	9745
+		Shijia		CN	33					29.23677	108.61165	Asia/Shanghai	9629
+		Shyroke		UA	04					47.6855	33.26147	Europe/Kyiv	9623
+		Shelkovskaya		RU	12					43.50774	46.33622	Europe/Moscow	9602
+		Shifang		CN	15					33.00275	104.57145	Asia/Shanghai	9572
+		Shiqian		CN	18					27.5225	108.22806	Asia/Shanghai	9571
+		Shayan		KZ	10					43.03399	69.38048	Asia/Almaty	9536
+		Sherborne		GB	ENG					50.94599	-2.51776	Europe/London	9523
+		Shanmen		CN	15					34.6855	106.36296	Asia/Shanghai	9486
+shahrak-e ja'fariyeh		Shahrak-e Ja‘farīyeh		IR	26					35.663	50.997	Asia/Tehran	9452
+		Shilin		CN	33					28.87633	106.90223	Asia/Shanghai	9404
+shahpur		Shāhpur		IN	35					23.02446	81.0038	Asia/Kolkata	9394
+		Shira		RU	31					54.49384	89.97046	Asia/Krasnoyarsk	9358
+		Shijiang		CN	11					27.08194	110.79333	Asia/Shanghai	9330
+		Shinkafi		NG	57					13.07296	6.50574	Africa/Lagos	9324
+		Shortlands		GB	ENG					51.39914	0.0044	Europe/London	9303
+		Shahe Residential		CN	30					22.53544	113.98004	Asia/Shanghai	9302
+		Shuishi		CN	33					29.24347	108.69843	Asia/Shanghai	9170
+		Shatale		ZA	07					-24.79571	31.04708	Africa/Johannesburg	9155
+		Shawano		US	WI					44.78221	-88.60899	America/Chicago	9128
+		Sheffield		US	AL					34.76509	-87.69864	America/Chicago	9108
+		Shar		KZ	12510143					49.5872	81.04883	Asia/Almaty	9087
+		Shiye		CN	33					28.38168	109.05747	Asia/Shanghai	9069
+		Shelby		US	OH					40.88145	-82.66184	America/New_York	9058
+		Shawnessy		CA	01					50.90694	-114.08194	America/Edmonton	9055
+		Sheffield Lake		US	OH					41.48754	-82.10154	America/New_York	9026
+shahr-e pir		Shahr-e Pīr		IR	07					28.31043	54.33473	Asia/Tehran	8927
+		Shoshong		BW	01					-23.0389	26.51	Africa/Gaborone	8887
+		Shuangquan		CN	33					29.02982	108.64652	Asia/Shanghai	8875
+sharifabad		Sharīfābād		IR	26					35.42698	51.78456	Asia/Tehran	8870
+		Shamshi		IN	11					31.86641	77.1472	Asia/Kolkata	8870
+		Shatki		RU	51					55.18774	44.12071	Europe/Moscow	8773
+		Shijialiang		CN	33					29.78788	106.47244	Asia/Shanghai	8773
+shushice		Shushicë		AL	43					41.0975	20.14833	Europe/Tirane	8731
+		Shubarshi		KZ	04					48.58022	57.18289	Asia/Aqtobe	8651
+shendabad		Shendābād		IR	33					38.14373	45.62973	Asia/Tehran	8489
+		Shojihigashi		JP	32					34.6588	135.55771	Asia/Tokyo	8472
+		Shirud		IN	16					20.73527	74.89187	Asia/Kolkata	8455
+		Shaughnessy		CA	02					49.25	-123.13333	America/Vancouver	8430
+		Shamkhal		RU	17					43.05958	47.33732	Europe/Moscow	8375
+		Shuangjiang		CN	11					26.15467	109.7138	Asia/Shanghai	8320
+		Shiprock		US	NM					36.78555	-108.68703	America/Denver	8295
+		Shotts		GB	SCT					55.81951	-3.79749	Europe/London	8235
+		Shinkoyasu		JP	19					35.4904	139.65501	Asia/Tokyo	8227
+		Shlomi		IL	03					33.07186	35.14527	Asia/Jerusalem	8225
+		Shaft		IR	08					37.1702	49.3998	Asia/Tehran	8184
+		Shiqiao		CN	33					29.19831	107.82887	Asia/Shanghai	8151
+		Shelburne		CA	08					44.0787	-80.20408	America/Toronto	8126
+		Sheringham		GB	ENG					52.94078	1.20931	Europe/London	8090
+		Shimo-ichigi		JP	23					33.8305	136.05145	Asia/Tokyo	8079
+shathah		Shaţḩah		SY	10					35.50509	36.24377	Asia/Damascus	8076
+		Sharlyk		RU	55					52.92596	54.74091	Asia/Yekaterinburg	8072
+		Shanklin		GB	ENG					50.62613	-1.1785	Europe/London	8055
+shchuch'ye		Shchuch’ye		RU	40					55.36361	66.0925	Asia/Yekaterinburg	8026
+		Shiranuka		JP	12					42.96286	144.08897	Asia/Tokyo	7972
+shabankareh		Shabānkāreh		IR	22					29.47235	50.99524	Asia/Tehran	7900
+		Shangus		IN	12					33.69686	75.28366	Asia/Kolkata	7875
+		Shuanghe		CN	33					31.94216	108.34821	Asia/Shanghai	7871
+		Sheboygan Falls		US	WI					43.73197	-87.82213	America/Chicago	7840
+sharingol		Sharïngol		MN	16					49.23733	106.43005	Asia/Ulaanbaatar	7795
+sha'ab		Sha‘ab		IL	03					32.89014	35.23885	Asia/Jerusalem	7789
+		Shencang		CN	15					34.73465	103.38035	Asia/Shanghai	7770
+		Shiliu		CN	33					29.60986	108.46171	Asia/Shanghai	7757
+shiravagilu		Shiravāgilu		IN	13					12.54921	74.98759	Asia/Kolkata	7630
+		Shorewood		US	MN					44.9008	-93.58912	America/Chicago	7614
+		Sha'biyyat Al Hiyar		AE	01					24.58242	55.7467	Asia/Dubai	7610
+		Shahrak-e Goldasteh		IR	26					35.6044	51.2707	Asia/Tehran	7602
+		Shajin		CN	15					33.98836	104.81239	Asia/Shanghai	7558
+shahbaz		Shahbāz		IR	34					33.87938	49.53193	Asia/Tehran	7536
+		Shediac		CA	04					46.21981	-64.54107	America/Moncton	7535
+		Shinmachi		JP	04					35.18738	140.35792	Asia/Tokyo	7523
+		Shianda		KE	20					0.31943	34.57352	Africa/Nairobi	7502
+		Sharur City		AZ	35					39.55298	44.97993	Asia/Baku	7500
+		Shanga		NG	40					11.21374	4.57941	Africa/Lagos	7471
+		Sherwood		CA	09					46.26822	-63.12839	America/Halifax	7404
+shalash		Shālāsh		IR	35					36.9084	53.92647	Asia/Tehran	7384
+		Shiding		TW	03					24.99301	121.65546	Asia/Taipei	7370
+		Shuangshan		CN	33					29.8212	105.82878	Asia/Shanghai	7329
+		Shengli		CN	33					31.43416	109.44733	Asia/Shanghai	7328
+		Shaftesbury		GB	ENG					51.00528	-2.19333	Europe/London	7314
+		Shefford		GB	ENG					52.0387	-0.33399	Europe/London	7311
+		Shefford		CA	10					45.34526	-72.57075	America/Toronto	7253
+sherbakul'		Sherbakul’		RU	54					54.63084	72.39675	Asia/Omsk	7251
+		Shibecha		JP	12					43.27836	144.56313	Asia/Tokyo	7230
+		Shumilino		BY	07					55.29841	29.61279	Europe/Minsk	7223
+shamil'kala		Shamil’kala		RU	17					42.6871	46.86845	Europe/Moscow	7163
+		Shamokin		US	PA					40.78897	-76.55885	America/New_York	7162
+		Shimen		CN	15					34.73602	103.70148	Asia/Shanghai	7156
+shahrak-e shatarreh		Shahrak-e Shāţarreh		IR	26					35.5879	51.2872	Asia/Tehran	7150
+		Shibayama		JP	04					35.68333	140.43333	Asia/Tokyo	7122
+		Shabo		UA	17					46.12657	30.38567	Europe/Kyiv	7108
+		Shevchenkove		UA	07					49.6951	37.17625	Europe/Kyiv	7090
+		Sharhorod		UA	23					48.73562	28.08459	Europe/Kyiv	7067
+		Shimonita		JP	10					36.21667	138.78333	Asia/Tokyo	7058
+		Shangxing		CN	30					22.73178	113.83022	Asia/Shanghai	7032
+shibam		Shibām		YE	04					15.92694	48.62667	Asia/Aden	7000
+		Shirley		NZ	E9					-43.49833	172.65013	Pacific/Auckland	6990
+		Shortandy		KZ	03					51.69934	70.99129	Asia/Almaty	6980
+shengjin		Shëngjin		AL	48					41.81361	19.59389	Europe/Tirane	6963
+		Shiromoto		JP	18					31.24082	130.78855	Asia/Tokyo	6944
+shalamzar		Shalamzār		IR	03					32.0465	50.81639	Asia/Tehran	6899
+		Shiqiang		CN	33					29.27426	107.20393	Asia/Shanghai	6832
+		Shanyang		CN	07					26.67019	119.20509	Asia/Shanghai	6810
+		Shevchenka		UA	12					50.51891	30.4352	Europe/Kyiv	6800
+		Shchaslyve		UA	13					50.3784	30.79108	Europe/Kyiv	6800
+		Shangzi		CN	30					22.5811	113.90838	Asia/Shanghai	6782
+		Shentong		CN	33					29.17861	106.93083	Asia/Shanghai	6781
+		Shanling		CN	33					29.73627	108.61978	Asia/Shanghai	6753
+		Sharanga		RU	51					57.17704	46.538	Europe/Moscow	6709
+shivrajpur		Shivrājpur		IN	09					22.42319	73.60865	Asia/Kolkata	6705
+		Shenzhen		TW	04					24.95694	121.01222	Asia/Taipei	6700
+		Shikama		JP	24					38.54794	140.85699	Asia/Tokyo	6698
+		Shalya		RU	71					57.2471	58.7298	Asia/Yekaterinburg	6689
+		Shikhany		RU	67					52.11614	47.19898	Europe/Saratov	6688
+		Sherburn in Elmet		GB	ENG					53.79519	-1.2466	Europe/London	6657
+		Sheragada		IN	21					19.51301	84.60408	Asia/Kolkata	6653
+		Shemysheyka		RU	57					52.89196	45.39282	Europe/Moscow	6619
+		Shentala		RU	65					54.43354	51.46625	Europe/Samara	6595
+		Shields		US	MI					43.4153	-84.05637	America/Detroit	6587
+		Shivnandanpur		IN	37					23.19025	82.95318	Asia/Kolkata	6567
+		Shyryayeve		UA	17					47.38483	30.19065	Europe/Kyiv	6537
+		Shanwangping		CN	33					29.14749	107.312	Asia/Shanghai	6532
+		Sharkan		RU	80					57.29885	53.87122	Europe/Samara	6523
+		Sherwood		CA	01					51.1595	-114.15318	America/Edmonton	6520
+		Shakhbout City		AE	01					24.36727	54.63721	Asia/Dubai	6515
+		Shaffa		NG	27					10.50673	12.33315	Africa/Lagos	6508
+		Sheidow Park		AU	05					-35.07928	138.52738	Australia/Adelaide	6507
+shahrak-e pabedana		Shahrak-e Pābedānā		IR	29					31.13444	56.39806	Asia/Tehran	6503
+sheremet'yevskiy		Sheremet’yevskiy		RU	47					55.97583	37.49417	Europe/Moscow	6500
+shahrak-e salman farsi		Shahrak-e Salmān Fārsī		IR	15					32.20208	48.28083	Asia/Tehran	6418
+		Shouqiao		CN	33					29.89955	105.89419	Asia/Shanghai	6388
+		Shijia		CN	33					30.28653	108.32516	Asia/Shanghai	6312
+		Shajiang		CN	07					26.7825	119.96694	Asia/Shanghai	6310
+		Shatrovo		RU	40					56.51976	64.63304	Asia/Yekaterinburg	6295
+		Shintoku		JP	12					43.07472	142.83472	Asia/Tokyo	6285
+		Shrewsbury		US	MO					38.59033	-90.33678	America/Chicago	6254
+		Shifnal		GB	ENG					52.67043	-2.37248	Europe/London	6240
+		Shahe		CN	33					30.28246	107.56644	Asia/Shanghai	6228
+		Shankrampet		IN	40					18.04931	77.91418	Asia/Kolkata	6227
+		Shyngyrlau		KZ	07					51.09959	54.08412	Asia/Oral	6218
+		Shekou Residential		CN						22.48834	113.92721	Asia/Shanghai	6218
+		Shwe Pyauk		MM	17					16.6605	96.31287	Asia/Yangon	6149
+		Sheridan		US	OR					45.09928	-123.39483	America/Los_Angeles	6094
+shahrak-e madani		Shahrak-e Madanī		IR	15					30.54736	49.2593	Asia/Tehran	6089
+		Shklo		UA	15					49.95675	23.54408	Europe/Kyiv	6069
+		Sheridan		US	CO					39.64693	-105.02526	America/Denver	6039
+		Shuvalovo		RU	66					60.047	30.3	Europe/Moscow	6000
+shibli-umm al-ghanam		Shibli–Umm al-Ghanam		IL	03					32.691	35.401	Asia/Jerusalem	5995
+		Shuitian		CN	33					29.40057	108.73623	Asia/Shanghai	5984
+		Shirgaon		IN	16					19.69589	72.71527	Asia/Kolkata	5971
+		Sharkovshchina		BY	07					55.36807	27.46971	Europe/Minsk	5945
+shahpurabad		Shāhpūrābād		IR	28					32.84343	51.74323	Asia/Tehran	5915
+		Shashe Mooke		BW	01					-21.18794	27.37868	Africa/Gaborone	5897
+		Shenkursk		RU	06					62.10896	42.90065	Europe/Moscow	5893
+		Shemordan		RU	73					56.1856	50.3972	Europe/Moscow	5887
+		Shirochanka		RU	38					46.65616	38.33676	Europe/Moscow	5853
+		Shawmont		US	PA					40.05289	-75.23601	America/New_York	5850
+		Shihoro		JP	12					43.16667	143.25	Asia/Tokyo	5848
+		Shady Side		US	MD					38.84178	-76.51218	America/New_York	5803
+		Shamkhal-Termen		RU	17					43.03389	47.31053	Europe/Moscow	5774
+		Shizi		CN	15					33.74401	104.68028	Asia/Shanghai	5766
+		Sherpura		IN	09					21.71426	72.97172	Asia/Kolkata	5748
+		Shchyrets		UA	15					49.65254	23.85793	Europe/Kyiv	5733
+		Shuikou		CN	33					29.93013	106.11268	Asia/Shanghai	5729
+shahrak-e qamsar		Shahrak-e Qamşar		IR	26					35.5085	51.4024	Asia/Tehran	5717
+		Sharon Hill		US	PA					39.9065	-75.27157	America/New_York	5702
+		Shatsk		RU	62					54.02369	41.71699	Europe/Moscow	5686
+		Shangping		CN	15					34.17559	104.86155	Asia/Shanghai	5667
+		Sherwood-McCarthy		CA	11					50.49171	-104.68055	America/Regina	5660
+		Sharon		US	MA					42.12371	-71.17866	America/New_York	5658
+		Shankar		IN	23					31.1481	75.53234	Asia/Kolkata	5639
+		Shantobe		KZ	03					52.45376	68.17475	Asia/Almaty	5626
+		Shevchenkove		UA	17					45.55487	29.33354	Europe/Kyiv	5625
+		Shippensburg		US	PA					40.05065	-77.52026	America/New_York	5559
+		Sharan		RU	08					54.82106	53.99223	Asia/Yekaterinburg	5555
+shadbad-e mashayekh		Shādbād-e Mashāyekh		IR	33					37.9891	46.3585	Asia/Tehran	5524
+shupenze		Shupenzë		AL	41					41.53	20.42361	Europe/Tirane	5503
+		Shell Cove		AU	02					-34.58994	150.86203	Australia/Sydney	5497
+		Shumsk		UA	22					50.11775	26.11792	Europe/Kyiv	5470
+		Shenfield		GB	ENG					51.63171	0.33199	Europe/London	5460
+		Shepley		GB	ENG					53.58333	-1.71667	Europe/London	5444
+		Sherwood Manor		US	CT					42.01343	-72.56425	America/New_York	5410
+		Shangan		CN	33					29.08266	108.35478	Asia/Shanghai	5410
+		Shuangcha		CN	15					34.56147	102.82985	Asia/Shanghai	5398
+shahrak-e emam hasan		Shahrak-e Emām Ḩasan		IR	26					35.48846	51.34567	Asia/Tehran	5394
+		Shahrinav		TJ	RR					38.57085	68.33498	Asia/Dushanbe	5385
+		Shimoichi		JP	28					34.37089	135.78766	Asia/Tokyo	5378
+shotor khar		Shotor Khār		IR	26					35.4613	51.11396	Asia/Tehran	5360
+		Shelley		GB	ENG					53.6	-1.68333	Europe/London	5359
+		Shalazhi		RU	12					43.09476	45.35898	Europe/Moscow	5319
+		Shiriya		IN	13					12.63337	74.93081	Asia/Kolkata	5277
+		Shigony		RU	65					53.38621	48.67405	Europe/Samara	5268
+		Shatsk		UA	24					51.49929	23.93589	Europe/Kyiv	5266
+		Shikaoi		JP	12					43.10474	142.99873	Asia/Tokyo	5266
+		Shillington		US	PA					40.30787	-75.96549	America/New_York	5265
+		Shoji		JP	32					34.66039	135.5555	Asia/Tokyo	5250
+		Shkotovo		RU	59					43.32056	132.35439	Asia/Vladivostok	5221
+shahdad		Shahdād		IR	29					30.41739	57.7067	Asia/Tehran	5217
+		Shevington		GB	ENG					53.57236	-2.69316	Europe/London	5195
+		Shimomatsumoto		JP	08					37.25312	140.24231	Asia/Tokyo	5194
+		Shilian		CN	33					29.06866	106.92454	Asia/Shanghai	5153
+		Shimoseki		JP	29					38.09131	139.55984	Asia/Tokyo	5144
+		Shuganu		IN	17					24.29546	93.87372	Asia/Kolkata	5132
+shaqqa		Shaqqā		SY	05					32.89773	36.69653	Asia/Damascus	5116
+		Shaw Heights		US	CO					39.8525	-105.04306	America/Denver	5116
+shalman		Shalmān		IR	08					37.1551	50.21464	Asia/Tehran	5102
+		Shohimardon		UZ	03					39.98322	71.80512	Asia/Bishkek	5100
+		Shazui		CN	30					22.51938	114.03265	Asia/Shanghai	5092
+		Sheldon		US	IA					43.18109	-95.85613	America/Chicago	5088
+		Shannon		CA	10					46.88026	-71.51464	America/Toronto	5086
+		Shvartsevskiy		RU	76					54.09174	37.99053	Europe/Moscow	5083
+		Shahe Jiangong		CN	30					22.55021	113.99207	Asia/Shanghai	5073
+		Shanor-Northvue		US	PA					40.91045	-79.91562	America/New_York	5051
+		Shipston on Stour		GB	ENG					52.06057	-1.62778	Europe/London	5038
+		Shenzhen		CN	30					22.1823	111.11793	Asia/Shanghai	5029
+		Shenandoah		US	IA					40.76555	-95.37221	America/Chicago	5021
+		Shkurinskaya		RU	38					46.5858	39.3599	Europe/Moscow	5005
+		Shady Hollow		US	TX					30.16493	-97.86223	America/Chicago	5004
+		Sha Tau Kok		HK	NNO					22.54569	114.22379	Asia/Hong_Kong	5001
+		Shebalino		RU	03					51.29507	85.67751	Asia/Barnaul	4939
+		Shiremoor		GB	ENG					55.03535	-1.5095	Europe/London	4889
+sharabian		Sharabīān		IR	33					37.8817	47.1012	Asia/Tehran	4877
+		Shenandoah		US	PA					40.82037	-76.20077	America/New_York	4873
+shahrak-e baba salman		Shahrak-e Bābā Salmān		IR	26					35.6637	51.115	Asia/Tehran	4859
+		Sheridan		US	AR					34.30704	-92.40127	America/Chicago	4812
+		Shibli		IL	03					32.69381	35.39197	Asia/Jerusalem	4800
+		Shwe Hle Gyaung		MM	17					16.66135	95.86095	Asia/Yangon	4791
+sha'biyyat milehah		Sha'biyyat Milе̄hah		AE	06					25.13518	55.8843	Asia/Dubai	4768
+		Shazikou		CN	25					36.115	120.53722	Asia/Shanghai	4750
+		Shrivenham		GB	ENG					51.59853	-1.65461	Europe/London	4676
+shahr deraz		Shahr Derāz		IR	04					27.18326	60.72576	Asia/Tehran	4618
+		Shumyachi		RU	69					53.8578	32.42551	Europe/Moscow	4607
+		Sherman		US	IL					39.89366	-89.60482	America/Chicago	4605
+		Shahbuz		AZ	35					39.40722	45.57389	Asia/Baku	4600
+		Shelbyville		US	IL					39.40643	-88.79007	America/Chicago	4599
+		Shitara		JP	01					35.1	137.56667	Asia/Tokyo	4531
+		Shimoyuge		JP	31					34.92427	133.96386	Asia/Tokyo	4530
+		Shenton Park		AU	08					-31.95575	115.79807	Australia/Perth	4507
+		Shyrma		UA	12					50.40198	30.4925	Europe/Kyiv	4500
+shurin		Shūrīn		IR	09					34.80745	48.57021	Asia/Tehran	4473
+		Shingle Springs		US	CA					38.66574	-120.92605	America/Los_Angeles	4432
+sham churasi		Shām Churāsi		IN	23					31.50028	75.74917	Asia/Kolkata	4426
+		Shelley		AU	08					-32.02957	115.88664	Australia/Perth	4425
+		Shahumyan		AM	02					39.94171	44.57233	Asia/Yerevan	4387
+		Shaijing		CN	15					33.99345	105.5428	Asia/Shanghai	4361
+		Shabelkivka		UA	05					48.75288	37.49226	Europe/Kyiv	4354
+		Shyshaky		UA	18					49.87574	34.00645	Europe/Kyiv	4347
+		Shelley		US	ID					43.3813	-112.12331	America/Boise	4339
+shahpur		Shāhpur		IN	35					22.19526	77.90682	Asia/Kolkata	4302
+		Shelabolikha		RU	04					53.41503	82.61262	Asia/Barnaul	4298
+		Sherborn		US	MA					42.23899	-71.36978	America/New_York	4273
+		Sharpsville		US	PA					41.25922	-80.47201	America/New_York	4271
+shahrak-e almahdi		Shahrak-e Almahdī		IR	23					33.4413	49.49285	Asia/Tehran	4261
+shahrak-e shahid mohammad nuri		Shahrak-e Shahīd Moḩammad Nūrī		IR	15					32.00588	48.82985	Asia/Tehran	4256
+sharafkhaneh		Sharafkhāneh		IR	33					38.17706	45.48815	Asia/Tehran	4244
+		Sheshu		CN	15					33.20049	104.93624	Asia/Shanghai	4238
+shemetovo		Shemëtovo		RU	47					56.52764	38.07518	Europe/Moscow	4200
+		Shalinskoye		RU	91					55.71739	93.75167	Asia/Krasnoyarsk	4198
+shoyama		Shōyama		JP	41					35.16667	133.31667	Asia/Tokyo	4196
+		Shipol		XK	10097358					42.86361	20.84889	Europe/Belgrade	4195
+shuqba		Shuqbā		PS	WE					31.98695	35.04012	Asia/Hebron	4188
+		Shimorskoye		RU	51					55.3281	42.0256	Europe/Moscow	4147
+		Shenley		GB	ENG					51.69054	-0.28067	Europe/London	4143
+		Shatalovo		RU	69					54.334	32.4465	Europe/Moscow	4142
+		Shrewsbury		US	NJ					40.32955	-74.06153	America/New_York	4131
+shabab		Shabāb		IR	10					33.748	46.6376	Asia/Tehran	4088
+		Shipyard		BZ	04					17.89382	-88.65452	America/Belize	4070
+		Shhriston		TJ	RR					38.55571	68.98987	Asia/Dushanbe	4029
+		Sharlston		GB	ENG					53.66956	-1.41294	Europe/London	4028
+		Shangwei Yuanxin		CN	30					22.60335	113.85438	Asia/Shanghai	4012
+		Shakar		IN	23					31.97204	75.06382	Asia/Kolkata	4001
+		Shingli Bala		PK	03					34.67872	72.98491	Asia/Karachi	4000
+		Shijing		CN	07					24.61956	118.42437	Asia/Shanghai	4000
+		Shallotte		US	NC					33.97323	-78.38584	America/New_York	3991
+		Sheffield		US	OH					41.42115	-82.09626	America/New_York	3982
+		Shuangxi		CN	07					27.02248	119.0414	Asia/Shanghai	3980
+		Shirahama		JP	47					24.36097	123.74836	Asia/Tokyo	3942
+		Shoalwater		AU	08					-32.29088	115.71101	Australia/Perth	3928
+		Shortland		AU	02					-32.87883	151.69105	Australia/Sydney	3922
+		Shikabe		JP	12					42.02967	140.82282	Asia/Tokyo	3920
+		Shuanggang		CN	28					39.04395	117.31014	Asia/Shanghai	3914
+		Shishkin Les		RU	48					55.41261	37.18865	Europe/Moscow	3913
+		Shawnigan Lake		CA	02					48.65055	-123.64494	America/Vancouver	3908
+		Shabla		BG	40					43.53983	28.53429	Europe/Sofia	3901
+		Shcherbynivka		UA	05					48.39489	37.79102	Europe/Kyiv	3868
+		Shabrovskiy		RU	71					56.63597	60.58065	Asia/Yekaterinburg	3868
+		Shahjangi		IN	34					25.23142	86.95432	Asia/Kolkata	3866
+		Shrewsbury		US	PA					39.76871	-76.67969	America/New_York	3863
+		Shablykino		RU	56					52.85639	35.19746	Europe/Moscow	3848
+		Shahrak-e Emam		IR	07					28.85262	55.01557	Asia/Tehran	3840
+		Shinshimokawa		JP	12					44.24489	142.67738	Asia/Tokyo	3836
+		Shangani		ZW	02					-19.78333	29.36667	Africa/Harare	3835
+		Shovgenovskiy		RU	01					45.01887	40.22585	Europe/Moscow	3830
+		Sherman		US	CT					41.57926	-73.49568	America/New_York	3827
+shalqiya		Shalqīya		KZ	14					44.00947	67.41062	Asia/Qyzylorda	3822
+		Shrewsbury		US	NJ					40.18261	-74.52932	America/New_York	3809
+		Shahrabad		IR	22					29.0247	51.25263	Asia/Tehran	3787
+		Shannon Hills		US	AR					34.62009	-92.39543	America/Chicago	3786
+		Shipitsyno		RU	06					61.28056	46.52083	Europe/Moscow	3780
+shahrak-e mohajerin		Shahrak-e Mohājerīn		IR	15					32.34994	48.46087	Asia/Tehran	3774
+		Shuikou		CN	07					26.3836	118.73027	Asia/Shanghai	3760
+		Shimsk		RU	52					58.20997	30.7179	Europe/Moscow	3755
+shishavan		Shīshavān		IR	33					37.4643	45.8891	Asia/Tehran	3737
+		Sherwood		US	OH					39.08478	-84.36077	America/New_York	3719
+		Shadyside		US	OH					39.97091	-80.75064	America/New_York	3714
+		Shark River Hills		US	NJ					40.194	-74.04875	America/New_York	3697
+		Shemursha		RU	16					54.88663	47.51893	Europe/Moscow	3690
+		Shan Te Gyi Upper		MM	17					17.03739	96.30293	Asia/Yangon	3647
+		Shuanglong		CN	33					29.08953	108.25773	Asia/Shanghai	3620
+		Shamary		RU	71					57.3434	58.21988	Asia/Yekaterinburg	3605
+		Sheerwater		GB	ENG					51.33581	-0.53438	Europe/London	3603
+		Shunhua		CN	18					26.086	109.25892	Asia/Shanghai	3589
+		Shellharbour		AU	02					-34.58333	150.86667	Australia/Sydney	3552
+		Shuiche		CN	11					27.68694	110.99972	Asia/Shanghai	3550
+shimojo		Shimojō		JP	26					35.39742	137.78605	Asia/Tokyo	3545
+		Shavano Park		US	TX					29.58495	-98.55252	America/Chicago	3527
+		Shirland		GB	ENG					53.12155	-1.40464	Europe/London	3447
+		Shudayag		RU	34					63.52665	53.60582	Europe/Moscow	3446
+		Shchebetovka		UA	11					44.93845	35.15834	Europe/Simferopol	3442
+		Shalvey		AU	02					-33.72687	150.80529	Australia/Sydney	3437
+		Shelopugino		RU	93					51.65215	117.56234	Asia/Chita	3416
+		Sharpes		US	FL					28.43223	-80.76005	America/New_York	3411
+		Sharpsburg		US	PA					40.49451	-79.92644	America/New_York	3398
+		Sheffield		US	MA					42.11037	-73.35511	America/New_York	3393
+		Shuangzhucun		CN	07					26.62939	118.64721	Asia/Shanghai	3390
+		Shackelford		US	CA					37.61382	-120.99271	America/Los_Angeles	3371
+		Shannondale		US	WV					39.21705	-77.80749	America/New_York	3358
+		Shilaoren Shequ		CN	25					36.09798	120.49088	Asia/Shanghai	3355
+		Shapu		CN	30					22.78056	113.82505	Asia/Shanghai	3321
+		Shotorak		IR	42					36.319	59.72488	Asia/Tehran	3315
+		Shaturtorf		RU	47					55.56711	39.42129	Europe/Moscow	3312
+		Sha Bwa		MM	17					16.60935	95.93794	Asia/Yangon	3295
+shiramin		Shīrāmīn		IR	33					37.6404	45.8686	Asia/Tehran	3282
+		Shelby		US	MT					48.50526	-111.85697	America/Denver	3268
+		Sheepmoor		ZA	07					-26.71738	30.29916	Africa/Johannesburg	3267
+		Shuya		RU	28					61.95251	34.23271	Europe/Moscow	3261
+		Shuniah Township		CA	08					48.5242	-89.1147	America/Toronto	3247
+		Shaami-Yurt		RU	12					43.22647	45.38815	Europe/Moscow	3209
+		Shabian		CN	30					22.59618	113.84503	Asia/Shanghai	3208
+		Shahriyar		AZ	50					40.61197	48.64432	Asia/Baku	3200
+		Shypyntsi		UA	03					48.37598	25.75018	Europe/Kyiv	3160
+		Shalanky		UA	25					48.22752	22.88205	Europe/Kyiv	3152
+		Shepsi		RU	38					44.0355	39.1474	Europe/Moscow	3151
+		Shevchenkove		UA	16					46.8629	32.2027	Europe/Kyiv	3150
+		Shedok		RU	38					44.2179	40.8487	Europe/Moscow	3142
+		Sherburn		GB	ENG					54.77606	-1.50474	Europe/London	3140
+		Shanmen		CN	11					27.225	110.69278	Asia/Shanghai	3130
+shorudan		Shorūdān		IR	28					32.5391	51.4892	Asia/Tehran	3114
+		Shangqi Village		TW	01					24.41141	118.21638	Asia/Taipei	3113
+		Sheshtamad		IR	42					35.95969	57.76673	Asia/Tehran	3108
+		Shaumiani		GE	68					41.35134	44.7645	Asia/Tbilisi	3107
+		Sholokhove		UA	04					47.69163	33.98969	Europe/Kyiv	3097
+		Shcheglovo		RU	42					60.02839	30.75289	Europe/Moscow	3095
+		Shumskiy		RU	20					54.8318	99.1328	Asia/Irkutsk	3095
+		Shanxia		CN	07					24.93802	118.8817	Asia/Shanghai	3093
+		Shata		ZA	07					-24.77186	31.0394	Africa/Johannesburg	3073
+		Sherrill		US	NY					43.07368	-75.59824	America/New_York	3066
+		Sha Tin Pass Estate		HK	KWT					22.34981	114.19515	Asia/Hong_Kong	3063
+		Shikhazany		RU	16					55.56047	47.39297	Europe/Moscow	3060
+		Sharga		MN	21					49.04192	102.08925	Asia/Ulaanbaatar	3048
+		Shchelkun		RU	71					56.30338	60.94831	Asia/Yekaterinburg	3044
+		Shenandoah Farms		US	VA					38.98178	-78.07555	America/New_York	3033
+		Shalyhyne		UA	21					51.56988	34.12507	Europe/Kyiv	3031
+shamil-e bala		Shamīl-e Bālā		IR	11					28.1449	56.093	Asia/Tehran	3028
+		Shylivtsi		UA	03					48.4262	26.20272	Europe/Kyiv	3028
+		Shimizu		JP	44					38.70361	140.22556	Asia/Tokyo	3028
+		Shady Spring		US	WV					37.70567	-81.09843	America/New_York	2998
+		Shoalhaven Heads		AU	02					-34.85086	150.74512	Australia/Sydney	2987
+		Shpykiv		UA	23					48.78411	28.56359	Europe/Kyiv	2974
+		Sheridan		US	IN					40.13504	-86.22055	America/Indiana/Indianapolis	2934
+		Shitlu		IN	12					34.23685	74.35099	Asia/Kolkata	2926
+		Shady Cove		US	OR					42.61068	-122.81254	America/Los_Angeles	2904
+shurob		Shŭrob		TJ	03					40.04605	70.54117	Asia/Dushanbe	2900
+		Shipton under Wychwood		GB	ENG					51.86035	-1.59847	Europe/London	2892
+		Shady Shores		US	TX					33.16512	-97.02945	America/Chicago	2866
+		Sherwood		US	WI					44.1736	-88.25983	America/Chicago	2865
+		Shelly Park		NZ	E7					-36.90749	174.9459	Pacific/Auckland	2850
+		Shackle Island		US	TN					36.3706	-86.61666	America/Chicago	2844
+		Shell Point		US	SC					32.78907	-80.10676	America/New_York	2817
+		Shangecun		CN	30					22.57849	113.90422	Asia/Shanghai	2816
+		Shevchenkove		UA	01					49.19181	31.08993	Europe/Kyiv	2802
+		Shenandoah		US	TX					30.18022	-95.45577	America/Chicago	2770
+		Shakhta		RU	90					59.0905	57.6575	Asia/Yekaterinburg	2767
+		Shnogh		AM	06					41.14693	44.84043	Asia/Yerevan	2758
+		Sheridan		US	IL					41.53003	-88.6798	America/Chicago	2743
+		Shramkivka		UA	01					50.13754	32.12572	Europe/Kyiv	2709
+		Shorewood Forest		US	IN					41.46315	-87.14472	America/Chicago	2708
+		Shalakusha		RU	06					62.22472	40.25389	Europe/Moscow	2684
+sheykh shaban		Sheykh Shabān		IR	03					32.58989	50.60387	Asia/Tehran	2683
+		Shinuhayr		AM	08					39.4367	46.31787	Asia/Yerevan	2646
+		Shinbashi		JP	40					35.6638	139.75517	Asia/Tokyo	2617
+		Shafranovo		RU	08					53.96667	54.76667	Asia/Yekaterinburg	2611
+shamsabad		Shamsābād		IR	03					32.16642	50.85349	Asia/Tehran	2609
+		Shippagan		CA	04					47.74424	-64.70804	America/Moncton	2580
+		Shallowater		US	TX					33.68897	-101.99823	America/Chicago	2555
+shoja'		Shojā‘		IR	33					38.9003	45.64352	Asia/Tehran	2538
+		Shipan		CN	33					29.13921	108.20413	Asia/Shanghai	2537
+		Shimshit		IL	03					32.73325	35.24722	Asia/Jerusalem	2514
+shiba		Shība		JP	25					32.46672	131.15754	Asia/Tokyo	2503
+shabel'skoye		Shabel’skoye		RU	38					46.85275	38.47278	Europe/Moscow	2500
+		Shahumyan		AM	06					40.77482	44.54596	Asia/Yerevan	2491
+		Shieldhill		GB	SCT					55.97277	-3.76788	Europe/London	2470
+shahrak-e towhid		Shahrak-e Towḩīd		IR	15					32.2871	48.42826	Asia/Tehran	2451
+		Shikinejima		JP	40					34.32713	139.21823	Asia/Tokyo	2441
+		Sherbrooke		CA	01					53.5763	-113.54748	America/Edmonton	2438
+		Shepherd		US	TX					30.49798	-94.9966	America/Chicago	2418
+		Shapleigh		US	ME					43.54064	-70.84812	America/New_York	2418
+		Shyroke		UA	25					48.22056	23.11332	Europe/Kyiv	2411
+sho'rsuv		Sho‘rsuv		UZ	03					40.28431	70.79972	Asia/Tashkent	2400
+		Shuyskoye		RU	85					59.37356	41.03047	Europe/Moscow	2389
+shahrestan		Shahrestān		IR	08					37.42092	49.81109	Asia/Tehran	2385
+		Shimoni		KE	28					-4.64756	39.38175	Africa/Nairobi	2374
+		Shiringushi		RU	46					53.84851	42.76759	Europe/Moscow	2369
+		Shitkino		RU	20					56.3703	98.3543	Asia/Irkutsk	2363
+		Sharovechka		UA	09					49.41725	26.92023	Europe/Kyiv	2359
+		Sheragul		RU	20					54.46243	100.90994	Asia/Irkutsk	2350
+		Shenandoah		US	VA					38.48512	-78.62502	America/New_York	2340
+		Shell Point		US	SC					32.38353	-80.73594	America/New_York	2336
+		Shawbury		GB	ENG					52.79098	-2.66183	Europe/London	2317
+		Shahrak-e Kheybar		IR	15					32.15191	48.52958	Asia/Tehran	2301
+		Shingletown		US	CA					40.49238	-121.88916	America/Los_Angeles	2283
+		Shugurovo		RU	73					54.50828	52.13265	Europe/Moscow	2243
+shadbad-e 'olya		Shādbād-e ‘Olyā		IR	33					37.9824	46.4207	Asia/Tehran	2229
+		Shenstone		GB	ENG					52.63802	-1.84147	Europe/London	2220
+		Shooli Bazar		PK	02					25.56831	62.14419	Asia/Karachi	2219
+		Sharan		AF	29					33.17568	68.73045	Asia/Kabul	2200
+shimogoto		Shimogotō		JP	03					40.49218	141.17573	Asia/Tokyo	2197
+		Shumikhinskiy		RU	90					58.7448	57.6926	Asia/Yekaterinburg	2192
+		Shinnecock Hills		US	NY					40.89093	-72.4637	America/New_York	2188
+shufah		Shūfah		PS	WE					32.27551	35.08135	Asia/Hebron	2174
+		Shawnee Hills		US	OH					39.65284	-83.78687	America/New_York	2171
+		Shinnston		US	WV					39.39564	-80.30009	America/New_York	2171
+		Shangaly		RU	06					61.12842	43.33427	Europe/Moscow	2164
+		Shirakamut		AM	06					40.85287	44.16366	Asia/Yerevan	2142
+		Shiner		US	TX					29.42913	-97.17054	America/Chicago	2139
+		Shuangshu		CN	28					39.56389	117.02444	Asia/Shanghai	2134
+		Shkilne		UA	11					45.05758	33.89737	Europe/Simferopol	2127
+		Shelby		US	MS					33.95094	-90.76788	America/Chicago	2123
+		Shtulim		IL	01					31.77354	34.68388	Asia/Jerusalem	2116
+		Shuangyang		CN	33					31.4766	109.82302	Asia/Shanghai	2111
+shil'da		Shil’da		RU	55					51.8143	59.7744	Asia/Yekaterinburg	2106
+		Shorabad		AZ	63					40.8199	49.46774	Asia/Baku	2100
+		Shikotan		RU	64					43.79916	146.72164	Asia/Magadan	2100
+		Shelburne		US	MA					42.58981	-72.68842	America/New_York	2094
+shirvaneh		Shīrvāneh		IR	16					34.7953	46.9639	Asia/Tehran	2092
+		Shepherdstown		US	WV					39.4301	-77.80416	America/New_York	2079
+shir mahalleh		Shīr Maḩalleh		IR	35					36.62991	52.4994	Asia/Tehran	2073
+		Shad Bay		CA	07					44.52293	-63.78745	America/Halifax	2053
+		Shimokawauchi		JP	08					37.33333	140.83333	Asia/Tokyo	2044
+		Shorewood Hills		US	WI					43.0775	-89.44568	America/Chicago	2037
+		Shivani Pisa		IN	16					20.0955	76.45295	Asia/Kolkata	2021
+sha'ar efrayim		Sha‘ar Efrayim		IL	02					32.28981	34.99699	Asia/Jerusalem	2020
+		Shawnee Slopes		CA	01					50.92639	-114.08333	America/Edmonton	2020
+		Shorewell Park		AU	06					-41.0699	145.87689	Australia/Hobart	2020
+		Shavertown		US	PA					41.3198	-75.93798	America/New_York	2019
+		Shelby		US	MI					43.60862	-86.36396	America/Detroit	2018
+		Shrub Oak		US	NY					41.32759	-73.81958	America/New_York	2011
+		Sharpton/Glenvale		CA	08					44.32801	-76.6247	America/Toronto	2005
+		Sharpsburg		US	NC					35.8671	-77.82915	America/New_York	2003
+shahrak-e nahal va bazr		Shahrak-e Nahāl Va Baz̄r		IR	44					35.79016	50.94951	Asia/Tehran	2001
+shiraz		Shīrāz		IR	33					37.4344	45.9095	Asia/Tehran	1995
+		Sheldon		US	TX					29.868	-95.12826	America/Chicago	1990
+		Shamrock		US	TX					35.21422	-100.24901	America/Chicago	1989
+sha'alvim		Sha‘alvim		IL	02					31.86996	34.98722	Asia/Jerusalem	1987
+		Sheshory		UA	06					48.32428	24.97016	Europe/Kyiv	1984
+		Shyrokyi Luh		UA	25					48.21531	23.75438	Europe/Kyiv	1964
+		Shoal Bay		AU	02					-32.72231	152.17498	Australia/Sydney	1957
+		Shcherbani		UA	16					47.51979	31.74856	Europe/Kyiv	1944
+shahrak-e kuluri		Shahrak-e Kūlūrī		IR	15					32.35276	48.47059	Asia/Tehran	1941
+		Shenavan		AM	01					40.48328	44.38348	Asia/Yerevan	1929
+		Shenorock		US	NY					41.33176	-73.73819	America/New_York	1898
+		Shubranets		UA	03					48.39552	25.88794	Europe/Kyiv	1888
+sha'abjereh		Sha‘abjereh		IR	29					31.04692	56.20714	Asia/Tehran	1883
+		Shawnee Land		US	VA					39.19149	-78.34556	America/New_York	1873
+		Shcherbani		UA	18					49.53461	34.53753	Europe/Kyiv	1864
+		Shannon		US	GA					34.33676	-85.07134	America/New_York	1862
+		Shipdham		GB	ENG					52.62923	0.88577	Europe/London	1860
+shevir		Shevīr		IR	36					36.23928	49.08828	Asia/Tehran	1850
+		Shorncliffe		AU	04					-27.32759	153.08161	Australia/Brisbane	1842
+		Shutesbury		US	MA					42.45648	-72.40981	America/New_York	1842
+		Shaw		US	MS					33.60211	-90.77458	America/Chicago	1841
+		Shilbottle		GB	ENG					55.37099	-1.6882	Europe/London	1834
+		Shyrokolanivka		UA	16					47.16609	31.43171	Europe/Kyiv	1833
+		Shiel Hill		NZ	F7					-45.88838	170.5301	Pacific/Auckland	1830
+		Shirokovskiy		RU	90					58.8411	57.785	Asia/Yekaterinburg	1823
+		Shenqar		IR	38					36.2891	50.1364	Asia/Tehran	1823
+		Shaowa		CN	15					34.97828	103.56207	Asia/Shanghai	1808
+		Shyrivtsi		UA	03					48.42395	26.29729	Europe/Kyiv	1806
+		Shurdington		GB	ENG					51.86264	-2.1206	Europe/London	1798
+		Sharnbrook		GB	ENG					52.22606	-0.54425	Europe/London	1795
+		Shadeland		US	IN					40.37365	-86.9489	America/Indiana/Indianapolis	1784
+shahrak-e beheshti		Shahrak-e Beheshtī		IR	37					37.16407	54.96766	Asia/Tehran	1778
+		Shenavan		AM	03					40.05548	43.93048	Asia/Yerevan	1776
+		Shatoy		RU	12					42.87153	45.69092	Europe/Moscow	1775
+shamsabad		Shamsābād		IR	04					27.18646	60.36518	Asia/Tehran	1774
+		Shannon		US	MS					34.11622	-88.71172	America/Chicago	1771
+		Shasta		US	CA					40.59932	-122.49196	America/Los_Angeles	1771
+		Shaganappi		CA	01					51.03848	-114.12804	America/Edmonton	1765
+		Shouson Hill		HK	HSO					22.24843	114.17993	Asia/Hong_Kong	1737
+		Shatin		AM	10					39.83612	45.30292	Asia/Yerevan	1734
+		Shelburne Falls		US	MA					42.60425	-72.73926	America/New_York	1731
+		Shamrock		US	TX					32.5993	-96.8875	America/Chicago	1727
+		Shrewton		GB	ENG					51.19194	-1.90264	Europe/London	1723
+		Shindisi		GE	51					41.66464	44.76754	Asia/Tbilisi	1722
+		Shearwater		AU	06					-41.15673	146.53178	Australia/Hobart	1718
+		Shoctic		MX	05					17.22361	-92.48806	America/Mexico_City	1717
+shyamnagar		Shyāmnagar		BD	82					23.2443	89.19362	Asia/Dhaka	1709
+		Shamokin Dam		US	PA					40.8487	-76.81969	America/New_York	1706
+		Shamanka		RU	20					52.07235	103.82434	Asia/Irkutsk	1700
+		Sharivka		UA	07					50.02078	35.4456	Europe/Kyiv	1680
+		Shakhi		RU	04					53.3361	83.3624	Asia/Barnaul	1675
+		Sheldon		AU	04					-27.58436	153.20042	Australia/Brisbane	1667
+		Shevlyakovo		RU	47					56.39733	36.85973	Europe/Moscow	1664
+shahini		Shāhīnī		IR	16					34.92668	46.78827	Asia/Tehran	1663
+		Shaunavon		CA	11					49.65005	-108.4181	America/Regina	1658
+		Shevchenko		UA	05					48.22193	37.14467	Europe/Kyiv	1654
+		Shannon		US	GA					33.40456	-84.46826	America/New_York	1654
+		Shea Heights		CA	05					47.54628	-52.71104	America/St_Johns	1643
+		Shelbina		US	MO					39.69393	-92.04295	America/Chicago	1639
+		Shepherdswell		GB	ENG					51.18713	1.23049	Europe/London	1630
+		Shannon		NZ	F3					-40.54826	175.42021	Pacific/Auckland	1610
+		Shipka		BG	59					42.71172	25.3353	Europe/Sofia	1604
+		Shoreacres		US	TX					29.62023	-95.00993	America/Chicago	1603
+shun'ga		Shun’ga		RU	28					62.594	34.946	Europe/Moscow	1600
+		Sharalday		RU	11					51.02372	107.64463	Asia/Irkutsk	1600
+		Shyshkivtsi		UA	03					48.55048	25.63242	Europe/Kyiv	1598
+		Sharakpur		IN	23					31.14061	75.50762	Asia/Kolkata	1587
+		Sharon		US	WI					42.50252	-88.72899	America/Chicago	1586
+		Shiremanstown		US	PA					40.22342	-76.95359	America/New_York	1580
+shirvaneh deh		Shīrvāneh Deh		IR	33					37.7288	46.908	Asia/Tehran	1573
+		Shanglin		TW	01					24.42758	118.23046	Asia/Taipei	1570
+		Shershentsi		UA	17					47.98823	29.00876	Europe/Kyiv	1555
+		Shelestove		UA	25					48.48225	22.75113	Europe/Kyiv	1555
+		Shearwater		CA	07					44.62676	-63.51369	America/Halifax	1550
+		Shturmove		UA	20					44.56767	33.62245	Europe/Simferopol	1535
+shabilu-ye sofla		Shabīlū-ye Soflá		IR	01					37.0057	46.1451	Asia/Tehran	1533
+shuyukh al 'arrub		Shuyūkh al ‘Arrūb		PS	WE					31.61735	35.14366	Asia/Hebron	1527
+		Shirokiy		RU	05					49.75729	129.51736	Asia/Yakutsk	1519
+		Shefayim		IL	02					32.21745	34.82501	Asia/Jerusalem	1514
+		Shotley Gate		GB	ENG					51.95789	1.26877	Europe/London	1511
+		Shepherd		US	MI					43.52447	-84.69473	America/Detroit	1507
+		Sheberta		RU	20					54.64178	99.89209	Asia/Irkutsk	1500
+shokhaib		shokhaibٍ		SA	10					24.49023	46.26871	Asia/Riyadh	1500
+		Sherwood Content		JM	15					18.39116	-77.62834	America/Jamaica	1499
+		Shreve		US	OH					40.68145	-82.02181	America/New_York	1497
+shabilu-ye 'olya		Shabīlū-ye ‘Olyā		IR	01					37.0039	46.1502	Asia/Tehran	1494
+		Shirokoye		UA	11					45.20029	34.05069	Europe/Simferopol	1491
+		Shamrayeve		UA	10					48.29924	30.2174	Europe/Kyiv	1491
+		Sheffield		AU	06					-41.39947	146.33897	Australia/Hobart	1488
+		Shoshone		US	ID					42.93602	-114.40588	America/Boise	1488
+		Shikitsu		JP	28					34.51244	136.2029	Asia/Tokyo	1479
+		Shoushan		CN	07					26.96444	119.16167	Asia/Shanghai	1470
+		Shebutyntsi		UA	03					48.51945	27.17144	Europe/Kyiv	1463
+		Shchaslyvtseve		UA	08					46.03264	34.83448	Europe/Kyiv	1461
+		Sheynovo		BG	59					42.68333	25.31667	Europe/Sofia	1461
+		Sherston		GB	ENG					51.57205	-2.21278	Europe/London	1449
+		Shillington		GB	ENG					51.99344	-0.36006	Europe/London	1447
+		Shyshkivtsi		UA	03					48.44162	27.15012	Europe/Kyiv	1446
+		Shirley		US	MA					42.5437	-71.64951	America/New_York	1441
+shiveh		Shīveh		IR	36					36.3376	48.39211	Asia/Tehran	1439
+shahrak-e namju		Shahrak-e Nāmjū		IR	11					27.3392	56.3335	Asia/Tehran	1438
+		Shcherbanka		UA	17					46.69534	30.18889	Europe/Kyiv	1436
+shesh bahreh-ye bala		Shesh Bahreh-ye Bālā		IR	03					31.50046	50.80637	Asia/Tehran	1435
+		Shortsville		US	NY					42.9559	-77.22081	America/New_York	1429
+		Shilo		CA	03					49.80551	-99.64634	America/Winnipeg	1419
+shureki		Shūrekī		IR	22					28.8345	51.2006	Asia/Tehran	1415
+		Shwe Hlay Chaung Pa		MM	17					16.66652	96.14558	Asia/Yangon	1410
+		Sharon		US	MS					31.7896	-89.09867	America/Chicago	1406
+		Shipley Hill		US	MD					39.28631	-76.65711	America/New_York	1404
+		Sharbot Lake		CA	08					44.77389	-76.68722	America/Toronto	1400
+		Shoal Creek		US	AL					33.43076	-86.61092	America/Chicago	1400
+		Shoresh		IL	06					31.79711	35.06525	Asia/Jerusalem	1399
+shiravand		Shīrāvand		IR	10					33.7602	47.0888	Asia/Tehran	1391
+		Shattuck		US	OK					36.27614	-99.88276	America/Chicago	1385
+		Shell Knob		US	MO					36.63229	-93.63436	America/Chicago	1379
+		Shyroke		UA	17					45.96499	30.0903	Europe/Kyiv	1374
+		Shumeyka		RU	67					51.56361	46.24833	Europe/Saratov	1370
+		Shoemakersville		US	PA					40.50093	-75.96993	America/New_York	1369
+shahr kola		Shahr Kolā		IR	35					36.54817	51.99806	Asia/Tehran	1367
+		Sheliuhy		UA	26					46.55806	35.2358	Europe/Kyiv	1362
+		Sherkaly		RU	32					62.75806	65.47528	Asia/Yekaterinburg	1361
+		Shybalyn		UA	22					49.43966	25.00035	Europe/Kyiv	1359
+		Shelkovichnoye		UA	11					45.18748	33.68807	Europe/Simferopol	1357
+		Shadwell		GB	ENG					53.8546	-1.4726	Europe/London	1352
+		Shyroke		UA	08					46.19991	32.90396	Europe/Kyiv	1347
+		Shorewood-Tower Hills-Harbert		US	MI					41.88169	-86.61409	America/Detroit	1344
+shir kola		Shīr Kolā		IR	35					36.51724	52.21788	Asia/Tehran	1342
+shelu gerd		Shelū Gerd		IR	42					36.57305	59.23547	Asia/Tehran	1337
+		Shelter Island		US	NY					41.06815	-72.33869	America/New_York	1333
+		Sherburne		US	NY					42.67813	-75.49851	America/New_York	1332
+		Shelburne		CA	07					43.76325	-65.32355	America/Halifax	1330
+		Shell Rock		US	IA					42.71026	-92.58297	America/Chicago	1323
+		Shemokmedi		GE	65					41.9096	42.06693	Asia/Tbilisi	1322
+		Shave Tsiyyon		IL	03					32.98098	35.08331	Asia/Jerusalem	1321
+		Shell Lake		US	WI					45.73939	-91.92545	America/Chicago	1315
+		Shangcang		CN	28					39.89944	117.38806	Asia/Shanghai	1312
+		Shawsville		US	VA					37.16847	-80.25532	America/New_York	1310
+		Shimukappu		JP	12					43.0	142.41667	Asia/Tokyo	1306
+		Sharon		AU	04					-24.87593	152.26994	Australia/Brisbane	1305
+		Shandon		US	CA					35.65525	-120.37543	America/Los_Angeles	1295
+		Shadoxhurst		GB	ENG					51.10797	0.81917	Europe/London	1287
+		Shtykovo		RU	59					43.3884	132.36223	Asia/Vladivostok	1285
+shamsabad-e borzu		Shamsābād-e Borzū		IR	07					29.96594	52.85327	Asia/Tehran	1281
+		Shelly Beach		AU	02					-33.36999	151.48522	Australia/Sydney	1280
+shibakoen		Shibakōen		JP	40					35.65775	139.7476	Asia/Tokyo	1278
+		Shahumyan		AM	03					40.21393	44.30011	Asia/Yerevan	1277
+shamsi		Shamsī		IR	40					32.09913	54.10998	Asia/Tehran	1267
+		Shirasawa		JP	03					40.59012	140.28395	Asia/Tokyo	1265
+		Shayi Community		CN	30					22.73728	113.80469	Asia/Shanghai	1265
+		Shap		GB	ENG					54.53149	-2.67551	Europe/London	1264
+		Sharp-Leadenhall		US	MD					39.27682	-76.61769	America/New_York	1260
+		Shorapani		GE	66					42.09595	43.08248	Asia/Tbilisi	1258
+		Sherwood		CA	01					53.52917	-113.58333	America/Edmonton	1254
+		Shosanbetsu		JP	12					44.53361	141.76972	Asia/Tokyo	1249
+shubarkol		Shubarköl		KZ	12					48.88222	68.80722	Asia/Almaty	1247
+		Shimonakatsukawa		JP	08					37.33731	139.60694	Asia/Tokyo	1246
+		Sheridan		US	CA					38.97962	-121.37551	America/Los_Angeles	1238
+		Shenandoah Heights		US	PA					40.82759	-76.20688	America/New_York	1233
+		Shevchenkove		UA	16					47.54366	32.52803	Europe/Kyiv	1228
+		Shelburn		US	IN					39.17837	-87.39363	America/Indiana/Indianapolis	1223
+		Shullsburg		US	WI					42.57334	-90.23096	America/Chicago	1210
+		Shawville		CA	10					45.60011	-76.4827	America/Toronto	1203
+		Sherburn Hill		GB	ENG					54.7727	-1.47985	Europe/London	1202
+shal'skiy		Shal’skiy		RU	28					61.79698	36.0168	Europe/Moscow	1200
+		Shubenka		RU	04					52.6551	85.09858	Asia/Barnaul	1200
+		Shell Valley		US	ND					48.79806	-99.86486	America/Chicago	1197
+		Shellbrook		CA	11					53.21679	-106.40109	America/Regina	1192
+		Sherwood Shores		US	TX					33.85232	-96.81778	America/Chicago	1190
+		Sherborne St John		GB	ENG					51.29705	-1.11387	Europe/London	1186
+		Shokan		US	NY					41.97343	-74.21209	America/New_York	1183
+		Shyrokyne		UA	05					47.09839	37.81795	Europe/Kyiv	1180
+		Shakar Pur Baramad		IN	07					28.62081	77.27938	Asia/Kolkata	1178
+		Shebunino		RU	64					46.42839	141.85778	Asia/Sakhalin	1177
+		Shediac Bridge-Shediac River		CA	04					46.26886	-64.60047	America/Moncton	1177
+shahid kamju		Shahīd Kāmjū		IR	42					36.38506	59.64381	Asia/Tehran	1171
+		Shamiram		AM	01					40.27654	44.09846	Asia/Yerevan	1170
+		Shillingstone		GB	ENG					50.89567	-2.24495	Europe/London	1170
+		Shawneetown		US	IL					37.7131	-88.1867	America/Chicago	1164
+		Shaburnovo		RU	47					56.55	37.93333	Europe/Moscow	1155
+		Shaki		AM	08					39.56499	45.99861	Asia/Yerevan	1152
+		Sherpur		IN	23					31.04322	75.59414	Asia/Kolkata	1152
+shurak-e maleki		Shūrak-e Malekī		IR	42					36.07	60.2242	Asia/Tehran	1151
+shamsabad		Shamsābād		IR	29					27.43921	57.90281	Asia/Tehran	1151
+		Sheffield		US	IA					42.8933	-93.2152	America/Chicago	1140
+		Ship Bottom		US	NJ					39.6429	-74.18042	America/New_York	1135
+		Sheffield		US	PA					41.70395	-79.0356	America/New_York	1132
+		Shenik		AM	03					40.213	43.77033	Asia/Yerevan	1132
+		Shirokaya Rechka		RU	71					56.79858	60.48522	Asia/Yekaterinburg	1131
+		Shtormovoye		UA	11					45.26717	33.08693	Europe/Simferopol	1124
+		Shonguy		RU	49					68.743	33.158	Europe/Moscow	1122
+shalivand		Shalīvand		IR	33					37.387	46.4396	Asia/Tehran	1114
+		Shyroke		UA	26					48.09556	35.64948	Europe/Kyiv	1112
+		Shinpokh		PK	03					34.32959	71.17852	Asia/Karachi	1111
+shahanpur		Shāhānpur		BD	82					23.75272	89.10804	Asia/Dhaka	1106
+		Shehyni		UA	15					49.80126	22.97485	Europe/Kyiv	1100
+shul'gin log		Shul’gin Log		RU	04					52.16985	85.85573	Asia/Barnaul	1100
+		Shepparton East		AU	07					-36.40156	145.47765	Australia/Melbourne	1100
+		Shinglehouse		US	PA					41.96368	-78.19084	America/New_York	1093
+		Shanghua		CN	30					22.58073	113.9039	Asia/Shanghai	1093
+		Shom		UA	25					48.28849	22.43719	Europe/Kyiv	1091
+		Sherburn		US	MN					43.65218	-94.72692	America/Chicago	1089
+		Shipham		GB	ENG					51.31428	-2.8001	Europe/London	1087
+		Shestakovo		RU	20					56.4915	103.96	Asia/Irkutsk	1084
+		Shuidatian		CN	11					27.85222	109.60472	Asia/Shanghai	1080
+		Shchaslyve		UA	16					46.90641	31.47411	Europe/Kyiv	1067
+		Shuvakish		RU	71					56.9187	60.47727	Asia/Yekaterinburg	1067
+		Shelton		US	NE					40.77918	-98.73091	America/Chicago	1064
+shumia		Shūmīā		IR	35					36.55865	52.25598	Asia/Tehran	1049
+		Sheshatshiu		CA	05					53.51868	-60.14594	America/Goose_Bay	1049
+		Shelter Island Heights		US	NY					41.08399	-72.35592	America/New_York	1048
+		Shyroke		UA	26					46.94345	34.93157	Europe/Kyiv	1048
+		Sheffield Estates		CA	05					47.53363	-52.74299	America/St_Johns	1045
+		Shelby		US	AL					33.1104	-86.58415	America/Chicago	1044
+		Shuangxi		CN	11					27.22833	109.85583	Asia/Shanghai	1040
+		Shirak		AM	07					40.84042	43.91582	Asia/Yerevan	1038
+		Shafer		US	MN					45.38691	-92.74771	America/Chicago	1036
+		Shandryholove		UA	05					49.09083	37.72106	Europe/Kyiv	1035
+		Shenzhen Bay Park		CN						22.49943	113.95171	Asia/Shanghai	1032
+		Sharpness		GB	ENG					51.71972	-2.4775	Europe/London	1029
+		Sheldon		US	IL					40.7692	-87.56392	America/Chicago	1024
+shur daraq		Shūr Daraq		IR	33					38.3505	45.8915	Asia/Tehran	1021
+		Sheriff Hutton		GB	ENG					54.08904	-1.00639	Europe/London	1019
+		Sheltozero		RU	28					61.36667	35.36667	Europe/Moscow	1012
+		Sherrills Ford		US	NC					35.62041	-80.98647	America/New_York	1007
+		Shyroke		UA	05					47.95735	38.2316	Europe/Kyiv	1001
+		Shaw		GB	ENG					53.56667	-2.08333	Europe/London	1001
+		Sherington		GB	ENG					52.11172	-0.69973	Europe/London	954
+		Shilla		PE	02					-9.23073	-77.62572	America/Lima	943
+		Shakhove		UA	05					48.46036	37.34976	Europe/Kyiv	899
+		Shemgang		BT	18					27.21689	90.65793	Asia/Thimphu	852
+		Shoals		US	IN					38.66644	-86.79111	America/Indiana/Vincennes	782
+		Sharon Springs		US	KS					38.89779	-101.75212	America/Denver	761
+		Shirac		PE	06					-7.34924	-78.04782	America/Lima	626
+		Shalfleet		GB	ENG					50.70113	-1.42007	Europe/London	605
+		Shunqui		PE	10					-9.73137	-76.78345	America/Lima	570
+		Shuakhevi		GE	04					41.62566	42.18615	Asia/Tbilisi	566
+		Shalbourne		GB	ENG					51.36358	-1.55053	Europe/London	558
+		Shelbyville		US	MO					39.80587	-92.04156	America/Chicago	526
+		Shupluy		PE	02					-9.21682	-77.6937	America/Lima	173
+		Sheldon		US	ND					46.5858	-97.4912	America/Chicago	124
+shihan as sufla		Shiḩan as Suflá		YE	03					17.76999	52.48925	Asia/Aden	0
+shibam		Shibām		YE	10					15.50943	43.90445	Asia/Aden	0
+		Sharas		YE	22					15.71233	43.64925	Asia/Aden	0
+shaharat al ghis		Shahārat al Ghīs		YE	19					16.18411	43.70228	Asia/Aden	0
+shir gah		Shīr Gāh		IR	35					36.2987	52.89021	Asia/Tehran	0
+shuyukh tahtani		Shuyūkh Taḩtānī		SY	09					36.75059	38.07676	Asia/Damascus	0
+shin		Shīn		SY	11					34.77863	36.42366	Asia/Damascus	0
+shaykh al hadid		Shaykh al Ḩadīd		SY	09					36.50069	36.59945	Asia/Damascus	0
+sharan		Sharān		SY	09					36.62336	36.93659	Asia/Damascus	0
+		Shvaikivka		UA	27					49.99449	28.51139	Europe/Kyiv	0
+		Shulhynka		UA	14					49.14295	38.92253	Europe/Kyiv	0
+		Shpaniv		UA	19					50.66301	26.26291	Europe/Kyiv	0
+		Shyroke		UA	26					47.91174	34.90318	Europe/Kyiv	0
+		Shyrokyi		UA	14					48.83064	39.63649	Europe/Kyiv	0
+		Shchyborivka		UA	09					49.67095	27.02386	Europe/Kyiv	0
+shtiqen		Shtiqën		AL	47					42.04056	20.43417	Europe/Tirane	0
+		Shishtavec		AL	47					41.98	20.60583	Europe/Tirane	0
+		Shirgjan		AL	43					41.05194	20.05333	Europe/Tirane	0
+shengjin		Shëngjin		AL	48					41.92611	20.18833	Europe/Tirane	0
+shenmeri		Shënmëri		AL	47					42.10417	20.23833	Europe/Tirane	0
+		Shumanay Shahri		UZ	09					42.63433	58.9306	Asia/Samarkand	0
+shahrak-e bakharz		Shahrak-e Bākharz		IR	42					34.99204	60.31714	Asia/Tehran	0
+shewah		S̲h̲ēwah		AF	18					34.57169	70.58859	Asia/Kabul	0
+shaykh amir kelay		Shaykh Amīr Kêlay		AF	37					33.28744	69.91283	Asia/Kabul	0
+shwak		Shwāk		AF	36					33.42386	69.37684	Asia/Kabul	0
+shahr-e safa		Shahr-e Şafā		AF	28					31.80347	66.32376	Asia/Kabul	0
+shahran		Shahrān		AF	01					36.97984	70.73928	Asia/Kabul	0
+		Shigar		PK	07					35.42376	75.73911	Asia/Karachi	0
+shurobod		Shŭrobod		TJ	02					37.84137	70.04865	Asia/Dushanbe	0
+		Shule		CN	13					39.40144	76.05336	Asia/Shanghai	0
+		Shimen		CN	29					25.88965	99.36868	Asia/Shanghai	0
+		Shengping		CN	29					28.48563	98.91139	Asia/Shanghai	0
+shyaphru		Shyāphru		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.16438	85.3384	Asia/Kathmandu	0
+shripur		Shri̇̄pur		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.86281	85.7819	Asia/Kathmandu	0
+shitalpati		Shitalpāṭi̇̄		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.36825	82.191	Asia/Kathmandu	0
+shrikot		Shri̇̄koṭ		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.98041	81.47336	Asia/Kathmandu	0
+		Shikha		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.44236	83.6728	Asia/Kathmandu	0
+		Shringa		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.8	84.33333	Asia/Kathmandu	0
+shivaganj		Shivagañj		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.60557	87.07573	Asia/Kathmandu	0
+shyauliban		Shyāuli̇̄bāṅ		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.31298	82.94835	Asia/Kathmandu	0
+shyal kotila		Shyāl Koṭilā		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12385	80.81309	Asia/Kathmandu	0
+		Shahrisabz Shahri		UZ	08					39.05206	66.82083	Asia/Samarkand	0
+sherwani-ye bala		Shērwānī-ye Bālā		AF	14					35.01468	69.59934	Asia/Kabul	0
+shahmirpet		Shahmīrpet		IN	40					17.59455	78.57493	Asia/Kolkata	0
+shchuch'ye		Shchuch’ye		RU	40					55.2088	62.74791	Asia/Yekaterinburg	0
+		Shiree		MN	09					47.49714	96.80311	Asia/Hovd	0
+		Sharga		MN	13					49.8	98.8	Asia/Ulaanbaatar	0
+		Sharga		MN	10					46.25	95.26667	Asia/Hovd	0
+		Sharbulag		MN	19					48.81667	93.1	Asia/Hovd	0
+		Sharbaqty		KZ	11					52.49087	78.15556	Asia/Almaty	0
+shaul'der		Shaul’der		KZ	10					42.79097	68.37172	Asia/Almaty	0
+		Shayar		CN	13					41.22323	82.77787	Asia/Shanghai	0
+		Shuiding		CN	13					44.05147	80.87471	Asia/Shanghai	0
+		Shanshan		CN	13					42.8675	90.20463	Asia/Shanghai	0
+		Shuimogou		CN	13					43.83608	87.65511	Asia/Shanghai	0
+		Shucheng		CN	04					34.12128	118.78078	Asia/Shanghai	0
+		Shuitou		CN	24					36.97306	111.2091	Asia/Shanghai	0
+		Shuidong		CN	30					21.5134	111.00184	Asia/Shanghai	0
+		Shuibian		CN	03					27.60805	115.32636	Asia/Shanghai	0
+		Shucheng Chengguanzhen		CN	01					31.47448	116.95207	Asia/Shanghai	0
+		Shuangxi		CN	03					28.86295	115.35194	Asia/Shanghai	0
+		Shuangshipu		CN	26					33.91705	106.52466	Asia/Shanghai	0
+		Shuangjiang		CN	33					30.92624	108.71044	Asia/Shanghai	0
+		Shuangjiang		CN	29					24.17261	102.40049	Asia/Shanghai	0
+		Shouchun		CN	01					32.58162	116.79291	Asia/Shanghai	0
+		Shishi		CN	07					24.74203	118.63638	Asia/Shanghai	0
+		Shilu		CN	31					19.25984	109.04884	Asia/Shanghai	0
+		Shijiao		CN	30					23.86949	113.5284	Asia/Shanghai	0
+		She Xian		CN	10					36.56785	113.66231	Asia/Shanghai	0
+		Shedian		CN	09					33.05375	112.92991	Asia/Shanghai	0
+		Shenze		CN	10					38.18314	115.19769	Asia/Shanghai	0
+		Shenzhou		CN	10					38.00512	115.55626	Asia/Shanghai	0
+		Shenqiu		CN	09					33.40224	115.0776	Asia/Shanghai	0
+		Shanhu		CN	02					29.59583	120.81667	Asia/Shanghai	0
+		Shengrenjian		CN	24					34.84422	111.19131	Asia/Shanghai	0
+		Shayang		CN	12					30.70937	112.58849	Asia/Shanghai	0
+		Shawan		CN	32					29.41117	103.54327	Asia/Shanghai	0
+		Shashi		CN	12					30.30722	112.24472	Asia/Shanghai	0
+		Shaping		CN	32					29.23082	103.26587	Asia/Shanghai	0
+		Shanhe		CN	15					35.48436	108.36398	Asia/Shanghai	0
+		Shangtang		CN	02					28.15541	120.6882	Asia/Shanghai	0
+		Shangshui		CN	09					33.54968	114.60062	Asia/Shanghai	0
+		Shangpai		CN	01					31.74565	117.16109	Asia/Shanghai	0
+		Shangli		CN	03					27.8771	113.792	Asia/Shanghai	0
+		Shangjie		CN	29					25.67012	99.95818	Asia/Shanghai	0
+		Shanghe		CN	25					37.30611	117.15345	Asia/Shanghai	0
+		Shanghang		CN	07					25.05644	116.41154	Asia/Shanghai	0
+		Shangcheng		CN	09					31.80493	115.39874	Asia/Shanghai	0
+		Shangcai		CN	09					33.26809	114.26942	Asia/Shanghai	0
+		Shancheng		CN	07					24.49155	117.34568	Asia/Shanghai	0
+		Shahe		CN	15					39.14165	100.17836	Asia/Shanghai	0
+		Shahejie		CN	03					29.60794	115.8872	Asia/Shanghai	0
+		Shunling		CN	11					25.59167	111.93028	Asia/Shanghai	0
+		Shuanghejiedao		CN	32					30.37448	106.77266	Asia/Shanghai	0
+		Shahe		CN	10					36.86078	114.50215	Asia/Shanghai	0
+		Shangguan		CN	24					39.06901	112.92913	Asia/Shanghai	0
+		Shanglin		CN	16					23.43481	108.59793	Asia/Shanghai	0
+		Shireet		MN	17					45.72727	112.35563	Asia/Ulaanbaatar	0
+		Shiree		MN	15					45.85	103.4	Asia/Ulaanbaatar	0
+		Sharhulsan		MN	14					44.65	104.05	Asia/Ulaanbaatar	0
+		Shulinzhao		CN	20					40.39278	110.02694	Asia/Shanghai	0
+		Shuangtashan		CN	10					40.94778	117.79472	Asia/Shanghai	0
+		Shuguang		CN	08					47.72411	128.67399	Asia/Shanghai	0
+		Shendam		NG	49					8.87866	9.53464	Africa/Lagos	0
+		Shelleng		NG	35					9.89647	12.00572	Africa/Lagos	0
+		Share		NG	30					8.82329	4.97637	Africa/Lagos	0
+		Shanono		NG	29					12.05154	7.992	Africa/Lagos	0
+		Shagari		NG	51					12.62727	4.99295	Africa/Lagos	0
+		Shotwick		GB	ENG					53.23938	-2.99056	Europe/London	0
+		Shotton		GB	ENG					54.78333	-1.36667	Europe/London	0
+		Shinfield		GB	ENG					51.40542	-0.94534	Europe/London	0
+		Shenley Church End		GB	ENG					52.02522	-0.78994	Europe/London	0
+		Shafton		GB	ENG					53.59286	-1.40925	Europe/London	0
+sheze		Shezë		AL	43					41.02417	19.81611	Europe/Tirane	0
+shenkoll		Shënkoll		AL	48					41.69083	19.65333	Europe/Tirane	0
+shengjergj		Shëngjergj		AL	50					41.18333	19.53333	Europe/Tirane	0
+shales		Shalës		AL	43					40.99861	19.94778	Europe/Tirane	0
+		Shushufindi		EC	22					-0.18555	-76.64491	America/Guayaquil	0
+		Shell		EC	17					-1.50538	-78.06332	America/Guayaquil	0
+		Shucushuyacu		PE	16					-6.01667	-75.85	America/Lima	0
+		Shapaja		PE	22					-6.57972	-76.26278	America/Lima	0
+		Shanao		PE	22					-6.41133	-76.59396	America/Lima	0
+		Shamboyacu		PE	22					-7.02308	-76.13298	America/Lima	0
+		Shiqiao		CN	02					27.98195	120.55917	Asia/Shanghai	0
+		Shunde		CN	30					22.80087	113.29208	Asia/Shanghai	0
+		Shivapuri		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.79657	85.36171	Asia/Kathmandu	0
+		Shirong		CN	32					29.35092	102.65248	Asia/Shanghai	0
+shiveegovi		Shiveegovĭ		MN	24					46.10558	108.62061	Asia/Ulaanbaatar	0
+		Shoushan		CN	26					34.27771	107.74619	Asia/Shanghai	0
+		Shatoja		PE	22					-6.52821	-76.71823	America/Lima	0
+		Shivakham		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.22079	87.11473	Asia/Kathmandu	0
+		Shriwani		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.14111	86.94761	Asia/Kathmandu	0
+		Shyamshila		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.1796	87.10327	Asia/Kathmandu	0
+		Shivadwar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.44494	84.38864	Asia/Kathmandu	0
+		Shivadwar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.44025	84.4028	Asia/Kathmandu	0
+		Shitalpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.43705	84.29029	Asia/Kathmandu	0
+		Shikhardanda		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.61224	84.64958	Asia/Kathmandu	0
+		Shisanghari		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.60142	84.63876	Asia/Kathmandu	0
+		Shivapur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.6021	84.65695	Asia/Kathmandu	0
+		Shastriyachok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67821	84.4218	Asia/Kathmandu	0
+		Shivalayachok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.69818	84.43579	Asia/Kathmandu	0
+		Shivaghat		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67717	84.38147	Asia/Kathmandu	0
+		Sharadpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.66713	84.43679	Asia/Kathmandu	0
+		Sharadpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.66349	84.43055	Asia/Kathmandu	0
+		Shivalayachok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.65967	84.44042	Asia/Kathmandu	0
+		Shivalayachok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.6447	84.56781	Asia/Kathmandu	0
+		Shisawarghumati		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.62466	84.25204	Asia/Kathmandu	0
+		Shripur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.64363	84.37747	Asia/Kathmandu	0
+		Shripur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.64424	84.3703	Asia/Kathmandu	0
+		Shitalpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.45649	84.27802	Asia/Kathmandu	0
+		Shitalpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.4465	84.27883	Asia/Kathmandu	0
+		Sheragada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06839	81.35003	Asia/Kathmandu	0
+		Shashinagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.6215	84.28677	Asia/Kathmandu	0
+		Shashinagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.63144	84.28661	Asia/Kathmandu	0
+		Shitalpani		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.57909	84.33753	Asia/Kathmandu	0
+		Shantichok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.68262	84.54323	Asia/Kathmandu	0
+		Shanti Bajar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.60179	84.5989	Asia/Kathmandu	0
+		Shikaritar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.64842	84.65309	Asia/Kathmandu	0
+		Shyamrang		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.7237	84.75324	Asia/Kathmandu	0
+		Sharanpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67957	84.33384	Asia/Kathmandu	0
+		Shera		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06077	81.31741	Asia/Kathmandu	0
+		Shukranagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.58193	84.26905	Asia/Kathmandu	0
+		Shosi		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.58983	84.27058	Asia/Kathmandu	0
+		Shobhapur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.54374	84.55506	Asia/Kathmandu	0
+		Shankarchok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.60517	84.3164	Asia/Kathmandu	0
+		Shantichok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.61868	84.52848	Asia/Kathmandu	0
+		Sharadanagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.64656	84.3284	Asia/Kathmandu	0
+		Sherbas		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.75217	84.59024	Asia/Kathmandu	0
+		Shaktikhor		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.72321	84.61199	Asia/Kathmandu	0
+		Shantipur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.61193	84.37741	Asia/Kathmandu	0
+		Shantipur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.6082	84.37183	Asia/Kathmandu	0
+		Shribasta		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13746	81.16823	Asia/Kathmandu	0
+		Shaileshwari		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33932	80.6187	Asia/Kathmandu	0
+		Shirsani		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31269	80.46667	Asia/Kathmandu	0
+		Shanti Bajar		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.799	81.69051	Asia/Kathmandu	0
+		Shitalgaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.93542	81.5664	Asia/Kathmandu	0
+		Shanti Bajar		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.85239	81.59071	Asia/Kathmandu	0
+		Shanti Bajar		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.68266	81.69621	Asia/Kathmandu	0
+		Shirpali		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.91052	81.87703	Asia/Kathmandu	0
+		Sheripata		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.9887	81.53127	Asia/Kathmandu	0
+		Shrikot		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.98166	81.47628	Asia/Kathmandu	0
+		Shikhardanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.94513	83.1757	Asia/Kathmandu	0
+		Shrigaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13286	82.19013	Asia/Kathmandu	0
+		Shantipur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.82378	82.50551	Asia/Kathmandu	0
+		Shivapur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.10134	82.41667	Asia/Kathmandu	0
+		Shahipur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.99617	82.53697	Asia/Kathmandu	0
+		Shukrabar		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.01165	82.3901	Asia/Kathmandu	0
+		Shantipur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.17006	82.21215	Asia/Kathmandu	0
+		Shrigaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.8618	82.5722	Asia/Kathmandu	0
+		Shivapur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.16567	82.30613	Asia/Kathmandu	0
+		Shivapur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.15497	82.2769	Asia/Kathmandu	0
+		Shikhar Danda		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.72393	80.64451	Asia/Kathmandu	0
+		Shikhar Danda		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.71773	80.62899	Asia/Kathmandu	0
+		Shivchuli		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.80616	80.96342	Asia/Kathmandu	0
+		Shankarpur		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.73431	80.4423	Asia/Kathmandu	0
+		Shantipur		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.70622	80.38	Asia/Kathmandu	0
+		Shripur		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.73006	80.3925	Asia/Kathmandu	0
+		Shirechuli		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.73034	84.68387	Asia/Kathmandu	0
+		Shamidanda		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.94629	84.75914	Asia/Kathmandu	0
+		Shivakharka		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.03692	84.9901	Asia/Kathmandu	0
+		Shikharkateri		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.15722	87.28918	Asia/Kathmandu	0
+		Shrinagi		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.17029	87.36073	Asia/Kathmandu	0
+		Shikharpur		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.87582	87.42841	Asia/Kathmandu	0
+		Shikharpur		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.88156	87.42265	Asia/Kathmandu	0
+		Shivapur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.75233	85.95477	Asia/Kathmandu	0
+		Shivapur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.75058	85.953	Asia/Kathmandu	0
+		Shangkarpur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.857	86.09597	Asia/Kathmandu	0
+		Shrikhanda Theda		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.89569	86.09492	Asia/Kathmandu	0
+		Shrirampur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.88734	86.09719	Asia/Kathmandu	0
+		Shivanagar		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.9218	85.95069	Asia/Kathmandu	0
+		Shivanagar		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.91128	85.95327	Asia/Kathmandu	0
+		Shripur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.92174	85.96851	Asia/Kathmandu	0
+		Shikari Madhubasa		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.94196	86.008	Asia/Kathmandu	0
+		Shikari Madhubasa Muldanda		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.94119	86.01332	Asia/Kathmandu	0
+		Shantipur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.85959	85.93689	Asia/Kathmandu	0
+		Shahare		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.54376	86.04535	Asia/Kathmandu	0
+		Shankhetari		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.97152	83.1054	Asia/Kathmandu	0
+		Shankhetari		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.97293	83.11965	Asia/Kathmandu	0
+		Shabdu		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.87116	83.16052	Asia/Kathmandu	0
+		Shaharetar		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.50556	86.10465	Asia/Kathmandu	0
+		Shahare		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.50969	86.12614	Asia/Kathmandu	0
+		Shahare		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.51172	86.12249	Asia/Kathmandu	0
+		Shyama		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.62135	86.29424	Asia/Kathmandu	0
+		She -Shikhar		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.29009	82.79297	Asia/Kathmandu	0
+		Shergaun		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.06485	82.74291	Asia/Kathmandu	0
+		Shyangta		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.04212	82.90729	Asia/Kathmandu	0
+		She Gumba		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.3524	82.96523	Asia/Kathmandu	0
+		Shankargaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33682	80.91605	Asia/Kathmandu	0
+		Shayaule		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32952	80.91358	Asia/Kathmandu	0
+		Shivanarokholagaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10269	81.05155	Asia/Kathmandu	0
+		Shyal Kotila		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12599	80.81538	Asia/Kathmandu	0
+		Shahikot		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29383	81.08625	Asia/Kathmandu	0
+		Shante		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31457	80.8837	Asia/Kathmandu	0
+		Shantinagar		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27101	81.0366	Asia/Kathmandu	0
+		Shivanagar		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01123	80.73687	Asia/Kathmandu	0
+		Shanti-Bajar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.08521	84.82277	Asia/Kathmandu	0
+		Shikhare		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.04028	84.7025	Asia/Kathmandu	0
+		Shahichhap		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7799	84.8052	Asia/Kathmandu	0
+		Shyamchet		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.14174	84.89171	Asia/Kathmandu	0
+		Shridanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.97119	84.58409	Asia/Kathmandu	0
+		Shikhardanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.961	84.57152	Asia/Kathmandu	0
+		Shikhar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.9616	84.62214	Asia/Kathmandu	0
+		Shikhar Bhorle		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.06524	84.64496	Asia/Kathmandu	0
+		Shikhar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.04751	84.64813	Asia/Kathmandu	0
+		Shyamrang		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.14218	84.8485	Asia/Kathmandu	0
+		Shirthum		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12348	83.20715	Asia/Kathmandu	0
+		Shrikharka		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.03403	83.49468	Asia/Kathmandu	0
+		Shantipur		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.11332	83.41687	Asia/Kathmandu	0
+		Shiv Shiv		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.13554	81.38781	Asia/Kathmandu	0
+		Shantidadagaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.78137	87.7403	Asia/Kathmandu	0
+		Shera		NP	1	Ilam	इलाम	Koshi	कोशी	26.80335	87.9106	Asia/Kathmandu	0
+		Shanischare Peltimari		NP	1	Ilam	इलाम	Koshi	कोशी	26.69168	87.72609	Asia/Kathmandu	0
+		Shikharkateri		NP	1	Ilam	इलाम	Koshi	कोशी	26.74678	87.69635	Asia/Kathmandu	0
+		Shikari Bhanjyang		NP	1	Ilam	इलाम	Koshi	कोशी	26.95975	87.77623	Asia/Kathmandu	0
+		Shantinagar		NP	1	Ilam	इलाम	Koshi	कोशी	26.80005	88.09232	Asia/Kathmandu	0
+		Shanishchare		NP	1	Ilam	इलाम	Koshi	कोशी	26.97918	88.0604	Asia/Kathmandu	0
+		Shivalayachok		NP	1	Ilam	इलाम	Koshi	कोशी	26.92179	87.69884	Asia/Kathmandu	0
+		Shukrabare		NP	1	Ilam	इलाम	Koshi	कोशी	26.9255	87.99448	Asia/Kathmandu	0
+		Shangkhabung		NP	1	Ilam	इलाम	Koshi	कोशी	26.96289	88.04218	Asia/Kathmandu	0
+		Shantigolai		NP	1	Ilam	इलाम	Koshi	कोशी	26.88087	88.03276	Asia/Kathmandu	0
+		Shanti Bajar		NP	1	Ilam	इलाम	Koshi	कोशी	26.87548	88.15251	Asia/Kathmandu	0
+		Shantidhara		NP	1	Ilam	इलाम	Koshi	कोशी	26.8678	88.16409	Asia/Kathmandu	0
+		Shikarigaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.85021	88.1345	Asia/Kathmandu	0
+		Shantidanda		NP	1	Ilam	इलाम	Koshi	कोशी	26.9492	87.87012	Asia/Kathmandu	0
+		Shantipur		NP	1	Ilam	इलाम	Koshi	कोशी	26.839	88.01921	Asia/Kathmandu	0
+		Shribung		NP	1	Ilam	इलाम	Koshi	कोशी	26.91602	88.12883	Asia/Kathmandu	0
+		Shreeantu		NP	1	Ilam	इलाम	Koshi	कोशी	26.89239	88.13523	Asia/Kathmandu	0
+		Shivapuri		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.8356	82.01622	Asia/Kathmandu	0
+		Shirbari		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.6574	82.13206	Asia/Kathmandu	0
+		Shera		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.67612	81.94327	Asia/Kathmandu	0
+		Shera		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.71128	81.9564	Asia/Kathmandu	0
+		Shantitol		NP	1	Jhapa	झापा	Koshi	कोशी	26.56534	87.96138	Asia/Kathmandu	0
+		Shantitol		NP	1	Jhapa	झापा	Koshi	कोशी	26.65594	87.70341	Asia/Kathmandu	0
+		Shantichok		NP	1	Jhapa	झापा	Koshi	कोशी	26.64374	87.68103	Asia/Kathmandu	0
+		Shukrabare		NP	1	Jhapa	झापा	Koshi	कोशी	26.63262	87.78949	Asia/Kathmandu	0
+		Shanibari		NP	1	Jhapa	झापा	Koshi	कोशी	26.60621	88.0911	Asia/Kathmandu	0
+		Shikaribari		NP	1	Jhapa	झापा	Koshi	कोशी	26.53344	88.03345	Asia/Kathmandu	0
+		Shyamtoli		NP	1	Jhapa	झापा	Koshi	कोशी	26.46755	87.66498	Asia/Kathmandu	0
+		Shantichok		NP	1	Jhapa	झापा	Koshi	कोशी	26.73874	88.01197	Asia/Kathmandu	0
+		Shantigaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.65072	88.14939	Asia/Kathmandu	0
+		Shantitol		NP	1	Jhapa	झापा	Koshi	कोशी	26.56201	87.83928	Asia/Kathmandu	0
+		Shanishchare		NP	1	Jhapa	झापा	Koshi	कोशी	26.68749	88.00263	Asia/Kathmandu	0
+		Shanishchare		NP	1	Jhapa	झापा	Koshi	कोशी	26.68524	87.99652	Asia/Kathmandu	0
+		Sharanamati		NP	1	Jhapa	झापा	Koshi	कोशी	26.50898	87.90795	Asia/Kathmandu	0
+		Shivaganj BajarMarket(Sun&Wed)		NP	1	Jhapa	झापा	Koshi	कोशी	26.57257	87.84075	Asia/Kathmandu	0
+		Shibugaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.59882	87.84302	Asia/Kathmandu	0
+		Shergaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.30242	81.95069	Asia/Kathmandu	0
+		Sheri		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.17512	81.92942	Asia/Kathmandu	0
+		Shera		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.31798	81.98787	Asia/Kathmandu	0
+		Shanigaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.31676	82.02173	Asia/Kathmandu	0
+		Shri Dhuska		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.26195	82.13569	Asia/Kathmandu	0
+		Shanti Nagar		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.69348	80.59019	Asia/Kathmandu	0
+		Shrilanka		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.76061	80.54867	Asia/Kathmandu	0
+		Shiva Ratanapur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.55285	80.77708	Asia/Kathmandu	0
+		Shivaganga		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.79863	80.70617	Asia/Kathmandu	0
+		Shivarampur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.86266	80.51706	Asia/Kathmandu	0
+		Shanti Tol		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.81527	80.56862	Asia/Kathmandu	0
+		Shangkarpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.73499	80.85608	Asia/Kathmandu	0
+		Shangkarpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.72794	80.85237	Asia/Kathmandu	0
+		Shantipur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.71654	80.84475	Asia/Kathmandu	0
+		Shekaribas		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.91486	80.89365	Asia/Kathmandu	0
+		Shangkarpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.53976	81.06066	Asia/Kathmandu	0
+		Shangkarpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.53196	81.09771	Asia/Kathmandu	0
+		Shantipur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01904	80.67394	Asia/Kathmandu	0
+		Shivpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.59983	80.91855	Asia/Kathmandu	0
+		Shivatalbasti		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64461	80.66931	Asia/Kathmandu	0
+		Shivatalbasti		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64028	80.67757	Asia/Kathmandu	0
+		Shikhar Jhala		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.74335	80.90256	Asia/Kathmandu	0
+		Shivapur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.52944	80.82332	Asia/Kathmandu	0
+		Shivapur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.71383	80.98713	Asia/Kathmandu	0
+		Shripur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.7817	80.59561	Asia/Kathmandu	0
+		Shahipur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.48028	81.1092	Asia/Kathmandu	0
+		Shanti Katan		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.7076	80.68008	Asia/Kathmandu	0
+		Shrikot		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.15671	81.53714	Asia/Kathmandu	0
+		Shivanagar		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.92058	80.06372	Asia/Kathmandu	0
+		Shantipur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.95931	80.26912	Asia/Kathmandu	0
+		Shantipur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.95609	80.36637	Asia/Kathmandu	0
+		Shiva Tol		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03878	80.15302	Asia/Kathmandu	0
+		Shiva Tol		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04838	80.14877	Asia/Kathmandu	0
+		Shukraraj tol		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.92002	80.22575	Asia/Kathmandu	0
+		Shantipur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.78081	80.53588	Asia/Kathmandu	0
+		Shivanagar		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.73967	80.2997	Asia/Kathmandu	0
+		Shivanagar		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.73675	80.28795	Asia/Kathmandu	0
+		Shivanagar		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.73229	80.29641	Asia/Kathmandu	0
+		Shreepur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.74043	80.32432	Asia/Kathmandu	0
+		Shuklaphata		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.81168	80.18634	Asia/Kathmandu	0
+		Shantipur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.70152	80.37931	Asia/Kathmandu	0
+		Shipura		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.49603	83.15815	Asia/Kathmandu	0
+		Shangkarpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.56792	82.98234	Asia/Kathmandu	0
+		Shangkarpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.47125	83.15478	Asia/Kathmandu	0
+		Shiwapur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.51381	83.01963	Asia/Kathmandu	0
+		Shrirampur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.49929	83.02016	Asia/Kathmandu	0
+		Shri Rampur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.63282	82.74587	Asia/Kathmandu	0
+		Shri Rampur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.6328	82.75032	Asia/Kathmandu	0
+		Shrinagar		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.61455	82.97762	Asia/Kathmandu	0
+		Shrinagar		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.4269	83.2158	Asia/Kathmandu	0
+		Shiwapur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.48072	83.18654	Asia/Kathmandu	0
+		Shiwalaya		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.45564	83.19496	Asia/Kathmandu	0
+		Shiwagadh		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.57657	83.05272	Asia/Kathmandu	0
+		Shiwapur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.60823	82.98413	Asia/Kathmandu	0
+		Shrinagar		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.51529	82.86515	Asia/Kathmandu	0
+		Shiddhipur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.5397	83.19972	Asia/Kathmandu	0
+		Shrinagar		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.56539	83.19238	Asia/Kathmandu	0
+		Shrinagar		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.60812	83.09198	Asia/Kathmandu	0
+		Shiwaratanpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.57214	83.16354	Asia/Kathmandu	0
+		Shangkarpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.64169	82.8119	Asia/Kathmandu	0
+		Shiwanagar		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.51584	82.81028	Asia/Kathmandu	0
+		Shiwagadhi		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.75664	82.80942	Asia/Kathmandu	0
+		Shiwapur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.69239	82.84397	Asia/Kathmandu	0
+		Shiwapur Koloni		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.67899	82.83387	Asia/Kathmandu	0
+		Shiwapur Koloni		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.67648	82.83102	Asia/Kathmandu	0
+		Shiwabhari		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.53061	82.76147	Asia/Kathmandu	0
+		Shiwamadi		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.51858	82.93006	Asia/Kathmandu	0
+		Shiwapura		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.5938	83.08123	Asia/Kathmandu	0
+		Shera Magargaun		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.28005	83.89849	Asia/Kathmandu	0
+		Shivalaya		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.22116	84.05786	Asia/Kathmandu	0
+		Shahi Bhanjyang		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.14439	83.94944	Asia/Kathmandu	0
+		Sharane		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.28779	83.44411	Asia/Kathmandu	0
+		Shivalaya		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.16084	83.9868	Asia/Kathmandu	0
+		Shanti Nagar Chok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.21518	83.97098	Asia/Kathmandu	0
+		Shahid Chok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20311	83.96998	Asia/Kathmandu	0
+		Shrijana Chok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.21252	83.98096	Asia/Kathmandu	0
+		Shankar Tol		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.23929	83.98877	Asia/Kathmandu	0
+		Sheep Farm		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18225	84.01212	Asia/Kathmandu	0
+		Shanti Tol		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.17752	84.00994	Asia/Kathmandu	0
+		Sheep Farm		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.16396	84.01545	Asia/Kathmandu	0
+		Shivalaya		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.1623	84.01522	Asia/Kathmandu	0
+		Shikhar		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.10752	84.18354	Asia/Kathmandu	0
+		Shankhedol		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.73847	85.38761	Asia/Kathmandu	0
+		Shantinagar		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.72854	85.35627	Asia/Kathmandu	0
+		Shahidgate		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.7003	85.31609	Asia/Kathmandu	0
+		Shrinagartol		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.68541	85.33809	Asia/Kathmandu	0
+		Shankhamul Dobhan		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.68086	85.33425	Asia/Kathmandu	0
+		Shisakhani		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22504	83.31808	Asia/Kathmandu	0
+		Shrikhandapur		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.6145	85.54011	Asia/Kathmandu	0
+		Shikharpurbesi		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.64258	85.63931	Asia/Kathmandu	0
+		Shikharpur		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.65598	85.64891	Asia/Kathmandu	0
+		Shale		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.61074	85.49859	Asia/Kathmandu	0
+		Shipilethok		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.59247	85.58822	Asia/Kathmandu	0
+		Shrikhamba		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.40075	85.48348	Asia/Kathmandu	0
+		Shikhar Ambote		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.5079	85.61686	Asia/Kathmandu	0
+		Shankheshwari		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.57486	85.58002	Asia/Kathmandu	0
+		Shyampati		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.57066	85.5963	Asia/Kathmandu	0
+		Shikharkateri		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.16054	86.68224	Asia/Kathmandu	0
+		Shyama		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.11486	86.84967	Asia/Kathmandu	0
+		Shikarithumka		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.05321	86.81959	Asia/Kathmandu	0
+		Shukrabare		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.31461	86.89777	Asia/Kathmandu	0
+		Shyangphalung		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.07186	86.89459	Asia/Kathmandu	0
+		Shrichaur		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.51661	85.36828	Asia/Kathmandu	0
+		Shankhamulghat		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.68102	85.32892	Asia/Kathmandu	0
+		Shankhadevi		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.62886	85.36861	Asia/Kathmandu	0
+		Shrighari		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.52819	85.26806	Asia/Kathmandu	0
+		Shyalbhanjyang		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.51569	85.3451	Asia/Kathmandu	0
+		Shahaji		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.23918	84.37267	Asia/Kathmandu	0
+		Shantanagar		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.1398	84.43338	Asia/Kathmandu	0
+		Shiva Chok		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.13281	84.42987	Asia/Kathmandu	0
+		Shahiswanra		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.18837	84.37717	Asia/Kathmandu	0
+		Shikhara		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.11326	84.30715	Asia/Kathmandu	0
+		ShantBajar		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.12949	84.34359	Asia/Kathmandu	0
+		Shitaleswanra		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.21267	84.32924	Asia/Kathmandu	0
+		Shikhra		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.09898	84.23855	Asia/Kathmandu	0
+		Shikharabesi		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.10632	84.25359	Asia/Kathmandu	0
+		Shital Chautari		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.1383	84.4179	Asia/Kathmandu	0
+		shrichaur		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.39752	84.40263	Asia/Kathmandu	0
+		Shikhra		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.11812	84.44854	Asia/Kathmandu	0
+		Shripurtol		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.87821	85.8004	Asia/Kathmandu	0
+		Shivabhakti		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.92786	85.78465	Asia/Kathmandu	0
+		Shrinagar		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.82866	85.82952	Asia/Kathmandu	0
+		Shripur		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.86306	85.78274	Asia/Kathmandu	0
+		Shivanagar		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.89595	85.76136	Asia/Kathmandu	0
+		Shikaribas		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.47838	85.03811	Asia/Kathmandu	0
+		Shikarigaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.61853	85.1736	Asia/Kathmandu	0
+		Shikharpanidamar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.37568	85.06164	Asia/Kathmandu	0
+		Shikharpanigaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.37525	85.07146	Asia/Kathmandu	0
+		Shirmasain		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02214	81.3308	Asia/Kathmandu	0
+		Shikharkot		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.62447	85.08274	Asia/Kathmandu	0
+		Shikharkot		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.63066	85.07787	Asia/Kathmandu	0
+		Shantipur		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.34772	85.35947	Asia/Kathmandu	0
+		Shantipur Chapat		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.3393	85.3362	Asia/Kathmandu	0
+		Shri Bhawar Bajar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53303	80.73015	Asia/Kathmandu	0
+		Shantichok		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.42258	85.05507	Asia/Kathmandu	0
+		Shikharpani		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.37991	85.08024	Asia/Kathmandu	0
+		Shadhani		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.60687	84.74305	Asia/Kathmandu	0
+		Shrikholi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.608	80.43662	Asia/Kathmandu	0
+		Shikhar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.2674	85.4578	Asia/Kathmandu	0
+		Shahi Lek		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55469	80.43334	Asia/Kathmandu	0
+		Shikharpur		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.40217	85.29895	Asia/Kathmandu	0
+		Shripur		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.3405	85.19304	Asia/Kathmandu	0
+		Shingkar kharka		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.52749	84.20591	Asia/Kathmandu	0
+		Shitalpur		NP	1	Morang	मोरङ	Koshi	कोशी	26.43456	87.43308	Asia/Kathmandu	0
+		Shisabari		NP	1	Morang	मोरङ	Koshi	कोशी	26.43488	87.51327	Asia/Kathmandu	0
+		Shripur		NP	1	Morang	मोरङ	Koshi	कोशी	26.59611	87.42794	Asia/Kathmandu	0
+		Shivalayatol		NP	1	Morang	मोरङ	Koshi	कोशी	26.62128	87.52553	Asia/Kathmandu	0
+		Shukrabare		NP	1	Morang	मोरङ	Koshi	कोशी	26.63714	87.51749	Asia/Kathmandu	0
+		Shantitol		NP	1	Morang	मोरङ	Koshi	कोशी	26.63634	87.50993	Asia/Kathmandu	0
+		Shisubari		NP	1	Morang	मोरङ	Koshi	कोशी	26.6508	87.41487	Asia/Kathmandu	0
+		Shahidanda		NP	1	Morang	मोरङ	Koshi	कोशी	26.78645	87.42331	Asia/Kathmandu	0
+		Shanihat		NP	1	Morang	मोरङ	Koshi	कोशी	26.46655	87.2871	Asia/Kathmandu	0
+		Shiromanichok		NP	1	Morang	मोरङ	Koshi	कोशी	26.47466	87.27639	Asia/Kathmandu	0
+		Shantichok		NP	1	Morang	मोरङ	Koshi	कोशी	26.46292	87.27613	Asia/Kathmandu	0
+		Shaitantoli		NP	1	Morang	मोरङ	Koshi	कोशी	26.61896	87.46307	Asia/Kathmandu	0
+		Shobhapur		NP	1	Morang	मोरङ	Koshi	कोशी	26.60731	87.42225	Asia/Kathmandu	0
+		Shivatol		NP	1	Morang	मोरङ	Koshi	कोशी	26.59749	87.33128	Asia/Kathmandu	0
+		Shanishchare Bajar		NP	1	Morang	मोरङ	Koshi	कोशी	26.45282	87.60953	Asia/Kathmandu	0
+		Sharanpur		NP	1	Morang	मोरङ	Koshi	कोशी	26.48443	87.5483	Asia/Kathmandu	0
+		Shukrabare		NP	1	Morang	मोरङ	Koshi	कोशी	26.65501	87.39884	Asia/Kathmandu	0
+		Shikharpur		NP	1	Morang	मोरङ	Koshi	कोशी	26.77907	87.52327	Asia/Kathmandu	0
+		Shantinagar		NP	1	Morang	मोरङ	Koshi	कोशी	26.65289	87.59439	Asia/Kathmandu	0
+		Shamla		NP	1	Morang	मोरङ	Koshi	कोशी	26.83166	87.41703	Asia/Kathmandu	0
+		Shukrabare Dohulu		NP	1	Morang	मोरङ	Koshi	कोशी	26.59981	87.53041	Asia/Kathmandu	0
+		Shanischare		NP	1	Morang	मोरङ	Koshi	कोशी	26.62376	87.54751	Asia/Kathmandu	0
+		Shantichok		NP	1	Morang	मोरङ	Koshi	कोशी	26.61748	87.56326	Asia/Kathmandu	0
+		Shantichok		NP	1	Morang	मोरङ	Koshi	कोशी	26.64436	87.55267	Asia/Kathmandu	0
+		Shantipur		NP	1	Morang	मोरङ	Koshi	कोशी	26.50545	87.60551	Asia/Kathmandu	0
+		Shantipur		NP	1	Morang	मोरङ	Koshi	कोशी	26.49617	87.6029	Asia/Kathmandu	0
+		Shankartol		NP	1	Morang	मोरङ	Koshi	कोशी	26.46122	87.61769	Asia/Kathmandu	0
+		Shivalayachok		NP	1	Morang	मोरङ	Koshi	कोशी	26.47128	87.59546	Asia/Kathmandu	0
+		Shantipur		NP	1	Morang	मोरङ	Koshi	कोशी	26.56646	87.35201	Asia/Kathmandu	0
+		Shobha		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.52653	82.23924	Asia/Kathmandu	0
+		Shrikot		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.52512	81.92798	Asia/Kathmandu	0
+		Shree Nagar		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.54327	82.15949	Asia/Kathmandu	0
+		Shirkhung		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.48079	83.53894	Asia/Kathmandu	0
+		Shanchare		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.41624	83.56414	Asia/Kathmandu	0
+		Shrethadhara		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.39403	83.35331	Asia/Kathmandu	0
+		Shikha		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.44473	83.67512	Asia/Kathmandu	0
+		Sherganj		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.60086	84.10262	Asia/Kathmandu	0
+		Sherganj		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.5822	84.1096	Asia/Kathmandu	0
+		Sherganj		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.57065	84.1117	Asia/Kathmandu	0
+		Shantichok		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.68735	84.27382	Asia/Kathmandu	0
+		Shitalpur		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.82938	84.14905	Asia/Kathmandu	0
+		Shankhadewa		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.70651	84.11877	Asia/Kathmandu	0
+		Shitalnagar		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.69514	84.3892	Asia/Kathmandu	0
+		Shivabasti		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.63578	84.12935	Asia/Kathmandu	0
+		Shanggkarpur		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.44358	83.72183	Asia/Kathmandu	0
+		Shrinagar		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.51403	83.71833	Asia/Kathmandu	0
+		Shiwabasti		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.64868	84.11974	Asia/Kathmandu	0
+		Shrikhanda		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50488	80.50169	Asia/Kathmandu	0
+		Shrikhanda		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5002	80.49381	Asia/Kathmandu	0
+		Shri Khanda		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50014	80.50084	Asia/Kathmandu	0
+		Shivalaya		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.85211	85.41234	Asia/Kathmandu	0
+		Sheretar Anpraha		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.91235	85.29242	Asia/Kathmandu	0
+		Shikar Katheri		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.92099	85.20934	Asia/Kathmandu	0
+		Shahare		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.9225	85.28576	Asia/Kathmandu	0
+		Shikharbesi Dihi		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.96264	85.40083	Asia/Kathmandu	0
+		Shikharbesi		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.96625	85.39348	Asia/Kathmandu	0
+		Sheradil		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.88164	85.26054	Asia/Kathmandu	0
+		Sherabesi		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.32542	86.30389	Asia/Kathmandu	0
+		Shitalpur		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.32129	86.50493	Asia/Kathmandu	0
+		Shikhar		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85307	83.59124	Asia/Kathmandu	0
+		Shirdanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76908	83.49785	Asia/Kathmandu	0
+		Shirdanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76891	83.48657	Asia/Kathmandu	0
+		Shirkdanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.73434	83.62066	Asia/Kathmandu	0
+		Shikhardanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85856	83.85221	Asia/Kathmandu	0
+		Shantichaur		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.91197	83.43525	Asia/Kathmandu	0
+		Shikhardanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.84815	83.69504	Asia/Kathmandu	0
+		Shikhardanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81503	83.79687	Asia/Kathmandu	0
+		Sheragaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.95241	81.30332	Asia/Kathmandu	0
+		Shikhar		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82025	83.49689	Asia/Kathmandu	0
+		Shikhadanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.93019	83.56583	Asia/Kathmandu	0
+		Shukretar		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.02623	87.71122	Asia/Kathmandu	0
+		Shivatappa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.1159	87.70263	Asia/Kathmandu	0
+		Shrichampa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.24751	87.75833	Asia/Kathmandu	0
+		Shantidanda		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.07926	87.80065	Asia/Kathmandu	0
+		Shiva Dobhan		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.12406	87.68859	Asia/Kathmandu	0
+		Shikare		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.14406	87.89356	Asia/Kathmandu	0
+		Shrikang		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.12354	83.6412	Asia/Kathmandu	0
+		Shankar Pokhari		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.1829	83.69158	Asia/Kathmandu	0
+		Shribane		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.0407	83.62757	Asia/Kathmandu	0
+		Shripur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.02676	84.88125	Asia/Kathmandu	0
+		Shitalpur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.00566	84.85867	Asia/Kathmandu	0
+		Shikaribas		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.31785	84.69092	Asia/Kathmandu	0
+		Shripur Pachgawan		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.17328	84.81644	Asia/Kathmandu	0
+		Shankarsairaya		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.18539	84.75217	Asia/Kathmandu	0
+		Shantinagar		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.21701	84.72291	Asia/Kathmandu	0
+		Shrikharka		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.96044	82.8104	Asia/Kathmandu	0
+		Shirbang		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.26057	82.92247	Asia/Kathmandu	0
+		Shirbang		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.26047	82.9178	Asia/Kathmandu	0
+		Shyaulibang		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.31492	82.9509	Asia/Kathmandu	0
+		Shahi Bisauna		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.29137	82.97827	Asia/Kathmandu	0
+		Shivalaya		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.60689	86.29781	Asia/Kathmandu	0
+		Shikharal		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.46746	86.08866	Asia/Kathmandu	0
+		Shivalaya		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.46527	86.12694	Asia/Kathmandu	0
+		Shikral		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.45424	86.03193	Asia/Kathmandu	0
+		Shikhardanda		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.43174	85.86213	Asia/Kathmandu	0
+		Sherpagaun		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.16348	85.40002	Asia/Kathmandu	0
+		Shyaphrubesi		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.16543	85.34614	Asia/Kathmandu	0
+		Shyaphru		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.16448	85.33758	Asia/Kathmandu	0
+		Shrinagarkhor		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.04638	85.37682	Asia/Kathmandu	0
+		Shivanagar		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.93382	85.30675	Asia/Kathmandu	0
+		Shripur		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.98128	85.34135	Asia/Kathmandu	0
+		Shankartol		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.02577	85.29715	Asia/Kathmandu	0
+		Shreedhara		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.29493	82.51798	Asia/Kathmandu	0
+		Shreewai		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.2724	82.52904	Asia/Kathmandu	0
+		Sherukharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.26082	82.69168	Asia/Kathmandu	0
+		Shyalagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.48054	82.41859	Asia/Kathmandu	0
+		Shirpa		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.80487	82.39919	Asia/Kathmandu	0
+		Shankhapipal Bajar(Rimegaun)		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.65054	82.20093	Asia/Kathmandu	0
+		Shirdhara		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.5539	82.56358	Asia/Kathmandu	0
+		Shrikot		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.57932	80.50779	Asia/Kathmandu	0
+		Shrikot		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23064	81.19893	Asia/Kathmandu	0
+		Shibangre		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.65527	82.57833	Asia/Kathmandu	0
+		Shiwapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.57282	83.35416	Asia/Kathmandu	0
+		Shiwapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.39165	83.3377	Asia/Kathmandu	0
+		Shrirampur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.36411	83.36929	Asia/Kathmandu	0
+		Shiwapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.4518	83.38605	Asia/Kathmandu	0
+		Shrirampur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.5058	83.49265	Asia/Kathmandu	0
+		Shrawan Chok		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.71461	83.47094	Asia/Kathmandu	0
+		Shantipur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.7185	83.30149	Asia/Kathmandu	0
+		Shivgadhiya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.50898	83.27732	Asia/Kathmandu	0
+		Shiwapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.48205	83.3815	Asia/Kathmandu	0
+		Shankharpur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.6205	83.47432	Asia/Kathmandu	0
+		Shantiban		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.63111	83.48482	Asia/Kathmandu	0
+		Shantinagar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.63477	83.50478	Asia/Kathmandu	0
+		Shrinagar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.49916	83.55082	Asia/Kathmandu	0
+		Shiwapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.58091	83.23165	Asia/Kathmandu	0
+		Shiwpur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.33821	83.3278	Asia/Kathmandu	0
+		Shankarnagar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.65706	83.46917	Asia/Kathmandu	0
+		Shangkarpur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.49877	83.42495	Asia/Kathmandu	0
+		Shiwapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.49606	83.46281	Asia/Kathmandu	0
+		Sharadanagar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.55158	83.5383	Asia/Kathmandu	0
+		Shannkarpur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.56968	83.56732	Asia/Kathmandu	0
+		Shankarpur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.56059	83.5713	Asia/Kathmandu	0
+		Shrinchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.4782	82.08622	Asia/Kathmandu	0
+		Shikaribas		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.30035	81.79429	Asia/Kathmandu	0
+		Shankha Pipal		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.28522	82.17231	Asia/Kathmandu	0
+		Shrinagar		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.36389	82.18893	Asia/Kathmandu	0
+		Shitalpati		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.36988	82.18683	Asia/Kathmandu	0
+		Shangkhamul		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.3118	82.2411	Asia/Kathmandu	0
+		Shrichaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.30108	82.2386	Asia/Kathmandu	0
+		Shahi Bada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.60535	81.32361	Asia/Kathmandu	0
+		Shangkha pipal		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.52269	82.09391	Asia/Kathmandu	0
+		Shivarathkot		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.50063	82.31912	Asia/Kathmandu	0
+		Shivarath		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.50032	82.33138	Asia/Kathmandu	0
+		Sherachaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.47004	82.32548	Asia/Kathmandu	0
+		Shrinagi		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.38347	87.40518	Asia/Kathmandu	0
+		Shangkhe Piple		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.29826	87.20826	Asia/Kathmandu	0
+		Shrijung		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.26458	87.37771	Asia/Kathmandu	0
+		Shrijung		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.25822	87.37433	Asia/Kathmandu	0
+		Shukrabare		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.41221	87.14839	Asia/Kathmandu	0
+		Shibha		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.49979	87.09822	Asia/Kathmandu	0
+		Shankardanda		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.77469	86.5463	Asia/Kathmandu	0
+		Shripur		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.55104	86.58879	Asia/Kathmandu	0
+		Shripur		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.68237	86.56075	Asia/Kathmandu	0
+		Shamsherpur		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.65704	86.53991	Asia/Kathmandu	0
+		Shivathan		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.54408	86.78179	Asia/Kathmandu	0
+		Shivanagar		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.61747	86.65875	Asia/Kathmandu	0
+		Shantipur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.99826	85.6585	Asia/Kathmandu	0
+		Shangkarganj		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.94358	85.65532	Asia/Kathmandu	0
+		Shahpur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.93306	85.66897	Asia/Kathmandu	0
+		Shastritol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.06531	85.56219	Asia/Kathmandu	0
+		Shyam Prasadtol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.06269	85.54111	Asia/Kathmandu	0
+		Shrinagar		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.9699	85.71251	Asia/Kathmandu	0
+		Shiswa		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.0252	85.61344	Asia/Kathmandu	0
+		Shivanagar		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.92863	85.50784	Asia/Kathmandu	0
+		Shangkartol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.98621	85.50928	Asia/Kathmandu	0
+		Shantichok		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.07244	85.72604	Asia/Kathmandu	0
+		Shukrapur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.03282	85.42901	Asia/Kathmandu	0
+		Shivanagar		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.82809	85.51155	Asia/Kathmandu	0
+		Shangkarpur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.04021	85.47597	Asia/Kathmandu	0
+		Shripur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.94373	85.50584	Asia/Kathmandu	0
+		Shikhapur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16655	86.11344	Asia/Kathmandu	0
+		Sheli		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.64556	80.79499	Asia/Kathmandu	0
+		Shakhamadi		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.12286	86.09131	Asia/Kathmandu	0
+		Shikaridanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.21793	86.15317	Asia/Kathmandu	0
+		Shikarkatti		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.36454	85.49039	Asia/Kathmandu	0
+		Shani		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.12584	86.10173	Asia/Kathmandu	0
+		Shahare		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09313	86.12984	Asia/Kathmandu	0
+		Shisabot		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.08156	86.14708	Asia/Kathmandu	0
+		Shanitar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.06501	86.22517	Asia/Kathmandu	0
+		Shisaudamar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.19851	85.68315	Asia/Kathmandu	0
+		Shisaudamar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.19849	85.6991	Asia/Kathmandu	0
+		Shisaudamar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.19356	85.69571	Asia/Kathmandu	0
+		Shikhar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.26247	85.89041	Asia/Kathmandu	0
+		Shikhartol		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22508	85.95206	Asia/Kathmandu	0
+		Shangkhatarphedi		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.00845	86.306	Asia/Kathmandu	0
+		Shangkhatar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.0043	86.3033	Asia/Kathmandu	0
+		Shangkhatar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	26.99548	86.30687	Asia/Kathmandu	0
+		Shikaridanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.10026	86.13969	Asia/Kathmandu	0
+		Shikaridanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.08539	86.15419	Asia/Kathmandu	0
+		Shikharpur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.401	85.7455	Asia/Kathmandu	0
+		Shikharpur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.39628	85.75363	Asia/Kathmandu	0
+		Shripur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22818	85.50373	Asia/Kathmandu	0
+		Shikharpur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2229	85.99154	Asia/Kathmandu	0
+		Shikharpur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22373	86.00297	Asia/Kathmandu	0
+		Shikaridanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.14862	86.36831	Asia/Kathmandu	0
+		Shitalpati		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.37331	85.97187	Asia/Kathmandu	0
+		Shripur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	26.94599	86.26975	Asia/Kathmandu	0
+		Shalmi		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.94837	85.6194	Asia/Kathmandu	0
+		Shermathang		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.8337	85.79953	Asia/Kathmandu	0
+		Shikharpur		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.82278	85.59812	Asia/Kathmandu	0
+		Shivanager		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.64538	86.34698	Asia/Kathmandu	0
+		Shivanagar		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.65814	86.34972	Asia/Kathmandu	0
+		Shivanagar		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.65224	86.3492	Asia/Kathmandu	0
+		Shobhapur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.76715	86.47668	Asia/Kathmandu	0
+		Shivanagar		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.72194	86.39472	Asia/Kathmandu	0
+		Shantipur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.77635	86.41251	Asia/Kathmandu	0
+		Shyampur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.75887	86.40004	Asia/Kathmandu	0
+		Shobhapur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.76972	86.48424	Asia/Kathmandu	0
+		Shripurtar		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.81827	86.53789	Asia/Kathmandu	0
+		Shripur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.69831	86.2555	Asia/Kathmandu	0
+		Shripur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.63889	86.3693	Asia/Kathmandu	0
+		Shripur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.6409	86.36309	Asia/Kathmandu	0
+		Shelta		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.50044	86.67513	Asia/Kathmandu	0
+		Shesalmu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.37593	86.66465	Asia/Kathmandu	0
+		Shivatar		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.49272	86.78304	Asia/Kathmandu	0
+		Shivahariyatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.43952	87.1908	Asia/Kathmandu	0
+		Shukrabaretol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.57454	87.13941	Asia/Kathmandu	0
+		Shantitol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.70534	87.2219	Asia/Kathmandu	0
+		Shivanagar		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.67206	87.18886	Asia/Kathmandu	0
+		Shivanagar		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.66519	87.18504	Asia/Kathmandu	0
+		Shivaganj		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.60783	87.07826	Asia/Kathmandu	0
+		Shivaganj		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.60382	87.07874	Asia/Kathmandu	0
+		Shivaganj		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.62764	87.07819	Asia/Kathmandu	0
+		Shantichok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.82024	87.26742	Asia/Kathmandu	0
+		Shivadhara		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.83721	87.30113	Asia/Kathmandu	0
+		Shivaratnachok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.80287	87.29432	Asia/Kathmandu	0
+		Shantitol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.70286	87.27264	Asia/Kathmandu	0
+		Shantikholagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.24692	81.35105	Asia/Kathmandu	0
+		Shantichok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.60719	87.15443	Asia/Kathmandu	0
+		Sharadatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.60596	87.16925	Asia/Kathmandu	0
+		Shantinagar		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.70453	87.29163	Asia/Kathmandu	0
+		Shikaritol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.68037	87.2839	Asia/Kathmandu	0
+		Shankarpur		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.43013	87.14642	Asia/Kathmandu	0
+		Shivaganj		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.43936	87.11543	Asia/Kathmandu	0
+		Shikaritol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.62245	87.17324	Asia/Kathmandu	0
+		Sherbahadurtol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.63876	87.2012	Asia/Kathmandu	0
+		Shukrabare		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.67033	87.07808	Asia/Kathmandu	0
+		Shastritol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.47795	87.14281	Asia/Kathmandu	0
+		Shukrabare Nayabasti		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.73426	87.13143	Asia/Kathmandu	0
+		Shivalayatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.72082	87.14821	Asia/Kathmandu	0
+		Shukrabare		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.73073	87.12468	Asia/Kathmandu	0
+		Shrilangka		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.74589	87.05235	Asia/Kathmandu	0
+		Shrilangka		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.73884	87.04887	Asia/Kathmandu	0
+		Shantinagar		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.71267	87.10052	Asia/Kathmandu	0
+		Shrigaun		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.82517	87.32981	Asia/Kathmandu	0
+		Shikharbas		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.84554	87.30427	Asia/Kathmandu	0
+		Shikarithan		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.69597	87.1144	Asia/Kathmandu	0
+		Shahi Jangal		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.71812	87.04681	Asia/Kathmandu	0
+		Shripur Jabdi		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.55657	87.0136	Asia/Kathmandu	0
+		Shivachok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.58381	87.01292	Asia/Kathmandu	0
+		Shripurlahi		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.54141	87.01098	Asia/Kathmandu	0
+		Shripur Katti		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.55526	87.03055	Asia/Kathmandu	0
+		Shireni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.39323	81.76565	Asia/Kathmandu	0
+		Shahid Chok		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.49213	81.75527	Asia/Kathmandu	0
+		Shirwali Kaule		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.38461	81.97403	Asia/Kathmandu	0
+		Shikaribas		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.51292	81.86429	Asia/Kathmandu	0
+		Sheraghari		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.47064	81.84013	Asia/Kathmandu	0
+		Shivanagar		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.46359	81.83775	Asia/Kathmandu	0
+		Shrichaur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.56506	81.49517	Asia/Kathmandu	0
+		Shrichaur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.56718	81.50071	Asia/Kathmandu	0
+		Shikarikanda		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.93302	81.09846	Asia/Kathmandu	0
+		Shikarikhet		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.95048	81.04255	Asia/Kathmandu	0
+		Shirwani		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.43755	81.84346	Asia/Kathmandu	0
+		Shirwani		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.43061	81.85483	Asia/Kathmandu	0
+		Shankha		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.7436	81.49184	Asia/Kathmandu	0
+		Shrichaur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.50377	81.71807	Asia/Kathmandu	0
+		Shaktipur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.79696	81.48402	Asia/Kathmandu	0
+		Shanti Bajar		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.79713	81.42276	Asia/Kathmandu	0
+		Shripale		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.08173	83.7797	Asia/Kathmandu	0
+		Shyam Pokhari		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.05035	83.86758	Asia/Kathmandu	0
+		Shyam-Pokhari		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.01576	83.78372	Asia/Kathmandu	0
+		Sheri Ghatte Chaur		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56367	81.4522	Asia/Kathmandu	0
+		Shikhardanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.9263	83.74099	Asia/Kathmandu	0
+		Shankarpur		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.06156	83.81319	Asia/Kathmandu	0
+		Shribari		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.07539	83.86063	Asia/Kathmandu	0
+		Shivaramdanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.8898	83.92075	Asia/Kathmandu	0
+		Shyamkholagaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94185	83.87731	Asia/Kathmandu	0
+		Shikhardanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.93811	83.68539	Asia/Kathmandu	0
+		Shangkargaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.86837	84.54594	Asia/Kathmandu	0
+		Shahithok		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00644	84.04758	Asia/Kathmandu	0
+		Sheragaun		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3699	81.21993	Asia/Kathmandu	0
+		Shivaligan		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00738	84.33376	Asia/Kathmandu	0
+		Shivapur		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.89741	84.24632	Asia/Kathmandu	0
+		Sheratar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.0233	84.11594	Asia/Kathmandu	0
+		Shyamdanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03652	84.14864	Asia/Kathmandu	0
+		Shestar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.06442	84.22985	Asia/Kathmandu	0
+		Shanti Chok		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.09729	84.22321	Asia/Kathmandu	0
+		Shikhardanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91712	84.00401	Asia/Kathmandu	0
+		Shantinagar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.97302	84.26475	Asia/Kathmandu	0
+		Shyamtar		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.33128	88.00042	Asia/Kathmandu	0
+		Shahare		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.32524	87.71729	Asia/Kathmandu	0
+		Shrijung		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.23558	87.52346	Asia/Kathmandu	0
+		Shrilangkatol		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.76758	86.92463	Asia/Kathmandu	0
+		Shikharpur		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.85849	86.9168	Asia/Kathmandu	0
+		Shirwani		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.94767	86.55573	Asia/Kathmandu	0
+		Shivanagar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.77961	86.7995	Asia/Kathmandu	0
+		Shikhar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.05381	86.37087	Asia/Kathmandu	0
+		Shikharpur		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.04029	86.5886	Asia/Kathmandu	0
+		Shivapuri		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.01841	81.71713	Asia/Kathmandu	0
+		Shikharpur		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.83528	86.85225	Asia/Kathmandu	0
+		Shikharpur		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.02532	86.47314	Asia/Kathmandu	0
+		Shikharpur		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.00874	86.4785	Asia/Kathmandu	0
+		Shriwani		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.99424	86.51697	Asia/Kathmandu	0
+		Shikharmadi		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.84645	86.95362	Asia/Kathmandu	0
+		Shahpurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.06317	81.68485	Asia/Kathmandu	0
+		Shamsherganj		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.10752	81.78794	Asia/Kathmandu	0
+		Shiva Nagar		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.11249	81.61098	Asia/Kathmandu	0
+		Shanti Nagar		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.1991	81.67281	Asia/Kathmandu	0
+		Shivapuri		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.05611	81.54692	Asia/Kathmandu	0
+		Shakti Nagar		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.19944	81.5663	Asia/Kathmandu	0
+		Shangkarpur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.18626	81.5738	Asia/Kathmandu	0
+		Shitalpur		NP	2	Bara	बारा	Madhesh	मधेश	26.99755	84.99246	Asia/Kathmandu	0
+		Shankpur		NP	2	Bara	बारा	Madhesh	मधेश	26.9376	85.10901	Asia/Kathmandu	0
+		Shishawa		NP	2	Bara	बारा	Madhesh	मधेश	27.04645	85.03676	Asia/Kathmandu	0
+		Shripur		NP	2	Bara	बारा	Madhesh	मधेश	27.08829	85.02872	Asia/Kathmandu	0
+		Shripur		NP	2	Bara	बारा	Madhesh	मधेश	27.03327	85.18005	Asia/Kathmandu	0
+		Shantipur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.24634	81.56698	Asia/Kathmandu	0
+		Shankarpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.397	81.08296	Asia/Kathmandu	0
+		Shantipur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.5498	81.24056	Asia/Kathmandu	0
+		Shangkarbasti		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.23225	81.29704	Asia/Kathmandu	0
+		Shiva Chok		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.24038	81.31052	Asia/Kathmandu	0
+		Shantipur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.0904	81.49889	Asia/Kathmandu	0
+		Shantipur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.08559	81.51204	Asia/Kathmandu	0
+		Shripur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.41428	81.16923	Asia/Kathmandu	0
+		Shankhariya		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.26848	81.51249	Asia/Kathmandu	0
+		Shanti Bajar		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.50844	81.1835	Asia/Kathmandu	0
+		Shantipur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.42186	81.11396	Asia/Kathmandu	0
+		Shaktipur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.30972	81.245	Asia/Kathmandu	0
+		Shiva Nagar		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.28308	81.29184	Asia/Kathmandu	0
+		Shri Kanda		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.30019	81.271	Asia/Kathmandu	0
+		Shri Nagar		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.29864	81.26669	Asia/Kathmandu	0
+		Shantipur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.31269	81.25379	Asia/Kathmandu	0
+		Shivapur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.50429	81.30421	Asia/Kathmandu	0
+		Shukrabasti		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.277	81.25942	Asia/Kathmandu	0
+		Shivapur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.44599	81.24081	Asia/Kathmandu	0
+		Shivapur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.43622	81.23138	Asia/Kathmandu	0
+		Shantigaun		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.65607	85.45824	Asia/Kathmandu	0
+		Shikaritar		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.65395	85.40147	Asia/Kathmandu	0
+		Shriban		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.17042	81.44981	Asia/Kathmandu	0
+		Shamke		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.06335	86.97917	Asia/Kathmandu	0
+		Shangdu		CN	20					42.25005	116.00798	Asia/Shanghai	0
+		Shaoyang		CN	04					32.92958	119.83576	Asia/Shanghai	0
+		Shouxihu		CN	04					32.42089	119.40435	Asia/Shanghai	0
+		Shishan		CN	04					31.29883	120.56516	Asia/Shanghai	0
+		Shuangta		CN	04					31.30408	120.62968	Asia/Shanghai	0
+		Shilu		CN	04					31.31169	120.59409	Asia/Shanghai	0
+		Shengli		CN	22					40.11818	116.64295	Asia/Shanghai	0
+		Shazhou		CN	15					40.13799	94.66227	Asia/Shanghai	0
+		Shreemasta		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.93	82.31	Asia/Kathmandu	0
+		Shengli		CN	21					37.98425	106.19659	Asia/Shanghai	0
+		Shikharpur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16524	86.10935	Asia/Kathmandu	0
+shankarpur		Shaṅkarpur		NP	2	Bara	बारा	Madhesh	मधेश	26.93718	85.10901	Asia/Kathmandu	0
+		Shitalpur		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.95622	85.1958	Asia/Kathmandu	0
+shankhabun		Shaṅkhabuṅ		NP	1	Ilam	इलाम	Koshi	कोशी	26.96197	88.03977	Asia/Kathmandu	0
+shrilanka		Shri̇̄laṅkā		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.74344	87.04852	Asia/Kathmandu	0
+shahidada		Shāhi̇̄ḍā̃ḍā		NP	1	Morang	मोरङ	Koshi	कोशी	26.78491	87.42159	Asia/Kathmandu	0
+		Shimonoseki		JP	45					34.16736	131.00012	Asia/Tokyo	0
+		Shimanto		JP	20					33.07831	132.85234	Asia/Tokyo	0
+shantipur		Shānti̇̄pur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.85421	82.57197	Asia/Kathmandu	0
+shrigau		Shri̇̄gāũ		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.85973	82.57188	Asia/Kathmandu	0
+shri rampur		Shri Rāmpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.63011	82.7486	Asia/Kathmandu	0
+shikhardada		Ṣhikharḍā̃ḍā		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.929	83.56552	Asia/Kathmandu	0
+shrigau		Shri̇̄gāū		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.82448	87.32717	Asia/Kathmandu	0
+shantidada		Shānti̇̄ḍā̃ḍā		NP	1	Ilam	इलाम	Koshi	कोशी	26.94783	87.86576	Asia/Kathmandu	0
+shivaganj bajar		Shivagañj Bajār		NP	1	Jhapa	झापा	Koshi	कोशी	26.57042	87.83634	Asia/Kathmandu	0
+shrilanka		Shri̇̄laṅkā		NP	1	Jhapa	झापा	Koshi	कोशी	26.6072	87.83691	Asia/Kathmandu	0
+shibugau		Shibugāũ		NP	1	Jhapa	झापा	Koshi	कोशी	26.59816	87.83884	Asia/Kathmandu	0
+shivanganj raghunathpur		Shivangañj Raghunathpur		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.43782	87.11199	Asia/Kathmandu	0
+shridada		Shri̇̄ḍā̃ḍā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.97169	84.58431	Asia/Kathmandu	0
+shankargau		Shaṅkargāũ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.86739	84.54842	Asia/Kathmandu	0
+shaktisal		Shakti̇̄sāl		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.64456	84.67544	Asia/Kathmandu	0
+shankarsaraiya		Shaṅkarsaraiyā		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.18538	84.75366	Asia/Kathmandu	0
+shyanphalun		Shyāṅphāluṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.07029	86.8922	Asia/Kathmandu	0
+shantidada		Shānti̇̄ḍā̃ḍā		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.07843	87.79526	Asia/Kathmandu	0
+shanitpur		Shāni̇̄tpur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.58265	80.49944	Asia/Kathmandu	0
+		Shahdara		IN	07					28.60311	77.13988	Asia/Kolkata	0
+shakha		Shā̃khā		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.74253	81.48923	Asia/Kathmandu	0
+shankhapipal bajar		Shaṅkhapipal Bajār		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.647	82.20058	Asia/Kathmandu	0
+shreewali		Shreewāli̇̄		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.26998	82.52843	Asia/Kathmandu	0
+shrigau		Shri̇̄gāũ		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13213	82.1864	Asia/Kathmandu	0
+shesnarayan		Sheṣnārāyaṇ		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.62971	85.26179	Asia/Kathmandu	0
+shankarpur		Shaṅkarpur		NP	2			Madhesh	मधेश	27.03797	85.47304	Asia/Kathmandu	0
+		Shunchang		CN	07					26.79653	117.80532	Asia/Shanghai	0
+shergau		Shergãũ		NP	6			Karnali Pradesh	कर्णाली	29.30084	81.94655	Asia/Kathmandu	0
+shivapuri		Shivapuri̇̄		NP	5			Lumbini Province	लुम्बिनी	28.40441	81.608	Asia/Kathmandu	0
+		Shikharpur		NP	1			Koshi	कोशी	27.32845	87.28279	Asia/Kathmandu	0
+		Shipcho		NP	6			Karnali Pradesh	कर्णाली	29.128	83.20245	Asia/Kathmandu	0
+shyanta		Shyāṅṭā		NP	6			Karnali Pradesh	कर्णाली	29.0415	82.90394	Asia/Kathmandu	0
+sheri		Sheri̇̄		NP	6			Karnali Pradesh	कर्णाली	29.07459	82.68263	Asia/Kathmandu	0
+shergau		Shergāũ		NP	6			Karnali Pradesh	कर्णाली	29.06398	82.73753	Asia/Kathmandu	0
+		Shangyi		CN	10					41.08037	113.96047	Asia/Shanghai	0
+		Shuangluan		CN	10					40.96109	117.79621	Asia/Shanghai	0
+		Shuangqiao		CN	10					40.97986	117.93399	Asia/Shanghai	0
+shiwagadhipru		Shiwagaḍhi̇̄pru		NP	5			Lumbini Province	लुम्बिनी	27.4528	83.91194	Asia/Kathmandu	0
+shrirampur		Shri̇̄rāmpur		NP	5			Lumbini Province	लुम्बिनी	27.39523	83.80075	Asia/Kathmandu	0
+		Shrinagar		NP	5			Lumbini Province	लुम्बिनी	27.44809	83.85717	Asia/Kathmandu	0
+shirkdada		Shirkḍā̃ḍā		NP	5			Lumbini Province	लुम्बिनी	27.73232	83.619	Asia/Kathmandu	0
+shankarpur		Shaṅkarpur		NP	5			Lumbini Province	लुम्बिनी	27.44118	83.72026	Asia/Kathmandu	0
+shirdada		Shirḍā̃ḍā		NP	5			Lumbini Province	लुम्बिनी	27.76677	83.49454	Asia/Kathmandu	0
+shankarpur		Shaṅkarpur		NP	5			Lumbini Province	लुम्बिनी	27.64679	82.81089	Asia/Kathmandu	0
+		Shunping		CN	10					38.84407	115.13342	Asia/Shanghai	0
+		Shivanagar		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13062	82.89661	Asia/Kathmandu	0
+shikaridada		Shikāri̇̄ḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01669	84.14771	Asia/Kathmandu	0
+shanti bajar		Shānti̇̄ Bajār		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.13012	84.34451	Asia/Kathmandu	0
+		Shanzhou		CN	09					34.72164	111.10136	Asia/Shanghai	0
+		Shancheng		CN	09					35.89742	114.18107	Asia/Shanghai	0
+		Shanyang		CN	09					35.24132	113.25898	Asia/Shanghai	0
+		Shilong		CN	09					33.90068	112.88773	Asia/Shanghai	0
+		Shunhe		CN	09					34.80078	114.36559	Asia/Shanghai	0

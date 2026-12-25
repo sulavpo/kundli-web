@@ -1,0 +1,562 @@
+		Craiova		RO	17					44.31667	23.8	Europe/Bucharest	234140
+		Croix-des-Bouquets		HT	11					18.57677	-72.22625	America/Port-au-Prince	229127
+criciuma		Criciúma		BR	26					-28.6775	-49.36972	America/Sao_Paulo	227438
+		Croydon		GB	ENG					51.38333	-0.1	Europe/London	173314
+		Crato		BR	06					-7.23417	-39.40944	America/Fortaleza	139027
+		Crawley		GB	ENG					51.11303	-0.18312	Europe/London	124008
+		Cruzeiro do Sul		BR	01					-7.62759	-72.67756	America/Rio_Branco	89072
+creteil		Créteil		FR	11					48.79266	2.46569	Europe/Paris	84833
+		Cruzeiro		BR	27					-22.57316	-44.97108	America/Sao_Paulo	82571
+		Cranston		US	RI					41.77982	-71.43728	America/New_York	81073
+		Crewe		GB	ENG					53.09787	-2.44161	Europe/London	76437
+crateus		Crateús		BR	06					-5.17775	-40.66949	America/Fortaleza	75159
+		Cremona		IT	09					45.13325	10.02129	Europe/Rome	71223
+		Craigieburn		AU	07					-37.6	144.95	Australia/Melbourne	65178
+		Cricklewood		GB	ENG					51.5567	-0.21549	Europe/London	65000
+		Crotone		IT	03					39.08077	17.12764	Europe/Rome	64603
+		Cruz das Almas		BR	05					-12.67	-39.10194	America/Bahia	60348
+		Cristalina		BR	29					-16.76769	-47.6153	America/Sao_Paulo	60210
+		Craigavon		GB	NIR					54.44709	-6.387	Europe/London	59236
+		Cruz Alta		BR	23					-28.64397	-53.60633	America/Sao_Paulo	58913
+		Cristo Rey		DO	34					18.5	-69.93333	America/Santo_Domingo	57084
+		Cradock		ZA	05					-32.16422	25.61918	Africa/Johannesburg	43936
+		Crystal Lake		US	IL					42.24113	-88.3162	America/Chicago	40448
+		Crailsheim		DE	01					49.13444	10.07193	Europe/Berlin	35755
+		Cravinhos		BR	27					-21.34028	-47.72944	America/Sao_Paulo	33281
+		Cramlington		GB	ENG					55.08652	-1.58598	Europe/London	33180
+		Creil		FR	32					49.25672	2.48477	Europe/Paris	31863
+		Crema		IT	09					45.36264	9.68176	Europe/Rome	31481
+		Crevillente		ES	60					38.24994	-0.80975	Europe/Madrid	28957
+		Crown Point		US	IN					41.41698	-87.36531	America/Chicago	28879
+		Cruz del Eje		AR	05					-30.72644	-64.80387	America/Argentina/Cordoba	28166
+		Cranberry Township		US	PA					40.68496	-80.10714	America/New_York	28098
+		Crofton		US	MD					39.00178	-76.68747	America/New_York	27348
+		Croydon		AU	07					-37.8	145.28333	Australia/Melbourne	26502
+craibas		Craíbas		BR	02					-9.61806	-36.76806	America/Maceio	26115
+		Cruzeiro		BR	07					-15.7907	-47.93711	America/Sao_Paulo	25741
+		Crowthorne		GB	ENG					51.37027	-0.79219	Europe/London	25522
+		Cruces		CU	08					22.34282	-80.27082	America/Havana	24906
+		Cranbourne North		AU	07					-38.07758	145.29871	Australia/Melbourne	24683
+		Cranbourne East		AU	07					-38.11531	145.29814	Australia/Melbourne	24679
+		Cruzeiro do Oeste		BR	18					-23.785	-53.07333	America/Sao_Paulo	23831
+		Crestview		US	FL					30.76213	-86.57051	America/Chicago	23270
+		Crystal		US	MN					45.03274	-93.36023	America/Chicago	22943
+		Cranford		US	NJ					40.65844	-74.29959	America/New_York	22627
+		Crowborough		GB	ENG					51.06098	0.16342	Europe/London	21688
+		Croix		FR	32					50.67846	3.1493	Europe/Paris	21361
+		Cranbourne		AU	07					-38.11342	145.28326	Australia/Melbourne	21281
+crisopolis		Crisópolis		BR	05					-11.51056	-38.15	America/Bahia	21163
+		Crest Hill		US	IL					41.55475	-88.09867	America/Chicago	21153
+		Cranston		CA	01					50.88852	-113.98144	America/Edmonton	20850
+		Croulebarbe		FR	11					48.81003	2.35403	Europe/Paris	20062
+		Cranbrook		CA	02					49.49991	-115.76879	America/Edmonton	20047
+		Cranbourne West		AU	07					-38.0965	145.26707	Australia/Melbourne	19969
+		Cranendonck		NL	06					51.30417	5.58889	Europe/Amsterdam	19966
+		Cran-Gevrier		FR	84					45.9	6.1	Europe/Paris	19354
+		Cruz Machado		BR	18					-26.0175	-51.34667	America/Sao_Paulo	18741
+		Crocetta		IT	12					45.058	7.66562	Europe/Rome	18334
+		Crespo		AR	08					-32.03077	-60.30619	America/Argentina/Cordoba	18296
+		Creve Coeur		US	MO					38.66089	-90.42262	America/Chicago	18276
+		Crimmitschau		DE	13					50.81644	12.39045	Europe/Berlin	18272
+croata		Croatá		BR	06					-4.41594	-40.90471	America/Fortaleza	18133
+cristinapolis		Cristinápolis		BR	28					-11.47556	-37.75528	America/Maceio	18029
+		Cronulla		AU	02					-34.06251	151.14961	Australia/Sydney	17703
+cruz do espirito santo		Cruz do Espírito Santo		BR	17					-7.14	-35.08639	America/Fortaleza	17461
+crixas		Crixás		BR	29					-14.54889	-49.96917	America/Sao_Paulo	17065
+		Crawfordsville		US	IN					40.04115	-86.87445	America/Indiana/Indianapolis	16024
+crepy-en-valois		Crépy-en-Valois		FR	32					49.23359	2.88807	Europe/Paris	15694
+		Cranebrook		AU	02					-33.7061	150.7094	Australia/Sydney	15649
+cruzilia		Cruzília		BR	15					-21.83861	-44.80833	America/Sao_Paulo	15362
+		Crucecita		MX	20					15.76889	-96.135	America/Mexico_City	15130
+		Crofton Park		GB	ENG					51.45147	-0.03438	Europe/London	14937
+		Crowley		US	TX					32.57903	-97.36252	America/Chicago	14853
+		Croxteth		GB	ENG					53.45116	-2.90425	Europe/London	14432
+		Creutzwald		FR	44					49.20531	6.69668	Europe/Paris	14416
+cristopolis		Cristópolis		BR	05					-12.23564	-44.41649	America/Bahia	13993
+		Cromwell		US	CT					41.5951	-72.64537	America/New_York	13750
+		Craigieburn		ZA	02					-30.19709	30.75222	Africa/Johannesburg	13543
+		Croxley Green		GB	ENG					51.63333	-0.45	Europe/London	13500
+		Crissiumal		BR	23					-27.49972	-54.10111	America/Sao_Paulo	13269
+		Crowley		US	LA					30.21409	-92.37458	America/Chicago	13144
+		Cremlingen		DE	06					52.24794	10.65506	Europe/Berlin	12808
+		Crispiano		IT	13					40.60379	17.2329	Europe/Rome	12429
+		Cranford		GB	ENG					51.47695	-0.41345	Europe/London	12330
+		Crystal Palace		GB	ENG					51.41934	-0.07854	Europe/London	12255
+		Cristais		BR	15					-20.87556	-45.51861	America/Sao_Paulo	12197
+		Crestmead		AU	04					-27.68759	153.08444	Australia/Brisbane	12067
+		Crestwood		US	MO					38.557	-90.38178	America/Chicago	11966
+		Cruz Grande		MX	12					16.72342	-99.1235	America/Mexico_City	11783
+		Cross Hills		GB	ENG					53.90606	-1.98492	Europe/London	11731
+		Cruzeiro do Sul		BR	23					-29.51278	-51.98528	America/Sao_Paulo	11600
+		Crispano		IT	04					40.95263	14.28572	Europe/Rome	11579
+		Crossville		US	TN					35.94896	-85.0269	America/Chicago	11411
+		Crumpsall		GB	ENG					53.51827	-2.24447	Europe/London	11363
+		Crumlin		IE	L					53.32154	-6.31439	Europe/Dublin	11294
+		Cranleigh		GB	ENG					51.14209	-0.48374	Europe/London	11082
+		Cremorne		AU	02					-33.82679	151.22633	Australia/Sydney	11069
+		Crestwood		US	IL					41.64463	-87.74154	America/Chicago	10984
+		Craigmore		AU	05					-34.70064	138.70956	Australia/Adelaide	10943
+		Crestline		US	CA					34.24195	-117.2856	America/Los_Angeles	10770
+		Croissy-sur-Seine		FR	11					48.87925	2.13836	Europe/Paris	10751
+		Croydon		AU	02					-33.88333	151.11667	Australia/Sydney	10546
+		Cristino Castro		BR	20					-8.81778	-44.22417	America/Fortaleza	10503
+		Cristina		BR	15					-22.21194	-45.26417	America/Sao_Paulo	10374
+		Crans-Montana		CH	VS					46.31316	7.47914	Europe/Zurich	10218
+		Creazzo		IT	20					45.53154	11.47789	Europe/Rome	10124
+		Crouch End		GB	ENG					51.57971	-0.12373	Europe/London	10075
+		Cross Lanes		US	WV					38.42037	-81.79068	America/New_York	9995
+		Croydon		US	PA					40.08733	-74.9035	America/New_York	9950
+		Cristuru Secuiesc		RO	20					46.28333	25.03333	Europe/Bucharest	9554
+		Crystal Beach		CA	08					42.86382	-79.05865	America/Toronto	9531
+		Crook		GB	ENG					54.71252	-1.7497	Europe/London	9498
+		Cristais Paulista		BR	27					-20.40497	-47.41823	America/Sao_Paulo	9272
+		Crolles		FR	84					45.27724	5.87837	Europe/Paris	9026
+		Crevalcore		IT	05					44.71966	11.14765	Europe/Rome	9017
+		Craig		US	CO					40.51525	-107.54645	America/Denver	8844
+		Cresskill		US	NJ					40.94149	-73.9593	America/New_York	8812
+		Cromer		GB	ENG					52.93123	1.29892	Europe/London	8801
+		Cruz		BR	06					-2.9211	-40.17589	America/Fortaleza	8723
+		Crosne		FR	11					48.71921	2.45728	Europe/Paris	8592
+		Crvenka		RS	VO					45.66098	19.45435	Europe/Belgrade	8532
+		Crest		FR	84					44.72639	5.01517	Europe/Paris	8517
+		Craponne		FR	84					45.74526	4.72322	Europe/Paris	8460
+		Croton-on-Hudson		US	NY					41.20843	-73.89125	America/New_York	8269
+		Crete		US	IL					41.44448	-87.63143	America/Chicago	8191
+		Crozon		FR	53					48.24643	-4.48993	Europe/Paris	8123
+		Cruzeta		BR	22					-6.41167	-36.78972	America/Fortaleza	8005
+		Crestwood Village		US	NJ					39.94817	-74.3607	America/New_York	7907
+		Creston		US	IA					41.0586	-94.36135	America/Chicago	7854
+		Crediton		GB	ENG					50.78333	-3.65	Europe/London	7835
+		Crewkerne		GB	ENG					50.88298	-2.79588	Europe/London	7826
+		Crookston		US	MN					47.77414	-96.60812	America/Chicago	7787
+		Croydon North		AU	07					-37.76741	145.29073	Australia/Melbourne	7653
+		Cristo		IT	12					44.90058	8.60314	Europe/Rome	7596
+		Cromer		AU	02					-33.7312	151.26788	Australia/Sydney	7515
+		Crystal City		US	TX					28.67748	-99.82811	America/Chicago	7496
+		Crucero		PE	21					-14.36122	-70.02355	America/Lima	7413
+		Cricova		MD	57					47.13835	28.86156	Europe/Chisinau	7400
+cristalandia do piaui		Cristalândia do Piauí		BR	20					-10.6511	-45.18605	America/Fortaleza	7356
+		Cristal		BR	23					-30.99972	-52.04833	America/Sao_Paulo	7299
+		Crieff		GB	SCT					56.37268	-3.83891	Europe/London	7280
+		Crete		US	NE					40.62778	-96.96142	America/Chicago	7037
+		Criuleni		MD	69					47.2134	29.15847	Europe/Chisinau	6932
+		Cruz Alta		AR	05					-33.00796	-61.8083	America/Argentina/Cordoba	6862
+		Crescent City		US	CA					41.75595	-124.20175	America/Los_Angeles	6774
+		Crevedia		RO	16					44.6	25.93333	Europe/Bucharest	6674
+		Crissier		CH	VD					46.54586	6.57567	Europe/Zurich	6612
+		Crockett		US	TX					31.31824	-95.45661	America/Chicago	6554
+cristalandia		Cristalândia		BR	31					-10.60028	-49.19306	America/Araguaina	6437
+		Crescent Heights		CA	01					51.06276	-114.0683	America/Edmonton	6240
+		Crikvenica		HR	12					45.17722	14.69278	Europe/Zagreb	6239
+		Crasna		RO	31					47.16667	22.9	Europe/Bucharest	6233
+		Crescentino		IT	12					45.19941	8.08635	Europe/Rome	6003
+		Crumlin		GB	WLS					51.67778	-3.13528	Europe/London	5947
+		Crafton		US	PA					40.43507	-80.06617	America/New_York	5876
+		Cranbrook		AU	04					-19.30553	146.75286	Australia/Brisbane	5826
+crnici		Crnići		BA	01					43.13156	17.86452	Europe/Sarajevo	5789
+		Craigie		AU	08					-31.78727	115.76989	Australia/Perth	5713
+		Crocetta del Montello		IT	20					45.83667	12.03361	Europe/Rome	5709
+		Creston		CA	02					49.09987	-116.50211	America/Creston	5583
+		Crozet		US	VA					38.06958	-78.70058	America/New_York	5565
+		Crystal Lake		US	FL					28.03558	-81.90841	America/New_York	5514
+cristesti		Cristeşti		RO	27					46.5	24.48333	Europe/Bucharest	5507
+crnomelj		Črnomelj		SI	17					45.57262	15.1919	Europe/Ljubljana	5496
+		Crasna		RO	19					45.16667	23.5	Europe/Bucharest	5466
+crucilandia		Crucilândia		BR	15					-20.38389	-44.33694	America/Sao_Paulo	5434
+		Creswell		GB	ENG					53.26287	-1.21987	Europe/London	5417
+		Crepaja		RS	VO					45.00984	20.63702	Europe/Belgrade	5369
+		Cranfield		GB	ENG					52.06869	-0.60884	Europe/London	5369
+		Cross Country		US	MD					39.36612	-76.69797	America/New_York	5305
+		Creve Coeur		US	IL					40.64726	-89.59121	America/Chicago	5272
+crisolita		Crisólita		BR	15					-17.23722	-40.91194	America/Sao_Paulo	5265
+		Crofton		GB	ENG					53.65639	-1.42968	Europe/London	5258
+		Crossett		US	AR					33.12818	-91.96124	America/Chicago	5220
+		Creswell		US	OR					43.9179	-123.02453	America/Los_Angeles	5199
+		Cromwell		NZ	F7					-45.03837	169.20008	Pacific/Auckland	5160
+		Crumlin		GB	NIR					54.62054	-6.21414	Europe/London	5149
+		Craon		FR	52					47.84811	-0.95002	Europe/Paris	5130
+		Cruz		PT	17					41.16667	-8.58333	Europe/Lisbon	5123
+cristalia		Cristália		BR	15					-16.71781	-42.86584	America/Sao_Paulo	5121
+		Creel		MX	06					27.75281	-107.63472	America/Chihuahua	5026
+		Cradley Heath		GB	ENG					52.47214	-2.08212	Europe/London	5001
+		Crivitz		DE	12					53.57364	11.65144	Europe/Berlin	4970
+		Crystal Springs		US	MS					31.98738	-90.35704	America/Chicago	4939
+		Crevedia Mare		RO	42					44.42917	25.62556	Europe/Bucharest	4927
+		Cranves-Sales		FR	84					46.18799	6.29903	Europe/Paris	4876
+creussen		Creußen		DE	02					49.84495	11.62683	Europe/Berlin	4871
+		Crestwood		US	KY					38.32424	-85.47246	America/New_York	4847
+		Crystal City		US	MO					38.22117	-90.37901	America/Chicago	4847
+		Croydon Hills		AU	07					-37.77436	145.26612	Australia/Melbourne	4839
+		Creglingen		DE	01					49.46937	10.03119	Europe/Berlin	4828
+		Cravo Norte		CO	03					6.30173	-70.20415	America/Bogota	4787
+cruces de anori		Cruces de Anorí		CO	02					7.18333	-75.06667	America/Bogota	4762
+		Croydon South		AU	07					-37.81553	145.27809	Australia/Melbourne	4759
+cristesti		Cristeşti		RO	07					47.63333	26.73333	Europe/Bucharest	4745
+		Crottendorf		DE	13					50.51667	12.95	Europe/Berlin	4705
+		Cristiano Otoni		BR	15					-20.83222	-43.80556	America/Sao_Paulo	4667
+cristobal obregon		Cristóbal Obregón		MX	05					16.43246	-93.45689	America/Mexico_City	4664
+		Crows Nest		AU	02					-33.82494	151.20398	Australia/Sydney	4657
+		Cresaptown		US	MD					39.59287	-78.83335	America/New_York	4592
+		Crestwood		AU	02					-35.34844	149.21758	Australia/Sydney	4556
+		Cross Hands		GB	WLS					51.79306	-4.0875	Europe/London	4549
+		Cruzeiro do Sul		BR	18					-22.96194	-52.16056	America/Sao_Paulo	4494
+		Crespellano		IT	05					44.51196	11.13224	Europe/Rome	4438
+		Crestline		US	OH					40.78756	-82.73657	America/New_York	4438
+		Creedmoor		US	NC					36.12237	-78.68611	America/New_York	4425
+		Crace		AU	01					-35.20282	149.10736	Australia/Sydney	4419
+cravolandia		Cravolândia		BR	05					-13.35861	-39.815	America/Bahia	4415
+		Crumstadt		DE	05					49.81168	8.5114	Europe/Berlin	4400
+		Crawford Plains		CA	01					53.43889	-113.40556	America/Edmonton	4381
+		Cranbrook		GB	ENG					51.09662	0.53567	Europe/London	4368
+		Crespin		FR	32					50.4211	3.66137	Europe/Paris	4361
+		Cramerton		US	NC					35.23875	-81.07508	America/New_York	4328
+		Crespano del Grappa		IT	20					45.82793	11.83358	Europe/Rome	4315
+		Crawley Down		GB	ENG					51.12061	-0.0773	Europe/London	4300
+craciunelu de jos		Crăciunelu de Jos		RO	01					46.173	23.833	Europe/Bucharest	4297
+craciunesti		Crăciuneşti		RO	27					46.4793	24.58234	Europe/Bucharest	4283
+cristesti		Cristeşti		RO	23					47.26667	26.56667	Europe/Bucharest	4273
+		Cresco		US	PA					41.15398	-75.28046	America/New_York	4240
+criscior		Crişcior		RO	21					46.11667	22.86667	Europe/Bucharest	4232
+		Crevoladossola		IT	12					46.14858	8.29742	Europe/Rome	4216
+		Crowland		GB	ENG					52.67571	-0.16849	Europe/London	4211
+		Crawley		AU	08					-31.98418	115.81603	Australia/Perth	4202
+		Crasnoe		MD	58					46.643	29.823	Europe/Chisinau	4200
+cruzeiro do iguacu		Cruzeiro do Iguaçu		BR	18					-25.61556	-53.12778	America/Sao_Paulo	4133
+cregy-les-meaux		Crégy-lès-Meaux		FR	11					48.97648	2.87483	Europe/Paris	4061
+		Cricklade		GB	ENG					51.64061	-1.85738	Europe/London	4030
+		Crescent Springs		US	KY					39.05145	-84.58161	America/New_York	4010
+crehange		Créhange		FR	44					49.05897	6.58178	Europe/Paris	4002
+		Cross Plains		US	WI					43.11444	-89.65568	America/Chicago	4000
+		Croydon Park		AU	05					-34.88028	138.56779	Australia/Adelaide	3941
+		Crowle		GB	ENG					53.60753	-0.83256	Europe/London	3928
+		Crane		US	TX					31.39736	-102.35014	America/Chicago	3895
+crominia		Cromínia		BR	29					-17.28667	-49.38139	America/Sao_Paulo	3883
+cristinesti		Cristineşti		RO	07					48.1	26.38333	Europe/Bucharest	3866
+		Cristian		RO	09					45.61667	25.46667	Europe/Bucharest	3849
+		Crittenden		US	KY					38.78284	-84.60522	America/New_York	3848
+		Cresco		US	IA					43.38136	-92.11405	America/Chicago	3833
+		Cruseilles		FR	84					46.0298	6.10831	Europe/Paris	3757
+		Crawfordville		US	FL					30.17604	-84.37518	America/New_York	3702
+		Cristeros [Fraccionamiento]		MX	14					21.32111	-101.97333	America/Mexico_City	3592
+crangeni		Crângeni		RO	35					44.03333	24.78333	Europe/Bucharest	3529
+		Cruzeiro da Fortaleza		BR	15					-18.94583	-46.67361	America/Sao_Paulo	3521
+cristianopolis		Cristianópolis		BR	29					-17.19917	-48.70583	America/Sao_Paulo	3504
+crocetta-nogare		Crocetta-Nogarè		IT	20					45.82707	12.03013	Europe/Rome	3486
+		Cristian		RO	33					45.78333	24.03333	Europe/Bucharest	3437
+crangurile de sus		Crângurile de Sus		RO	16					44.76502	25.24177	Europe/Bucharest	3428
+cremieu		Crémieu		FR	84					45.72557	5.24911	Europe/Paris	3427
+		Crucea		RO	14					44.53333	28.23333	Europe/Bucharest	3413
+		Crestview Hills		US	KY					39.02728	-84.58494	America/New_York	3340
+		Crivina		RO	09					45.58333	25.98333	Europe/Bucharest	3289
+		Crach		FR	53					47.617	-3.00165	Europe/Paris	3241
+		Crandall		US	TX					32.62791	-96.45582	America/Chicago	3238
+crampoia		Crâmpoia		RO	29					44.30215	24.74513	Europe/Bucharest	3212
+crevecoeur-le-grand		Crèvecœur-le-Grand		FR	32					49.6	2.08333	Europe/Paris	3176
+		Cruz de Huanacaxtle		MX	18					20.75415	-105.37734	America/Bahia_Banderas	3171
+		Creswick		AU	07					-37.42404	143.8947	Australia/Melbourne	3164
+creon		Créon		FR	75					44.77456	-0.34817	Europe/Paris	3139
+		Cross Mountain		US	TX					29.6455	-98.65947	America/Chicago	3124
+		Creuzier-le-Vieux		FR	84					46.16253	3.43311	Europe/Paris	3099
+creve coeur		Crève Coeur		MU	16					-20.19346	57.56328	Indian/Mauritius	3097
+		Crib Point		AU	07					-38.35	145.2	Australia/Melbourne	3095
+		Crockett		US	CA					38.05242	-122.21302	America/Los_Angeles	3094
+		Crystal River		US	FL					28.90248	-82.5926	America/New_York	3089
+		Creaca		RO	31					47.2	23.25	Europe/Bucharest	2987
+		Croston		GB	ENG					53.66217	-2.77523	Europe/London	2917
+		Cruzmaltina		BR	18					-23.99363	-51.44383	America/Sao_Paulo	2892
+		Crosshouse		GB	SCT					55.61258	-4.55091	Europe/London	2850
+		Crown Heights		US	NY					41.642	-73.929	America/New_York	2840
+		Cranham		GB	ENG					51.56565	0.2659	Europe/London	2836
+		Croquet Lawn A		ZA	07					-24.84745	31.28932	Africa/Johannesburg	2816
+		Criel-sur-Mer		FR	28					50.01508	1.31459	Europe/Paris	2805
+		Craponne-sur-Arzon		FR	84					45.33092	3.84817	Europe/Paris	2794
+creches-sur-saone		Crêches-sur-Saône		FR	27					46.24475	4.78678	Europe/Paris	2793
+crivat		Crivăț		RO	41					44.19338	26.43846	Europe/Bucharest	2747
+		Cruz Bay		VI	020					18.33134	-64.79375	America/St_Thomas	2743
+cristobal		Cristóbal		DO	09					18.29405	-71.29298	America/Santo_Domingo	2735
+		Cruce de Arinaga		ES	53					27.87656	-15.42798	Atlantic/Canary	2700
+		Cristal do Sul		BR	23					-27.45389	-53.24639	America/Sao_Paulo	2692
+cretesti		Crețești		RO	43					44.28238	26.1353	Europe/Bucharest	2683
+		Crab Orchard		US	WV					37.74067	-81.23066	America/New_York	2678
+		Creuzburg		DE	15					51.05288	10.2475	Europe/Berlin	2658
+		Crisfield		US	MD					37.98346	-75.85382	America/New_York	2655
+		Crouy		FR	32					49.40274	3.35834	Europe/Paris	2643
+		Croom		US	MD					38.75262	-76.76386	America/New_York	2631
+		Crestuma		PT	17					41.06561	-8.50049	Europe/Lisbon	2621
+		Crna Bara		RS	SE					44.87374	19.3948	Europe/Belgrade	2606
+creteni		Creţeni		RO	39					44.68333	24.18333	Europe/Bucharest	2602
+		Crest		US	CA					32.80727	-116.86808	America/Los_Angeles	2593
+crisnee		Crisnée		BE	WAL					50.71703	5.39802	Europe/Brussels	2587
+		Crescent Park		CA	03					49.83778	-97.14211	America/Winnipeg	2580
+		Crookwell		AU	02					-34.45925	149.47137	Australia/Sydney	2577
+		Crosshaven		IE	M					51.79833	-8.30083	Europe/Dublin	2577
+		Crichton Park		CA	07					44.68093	-63.56658	America/Halifax	2576
+		Crossgates		GB	SCT					56.08366	-3.37712	Europe/London	2530
+		Cruas		FR	84					44.65706	4.76293	Europe/Paris	2526
+		Crossfield		CA	01					51.43341	-114.03528	America/Edmonton	2512
+		Creixell		ES	56					41.16618	1.44032	Europe/Madrid	2510
+		Crooksville		US	OH					39.76896	-82.09209	America/New_York	2498
+		Crombach		BE	WAL					50.26	6.0675	Europe/Brussels	2480
+crucisor		Crucişor		RO	32					47.68333	23.25	Europe/Bucharest	2471
+		Cruquius		NL	07					52.33583	4.63472	Europe/Amsterdam	2455
+		Crepaldo		IT	20					45.59495	12.69655	Europe/Rome	2455
+crna na koroskem		Črna na Koroškem		SI	16					46.47045	14.85009	Europe/Ljubljana	2409
+		Cremorne Point		AU	02					-33.84008	151.22698	Australia/Sydney	2392
+criseni		Crişeni		RO	31					47.23333	23.05	Europe/Bucharest	2390
+		Creysse		FR	75					44.85514	0.56551	Europe/Paris	2390
+cristobal		Cristóbal		PA	04					9.35222	-79.90444	America/Panama	2366
+		Crossford		GB	SCT					56.06303	-3.49674	Europe/London	2350
+		Crosby		US	MN					46.48218	-93.95776	America/Chicago	2345
+		Croswell		US	MI					43.27558	-82.62104	America/Detroit	2338
+		Craigburn Farm		AU	05					-35.04046	138.6049	Australia/Adelaide	2336
+		Crossac		FR	52					47.41235	-2.16758	Europe/Paris	2329
+		Criquetot-l'Esneval		FR	28					49.64555	0.26571	Europe/Paris	2303
+		Crosby		US	TX					29.91189	-95.06215	America/Chicago	2299
+		Crompond		US	NY					41.288	-73.848	America/New_York	2292
+		Craven Arms		GB	ENG					52.44308	-2.83562	Europe/London	2289
+		Crucea		RO	34					47.35	25.61667	Europe/Bucharest	2279
+		Crownpoint		US	NM					35.67808	-108.15118	America/Denver	2278
+		Crestmont		CA	01					51.08502	-114.2608	America/Edmonton	2275
+		Credenhill		GB	ENG					52.08351	-2.80804	Europe/London	2271
+		Credaro		IT	09					45.66058	9.93106	Europe/Rome	2250
+		Crabtree		CA	10					45.96677	-73.46586	America/Toronto	2248
+		Crewe		US	VA					37.17321	-78.12333	America/New_York	2241
+		Craigsville		US	WV					38.33067	-80.65315	America/New_York	2213
+		Crimora		US	VA					38.15402	-78.8503	America/New_York	2209
+		Cres		HR	12					44.96092	14.41246	Europe/Zagreb	2185
+		Cranbury		US	NJ					40.31622	-74.51376	America/New_York	2181
+		Creston		US	OH					40.987	-81.89375	America/New_York	2181
+		Cringila		AU	02					-34.47131	150.86755	Australia/Sydney	2176
+		Crichi		IT	03					38.95296	16.64178	Europe/Rome	2176
+		Crissey		FR	27					46.81652	4.88185	Europe/Paris	2166
+		Crows Nest		AU	04					-27.25993	152.05164	Australia/Brisbane	2160
+craidorolt		Craidorolţ		RO	32					47.61667	22.7	Europe/Bucharest	2151
+		Crosslake		US	MN					46.65941	-94.11387	America/Chicago	2141
+		Croissy-Beaubourg		FR	11					48.8283	2.66964	Europe/Paris	2135
+cruzalia		Cruzália		BR	27					-22.73556	-50.79361	America/Sao_Paulo	2108
+		Cringleford		GB	ENG					52.60482	1.24334	Europe/London	2105
+cracaoani		Crăcăoani		RO	28					47.09836	26.31111	Europe/Bucharest	2092
+		Cruz del Milagro		MX	30					17.90833	-95.01083	America/Mexico_City	2082
+		Cromford		GB	ENG					53.10848	-1.56014	Europe/London	2073
+		Crugnola		IT	09					45.72955	8.74525	Europe/Rome	2069
+		Crickhowell		GB	WLS					51.85992	-3.13771	Europe/London	2063
+		Crestwood		CA	01					53.53333	-113.56667	America/Edmonton	2063
+cricau		Cricău		RO	01					46.18333	23.56667	Europe/Bucharest	2052
+creances		Créances		FR	28					49.19873	-1.56938	Europe/Paris	2052
+		Cross Lake 19A		CA	03					54.65135	-97.76848	America/Winnipeg	2018
+crasna viseului		Crasna Vișeului		RO	25					47.82869	24.23	Europe/Bucharest	2011
+		Crespiatica		IT	09					45.35136	9.57659	Europe/Rome	2008
+		Crafers West		AU	05					-34.99136	138.68205	Australia/Adelaide	2006
+cruz joao evora		Cruz João Évora		CV	11					16.88979	-24.98015	Atlantic/Cape_Verde	2002
+		Cropani Marina		IT	03					38.92376	16.8108	Europe/Rome	1984
+		Creola		US	AL					30.89185	-88.03972	America/Chicago	1955
+		Cravanche		FR	27					47.65346	6.83197	Europe/Paris	1947
+		Crystal Lake		US	CT					41.93176	-72.37842	America/New_York	1945
+		Cristo Rey		MX	25					22.58167	-105.72444	America/Mazatlan	1934
+		Cruz Blanca		MX	30					19.63736	-97.16712	America/Mexico_City	1922
+		Cromdale		CA	01					53.56198	-113.46242	America/Edmonton	1914
+		Cressier		CH	NE					47.04907	7.03455	Europe/Zurich	1912
+		Crafers		AU	05					-34.989	138.716	Australia/Adelaide	1905
+		Crown Point		US	NY					43.95034	-73.43707	America/New_York	1903
+		Crick		GB	ENG					52.34808	-1.13708	Europe/London	1886
+		Cristelo		PT	04					41.47964	-8.69785	Europe/Lisbon	1875
+		Crevin		FR	53					47.93735	-1.66245	Europe/Paris	1872
+		Crystal Lawns		US	IL					41.57031	-88.15812	America/Chicago	1872
+		Crandon		US	WI					45.57191	-88.90289	America/Chicago	1863
+		Cricket		US	NC					36.17152	-81.19398	America/New_York	1855
+		Cropwell Bishop		GB	ENG					52.9148	-0.98482	Europe/London	1853
+		Crossville		US	AL					34.28759	-85.99414	America/Chicago	1848
+		Cridersville		US	OH					40.65422	-84.15078	America/New_York	1828
+		Creech Saint Michael		GB	ENG					51.02333	-3.03833	Europe/London	1795
+		Crostau		DE	13					51.08462	14.45589	Europe/Berlin	1786
+		Craignish		AU	04					-25.28258	152.72429	Australia/Brisbane	1777
+		Croft		GB	ENG					52.55668	-1.24643	Europe/London	1770
+		Cruz de los Milagros		AR	06					-28.83611	-59.00599	America/Argentina/Cordoba	1768
+		Crownsville		US	MD					39.02844	-76.60135	America/New_York	1757
+cruzton		Cruztón		MX	05					16.76167	-92.57917	America/Mexico_City	1756
+		Criccieth		GB	WLS					52.92053	-4.2346	Europe/London	1753
+crepy		Crépy		FR	32					49.6	3.51667	Europe/Paris	1739
+		Crooked Lake Park		US	FL					27.82919	-81.58397	America/New_York	1722
+		Cross Plains		US	TN					36.54866	-86.69611	America/Chicago	1722
+		Crofton Downs		NZ	G2					-41.25729	174.76218	Pacific/Auckland	1720
+		Cransac-les-Thermes		FR	76					44.52411	2.2837	Europe/Paris	1714
+		Cropseyville		US	NY					42.74897	-73.55734	America/New_York	1713
+		Crescencio Morales (San Mateo)		MX	16					19.49111	-100.24306	America/Mexico_City	1709
+		Cross City		US	FL					29.63465	-83.12694	America/New_York	1707
+		Crosbyton		US	TX					33.66008	-101.23793	America/Chicago	1699
+		Criciova		RO	36					45.63333	22.06667	Europe/Bucharest	1698
+		Creil		NL	16					52.76417	5.65972	Europe/Amsterdam	1695
+		Cruz Quemada		MX	12					16.99713	-99.1794	America/Mexico_City	1694
+		Cremella		IT	09					45.73858	9.30064	Europe/Rome	1694
+		Crevenicu		RO	35					44.24083	25.58861	Europe/Bucharest	1693
+		Crouy-sur-Ourcq		FR	11					49.0898	3.0753	Europe/Paris	1681
+		Crail		GB	SCT					56.26042	-2.62676	Europe/London	1670
+		Cruden Bay		GB	SCT					57.41797	-1.85313	Europe/London	1670
+		Crossgar		GB	NIR					54.39675	-5.76061	Europe/London	1667
+		Crusnes		FR	44					49.43406	5.91557	Europe/Paris	1642
+		Crescent Head		AU	02					-31.1887	152.97301	Australia/Sydney	1641
+		Crawinkel		DE	15					50.78333	10.78333	Europe/Berlin	1640
+		Cruzaltense		BR	23					-27.66833	-52.64778	America/Sao_Paulo	1635
+		Cresson		US	PA					40.45979	-78.59168	America/New_York	1633
+		Crauthem		LU	ES					49.53556	6.14694	Europe/Luxembourg	1632
+		Crottet		FR	84					46.27602	4.89388	Europe/Paris	1629
+		Cressona		US	PA					40.62676	-76.19272	America/New_York	1625
+cristobal colon		Cristóbal Colón		MX	05					17.19194	-91.62917	America/Mexico_City	1623
+		Crow Agency		US	MT					45.60164	-107.46119	America/Denver	1616
+		Cranbourne South		AU	07					-38.13502	145.23958	Australia/Melbourne	1610
+		Crynant		GB	WLS					51.72889	-3.74806	Europe/London	1602
+		Crothersville		US	IN					38.80061	-85.84164	America/Indiana/Indianapolis	1597
+		Croeserw		GB	WLS					51.64472	-3.64028	Europe/London	1595
+crecy-sur-serre		Crécy-sur-Serre		FR	32					49.69594	3.62453	Europe/Paris	1581
+		Crested Butte		US	CO					38.86971	-106.98782	America/Denver	1579
+crehen		Créhen		FR	53					48.54526	-2.21373	Europe/Paris	1576
+		Creissels		FR	76					44.08564	3.06163	Europe/Paris	1569
+		Cremorne		AU	07					-37.8318	144.9938	Australia/Melbourne	1564
+crespieres		Crespières		FR	11					48.88317	1.92151	Europe/Paris	1554
+crusovu		Crușovu		RO	29					43.92473	24.41486	Europe/Bucharest	1552
+creney-pres-troyes		Creney-près-Troyes		FR	44					48.33333	4.13333	Europe/Paris	1551
+crecy-en-ponthieu		Crécy-en-Ponthieu		FR	32					50.25193	1.88085	Europe/Paris	1549
+		Crescent City		US	FL					29.43025	-81.51063	America/New_York	1540
+		Crugers		US	NY					41.23343	-73.92264	America/New_York	1534
+		Crescent		US	OK					35.95254	-97.59477	America/Chicago	1527
+craciunesti		Crăciunești		RO	25					47.95551	23.98267	Europe/Bucharest	1525
+cristolt		Cristolţ		RO	31					47.2	23.43333	Europe/Bucharest	1516
+		Crossen an der Elster		DE	15					50.97494	11.9781	Europe/Berlin	1509
+		Crystal Brook		AU	05					-33.35256	138.20955	Australia/Adelaide	1508
+		Crinitz		DE	11					51.73333	13.76667	Europe/Berlin	1504
+		Crone		IT	09					45.73741	10.47503	Europe/Rome	1498
+		Croft		GB	ENG					53.43333	-2.55	Europe/London	1492
+		Creully		FR	28					49.28478	-0.53976	Europe/Paris	1490
+		Cremosano		IT	09					45.39467	9.63826	Europe/Rome	1485
+		Crystal Lakes		US	OH					39.88923	-84.0266	America/New_York	1483
+		Cresevo		MK	F6					42.05083	21.50972	Europe/Skopje	1479
+credin		Crédin		FR	53					48.03446	-2.76759	Europe/Paris	1478
+crivesti		Crivești		RO	23					47.3243	26.7824	Europe/Bucharest	1473
+		Crevacuore		IT	12					45.68548	8.24404	Europe/Rome	1467
+		Cropani		IT	03					38.9669	16.78022	Europe/Rome	1456
+		Crofton		CA	02					48.86633	-123.65266	America/Vancouver	1446
+		Crossmaglen		GB	NIR					54.08333	-6.6	Europe/London	1415
+		Crystal Falls		US	MI					46.09801	-88.33402	America/Menominee	1414
+		Crosby		US	ND					48.9142	-103.29491	America/Chicago	1408
+		Crump		US	TN					35.22175	-88.31809	America/Chicago	1400
+crisan		Crişan		RO	37					44.96667	29.46667	Europe/Bucharest	1392
+		Cranley		AU	04					-27.51504	151.923	Australia/Brisbane	1392
+		Croy		GB	SCT					55.96064	-4.03932	Europe/London	1390
+		Crainville		US	IL					37.75199	-89.06785	America/Chicago	1381
+		Cristur		RO	21					45.82936	22.94323	Europe/Bucharest	1376
+		Crizbav		RO	09					45.81515	25.46718	Europe/Bucharest	1373
+		Cranwell		GB	ENG					53.03681	-0.46176	Europe/London	1372
+crisostomos		Crisóstomos		MX	32					22.22971	-101.99575	America/Mexico_City	1352
+		Crane		US	MO					36.90534	-93.57158	America/Chicago	1352
+		Crucea		RO	23					47.16567	27.17093	Europe/Bucharest	1333
+		Croth		FR	28					48.84557	1.37861	Europe/Paris	1329
+		Crooks		US	SD					43.6647	-96.81089	America/Chicago	1329
+		Crystal Springs		US	FL					28.1814	-82.15758	America/New_York	1327
+crniliste		Crnilište		MK	28					41.53025	21.41416	Europe/Skopje	1303
+		Crovu		RO	16					44.58947	25.53684	Europe/Bucharest	1295
+cristesti		Cristești		RO	23					47.16224	27.08155	Europe/Bucharest	1284
+		Crocker		US	WA					47.08091	-122.10383	America/Los_Angeles	1268
+crezancy		Crézancy		FR	32					49.04833	3.51047	Europe/Paris	1257
+		Cresserons		FR	28					49.28701	-0.35569	Europe/Paris	1255
+		Cristo Rey		BZ	02					17.13139	-89.055	America/Belize	1254
+		Craig		US	AK					55.47639	-133.14833	America/Juneau	1248
+cracaul negru		Cracăul Negru		RO	28					47.09363	26.24061	Europe/Bucharest	1246
+crangu		Crângu		RO	35					43.84611	25.0735	Europe/Bucharest	1242
+		Crondall		GB	ENG					51.23285	-0.86329	Europe/London	1239
+cruilles		Cruïlles		ES	56					41.95	3.01667	Europe/Madrid	1234
+		Cruces		MX	06					29.43346	-107.38855	America/Chihuahua	1206
+		Creighton		CA	11					54.75014	-101.90078	America/Winnipeg	1203
+		Crostwitz		DE	13					51.23832	14.24338	Europe/Berlin	1201
+		Crescent Beach		CA	02					49.05	-122.88333	America/Vancouver	1200
+		Crespino		IT	20					44.98527	11.88958	Europe/Rome	1186
+creys-mepieu		Creys-Mépieu		FR	84					45.73333	5.48333	Europe/Paris	1180
+crensovci		Črenšovci		SI	15					46.55794	16.3041	Europe/Ljubljana	1178
+		Crandon Lakes		US	NJ					41.12426	-74.83989	America/New_York	1178
+		Croisilles		FR	32					50.19978	2.87935	Europe/Paris	1176
+		Croom		IE	M					52.51944	-8.71778	Europe/Dublin	1159
+		Cripple Creek		US	CO					38.74666	-105.17831	America/Denver	1155
+		Crivina		RO	30					44.78636	26.05604	Europe/Bucharest	1150
+		Craig Beach		US	OH					41.117	-80.98342	America/New_York	1143
+cristestii ciceului		Cristeștii Ciceului		RO	06					47.19326	24.09605	Europe/Bucharest	1130
+		Creek		KY	00					19.74435	-79.76574	America/Cayman	1125
+		Crispi Cavour		IT	20					45.5819	11.50113	Europe/Rome	1123
+		Cretone		IT	07					42.07116	12.70365	Europe/Rome	1120
+		Creighton		US	NE					42.46667	-97.90618	America/Chicago	1120
+		Creissan		FR	76					43.37482	3.01063	Europe/Paris	1103
+		Craiglie		AU	04					-16.53789	145.46963	Australia/Brisbane	1098
+		Cropalati		IT	03					39.51673	16.72674	Europe/Rome	1097
+		Cremenciug		MD	58					46.7061	29.67405	Europe/Chisinau	1094
+		Criquebeuf-sur-Seine		FR	28					49.30563	1.09964	Europe/Paris	1085
+		Cressy		AU	06					-41.68561	147.07792	Australia/Hobart	1077
+		Crocker		US	MO					37.94893	-92.26378	America/Chicago	1071
+		Cruet		FR	84					45.5289	6.0922	Europe/Paris	1057
+craiesti		Crăiești		RO	18					45.94314	27.81136	Europe/Bucharest	1052
+craciunei		Crăciunei		RO	29					44.14575	24.66309	Europe/Bucharest	1050
+		Crossmolina		IE	C					54.1	-9.31667	Europe/Dublin	1044
+		Crucero las Pilas		MX	01					21.82764	-102.75997	America/Mexico_City	1031
+		Crisolles		FR	32					49.6225	3.01451	Europe/Paris	1026
+		Crouy-en-Thelle		FR	32					49.21487	2.32146	Europe/Paris	1023
+		Croitori		RO	16					44.57512	25.41356	Europe/Bucharest	1022
+		Crofty		GB	WLS					51.63448	-4.12937	Europe/London	1012
+craiesti		Crăieşti		RO	27					46.29692	24.19196	Europe/Bucharest	1011
+		Cruz Verde		MX	30					19.1375	-97.10861	America/Mexico_City	1005
+		Cruz Blanca		MX	25					25.67047	-108.37436	America/Mazatlan	1003
+		Crane		BB	10					13.10487	-59.44861	America/Barbados	935
+		Crodo		IT	12					46.21726	8.32238	Europe/Rome	871
+cremenes		Crémenes		ES	55					42.90357	-5.14374	Europe/Madrid	867
+		Crowell		US	TX					33.98397	-99.72482	America/Chicago	866
+		Creto		IT	17					45.9411	10.64027	Europe/Rome	804
+craiesti		Crăiești		RO	27					46.75771	24.42499	Europe/Bucharest	774
+		Crucoli		IT	03					39.42713	17.00281	Europe/Rome	774
+		Cremenaga		IT	09					45.98938	8.80333	Europe/Rome	768
+		Cremia		IT	09					46.08649	9.27114	Europe/Rome	761
+		Cruillas		MX	28					24.75545	-98.53717	America/Monterrey	759
+		Credera		IT	09					45.30301	9.65498	Europe/Rome	718
+		Crymych		GB	WLS					51.97361	-4.64722	Europe/London	704
+		Croviana		IT	17					46.3448	10.90313	Europe/Rome	689
+		Cremeno		IT	09					45.93492	9.47099	Europe/Rome	663
+		Cressa		IT	12					45.64762	8.50942	Europe/Rome	660
+		Crava		IT	12					44.43001	7.74493	Europe/Rome	655
+		Crespos		ES	55					40.87128	-4.97094	Europe/Madrid	632
+		Crosio della Valle		IT	09					45.75997	8.77043	Europe/Rome	606
+		Crespina		IT	16					43.57304	10.56431	Europe/Rome	592
+		Craiva		RO	02					46.58333	21.96667	Europe/Bucharest	585
+		Cristina		ES	57					38.83745	-6.09867	Europe/Madrid	568
+cretesti		Crețești		RO	38					46.63333	27.95	Europe/Bucharest	561
+cruset		Crușeț		RO	19					44.63333	23.66667	Europe/Bucharest	555
+		Crotta d'Adda		IT	09					45.15888	9.85684	Europe/Rome	545
+		Crecchio		IT	01					42.29778	14.32656	Europe/Rome	523
+		Crawfordville		US	GA					33.55402	-82.89598	America/New_York	508
+		Crosia		IT	03					39.56822	16.77126	Europe/Rome	505
+		Craveggia		IT	12					46.14124	8.48907	Europe/Rome	484
+		Crespadoro		IT	20					45.62019	11.22589	Europe/Rome	475
+crisan		Crișan		RO	37					45.17462	29.38598	Europe/Bucharest	469
+		Crocefieschi		IT	08					44.58077	9.0236	Europe/Rome	458
+		Crnac		HR	17					45.69611	17.93722	Europe/Zagreb	407
+		Creede		US	CO					37.84917	-106.92643	America/Denver	405
+		Crova		IT	12					45.33066	8.21083	Europe/Rome	370
+cristioru de jos		Criştioru de Jos		RO	05					46.41937	22.53457	Europe/Bucharest	357
+		Crandola Valsassina		IT	09					46.02329	9.37914	Europe/Rome	252
+		Cravanzana		IT	12					44.57448	8.12731	Europe/Rome	235
+crespia		Crespià		ES	56					42.18333	2.8	Europe/Madrid	224
+cristobal		Cristóbal		ES	55					40.46923	-5.88967	Europe/Madrid	210
+		Crissolo		IT	12					44.69953	7.15602	Europe/Rome	210
+		Cremolino		IT	12					44.63674	8.58584	Europe/Rome	202
+crivillen		Crivillén		ES	52					40.88325	-0.57666	Europe/Madrid	110
+		Craco-Sant'Angelo		IT	02					40.37992	16.43708	Europe/Rome	73
+		Cravagliana		IT	12					45.84827	8.20182	Europe/Rome	49
+		Crognaleto		IT	01					42.58771	13.4889	Europe/Rome	28
+		Cras		IT	06					46.17403	13.62287	Europe/Rome	17
+		Crater		YE	02					12.77522	45.03862	Asia/Aden	0
+		Crna Trava		RS	SE					42.80988	22.29881	Europe/Belgrade	0
+		Creighton		ZA	02					-30.0272	29.83955	Africa/Johannesburg	0
+		Croxton		GB	ENG					53.5964	-0.3483	Europe/London	0
+		Crosskeys		GB	WLS					51.61917	-3.12361	Europe/London	0
+		Crigglestone		GB	ENG					53.6424	-1.52916	Europe/London	0
+		Cresswell		GB	ENG					55.21667	-1.55	Europe/London	0
+		Cray		GB	WLS					51.9	-3.61667	Europe/London	0
+		Crosby		IM	9782183					54.18333	-4.56667	Europe/Isle_of_Man	0
+crixas do tocantins		Crixás do Tocantins		BR	31					-11.10443	-48.91913	America/Araguaina	0
+cristobal colon		Cristóbal Colón		EC	05					0.606	-77.81192	America/Guayaquil	0
+		Cruz Blanca		PE	15					-11.09722	-77.5925	America/Lima	0
+		Cruz de Machacamarca		BO	05					-18.88395	-68.41989	America/La_Paz	0

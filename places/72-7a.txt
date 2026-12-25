@@ -1,0 +1,24 @@
+rzeszow		Rzeszów		PL	80					50.04132	21.99901	Europe/Warsaw	198317
+		Rzhev		RU	77					56.26289	34.3289	Europe/Moscow	62246
+		Rzhyshchiv		UA	13					49.96934	31.0424	Europe/Kyiv	7993
+		Rzepin		PL	76					52.3464	14.83227	Europe/Warsaw	6488
+		Rzhaksa		RU	72					52.13917	42.02759	Europe/Moscow	5692
+		Rzhanitsa		RU	10					53.42844	33.92297	Europe/Moscow	5281
+		Rzhavki		RU	47					56.01629	37.22717	Europe/Moscow	4084
+rzgow		Rzgów		PL	74					51.66345	19.49181	Europe/Warsaw	3370
+		Rzyki		PL	77					49.81129	19.39619	Europe/Warsaw	3105
+		Rzhavyntsi		UA	03					48.50659	26.07725	Europe/Kyiv	3079
+		Rzeszotary		PL	77					49.94625	19.9728	Europe/Warsaw	2698
+		Rzezawa		PL	77					49.98997	20.51508	Europe/Warsaw	2500
+rzaska		Rząska		PL	77					50.09713	19.84509	Europe/Warsaw	2082
+rzekun		Rzekuń		PL	78					53.04756	21.62069	Europe/Warsaw	1800
+rzasnik		Rząśnik		PL	78					52.71332	21.36772	Europe/Warsaw	1600
+rzozow		Rzozów		PL	77					49.95398	19.79668	Europe/Warsaw	1600
+		Rzeczyca		PL	74					51.59824	20.29484	Europe/Warsaw	1589
+		Rzeczenica		PL	82					53.7579	17.10752	Europe/Warsaw	1566
+		Rzeczyca		PL	75					51.96225	22.74942	Europe/Warsaw	1500
+rzepedz		Rzepedź		PL	80					49.36997	22.11174	Europe/Warsaw	1400
+rzepiennik strzyzewski		Rzepiennik Strzyżewski		PL	77					49.80542	21.03599	Europe/Warsaw	1324
+rzeczniow		Rzeczniów		PL	78					51.12804	21.44008	Europe/Warsaw	673
+rzgow pierwszy		Rzgów Pierwszy		PL	86					52.15134	18.04976	Europe/Warsaw	627
+		Rzewnie		PL	78					52.83508	21.33682	Europe/Warsaw	293

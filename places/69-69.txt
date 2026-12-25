@@ -1,0 +1,16 @@
+		Iizuka		JP	07					33.63654	130.68678	Asia/Tokyo	126364
+		Iida		JP	26					35.51965	137.82074	Asia/Tokyo	101536
+		Iisalmi		FI	11					63.55915	27.19067	Europe/Helsinki	20330
+		Iiyama		JP	26					36.85	138.36667	Asia/Tokyo	20118
+		Iijima		JP	06					36.09005	136.35994	Asia/Tokyo	18965
+		Iitomi		JP	46					35.43333	138.43333	Asia/Tokyo	10663
+		Ii		FI	17					65.31735	25.3731	Europe/Helsinki	9800
+		Iijima		JP	26					35.66667	137.93333	Asia/Tokyo	9446
+		Iitti		FI	07					60.89488	26.33869	Europe/Helsinki	6410
+		Iizakamachi		JP	08					37.83333	140.45	Asia/Tokyo	5977
+		III kaupunginosa		FI	02					60.44404	22.26646	Europe/Helsinki	3492
+		Iidabashi		JP	40					35.70019	139.74888	Asia/Tokyo	3104
+		Iisaku		EE	03					59.10139	27.30806	Europe/Tallinn	1425
+		IIuwabari		NP	1	Jhapa	झापा	Koshi	कोशी	26.57058	88.05146	Asia/Kathmandu	0
+		IIiunga		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94913	83.61927	Asia/Kathmandu	0
+		IIphu		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.43908	83.38597	Asia/Kathmandu	0

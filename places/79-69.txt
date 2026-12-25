@@ -1,0 +1,107 @@
+		Yinchuan		CN	21					38.46806	106.27306	Asia/Shanghai	2859074
+		Yiwu		CN	02					29.31506	120.07676	Asia/Shanghai	1481384
+		Yichang		CN	12					30.71444	111.28472	Asia/Shanghai	1350150
+		Yixing		CN	04					31.36059	119.82016	Asia/Shanghai	1285785
+		Yichun		CN	03					27.83333	114.4	Asia/Shanghai	1045952
+		Yishui		CN	25					35.78472	118.62806	Asia/Shanghai	1007100
+		Yibin		CN	32					28.7593	104.63994	Asia/Shanghai	836340
+		Yingkou		CN	19					40.66472	122.23176	Asia/Shanghai	591159
+		Yishun New Town		SG	03					1.43333	103.83111	Asia/Singapore	228730
+		Yintai		CN	26					35.11524	109.09702	Asia/Shanghai	217509
+		Yingtan		CN	03					28.23333	117.0	Asia/Shanghai	214229
+		Yizhou		CN	16					24.5	108.66667	Asia/Shanghai	155872
+		Yichun		CN	08					47.72143	128.87529	Asia/Shanghai	155762
+		Yima		CN	09					34.73806	111.88389	Asia/Shanghai	147800
+		Yidu		CN	25					36.77121	118.42454	Asia/Shanghai	105070
+		Yilan		TW	04					24.757	121.753	Asia/Taipei	94188
+		Yingqiu		CN	25					36.52663	118.99285	Asia/Shanghai	92564
+		Yingge		TW	03					24.95608	121.3507	Asia/Taipei	87920
+		Yinma		CN	25					36.66083	119.4625	Asia/Shanghai	83872
+yirga 'alem		Yirga ‘Alem		ET	SI					6.75	38.41667	Africa/Addis_Ababa	81600
+		Yingjiang		CN	29					24.71022	97.93671	Asia/Shanghai	80481
+		Yishan		CN	25					36.22107	118.69663	Asia/Shanghai	78408
+		Yinzhu		CN	25					35.87861	119.97528	Asia/Shanghai	75656
+		Yilan		CN	08					46.3223	129.56081	Asia/Shanghai	71180
+		Yingshang Chengguanzhen		CN	01					32.62945	116.27013	Asia/Shanghai	61771
+		Yicheng		CN	12					31.70472	112.25611	Asia/Shanghai	61027
+		Yigou		CN	09					35.81139	114.31667	Asia/Shanghai	59073
+		Yingli		CN	25					37.065	118.81029	Asia/Shanghai	57091
+		Yinggen		CN	31					19.03833	109.84	Asia/Shanghai	41835
+yirga ch'efe		Yirga Ch’efē		ET	56					6.16667	38.2	Africa/Addis_Ababa	40600
+		Yingpan		CN	29					26.45	99.15	Asia/Shanghai	37406
+		Yihe		CN	33					29.73734	107.21918	Asia/Shanghai	37390
+		Yizhuang		CN	04					34.15651	117.59367	Asia/Shanghai	34968
+		Yishikuli		CN	13					38.48889	77.20145	Asia/Urumqi	29930
+		Yio Chu Kang		SG	00					1.39111	103.85139	Asia/Singapore	28350
+		Yitang		CN	04					34.25833	117.88889	Asia/Shanghai	28002
+		Yinqiao Zhen		CN	29					25.75429	100.12346	Asia/Shanghai	28002
+		Yigai'erqi		CN	13					38.34075	77.46915	Asia/Shanghai	27038
+		Yihe		CN	33					31.15734	108.08256	Asia/Shanghai	26313
+ying'awati		Ying’awati		CN	13					37.29875	79.83031	Asia/Urumqi	23624
+		Yigo Village		GU	YG					13.53605	144.88855	Pacific/Guam	20539
+		Yisilamu'awati		CN	13					37.58491	80.18401	Asia/Shanghai	19828
+		Yinping		CN	33					30.54197	107.57518	Asia/Shanghai	18574
+yirka		Yirkā		IL	03					32.95435	35.21197	Asia/Jerusalem	17171
+		Yiu Tung Estate		HK	HEA					22.27849	114.22299	Asia/Hong_Kong	15061
+		Yinxingshu		CN	15					33.80497	106.03793	Asia/Shanghai	14806
+		Yiju		CN	33					28.87656	108.5911	Asia/Shanghai	13557
+yildizli		Yıldızlı		TR	61					41.00122	39.60731	Europe/Istanbul	13443
+		Yirol		SS	04					6.5525	30.49806	Africa/Juba	11650
+		Yingye'er		CN	13					37.37312	79.77745	Asia/Shanghai	11485
+		Yingwusitang		CN	13					38.31368	77.22775	Asia/Shanghai	10582
+		Ying'airike		CN	13					37.25468	79.90014	Asia/Shanghai	10253
+		Yingkiong		IN	30					28.61037	95.04753	Asia/Kolkata	6540
+yildizeli		Yıldızeli		TR	58					39.86639	36.59889	Europe/Istanbul	6420
+		Yingwusitangcun		CN	13					38.17883	85.41506	Asia/Urumqi	6233
+		Yizhivtsi		UA	03					48.02526	25.64626	Europe/Kyiv	5987
+yildiz		Yıldız		TR	34					41.04997	29.01644	Europe/Istanbul	5385
+		Yingdu		CN	07					24.97167	118.24417	Asia/Shanghai	4960
+		Yiwa		CN	15					34.13744	103.16894	Asia/Shanghai	4719
+		Yinglin		CN	07					24.63222	118.58056	Asia/Shanghai	4150
+yigitcavus		Yiğitçavuş		TR	21					37.9436	40.29569	Europe/Istanbul	2324
+yilanli		Yılanlı		TR	04					39.5272	43.99553	Europe/Istanbul	2182
+yimnon		Yimnón		GR	ESYE24					38.44048	23.884	Europe/Athens	2008
+yizhar		Yiẕhar		PS	WE					32.16744	35.23875	Asia/Jerusalem	1635
+yiprak		Yıprak		TR	03					38.33278	30.46333	Europe/Istanbul	1565
+yiginli		Yığınlı		TR	83					37.21946	37.24363	Europe/Istanbul	1399
+yif'at		Yif‘at		IL	03					32.67683	35.22346	Asia/Jerusalem	1334
+		Yibeljoj		MX	05					16.9575	-92.50361	America/Mexico_City	1286
+		Yinnon		IL	01					31.74199	34.78229	Asia/Jerusalem	1255
+yillarca		Yıllarca		TR	21					37.73779	40.14397	Europe/Istanbul	1177
+yilmazkoey		Yılmazköy		TR	09					37.85781	27.88971	Europe/Istanbul	1014
+		Yinliu		CN	28					39.9825	117.39639	Asia/Shanghai	1007
+yigitler		Yiğitler		TR	17					39.8675	26.61111	Europe/Istanbul	99
+yigityolu		Yiğityolu		TR	31					35.99563	36.26004	Europe/Istanbul	0
+yigilca		Yığılca		TR	93					40.95983	31.44355	Europe/Istanbul	0
+		Yining		CN	13					43.97799	81.51804	Asia/Urumqi	0
+		Yi-ngo		TH	31					6.40297	101.70625	Asia/Bangkok	0
+		Yi Xian		CN	10					39.35372	115.49601	Asia/Shanghai	0
+		Yizhang Chengguanzhen		CN	11					25.38323	112.97897	Asia/Shanghai	0
+		Yiyang		CN	09					34.51711	112.18713	Asia/Shanghai	0
+		Yitiaoshan		CN	15					37.1533	104.062	Asia/Shanghai	0
+		Yisuhe		CN	11					27.76544	112.92683	Asia/Shanghai	0
+		Yishi		CN	24					35.16497	110.74598	Asia/Shanghai	0
+		Yishan		CN	04					34.29944	119.25417	Asia/Shanghai	0
+		Yisa		CN	29					23.33231	102.44711	Asia/Shanghai	0
+		Yinying		CN	24					37.93694	113.5575	Asia/Shanghai	0
+		Yining		CN	03					29.03009	114.54001	Asia/Shanghai	0
+		Yingxian		CN	24					39.55912	113.18554	Asia/Shanghai	0
+		Yingcheng		CN	30					24.16588	113.41267	Asia/Shanghai	0
+		Yijing		CN	24					37.83556	113.60194	Asia/Shanghai	0
+		Yiyang		CN	03					28.39096	117.43976	Asia/Shanghai	0
+		Yichuan		CN	09					34.42004	112.42594	Asia/Shanghai	0
+		Yilong		CN	29					23.69137	102.48701	Asia/Shanghai	0
+		Yixing		CN	24					37.3376	113.53926	Asia/Shanghai	0
+		Yiyang		CN	11					26.38893	112.37925	Asia/Shanghai	0
+		Yitong		CN	05					43.33966	125.29815	Asia/Shanghai	0
+		Yingshouyingzi		CN	10					40.54842	117.65393	Asia/Shanghai	0
+yi'an		Yi’an		CN	08					47.89116	125.2996	Asia/Shanghai	0
+		Yijiang		CN	01					31.31546	118.36053	Asia/Shanghai	0
+yildirim		Yıldırım		TR	16					40.18851	29.10974	Europe/Istanbul	0
+		Yinla		CN	14					29.5773	94.48301	Asia/Shanghai	0
+		Yinhai		CN	16					21.4513	109.13571	Asia/Shanghai	0
+		Yiwu		CN	13					43.24968	94.68801	Asia/Shanghai	0
+		Yizhou		CN	13					42.82352	93.51632	Asia/Shanghai	0
+		Yingbazha		CN	13					41.16454	80.26327	Asia/Shanghai	0
+		Yindu		CN	09					36.11205	114.30332	Asia/Shanghai	0
+		Yicheng		CN	09					32.98861	114.0249	Asia/Shanghai	0

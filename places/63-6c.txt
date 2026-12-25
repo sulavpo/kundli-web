@@ -1,0 +1,417 @@
+		Cleveland		US	OH					41.4995	-81.69541	America/New_York	365379
+		Cluj-Napoca		RO	13					46.76667	23.6	Europe/Bucharest	286598
+		Clarksville		US	TN					36.52977	-87.35945	America/Chicago	166722
+		Clermont-Ferrand		FR	84					45.77969	3.08682	Europe/Paris	147865
+		Clearwater		US	FL					27.96585	-82.8001	America/New_York	117292
+		Clovis		US	CA					36.82523	-119.70292	America/Los_Angeles	104180
+		Clinton Township		US	MI					42.58698	-82.91992	America/Detroit	99753
+		Closepet		IN	19					12.72181	77.28149	Asia/Kolkata	95167
+		Clementi Housing Estate		SG	00					1.31583	103.76472	Asia/Singapore	92420
+		Clifton		US	NJ					40.85843	-74.16376	America/New_York	86334
+		Cloverdale		CA	02					49.10797	-122.7276	America/Vancouver	73355
+		Clay		US	NY					43.1859	-76.17243	America/New_York	58206
+		Clichy		FR	11					48.90018	2.30952	Europe/Paris	57467
+		Clamart		FR	11					48.80299	2.26692	Europe/Paris	51400
+		Clacton-on-Sea		GB	ENG					51.78967	1.15597	Europe/London	50548
+		Cleveland Heights		US	OH					41.52005	-81.55624	America/New_York	44962
+		Cleveland		US	TN					35.15952	-84.87661	America/New_York	43898
+		Clovis		US	NM					34.4048	-103.20523	America/Denver	39480
+		Cleethorpes		GB	ENG					53.56047	-0.03225	Europe/London	38996
+		Clifton Park		US	NY					42.86563	-73.77095	America/New_York	36705
+		Claremont		US	CA					34.09668	-117.71978	America/Los_Angeles	36283
+		Clinton		US	MD					38.76511	-76.89831	America/New_York	35970
+		Clermont		US	FL					28.54944	-81.77285	America/New_York	32390
+		Cloppenburg		DE	06					52.84755	8.04745	Europe/Berlin	31177
+		Clearfield		US	UT					41.11078	-112.02605	America/Denver	30653
+claudio		Cláudio		BR	15					-20.44333	-44.76583	America/Sao_Paulo	30159
+		Cleburne		US	TX					32.34764	-97.38668	America/Chicago	30020
+		Clichy-sous-Bois		FR	11					48.9102	2.55323	Europe/Paris	29062
+		Cleckheaton		GB	ENG					53.72405	-1.71294	Europe/London	27393
+		Clairlea-Birchmount		CA	08					43.71359	-79.28138	America/Toronto	26984
+		Clinton		US	IA					41.84447	-90.18874	America/Chicago	26064
+		Clydebank		GB	SCT					55.90137	-4.4057	Europe/London	25620
+		Clinton		US	MS					32.34153	-90.32176	America/Chicago	25254
+		Cliffside Park		US	NJ					40.82149	-73.98764	America/New_York	24857
+		Cloverleaf		US	TX					29.77828	-95.17188	America/Chicago	22942
+		Clarksville		US	IN					38.29674	-85.75996	America/Kentucky/Louisville	21866
+		Clarines		VE	02					9.93991	-65.16517	America/Caracas	21582
+		Clinton		US	UT					41.13967	-112.0505	America/Denver	21399
+		Clevedon		GB	ENG					51.44227	-2.85786	Europe/London	21002
+		Clement Town		IN	39					30.26361	78.00862	Asia/Kolkata	20806
+		Clarence-Rockland		CA	08					45.5501	-75.29101	America/Toronto	20790
+		Clifton		US	CO					39.09193	-108.44898	America/Denver	19889
+		Clemmons		US	NC					36.02153	-80.382	America/New_York	19844
+		Cluses		FR	84					46.06251	6.57497	Europe/Paris	19789
+		Clydach		GB	WLS					51.68333	-3.9	Europe/London	19307
+		Clayton		US	NC					35.65071	-78.45639	America/New_York	19304
+		Claremore		US	OK					36.3126	-95.61609	America/Chicago	18997
+		Clayton		AU	07					-37.91667	145.11667	Australia/Melbourne	18988
+		Cluain Meala		IE	M					52.355	-7.70389	Europe/Dublin	18369
+		Clydesdale		ZA	05					-30.29831	29.93772	Africa/Johannesburg	18357
+		Clark-Fulton		US	OH					41.46402	-81.70979	America/New_York	18185
+		Clarksdale		US	MS					34.20011	-90.57093	America/Chicago	16847
+		Clayton Park West		CA	07					44.65759	-63.66887	America/Halifax	16550
+		Clanton Park		CA	08					43.74198	-79.4463	America/Toronto	16472
+clevelandia		Clevelândia		BR	18					-26.40471	-52.35106	America/Sao_Paulo	16450
+		Clarksburg		US	WV					39.28065	-80.34453	America/New_York	16152
+		Cliffcrest		CA	08					43.72192	-79.23091	America/Toronto	15935
+		Clayton		US	MO					38.64255	-90.32373	America/Chicago	15884
+		Clive		US	IA					41.60304	-93.72411	America/Chicago	15447
+		Clemson		US	SC					34.68344	-82.83737	America/New_York	15446
+		Clausthal-Zellerfeld		DE	06					51.80949	10.33821	Europe/Berlin	15345
+		Clearlake		US	CA					38.95823	-122.62637	America/Los_Angeles	15182
+		Cloverly		US	MD					39.10816	-76.99775	America/New_York	15126
+		Cleveleys		GB	ENG					53.8775	-3.03987	Europe/London	15000
+		Clorinda		AR	09					-25.28627	-57.72168	America/Argentina/Cordoba	15000
+		Clitheroe		GB	ENG					53.86667	-2.4	Europe/London	14765
+		Clark		US	NJ					40.63	-74.31	America/New_York	14628
+		Cleveland		AU	04					-27.52677	153.26516	Australia/Brisbane	14541
+		Claremont		ZA	11					-33.98056	18.46528	Africa/Johannesburg	14531
+		Clayton-le-Woods		GB	ENG					53.69689	-2.66818	Europe/London	14528
+		Clondalkin		IE	L					53.32444	-6.39722	Europe/Dublin	14508
+		Clarkson		AU	08					-31.68282	115.7247	Australia/Perth	13904
+		Clemencia		CO	35					10.56645	-75.32499	America/Bogota	13821
+		Clarksburg		US	MD					39.23872	-77.27943	America/New_York	13766
+		Clayton South		AU	07					-37.93333	145.11667	Australia/Melbourne	13381
+		Clayton		US	OH					39.86311	-84.3605	America/New_York	13146
+		Claremont		US	NH					43.37674	-72.34676	America/New_York	12984
+		Cleveland		US	MS					33.744	-90.72482	America/Chicago	12327
+		Clarkston		US	GA					33.80955	-84.23964	America/New_York	12215
+		Cloquet		US	MN					46.72161	-92.45936	America/Chicago	12075
+		Clawson		US	MI					42.53337	-83.14632	America/Detroit	12015
+		Clayton		US	CA					37.94103	-121.93579	America/Los_Angeles	11867
+		Clayburn		CA	02					49.0691	-122.26176	America/Vancouver	11755
+		Claiborne		US	LA					32.51598	-92.1918	America/Chicago	11507
+		Clute		US	TX					29.02469	-95.39883	America/Chicago	11444
+		Clyde		AU	07					-38.13333	145.33333	Australia/Melbourne	11177
+		Claye-Souilly		FR	11					48.94492	2.68566	Europe/Paris	11069
+		Clermont		FR	32					49.37897	2.41258	Europe/Paris	11025
+		Claveria		PH	02					18.60742	121.08322	Asia/Manila	10618
+		Clayfield		AU	04					-27.41894	153.05818	Australia/Brisbane	10323
+		Clinton		US	TN					36.10341	-84.13186	America/New_York	10049
+		Cleveland Park		US	DC					38.93622	-77.06553	America/New_York	9790
+		Clay		US	AL					33.7026	-86.59971	America/Chicago	9655
+		Clinton		US	OK					35.51561	-98.96731	America/Chicago	9565
+		Clifton		US	NY					40.6201	-74.07709	America/New_York	9519
+		Clarkston		GB	SCT					55.78594	-4.27651	Europe/London	9460
+claudia		Cláudia		BR	14					-11.51528	-54.89139	America/Cuiaba	9436
+		Clarksville		US	AR					35.47147	-93.46657	America/Chicago	9433
+		Clanwilliam		ZA	11					-32.18173	18.89217	Africa/Johannesburg	9194
+		Clodomira		AR	22					-27.5766	-64.13201	America/Argentina/Cordoba	9043
+		Clarendon Hills		US	MA					42.2751	-71.1245	America/New_York	8971
+		Clapham Junction		GB	ENG					51.46358	-0.1684	Europe/London	8916
+		Clinton		US	MO					38.36863	-93.77827	America/Chicago	8899
+		Clanton		US	AL					32.83874	-86.62943	America/Chicago	8844
+		Cloverdale		US	CA					38.80546	-123.01722	America/Los_Angeles	8811
+		Clinton		US	NC					34.99795	-78.32333	America/New_York	8767
+		Clarendon Hills		US	IL					41.79753	-87.95478	America/Chicago	8676
+		Closter		US	NJ					40.97315	-73.96153	America/New_York	8662
+		Cliza		BO	02					-17.58777	-65.93253	America/La_Paz	8654
+		Clinton		US	SC					34.47263	-81.88066	America/New_York	8637
+		Clayton		US	NJ					39.66011	-75.09212	America/New_York	8493
+		Clayton le Moors		GB	ENG					53.76667	-2.38333	Europe/London	8474
+		Clinton-Glenwood		CA	02					49.21213	-122.97957	America/Vancouver	8422
+		Claymont		US	DE					39.80067	-75.45964	America/New_York	8253
+		Clontarf		AU	04					-27.25341	153.07835	Australia/Brisbane	8205
+		Claix		FR	84					45.11994	5.67292	Europe/Paris	8127
+		Clyde North		AU	07					-38.11667	145.33333	Australia/Melbourne	8110
+		Clayton West		GB	ENG					53.59501	-1.61107	Europe/London	8109
+		Claremont		AU	08					-31.97961	115.7823	Australia/Perth	8033
+		Clusone		IT	09					45.88663	9.94646	Europe/Rome	8032
+		Cloverdale		AU	08					-31.96281	115.94428	Australia/Perth	7926
+		Cleveland		US	TX					30.34132	-95.08549	America/Chicago	7858
+		Claveria		PH	10					8.61	124.89472	Asia/Manila	7784
+		Clarens		ZA	03					-28.5154	28.41985	Africa/Johannesburg	7644
+		Claremont		AU	06					-42.78333	147.25	Australia/Hobart	7629
+		Clowne		GB	ENG					53.27449	-1.26406	Europe/London	7590
+		Clear Lake		US	IA					43.13802	-93.37937	America/Chicago	7590
+		Clewiston		US	FL					26.75423	-80.93368	America/New_York	7505
+		Clarinda		AU	07					-37.94066	145.10238	Australia/Melbourne	7441
+		Clinton		US	MA					42.41676	-71.68285	America/New_York	7389
+		Clarkston		US	WA					46.41629	-117.04557	America/Los_Angeles	7317
+		Clane		IE	L					53.29139	-6.68917	Europe/Dublin	7280
+		Clifton Springs		AU	07					-38.1567	144.5551	Australia/Melbourne	7264
+		Claudelands		NZ	G1					-37.78333	175.28333	Pacific/Auckland	7180
+claro dos pocoes		Claro dos Poções		BR	15					-17.07972	-44.20861	America/Sao_Paulo	7166
+		Clarin		PH	10					8.2023	123.8582	Asia/Manila	7125
+		Clinton		US	IL					40.15365	-88.96453	America/Chicago	7048
+		Clementina		BR	27					-21.55972	-50.44917	America/Sao_Paulo	6982
+		Cleator Moor		GB	ENG					54.52143	-3.5159	Europe/London	6936
+		Cleja		RO	04					46.41667	26.9	Europe/Bucharest	6816
+		Clackamas		US	OR					45.40762	-122.57037	America/Los_Angeles	6767
+		Clarenville		CA	05					48.1666	-53.96482	America/St_Johns	6704
+		Clifton Heights		US	PA					39.92928	-75.2963	America/New_York	6684
+		Clairton		US	PA					40.29229	-79.88171	America/New_York	6681
+		Clifton Hill		AU	07					-37.792	144.995	Australia/Melbourne	6606
+		Clisson		FR	52					47.0871	-1.28297	Europe/Paris	6480
+		Clarkston Heights-Vineland		US	WA					46.38742	-117.083	America/Los_Angeles	6326
+		Clyde		US	OH					41.30422	-82.97519	America/New_York	6260
+		Claveria		PH	05					12.9035	123.2457	Asia/Manila	6185
+cleon		Cléon		FR	28					49.31235	1.0295	Europe/Paris	6164
+		Clair Hills		CA	08					43.45625	-80.58172	America/Toronto	6145
+		Clarion		US	PA					41.21479	-79.38532	America/New_York	6089
+		Clearfield		US	PA					41.02728	-78.43919	America/New_York	6030
+		Claver		PH	13					9.5725	125.73306	Asia/Manila	5906
+		Cles		IT	17					46.36294	11.03276	Europe/Rome	5903
+		Clinton		AU	04					-23.87518	151.21793	Australia/Brisbane	5789
+		Clover		US	SC					35.11125	-81.22646	America/New_York	5744
+		Claxton Bay		TT	CTT					10.36637	-61.45985	America/Port_of_Spain	5679
+		Clarinda		US	IA					40.73981	-95.038	America/Chicago	5418
+		Clapiers		FR	76					43.65833	3.88917	Europe/Paris	5237
+		Clayton Park		CA	07					44.66029	-63.64731	America/Halifax	5201
+		Clinceni		RO	43					44.37333	25.95472	Europe/Bucharest	4995
+		Clarks Summit		US	PA					41.48869	-75.70852	America/New_York	4950
+		Clementon		US	NJ					39.8115	-74.98294	America/New_York	4947
+		Clerkenwell		GB	ENG					51.52438	-0.11022	Europe/London	4934
+		Clinton		US	IN					39.65698	-87.39807	America/Indiana/Indianapolis	4811
+		Clabecq		BE	WAL					50.69245	4.2215	Europe/Brussels	4782
+		Claremont Meadows		AU	02					-33.77587	150.75193	Australia/Sydney	4728
+		Claraval		BR	15					-20.4014	-47.28499	America/Sao_Paulo	4658
+		Clovelly		AU	02					-33.91214	151.25882	Australia/Sydney	4648
+		Clonakilty		IE	M					51.62306	-8.87056	Europe/Dublin	4592
+		Cluny		FR	27					46.43318	4.65845	Europe/Paris	4581
+		Clapham		GB	ENG					52.16085	-0.49529	Europe/London	4560
+		Clamecy		FR	27					47.46017	3.5194	Europe/Paris	4531
+		Clonskeagh		IE	L					53.31467	-6.23148	Europe/Dublin	4500
+		Claydon		GB	ENG					52.10672	1.11134	Europe/London	4488
+		Clintonville		US	WI					44.62053	-88.76232	America/Chicago	4455
+		Clearwater		US	SC					33.4968	-81.89206	America/New_York	4370
+		Clarkson		US	NY					43.23312	-77.92751	America/New_York	4358
+		Clay Center		US	KS					37.51946	-96.77114	America/Chicago	4300
+		Clarkdale		US	AZ					34.77113	-112.05794	America/Phoenix	4240
+		Clay Center		US	KS					39.37694	-97.12474	America/Chicago	4173
+		Clavier		BE	WAL					50.40069	5.35154	Europe/Brussels	4092
+clohars-carnoet		Clohars-Carnoët		FR	53					47.79631	-3.58558	Europe/Paris	4085
+		Clear Island Waters		AU	04					-28.05308	153.39815	Australia/Brisbane	4085
+		Claydon		GB	ENG					52.14813	-1.33295	Europe/London	3983
+		Cloete		MX	07					27.92343	-101.17601	America/Monterrey	3930
+cleder		Cléder		FR	53					48.66332	-4.10244	Europe/Paris	3837
+		Claresholm		CA	01					50.03332	-113.58524	America/Edmonton	3780
+		Cleveland		US	GA					34.59704	-83.76324	America/New_York	3773
+		Clyde		US	TX					32.40596	-99.49369	America/Chicago	3771
+		Clearview		AU	05					-34.85735	138.61327	Australia/Adelaide	3743
+		Clouange		FR	44					49.2624	6.09723	Europe/Paris	3740
+		Clifton Forge		US	VA					37.81624	-79.82449	America/New_York	3739
+		Claremorris		IE	C					53.71667	-9.0	Europe/Dublin	3687
+		Clifton		US	AZ					33.0509	-109.29618	America/Phoenix	3685
+		Clover Hill		US	MD					39.45621	-77.42887	America/New_York	3542
+claussnitz		Claußnitz		DE	13					50.93333	12.88333	Europe/Berlin	3505
+		Clarenville-Shoal Harbour		CA	05					48.1805	-53.96982	America/St_Johns	3478
+		Clackmannan		GB	SCT					56.10743	-3.75098	Europe/London	3450
+		Clejani		RO	42					44.31972	25.69944	Europe/Bucharest	3414
+		Clermont		AU	04					-22.82407	147.63635	Australia/Brisbane	3401
+		Cleves		US	OH					39.16172	-84.74912	America/New_York	3386
+		Clarensac		FR	76					43.82536	4.22047	Europe/Paris	3382
+		Clinton		US	CT					41.27871	-72.52759	America/New_York	3368
+		Clifton		US	TX					31.78238	-97.57669	America/Chicago	3361
+		Clearview		US	WA					47.83371	-122.12596	America/Los_Angeles	3324
+cleguer		Cléguer		FR	53					47.85389	-3.38437	Europe/Paris	3278
+		Clara		IE	L					53.3425	-7.61389	Europe/Dublin	3242
+		Clyde Hill		US	WA					47.63177	-122.2179	America/Los_Angeles	3230
+		Clareview Town Centre		CA	01					53.60196	-113.4071	America/Edmonton	3226
+		Clare		AU	05					-33.83325	138.61064	Australia/Adelaide	3223
+		Cleveland		US	OK					36.31032	-96.46584	America/Chicago	3216
+		Clifton Beach		AU	04					-16.76313	145.67167	Australia/Brisbane	3207
+		Clovelly Park		AU	05					-34.99951	138.57081	Australia/Adelaide	3202
+		Clarin		PH	07					9.9616	124.0252	Asia/Manila	3200
+		Cliffwood Beach		US	NJ					40.44205	-74.21681	America/New_York	3194
+		Clarksville		US	TX					33.61066	-95.05272	America/Chicago	3187
+		Clinton Corners		US	NY					41.83009	-73.76235	America/New_York	3168
+		Cloncurry		AU	04					-20.70718	140.51303	Australia/Brisbane	3167
+		Clayton		US	DE					39.29067	-75.63437	America/New_York	3123
+		Cloverdale		US	VA					37.36514	-79.9056	America/New_York	3119
+		Clinton		CA	08					43.61679	-81.53307	America/Toronto	3113
+		Clear Lake Riviera		US	CA					38.95406	-122.72082	America/Los_Angeles	3090
+		Clare		US	MI					43.81947	-84.76863	America/Detroit	3082
+		Cleland		GB	SCT					55.80243	-3.9142	Europe/London	3000
+		Clarcona		US	FL					28.61278	-81.49868	America/New_York	2990
+		Cleveland		US	FL					26.96173	-81.98398	America/New_York	2990
+clery-saint-andre		Cléry-Saint-André		FR	24					47.82218	1.75091	Europe/Paris	2975
+		Cleveland		CA	02					49.35691	-123.08749	America/Vancouver	2930
+		Clayton		US	AL					31.87822	-85.44966	America/Chicago	2925
+		Claira		FR	76					42.76023	2.95606	Europe/Paris	2866
+		Clairmont		CA	01					55.26668	-118.78601	America/Edmonton	2799
+cleguerec		Cléguérec		FR	53					48.12507	-3.07124	Europe/Paris	2790
+		Clayton		US	NM					36.45169	-103.1841	America/Denver	2774
+		Clarion		US	IA					42.73164	-93.73299	America/Chicago	2767
+		Cleebronn		DE	01					49.045	9.03694	Europe/Berlin	2762
+		Cloyes-sur-le-Loir		FR	24					47.99726	1.23711	Europe/Paris	2741
+		Clutton		GB	ENG					51.32944	-2.54306	Europe/London	2739
+		Clarendon Marine		ZA	05					-34.01235	25.36577	Africa/Johannesburg	2730
+		Cleobury Mortimer		GB	ENG					52.37853	-2.48196	Europe/London	2711
+		Clearbrook Park		US	NJ					40.30983	-74.4646	America/New_York	2667
+		Clifton		US	TN					35.38702	-87.99531	America/Chicago	2663
+		Clinton		US	NJ					40.63677	-74.90989	America/New_York	2657
+		Clarkson Valley		US	MO					38.61839	-90.58929	America/Chicago	2652
+		Clarence		US	NY					42.97673	-78.59197	America/New_York	2646
+		Clarks Town		JM	15					18.4182	-77.54632	America/Jamaica	2606
+		Claymore		AU	02					-34.04649	150.81114	Australia/Sydney	2604
+		Clinton		US	AR					35.59147	-92.46044	America/Chicago	2538
+		Clearwater		US	KS					37.5028	-97.50449	America/Chicago	2537
+		Clio		US	MI					43.17753	-83.73413	America/Detroit	2536
+		Clairac		FR	75					44.36016	0.37829	Europe/Paris	2532
+		Clare A		ZA	07					-24.63293	31.30041	Africa/Johannesburg	2518
+		Clever		US	MO					37.03033	-93.47297	America/Chicago	2517
+		Clarendon		US	VT					43.51618	-72.96983	America/New_York	2489
+		Clarence Park		AU	05					-34.96416	138.5806	Australia/Adelaide	2487
+		Clenze		DE	06					52.93678	10.95642	Europe/Berlin	2448
+claromeco		Claromecó		AR	01					-38.85748	-60.07292	America/Argentina/Buenos_Aires	2442
+		Clermont		BE	WAL					50.65926	5.88455	Europe/Brussels	2439
+		Cliffe		GB	ENG					51.46224	0.49833	Europe/London	2403
+		Clearwater		CA	02					51.64061	-120.02769	America/Vancouver	2388
+		Clophill		GB	ENG					52.02727	-0.42377	Europe/London	2369
+		Clearlake Oaks		US	CA					39.02628	-122.67193	America/Los_Angeles	2359
+		Claryville		US	KY					38.91923	-84.39549	America/New_York	2355
+		Claxton		US	GA					32.16158	-81.904	America/New_York	2334
+		Claro		CH	TI					46.25763	9.02252	Europe/Zurich	2296
+		Clarence Gardens		AU	05					-34.97539	138.57983	Australia/Adelaide	2279
+		Clinton		US	MI					42.07199	-83.97161	America/Detroit	2272
+		Clarence Center		US	NY					43.01061	-78.63753	America/New_York	2257
+		Clayton		US	GA					34.87815	-83.40099	America/New_York	2234
+		Clusane		IT	09					45.66247	10.00005	Europe/Rome	2196
+		Clarkson		ZA	05					-34.01521	24.34291	Africa/Johannesburg	2185
+		Clogherhead		IE	L					53.79361	-6.2375	Europe/Dublin	2145
+		Clinton		US	WI					42.55779	-88.86511	America/Chicago	2140
+		Cleona		US	PA					40.33731	-76.47552	America/New_York	2135
+		Clive		NZ	F2					-39.58333	176.91667	Pacific/Auckland	2120
+		Clifton Springs		US	NY					42.96173	-77.13998	America/New_York	2092
+cliserio alanis (san gaspar)		Cliserio Alanís (San Gaspar)		MX	17					18.86111	-99.16	America/Mexico_City	2092
+		Cloverdale		US	IN					39.51477	-86.7939	America/Indiana/Indianapolis	2090
+		Clairoix		FR	32					49.44264	2.84628	Europe/Paris	2076
+		Clare		GB	ENG					52.07861	0.58167	Europe/London	2028
+		Clyde		US	NY					43.08423	-76.8694	America/New_York	2006
+		Clovelly Trails		CA	05					47.61604	-52.7103	America/St_Johns	2000
+		Clohars-Fouesnant		FR	53					47.89756	-4.06814	Europe/Paris	1994
+		Clifton		NZ	F8					-46.44842	168.36009	Pacific/Auckland	1990
+		Classe		IT	05					44.37955	12.23654	Europe/Rome	1989
+clerieux		Clérieux		FR	84					45.07591	4.95983	Europe/Paris	1963
+		Clayton		US	NY					44.23949	-76.08578	America/New_York	1956
+		Clarendon		US	TX					34.93783	-100.8882	America/Chicago	1944
+		Clarence Town		AU	02					-32.58395	151.77757	Australia/Sydney	1943
+		Cloverlea		NZ	F3					-40.3455	175.59002	Pacific/Auckland	1930
+		Clark Mills		US	NY					43.09229	-75.37962	America/New_York	1905
+		Cle Elum		US	WA					47.1954	-120.93925	America/Los_Angeles	1901
+		Clifton		NZ	E9					-43.56435	172.7492	Pacific/Auckland	1900
+		Clinton		US	NY					43.0484	-75.3785	America/New_York	1891
+		Clones		IE	U					54.18333	-7.23333	Europe/Dublin	1885
+clemencia		Clémencia		MU	13					-20.26389	57.70611	Indian/Mauritius	1835
+		Cleanov		RO	17					44.35288	23.21032	Europe/Bucharest	1833
+		Clemency		LU	CA					49.59667	5.87583	Europe/Luxembourg	1821
+		Cliff Bungalow		CA	01					51.03362	-114.07456	America/Edmonton	1805
+		Cloyne		IE	M					51.86278	-8.12444	Europe/Dublin	1803
+		Clearwater		US	MN					45.41941	-94.04887	America/Chicago	1783
+		Claypool Hill		US	VA					37.06261	-81.75178	America/New_York	1776
+		Clatskanie		US	OR					46.10122	-123.20679	America/Los_Angeles	1759
+		Clarence Town		BS	15					23.1	-74.98333	America/Nassau	1752
+		Clarkesville		US	GA					34.6126	-83.52489	America/New_York	1746
+		Clenchwarton		GB	ENG					52.75604	0.3579	Europe/London	1733
+		Clunes		AU	07					-37.29473	143.78636	Australia/Melbourne	1725
+		Clymer		US	NY					42.02089	-79.63005	America/New_York	1698
+		Clontarf		AU	02					-33.80554	151.25367	Australia/Sydney	1687
+		Clemton Park		AU	02					-33.92616	151.10406	Australia/Sydney	1684
+		Clancy		US	MT					46.46521	-111.98638	America/Denver	1661
+		Cluny		MU	14					-20.36694	57.60389	Indian/Mauritius	1629
+		Clausen		DE	08					49.26075	7.6773	Europe/Berlin	1626
+		Claysburg		US	PA					40.29674	-78.44974	America/New_York	1625
+		Clermont-en-Argonne		FR	44					49.10711	5.07002	Europe/Paris	1621
+		Clivio		IT	09					45.86278	8.93083	Europe/Rome	1607
+		Clifden		IE	C					53.48907	-10.0191	Europe/Dublin	1597
+		Clapham		AU	05					-34.98989	138.60158	Australia/Adelaide	1592
+		Cleveland		CA	10					45.66678	-72.0824	America/Toronto	1581
+		Clinton		US	LA					30.86574	-91.01566	America/Chicago	1577
+		Clarks Beach		NZ	E7					-37.14173	174.71463	Pacific/Auckland	1560
+		Clay		US	PA					40.21843	-76.25551	America/New_York	1559
+		Clarkville		NZ	E9					-43.41667	172.61667	Pacific/Auckland	1550
+		Cleary		US	MS					32.16543	-90.18064	America/Chicago	1544
+		Claypool		US	AZ					33.41117	-110.84261	America/Phoenix	1538
+		Clio		US	AL					31.70878	-85.6105	America/Chicago	1529
+		Clairvaux-les-Lacs		FR	27					46.57473	5.74825	Europe/Paris	1520
+		Clevedon		NZ	E7					-37.0	175.05	Pacific/Auckland	1515
+		Clarendon		US	AR					34.69315	-91.31374	America/Chicago	1504
+		Clarks Green		US	PA					41.499	-75.696	America/New_York	1476
+		Claycomo		US	MO					39.2025	-94.49245	America/Chicago	1468
+		Cleveland		US	WI					43.91499	-87.74731	America/Chicago	1468
+		Cleora		US	OK					36.57897	-94.97107	America/Chicago	1463
+		Clintondale		US	NY					41.69482	-74.05125	America/New_York	1452
+		Clifton		AU	04					-27.93374	151.9066	Australia/Brisbane	1420
+		Clinton		US	ME					44.63784	-69.5031	America/New_York	1419
+		Clifton		US	IL					40.93531	-87.93449	America/Chicago	1410
+		Clarksville		US	IA					42.7847	-92.66769	America/Chicago	1409
+		Clermont		US	IN					39.80977	-86.32249	America/Indiana/Indianapolis	1408
+		Clarke's Beach		CA	05					47.54246	-53.28395	America/St_Johns	1400
+		Clarendon		CA	10					45.65011	-76.5161	America/Toronto	1392
+clonas-sur-vareze		Clonas-sur-Varèze		FR	84					45.41382	4.79077	Europe/Paris	1387
+		Claypole		GB	ENG					53.03144	-0.73407	Europe/London	1382
+		Claremont		US	NC					35.71458	-81.14619	America/New_York	1365
+		Clintwood		US	VA					37.15011	-82.45598	America/New_York	1325
+		Claret		FR	76					43.86244	3.90522	Europe/Paris	1324
+		Clara City		US	MN					44.95496	-95.3664	America/Chicago	1320
+		Clinton		US	KY					36.66728	-88.9934	America/Chicago	1318
+		Cleveland		US	AL					33.99093	-86.57749	America/Chicago	1315
+		Clymer		US	PA					40.66812	-79.0117	America/New_York	1315
+clecy		Clécy		FR	28					48.91718	-0.48041	Europe/Paris	1311
+		Clit		RO	34					47.75396	25.85691	Europe/Bucharest	1302
+cleres		Clères		FR	28					49.6	1.11667	Europe/Paris	1298
+		Clarborough		GB	ENG					53.34549	-0.90382	Europe/London	1281
+		Clear Lake		US	SD					44.7458	-96.68256	America/Chicago	1273
+		Clarendon Vale		AU	06					-42.88988	147.44368	Australia/Hobart	1271
+		Claregalway		IE	C					53.33861	-8.945	Europe/Dublin	1248
+		Clyde		US	NC					35.53344	-82.91069	America/New_York	1243
+		Clarkton		US	MO					36.45173	-89.96704	America/Chicago	1231
+		Claude		US	TX					35.11172	-101.36322	America/Chicago	1224
+		Clinton		US	OH					40.92672	-81.6304	America/New_York	1214
+		Clarksville		US	VA					36.62403	-78.55694	America/New_York	1204
+		Clay		US	CA					38.33602	-121.15939	America/Los_Angeles	1195
+		Clendenin		US	WV					38.48871	-81.34817	America/New_York	1187
+		Clyde River		CA	14					70.47233	-68.58987	America/Iqaluit	1181
+		Clear Lake Shores		US	TX					29.54745	-95.03215	America/Chicago	1169
+clere-les-pins		Cléré-les-Pins		FR	24					47.4255	0.38963	Europe/Paris	1158
+		Cloverport		US	KY					37.83339	-86.63276	America/Chicago	1156
+		Clion		FR	24					46.94085	1.23214	Europe/Paris	1155
+		Clarenceville		CA	10					45.06678	-73.24915	America/Toronto	1154
+		Clint		US	TX					31.59234	-106.22414	America/Denver	1146
+		Cleve		AU	05					-33.7	136.5	Australia/Adelaide	1142
+		Clay		US	KY					37.47671	-87.82002	America/Chicago	1141
+		Clary		FR	32					50.07789	3.39943	Europe/Paris	1128
+closani		Cloșani		RO	19					45.06897	22.8025	Europe/Bucharest	1121
+cleden-poher		Cléden-Poher		FR	53					48.23575	-3.66925	Europe/Paris	1115
+		Clerval		FR	27					47.39167	6.49925	Europe/Paris	1107
+clermont-creans		Clermont-Créans		FR	52					47.71831	-0.01459	Europe/Paris	1107
+		Clingen		DE	15					51.23206	10.93281	Europe/Berlin	1103
+		Clervaux		LU	CL					50.05472	6.03139	Europe/Luxembourg	1103
+clirim		Çlirim		AL	40					40.80951	19.78419	Europe/Tirane	1097
+		Clay City		US	KY					37.85925	-83.91853	America/New_York	1095
+		Clermont-sous-Huy		BE	WAL					50.56961	5.39231	Europe/Brussels	1075
+		Clausen		LU	LU					49.61313	6.14278	Europe/Luxembourg	1052
+		Clinton		US	MT					46.76909	-113.7126	America/Denver	1052
+		Clark		US	SD					44.87774	-97.73314	America/Chicago	1050
+		Cluis		FR	24					46.54486	1.74933	Europe/Paris	1040
+		Clear Lake		US	WI					45.25191	-92.2713	America/Chicago	1040
+		Clarkston		US	MI					42.73586	-83.41883	America/Detroit	1035
+		Claville		FR	28					49.04844	1.01954	Europe/Paris	1032
+		Clinchamps-sur-Orne		FR	28					49.07857	-0.40156	Europe/Paris	1025
+		Clocotici		RO	12					45.24495	21.83467	Europe/Bucharest	1013
+		Clarks		US	LA					32.02655	-92.13903	America/Chicago	1006
+clerac		Clérac		FR	75					45.18157	-0.22736	Europe/Paris	1002
+		Clear Lake		US	WA					48.46427	-122.23404	America/Los_Angeles	1002
+		Claut		IT	06					46.26855	12.5144	Europe/Rome	787
+		Clay Center		US	NE					40.52168	-98.05533	America/Chicago	730
+		Cloz		IT	17					46.4162	11.08589	Europe/Rome	704
+		Clive		GB	ENG					52.81335	-2.72295	Europe/London	530
+		Clay		US	WV					38.46038	-81.08511	America/New_York	467
+		Clavijo		ES	27					42.34897	-2.42666	Europe/Madrid	263
+		Cleto		IT	03					39.09019	16.15839	Europe/Rome	255
+		Clauzetto		IT	06					46.22931	12.91662	Europe/Rome	189
+		Claviere		IT	12					44.93922	6.75213	Europe/Rome	163
+clares de ribota		Clarés de Ribota		ES	52					41.52957	-1.83773	Europe/Madrid	99
+		Clodig		IT	06					46.1562	13.59399	Europe/Rome	60
+		Clavesana		IT	12					44.48334	7.91084	Europe/Rome	43
+clirim		Çlirim		AL	46					40.4175	20.55028	Europe/Tirane	0
+		Clipsham		GB	ENG					52.73608	-0.56545	Europe/London	0
+		Clifton		GB	ENG					52.0399	-0.30051	Europe/London	0
+		Clifford		GB	ENG					52.1	-3.1	Europe/London	0
+		Clayton		GB	ENG					53.76667	-1.81667	Europe/London	0
+		Clydach Vale		GB	WLS					51.62665	-3.48015	Europe/London	0
+		Clinton		CA	02					51.08309	-121.58597	America/Vancouver	0
+		Clifford		GB	ENG					53.89513	-1.34557	Europe/London	0
+		ClubRoad		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.65104	84.3814	Asia/Kathmandu	0

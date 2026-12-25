@@ -1,0 +1,19 @@
+		Kfar Saba		IL	02					32.175	34.90694	Asia/Jerusalem	99410
+		Kfar Yona		IL	02					32.31517	34.9357	Asia/Jerusalem	29820
+		Kfar Yasif		IL	03					32.95451	35.1623	Asia/Jerusalem	10526
+kfarhabad		Kfar H̱abad		IL	02					31.98951	34.85005	Asia/Jerusalem	6598
+		Kfar Kila		LB	07					33.27734	35.55197	Asia/Beirut	5878
+		Kfar Vradim		IL	03					32.99385	35.27793	Asia/Jerusalem	5534
+		Kfar Tavor		IL	03					32.68772	35.41996	Asia/Jerusalem	4276
+		Kfar NaOranim		IL						31.91982	35.03669	Asia/Jerusalem	2314
+kfarshmaryahu		Kfar Shmaryahu		IL	05					32.18529	34.82082	Asia/Jerusalem	1938
+		Kfar Hess		IL	02					32.24714	34.93562	Asia/Jerusalem	1593
+kfarharo'e		Kfar HaRo’e		IL	02					32.39245	34.91163	Asia/Jerusalem	1460
+		Kfar Sirkin		IL	02					32.07734	34.9254	Asia/Jerusalem	1439
+kfarmenahem		Kfar Menaẖem		IL	01					31.73139	34.83547	Asia/Jerusalem	1366
+kfarroshhaniqra		Kfar Rosh HaNiqra		IL	03					33.08571	35.11588	Asia/Jerusalem	1363
+kfarbilu		Kfar Bilu		IL	02					31.87702	34.82108	Asia/Jerusalem	1258
+		Kfar Warburg		IL	01					31.71945	34.72405	Asia/Jerusalem	1199
+kfarnetter		Kfar Netter		IL	02					32.27326	34.8736	Asia/Jerusalem	1193
+kfarhittim		Kfar H̱ittim		IL	03					32.8001	35.50301	Asia/Jerusalem	1190
+kfarpines		Kfar Pines		IL	04					32.4834	35.00293	Asia/Jerusalem	1034

@@ -1,0 +1,52 @@
+uberlandia		Uberlândia		BR	15					-18.91861	-48.27722	America/Sao_Paulo	754954
+		Uberaba		BR	15					-19.74833	-47.93194	America/Sao_Paulo	356781
+		Ube		JP	45					33.94306	131.25111	Asia/Tokyo	173733
+		Ubon Ratchathani		TH	75					15.23844	104.84866	Asia/Bangkok	122533
+uba		Ubá		BR	15					-21.12	-42.94278	America/Sao_Paulo	107423
+		Ubatuba		BR	27					-23.43389	-45.07111	America/Sao_Paulo	91824
+		Ubud		ID	02					-8.5098	115.2654	Asia/Makassar	74800
+		Ubauro		PK	05					28.16429	69.73114	Asia/Karachi	50981
+		Ubajara		BR	06					-3.85444	-40.92111	America/Fortaleza	35047
+ubeda		Úbeda		ES	51					38.01328	-3.3705	Europe/Madrid	34602
+		Ubari		LY	84					26.59034	12.77511	Africa/Tripoli	33569
+ubata		Ubatã		BR	05					-14.20906	-39.52641	America/Bahia	27263
+ubirata		Ubiratã		BR	18					-24.54528	-52.98778	America/Sao_Paulo	24749
+ubaidullahganj		Ubaidullāhganj		IN	35					22.99834	77.58621	Asia/Kolkata	22845
+		Ubiaja		NG	37					6.65581	6.38494	Africa/Lagos	21782
+uberlingen		Überlingen		DE	01					47.76977	9.17136	Europe/Berlin	21507
+ubaira		Ubaíra		BR	05					-13.26806	-39.66278	America/Bahia	19877
+		Ubaitaba		BR	05					-14.3125	-39.32333	America/Bahia	17596
+		Ubrique		ES	51					36.67777	-5.446	Europe/Madrid	16979
+		Ubagai		JP	38					36.55	140.06667	Asia/Tokyo	14961
+		Ubaporanga		BR	15					-19.63528	-42.10556	America/Sao_Paulo	13017
+		Ubstadt-Weiher		DE	01					49.16296	8.63165	Europe/Berlin	12730
+uberherrn		Überherrn		DE	09					49.24187	6.6984	Europe/Berlin	12071
+ubai		Ubaí		BR	15					-16.28528	-44.77806	America/Sao_Paulo	11708
+		Uba		NG	27					10.45509	13.22233	Africa/Lagos	11648
+		Uboldo		IT	09					45.61527	9.00394	Europe/Rome	9762
+		Ubinskoye		RU	53					55.30713	79.68169	Asia/Novosibirsk	5882
+		Ubarana		BR	27					-21.16556	-49.7175	America/Sao_Paulo	5365
+		Ubirajara		BR	27					-22.52667	-49.66306	America/Sao_Paulo	5132
+ubersee		Übersee		DE	02					47.81667	12.48333	Europe/Berlin	4896
+		Ubay		PH	07					10.056	124.47294	Asia/Manila	3799
+		Ubajay		AR	08					-31.79514	-58.31509	America/Argentina/Cordoba	2334
+		Ubiretama		BR	23					-28.04611	-54.68056	America/Sao_Paulo	1994
+ubala		Ubalá		CO	33					4.74778	-72.53694	America/Bogota	1886
+		Ubachsberg		NL	05					50.85333	5.94861	Europe/Amsterdam	1420
+		Ubuyama		JP	21					32.99961	131.23941	Asia/Tokyo	1382
+ubilio garcia		Ubilio García		MX	05					17.08405	-91.47241	America/Mexico_City	1318
+		Ubiale Clanezzo		IT	09					45.78368	9.61935	Europe/Rome	1272
+		Uberach		FR	44					48.8499	7.62934	Europe/Paris	1159
+		Ubaque		CO	33					4.48667	-73.93748	America/Bogota	1009
+		Ubiale		IT	09					45.7835	9.6165	Europe/Rome	793
+		Ubinas		PE	18					-16.4	-70.86667	America/Lima	498
+		Ub		RS	SE					44.45611	20.07389	Europe/Belgrade	0
+		Ubrub		ID	36					-3.7131	140.8795	Asia/Jayapura	0
+		Ubonratana		TH	22					16.75269	102.63245	Asia/Bangkok	0
+		Ubjelek		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.74121	82.23905	Asia/Kathmandu	0
+		Ubhiyaphanta		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64819	80.41977	Asia/Kathmandu	0
+		Ubhi		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.12001	82.74821	Asia/Kathmandu	0
+		Ubadhi		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.65142	87.22667	Asia/Kathmandu	0
+		Ubadhi		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.65581	87.23313	Asia/Kathmandu	0
+		Ubide		ES	59					43.02396	-2.68759	Europe/Madrid	0
+ubala		Ubalá		CO	33					4.74389	-73.53472	America/Bogota	0

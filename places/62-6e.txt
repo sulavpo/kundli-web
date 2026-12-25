@@ -1,0 +1,11 @@
+		Bnei Brak		IL	05					32.08074	34.8338	Asia/Jerusalem	229996
+		Bni Bouayach		MA	01					35.10506	-3.84028	Africa/Casablanca	19951
+		Bni Drar		MA	02					34.86005	-1.98979	Africa/Casablanca	11939
+		Bni Tajjit		MA	02					32.28928	-3.46616	Africa/Casablanca	9269
+		Bnei Ayish		IL	02					31.79	34.759	Asia/Jerusalem	6579
+		Bni Hadifa		MA	01					35.02251	-4.14009	Africa/Casablanca	2370
+bne re'em		Bne Re’em		IL	02					31.77029	34.79105	Asia/Jerusalem	1359
+		Bne Dror		IL	02					32.26221	34.89919	Asia/Jerusalem	1346
+		Bne Tsiyon		IL	02					32.22002	34.86821	Asia/Jerusalem	1150
+		Bne Darom		IL	02					31.82034	34.69235	Asia/Jerusalem	1109
+		Bnaisikhutti		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.4829	82.75663	Asia/Kathmandu	0

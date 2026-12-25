@@ -1,0 +1,740 @@
+		General Santos		PH	12					6.11278	125.17167	Asia/Manila	722059
+		Genoa		IT	08					44.40478	8.94439	Europe/Rome	580097
+		Geita		TZ	28					-2.8725	32.2325	Africa/Dar_es_Salaam	318006
+		Geelong		AU	07					-38.14711	144.36069	Australia/Melbourne	282809
+		Gebze		TR	41					40.80276	29.43068	Europe/Istanbul	281436
+		Gelsenkirchen		DE	07					51.50508	7.09654	Europe/Berlin	270028
+		Gent		BE	VLG					51.05	3.71667	Europe/Brussels	265086
+		Germiston		ZA	06					-26.215	28.164	Africa/Johannesburg	255863
+		Georgetown		GY	12					6.80448	-58.15527	America/Guyana	235017
+		Geoje		KR	20					34.81379	128.70556	Asia/Seoul	232921
+		Geneva		CH	GE					46.20222	6.14569	Europe/Zurich	201741
+		Gemena		CD	28					3.25651	19.77234	Africa/Kinshasa	197159
+		George		ZA	11					-33.963	22.46173	Africa/Johannesburg	188580
+		Getafe		ES	29					40.30571	-3.73295	Europe/Madrid	187525
+		George Town		MY	09					5.41123	100.33543	Asia/Kuala_Lumpur	158336
+		Gejiu		CN	29					23.36085	103.15372	Asia/Shanghai	136135
+		Gereida		SD	49					11.27543	25.14026	Africa/Khartoum	120000
+		Geylang		SG	00					1.31953	103.88689	Asia/Singapore	110201
+		Gera		DE	15					50.88029	12.08187	Europe/Berlin	104659
+		General Trias		PH	40					14.38694	120.88167	Asia/Manila	96022
+		Gesundbrunnen		DE	16					52.55035	13.39139	Europe/Berlin	93862
+		Gengqing		CN	32					31.81668	98.5806	Asia/Shanghai	88542
+		Germantown		US	MD					39.17316	-77.27165	America/New_York	86395
+		Getxo		ES	59					43.35689	-3.01146	Europe/Madrid	80770
+		Genteng		ID	08					-8.36667	114.15	Asia/Jakarta	79652
+		Gedangan		ID	08					-7.39083	112.72667	Asia/Jakarta	79230
+		Gebiley		SO	20					9.70028	43.62444	Africa/Mogadishu	77320
+		Gela		IT	15					37.07381	14.24038	Europe/Rome	75001
+		Genhe		CN	20					50.78333	121.51667	Asia/Shanghai	73631
+		General Roca		AR	16					-39.03333	-67.58333	America/Argentina/Salta	73212
+		Georgiyevsk		RU	70					44.1494	43.47019	Europe/Moscow	72649
+		Gemlik		TR	16					40.43094	29.15969	Europe/Istanbul	71063
+		General Pico		AR	11					-35.6593	-63.75787	America/Argentina/Salta	66805
+		Gelang Patah		MY	01					1.4484	103.5873	Asia/Kuala_Lumpur	64375
+		Georgetown		US	TX					30.63269	-97.67723	America/Chicago	63716
+		Genk		BE	VLG					50.965	5.50082	Europe/Brussels	63666
+		Gelan		CN	33					30.03589	107.11612	Asia/Shanghai	55938
+		Gelendzhik		RU	38					44.58014	38.06646	Europe/Moscow	50715
+		Genet		ET	51					9.06667	38.5	Africa/Addis_Ababa	48300
+		Georgetown		CA	08					43.65011	-79.91634	America/Toronto	44058
+		Gebog		ID	07					-6.735	110.8444	Asia/Jakarta	43756
+		Gereshk		AF	10					31.82089	64.57005	Asia/Kabul	43588
+		General Pacheco		AR	01					-34.45256	-58.64312	America/Argentina/Buenos_Aires	43287
+		Gennevilliers		FR	11					48.93333	2.3	Europe/Paris	42294
+		Geidam		NG	44					12.89439	11.92649	Africa/Lagos	41367
+		Gebre Guracha		ET	51					9.8	38.4	Africa/Addis_Ababa	41200
+		Germering		DE	02					48.13392	11.3765	Europe/Berlin	40916
+		Gerona		PH	03					15.6065	120.5978	Asia/Manila	40914
+		Geiro		TZ	10					-6.15	36.86667	Africa/Dar_es_Salaam	40000
+		Germantown		US	TN					35.08676	-89.81009	America/Chicago	39240
+		Geraldton		AU	08					-28.77897	114.61459	Australia/Perth	38595
+general gueemes		General Güemes		AR	17					-24.67445	-65.0466	America/Argentina/Salta	38048
+		Gecheng		CN	33					31.94856	108.66073	Asia/Shanghai	37312
+		General Alvear		AR	13					-34.97747	-67.69618	America/Argentina/Mendoza	35626
+		Gero		JP	09					35.8	137.23333	Asia/Tokyo	35000
+		Geel		BE	VLG					51.16557	4.98917	Europe/Brussels	34697
+gerash		Gerāsh		IR	07					27.66966	54.13586	Asia/Tehran	34469
+		Gelemso		ET	51					8.81667	40.51667	Africa/Addis_Ababa	34200
+		Geldern		DE	07					51.51908	6.32363	Europe/Berlin	34013
+		Gevrai		IN	16					19.26372	75.75007	Asia/Kolkata	33562
+		Gerisek		MY	01					2.2097	102.7095	Asia/Kuala_Lumpur	33217
+		General Tinio		PH	03					15.35075	121.04773	Asia/Manila	32875
+		Geleen		NL	05					50.97417	5.82917	Europe/Amsterdam	32790
+		Gevelsberg		DE	07					51.31971	7.3392	Europe/Berlin	32664
+		Georgetown		US	KY					38.2098	-84.55883	America/New_York	32356
+general jose de san martin		General José de San Martín		AR	03					-26.53643	-59.34138	America/Argentina/Cordoba	31758
+		Gedera		IL	02					31.81456	34.77998	Asia/Jerusalem	31389
+		General Salipada K. Pendatun		PH	14					6.82626	124.72171	Asia/Manila	31263
+georgsmarienhuette		Georgsmarienhütte		DE	06					52.20296	8.0448	Europe/Berlin	31244
+		Gerik		MY	07					5.41667	101.13333	Asia/Kuala_Lumpur	30868
+		Geraardsbergen		BE	VLG					50.77343	3.88223	Europe/Brussels	30807
+gerakas		Gérakas		GR	ESYE31					38.02277	23.8576	Europe/Athens	29939
+		Gemas		MY	05					2.5832	102.6117	Asia/Kuala_Lumpur	29777
+		Geesthacht		DE	10					53.4366	10.37339	Europe/Berlin	29487
+		George Town		KY	10346796					19.2866	-81.37436	America/Cayman	29370
+germi		Germī		IR	32					39.0215	48.0801	Asia/Tehran	28967
+		Geislingen an der Steige		DE	01					48.62423	9.82736	Europe/Berlin	28655
+		Gerede		TR	14					40.80083	32.19694	Europe/Istanbul	28582
+		Geilenkirchen		DE	07					50.96745	6.11763	Europe/Berlin	28334
+		Geldrop		NL	06					51.42167	5.55972	Europe/Amsterdam	27900
+		Genda		BD	81					23.82837	90.26316	Asia/Dhaka	26905
+		Gediz		TR	43					38.99389	29.39131	Europe/Istanbul	26253
+		Geldermalsen		NL	03					51.88083	5.28889	Europe/Amsterdam	25734
+		Gelibolu		TR	17					40.40836	26.67174	Europe/Istanbul	25178
+		Geidorf		AT	06					47.08393	15.444	Europe/Vienna	24767
+		General Emilio Aguinaldo		PH	40					14.18417	120.79583	Asia/Manila	24264
+		Gedeb		ET	52					9.5725	43.18139	Africa/Addis_Ababa	24000
+		Geretsried		DE	02					47.85775	11.48054	Europe/Berlin	23364
+gedo		Gēdo		ET	51					9.01667	37.45	Africa/Addis_Ababa	23300
+genc		Genç		TR	12					38.74773	40.55343	Europe/Istanbul	22493
+		General Villegas		AR	01					-35.03264	-63.01484	America/Argentina/Buenos_Aires	22474
+		Gelnhausen		DE	05					50.20164	9.18742	Europe/Berlin	21881
+		Geneva		US	IL					41.88753	-88.30535	America/Chicago	21806
+		Gembloux		BE	WAL					50.56149	4.69889	Europe/Brussels	21676
+		General Juan Madariaga		AR	01					-37.00196	-57.13584	America/Argentina/Buenos_Aires	21461
+		Germersheim		DE	08					49.2144	8.36687	Europe/Berlin	20972
+		Geertruidenberg		NL	06					51.70167	4.85694	Europe/Amsterdam	20941
+		Gevgelija		MK	33					41.14289	22.50108	Europe/Skopje	20664
+		Gerrards Cross		GB	ENG					51.5861	-0.55543	Europe/London	20633
+		Geseke		DE	07					51.64091	8.5109	Europe/Berlin	20602
+		Genzano di Roma		IT	07					41.70706	12.68904	Europe/Rome	20582
+		Gersthofen		DE	02					48.42432	10.87273	Europe/Berlin	20254
+		Geyve		TR	54					40.5075	30.2925	Europe/Istanbul	20199
+		Germantown		US	WI					43.22862	-88.11037	America/Chicago	19993
+		Gembu		NG	43					6.72556	11.25652	Africa/Lagos	19881
+		General Mosconi		AR	17					-22.59617	-63.811	America/Argentina/Salta	19811
+		General Belgrano		AR	01					-35.76842	-58.49444	America/Argentina/Buenos_Aires	19056
+		Gerlingen		DE	01					48.79954	9.06316	Europe/Berlin	19050
+		General Mamerto Natividad		PH	03					15.6025	121.0515	Asia/Manila	18393
+		Gelligaer		GB	WLS					51.66444	-3.25611	Europe/London	17376
+germasogeia		Germasógeia		CY	05					34.72073	33.08447	Asia/Nicosia	17325
+		Gescher		DE	07					51.954	7.00481	Europe/Berlin	17115
+		Gemerek		TR	58					39.18342	36.07189	Europe/Istanbul	16916
+		Gennep		NL	05					51.69833	5.97361	Europe/Amsterdam	16642
+getulio vargas		Getúlio Vargas		BR	23					-27.89028	-52.2275	America/Sao_Paulo	16602
+		Gernika-Lumo		ES	59					43.31667	-2.68333	Europe/Madrid	16244
+		Gemert		NL	06					51.55583	5.69028	Europe/Amsterdam	15995
+		Gentilly		FR	11					48.81294	2.3417	Europe/Paris	15939
+		Gentbrugge		BE	VLG					51.03692	3.76509	Europe/Brussels	15885
+		General Pinedo		AR	03					-27.32534	-61.28101	America/Argentina/Cordoba	15741
+		General Acha		AR	11					-37.37821	-64.60422	America/Argentina/Salta	15101
+		Gehrden		DE	06					52.31362	9.60033	Europe/Berlin	14955
+general fernandez oro		General Fernández Oro		AR	16					-38.95297	-67.92489	America/Argentina/Salta	14675
+		Gernsbach		DE	01					48.77034	8.34306	Europe/Berlin	14649
+general miguel aleman		General Miguel Alemán		MX	30					18.8921	-96.79665	America/Mexico_City	14287
+		Genappe		BE	WAL					50.61173	4.45152	Europe/Brussels	14266
+		General Carneiro		BR	18					-26.4275	-51.31556	America/Sao_Paulo	13685
+		Genthin		DE	14					52.40903	12.159	Europe/Berlin	13416
+		Geytepe		AZ	15					39.11998	48.59383	Asia/Baku	13340
+		Geneva		US	NY					42.86896	-76.97774	America/New_York	13062
+		Genas		FR	84					45.73131	5.00211	Europe/Paris	12878
+		Gemencheh		MY	05					2.5331	102.3989	Asia/Kuala_Lumpur	12175
+		Gerstetten		DE	01					48.62254	10.01984	Europe/Berlin	12086
+		Geisenheim		DE	05					49.9847	7.96835	Europe/Berlin	11949
+		Georgetown		US	DC					38.90483	-77.06248	America/New_York	11887
+gevas		Gevaş		TR	65					38.2921	43.10189	Europe/Istanbul	11879
+		Georgetown		US	GA					31.98326	-81.22733	America/New_York	11823
+gemuenden am main		Gemünden am Main		DE	02					50.04946	9.70593	Europe/Berlin	11375
+		Geeste		DE	06					52.6	7.26667	Europe/Berlin	11281
+		Gerze		TR	57					41.80361	35.20111	Europe/Istanbul	11260
+		Gentio do Ouro		BR	05					-11.42889	-42.50278	America/Bahia	11259
+		Gengenbach		DE	01					48.40476	8.01433	Europe/Berlin	11234
+		Germencik		TR	09					37.87056	27.60283	Europe/Istanbul	11217
+		Gemona		IT	06					46.27405	13.12237	Europe/Rome	11141
+		Gebeit		SD	36					21.06667	36.31667	Africa/Khartoum	11095
+		Gerimari Chapori		IN	03					26.42783	92.02511	Asia/Kolkata	11004
+		Germantown		US	PA					40.04344	-75.18018	America/New_York	10688
+		Gernsheim		DE	05					49.75305	8.48859	Europe/Berlin	10685
+		Gemeinde Friedland		DE	06					51.41667	9.93333	Europe/Berlin	10568
+		General Cabrera		AR	05					-32.81048	-63.87213	America/Argentina/Cordoba	10351
+		General Salgado		BR	27					-20.64833	-50.36056	America/Sao_Paulo	10312
+		Getulina		BR	27					-21.79861	-49.92861	America/Sao_Paulo	10232
+gerardmer		Gérardmer		FR	44					48.07346	6.87787	Europe/Paris	10084
+		General Zuazua		MX	19					25.89598	-100.1078	America/Monterrey	9898
+		Geylegphug		BT	09					26.86833	90.48778	Asia/Thimphu	9858
+		Gerenzano		IT	09					45.63967	9.00104	Europe/Rome	9835
+general angel flores (la palma)		General Ángel Flores (La Palma)		MX	25					24.81917	-107.65667	America/Mazatlan	9812
+		Geisenfeld		DE	02					48.68426	11.61233	Europe/Berlin	9769
+		Gekhi		RU	12					43.16354	45.47238	Europe/Moscow	9714
+		Genemuiden		NL	15					52.62333	6.04028	Europe/Amsterdam	9700
+geri		Géri		CY	04					35.1056	33.41977	Asia/Nicosia	9651
+		Gerasdorf bei Wien		AT	03					48.29447	16.46765	Europe/Vienna	9442
+		General La Madrid		AR	01					-37.24675	-61.26312	America/Argentina/Buenos_Aires	9400
+		Gerzat		FR	84					45.82581	3.14473	Europe/Paris	9382
+		Germenchuk		RU	12					43.1857	45.921	Europe/Moscow	9285
+		General Alvear		AR	01					-36.02174	-60.0145	America/Argentina/Buenos_Aires	9209
+		General Luna		PH	40					13.6866	122.1709	Asia/Manila	9177
+		Gex		FR	84					46.33323	6.05766	Europe/Paris	9177
+		Georgetown		US	SC					33.37683	-79.2945	America/New_York	9062
+		Georges Hall		AU	02					-33.90879	150.98852	Australia/Sydney	9007
+general ramirez		General Ramírez		AR	08					-32.17718	-60.20172	America/Argentina/Cordoba	8614
+gercues		Gercüş		TR	76					37.56249	41.37753	Europe/Istanbul	8590
+		Gessate		IT	09					45.54838	9.43775	Europe/Rome	8407
+		Geroskipou		CY	06					34.76091	32.44844	Asia/Nicosia	8355
+		Gering		US	NE					41.8258	-103.6605	America/Denver	8334
+		Genval		BE	WAL					50.72162	4.49375	Europe/Brussels	8253
+		Geneseo		US	NY					42.7959	-77.81695	America/New_York	8173
+		Gemsbokspruit		ZA	07					-25.40339	28.87862	Africa/Johannesburg	8138
+		Georgia Avenue / Walter Reed		US	DC					38.98256	-77.0263	America/New_York	7996
+		Gelves		ES	51					37.33481	-6.02601	Europe/Madrid	7897
+		Gedern		DE	05					50.42482	9.1984	Europe/Berlin	7879
+		Georgenthal		DE	15					50.83205	10.66266	Europe/Berlin	7824
+		General Toshevo		BG	40					43.70123	28.03787	Europe/Sofia	7758
+		General Daniel Cerri		AR	01					-38.71937	-62.39531	America/Argentina/Buenos_Aires	7704
+		Gerolstein		DE	08					50.22224	6.65984	Europe/Berlin	7664
+general camara		General Câmara		BR	23					-29.905	-51.76028	America/Sao_Paulo	7612
+		Gettysburg		US	PA					39.83093	-77.2311	America/New_York	7608
+		Geispolsheim		FR	44					48.51603	7.64825	Europe/Paris	7410
+		George Town		BS	10					23.51616	-75.78665	America/Nassau	7314
+		Gersheim		DE	09					49.15	7.2	Europe/Berlin	7264
+gellerthegy		Gellérthegy		HU	05					47.48333	19.05	Europe/Budapest	7197
+genova		Génova		CO	23					4.31667	-75.76667	America/Bogota	7140
+		Georgetown		US	DE					38.69011	-75.38547	America/New_York	7051
+geiselhoring		Geiselhöring		DE	02					48.82505	12.39649	Europe/Berlin	6872
+		Gedling		GB	ENG					52.97574	-1.07873	Europe/London	6817
+		Gedzhukh		RU	17					42.12786	48.06474	Europe/Moscow	6816
+		Genadendal		ZA	11					-34.03779	19.56224	Africa/Johannesburg	6784
+		Gerolzhofen		DE	02					49.90025	10.34832	Europe/Berlin	6781
+		Geelong West		AU	07					-38.13888	144.34842	Australia/Melbourne	6775
+		Geluwe		BE	VLG					50.80978	3.07695	Europe/Brussels	6757
+		General Sampaio		BR	06					-4.05278	-39.45444	America/Fortaleza	6734
+georgensgmund		Georgensgmünd		DE	02					49.18972	11.01667	Europe/Berlin	6582
+		Geneseo		US	IL					41.44809	-90.15428	America/Chicago	6538
+		Gelinkaya		TR	72					37.41732	41.2695	Europe/Istanbul	6470
+		Geithain		DE	13					51.05528	12.69674	Europe/Berlin	6459
+		Geneva		US	OH					39.66201	-82.43349	America/New_York	6447
+		General Conesa		AR	16					-40.10408	-64.45592	America/Argentina/Salta	6432
+		Gesundbrunnen		DE	13					51.18996	14.44251	Europe/Berlin	6420
+		Geisenhausen		DE	02					48.47609	12.25817	Europe/Berlin	6367
+		Gersfeld		DE	05					50.45138	9.91422	Europe/Berlin	6351
+		Gettorf		DE	10					54.40697	9.97803	Europe/Berlin	6297
+		General Carneiro		BR	14					-15.71083	-52.75528	America/Cuiaba	6250
+		Gedangsa		MY	12					3.73333	101.4	Asia/Kuala_Lumpur	6150
+		Gesves		BE	WAL					50.40146	5.07457	Europe/Brussels	6150
+		Gerbrunn		DE	02					49.77528	9.99361	Europe/Berlin	6149
+		Geneva		US	OH					41.80505	-80.94815	America/New_York	6051
+		Geisingen		DE	01					47.92504	8.65002	Europe/Berlin	6048
+		Geghhovit		AM	04					40.10479	45.2855	Asia/Yerevan	6025
+		Geislingen		DE	01					48.28768	8.81241	Europe/Berlin	5951
+		Geoagiu		RO	21					45.91667	23.2	Europe/Bucharest	5919
+		Geelong city centre		AU	07					-38.14996	144.36176	Australia/Melbourne	5881
+		Gerbole		IT	12					45.00115	7.5067	Europe/Rome	5868
+		Gelnica		SK	03					48.85584	20.93713	Europe/Bratislava	5829
+		Geetbets		BE	VLG					50.89431	5.11199	Europe/Brussels	5813
+		Gerena		ES	51					37.52957	-6.15479	Europe/Madrid	5803
+		Gelida		ES	56					41.43333	1.86667	Europe/Madrid	5750
+		Genzano di Lucania		IT	02					40.84589	16.03124	Europe/Rome	5736
+gemenos		Gémenos		FR	93					43.29751	5.62843	Europe/Paris	5727
+		Gelterkinden		CH	BL					47.46497	7.85174	Europe/Zurich	5709
+		Georgiyevskaya		RU	70					44.11139	43.49222	Europe/Moscow	5610
+		Gendt		NL	03					51.8775	5.97083	Europe/Amsterdam	5590
+		Generalenbuurt		NL	06					51.46232	5.48137	Europe/Amsterdam	5545
+		Geva Binyamin		PS	WE					31.85031	35.27405	Asia/Jerusalem	5525
+		Germantown		US	OH					39.62617	-84.36939	America/New_York	5503
+		General Levalle		AR	05					-34.00719	-63.92334	America/Argentina/Cordoba	5492
+		Geltendorf		DE	02					48.11737	11.03216	Europe/Berlin	5490
+		Genlis		FR	27					47.24203	5.22415	Europe/Paris	5453
+		Geminiano		BR	20					-7.15778	-41.36111	America/Fortaleza	5445
+		Gemunde		PT	17					41.26766	-8.64515	Europe/Lisbon	5284
+		Genoa		US	IL					42.09725	-88.69287	America/Chicago	5196
+		Gelendost		TR	33					38.12083	31.01528	Europe/Istanbul	5172
+		Geringswalde		DE	13					51.07677	12.90725	Europe/Berlin	5125
+gergebil'		Gergebil’		RU	17					42.50472	47.06611	Europe/Moscow	5107
+		Georgetown		SH	01					-7.92861	-14.41194	Atlantic/St_Helena	5012
+		Gemmingen		DE	01					49.15639	8.98194	Europe/Berlin	4998
+		Gefrees		DE	02					50.09538	11.73772	Europe/Berlin	4876
+		Gelenau		DE	13					50.71151	12.96666	Europe/Berlin	4869
+		Gerlafingen		CH	SO					47.17087	7.57249	Europe/Zurich	4864
+		Genay		FR	84					45.89681	4.84091	Europe/Paris	4729
+		Georgetown		US	IN					40.7406	-86.50473	America/Indiana/Indianapolis	4705
+		Gersdorf		DE	13					50.75	12.71667	Europe/Berlin	4637
+		Geghashen		AM	05					40.22754	44.72464	Asia/Yerevan	4634
+		Genazzano		IT	07					41.82807	12.97196	Europe/Rome	4599
+general panfilo natera		General Pánfilo Natera		MX	32					22.66495	-102.10981	America/Mexico_City	4599
+general lazaro cardenas		General Lázaro Cárdenas		MX	22					20.56192	-100.24492	America/Mexico_City	4572
+		Geebung		AU	04					-27.37246	153.04712	Australia/Brisbane	4569
+		Gerabronn		DE	01					48.97071	9.91986	Europe/Berlin	4527
+		Georgetown		US	IN					41.72949	-86.22834	America/Indiana/Indianapolis	4497
+		General MacArthur		PH	08					11.24639	125.53944	Asia/Manila	4491
+		Geinsheim		DE	05					49.88247	8.39642	Europe/Berlin	4460
+		Geneva		US	AL					31.03296	-85.86382	America/Chicago	4460
+		Georgetown		US	OH					38.86451	-83.90409	America/New_York	4447
+		Gessertshausen		DE	02					48.32904	10.73278	Europe/Berlin	4424
+		Gedinne		BE	WAL					49.98037	4.93674	Europe/Brussels	4416
+		General Cepeda		MX	07					25.37767	-101.47571	America/Monterrey	4382
+general lazaro cardenas (el colorado)		General Lázaro Cárdenas (El Colorado)		MX	22					20.56389	-100.24389	America/Mexico_City	4315
+		Genio Civile		IT	07					41.54807	12.69161	Europe/Rome	4298
+		George Town		AU	06					-41.10559	146.82606	Australia/Hobart	4257
+		General Galarza		AR	08					-32.72039	-59.39587	America/Argentina/Cordoba	4150
+		Germenchik		RU	22					43.59389	43.76611	Europe/Moscow	4129
+		Geyer		DE	13					50.62632	12.92074	Europe/Berlin	4118
+		Gechingen		DE	01					48.69527	8.82915	Europe/Berlin	4111
+		Gebenstorf		CH	AG					47.48136	8.23949	Europe/Zurich	4100
+gemuenden an der wohra		Gemünden an der Wohra		DE	05					50.97401	8.96946	Europe/Berlin	4100
+		General Artigas		PY	11					-26.93461	-56.22214	America/Asuncion	4073
+		Gemmrigheim		DE	01					49.02833	9.15556	Europe/Berlin	4071
+		Geitenkamp		NL	03					52.00379	5.93862	Europe/Amsterdam	4005
+		Gernrode		DE	14					51.72575	11.13876	Europe/Berlin	3947
+		General Bravo		MX	19					25.79301	-99.18024	America/Monterrey	3927
+		General Pizarro		AR	17					-24.22751	-63.98856	America/Argentina/Salta	3905
+		General Enrique Estrada		MX	32					22.99658	-102.74281	America/Mexico_City	3887
+		Gendringen		NL	03					51.87333	6.37639	Europe/Amsterdam	3880
+		Geffen		NL	06					51.74	5.46389	Europe/Amsterdam	3870
+		Gerringong		AU	02					-34.74702	150.82809	Australia/Sydney	3869
+		Gerstungen		DE	15					50.96667	10.06667	Europe/Berlin	3865
+		General Enrique Godoy		AR	16					-39.07891	-67.15807	America/Argentina/Salta	3823
+		Genoenhuis		NL	06					51.40917	5.53889	Europe/Amsterdam	3815
+		Gerga		RU	17					42.34645	47.96333	Europe/Moscow	3778
+general felipe angeles (los angeles)		General Felipe Ángeles (Los Ángeles)		MX	13					19.8975	-98.92611	America/Mexico_City	3776
+genova		Génova		GT	13					14.62216	-91.8358	America/Guatemala	3744
+		Gelos		FR	75					43.28319	-0.37117	Europe/Paris	3728
+		Gehren		DE	15					50.64852	11.00471	Europe/Berlin	3703
+		Germignaga		IT	09					45.99128	8.72403	Europe/Rome	3697
+		Geroldswil		CH	ZH					47.42213	8.41085	Europe/Zurich	3681
+		George Enescu		RO	07					48.03333	26.48333	Europe/Bucharest	3667
+		Georgiyevka		RU	65					53.27438	50.99848	Europe/Samara	3638
+		Genesee		US	CO					39.68582	-105.27277	America/Denver	3609
+		Geisa		DE	15					50.71465	9.95075	Europe/Berlin	3561
+		General Nakar		PH	40					14.76365	121.63559	Asia/Manila	3532
+gerzel'-aul		Gerzel’-Aul		RU	12					43.24728	46.40249	Europe/Moscow	3527
+		General Vedia		AR	03					-26.93243	-58.65919	America/Argentina/Cordoba	3513
+		Germantown Hills		US	IL					40.76643	-89.46787	America/Chicago	3508
+		Georgetown		US	IL					42.13975	-89.82873	America/Chicago	3493
+generac		Générac		FR	76					43.72834	4.34846	Europe/Paris	3488
+		Geghanist		AM	02					40.14587	44.43048	Asia/Yerevan	3419
+		Geraldton city centre		AU	08					-28.77754	114.61494	Australia/Perth	3419
+		Gereykhanovskoye		RU	17					41.7011	48.28113	Europe/Moscow	3418
+		Gentry		US	AR					36.26758	-94.48466	America/Chicago	3397
+		Georgetown		US	IL					39.97531	-87.63585	America/Chicago	3363
+		Gevrey-Chambertin		FR	27					47.22614	4.96806	Europe/Paris	3356
+		Gensingen		DE	08					49.9	7.93333	Europe/Berlin	3355
+		Genaro Estrada		MX	25					25.93611	-108.39639	America/Mazatlan	3355
+getigne		Gétigné		FR	52					47.07584	-1.24978	Europe/Paris	3326
+geveze		Gévezé		FR	53					48.22129	-1.79141	Europe/Paris	3287
+		Geising		DE	13					50.75742	13.79278	Europe/Berlin	3283
+		Geenhoven		NL	06					51.35935	5.46021	Europe/Amsterdam	3270
+		Gerolsbach		DE	02					48.49283	11.36149	Europe/Berlin	3244
+		Geographe		AU	08					-33.63974	115.38358	Australia/Perth	3233
+		Georgetown		US	IN					38.29451	-85.97552	America/Kentucky/Louisville	3210
+geroldsgrun		Geroldsgrün		DE	02					50.33333	11.6	Europe/Berlin	3189
+		Gemmenich		BE	WAL					50.74608	5.99507	Europe/Brussels	3064
+		General Maynard		BR	28					-10.68889	-36.98389	America/Maceio	3037
+		Geyikli		TR	17					39.80472	26.2075	Europe/Istanbul	3029
+		Genoa City		US	WI					42.49835	-88.32815	America/Chicago	3029
+		General Elizardo Aquino		PY	17					-24.44548	-56.89942	America/Asuncion	2983
+		General Campos		AR	08					-31.52341	-58.4058	America/Argentina/Cordoba	2982
+		Genarp		SE	27					55.59907	13.3982	Europe/Stockholm	2962
+		Gerstheim		FR	44					48.38215	7.70395	Europe/Paris	2942
+		Geneva		US	FL					28.73972	-81.11506	America/New_York	2940
+		Geilston Bay		AU	06					-42.82955	147.3463	Australia/Hobart	2935
+		Gerbstedt		DE	14					51.63281	11.62669	Europe/Berlin	2885
+		Geghakert		AM	03					40.18516	44.24493	Asia/Yerevan	2868
+general san martin		General San Martín		AR	11					-37.97888	-63.60349	America/Argentina/Salta	2846
+		Gesztely		HU	04					48.1	20.96667	Europe/Budapest	2839
+geri dowji		Gerī Dowjī		IR	37					37.08009	54.72637	Asia/Tehran	2826
+geaso		Géaso		CI	97					7.72071	-6.05881	Africa/Abidjan	2807
+		Gerger		TR	02					38.02807	39.03418	Europe/Istanbul	2800
+		Georgiyevskoye		RU	37					58.73187	45.02554	Europe/Moscow	2800
+		Geli		RU	17					42.72949	47.40176	Europe/Moscow	2798
+		Gerwisch		DE	14					52.17662	11.73972	Europe/Berlin	2791
+gefyra		Géfyra		GR	ESYE12					40.73253	22.69359	Europe/Athens	2782
+		General Luna		PH	03					15.7306	121.1791	Asia/Manila	2774
+		Genech		FR	32					50.53122	3.21651	Europe/Paris	2762
+		Georgioupolis		GR	ESYE43					35.36225	24.26013	Europe/Athens	2708
+		Geer		BE	WAL					50.6699	5.17364	Europe/Brussels	2682
+		Gemonio		IT	09					45.87878	8.67478	Europe/Rome	2661
+		Gerbole-Zucche		IT	12					44.98605	7.51671	Europe/Rome	2645
+		Gellik		BE	VLG					50.88473	5.61007	Europe/Brussels	2636
+		George West		US	TX					28.3325	-98.11751	America/Chicago	2631
+		Gervais		US	OR					45.10818	-122.8976	America/Los_Angeles	2631
+		Geldersheim		DE	02					50.04286	10.15609	Europe/Berlin	2598
+		General Roca		AR	05					-32.7309	-61.91583	America/Argentina/Cordoba	2597
+		Geraberg		DE	15					50.71594	10.83737	Europe/Berlin	2591
+		Geldermalsen-West		NL	03					51.87968	5.28015	Europe/Amsterdam	2580
+gencsapati		Gencsapáti		HU	22					47.28496	16.59575	Europe/Budapest	2580
+genoves		Genovés		ES	60					38.98915	-0.46992	Europe/Madrid	2567
+		Gembrook		AU	07					-37.95321	145.55536	Australia/Melbourne	2559
+gemozac		Gémozac		FR	75					45.56947	-0.6746	Europe/Paris	2542
+		Getaria		ES	59					43.30326	-2.20444	Europe/Madrid	2530
+		Gerhardshofen		DE	02					49.63123	10.69133	Europe/Berlin	2510
+		Geilo		NO	04					60.53369	8.20539	Europe/Oslo	2500
+		Geyen		DE	07					50.98293	6.78542	Europe/Berlin	2489
+		Gedved		DK	18					55.93085	9.84601	Europe/Copenhagen	2475
+geste		Gesté		FR	52					47.18179	-1.10917	Europe/Paris	2471
+		Gergy		FR	27					46.87557	4.94527	Europe/Paris	2462
+		General Lavalle		AR	01					-36.40809	-56.94336	America/Argentina/Buenos_Aires	2445
+		Geiselwind		DE	02					49.77356	10.47063	Europe/Berlin	2412
+		General Eugenio A. Garay		PY	24					-20.51667	-62.13333	America/Asuncion	2409
+		Gestel		FR	53					47.80339	-3.44479	Europe/Paris	2403
+		Gehrde		DE	06					52.57684	8.00342	Europe/Berlin	2391
+		Getap		AM	10					39.76392	45.30829	Asia/Yerevan	2373
+		Geistown		US	PA					40.29091	-78.86891	America/New_York	2371
+		Georgetown		US	CA					38.90684	-120.83855	America/Los_Angeles	2367
+		Geudertheim		FR	44					48.72415	7.75188	Europe/Paris	2364
+		Gefell		DE	15					50.44054	11.85929	Europe/Berlin	2344
+		Genoa		US	OH					40.78284	-81.46651	America/New_York	2331
+		Gerbido		IT	12					45.04449	7.61408	Europe/Rome	2330
+		Geneva		US	WA					48.74567	-122.40183	America/Los_Angeles	2321
+		Genoa		US	OH					41.51811	-83.35909	America/New_York	2306
+		Geraldine		NZ	E9					-44.09061	171.24458	Pacific/Auckland	2301
+		Gebesee		DE	15					51.11488	10.93455	Europe/Berlin	2287
+		Gelung Pepuyu		MY	07					4.36792	100.8201	Asia/Kuala_Lumpur	2285
+gecitli		Geçitli		TR	81					36.95377	35.62755	Europe/Istanbul	2259
+		Geschwenda		DE	15					50.73178	10.8254	Europe/Berlin	2255
+		Geiersthal		DE	02					49.04569	12.98171	Europe/Berlin	2236
+		Getashen		AM	03					40.04449	43.94171	Asia/Yerevan	2233
+		Georgetown		NZ	F8					-46.41842	168.36009	Pacific/Auckland	2220
+		Geneston		FR	52					47.05639	-1.51139	Europe/Paris	2217
+		General Calixto Contreras		MX	10					24.42957	-104.04575	America/Monterrey	2213
+		Gelorup		AU	08					-33.42425	115.64094	Australia/Perth	2210
+		Getahovit		AM	09					40.89523	45.1355	Asia/Yerevan	2196
+		General Conesa		AR	01					-36.52086	-57.32494	America/Argentina/Buenos_Aires	2190
+		Genola		IT	12					44.59053	7.66114	Europe/Rome	2186
+		Geuensee		CH	LU					47.1997	8.10689	Europe/Zurich	2168
+general andres figueroa		General Andrés Figueroa		MX	14					20.3	-103.60728	America/Mexico_City	2164
+		Gerindote		ES	54					39.96594	-4.30278	Europe/Madrid	2157
+		Gennes		FR	52					47.3401	-0.23149	Europe/Paris	2138
+		Geiselbach		DE	02					50.12329	9.19664	Europe/Berlin	2135
+		General Baldissera		AR	05					-33.12196	-62.30356	America/Argentina/Cordoba	2133
+		Geneva		US	NE					40.52695	-97.59588	America/Chicago	2131
+		Getazat		AM	02					40.03844	44.56369	Asia/Yerevan	2103
+gegeny		Gégény		HU	18					48.15	21.95	Europe/Budapest	2093
+		Getulio		PH	06					10.747	122.666	Asia/Manila	2063
+		Geromina		IT	09					45.53645	9.5754	Europe/Rome	2036
+		Gesualdo		IT	04					41.00554	15.07262	Europe/Rome	2004
+		Gersau		CH	SZ					46.99419	8.525	Europe/Zurich	1983
+		Gerenkova		TR	09					37.85282	27.74242	Europe/Istanbul	1980
+		Gello		IT	16					43.75402	10.42386	Europe/Rome	1969
+genissieux		Génissieux		FR	84					45.08413	5.08133	Europe/Paris	1958
+		Gellatly		CA	02					49.81667	-119.61667	America/Vancouver	1955
+		Gelrode		BE	VLG					50.96632	4.80412	Europe/Brussels	1954
+		General Zaragoza		MX	19					23.97269	-99.77265	America/Monterrey	1941
+genissea		Genisséa		GR	ESYE11					41.06165	24.96248	Europe/Athens	1935
+general lazaro cardenas		General Lázaro Cárdenas		MX	10					25.29425	-103.99782	America/Monterrey	1927
+		Getinge		SE	06					56.81667	12.73333	Europe/Stockholm	1909
+		Gemenele		RO	08					45.28333	27.61667	Europe/Bucharest	1899
+geca		Geča		SK	03					48.62785	21.30991	Europe/Bratislava	1897
+gemerska poloma		Gemerská Poloma		SK	03					48.71667	20.48333	Europe/Bratislava	1893
+		Georgetown		AU	02					-32.9081	151.73119	Australia/Sydney	1893
+gerdu		Gerdū		IR	11					26.8482	57.0271	Asia/Tehran	1878
+		Geghamavan		AM	04					40.5625	44.88892	Asia/Yerevan	1870
+		Gebhardshain		DE	08					50.75	7.81667	Europe/Berlin	1869
+		Gelting		DE	10					54.74527	9.89702	Europe/Berlin	1867
+		Gerzen		DE	02					48.50706	12.42686	Europe/Berlin	1864
+		Gerswalde		DE	11					53.16988	13.74853	Europe/Berlin	1854
+gelgaudiskis		Gelgaudiškis		LT	59					55.07688	22.97699	Europe/Vilnius	1839
+		Gebsattel		DE	02					49.35	10.2	Europe/Berlin	1826
+		Geraci Siculo		IT	15					37.85901	14.15333	Europe/Rome	1815
+		Georgenberg		AT	05					47.63333	13.15	Europe/Vienna	1809
+		Georgetown		US	CT					41.25565	-73.43484	America/New_York	1805
+		Gegharkunik		AM	04					40.25568	45.14728	Asia/Yerevan	1790
+		Ger		FR	75					43.25296	-0.05201	Europe/Paris	1777
+		Gelbensande		DE	12					54.20272	12.30168	Europe/Berlin	1774
+		Geraldton		CA	08					49.72667	-86.94842	America/Toronto	1761
+		Geovillas Laureles del Campanario		MX	14					21.33056	-101.92361	America/Mexico_City	1755
+		Gentil		BR	23					-28.43028	-52.03556	America/Sao_Paulo	1744
+		Gerwen		NL	06					51.49	5.5625	Europe/Amsterdam	1735
+		Geaca		RO	13					46.86667	24.1	Europe/Bucharest	1734
+		Georgestown		CA	05					47.569	-52.71864	America/St_Johns	1732
+		Genderen		NL	06					51.73583	5.0875	Europe/Amsterdam	1730
+		Gemini		IT	13					39.91134	18.18742	Europe/Rome	1708
+		Gensac-la-Pallue		FR	75					45.65054	-0.25287	Europe/Paris	1687
+		Gerolsheim		DE	08					49.54778	8.26389	Europe/Berlin	1684
+		Gernrode		DE	15					51.4	10.4	Europe/Berlin	1680
+		Georgetown		VC	01					13.28054	-61.1185	America/St_Vincent	1680
+		Gelsted		DK	21					55.39878	9.97314	Europe/Copenhagen	1676
+		Georgiana		US	AL					31.6371	-86.74192	America/Chicago	1667
+		Geluveld		BE	VLG					50.83511	2.99343	Europe/Brussels	1652
+		General Guido		AR	01					-36.64168	-57.79213	America/Argentina/Buenos_Aires	1647
+		Georgetown		US	PA					41.2273	-75.86881	America/New_York	1640
+		Gevninge		DK	20					55.64544	11.95724	Europe/Copenhagen	1636
+		Geysdorp		ZA	10					-26.537	25.30251	Africa/Johannesburg	1635
+		Gentilly		CA	10					46.40005	-72.2741	America/Toronto	1634
+		General Ignacio Zaragoza		MX	01					21.88168	-102.46459	America/Mexico_City	1630
+		Gerdau		DE	06					52.96717	10.41921	Europe/Berlin	1614
+gege		Gegë		AL	40					40.83694	19.92611	Europe/Tirane	1571
+		Germania		AR	01					-34.57702	-62.04778	America/Argentina/Buenos_Aires	1554
+general pedro maria anaya		General Pedro María Anaya		MX	13					20.15549	-99.34818	America/Mexico_City	1548
+geest-gerompont-petit-rosiere		Geest-Gérompont-Petit-Rosière		BE	WAL					50.64043	4.8587	Europe/Brussels	1545
+general jose maria delgado		General José María Delgado		PY	11					-27.09046	-56.52474	America/Asuncion	1544
+		Getapnya		AM	02					40.1381	44.42795	Asia/Yerevan	1541
+genille		Genillé		FR	24					47.18333	1.1	Europe/Paris	1526
+		Gearhart		US	OR					46.02427	-123.91125	America/Los_Angeles	1524
+		Geusa		DE	14					51.33914	11.94382	Europe/Berlin	1519
+		Gesher HaZiv		IL	03					33.03995	35.11189	Asia/Jerusalem	1513
+		Georgenberg		DE	02					49.70297	12.42082	Europe/Berlin	1507
+		Geddington		GB	ENG					52.43757	-0.68965	Europe/London	1503
+		Genolier		CH	VD					46.43537	6.21809	Europe/Zurich	1498
+		Gemonde		NL	06					51.61833	5.35694	Europe/Amsterdam	1490
+		Gelinden		BE	VLG					50.7656	5.26121	Europe/Brussels	1484
+		Gelu		RO	36					46.00591	21.06002	Europe/Bucharest	1483
+		Genaro Codina		MX	32					22.48703	-102.45648	America/Mexico_City	1479
+genissac		Génissac		FR	75					44.8587	-0.25739	Europe/Paris	1471
+		Gemla		SE	12					56.86753	14.64379	Europe/Stockholm	1462
+gerbeviller		Gerbéviller		FR	44					48.49618	6.51075	Europe/Paris	1443
+genelard		Génelard		FR	27					46.58119	4.23619	Europe/Paris	1442
+		General Alvear		AR	14					-27.42611	-55.16916	America/Argentina/Cordoba	1431
+general enrique martinez		General Enrique Martínez		UY	14					-33.20388	-53.80524	America/Montevideo	1430
+		Geslau		DE	02					49.36643	10.31528	Europe/Berlin	1424
+		Genola		US	UT					39.99634	-111.84327	America/Denver	1419
+		Gemeni		RO	26					44.17265	23.08251	Europe/Bucharest	1403
+general higinio morinigo		General Higinio Morínigo		PY	05					-25.95	-55.91667	America/Asuncion	1399
+		Gedik		TR	07					36.91548	31.08494	Europe/Istanbul	1392
+		Gerenzago		IT	09					45.20633	9.36137	Europe/Rome	1367
+		Gerpegezh		RU	22					43.37369	43.65235	Europe/Moscow	1364
+gercebahsis		Gercebahşiş		TR	32					36.14842	32.88184	Europe/Istanbul	1359
+genova		Génova		CO	20					1.64367	-77.01924	America/Bogota	1348
+gergeri		Gérgeri		GR	ESYE43					35.13281	24.94963	Europe/Athens	1345
+general jose eduvigis diaz		General José Eduvigis Díaz		PY	13					-27.20153	-58.3691	America/Asuncion	1345
+gerdevan		Gerdevān		IR	01					37.2406	44.9434	Asia/Tehran	1342
+geraki		Geráki		GR	ESYE25					36.99227	22.70663	Europe/Athens	1323
+gemunden		Gemünden		DE	08					49.89444	7.4775	Europe/Berlin	1323
+general simon bolivar		General Simón Bolívar		MX	10					24.68771	-103.22572	America/Monterrey	1321
+		Geneva		US	IN					40.59199	-84.95719	America/Indiana/Indianapolis	1320
+		Gerald		US	MO					38.39977	-91.33071	America/Chicago	1318
+		Geneva		US	IN					39.39172	-85.71998	America/Indiana/Indianapolis	1316
+		Georgsdorf		DE	06					52.56667	7.08333	Europe/Berlin	1312
+		Gersdorf		DE	13					51.1122	12.93889	Europe/Berlin	1307
+geamana		Geamăna		RO	03					44.82005	24.89109	Europe/Bucharest	1306
+		Geary		US	OK					35.63116	-98.31729	America/Chicago	1305
+gefyra		Géfyra		GR	ESYE25					36.68715	23.03509	Europe/Athens	1299
+		Gergei		IT	14					39.69878	9.09965	Europe/Rome	1298
+		General Francisco Villa		MX	16					18.74412	-102.24968	America/Mexico_City	1298
+		Geismar		DE	15					51.23169	10.16548	Europe/Berlin	1285
+		Germantown		US	IL					38.55366	-89.53842	America/Chicago	1285
+		General Mosconi		AR	09					-23.18454	-62.307	America/Argentina/Cordoba	1279
+		Geeveston		AU	06					-43.16337	146.92549	Australia/Hobart	1262
+		Gerali		TR	20					37.90096	28.91219	Europe/Istanbul	1257
+gezra		Gèzra		CI	96					7.43097	-6.02389	Africa/Abidjan	1252
+gemerska horka		Gemerská Hôrka		SK	03					48.53499	20.37822	Europe/Bratislava	1251
+		Gestratz		DE	02					47.65	9.98333	Europe/Berlin	1248
+		Geroldshausen		DE	02					49.68361	9.90222	Europe/Berlin	1246
+gemenea bratulesti		Gemenea Brătulești		RO	16					45.10839	25.23155	Europe/Bucharest	1245
+		Gesees		DE	02					50.03207	11.66623	Europe/Berlin	1244
+		Geronimo		US	OK					34.48119	-98.38311	America/Chicago	1235
+		Gesturi		IT	14					39.73237	9.02077	Europe/Rome	1226
+		Geghanist		AM	07					40.68467	44.02333	Asia/Yerevan	1225
+		Gennadi		GR	ESYE42					36.02361	27.92326	Europe/Athens	1224
+		Gelsa		ES	52					41.40766	-0.46158	Europe/Madrid	1218
+		Geneva-on-the-Lake		US	OH					41.8595	-80.95398	America/New_York	1214
+		Gersten		DE	06					52.57346	7.49524	Europe/Berlin	1212
+geva' karmel		Geva‘ Karmel		IL	04					32.66273	34.95558	Asia/Jerusalem	1179
+		Geleyerd		IR	35					36.53628	52.28681	Asia/Tehran	1174
+		Gerzeh		IR	11					26.74018	53.95996	Asia/Tehran	1170
+		Gerde		FR	76					43.05528	0.16698	Europe/Paris	1170
+		Geisleden		DE	15					51.35	10.2	Europe/Berlin	1167
+		Gettysburg		US	SD					45.01165	-99.95567	America/Chicago	1164
+general juan jose rios		General Juan José Ríos		MX	32					24.32639	-103.40568	America/Mexico_City	1160
+geris		Geriş		TR	87					41.56833	32.43568	Europe/Istanbul	1159
+		Genderkingen		DE	02					48.7	10.88333	Europe/Berlin	1147
+		Gerdibi		TR	81					37.51111	35.15528	Europe/Istanbul	1143
+general juan jose baz (san jose del corral)		General Juan José Baz (San José del Corral)		MX	30					18.82167	-96.81806	America/Mexico_City	1127
+		Geitelde		DE	06					52.20987	10.46858	Europe/Berlin	1122
+general lauro g. caloca (el rascon)		General Lauro G. Caloca (El Rascón)		MX	32					22.37806	-102.0575	America/Mexico_City	1121
+		Gespunsart		FR	44					49.82143	4.82926	Europe/Paris	1114
+general alatriste (san joaquin)		General Alatriste (San Joaquín)		MX	30					18.84028	-96.79361	America/Mexico_City	1104
+		Geghamasar		AM	04					40.31091	45.67924	Asia/Yerevan	1083
+		Geso Bondoso		CI	97					8.27729	-5.65933	Africa/Abidjan	1082
+		General Pascual Fentes		MX	20					16.43472	-94.2627	America/Mexico_City	1082
+gerakarou		Gerakaroú		GR	ESYE12					40.62666	23.21566	Europe/Athens	1080
+gergal		Gérgal		ES	51					37.11886	-2.54012	Europe/Madrid	1080
+		Gedney Hill		GB	ENG					52.68434	-0.02008	Europe/London	1072
+		Gerolfingen		DE	02					49.0534	10.51151	Europe/Berlin	1066
+		Genivolta		IT	09					45.33257	9.87726	Europe/Rome	1065
+		Gerlachov		SK	05					49.31963	21.11582	Europe/Bratislava	1060
+		Gerber		US	CA					40.05627	-122.15027	America/Los_Angeles	1060
+		George		US	IA					43.34386	-96.00224	America/Chicago	1055
+		Gerano		IT	07					41.93474	12.99034	Europe/Rome	1049
+		Georgetown		US	CO					39.7061	-105.6975	America/Denver	1049
+general luis felipe dominguez suarez		General Luis Felipe Domínguez Suárez		MX	27					17.65639	-91.53667	America/Mexico_City	1049
+		Gerace		IT	03					38.27137	16.2207	Europe/Rome	1043
+		Genly		BE	WAL					50.38953	3.91242	Europe/Brussels	1040
+		Gelles		FR	84					45.76947	2.76309	Europe/Paris	1032
+		Geronimo		US	TX					29.663	-97.96695	America/Chicago	1032
+gelbressee		Gelbressée		BE	WAL					50.50611	4.95552	Europe/Brussels	1031
+		Georgetown		US	PA					39.9376	-76.08329	America/New_York	1022
+		Gerach		DE	02					50.03333	10.8	Europe/Berlin	1020
+general trevino		General Treviño		MX	19					26.22314	-99.48471	America/Monterrey	1019
+		Gepiu		RO	05					46.93034	21.79016	Europe/Bucharest	1017
+		General Manuel J. Campos		AR	11					-37.46145	-63.58576	America/Argentina/Salta	1016
+		Gessopalena		IT	01					42.05521	14.27367	Europe/Rome	1013
+		Georgetown		US	GA					31.88461	-85.10743	America/New_York	973
+		Gerocarne		IT	03					38.58767	16.21818	Europe/Rome	947
+		Germagnano		IT	12					45.26317	7.46886	Europe/Rome	913
+		Genoni		IT	14					39.79361	9.00797	Europe/Rome	884
+		Gesico		IT	14					39.61636	9.10665	Europe/Rome	861
+		Gerlos		AT	07					47.22464	12.03012	Europe/Vienna	790
+		Geldo		ES	60					39.83333	-0.46667	Europe/Madrid	739
+		Gestalgar		ES	60					39.6	-0.83333	Europe/Madrid	714
+		Gera Lario		IT	09					46.17003	9.36736	Europe/Rome	667
+genave		Génave		ES	51					38.43062	-2.7331	Europe/Madrid	592
+		Gerersdorf		AT	03					48.20088	15.55613	Europe/Vienna	584
+		Gersdorf an der Feistritz		AT	06					47.162	15.854	Europe/Vienna	583
+		Genalguacil		ES	51					36.54546	-5.23572	Europe/Madrid	551
+		Generalski Stol		HR	05					45.34196	15.37557	Europe/Zagreb	482
+		Geria		ES	55					41.57868	-4.87663	Europe/Madrid	474
+		Geras		AT	03					48.79725	15.67268	Europe/Vienna	473
+		Gedersdorf		AT	03					48.43319	15.68865	Europe/Vienna	471
+		Gerlosberg		AT	07					47.2201	11.93468	Europe/Vienna	465
+		Geta		AX	212					60.37453	19.84455	Europe/Mariehamn	452
+gea de albarracin		Gea de Albarracín		ES	52					40.41114	-1.34823	Europe/Madrid	428
+		Geboltskirchen		AT	04					48.15338	13.6336	Europe/Vienna	407
+		Gemmano		IT	05					43.90393	12.58091	Europe/Rome	360
+		Genzone		IT	09					45.17962	9.34829	Europe/Rome	358
+		Genuri		IT	14					39.74327	8.92407	Europe/Rome	345
+		Gema		ES	55					41.41855	-5.64906	Europe/Madrid	271
+		Gerosa		IT	09					45.8498	9.57161	Europe/Rome	254
+		Gerolding		AT	03					48.25	15.41667	Europe/Vienna	246
+		General Berthelot		RO	21					45.61667	22.88333	Europe/Bucharest	239
+		Geistthal		AT	06					47.16667	15.16667	Europe/Vienna	233
+		Germagno		IT	12					45.89257	8.38772	Europe/Rome	191
+gemuno		Gemuño		ES	55					40.59159	-4.78178	Europe/Madrid	187
+		Germoe		GB	ENG					50.11539	-5.37881	Europe/London	175
+		Gerola Alta		IT	09					46.06003	9.55025	Europe/Rome	152
+		Genga		IT	10					43.43032	12.93549	Europe/Rome	108
+		Genevilla		ES	32					42.6452	-2.39021	Europe/Madrid	100
+		Gejuelo del Barro		ES	55					41.07633	-6.12332	Europe/Madrid	50
+		Gerre de' Caprioli		IT	09					45.09042	10.05085	Europe/Rome	44
+geroskipou (quarter)		Geroskípou (quarter)		CY	06					34.75581	32.44915	Asia/Nicosia	0
+gerani		Geráni		GR	ESYE43					35.51721	23.87818	Europe/Athens	0
+geyikpinar		Geyikpınar		TR	13					38.31759	41.82065	Europe/Istanbul	0
+		Gesi		TR	38					38.7918	35.65923	Europe/Istanbul	0
+geris		Geriş		TR	07					36.96213	31.73409	Europe/Istanbul	0
+		Gencek		TR	71					37.44984	31.54588	Europe/Istanbul	0
+		Gelembe		TR	45					39.17872	27.84848	Europe/Istanbul	0
+		Gedikler		TR	62					39.08229	38.80346	Europe/Istanbul	0
+gedikbasi		Gedikbaşı		TR	58					39.48939	38.24743	Europe/Istanbul	0
+gecitli		Geçitli		TR	70					37.58669	43.56163	Europe/Istanbul	0
+		Gebiz		TR	07					37.10417	30.93778	Europe/Istanbul	0
+		Gediksaray		TR	05					40.44529	35.62627	Europe/Istanbul	0
+		George Town		IN	25					13.0926	80.2801	Asia/Kolkata	0
+		Geji		CN	14					32.39545	81.13972	Asia/Shanghai	0
+		Gengma		CN	29					23.52325	99.3786	Asia/Shanghai	0
+geta		Geṭā		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.76815	80.56329	Asia/Kathmandu	0
+		Geser		ID	28					-3.87877	130.89935	Asia/Jayapura	0
+		Gerung		ID	17					-8.683	116.1253	Asia/Makassar	0
+		Gedong Tataan		ID	15					-5.3827	105.0955	Asia/Jakarta	0
+		General Luna		PH	13					9.78375	126.15657	Asia/Manila	0
+		Gexianzhuang		CN	10					37.07119	115.66174	Asia/Shanghai	0
+		Gedong		CN	24					37.89311	111.25544	Asia/Shanghai	0
+		Getengan		ID	38					-3.1813	119.8839	Asia/Makassar	0
+		Genyem		ID	36					-2.5791	140.1495	Asia/Jayapura	0
+		Gezawa		NG	29					12.10157	8.75029	Africa/Lagos	0
+		Gella		NG	35					10.15738	13.30004	Africa/Lagos	0
+		Ger		ES	56					42.41059	1.84536	Europe/Madrid	0
+general rodriguez		General Rodríguez		AR	01					-34.60658	-58.95221	America/Argentina/Buenos_Aires	0
+		General Las Heras		AR	01					-34.92682	-58.94667	America/Argentina/Buenos_Aires	0
+		George Hill		AI	11205442					18.19939	-63.0665	America/Anguilla	0
+		General Vernaza		EC	10					-1.76275	-79.79105	America/Guayaquil	0
+general proano		General Proaño		EC	15					-2.26676	-78.12982	America/Guayaquil	0
+		General Morales		EC	04					-2.40772	-79.02322	America/Guayaquil	0
+general leonidas plaza gutierrez		General Leonidas Plaza Gutiérrez		EC	15					-2.96677	-78.43207	America/Guayaquil	0
+genova		Génova		CO	23					4.20779	-75.78928	America/Bogota	0
+		General Pinto		AR	01					-34.76431	-61.89154	America/Argentina/Buenos_Aires	0
+		General Arenales		AR	01					-34.30337	-61.30708	America/Argentina/Buenos_Aires	0
+		Genaro Herrera		PE	16					-4.90741	-73.66779	America/Lima	0
+		Geidachhap		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.59278	84.66295	Asia/Kathmandu	0
+		Gedi		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2721	80.32757	Asia/Kathmandu	0
+		Gerade		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13605	80.40082	Asia/Kathmandu	0
+		Gengrang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.74857	84.87769	Asia/Kathmandu	0
+		Gede		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.74723	84.92086	Asia/Kathmandu	0
+		Geja		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.83991	83.24339	Asia/Kathmandu	0
+		Geruwahi		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.77111	86.0817	Asia/Kathmandu	0
+		Gelpu		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.60309	86.20163	Asia/Kathmandu	0
+		Getung		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.11574	83.43217	Asia/Kathmandu	0
+		Gekhung		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.07986	83.37303	Asia/Kathmandu	0
+		Gerukhan		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25357	81.1879	Asia/Kathmandu	0
+		Gewadanda		NP	1	Ilam	इलाम	Koshi	कोशी	26.87493	87.91298	Asia/Kathmandu	0
+		Gewadanda		NP	1	Ilam	इलाम	Koshi	कोशी	26.87699	87.91231	Asia/Kathmandu	0
+		Geu		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.96067	82.50266	Asia/Kathmandu	0
+		Geu		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.96411	82.49351	Asia/Kathmandu	0
+		Gethi		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.75546	81.9427	Asia/Kathmandu	0
+		Geuriya		NP	1	Jhapa	झापा	Koshi	कोशी	26.62078	87.71225	Asia/Kathmandu	0
+		Geuriya		NP	1	Jhapa	झापा	Koshi	कोशी	26.65404	87.7276	Asia/Kathmandu	0
+		Gedagatoli		NP	1	Jhapa	झापा	Koshi	कोशी	26.43283	87.98361	Asia/Kathmandu	0
+		Gere		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.32808	82.25464	Asia/Kathmandu	0
+		Geti		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.78105	80.56612	Asia/Kathmandu	0
+		Geti		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.78749	80.5633	Asia/Kathmandu	0
+		Geta		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.77396	80.56432	Asia/Kathmandu	0
+		Gerdhunga		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.12989	83.5024	Asia/Kathmandu	0
+		Gedan		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.75742	81.14059	Asia/Kathmandu	0
+		Gedan		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.75674	81.14628	Asia/Kathmandu	0
+		Gelwal		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.67323	83.00812	Asia/Kathmandu	0
+		Geduwajot		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.56993	82.75752	Asia/Kathmandu	0
+		Gelalbarigaun		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.80262	85.32904	Asia/Kathmandu	0
+		Gena Bathnaha		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.68054	85.78299	Asia/Kathmandu	0
+		Gebdanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.46305	85.15478	Asia/Kathmandu	0
+		Gelabarikata		NP	1	Morang	मोरङ	Koshi	कोशी	26.55846	87.5576	Asia/Kathmandu	0
+		Gelabari		NP	1	Morang	मोरङ	Koshi	कोशी	26.56725	87.55885	Asia/Kathmandu	0
+		Germi		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.46168	83.65497	Asia/Kathmandu	0
+		Gerwadi		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.6617	83.68723	Asia/Kathmandu	0
+		Gerkhutar		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.94421	85.16706	Asia/Kathmandu	0
+		Gedada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54564	80.50943	Asia/Kathmandu	0
+		Gerada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41133	80.53174	Asia/Kathmandu	0
+		Geragaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.83837	85.31745	Asia/Kathmandu	0
+		Getwa		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85411	83.49896	Asia/Kathmandu	0
+		Gejathani		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.90329	83.60602	Asia/Kathmandu	0
+		Gejithum		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76546	83.48387	Asia/Kathmandu	0
+		Gejadanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.78824	83.92122	Asia/Kathmandu	0
+		Gejha		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.88957	83.78059	Asia/Kathmandu	0
+		Gerun Danda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83362	83.69928	Asia/Kathmandu	0
+		Geja		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81199	84.01075	Asia/Kathmandu	0
+		Geptang		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.05754	83.61851	Asia/Kathmandu	0
+		Geruwapani		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44353	80.51677	Asia/Kathmandu	0
+		Gejbang		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13644	82.90398	Asia/Kathmandu	0
+		Gelu		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.45653	86.08522	Asia/Kathmandu	0
+		Gedahiguthi		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.9262	85.3229	Asia/Kathmandu	0
+		Gedahiguthi		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.93375	85.32208	Asia/Kathmandu	0
+		Geruda Thetharahiya		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.93295	85.31081	Asia/Kathmandu	0
+		Gesma		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.67464	82.22564	Asia/Kathmandu	0
+		Gerepani		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.53524	82.20552	Asia/Kathmandu	0
+		Gerukholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.22576	82.37209	Asia/Kathmandu	0
+		Gerukatol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.96774	85.62615	Asia/Kathmandu	0
+		Gelaha		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.09554	85.59354	Asia/Kathmandu	0
+		Gerudanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16853	86.37776	Asia/Kathmandu	0
+		Gerudanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17765	86.37966	Asia/Kathmandu	0
+		Geruwaha		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.61453	86.47105	Asia/Kathmandu	0
+		Gepchuka		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.52991	86.39489	Asia/Kathmandu	0
+		Gesa		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.58366	86.60638	Asia/Kathmandu	0
+		Gelabari		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.50492	87.21586	Asia/Kathmandu	0
+		Gelhabari		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.48901	87.23207	Asia/Kathmandu	0
+		Gethichaur		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62001	81.19979	Asia/Kathmandu	0
+		Gedbas		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.05459	83.7988	Asia/Kathmandu	0
+		Gendristhar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.05224	83.94152	Asia/Kathmandu	0
+		Gejha		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.92579	83.73254	Asia/Kathmandu	0
+		Geruwapani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98734	84.0791	Asia/Kathmandu	0
+		Geja		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.84029	84.27213	Asia/Kathmandu	0
+		Gerukholagaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88204	84.42137	Asia/Kathmandu	0
+		Gejadanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.9221	84.18511	Asia/Kathmandu	0
+		Geja		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88418	84.16279	Asia/Kathmandu	0
+		Geruwatar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.97416	84.1495	Asia/Kathmandu	0
+		Gedyagaun		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46652	81.62281	Asia/Kathmandu	0
+		Gerkhekholagaun		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.00792	86.52883	Asia/Kathmandu	0
+		Gerudanda		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.01671	86.67589	Asia/Kathmandu	0
+		Gerkhe Bhanjyang		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.03127	86.53071	Asia/Kathmandu	0
+		Geruwa		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.93004	86.43241	Asia/Kathmandu	0
+		Gerkhegau		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.9901	86.52016	Asia/Kathmandu	0
+		Geruwaidandabari		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.76678	86.57353	Asia/Kathmandu	0
+		Gendawa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.00248	81.76415	Asia/Kathmandu	0
+		Geruwani		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.34765	81.74269	Asia/Kathmandu	0
+		Gelalgaun		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.70379	85.42839	Asia/Kathmandu	0
+		Gedongombo		ID	08					-6.9094	112.0647	Asia/Jakarta	0
+		Gedangan		ID	08					-8.2949	112.6517	Asia/Jakarta	0
+		Getentiri		ID	PS					-6.58887	140.34613	Asia/Jayapura	0
+		Geuleumpangminyeuk		ID	01					5.25	96.02904	Asia/Jakarta	0
+		Geumpang		ID	01					4.82876	96.16073	Asia/Jakarta	0
+geirabari		Geirābāri̇̄		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.72769	85.21638	Asia/Kathmandu	0
+		Geumjeong		KR	16					34.86348	126.74895	Asia/Seoul	0
+gejathati		Gejāṭhā̃ti̇̄		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.90332	83.60245	Asia/Kathmandu	0
+gewadada		Gewāḍā̃ḍā		NP	1	Ilam	इलाम	Koshi	कोशी	26.87517	87.90845	Asia/Kathmandu	0
+gejadada		Gejāḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92069	84.18227	Asia/Kathmandu	0
+gerudada		Geruḍā̃ḍā		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.01416	86.67352	Asia/Kathmandu	0
+		Geumseong		KR	20					34.96449	127.79025	Asia/Seoul	0
+gegali		Gegali̇̄		NP	5			Lumbini Province	लुम्बिनी	27.89969	81.86598	Asia/Kathmandu	0
+gedyagau		Geḍyāgāũ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.46719	81.61839	Asia/Kathmandu	0
+geru dada		Gerū̃ Ḍā̃ḍā		NP	5			Lumbini Province	लुम्बिनी	27.83189	83.69601	Asia/Kathmandu	0
+gelwar		Gelwār		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.67248	83.0058	Asia/Kathmandu	0
+gejban		Gejbāṅ		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13564	82.90175	Asia/Kathmandu	0
+getun		Getuṅ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.1144	83.43167	Asia/Kathmandu	0
+gedikholagau		Geḍi̇̄kholāgāũ		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.04829	83.6823	Asia/Kathmandu	0

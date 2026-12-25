@@ -1,0 +1,1360 @@
+		Ankara		TR	68					39.91987	32.85427	Europe/Istanbul	3517182
+		Anshan		CN	19					41.12361	122.99	Asia/Shanghai	3325372
+		Antananarivo		MG	11					-18.91368	47.53613	Indian/Antananarivo	1349501
+		Antalya		TR	07					36.90812	30.69556	Europe/Istanbul	1335002
+		Anyang		CN	09					36.096	114.38278	Asia/Shanghai	1146839
+		Antipolo		PH	40					14.62578	121.12251	Asia/Manila	913712
+		Ankang		CN	26					32.68	109.01722	Asia/Shanghai	870126
+		Anqing		CN	01					30.51365	117.04723	Asia/Shanghai	804493
+		Anshun		CN	18					26.25	105.93333	Asia/Shanghai	765313
+		Andijon		UZ	01					40.78338	72.35067	Asia/Tashkent	747800
+		Ansan-si		KR	13					37.32361	126.82194	Asia/Seoul	623256
+		Anyang-si		KR	13					37.3925	126.92694	Asia/Seoul	595644
+		Ananindeua		BR	16					-1.36556	-48.37222	America/Belem	535547
+		Antwerp		BE	VLG					51.22047	4.40026	Europe/Brussels	529247
+		Angeles City		PH	03					15.15	120.58333	Asia/Manila	483452
+		Antofagasta		CL	03					-23.65094	-70.39752	America/Santiago	401096
+		Antakya		TR	31					36.20655	36.15722	Europe/Istanbul	399045
+		Anqiu		CN	25					36.43417	119.1925	Asia/Shanghai	364208
+		Anaheim		US	CA					33.83529	-117.9145	America/Los_Angeles	350742
+		Annaba		DZ	37					36.9	7.76667	Africa/Algiers	342703
+anapolis		Anápolis		BR	29					-16.32667	-48.95278	America/Sao_Paulo	319587
+an nhon		An Nhơn		VN	52					13.88579	109.10823	Asia/Ho_Chi_Minh	308396
+		Anchorage		US	AK					61.21806	-149.90028	America/Anchorage	289600
+		Anantapur		IN	02					14.67784	77.60813	Asia/Kolkata	267161
+		Antsirabe		MG	12					-19.86586	47.03333	Indian/Antananarivo	260907
+		Angarsk		RU	20					52.55968	103.91413	Asia/Irkutsk	243158
+		Anand		IN	09					22.55251	72.9552	Asia/Kolkata	209410
+		Angren		UZ	14					41.01667	70.14361	Asia/Tashkent	191300
+anjo		Anjō		JP	01					34.95828	137.08054	Asia/Tokyo	188693
+		Anda		CN	08					46.44867	125.30161	Asia/Shanghai	181271
+		Angra dos Reis		BR	21					-23.00667	-44.31806	America/Sao_Paulo	179120
+		Angers		FR	52					47.47156	-0.55202	Europe/Paris	168279
+		Anbu		CN	30					23.44895	116.68092	Asia/Shanghai	162964
+		Anderlecht		BE	BRU					50.83619	4.31454	Europe/Brussels	160553
+		Ang Mo Kio New Town		SG	02					1.38028	103.83972	Asia/Singapore	159340
+		Andong		KR	14					36.56798	128.72972	Asia/Seoul	153348
+		Anantnag		IN	12					33.73068	75.15418	Asia/Kolkata	150592
+		Anaco		VE	02					9.42958	-64.46428	America/Caracas	139397
+		Antsiranana		MG	71					-12.31732	49.29188	Indian/Antananarivo	136959
+andimeshk		Andīmeshk		IR	15					32.4615	48.35368	Asia/Tehran	135116
+		Angono		PH	40					14.5266	121.1536	Asia/Manila	134975
+		Anyama		CI	93					5.49462	-4.05183	Africa/Abidjan	133905
+		Ann		MM	01					19.79537	94.04791	Asia/Yangon	119714
+		Ann Arbor		US	MI					42.27756	-83.74088	America/Detroit	117070
+andisheh		Andīsheh		IR	26					35.74708	51.27739	Asia/Tehran	116062
+		Anliu		CN	30					23.69824	115.67953	Asia/Shanghai	115560
+		Antioch		US	CA					38.00492	-121.80579	America/Los_Angeles	110542
+an nu'maniyah		An Nu‘mānīyah		IQ	16					32.55621	45.41293	Asia/Baghdad	110000
+an nuhud		An Nuhūd		SD	62					12.7	28.43333	Africa/Khartoum	108008
+		Anning		CN	29					24.92271	102.48496	Asia/Shanghai	106795
+		Angoche		MZ	06					-16.2325	39.90861	Africa/Maputo	104540
+		Andria		IT	13					41.23117	16.29797	Europe/Rome	99784
+		Anusawari		TH	40					13.89466	100.61425	Asia/Bangkok	94550
+		Ancona		IT	10					43.60717	13.5103	Europe/Rome	89994
+		Ankleshwar		IN	09					21.63236	72.99001	Asia/Kolkata	89457
+anjar		Anjār		IN	09					23.11316	70.02671	Asia/Kolkata	87183
+		Anakapalle		IN	02					17.69134	83.00395	Asia/Kolkata	86519
+		Anlong		CN	18					25.1	105.51667	Asia/Shanghai	86416
+an hai		An Hải		VN	48					16.06667	108.23333	Asia/Ho_Chi_Minh	82635
+		Anzhero-Sudzhensk		RU	29					56.07568	86.02434	Asia/Novokuznetsk	82526
+		Anguo		CN	04					34.83056	116.81944	Asia/Shanghai	82181
+an khe		An Khê		VN	52					13.95	108.65	Asia/Ho_Chi_Minh	81600
+		Antibes		FR	93					43.58127	7.12487	Europe/Paris	76393
+		Anhanguera		BR	27					-23.43088	-46.79295	America/Sao_Paulo	75360
+		Antalaha		MG	72					-14.90033	50.27876	Indian/Antananarivo	71898
+		Anlu		CN	12					31.2575	113.67833	Asia/Shanghai	71198
+		Antanifotsy		MG	12					-19.65	47.31667	Indian/Antananarivo	70626
+		Anan		JP	39					33.91667	134.65	Asia/Tokyo	70285
+		Anseong		KR	13					37.01083	127.27028	Asia/Seoul	69255
+		Angat		PH	03					14.9285	121.03	Asia/Manila	67862
+anaiyur		Ānaiyūr		IN	25					9.96152	78.1118	Asia/Kolkata	63917
+angyalfoeld		Angyalföld		HU	05					47.54765	19.07973	Europe/Budapest	62006
+		Anuradhapura		LK	30					8.31223	80.41306	Asia/Colombo	60943
+		Antony		FR	11					48.75329	2.29668	Europe/Paris	59845
+		Antu		CN	05					43.10247	128.90848	Asia/Shanghai	58872
+		Antsalova		MG	44					-18.66667	44.61667	Indian/Antananarivo	58280
+		Andradina		BR	27					-20.89611	-51.37944	America/Sao_Paulo	57202
+		Andradas		BR	15					-22.06806	-46.56917	America/Sao_Paulo	57202
+		Anamur		TR	32					36.07508	32.83691	Europe/Istanbul	57128
+		Annaka		JP	10					36.33011	138.89585	Asia/Tokyo	57013
+		Anlong Veaeng		KH	27					14.23223	104.08107	Asia/Phnom_Penh	56927
+		Ankeny		US	IA					41.72971	-93.60577	America/Chicago	56764
+		Anjangaon		IN	16					21.16516	77.3091	Asia/Kolkata	56380
+		Anjiang		CN	11					27.31944	110.10306	Asia/Shanghai	55421
+		Anderson		US	IN					40.10532	-85.68025	America/Indiana/Indianapolis	55305
+		Anapa		RU	38					44.89497	37.31623	Europe/Moscow	53600
+		Antratsyt		UA	14					48.11638	39.08863	Europe/Kyiv	52150
+anwen		Ānwén		CN	02					29.05951	120.43768	Asia/Shanghai	51994
+		Anju		KP	15					39.61778	125.66472	Asia/Pyongyang	50196
+		Andulo		AO	02					-11.48676	16.69663	Africa/Luanda	50000
+angouleme		Angoulême		FR	75					45.64997	0.15345	Europe/Paris	49468
+		An Nabk		SY	08					34.02403	36.72848	Asia/Damascus	49372
+		Annecy		FR	84					45.90878	6.12565	Europe/Paris	49232
+		Anakaputhur		IN	25					12.9828	80.1264	Asia/Kolkata	48050
+aneho		Aného		TG	24					6.22798	1.5919	Africa/Lome	47579
+		Antigua Guatemala		GT	16					14.55636	-90.7332	America/Guatemala	46054
+		Antelope		US	CA					38.70824	-121.32995	America/Los_Angeles	45770
+		Anzio		IT	07					41.45263	12.62157	Europe/Rome	45403
+		Antequera		ES	51					37.01938	-4.56123	Europe/Madrid	45168
+		Angol		CL	04					-37.79519	-72.71636	America/Santiago	44856
+		Angul		IN	21					20.84089	85.10192	Asia/Kolkata	44386
+		Anekal		IN	19					12.7111	77.69557	Asia/Kolkata	44260
+		An Najmah		QA	01					25.26704	51.54322	Asia/Qatar	43695
+		Andover		GB	ENG					51.21135	-1.49393	Europe/London	42276
+		Annandale		US	VA					38.83039	-77.19637	America/New_York	41008
+		Anyuan		CN	15					34.88083	105.27639	Asia/Shanghai	40828
+		Ancud		CL	14					-41.8707	-73.81622	America/Santiago	40819
+		Annapolis		US	MD					38.97859	-76.49184	America/New_York	40812
+		Anglet		FR	75					43.48921	-1.51921	Europe/Paris	40658
+		Ancaster		CA	08					43.21806	-79.98716	America/Toronto	40557
+		Antsohihy		MG	42					-14.87959	47.98751	Indian/Antananarivo	40512
+		Anfu		CN	33					29.35937	105.46742	Asia/Shanghai	40268
+		Antakalnis		LT	65					54.70781	25.31706	Europe/Vilnius	40000
+		Anandpur		IN	21					21.21411	86.12492	Asia/Kolkata	39585
+		Andilamena		MG	33					-17.01009	48.57313	Indian/Antananarivo	39428
+		Anxiang		CN	09					38.38339	114.54046	Asia/Shanghai	38345
+		Andkhoy		AF	07					36.95293	65.12376	Asia/Kabul	37900
+anie		Anié		TG	25					7.75	1.2	Africa/Lome	37398
+andujar		Andújar		ES	51					38.03922	-4.05077	Europe/Madrid	37113
+		Andapa		MG	72					-14.65	49.65	Indian/Antananarivo	36660
+an nusayrat		An Nuşayrāt		PS	GZ					31.44861	34.3925	Asia/Gaza	36123
+angamali		Angamāli		IN	13					10.19055	76.38789	Asia/Kolkata	34399
+		Anloga		GH	08					5.79473	0.89728	Africa/Accra	34050
+antiguo cuscatlan		Antiguo Cuscatlán		SV	05					13.66492	-89.25319	America/El_Salvador	33767
+ano liosia		Áno Liósia		GR	ESYE31					38.08333	23.7	Europe/Athens	33565
+anupgarh		Anūpgarh		IN	24					29.19111	73.20861	Asia/Kolkata	33309
+		Anserma		CO	24					5.33278	-75.79111	America/Bogota	33146
+		Anta		IN	24					25.15	76.3	Asia/Kolkata	32377
+		Andover		US	MN					45.2333	-93.29134	America/Chicago	32213
+		Anfu		CN	15					34.97278	105.63028	Asia/Shanghai	32146
+		Antsohimbondrona		MG	71					-13.08333	48.85	Indian/Antananarivo	32080
+anbyon-up		Anbyŏn-ŭp		KP	09					39.0425	127.52389	Asia/Pyongyang	31845
+		Ansbach		DE	02					49.30481	10.5931	Europe/Berlin	31839
+		Angri		IT	04					40.73815	14.5707	Europe/Rome	31632
+		Anlan		CN	33					29.24722	106.59417	Asia/Shanghai	31546
+		Ancien-Prozi		CI	96					7.66885	-6.96881	Africa/Abidjan	31245
+		Anwen		CN	33					28.68001	106.75651	Asia/Shanghai	30553
+		Annex		CA	08					43.67159	-79.404	America/Toronto	30526
+		Andernach		DE	08					50.43109	7.40425	Europe/Berlin	30408
+		Annino		RU	48					55.58333	37.6	Europe/Moscow	30000
+		Annino		RU	48					55.58264	37.26223	Europe/Moscow	30000
+		Anchieta		BR	08					-20.80583	-40.64556	America/Sao_Paulo	29984
+		Anhua		CN	15					33.50528	105.04782	Asia/Shanghai	29916
+		Anyinam		GH	05					6.38158	-0.54932	Africa/Accra	29748
+anajas		Anajás		BR	16					-0.98667	-49.94	America/Belem	29688
+		Anapu		BR	16					-3.47222	-51.19778	America/Belem	28607
+		Ankazobe		MG	11					-18.31667	47.11667	Indian/Antananarivo	28430
+an trach		An Trạch		VN	96					9.06861	105.39583	Asia/Ho_Chi_Minh	28412
+		Annemasse		FR	84					46.19439	6.23775	Europe/Paris	28275
+		Annigeri		IN	19					15.42513	75.4335	Asia/Kolkata	28267
+		Anderson		US	SC					34.50344	-82.65013	America/New_York	27335
+		Ans		BE	WAL					50.6623	5.52029	Europe/Brussels	27297
+andippatti		Āndippatti		IN	25					9.99797	77.62097	Asia/Kolkata	27287
+		Anjad		IN	35					22.04171	75.05519	Asia/Kolkata	26289
+anuppanadi		Anuppānadi		IN	25					9.90396	78.14326	Asia/Kolkata	26158
+		Ankazoabo		MG	51					-22.28333	44.51667	Indian/Antananarivo	25961
+		Anaime		CO	28					4.39639	-75.445	America/Bogota	25715
+		Anjozorobe		MG	11					-18.4	47.86667	Indian/Antananarivo	25541
+		Andipalayam		IN	25					11.09246	77.31225	Asia/Kolkata	25539
+		Anajatuba		BR	13					-3.26444	-44.61972	America/Fortaleza	25322
+anupshahr		Anūpshahr		IN	36					28.35748	78.26914	Asia/Kolkata	25306
+		Anklesvar INA		IN	09					21.61675	73.02759	Asia/Kolkata	24789
+		Anping		CN	33					30.96384	109.34504	Asia/Shanghai	24767
+		Andol		IN	40					17.81458	78.07713	Asia/Kolkata	24645
+		Angatuba		BR	27					-23.48972	-48.41278	America/Sao_Paulo	24512
+		An Nimas		SA	11					19.14547	42.12009	Asia/Riyadh	24153
+anastacio		Anastácio		BR	11					-20.48361	-55.80694	America/Campo_Grande	24114
+		Andenne		BE	WAL					50.48941	5.09513	Europe/Brussels	24055
+		Anaka		UG	N					2.60114	31.94749	Africa/Kampala	24000
+an nubariyah		An Nūbārīyah		EG	03					30.6687	30.07391	Africa/Cairo	23282
+		Annaberg-Buchholz		DE	13					50.57953	13.00627	Europe/Berlin	23092
+		Ancharakandy		IN	13					11.8841	75.48501	Asia/Kolkata	23030
+		Anak Bukit		SG						1.34067	103.77301	Asia/Singapore	22960
+		An Muileann gCearr		IE	L					53.52466	-7.3385	Europe/Dublin	22667
+an nasiriyah		An Nāşirīyah		EG	17					27.20583	31.19639	Africa/Cairo	22435
+		Anniston		US	AL					33.65983	-85.83163	America/Chicago	22347
+		Ankola		IN	19					14.66049	74.3047	Asia/Kolkata	22249
+andrychow		Andrychów		PL	77					49.85497	19.33834	Europe/Warsaw	21954
+		Anthem		US	AZ					33.86	-112.112	America/Phoenix	21700
+anage		Anagé		BR	05					-14.61222	-41.13556	America/Bahia	21607
+		Annecy-le-Vieux		FR	84					45.91971	6.14393	Europe/Paris	21521
+		Anthiyur		IN	25					11.57506	77.59043	Asia/Kolkata	21086
+		Anklav		IN	09					22.37738	73.00072	Asia/Kolkata	21003
+		Anju		CN	33					29.99066	106.03186	Asia/Shanghai	21000
+ancon		Ancón		PA	08					8.96015	-79.5514	America/Panama	20706
+an nasiriyah		An Nāşirīyah		LY	81					32.63278	12.87361	Africa/Tripoli	20687
+		Andorra la Vella		AD	07					42.50779	1.52109	Europe/Andorra	20430
+anatuya		Añatuya		AR	22					-28.4602	-62.83354	America/Argentina/Cordoba	20261
+		Annur		IN	25					11.23616	77.10514	Asia/Kolkata	20079
+		Andreyevskoye		RU	47					55.55487	37.92566	Europe/Moscow	20000
+		Anak		KP	07					38.51083	125.49417	Asia/Pyongyang	19995
+anuppur		Anūppur		IN	35					23.10344	81.69083	Asia/Kolkata	19899
+andira		Andirá		BR	18					-23.05056	-50.22889	America/Sao_Paulo	19878
+		An-Najaylah		EG	22					31.4071	26.5832	Africa/Cairo	19768
+		Antrim		GB	NIR					54.7175	-6.211	Europe/London	19661
+		Angleton		US	TX					29.16941	-95.43188	America/Chicago	19429
+		Anna		RU	86					51.49007	40.42236	Europe/Moscow	19148
+		Andritz		AT	06					47.11387	15.42348	Europe/Vienna	19020
+		Anshing		IN	16					20.0409	77.31501	Asia/Kolkata	19000
+		Antonina		BR	18					-25.42861	-48.71194	America/Sao_Paulo	18949
+		Ansonia		US	CT					41.34621	-73.079	America/New_York	18854
+anderanboukan		Andéranboukan		ML	12070577					15.4275	3.0175	Africa/Bamako	18688
+		Anicuns		BR	29					-16.46111	-49.96167	America/Sao_Paulo	18503
+		Annonay		FR	84					45.23992	4.6707	Europe/Paris	18423
+		Ansfelden		AT	04					48.20969	14.29004	Europe/Vienna	18251
+andalucia		Andalucía		CO	29					4.16983	-76.16716	America/Bogota	18132
+		Anacortes		US	WA					48.5126	-122.61267	America/Los_Angeles	18103
+		Anori		BR	04					-3.77278	-61.64417	America/Manaus	17932
+		Anamizu		JP	15					37.23333	136.9	Asia/Tokyo	17840
+		Anadia		BR	02					-9.68444	-36.30417	America/Maceio	17526
+		Andahuaylas		PE	03					-13.65556	-73.38722	America/Lima	17444
+		Anoka		US	MN					45.19774	-93.38718	America/Chicago	17350
+		Anaimalai		IN	25					10.58303	76.93441	Asia/Kolkata	17208
+		Anjala		FI	08					60.68333	26.83333	Europe/Helsinki	16779
+		Andada		IN	09					21.65588	73.02151	Asia/Kolkata	16730
+anahuac		Anáhuac		MX	19					27.24123	-100.13337	America/Matamoros	16628
+anisoc		Añisoc		GQ	09					1.8658	10.76892	Africa/Malabo	16626
+		Anak Bukit		MY	02					6.184	100.37752	Asia/Kuala_Lumpur	16525
+		Andes		CO	02					5.65576	-75.87959	America/Bogota	16419
+ande		Andé		CI	94					6.78176	-4.08517	Africa/Abidjan	16341
+annamalainagar		Annāmalainagar		IN	25					11.4	79.73333	Asia/Kolkata	16289
+		Anandpur		IN	23					31.23926	76.50253	Asia/Kolkata	16282
+angk tasaom		Ângk Tasaôm		KH	19					11.0129	104.67292	Asia/Phnom_Penh	16026
+		Ankazondandy		MG	11					-18.7	47.78333	Indian/Antananarivo	16000
+		Anadyr		RU	15					64.73424	177.5103	Asia/Anadyr	15604
+		Anchau		NG	23					10.96245	8.39233	Africa/Lagos	15538
+anar		Anār		IR	29					30.87066	55.27025	Asia/Tehran	15532
+angermuende		Angermünde		DE	11					53.01499	13.99924	Europe/Berlin	15453
+		Andorinha		BR	05					-10.34472	-39.83556	America/Bahia	15012
+		Anklam		DE	12					53.85637	13.68965	Europe/Berlin	14694
+		Andoain		ES	59					43.21658	-2.0253	Europe/Madrid	14679
+		Ankpa		NG	41					7.40249	7.63196	Africa/Lagos	14630
+		Anzin		FR	32					50.37201	3.50387	Europe/Paris	14443
+		Anpachi		JP	09					35.33539	136.66541	Asia/Tokyo	14355
+		Antioch		US	IL					42.47724	-88.09564	America/Chicago	14329
+andalgala		Andalgalá		AR	02					-27.58185	-66.31626	America/Argentina/Catamarca	14311
+		Anonkoua		CI	93					5.4273	-4.04872	Africa/Abidjan	14232
+		Antas		BR	05					-10.41181	-38.3312	America/Bahia	14206
+		Anguillara Sabazia		IT	07					42.0792	12.28368	Europe/Rome	14121
+		Anahuac		MX	30					22.20275	-97.85506	America/Mexico_City	14116
+		Andresito		AR	14					-25.67	-54.04552	America/Argentina/Cordoba	14097
+		Anapskaya		RU	38					44.89671	37.386	Europe/Moscow	13965
+		Anzegem		BE	VLG					50.837	3.47786	Europe/Brussels	13920
+		Andrews		US	TX					32.31872	-102.54572	America/Chicago	13816
+		Anandanagar		IN	26					23.8087	91.31299	Asia/Kolkata	13814
+		Anapurus		BR	13					-3.67167	-43.11611	America/Fortaleza	13793
+		Ang Thong		TH	35					14.58839	100.45283	Asia/Bangkok	13738
+		Angical		BR	05					-12.00694	-44.69444	America/Bahia	13732
+		Anuppankulam		IN	25					9.41941	77.84303	Asia/Kolkata	13526
+		Anandpar		IN	09					22.322	70.84556	Asia/Kolkata	13483
+		Ankang		CN	29					23.18254	99.74368	Asia/Shanghai	13236
+andarai		Andaraí		BR	05					-12.80722	-41.33139	America/Bahia	13132
+antonio prado		Antônio Prado		BR	23					-28.85833	-51.28278	America/Sao_Paulo	13045
+		Antsirabe Afovoany		MG	42					-15.95	48.96667	Indian/Antananarivo	13000
+ananguie		Ananguié		CI	82					6.22299	-3.77333	Africa/Abidjan	12979
+andresy		Andrésy		FR	11					48.98235	2.05687	Europe/Paris	12929
+		Antonivka		UA	08					46.67666	32.73061	Europe/Kyiv	12777
+		Antanandava		MG	33					-19.08333	47.95	Indian/Antananarivo	12755
+		Andover		US	KS					37.7139	-97.13643	America/Chicago	12745
+		Anna Regina		GY	16					7.26555	-58.48265	America/Guyana	12448
+		Ansermanuevo		CO	29					4.79662	-75.99464	America/Bogota	12332
+		Anolaima		CO	33					4.76333	-74.46472	America/Bogota	12204
+anatoli		Anatolí		GR	ESYE21					39.63531	20.86578	Europe/Athens	12119
+		Anzi		CN	33					29.12789	108.47043	Asia/Shanghai	12114
+aniassue		Aniassué		CI	94					6.65368	-3.68103	Africa/Abidjan	12088
+angra do heroismo		Angra do Heroísmo		PT	23					38.6539	-27.21839	Atlantic/Azores	12045
+angel r. cabada		Ángel R. Cabada		MX	30					18.59601	-95.4458	America/Mexico_City	12033
+		Antigua		ES	53					28.42307	-14.01379	Atlantic/Canary	11948
+andrelandia		Andrelândia		BR	15					-21.73972	-44.30917	America/Sao_Paulo	11927
+		Anacostia		US	DC					38.8665	-76.98386	America/New_York	11789
+		Andratx		ES	07					39.57553	2.42017	Europe/Madrid	11685
+		Anka		NG	57					12.11347	5.92681	Africa/Lagos	11641
+		Angicos		BR	22					-5.66556	-36.60111	America/Fortaleza	11632
+		Anderlues		BE	WAL					50.40704	4.27136	Europe/Brussels	11597
+		Anna		US	TX					33.349	-96.5486	America/Chicago	11463
+		Annabichl		AT	02					46.65	14.31667	Europe/Vienna	11374
+		Anguera		BR	05					-12.15111	-39.24639	America/Bahia	11297
+		Antarjal		IN	09					23.05445	70.08306	Asia/Kolkata	11256
+		Anenecuilco		MX	17					18.77909	-98.98614	America/Mexico_City	11227
+antonio carlos		Antônio Carlos		BR	26					-27.51694	-48.7675	America/Sao_Paulo	11224
+		Anandnagar		IN	36					27.10062	83.27156	Asia/Kolkata	11220
+		Anastasiyevskaya		RU	38					45.21576	37.89258	Europe/Moscow	11204
+		Andrott		IN	14					10.81186	73.67408	Asia/Kolkata	11191
+		Annerley		AU	04					-27.51228	153.03248	Australia/Brisbane	11158
+antonio cardoso		Antônio Cardoso		BR	05					-12.43528	-39.11972	America/Bahia	11146
+annal agraharam		Annāl Agrahāram		IN	25					10.94854	79.36826	Asia/Kolkata	11129
+antonio carlos		Antônio Carlos		BR	15					-21.31806	-43.74667	America/Sao_Paulo	11095
+		Andacollo		CL	07					-30.23449	-71.08534	America/Santiago	11093
+		Antakotako		MG	32					-15.31667	49.8	Indian/Antananarivo	11000
+		Anjugramam		IN	25					8.15437	77.57807	Asia/Kolkata	10982
+		Anta		PT	17					41.26634	-8.62844	Europe/Lisbon	10951
+antonio goncalves		Antônio Gonçalves		BR	05					-10.57154	-40.27589	America/Bahia	10862
+anjur		Anjūr		IN	13					10.59169	76.15449	Asia/Kolkata	10860
+anroechte		Anröchte		DE	07					51.56667	8.33333	Europe/Berlin	10847
+an hoa		An Hòa		VN	82					10.29693	105.74435	Asia/Ho_Chi_Minh	10700
+ananas		Ananás		BR	31					-6.36528	-48.07278	America/Araguaina	10662
+		Angleur		BE	WAL					50.6113	5.59942	Europe/Brussels	10647
+		Angelim		BR	30					-8.89028	-36.28583	America/Recife	10591
+anyksciai		Anykščiai		LT	64					55.52557	25.10264	Europe/Vilnius	10575
+		Annoeullin		FR	32					50.52925	2.9318	Europe/Paris	10528
+		Andoung Khmaer		KH	21					10.60689	104.17419	Asia/Phnom_Penh	10514
+		Andovoranto		MG	31					-18.95443	49.1094	Indian/Antananarivo	10429
+		Annfield Plain		GB	ENG					54.85749	-1.73827	Europe/London	10406
+		Analalava		MG	42					-14.63333	47.75	Indian/Antananarivo	10349
+anama		Anamã		BR	04					-3.57972	-61.40417	America/Manaus	10318
+		Angus		CA	08					44.31681	-79.88295	America/Toronto	10269
+		Andernos-les-Bains		FR	75					44.74572	-1.10355	Europe/Paris	10236
+		Anderson		US	CA					40.44821	-122.29778	America/Los_Angeles	10217
+		Aniche		FR	32					50.32995	3.25346	Europe/Paris	10108
+		Anuling		PH	14					6.03556	121.00667	Asia/Manila	10039
+anar darah		Anār Darah		AF	06					32.7587	61.65397	Asia/Kabul	10023
+		Antyfiyivka		UA	12					50.48648	30.46975	Europe/Kyiv	10000
+		Antri		IN	35					26.05804	78.21027	Asia/Kolkata	9949
+		Andover		US	FL					25.96843	-80.21283	America/New_York	9877
+		Angkor Sar		KH	14					11.25152	105.62256	Asia/Phnom_Penh	9851
+		Anthicad		IN	13					10.45838	76.12148	Asia/Kolkata	9826
+		Andriyivka		UA	07					49.53538	36.62635	Europe/Kyiv	9705
+		Anjuna		IN	33					15.58005	73.74487	Asia/Kolkata	9636
+anandapur		Ānandapur		BD	81					23.83542	90.26073	Asia/Dhaka	9533
+andrezieux-boutheon		Andrézieux-Bouthéon		FR	84					45.52625	4.26021	Europe/Paris	9452
+		Anlong Thnaot		KH	12					12.528	104.1999	Asia/Phnom_Penh	9451
+		Anaconda		US	MT					46.12854	-112.94226	America/Denver	9417
+anisio de abreu		Anísio de Abreu		BR	20					-9.18944	-43.04583	America/Fortaleza	9407
+		Anjos		PT	14					38.7264	-9.13528	Europe/Lisbon	9361
+antonio joao		Antônio João		BR	11					-22.19111	-55.9475	America/Campo_Grande	9303
+		Anthony		US	NM					32.00399	-106.60583	America/Denver	9293
+		Annandale		AU	02					-33.88333	151.16667	Australia/Sydney	9259
+		An Ros		IE	L					53.52424	-6.10497	Europe/Dublin	9231
+andreapol'		Andreapol’		RU	77					56.65087	32.264	Europe/Moscow	9209
+		Anagni		IT	07					41.7435	13.15542	Europe/Rome	9206
+		Anantabati		IN	28					22.63688	88.14578	Asia/Kolkata	9171
+antonio dias		Antônio Dias		BR	15					-19.65278	-42.87222	America/Sao_Paulo	9129
+		Andergrove		AU	04					-21.08333	149.18333	Australia/Brisbane	9097
+		Andop		PH	11					7.86111	125.75389	Asia/Manila	9095
+		Andalusia		US	AL					31.30808	-86.48243	America/Chicago	9063
+antunez (morelos)		Antúnez (Morelos)		MX	16					19.01278	-102.20389	America/Mexico_City	9044
+		Anle Garden		CN	30					22.58182	113.89905	Asia/Shanghai	9000
+		Anzola dell'Emilia		IT	05					44.54197	11.20548	Europe/Rome	8927
+annavasal		Annavāsal		IN	25					10.4606	78.70029	Asia/Kolkata	8906
+		Anna Paulowna		NL	07					52.86083	4.83611	Europe/Amsterdam	8845
+		Andover		US	MA					42.65843	-71.137	America/New_York	8762
+		Annan		GB	SCT					54.98839	-3.25647	Europe/London	8760
+		Anderson Mill		US	TX					30.45492	-97.80584	America/Chicago	8744
+		Andro		IN	17					24.74854	94.04296	Asia/Kolkata	8744
+		Anina		RO	12					45.07944	21.85694	Europe/Bucharest	8689
+		Anmenkou		CN	15					33.27783	105.6269	Asia/Shanghai	8677
+		Ansheng		CN	33					30.69023	107.72087	Asia/Shanghai	8675
+andirin		Andırın		TR	46					37.57757	36.35492	Europe/Istanbul	8660
+		Angola		US	IN					41.63477	-84.99941	America/Indiana/Indianapolis	8644
+		Angkoul		KH	26					10.46701	104.38554	Asia/Phnom_Penh	8629
+antunez		Antúnez		MX	16					19.01586	-102.20581	America/Mexico_City	8591
+		Andrushivka		UA	27					50.01922	29.01883	Europe/Kyiv	8458
+		Ananbin		MM	17					16.91318	96.13335	Asia/Yangon	8419
+		Annandale		AU	04					-19.31503	146.79069	Australia/Brisbane	8402
+		Andreyevka		RU	47					55.98028	37.135	Europe/Moscow	8395
+		Antu		IN	36					26.05654	81.90267	Asia/Kolkata	8316
+ana khatun		Ānā Khātūn		IR	33					38.1533	46.2565	Asia/Tehran	8288
+		Anita Garibaldi		BR	26					-27.68917	-51.13	America/Sao_Paulo	8285
+		Anenii Noi		MD	59					46.87795	29.23503	Europe/Chisinau	8250
+an ha		An Hà		VN	48					15.58333	108.48333	Asia/Ho_Chi_Minh	8245
+		Anle		CN	30					22.56003	113.89962	Asia/Shanghai	8120
+		Andarak		KG	09					39.76849	69.46398	Asia/Bishkek	8001
+		Aniva		RU	64					46.71576	142.53244	Asia/Sakhalin	7963
+		Andrews Farm		AU	05					-34.67632	138.66197	Australia/Adelaide	7957
+		Andorra		ES	52					40.97655	-0.44721	Europe/Madrid	7890
+		Antigo		US	WI					45.14025	-89.15234	America/Chicago	7869
+		Anderten		DE	06					52.36292	9.85714	Europe/Berlin	7855
+		Angelslo		NL	01					52.7809	6.92645	Europe/Amsterdam	7840
+		Ancenis		FR	52					47.36667	-1.16667	Europe/Paris	7840
+		Ananyiv		UA	17					47.71975	29.95711	Europe/Kyiv	7789
+angelandia		Angelândia		BR	15					-17.72716	-42.27349	America/Sao_Paulo	7718
+anaurilandia		Anaurilândia		BR	11					-22.1875	-52.71778	America/Campo_Grande	7653
+		Anoumaba		CI	94					6.33735	-4.51626	Africa/Abidjan	7623
+		Anno		CI	82					5.85952	-4.37902	Africa/Abidjan	7593
+		Antoing		BE	WAL					50.56765	3.4492	Europe/Brussels	7507
+		Andijk		NL	07					52.74667	5.22222	Europe/Amsterdam	7410
+		Antipolo		PH	06					10.3565	122.9646	Asia/Manila	7398
+		Ant		IN	36					27.44315	80.46865	Asia/Kolkata	7385
+		Annweiler am Trifels		DE	08					49.20613	7.97527	Europe/Berlin	7316
+		Antonina do Norte		BR	06					-6.775	-39.98917	America/Fortaleza	7245
+		Ankum		DE	06					52.54153	7.87478	Europe/Berlin	7186
+anse a galets		Anse à Galets		HT	11					18.83449	-72.86644	America/Port-au-Prince	7178
+anhee		Anhée		BE	WAL					50.31039	4.87827	Europe/Brussels	7125
+		Angkor Meas		KH	21					10.76895	104.3763	Asia/Phnom_Penh	7108
+		Andrimont		BE	WAL					50.61298	5.88294	Europe/Brussels	7064
+antonio olinto		Antônio Olinto		BR	18					-25.98611	-50.19722	America/Sao_Paulo	7018
+anbar alum		Anbār Ālūm		IR	37					37.1331	54.61968	Asia/Tehran	7003
+angar		Angār		IN	34					25.80545	85.90724	Asia/Kolkata	6955
+		Antaliya		IN	09					20.76532	72.99066	Asia/Kolkata	6936
+		Anantapuram		IN	25					12.11861	79.3822	Asia/Kolkata	6892
+anton		Antón		PA	03					8.39677	-80.26499	America/Panama	6851
+		Anwaram		IN	40					17.63297	78.37953	Asia/Kolkata	6840
+		Andoung Thma		KH	28					10.66993	103.79704	Asia/Phnom_Penh	6833
+angical do piaui		Angical do Piauí		BR	20					-6.08556	-42.73917	America/Fortaleza	6827
+antagarh		Antāgarh		IN	37					20.09256	81.1586	Asia/Kolkata	6777
+		Andora		IT	08					43.95514	8.14121	Europe/Rome	6767
+		Andreotta		IT	03					39.3075	16.2177	Europe/Rome	6763
+		Andzhiyevskiy		RU	70					44.23889	43.08556	Europe/Moscow	6755
+		Anadarko		US	OK					35.07256	-98.24366	America/Chicago	6717
+anwari		Anwāri		IN	34					25.15324	83.62295	Asia/Kolkata	6702
+		Ancient Oaks		US	PA					40.54732	-75.58935	America/New_York	6661
+		Anoixi		GR	ESYE31					38.13267	23.85874	Europe/Athens	6592
+antonio martins		Antônio Martins		BR	22					-6.21278	-37.90556	America/Fortaleza	6577
+		Anjira		IN	21					20.82644	86.03353	Asia/Kolkata	6561
+		Anstey		GB	ENG					52.67368	-1.18841	Europe/London	6528
+		Andres Bonifacio		PH	06					10.91667	123.25	Asia/Manila	6494
+		Angora		US	PA					39.944	-75.23768	America/New_York	6413
+		Anacapri		IT	04					40.5517	14.21225	Europe/Rome	6403
+anelo		Añelo		AR	15					-38.35426	-68.78754	America/Argentina/Salta	6304
+an nasr		An Naşr		PS	GZ					31.28137	34.30253	Asia/Gaza	6211
+		Angagui		CI	76					5.94737	-6.81144	Africa/Abidjan	6186
+anavyssos		Anávyssos		GR	ESYE31					37.73414	23.94389	Europe/Athens	6180
+		Anantpur		IN	16					19.93289	75.01235	Asia/Kolkata	6166
+anasco		Añasco		PR	011					18.28273	-67.13962	America/Puerto_Rico	6136
+		Anxi		CN	33					29.56407	106.04199	Asia/Shanghai	6075
+		Anse La Raye		MU						-19.99057	57.63202	Indian/Mauritius	6060
+anton lizardo		Antón Lizardo		MX	30					19.05962	-95.99272	America/Mexico_City	6003
+		Anjepy		MG	11					-18.85	47.71667	Indian/Antananarivo	6000
+		Anta Gorda		BR	23					-28.97028	-52.00472	America/Sao_Paulo	5957
+		Anchieta		BR	26					-26.53444	-53.33139	America/Sao_Paulo	5943
+		Aninoasa		RO	16					44.96667	25.43333	Europe/Bucharest	5907
+		Andoung Trabaek		KH	18					11.58003	105.76523	Asia/Phnom_Penh	5907
+		Anta		PE	08					-13.47056	-72.14833	America/Lima	5859
+		Ancuya		CO	20					1.2633	-77.51376	America/Bogota	5852
+		Angahuan		MX	16					19.54775	-102.22483	America/Mexico_City	5773
+		Anhembi		BR	27					-22.78944	-48.12722	America/Sao_Paulo	5766
+		Angovia		CI	96					7.03305	-5.53697	Africa/Abidjan	5680
+		Annezin		FR	32					50.53192	2.61785	Europe/Paris	5672
+		Anonang		PH	07					11.0	124.03333	Asia/Manila	5660
+		Ansalta		RU	17					42.68941	46.11782	Europe/Moscow	5654
+annepe		Annépé		CI	82					5.90612	-3.76986	Africa/Abidjan	5648
+		Anjani Budruk		IN	16					20.17216	76.64777	Asia/Kolkata	5543
+angles		Anglès		ES	56					41.95617	2.63603	Europe/Madrid	5519
+		Anthony		US	TX					31.99927	-106.60555	America/Denver	5517
+		Annotto Bay		JM	13					18.2717	-76.76523	America/Jamaica	5504
+		Anamosa		US	IA					42.10834	-91.28516	America/Chicago	5469
+		Angelina		BR	26					-27.56861	-48.98528	America/Sao_Paulo	5358
+		Anhchanh Rung		KH	03					12.35209	104.42551	Asia/Phnom_Penh	5322
+		Andi		RU	17					42.78359	46.26171	Europe/Moscow	5318
+		Antonio Escobedo		MX	14					20.8	-104.01667	America/Mexico_City	5269
+		Andreyevo		RU	83					55.9465	41.1505	Europe/Moscow	5204
+		Anlong Reab		KH	12					12.27909	103.01656	Asia/Phnom_Penh	5198
+anacleto canabal 2da. seccion		Anacleto Canabal 2da. Sección		MX	27					17.97556	-93.02417	America/Mexico_City	5153
+		Antipino		RU	78					57.10679	65.75755	Asia/Yekaterinburg	5147
+		Anse-Bertrand		GP	GP					16.47239	-61.50739	America/Guadeloupe	5146
+		Antanhol		PT	07					40.16837	-8.46334	Europe/Lisbon	5108
+		Anse		FR	84					45.93553	4.71933	Europe/Paris	5099
+		Angkor Angk		KH	14					11.16057	105.31443	Asia/Phnom_Penh	5089
+		Angostura		MX	25					25.36551	-108.16111	America/Mazatlan	5086
+		Anderstorp		SE	08					57.28333	13.63333	Europe/Stockholm	5076
+anover de tajo		Añover de Tajo		ES	54					39.98873	-3.76579	Europe/Madrid	5075
+		Angeiras		PT	17					41.26713	-8.71081	Europe/Lisbon	5034
+angamacutiro de la union		Angamacutiro de la Unión		MX	16					20.15062	-101.71024	America/Mexico_City	5030
+		Antipolo		PH	05					13.5286	123.1622	Asia/Manila	5018
+		Antigonish		CA	07					45.61685	-61.99858	America/Halifax	5003
+		Anlong Romiet		KH	07					11.4222	104.80271	Asia/Phnom_Penh	4999
+		Aninoasa		RO	21					45.40924	23.31505	Europe/Bucharest	4998
+		Anderstorp		SE	28					58.88333	14.28333	Europe/Stockholm	4987
+		Angier		US	NC					35.5071	-78.73918	America/New_York	4970
+		Anapoima		CO	33					4.55099	-74.53517	America/Bogota	4953
+		Andaeuk Haeb		KH	29					12.85926	102.97177	Asia/Phnom_Penh	4940
+		Annay		FR	32					50.46303	2.88122	Europe/Paris	4797
+		Annville		US	PA					40.32954	-76.51524	America/New_York	4767
+		Angera		IT	09					45.77555	8.57861	Europe/Rome	4724
+		Anse aux Pins		SC	01					-4.686	55.522	Indian/Mahe	4685
+analandia		Analândia		BR	27					-22.12639	-47.66306	America/Sao_Paulo	4684
+		Anao		PH	03					15.1415	120.69136	Asia/Manila	4669
+		Anuchino		RU	59					43.964	133.05698	Asia/Vladivostok	4658
+		Angres		FR	32					50.40572	2.76054	Europe/Paris	4553
+		Antipolo		PH	07					11.16667	123.95	Asia/Manila	4530
+andrieseni		Andrieşeni		RO	23					47.53333	27.28333	Europe/Bucharest	4501
+		Angadanan		PH	02					16.75526	121.74834	Asia/Manila	4487
+		Anlong Run		KH	29					13.16709	103.02527	Asia/Phnom_Penh	4478
+		Antheit		BE	WAL					50.54927	5.24022	Europe/Brussels	4447
+		Anse Rouge		HT	06					19.63382	-73.0553	America/Port-au-Prince	4437
+		Andili		PH	11					7.462	125.9701	Asia/Manila	4400
+		Anna		US	IL					37.46033	-89.24703	America/Chicago	4321
+		Aninoasa		RO	19					44.75	23.48333	Europe/Bucharest	4288
+aniolki		Aniołki		PL	82					54.35929	18.63337	Europe/Warsaw	4223
+		Anlong Phe		KH	17					13.53631	105.60907	Asia/Phnom_Penh	4204
+angkor chey		Ângkôr Chey		KH	21					10.82508	104.65071	Asia/Phnom_Penh	4191
+		Anse Boileau		SC	02					-4.71667	55.48333	Indian/Mahe	4183
+		Anchovy		JM	12					18.4103	-77.93166	America/Jamaica	4161
+		Anthisnes		BE	WAL					50.48323	5.519	Europe/Brussels	4116
+		Andoung Pou		KH	05					12.28309	105.12236	Asia/Phnom_Penh	4112
+		Anhumas		BR	27					-22.29528	-51.38722	America/Sao_Paulo	4108
+		Antagan Segunda		PH	02					17.28268	121.87153	Asia/Manila	4066
+		Antanimena		MG	51					-23.55	44.1	Indian/Antananarivo	4000
+		Anandravy		MG	21					-22.9	47.36667	Indian/Antananarivo	4000
+		Andros		GR	ESYE42					37.8367	24.9367	Europe/Athens	3918
+		Ano Arhanes		GR	ESYE43					35.23333	25.16667	Europe/Athens	3913
+		Anuling		PH	40					14.12388	120.8922	Asia/Manila	3905
+		Angoda		CI	81					6.67795	-5.02275	Africa/Abidjan	3903
+		Anklaar		NL	03					52.23111	5.98497	Europe/Amsterdam	3865
+		Antuco		CL	06					-37.33007	-71.67467	America/Santiago	3862
+		Anakan		PH	10					8.84778	125.15139	Asia/Manila	3825
+		Anse Royale		SC	05					-4.73333	55.51667	Indian/Mahe	3818
+		Ananda		CI	81					7.28333	-4.26667	Africa/Abidjan	3781
+		Andrespol		PL	74					51.72783	19.64175	Europe/Warsaw	3773
+		Anougbakro		CI	94					6.96271	-3.74453	Africa/Abidjan	3764
+andravida		Andravída		GR	ESYE23					37.90588	21.26936	Europe/Athens	3753
+		Antropovo		RU	37					58.40016	43.00833	Europe/Moscow	3736
+		Anse-Vata		NC	02					-22.30037	166.44347	Pacific/Noumea	3729
+		Anna Bay		AU	02					-32.78135	152.08586	Australia/Sydney	3718
+		Anneyron		FR	84					45.2722	4.88626	Europe/Paris	3697
+		Angoulins		FR	75					46.10526	-1.10713	Europe/Paris	3682
+anahuac		Anáhuac		MX	28					25.77676	-97.77591	America/Matamoros	3642
+		Angostura		CO	02					6.88508	-75.33467	America/Bogota	3639
+		Ania-Assikasso		CI	81					7.10959	-4.06571	Africa/Abidjan	3627
+		Annunziata		IT	04					41.121	14.36518	Europe/Rome	3596
+		Anzing		DE	02					48.15171	11.8533	Europe/Berlin	3531
+		Antonio Amaro		MX	10					24.27747	-104.01709	America/Monterrey	3526
+		Annaburg		DE	14					51.73298	13.04729	Europe/Berlin	3512
+animas trujano		Ánimas Trujano		MX	20					16.98913	-96.71358	America/Mexico_City	3505
+		Aneby		SE	08					57.83895	14.81016	Europe/Stockholm	3496
+		Antipolo		PH	03					15.6181	121.19	Asia/Manila	3486
+		Angerville		FR	11					48.31354	1.99935	Europe/Paris	3457
+		Anstruther		GB	SCT					56.22345	-2.70278	Europe/London	3420
+		Antessano		IT	04					40.73293	14.77744	Europe/Rome	3416
+		Annen		NL	01					53.0575	6.71944	Europe/Amsterdam	3405
+anarestan		Anārestān		IR	22					28.0307	52.06186	Asia/Tehran	3400
+		Andrano		IT	13					39.98546	18.38232	Europe/Rome	3339
+		Aninoasa		RO	03					45.18333	24.93333	Europe/Bucharest	3334
+an ba		An Bá		VN	51					14.98333	108.85	Asia/Ho_Chi_Minh	3333
+		Ani-e		PH	10					8.61361	124.87056	Asia/Manila	3324
+		Annino		RU	42					59.77056	30.05611	Europe/Moscow	3315
+		Annandale		US	MN					45.26274	-94.12443	America/Chicago	3304
+		Anduze		FR	76					44.055	3.98495	Europe/Paris	3295
+		Ankaran		SI	P9					45.57902	13.73616	Europe/Ljubljana	3278
+anitapolis		Anitápolis		BR	26					-27.90194	-49.12861	America/Sao_Paulo	3267
+		Angoakro		CI	81					7.36099	-4.31589	Africa/Abidjan	3261
+		Anticala		PH	13					9.00444	125.64528	Asia/Manila	3246
+angulo		Ângulo		BR	18					-23.19472	-51.91528	America/Sao_Paulo	3235
+		Anor		FR	32					49.98999	4.10049	Europe/Paris	3195
+		Andechs		DE	02					47.97464	11.18279	Europe/Berlin	3181
+		Antas		ES	51					37.24536	-1.9176	Europe/Madrid	3166
+		Anda		PH	01					16.2892	119.95	Asia/Manila	3160
+antonio almeida		Antônio Almeida		BR	20					-7.21917	-44.1975	America/Fortaleza	3152
+		Andeville		FR	32					49.26078	2.16427	Europe/Paris	3113
+ande		Andé		CI	82					6.04172	-3.95376	Africa/Abidjan	3104
+		Antiguo Morelos		MX	28					22.5495	-99.08123	America/Monterrey	3104
+		Ancasti		AR	02					-28.81264	-65.50069	America/Argentina/Catamarca	3082
+		Anyanfoutou		CI	94					7.20075	-3.24777	Africa/Abidjan	3060
+		Angwin		US	CA					38.57574	-122.44998	America/Los_Angeles	3051
+		Anould		FR	44					48.18526	6.94597	Europe/Paris	3029
+		Andorno Cacciorna		IT	12					45.61054	8.05589	Europe/Rome	3024
+		Antipovka		RU	84					49.82994	45.31216	Europe/Volgograd	3021
+		Anjani Khurd		IN	16					20.06688	76.47855	Asia/Kolkata	3021
+		Anza		US	CA					33.55503	-116.67363	America/Los_Angeles	3014
+		Anoumabo		CI	81					7.09269	-3.95327	Africa/Abidjan	3011
+		Anakao		MG	51					-23.66667	43.65	Indian/Antananarivo	3000
+		Ansongo		ML	09					15.6597	0.5022	Africa/Bamako	3000
+		Andelst		NL	03					51.90833	5.72917	Europe/Amsterdam	2990
+		Andrews Air Force Base		US	MD					38.80531	-76.8746	America/New_York	2973
+anekouadiokro		Anékouadiokro		CI	94					6.6415	-3.71434	Africa/Abidjan	2972
+		Anamas		TR	33					37.76667	30.8	Europe/Istanbul	2960
+		Anjeliersbuurt-Zuid		NL	07					52.37748	4.88234	Europe/Amsterdam	2945
+		Anguillara Veneta		IT	20					45.14249	11.88461	Europe/Rome	2938
+		Annacotty		IE	M					52.66768	-8.53121	Europe/Dublin	2930
+		Angico		BR	31					-6.38917	-47.86444	America/Araguaina	2918
+		Anahy		BR	18					-24.64417	-53.13472	America/Sao_Paulo	2918
+		Antegnate		IT	09					45.48648	9.79146	Europe/Rome	2915
+		Anna Valley		GB	ENG					51.19317	-1.50719	Europe/London	2893
+ange		Ånge		SE	24					62.52495	15.65904	Europe/Stockholm	2889
+		Andrews		US	SC					33.45128	-79.5609	America/New_York	2888
+		Angle Vale		AU	05					-34.64098	138.6461	Australia/Adelaide	2865
+		Anoring		PH	06					11.25	123.03333	Asia/Manila	2860
+		Andorf		AT	04					48.3713	13.57412	Europe/Vienna	2851
+angoubekoua		Angoubékoua		CI	82					5.67193	-3.91018	Africa/Abidjan	2845
+		Anet		FR	24					48.85642	1.43981	Europe/Paris	2833
+		Antella		IT	16					43.72774	11.32233	Europe/Rome	2831
+		Anghiari		IT	16					43.54104	12.05832	Europe/Rome	2784
+		Anna		ES	60					39.02029	-0.64621	Europe/Madrid	2775
+		Ancerville		FR	44					48.63574	5.02091	Europe/Paris	2771
+		Annet-sur-Marne		FR	11					48.92669	2.71959	Europe/Paris	2759
+		Andriyivka		UA	26					47.09351	36.58949	Europe/Kyiv	2755
+		Annone Veneto		IT	20					45.78965	12.68646	Europe/Rome	2730
+		Andosilla		ES	32					42.38144	-1.67305	Europe/Madrid	2715
+		Anoumabou		CI	95					5.62144	-5.10824	Africa/Abidjan	2706
+anieres		Anières		CH	GE					46.27673	6.22204	Europe/Zurich	2706
+		Antequera		PY	17					-24.08526	-57.20221	America/Asuncion	2701
+		Anopog		PH	07					10.25	123.25	Asia/Manila	2700
+		Andenes		NO	09					69.31428	16.11939	Europe/Oslo	2694
+		Anilao		PH	41					12.71402	121.51242	Asia/Manila	2677
+		Angels Camp		US	CA					38.06826	-120.53965	America/Los_Angeles	2677
+		Anuling		PH	05					13.2093	123.6761	Asia/Manila	2670
+anamoros		Anamorós		SV	07					13.74056	-87.87361	America/El_Salvador	2655
+		Annopol		PL	75					50.88551	21.85678	Europe/Warsaw	2654
+		Angut		IR	32					39.0443	47.7453	Asia/Tehran	2645
+		Andalan		PH	14					5.95944	121.39028	Asia/Manila	2644
+		Anahawan		PH	08					10.3429	124.8782	Asia/Manila	2640
+		Anping		CN	11					27.86639	110.11611	Asia/Shanghai	2630
+		Andrid		RO	32					47.51667	22.35	Europe/Bucharest	2627
+		Andacollo		AR	15					-37.17974	-70.66996	America/Argentina/Salta	2627
+anca		Ançã		PT	07					40.27161	-8.5209	Europe/Lisbon	2625
+		Andorra		US	PA					40.07261	-75.23129	America/New_York	2619
+		Andriyivka		UA	05					47.46044	37.65542	Europe/Kyiv	2616
+anadoluhisari		Anadoluhisarı		TR	34					41.08737	29.07094	Europe/Istanbul	2612
+andornaktalya		Andornaktálya		HU	11					47.85	20.41667	Europe/Budapest	2604
+		Antirrio		GR	ESYE23					38.33014	21.76413	Europe/Athens	2603
+		Andou Mbatto		CI	94					5.40489	-3.657	Africa/Abidjan	2596
+anatoliko		Anatolikó		GR	ESYE12					40.66152	22.7119	Europe/Athens	2589
+anacleto canabal 3ra. seccion		Anacleto Canabal 3ra. Sección		MX	27					18.0183	-92.98992	America/Mexico_City	2589
+		Anzin-Saint-Aubin		FR	32					50.31313	2.74732	Europe/Paris	2586
+		Andelsbuch		AT	08					47.41167	9.89326	Europe/Vienna	2565
+anogeia		Anógeia		GR	ESYE43					35.29084	24.88412	Europe/Athens	2545
+		Andel		NL	06					51.78333	5.05833	Europe/Amsterdam	2535
+		Andersons Bay		NZ	F7					-45.89639	170.53107	Pacific/Auckland	2530
+		Analco de Ponciano Arriaga (Santa Cruz Analco)		MX	21					19.26444	-98.50028	America/Mexico_City	2521
+		Antrodoco		IT	07					42.41498	13.07673	Europe/Rome	2517
+		Anambongan		PH	01					15.86634	120.38858	Asia/Manila	2504
+		Anglesea		AU	07					-38.4073	144.18587	Australia/Melbourne	2473
+		Anibongan		PH	11					7.39333	125.71889	Asia/Manila	2468
+		Andros Town		BS	47					24.70502	-77.76912	America/Nassau	2455
+		Anchorage		US	KY					38.26674	-85.53302	America/Kentucky/Louisville	2420
+		Ange-Gardien		CA	10					45.35008	-72.93244	America/Toronto	2420
+angustias		Angústias		PT	23					38.52547	-28.63132	Atlantic/Azores	2418
+andalsnes		Åndalsnes		NO	08					62.56749	7.68709	Europe/Oslo	2403
+		Anao		GU	YG					13.5289	144.9182	Pacific/Guam	2385
+		Anini		IN	30					28.79792	95.90228	Asia/Kolkata	2384
+anayazi		Anayazı		TR	31					36.32107	36.19061	Europe/Istanbul	2365
+		Aniane		FR	76					43.68561	3.5863	Europe/Paris	2362
+		Angatel		PH	01					15.80589	120.34326	Asia/Manila	2359
+		Antlers		US	OK					34.23121	-95.62025	America/Chicago	2354
+		Anglanou		CI	94					6.29507	-4.4842	Africa/Abidjan	2335
+		Anson		US	TX					32.7565	-99.89621	America/Chicago	2334
+		Ant		IN	36					26.46246	80.10575	Asia/Kolkata	2326
+		Anahuac		US	TX					29.773	-94.6827	America/Chicago	2324
+		Anula		AU	03					-12.39125	130.89047	Australia/Darwin	2305
+		Andard		FR	52					47.45659	-0.39752	Europe/Paris	2302
+andarab		Andarāb		IR	33					37.8856	47.518	Asia/Tehran	2296
+		Antonio Rosales		MX	26					27.35111	-109.85306	America/Hermosillo	2287
+		Andau		AT	01					47.77441	17.03293	Europe/Vienna	2285
+		An Nazlah		PS	GZ					31.53333	34.48333	Asia/Gaza	2284
+		Angeren		NL	03					51.91583	5.95833	Europe/Amsterdam	2275
+andrasesti		Andrăşeşti		RO	22					44.56667	27.13333	Europe/Bucharest	2272
+		Antipolo		PH	05					13.3927	123.5231	Asia/Manila	2257
+		Anseremme		BE	WAL					50.23996	4.89904	Europe/Brussels	2257
+antimacheia		Antimácheia		GR	ESYE42					36.80888	27.09764	Europe/Athens	2251
+		Andover		US	NH					43.43702	-71.82341	America/New_York	2246
+		Annone di Brianza		IT	09					45.80216	9.33119	Europe/Rome	2244
+		Aneykro		CI	94					6.21718	-3.31038	Africa/Abidjan	2243
+		Anthony		US	KS					37.15336	-98.03117	America/Chicago	2230
+anzoategui		Anzoátegui		CO	28					4.63087	-75.0946	America/Bogota	2229
+		Angad		PH	15					17.5849	120.6257	Asia/Manila	2223
+		Anahola		US	HI					22.14226	-159.31388	Pacific/Honolulu	2223
+		Anmore		CA	02					49.31637	-122.85263	America/Vancouver	2210
+		Annequin		FR	32					50.50525	2.72019	Europe/Paris	2198
+		Anulid		PH	01					15.82563	120.48834	Asia/Manila	2177
+andouille		Andouillé		FR	52					48.17686	-0.78434	Europe/Paris	2177
+andac		Andaç		TR	80					37.35537	43.26243	Europe/Istanbul	2165
+		Antoniny		UA	09					49.80924	26.87011	Europe/Kyiv	2157
+		Andilly		FR	11					49.00935	2.3024	Europe/Paris	2138
+anthousa		Anthoúsa		GR	ESYE31					38.02544	23.87617	Europe/Athens	2132
+		Anna		CI	93					5.32454	-3.87876	Africa/Abidjan	2116
+		Angola		US	NY					42.63839	-79.02782	America/New_York	2114
+		Anitrella-Chiaiamari		IT	07					41.63825	13.54835	Europe/Rome	2108
+		Andolsheim		FR	44					48.06179	7.41637	Europe/Paris	2107
+		Angolo Terme		IT	09					45.89168	10.14963	Europe/Rome	2106
+		Anguil		AR	11					-36.52583	-64.01007	America/Argentina/Salta	2099
+		Anito		PH	08					12.44972	125.28861	Asia/Manila	2071
+		Anjeliersbuurt-Noord		NL	07					52.37933	4.88387	Europe/Amsterdam	2070
+		Angaston		AU	05					-34.50129	139.04625	Australia/Adelaide	2058
+		Anand Nagar		IN	03					26.22405	90.22655	Asia/Kolkata	2050
+		Antunovac		HR	10					45.49083	18.675	Europe/Zagreb	2036
+		Anushavan		AM	07					40.65008	43.98053	Asia/Yerevan	2023
+		Anarcs		HU	18					48.17642	22.11167	Europe/Budapest	2021
+		Andra		RU	32					62.51472	65.88778	Asia/Yekaterinburg	2013
+andreiasu de jos		Andreiaşu de Jos		RO	40					45.75	26.83333	Europe/Bucharest	2000
+		Anderson		US	MO					36.65063	-94.44355	America/Chicago	1982
+		Antonivka		UA	08					46.14276	32.95159	Europe/Kyiv	1980
+		Anopino		RU	83					55.69809	40.66707	Europe/Moscow	1972
+andersloev		Anderslöv		SE	27					55.43836	13.31966	Europe/Stockholm	1963
+an thoi		An Thới		VN	91					10.01914	104.01499	Asia/Ho_Chi_Minh	1957
+		Anchor Point		US	AK					59.77667	-151.83139	America/Anchorage	1930
+anizy-le-chateau		Anizy-le-Château		FR	32					49.50678	3.45119	Europe/Paris	1917
+angelopolis		Angelópolis		CO	02					6.11072	-75.70923	America/Bogota	1917
+		Ans		DK	18					56.30712	9.59276	Europe/Copenhagen	1912
+andreze		Andrezé		FR	52					47.17155	-0.95239	Europe/Paris	1905
+anarak		Anārak		IR	28					33.31077	53.69947	Asia/Tehran	1903
+		Andalen		SE	28					57.70039	11.76136	Europe/Stockholm	1897
+anthy-sur-leman		Anthy-sur-Léman		FR	84					46.35534	6.42735	Europe/Paris	1879
+		Antigua Ocotepeque		HN	14					14.40131	-89.19971	America/Tegucigalpa	1862
+		Angles		FR	52					46.40818	-1.40362	Europe/Paris	1858
+		Andilly		FR	75					46.2533	-1.02736	Europe/Paris	1838
+anuch		Anūch		IR	09					34.10829	48.57375	Asia/Tehran	1833
+andrei saguna		Andrei Șaguna		RO	02					46.2881	21.39175	Europe/Bucharest	1824
+andania		Andanía		GR	ESYE25					37.26646	21.98478	Europe/Athens	1820
+		Andlau		FR	44					48.38607	7.41697	Europe/Paris	1819
+		Anif		AT	05					47.75	13.06667	Europe/Vienna	1814
+		Anialesso		CI	94					6.52374	-4.31897	Africa/Abidjan	1801
+		Antriftal		DE	05					50.79381	9.18569	Europe/Berlin	1801
+androusa		Androúsa		GR	ESYE25					37.11008	21.94343	Europe/Athens	1800
+		Andovce		SK	04					47.99337	18.10513	Europe/Bratislava	1792
+anton ruiz		Antón Ruiz		PR	069					18.18524	-65.8085	America/Puerto_Rico	1764
+		Annalong		GB	NIR					54.10823	-5.89966	Europe/London	1760
+		Andrews		US	NC					35.20175	-83.82407	America/New_York	1752
+		An Najdah		OM	04					20.85002	58.71789	Asia/Muscat	1749
+andrijasevci		Andrijaševci		HR	18					45.22472	18.73806	Europe/Zagreb	1749
+		Andezeno		IT	12					45.03376	7.86607	Europe/Rome	1744
+		Andwil		CH	SG					47.43855	9.27436	Europe/Zurich	1737
+anse-a-pitre		Anse-à-Pitre		HT	13					18.05	-71.75	America/Port-au-Prince	1736
+anse-a-veau		Anse-à-Veau		HT	14					18.5011	-73.3449	America/Port-au-Prince	1731
+		Anton		BG	58					42.73501	24.25958	Europe/Sofia	1697
+		Annandale		US	NJ					40.64093	-74.88128	America/New_York	1695
+anthili		Anthíli		GR	ESYE24					38.85	22.47906	Europe/Athens	1693
+		Andriyevo-Ivanivka		UA	17					47.50322	30.46247	Europe/Kyiv	1692
+		Antwerp		US	OH					41.18144	-84.74051	America/New_York	1692
+		Anastasiyevka		RU	61					47.56072	38.52837	Europe/Moscow	1684
+		Angola on the Lake		US	NY					42.65478	-79.04893	America/New_York	1675
+		Anna Maria		US	FL					27.53115	-82.73343	America/New_York	1669
+angelokastro		Angelókastro		GR	ESYE23					38.56585	21.29631	Europe/Athens	1661
+		Andoung Tuek		KH	08					11.18369	103.46352	Asia/Phnom_Penh	1658
+		Antelope Valley-Crestview		US	WY					44.22488	-105.47409	America/Denver	1658
+animana		Animaná		AR	17					-25.9699	-65.9481	America/Argentina/Salta	1622
+		Anjanvel		IN	16					17.55104	73.14567	Asia/Kolkata	1621
+		Anzano del Parco		IT	09					45.77006	9.19752	Europe/Rome	1616
+		Andarvar		IR	35					36.58239	51.73466	Asia/Tehran	1611
+		Angicourt		FR	32					49.31175	2.50419	Europe/Paris	1601
+		Anthering		AT	05					47.88333	13.01667	Europe/Vienna	1599
+angel gallardo		Ángel Gallardo		AR	21					-31.56085	-60.67735	America/Argentina/Cordoba	1597
+anies		Anieș		RO	06					47.41347	24.76853	Europe/Bucharest	1588
+an nassariyah		An Naşşārīyah		PS	WE					32.23647	35.38711	Asia/Hebron	1568
+		Angolokaha		CI	90					8.51825	-5.17567	Africa/Abidjan	1565
+		Angiari		IT	20					45.22318	11.2768	Europe/Rome	1565
+		Angle Park		AU	05					-34.85989	138.55798	Australia/Adelaide	1560
+		Anna		US	OH					40.39449	-84.17272	America/New_York	1545
+		Antonovo		BG	60					43.15022	26.16032	Europe/Sofia	1543
+antonio prado de minas		Antônio Prado de Minas		BR	15					-21.01813	-42.1101	America/Sao_Paulo	1538
+		Angoikoi		CI	82					5.52705	-3.87534	Africa/Abidjan	1533
+		Antikyra		GR	ESYE24					38.38333	22.63333	Europe/Athens	1529
+an naqurah		An Nāqūrah		PS	WE					32.26506	35.20135	Asia/Hebron	1528
+angelochori		Angelochóri		GR	ESYE12					40.67862	22.19933	Europe/Athens	1526
+anora		Añora		ES	51					38.41667	-4.9	Europe/Madrid	1524
+		Antrain		FR	53					48.46037	-1.48463	Europe/Paris	1523
+anadolukavagi		Anadolukavağı		TR	34					41.17418	29.08908	Europe/Istanbul	1517
+antonio j bermudez		Antonio J Bermúdez		MX	30					22.15046	-98.15873	America/Mexico_City	1516
+		Ankeveen		NL	07					52.265	5.09861	Europe/Amsterdam	1505
+ando-zume		Ando-Zumé		CI	90					7.27319	-5.3474	Africa/Abidjan	1501
+an nazlah ash sharqiyah		An Nazlah ash Sharqīyah		PS	WE					32.41072	35.10916	Asia/Hebron	1500
+anton'yevka		Anton’yevka		RU	04					51.9961	83.974	Asia/Barnaul	1500
+		Anahim Lake		CA	02					52.46652	-125.3066	America/Vancouver	1500
+		Annicco		IT	09					45.24344	9.87905	Europe/Rome	1499
+		Andriyivka		UA	20					44.81663	33.56313	Europe/Simferopol	1498
+		Antella		ES	60					39.07977	-0.59195	Europe/Madrid	1498
+anil		Anıl		TR	21					38.39785	40.33852	Europe/Istanbul	1490
+		Andres		FR	32					50.86556	1.92094	Europe/Paris	1476
+		Anstead		AU	04					-27.53781	152.86187	Australia/Brisbane	1474
+		Andrup		DK	21					55.50004	8.53682	Europe/Copenhagen	1471
+		Anse Ger		LC	08					13.79775	-60.9164	America/St_Lucia	1471
+angel albino corzo (guadalupe)		Ángel Albino Corzo (Guadalupe)		MX	05					17.12639	-93.275	America/Mexico_City	1469
+		Anetz		FR	52					47.38059	-1.10583	Europe/Paris	1468
+		Andobo		CI	90					7.40299	-5.29987	Africa/Abidjan	1463
+ano mera		Áno Merá		GR	ESYE42					37.44904	25.39095	Europe/Athens	1459
+		Angervilliers		FR	11					48.59263	2.06541	Europe/Paris	1458
+		Ancy-sur-Moselle		FR	44					49.05689	6.05775	Europe/Paris	1455
+		Angerville-l'Orcher		FR	28					49.58833	0.28191	Europe/Paris	1451
+andoufoue		Andoufoué		CI	90					7.38172	-5.23963	Africa/Abidjan	1450
+		Animas		PR	013					18.4455	-66.6349	America/Puerto_Rico	1450
+		Annetta		US	TX					32.7093	-97.67614	America/Chicago	1442
+		Andretta-Mattinella		IT	04					40.93742	15.32485	Europe/Rome	1435
+anar marz		Anār Marz		IR	35					36.70582	52.85163	Asia/Tehran	1428
+		Andrivka		UA	26					46.8966	36.61317	Europe/Kyiv	1426
+		Angern an der March		AT	03					48.37778	16.82806	Europe/Vienna	1418
+		Anau		PF	02					-16.50148	-151.72135	Pacific/Tahiti	1412
+		Anonkro		CI	94					5.57568	-3.54932	Africa/Abidjan	1406
+		Anneberg		SE	21					60.24167	18.41667	Europe/Stockholm	1398
+		Ansted		US	WV					38.13622	-81.09955	America/New_York	1397
+		Antrim		US	NH					43.03091	-71.93897	America/New_York	1397
+		Anselfingen		DE	01					47.84491	8.76355	Europe/Berlin	1386
+		Angern		DE	14					52.35	11.73333	Europe/Berlin	1380
+		Anger		AT	05					47.15593	13.10592	Europe/Vienna	1380
+aneby		Åneby		NO	01					60.08926	10.86998	Europe/Oslo	1373
+		Annangrove		AU	02					-33.65758	150.94755	Australia/Sydney	1372
+antopal'		Antopal’		BY	01					52.2038	24.7863	Europe/Minsk	1369
+ansiao		Ansião		PT	13					39.91177	-8.43568	Europe/Lisbon	1357
+		Angobila		CI	92					8.46979	-3.56173	Africa/Abidjan	1355
+		Angbavia		CI	81					6.38643	-5.01624	Africa/Abidjan	1355
+angeles		Ángeles		CR	04					9.98863	-84.05922	America/Costa_Rica	1355
+		Anakikro		CI	92					7.56667	-3.33333	Africa/Abidjan	1354
+		Annesse-et-Beaulieu		FR	75					45.16416	0.57193	Europe/Paris	1349
+		Andelfingen		CH	ZH					47.59447	8.67826	Europe/Zurich	1328
+		Anhausen		DE	08					50.5	7.55	Europe/Berlin	1324
+		Angboudjou		CI	94					5.15408	-3.20718	Africa/Abidjan	1322
+		Anglesola		ES	56					41.65649	1.08286	Europe/Madrid	1313
+annekrou		Annékrou		CI	94					6.75068	-4.11128	Africa/Abidjan	1306
+andabil		Andabīl		IR	32					37.63325	48.54678	Asia/Tehran	1302
+		Anaklia		GE	71					42.39302	41.56227	Asia/Tbilisi	1300
+		Anzi		IT	02					40.51662	15.92457	Europe/Rome	1299
+		Ancaster		GB	ENG					52.98276	-0.53593	Europe/London	1294
+		Andrest		FR	76					43.31683	0.0612	Europe/Paris	1284
+		Angamankro		CI	90					7.49831	-5.1747	Africa/Abidjan	1266
+ano komi		Áno Kómi		GR	ESYE13					40.2266	21.82827	Europe/Athens	1263
+		Anga		CI	94					5.2147	-3.28774	Africa/Abidjan	1260
+		Andermatt		CH	UR					46.63565	8.59388	Europe/Zurich	1258
+		Anse La Raye		LC	01					13.94619	-61.03879	America/St_Lucia	1256
+anbi		Anbī		IR	01					37.5162	44.7657	Asia/Tehran	1254
+		Andelnans		FR	27					47.60267	6.86621	Europe/Paris	1250
+anghelesti		Anghelești		RO	40					46.07875	27.06459	Europe/Bucharest	1249
+		Anamakro		CI	81					7.35949	-4.00119	Africa/Abidjan	1237
+		Angersdorf		DE	14					51.46025	11.90705	Europe/Berlin	1237
+		Ankarsrum		SE	09					57.69896	16.33407	Europe/Stockholm	1234
+an nuway'imah		An Nuway‘imah		PS	WE					31.89212	35.43549	Asia/Hebron	1229
+		Angy		FR	32					49.32975	2.32854	Europe/Paris	1229
+		Andancette		FR	84					45.24858	4.8086	Europe/Paris	1229
+		Angevillers		FR	44					49.38815	6.0443	Europe/Paris	1227
+		Annelund		SE	28					57.98843	13.07483	Europe/Stockholm	1226
+		Angerberg		AT	07					47.50672	12.04033	Europe/Vienna	1225
+		Anchione		IT	16					43.82612	10.75844	Europe/Rome	1223
+		Antigny		FR	52					46.61989	-0.7692	Europe/Paris	1218
+ano lekhonia		Áno Lekhónia		GR	ESYE14					39.32763	23.05395	Europe/Athens	1214
+		Angresse		FR	75					43.65862	-1.37242	Europe/Paris	1207
+		Anstaing		FR	32					50.60473	3.19079	Europe/Paris	1205
+		Andriivka		UA	17					46.22099	30.08481	Europe/Kyiv	1203
+		Andocs		HU	17					46.64828	17.92773	Europe/Budapest	1193
+		Anvaing		BE	WAL					50.68318	3.56144	Europe/Brussels	1187
+		Antofagasta de la Sierra		AR	02					-26.05954	-67.40648	America/Argentina/Catamarca	1185
+		Andalusia		US	IL					41.4392	-90.71764	America/Chicago	1182
+antsahe		Antsahé		KM	01					-12.35639	44.5225	Indian/Comoro	1180
+angelochori		Angelochóri		GR	ESYE12					40.49717	22.8344	Europe/Athens	1178
+		Annahilt		GB	NIR					54.43333	-6.0	Europe/London	1170
+		Angaye		CI	92					9.59027	-3.2891	Africa/Abidjan	1160
+		Ansihuacuaro		MX	16					20.20085	-101.80627	America/Mexico_City	1160
+an nabi ilyas		An Nabī Ilyās		PS	WE					32.18482	35.0176	Asia/Hebron	1157
+		Andokro		CI	90					7.76098	-5.03847	Africa/Abidjan	1152
+		Antonne		FR	75					45.2126	0.82983	Europe/Paris	1150
+		Ansonia		US	OH					40.21449	-84.6369	America/New_York	1150
+anavra		Anávra		GR	ESYE14					39.18996	22.09308	Europe/Athens	1145
+		Andianou		CI	81					7.02067	-4.47278	Africa/Abidjan	1145
+		Angouassi		CI	98					7.00139	-5.40361	Africa/Abidjan	1144
+ano syros		Áno Sýros		GR	ESYE42					37.44997	24.93562	Europe/Athens	1138
+andre da rocha		André da Rocha		BR	23					-28.63056	-51.57167	America/Sao_Paulo	1135
+		Antran		FR	75					46.85489	0.54141	Europe/Paris	1133
+		Andrews		US	IN					40.86254	-85.60165	America/Indiana/Indianapolis	1133
+		Angerlo		NL	03					51.99583	6.13472	Europe/Amsterdam	1130
+		Anton		US	TX					33.8112	-102.16379	America/Chicago	1128
+		Angel Fire		US	NM					36.39309	-105.28501	America/Denver	1122
+		Angeghakot		AM	08					39.56952	45.94452	Asia/Yerevan	1121
+		Andover		US	OH					41.60672	-80.5723	America/New_York	1119
+		Anoia Superiore		IT	03					38.43144	16.0974	Europe/Rome	1114
+		Ansouis		FR	93					43.73771	5.46356	Europe/Paris	1114
+aneza		Anéza		GR	ESYE21					39.08658	20.923	Europe/Athens	1111
+		Antdorf		DE	02					47.75133	11.30845	Europe/Berlin	1106
+		Anouanze Bokaha		CI	81					7.00797	-4.84151	Africa/Abidjan	1101
+		Ansauvillers		FR	32					49.56523	2.38742	Europe/Paris	1098
+		Annville		US	KY					37.31925	-83.97048	America/New_York	1095
+		Anseroeul		BE	WAL					50.72739	3.5237	Europe/Brussels	1090
+		Ancy-le-Franc		FR	27					47.77586	4.16361	Europe/Paris	1089
+		Angan-Konankro		CI	81					6.77765	-4.89092	Africa/Abidjan	1081
+		Ankeveense Rade		NL	07					52.25891	5.1016	Europe/Amsterdam	1075
+		Annot		FR	93					43.96528	6.66879	Europe/Paris	1073
+		Andrijevica		ME	01					42.73389	19.79194	Europe/Podgorica	1073
+andres quintana roo		Andrés Quintana Roo		MX	27					17.70771	-93.01077	America/Mexico_City	1066
+		Anoia Inferiore		IT	03					38.43618	16.0794	Europe/Rome	1064
+		Angered		SE	28					57.78628	12.09852	Europe/Stockholm	1062
+		Antalovtsi		UA	25					48.62627	22.51644	Europe/Kyiv	1059
+		Andriyivka		UA	05					48.61735	37.28676	Europe/Kyiv	1044
+ande		Andé		FR	28					49.23163	1.24088	Europe/Paris	1043
+ancone		Ancône		FR	84					44.58107	4.72711	Europe/Paris	1042
+		Andance		FR	84					45.24059	4.79916	Europe/Paris	1036
+		Anihar		IN	23					31.1472	75.84873	Asia/Kolkata	1030
+anakasia		Anakasiá		GR	ESYE14					39.38112	22.97484	Europe/Athens	1012
+		Angath		AT	07					47.50758	12.06513	Europe/Vienna	1008
+		Andover		US	NY					42.15646	-77.79555	America/New_York	1008
+anyos		Anyós		AD	04					42.53465	1.5251	Europe/Andorra	1006
+		Antonio Rosales		MX	26					28.0767	-110.61171	America/Hermosillo	1006
+		Andalo		IT	17					46.16649	11.00432	Europe/Rome	1005
+		Anhiers		FR	32					50.40737	3.15512	Europe/Paris	1004
+andreesti		Andreești		RO	19					44.78948	23.55099	Europe/Bucharest	972
+		Ancarano		IT	01					42.83767	13.74662	Europe/Rome	946
+		Anzano di Puglia		IT	13					41.12162	15.28688	Europe/Rome	919
+		Andriano		IT	17					46.51762	11.23137	Europe/Rome	916
+		Antillo		IT	15					37.97937	15.24029	Europe/Rome	912
+		Anticoli Corrado		IT	07					42.00801	12.99049	Europe/Rome	886
+		Anger		AT	06					47.27422	15.69139	Europe/Vienna	854
+		Antau		AT	01					47.77377	16.47984	Europe/Vienna	758
+		Andali		IT	03					39.01281	16.76926	Europe/Rome	754
+		Anela		IT	14					40.44176	9.05743	Europe/Rome	652
+		Andajes		PE	15					-10.79254	-76.90888	America/Lima	621
+		Anta		PE	02					-9.35698	-77.59796	America/Lima	614
+		Antaparco		PE	09					-13.07643	-74.4115	America/Lima	555
+		Andalo Valtellino		IT	09					46.13599	9.47384	Europe/Rome	552
+		Antrona Schieranco		IT	12					46.06038	8.11461	Europe/Rome	544
+		Anchuelo		ES	29					40.46527	-3.26838	Europe/Madrid	540
+		Anguiano		ES	27					42.26381	-2.76463	Europe/Madrid	531
+anso		Ansó		ES	52					42.75785	-0.82947	Europe/Madrid	519
+		Anta		PE	09					-12.81216	-74.63851	America/Lima	517
+		Antonimina		IT	03					38.27298	16.14824	Europe/Rome	506
+		Anzola d'Ossola		IT	12					45.98897	8.34531	Europe/Rome	438
+		Andarapa		PE	03					-13.52611	-73.36611	America/Lima	427
+		Antignano		IT	12					44.84535	8.13494	Europe/Rome	421
+angues		Angüés		ES	52					42.11109	-0.15298	Europe/Madrid	419
+		Anra		PE	02					-9.23486	-76.92633	America/Lima	416
+antiguedad		Antigüedad		ES	55					41.94681	-4.12058	Europe/Madrid	400
+ancin		Ancín		ES	32					42.66047	-2.18885	Europe/Madrid	396
+		Andamarca		PE	12					-11.72832	-74.80217	America/Lima	395
+		Antronapiana		IT	12					46.06091	8.11519	Europe/Rome	392
+		Anfo		IT	09					45.76575	10.49382	Europe/Rome	390
+		Andrate		IT	12					45.52633	7.88145	Europe/Rome	388
+		Andilla		ES	60					39.83333	-0.8	Europe/Madrid	384
+		Anabar		NR	02					-0.50845	166.95326	Pacific/Nauru	378
+		Anibare		NR	04					-0.52792	166.95249	Pacific/Nauru	373
+		Andaray		PE	04					-15.79667	-72.86056	America/Lima	351
+		Anversa degli Abruzzi		IT	01					41.99478	13.80379	Europe/Rome	347
+anguia		Anguía		PE	06					-6.34234	-78.60506	America/Lima	339
+		Anguciana		ES	27					42.57421	-2.90124	Europe/Madrid	335
+		Anras		AT	07					46.77389	12.56083	Europe/Vienna	327
+		Andaymarca		PE	09					-12.31541	-74.63536	America/Lima	306
+		Anchonga		PE	09					-12.91307	-74.69135	America/Lima	280
+		Anaya de Alba		ES	55					40.72828	-5.49266	Europe/Madrid	277
+anthiro		Anthiró		GR	ESYE14					39.34722	21.45833	Europe/Athens	270
+		Anguita		ES	54					41.02659	-2.36849	Europe/Madrid	254
+antey-saint-andre		Antey-Saint-Andrè		IT	19					45.80603	7.58666	Europe/Rome	247
+		Antagnod		IT	19					45.81484	7.68931	Europe/Rome	242
+		Anduins		IT	06					46.23311	12.95829	Europe/Rome	229
+		Anderson		US	TX					30.48715	-95.9869	America/Chicago	229
+		Anterivo		IT	17					46.2781	11.36665	Europe/Rome	226
+		Andreis		IT	06					46.20146	12.61448	Europe/Rome	201
+		Anento		ES	52					41.06958	-1.33375	Europe/Madrid	200
+		Aniso		PE	05					-14.80727	-73.28221	America/Lima	195
+		Angaur State		PW	03					6.90601	134.12997	Pacific/Palau	188
+ano kalentini		Áno Kalentíni		GR	ESYE21					39.25	21.18528	Europe/Athens	172
+antillon		Antillón		ES	52					42.03639	-0.16239	Europe/Madrid	168
+		Anguix		ES	55					41.75331	-3.93125	Europe/Madrid	138
+		Andlersdorf		AT	03					48.18333	16.66667	Europe/Vienna	137
+		Anaya		ES	55					40.99184	-4.3095	Europe/Madrid	137
+ane		Añe		ES	55					41.03702	-4.29462	Europe/Madrid	124
+anover de tormes		Añover de Tormes		ES	55					41.13658	-5.91585	Europe/Madrid	100
+		Anquela del Ducado		ES	54					40.97084	-2.13066	Europe/Madrid	87
+		Angrogna		IT	12					44.84354	7.22422	Europe/Rome	28
+		Anquela del Pedregal		ES	54					40.74336	-1.73697	Europe/Madrid	21
+anadon		Anadón		ES	52					40.98225	-0.98367	Europe/Madrid	19
+an nazir		An Naz̧īr		YE	15					16.90916	43.26226	Asia/Aden	0
+an nadirah		An Nādirah		YE	23					14.09628	44.47559	Asia/Aden	0
+an nashabiyah		An Nashābīyah		SY	08					33.51051	36.48569	Asia/Damascus	0
+an nasirah		An Nāşirah		SY	11					34.78769	36.28559	Asia/Damascus	0
+antiparos		Antíparos		GR	ESYE42					37.0394	25.08258	Europe/Athens	0
+anafi		Anáfi		GR	ESYE42					36.35	25.76667	Europe/Athens	0
+an nasirah		An Nāşirah		YE	19					15.77277	43.80902	Asia/Aden	0
+		Anzorey		RU	22					43.35582	43.94143	Europe/Moscow	0
+		Antsla		EE	21					57.82556	26.54056	Europe/Tallinn	0
+		Antonivka		UA	19					51.31483	26.30156	Europe/Kyiv	0
+		Andrushky		UA	27					49.88036	29.34353	Europe/Kyiv	0
+		Andramasina		MG	11					-19.18785	47.59016	Indian/Antananarivo	0
+anbun		Āṅbuṅ		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.2802	87.70618	Asia/Kathmandu	0
+androli		Androli̇̄		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.5683	84.19237	Asia/Kathmandu	0
+		Anh Son		VN	40					18.969	105.075	Asia/Bangkok	0
+an lao		An Lão		VN	52					14.61241	108.8899	Asia/Ho_Chi_Minh	0
+an duong		An Dương		VN	31					20.86382	106.6133	Asia/Bangkok	0
+an chau		An Châu		VN	24					21.33465	106.84934	Asia/Bangkok	0
+an bien		An Biên		VN	91					9.81532	105.06366	Asia/Ho_Chi_Minh	0
+		Ansus		ID	36					-1.7256	135.8115	Asia/Jayapura	0
+		Ankola		ID	30					-7.3071	107.1272	Asia/Jakarta	0
+		Anggana		ID	14					-0.5705	117.2844	Asia/Makassar	0
+		Andoolo		ID	22					-4.3273	122.2522	Asia/Makassar	0
+		Antequera		PH	07					9.7809	123.8988	Asia/Manila	0
+		Anini-y		PH	06					10.4312	121.927	Asia/Manila	0
+		Anilao		PH	06					10.97778	122.75222	Asia/Manila	0
+		Anda		PH	07					9.746	124.5767	Asia/Manila	0
+		Anao		PH	03					15.7291	120.6253	Asia/Manila	0
+		Anahawan		PH	08					10.27722	125.2625	Asia/Manila	0
+		Ansu		CN	10					39.0175	115.65063	Asia/Shanghai	0
+		Anguo		CN	10					38.42009	115.32357	Asia/Shanghai	0
+		Anci		CN	10					39.4918	116.70358	Asia/Shanghai	0
+		Anxi		CN	07					25.05706	118.18203	Asia/Shanghai	0
+		Anren Chengguanzhen		CN	11					26.71413	113.26726	Asia/Shanghai	0
+		Anping		CN	10					38.23143	115.51108	Asia/Shanghai	0
+		Anju		CN	32					30.34956	105.45594	Asia/Shanghai	0
+		Andongwei		CN	25					35.1294	119.276	Asia/Shanghai	0
+ang'angxi		Ang’angxi		CN	08					47.15686	123.80643	Asia/Shanghai	0
+		Angoram Village		PG	11					-4.0518	144.0728	Pacific/Port_Moresby	0
+		Angware		NG	49					9.99105	9.10811	Africa/Lagos	0
+		Anaku		NG	25					6.46875	6.92893	Africa/Lagos	0
+angara-debou		Angara-Débou		BJ	07					11.32454	3.05886	Africa/Porto-Novo	0
+		Anchuras		ES	54					39.48059	-4.83381	Europe/Madrid	0
+		Anergui		MA	05					32.06914	-5.93961	Africa/Casablanca	0
+		Ansty		GB	ENG					51.03639	-2.06389	Europe/London	0
+		Ancroft		GB	ENG					55.7	-2.0	Europe/London	0
+		Anadia		PT	02					40.43841	-8.43352	Europe/Lisbon	0
+		Annaberg		AT	03					47.87134	15.37648	Europe/Vienna	0
+		Andreas		IM	9782164					54.36667	-4.43333	Europe/Isle_of_Man	0
+anzuola		Antzuola		ES	59					43.09725	-2.37998	Europe/Madrid	0
+anorbe		Añorbe		ES	32					42.65732	-1.7149	Europe/Madrid	0
+		Anoeta		ES	59					43.16241	-2.07107	Europe/Madrid	0
+angelica		Angélica		BR	11					-22.15988	-53.77217	America/Campo_Grande	0
+		Antilla		CU	12					20.83168	-75.73596	America/Havana	0
+antonio jose de holguin		Antonio José de Holguín		EC	07					-1.09798	-78.60374	America/Guayaquil	0
+		Antonio Sotomayor		EC	13					-1.64229	-79.80217	America/Guayaquil	0
+		Anchayacu		EC	09					0.95464	-79.05901	America/Guayaquil	0
+animas		Ánimas		CO	11					5.28066	-76.63025	America/Bogota	0
+anza		Anzá		CO	02					6.30322	-75.85381	America/Bogota	0
+anori		Anorí		CO	02					7.07273	-75.14768	America/Bogota	0
+		Angasmarca		PE	13					-8.13333	-78.06667	America/Lima	0
+		Andamarca		BO	05					-18.77934	-67.50753	America/La_Paz	0
+		Antauta		PE	21					-14.29974	-70.29195	America/Lima	0
+		Antabamba		PE	03					-14.36056	-72.87556	America/Lima	0
+		Andamarca		PE	05					-14.38722	-73.96083	America/Lima	0
+		Andahuaylillas		PE	08					-13.6725	-71.67944	America/Lima	0
+		Andahua		PE	04					-15.49948	-72.35723	America/Lima	0
+		Ancahuasi		PE	08					-13.45737	-72.30042	America/Lima	0
+		Ananea		PE	21					-14.67851	-69.53514	America/Lima	0
+		Angkup		ID	01					4.6216	96.7228	Asia/Jakarta	0
+		Annae		KR	05					36.39435	127.66031	Asia/Seoul	0
+		Annam		KR	05					36.3568	127.67282	Asia/Seoul	0
+		An Najd		YE	20					14.42152	45.29596	Asia/Aden	0
+		Anyar		ID	17					-8.2301	116.425	Asia/Makassar	0
+		Andheri		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.17363	86.9667	Asia/Kathmandu	0
+		Anptari		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.37598	87.13663	Asia/Kathmandu	0
+		Angtang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.02202	87.10903	Asia/Kathmandu	0
+		Anptari Forest Check Post		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.71212	84.44523	Asia/Kathmandu	0
+		Anandachok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67435	84.45398	Asia/Kathmandu	0
+		Anandapur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67002	84.38715	Asia/Kathmandu	0
+		Anptari		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.70698	84.44251	Asia/Kathmandu	0
+		Anandapur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67024	84.39505	Asia/Kathmandu	0
+		Anptar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.66441	84.69503	Asia/Kathmandu	0
+		Anppani		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.64254	84.68852	Asia/Kathmandu	0
+		Androli		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.56823	84.1939	Asia/Kathmandu	0
+		Angeri		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21289	80.67693	Asia/Kathmandu	0
+		Anchal		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34973	80.37644	Asia/Kathmandu	0
+		Anchal		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34814	80.37086	Asia/Kathmandu	0
+		Anatola		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38945	80.67159	Asia/Kathmandu	0
+		Anglegada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31381	80.67012	Asia/Kathmandu	0
+		Anatoli		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21222	80.39753	Asia/Kathmandu	0
+		Angaldanda		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.98769	81.51728	Asia/Kathmandu	0
+		Angarneta		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.21305	82.15693	Asia/Kathmandu	0
+		Antare		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.90865	82.70299	Asia/Kathmandu	0
+		Anppata		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.94398	82.63513	Asia/Kathmandu	0
+		Angri		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.98406	82.97984	Asia/Kathmandu	0
+		Antawa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.6903	82.5369	Asia/Kathmandu	0
+		Andheri		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.03623	83.0915	Asia/Kathmandu	0
+		Anpkholi		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.01373	82.54645	Asia/Kathmandu	0
+		Anadi		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.7589	80.68106	Asia/Kathmandu	0
+		Anpchaur		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75754	84.99797	Asia/Kathmandu	0
+		Anpchaur		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75706	85.00123	Asia/Kathmandu	0
+		Anakanyamai		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.96875	84.81469	Asia/Kathmandu	0
+		Anpchaur		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.72915	85.21106	Asia/Kathmandu	0
+		Anptar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.78638	84.83529	Asia/Kathmandu	0
+		Anpghari		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76233	85.20956	Asia/Kathmandu	0
+		Anpghari		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.74509	85.19211	Asia/Kathmandu	0
+		Anapchaur		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.89198	82.82513	Asia/Kathmandu	0
+		Anpchaur		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.01065	84.91718	Asia/Kathmandu	0
+		Anpchaur		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.92098	84.90721	Asia/Kathmandu	0
+		Ankhisalla		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.96306	87.24423	Asia/Kathmandu	0
+		Andheri Pokhari		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.07345	83.11484	Asia/Kathmandu	0
+		Andherighat		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.09106	87.20828	Asia/Kathmandu	0
+		Andheri		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.92009	87.49664	Asia/Kathmandu	0
+		Andrung		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.12619	87.31673	Asia/Kathmandu	0
+		Andrung		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.14029	87.31906	Asia/Kathmandu	0
+		Anpbote		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.87898	87.33576	Asia/Kathmandu	0
+		Andupatti		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.76451	85.98459	Asia/Kathmandu	0
+		Anandapur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.88258	85.95233	Asia/Kathmandu	0
+		Annadanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.93349	83.24258	Asia/Kathmandu	0
+		Anpchaudi		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.89317	86.23009	Asia/Kathmandu	0
+		Antidanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.88134	83.2624	Asia/Kathmandu	0
+		Angole		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.85859	86.55658	Asia/Kathmandu	0
+		Anpghat		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.86385	82.87776	Asia/Kathmandu	0
+		Anpchaur		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.82663	83.12602	Asia/Kathmandu	0
+		Ana		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20772	80.98591	Asia/Kathmandu	0
+		Andherikhet		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08964	81.02682	Asia/Kathmandu	0
+		Antola		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23368	80.97712	Asia/Kathmandu	0
+		Ankhara		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05212	80.83812	Asia/Kathmandu	0
+		Anarkatte		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05466	80.7775	Asia/Kathmandu	0
+		Anyaul		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26864	80.87622	Asia/Kathmandu	0
+		Anado		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21776	81.07631	Asia/Kathmandu	0
+		Andherikholagaun		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.29252	83.24182	Asia/Kathmandu	0
+		Anppipal		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.07134	84.54082	Asia/Kathmandu	0
+		Anpgairi		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76503	84.81569	Asia/Kathmandu	0
+		Antu		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.14612	84.60298	Asia/Kathmandu	0
+		Anpchaur		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.0272	84.62911	Asia/Kathmandu	0
+		Anptar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.02315	84.49017	Asia/Kathmandu	0
+		Anpswanra		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.08518	84.67784	Asia/Kathmandu	0
+		Andrapa		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.37566	83.20272	Asia/Kathmandu	0
+		Angatari Phant		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.10406	83.43742	Asia/Kathmandu	0
+		Andrapa		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.37729	83.19891	Asia/Kathmandu	0
+		Anpchaur Gaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.07091	83.36559	Asia/Kathmandu	0
+		Annual Fair (Shrawan)		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.69288	82.18218	Asia/Kathmandu	0
+		Andharaja		NP	1	Ilam	इलाम	Koshi	कोशी	26.75881	87.7104	Asia/Kathmandu	0
+		Andang		NP	1	Ilam	इलाम	Koshi	कोशी	26.92103	87.78566	Asia/Kathmandu	0
+		Anpgachhi		NP	1	Ilam	इलाम	Koshi	कोशी	26.81154	88.17557	Asia/Kathmandu	0
+		Anlabung		NP	1	Ilam	इलाम	Koshi	कोशी	26.84906	87.78008	Asia/Kathmandu	0
+		Andheri		NP	1	Ilam	इलाम	Koshi	कोशी	26.99568	88.05571	Asia/Kathmandu	0
+		Angerital		NP	1	Ilam	इलाम	Koshi	कोशी	27.05897	87.98534	Asia/Kathmandu	0
+		Angchere		NP	1	Ilam	इलाम	Koshi	कोशी	26.9458	87.74365	Asia/Kathmandu	0
+		Anchereng		NP	1	Ilam	इलाम	Koshi	कोशी	26.94016	87.75546	Asia/Kathmandu	0
+		Antudanda		NP	1	Ilam	इलाम	Koshi	कोशी	26.87884	88.13329	Asia/Kathmandu	0
+		Antu		NP	1	Ilam	इलाम	Koshi	कोशी	26.88487	88.11737	Asia/Kathmandu	0
+		Andrakot		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.752	81.93578	Asia/Kathmandu	0
+		Andrakot		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.75033	81.93415	Asia/Kathmandu	0
+		Anarmani Birta Bajar		NP	1	Jhapa	झापा	Koshi	कोशी	26.62346	87.99383	Asia/Kathmandu	0
+		Anarmani Birta Bajar		NP	1	Jhapa	झापा	Koshi	कोशी	26.62841	87.99418	Asia/Kathmandu	0
+		Anjani Kamat		NP	1	Jhapa	झापा	Koshi	कोशी	26.49424	87.77468	Asia/Kathmandu	0
+		Anjanimod		NP	1	Jhapa	झापा	Koshi	कोशी	26.5601	88.06574	Asia/Kathmandu	0
+		Anpgachhi		NP	1	Jhapa	झापा	Koshi	कोशी	26.51617	88.08896	Asia/Kathmandu	0
+		Anpe		NP	1	Jhapa	झापा	Koshi	कोशी	26.76549	88.06346	Asia/Kathmandu	0
+		Angaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.42032	82.03892	Asia/Kathmandu	0
+		Ankhaphute		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64131	81.0368	Asia/Kathmandu	0
+		Andaiya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.75877	80.80728	Asia/Kathmandu	0
+		Andaiya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.75022	80.80963	Asia/Kathmandu	0
+		Andaiya		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.87503	80.2428	Asia/Kathmandu	0
+		Andaiya		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.87012	80.25339	Asia/Kathmandu	0
+		Andaiya		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.87729	80.24679	Asia/Kathmandu	0
+		Andaiya		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.87888	80.25058	Asia/Kathmandu	0
+		Anandbag		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.55632	83.05511	Asia/Kathmandu	0
+		Anarath		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.58428	83.17345	Asia/Kathmandu	0
+		Anchalpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.68926	82.79647	Asia/Kathmandu	0
+		Angbang		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.32117	83.76959	Asia/Kathmandu	0
+		Annapurna Base Camp		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.53082	83.88072	Asia/Kathmandu	0
+		Annapurna  IV		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.53934	84.08468	Asia/Kathmandu	0
+		Ankhe		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.29043	83.4182	Asia/Kathmandu	0
+		Anadu		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.21115	83.94	Asia/Kathmandu	0
+		Anante Thanti		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.32293	83.90386	Asia/Kathmandu	0
+		Anamnagar		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.69887	85.33257	Asia/Kathmandu	0
+		Anaikot		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.67532	85.58403	Asia/Kathmandu	0
+		Andheri		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.63113	85.5149	Asia/Kathmandu	0
+		Anpghari		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.63431	85.65688	Asia/Kathmandu	0
+		Anpghari		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.63266	85.65135	Asia/Kathmandu	0
+		Anredanda		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.44626	85.51411	Asia/Kathmandu	0
+		Anptar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.3543	85.54781	Asia/Kathmandu	0
+		Anpghat		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.59708	85.72592	Asia/Kathmandu	0
+		Anptar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.37288	85.51847	Asia/Kathmandu	0
+		Angdheri		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.58166	85.57243	Asia/Kathmandu	0
+		Angal		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.66474	85.52411	Asia/Kathmandu	0
+		Andheri		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.91951	86.92077	Asia/Kathmandu	0
+		Andheri		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.06414	86.95614	Asia/Kathmandu	0
+		Antedanda		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.50337	85.36591	Asia/Kathmandu	0
+		Anpchaur		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.10534	84.48541	Asia/Kathmandu	0
+		Anpchaur		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.11078	84.30725	Asia/Kathmandu	0
+		Antarghuji		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.26764	84.22989	Asia/Kathmandu	0
+		Ankar		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.67126	85.77508	Asia/Kathmandu	0
+		Annari		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47745	80.5518	Asia/Kathmandu	0
+		Anarban		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.81397	85.8781	Asia/Kathmandu	0
+		Anaittha		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.70192	85.82649	Asia/Kathmandu	0
+		Anpchaur		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.68795	85.03142	Asia/Kathmandu	0
+		Andhiyari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.4108	85.36592	Asia/Kathmandu	0
+		Anpchaur		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.52068	85.05302	Asia/Kathmandu	0
+		Angti		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.60824	84.91681	Asia/Kathmandu	0
+		Anpdamar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.26484	85.33896	Asia/Kathmandu	0
+		Antaredanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.26925	85.27647	Asia/Kathmandu	0
+		Anpdamar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.21473	85.36252	Asia/Kathmandu	0
+		Angadajor		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.2508	85.2726	Asia/Kathmandu	0
+		Anpchaur		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.52713	85.09342	Asia/Kathmandu	0
+		Angare		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.64473	85.07377	Asia/Kathmandu	0
+		Andheri		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.28969	85.19826	Asia/Kathmandu	0
+		Anpdamar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.27721	85.18831	Asia/Kathmandu	0
+		Annapurna  II		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.53788	84.12323	Asia/Kathmandu	0
+		Annapurna  III		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.58713	83.99111	Asia/Kathmandu	0
+		Antutol		NP	1	Morang	मोरङ	Koshi	कोशी	26.51882	87.42809	Asia/Kathmandu	0
+		Anphar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52952	80.47642	Asia/Kathmandu	0
+		Anptar		NP	1	Morang	मोरङ	Koshi	कोशी	26.76208	87.43728	Asia/Kathmandu	0
+		Andheri		NP	1	Morang	मोरङ	Koshi	कोशी	26.78115	87.48394	Asia/Kathmandu	0
+		Annantaramchok		NP	1	Morang	मोरङ	Koshi	कोशी	26.46815	87.32901	Asia/Kathmandu	0
+		Anhaledangi		NP	1	Morang	मोरङ	Koshi	कोशी	26.7529	87.37202	Asia/Kathmandu	0
+		Anptar		NP	1	Morang	मोरङ	Koshi	कोशी	26.79292	87.36886	Asia/Kathmandu	0
+		Ansa Goth		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.6427	81.90532	Asia/Kathmandu	0
+		Annapurna South		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.52084	83.8091	Asia/Kathmandu	0
+		Angade Gada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44512	80.68803	Asia/Kathmandu	0
+		Angchawl		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.55198	83.65234	Asia/Kathmandu	0
+		Anptari		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.70123	84.18025	Asia/Kathmandu	0
+		Antikhan		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98732	81.30836	Asia/Kathmandu	0
+		Anikramh		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.73031	83.88001	Asia/Kathmandu	0
+		Anpchaur		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.86109	85.15945	Asia/Kathmandu	0
+		Angutar		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.95363	85.1638	Asia/Kathmandu	0
+		Anpghari		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.89597	85.14747	Asia/Kathmandu	0
+		Ankure		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.98564	85.1193	Asia/Kathmandu	0
+		Anpchaur		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.88453	85.2704	Asia/Kathmandu	0
+		Andherikholagaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.82985	85.0448	Asia/Kathmandu	0
+		Anptar		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93686	85.10176	Asia/Kathmandu	0
+		Ankure		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.98928	85.13015	Asia/Kathmandu	0
+		Anpchaur		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93846	85.31558	Asia/Kathmandu	0
+		Aneripati		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.97861	85.29184	Asia/Kathmandu	0
+		Anpchaur		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.86698	85.01647	Asia/Kathmandu	0
+		Ankhatare		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.89217	85.00751	Asia/Kathmandu	0
+		Anrukharka		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.91872	85.35823	Asia/Kathmandu	0
+		Anpdanda		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.9205	85.32699	Asia/Kathmandu	0
+		Andheri		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.25508	86.2885	Asia/Kathmandu	0
+		Andheri		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.29415	86.63642	Asia/Kathmandu	0
+		Anpswanra		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.29663	86.62008	Asia/Kathmandu	0
+		Anpchaur		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83923	83.58738	Asia/Kathmandu	0
+		Ansid		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.64234	80.64091	Asia/Kathmandu	0
+		Angna		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.01226	87.59668	Asia/Kathmandu	0
+		Anna		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.99527	87.59249	Asia/Kathmandu	0
+		Angsarang		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.0422	87.69215	Asia/Kathmandu	0
+		Anpchok		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.25994	87.76775	Asia/Kathmandu	0
+		Ansi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52369	80.38322	Asia/Kathmandu	0
+		Antap		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.6342	80.73269	Asia/Kathmandu	0
+		Andere		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.04175	87.78681	Asia/Kathmandu	0
+		Anene		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.16049	87.82736	Asia/Kathmandu	0
+		Annechaur		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.35512	83.60607	Asia/Kathmandu	0
+		Anpdhara		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15443	82.82831	Asia/Kathmandu	0
+		Antar Tol		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.11188	82.94021	Asia/Kathmandu	0
+		Anp Pata		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.10407	82.93637	Asia/Kathmandu	0
+		Anpchaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.07479	82.78596	Asia/Kathmandu	0
+		Andheri		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.17773	82.88238	Asia/Kathmandu	0
+		Anpchaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.06462	82.82665	Asia/Kathmandu	0
+		Anpchaur		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.40189	86.04999	Asia/Kathmandu	0
+		Anarikholi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54559	80.61251	Asia/Kathmandu	0
+		Angitar		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.45468	85.9609	Asia/Kathmandu	0
+		Anggerepani		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.45313	86.02018	Asia/Kathmandu	0
+		Anpchaur		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	27.9813	85.24624	Asia/Kathmandu	0
+		Anpchaur		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	27.98241	85.25179	Asia/Kathmandu	0
+		Anarikholi Goth		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44024	80.89911	Asia/Kathmandu	0
+		Anarikholi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4361	80.88547	Asia/Kathmandu	0
+		Anerikholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.34748	82.40503	Asia/Kathmandu	0
+		Anpchaur		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.24045	82.63678	Asia/Kathmandu	0
+		Anarkholi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40244	80.62546	Asia/Kathmandu	0
+		Anarkholigaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40197	80.62327	Asia/Kathmandu	0
+		Anarigaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00558	81.22113	Asia/Kathmandu	0
+		Anapani		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.76398	82.28943	Asia/Kathmandu	0
+		Anaha		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.88297	82.50305	Asia/Kathmandu	0
+		Angaun		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.68766	82.72867	Asia/Kathmandu	0
+		Angaribang Dhuri		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.5005	82.66443	Asia/Kathmandu	0
+		Anau		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.66153	82.52331	Asia/Kathmandu	0
+		Anandaban		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.63649	83.46146	Asia/Kathmandu	0
+		Anchalpur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.52691	83.45357	Asia/Kathmandu	0
+		Anjada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50875	81.00806	Asia/Kathmandu	0
+		Andherikholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.50978	82.14354	Asia/Kathmandu	0
+		Andherikholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.56779	82.36124	Asia/Kathmandu	0
+		Anpgairi		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.32368	81.87018	Asia/Kathmandu	0
+		Anurudra		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.24968	82.13823	Asia/Kathmandu	0
+		Anpchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.43532	81.99827	Asia/Kathmandu	0
+		Anpchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.43103	82.00195	Asia/Kathmandu	0
+		Antipakha		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.53548	82.10708	Asia/Kathmandu	0
+		Anptari		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.37437	87.24687	Asia/Kathmandu	0
+		Anptari		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.38105	87.24589	Asia/Kathmandu	0
+		Angala		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.44285	87.16231	Asia/Kathmandu	0
+		Andipatti		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.52267	86.84795	Asia/Kathmandu	0
+		Andipatti		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.53754	86.7008	Asia/Kathmandu	0
+		Anandanagar		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.01939	85.66034	Asia/Kathmandu	0
+		Andheri		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.16464	85.69452	Asia/Kathmandu	0
+		Anpchauri		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.10451	85.74046	Asia/Kathmandu	0
+		Anptar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.06465	86.2511	Asia/Kathmandu	0
+		Anpdanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.06899	86.274	Asia/Kathmandu	0
+		Andheri		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.37359	85.80061	Asia/Kathmandu	0
+		Anpdanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	26.98397	86.28081	Asia/Kathmandu	0
+		Anetar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09488	86.25882	Asia/Kathmandu	0
+		Anptar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.03667	86.3699	Asia/Kathmandu	0
+		Anpchaur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24139	85.69525	Asia/Kathmandu	0
+		Andheri		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22275	85.93103	Asia/Kathmandu	0
+		Anptar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.29414	85.60892	Asia/Kathmandu	0
+		Andheri		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.29056	85.66069	Asia/Kathmandu	0
+		Andheri		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.18374	85.64592	Asia/Kathmandu	0
+		Anptar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.1372	86.18936	Asia/Kathmandu	0
+		Anptar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.30226	85.57362	Asia/Kathmandu	0
+		Anpdanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.346	85.74226	Asia/Kathmandu	0
+		Anpdanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17335	85.92457	Asia/Kathmandu	0
+		Andheri		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.15292	86.3445	Asia/Kathmandu	0
+		Anptar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16849	86.32509	Asia/Kathmandu	0
+		Anpchaur		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.77899	85.63272	Asia/Kathmandu	0
+		Anpchaur		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.79365	85.5684	Asia/Kathmandu	0
+		Anptar		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.73898	85.62351	Asia/Kathmandu	0
+		Andheri		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.72185	85.74626	Asia/Kathmandu	0
+		Ange		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.86923	85.61966	Asia/Kathmandu	0
+		Anthali		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.86566	85.91118	Asia/Kathmandu	0
+		Antarpu		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.7157	85.85081	Asia/Kathmandu	0
+		Anptar		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.83	86.51367	Asia/Kathmandu	0
+		Andraha		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.82075	86.37856	Asia/Kathmandu	0
+		Angpang		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.43914	86.54582	Asia/Kathmandu	0
+		Andramath		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.73735	87.19976	Asia/Kathmandu	0
+		Andheri		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.84483	87.22297	Asia/Kathmandu	0
+		Anptar		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.83251	87.26878	Asia/Kathmandu	0
+		Angaumuda		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54977	81.13075	Asia/Kathmandu	0
+		Anpgachhi		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.69026	87.27962	Asia/Kathmandu	0
+		Anandatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.71694	87.10541	Asia/Kathmandu	0
+		Anptar		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.7805	87.32272	Asia/Kathmandu	0
+		Anptar		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.79521	87.31489	Asia/Kathmandu	0
+		Anantanagar Buddhachok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.58026	87.24623	Asia/Kathmandu	0
+		Anpkholagaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.46105	81.86982	Asia/Kathmandu	0
+		Anpgaira		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.46122	81.93106	Asia/Kathmandu	0
+		Anthe Pokhari		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.89507	81.2979	Asia/Kathmandu	0
+		Andi		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.51712	81.57902	Asia/Kathmandu	0
+		Anpsuti		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.4403	81.68347	Asia/Kathmandu	0
+		Anpkholigaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.48899	81.5978	Asia/Kathmandu	0
+		Antarkada		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.72518	81.54582	Asia/Kathmandu	0
+		Anpkholi		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.39165	81.90438	Asia/Kathmandu	0
+		Anp Takura		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.39103	81.89728	Asia/Kathmandu	0
+		Anbhang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.05346	83.71535	Asia/Kathmandu	0
+		Anbhang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.05083	83.71213	Asia/Kathmandu	0
+		Anardi		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.57544	81.47703	Asia/Kathmandu	0
+		Andhi Chaughara		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.92515	83.7874	Asia/Kathmandu	0
+		Andhighat		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.89252	83.79339	Asia/Kathmandu	0
+		Andigaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.90993	83.78224	Asia/Kathmandu	0
+		Anpchaur		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.91291	83.74529	Asia/Kathmandu	0
+		Anli		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4333	81.29577	Asia/Kathmandu	0
+		Anpdanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.8363	84.53553	Asia/Kathmandu	0
+		Anpchaur		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.87729	84.53747	Asia/Kathmandu	0
+		Angetari		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90839	84.40979	Asia/Kathmandu	0
+		Angetar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90417	84.40021	Asia/Kathmandu	0
+		Anpthok		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90811	84.23838	Asia/Kathmandu	0
+		Anptar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.75711	84.32959	Asia/Kathmandu	0
+		Anpthok		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92453	84.17646	Asia/Kathmandu	0
+		Anpswanra		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.95867	84.30215	Asia/Kathmandu	0
+		Anpgairi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.06711	84.45756	Asia/Kathmandu	0
+		Anptari		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.86855	84.07024	Asia/Kathmandu	0
+		Ankhop		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.3031	87.90137	Asia/Kathmandu	0
+		Angepa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.30186	87.92326	Asia/Kathmandu	0
+		Anmbebung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.39121	87.61945	Asia/Kathmandu	0
+		Anbebung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.46171	87.7085	Asia/Kathmandu	0
+		Angedin		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.34372	87.64322	Asia/Kathmandu	0
+		Angu		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.38351	87.5841	Asia/Kathmandu	0
+		Andim		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.06829	87.4337	Asia/Kathmandu	0
+		Andheri		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.02374	87.53745	Asia/Kathmandu	0
+		Anptar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.96151	86.71887	Asia/Kathmandu	0
+		Anpdamar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.84074	86.93611	Asia/Kathmandu	0
+		Anpdanda		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.79572	86.91395	Asia/Kathmandu	0
+		Andheri		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.77887	86.81624	Asia/Kathmandu	0
+		Anpdanda		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.92024	86.67662	Asia/Kathmandu	0
+		Andheri		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.85557	87.06254	Asia/Kathmandu	0
+		Anmarang		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.90735	87.14612	Asia/Kathmandu	0
+		Anptar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.92105	86.46221	Asia/Kathmandu	0
+		Anpdanda		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.09237	86.41246	Asia/Kathmandu	0
+		Anptar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.00332	86.48403	Asia/Kathmandu	0
+		Anmbote		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.00167	86.47589	Asia/Kathmandu	0
+		Anpchauri		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.83386	86.60359	Asia/Kathmandu	0
+		Anpsota		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.83132	86.66016	Asia/Kathmandu	0
+		Anpchaur		NP	2	Bara	बारा	Madhesh	मधेश	27.28419	85.10438	Asia/Kathmandu	0
+		Anand Nagar		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.39012	81.18775	Asia/Kathmandu	0
+		Anand Nagar		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.48246	81.17142	Asia/Kathmandu	0
+		Anantapur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.43768	81.09408	Asia/Kathmandu	0
+		Annapurna		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.20802	86.97048	Asia/Kathmandu	0
+an chau		An Châu		VN	91					10.44559	105.38622	Asia/Ho_Chi_Minh	0
+an phu		An Phú		VN	91					10.81591	105.09038	Asia/Ho_Chi_Minh	0
+		Andriiashivka		UA	21					50.57093	33.36225	Europe/Kyiv	0
+		Angan		ID	01					5.60572	95.39144	Asia/Jakarta	0
+an lao		An Lão		VN	31					20.82294	106.55575	Asia/Bangkok	0
+		Anning Xilu		CN	15					36.1035	103.71928	Asia/Shanghai	0
+an thi		Ân Thi		VN	33					20.81835	106.09118	Asia/Bangkok	0
+		Angkimang		ID	12					-2.7344	115.3101	Asia/Makassar	0
+		Anjirserapat		ID	13					-3.0391	114.3845	Asia/Pontianak	0
+		Anjirmuara		ID	12					-3.1973	114.5667	Asia/Makassar	0
+		Andosilla		ES	32					42.37729	-1.94267	Europe/Madrid	0
+angitar		Āngiṭār		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.96844	85.1803	Asia/Kathmandu	0
+andheri		Aṅdheri̇̄		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.58004	85.56986	Asia/Kathmandu	0
+ankura		Ānkurā		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.37901	85.60064	Asia/Kathmandu	0
+anpchaur		Ānpchaur		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.43182	85.93175	Asia/Kathmandu	0
+andheri		Āndheri̇̄		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.41818	85.16391	Asia/Kathmandu	0
+anpan		Āṅpāṅ		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.43586	86.54348	Asia/Kathmandu	0
+		Andoung Meas		KH	23					13.86724	107.29682	Asia/Phnom_Penh	0
+		Angkor Thum		KH	24					13.48339	103.87413	Asia/Phnom_Penh	0
+		Angkor Chum		KH	24					13.68385	103.6479	Asia/Phnom_Penh	0
+anmaran		Āṅmārāṅ		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.90628	87.14311	Asia/Kathmandu	0
+andan		Āṅdāṅ		NP	1	Ilam	इलाम	Koshi	कोशी	26.91911	87.78401	Asia/Kathmandu	0
+antan		Āṅtāṅ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.02051	87.10627	Asia/Kathmandu	0
+ansaran		Aṅsarāṅ		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.04106	87.68858	Asia/Kathmandu	0
+andrun		Āndruṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.12902	87.31231	Asia/Kathmandu	0
+angaldada		Aṅgālḍā̃ḍā		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.98651	81.51499	Asia/Kathmandu	0
+		Antsampanimahazo		MG	12					-19.63988	47.1565	Indian/Antananarivo	0
+		Anserma		CO	37					5.23426	-75.78539	America/Bogota	0
+angau		Aṅgāũ		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.68631	82.72738	Asia/Kathmandu	0
+anban		Āṅbāṅ		NP	4			Gandaki Pradesh	गण्डकी	28.31873	83.77005	Asia/Kathmandu	0
+anradi		Anrāḍi̇̄		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.57419	81.47887	Asia/Kathmandu	0
+anchawal		Aṅchāwāl		NP	5			Lumbini Province	लुम्बिनी	27.55073	83.64954	Asia/Kathmandu	0
+annadada		Annaḍā̃ḍā		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.93159	83.24215	Asia/Kathmandu	0
+		Andabamba		PE	06					-6.66283	-78.8173	America/Lima	0
+		Anchihuay		PE	05					-12.86429	-73.58277	America/Lima	0
+		Anapia		PE	21					-16.31381	-68.85291	America/Lima	0
+anbhan		Āṅbhāṅ		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.05191	83.71643	Asia/Kathmandu	0
+anarkholi bajar		Aṅārkholi̇̄ Bajār		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.39477	80.61848	Asia/Kathmandu	0
+		Anyang		CN	09					36.23135	114.06906	Asia/Shanghai	0
+antudada		Antuḍā̃ḍā		NP	1	Ilam	इलाम	Koshi	कोशी	26.87766	88.13159	Asia/Kathmandu	0
+		Annual review and planning workshop, Okhaldhunga		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.31585	86.50231	Asia/Kathmandu	0

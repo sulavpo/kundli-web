@@ -1,0 +1,8 @@
+o mon		Ô Môn		VN	92					10.10974	105.62318	Asia/Ho_Chi_Minh	129683
+o cho dua		Ô Chợ Dừa		VN	01					21.02146	105.82464	Asia/Ho_Chi_Minh	36318
+o carballino		O Carballiño		ES	58					42.43163	-8.07899	Europe/Madrid	13939
+		O Barco de Valdeorras		ES	58					42.41642	-6.99005	Europe/Madrid	13463
+		O Grove		ES	58					42.49444	-8.86502	Europe/Madrid	10700
+		O Rosal		ES	58					41.93536	-8.83677	Europe/Madrid	6029
+		O Incio		ES	58					42.63333	-7.35	Europe/Madrid	2317
+o paramo		O Páramo		ES	58					42.94655	-7.29617	Europe/Madrid	1892

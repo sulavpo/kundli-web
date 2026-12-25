@@ -1,0 +1,6 @@
+t'aet'an-up		T’aet’an-ŭp		KP	06					38.08822	125.2983	Asia/Pyongyang	64258
+t'aebaek		T’aebaek		KR	06					37.1759	128.9889	Asia/Seoul	48962
+t'is isat		T’īs Isat		ET	46					11.48333	37.58333	Africa/Addis_Ababa	39200
+t'ongch'on-up		T’ongch’ŏn-ŭp		KP	09					38.95389	127.89167	Asia/Pyongyang	20575
+t'abakhmela		T’abakhmela		GE	51					41.65163	44.75699	Asia/Tbilisi	2073
+		T'boli		PH	12					6.2	124.83333	Asia/Manila	0

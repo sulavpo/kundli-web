@@ -1,0 +1,53 @@
+		Pforzheim		DE	01					48.88436	8.69892	Europe/Berlin	119313
+		Pflugerville		US	TX					30.43937	-97.62	America/Chicago	57122
+		Pfungstadt		DE	05					49.80557	8.60307	Europe/Berlin	25415
+		Pfaffenhofen an der Ilm		DE	02					48.53053	11.505	Europe/Berlin	23192
+		Pfullingen		DE	01					48.46458	9.22796	Europe/Berlin	18269
+		Pfullendorf		DE	01					47.9261	9.2578	Europe/Berlin	13258
+pfaeffikon		Pfäffikon		CH	ZH					47.36453	8.79202	Europe/Zurich	11931
+		Pfarrkirchen		DE	02					48.43205	12.93812	Europe/Berlin	11894
+		Pfutsero		IN	20					25.57036	94.29828	Asia/Kolkata	10371
+		Pfedelbach		DE	01					49.17806	9.505	Europe/Berlin	8879
+		Pfastatt		FR	44					47.76915	7.30295	Europe/Paris	8354
+		Pfronten		DE	02					47.5822	10.54962	Europe/Berlin	7890
+pfaeffikon		Pfäffikon		CH	SZ					47.20109	8.77816	Europe/Zurich	7310
+		Pfaffenhofen an der Roth		DE	02					48.35454	10.16184	Europe/Berlin	7158
+		Pfalzgrafenweiler		DE	01					48.5265	8.56582	Europe/Berlin	7038
+pfaeffikon / pfaeffikon (dorfkern)		Pfäffikon / Pfäffikon (Dorfkern)		CH	ZH					47.36943	8.78309	Europe/Zurich	5595
+		Pfreimd		DE	02					49.49114	12.18069	Europe/Berlin	5565
+		Pfalzdorf		DE	07					51.70837	6.16383	Europe/Berlin	5100
+		Pfeffenhausen		DE	02					48.66466	11.96594	Europe/Berlin	4770
+		Pfaffing		DE	02					48.05456	12.10917	Europe/Berlin	3782
+pfaffstaetten		Pfaffstätten		AT	03					48.01737	16.26354	Europe/Vienna	3458
+		Pfaffenwald		DE	01					48.7498	9.10267	Europe/Berlin	3407
+		Pfaffroda		DE	13					50.86134	12.51497	Europe/Berlin	3187
+		Pfatter		DE	02					48.96309	12.38254	Europe/Berlin	3059
+		Pfaffenhoffen		FR	44					48.8422	7.60714	Europe/Paris	2629
+		Pfunds		AT	07					46.96667	10.55	Europe/Vienna	2602
+		Pfaffenweiler		DE	01					47.93333	7.75	Europe/Berlin	2529
+		Pfaffenhausen		DE	02					48.11878	10.45504	Europe/Berlin	2429
+		Pfungen		CH	ZH					47.51394	8.6423	Europe/Zurich	2369
+		Pfaffenhofen		DE	01					49.06444	8.97639	Europe/Berlin	2342
+		Pfeffingen		CH	BL					47.45984	7.58975	Europe/Zurich	2201
+		Pforzen		DE	02					47.92997	10.61357	Europe/Berlin	2130
+		Pfaffnau		CH	LU					47.22772	7.89719	Europe/Zurich	2047
+pfaeffikon / irgenhausen		Pfäffikon / Irgenhausen		CH	ZH					47.3624	8.79265	Europe/Zurich	2032
+		Pfyn		CH	TG					47.59693	8.9542	Europe/Zurich	1839
+		Pfaffenhofen		DE	02					48.39334	11.20563	Europe/Berlin	1717
+		Pfaffhausen		CH	ZH					47.36476	8.62375	Europe/Zurich	1684
+		Pfarrweisach		DE	02					50.15	10.73333	Europe/Berlin	1608
+		Pfronstetten		DE	01					48.27641	9.35995	Europe/Berlin	1581
+		Pfakofen		DE	02					48.85822	12.22744	Europe/Berlin	1531
+		Pfofeld		DE	02					49.1059	10.83664	Europe/Berlin	1441
+		Pfaffenthal		LU	LU					49.61667	6.13333	Europe/Luxembourg	1343
+		Pfaffen-Schwabenheim		DE	08					49.85	7.95	Europe/Berlin	1310
+		Pfaffenheim		FR	44					47.98567	7.28928	Europe/Paris	1248
+		Pfulgriesheim		FR	44					48.64403	7.67086	Europe/Paris	1237
+		Pfaffenhofen		AT	07					47.3	11.08333	Europe/Vienna	1102
+		Pfetterhouse		FR	44					47.50128	7.16598	Europe/Paris	1020
+		Pfeffelbach		DE	08					49.53948	7.32768	Europe/Berlin	1001
+		Pflach		AT	07					47.51667	10.71667	Europe/Vienna	888
+		Pfarrkirchen bei Bad Hall		AT	04					48.03046	14.19914	Europe/Vienna	801
+		Pfons		AT	07					47.14201	11.46071	Europe/Vienna	602
+		Pfaffing		AT	04					48.018	13.47507	Europe/Vienna	150
+		Pfarrwerfen		AT	05					47.45729	13.20531	Europe/Vienna	0

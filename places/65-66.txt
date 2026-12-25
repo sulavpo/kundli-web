@@ -1,0 +1,28 @@
+		Efon-Alaaye		NG	54					7.65649	4.92235	Africa/Lagos	279319
+		Effium		NG	53					6.63105	8.05814	Africa/Lagos	86945
+		Effiduase		GH	02					6.84684	-1.39612	Africa/Accra	30486
+efkarpia		Efkarpía		GR	ESYE12					40.68797	22.95348	Europe/Athens	15416
+		Effingham		US	IL					39.12004	-88.54338	America/Chicago	12604
+		Effretikon		CH	ZH					47.42575	8.69094	Europe/Zurich	10119
+		Efrata		PS	WE					31.65305	35.15013	Asia/Jerusalem	10088
+		Eforie Sud		RO	14					44.02294	28.64943	Europe/Bucharest	9498
+		Eft		DE	09					49.47638	6.44691	Europe/Berlin	9405
+		Efringen-Kirchen		DE	01					47.65	7.56667	Europe/Berlin	8235
+efpalio		Efpálio		GR	ESYE24					38.41949	21.92908	Europe/Athens	5508
+		Eforie Nord		RO	14					44.0653	28.63211	Europe/Bucharest	4598
+		Eflani		TR	89					41.42289	32.95761	Europe/Istanbul	4425
+		Eferding		AT	04					48.30866	14.02233	Europe/Vienna	4100
+		Effeltrich		DE	02					49.65929	11.09319	Europe/Berlin	2771
+		Efzar		IR	07					28.34682	52.96679	Asia/Tehran	2657
+		Effretikon / Watt		CH	ZH					47.42797	8.69822	Europe/Zurich	2632
+		Effort		US	PA					40.93926	-75.43491	America/New_York	2269
+		Eftimie Murgu		RO	12					44.90028	22.09278	Europe/Bucharest	1761
+		Effretikon / Rappenhalde-Bannhalde		CH	ZH					47.42388	8.69653	Europe/Zurich	1758
+		Effelder		DE	15					51.23948	10.24778	Europe/Berlin	1360
+		Effingham		US	NH					43.76119	-70.99645	America/New_York	1356
+efekoey		Efeköy		TR	03					38.59889	30.62861	Europe/Istanbul	1196
+efrain a. gutierrez		Efraín A. Gutiérrez		MX	05					16.34442	-92.19927	America/Mexico_City	1153
+		Effretikon / Rikon		CH	ZH					47.43099	8.68624	Europe/Zurich	1120
+		Eforie		RO	14					44.03973	28.64685	Europe/Bucharest	0
+		Effurun		NG	36					5.55629	5.78459	Africa/Lagos	0
+		Effraya		NG	22					5.85926	8.72301	Africa/Lagos	0

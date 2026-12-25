@@ -1,0 +1,12 @@
+nzerekore		Nzérékoré		GN	N					7.75624	-8.8179	Africa/Conakry	226426
+		Nzega		TZ	17					-4.21667	33.18333	Africa/Dar_es_Salaam	125193
+		Nzagi		AO	05					-8.38549	15.30126	Africa/Luanda	60000
+		Nzega		RW	15					-2.479	29.5564	Africa/Kigali	33832
+		Nzianouan		CI	82					6.01161	-4.82133	Africa/Abidjan	16337
+		Nzassi		CG	15					-4.98111	12.03972	Africa/Brazzaville	8585
+		Nzodji		CI	82					5.59375	-3.85083	Africa/Abidjan	7000
+nzere		Nzéré		CI	98					6.93817	-5.17179	Africa/Abidjan	3433
+nzabenou		Nzabénou		CI	94					5.12427	-2.97866	Africa/Abidjan	1438
+nzi-nzi-blekro		Nzi-Nzi-Blékro		CI	81					7.37864	-4.00013	Africa/Abidjan	1103
+		Nzam		NG	25					6.45296	6.72882	Africa/Lagos	0
+		Nzaji		AO	17					-7.68896	21.36201	Africa/Luanda	0

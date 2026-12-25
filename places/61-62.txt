@@ -1,0 +1,471 @@
+		Abidjan		CI	93					5.35444	-4.00167	Africa/Abidjan	6321017
+		Abuja		NG	11					9.05785	7.49508	Africa/Lagos	2690000
+		Abu Dhabi		AE	01					24.45118	54.39696	Asia/Dubai	1807000
+		Abobo		CI	93					5.41613	-4.0159	Africa/Abidjan	1340083
+		Aba		NG	45					5.10658	7.36667	Africa/Lagos	1160000
+abu ghurayb		Abū Ghurayb		IQ	07					33.30563	44.18477	Asia/Baghdad	900000
+		Abeokuta		NG	16					7.15571	3.34509	Africa/Lagos	735000
+		Abomey-Calavi		BJ	09					6.44852	2.35566	Africa/Porto-Novo	385755
+abu al-kahsib		Abū al-Kahṣīb		IQ	02					30.4431	47.87802	Asia/Baghdad	357771
+		Abbottabad		PK	03					34.1463	73.21168	Asia/Karachi	275890
+		Abadan		IR	15					30.3392	48.3043	Asia/Tehran	231476
+		Abha		SA	11					18.21639	42.50528	Asia/Riyadh	210886
+		Aberdeen		GB	SCT					57.14369	-2.09814	Europe/London	198590
+		Abakan		RU	31					53.7154	91.42593	Asia/Krasnoyarsk	184168
+		Abaetetuba		BR	16					-1.71806	-48.8825	America/Belem	158188
+		Aberdeen		HK	HSO					22.24802	114.15289	Asia/Hong_Kong	157400
+abu kabir		Abū Kabīr		EG	14					30.72508	31.67148	Africa/Cairo	154466
+		Abohar		IN	23					30.14453	74.19552	Asia/Kolkata	145302
+		Abbotsford		CA	02					49.05798	-122.25257	America/Vancouver	141397
+abeche		Abéché		TD	12					13.82916	20.8324	Africa/Ndjamena	139983
+		Abakaliki		NG	53					6.32485	8.11368	Africa/Lagos	134102
+		Abiko		JP	04					35.86667	140.01667	Asia/Tokyo	131771
+		Abengourou		CI	94					6.72972	-3.49639	Africa/Abidjan	130810
+		Abilene		US	TX					32.44874	-99.73314	America/Chicago	125182
+		Abomey		BJ	18					7.18286	1.99119	Africa/Porto-Novo	117824
+abnub		Abnūb		EG	17					27.26881	31.15232	Africa/Cairo	111785
+		Abu Gharaq		IQ	06					32.52711	44.34397	Asia/Baghdad	108212
+abu tij		Abū Tīj		EG	17					27.04514	31.31845	Africa/Cairo	105418
+		Abreu e Lima		BR	30					-7.91167	-34.90278	America/Recife	104248
+abu qurqas		Abū Qurqāş		EG	10					27.93043	30.83826	Africa/Cairo	90266
+abu an numrus		Abū an Numrus		EG	08					29.95	31.2	Africa/Cairo	86601
+		Abancay		PE	03					-13.63426	-72.8838	America/Lima	72277
+		Abhar		IR	36					36.1468	49.218	Asia/Tehran	69889
+abu 'arish		Abū ‘Arīsh		SA	17					16.96887	42.83251	Asia/Riyadh	69632
+abu al matamir		Abū al Maţāmīr		EG	03					30.91018	30.17438	Africa/Cairo	66946
+		Abepura		ID	36					-2.5964	140.6324	Asia/Jayapura	62248
+abu hummus		Abū Ḩummuş		EG	03					31.09311	30.31418	Africa/Cairo	61388
+abyek		Ābyek		IR	38					36.03993	50.53101	Asia/Tehran	60107
+		Aboisso		CI	94					5.46779	-3.20711	Africa/Abidjan	59225
+abadeh		Ābādeh		IR	07					28.83168	53.17276	Asia/Tehran	59116
+		Abadeh		IR	07					31.1608	52.6506	Asia/Tehran	59116
+abu road		Ābu Road		IN	24					24.48012	72.78186	Asia/Kolkata	55599
+		Abington		US	PA					40.12067	-75.11795	America/New_York	55310
+abyek		Ābyek		IR	34					36.06667	50.55	Asia/Tehran	55128
+		Abovyan		AM	05					40.2717	44.63342	Asia/Yerevan	50556
+		Abu Jibeha		SD	50					11.4562	31.2285	Africa/Khartoum	47188
+abu hammad		Abū Ḩammād		EG	14					30.53766	31.67875	Africa/Cairo	43001
+		Abdu Rahiman Nagar		IN	13					11.06983	75.93879	Asia/Kolkata	41993
+		Abadan		TM	01					38.05415	58.19721	Asia/Ashgabat	39481
+		Abingdon		GB	ENG					51.67109	-1.28278	Europe/London	38676
+abu qir		Abū Qīr		EG	06					31.31104	30.06121	Africa/Cairo	37997
+		Abashiri		JP	12					44.02127	144.26971	Asia/Tokyo	35759
+		Abucay		PH	03					14.73347	120.53358	Asia/Manila	35508
+		Abay		KZ	12					49.63539	72.86523	Asia/Almaty	35454
+		Abinsk		RU	38					44.87058	38.15759	Europe/Moscow	34668
+abiy adi		Ābīy Ādī		ET	53					13.56083	38.97389	Africa/Addis_Ababa	34200
+		Abbiategrasso		IT	09					45.39821	8.91678	Europe/Rome	32784
+		Abu Suweir-el-Mahatta		EG	14					30.56977	32.1146	Africa/Cairo	32763
+		Abrantes		ES	29					40.37898	-3.72617	Europe/Madrid	31691
+		Aberdare		GB	WLS					51.71438	-3.44918	Europe/London	31135
+		Abomsa		ET	46					9.98333	39.98333	Africa/Addis_Ababa	30400
+		Abalak		NE	06					15.4509	6.2793	Africa/Niamey	29561
+		Abqaiq		SA	06					25.93402	49.6688	Asia/Riyadh	29474
+		Aberdeen		US	SD					45.4647	-98.48648	America/Chicago	28102
+abarkuh		Abarkūh		IR	40					31.1289	53.2824	Asia/Tehran	27524
+		Abasolo		MX	11					20.45031	-101.53011	America/Mexico_City	27389
+		Abbeville		FR	32					50.10521	1.83547	Europe/Paris	26461
+		Abala		ET	53					14.23333	37.0	Africa/Addis_Ababa	25300
+abu		Ābu		IN	24					24.59365	72.71756	Asia/Kolkata	24981
+abderafi		Ābderafī		ET	46					13.73333	36.45	Africa/Addis_Ababa	24500
+		Abong Mbang		CM	04					3.98333	13.18333	Africa/Douala	24433
+		Abim		UG	N					2.70167	33.67611	Africa/Kampala	24400
+		Abay		KZ	10					41.34682	68.9504	Asia/Almaty	24047
+		Abou el Hassan		DZ	41					36.41657	1.19616	Africa/Algiers	24022
+abdanan		Ābdānān		IR	10					32.9926	47.4198	Asia/Tehran	23946
+abu zabad		Abū Zabad		SD	62					12.35	29.25	Africa/Khartoum	23317
+abaete		Abaeté		BR	15					-19.16	-45.44583	America/Sao_Paulo	22675
+		Abdulino		RU	55					53.68581	53.65547	Asia/Yekaterinburg	21195
+		Abrama		IN	09					20.85865	72.90648	Asia/Kolkata	21000
+aboisso comoe		Aboisso Comoé		CI	94					5.7351	-3.40338	Africa/Abidjan	20659
+abare		Abaré		BR	05					-8.72028	-39.11389	America/Bahia	20347
+		Abba		CF	09					5.33354	15.15199	Africa/Bangui	20043
+		Abyei		SD	62					9.59525	28.43493	Africa/Khartoum	20000
+abrisham		Abrīsham		IR	28					32.55613	51.57325	Asia/Tehran	20000
+abadia de goias		Abadia de Goiás		BR	29					-16.75722	-49.4375	America/Sao_Paulo	19128
+		Abuko		GM	05					13.40417	-16.65583	Africa/Banjul	18978
+ab pakhsh		Āb Pakhsh		IR	22					29.35862	51.07423	Asia/Tehran	18913
+		Aberystwyth		GB	WLS					52.41548	-4.08292	Europe/London	18749
+		Aburi		GH	05					5.84802	-0.17449	Africa/Accra	18399
+		Abano Terme		IT	20					45.35753	11.78725	Europe/Rome	18224
+abu tisht		Abū Ţisht		EG	23					26.12039	32.09543	Africa/Cairo	18194
+		Abaza		RU	31					52.65303	90.09454	Asia/Krasnoyarsk	18094
+abu hayl		Abū Hayl		AE	03					25.28413	55.33153	Asia/Dubai	18043
+		Abbey Wood		GB	ENG					51.48688	0.10747	Europe/London	17700
+		Abejorral		CO	02					5.78928	-75.42725	America/Bogota	17599
+		Abelardo Luz		BR	26					-26.56472	-52.32833	America/Sao_Paulo	17392
+		Abreus		CU	08					22.27776	-80.5689	America/Havana	16711
+		Abony		HU	16					47.1899	20.00476	Europe/Budapest	16342
+		Aberdeen		US	WA					46.97537	-123.81572	America/Los_Angeles	16276
+		Abington		US	MA					42.10482	-70.94532	America/New_York	15985
+abhayapuri		Abhayāpuri		IN	03					26.32255	90.68526	Asia/Kolkata	15847
+		Abuyog		PH	08					10.747	125.0107	Asia/Manila	15632
+		Aboka		CI	96					6.53867	-6.81589	Africa/Abidjan	15627
+		Aberdeen		US	MD					39.50956	-76.16412	America/New_York	15580
+		Abakumova		UA	05					48.00222	37.59721	Europe/Kyiv	15000
+		Abala		NE	09					14.9369	3.4336	Africa/Niamey	14979
+		Abide		TR	04					39.71953	43.04616	Europe/Istanbul	14958
+aboude		Aboudé		CI	82					5.89609	-4.56253	Africa/Abidjan	14828
+abu sinan		Abū Sinān		IL	03					32.95891	35.17152	Asia/Jerusalem	14542
+		Abhanpur		IN	37					21.05309	81.74088	Asia/Kolkata	14432
+abu zayyan		Abū Zayyān		LY	80					32.09972	12.97861	Africa/Tripoli	14332
+		Abre Campo		BR	15					-20.30111	-42.4775	America/Sao_Paulo	13927
+		Abergavenny		GB	WLS					51.82098	-3.01743	Europe/London	13695
+		Abrantes		PT	18					39.46667	-8.2	Europe/Lisbon	13646
+		Abalak		RU	78					58.12861	68.59444	Asia/Yekaterinburg	13555
+		Abadla		DZ	38					31.019	-2.72387	Africa/Algiers	13544
+		Abongoua		CI	94					6.6527	-4.10178	Africa/Abidjan	13492
+		Abbey Road		GB	ENG					51.5349	-0.1782	Europe/London	13043
+abaran		Abarán		ES	31					38.20551	-1.39907	Europe/Madrid	13030
+		Abensberg		DE	02					48.81684	11.8498	Europe/Berlin	12570
+		Abak		NG	21					4.98236	7.78922	Africa/Lagos	12562
+		Aberdeen		CA	02					50.65	-120.36667	America/Vancouver	12437
+		Abbeville		US	LA					29.97465	-92.13429	America/Chicago	12434
+		Abdul Khel		PK	03					32.39967	70.91311	Asia/Karachi	12000
+		Abrera		ES	56					41.51682	1.901	Europe/Madrid	11815
+abu dis		Abū Dīs		PS	WE					31.76215	35.26166	Asia/Hebron	11753
+		Abergele		GB	WLS					53.28436	-3.5822	Europe/London	11290
+		Abertillery		GB	WLS					51.72981	-3.13432	Europe/London	10946
+		Abongoua		CI	82					6.24709	-3.54335	Africa/Abidjan	10854
+		Abrego		CO	21					8.08202	-73.22135	America/Bogota	10822
+		Aberfoyle Park		AU	05					-35.0768	138.59163	Australia/Adelaide	10795
+abou deia		Abou Déïa		TD	13					11.448	19.2789	Africa/Ndjamena	10749
+ab sard		Āb Sard		IR	26					35.62293	52.15323	Asia/Tehran	10648
+		Abdel Begrou		ML	01					15.4975	-6.95056	Africa/Nouakchott	10599
+		Abbots Langley		GB	ENG					51.70573	-0.41757	Europe/London	10472
+		Abbaspur		IN	12					33.8174	73.97568	Asia/Karachi	10208
+		Abercarn		GB	WLS					51.64733	-3.13476	Europe/London	10118
+		Aberkenfig		GB	WLS					51.54	-3.59556	Europe/London	10083
+		Abram		GB	ENG					53.50855	-2.59266	Europe/London	10074
+		Abaiara		BR	06					-7.36035	-39.04888	America/Fortaleza	10038
+abdurahmoni jomi		Abdurahmoni Jomí		TJ	02					37.94636	68.80878	Asia/Dushanbe	9943
+		Aban		RU	91					56.67674	96.06506	Asia/Krasnoyarsk	9670
+		Abra Pampa		AR	10					-22.72273	-65.69693	America/Argentina/Jujuy	9425
+		Abraveses		PT	22					40.68137	-7.92102	Europe/Lisbon	9319
+		Abdi		TD	12					12.8	21.3	Africa/Ndjamena	9190
+abu ghaush		Abū Ghaush		IL	06					31.80592	35.1093	Asia/Jerusalem	8848
+		Aboso		GH	09					5.36073	-1.94856	Africa/Accra	8790
+		Aberdeen		ZA	05					-32.47588	24.06525	Africa/Johannesburg	8580
+		Aberdeen Centre		HK	HSO					22.24842	114.15406	Asia/Hong_Kong	8353
+		Abira		JP	12					42.81667	141.83333	Asia/Tokyo	8323
+		Absecon		US	NJ					39.42845	-74.49571	America/New_York	8317
+		Abatskoye		RU	78					56.28765	70.45378	Asia/Yekaterinburg	8195
+abiramam		Abirāmam		IN	25					9.4423	78.4399	Asia/Kolkata	8144
+		Abingdon		US	VA					36.70983	-81.97735	America/New_York	8119
+abbar		Ābbar		IR	36					36.92627	48.95832	Asia/Tehran	8091
+		Abbotsford		AU	07					-37.8	145.0	Australia/Melbourne	8087
+		Abaamang		GQ	09					1.67558	10.63073	Africa/Malabo	7729
+abtsgmund		Abtsgmünd		DE	01					48.89503	10.00172	Europe/Berlin	7381
+abadeh tashk		Ābādeh Ţashk		IR	07					29.81083	53.7275	Asia/Tehran	7379
+		Aberdeen		US	NC					35.13155	-79.42948	America/New_York	7343
+abaira		Abaíra		BR	05					-13.24972	-41.66361	America/Bahia	7301
+abatia		Abatiá		BR	18					-23.30361	-50.3125	America/Sao_Paulo	7241
+		Abradine		CI	82					6.19975	-3.61125	Africa/Abidjan	7127
+		Absam		AT	07					47.29572	11.50593	Europe/Vienna	7112
+abadiania		Abadiânia		BR	29					-16.20417	-48.70694	America/Sao_Paulo	7062
+		Abraka		NG	36					5.79023	6.10473	Africa/Lagos	6940
+		Abcoude		NL	09					52.2725	4.96944	Europe/Amsterdam	6920
+aby		Åby		SE	16					58.66667	16.18333	Europe/Stockholm	6917
+abronambue		Abronambué		CI	94					6.75611	-3.34139	Africa/Abidjan	6836
+abdan		Ābdān		IR	22					28.0799	51.76815	Asia/Tehran	6827
+		Abocho		NG	41					7.5677	6.9863	Africa/Lagos	6801
+		Abilene		US	KS					38.91722	-97.21391	America/Chicago	6558
+		Abagur		RU	29					53.7308	87.2526	Asia/Novokuznetsk	6530
+abi beyglu		Ābī Beyglū		IR	32					38.28126	48.55092	Asia/Tehran	6515
+		Abanilla		ES	31					38.20537	-1.04153	Europe/Madrid	6510
+		Abertridwr		GB	WLS					51.59583	-3.26833	Europe/London	6504
+		Abbadia San Salvatore		IT	16					42.8812	11.6722	Europe/Rome	6364
+abybro		Åbybro		DK	19					57.16249	9.72996	Europe/Copenhagen	6318
+abie		Abié		CI	82					5.86647	-3.92574	Africa/Abidjan	6305
+		Abadia dos Dourados		BR	15					-18.48556	-47.40306	America/Sao_Paulo	6272
+		Abel Figueiredo		BR	16					-4.95361	-48.39333	America/Belem	6136
+		Abrud		RO	01					46.27406	23.06339	Europe/Bucharest	6122
+		Abasolo		MX	28					24.05896	-98.37427	America/Monterrey	6008
+		Abercynon		GB	WLS					51.64548	-3.32727	Europe/London	5983
+		Abbeydale		CA	01					51.0593	-113.92857	America/Edmonton	5925
+		Ablon-sur-Seine		FR	11					48.72732	2.42686	Europe/Paris	5906
+abu homeyzeh		Abū Ḩomeyz̧eh		IR	15					31.52902	48.2202	Asia/Tehran	5506
+		Abenberg		DE	02					49.24282	10.96401	Europe/Berlin	5484
+		Abegondo		ES	58					43.21667	-8.28333	Europe/Madrid	5454
+		Aberdeen		US	MS					33.82511	-88.54366	America/Chicago	5397
+		Abbotsford		AU	02					-33.84889	151.12801	Australia/Sydney	5316
+		Aberglasslyn		AU	02					-32.7	151.53333	Australia/Sydney	5301
+		Above Rocks		JM	10					18.10678	-76.87608	America/Jamaica	5261
+		Abbeville		US	SC					34.17817	-82.37901	America/New_York	5191
+abeanou		Abéanou		CI	81					6.97326	-4.2328	Africa/Abidjan	5112
+		Abercanaid		GB	WLS					51.72361	-3.36611	Europe/London	5061
+		Abu Simbel		EG	16					22.3457	31.61624	Africa/Cairo	5000
+		Abingdon		US	MD					39.46233	-76.27912	America/New_York	4826
+		Aborlan		PH	41					9.43361	118.54879	Asia/Manila	4790
+abadjin-koute		Abadjin-Kouté		CI	93					5.33017	-4.15226	Africa/Abidjan	4600
+		Aba		HU	08					47.02907	18.52172	Europe/Budapest	4551
+		Abaga		PH	10					7.9384	123.7724	Asia/Manila	4540
+		Abbotsdale		ZA	11					-33.48694	18.67583	Africa/Johannesburg	4507
+		Abstatt		DE	01					49.0682	9.2907	Europe/Berlin	4456
+		Abuyon		PH	40					13.6226	122.5191	Asia/Manila	4342
+		Aby		CI	94					5.30502	-3.16916	Africa/Abidjan	4301
+		Abbotsbury		AU	02					-33.8701	150.86119	Australia/Sydney	4252
+abu musa		Abū Mūsá		AE						25.86698	55.02363	Asia/Dubai	4213
+		Abscon		FR	32					50.33333	3.3	Europe/Paris	4204
+abadszalok		Abádszalók		HU	20					47.46667	20.6	Europe/Budapest	4180
+		Abasha		GE	71					42.20453	42.20357	Asia/Tbilisi	4133
+		Abadzekhskaya		RU	01					44.39389	40.22139	Europe/Moscow	4010
+		Abbadia Alpina		IT	12					44.88574	7.31486	Europe/Rome	4000
+		Abana		TR	37					41.97858	34.011	Europe/Istanbul	3956
+		Aberfeldie		AU	07					-37.75959	144.8974	Australia/Melbourne	3868
+		Abasolo del Valle		MX	30					17.78306	-95.54556	America/Mexico_City	3691
+		Abzakovo		RU	08					53.82861	58.59333	Asia/Yekaterinburg	3600
+		Aberdeen		US	MA					42.34454	-71.1495	America/New_York	3575
+		Aberfan		GB	WLS					51.68892	-3.34178	Europe/London	3547
+		Abolikro		CI	90					7.68467	-5.33337	Africa/Abidjan	3546
+		Abrigada		PT	14					39.14416	-9.01853	Europe/Lisbon	3416
+abe		Abé		CI	82					5.66047	-3.98753	Africa/Abidjan	3405
+		Abramovka		RU	86					51.1886	41.0202	Europe/Moscow	3396
+		Abuyog		PH	05					12.9461	124.0519	Asia/Manila	3377
+		Abu		JP	45					34.5	131.46667	Asia/Tokyo	3372
+		Abram		RO	05					47.31667	22.38333	Europe/Bucharest	3291
+		Abradinou		CI	94					6.19639	-3.455	Africa/Abidjan	3258
+abadin		Abadín		ES	58					43.36667	-7.48333	Europe/Madrid	3193
+abasar		Abasár		HU	11					47.79705	20.00324	Europe/Budapest	3189
+		Abingdon		US	IL					40.80448	-90.4018	America/Chicago	3182
+abaujszanto		Abaújszántó		HU	04					48.28333	21.2	Europe/Budapest	3147
+		Abtar		IR	04					27.23295	60.8823	Asia/Tehran	3089
+abai		Abaí		PY	05					-26.03848	-55.94685	America/Asuncion	3024
+		Abrau-Dyurso		RU	38					44.69973	37.60098	Europe/Moscow	3000
+		Abda		HU	09					47.69464	17.54489	Europe/Budapest	2997
+		Abra de Ilog		PH	41					13.4437	120.7291	Asia/Manila	2971
+abramut		Abrămuţ		RO	05					47.31667	22.25	Europe/Bucharest	2962
+		Abasolo		MX	05					16.8214	-92.21611	America/Mexico_City	2884
+		Abucay		PH	05					12.982	123.6492	Asia/Manila	2863
+		Ablis		FR	11					48.5172	1.83624	Europe/Paris	2845
+		Abbeville		US	GA					31.99212	-83.30682	America/New_York	2815
+		Abigui		CI	81					6.69462	-4.83379	Africa/Abidjan	2785
+abadan		Ābādān		IR	04					27.32768	60.75041	Asia/Tehran	2763
+ab'ali		Āb‘alī		IR	26					35.76322	51.96514	Asia/Tehran	2758
+abeve		Abévé		CI	82					5.91111	-4.74439	Africa/Abidjan	2746
+		Abbasanta		IT	14					40.12812	8.8176	Europe/Rome	2746
+		Abernathy		US	TX					33.8323	-101.84295	America/Chicago	2743
+abish ahmad		Abīsh Aḩmad		IR	33					39.0426	47.3164	Asia/Tehran	2715
+		Aberdeen		US	FL					26.55063	-80.14866	America/New_York	2672
+abreulandia		Abreulândia		BR	31					-9.62139	-49.15083	America/Araguaina	2668
+		Aboyne		GB	SCT					57.07546	-2.78023	Europe/London	2650
+		Abbeville		US	AL					31.57184	-85.25049	America/Chicago	2620
+		Abbadia Lariana		IT	09					45.89947	9.33518	Europe/Rome	2610
+		Abis		PH	07					9.7173	122.9438	Asia/Manila	2603
+abu ol verdi		Abū ol Verdī		IR	07					30.2159	53.15796	Asia/Tehran	2601
+		Abdon Batista		BR	26					-27.61111	-51.0225	America/Sao_Paulo	2598
+abdipasa		Abdipaşa		TR	87					41.51659	32.56116	Europe/Istanbul	2593
+		Abala		CG	11					-3.36	15.47583	Africa/Brazzaville	2584
+		Abrest		FR	84					46.09859	3.44461	Europe/Paris	2503
+		Abita Springs		US	LA					30.47864	-90.04008	America/Chicago	2499
+abiehou		Abiéhou		CI	82					5.55396	-4.53085	Africa/Abidjan	2492
+		Abaca		PH	07					9.9204	124.5051	Asia/Manila	2480
+		Abiati		CI	94					5.28984	-3.17069	Africa/Abidjan	2459
+		Aberdare		AU	02					-32.84112	151.38168	Australia/Sydney	2419
+abapo viejo		Abapó Viejo		BO	08					-18.88562	-63.3829	America/La_Paz	2419
+		Abulug		PH	02					18.44528	121.45333	Asia/Manila	2412
+		Abiera		PH	06					11.5749	122.09	Asia/Manila	2394
+		Abut		PH	02					17.35423	121.60138	Asia/Manila	2387
+		Abermain		AU	02					-32.8074	151.4275	Australia/Sydney	2275
+		Abbotsford		US	WI					44.94636	-90.31597	America/Chicago	2264
+		Aboutou		CI	94					5.21772	-3.34071	Africa/Abidjan	2232
+		Abangay		PH	06					10.96667	122.65	Asia/Manila	2207
+		Abucayan		PH	07					9.929	123.9146	Asia/Manila	2204
+		Abilay		PH	06					10.73333	122.5	Asia/Manila	2195
+		Abaca		PH	06					11.1342	122.7156	Asia/Manila	2139
+aboulie		Aboulié		CI	94					5.45484	-2.92349	Africa/Abidjan	2124
+abdenago c. garcia		Abdenago C. García		MX	06					29.99215	-107.55247	America/Chihuahua	2113
+		Abbotts Ann		GB	ENG					51.19016	-1.53234	Europe/London	2112
+		Abata		CI	93					5.3233	-3.91434	Africa/Abidjan	2107
+		Aberdeen Proving Ground		US	MD					39.46686	-76.13066	America/New_York	2093
+		Absdorf		AT	03					48.40021	15.97874	Europe/Vienna	2087
+		Abbekerk		NL	07					52.73167	5.01806	Europe/Amsterdam	2070
+		Abram		US	TX					26.1998	-98.41113	America/Chicago	2067
+ab bandan sar		Āb Bandān Sar		IR	35					36.55275	53.10979	Asia/Tehran	2040
+		Abbeyfeale		IE	M					52.38139	-9.3025	Europe/Dublin	2023
+		Aberdeen		AU	02					-32.16588	150.89003	Australia/Sydney	2021
+		Abouakro		CI	81					6.41309	-5.15457	Africa/Abidjan	2017
+		Abram Mys		RU	49					68.97839	33.01926	Europe/Moscow	2000
+		Abasolo		MX	19					25.94726	-100.39809	America/Monterrey	1976
+		Aberfeldy		GB	SCT					56.62196	-3.86693	Europe/London	1960
+abelardo l. rodriguez		Abelardo L. Rodríguez		MX	17					18.7375	-98.98528	America/Mexico_City	1948
+		Aberdeen		US	ID					42.94408	-112.83833	America/Boise	1929
+abkenar		Ābkenār		IR	08					37.45958	49.33155	Asia/Tehran	1926
+		Ablain-Saint-Nazaire		FR	32					50.3932	2.7088	Europe/Paris	1891
+abala		Abalá		MX	31					20.6478	-89.68065	America/Merida	1890
+abi-ye sofla		Ābī-ye Soflá		IR	36					36.03005	48.60467	Asia/Tehran	1875
+		Aberdeen		US	IN					41.43893	-87.11142	America/Chicago	1875
+		Abrakunis		AZ	35					39.13632	45.63744	Asia/Baku	1858
+abadjin-doume		Abadjin-Doumé		CI	93					5.30962	-4.14669	Africa/Abidjan	1851
+		Abborrberget		SE	10					60.15	14.8	Europe/Stockholm	1814
+		Abondant		FR	24					48.7859	1.44006	Europe/Paris	1807
+		Abbottsfield		CA	01					53.57273	-113.39195	America/Edmonton	1775
+		Abbeyleix		IE	L					52.91331	-7.34456	Europe/Dublin	1770
+		Abzac		FR	75					45.01611	-0.12883	Europe/Paris	1732
+abedeni		Abédéni		CI	81					7.68353	-4.06475	Africa/Abidjan	1715
+		Abouakakro		CI	81					6.47305	-5.10377	Africa/Abidjan	1700
+abenojar		Abenójar		ES	54					38.88032	-4.35702	Europe/Madrid	1683
+		Abazivka		UA	18					49.60461	34.34901	Europe/Kyiv	1679
+		Aberdour		GB	SCT					56.05417	-3.30058	Europe/London	1650
+ab bariki		Āb Bārīkī		IR	23					33.5241	47.6505	Asia/Tehran	1648
+		Aberporth		GB	WLS					52.13248	-4.54173	Europe/London	1648
+abadeh abgarm		Ābādeh Ābgarm		IR	07					29.1355	52.8571	Asia/Tehran	1643
+		Abbaretz		FR	52					47.55254	-1.53301	Europe/Paris	1627
+		Abrobakro		CI	94					5.27703	-3.51283	Africa/Abidjan	1613
+		Abridge		GB	ENG					51.6495	0.12033	Europe/London	1613
+		Aberdeen		US	OH					38.65563	-83.76103	America/New_York	1607
+		Abissinka		UA	11					45.37519	36.47481	Europe/Simferopol	1600
+abdulvehap kuefrevi		Abdulvehap Küfrevi		TR	04					39.23492	42.8925	Europe/Istanbul	1578
+		Abbazia		IT	09					45.748	9.84205	Europe/Rome	1574
+ab barik		Āb Bārīk		IR	07					30.70615	52.4825	Asia/Tehran	1521
+ab tavil		Āb Ţavīl		IR	22					29.1011	51.1213	Asia/Tehran	1507
+		Aberford		GB	ENG					53.82604	-1.34231	Europe/London	1503
+		Abondance		FR	84					46.27874	6.72105	Europe/Paris	1498
+		Aboukro		CI	98					6.75904	-5.32598	Africa/Abidjan	1490
+		Abla		ES	51					37.14245	-2.77808	Europe/Madrid	1480
+		Abernethy		GB	SCT					56.33247	-3.31226	Europe/London	1470
+abriz		Ābrīz		IR	33					37.89184	46.88043	Asia/Tehran	1463
+		Abokouma		CI	92					7.71385	-3.12834	Africa/Abidjan	1463
+		Abtsdorf		DE	14					51.88984	12.72526	Europe/Berlin	1457
+		Abtissendorf		AT	06					46.99583	15.45639	Europe/Vienna	1433
+abshineh		Ābshīneh		IR	09					34.78024	48.6132	Asia/Tehran	1429
+		Abrevadero		MX	30					18.28222	-95.21444	America/Mexico_City	1425
+		Abhaneri		IN	24					27.00743	76.6076	Asia/Kolkata	1424
+		Aberaeron		GB	WLS					52.24247	-4.25871	Europe/London	1422
+		Abdissenbosch		NL	05					50.91667	6.03333	Europe/Amsterdam	1420
+abu dabos		Abū Dabos		IR	15					31.24917	48.62849	Asia/Tehran	1404
+		Aboindoukpinkro		CI	81					7.20252	-4.06621	Africa/Abidjan	1396
+abelu		Ābelū		IR	35					36.64248	53.3191	Asia/Tehran	1392
+abdioglu		Abdioğlu		TR	81					36.90856	35.56888	Europe/Istanbul	1389
+abu qashsh		Abū Qashsh		PS	WE					31.94883	35.18426	Asia/Hebron	1385
+		Abrotchi		CI	82					5.54297	-3.63473	Africa/Abidjan	1384
+		Abrucena		ES	51					37.13226	-2.79711	Europe/Madrid	1379
+		Abrud-Sat		RO	01					46.28166	23.06098	Europe/Bucharest	1355
+		Abbots Bromley		GB	ENG					52.81705	-1.87694	Europe/London	1351
+		Abu Al Hasaniya		KW	09					29.19076	48.11355	Asia/Kuwait	1350
+		Abouakouassikro		CI	98					6.82485	-5.32952	Africa/Abidjan	1337
+		Absberg		DE	02					49.14438	10.88101	Europe/Berlin	1336
+		Abreschviller		FR	44					48.63698	7.09607	Europe/Paris	1332
+		Abcoven		NL	06					51.5275	5.08333	Europe/Amsterdam	1325
+		Abovyan		AM	02					40.04851	44.54742	Asia/Yerevan	1319
+abokro-dame		Abokro-Damé		CI	92					7.51851	-3.35898	Africa/Abidjan	1302
+abriaqui		Abriaquí		CO	02					6.63148	-76.06444	America/Bogota	1281
+		Abbotskerswell		GB	ENG					50.50816	-3.61342	Europe/London	1267
+		Aberchirder		GB	SCT					57.56012	-2.62856	Europe/London	1250
+		Abu Fatira		KW	09					29.19746	48.10278	Asia/Kuwait	1240
+		Abbey		AU	08					-33.66364	115.25635	Australia/Perth	1225
+absard		Ābsard		IR	07					28.97474	52.93338	Asia/Tehran	1210
+		Abriola		IT	02					40.50748	15.8131	Europe/Rome	1210
+		Abasolo		MX	10					25.31142	-104.6546	America/Monterrey	1208
+		Abeilhan		FR	76					43.4499	3.29488	Europe/Paris	1201
+abatoulilie		Abatoulilié		CI	95					5.99533	-5.60615	Africa/Abidjan	1196
+		Abbazia Pisani		IT	20					45.6127	11.85429	Europe/Rome	1192
+abbesbuettel		Abbesbüttel		DE	06					52.35233	10.55649	Europe/Berlin	1190
+		Abtenau		AT	05					47.56373	13.34599	Europe/Vienna	1188
+abdigoer		Abdigör		TR	04					39.53924	44.08032	Europe/Istanbul	1187
+		Aberlady		GB	SCT					56.00884	-2.85851	Europe/London	1180
+		Abongnikro		CI	81					7.19149	-4.44222	Africa/Abidjan	1161
+		Abwinden		AT	04					48.25903	14.42625	Europe/Vienna	1158
+		Abilly		FR	24					46.93333	0.73333	Europe/Paris	1158
+		Absarokee		US	MT					45.5205	-109.44294	America/Denver	1150
+		Abokouamikro		CI	98					6.82884	-5.05506	Africa/Abidjan	1131
+abraham		Abrahám		SK	07					48.24838	17.61882	Europe/Bratislava	1131
+abelardo l. rodriguez		Abelardo L. Rodríguez		MX	04					18.72738	-90.90456	America/Merida	1130
+		Abo		TL	BA					-8.63333	126.56667	Asia/Dili	1118
+		Abraham		SK	01					48.51527	18.6194	Europe/Bratislava	1112
+		Abercrombie		AU	02					-33.38867	149.5458	Australia/Sydney	1095
+		Ablon		FR	28					49.39214	0.29584	Europe/Paris	1094
+		Abrykosivka		UA	11					45.10759	35.10139	Europe/Simferopol	1079
+		Abja-Paluoja		EE	20					58.12528	25.34972	Europe/Tallinn	1057
+		Aboumi		GA	02					-0.65522	14.13827	Africa/Libreville	1050
+		Abgharkhuki		GE	02					43.11565	40.70453	Asia/Tbilisi	1024
+		Ableiges		FR	11					49.08932	1.98154	Europe/Paris	1024
+		Abbottstown		US	PA					39.88649	-76.9847	America/New_York	1020
+		Abbenes		NL	07					52.235	4.59167	Europe/Amsterdam	1015
+		Abejones		MX	20					17.43694	-96.60907	America/Mexico_City	1009
+		Abarsenj		IR	25					36.58174	54.91999	Asia/Tehran	1004
+		Abli Aloukro		CI	81					6.59422	-4.99499	Africa/Abidjan	1002
+		Abengibre		ES	54					39.21667	-1.53333	Europe/Madrid	991
+		Abades		ES	55					40.91646	-4.26937	Europe/Madrid	907
+		Abrikosovo		UA	11					45.69236	34.10156	Europe/Simferopol	778
+		Abasolo		MX	07					27.18219	-101.42757	America/Monterrey	739
+abramow		Abramów		PL	75					51.45647	22.31521	Europe/Warsaw	713
+		Abfaltersbach		AT	07					46.75715	12.52828	Europe/Vienna	630
+		Abertura		ES	57					39.24352	-5.81394	Europe/Madrid	509
+		Abejar		ES	55					41.80755	-2.78407	Europe/Madrid	407
+abalos		Ábalos		ES	27					42.57154	-2.70956	Europe/Madrid	304
+		Abiego		ES	52					42.12094	-0.06873	Europe/Madrid	290
+abadia		Abadía		ES	57					40.25922	-5.97828	Europe/Madrid	288
+		Abusejo		ES	55					40.709	-6.14074	Europe/Madrid	248
+abraham's bay		Abraham’s Bay		BS	16					22.36667	-72.96667	America/Nassau	235
+		Abbadia Cerreto		IT	09					45.31217	9.59416	Europe/Rome	231
+		Abbateggio		IT	01					42.22421	14.01001	Europe/Rome	196
+		Abella de la Conca		ES	56					42.16163	1.09228	Europe/Madrid	190
+		Abia de las Torres		ES	55					42.42016	-4.42131	Europe/Madrid	181
+		Abanto		ES	52					41.13751	-1.69818	Europe/Madrid	152
+		Abetone		IT	16					44.14595	10.66407	Europe/Rome	151
+		Ablanque		ES	54					40.89818	-2.22523	Europe/Madrid	138
+		Abizanda		ES	52					42.24236	0.19717	Europe/Madrid	130
+abanades		Abánades		ES	54					40.89261	-2.48526	Europe/Madrid	106
+abaigar		Abáigar		ES	32					42.64823	-2.14182	Europe/Madrid	100
+		Abezames		ES	55					41.62642	-5.42577	Europe/Madrid	94
+		Ababuj		ES	52					40.54908	-0.80758	Europe/Madrid	92
+		Abajas		ES	55					42.6231	-3.58086	Europe/Madrid	37
+		Abs		YE	22					16.00295	43.19725	Asia/Aden	0
+abi al khasib		Abī al Khaşīb		IQ	02					30.44636	47.97813	Asia/Baghdad	0
+abu qalqal		Abū Qalqal		SY	09					36.43806	38.11984	Asia/Damascus	0
+abu az zuhur		Abū az̧ Z̧uhūr		SY	12					35.74058	37.0448	Asia/Damascus	0
+ab-e kamari		Āb-e Kamarī		AF	02					35.08796	63.0678	Asia/Kabul	0
+		Aba		CN	32					32.90594	101.70625	Asia/Shanghai	0
+		Abuochiche		NG	22					6.69132	8.94337	Africa/Lagos	0
+		Abudu		NG	37					6.29489	6.02995	Africa/Lagos	0
+		Abua		NG	50					4.85763	6.64519	Africa/Lagos	0
+		Abonnema		NG	50					4.73171	6.77223	Africa/Lagos	0
+		Aboh		NG	36					5.54781	6.52588	Africa/Lagos	0
+		Abigi		NG	16					6.48676	4.39531	Africa/Lagos	0
+		Abejukolo		NG	41					7.86808	7.50907	Africa/Lagos	0
+		Abaji		NG	11					8.47581	6.94321	Africa/Lagos	0
+		Abagana		NG	25					6.19031	6.99357	Africa/Lagos	0
+		Absouya		BF	11					12.6406	-1.05426	Africa/Ouagadougou	0
+		Abadou		MA	07					31.57917	-7.31308	Africa/Casablanca	0
+abeibara		Abeïbara		ML	10					19.11667	1.75	Africa/Bamako	0
+		Abernant		GB	WLS					51.88139	-4.41556	Europe/London	0
+		Aber		GB	WLS					53.23333	-4.01667	Europe/London	0
+		Abbey Dore		GB	ENG					51.96667	-2.9	Europe/London	0
+		Ablitas		ES	32					41.9745	-1.64053	Europe/Madrid	0
+abalcisqueta		Abaltzisketa		ES	59					43.04744	-2.10532	Europe/Madrid	0
+abadino		Abadiño		ES	59					43.1511	-2.60942	Europe/Madrid	0
+		Abejales		VE	20					7.6233	-71.51031	America/Caracas	0
+abdon calderon		Abdón Calderón		EC	14					-1.02979	-80.34285	America/Guayaquil	0
+		Abat		NG	21					4.61712	7.86639	Africa/Lagos	0
+		Abang		ID	02					-8.3866	115.6013	Asia/Makassar	0
+		Abhidhara		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.21876	82.25747	Asia/Kathmandu	0
+		Abhidhara		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.21353	82.25958	Asia/Kathmandu	0
+		Abrinalang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.86628	84.82595	Asia/Kathmandu	0
+		Abuigaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.17194	85.07229	Asia/Kathmandu	0
+		Abuwa		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.93954	84.55373	Asia/Kathmandu	0
+		Abgan		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.77965	82.00478	Asia/Kathmandu	0
+		Abhiraw		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.50559	83.15479	Asia/Kathmandu	0
+		Abhirawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.49881	83.15319	Asia/Kathmandu	0
+		Abas		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.71223	83.12202	Asia/Kathmandu	0
+		Abhimantol		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.88212	85.83821	Asia/Kathmandu	0
+		Abang		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.44401	83.48001	Asia/Kathmandu	0
+		Abhiwan		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.58962	84.0618	Asia/Kathmandu	0
+		Abang		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.09552	83.71043	Asia/Kathmandu	0
+		Abute		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.22889	82.44311	Asia/Kathmandu	0
+		Abtha Dhuri		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.80022	82.56576	Asia/Kathmandu	0
+		Abhyanagar		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.57466	86.45027	Asia/Kathmandu	0
+		Abi		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.95987	86.79271	Asia/Kathmandu	0
+		Abadi Madhesha		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.62093	87.20696	Asia/Kathmandu	0
+		Abadi Madhesa		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.63046	87.2061	Asia/Kathmandu	0
+		Aba		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.85676	81.12637	Asia/Kathmandu	0
+		Abugaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.89842	84.52156	Asia/Kathmandu	0
+		Abu Khaireni		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90465	84.53566	Asia/Kathmandu	0
+		Abartu		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.93701	84.18766	Asia/Kathmandu	0
+		Aboh		NG	28					5.47569	7.27161	Africa/Lagos	0
+abrik		Ābrik		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.10357	84.79044	Asia/Kathmandu	0
+abar		Ābar		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.64038	85.86335	Asia/Kathmandu	0
+abugau		Ā̃bugāũ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.89735	84.52312	Asia/Kathmandu	0
+abebun		Ā̃bebuṅ		NP	1			Koshi	कोशी	27.46214	87.70908	Asia/Kathmandu	0
+aban		Ābāṅ		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.44458	83.48136	Asia/Kathmandu	0
+aban		Ābāṅ		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.09515	83.70815	Asia/Kathmandu	0

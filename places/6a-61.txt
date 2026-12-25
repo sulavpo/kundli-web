@@ -1,0 +1,2228 @@
+		Jakarta		ID	04					-6.21462	106.84513	Asia/Jakarta	8540121
+		Jaipur		IN	24					26.91962	75.78781	Asia/Kolkata	3046163
+		Jamshedpur		IN	38					22.80278	86.18545	Asia/Kolkata	1339438
+		Jabalpur		IN	35					23.16697	79.95006	Asia/Kolkata	1081677
+		Jacksonville		US	FL					30.33218	-81.65565	America/New_York	1009833
+		Jalandhar		IN	23					31.32556	75.57917	Asia/Kolkata	868929
+jajmau		Jājmau		IN	36					26.4304	80.4095	Asia/Kolkata	652831
+jaboatao dos guararapes		Jaboatão dos Guararapes		BR	30					-8.11278	-35.01472	America/Recife	644037
+		Jambi City		ID	05					-1.6	103.61667	Asia/Jakarta	635101
+		Jamnagar		IN	09					22.47292	70.06673	Asia/Kolkata	600943
+		Jammu		IN	12					32.73528	74.86167	Asia/Kolkata	576198
+		Jalalpur Pirwala		PK	04					29.5051	71.22202	Asia/Karachi	500000
+		Jardim Presidente Dutra		BR	27					-23.43111	-46.42639	America/Sao_Paulo	465467
+		Jalgaon		IN	16					21.00292	75.56602	Asia/Kolkata	460228
+		Jayapura		ID	36					-2.53371	140.71813	Asia/Jayapura	410852
+		Jardim Angela		BR	27					-23.71636	-46.76872	America/Sao_Paulo	311432
+jalna		Jālna		IN	16					19.84102	75.88636	Asia/Kolkata	285577
+jalalabad		Jalālābād		AF	18					34.42647	70.45153	Asia/Kabul	271900
+		Jardim Sao Luis		BR	27					-23.68073	-46.7394	America/Sao_Paulo	259377
+jacarei		Jacareí		BR	27					-23.30528	-45.96583	America/Sao_Paulo	250952
+		Jacobabad		PK	05					28.28187	68.43761	Asia/Karachi	219315
+		Jamaica		US	NY					40.69149	-73.80569	America/New_York	216866
+		Jabaquara		BR	27					-23.65055	-46.64591	America/Sao_Paulo	214958
+jaragua		Jaraguá		BR	27					-23.44077	-46.73774	America/Sao_Paulo	211610
+jaragua do sul		Jaraguá do Sul		BR	26					-26.48611	-49.06667	America/Sao_Paulo	199519
+	जनकपुर उपमहानगरपालिका	Janakpur	जनकपुर उपमहानगरपालिका	NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.72882	85.92628	Asia/Kathmandu	195438
+		Jaunpur		IN	36					25.75356	82.68689	Asia/Kolkata	169572
+		Jaffna		LK	38					9.66845	80.00742	Asia/Colombo	169102
+jabalya		Jabālyā		PS	GZ					31.5272	34.48347	Asia/Gaza	168568
+jamalpur		Jamālpur		BD	H					24.91965	89.94812	Asia/Dhaka	167900
+jamuria		Jāmuria		IN	28					23.70468	87.07872	Asia/Kolkata	160242
+		Jalapa		GT	10					14.63542	-89.99112	America/Guatemala	159840
+		Jaigaon		IN	28					26.84766	89.37558	Asia/Kolkata	158664
+		Jampur		PK	04					29.64235	70.59518	Asia/Karachi	155243
+janzur		Janzūr		LY	81					32.81868	13.01727	Africa/Tripoli	154389
+		Jackson		US	MS					32.29876	-90.18481	America/Chicago	153701
+		Jaranwala		PK	04					31.3332	73.41868	Asia/Karachi	150380
+		Jalalpur Jattan		PK	04					32.64118	74.20561	Asia/Karachi	146743
+		Jahrom		IR	07					28.5	53.5605	Asia/Tehran	141634
+		Jacmel		HT	13					18.23569	-72.53686	America/Port-au-Prince	137966
+jau		Jaú		BR	27					-22.29639	-48.55778	America/Sao_Paulo	133497
+		Jardim Helena		BR	27					-23.4837	-46.41309	America/Sao_Paulo	129409
+		Jagdalpur		IN	37					19.08136	82.02131	Asia/Kolkata	125463
+jagadhri		Jagādhri		IN	10					30.16719	77.30367	Asia/Kolkata	124894
+		Jandira		BR	27					-23.5275	-46.9025	America/Sao_Paulo	118045
+		Jalingo		NG	43					8.89367	11.3596	Africa/Lagos	117757
+jaen		Jaén		ES	51					37.76922	-3.79028	Europe/Madrid	113457
+		Jauharabad		PK	04					32.29016	72.28182	Asia/Karachi	113188
+jalpaiguri		Jalpāiguri		IN	28					26.51667	88.73333	Asia/Kolkata	107832
+		Jalai Nur		CN	20					49.45	117.7	Asia/Shanghai	107828
+jatai		Jataí		BR	29					-17.87939	-51.72166	America/Sao_Paulo	105729
+jamalpur		Jamālpur		IN	34					25.31258	86.48888	Asia/Kolkata	105434
+jagtial		Jagtiāl		IN	40					18.79473	78.91661	Asia/Kolkata	103930
+jahanabad		Jahānābād		IN	34					25.21368	84.9871	Asia/Kolkata	103202
+		Japeri		BR	21					-22.64306	-43.65333	America/Sao_Paulo	102171
+		Jaffa		IL	05					32.05043	34.75224	Asia/Jerusalem	100000
+jaramana		Jaramānā		SY	08					33.4862	36.34614	Asia/Damascus	99999
+		Jaworzno		PL	83					50.20528	19.27498	Europe/Warsaw	96541
+		Japekrom		GH	13					7.5758	-2.78516	Africa/Accra	96000
+jastrzebie zdroj		Jastrzębie Zdrój		PL	83					49.95542	18.57479	Europe/Warsaw	95813
+jacana		Jaçanã		BR	27					-23.46013	-46.5749	America/Sao_Paulo	94609
+jamui		Jamūī		IN	34					24.92606	86.22531	Asia/Kolkata	87357
+		Jardim Paulista		BR	27					-23.56675	-46.66439	America/Sao_Paulo	83667
+		Jacobina		BR	05					-11.18143	-40.51372	America/Bahia	82590
+		Jangipur		IN	28					24.47001	88.07659	Asia/Kolkata	82548
+jamirdia		Jāmirdia		BD	H					24.29429	90.39535	Asia/Dhaka	78893
+jardim botanico		Jardim Botânico		BR	07					-15.86527	-47.81477	America/Sao_Paulo	77767
+		Jaboticabal		BR	27					-21.25472	-48.32222	America/Sao_Paulo	77652
+		Jaora		IN	35					23.63783	75.12711	Asia/Kolkata	74907
+		Jatibarang		ID	30					-6.47472	108.31528	Asia/Jakarta	73010
+janauba		Janaúba		BR	15					-15.8025	-43.30889	America/Sao_Paulo	70699
+		Jamkhandi		IN	19					16.50461	75.29146	Asia/Kolkata	68938
+		Jaisalmer		IN	24					26.91763	70.90387	Asia/Kolkata	67604
+		Jacksonville		US	NC					34.75405	-77.43024	America/New_York	67357
+		Jackson Heights		US	NY					40.75566	-73.88541	America/New_York	67067
+		Jackson		US	TN					35.61452	-88.81395	America/Chicago	66975
+		Jablah		SY	02					35.36211	35.92759	Asia/Damascus	65915
+		Jagraon		IN	23					30.78783	75.47391	Asia/Kolkata	65305
+januaria		Januária		BR	15					-15.47949	-44.3652	America/Sao_Paulo	65150
+		Janesville		US	WI					42.68279	-89.01872	America/Chicago	64123
+		Jatani		IN	21					20.15975	85.70742	Asia/Kolkata	63697
+jacunda		Jacundá		BR	16					-4.44696	-49.11556	America/Belem	59842
+		Jaitpur		IN	10					28.50647	77.32976	Asia/Kolkata	59330
+jaguariuna		Jaguariúna		BR	27					-22.70556	-46.98583	America/Sao_Paulo	58722
+		Jatiwangi		ID	30					-6.73361	108.26278	Asia/Jakarta	57973
+jahangirabad		Jahāngīrābād		IN	36					28.40549	78.10588	Asia/Kolkata	57363
+		Jahangira		PK	03					33.96416	72.22097	Asia/Karachi	57011
+		Jamrud		PK	03					34.00152	71.38007	Asia/Karachi	56642
+		Jaguare		BR	27					-23.54382	-46.74871	America/Sao_Paulo	55382
+jalaun		Jālaun		IN	36					26.1451	79.3366	Asia/Kolkata	55299
+		Jackson		US	NJ					39.7765	-74.86238	America/New_York	54856
+		Jaguaquara		BR	05					-13.53056	-39.97083	America/Bahia	54673
+jafarabad		Jāfarābād		IN	07					28.67873	77.27116	Asia/Kolkata	54601
+jagueey grande		Jagüey Grande		CU	03					22.52629	-81.12855	America/Havana	54363
+javanrud		Javānrūd		IR	13					34.8067	46.4913	Asia/Tehran	54354
+		Jalor		IN	24					25.34558	72.61559	Asia/Kolkata	54081
+		Jacona de Plancarte		MX	16					19.95625	-102.30557	America/Mexico_City	53860
+		Jardines de la Silla		MX	19					25.62944	-100.18778	America/Monterrey	53742
+		Jaggaiahpet		IN	02					16.89155	80.09551	Asia/Kolkata	53530
+jaen		Jaén		PE	06					-5.70729	-78.80785	America/Lima	52493
+		Jangaon		IN	40					17.72602	79.15236	Asia/Kolkata	52394
+		Jaru		BR	24					-10.43889	-62.46639	America/Porto_Velho	50591
+		Jahanian		PK	04					30.03928	71.8167	Asia/Karachi	50318
+		Jatiroto		ID	07					-7.88333	111.11667	Asia/Jakarta	50059
+		Jales		BR	27					-20.26889	-50.54583	America/Sao_Paulo	48776
+		Jaisingpur		IN	16					16.77639	74.55361	Asia/Kolkata	48510
+		Jasdan		IN	09					22.03709	71.20794	Asia/Kolkata	48483
+		Jalandhar Cantonment		IN	23					31.29421	75.61974	Asia/Kolkata	47845
+		Jatoi Shimali		PK	04					29.51827	70.84474	Asia/Karachi	47144
+		Jawhar		SO	13					2.78087	45.50048	Africa/Mogadishu	47086
+jaervenpaeae		Järvenpää		FI	01					60.47369	25.08992	Europe/Helsinki	46942
+jamner		Jāmner		IN	16					20.80949	75.77768	Asia/Kolkata	46762
+		Jablonec nad Nisou		CZ	83					50.72431	15.17108	Europe/Prague	46209
+		Jacobo Hunter		PE	04					-16.44083	-71.55333	America/Lima	46092
+		Jammalamadugu		IN	02					14.84677	78.38314	Asia/Kolkata	46069
+jardinopolis		Jardinópolis		BR	27					-21.01778	-47.76389	America/Sao_Paulo	45282
+jaragua		Jaraguá		BR	29					-15.75694	-49.33444	America/Sao_Paulo	45223
+jamundi		Jamundí		CO	29					3.26177	-76.54021	America/Bogota	44833
+		Jawaharnagar		IN	40					17.51001	78.56562	Asia/Kolkata	44562
+		Jambusar		IN	09					22.05236	72.80074	Asia/Kolkata	43344
+jamjamal		Jamjamāl		IQ	05					35.53356	44.8343	Asia/Baghdad	42593
+		Jaspur		IN	39					29.27919	78.82798	Asia/Kolkata	42524
+		Jamaame		SO	09					0.06968	42.74497	Africa/Mogadishu	42270
+jajpur		Jājpur		IN	21					20.84852	86.33729	Asia/Kolkata	42157
+		Jangseong		KR	16					35.29778	126.78444	Asia/Seoul	42129
+		Jaxaay Parcelle Niakoul Rap		SN	01					14.77474	-17.28024	Africa/Dakar	41570
+		Jaggayyapeta		IN	02					16.8938	80.09807	Asia/Kolkata	41180
+jalarpet		Jalārpet		IN	25					12.57025	78.57318	Asia/Kolkata	40959
+		Jacarezinho		BR	18					-23.16056	-49.96944	America/Sao_Paulo	40375
+		Jaen		PH	03					15.3275	120.9192	Asia/Manila	39700
+jalalabad		Jalālābād		IN	23					30.60622	74.25727	Asia/Kolkata	39525
+		Jalesar		IN	36					27.47315	78.3031	Asia/Kolkata	38614
+jaslo		Jasło		PL	80					49.74506	21.47252	Europe/Warsaw	37851
+jaiba		Jaíba		BR	15					-15.33833	-43.67444	America/Sao_Paulo	37660
+		Jarinu		BR	27					-23.10139	-46.72833	America/Sao_Paulo	37535
+		Jamaica Plain		US	MA					42.30982	-71.12033	America/New_York	37468
+		Jaito		IN	23					30.45126	74.89189	Asia/Kolkata	37377
+		Jacaltenango		GT	08					15.66662	-91.71177	America/Guatemala	37171
+		Jawi		MY	09					5.21525	100.49211	Asia/Kuala_Lumpur	36601
+		Jalilabad		AZ	15					39.20963	48.49186	Asia/Baku	36259
+		Jagodina		RS	SE					43.97713	21.26121	Europe/Belgrade	35589
+jaroslaw		Jarosław		PL	80					50.01623	22.67776	Europe/Warsaw	35475
+jalalabad		Jalālābād		IN	36					27.72625	79.65523	Asia/Kolkata	35051
+jaguariaiva		Jaguariaíva		BR	18					-24.24423	-49.70932	America/Sao_Paulo	35027
+		Jalajala		PH	40					14.353	121.3225	Asia/Manila	34901
+jamadoba		Jāmadoba		IN	38					23.71667	86.4	Asia/Kolkata	34774
+janin		Janīn		PS	WE					32.45943	35.30086	Asia/Hebron	34730
+		Jangheung		KR	16					34.68164	126.90694	Asia/Seoul	34544
+jamkhed		Jāmkhed		IN	16					18.73519	75.31343	Asia/Kolkata	34017
+		Jayamkondacholapuram		IN	25					11.21266	79.36369	Asia/Kolkata	33945
+		Jaguarari		BR	05					-10.26389	-40.19583	America/Bahia	33746
+		Jaguaribe		BR	06					-5.89056	-38.62194	America/Fortaleza	33726
+		Jagatsinghapur		IN	21					20.2557	86.17112	Asia/Kolkata	33631
+		Jackson		US	MI					42.24587	-84.40135	America/Detroit	33133
+		Jakomini		AT	06					47.05441	15.44984	Europe/Vienna	32912
+janjgir		Jānjgīr		IN	37					22.00922	82.5778	Asia/Kolkata	32833
+jaltipan de morelos		Jáltipan de Morelos		MX	30					17.96542	-94.71396	America/Mexico_City	32778
+		Jagna		PH	07					9.6531	124.3697	Asia/Manila	32566
+jagdispur		Jagdīspur		IN	34					25.46811	84.41939	Asia/Kolkata	32447
+		Jaten		ID	07					-7.57722	110.8975	Asia/Jakarta	32378
+jayrud		Jayrūd		SY	08					33.80709	36.73861	Asia/Damascus	32352
+		Ja Ela		LK	36					7.0744	79.8919	Asia/Colombo	32175
+jaridih		Jāridih		IN	38					23.76571	85.93864	Asia/Kolkata	31882
+		Jaguaruana		BR	06					-4.83389	-37.78111	America/Fortaleza	31701
+		Jam		IR	22					27.82977	52.32518	Asia/Tehran	31436
+jalalpur		Jalālpur		IN	36					26.31162	82.73859	Asia/Kolkata	31388
+jagdishpur		Jagdīshpur		IN	36					26.74967	80.5451	Asia/Kolkata	31029
+jasim		Jāsim		SY	06					32.99125	36.06093	Asia/Damascus	30283
+		Jamestown		US	NY					42.097	-79.23533	America/New_York	30075
+		Jarabacoa		DO	30					19.11683	-70.63595	America/Santo_Domingo	29983
+		Jarrow		GB	ENG					54.98036	-1.48423	Europe/London	29470
+jamtara		Jāmtāra		IN	38					23.963	86.80285	Asia/Kolkata	29415
+jandiala guru		Jandiāla Gurū		IN	23					31.56198	75.0277	Asia/Kolkata	29232
+		Jahanian Shah		PK	04					31.80541	72.2774	Asia/Karachi	29095
+jaguare		Jaguaré		BR	08					-18.90556	-40.07611	America/Sao_Paulo	28931
+		Jalpatagua		GT	11					14.1369	-90.00908	America/Guatemala	28832
+		Jacksonville		US	AR					34.8662	-92.11015	America/Chicago	28643
+		Jammu Cantonment		IN	12					32.70438	74.86114	Asia/Kolkata	28396
+		Jashpur Nagar		IN	37					22.88783	84.13864	Asia/Kolkata	28301
+		Jalgaon Jamod		IN	16					21.05194	76.53464	Asia/Kolkata	28276
+		Javea		ES	60					38.78333	0.16667	Europe/Madrid	28016
+		Jaciara		BR	14					-15.96528	-54.96833	America/Cuiaba	27807
+		Jaswantnagar		IN	36					26.88271	78.90256	Asia/Kolkata	27777
+jaszbereny		Jászberény		HU	20					47.5	19.91667	Europe/Budapest	27439
+		Jardim		BR	06					-7.5817	-39.28348	America/Fortaleza	27411
+jafarabad		Jāfarābād		IN	09					20.86611	71.36606	Asia/Kolkata	27167
+		Jarash		JO	22					32.28082	35.89929	Asia/Amman	27046
+		Jaglot		PK	07					35.68842	74.62412	Asia/Karachi	27000
+jaguarao		Jaguarão		BR	23					-32.56611	-53.37583	America/Sao_Paulo	26500
+		Jaynagar Majilpur		IN	28					22.1752	88.42008	Asia/Kolkata	25922
+		Jamjodhpur		IN	09					21.90219	70.0357	Asia/Kolkata	25892
+jamul		Jāmul		IN	37					21.25	81.4	Asia/Kolkata	25878
+		Jaleshwar		IN	21					21.80176	87.2225	Asia/Kolkata	25747
+		Jais		IN	36					26.2649	81.54855	Asia/Kolkata	25726
+jandiala		Jandiāla		IN	23					31.1593	75.61755	Asia/Kolkata	25631
+		Jarocin		PL	86					51.97266	17.50256	Europe/Warsaw	25582
+		Jacutinga		BR	15					-22.28556	-46.61222	America/Sao_Paulo	25525
+jalalabad		Jalālābad		IN	36					29.61853	77.43908	Asia/Kolkata	25302
+jarabulus		Jarābulus		SY	09					36.8175	38.01111	Asia/Damascus	24997
+jardin america		Jardín América		AR	14					-27.04346	-55.22698	America/Argentina/Cordoba	24905
+		Jaguara		BR	27					-23.51103	-46.74713	America/Sao_Paulo	24730
+jalostotitlan		Jalostotitlán		MX	14					21.16813	-102.46097	America/Mexico_City	24423
+		Jakobsberg		SE	26					59.42268	17.83508	Europe/Stockholm	24046
+		Jacareacanga		BR	16					-6.22222	-57.75278	America/Santarem	24042
+		Jalapa		NI	13					13.92221	-86.12346	America/Managua	24037
+		Jalolquduq		UZ	01					40.68918	72.60931	Asia/Tashkent	24000
+		Jardim		BR	11					-21.48028	-56.13806	America/Campo_Grande	23981
+		Jawor		PL	72					51.05132	16.19347	Europe/Warsaw	23865
+		Jaleshwar		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.64874	85.79996	Asia/Kathmandu	23573
+		Jacksonville Beach		US	FL					30.29469	-81.39314	America/New_York	23064
+jaitaran		Jaitāran		IN	24					26.20446	73.93676	Asia/Kolkata	22621
+jamai		Jāmai		IN	35					22.19644	78.59191	Asia/Kolkata	22587
+		Jafaro		MG	52					-24.91667	45.51667	Indian/Antananarivo	22000
+		Jainagar		IN	34					26.59048	86.13791	Asia/Kolkata	21782
+		Jandaia do Sul		BR	18					-23.60306	-51.64333	America/Sao_Paulo	21122
+		Jauja		PE	12					-11.77584	-75.49656	America/Lima	21057
+jahazpur		Jahāzpur		IN	24					25.61994	75.27609	Asia/Kolkata	20586
+		Jaral del Progreso		MX	11					20.37205	-101.06419	America/Mexico_City	20457
+jarajus		Jarājūs		EG	23					25.87198	32.75585	Africa/Cairo	20427
+		Jaboticatubas		BR	15					-19.51361	-43.745	America/Sao_Paulo	20406
+		Jaguaruna		BR	26					-28.62145	-49.02529	America/Sao_Paulo	20375
+		Jaruco		CU	MA					23.044	-82.00919	America/Havana	20207
+		Jakobstad		FI	15					63.67486	22.70256	Europe/Helsinki	19668
+		Jambes		BE	WAL					50.45636	4.87166	Europe/Brussels	19658
+		Jatibonico		CU	14					21.94332	-79.16745	America/Havana	19644
+jajarm		Jājarm		IR	43					36.95012	56.38005	Asia/Tehran	19580
+jansath		Jānsath		IN	36					29.32502	77.85044	Asia/Kolkata	19467
+		Jalochi		IN	16					18.15662	74.60708	Asia/Kolkata	19346
+jaemsae		Jämsä		FI	13					61.8642	25.19002	Europe/Helsinki	19209
+jaicos		Jaicós		BR	20					-7.35917	-41.13778	America/Fortaleza	19170
+		Jacksonville		US	IL					39.73394	-90.22901	America/Chicago	19103
+		Jalladiampet		IN	25					12.92028	80.20806	Asia/Kolkata	19100
+		Jasmine Estates		US	FL					28.29306	-82.6901	America/New_York	18989
+		Jaguaripe		BR	05					-13.11333	-38.89556	America/Bahia	18981
+		Japaratuba		BR	28					-10.59333	-36.94028	America/Maceio	18907
+		Jadugora		IN	38					22.65361	86.35595	Asia/Kolkata	18563
+janub as surrah		Janūb as Surrah		KW	07					29.26917	47.97806	Asia/Kuwait	18496
+jalali		Jalālī		IN	36					27.8668	78.25267	Asia/Kolkata	18177
+		Jand		PK	04					33.43304	72.01877	Asia/Karachi	18170
+		Jaguaretama		BR	06					-5.61278	-38.76694	America/Fortaleza	18147
+jalq		Jālq		IR	04					27.60287	62.71023	Asia/Tehran	18098
+		Jadcherla		IN	40					16.77381	78.13666	Asia/Kolkata	17958
+		Jagiroad		IN	03					26.12017	92.19772	Asia/Kolkata	17739
+		Jarwal		IN	36					27.1629	81.54179	Asia/Kolkata	17576
+jatara		Jatāra		IN	35					25.00964	79.04869	Asia/Kolkata	17499
+		Jalalpore		IN	09					20.94896	72.89829	Asia/Kolkata	17325
+jagalur		Jagalūr		IN	19					14.51957	76.33915	Asia/Kolkata	17257
+		Jamay		MX	14					20.29479	-102.7094	America/Mexico_City	17204
+jawad		Jāwad		IN	35					24.59916	74.86261	Asia/Kolkata	17129
+		Janeng		BW	09					-25.41667	25.55	Africa/Gaborone	16853
+		Jask		IR	11					25.64533	57.77552	Asia/Tehran	16680
+jambai		Jāmbai		IN	25					11.46775	77.64339	Asia/Kolkata	16522
+		Jasaan		PH	10					8.65417	124.75556	Asia/Manila	16435
+		Jasidih		IN	38					24.51379	86.64576	Asia/Kolkata	16338
+jatauba		Jataúba		BR	30					-7.99	-36.49639	America/Recife	16328
+		Jalakandapuram		IN	25					11.69779	77.87298	Asia/Kolkata	16184
+		Jacupiranga		BR	27					-24.6925	-48.00222	America/Sao_Paulo	16097
+		Janakkala		FI	05					60.9	24.6	Europe/Helsinki	15995
+		Jalda		IN	21					22.1872	84.84359	Asia/Kolkata	15789
+jalpa de mendez		Jalpa de Méndez		MX	27					18.17678	-93.06376	America/Mexico_City	15695
+		Jasper		US	IN					38.39144	-86.93111	America/Indiana/Vincennes	15451
+		Jamestown		US	ND					46.91054	-98.70844	America/Chicago	15422
+		Jabal os Saraj		AF	40					35.11833	69.23778	Asia/Kabul	15032
+		Jamaica		CU	MA					22.97559	-82.16852	America/Havana	15000
+		Jacksonville		US	TX					31.96378	-95.2705	America/Chicago	14884
+		Jackson		US	MO					37.38227	-89.66621	America/Chicago	14869
+		Jacaraci		BR	05					-14.84972	-42.43333	America/Bahia	14850
+jaetkaesaari		Jätkäsaari		FI	01					60.15857	24.91691	Europe/Helsinki	14718
+jatoba		Jatobá		BR	30					-9.18306	-38.26889	America/Recife	14477
+		Jardine's Lookout		HK	HWC					22.26857	114.19252	Asia/Hong_Kong	14459
+jacarau		Jacaraú		BR	17					-6.61222	-35.29278	America/Fortaleza	14450
+jandli		Jāndli		IN	10					30.3571	76.79639	Asia/Kolkata	14397
+		Jacqueville		CI	82					5.20515	-4.4146	Africa/Abidjan	14383
+		Jalpa		MX	32					21.63241	-102.97906	America/Mexico_City	14199
+jawf al maqbabah		Jawf al Maqbābah		YE	01					13.83783	45.83488	Asia/Aden	14175
+		Jaleshwar		BD	81					23.85	90.26667	Asia/Dhaka	14139
+		Jasper		US	AL					33.83122	-87.27751	America/Chicago	14071
+		Jardim de Piranhas		BR	22					-6.37861	-37.35194	America/Fortaleza	13977
+jaguapita		Jaguapitã		BR	18					-23.11278	-51.53194	America/Sao_Paulo	13742
+jahanabad		Jahānābād		IN	36					28.63025	79.71818	Asia/Kolkata	13617
+		Jannat Shahr		IR	07					28.65449	54.68495	Asia/Tehran	13598
+		Jabbeke		BE	VLG					51.18185	3.08935	Europe/Brussels	13488
+		Jan Kempdorp		ZA	10					-27.92246	24.83051	Africa/Johannesburg	13485
+japoata		Japoatã		BR	28					-10.34667	-36.80111	America/Maceio	13429
+jalu		Jālū		LY	83					29.03333	21.55	Africa/Tripoli	13401
+		Jaca		ES	52					42.56898	-0.54987	Europe/Madrid	13396
+		Jalacingo		MX	30					19.80333	-97.3083	America/Mexico_City	13310
+		James Bay		CA	02					48.41667	-123.38333	America/Vancouver	13055
+		Janiuay		PH	06					10.9493	122.5061	Asia/Manila	12896
+jadu		Jādū		LY	80					31.95506	12.02901	Africa/Tripoli	12507
+jaromer		Jaroměř		CZ	82					50.3562	15.92136	Europe/Prague	12487
+		Jabicunda		GW	00					12.31667	-14.55	Africa/Bissau	12395
+		Jamaat Shaim		MA	07					32.34694	-8.84249	Africa/Casablanca	12285
+		Jacksonville		US	AL					33.81382	-85.7613	America/Chicago	12222
+		Jatt		IL	04					32.39805	35.03804	Asia/Jerusalem	12100
+jawhar		Jawhār		IN	16					19.91213	73.22679	Asia/Kolkata	12082
+		Jamba		AO	CUB					-17.5	22.66667	Africa/Luanda	12000
+		Jataizinho		BR	18					-23.25417	-50.98	America/Sao_Paulo	11996
+janow lubelski		Janów Lubelski		PL	75					50.70695	22.41039	Europe/Warsaw	11811
+		Jainpur		IN	36					26.15389	83.33505	Asia/Kolkata	11674
+jardim do serido		Jardim do Seridó		BR	22					-6.58444	-36.77444	America/Fortaleza	11655
+		Jaguaribara		BR	06					-5.46033	-38.46263	America/Fortaleza	11492
+		Jardim Alegre		BR	18					-24.17917	-51.69222	America/Sao_Paulo	11196
+		Jaltenco		MX	15					19.75218	-99.0936	America/Mexico_City	11093
+		Jacinto		BR	15					-16.14444	-40.29333	America/Sao_Paulo	11042
+		Jalpan de Serra		MX	22					21.21745	-99.47183	America/Mexico_City	11010
+		Jandiala Sher Khan		PK	04					31.82098	73.91815	Asia/Karachi	10985
+jali		Jāli		IN	19					13.99005	74.53072	Asia/Kolkata	10802
+		Jacinto City		US	TX					29.76745	-95.23382	America/Chicago	10782
+		Jahri		AZ	35					39.34837	45.41557	Asia/Baku	10700
+jawa		Jāwā		JO	16					31.85247	35.93928	Asia/Amman	10628
+		Jacinto Machado		BR	26					-28.9975	-49.76361	America/Sao_Paulo	10624
+janpur		Jānpur		IN	34					25.29578	84.87894	Asia/Kolkata	10614
+		Jaguari		BR	23					-29.4975	-54.69	America/Sao_Paulo	10579
+		Jackson		US	WY					43.47993	-110.76243	America/Denver	10523
+		Jacobsdal		ZA	03					-29.12792	24.77382	Africa/Johannesburg	10497
+		Jaltenango de la Paz		MX	05					15.87227	-92.72441	America/Mexico_City	10427
+		Jarville-la-Malgrange		FR	44					48.66697	6.20269	Europe/Paris	10248
+		Jaqueira		BR	30					-8.72667	-35.79333	America/Recife	10247
+jaljulya		Jaljūlya		IL	02					32.15218	34.95526	Asia/Jerusalem	10148
+		Jamgah		PK	04					33.89624	72.28968	Asia/Karachi	10044
+jahangirpur		Jahāngīrpur		IN	36					28.17919	77.70501	Asia/Kolkata	10042
+		Jagnair		IN	36					26.8636	77.60231	Asia/Kolkata	10023
+		Jadder Cemetery		YE	26					15.467	44.17787	Asia/Aden	10000
+		Jamisa		GM	05					13.41667	-16.71667	Africa/Banjul	9962
+jasrana		Jasrāna		IN	36					27.23587	78.65244	Asia/Kolkata	9883
+jamsing		Jāmsing		BD	81					23.86471	90.25993	Asia/Dhaka	9855
+jaszapati		Jászapáti		HU	20					47.51667	20.15	Europe/Budapest	9806
+		Jajce		BA	01					44.34203	17.27059	Europe/Sarajevo	9763
+janoshalma		Jánoshalma		HU	01					46.29861	19.32583	Europe/Budapest	9755
+		Jalalaqsi		SO	07					3.3766	45.5996	Africa/Mogadishu	9743
+jaitwari		Jaitwāri		IN	35					24.72368	80.86132	Asia/Kolkata	9685
+		Jaclupan		PH	07					10.30138	123.8165	Asia/Manila	9652
+		Jabrayil		AZ	14					39.39917	47.02835	Asia/Baku	9600
+		Jalqani		SD	58					12.4486	34.2186	Africa/Khartoum	9472
+		Japaratinga		BR	02					-9.08833	-35.25833	America/Maceio	9443
+		Jat Min Chuen		HK	NST					22.37609	114.1914	Asia/Hong_Kong	9424
+japura		Japurá		BR	04					-1.82611	-66.59889	America/Manaus	9397
+ja'fariyeh		Ja‘farīyeh		IR	39					34.7747	50.5169	Asia/Tehran	9387
+		Jagodno		PL	72					51.05163	17.05868	Europe/Warsaw	9355
+		Jallaram		IN	40					18.72408	79.57097	Asia/Kolkata	9329
+jandaira		Jandaíra		BR	05					-11.56417	-37.78444	America/Bahia	9285
+		Jaborandi		BR	05					-13.62034	-44.46968	America/Bahia	9275
+		Japan		ID	08					-7.49926	112.41968	Asia/Jakarta	9197
+		Janikowo		PL	73					52.75328	18.11328	Europe/Warsaw	9169
+		Jati		PK	05					24.35492	68.26732	Asia/Karachi	9152
+japura		Japurá		BR	18					-23.47	-52.55333	America/Sao_Paulo	9144
+		Jalukie		IN	20					25.64674	93.66087	Asia/Kolkata	8706
+		Jarny		FR	44					49.15873	5.8764	Europe/Paris	8704
+jalasjaervi		Jalasjärvi		FI	14					62.49018	22.75901	Europe/Helsinki	8662
+		Jastrowie		PL	86					53.42048	16.81756	Europe/Warsaw	8452
+		Jaithari		IN	35					23.04055	81.79763	Asia/Kolkata	8396
+jaba'		Jaba‘		PS	WE					32.32409	35.22133	Asia/Hebron	8391
+jaithari		Jaithāri		IN	35					23.20856	78.61487	Asia/Kolkata	8386
+jamkaran		Jamkarān		IR	39					34.58566	50.9073	Asia/Tehran	8368
+		Jacarandas		MX	30					19.49556	-96.85278	America/Mexico_City	8351
+		Jalapilla		MX	30					18.82555	-97.08878	America/Mexico_City	8245
+		Jasai		IN	16					18.93188	73.01889	Asia/Kolkata	8234
+		Jaisinghnagar		IN	35					23.68582	81.39085	Asia/Kolkata	8233
+japora		Japorã		BR	11					-23.89111	-54.40417	America/Campo_Grande	8148
+		Japonvar		BR	15					-15.99472	-44.27	America/Sao_Paulo	8127
+		Jaffrabad		IN	25					12.69053	78.60795	Asia/Kolkata	8121
+jaszarokszallas		Jászárokszállás		HU	20					47.64238	19.98038	Europe/Budapest	8107
+		Jauru		BR	14					-15.34194	-58.86639	America/Cuiaba	8076
+jasrasar		Jasrāsar		IN	24					27.70701	73.81276	Asia/Kolkata	8000
+		Jaijepur		IN	37					21.83129	82.81642	Asia/Kolkata	7946
+		Jaro		PH	08					11.18375	124.78267	Asia/Manila	7935
+		Jati		BR	06					-7.68853	-39.00576	America/Fortaleza	7861
+jacana		Jaçanã		BR	22					-6.42583	-36.205	America/Fortaleza	7834
+jardin		Jardín		CO	02					5.59902	-75.81976	America/Bogota	7747
+		Jalhay		BE	WAL					50.55876	5.96764	Europe/Brussels	7688
+jamwa ramgarh		Jamwa Rāmgarh		IN	24					27.02021	76.01089	Asia/Kolkata	7665
+		Jasper		US	TX					30.9202	-93.99658	America/Chicago	7619
+		Jaci		BR	27					-20.88222	-49.57	America/Sao_Paulo	7613
+		Jangalpur		IN	38					23.82737	86.57928	Asia/Kolkata	7603
+jalalgarh		Jalālgarh		IN	34					25.95721	87.53024	Asia/Kolkata	7585
+jacui		Jacuí		BR	15					-21.01667	-46.74111	America/Sao_Paulo	7495
+jajang		Jājang		IN	21					21.93835	85.44248	Asia/Kolkata	7482
+jatoba		Jatobá		BR	13					-5.81667	-44.22333	America/Fortaleza	7471
+		Jangada		BR	14					-15.23556	-56.48917	America/Cuiaba	7447
+jaemsaenkoski		Jämsänkoski		FI	13					61.919	25.17011	Europe/Helsinki	7442
+jakhal		Jākhal		IN	10					29.79627	75.82392	Asia/Kolkata	7411
+jamunamukh		Jamunāmukh		IN	03					26.10147	92.74264	Asia/Kolkata	7377
+jagannathpur		Jagannāthpur		IN	38					22.22115	85.63917	Asia/Kolkata	7310
+		Jar		NO	01					59.91667	10.61667	Europe/Oslo	7271
+		Jarovnice		SK	05					49.05801	21.05806	Europe/Bratislava	7247
+		Jarhi		IN	37					23.35918	83.0447	Asia/Kolkata	7228
+ja'farabad		Ja‘farābād		IR	32					39.4346	48.0939	Asia/Tehran	7226
+		Jarod		IN	09					22.43928	73.33475	Asia/Kolkata	7200
+		Jardim		BR	06					-3.46444	-39.05667	America/Fortaleza	7189
+		Jaraguari		BR	11					-20.14167	-54.39944	America/Campo_Grande	7139
+		Jagatballabhpur		IN	28					22.68	88.11111	Asia/Kolkata	7113
+jam sahib		Jām Sāhib		PK	05					26.29583	68.62917	Asia/Karachi	6869
+		Jagersfontein		ZA	03					-29.76126	25.42706	Africa/Johannesburg	6865
+		Jackson		US	WI					43.32389	-88.16676	America/Chicago	6859
+		Jabera		IN	35					23.55819	79.67802	Asia/Kolkata	6806
+jardas al 'abid		Jardas al ‘Abīd		LY	66					32.30337	20.98615	Africa/Tripoli	6744
+		Jansenville		ZA	05					-32.94306	24.67218	Africa/Johannesburg	6723
+		Jaworze		PL	83					49.79351	18.9479	Europe/Warsaw	6723
+jaraiz de la vera		Jaraíz de la Vera		ES	57					40.06005	-5.75426	Europe/Madrid	6672
+jafarpur kalan		Jāfarpur Kalān		IN	07					28.59002	76.92047	Asia/Kolkata	6573
+jandaira		Jandaíra		BR	22					-5.35639	-36.12806	America/Fortaleza	6562
+jablonna		Jabłonna		PL	78					52.37885	20.91745	Europe/Warsaw	6552
+		Jalah		IN	03					26.23794	91.71982	Asia/Kolkata	6468
+		Jaltepec		MX	13					20.11523	-98.41826	America/Mexico_City	6431
+jam		Jām		IN	40					19.19338	78.27949	Asia/Kolkata	6426
+		Jambeiro		BR	27					-23.25361	-45.68778	America/Sao_Paulo	6397
+		Jambanjali		GM	05					13.28028	-16.72944	Africa/Banjul	6343
+		Jainur		IN	40					19.37348	78.90828	Asia/Kolkata	6342
+janossomorja		Jánossomorja		HU	09					47.78621	17.13603	Europe/Budapest	6283
+jagadapatnam		Jagadāpatnam		IN	25					9.96795	79.19014	Asia/Kolkata	6274
+		Jandaia		BR	29					-17.04861	-50.14611	America/Sao_Paulo	6272
+		Jakar		BT	05					27.54918	90.7525	Asia/Thimphu	6243
+		Jackson		US	OH					39.05202	-82.63655	America/New_York	6243
+		Jaborandi		BR	27					-20.68806	-48.4125	America/Sao_Paulo	6221
+jaszladany		Jászladány		HU	20					47.36667	20.16667	Europe/Budapest	6215
+		Jablanica		BA	01					43.66028	17.76167	Europe/Sarajevo	6209
+jaltocan		Jaltocán		MX	13					21.13352	-98.53851	America/Mexico_City	6201
+javier rojo gomez		Javier Rojo Gómez		MX	13					20.06972	-98.41778	America/Mexico_City	6186
+		Jamul		US	CA					32.717	-116.87613	America/Los_Angeles	6163
+jamma'in		Jammā‘īn		PS	WE					32.13164	35.20403	Asia/Hebron	6158
+		Jayanca		PE	14					-6.39083	-79.82194	America/Lima	6126
+		Jahnsdorf		DE	13					50.74509	12.85414	Europe/Berlin	6117
+		Jaunay-Clan		FR	75					46.68503	0.37179	Europe/Paris	6097
+		Jannali		AU	02					-34.01643	151.06065	Australia/Sydney	6078
+jaerna		Järna		SE	26					59.09165	17.56615	Europe/Stockholm	6038
+		Jamesburg		US	NJ					40.35261	-74.44015	America/New_York	6029
+		James Island		US	SC					32.72374	-79.96284	America/New_York	6000
+		Jarikaba		SR	17					5.80784	-55.32703	America/Paramaribo	5963
+		Jade		DE	06					53.33169	8.20035	Europe/Berlin	5953
+janze		Janzé		FR	53					47.95959	-1.49938	Europe/Paris	5927
+		James City		US	NC					35.08877	-77.03495	America/New_York	5899
+janiopolis		Janiópolis		BR	18					-24.14302	-52.77798	America/Sao_Paulo	5870
+		Jassans-Riottier		FR	84					45.98134	4.7614	Europe/Paris	5839
+		Jalgaon		IN	16					17.74026	73.19087	Asia/Kolkata	5822
+		Jarjapupeta		IN	02					18.18071	83.44025	Asia/Kolkata	5761
+		Jamestown		US	RI					41.49705	-71.36728	America/New_York	5755
+jaszkiser		Jászkisér		HU	20					47.45	20.21667	Europe/Budapest	5741
+		Jaumave		MX	28					23.40638	-99.37618	America/Monterrey	5633
+jakomaeki		Jakomäki		FI	01					60.2594	25.07801	Europe/Helsinki	5625
+		James Calata		ZA	05					-31.12139	26.80667	Africa/Johannesburg	5590
+		Jala		MX	18					21.10476	-104.43803	America/Mazatlan	5586
+		Jan-Phyl Village		US	FL					28.01474	-81.77175	America/New_York	5573
+		Janja		BA	02					44.66554	19.24691	Europe/Sarajevo	5544
+jaydasht		Jāydasht		IR	07					28.80496	52.63404	Asia/Tehran	5524
+		Jamisontown		AU	02					-33.76797	150.67681	Australia/Sydney	5485
+jacuipe		Jacuípe		BR	02					-8.84167	-35.46	America/Maceio	5432
+		Jaboti		BR	18					-23.74333	-50.07583	America/Sao_Paulo	5427
+jawala mukhi		Jawāla Mukhi		IN	11					31.87456	76.32013	Asia/Kolkata	5361
+jannat makan		Jannat Makān		IR	15					32.1847	48.81514	Asia/Tehran	5360
+jannatah		Jannātah		PS	WE					31.66959	35.21961	Asia/Hebron	5348
+		Jainagar		IN	38					23.65694	85.31988	Asia/Kolkata	5347
+		Jastrebarsko		HR	20					45.66833	15.64861	Europe/Zagreb	5312
+		Janopol		PH	40					14.08586	121.09489	Asia/Manila	5297
+jaba		Jabā		SY	03					33.1628	35.92589	Asia/Damascus	5281
+		Jakiri		CM	07					6.1	10.65	Africa/Douala	5269
+jaworzyna slaska		Jaworzyna Śląska		PL	72					50.9134	16.43241	Europe/Warsaw	5242
+		Jablunkov		CZ	85					49.57672	18.76458	Europe/Prague	5225
+jacare dos homens		Jacaré dos Homens		BR	02					-9.63556	-37.20472	America/Maceio	5182
+		Janagdong		PH	40					13.9034	121.5134	Asia/Manila	5174
+jam khaneh		Jām Khāneh		IR	35					36.58932	53.25636	Asia/Tehran	5173
+		Jargalant		MN	03					46.9267	91.08782	Asia/Hovd	5137
+		Japi		BR	22					-6.465	-35.94667	America/Fortaleza	5117
+		Jardin Exotique		MC	00					43.73049	7.41399	Europe/Monaco	5117
+		Jaswantpura		IN	24					24.80364	72.45998	Asia/Kolkata	5111
+		Jacou		FR	76					43.66139	3.91222	Europe/Paris	5111
+		Janowiec Wielkopolski		PL	73					52.75583	17.48981	Europe/Warsaw	5110
+		Jaramataia		BR	02					-9.65944	-37.00194	America/Maceio	5075
+jaeaeli		Jääli		FI	17					65.09296	25.68518	Europe/Helsinki	5022
+		Jaltepec		MX	15					19.72898	-98.63426	America/Mexico_City	5001
+		Jankomir		HR	21					45.79167	15.9	Europe/Zagreb	5000
+		Jalapa		MX	27					17.72168	-92.81272	America/Mexico_City	4999
+javarsian		Jāvarsīān		IR	34					34.24861	49.33278	Asia/Tehran	4993
+javerseyan		Jāverseyān		IR	34					34.2571	49.3234	Asia/Tehran	4993
+		Jay		US	ME					44.50395	-70.21617	America/New_York	4988
+		Jackson		US	GA					33.29457	-83.96602	America/New_York	4983
+		Jadowniki		PL	77					49.95884	20.64434	Europe/Warsaw	4975
+		Japira		BR	18					-23.81306	-50.13861	America/Sao_Paulo	4972
+		Jackson		US	AL					31.50905	-87.89444	America/Chicago	4967
+		Jasienica		PL	83					49.81312	18.92155	Europe/Warsaw	4872
+jaibon		Jaibón		DO	27					19.61169	-71.14847	America/Santo_Domingo	4853
+		Jaren		NO	34					60.39273	10.56155	Europe/Oslo	4848
+javadiyeh		Javādīyeh		IR	26					35.2133	51.67023	Asia/Tehran	4844
+		Jalupa		MX	27					18.13686	-93.04741	America/Merida	4800
+		Jahnatal		DE	13					51.20038	13.16347	Europe/Berlin	4787
+jablonka		Jabłonka		PL	77					49.47968	19.6937	Europe/Warsaw	4767
+janduis		Janduís		BR	22					-6.01556	-37.40889	America/Fortaleza	4746
+jablon dabrowa		Jabłoń Dąbrowa		PL	81					52.91037	22.69665	Europe/Warsaw	4736
+jaervenperae		Järvenperä		FI	01					60.24169	24.71357	Europe/Helsinki	4726
+		Jakovo		RS	SE					44.75366	20.26008	Europe/Belgrade	4656
+jakhri		Jākhri		IN	11					31.48992	77.69677	Asia/Kolkata	4655
+		Jackson		US	CA					38.3488	-120.7741	America/Los_Angeles	4649
+		Jantetelco		MX	17					18.71595	-98.77718	America/Mexico_City	4645
+jangiyeh		Jangīyeh		IR	15					31.23999	48.62322	Asia/Tehran	4644
+		James Craik		AR	05					-32.16145	-63.4679	America/Argentina/Cordoba	4560
+		Janjanbureh		GM	03					13.54039	-14.76374	Africa/Banjul	4547
+japaraiba		Japaraíba		BR	15					-20.14139	-45.50333	America/Sao_Paulo	4506
+jatoba do piaui		Jatobá do Piauí		BR	20					-4.77111	-41.81778	America/Fortaleza	4494
+		Jarnac		FR	75					45.6816	-0.17329	Europe/Paris	4486
+		Jarplund-Weding		DE	10					54.73714	9.41813	Europe/Berlin	4429
+		Jacksboro		US	TX					33.21845	-98.15866	America/Chicago	4424
+		Jacala		MX	13					21.0084	-99.1918	America/Mexico_City	4415
+jasien		Jasień		PL	76					51.75142	15.01419	Europe/Warsaw	4398
+		Jatun Orcochiri		PE	04					-15.75003	-71.34641	America/Lima	4358
+jabora		Jaborá		BR	26					-27.17583	-51.73361	America/Sao_Paulo	4310
+		Jack's Point		NZ	F7					-45.07356	168.74828	Pacific/Auckland	4300
+		Jampruca		BR	15					-18.46278	-41.80389	America/Sao_Paulo	4296
+		Jaena		PH	06					11.41667	122.4	Asia/Manila	4272
+		Jayune		PE	04					-15.56277	-71.30312	America/Lima	4256
+		Jargeau		FR	24					47.86316	2.12648	Europe/Paris	4237
+jalcocotan		Jalcocotán		MX	18					21.48048	-105.09937	America/Mazatlan	4207
+		Jardim do Mulato		BR	20					-6.09889	-42.63028	America/Fortaleza	4180
+		Jasper		US	FL					30.51827	-82.94819	America/New_York	4155
+jaegerspris		Jægerspris		DK	17					55.85248	11.98565	Europe/Copenhagen	4131
+		Jagstfeld		DE	01					49.23592	9.19507	Europe/Berlin	4122
+jaristea		Jariştea		RO	40					45.78333	27.06667	Europe/Bucharest	4088
+jaromerice nad rokytnou		Jaroměřice nad Rokytnou		CZ	80					49.09408	15.89331	Europe/Prague	4087
+jaco		Jacó		CR	07					9.61497	-84.62975	America/Costa_Rica	4085
+jalalabad		Jalālābād		IR	28					32.6061	51.31715	Asia/Tehran	4056
+jazireh-ye shif		Jazīreh-ye Shīf		IR	22					29.07086	50.87578	Asia/Tehran	3969
+jaurian		Jauriān		IN	12					32.83255	74.57612	Asia/Kolkata	3952
+		Jasper		CA	01					52.87946	-118.08041	America/Edmonton	3948
+		Jamapa		MX	30					19.04179	-96.24143	America/Mexico_City	3928
+		Jastarnia		PL	82					54.6983	18.6773	Europe/Warsaw	3925
+		Jackson Heights		CA	01					53.48333	-113.40833	America/Edmonton	3911
+		Jasper Park Lodge		CA	01					52.88633	-118.05625	America/Edmonton	3907
+		Jamieson Place		CA	01					53.48953	-113.64847	America/Edmonton	3905
+		Jarrie		FR	84					45.11732	5.75957	Europe/Paris	3904
+		Jankowice Rybnickie		PL	83					50.04479	18.54707	Europe/Warsaw	3895
+		Jacob-Bellecombette		FR	84					45.55763	5.91484	Europe/Paris	3861
+		Jackson		US	LA					30.8374	-91.21761	America/Chicago	3788
+		Japan		ID	07					-6.6726	110.9152	Asia/Jakarta	3782
+		Jaboticaba		BR	23					-27.63083	-53.27722	America/Sao_Paulo	3779
+jaszalsoszentgyorgy		Jászalsószentgyörgy		HU	20					47.36667	20.1	Europe/Budapest	3777
+		Jasper		US	GA					34.46787	-84.42909	America/New_York	3762
+		Jamestown		US	NC					35.9943	-79.93531	America/New_York	3737
+		Jasov		SK	03					48.68259	20.97566	Europe/Bratislava	3718
+jablonne v podjestedi		Jablonné v Podještědí		CZ	83					50.76528	14.76052	Europe/Prague	3704
+		Jaquirana		BR	23					-28.88472	-50.35778	America/Sao_Paulo	3690
+		Janahyr		TM	02					38.97276	56.22742	Asia/Ashgabat	3664
+jablonowo pomorskie		Jabłonowo Pomorskie		PL	73					53.39137	19.15509	Europe/Warsaw	3658
+jabuz		Jābūz		IR	42					35.23408	58.08253	Asia/Tehran	3639
+jasa tomic		Jaša Tomić		RS	VO					45.44725	20.85546	Europe/Belgrade	3625
+		Jan Juc		AU	07					-38.34455	144.29518	Australia/Melbourne	3609
+		Jayobamba		PE	08					-14.09425	-71.33922	America/Lima	3593
+jayubo		Jayubó		PH	06					11.05	122.38333	Asia/Manila	3589
+		Jayuya		PR	073					18.21857	-66.59156	America/Puerto_Rico	3587
+jatei		Jateí		BR	11					-22.48194	-54.3025	America/Campo_Grande	3586
+		Jaloxtoc		MX	17					18.71929	-98.90124	America/Mexico_City	3566
+		Jagershoef		NL	06					51.4733	5.4672	Europe/Amsterdam	3560
+jardines de san sebastian		Jardines de San Sebastián		MX	14					20.51889	-103.42222	America/Mexico_City	3513
+		Jamestown		US	CA					37.95326	-120.4227	America/Los_Angeles	3433
+		Janfida		AM	03					40.04449	44.02789	Asia/Yerevan	3430
+		Javalera		PH	40					14.25813	120.91558	Asia/Manila	3421
+jaunmarupe		Jaunmārupe		LV	95					56.87459	23.93869	Europe/Riga	3419
+		Jargalant		MN	25					49.05666	104.4017	Asia/Ulaanbaatar	3417
+		Jawaharnagar		IN	09					22.35829	73.13423	Asia/Kolkata	3417
+		Jandelsbrunn		DE	02					48.73333	13.7	Europe/Berlin	3408
+jau do tocantins		Jaú do Tocantins		BR	31					-12.655	-48.59333	America/Araguaina	3403
+		Jacksonwald		US	PA					40.32454	-75.84965	America/New_York	3393
+		Jane Brook		AU	08					-31.86368	116.05039	Australia/Perth	3386
+		Jamilena		ES	51					37.74717	-3.91433	Europe/Madrid	3384
+		Jari		BR	23					-29.29139	-54.22389	America/Sao_Paulo	3349
+		Jacutinga		BR	23					-27.72889	-52.535	America/Sao_Paulo	3338
+		Jasper		US	TN					35.07424	-85.62608	America/Chicago	3312
+		Jamu Mare		RO	36					45.25417	21.41694	Europe/Bucharest	3289
+jagueey de tellez (estacion tellez)		Jagüey de Téllez (Estación Téllez)		MX	13					19.98056	-98.78833	America/Mexico_City	3266
+		Jabonga		PH	13					9.34306	125.51556	Asia/Manila	3245
+		Jarmen		DE	12					53.92385	13.34032	Europe/Berlin	3238
+		Jackson		US	MN					43.62079	-94.9886	America/Chicago	3234
+javali nuevo		Javalí Nuevo		ES	31					37.98602	-1.21697	Europe/Madrid	3230
+		Japitan		PH	07					10.1279	123.5035	Asia/Manila	3222
+jaba'		Jaba‘		PS	WE					31.85727	35.25868	Asia/Hebron	3214
+jayyus		Jayyūs		PS	WE					32.20125	35.03416	Asia/Hebron	3196
+		Jaluco		MX	14					19.23041	-104.68451	America/Mexico_City	3156
+		Jarovce		SK	02					48.06498	17.11303	Europe/Bratislava	3147
+jablonne nad orlici		Jablonné nad Orlicí		CZ	86					50.02964	16.60059	Europe/Prague	3147
+		Jallais		FR	52					47.19691	-0.86738	Europe/Paris	3130
+jaszkarajeno		Jászkarajenő		HU	16					47.05	20.06667	Europe/Budapest	3125
+		Jaworzynka		PL	83					49.54019	18.86996	Europe/Warsaw	3109
+		Jarandilla de la Vera		ES	57					40.12915	-5.66079	Europe/Madrid	3104
+jaguaracu		Jaguaraçu		BR	15					-19.64917	-42.74972	America/Sao_Paulo	3092
+jaszjakohalma		Jászjákóhalma		HU	20					47.52038	19.99086	Europe/Budapest	3088
+		Jar		IN	36					27.73634	80.59678	Asia/Kolkata	3088
+		Jamboree Heights		AU	04					-27.55634	152.93402	Australia/Brisbane	3049
+		Jaquimeyes		DO	03					18.31173	-71.16145	America/Santo_Domingo	3038
+		Jahedpur		BD	86					24.83333	91.65	Asia/Dhaka	3000
+		Jasienica		PL	87					53.59196	14.54167	Europe/Warsaw	3000
+		Jalcomulco		MX	30					19.33185	-96.7625	America/Mexico_City	2955
+jasien		Jasień		PL	77					49.96988	20.5719	Europe/Warsaw	2934
+		Jaupaci		BR	29					-16.17806	-50.95306	America/Sao_Paulo	2924
+		Jarrettsville		US	MD					39.60455	-76.47774	America/New_York	2916
+javier rojo gomez		Javier Rojo Gómez		MX	23					18.27389	-88.68111	America/Cancun	2911
+		Jacksonville		US	OR					42.31346	-122.96699	America/Los_Angeles	2883
+jardines del grijalva		Jardínes del Grijalva		MX	05					16.72847	-93.03463	America/Mexico_City	2881
+jaervekuela		Järveküla		EE	01					59.37959	24.8083	Europe/Tallinn	2880
+		Jankowice		PL	83					50.0009	18.98901	Europe/Warsaw	2840
+		Jawornik		PL	77					49.8558	19.89315	Europe/Warsaw	2822
+jaracuaro		Jarácuaro		MX	16					19.5605	-101.67782	America/Mexico_City	2817
+		Jalaud		PH	06					10.8436	122.6404	Asia/Manila	2814
+jalpa de los banos		Jalpa de los Baños		MX	15					19.67833	-99.87389	America/Mexico_City	2786
+jacinto arauz		Jacinto Aráuz		AR	11					-38.08545	-63.43027	America/Argentina/Salta	2773
+		Jaffrey		US	NH					42.81397	-72.02314	America/New_York	2757
+janoshaza		Jánosháza		HU	22					47.11937	17.16503	Europe/Budapest	2754
+		Jamabalod		PH	06					10.8788	122.6212	Asia/Manila	2742
+		Janos		MX	06					30.88867	-108.19331	America/Ciudad_Juarez	2738
+		Japitan		PH	06					10.76524	123.5444	Asia/Manila	2736
+janoshida		Jánoshida		HU	20					47.38333	20.06667	Europe/Budapest	2709
+		Jarreng		GM	03					13.61667	-15.18333	Africa/Banjul	2705
+jalon		Jalón		ES	60					38.74063	-0.01129	Europe/Madrid	2683
+janow podlaski		Janów Podlaski		PL	75					52.19398	23.21218	Europe/Warsaw	2655
+jaszszentandras		Jászszentandrás		HU	20					47.58333	20.18333	Europe/Budapest	2640
+jakabszallas		Jakabszállás		HU	01					46.76028	19.60722	Europe/Budapest	2634
+jaemjoe		Jämjö		SE	02					56.19187	15.84115	Europe/Stockholm	2629
+jaszszentlaszlo		Jászszentlászló		HU	01					46.56685	19.76065	Europe/Budapest	2602
+		Jacaleapa		HN	07					14.01667	-86.66667	America/Tegucigalpa	2578
+		Jandakot		AU	08					-32.10158	115.87083	Australia/Perth	2572
+		Jakovlje		HR	20					45.93611	15.85559	Europe/Zagreb	2557
+javornik		Javorník		CZ	84					50.39077	17.00272	Europe/Prague	2544
+jaban		Jābān		IR	26					35.64637	52.25168	Asia/Tehran	2500
+jaleaca de catalan		Jaleaca de Catalán		MX	12					17.44629	-99.86013	America/Mexico_City	2496
+		Jay		US	OK					36.42119	-94.7969	America/Chicago	2483
+		Jalpilla		MX	24					21.39571	-98.87229	America/Mexico_City	2479
+		Jarales		US	NM					34.61312	-106.76364	America/Denver	2475
+		Jagstzell		DE	01					49.03055	10.09751	Europe/Berlin	2470
+		Jaguimitan		PH	06					11.14	122.7236	Asia/Manila	2461
+jaslovske bohunice		Jaslovské Bohunice		SK	07					48.47553	17.64736	Europe/Bratislava	2458
+		Janitzio		MX	16					19.57404	-101.65157	America/Mexico_City	2458
+janovice nad uhlavou		Janovice nad Úhlavou		CZ	87					49.34515	13.21813	Europe/Prague	2455
+		Jardim de Angicos		BR	22					-5.65361	-35.96889	America/Fortaleza	2437
+jalbun		Jalbūn		PS	WE					32.45957	35.41516	Asia/Hebron	2421
+		Jamestown West		US	NY					42.08851	-79.2811	America/New_York	2408
+		Jabalquinto		ES	51					38.01935	-3.72512	Europe/Madrid	2390
+ja'inak		Jā’īnak		IR	22					28.7879	51.0691	Asia/Tehran	2387
+javanmardi		Javānmardī		IR	03					31.45879	51.14576	Asia/Tehran	2385
+		Jard-sur-Mer		FR	52					46.41638	-1.57678	Europe/Paris	2368
+jayezan		Jāyezān		IR	15					30.87506	49.85292	Asia/Tehran	2357
+		Jackson		US	KY					37.82508	-84.87079	America/New_York	2356
+jadranska lesnica		Jadranska Lešnica		RS	SE					44.58625	19.34701	Europe/Belgrade	2355
+		Jaunciems		LV	25					57.0391	24.17413	Europe/Riga	2339
+		Jantianon		PH	07					9.4442	123.1657	Asia/Manila	2322
+jak		Ják		HU	22					47.14249	16.58148	Europe/Budapest	2310
+		Jaltomate		MX	01					22.01528	-102.14583	America/Mexico_City	2299
+		Jarkovac		RS	VO					45.26985	20.76078	Europe/Belgrade	2291
+		Javier		PH	13					8.48889	126.085	Asia/Manila	2276
+		Janesville		US	MN					44.11608	-93.708	America/Chicago	2254
+		Jaux		FR	32					49.3912	2.77809	Europe/Paris	2253
+jachymov		Jáchymov		CZ	81					50.35846	12.93465	Europe/Prague	2248
+		Jalaud		PH	06					10.89333	122.7475	Asia/Manila	2239
+jaszdozsa		Jászdózsa		HU	20					47.5661	20.01534	Europe/Budapest	2225
+		Jagodje		SI	40					45.52845	13.64721	Europe/Ljubljana	2225
+janqur		Jānqūr		IR	33					38.1499	46.8998	Asia/Tehran	2221
+		Jamao al Norte		DO	08					19.63552	-70.44664	America/Santo_Domingo	2216
+		Jablonica		SK	07					48.60604	17.42172	Europe/Bratislava	2215
+		Jacana		AU	07					-37.68778	144.91111	Australia/Melbourne	2205
+		Jal		US	NM					32.11318	-103.19351	America/Denver	2201
+		Jampang		PH	07					9.90761	123.60015	Asia/Manila	2189
+		Jalipa		MX	08					19.12064	-104.2685	America/Mexico_City	2186
+		Jabugo		ES	51					37.91622	-6.72968	Europe/Madrid	2183
+		Jasonville		US	IN					39.1631	-87.19918	America/Indiana/Indianapolis	2165
+		Jamindan		PH	06					11.40023	122.49833	Asia/Manila	2162
+		Jagupit		PH	13					9.24222	125.55806	Asia/Manila	2157
+		Jackson		US	KY					37.55315	-83.38351	America/New_York	2152
+		Jarigue		PH	06					11.86538	121.44041	Asia/Manila	2105
+		Jasienica Rosielna		PL	80					49.75144	21.94176	Europe/Warsaw	2100
+		Janowice Wielkie		PL	72					50.87569	15.92322	Europe/Warsaw	2100
+		Jarak		RS	VO					44.91843	19.75477	Europe/Belgrade	2092
+		Jatznick		DE	12					53.57951	13.93955	Europe/Berlin	2082
+		Jalpilla		MX	11					20.73215	-100.72044	America/Mexico_City	2065
+		Janovice		CZ	85					49.62141	18.40602	Europe/Prague	2052
+		Jarok		SK	04					48.27541	17.95913	Europe/Bratislava	2046
+jablonna		Jabłonna		PL	75					51.08875	22.59364	Europe/Warsaw	2041
+		Jacuizinho		BR	23					-29.03222	-53.06333	America/Sao_Paulo	2040
+janschwalde		Jänschwalde		DE	11					51.86066	14.49813	Europe/Berlin	2031
+		Jamestown		US	OH					39.65812	-83.73492	America/New_York	2027
+		Jardin		FR	84					45.49638	4.90847	Europe/Paris	2019
+		Jarmina		HR	18					45.31806	18.72917	Europe/Zagreb	2016
+jablunka		Jablůnka		CZ	90					49.38355	17.95021	Europe/Prague	2004
+		Jasienica		PL	78					52.41415	21.4115	Europe/Warsaw	2000
+		Janamuato		MX	16					20.10048	-101.58451	America/Mexico_City	1992
+jambalo		Jambaló		CO	09					2.77762	-76.32444	America/Bogota	1972
+jalqamus		Jalqamūs		PS	WE					32.42464	35.36421	Asia/Hebron	1968
+		Jablonec nad Jizerou		CZ	83					50.70347	15.42959	Europe/Prague	1968
+		Janville-sur-Juine		FR	11					48.51352	2.27064	Europe/Paris	1962
+		Jacobsdorf		DE	11					52.33333	14.35	Europe/Berlin	1960
+		Jacksboro		US	TN					36.33008	-84.18382	America/New_York	1951
+		Jamestown		US	TN					36.42757	-84.93189	America/Chicago	1947
+		Jaunjelgava		LV	01					56.61319	25.08316	Europe/Riga	1938
+		Jalisco		MX	05					16.43033	-91.97499	America/Mexico_City	1915
+jaszfelsoszentgyoergy		Jászfelsőszentgyörgy		HU	20					47.50742	19.78392	Europe/Budapest	1905
+		Jaala		FI	08					61.05251	26.48117	Europe/Helsinki	1893
+		Jakubov		SK	02					48.41667	16.93333	Europe/Bratislava	1867
+		Jacobus		US	PA					39.88316	-76.71052	America/New_York	1848
+		Jacobs Well		AU	04					-27.77992	153.36153	Australia/Brisbane	1841
+jardines del eden		Jardines del Edén		MX	14					20.5325	-103.36278	America/Mexico_City	1841
+		Jauca		PR	133					17.96913	-66.36572	America/Puerto_Rico	1838
+		Jasper Park		CA	01					53.52401	-113.58396	America/Edmonton	1832
+		Jauche		BE	WAL					50.68136	4.95563	Europe/Brussels	1826
+		Jazan		IR	25					36.20895	54.39491	Asia/Tehran	1818
+jaerbo		Järbo		SE	03					60.71667	16.6	Europe/Stockholm	1813
+		Jamestown		US	KY					36.98479	-85.06301	America/Chicago	1804
+		Jakhaly		GM	03					13.55	-14.96667	Africa/Banjul	1793
+ja'farabad-e akhavan		Ja‘farābād-e Akhavān		IR	26					35.3697	51.6382	Asia/Tehran	1786
+jardinopolis		Jardinópolis		BR	26					-26.72167	-52.85972	America/Sao_Paulo	1776
+		Jaltepec de Candoyoc		MX	20					17.35447	-95.4142	America/Mexico_City	1770
+		Jackson		US	SC					33.32542	-81.78789	America/New_York	1762
+		Janville		FR	24					48.20284	1.8802	Europe/Paris	1757
+janan lu		Jānān Lū		IR	33					39.12112	46.88188	Asia/Tehran	1742
+jaerna		Järna		SE	10					60.53333	14.36667	Europe/Stockholm	1725
+		Jacarilla		ES	60					38.06247	-0.86822	Europe/Madrid	1723
+		Jamesport		US	NY					40.94954	-72.58148	America/New_York	1710
+jalubi		Jalubí		CZ	90					49.11626	17.42788	Europe/Prague	1708
+		Janowice		PL	83					49.88496	19.09376	Europe/Warsaw	1708
+jankow przygodzki		Janków Przygodzki		PL	86					51.59808	17.78824	Europe/Warsaw	1707
+		Jaroszowiec		PL	77					50.33633	19.60213	Europe/Warsaw	1700
+		Jaroszowice		PL	77					49.86267	19.51962	Europe/Warsaw	1700
+javene		Javené		FR	53					48.3196	-1.21646	Europe/Paris	1682
+jammalah		Jammālah		PS	WE					31.97212	35.09294	Asia/Hebron	1664
+jardanhaza		Járdánháza		HU	04					48.15	20.25	Europe/Budapest	1660
+jaemijaervi		Jämijärvi		FI	04					61.81667	22.7	Europe/Helsinki	1659
+		Jalapa		MX	12					16.71172	-99.0558	America/Mexico_City	1651
+jaemshoeg		Jämshög		SE	02					56.23333	14.51667	Europe/Stockholm	1612
+		Jamestown		AU	05					-33.20531	138.60503	Australia/Adelaide	1610
+		Jamberoo		AU	02					-34.64745	150.77464	Australia/Sydney	1595
+jaksic		Jakšić		HR	11					45.35806	17.76389	Europe/Zagreb	1566
+jastrzebia		Jastrzębia		PL	77					49.79733	20.88089	Europe/Warsaw	1557
+jaervsoe		Järvsö		SE	03					61.71667	16.16667	Europe/Stockholm	1557
+		Jarebice		RS	SE					44.53995	19.42418	Europe/Belgrade	1549
+		Jabiru		AU	03					-12.67049	132.83604	Australia/Darwin	1540
+jaresqan		Jaresqān		IR	07					29.51142	52.54594	Asia/Tehran	1539
+jaerpen		Järpen		SE	07					63.3462	13.46572	Europe/Stockholm	1539
+		Janov nad Nisou		CZ	83					50.77204	15.16913	Europe/Prague	1531
+javali viejo		Javalí Viejo		ES	31					37.98848	-1.2041	Europe/Madrid	1525
+		Jamioulx		BE	WAL					50.35296	4.41281	Europe/Brussels	1522
+jaeppilae		Jäppilä		FI	10					62.37899	27.43372	Europe/Helsinki	1501
+jablonna lacka		Jabłonna Lacka		PL	78					52.47664	22.44228	Europe/Warsaw	1500
+		Jagsthausen		DE	01					49.31056	9.46833	Europe/Berlin	1500
+		Jasienica		PL	77					49.82281	19.84191	Europe/Warsaw	1500
+		Jamoigne		BE	WAL					49.69328	5.40906	Europe/Brussels	1481
+jadval-e torki		Jadval-e Torkī		IR	07					29.26989	51.90768	Asia/Tehran	1471
+jaervakandi		Järvakandi		EE	13					58.77889	24.82583	Europe/Tallinn	1471
+jarze		Jarzé		FR	52					47.55513	-0.2332	Europe/Paris	1468
+jaque		Jaqué		PA	05					7.51826	-78.16343	America/Panama	1466
+		Javron-les-Chapelles		FR	52					48.41797	-0.33742	Europe/Paris	1456
+		Jackson Center		US	OH					40.43949	-84.04022	America/New_York	1453
+javier rojo gomez		Javier Rojo Gómez		MX	25					25.49472	-108.3775	America/Mazatlan	1429
+		Janesville		US	CA					40.29656	-120.52411	America/Los_Angeles	1408
+		Jagual		PR	129					18.16163	-65.99544	America/Puerto_Rico	1402
+		Jaraczewo		PL	86					51.96854	17.29707	Europe/Warsaw	1392
+		Jack		US	AL					31.57405	-86.00023	America/Chicago	1379
+		Jasseron		FR	84					46.21316	5.32579	Europe/Paris	1374
+janosik		Janošik		RS	VO					45.17141	21.00658	Europe/Belgrade	1372
+		Jadraque		ES	54					40.92454	-2.92468	Europe/Madrid	1370
+jauregui		Jáuregui		MX	11					20.59301	-100.72054	America/Mexico_City	1369
+jaervensivu		Järvensivu		FI	06					61.48912	23.80205	Europe/Helsinki	1368
+jalayer		Jalāyer		IR	34					34.01196	49.1379	Asia/Tehran	1359
+jarnoltow-jerzmanowo		Jarnołtów-Jerzmanowo		PL	72					51.12163	16.86621	Europe/Warsaw	1357
+jablonove		Jablonové		SK	02					48.34752	17.09949	Europe/Bratislava	1349
+jahadabad		Jahādābād		IR	28					32.86662	51.37096	Asia/Tehran	1347
+		Jardim Olinda		BR	18					-22.54972	-52.03639	America/Sao_Paulo	1343
+		Jaula de Abajo		MX	32					22.02853	-101.58916	America/Mexico_City	1326
+		Jameswood		CA	03					49.88727	-97.24705	America/Winnipeg	1320
+		Jaripeo		MX	16					19.6801	-101.0847	America/Mexico_City	1315
+		Jablanovec		HR	20					45.87583	15.85361	Europe/Zagreb	1301
+jasionow		Jasionów		PL	80					49.65841	21.97678	Europe/Warsaw	1300
+		Jarocin		PL	80					50.56459	22.32121	Europe/Warsaw	1300
+jastrzab		Jastrząb		PL	83					50.67019	19.1817	Europe/Warsaw	1295
+		Jankovec		MK	86					41.11028	21.01139	Europe/Skopje	1291
+		Janowice		PL	77					49.89154	20.86081	Europe/Warsaw	1279
+		Jaroslavice		CZ	78					48.75657	16.23351	Europe/Prague	1267
+		Jazovo		RS	VO					45.89876	20.2213	Europe/Belgrade	1261
+		Jalkovec		HR	16					46.28083	16.31972	Europe/Zagreb	1259
+		Janneyrias		FR	84					45.75221	5.11277	Europe/Paris	1254
+jablon		Jabłoń		PL	75					51.72501	23.08743	Europe/Warsaw	1251
+		Janambo		MX	16					20.20699	-101.52615	America/Mexico_City	1245
+		Jayena		ES	51					36.9492	-3.82313	Europe/Madrid	1241
+jakdan		Jakdān		IR	11					26.4299	57.7456	Asia/Tehran	1239
+		Jalpa		MX	13					21.10962	-98.71318	America/Mexico_City	1228
+jam'iyat iskan ad dubbat bi akadimiyat ash shurtah		Jam‘īyat Iskān aḑ Ḑubbāţ bi Akādīmīyat ash Shurţah		EG	00					30.05618	31.42256	Africa/Cairo	1228
+jateh		Jāteh		IR	15					32.37448	48.34871	Asia/Tehran	1227
+jask-e kohneh		Jāsk-e Kohneh		IR	11					25.74292	57.7728	Asia/Tehran	1202
+		Jawornik		PL	80					49.8464	21.89404	Europe/Warsaw	1200
+jadow		Jadów		PL	78					52.47849	21.63199	Europe/Warsaw	1200
+		Jabor		MH	120					5.92098	169.64335	Pacific/Majuro	1200
+		Jamaica		MX	11					21.143	-100.735	America/Mexico_City	1196
+		Jackpot		US	NV					41.98324	-114.67476	America/Los_Angeles	1195
+jaevenitz		Jävenitz		DE	14					52.52374	11.49876	Europe/Berlin	1194
+		Jandrain-Jandrenouille		BE	WAL					50.67177	4.97801	Europe/Brussels	1188
+		Jandrain		BE	WAL					50.67438	4.98024	Europe/Brussels	1188
+jaromerice		Jaroměřice		CZ	86					49.62556	16.75185	Europe/Prague	1177
+		Jarrahdale		AU	08					-32.3358	116.05951	Australia/Perth	1171
+		Jarrell		US	TX					30.82491	-97.60445	America/Chicago	1171
+		Janela		CV	05					17.1203	-24.9864	Atlantic/Cape_Verde	1167
+jahadabad		Jahādābād		IR	07					28.87041	52.47728	Asia/Tehran	1159
+		Jaboncillo		MX	07					25.74676	-103.26672	America/Monterrey	1152
+jagueey blanco		Jagüey Blanco		MX	13					20.27639	-99.15222	America/Mexico_City	1152
+		Jacks Hill		AG	04					17.10929	-61.86328	America/Antigua	1151
+		Jamaica		MX	16					19.85534	-101.13489	America/Mexico_City	1143
+		Jackass Flat		AU	07					-36.71589	144.28597	Australia/Melbourne	1139
+jabenita		Jabenița		RO	27					46.78407	24.79671	Europe/Bucharest	1128
+		Jaujac		FR	84					44.63695	4.25638	Europe/Paris	1124
+		Jawornik Polski		PL	80					49.89082	22.28868	Europe/Warsaw	1122
+jagiella		Jagiełła		PL	80					50.0946	22.57261	Europe/Warsaw	1114
+		Jaltiche de Arriba		MX	01					21.77532	-102.78787	America/Mexico_City	1114
+		Jasieniec		PL	78					51.82104	20.94099	Europe/Warsaw	1109
+		Jamalteca		HN	04					14.69597	-87.57908	America/Tegucigalpa	1107
+		Jajinci		RS	SE					44.74061	20.48634	Europe/Belgrade	1105
+		Jakimovo		MK	B4					41.9	22.51222	Europe/Skopje	1101
+		Jauja		MX	10					25.92893	-103.37449	America/Monterrey	1101
+jablonka		Jabłonka		PL	80					49.69417	22.11565	Europe/Warsaw	1100
+		Jameln		DE	06					53.04243	11.07501	Europe/Berlin	1095
+		Januszkowice		PL	79					50.39189	18.1368	Europe/Warsaw	1091
+		Jalapita		MX	27					18.41506	-92.99483	America/Mexico_City	1085
+		Jans		FR	52					47.62116	-1.61443	Europe/Paris	1081
+		Jadranovo		HR	12					45.23111	14.61833	Europe/Zagreb	1077
+jablonica polska		Jabłonica Polska		PL	80					49.69784	21.89961	Europe/Warsaw	1076
+jastrzebia gora		Jastrzębia Góra		PL	82					54.83135	18.31301	Europe/Warsaw	1068
+jarosov nad nezarkou		Jarošov nad Nežárkou		CZ	79					49.18989	15.06734	Europe/Prague	1067
+		Jablonec		SK	02					48.33204	17.44789	Europe/Bratislava	1060
+		Jakartovice		CZ	85					49.9151	17.684	Europe/Prague	1054
+		Jaunaglona		LV	22					56.16066	27.00714	Europe/Riga	1053
+jaerva-jaani		Järva-Jaani		EE	04					59.03861	25.88639	Europe/Tallinn	1051
+		Jamaica Beach		US	TX					29.18968	-94.97965	America/Chicago	1047
+		Jarillas		MX	01					22.29611	-102.06333	America/Mexico_City	1041
+		Jarvis		CA	08					42.88559	-80.1122	America/Toronto	1037
+jahanabad		Jahānābād		IR	38					35.774	50.1237	Asia/Tehran	1032
+		Jaunpils		LV	29					56.73137	23.01247	Europe/Riga	1029
+		Jausiers		FR	93					44.41705	6.72947	Europe/Paris	1026
+		Jaltocan		MX	21					20.61968	-97.81787	America/Mexico_City	1026
+		Jali		GM	02					13.35	-15.96667	Africa/Banjul	1024
+		Jalmolonga (La Hacienda)		MX	15					18.91835	-99.49407	America/Mexico_City	1019
+jastrzebia		Jastrzębia		PL	78					51.49742	21.23709	Europe/Warsaw	1011
+		Jamaica		US	VT					43.10036	-72.77843	America/New_York	1011
+jalzabet		Jalžabet		HR	16					46.26083	16.475	Europe/Zagreb	1005
+		Jadowniki Mokre		PL	77					50.16546	20.72845	Europe/Warsaw	1004
+		Jandowae		AU	04					-26.78411	151.1124	Australia/Brisbane	1001
+jablonna		Jabłonna		PL	86					52.20598	16.20741	Europe/Warsaw	1001
+		Janowiec		PL	75					51.32359	21.8894	Europe/Warsaw	1000
+		Jagodnjak		HR	10					45.69917	18.57694	Europe/Zagreb	990
+		Jalance		ES	60					39.2	-1.06667	Europe/Madrid	981
+jastrzab		Jastrząb		PL	78					51.24725	20.94758	Europe/Warsaw	891
+jarczow		Jarczów		PL	75					50.42438	23.58576	Europe/Warsaw	876
+		Jarafuel		ES	60					39.14013	-1.07306	Europe/Madrid	861
+		Jabing		AT	01					47.2388	16.27659	Europe/Vienna	734
+javan qal'eh		Javān Qal‘eh		IR	33					37.4968	45.9733	Asia/Tehran	700
+jastkow		Jastków		PL	75					51.30411	22.43546	Europe/Warsaw	700
+		Jamestown		SH	02					-15.92488	-5.71816	Atlantic/St_Helena	637
+		Jaraicejo		ES	57					39.66624	-5.81308	Europe/Madrid	621
+		Jarque		ES	52					41.55613	-1.67563	Europe/Madrid	558
+jakubow		Jakubów		PL	78					52.21965	21.68032	Europe/Warsaw	551
+		Jacurso		IT	03					38.84649	16.3798	Europe/Rome	536
+		Jasenovac		HR	14					45.27167	16.91167	Europe/Zagreb	525
+		Jayton		US	TX					33.24815	-100.57373	America/Chicago	500
+		Jackson		US	NC					36.3896	-77.42136	America/New_York	481
+jasliska		Jaśliska		PL	80					49.44229	21.80795	Europe/Warsaw	480
+		Jacas Grande		PE	10					-9.53965	-76.73639	America/Lima	478
+		Jasper		US	AR					36.00813	-93.18657	America/Chicago	449
+		Java		GE	73					42.38991	43.92421	Asia/Tbilisi	426
+		Jaidhof		AT	03					48.53333	15.48333	Europe/Vienna	385
+		Jafre		ES	56					42.07254	3.01062	Europe/Madrid	368
+		Jagerberg		AT	06					46.85361	15.73806	Europe/Vienna	355
+jaulin		Jaulín		ES	52					41.45198	-0.99256	Europe/Madrid	322
+		Jaraba		ES	52					41.19083	-1.8844	Europe/Madrid	311
+		Jakubowice Murowane		PL	75					51.26992	22.63415	Europe/Warsaw	259
+		Japons		AT	03					48.7925	15.56831	Europe/Vienna	234
+		Jambrina		ES	55					41.39196	-5.66411	Europe/Madrid	213
+		Janjina		HR	03					42.92528	17.42833	Europe/Zagreb	185
+		Jasa		ES	52					42.6948	-0.66605	Europe/Madrid	138
+		Jabat		MH	110					7.75003	168.97513	Pacific/Kwajalein	112
+		Jarque de la Val		ES	52					40.70283	-0.80083	Europe/Madrid	94
+		Janjaillo		PE	12					-11.76466	-75.61118	America/Lima	91
+		Jabaloyas		ES	52					40.2401	-1.40886	Europe/Madrid	81
+		Jatiel		ES	52					41.22008	-0.38183	Europe/Madrid	72
+		Javier		ES	32					42.59119	-1.20884	Europe/Madrid	68
+		Jaramillo de la Fuente		ES	55					42.11472	-3.31239	Europe/Madrid	52
+jalon de cameros		Jalón de Cameros		ES	27					42.21804	-2.49004	Europe/Madrid	46
+		Jaramillo Quemado		ES	55					42.08568	-3.35868	Europe/Madrid	15
+	जाजरकोट	Jajarkot	जाजरकोट	NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.69801	82.19554	Asia/Kathmandu	0
+ja`ar		Ja‘ār		YE	01					13.223	45.30559	Asia/Aden	0
+jawbat burghal		Jawbat Burghāl		SY	02					35.48995	36.17473	Asia/Damascus	0
+jaervelae		Järvelä		FI	07					60.86667	25.28333	Europe/Helsinki	0
+janow		Janów		PL	81					53.46747	23.23052	Europe/Warsaw	0
+		Jane Furse		ZA	09					-24.76021	29.86993	Africa/Johannesburg	0
+		Jawand		AF	02					35.06361	64.14917	Asia/Kabul	0
+jani khel		Jānī Khēl		AF	29					32.76315	68.39722	Asia/Kabul	0
+jalrez		Jalrēz		AF	27					34.4708	68.65438	Asia/Kabul	0
+		Jamshoro		PK	05					25.43608	68.28017	Asia/Karachi	0
+jadepani		Jaḍepāni̇̄		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9692	80.30456	Asia/Kathmandu	0
+jaimunighat		Jaimuni̇̄ghāṭ		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.17934	83.64142	Asia/Kathmandu	0
+jawalakhel		Jāwalākhel		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.675	85.312	Asia/Kathmandu	0
+jantarkhani		Jantarkhāni̇̄		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.39808	86.50211	Asia/Kathmandu	0
+jan		Jāṅ		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.23139	81.54933	Asia/Kathmandu	0
+		Janakpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.66409	80.95423	Asia/Kathmandu	0
+jamuna		Jamunā		NP	1	Ilam	इलाम	Koshi	कोशी	27.02212	87.98663	Asia/Kathmandu	0
+jamugau		Jāmugāũ		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.76856	81.32318	Asia/Kathmandu	0
+		Jalthal		NP	1	Jhapa	झापा	Koshi	कोशी	26.5178	87.98521	Asia/Kathmandu	0
+jalkundi		Jalkuṇḍi̇̄		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.96135	82.22658	Asia/Kathmandu	0
+jajarkot-khalanga		Jājarkoṭ-Khalaṅgā		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.69801	82.19554	Asia/Kathmandu	0
+		Jagat		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.35137	84.89586	Asia/Kathmandu	0
+jabdahawa		Jabdahawā		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.301	81.3725	Asia/Kathmandu	0
+		Jargalant		MN	19					49.30677	95.44785	Asia/Hovd	0
+		Jargalant		MN	02					47.15	99.63333	Asia/Ulaanbaatar	0
+		Jargalant		MN	10					45.70954	97.17596	Asia/Hovd	0
+		Jatiroto		ID	08					-8.1218	113.3637	Asia/Jakarta	0
+		Jatirogo		ID	08					-6.8858	111.6592	Asia/Jakarta	0
+		Jatinagara		ID	30					-7.1735	108.4028	Asia/Jakarta	0
+		Japah		ID	07					-6.9423	111.2903	Asia/Jakarta	0
+		Jangkat		ID	05					-2.5072	102.054	Asia/Jakarta	0
+		Jampang Tengah		ID	30					-7.0568	106.8014	Asia/Jakarta	0
+		Jampang Kulon		ID	30					-7.2579	106.6256	Asia/Jakarta	0
+		Jambula		ID	29					0.75776	127.31828	Asia/Jayapura	0
+		Jalang		ID	38					-4.0383	120.3216	Asia/Makassar	0
+		Jakenan		ID	07					-6.762	111.1643	Asia/Jakarta	0
+		Jailolo		ID	29					1.06504	127.46786	Asia/Jayapura	0
+		Jabung		ID	15					-5.46314	105.66752	Asia/Jakarta	0
+		Jangan		KR	10					35.31296	129.24244	Asia/Seoul	0
+		Jangkar		ID	08					-7.73249	114.20898	Asia/Jakarta	0
+		Javhlant		MN	18					48.80189	105.924	Asia/Ulaanbaatar	0
+		Javarthushuu		MN	06					49.15	112.73333	Asia/Ulaanbaatar	0
+		Jargalant		MN	16					50.0675	105.88056	Asia/Ulaanbaatar	0
+		Jargalant		MN	13					49.29591	100.25711	Asia/Ulaanbaatar	0
+		Jargalant		MN	18					48.52056	105.86833	Asia/Ulaanbaatar	0
+		Jargalant		MN	01					47.79309	101.97235	Asia/Ulaanbaatar	0
+		Jargalant		MN	01					47.53333	100.21667	Asia/Ulaanbaatar	0
+		Javhlant		MN	11					47.78333	112.11667	Asia/Ulaanbaatar	0
+jama'are		Jama’are		NG	46					11.6698	9.928	Africa/Lagos	0
+		Jakusko		NG	44					12.37093	10.77373	Africa/Lagos	0
+		Jajimaji		NG	44					12.8985	10.80688	Africa/Lagos	0
+		Jahun		NG	39					12.07629	9.62757	Africa/Lagos	0
+		Jada		NG	35					8.75682	12.15537	Africa/Lagos	0
+		Jacobstow		GB	ENG					50.73333	-4.55	Europe/London	0
+		Jarilla		ES	57					40.17156	-6.00281	Europe/Madrid	0
+		Jau		AO	09					-15.22321	13.51471	Africa/Luanda	0
+		Jamba Mineira		AO	09					-14.68733	16.03419	Africa/Luanda	0
+jacobina do piaui		Jacobina do Piauí		BR	20					-7.93643	-41.2113	America/Fortaleza	0
+		Jacura		VE	11					11.07446	-68.85583	America/Caracas	0
+		Jama		EC	14					-0.20172	-80.26358	America/Guayaquil	0
+		Jangas		PE	02					-9.4025	-77.57583	America/Lima	0
+		Jamalca		PE	01					-5.86722	-78.26167	America/Lima	0
+		Jaramillo Arriba		PA	02					8.78621	-82.4231	America/Panama	0
+jambeli		Jambelí		EC	22					0.08451	-77.07557	America/Guayaquil	0
+		Jarpa		PE	12					-12.12622	-75.43554	America/Lima	0
+jaqui		Jaquí		PE	04					-15.47668	-74.44177	America/Lima	0
+		Jambi Baru		ID	01					2.7787	97.8887	Asia/Jakarta	0
+		Jangpyeong		KR	17					36.3414	126.893	Asia/Seoul	0
+		Jargalant		MN	25					49.12915	104.40803	Asia/Ulaanbaatar	0
+		Janapria		ID	17					-8.6952	116.4015	Asia/Makassar	0
+		Jabajero		ID	02					-8.72767	115.17502	Asia/Makassar	0
+jawl al majma'		Jawl al Majma‘		YE	05					14.93278	47.02763	Asia/Aden	0
+		Jabbare		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.1698	87.04745	Asia/Kathmandu	0
+		Jarawor		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.29617	87.18283	Asia/Kathmandu	0
+		Jaisidhara		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.02378	87.1583	Asia/Kathmandu	0
+		Jagre		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.14216	87.23351	Asia/Kathmandu	0
+		Jangsa		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.86378	81.47189	Asia/Kathmandu	0
+		Jarayotar		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.15297	87.24572	Asia/Kathmandu	0
+		Jagirgaun		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.15517	86.99023	Asia/Kathmandu	0
+		Jaunagi		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.16759	86.96998	Asia/Kathmandu	0
+		Jamunidanda		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.40243	87.1151	Asia/Kathmandu	0
+		Jamlasal		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.77707	81.53996	Asia/Kathmandu	0
+		Jamanegada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02709	81.4212	Asia/Kathmandu	0
+		Jansa		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.87608	81.5144	Asia/Kathmandu	0
+		Jagannathpuri		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.44048	84.37577	Asia/Kathmandu	0
+		Jagannathpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.44081	84.36789	Asia/Kathmandu	0
+		Janttola		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23009	81.43735	Asia/Kathmandu	0
+		Jankauli		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.57975	84.52008	Asia/Kathmandu	0
+		Jagedimai		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.70747	84.45696	Asia/Kathmandu	0
+		Jagritichok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.68106	84.44818	Asia/Kathmandu	0
+		Jaugaira		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.8361	84.57597	Asia/Kathmandu	0
+		Jadi		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9582	81.38075	Asia/Kathmandu	0
+		Jadi		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.96399	81.36171	Asia/Kathmandu	0
+		Jagatpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.56734	84.32274	Asia/Kathmandu	0
+		Jamunapur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.6651	84.52256	Asia/Kathmandu	0
+		Jaites		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.76052	84.65263	Asia/Kathmandu	0
+		Jaithali		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.75338	84.63048	Asia/Kathmandu	0
+		Jaithali		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.74429	84.6392	Asia/Kathmandu	0
+		Jamauli		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.61141	84.56582	Asia/Kathmandu	0
+		Japkauli		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.6021	84.5519	Asia/Kathmandu	0
+		Jampata		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14776	81.39704	Asia/Kathmandu	0
+		Janakpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.56697	84.55782	Asia/Kathmandu	0
+		Jama		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06567	81.29681	Asia/Kathmandu	0
+		Janakpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.58877	84.2567	Asia/Kathmandu	0
+		Jabka		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.59413	84.26942	Asia/Kathmandu	0
+		Jayamangala		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.56231	84.49467	Asia/Kathmandu	0
+		Jarumkholagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2497	81.21396	Asia/Kathmandu	0
+		Jaubaritol		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.64616	84.55055	Asia/Kathmandu	0
+		Jamunapur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.65639	84.51462	Asia/Kathmandu	0
+		Jayamangala		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.64307	84.51465	Asia/Kathmandu	0
+		Jayamangala		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.65082	84.50708	Asia/Kathmandu	0
+		Jayanagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.63407	84.34905	Asia/Kathmandu	0
+		Jaltuda (Gharelu)		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10804	80.52379	Asia/Kathmandu	0
+		Jarmana		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21857	80.65484	Asia/Kathmandu	0
+		Jadpilla		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25089	80.64827	Asia/Kathmandu	0
+		Jayapur		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35921	80.46707	Asia/Kathmandu	0
+		Jaljala		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3817	80.46188	Asia/Kathmandu	0
+		Jaikot		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2772	80.66559	Asia/Kathmandu	0
+		Jagarkhan		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.221	80.55736	Asia/Kathmandu	0
+		Jadzayothali		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05264	80.38499	Asia/Kathmandu	0
+		Jamirkhali		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02124	80.4761	Asia/Kathmandu	0
+		Jamrani		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09108	80.29572	Asia/Kathmandu	0
+		Japhti		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09809	80.34283	Asia/Kathmandu	0
+		Jalgada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09023	80.35849	Asia/Kathmandu	0
+		Jaisera		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26893	80.71538	Asia/Kathmandu	0
+		Jamad		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28081	80.3835	Asia/Kathmandu	0
+		Jakh		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29827	80.33531	Asia/Kathmandu	0
+		Jaukhet		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14571	80.41195	Asia/Kathmandu	0
+		Jaukhet		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13875	80.41029	Asia/Kathmandu	0
+		Jamira		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2192	80.40149	Asia/Kathmandu	0
+		Jan		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22873	80.40163	Asia/Kathmandu	0
+		Jaigaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20042	80.32455	Asia/Kathmandu	0
+		Jastala		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.7913	81.74644	Asia/Kathmandu	0
+		Jastala		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.788	81.7515	Asia/Kathmandu	0
+		Jatekot		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.78735	81.75972	Asia/Kathmandu	0
+		Janwali Tol		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.9024	81.64847	Asia/Kathmandu	0
+		Jaluken		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.75298	81.63706	Asia/Kathmandu	0
+		Jaisi		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.72	81.64206	Asia/Kathmandu	0
+		Jaluken		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.74909	81.63778	Asia/Kathmandu	0
+		Jagpani		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.95901	81.56469	Asia/Kathmandu	0
+		Jangale		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.95561	81.55495	Asia/Kathmandu	0
+		Jaisibada		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.73979	81.69338	Asia/Kathmandu	0
+		Jaisur		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.91345	81.37539	Asia/Kathmandu	0
+		Jambukandh		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.92547	81.54413	Asia/Kathmandu	0
+		Jaisur		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.91756	81.3714	Asia/Kathmandu	0
+		Jaina		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.77103	81.84667	Asia/Kathmandu	0
+		Jauchaur		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.99904	81.54112	Asia/Kathmandu	0
+		Jaishigaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.99221	81.5269	Asia/Kathmandu	0
+		Jamunasain		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.96914	81.53311	Asia/Kathmandu	0
+		Jauchaur		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.01934	81.54749	Asia/Kathmandu	0
+		Jalukeghat		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.87492	81.5195	Asia/Kathmandu	0
+		Jargaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.88677	81.52916	Asia/Kathmandu	0
+		Jangsa		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.88894	81.51175	Asia/Kathmandu	0
+		Jarikholagaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.85655	81.84677	Asia/Kathmandu	0
+		Jagakhali		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94584	81.17548	Asia/Kathmandu	0
+		Jaharkot		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.85906	81.70603	Asia/Kathmandu	0
+		Jarajkholagaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.8454	81.73145	Asia/Kathmandu	0
+		Jarbhutta		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.91844	81.83342	Asia/Kathmandu	0
+		Jaisidada		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.92281	81.83837	Asia/Kathmandu	0
+		Jaisidada		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.92246	81.82765	Asia/Kathmandu	0
+		Jarebajh		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.67817	81.75095	Asia/Kathmandu	0
+		Jaksi		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.03723	81.44109	Asia/Kathmandu	0
+		Jarimkunta		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01223	81.1866	Asia/Kathmandu	0
+		Jaljale		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.86463	81.67779	Asia/Kathmandu	0
+		Jangapur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.15767	82.19043	Asia/Kathmandu	0
+		Janakpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.01434	82.34963	Asia/Kathmandu	0
+		Jamnibas		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.75299	82.56906	Asia/Kathmandu	0
+		Jabune		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.90804	82.74737	Asia/Kathmandu	0
+		Jagine		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.91567	82.72059	Asia/Kathmandu	0
+		Jabarkot		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.9395	82.73092	Asia/Kathmandu	0
+		Jabunegaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.91056	82.74606	Asia/Kathmandu	0
+		Jagine		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.91604	82.72638	Asia/Kathmandu	0
+		Jalethanti		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.11122	82.46453	Asia/Kathmandu	0
+		Jalaura		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05188	82.40855	Asia/Kathmandu	0
+		Jaspur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.02491	82.55486	Asia/Kathmandu	0
+		Jare		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.97335	82.67863	Asia/Kathmandu	0
+		Jamuni		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.09699	82.32942	Asia/Kathmandu	0
+		Jahadagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.10255	82.31225	Asia/Kathmandu	0
+		Jaljala		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.1349	82.03993	Asia/Kathmandu	0
+		Jangrahawa mahatiniya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.87558	82.3605	Asia/Kathmandu	0
+		Jaluke		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.93264	82.19225	Asia/Kathmandu	0
+		Jaubari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.07178	82.55241	Asia/Kathmandu	0
+		Jaidanda		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.14122	82.51147	Asia/Kathmandu	0
+		Janakpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.87509	82.45351	Asia/Kathmandu	0
+		Janakpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.8803	82.44841	Asia/Kathmandu	0
+		Jahare		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.89525	82.38145	Asia/Kathmandu	0
+		Jabarpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.01977	82.42232	Asia/Kathmandu	0
+		Jajaragaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.99102	82.45762	Asia/Kathmandu	0
+		Jagpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.83415	82.63948	Asia/Kathmandu	0
+		Jaruwa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05403	82.61372	Asia/Kathmandu	0
+		Janakpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05262	82.45327	Asia/Kathmandu	0
+		Jaspur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05736	82.26176	Asia/Kathmandu	0
+		Jagatbisa		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.75701	80.46796	Asia/Kathmandu	0
+		Jamirpanee		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.79728	80.47835	Asia/Kathmandu	0
+		Jatra		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.84135	80.67897	Asia/Kathmandu	0
+		Jaula Bhel		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.81425	80.84944	Asia/Kathmandu	0
+		Jarkot		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.71549	80.52413	Asia/Kathmandu	0
+		Jaijhul		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.83958	80.56073	Asia/Kathmandu	0
+		Jankh		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.82254	80.57858	Asia/Kathmandu	0
+		Jangla		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.8142	80.9128	Asia/Kathmandu	0
+		Jamir		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.78673	80.64902	Asia/Kathmandu	0
+		Jada Bagar		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61728	80.44443	Asia/Kathmandu	0
+		Jangal		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.64299	80.41967	Asia/Kathmandu	0
+		JamanThala		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.73186	80.78215	Asia/Kathmandu	0
+		Jatarkhani		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.73026	80.46106	Asia/Kathmandu	0
+		Jaithala		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.75877	80.731	Asia/Kathmandu	0
+		Jadani		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.74788	80.36889	Asia/Kathmandu	0
+		Jamacho		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.74665	85.26931	Asia/Kathmandu	0
+		Jaisikalphant		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7779	85.03518	Asia/Kathmandu	0
+		Jawang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.81658	84.65873	Asia/Kathmandu	0
+		Jaluke		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.91478	82.9582	Asia/Kathmandu	0
+		Jayapuri		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.79785	84.67407	Asia/Kathmandu	0
+		Jaluke		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.90575	82.97185	Asia/Kathmandu	0
+		Japhati		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76079	85.11442	Asia/Kathmandu	0
+		Jamune		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.88432	84.9893	Asia/Kathmandu	0
+		Jaubari		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.94125	84.82119	Asia/Kathmandu	0
+		Jaksitar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77962	84.93755	Asia/Kathmandu	0
+		Jarung		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.68881	84.87882	Asia/Kathmandu	0
+		Jarekhani		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.72081	84.78302	Asia/Kathmandu	0
+		Jamarang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7059	84.84997	Asia/Kathmandu	0
+		Jarung		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.68471	84.87231	Asia/Kathmandu	0
+		Jaire		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.87519	84.78372	Asia/Kathmandu	0
+		Jaihiregaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.87669	84.78167	Asia/Kathmandu	0
+		Jabun Danda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.98267	83.2254	Asia/Kathmandu	0
+		Jare		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.79116	84.92933	Asia/Kathmandu	0
+		Jaresimpani		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.78742	84.91694	Asia/Kathmandu	0
+		Jaljale		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.0392	83.12017	Asia/Kathmandu	0
+		Jagrigaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.98761	84.81243	Asia/Kathmandu	0
+		Jamunechaur		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.93176	84.90801	Asia/Kathmandu	0
+		Jalkini		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.85307	84.94287	Asia/Kathmandu	0
+		Jambot		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.91976	83.24604	Asia/Kathmandu	0
+		Jaubari		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.05802	87.35518	Asia/Kathmandu	0
+		Jaljale		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.11374	87.29964	Asia/Kathmandu	0
+		Jamkotdanda		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.91199	87.2992	Asia/Kathmandu	0
+		Jarengeni		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.10126	87.3552	Asia/Kathmandu	0
+		Jagat		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.94987	83.14203	Asia/Kathmandu	0
+		Jaubari		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.03397	87.38267	Asia/Kathmandu	0
+		Jamunibas		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.95185	85.94239	Asia/Kathmandu	0
+		Jangalibhuiya		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.89198	86.08627	Asia/Kathmandu	0
+		Janakiniwas		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.85267	86.09388	Asia/Kathmandu	0
+		Jamuniya		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.76765	85.94995	Asia/Kathmandu	0
+		Jamuniya		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.77385	85.95126	Asia/Kathmandu	0
+		Jagirtol		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.66782	86.01645	Asia/Kathmandu	0
+		Janaki Mandir		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.73107	85.93092	Asia/Kathmandu	0
+		Jatahi		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.62416	85.93056	Asia/Kathmandu	0
+		Jaraiya		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.81154	86.12535	Asia/Kathmandu	0
+		Jagirtol		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.72309	86.17355	Asia/Kathmandu	0
+		Jamindartol		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.61329	85.87549	Asia/Kathmandu	0
+		Jamindartol		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.61447	85.86999	Asia/Kathmandu	0
+		Jamjuta		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.63684	86.0698	Asia/Kathmandu	0
+		Jamune		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.5911	86.09861	Asia/Kathmandu	0
+		Jamsing		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.63523	85.91247	Asia/Kathmandu	0
+		Jamune		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.51895	86.01945	Asia/Kathmandu	0
+		Jarepani		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.54913	86.1433	Asia/Kathmandu	0
+		Jambote		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.54678	86.11332	Asia/Kathmandu	0
+		Jamune		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.77784	86.21421	Asia/Kathmandu	0
+		Jaubarikharka		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.81316	86.30609	Asia/Kathmandu	0
+		Jauswara		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.68494	85.96055	Asia/Kathmandu	0
+		Jatagotikharka		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.78241	86.37279	Asia/Kathmandu	0
+		Jaluke		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.87186	83.15228	Asia/Kathmandu	0
+		Jainalu		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.60869	86.14991	Asia/Kathmandu	0
+		Jagat		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.81948	86.22854	Asia/Kathmandu	0
+		Jangla Bhanjyan		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.82892	82.93063	Asia/Kathmandu	0
+		Jasrame		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.83445	83.0887	Asia/Kathmandu	0
+		Jalugai		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.7902	83.0514	Asia/Kathmandu	0
+		Jamarsalli		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0864	81.04972	Asia/Kathmandu	0
+		Janjar		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09183	81.07345	Asia/Kathmandu	0
+		Jarepani		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06789	81.05719	Asia/Kathmandu	0
+		Jaikine		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3745	80.92626	Asia/Kathmandu	0
+		Jaikine		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37721	80.93002	Asia/Kathmandu	0
+		Jajana		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08199	80.6276	Asia/Kathmandu	0
+		Jaisibanjh		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01153	80.97109	Asia/Kathmandu	0
+		Jadi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.95767	80.96192	Asia/Kathmandu	0
+		Jangalkatte		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.977	80.92077	Asia/Kathmandu	0
+		Japhat		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14172	80.96493	Asia/Kathmandu	0
+		Jasyaudo Goth		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13636	80.77589	Asia/Kathmandu	0
+		Jasyaudo		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13047	80.78373	Asia/Kathmandu	0
+		Jagarkot		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.15254	80.80759	Asia/Kathmandu	0
+		Jaspatta		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14227	80.79584	Asia/Kathmandu	0
+		Jaigada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14331	80.57924	Asia/Kathmandu	0
+		Jakheda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36606	80.82282	Asia/Kathmandu	0
+		Jainali		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26408	80.7679	Asia/Kathmandu	0
+		Jarim		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30784	81.102	Asia/Kathmandu	0
+		Jagtad		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01491	81.12003	Asia/Kathmandu	0
+		Jarim		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29478	80.93083	Asia/Kathmandu	0
+		Jainada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05702	80.99624	Asia/Kathmandu	0
+		Jariganda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16302	80.66969	Asia/Kathmandu	0
+		Jaimane		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.28792	83.22761	Asia/Kathmandu	0
+		Jaisidanda		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.28319	83.22117	Asia/Kathmandu	0
+		Jadepani		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02457	80.71207	Asia/Kathmandu	0
+		Jamalkattya		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19867	80.95364	Asia/Kathmandu	0
+		Jalkhet		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.15038	80.69157	Asia/Kathmandu	0
+		Jajala		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09478	80.9798	Asia/Kathmandu	0
+		Jaula Amkhet		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.99726	81.02133	Asia/Kathmandu	0
+		Jarimbhadi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14384	81.00451	Asia/Kathmandu	0
+		Jaljale		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.07439	84.51604	Asia/Kathmandu	0
+		Jablagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26316	81.29283	Asia/Kathmandu	0
+		Jalbire		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.96304	84.74239	Asia/Kathmandu	0
+		Jarebar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.03983	84.5957	Asia/Kathmandu	0
+		Jaisithok		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.05174	84.58579	Asia/Kathmandu	0
+		Jamunidanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.97376	84.48903	Asia/Kathmandu	0
+		Jagatetar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.99554	84.46288	Asia/Kathmandu	0
+		Jaikot		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.92559	84.54356	Asia/Kathmandu	0
+	जनगाँऊ	Janagaun	जनगाँऊ	NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.79507	84.7859	Asia/Kathmandu	0
+		Jaubari		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.11563	84.65033	Asia/Kathmandu	0
+		Jaisithok		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.01824	84.47663	Asia/Kathmandu	0
+		Japhad		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.93478	84.572	Asia/Kathmandu	0
+		Jamunetar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.94877	84.57178	Asia/Kathmandu	0
+		Jantidhunga		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.99365	84.58402	Asia/Kathmandu	0
+		Jamune		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.13012	84.69481	Asia/Kathmandu	0
+		Jaljala		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.26153	83.46297	Asia/Kathmandu	0
+		Jaubari		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.14298	84.72389	Asia/Kathmandu	0
+		Jalbir		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.08584	84.66423	Asia/Kathmandu	0
+		Jamune		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.0947	84.57035	Asia/Kathmandu	0
+		Jamunedanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.11368	84.81586	Asia/Kathmandu	0
+		Jaisithok		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.10267	83.17481	Asia/Kathmandu	0
+		Jarbada		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.3512	83.12849	Asia/Kathmandu	0
+		Jamune Gaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.00811	83.26206	Asia/Kathmandu	0
+		Jari		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.72159	81.98281	Asia/Kathmandu	0
+		Jarkholsi		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.01165	81.73861	Asia/Kathmandu	0
+		Jar Kholsi		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.01224	81.75167	Asia/Kathmandu	0
+		Jangmale		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.07692	81.37707	Asia/Kathmandu	0
+		Jaire Okhar Rukh		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.96749	81.8288	Asia/Kathmandu	0
+		Jas bahadurgaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.79366	87.71794	Asia/Kathmandu	0
+		Jabbare		NP	1	Ilam	इलाम	Koshi	कोशी	26.86272	87.66172	Asia/Kathmandu	0
+		Jamlepani		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.46113	82.92223	Asia/Kathmandu	0
+		Jamlepani		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.45949	82.9267	Asia/Kathmandu	0
+		Jarayotar		NP	1	Ilam	इलाम	Koshi	कोशी	26.74519	87.88711	Asia/Kathmandu	0
+		Jaubari		NP	1	Ilam	इलाम	Koshi	कोशी	26.8697	87.71881	Asia/Kathmandu	0
+		Jaubari		NP	1	Ilam	इलाम	Koshi	कोशी	26.88782	88.00151	Asia/Kathmandu	0
+		Jaubari		NP	1	Ilam	इलाम	Koshi	कोशी	26.88802	87.99759	Asia/Kathmandu	0
+		Jamuna Bajar		NP	1	Ilam	इलाम	Koshi	कोशी	27.00913	87.97413	Asia/Kathmandu	0
+		Jaubari		NP	1	Ilam	इलाम	Koshi	कोशी	27.03213	88.03835	Asia/Kathmandu	0
+		Jaubari		NP	1	Ilam	इलाम	Koshi	कोशी	26.81339	88.12767	Asia/Kathmandu	0
+		Jaubari		NP	1	Ilam	इलाम	Koshi	कोशी	26.80988	88.12446	Asia/Kathmandu	0
+		Jaubari		NP	1	Ilam	इलाम	Koshi	कोशी	26.87333	87.80571	Asia/Kathmandu	0
+		Jaisitar		NP	1	Ilam	इलाम	Koshi	कोशी	26.80215	87.97158	Asia/Kathmandu	0
+		Jaringge		NP	1	Ilam	इलाम	Koshi	कोशी	26.8536	87.96897	Asia/Kathmandu	0
+		Jallaribesi		NP	1	Ilam	इलाम	Koshi	कोशी	26.97135	87.90409	Asia/Kathmandu	0
+		Jaghare		NP	1	Ilam	इलाम	Koshi	कोशी	26.91	87.95285	Asia/Kathmandu	0
+		Jaubari		NP	1	Ilam	इलाम	Koshi	कोशी	26.96247	88.00807	Asia/Kathmandu	0
+		Jaharsin Jaubari		NP	1	Ilam	इलाम	Koshi	कोशी	26.87146	88.0249	Asia/Kathmandu	0
+		Jaharsingaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.86625	88.022	Asia/Kathmandu	0
+		Jaringe		NP	1	Ilam	इलाम	Koshi	कोशी	27.01229	87.77501	Asia/Kathmandu	0
+		Jalkeni		NP	1	Ilam	इलाम	Koshi	कोशी	27.01738	87.87309	Asia/Kathmandu	0
+		Jamane		NP	1	Ilam	इलाम	Koshi	कोशी	27.04015	87.87727	Asia/Kathmandu	0
+		Jamne		NP	1	Ilam	इलाम	Koshi	कोशी	27.0381	87.87184	Asia/Kathmandu	0
+		Jaubari		NP	1	Ilam	इलाम	Koshi	कोशी	27.04346	87.86266	Asia/Kathmandu	0
+		Jaljale		NP	1	Ilam	इलाम	Koshi	कोशी	26.97273	87.86438	Asia/Kathmandu	0
+		Jasbire		NP	1	Ilam	इलाम	Koshi	कोशी	26.98487	87.93104	Asia/Kathmandu	0
+		Jaidi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.13795	83.61642	Asia/Kathmandu	0
+		Jarja (Ghorneta)		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.66261	82.09484	Asia/Kathmandu	0
+		Jalya		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.75728	82.27443	Asia/Kathmandu	0
+		Jahargaun		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.85662	82.17537	Asia/Kathmandu	0
+		Jagatipur		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.66046	82.15871	Asia/Kathmandu	0
+		Jamnechaur]		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.74183	82.19421	Asia/Kathmandu	0
+		Jadi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.17378	83.59591	Asia/Kathmandu	0
+		Jachauarigaun		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.88704	82.16513	Asia/Kathmandu	0
+		Jaresal		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.7854	82.09631	Asia/Kathmandu	0
+		Jajaya		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.85308	82.04046	Asia/Kathmandu	0
+		Jalma		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.72716	81.97621	Asia/Kathmandu	0
+		Jat		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.72979	81.8607	Asia/Kathmandu	0
+		Jat		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.72587	81.85019	Asia/Kathmandu	0
+		Jat		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.72343	81.86241	Asia/Kathmandu	0
+		Jangilalbasti (Purno Bajar)		NP	1	Jhapa	झापा	Koshi	कोशी	26.44755	88.00463	Asia/Kathmandu	0
+		Jantachok		NP	1	Jhapa	झापा	Koshi	कोशी	26.55144	88.0978	Asia/Kathmandu	0
+		Jagritinagar		NP	1	Jhapa	झापा	Koshi	कोशी	26.56391	88.07401	Asia/Kathmandu	0
+		Jayapurchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.72039	88.02727	Asia/Kathmandu	0
+		Jagatbasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.64672	87.98468	Asia/Kathmandu	0
+		Jadaha		NP	1	Jhapa	झापा	Koshi	कोशी	26.59811	87.64704	Asia/Kathmandu	0
+		Jamujhar		NP	1	Jhapa	झापा	Koshi	कोशी	26.6808	87.66363	Asia/Kathmandu	0
+		Jambari		NP	1	Jhapa	झापा	Koshi	कोशी	26.52559	87.71251	Asia/Kathmandu	0
+		Jambari		NP	1	Jhapa	झापा	Koshi	कोशी	26.51878	87.70518	Asia/Kathmandu	0
+		Jamirbhitta		NP	1	Jhapa	झापा	Koshi	कोशी	26.44286	87.97321	Asia/Kathmandu	0
+		Jamunadagi		NP	1	Jhapa	झापा	Koshi	कोशी	26.40945	87.9671	Asia/Kathmandu	0
+		Jamdangi		NP	1	Jhapa	झापा	Koshi	कोशी	26.40114	87.97097	Asia/Kathmandu	0
+		Jalpabasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.51465	87.95724	Asia/Kathmandu	0
+		Jamalgaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18779	81.24471	Asia/Kathmandu	0
+		Jambari		NP	1	Jhapa	झापा	Koshi	कोशी	26.52464	87.70276	Asia/Kathmandu	0
+		Jambari		NP	1	Jhapa	झापा	Koshi	कोशी	26.51096	87.70826	Asia/Kathmandu	0
+		Jatruchaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.58224	87.68775	Asia/Kathmandu	0
+		Jatruchaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.57903	87.67288	Asia/Kathmandu	0
+		Jatruchaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.5751	87.68811	Asia/Kathmandu	0
+		Janta Bajar		NP	1	Jhapa	झापा	Koshi	कोशी	26.55915	87.82561	Asia/Kathmandu	0
+		Janatahat		NP	1	Jhapa	झापा	Koshi	कोशी	26.4879	87.93566	Asia/Kathmandu	0
+		Janatachok		NP	1	Jhapa	झापा	Koshi	कोशी	26.49482	87.93708	Asia/Kathmandu	0
+		Jasekharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.12343	83.51987	Asia/Kathmandu	0
+		Jamunbari		NP	1	Jhapa	झापा	Koshi	कोशी	26.65224	87.92325	Asia/Kathmandu	0
+		Jaligachhi		NP	1	Jhapa	झापा	Koshi	कोशी	26.47725	87.88233	Asia/Kathmandu	0
+		Jasekherka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.12893	83.52512	Asia/Kathmandu	0
+		Jaj		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.30472	82.17546	Asia/Kathmandu	0
+		Jacha		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.37829	81.97065	Asia/Kathmandu	0
+		Japna		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.31265	82.27873	Asia/Kathmandu	0
+		Jandhara		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.25324	82.26735	Asia/Kathmandu	0
+		Jaldhunga		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.17984	82.36809	Asia/Kathmandu	0
+		Jarkuna Patan		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.15699	82.34202	Asia/Kathmandu	0
+		Jarkunadanda		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.14463	82.32167	Asia/Kathmandu	0
+		Jayatpur		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.23581	82.08812	Asia/Kathmandu	0
+		Jarji		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.23905	81.92033	Asia/Kathmandu	0
+		Jagatikholagaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.25526	81.98699	Asia/Kathmandu	0
+		Jarjali		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.21802	81.90234	Asia/Kathmandu	0
+		Jaulakot		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.19815	81.97392	Asia/Kathmandu	0
+		Jala		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.30415	82.06595	Asia/Kathmandu	0
+		Jatibhid		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.28178	82.11812	Asia/Kathmandu	0
+		Jaljala Patan		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	28.97183	82.07355	Asia/Kathmandu	0
+		Jagadi		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.26699	82.07197	Asia/Kathmandu	0
+		Jawalpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.46879	80.98274	Asia/Kathmandu	0
+		Jamale		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16838	81.33164	Asia/Kathmandu	0
+		Jabda		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.77721	80.71949	Asia/Kathmandu	0
+		Jalghusra		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.73163	80.72782	Asia/Kathmandu	0
+		Jayanpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.72919	80.76321	Asia/Kathmandu	0
+		Jai		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.72223	80.59846	Asia/Kathmandu	0
+		Jai		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.71916	80.60167	Asia/Kathmandu	0
+		Jaligaun		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.72034	80.61619	Asia/Kathmandu	0
+		Jagatpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.56009	81.17974	Asia/Kathmandu	0
+		Jagatpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.55831	81.16853	Asia/Kathmandu	0
+		Jamanipur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.65376	80.76111	Asia/Kathmandu	0
+		Jabhar Naula		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93751	80.58796	Asia/Kathmandu	0
+		Janaki Nagar		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.58794	81.07493	Asia/Kathmandu	0
+		Janaki Nagar		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.58105	81.0669	Asia/Kathmandu	0
+		Jagati		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.88842	80.67527	Asia/Kathmandu	0
+		Jagati		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.88238	80.67835	Asia/Kathmandu	0
+		Jagati		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.914	80.80424	Asia/Kathmandu	0
+		Jagatpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.6259	81.02025	Asia/Kathmandu	0
+		Jagatpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.62756	81.01473	Asia/Kathmandu	0
+		Jalkini		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.87594	80.8784	Asia/Kathmandu	0
+		Jarampani		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.86272	80.89371	Asia/Kathmandu	0
+		Jagine		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.84103	80.83895	Asia/Kathmandu	0
+		Jagine		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.83701	80.85254	Asia/Kathmandu	0
+		Jalkeni		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.87727	80.87845	Asia/Kathmandu	0
+		Jaukharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.1669	83.48373	Asia/Kathmandu	0
+		Janakpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.66714	80.95956	Asia/Kathmandu	0
+		Jabalpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.63969	80.90483	Asia/Kathmandu	0
+		Jabalpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.58733	81.15748	Asia/Kathmandu	0
+		Jagatpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.569	81.18529	Asia/Kathmandu	0
+		Jabdahuwa		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.54846	80.81003	Asia/Kathmandu	0
+		Janaki Nagar		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.58666	81.06896	Asia/Kathmandu	0
+		Jangapur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.67642	80.98119	Asia/Kathmandu	0
+		Jadahi		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.72157	81.00338	Asia/Kathmandu	0
+		Jaljala		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.95865	80.60615	Asia/Kathmandu	0
+		Jarimthala		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01878	80.63324	Asia/Kathmandu	0
+		Jamunabhadi		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.80644	80.61254	Asia/Kathmandu	0
+		Jadepani		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.83643	81.06134	Asia/Kathmandu	0
+		Jamundanda		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22195	83.42766	Asia/Kathmandu	0
+		Jamunepani		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.81594	81.07288	Asia/Kathmandu	0
+		Janakpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.48352	81.03829	Asia/Kathmandu	0
+		Jalghusra Katan		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.7264	80.72953	Asia/Kathmandu	0
+		Jagekhor		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.15817	81.81369	Asia/Kathmandu	0
+		Jada Dhanai		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.39107	81.82138	Asia/Kathmandu	0
+		Janphe		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.36054	81.8556	Asia/Kathmandu	0
+		Jaban		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.1952	81.56667	Asia/Kathmandu	0
+		Jai Takura		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.08106	81.78327	Asia/Kathmandu	0
+		Jarkot		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.28285	81.73575	Asia/Kathmandu	0
+		Jaikate		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.17321	81.60741	Asia/Kathmandu	0
+		Jaimunighat		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.18085	83.64395	Asia/Kathmandu	0
+		Janalikot		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.25224	81.62174	Asia/Kathmandu	0
+		Jalkeni		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.18916	83.62612	Asia/Kathmandu	0
+		Jamunaghadi		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.88833	80.07015	Asia/Kathmandu	0
+		Jadepani		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.96961	80.30666	Asia/Kathmandu	0
+		Jai		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.80555	80.37114	Asia/Kathmandu	0
+		Jai		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.80071	80.36611	Asia/Kathmandu	0
+		Jangilath		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.84959	80.09374	Asia/Kathmandu	0
+		Jadekholagaun		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03335	80.46229	Asia/Kathmandu	0
+		Janaki Tol		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02811	80.15874	Asia/Kathmandu	0
+		Jaljala		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22083	83.63782	Asia/Kathmandu	0
+		Jamunaghari		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.62384	80.48044	Asia/Kathmandu	0
+		Jaljala		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22895	83.62531	Asia/Kathmandu	0
+		Janakbasti		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.65145	80.4389	Asia/Kathmandu	0
+		Jaruwa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.53388	82.82593	Asia/Kathmandu	0
+		Jaljala		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22718	83.62098	Asia/Kathmandu	0
+		Jamuni		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.54469	82.86053	Asia/Kathmandu	0
+		Jamuni		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.46778	83.15765	Asia/Kathmandu	0
+		Jayanagara		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.46399	83.21912	Asia/Kathmandu	0
+		Janakpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.59947	83.04988	Asia/Kathmandu	0
+		Jawabairath		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.6673	82.72355	Asia/Kathmandu	0
+		Jallahiya		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.65516	82.79352	Asia/Kathmandu	0
+		Jahadi		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.60528	83.11408	Asia/Kathmandu	0
+		Jawabhari		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.58547	82.86836	Asia/Kathmandu	0
+		Jamohara		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.56359	83.04563	Asia/Kathmandu	0
+		Jamohari		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.56105	83.03545	Asia/Kathmandu	0
+		Jamuyar Tol		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.54474	83.06774	Asia/Kathmandu	0
+		Jagadishpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.61787	83.09301	Asia/Kathmandu	0
+		JAhadi		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.60696	83.11156	Asia/Kathmandu	0
+		Jaraliya		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.6244	83.08891	Asia/Kathmandu	0
+		Jayapur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.64593	83.22157	Asia/Kathmandu	0
+		Jagadishpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.60442	82.81394	Asia/Kathmandu	0
+		Jarkate		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.22362	84.05609	Asia/Kathmandu	0
+		Jamunabot		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.13574	84.01719	Asia/Kathmandu	0
+		Jauchhare		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.22666	83.89915	Asia/Kathmandu	0
+		Jaspur		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.2204	83.4523	Asia/Kathmandu	0
+		Jamunabot		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.23655	83.96916	Asia/Kathmandu	0
+		Jalkenidanda		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.16895	84.04364	Asia/Kathmandu	0
+		Jaldhare		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20146	84.0464	Asia/Kathmandu	0
+		Jamire Kuna		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.16926	84.06186	Asia/Kathmandu	0
+		Jaljala		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.29627	83.80769	Asia/Kathmandu	0
+		Jaurkharka		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.39648	84.07971	Asia/Kathmandu	0
+		Jarebar		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.2122	83.96979	Asia/Kathmandu	0
+		Jamankuna		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.14802	84.11609	Asia/Kathmandu	0
+		Jauchaur		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.12513	84.20847	Asia/Kathmandu	0
+		Jauchaur		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.12668	84.21239	Asia/Kathmandu	0
+		Jagadol		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.74693	85.38107	Asia/Kathmandu	0
+		Jalipokhari		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.58263	85.25614	Asia/Kathmandu	0
+		Jaraku		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.7607	85.30412	Asia/Kathmandu	0
+		Jaingaun		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.79408	85.33025	Asia/Kathmandu	0
+		Jaishideval		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.70252	85.30601	Asia/Kathmandu	0
+		Jamal		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.71092	85.31738	Asia/Kathmandu	0
+		Jagatgaun		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.8012	85.32337	Asia/Kathmandu	0
+		Jaldhunga		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.66901	85.59292	Asia/Kathmandu	0
+		Janagal		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.63721	85.50838	Asia/Kathmandu	0
+		Jaukharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.24921	83.2969	Asia/Kathmandu	0
+		Jaretar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.61381	85.66287	Asia/Kathmandu	0
+		Jaishithok		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.68725	85.63872	Asia/Kathmandu	0
+		Jakhadi		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.54757	85.78477	Asia/Kathmandu	0
+		Jagate		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.54061	85.7875	Asia/Kathmandu	0
+		Jaisithok		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.55645	85.64074	Asia/Kathmandu	0
+		Japhati		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.60132	85.46562	Asia/Kathmandu	0
+		Jau Rumti		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.71513	85.59245	Asia/Kathmandu	0
+		Jayamangaltar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.54992	85.65234	Asia/Kathmandu	0
+		Jaishigaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06848	81.3304	Asia/Kathmandu	0
+		Jamunegaun		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.58486	85.54243	Asia/Kathmandu	0
+		Jardeun		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.51772	85.75191	Asia/Kathmandu	0
+		Jamune		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.6047	85.77524	Asia/Kathmandu	0
+		Jagathali		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.39041	85.53121	Asia/Kathmandu	0
+		Jarange		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.62447	85.8075	Asia/Kathmandu	0
+		Jarangge		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.61353	85.81415	Asia/Kathmandu	0
+		Jaidol		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.58603	85.54966	Asia/Kathmandu	0
+		Jayaramtar		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.17542	86.47802	Asia/Kathmandu	0
+		Jarbute		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.40464	86.7947	Asia/Kathmandu	0
+		Jaubari		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.32483	86.84867	Asia/Kathmandu	0
+		Jarangkha		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.3368	86.81333	Asia/Kathmandu	0
+		Jaljale		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.28623	86.69228	Asia/Kathmandu	0
+		Jaisitol		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.19361	86.80224	Asia/Kathmandu	0
+		Jamunatar		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.89113	86.78692	Asia/Kathmandu	0
+		Jamune		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.13552	86.75539	Asia/Kathmandu	0
+		Jadepa		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.38017	83.06182	Asia/Kathmandu	0
+		Jaubari		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.5628	85.27536	Asia/Kathmandu	0
+		Jaubari		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.51449	85.25518	Asia/Kathmandu	0
+		Jainkhel		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.63798	85.3255	Asia/Kathmandu	0
+		Jaigadh		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20187	81.28056	Asia/Kathmandu	0
+		Jaubari		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.24581	84.39861	Asia/Kathmandu	0
+		Jaluche		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.42965	84.53107	Asia/Kathmandu	0
+		Jalkeni		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.1809	84.61609	Asia/Kathmandu	0
+		Jalkeni		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.16026	84.35217	Asia/Kathmandu	0
+		Jaisigaun		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.16384	84.33789	Asia/Kathmandu	0
+		Janggaltada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46202	80.30237	Asia/Kathmandu	0
+		Jarkharka		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.22145	84.62159	Asia/Kathmandu	0
+		Jamune		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.17229	84.36422	Asia/Kathmandu	0
+		Jaibata		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44409	80.31631	Asia/Kathmandu	0
+		Jaubaridanda		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.17005	84.503	Asia/Kathmandu	0
+		Jamune		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.16667	84.60309	Asia/Kathmandu	0
+		Jamunedanda		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.15675	84.5731	Asia/Kathmandu	0
+		Jamune		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.13643	84.30605	Asia/Kathmandu	0
+		Jadiyankhala		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52436	80.5223	Asia/Kathmandu	0
+		Jamtudanda		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.19913	84.5076	Asia/Kathmandu	0
+		Jaganpur		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.1211	84.22905	Asia/Kathmandu	0
+		Jagat		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.41512	84.3914	Asia/Kathmandu	0
+		Jamuniyatol.		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.93428	85.73348	Asia/Kathmandu	0
+		Jamuniya		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.93197	85.73061	Asia/Kathmandu	0
+		Jantasain		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03903	81.27048	Asia/Kathmandu	0
+		Jayapur		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.91644	85.73259	Asia/Kathmandu	0
+		Jamuniya		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.87674	85.86705	Asia/Kathmandu	0
+		Jaleshwor		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.65178	85.79794	Asia/Kathmandu	0
+		Jamindartol		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.95842	85.91431	Asia/Kathmandu	0
+		Jagatiya		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.78289	85.89361	Asia/Kathmandu	0
+		Jawakhi		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.72282	85.78596	Asia/Kathmandu	0
+		Jawakh		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.72922	85.78589	Asia/Kathmandu	0
+		Janakinagar		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.90908	85.74694	Asia/Kathmandu	0
+		Jambu		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.46843	84.95354	Asia/Kathmandu	0
+		Jante		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.37455	85.0492	Asia/Kathmandu	0
+		Jagarghari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.59995	85.12694	Asia/Kathmandu	0
+		Jamadi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3908	80.40572	Asia/Kathmandu	0
+		Jaluke		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.66912	84.92332	Asia/Kathmandu	0
+		Jaraitar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.29654	85.35078	Asia/Kathmandu	0
+		Jalhalna		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52579	80.74023	Asia/Kathmandu	0
+		Jalahari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.38764	85.14004	Asia/Kathmandu	0
+		Jalhari Dhar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4837	80.74602	Asia/Kathmandu	0
+		Jantetar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.5974	84.91952	Asia/Kathmandu	0
+		Janputar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.57448	84.94918	Asia/Kathmandu	0
+		Jaising		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.48687	84.87028	Asia/Kathmandu	0
+		Jaratar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.24587	85.3891	Asia/Kathmandu	0
+		Jaspal		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.27098	85.18552	Asia/Kathmandu	0
+		Jaljale		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.35849	85.27405	Asia/Kathmandu	0
+		Jatipokhari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.57793	85.24855	Asia/Kathmandu	0
+		Jaruwagaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.46701	85.1536	Asia/Kathmandu	0
+		Jagdanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.69655	85.05589	Asia/Kathmandu	0
+		Jagitol		NP	1	Morang	मोरङ	Koshi	कोशी	26.5143	87.53727	Asia/Kathmandu	0
+		Jagitol		NP	1	Morang	मोरङ	Koshi	कोशी	26.51298	87.52837	Asia/Kathmandu	0
+		Jagitol		NP	1	Morang	मोरङ	Koshi	कोशी	26.50692	87.53269	Asia/Kathmandu	0
+		Jainpur Bahuwan		NP	1	Morang	मोरङ	Koshi	कोशी	26.44788	87.52483	Asia/Kathmandu	0
+		Jainpur Bahuwan		NP	1	Morang	मोरङ	Koshi	कोशी	26.44307	87.50906	Asia/Kathmandu	0
+		Jamuwahatkhola		NP	1	Morang	मोरङ	Koshi	कोशी	26.54427	87.41998	Asia/Kathmandu	0
+		Jaliyatol		NP	1	Morang	मोरङ	Koshi	कोशी	26.5264	87.44931	Asia/Kathmandu	0
+		Janakarkitol		NP	1	Morang	मोरङ	Koshi	कोशी	26.5219	87.44835	Asia/Kathmandu	0
+		Jaliya		NP	1	Morang	मोरङ	Koshi	कोशी	26.49719	87.45153	Asia/Kathmandu	0
+		Jaruwatol		NP	1	Morang	मोरङ	Koshi	कोशी	26.5921	87.42408	Asia/Kathmandu	0
+		Jahada		NP	1	Morang	मोरङ	Koshi	कोशी	26.6336	87.49695	Asia/Kathmandu	0
+		Jamunabari		NP	1	Morang	मोरङ	Koshi	कोशी	26.64368	87.43544	Asia/Kathmandu	0
+		Jatuwa		NP	1	Morang	मोरङ	Koshi	कोशी	26.43953	87.29159	Asia/Kathmandu	0
+		Janapathtol		NP	1	Morang	मोरङ	Koshi	कोशी	26.45174	87.27408	Asia/Kathmandu	0
+		Jamungachhitol		NP	1	Morang	मोरङ	Koshi	कोशी	26.4761	87.27088	Asia/Kathmandu	0
+		Jainghatta		NP	1	Morang	मोरङ	Koshi	कोशी	26.58714	87.58871	Asia/Kathmandu	0
+		Jayanagar		NP	1	Morang	मोरङ	Koshi	कोशी	26.56192	87.58471	Asia/Kathmandu	0
+		Jayanagar		NP	1	Morang	मोरङ	Koshi	कोशी	26.56239	87.59622	Asia/Kathmandu	0
+		Jate		NP	1	Morang	मोरङ	Koshi	कोशी	26.76071	87.5477	Asia/Kathmandu	0
+		Jate Olichok		NP	1	Morang	मोरङ	Koshi	कोशी	26.74984	87.54746	Asia/Kathmandu	0
+		Jate		NP	1	Morang	मोरङ	Koshi	कोशी	26.7406	87.53865	Asia/Kathmandu	0
+		Jate Milchok		NP	1	Morang	मोरङ	Koshi	कोशी	26.74261	87.54863	Asia/Kathmandu	0
+		Jamuwamaran		NP	1	Morang	मोरङ	Koshi	कोशी	26.50321	87.33826	Asia/Kathmandu	0
+		Jatyudi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61663	80.53792	Asia/Kathmandu	0
+		Jamuwadipu		NP	1	Morang	मोरङ	Koshi	कोशी	26.55599	87.42942	Asia/Kathmandu	0
+		Jamtoki		NP	1	Morang	मोरङ	Koshi	कोशी	26.47088	87.29829	Asia/Kathmandu	0
+		Jahada		NP	1	Morang	मोरङ	Koshi	कोशी	26.62312	87.48485	Asia/Kathmandu	0
+		Jahada		NP	1	Morang	मोरङ	Koshi	कोशी	26.63664	87.48728	Asia/Kathmandu	0
+		Jaguwa		NP	1	Morang	मोरङ	Koshi	कोशी	26.40187	87.35672	Asia/Kathmandu	0
+		Jayarampur Miyantol		NP	1	Morang	मोरङ	Koshi	कोशी	26.4348	87.32352	Asia/Kathmandu	0
+		Jatutol		NP	1	Morang	मोरङ	Koshi	कोशी	26.3786	87.33559	Asia/Kathmandu	0
+		Jatawara		NP	1	Morang	मोरङ	Koshi	कोशी	26.42518	87.38075	Asia/Kathmandu	0
+		Jaychok		NP	1	Morang	मोरङ	Koshi	कोशी	26.65303	87.58292	Asia/Kathmandu	0
+		Jaubari		NP	1	Morang	मोरङ	Koshi	कोशी	26.84252	87.58641	Asia/Kathmandu	0
+		Jarayodol		NP	1	Morang	मोरङ	Koshi	कोशी	26.62503	87.55739	Asia/Kathmandu	0
+		Jarayodoldanda		NP	1	Morang	मोरङ	Koshi	कोशी	26.61729	87.55629	Asia/Kathmandu	0
+		Jarayodol		NP	1	Morang	मोरङ	Koshi	कोशी	26.61404	87.55255	Asia/Kathmandu	0
+		Jambari		NP	1	Morang	मोरङ	Koshi	कोशी	26.50522	87.62949	Asia/Kathmandu	0
+		Jambari		NP	1	Morang	मोरङ	Koshi	कोशी	26.49965	87.62694	Asia/Kathmandu	0
+		Jajari		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61853	80.50124	Asia/Kathmandu	0
+		Jahada Bajartol		NP	1	Morang	मोरङ	Koshi	कोशी	26.45194	87.3457	Asia/Kathmandu	0
+		Jahada		NP	1	Morang	मोरङ	Koshi	कोशी	26.44985	87.35957	Asia/Kathmandu	0
+		Jayarampur		NP	1	Morang	मोरङ	Koshi	कोशी	26.43525	87.33556	Asia/Kathmandu	0
+		Jahada Dakaita		NP	1	Morang	मोरङ	Koshi	कोशी	26.43004	87.35023	Asia/Kathmandu	0
+		Jalukeni		NP	1	Morang	मोरङ	Koshi	कोशी	26.78262	87.61737	Asia/Kathmandu	0
+		Jalkane		NP	1	Morang	मोरङ	Koshi	कोशी	26.78577	87.36658	Asia/Kathmandu	0
+		Jadepani		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.64496	81.92655	Asia/Kathmandu	0
+		Jawaldhara		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.65163	81.91815	Asia/Kathmandu	0
+		Jamphai		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.54126	81.97376	Asia/Kathmandu	0
+		Jam		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.53271	81.94456	Asia/Kathmandu	0
+		Jamir		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.50493	81.84086	Asia/Kathmandu	0
+		Jamunakharka		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.35612	83.56153	Asia/Kathmandu	0
+		Jamrukbesi		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.34092	83.55476	Asia/Kathmandu	0
+		Jamruk		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.32446	83.56596	Asia/Kathmandu	0
+		Jalthale		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.50951	83.6589	Asia/Kathmandu	0
+		JamunakHarka		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.36442	83.56127	Asia/Kathmandu	0
+		Jagannath		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.37332	83.53203	Asia/Kathmandu	0
+		Jagannath		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.7382	84.38218	Asia/Kathmandu	0
+		Japdanda		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.74424	83.96229	Asia/Kathmandu	0
+		Jagre		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.74367	84.00245	Asia/Kathmandu	0
+		Jahada		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.50846	83.75152	Asia/Kathmandu	0
+		Jayanagar		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.50718	83.75465	Asia/Kathmandu	0
+		Jaubari		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.81812	84.1253	Asia/Kathmandu	0
+		Jaubari		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.81714	84.12042	Asia/Kathmandu	0
+		Jamuniya		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.53211	83.7435	Asia/Kathmandu	0
+		Jamuhanwan		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.52803	83.74262	Asia/Kathmandu	0
+		Jawa		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.55115	83.7182	Asia/Kathmandu	0
+		Jajar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66593	80.55425	Asia/Kathmandu	0
+		Jangithar		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.58013	83.95462	Asia/Kathmandu	0
+		Jaubari		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.84056	84.0612	Asia/Kathmandu	0
+		Jarakot		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47753	80.59117	Asia/Kathmandu	0
+		Jamuwar		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.55069	83.68918	Asia/Kathmandu	0
+		Jadhani		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.61727	83.68869	Asia/Kathmandu	0
+		Janakpur		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.51208	83.74065	Asia/Kathmandu	0
+		Jamuniya		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.50606	83.64535	Asia/Kathmandu	0
+		Jaisigaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87446	85.3269	Asia/Kathmandu	0
+		Jaisigaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87874	85.32935	Asia/Kathmandu	0
+		Jarkatte		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51493	80.47528	Asia/Kathmandu	0
+		Jamune		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.92018	85.10481	Asia/Kathmandu	0
+		Jantare		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.92168	85.04538	Asia/Kathmandu	0
+		Jagare Bhanjyang		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.81065	85.2131	Asia/Kathmandu	0
+		Jaiphalpauwa		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.81847	85.24378	Asia/Kathmandu	0
+		Jamume		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.92965	85.24845	Asia/Kathmandu	0
+		Jamune		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.92899	85.25037	Asia/Kathmandu	0
+		Jaljale		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.78217	85.10533	Asia/Kathmandu	0
+		Jamune		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.98525	85.17414	Asia/Kathmandu	0
+		Jagatedanda		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.98512	85.1815	Asia/Kathmandu	0
+		Jalukeni		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.79308	85.27377	Asia/Kathmandu	0
+		Jamkatte		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41213	80.50892	Asia/Kathmandu	0
+		Japhati		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.9584	85.15472	Asia/Kathmandu	0
+		Jangale		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.28738	86.53346	Asia/Kathmandu	0
+		Jalkeni		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.22446	86.35472	Asia/Kathmandu	0
+		Jarange		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.35144	86.47848	Asia/Kathmandu	0
+		Jalkini		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.32351	86.29335	Asia/Kathmandu	0
+		Jaukhoriya		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.33206	86.32172	Asia/Kathmandu	0
+		Jarayotar		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.32735	86.43025	Asia/Kathmandu	0
+		Jantardhap		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.38183	86.52466	Asia/Kathmandu	0
+		Jantarkhani		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.40199	86.50109	Asia/Kathmandu	0
+		Jalkeni		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.24513	86.5545	Asia/Kathmandu	0
+		Jarange		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.29979	86.50891	Asia/Kathmandu	0
+		Jalkinibesi		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.26203	86.25496	Asia/Kathmandu	0
+		Jaubanki		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.38937	86.4687	Asia/Kathmandu	0
+		Jakma		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.17203	86.46381	Asia/Kathmandu	0
+		Jagchhap		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76717	83.27836	Asia/Kathmandu	0
+		Jaisi Tola		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89215	83.55416	Asia/Kathmandu	0
+		Jarsau		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.64256	80.69393	Asia/Kathmandu	0
+		Jaupokhara		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.84009	83.61347	Asia/Kathmandu	0
+		Jamitad		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.64017	80.70307	Asia/Kathmandu	0
+		Jare Pipal		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89386	83.47499	Asia/Kathmandu	0
+		Jaithan		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83506	83.373	Asia/Kathmandu	0
+		Jarlang		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89307	83.67602	Asia/Kathmandu	0
+		Jamandanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.78109	83.65836	Asia/Kathmandu	0
+		Jagatpur		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.74408	83.63693	Asia/Kathmandu	0
+		Jabkadi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.84429	83.81805	Asia/Kathmandu	0
+		Jaluke		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.88993	83.4844	Asia/Kathmandu	0
+		Jayahtilung		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.78333	83.51138	Asia/Kathmandu	0
+		Jambuwa		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85384	83.66316	Asia/Kathmandu	0
+		Jamkot		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81003	83.85901	Asia/Kathmandu	0
+		Jarayotar		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.25696	87.72029	Asia/Kathmandu	0
+		Jadi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38797	80.42718	Asia/Kathmandu	0
+		Jaringe		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.21902	87.89346	Asia/Kathmandu	0
+		Jarku		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43286	80.4684	Asia/Kathmandu	0
+		Jatetar		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.96598	87.58734	Asia/Kathmandu	0
+		Jaubari		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.89396	87.68	Asia/Kathmandu	0
+		Jaitha		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52831	80.37254	Asia/Kathmandu	0
+		Jaubari		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.11513	87.86598	Asia/Kathmandu	0
+		Janche Bhanjyang		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.2071	88.01224	Asia/Kathmandu	0
+		Jaringe		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.14952	87.85217	Asia/Kathmandu	0
+		Jaubari		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.0531	87.80098	Asia/Kathmandu	0
+		Jairampati		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.12405	87.64146	Asia/Kathmandu	0
+		Jarayotar		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.09291	87.65278	Asia/Kathmandu	0
+		Jajalla		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59749	80.45498	Asia/Kathmandu	0
+		Jaisigaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.14519	87.92384	Asia/Kathmandu	0
+		Jaubari		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.10057	87.76828	Asia/Kathmandu	0
+		Jajailek		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42667	80.28792	Asia/Kathmandu	0
+		Jaipare		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.2233	83.77065	Asia/Kathmandu	0
+		Jasukharka		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.13379	83.70615	Asia/Kathmandu	0
+		Jaljala		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.3606	83.67842	Asia/Kathmandu	0
+		Jaisithok		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.28647	83.74063	Asia/Kathmandu	0
+		Janyele		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.29061	83.72181	Asia/Kathmandu	0
+		Jampur		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.0721	83.63758	Asia/Kathmandu	0
+		Jaubari		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.13528	83.66768	Asia/Kathmandu	0
+		Jamune		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.03965	83.61209	Asia/Kathmandu	0
+		Jayagaun		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.28551	83.76976	Asia/Kathmandu	0
+		Jagatpur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.05203	84.78643	Asia/Kathmandu	0
+		Jamuniya		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.13519	84.70363	Asia/Kathmandu	0
+		Jagarnathpur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.06813	84.6927	Asia/Kathmandu	0
+		Jagarnathpur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.14015	84.72002	Asia/Kathmandu	0
+		Janakitola		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.1288	84.69892	Asia/Kathmandu	0
+		Jaymangalapur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.19766	84.85509	Asia/Kathmandu	0
+		Jagatiya		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.20874	84.70012	Asia/Kathmandu	0
+		Jagannathpur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.07226	84.88948	Asia/Kathmandu	0
+		Jagannathpur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.07595	84.88429	Asia/Kathmandu	0
+		Jamuniya		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.15003	84.8337	Asia/Kathmandu	0
+		Jayamangalapur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.04653	84.67353	Asia/Kathmandu	0
+		Jayamangalapur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.03877	84.66907	Asia/Kathmandu	0
+		Jasauli		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.10073	84.85705	Asia/Kathmandu	0
+		Jajali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.68383	80.59543	Asia/Kathmandu	0
+		Jadi		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.00814	82.93598	Asia/Kathmandu	0
+		Jaluki		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15199	82.71157	Asia/Kathmandu	0
+		Jarauli		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44834	80.5322	Asia/Kathmandu	0
+		Jadimela		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42336	80.53379	Asia/Kathmandu	0
+		Jangale		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.99932	82.85681	Asia/Kathmandu	0
+		Jaspur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.94978	82.79505	Asia/Kathmandu	0
+		Jabalpur		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42463	80.52332	Asia/Kathmandu	0
+		Jabune		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.91661	82.92362	Asia/Kathmandu	0
+		Jairikanda		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.18077	82.92257	Asia/Kathmandu	0
+		Jaisi Dhage		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.12125	82.92884	Asia/Kathmandu	0
+		Jaikharka		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.11201	82.89274	Asia/Kathmandu	0
+		Jahane Pokhara		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13483	82.91273	Asia/Kathmandu	0
+		Jamanphanta		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37309	80.34036	Asia/Kathmandu	0
+		Jaspur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.05586	82.77819	Asia/Kathmandu	0
+		Jaspur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.054	82.78643	Asia/Kathmandu	0
+		Jabune		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.06214	82.79217	Asia/Kathmandu	0
+		Jadi		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.03158	82.89569	Asia/Kathmandu	0
+		Jabune		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.99819	82.89325	Asia/Kathmandu	0
+		Jabune		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.00169	82.88967	Asia/Kathmandu	0
+		Jadgaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.25435	82.99299	Asia/Kathmandu	0
+		Jadgaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.24975	82.99517	Asia/Kathmandu	0
+		Jamarkatta		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.21127	82.99376	Asia/Kathmandu	0
+		Jail		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.09381	82.88022	Asia/Kathmandu	0
+		Jarangge		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.40284	86.18167	Asia/Kathmandu	0
+		Jabade		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.41692	86.07277	Asia/Kathmandu	0
+		Jaubari		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.59187	86.31835	Asia/Kathmandu	0
+		Jate		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.49832	85.91192	Asia/Kathmandu	0
+		Jathola		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52727	80.62594	Asia/Kathmandu	0
+		Jalkini		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.47142	86.08958	Asia/Kathmandu	0
+		Jagu		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.54872	85.8722	Asia/Kathmandu	0
+		Jamune		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.48307	86.08488	Asia/Kathmandu	0
+		Jarsadanda		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.16485	85.24548	Asia/Kathmandu	0
+		Jamuniya		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.03609	85.25604	Asia/Kathmandu	0
+		Jathara		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.80819	85.21405	Asia/Kathmandu	0
+		Jayanagar		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.92083	85.31032	Asia/Kathmandu	0
+		Jayanagar Madarsatol		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.91501	85.31272	Asia/Kathmandu	0
+		Jayanagar		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.80207	85.18859	Asia/Kathmandu	0
+		Jamaltoki		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.12991	85.39442	Asia/Kathmandu	0
+		Jangalsaiya		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.06065	85.24456	Asia/Kathmandu	0
+		Jaypur		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.02969	85.29107	Asia/Kathmandu	0
+		Jangaltol		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.07183	85.31811	Asia/Kathmandu	0
+		Jayrajpur		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.03552	85.3215	Asia/Kathmandu	0
+		Japa		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.34138	82.64506	Asia/Kathmandu	0
+		Japa		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33186	82.64515	Asia/Kathmandu	0
+		Jaiyabari		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.45428	82.63471	Asia/Kathmandu	0
+		Jaya		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.44971	82.63534	Asia/Kathmandu	0
+		Jabka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.25222	82.44223	Asia/Kathmandu	0
+		Jabga		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.25068	82.44294	Asia/Kathmandu	0
+		Jaspur		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.17914	82.51591	Asia/Kathmandu	0
+		Jaspur		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.16766	82.52752	Asia/Kathmandu	0
+		Jarbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36648	82.86049	Asia/Kathmandu	0
+		Jareban Kharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3898	82.89333	Asia/Kathmandu	0
+		Jareban Kharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.38401	82.89282	Asia/Kathmandu	0
+		Jaredhara Kharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.38942	82.91412	Asia/Kathmandu	0
+		Jasdhara		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3151	82.84935	Asia/Kathmandu	0
+		Jasdana		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.30807	82.84567	Asia/Kathmandu	0
+		Jangkyang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36657	82.73766	Asia/Kathmandu	0
+		Jaljala		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.44245	82.72769	Asia/Kathmandu	0
+		Jabhalapo		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.411	82.76172	Asia/Kathmandu	0
+		Jaima		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33507	82.77342	Asia/Kathmandu	0
+		Janbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39818	82.54104	Asia/Kathmandu	0
+		Jalukedanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.21224	82.57993	Asia/Kathmandu	0
+		Jaule Pokhari		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.19805	82.61459	Asia/Kathmandu	0
+		Jagdi Pokhara		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.26357	82.58081	Asia/Kathmandu	0
+		Jalekharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.42748	82.4088	Asia/Kathmandu	0
+		Jahele		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.42146	82.40438	Asia/Kathmandu	0
+		Jaribang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.30186	82.45967	Asia/Kathmandu	0
+		Jalekharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.35314	82.3982	Asia/Kathmandu	0
+		Jatarekholagaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46981	80.61757	Asia/Kathmandu	0
+		Janga		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3456	82.56916	Asia/Kathmandu	0
+		Jamli Pokara		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.47271	82.56463	Asia/Kathmandu	0
+		Jail		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.30634	82.64055	Asia/Kathmandu	0
+		Japa		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.31384	82.59867	Asia/Kathmandu	0
+		Jabang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.14814	82.58488	Asia/Kathmandu	0
+		Jasulikhali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43069	80.63761	Asia/Kathmandu	0
+		Jareni		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.5467	82.52475	Asia/Kathmandu	0
+		Jagar		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.46404	82.40043	Asia/Kathmandu	0
+		Jayapa		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.4964	82.53541	Asia/Kathmandu	0
+		Janglakholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.44763	82.54523	Asia/Kathmandu	0
+		Jayarkholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.45513	82.43742	Asia/Kathmandu	0
+		Jany		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.46758	82.4465	Asia/Kathmandu	0
+		Janychaur		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.46207	82.45294	Asia/Kathmandu	0
+		Japudanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39254	82.84332	Asia/Kathmandu	0
+		Jajarkot		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.49356	82.66505	Asia/Kathmandu	0
+		Jaruwapani		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.48707	82.72751	Asia/Kathmandu	0
+		Jangchhung		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43404	82.83596	Asia/Kathmandu	0
+		Jalkini		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.28462	82.79104	Asia/Kathmandu	0
+		Jamkot		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36405	82.59387	Asia/Kathmandu	0
+		Jaribang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.38516	82.58131	Asia/Kathmandu	0
+		Jabang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.40276	82.45266	Asia/Kathmandu	0
+		Jalkuda		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44196	80.57838	Asia/Kathmandu	0
+		Jangale		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.63898	82.22664	Asia/Kathmandu	0
+		Jamaru		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.60706	82.42038	Asia/Kathmandu	0
+		Jamaru		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.60519	82.42348	Asia/Kathmandu	0
+		Jarachaur		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.65891	82.3978	Asia/Kathmandu	0
+		Jangaun		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.64499	82.7394	Asia/Kathmandu	0
+		JAN		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.77852	82.7613	Asia/Kathmandu	0
+		Jairampur		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.65603	82.43832	Asia/Kathmandu	0
+		Jangadhara		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.55311	82.72377	Asia/Kathmandu	0
+		Jangadhara		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.55491	82.71429	Asia/Kathmandu	0
+		Jabala		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56082	80.51883	Asia/Kathmandu	0
+		Jagaregaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59965	80.61808	Asia/Kathmandu	0
+		Jagargaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59814	80.62747	Asia/Kathmandu	0
+		Jandhara		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.67565	82.57068	Asia/Kathmandu	0
+		Jangalagaun		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.69021	82.26635	Asia/Kathmandu	0
+		Jauli		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.68912	82.67502	Asia/Kathmandu	0
+		Jalekharka		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.60621	82.38163	Asia/Kathmandu	0
+		Jamachaur		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.65713	82.70341	Asia/Kathmandu	0
+		Jare Bisauna		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.65015	82.69237	Asia/Kathmandu	0
+		Jaithara		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.76562	82.67149	Asia/Kathmandu	0
+		Jangethala		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.74609	82.62323	Asia/Kathmandu	0
+		Jaruwapani		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.64488	82.54304	Asia/Kathmandu	0
+		JadiBagad		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51196	80.87931	Asia/Kathmandu	0
+		Jamuhani		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.53432	83.57581	Asia/Kathmandu	0
+		Jamuhani		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.57987	83.52608	Asia/Kathmandu	0
+		Jagahattha		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.56539	83.3863	Asia/Kathmandu	0
+		Jahada		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.60294	83.48629	Asia/Kathmandu	0
+		Jamuhani		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.62008	83.50754	Asia/Kathmandu	0
+		Jasuda		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54208	80.95043	Asia/Kathmandu	0
+		Janali		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1015	81.29271	Asia/Kathmandu	0
+		Jaraliya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.62244	83.257	Asia/Kathmandu	0
+		Jaumune Phant		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.74539	83.2622	Asia/Kathmandu	0
+		Jaltadi		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56903	81.2263	Asia/Kathmandu	0
+		Jamara		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.54603	83.54265	Asia/Kathmandu	0
+		Janara		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.54956	83.53324	Asia/Kathmandu	0
+		Jayapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.57859	83.55859	Asia/Kathmandu	0
+		Jamuhi		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.4535	83.30932	Asia/Kathmandu	0
+		Jawada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52546	81.06969	Asia/Kathmandu	0
+		Jabarjastapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.5939	83.4286	Asia/Kathmandu	0
+		Jarepani		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.51524	82.41172	Asia/Kathmandu	0
+		Jasepani		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.5308	82.4092	Asia/Kathmandu	0
+		Jamire		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.42725	82.22887	Asia/Kathmandu	0
+		Jagadechaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.41218	82.2136	Asia/Kathmandu	0
+		Jamtakura		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.54639	82.07236	Asia/Kathmandu	0
+		Jare		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.45733	82.00739	Asia/Kathmandu	0
+		Jalewa Basnu		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47992	81.02914	Asia/Kathmandu	0
+		Jaluke		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.34493	82.09792	Asia/Kathmandu	0
+		Jarkhu		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.33944	82.09767	Asia/Kathmandu	0
+		Jaljala		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.36989	81.78909	Asia/Kathmandu	0
+		Jaisarabari		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.34758	81.83227	Asia/Kathmandu	0
+		Jaishigaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10194	81.28756	Asia/Kathmandu	0
+		Jarebas		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.22675	82.09536	Asia/Kathmandu	0
+		Jaluke		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.17039	82.0771	Asia/Kathmandu	0
+		Jamire		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.29281	82.1742	Asia/Kathmandu	0
+		Jamunekholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.29295	82.20887	Asia/Kathmandu	0
+		Jayachaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.35203	82.34793	Asia/Kathmandu	0
+		Jaggare		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.34681	82.37353	Asia/Kathmandu	0
+		Jalekharka		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.42682	82.34985	Asia/Kathmandu	0
+		Jayeprata		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.4385	82.10122	Asia/Kathmandu	0
+		Jaitpani		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.41338	82.10413	Asia/Kathmandu	0
+		Jamrighat		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.32425	82.08932	Asia/Kathmandu	0
+		Jalaykharka		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.44141	81.98177	Asia/Kathmandu	0
+		Jaideu		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.41612	82.02553	Asia/Kathmandu	0
+		Jairu		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.44434	82.00109	Asia/Kathmandu	0
+		Jamne		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.26843	82.33114	Asia/Kathmandu	0
+		Jalbang		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.28341	82.38179	Asia/Kathmandu	0
+		Jarmare		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.48677	82.32515	Asia/Kathmandu	0
+		Jammukha		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.30173	82.25887	Asia/Kathmandu	0
+		Jagirgaun		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.21405	87.27231	Asia/Kathmandu	0
+		Jaukhare		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.43294	87.18269	Asia/Kathmandu	0
+		Jaoebata		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5284	80.75825	Asia/Kathmandu	0
+		Jajalli		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59135	80.7953	Asia/Kathmandu	0
+		Jarja Odar		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.72943	81.2657	Asia/Kathmandu	0
+		Jaubari		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.38017	87.34043	Asia/Kathmandu	0
+		Jamuwa		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.51404	86.68178	Asia/Kathmandu	0
+		Jajar		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57636	86.60108	Asia/Kathmandu	0
+		Janjar		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57298	86.60582	Asia/Kathmandu	0
+		Jamuwa		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.67218	86.94604	Asia/Kathmandu	0
+		Jagatpur		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.63209	86.92674	Asia/Kathmandu	0
+		Jamuni		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.54042	86.72262	Asia/Kathmandu	0
+		Jandaul		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.6251	86.80326	Asia/Kathmandu	0
+		Jamuwatol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.53208	86.87934	Asia/Kathmandu	0
+		Janaki Nagartol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.63663	86.6252	Asia/Kathmandu	0
+		Jagadari		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.55991	86.7415	Asia/Kathmandu	0
+		Jarapya		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54426	81.10592	Asia/Kathmandu	0
+		Janakinagar		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.55275	86.54204	Asia/Kathmandu	0
+		Jaya Prithvi Nagar		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53293	81.10998	Asia/Kathmandu	0
+		Jagmohan		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.62441	86.74196	Asia/Kathmandu	0
+		Jagmohan		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.62017	86.73931	Asia/Kathmandu	0
+		Jagmohan		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.62775	86.74308	Asia/Kathmandu	0
+		Jayai Hathiaul		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.79784	85.35283	Asia/Kathmandu	0
+		Jaypur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.83444	85.45586	Asia/Kathmandu	0
+		Jaya Krisnatol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.0759	85.56398	Asia/Kathmandu	0
+		Jagarnathtol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.07915	85.54812	Asia/Kathmandu	0
+		Janakinagar		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.85351	85.47446	Asia/Kathmandu	0
+		Jagatpur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.03187	85.58424	Asia/Kathmandu	0
+		Jamuniya		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.78332	85.35774	Asia/Kathmandu	0
+		Jabdi		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.02088	85.61864	Asia/Kathmandu	0
+		Jamuniya		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.94202	85.52315	Asia/Kathmandu	0
+		Janakinagar		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.02044	85.54614	Asia/Kathmandu	0
+		Jaisitol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.12461	85.50145	Asia/Kathmandu	0
+		Jangaletol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.11353	85.48791	Asia/Kathmandu	0
+		Jagera		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.77963	81.28301	Asia/Kathmandu	0
+		Janakibasti (B)		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.05275	85.60503	Asia/Kathmandu	0
+		Jaliltol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.05502	85.57498	Asia/Kathmandu	0
+		Jangaltol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.06069	85.58968	Asia/Kathmandu	0
+		Jangaltol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.0741	85.62233	Asia/Kathmandu	0
+		Jalkeni		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.12524	85.64777	Asia/Kathmandu	0
+		Jamuni		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.04795	86.2355	Asia/Kathmandu	0
+		Jalkini		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.06936	86.27003	Asia/Kathmandu	0
+		Jalkini		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.02574	86.27702	Asia/Kathmandu	0
+		Jalkeni		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09718	86.06632	Asia/Kathmandu	0
+		Jakhane		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.13219	86.04352	Asia/Kathmandu	0
+		Jajalli		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.65881	80.79503	Asia/Kathmandu	0
+		Jarange		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.18475	86.09376	Asia/Kathmandu	0
+		Jakhane		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24876	85.80541	Asia/Kathmandu	0
+		Jadepatal		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.57058	80.86631	Asia/Kathmandu	0
+		Jagadi		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.00626	86.19636	Asia/Kathmandu	0
+		Jalkanya		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.30652	85.94477	Asia/Kathmandu	0
+		Jarayotar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.11609	86.11952	Asia/Kathmandu	0
+		Jamune		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.04816	86.34533	Asia/Kathmandu	0
+		Jamkot		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46798	81.04881	Asia/Kathmandu	0
+		Jarayotar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20659	85.65181	Asia/Kathmandu	0
+		Jantol		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.0946	85.9986	Asia/Kathmandu	0
+		Jarayotar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20895	85.89626	Asia/Kathmandu	0
+		Jasedamar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.21936	85.93524	Asia/Kathmandu	0
+		Japhti		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20493	85.9219	Asia/Kathmandu	0
+		Jamkot		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46929	81.04402	Asia/Kathmandu	0
+		Jantol		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09519	86.00072	Asia/Kathmandu	0
+		Jalkeni		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.29811	85.62223	Asia/Kathmandu	0
+		Jalkini		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.42304	85.79868	Asia/Kathmandu	0
+		Jamuneparta		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.18448	85.57784	Asia/Kathmandu	0
+		Jalape		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2186	85.56044	Asia/Kathmandu	0
+		Jamuniya		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.18006	85.57114	Asia/Kathmandu	0
+		Jaljale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.144	86.27716	Asia/Kathmandu	0
+		Jaraytar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25971	85.79701	Asia/Kathmandu	0
+		Jaymangal		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.26388	85.77981	Asia/Kathmandu	0
+		Jakhauli		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.21652	85.5137	Asia/Kathmandu	0
+		Jasmantar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16646	85.98834	Asia/Kathmandu	0
+		Jarayotar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17042	85.98562	Asia/Kathmandu	0
+		Jalkane		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2011	86.03938	Asia/Kathmandu	0
+		Jatanthala		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.91829	85.59712	Asia/Kathmandu	0
+		Jatan		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.91216	85.61633	Asia/Kathmandu	0
+		Jarkebari		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.79576	85.75657	Asia/Kathmandu	0
+		Jaisigaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.8083	85.49241	Asia/Kathmandu	0
+		Jalbari		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.75889	85.82159	Asia/Kathmandu	0
+		Jagare		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.75662	85.77953	Asia/Kathmandu	0
+		Jaisigaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.92798	85.54693	Asia/Kathmandu	0
+		Jamalchhap		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.73673	85.72773	Asia/Kathmandu	0
+		Jalkini		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.72304	85.7381	Asia/Kathmandu	0
+		Jalbire		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.823	85.78095	Asia/Kathmandu	0
+		Jarku		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.73295	85.75321	Asia/Kathmandu	0
+		Jagannathe		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.70727	85.78315	Asia/Kathmandu	0
+		Jarayotar		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.82753	85.57228	Asia/Kathmandu	0
+		Jallu Bhattaraitol		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.81891	85.55955	Asia/Kathmandu	0
+		Jarmang		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.97328	85.65911	Asia/Kathmandu	0
+		Jalmarang		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.97458	85.63986	Asia/Kathmandu	0
+		Jaljale		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.72917	85.93765	Asia/Kathmandu	0
+		Jalkini		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.7172	85.74507	Asia/Kathmandu	0
+		Jamune		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.68464	85.69295	Asia/Kathmandu	0
+		Jamune		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.67371	85.78769	Asia/Kathmandu	0
+		Jagariyamna		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.7187	85.80335	Asia/Kathmandu	0
+		Jangipur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.71305	86.32751	Asia/Kathmandu	0
+		Jamuwatol		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.57132	86.48072	Asia/Kathmandu	0
+		Jagatpur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.65455	86.47297	Asia/Kathmandu	0
+		Jamuntar		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.86938	86.43992	Asia/Kathmandu	0
+		Jambanjh		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45395	81.00701	Asia/Kathmandu	0
+		Jaruwa		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.82731	86.4549	Asia/Kathmandu	0
+		Jamuwaparasi		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.78638	86.16884	Asia/Kathmandu	0
+		Jayapur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.74949	86.37289	Asia/Kathmandu	0
+		Jaypur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.75865	86.38814	Asia/Kathmandu	0
+		Jaudilla		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06781	81.4151	Asia/Kathmandu	0
+		Jamantoki		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.78859	86.34793	Asia/Kathmandu	0
+		Jamdaha		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.83242	86.35041	Asia/Kathmandu	0
+		Jaruwa		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.85247	86.34489	Asia/Kathmandu	0
+		Janakinagar		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.62097	86.37075	Asia/Kathmandu	0
+		Jamuwatola		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.71826	86.26819	Asia/Kathmandu	0
+		Jagatpur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.61093	86.43808	Asia/Kathmandu	0
+		Jatechaudi		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.82782	86.40746	Asia/Kathmandu	0
+		Jatiyahi		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.71692	86.45374	Asia/Kathmandu	0
+		Jamuwa		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.66459	86.30575	Asia/Kathmandu	0
+		Jayapur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.8007	86.21165	Asia/Kathmandu	0
+		Jahadi		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.70755	86.4431	Asia/Kathmandu	0
+		Jagatpur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.67613	86.36135	Asia/Kathmandu	0
+		Jaidung		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.46103	86.51801	Asia/Kathmandu	0
+		Jaubari		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.60964	86.72295	Asia/Kathmandu	0
+		Jaro		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.81604	86.71322	Asia/Kathmandu	0
+		Jamdanma Goth		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.83742	86.75377	Asia/Kathmandu	0
+		Jamdan		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.89082	86.81465	Asia/Kathmandu	0
+		Jampur Goth		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.90575	86.81335	Asia/Kathmandu	0
+		Jasemba Goth		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	28.08698	86.59324	Asia/Kathmandu	0
+		Jaidu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.49727	86.57032	Asia/Kathmandu	0
+		Jambuk		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.54623	86.59192	Asia/Kathmandu	0
+		Jamuwa Nayantol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.71137	87.2036	Asia/Kathmandu	0
+		Jamuwa		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.70708	87.20327	Asia/Kathmandu	0
+		Jagribada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54871	81.17618	Asia/Kathmandu	0
+		Janatachok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.60329	87.11987	Asia/Kathmandu	0
+		Jamuwa		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.60435	87.20126	Asia/Kathmandu	0
+		Janpath		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.82284	87.27983	Asia/Kathmandu	0
+		Jalparoad		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.8139	87.29067	Asia/Kathmandu	0
+		Jangalutol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.71982	87.25822	Asia/Kathmandu	0
+		Jalpapur Batartol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.54377	87.13813	Asia/Kathmandu	0
+		Jalpapur		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.55654	87.13104	Asia/Kathmandu	0
+		Jamuwa		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.62668	87.23575	Asia/Kathmandu	0
+		Jabdi Tappu (Titrigachhi)		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.7538	87.12881	Asia/Kathmandu	0
+		Jampani		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.74939	87.08814	Asia/Kathmandu	0
+		Janatachok Jirat		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.59874	87.11932	Asia/Kathmandu	0
+		Jadhpur		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.68885	87.23775	Asia/Kathmandu	0
+		Jamune		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.8528	87.33175	Asia/Kathmandu	0
+		Jamuwa		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.6	87.04349	Asia/Kathmandu	0
+		Jamuwa		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.62734	87.03745	Asia/Kathmandu	0
+		Jalimtol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.74256	87.03436	Asia/Kathmandu	0
+		Janphri		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52415	81.00315	Asia/Kathmandu	0
+		Jamune		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.85877	81.19587	Asia/Kathmandu	0
+		Jajura		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.84436	81.40443	Asia/Kathmandu	0
+		Jaluke		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.83729	81.39636	Asia/Kathmandu	0
+		Jasekanda		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.86708	81.27151	Asia/Kathmandu	0
+		Jaktimare		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.87308	81.24719	Asia/Kathmandu	0
+		Jabale		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.87815	81.27449	Asia/Kathmandu	0
+		Jalin		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51488	80.86906	Asia/Kathmandu	0
+		Jalyatada		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.41346	81.73973	Asia/Kathmandu	0
+		Jalayadanda		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.42861	81.95977	Asia/Kathmandu	0
+		Jabreni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.53721	81.50504	Asia/Kathmandu	0
+		Jamindanda		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.62544	81.66387	Asia/Kathmandu	0
+		Jarbuta		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.62678	81.65001	Asia/Kathmandu	0
+		Jaisidanda		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.69645	81.473	Asia/Kathmandu	0
+		Jalukeni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.65364	81.51813	Asia/Kathmandu	0
+		Jadi		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.94812	81.03116	Asia/Kathmandu	0
+		Jarime		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.92189	81.04458	Asia/Kathmandu	0
+		Jahade		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.45497	81.80831	Asia/Kathmandu	0
+		Jareghat		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.44802	81.80863	Asia/Kathmandu	0
+		Jarkatte		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.40329	81.85574	Asia/Kathmandu	0
+		Jambadi		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07954	81.3764	Asia/Kathmandu	0
+		Jamne Bajar		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.54103	82.01014	Asia/Kathmandu	0
+		Jalepar		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.41614	81.91952	Asia/Kathmandu	0
+		Jamkanna		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.82579	81.46928	Asia/Kathmandu	0
+		Jangala		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.81685	81.44088	Asia/Kathmandu	0
+		Jakheghari		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.61376	81.69741	Asia/Kathmandu	0
+		Jamugaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.76886	81.326	Asia/Kathmandu	0
+		Jayapur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.57533	81.58606	Asia/Kathmandu	0
+		Jadanga		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41662	81.42901	Asia/Kathmandu	0
+		Jarekholagaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.16805	83.79286	Asia/Kathmandu	0
+		Jadyakharka		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49763	81.42195	Asia/Kathmandu	0
+		Jamunedanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98632	83.9371	Asia/Kathmandu	0
+		Jaganthan		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94616	83.92475	Asia/Kathmandu	0
+		Jarebar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.01997	84.031	Asia/Kathmandu	0
+		Jariyachauka		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.504	81.42767	Asia/Kathmandu	0
+		Jagatpur		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.03772	83.80046	Asia/Kathmandu	0
+		Jagat Bhanjyang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96351	83.81704	Asia/Kathmandu	0
+		Jaharkot		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95974	83.81899	Asia/Kathmandu	0
+		Jamune		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.03919	83.95588	Asia/Kathmandu	0
+		Jaukharka		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.91888	83.64248	Asia/Kathmandu	0
+		Jaduwakholagaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94764	83.8612	Asia/Kathmandu	0
+		Jagandanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94561	83.85188	Asia/Kathmandu	0
+		Jadgudu		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40752	81.28355	Asia/Kathmandu	0
+		Japhti Saldanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.05748	83.92284	Asia/Kathmandu	0
+		Jamune		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.91739	83.72688	Asia/Kathmandu	0
+		Jail		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09995	83.87666	Asia/Kathmandu	0
+		Jamune		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.08527	83.81075	Asia/Kathmandu	0
+		Jaisidanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.08219	83.83267	Asia/Kathmandu	0
+		Jail		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.10226	83.87384	Asia/Kathmandu	0
+		Jaspur		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.10311	83.84756	Asia/Kathmandu	0
+		Jaiban		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40704	81.29964	Asia/Kathmandu	0
+		Jalimdanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.91818	83.92736	Asia/Kathmandu	0
+		Jaitar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.87966	83.9324	Asia/Kathmandu	0
+		Jaruwa		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.93494	83.59998	Asia/Kathmandu	0
+		Jamune		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.9974	83.7471	Asia/Kathmandu	0
+		Jamune		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.00015	83.75996	Asia/Kathmandu	0
+		Jadechauka		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48621	81.42797	Asia/Kathmandu	0
+		Jaupani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98165	83.98917	Asia/Kathmandu	0
+		Jaupani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98057	84.00087	Asia/Kathmandu	0
+		Jaram		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.83067	84.3203	Asia/Kathmandu	0
+		Jaramtar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.82452	84.30553	Asia/Kathmandu	0
+		Jaubari		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98937	84.35942	Asia/Kathmandu	0
+		Japhati		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.0694	84.40456	Asia/Kathmandu	0
+		Jargaun		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34134	81.4003	Asia/Kathmandu	0
+		Jaupani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00445	84.03205	Asia/Kathmandu	0
+		Jalaudi Simbot		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.97171	84.0773	Asia/Kathmandu	0
+		Jagarthok		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.85257	84.27584	Asia/Kathmandu	0
+		Jagatpur		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00369	84.10897	Asia/Kathmandu	0
+		Jarimtola		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37717	81.22735	Asia/Kathmandu	0
+		Jamirtola		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37492	81.21789	Asia/Kathmandu	0
+		Jal Bhanjyang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.87394	84.41979	Asia/Kathmandu	0
+		Jal Bhanjyang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.87776	84.42009	Asia/Kathmandu	0
+		Jailu		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51071	81.64436	Asia/Kathmandu	0
+		Jajar		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52522	81.60948	Asia/Kathmandu	0
+		Jaisidanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.06418	84.09928	Asia/Kathmandu	0
+		Jaspur		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.09341	83.99747	Asia/Kathmandu	0
+		Jaspur		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.0967	84.0037	Asia/Kathmandu	0
+		Jaisithok		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98177	84.21382	Asia/Kathmandu	0
+		Jamune Bhanjyang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98734	84.19281	Asia/Kathmandu	0
+		Jamdiphat		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04437	84.12659	Asia/Kathmandu	0
+		Jamdi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04857	84.11365	Asia/Kathmandu	0
+		Jamdi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04495	84.11956	Asia/Kathmandu	0
+		Jaman Bhanjyang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.76995	84.32652	Asia/Kathmandu	0
+		Jaithum		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.80076	84.32217	Asia/Kathmandu	0
+		Jamdanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.79889	84.34173	Asia/Kathmandu	0
+		Jamune		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.80369	84.37131	Asia/Kathmandu	0
+		Jaisi Hatiya		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90707	84.18715	Asia/Kathmandu	0
+		Jaubari		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.07724	84.26618	Asia/Kathmandu	0
+		Japhati		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03876	84.1949	Asia/Kathmandu	0
+		Jamunedanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.95116	84.30031	Asia/Kathmandu	0
+		Jabtar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88729	84.13297	Asia/Kathmandu	0
+		Jalbire		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96429	84.13692	Asia/Kathmandu	0
+		Jaruwapani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96319	84.13131	Asia/Kathmandu	0
+		Jaubari		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.08261	84.2972	Asia/Kathmandu	0
+		Jamune		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.11823	84.37686	Asia/Kathmandu	0
+		Jauthumka		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90206	84.12551	Asia/Kathmandu	0
+		Jaubari		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.09444	84.20555	Asia/Kathmandu	0
+		Jagaulitar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.86111	84.03775	Asia/Kathmandu	0
+		Jaula Rukh		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46513	81.58841	Asia/Kathmandu	0
+		Jalbire		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01039	84.32942	Asia/Kathmandu	0
+		Jamune		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00756	84.30624	Asia/Kathmandu	0
+		Jalbire		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98798	84.30963	Asia/Kathmandu	0
+		Jarjan		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5512	81.7679	Asia/Kathmandu	0
+		Jaredanda		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.33671	87.55305	Asia/Kathmandu	0
+		Jagmale		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.31345	87.71758	Asia/Kathmandu	0
+		Jaritar		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.75665	87.86118	Asia/Kathmandu	0
+		Jaidhan		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10107	81.23819	Asia/Kathmandu	0
+		Jangalpata		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.20076	87.49806	Asia/Kathmandu	0
+		Jagihappa		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.22787	87.72205	Asia/Kathmandu	0
+		Jaljale		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.14638	87.57616	Asia/Kathmandu	0
+		Jante		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.23419	87.50256	Asia/Kathmandu	0
+		Jante		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.23146	87.50655	Asia/Kathmandu	0
+		Jaubari		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.21343	87.56065	Asia/Kathmandu	0
+		Jaubari		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.22533	87.57555	Asia/Kathmandu	0
+		Jangapur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.03925	81.89313	Asia/Kathmandu	0
+		Jagare		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.95015	86.7439	Asia/Kathmandu	0
+		Jalkeni		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.95019	86.76157	Asia/Kathmandu	0
+		Jagare		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.95189	86.75038	Asia/Kathmandu	0
+		Jarange		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.06781	86.66758	Asia/Kathmandu	0
+		Jagirbhitta		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.99874	86.67511	Asia/Kathmandu	0
+		Jaubari		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.89309	86.9625	Asia/Kathmandu	0
+		Jalkeni		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.94716	86.5714	Asia/Kathmandu	0
+		Jantechaur		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.87099	86.69983	Asia/Kathmandu	0
+		Jantechaur		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.88191	86.69459	Asia/Kathmandu	0
+		Jate		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.05573	86.67013	Asia/Kathmandu	0
+		Japharpurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.02344	81.70191	Asia/Kathmandu	0
+		Jahadi		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.97053	86.37851	Asia/Kathmandu	0
+		Jalkeni		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.01077	86.72205	Asia/Kathmandu	0
+		Jabarpur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.03669	81.86366	Asia/Kathmandu	0
+		Jaisibari		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.8447	87.1153	Asia/Kathmandu	0
+		Jagaretar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.91206	86.53012	Asia/Kathmandu	0
+		Jaljale		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.90671	86.53336	Asia/Kathmandu	0
+		Jarange		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.9752	86.63281	Asia/Kathmandu	0
+		Japhatri		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.93708	86.43778	Asia/Kathmandu	0
+		Jaljale		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.92148	86.44388	Asia/Kathmandu	0
+		Jatechauri		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.89961	86.46284	Asia/Kathmandu	0
+		Jatanpur		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.12457	86.54535	Asia/Kathmandu	0
+		Jalal Tappu		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.791	87.11425	Asia/Kathmandu	0
+		Jalal Tappu		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.78644	87.11261	Asia/Kathmandu	0
+		Jampani Tappu		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.76965	87.10028	Asia/Kathmandu	0
+		Jampani Tappu		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.7534	87.09221	Asia/Kathmandu	0
+		Jahada		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.81257	87.0104	Asia/Kathmandu	0
+		Jaljale		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.8028	86.63546	Asia/Kathmandu	0
+		Jaljale		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.79803	86.64452	Asia/Kathmandu	0
+		Jangali Simhapurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.0057	81.67584	Asia/Kathmandu	0
+		Jaispur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.03241	81.60084	Asia/Kathmandu	0
+		Jabdahawa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.10734	81.69241	Asia/Kathmandu	0
+		Jamunekhuti		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.14896	81.99917	Asia/Kathmandu	0
+		Janaki Nagar		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.09879	81.59801	Asia/Kathmandu	0
+		Jaruwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.01283	82.06915	Asia/Kathmandu	0
+		Jamnihawa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.14826	81.69147	Asia/Kathmandu	0
+		Jamunaha		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.91215	81.81906	Asia/Kathmandu	0
+		Jairampurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.90935	81.83173	Asia/Kathmandu	0
+		Jabdahawa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.25741	81.63332	Asia/Kathmandu	0
+		Janamattol		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.23666	81.66715	Asia/Kathmandu	0
+		Jamuni		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.95897	81.78316	Asia/Kathmandu	0
+		Jabda		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.01497	81.76439	Asia/Kathmandu	0
+		Jamunaha		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.02048	81.60711	Asia/Kathmandu	0
+		Jalpokharigaun		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.06918	81.55133	Asia/Kathmandu	0
+		Jamuniya Kachnarwa		NP	2	Bara	बारा	Madhesh	मधेश	26.90229	85.03758	Asia/Kathmandu	0
+		Jamuntola		NP	2	Bara	बारा	Madhesh	मधेश	27.1016	85.08308	Asia/Kathmandu	0
+		Janakinagar		NP	2	Bara	बारा	Madhesh	मधेश	26.89038	85.12555	Asia/Kathmandu	0
+		Jamuniya		NP	2	Bara	बारा	Madhesh	मधेश	26.93862	85.11604	Asia/Kathmandu	0
+		Jaitapur		NP	2	Bara	बारा	Madhesh	मधेश	27.1099	85.06646	Asia/Kathmandu	0
+		Jagatpur		NP	2	Bara	बारा	Madhesh	मधेश	27.01631	84.95985	Asia/Kathmandu	0
+		Jabkatola		NP	2	Bara	बारा	Madhesh	मधेश	26.97115	85.01646	Asia/Kathmandu	0
+		Jaypur		NP	2	Bara	बारा	Madhesh	मधेश	27.09375	85.16247	Asia/Kathmandu	0
+		Jataha		NP	2	Bara	बारा	Madhesh	मधेश	27.09589	85.14453	Asia/Kathmandu	0
+		Jaypur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.43139	81.16815	Asia/Kathmandu	0
+		Jayakot		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.24092	81.22136	Asia/Kathmandu	0
+		Jabbarpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.32048	81.32116	Asia/Kathmandu	0
+		Jamuniya		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.37185	81.34224	Asia/Kathmandu	0
+		Jamuniya		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.37919	81.34649	Asia/Kathmandu	0
+		Jaljala		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.28155	81.60499	Asia/Kathmandu	0
+		Jampani		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93944	81.32081	Asia/Kathmandu	0
+		Jamunaghari		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.25082	81.4875	Asia/Kathmandu	0
+		Jabdi		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.27451	81.37826	Asia/Kathmandu	0
+		Jabdi		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.27838	81.3674	Asia/Kathmandu	0
+		Jainpurwa(Ailanibasti)		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.27701	81.30082	Asia/Kathmandu	0
+		Jainpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.25122	81.31109	Asia/Kathmandu	0
+		Jamuni		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.12423	81.49013	Asia/Kathmandu	0
+		Jaya Nagar		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.31634	81.38035	Asia/Kathmandu	0
+		Jayapur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.31172	81.38235	Asia/Kathmandu	0
+		Jabdahawa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.30455	81.37634	Asia/Kathmandu	0
+		Jamunabojhi		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.40743	81.1602	Asia/Kathmandu	0
+		Jagatiya		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.28172	81.34942	Asia/Kathmandu	0
+		Jagatiya		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.27954	81.35404	Asia/Kathmandu	0
+		Janaknagar		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.55738	81.2328	Asia/Kathmandu	0
+		Janaknagar		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.55002	81.23209	Asia/Kathmandu	0
+		Jagatpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.20419	81.49957	Asia/Kathmandu	0
+		Jagatiya		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.21426	81.51016	Asia/Kathmandu	0
+		Jagatpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.20067	81.50368	Asia/Kathmandu	0
+		Jagati		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.66861	85.44052	Asia/Kathmandu	0
+		Jajarkhet		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.15215	81.28634	Asia/Kathmandu	0
+		Jayapura		ID	30					-7.352	108.0322	Asia/Jakarta	0
+		Jamanis		ID	30					-7.1894	108.1836	Asia/Jakarta	0
+		Jamong		ID	08					-6.8016	111.8552	Asia/Jakarta	0
+jayshan		Jayshān		YE	01					14.25204	46.17905	Asia/Aden	0
+		Jaira		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.71889	81.8525	Asia/Kathmandu	0
+		Jagongjeget		ID	01					4.38727	96.79298	Asia/Jakarta	0
+		Jangheung		KR	13					37.71727	126.94122	Asia/Seoul	0
+jamran		Jāmrāṅ		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.97149	85.65713	Asia/Kathmandu	0
+		Jardeu		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.51652	85.74981	Asia/Kathmandu	0
+jarkerbari		Jarkerbāri̇̄		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.79489	85.75335	Asia/Kathmandu	0
+jate		Jā̃te		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.49721	85.90968	Asia/Kathmandu	0
+janakibasti		Jānaki̇̄basti̇̄		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.05133	85.60112	Asia/Kathmandu	0
+jarange		Jaraṅge		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.40081	86.18128	Asia/Kathmandu	0
+jaidun		Jaiduṅ		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.46105	86.51485	Asia/Kathmandu	0
+jaleshwar mahade		Jaleshwar Mahāde		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.38369	86.68747	Asia/Kathmandu	0
+jarankha		Jaraṅkhā		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.3378	86.81186	Asia/Kathmandu	0
+jamkotdada		Jāmkotḍā̃ḍā		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.91073	87.29486	Asia/Kathmandu	0
+janagau		Janagāũ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.79457	84.7806	Asia/Kathmandu	0
+jaritinagar		Jāri̇̄tinagar		NP	1	Jhapa	झापा	Koshi	कोशी	26.56213	88.06726	Asia/Kathmandu	0
+jarajotar		Jarājoṭār		NP	1	Ilam	इलाम	Koshi	कोशी	26.74359	87.88403	Asia/Kathmandu	0
+jaringe		Jariṅge		NP	1	Ilam	इलाम	Koshi	कोशी	26.85294	87.96591	Asia/Kathmandu	0
+jabdi tappu		Jabdi̇̄ Ṭappu		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.75482	87.12833	Asia/Kathmandu	0
+jabdi		Jabdi̇̄		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.80579	86.93446	Asia/Kathmandu	0
+jatechaur		Jā̃techaur		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.86939	86.69852	Asia/Kathmandu	0
+japhtari		Japhtari̇̄		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.93589	86.43533	Asia/Kathmandu	0
+jangilalbasti		Jaṅgi̇̄lālbasti̇̄		NP	1	Jhapa	झापा	Koshi	कोशी	26.44606	87.999	Asia/Kathmandu	0
+jandaul bajar		Jaṇḍaul Bajār		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.6431	86.80567	Asia/Kathmandu	0
+		Jaluke		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98384	83.60744	Asia/Kathmandu	0
+jalparod		Jalpāroḍ		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.81208	87.28644	Asia/Kathmandu	0
+jarlan		Jarlāṅ		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89197	83.67321	Asia/Kathmandu	0
+jalimdada		Jālimḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.91693	83.92461	Asia/Kathmandu	0
+jamunidada		Jamuni̇̄ḍā̃ḍā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.97017	84.4837	Asia/Kathmandu	0
+jamdada		Jamḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.79888	84.33865	Asia/Kathmandu	0
+jawan		Jawāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.81452	84.65537	Asia/Kathmandu	0
+jagrigau		Jāgri̇̄gāũ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.98662	84.80646	Asia/Kathmandu	0
+jamaran		Jamarāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.70565	84.84762	Asia/Kathmandu	0
+jarun		Jaruṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.68701	84.87357	Asia/Kathmandu	0
+janakinagar		Jānaki̇̄nagar		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.36264	84.59062	Asia/Kathmandu	0
+jaisin		Jaisiṅ		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.4869	84.86861	Asia/Kathmandu	0
+jate		Jā̃te		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.23088	87.504	Asia/Kathmandu	0
+jagjhappa		Jagjhappā		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.22641	87.72061	Asia/Kathmandu	0
+jagirgau		Jāgirgāũ		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.20907	87.27102	Asia/Kathmandu	0
+jarempani		Jārempāni̇̄		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.86109	80.8919	Asia/Kathmandu	0
+jaligau		Jāli̇̄gāũ		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.71702	80.61484	Asia/Kathmandu	0
+jasekada		Jasekā̃ḍā		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.86564	81.2699	Asia/Kathmandu	0
+jansa		Jāṅsā		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.86295	81.46909	Asia/Kathmandu	0
+jargau		Jārgāũ		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.88557	81.528	Asia/Kathmandu	0
+jadar		Jaḍār		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.86591	81.64218	Asia/Kathmandu	0
+		Jaypur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.57347	81.58419	Asia/Kathmandu	0
+jamindada		Jaminḍā̃ḍā		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.62372	81.66261	Asia/Kathmandu	0
+jainpurwa		Jainpurwā		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.2752	81.30022	Asia/Kathmandu	0
+jarja		Jārja		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.66127	82.09071	Asia/Kathmandu	0
+jaban		Jabāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.40198	82.4513	Asia/Kathmandu	0
+jaychaur		Jā̃ychaur		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.45988	82.451	Asia/Kathmandu	0
+jay		Jā̃y		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.46478	82.44362	Asia/Kathmandu	0
+jalban		Jalbāṅ		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.28308	82.38206	Asia/Kathmandu	0
+		Jabol		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.31329	82.42519	Asia/Kathmandu	0
+jariban		Jaribāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.2996	82.45856	Asia/Kathmandu	0
+janlakholagau		Jaṅlākholāgāũ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.44513	82.5458	Asia/Kathmandu	0
+janban		Jaṅbāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39773	82.53942	Asia/Kathmandu	0
+jarban		Jarbāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36382	82.85884	Asia/Kathmandu	0
+jangau		Jāṅgāũ		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.64393	82.7369	Asia/Kathmandu	0
+jatetar		Jā̃teṭār		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.59697	84.91802	Asia/Kathmandu	0
+japutar		Jāpuṭār		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.5733	84.94782	Asia/Kathmandu	0
+		Jagiro		ID	39					-1.82196	133.04748	Asia/Jayapura	0
+		Jardin		PE	05					-13.16234	-74.2134	America/Lima	0
+japhe		Jā̃phe		NP	6			Karnali Pradesh	कर्णाली	29.35558	81.85678	Asia/Kathmandu	0
+jachaurigau		Jāchauri̇̄gāũ		NP	6			Karnali Pradesh	कर्णाली	28.88263	82.16678	Asia/Kathmandu	0
+jayagau		Jayāgāũ		NP	4			Gandaki Pradesh	गण्डकी	28.28405	83.77267	Asia/Kathmandu	0
+jairampurwdawa		Jairāmpurwdāwā		NP	5			Lumbini Province	लुम्बिनी	27.90873	81.82955	Asia/Kathmandu	0
+jattthara		Jāṭtthārā		NP	6			Karnali Pradesh	कर्णाली	28.76401	82.66863	Asia/Kathmandu	0
+janla		Jāṅlā		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.81178	80.91032	Asia/Kathmandu	0
+jaisikalphat		Jaisi̇̄kālphā̃ṭ		NP	1			Koshi	कोशी	27.77573	85.02946	Asia/Kathmandu	0
+jadebata		Jāḍebāṭā		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.52654	80.75547	Asia/Kathmandu	0
+jakh		Jā̃kh		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.82172	80.58042	Asia/Kathmandu	0
+		Jair		NP	6			Karnali Pradesh	कर्णाली	29.72004	81.98545	Asia/Kathmandu	0
+jaredada		Jareḍā̃ḍā		NP	1			Koshi	कोशी	27.33463	87.54951	Asia/Kathmandu	0
+jamirpani		Jāmirpāni̇̄		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.79686	80.47577	Asia/Kathmandu	0
+jatasain		Jā̃tāsain		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.03756	81.268	Asia/Kathmandu	0
+		Jaoli		IN	16					17.94817	73.62172	Asia/Kolkata	0
+		Janki Tola		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.12588	84.6938	Asia/Kathmandu	0
+japdada		Jāpḍā̃ḍā		NP	4			Gandaki Pradesh	गण्डकी	27.74331	83.96416	Asia/Kathmandu	0
+jamuni		Jamuni̇̄		NP	5			Lumbini Province	लुम्बिनी	27.54464	82.97072	Asia/Kathmandu	0
+jamunawari		Jamunāwāri̇̄		NP	5			Lumbini Province	लुम्बिनी	27.45377	83.87522	Asia/Kathmandu	0
+jagannathpur		Jagannāthpur		NP	5			Lumbini Province	लुम्बिनी	27.42038	83.77696	Asia/Kathmandu	0
+jamunabari		Jamunābari̇̄		NP	5			Lumbini Province	लुम्बिनी	27.47111	83.78718	Asia/Kathmandu	0
+jarun		Jaruṅ		NP	5			Lumbini Province	लुम्बिनी	27.85359	83.72398	Asia/Kathmandu	0
+jamuniya		Jamuni̇̄yā		NP	5			Lumbini Province	लुम्बिनी	27.49412	83.7754	Asia/Kathmandu	0
+jamune phat		Jāmune Phãṭ		NP	5			Lumbini Province	लुम्बिनी	27.74485	83.26172	Asia/Kathmandu	0
+jaralaiya		Jaralaiyā		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.62206	83.2499	Asia/Kathmandu	0
+jabdi		Jabdi̇̄		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07178	81.18039	Asia/Kathmandu	0
+jattola		Jā̃ttolā		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22803	81.43517	Asia/Kathmandu	0
+jankyan		Jaṅkyāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36552	82.73481	Asia/Kathmandu	0
+japudada		Japuḍā̃ḍā		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39113	82.84092	Asia/Kathmandu	0
+janchhun		Jaṅchhuṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43229	82.83219	Asia/Kathmandu	0
+jalkeni kharka		Jālkeni̇̄ Kharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.44547	82.88797	Asia/Kathmandu	0
+jadgau		Jāḍgāū		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.24827	82.99345	Asia/Kathmandu	0
+jargau		Jārgāũ		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33973	81.39855	Asia/Kathmandu	0
+japhri		Jāphri̇̄		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52339	81.00643	Asia/Kathmandu	0
+jadarikholagau		Jaḍāri̇̄kholāgāũ		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50219	81.12974	Asia/Kathmandu	0
+jadiyakhal		Jaḍiyā̃khāl		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52269	80.52075	Asia/Kathmandu	0
+jaban		Jabāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.14768	82.58187	Asia/Kathmandu	0
+jaidada		Jāiḍā̃ḍā		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13948	82.50857	Asia/Kathmandu	0
+jambajh		Jāmbā̃jh		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45239	81.00476	Asia/Kathmandu	0
+jaimane kharka		Jaimāne Kharka		NP	5			Lumbini Province	लुम्बिनी	28.39774	83.14749	Asia/Kathmandu	0
+		Jalthale Kharka		NP	5			Lumbini Province	लुम्बिनी	28.47548	83.16119	Asia/Kathmandu	0
+janakpuriya tol		Janakpuriyā Ṭol		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20069	84.00566	Asia/Kathmandu	0
+jamarkholakharka		Jamarkholākharka		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35	80.746	Asia/Kathmandu	0
+jadgada		Jaḍgaḍā		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16203	80.68909	Asia/Kathmandu	0
+jaltuda		Jālṭuḍā		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10535	80.52275	Asia/Kathmandu	0
+		Jalkeni Sakhauri sub-watershed planning workshop, Marin RM-2		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27858	85.63094	Asia/Kathmandu	0
+		Jamba Cueio		AO	04					-15.42468	17.97644	Africa/Luanda	0

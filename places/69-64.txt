@@ -1,0 +1,71 @@
+idku		Idkū		EG	03					31.3073	30.2981	Africa/Cairo	177152
+		Idlib		SY	12					35.93062	36.63393	Asia/Damascus	128840
+		Idiofa		CD	20					-4.96589	19.59151	Africa/Kinshasa	87882
+		Idanre		NG	48					7.1127	5.1159	Africa/Lagos	86468
+idaiyarpalaiyam		Idaiyarpālaiyam		IN	25					11.03937	76.92369	Asia/Kolkata	83908
+		Idah		NG	41					7.11345	6.73866	Africa/Lagos	68703
+		Idaho Falls		US	ID					43.46658	-112.03414	America/Boise	59184
+		Idappadi		IN	25					11.58624	77.83891	Asia/Kolkata	54823
+		Ido-dong		KR	01					33.49778	126.52722	Asia/Seoul	48579
+		Idar		IN	09					23.84145	73.00068	Asia/Kolkata	42306
+idangansalai		Idangansālai		IN	25					11.62721	77.98898	Asia/Kolkata	33245
+		Idar-Oberstein		DE	08					49.71443	7.30776	Europe/Berlin	29158
+		Idstein		DE	05					50.21773	8.26679	Europe/Berlin	25736
+		Idaga Hamus		ET	53					14.18722	39.56389	Africa/Addis_Ababa	25400
+idil		İdil		TR	80					37.33481	41.88944	Europe/Istanbul	22960
+idhna		Idhnā		PS	WE					31.55874	34.97436	Asia/Hebron	18727
+		Idylwood		US	VA					38.89511	-77.21165	America/New_York	17288
+		Idukki		IN	13					9.85	76.96667	Asia/Kolkata	11248
+		Idigarai		IN	25					11.11845	76.96898	Asia/Kolkata	8686
+iduvay		Iduvāy		IN	25					11.07886	77.28532	Asia/Kolkata	8006
+		Ide		JP	22					34.79965	135.81247	Asia/Tokyo	7661
+		Idiroko		NG	16					6.63187	2.7472	Africa/Lagos	7487
+		Idabel		US	OK					33.89566	-94.82633	America/Chicago	7007
+		Idrija		SI	36					46.00295	14.02787	Europe/Ljubljana	5955
+		Idritsa		RU	60					56.33151	28.89325	Europe/Moscow	5623
+		Idlewood		CA	08					43.45004	-80.42768	America/Toronto	5560
+		Idrinskoye		RU	91					54.37011	92.13556	Asia/Krasnoyarsk	5498
+idri		Idrī		LY	78					27.44707	13.05173	Africa/Tripoli	4696
+		Idalia		AU	04					-19.30682	146.81389	Australia/Brisbane	4290
+		Idmine		MA	09					30.61064	-9.34996	Africa/Casablanca	4279
+		Idtig		PH	14					6.79889	124.77278	Asia/Manila	3969
+		Idyllwild-Pine Cove		US	CA					33.74429	-116.72587	America/Los_Angeles	3874
+		Ide		JP	08					37.29295	140.98432	Asia/Tokyo	3710
+		Idyllwild		US	CA					33.74002	-116.71891	America/Los_Angeles	3583
+		Idron		FR	75					43.28935	-0.31199	Europe/Paris	3439
+		Idaiseval		IN	25					9.08845	77.80896	Asia/Kolkata	3024
+		Idogaya-kamimachi		JP	19					35.43103	139.59923	Asia/Tokyo	3016
+		Iddergem		BE	VLG					50.87634	4.04434	Europe/Brussels	2792
+		Idlewood		US	MD					39.37011	-76.58913	America/New_York	2495
+idos		Iđoš		RS	VO					45.82648	20.31791	Europe/Belgrade	2338
+		Idalou		US	TX					33.66647	-101.68294	America/Chicago	2337
+idrizovo		Идризово		MK	F6					41.96083	21.57556	Europe/Skopje	2292
+		Idiazabal		ES	59					43.01189	-2.23356	Europe/Madrid	2174
+		Ida Grove		US	IA					42.34499	-95.47167	America/Chicago	2122
+		Idio		PH	06					11.6238	122.0979	Asia/Manila	2102
+		Ideciu de Jos		RO	27					46.8	24.75	Europe/Bucharest	1955
+		Idegem		BE	VLG					50.80178	3.92595	Europe/Brussels	1779
+		Idylwylde		CA	01					53.52255	-113.44937	America/Edmonton	1767
+		Idaho Springs		US	CO					39.74249	-105.51361	America/Denver	1728
+		Idro		IT	09					45.73609	10.47337	Europe/Rome	1695
+idahlu		Īdahlū		IR	09					35.34347	48.45659	Asia/Tehran	1580
+		Idiazabal		AR	05					-32.81258	-63.03246	America/Argentina/Cordoba	1567
+		Idvor		RS	VO					45.18895	20.51442	Europe/Belgrade	1442
+		Idestrup		DK	20					54.74312	11.95674	Europe/Copenhagen	1106
+		Idaho City		US	ID					43.8285	-115.83455	America/Boise	474
+		Ider		MN	13					48.77278	99.87389	Asia/Ulaanbaatar	0
+		Idanha-a-Nova		PT	06					39.92316	-7.24082	Europe/Lisbon	0
+		Idu		NG	21					5.03005	8.01716	Africa/Lagos	0
+		Idogbo		NG	37					6.26812	5.71296	Africa/Lagos	0
+		Idi-Ayunre		NG	32					7.23292	3.86152	Africa/Lagos	0
+		Ido-Ekiti		NG	54					7.84598	5.18314	Africa/Lagos	0
+		Ido		NG	32					7.47103	3.7574	Africa/Lagos	0
+		Idi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.27793	83.4112	Asia/Kathmandu	0
+		Idikholagaun		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.29562	83.2058	Asia/Kathmandu	0
+		Idingma		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.58767	86.55005	Asia/Kathmandu	0
+		Idris		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.11489	83.89059	Asia/Kathmandu	0
+		Idaipur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.43539	81.1154	Asia/Kathmandu	0
+		Idi Rayeuk		ID	01					4.94952	97.77267	Asia/Jakarta	0
+		Idi Cut		ID	01					4.97797	97.73198	Asia/Jakarta	0
+idu		Ĩdu		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.04015	84.9381	Asia/Kathmandu	0
+idinma		Īdiṅmā		NP	1			Koshi	कोशी	27.58708	86.5479	Asia/Kathmandu	0

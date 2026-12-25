@@ -1,0 +1,1729 @@
+		Rome		IT	07					41.89193	12.51133	Europe/Rome	2318895
+		Rostov-on-Don		RU	61					47.21997	39.70769	Europe/Moscow	1130305
+		Rosario		AR	21					-32.94682	-60.63932	America/Argentina/Cordoba	948312
+		Rotterdam		NL	11					51.9225	4.47917	Europe/Amsterdam	868135
+		Rohini		IN	07					28.74322	77.06778	Asia/Kolkata	860000
+		Rohtak		IN	10					28.89447	76.58917	Asia/Kolkata	374292
+		Roodepoort		ZA	06					-26.1625	27.8725	Africa/Johannesburg	326416
+		Rosetta		EG	03					31.39951	30.41718	Africa/Cairo	301795
+		Rourkela		IN	21					22.22496	84.86414	Asia/Kolkata	273317
+rondonopolis		Rondonópolis		BR	14					-16.47083	-54.63556	America/Cuiaba	263708
+		Rochester		US	NY					43.15478	-77.61556	America/New_York	209802
+		Rostock		DE	12					54.0887	12.14049	Europe/Berlin	198293
+		Roxas City		PH	06					11.58528	122.75111	Asia/Manila	185236
+		Robertsonpet		IN	19					12.95629	78.27539	Asia/Kolkata	162230
+		Rockford		US	IL					42.27113	-89.094	America/Chicago	148278
+rosemont-la petite-patrie		Rosemont–La Petite-Patrie		CA	10					45.53661	-73.60686	America/Toronto	146501
+		Rodriguez		PH	40					14.76011	121.19993	Asia/Manila	134432
+		Roseville		US	CA					38.75212	-121.28801	America/Los_Angeles	130269
+		Rosario		PH	40					13.6323	121.2207	Asia/Manila	128352
+		Rotherham		GB	ENG					53.43012	-1.35678	Europe/London	117618
+		Rouiba		DZ	01					36.73829	3.28079	Africa/Algiers	117558
+		Rouen		FR	28					49.44313	1.09932	Europe/Paris	116331
+		Round Rock		US	TX					30.50826	-97.6789	America/Chicago	115997
+		Rochester		US	MN					44.02163	-92.4699	America/Chicago	112225
+		Rodenkirchen		DE	07					50.89328	6.99481	Europe/Berlin	110158
+robat karim		Robāţ Karīm		IR	26					35.4846	51.0829	Asia/Tehran	105393
+		Roorkee		IN	39					29.86632	77.89118	Asia/Kolkata	103894
+		Rosarito		MX	02					32.36044	-117.04645	America/Tijuana	100660
+		Roanoke		US	VA					37.27097	-79.94143	America/New_York	100011
+		Roubaix		FR	32					50.69421	3.17456	Europe/Paris	99507
+		Rochdale		GB	ENG					53.61766	-2.1552	Europe/London	97550
+		Romford		GB	ENG					51.57515	0.18582	Europe/London	95000
+		Roquetas de Mar		ES	51					36.76419	-2.61475	Europe/Madrid	94925
+		Roswell		US	GA					34.02316	-84.36159	America/New_York	94501
+		Rohri		PK	05					27.69203	68.89503	Asia/Karachi	92135
+		Roha		IN	16					18.43687	73.11964	Asia/Kolkata	90000
+		Rockhampton		AU	04					-23.38032	150.50595	Australia/Brisbane	81021
+		Rouissat		DZ	50					31.92427	5.35018	Africa/Algiers	80784
+rosh ha'ayin		Rosh Ha‘Ayin		IL	02					32.09547	34.95444	Asia/Jerusalem	79023
+		Roosendaal		NL	06					51.53083	4.46528	Europe/Amsterdam	77725
+rolandia		Rolândia		BR	18					-23.30972	-51.36917	America/Sao_Paulo	75818
+		Rochester Hills		US	MI					42.65837	-83.14993	America/Detroit	73424
+		Rock Hill		US	SC					34.92487	-81.02508	America/New_York	71548
+		Royal Tunbridge Wells		GB	ENG					51.13321	0.26256	Europe/London	68910
+		Roman		RO	28					46.92119	26.92646	Europe/Bucharest	67819
+		Rosales		PH	01					15.89444	120.63278	Asia/Manila	67510
+		Rossendale		GB	ENG					53.68456	-2.2769	Europe/London	67400
+		Rockville		US	MD					39.084	-77.15276	America/New_York	66980
+		Rotorua		NZ	E8					-38.13874	176.24516	Pacific/Auckland	65901
+		Rovaniemi		FI	19					66.49897	25.68867	Europe/Helsinki	65670
+rossosh'		Rossosh’		RU	86					51.1209	38.5116	Europe/Moscow	64323
+		Rogers		US	AR					36.33202	-94.11854	America/Chicago	63159
+rossosh'		Rossosh’		RU	86					50.19645	39.56631	Europe/Moscow	62000
+		Rocklin		US	CA					38.79073	-121.23578	America/Los_Angeles	61213
+		Rowlett		US	TX					32.9029	-96.56388	America/Chicago	60236
+		Rosenheim		DE	02					47.85637	12.12247	Europe/Berlin	60167
+		Royal Oak		US	MI					42.48948	-83.14465	America/Detroit	59008
+		Roshanpura		IN	07					28.60057	76.98918	Asia/Kolkata	57217
+roslavl'		Roslavl’		RU	69					53.95387	32.86409	Europe/Moscow	56971
+		Rolim de Moura		BR	24					-11.80361	-61.80333	America/Porto_Velho	56406
+		Ropar		IN	23					30.96896	76.52695	Asia/Kolkata	56038
+		Roeselare		BE	VLG					50.94653	3.12269	Europe/Brussels	56016
+		Rocky Mount		US	NC					35.93821	-77.79053	America/New_York	55806
+		Rosemead		US	CA					34.08057	-118.07285	America/Los_Angeles	54908
+		Rogers Park		US	IL					42.00864	-87.66672	America/Chicago	54402
+rondon do para		Rondon do Pará		BR	16					-4.77611	-48.06722	America/Belem	52803
+		Roskilde		DK	20					55.64152	12.08035	Europe/Copenhagen	51916
+		Royal Leamington Spa		GB	ENG					52.2852	-1.52	Europe/London	50923
+		Rovigo		IT	20					45.06982	11.79022	Europe/Rome	50279
+		Rowland Heights		US	CA					33.97612	-117.90534	America/Los_Angeles	48993
+		Roswell		US	NM					33.39437	-104.52491	America/Denver	48544
+		Roseville		US	MI					42.49726	-82.93714	America/Detroit	47637
+		Rouge		CA	08					43.80406	-79.16571	America/Toronto	46496
+		Roquette		FR	11					48.858	2.38147	Europe/Paris	45842
+		Rovenky		UA	14					48.08277	39.37696	Europe/Kyiv	45514
+		Roermond		NL	05					51.19417	5.9875	Europe/Amsterdam	44975
+		Rodgau		DE	05					50.02627	8.88588	Europe/Berlin	43315
+rosario		Rosário		BR	13					-2.94047	-44.24898	America/Fortaleza	42994
+		Rottenburg		DE	01					48.47629	8.93528	Europe/Berlin	42721
+		Rockwall		US	TX					32.93123	-96.45971	America/Chicago	42566
+		Rohnert Park		US	CA					38.33964	-122.7011	America/Los_Angeles	42407
+		Rosa Zarate		EC	09					0.32779	-79.47407	America/Guayaquil	42121
+		Rompin		MY	05					2.7083	102.5047	Asia/Kuala_Lumpur	41931
+		Rosny-sous-Bois		FR	11					48.87017	2.4991	Europe/Paris	41627
+rodovre		Rødovre		DK	17					55.68062	12.45373	Europe/Copenhagen	40652
+		Rouached		DZ	48					36.45774	6.04267	Africa/Algiers	40263
+		Roanne		FR	84					46.03624	4.06802	Europe/Paris	39840
+		Rozzano		IT	09					45.38193	9.1559	Europe/Rome	39731
+		Romeoville		US	IL					41.64753	-88.08951	America/Chicago	39719
+		Robit		ET	46					9.99461	39.89693	Africa/Addis_Ababa	39600
+		Roi Et		TH	25					16.0567	103.65309	Asia/Bangkok	39328
+rosario do sul		Rosário do Sul		BR	23					-30.25833	-54.91417	America/Sao_Paulo	39314
+		Rock Island		US	IL					41.50948	-90.57875	America/Chicago	38620
+		Romny		UA	21					50.74025	33.4952	Europe/Kyiv	38305
+		Roy		US	UT					41.16161	-112.02633	America/Denver	37964
+rolim de moura do guapore		Rolim de Moura do Guaporé		BR	24					-13.08271	-62.27726	America/Porto_Velho	37949
+		Robertsganj		IN	36					24.6886	83.06784	Asia/Kolkata	37855
+		Royal Palm Beach		US	FL					26.7084	-80.2306	America/New_York	37633
+		Rostokino		RU	48					55.83333	37.66667	Europe/Moscow	37000
+		Ronda		ES	51					36.74231	-5.16709	Europe/Madrid	36827
+		Rome		US	GA					34.25704	-85.16467	America/New_York	36323
+		Roseville		US	MN					45.00608	-93.15661	America/Chicago	35580
+		Rosenberg		US	TX					29.55718	-95.80856	America/Chicago	35510
+		Rock Forest		CA	10					45.35699	-71.99676	America/Toronto	35500
+romans-sur-isere		Romans-sur-Isère		FR	84					45.0496	5.06602	Europe/Paris	35002
+		Rovereto		IT	17					45.8904	11.04053	Europe/Rome	34152
+		Rolleston		NZ	E9					-43.58333	172.38333	Pacific/Auckland	34100
+		Rowville		AU	07					-37.93333	145.23333	Australia/Melbourne	33571
+		Robertson		ZA	11					-33.80342	19.88537	Africa/Johannesburg	33204
+		Ronglong		CN	33					29.43589	105.44865	Asia/Shanghai	32983
+rorainopolis		Rorainópolis		BR	25					0.94611	-60.41806	America/Boa_Vista	32647
+		Rome		US	NY					43.21285	-75.45573	America/New_York	32573
+		Rongjiang		CN	29					26.55	101.25	Asia/Shanghai	32291
+		Rosera		IN	34					25.75494	86.03155	Asia/Kolkata	31155
+		Rostov Veliky		RU	88					57.19081	39.41307	Europe/Moscow	31039
+		Rosas		ES	29					40.42752	-3.59426	Europe/Madrid	30751
+		Rongai		KE	39					-0.17344	35.86313	Africa/Nairobi	30471
+		Robbah		DZ	43					33.27967	6.90984	Africa/Algiers	30446
+		Rosignano Marittimo		IT	16					43.40686	10.47231	Europe/Rome	30071
+		Rochester		US	NH					43.30453	-70.97562	America/New_York	30038
+		Rochefort		FR	75					45.94304	-0.96774	Europe/Paris	29427
+		Rosario de la Frontera		AR	17					-25.79856	-64.97386	America/Argentina/Salta	29336
+		Rota		ES	51					36.62364	-6.35997	Europe/Madrid	28848
+		Rochester		GB	ENG					51.38764	0.50546	Europe/London	28671
+		Rodez		FR	76					44.35258	2.57338	Europe/Paris	28337
+		Round Lake Beach		US	IL					42.37169	-88.09008	America/Chicago	27852
+		Roslindale		US	MA					42.29121	-71.1245	America/New_York	27683
+		Rodniki		RU	21					57.10501	41.73565	Europe/Moscow	27681
+		Roldanillo		CO	29					4.41369	-76.15259	America/Bogota	27561
+rosiorii de vede		Roșiorii de Vede		RO	35					44.11667	24.98333	Europe/Bucharest	27416
+roesrath		Rösrath		DE	07					50.89559	7.18175	Europe/Berlin	26868
+		Rocha		UY	14					-34.47995	-54.33064	America/Montevideo	26784
+		Ron Phibun		TH	64					8.17911	99.85425	Asia/Bangkok	26621
+		Romano Banco		IT	09					45.42309	9.10707	Europe/Rome	26163
+		Rosario de Lerma		AR	17					-24.98583	-65.5784	America/Argentina/Salta	26086
+		Rosedale		US	NY					40.66205	-73.73541	America/New_York	25812
+		Rottweil		DE	01					48.16783	8.62719	Europe/Berlin	25510
+		Roth		DE	02					49.24762	11.09111	Europe/Berlin	25083
+		Rockledge		US	FL					28.35084	-80.72533	America/New_York	24926
+		Romainville		FR	11					48.8854	2.43482	Europe/Paris	24772
+		Rocinha		BR	21					-22.98887	-43.24934	America/Sao_Paulo	24543
+		Ronse		BE	VLG					50.74574	3.6005	Europe/Brussels	24204
+		Rockville Centre		US	NY					40.65871	-73.64124	America/New_York	24201
+		Rolling Meadows		US	IL					42.08419	-88.01313	America/Chicago	24190
+		Roxburgh Park		AU	07					-37.62581	144.92555	Australia/Melbourne	24129
+		Rock Springs		US	WY					41.58746	-109.2029	America/Denver	23962
+		Rossano Stazione		IT	03					39.59855	16.63485	Europe/Rome	23824
+		Rouyn-Noranda		CA	10					48.23656	-79.02311	America/Toronto	23504
+		Romulus		US	MI					42.22226	-83.3966	America/Detroit	23417
+		Ronnenberg		DE	06					52.31939	9.65544	Europe/Berlin	23416
+		Rosemount		US	MN					44.73941	-93.12577	America/Chicago	23413
+		Ron		IN	19					15.69935	75.73408	Asia/Kolkata	23311
+		Robina		AU	04					-28.07071	153.39329	Australia/Brisbane	23140
+		Roselle		US	IL					41.98475	-88.07979	America/Chicago	22994
+rodolfo sanchez taboada		Rodolfo Sánchez Taboada		MX	02					31.72294	-116.57196	America/Tijuana	22957
+		Royton		GB	ENG					53.56507	-2.12267	Europe/London	22848
+		Rosemont		US	CA					38.55185	-121.36467	America/Los_Angeles	22681
+		Rockcliffe-Smythe		CA	08					43.67479	-79.49442	America/Toronto	22246
+		Rotenburg		DE	06					53.11032	9.4036	Europe/Berlin	22139
+		Roseburg		US	OR					43.2165	-123.34174	America/Los_Angeles	22114
+		Rojas		AR	01					-34.19774	-60.7337	America/Argentina/Buenos_Aires	22106
+roshal'		Roshal’		RU	47					55.66853	39.87488	Europe/Moscow	21951
+		Rottingdean		GB	ENG					50.80984	-0.05939	Europe/London	21756
+		Roselle		US	NJ					40.65223	-74.25882	America/New_York	21670
+		Rolante		BR	23					-29.65056	-50.57583	America/Sao_Paulo	21453
+		Romita		MX	11					20.87208	-101.517	America/Mexico_City	21176
+		Roissy-en-Brie		FR	11					48.79159	2.64747	Europe/Paris	20933
+		Rosedale-Moore Park		CA	08					43.68282	-79.37967	America/Toronto	20923
+		Rongo		KE	36					-0.75675	34.59833	Africa/Nairobi	20688
+robit		Robīt		ET	46					12.01667	39.63333	Africa/Addis_Ababa	20679
+		Rotterdam		US	NY					42.78702	-73.97096	America/New_York	20652
+		Rojales		ES	60					38.08799	-0.72544	Europe/Madrid	20510
+		Rovira		CO	28					4.23921	-75.24021	America/Bogota	20452
+		Rongxi		CN	33					28.52485	108.88038	Asia/Shanghai	20448
+		Rocky River		US	OH					41.4756	-81.8393	America/New_York	20376
+		Rose Hill		US	VA					38.78872	-77.11276	America/New_York	20226
+		Rolla		US	MO					37.95143	-91.77127	America/Chicago	20019
+		Romorantin-Lanthenay		FR	24					47.36667	1.75	Europe/Paris	19953
+		Rosignano Solvay-Castiglioncello		IT	16					43.38946	10.43615	Europe/Rome	19786
+		Rosolini		IT	15					36.82145	14.95132	Europe/Rome	19721
+		Roses		ES	56					42.26199	3.17689	Europe/Madrid	19319
+		Rosedale		US	MD					39.32011	-76.51552	America/New_York	19257
+		Rodas		CU	08					22.34185	-80.5558	America/Havana	19212
+		Ronkonkoma		US	NY					40.821	-73.143	America/New_York	19082
+		Royan		FR	75					45.62811	-1.03153	Europe/Paris	19017
+		Rossville		US	NY					40.54929	-74.21019	America/New_York	18792
+rokugo		Rokugō		JP	02					39.41667	140.55	Asia/Tokyo	18613
+		Rodeo del Medio		AR	13					-32.99487	-68.68597	America/Argentina/Mendoza	18574
+		Round Lake		US	IL					42.35336	-88.09341	America/Chicago	18461
+		Ronchin		FR	32					50.59883	3.09056	Europe/Paris	18331
+		Rosamond		US	CA					34.86414	-118.16341	America/Los_Angeles	18150
+		Rockland		US	MA					42.13066	-70.91616	America/New_York	17982
+		Rozdilna		UA	17					46.85479	30.07091	Europe/Kyiv	17858
+		Romano di Lombardia		IT	09					45.52081	9.7544	Europe/Rome	17549
+		Rosana		BR	27					-22.57972	-53.05917	America/Sao_Paulo	17440
+roznov pod radhostem		Rožnov pod Radhoštěm		CZ	90					49.45853	18.14302	Europe/Prague	17238
+		Romsey		GB	ENG					50.98906	-1.49989	Europe/London	17161
+roznava		Rožňava		SK	03					48.66009	20.53758	Europe/Bratislava	17122
+		Rotherbaum		DE	04					53.56707	9.98097	Europe/Berlin	17114
+		Rochford		GB	ENG					51.58198	0.70673	Europe/London	16739
+		Roxas		PH	02					17.11894	121.62014	Asia/Manila	16618
+		Roseau		DM	04					15.30174	-61.38808	America/Dominica	16571
+		Roseto degli Abruzzi		IT	01					42.67164	14.01481	Europe/Rome	16538
+		Roosevelt		US	NY					40.67871	-73.58902	America/New_York	16258
+		Roehampton		GB	ENG					51.45165	-0.24393	Europe/London	16132
+		Rosso		MR	06					16.51378	-15.80503	Africa/Nouakchott	15870
+		Royston		GB	ENG					52.04832	-0.02438	Europe/London	15781
+rozanka-polanka		Różanka-Polanka		PL	72					51.14344	17.01987	Europe/Warsaw	15746
+		Rockdale		AU	02					-33.95	151.13333	Australia/Sydney	15436
+		Roanoke Rapids		US	NC					36.46154	-77.65415	America/New_York	15345
+		Romblon		PH	41					12.57513	122.27081	Asia/Manila	15316
+		Rockingham		AU	08					-32.27682	115.72978	Australia/Perth	15312
+		Ropczyce		PL	80					50.05229	21.60891	Europe/Warsaw	15279
+		Roxbury Crossing		US	MA					42.33065	-71.09116	America/New_York	15248
+		Roxas		PH	41					10.3215	119.3451	Asia/Manila	15242
+rosario oeste		Rosário Oeste		BR	14					-14.83611	-56.4275	America/Cuiaba	15236
+		Rondebosch		ZA	11					-33.96333	18.47639	Africa/Johannesburg	15158
+		Rossville		US	MD					39.33844	-76.47968	America/New_York	15147
+		Rochedale South		AU	04					-27.59521	153.12332	Australia/Brisbane	15073
+		Rocca di Papa		IT	07					41.7658	12.70188	Europe/Rome	15036
+		Rotselaar		BE	VLG					50.95302	4.71665	Europe/Brussels	15007
+		Roncesvalles		CA	08					43.64887	-79.45016	America/Toronto	14974
+		Rodrigues Alves		BR	01					-7.7356	-72.65135	America/Rio_Branco	14938
+		Rooty Hill		AU	02					-33.76667	150.83333	Australia/Sydney	14821
+		Romilly-sur-Seine		FR	44					48.51085	3.72634	Europe/Paris	14566
+		Ronchetto Sul Naviglio		IT	09					45.43779	9.13761	Europe/Rome	14563
+		Royal Kunia		US	HI					21.39392	-158.0267	Pacific/Honolulu	14525
+		Rojhan		PK	04					28.68735	69.9535	Asia/Karachi	14494
+		Roza		RU	13					54.9163	61.4586	Asia/Yekaterinburg	14491
+		Robbinsdale		US	MN					45.03219	-93.33856	America/Chicago	14418
+		Rosebud		AU	07					-38.35542	144.9068	Australia/Melbourne	14381
+		Roxas		PH	41					12.5835	121.5176	Asia/Manila	14335
+		Roma		LS	14					-29.44667	27.70806	Africa/Maseru	14259
+		Rokycany		CZ	87					49.7427	13.59459	Europe/Prague	14248
+rosemere		Rosemère		CA	10					45.63338	-73.79919	America/Toronto	14173
+		Roxborough		US	PA					40.03817	-75.2224	America/New_York	14131
+		Rosedale		US	CA					35.38357	-119.14538	America/Los_Angeles	14058
+		Rockingham city centre		AU	08					-32.28407	115.7354	Australia/Perth	14028
+		Rocky Point		US	NY					40.9526	-72.92538	America/New_York	14014
+ronne		Rønne		DK	17					55.10091	14.70664	Europe/Copenhagen	13807
+		Rosario del Tala		AR	08					-32.30073	-59.13928	America/Argentina/Cordoba	13807
+rostamabad		Rostamābād		IR	08					36.90222	49.49748	Asia/Tehran	13746
+		Rotherhithe		GB	ENG					51.5	-0.05	Europe/London	13743
+rodental		Rödental		DE	02					50.29516	11.04122	Europe/Berlin	13712
+		Roselle Park		US	NJ					40.66455	-74.26431	America/New_York	13670
+		Rosyth		GB	SCT					56.03689	-3.438	Europe/London	13570
+		Rosa		IT	06					45.93056	12.87083	Europe/Rome	13443
+		Roppongi		JP	40					35.66322	139.73219	Asia/Tokyo	13417
+		Roncq		FR	32					50.7533	3.12131	Europe/Paris	13387
+		Rozhyshche		UA	24					50.91632	25.27121	Europe/Kyiv	13280
+		Rochester		US	MI					42.68059	-83.13382	America/Detroit	12993
+		Rotenburg an der Fulda		DE	05					50.99556	9.72838	Europe/Berlin	12937
+		Romitan Shahri		UZ	02					39.92944	64.37944	Asia/Samarkand	12927
+		Rochor		SG						1.30415	103.85239	Asia/Singapore	12920
+		Rosarno		IT	03					38.48717	15.97956	Europe/Rome	12838
+		Rokupr		SL	02					8.67121	-12.38497	Africa/Freetown	12744
+		Romano d'Ezzelino		IT	20					45.77902	11.76657	Europe/Rome	12700
+romaifuerdo		Rómaifürdő		HU	16					47.574	19.057	Europe/Budapest	12681
+		Rose Belle		MU	14					-20.40028	57.59667	Indian/Mauritius	12619
+		Ronneby		SE	02					56.20999	15.27602	Europe/Stockholm	12612
+		Rogers		US	MN					45.18885	-93.55301	America/Chicago	12562
+		Roudnice nad Labem		CZ	89					50.42528	14.26175	Europe/Prague	12561
+rosa		Rosà		IT	20					45.70198	11.76141	Europe/Rome	12548
+		Roquebrune-sur-Argens		FR	93					43.44313	6.63772	Europe/Paris	12485
+roldan		Roldán		AR	21					-32.89846	-60.90681	America/Argentina/Cordoba	12468
+		Rozenburg		NL	11					51.90417	4.24861	Europe/Amsterdam	12420
+roque perez		Roque Pérez		AR	01					-35.40058	-59.33483	America/Argentina/Buenos_Aires	12273
+		Rovinari		RO	19					44.91667	23.18333	Europe/Bucharest	12259
+		Rognac		FR	93					43.48761	5.23387	Europe/Paris	12254
+		Rovato		IT	09					45.56342	10.00213	Europe/Rome	12239
+rothenbach an der pegnitz		Röthenbach an der Pegnitz		DE	02					49.48301	11.24116	Europe/Berlin	12224
+rossdorf		Roßdorf		DE	05					49.85972	8.76167	Europe/Berlin	12199
+rosslau		Roßlau		DE	14					51.88736	12.24192	Europe/Berlin	12183
+		Rouet		FR	93					43.27808	5.39158	Europe/Paris	12178
+		Rong Kwang		TH	07					18.33903	100.31736	Asia/Bangkok	12087
+		Rochefort		BE	WAL					50.1631	5.2216	Europe/Brussels	11978
+		Rothesay		CA	04					45.38046	-65.96744	America/Moncton	11977
+		Ronchi dei Legionari		IT	06					45.82735	13.50417	Europe/Rome	11902
+		Rosdorf		DE	06					51.5	9.9	Europe/Berlin	11840
+		Roquebrune-Cap-Martin		FR	93					43.76408	7.48207	Europe/Paris	11834
+rokiskis		Rokiškis		LT	60					55.95867	25.59466	Europe/Vilnius	11765
+rosbach vor der hoehe		Rosbach vor der Höhe		DE	05					50.30332	8.68976	Europe/Berlin	11741
+		Roosevelt Island		US	NY					40.76403	-73.9482	America/New_York	11722
+rostam kola		Rostam Kolā		IR	35					36.67784	53.42859	Asia/Tehran	11686
+		Rovinj		HR	04					45.08268	13.63457	Europe/Zagreb	11629
+ross-betio		Ross-Bétio		SN	14					16.27333	-16.13778	Africa/Dakar	11588
+		Royal Oak		CA	01					51.14349	-114.22245	America/Edmonton	11580
+		Robstown		US	TX					27.7903	-97.66888	America/Chicago	11576
+		Roselands		AU	02					-33.93317	151.0732	Australia/Sydney	11528
+		Robinson		US	TX					31.46767	-97.11472	America/Chicago	11484
+		Royse City		US	TX					32.97512	-96.33248	America/Chicago	11465
+		Roding		DE	02					49.19426	12.51956	Europe/Berlin	11406
+		Roing		IN	30					28.14318	95.84468	Asia/Kolkata	11389
+		Rodenbach		DE	05					50.15	9.03333	Europe/Berlin	11344
+		Robertsville		US	NJ					40.34622	-74.28792	America/New_York	11297
+		Royal Wootton Bassett		GB	ENG					51.5419	-1.9045	Europe/London	11265
+		Roncador		BR	18					-24.59618	-52.27445	America/Sao_Paulo	11251
+		Rothenburg ob der Tauber		DE	02					49.37885	10.18711	Europe/Berlin	11106
+		Rombas		FR	44					49.24946	6.09398	Europe/Paris	10942
+roven'ki		Roven’ki		RU	09					49.91786	38.9074	Europe/Moscow	10939
+		Roschinskiy		RU	65					53.05111	50.49667	Europe/Samara	10903
+rogozno		Rogoźno		PL	86					52.75226	16.99049	Europe/Warsaw	10859
+		Rogoredo		IT	09					45.43135	9.24491	Europe/Rome	10847
+		Roseira		BR	27					-22.89806	-45.30528	America/Sao_Paulo	10832
+		Rouge Terre		MU	16					-20.04333	57.56833	Indian/Mauritius	10760
+		Roessleville		US	NY					42.69508	-73.80707	America/New_York	10753
+		Rosaryville		US	MD					38.75678	-76.80969	America/New_York	10697
+		Ross on Wye		GB	ENG					51.91667	-2.56667	Europe/London	10582
+		Roscoe		US	IL					42.41335	-89.00927	America/Chicago	10565
+		Rockport		US	TX					28.02077	-97.05601	America/Chicago	10490
+		Rotkreuz		CH	ZG					47.14283	8.4314	Europe/Zurich	10439
+		Roca Sales		BR	23					-29.28417	-51.8675	America/Sao_Paulo	10418
+roche-la-moliere		Roche-la-Molière		FR	84					45.43088	4.3282	Europe/Paris	10372
+		Rocafuerte		EC	14					-0.92447	-80.45017	America/Guayaquil	10274
+		Rossmoor		US	CA					33.78557	-118.08506	America/Los_Angeles	10244
+		Roberval		CA	10					48.5168	-72.23244	America/Toronto	10227
+		Roma		US	TX					26.40526	-99.01581	America/Chicago	10223
+rodinghausen		Rödinghausen		DE	07					52.25	8.48333	Europe/Berlin	10101
+		Rosario		UY	04					-34.31667	-57.35	America/Montevideo	10085
+		Rockingham		CA	07					44.67336	-63.64488	America/Halifax	10079
+rosstal		Roßtal		DE	02					49.39567	10.88848	Europe/Berlin	10052
+		Rosebank		ZA	11					-33.95556	18.47417	Africa/Johannesburg	10000
+		Rosso		SN	14					16.42028	-15.79834	Africa/Dakar	9923
+		Rose Bay		AU	02					-33.86877	151.2706	Australia/Sydney	9915
+		Roseville		AU	02					-33.78333	151.18333	Australia/Sydney	9908
+		Rosenthal		DE	16					52.59976	13.37774	Europe/Berlin	9885
+robore		Roboré		BO	08					-18.33473	-59.76142	America/La_Paz	9882
+		Rodynske		UA	05					48.35415	37.20641	Europe/Kyiv	9850
+		Ronda Alta		BR	23					-27.76667	-52.80194	America/Sao_Paulo	9777
+		Roma-Los Saenz		US	TX					26.40506	-99.01586	America/Chicago	9765
+		Rothenburg		DE	06					52.24351	10.47833	Europe/Berlin	9663
+		Romodanovo		RU	46					54.42006	45.34037	Europe/Moscow	9646
+		Rosslyn		US	VA					38.89678	-77.07248	America/New_York	9599
+		Royston		GB	ENG					53.6	-1.45	Europe/London	9584
+		Rodino		RU	04					52.49783	80.20294	Asia/Barnaul	9537
+		Rodelas		BR	05					-8.84556	-38.76667	America/Bahia	9442
+		Roshchino		RU	42					60.25191	29.6085	Europe/Moscow	9346
+		Rosas		CO	09					2.26093	-76.73986	America/Bogota	9336
+		Rockcreek		US	OR					45.55012	-122.87705	America/Los_Angeles	9316
+		Rochelle		US	IL					41.92392	-89.06871	America/Chicago	9309
+rosario do catete		Rosário do Catete		BR	28					-10.69611	-37.03056	America/Maceio	9295
+		Rozsoshentsi		UA	18					49.54094	34.50565	Europe/Kyiv	9272
+		Rockingham		US	NC					34.93932	-79.77395	America/New_York	9220
+		Roxel		DE	07					51.95229	7.53677	Europe/Berlin	9184
+		Rostusa		MK	E4					41.61	20.6	Europe/Skopje	9147
+		Roztoky		CZ	88					50.15841	14.3976	Europe/Prague	9147
+		Rouvroy		FR	32					50.39247	2.90396	Europe/Paris	9122
+rozaje		Rožaje		ME	17					42.83299	20.16652	Europe/Podgorica	9121
+		Roxborough Park		US	CO					39.47388	-105.08526	America/Denver	9099
+		Rondon		BR	18					-23.41083	-52.76139	America/Sao_Paulo	9097
+		Rock Falls		US	IL					41.77975	-89.689	America/Chicago	9087
+		Rothenburgsort		DE	04					53.535	10.04082	Europe/Berlin	9043
+		Rocca Priora		IT	07					41.76585	12.76577	Europe/Rome	9034
+		Rorschach		CH	SG					47.478	9.4903	Europe/Zurich	9000
+		Roux		BE	WAL					50.44111	4.3917	Europe/Brussels	8983
+		Romanshorn		CH	TG					47.56586	9.37869	Europe/Zurich	8956
+		Rodnikovskaya		RU	38					44.76444	40.66556	Europe/Moscow	8925
+		Roslyakovo		RU	49					69.04303	33.19906	Europe/Moscow	8921
+		Roncadelle		IT	09					45.52718	10.15407	Europe/Rome	8892
+		Royal Oak		CA	02					48.48333	-123.38333	America/Vancouver	8855
+		Roka Khnaor		KH	31					12.24616	105.76142	Asia/Phnom_Penh	8790
+		Romagnat		FR	84					45.72955	3.10061	Europe/Paris	8771
+		Rosemont-Mount Royal		CA	11					50.46288	-104.66477	America/Regina	8760
+		Rouxville		ZA	03					-30.41827	26.83656	Africa/Johannesburg	8759
+		Rotonda West		US	FL					26.88368	-82.29009	America/New_York	8759
+		Roznov		RO	28					46.83333	26.51667	Europe/Bucharest	8688
+		Rodeo		US	CA					38.03298	-122.26691	America/Los_Angeles	8679
+		Roha		IN	09					23.19646	69.27076	Asia/Kolkata	8664
+		Rodeiro		BR	15					-21.2	-42.865	America/Sao_Paulo	8664
+		Rosanna		AU	07					-37.73895	145.06735	Australia/Melbourne	8616
+		Rozelle		AU	02					-33.86141	151.1705	Australia/Sydney	8542
+		Rossmoor		US	MD					39.10372	-77.07109	America/New_York	8453
+		Road Town		VG	00					18.42693	-64.62079	America/Tortola	8449
+		Rogovskaya		RU	38					45.73117	38.7396	Europe/Moscow	8435
+		Roata de Jos		RO	42					44.41083	25.54333	Europe/Bucharest	8350
+		Roxboro		US	NC					36.39375	-78.98279	America/New_York	8334
+		Romeral		CL	11					-34.96127	-71.1235	America/Santiago	8295
+		Rolling Hills Estates		US	CA					33.78779	-118.35813	America/Los_Angeles	8258
+		Roquevaire		FR	93					43.35021	5.60414	Europe/Paris	8210
+		Rocky Ridge		CA	01					51.14479	-114.24459	America/Edmonton	8195
+		Roetgen		DE	07					50.65	6.2	Europe/Berlin	8177
+		Rohru		IN	11					31.20269	77.75484	Asia/Kolkata	8160
+		Rohr		DE	01					48.71852	9.09209	Europe/Berlin	8146
+		Rodi		KE	17					-0.62457	34.503	Africa/Nairobi	8122
+		Roussillon		FR	84					45.37388	4.81496	Europe/Paris	8082
+		Rose Hall		GY	13					6.25577	-57.35502	America/Guyana	8000
+rosto de cao		Rosto de Cão		PT	23					37.74447	-25.64049	Atlantic/Azores	7880
+		Rouse Hill		AU	02					-33.68207	150.9154	Australia/Sydney	7877
+		Roihuvuori		FI	01					60.20174	25.06007	Europe/Helsinki	7869
+		Rohatyn		UA	06					49.41043	24.61103	Europe/Kyiv	7797
+		Rodange		LU	ES					49.54639	5.84083	Europe/Luxembourg	7774
+		Rosemeadow		AU	02					-34.10414	150.79282	Australia/Sydney	7756
+		Romanovka		RU	67					51.74311	42.75256	Europe/Saratov	7746
+		Roghun		TJ	RR					38.78257	69.87081	Asia/Dushanbe	7731
+		Rottenburg an der Laaber		DE	02					48.70233	12.02717	Europe/Berlin	7702
+		Rothwell		GB	ENG					52.41667	-0.8	Europe/London	7694
+		Rostrevor		AU	05					-34.89386	138.69183	Australia/Adelaide	7649
+		Rodalben		DE	08					49.2394	7.63962	Europe/Berlin	7638
+		Robinson		US	IL					39.00532	-87.73919	America/Chicago	7631
+		Rosedale		NZ	F8					-46.38841	168.36009	Pacific/Auckland	7620
+		Rodewisch		DE	13					50.53083	12.41329	Europe/Berlin	7577
+		Rosewood		CA	11					52.09269	-106.5542	America/Regina	7575
+		Rossano Veneto		IT	20					45.70308	11.80369	Europe/Rome	7572
+rosswein		Roßwein		DE	13					51.06589	13.18308	Europe/Berlin	7568
+		Rovellasca		IT	09					45.66664	9.04884	Europe/Rome	7539
+		Rockton		US	IL					42.45252	-89.07233	America/Chicago	7525
+roshtkhvar		Roshtkhvār		IR	42					34.97512	59.62482	Asia/Tehran	7514
+		Rodengo-Saiano		IT	09					45.59958	10.10717	Europe/Rome	7507
+		Rockville		US	CT					41.86676	-72.44953	America/New_York	7474
+		Round Lake Park		US	IL					42.35697	-88.07675	America/Chicago	7426
+		Rothrist		CH	AG					47.30508	7.89196	Europe/Zurich	7423
+		Roanoke		US	TX					33.00401	-97.22585	America/Chicago	7400
+		Rozdolne		UA	11					45.77019	33.49092	Europe/Simferopol	7326
+		Romaniv		UA	27					50.14733	27.9314	Europe/Kyiv	7318
+		Rockland		US	ME					44.10369	-69.10893	America/New_York	7237
+		Ronciglione		IT	07					42.28899	12.21479	Europe/Rome	7211
+		Roma		AU	04					-26.56741	148.78751	Australia/Brisbane	7105
+		Rothwell		AU	04					-27.21433	153.04676	Australia/Brisbane	7100
+		Roden		NL	01					53.1375	6.42083	Europe/Amsterdam	7030
+		Rocourt		BE	WAL					50.67579	5.54621	Europe/Brussels	7010
+		Roosevelt		US	UT					40.2994	-109.98876	America/Denver	6980
+		Robinwood		US	MD					39.63704	-77.65694	America/New_York	6918
+		Romanovskaya		RU	61					47.54267	42.02216	Europe/Moscow	6885
+		Rot		DE	01					49.26389	8.63444	Europe/Berlin	6857
+		Rochlitz		DE	13					51.05007	12.79754	Europe/Berlin	6847
+		Roeland Park		US	KS					39.03751	-94.63218	America/Chicago	6827
+		Rosice		CZ	78					49.18232	16.38787	Europe/Prague	6825
+		Roccarainola		IT	04					40.9725	14.54283	Europe/Rome	6821
+rokucho		Rokuchō		JP	40					35.78341	139.81967	Asia/Tokyo	6805
+		Rosporden		FR	53					47.96062	-3.83493	Europe/Paris	6779
+		Rosera		IN	35					22.94206	79.21482	Asia/Kolkata	6770
+		Rock Hole		KY	00					19.29979	-81.37814	America/Cayman	6763
+		Roban		MY	11					1.91667	111.33333	Asia/Kuching	6722
+		Roskovec		AL	44					40.7375	19.70222	Europe/Tirane	6657
+		Roye		FR	32					49.70038	2.78959	Europe/Paris	6655
+		Rodeio Bonito		BR	23					-27.47056	-53.16889	America/Sao_Paulo	6654
+		Roteiro		BR	02					-9.83278	-35.97778	America/Maceio	6607
+		Roncade		IT	20					45.62165	12.37643	Europe/Rome	6585
+		Roslyn Heights		US	NY					40.78871	-73.64735	America/New_York	6577
+		Roque Gonzales		BR	23					-28.13139	-55.02556	America/Sao_Paulo	6576
+		Roscommon		IE	C					53.63333	-8.18333	Europe/Dublin	6555
+		Rosh Pinah		NA	31					-27.96605	16.76136	Africa/Windhoek	6540
+		Rovinka		SK	02					48.09783	17.23632	Europe/Bratislava	6528
+		Rocky Mountain House		CA	01					52.36683	-114.9188	America/Edmonton	6527
+		Rokytne		UA	19					51.27891	27.21705	Europe/Kyiv	6521
+		Rossford		US	OH					41.60977	-83.56438	America/New_York	6512
+		Rockaway		US	NJ					40.90121	-74.51432	America/New_York	6494
+		Roleystone		AU	08					-32.11458	116.0706	Australia/Perth	6425
+		Rosenfeld		DE	01					48.28639	8.72357	Europe/Berlin	6405
+		Roccapiemonte		IT	04					40.76009	14.69089	Europe/Rome	6363
+		Roncesvalles		CO	28					4.0108	-75.60493	America/Bogota	6340
+		Roseland		US	CA					38.42213	-122.72804	America/Los_Angeles	6325
+		Rochefort-du-Gard		FR	76					43.97452	4.68977	Europe/Paris	6303
+		Rolesville		US	NC					35.92321	-78.4575	America/New_York	6289
+		Rodenberg		DE	06					52.31152	9.3564	Europe/Berlin	6258
+		Rozhdestvenskiy		RU	76					54.2957	37.57019	Europe/Moscow	6222
+		Rodna		RO	06					47.41667	24.81667	Europe/Bucharest	6218
+rossleben		Roßleben		DE	15					51.29886	11.43435	Europe/Berlin	6216
+		Rozkishne		UA	14					48.48959	39.27881	Europe/Kyiv	6205
+ross'		Ross’		BY	03					53.28411	24.40721	Europe/Minsk	6200
+rohrmoos		Röhrmoos		DE	02					48.32966	11.44672	Europe/Berlin	6199
+		Rodionovo-Nesvetaiskoye		RU	61					47.6	39.7	Europe/Moscow	6197
+		Rodionovo-Nesvetayskaya		RU	61					47.60919	39.71237	Europe/Moscow	6188
+rodekro		Rødekro		DK	21					55.07076	9.33531	Europe/Copenhagen	6182
+		Ropes Crossing		AU	02					-33.73276	150.79104	Australia/Sydney	6151
+		Rockford		US	MI					43.12003	-85.56003	America/Detroit	6134
+		Rodakove		UA	14					48.55888	39.02525	Europe/Kyiv	6122
+		Rowlands Gill		GB	ENG					54.91922	-1.74489	Europe/London	6096
+		Royal Oak		NZ	E7					-36.9082	174.77019	Pacific/Auckland	6090
+		Rozavlea		RO	25					47.73333	24.21667	Europe/Bucharest	6076
+		Rochester		US	IN					41.06476	-86.21583	America/Indiana/Indianapolis	6065
+		Romanovo		RU	04					52.61753	81.22796	Asia/Barnaul	6056
+		Rocafort		ES	60					39.53333	-0.4	Europe/Madrid	6049
+		Rovello Porro		IT	09					45.6521	9.0394	Europe/Rome	6035
+		Rohrbach		DE	02					48.61667	11.56667	Europe/Berlin	6015
+		Roanoke		US	AL					33.15123	-85.37217	America/Chicago	6005
+		Roccella Ionica		IT	03					38.32117	16.39689	Europe/Rome	6004
+		Robbio		IT	09					45.28901	8.59289	Europe/Rome	5995
+		Robbiate		IT	09					45.68829	9.43712	Europe/Rome	5969
+rousinov		Rousínov		CZ	78					49.20128	16.88215	Europe/Prague	5948
+		Roxboro		CA	10					45.50841	-73.80752	America/Toronto	5948
+		Roseburg North		US	OR					43.269	-123.351	America/Los_Angeles	5912
+rombergpark-luecklemberg		Rombergpark-Lücklemberg		DE	07					51.46264	7.47002	Europe/Berlin	5900
+		Robertsdale		US	AL					30.5538	-87.71193	America/Chicago	5894
+		Roseland		US	NJ					40.82066	-74.29376	America/New_York	5876
+		Roost-Warendin		FR	32					50.4192	3.10374	Europe/Paris	5875
+roseti		Roseţi		RO	41					44.21482	27.44848	Europe/Bucharest	5843
+		Rothenburg		DE	13					51.334	14.96874	Europe/Berlin	5841
+		Rosignol		GY	15					6.27095	-57.53697	America/Guyana	5782
+		Rockenhausen		DE	08					49.62974	7.82134	Europe/Berlin	5744
+		Roches Noire		MU	19					-20.11111	57.71222	Indian/Mauritius	5733
+		Rosedale		CA	02					49.18333	-121.8	America/Vancouver	5700
+		Roggiano Gravina		IT	03					39.61786	16.16173	Europe/Rome	5693
+		Romanovka		RU	42					60.0443	30.714	Europe/Moscow	5647
+		Rosemount		CA	08					43.45694	-80.46361	America/Toronto	5610
+		Rockdale		US	TX					30.65548	-97.00137	America/Chicago	5609
+roros		Røros		NO	21					62.57468	11.3842	Europe/Oslo	5572
+		Rosario		PH	40					13.8635	122.2731	Asia/Manila	5563
+		Rogongon		PH	12					8.23333	124.33333	Asia/Manila	5530
+roebel		Röbel		DE	12					53.37555	12.60372	Europe/Berlin	5521
+		Rochelle Park		US	NJ					40.90732	-74.07514	America/New_York	5518
+		Rohrbach		DE	02					48.28933	12.55603	Europe/Berlin	5513
+rong'an		Rong’an		CN	07					26.12242	119.12666	Asia/Shanghai	5510
+		Ronneburg		DE	15					50.8634	12.18666	Europe/Berlin	5482
+		Robbins		US	IL					41.64392	-87.70366	America/Chicago	5480
+		Rohrdorf		DE	02					47.79713	12.1701	Europe/Berlin	5460
+		Roscrea		IE	M					52.95111	-7.80167	Europe/Dublin	5446
+		Roques		FR	76					43.501	1.3714	Europe/Paris	5436
+rosario do ivai		Rosário do Ivaí		BR	18					-24.25568	-51.2493	America/Sao_Paulo	5435
+		Rockwood		US	TN					35.86563	-84.68494	America/Chicago	5425
+		Rostovka		RU	54					55.3842	71.88913	Asia/Omsk	5423
+		Rossony		BY	07					55.90603	28.81332	Europe/Minsk	5400
+		Rozhniv		UA	06					48.36501	25.22838	Europe/Kyiv	5351
+		Rothschild		US	WI					44.88719	-89.62012	America/Chicago	5329
+		Roveredo in Piano		IT	06					46.00847	12.61938	Europe/Rome	5323
+roettgen		Röttgen		DE	07					50.678	7.07132	Europe/Berlin	5320
+		Robertsport		LR	12					6.75329	-11.3671	Africa/Monrovia	5306
+		Roquemaure		FR	76					44.05158	4.77797	Europe/Paris	5293
+		Romont		CH	FR					46.69652	6.91898	Europe/Zurich	5276
+		Rottendorf		DE	02					49.7923	10.02593	Europe/Berlin	5234
+		Romentino		IT	12					45.46296	8.71811	Europe/Rome	5234
+		Roshchino		RU	13					55.31012	61.26363	Asia/Yekaterinburg	5231
+		Rovnoye		RU	67					50.77577	46.04946	Europe/Saratov	5228
+		Rommerskirchen		DE	07					51.03333	6.68333	Europe/Berlin	5210
+		Rochedo		BR	11					-19.95306	-54.8925	America/Campo_Grande	5199
+		Rockingham		US	VT					43.18758	-72.48898	America/New_York	5198
+		Rossano		IT	03					39.57622	16.63447	Europe/Rome	5194
+		Rosolina		IT	20					45.07674	12.22977	Europe/Rome	5185
+		Rosario de Mora		SV	10					13.57528	-89.20889	America/El_Salvador	5178
+		Rot am See		DE	01					49.25	10.01667	Europe/Berlin	5166
+rodoc		Rodoč		BA	01					43.31453	17.8029	Europe/Sarajevo	5159
+		Rosate		IT	09					45.34965	9.01659	Europe/Rome	5158
+		Robinson Heights		US	HI					21.38283	-158.02856	Pacific/Honolulu	5128
+rotthalmunster		Rotthalmünster		DE	02					48.35825	13.20162	Europe/Berlin	5115
+rogaska slatina		Rogaška Slatina		SI	A7					46.23733	15.63912	Europe/Ljubljana	5111
+		Rottach-Egern		DE	02					47.68966	11.77065	Europe/Berlin	5106
+		Romankivtsi		UA	03					48.48421	27.2141	Europe/Kyiv	5066
+		Robinwood		US	MD					38.95428	-76.51468	America/New_York	5024
+		Roka Kandal		KH	09					12.46134	106.02807	Asia/Phnom_Penh	5010
+		Rozhdestveno		RU	65					53.23745	50.05971	Europe/Samara	5004
+		Rondinha		BR	23					-27.82806	-52.90972	America/Sao_Paulo	4991
+		Rockport		US	MA					42.65565	-70.62032	America/New_York	4966
+		Robertson		AU	04					-27.56583	153.05738	Australia/Brisbane	4955
+		Rosendal		ZA	03					-28.50481	27.93293	Africa/Johannesburg	4950
+		Rogatica		BA	02					43.79894	19.00363	Europe/Sarajevo	4947
+roquefort-la-bedoule		Roquefort-la-Bédoule		FR	93					43.24883	5.59015	Europe/Paris	4946
+		Rosny-sur-Seine		FR	11					48.99808	1.6313	Europe/Paris	4936
+robaa ouled yahia		Robâa Ouled Yahia		TN	22					36.09399	9.56736	Africa/Tunis	4916
+		Rozsypne		UA	05					48.14966	38.57619	Europe/Kyiv	4911
+		Rosebud West		AU	07					-38.36444	144.87748	Australia/Melbourne	4904
+		Ronfe		PT	04					41.44146	-8.38412	Europe/Lisbon	4888
+		Rothe		LS	14					-29.57239	27.46044	Africa/Maseru	4879
+rothlein		Röthlein		DE	02					49.98333	10.21667	Europe/Berlin	4875
+		Rotifunk		SL	03					8.22591	-12.6776	Africa/Freetown	4858
+		Rometta Marea		IT	15					38.23264	15.40955	Europe/Rome	4835
+		Royat		FR	84					45.76497	3.05013	Europe/Paris	4831
+romelandia		Romelândia		BR	26					-26.67611	-53.31444	America/Sao_Paulo	4823
+		Rollingergrund-Belair-Nord		LU	LU					49.6332	6.09291	Europe/Luxembourg	4820
+		Rosheim		FR	44					48.4971	7.47105	Europe/Paris	4807
+		Rocky Mount		US	VA					36.99764	-79.89198	America/New_York	4799
+		Roveleto		IT	05					44.96332	9.8539	Europe/Rome	4782
+		Royersford		US	PA					40.18427	-75.53796	America/New_York	4771
+rosario da limeira		Rosário da Limeira		BR	15					-20.97889	-42.51194	America/Sao_Paulo	4734
+rosia		Roşia		RO	33					45.81667	24.31667	Europe/Bucharest	4733
+		Rotnes		NO	01					60.05707	10.86135	Europe/Oslo	4705
+		Rouhia		TN	22					35.69778	9.14561	Africa/Tunis	4688
+		Rodeo		MX	10					25.17943	-104.56061	America/Monterrey	4666
+		Rochester		US	MA					41.73177	-70.82004	America/New_York	4661
+		Rouffach		FR	44					47.95786	7.30016	Europe/Paris	4656
+rottenbach		Röttenbach		DE	02					49.66429	10.92607	Europe/Berlin	4649
+		Rogliano		IT	03					39.17841	16.31709	Europe/Rome	4648
+		Rock Hill		US	MO					38.60755	-90.37845	America/Chicago	4646
+		Robecchetto Con Induno		IT	09					45.52848	8.77068	Europe/Rome	4634
+		Rona de Sus		RO	25					47.9	24.05	Europe/Bucharest	4630
+		Rockwood		CA	08					43.61899	-80.14441	America/Toronto	4629
+		Romsey		AU	07					-37.35075	144.743	Australia/Melbourne	4625
+		Rocca di Neto		IT	03					39.18292	17.00764	Europe/Rome	4623
+		Roxby Downs		AU	05					-30.56305	136.89546	Australia/Adelaide	4616
+romani		Români		RO	28					46.78333	26.68333	Europe/Bucharest	4597
+roehrnbach		Röhrnbach		DE	02					48.73859	13.52271	Europe/Berlin	4579
+		Rosebank		NZ	E7					-36.87495	174.66991	Pacific/Auckland	4551
+roechling-hoehe		Röchling-Höhe		DE	09					49.27102	6.83457	Europe/Berlin	4550
+		Rokosovo		UA	25					48.20829	23.17849	Europe/Kyiv	4544
+		Rose Hall		GY	13					6.23774	-57.35879	America/Guyana	4532
+roda de bara		Roda de Barà		ES	56					41.18645	1.45893	Europe/Madrid	4464
+		Rousies		FR	32					50.27346	4.00382	Europe/Paris	4459
+		Robert-Porte		CI	76					5.62245	-6.61928	Africa/Abidjan	4430
+		Rolle		CH	VD					46.4582	6.33499	Europe/Zurich	4425
+		Rognes		FR	93					43.66378	5.34733	Europe/Paris	4409
+		Rot		DE	01					47.92278	9.10485	Europe/Berlin	4402
+		Royal Peninsula		HK	KKC					22.30469	114.18452	Asia/Hong_Kong	4396
+		Rosta		IT	12					45.06795	7.46512	Europe/Rome	4391
+		Rogersville		US	TN					36.40732	-83.00544	America/New_York	4383
+		Rockford		US	MN					45.0883	-93.73441	America/Chicago	4358
+		Roland Park		US	MD					39.35455	-76.63414	America/New_York	4329
+		Rogoredo-Valaperta-Rimoldo		IT	09					45.67695	9.33277	Europe/Rome	4322
+		Rothesay		GB	SCT					55.83648	-5.05508	Europe/London	4310
+		Rockmart		US	GA					34.0026	-85.04161	America/New_York	4300
+		Royal Pines		US	NC					35.47511	-82.51595	America/New_York	4272
+romsee		Romsée		BE	WAL					50.61091	5.66457	Europe/Brussels	4270
+		Roshni-Chu		RU	12					43.08954	45.45435	Europe/Moscow	4253
+		Rodenkirchen		DE	06					53.40201	8.45321	Europe/Berlin	4250
+		Rocca di Capri Leone		IT	15					38.10677	14.71032	Europe/Rome	4248
+rozmital pod tremsinem		Rožmitál pod Třemšínem		CZ	88					49.60196	13.8643	Europe/Prague	4244
+		Rove - Lengakiki		SB	14					-9.42954	159.94191	Pacific/Guadalcanal	4244
+		Rodolfo Fernandes		BR	22					-5.78806	-38.06	America/Fortaleza	4242
+		Rohia		TN	02					35.65129	9.05306	Africa/Tunis	4231
+		Roxton Pond		CA	10					45.48338	-72.66582	America/Toronto	4224
+		Rosemont		US	IL					41.99531	-87.88451	America/Chicago	4206
+roetha		Rötha		DE	13					51.19783	12.41447	Europe/Berlin	4199
+romanesti		Românești		RO	16					44.56667	25.61667	Europe/Bucharest	4198
+roe volciano		Roè Volciano		IT	09					45.61199	10.48857	Europe/Rome	4177
+		Robecco sul Naviglio		IT	09					45.43662	8.88573	Europe/Rome	4176
+		Rosebank		US	NY					40.61399	-74.06625	America/New_York	4152
+		Rossland		CA	02					49.08313	-117.80224	America/Vancouver	4140
+		Rosebery		AU	03					-12.51046	130.9878	Australia/Darwin	4134
+		Roselawn		US	IN					41.1417	-87.31475	America/Chicago	4131
+		Robion		FR	93					43.84697	5.11017	Europe/Paris	4116
+		Rousset		FR	93					43.48307	5.61959	Europe/Paris	4115
+		Rosoman		MK	87					41.51671	21.94585	Europe/Skopje	4106
+		Rockaway Point		US	NY					40.56066	-73.91514	America/New_York	4096
+		Rosehill		AU	02					-33.82009	151.0245	Australia/Sydney	4095
+		Rockenberg		DE	05					50.4305	8.73688	Europe/Berlin	4075
+roe		Roè		IT	09					45.62576	10.4996	Europe/Rome	4058
+		Rosedale		US	WA					47.33149	-122.65235	America/Los_Angeles	4044
+		Rosewood Heights		US	IL					38.88783	-90.08483	America/Chicago	4038
+		Rostrenen		FR	53					48.23618	-3.31724	Europe/Paris	4011
+		Rosedale		NZ	E7					-36.75143	174.70714	Pacific/Auckland	4000
+		Rossville		US	GA					34.98313	-85.28607	America/New_York	3997
+		Rose Hill		US	KS					37.55835	-97.13504	America/Chicago	3995
+		Rothenbergen		DE	05					50.19899	9.11179	Europe/Berlin	3979
+		Ropa		PL	77					49.59146	21.04431	Europe/Warsaw	3959
+		Rodeo		AR	18					-30.21014	-69.13262	America/Argentina/San_Juan	3958
+		Rossau		DE	13					51.0	13.06667	Europe/Berlin	3925
+		Roque		MX	11					20.58175	-100.83824	America/Mexico_City	3900
+		Rothley		GB	ENG					52.70916	-1.13739	Europe/London	3897
+		Root		CH	LU					47.11458	8.39021	Europe/Zurich	3886
+		Rozhniativ		UA	06					48.93975	24.15627	Europe/Kyiv	3874
+		Rochechouart		FR	75					45.82338	0.82058	Europe/Paris	3868
+		Roverbella		IT	09					45.26659	10.77047	Europe/Rome	3864
+		Rombo		KE	19					-3.04631	37.69539	Africa/Nairobi	3854
+		Roncello		IT	09					45.60238	9.45495	Europe/Rome	3841
+roche caiman		Roche Caïman		SC	30					-4.6401	55.46879	Indian/Mahe	3828
+		Rocky Ford		US	CO					38.05251	-103.72023	America/Denver	3827
+		Roosevelt Park		US	MI					43.1964	-86.27228	America/Detroit	3821
+		Rosita North		US	TX					28.65644	-100.42218	America/Chicago	3818
+		Rockwell		US	AR					34.46426	-93.13379	America/Chicago	3780
+		Rochester		US	IL					39.74949	-89.53176	America/Chicago	3779
+		Roscoff		FR	53					48.72381	-3.98709	Europe/Paris	3772
+rosiesti		Roşieşti		RO	38					46.43333	27.88333	Europe/Bucharest	3769
+		Rochester		US	WI					42.74141	-88.22426	America/Chicago	3765
+		Rognonas		FR	93					43.89993	4.80369	Europe/Paris	3754
+		Rolde		NL	01					52.98417	6.64861	Europe/Amsterdam	3740
+		Rockland		CA	02					48.42222	-123.33612	America/Vancouver	3740
+		Roczyny		PL	77					49.8537	19.31568	Europe/Warsaw	3728
+		Roebling		US	NJ					40.11594	-74.78627	America/New_York	3715
+		Roquettes		FR	76					43.49733	1.36848	Europe/Paris	3714
+		Rodniki		RU	47					55.65204	38.06685	Europe/Moscow	3710
+		Rotem		BE	VLG					51.05289	5.74096	Europe/Brussels	3710
+		Roccalumera		IT	15					37.97554	15.39439	Europe/Rome	3696
+		Rock Valley		US	IA					43.20526	-96.29503	America/Chicago	3693
+		Roggwil		CH	BE					47.24119	7.82141	Europe/Zurich	3673
+		Rosenthal		DE	15					50.40441	11.70293	Europe/Berlin	3669
+		Rooiboklaagte B		ZA	07					-24.66173	31.05886	Africa/Johannesburg	3650
+		Rolo		IT	05					44.88482	10.85961	Europe/Rome	3650
+roullet-saint-estephe		Roullet-Saint-Estèphe		FR	75					45.58333	0.05	Europe/Paris	3646
+		Romeo		US	MI					42.80281	-83.01299	America/Detroit	3625
+		Rosamorada		MX	18					22.12272	-105.20389	America/Mazatlan	3620
+		Rott		DE	02					47.92008	12.08771	Europe/Berlin	3616
+		Romagnano Sesia		IT	12					45.63279	8.38697	Europe/Rome	3596
+		Rosental		DE	01					48.72599	9.09033	Europe/Berlin	3591
+		Roman		BG	64					43.15	23.91667	Europe/Sofia	3571
+		Rochester		US	PA					40.70229	-80.28645	America/New_York	3569
+roetz		Rötz		DE	02					49.34316	12.52963	Europe/Berlin	3548
+		Roluos		KH	22					11.44161	104.86707	Asia/Phnom_Penh	3541
+		Roland		US	OK					35.4212	-94.51466	America/Chicago	3529
+rondolandia		Rondolândia		BR	14					-10.84204	-61.4608	America/Cuiaba	3527
+rohoznik		Rohožník		SK	02					48.45682	17.16763	Europe/Bratislava	3516
+rodhitsa		Rodhítsa		GR	ESYE24					38.88829	22.4641	Europe/Athens	3509
+roedeby		Rödeby		SE	02					56.26078	15.62143	Europe/Stockholm	3508
+roeulx		Rœulx		FR	32					50.3	3.33333	Europe/Paris	3502
+		Rodnikovo		UA	11					45.04296	33.95407	Europe/Simferopol	3492
+		Rosscarrock		CA	01					51.04156	-114.14718	America/Edmonton	3490
+		Rodenbach		DE	08					49.57414	8.10695	Europe/Berlin	3485
+		Royal Gardens		CA	01					53.47917	-113.52778	America/Edmonton	3481
+rosia de amaradia		Roşia de Amaradia		RO	19					45.05	23.75	Europe/Bucharest	3463
+		Robins		US	IA					42.07111	-91.66684	America/Chicago	3454
+		Rohatec		CZ	78					48.8804	17.1833	Europe/Prague	3446
+		Ropcha		UA	03					48.11439	25.76798	Europe/Kyiv	3433
+		Ross		US	OH					39.31228	-84.6505	America/New_York	3417
+		Romny		RU	05					50.71892	129.29284	Asia/Yakutsk	3413
+		Rocquencourt		FR	11					48.83783	2.10228	Europe/Paris	3389
+		Romaria		BR	15					-18.8825	-47.58556	America/Sao_Paulo	3386
+		Rodnykivka		UA	01					48.79812	30.22957	Europe/Kyiv	3385
+rogachevo		Rogachëvo		RU	47					56.43212	37.16078	Europe/Moscow	3379
+		Rodeiro		ES	58					42.65193	-7.95519	Europe/Madrid	3376
+		Rogersville		US	MO					37.117	-93.05573	America/Chicago	3374
+		Rohr		DE	02					49.34112	10.88981	Europe/Berlin	3372
+		Rokeby		AU	06					-42.89875	147.44917	Australia/Hobart	3369
+		Ronco Briantino		IT	09					45.66628	9.40535	Europe/Rome	3367
+		Ronco All'Adige		IT	20					45.33647	11.23658	Europe/Rome	3360
+		Rohr		DE	02					48.76768	11.97152	Europe/Berlin	3357
+		Rockport		US	ME					44.18452	-69.07615	America/New_York	3336
+		Rogno		IT	09					45.85659	10.13216	Europe/Rome	3333
+		Rousson		FR	76					44.19708	4.14475	Europe/Paris	3329
+		Roccabernarda		IT	03					39.13276	16.86082	Europe/Rome	3316
+		Rovereto		IT	05					44.83381	10.95157	Europe/Rome	3316
+		Rosh Pinna		IL	03					32.96892	35.54184	Asia/Jerusalem	3308
+		Rockville		AU	04					-27.53611	151.93805	Australia/Brisbane	3305
+		Rockfish		US	NC					34.99266	-79.06614	America/New_York	3298
+		Rognedino		RU	10					53.80238	33.55898	Europe/Moscow	3287
+		Rosina		SK	08					49.18333	18.76667	Europe/Bratislava	3283
+rossello		Rosselló		ES	56					41.69374	0.59515	Europe/Madrid	3278
+		Rohan		UA	07					49.90317	36.48268	Europe/Kyiv	3262
+		Rossmoyne		AU	08					-32.03965	115.86781	Australia/Perth	3250
+roszke		Röszke		HU	06					46.18796	20.03372	Europe/Budapest	3241
+		Robledo de Chavela		ES	29					40.50062	-4.23635	Europe/Madrid	3239
+		Roccafranca		IT	09					45.46405	9.9126	Europe/Rome	3239
+		Rosewater		AU	05					-34.852	138.52158	Australia/Adelaide	3234
+		Rositz		DE	15					51.01728	12.36354	Europe/Berlin	3232
+		Roma		RO	07					47.83333	26.6	Europe/Bucharest	3218
+		Rocbaron		FR	93					43.30904	6.07941	Europe/Paris	3218
+		Roche Terre		MU	19					-20.01861	57.64472	Indian/Mauritius	3199
+		Rockwood		US	MI					42.07088	-83.2466	America/Detroit	3199
+		Rotunda		RO	29					43.98333	24.31667	Europe/Bucharest	3194
+ronde		Rønde		DK	18					56.30145	10.47505	Europe/Copenhagen	3191
+		Rochedale		AU	04					-27.56667	153.13333	Australia/Brisbane	3189
+		Roteglia		IT	05					44.48417	10.68832	Europe/Rome	3171
+		Rosselange		FR	44					49.2578	6.0689	Europe/Paris	3167
+		Rocky Point		JM	01					17.774	-77.26107	America/Jamaica	3152
+		Roossenekal		ZA	07					-25.19311	29.92544	Africa/Johannesburg	3145
+		Rozivka		UA	26					47.3954	37.07078	Europe/Kyiv	3140
+		Rozkishna		UA	13					49.36899	30.19398	Europe/Kyiv	3140
+		Rochecorbon		FR	24					47.41658	0.75521	Europe/Paris	3124
+		Romanel-sur-Lausanne		CH	VD					46.56403	6.60538	Europe/Zurich	3123
+		Romans d'Isonzo		IT	06					45.88816	13.44187	Europe/Rome	3109
+		Robinvale		AU	07					-34.58356	142.77228	Australia/Sydney	3108
+		Rozvadiv		UA	15					49.50315	23.95818	Europe/Kyiv	3098
+roeblingen am see		Röblingen am See		DE	14					51.46026	11.66957	Europe/Berlin	3092
+		Ronchamp		FR	27					47.70063	6.63591	Europe/Paris	3086
+rosiori		Roşiori		RO	08					44.8	27.38333	Europe/Bucharest	3083
+		Rock Island		US	FL					26.15509	-80.17699	America/New_York	3076
+		Romrod		DE	05					50.71341	9.2201	Europe/Berlin	3073
+		Rozhdestveno		RU	47					55.85444	37.04935	Europe/Moscow	3062
+		Rogovatoye		RU	09					51.23	38.3818	Europe/Moscow	3062
+		Rothesay Bay		NZ	E7					-36.72602	174.74064	Pacific/Auckland	3060
+		Rodi Garganico		IT	13					41.92745	15.88217	Europe/Rome	3055
+		Rothsville		US	PA					40.15121	-76.25107	America/New_York	3044
+		Robbinsville		US	NJ					40.21455	-74.61932	America/New_York	3041
+		Roccasecca Stazione		IT	07					41.53333	13.65	Europe/Rome	3029
+		Royal Palm Estates		US	FL					26.681	-80.133	America/New_York	3025
+		Roslyn		NZ	F7					-45.86667	170.48333	Pacific/Auckland	3020
+		Rotondi		IT	04					41.03293	14.59548	Europe/Rome	3009
+rosieres-en-santerre		Rosières-en-Santerre		FR	32					49.81433	2.70095	Europe/Paris	3000
+rosieres-pres-troyes		Rosières-près-Troyes		FR	44					48.26182	4.07396	Europe/Paris	2995
+rosiile		Roşiile		RO	39					44.86667	23.93333	Europe/Bucharest	2985
+		Rociu		RO	03					44.66667	25.03333	Europe/Bucharest	2980
+		Rochester		AU	07					-36.36352	144.70077	Australia/Melbourne	2971
+rosu		Roșu		RO	43					44.45025	26.01122	Europe/Bucharest	2970
+		Rollingwood		US	CA					37.9652	-122.32997	America/Los_Angeles	2969
+		Royal Park		AU	05					-34.87415	138.51189	Australia/Adelaide	2969
+rogow		Rogów		PL	83					49.99097	18.35077	Europe/Warsaw	2961
+romille		Romillé		FR	53					48.21586	-1.89208	Europe/Paris	2951
+		Rossbach		DE	02					48.58333	12.95	Europe/Berlin	2944
+		Rodilhan		FR	76					43.82725	4.43088	Europe/Paris	2939
+		Romanengo		IT	09					45.37815	9.78777	Europe/Rome	2921
+rodersheim-gronau		Rödersheim-Gronau		DE	08					49.43	8.26139	Europe/Berlin	2903
+		Rosslyn		CA	01					53.59551	-113.50422	America/Edmonton	2902
+rotheux-rimiere		Rotheux-Rimière		BE	WAL					50.53356	5.48063	Europe/Brussels	2900
+rosieres-aux-salines		Rosières-aux-Salines		FR	44					48.59301	6.33199	Europe/Paris	2896
+		Rozdil		UA	15					49.46201	24.06236	Europe/Kyiv	2892
+rottenbach		Röttenbach		DE	02					49.15	11.03333	Europe/Berlin	2890
+		Rozay-en-Brie		FR	11					48.68333	2.95816	Europe/Paris	2887
+		Roncoferraro		IT	09					45.13812	10.9421	Europe/Rome	2854
+		Ronco Scrivia		IT	08					44.61357	8.95042	Europe/Rome	2853
+		Rohr		CH	SO					47.41029	7.95333	Europe/Zurich	2849
+		Rosewood		AU	04					-27.6335	152.58949	Australia/Brisbane	2825
+		Romos		RO	21					45.83333	23.28333	Europe/Bucharest	2824
+		Rollinsford		US	NH					43.2362	-70.82034	America/New_York	2820
+		Roncofreddo		IT	05					44.04222	12.30083	Europe/Rome	2819
+		Rosario		MX	26					27.84111	-109.36806	America/Hermosillo	2815
+		Roztoky		UA	25					48.06618	24.29051	Europe/Kyiv	2803
+		Rogeno		IT	09					45.78238	9.27404	Europe/Rome	2796
+		Roslyn		US	NY					40.79982	-73.65096	America/New_York	2795
+		Romano Canavese		IT	12					45.39925	7.86885	Europe/Rome	2792
+		Romilly-sur-Andelle		FR	28					49.3319	1.26127	Europe/Paris	2789
+rododafni		Rododáfni		GR	ESYE23					38.26976	22.04875	Europe/Athens	2776
+royken		Røyken		NO	01					59.74724	10.38832	Europe/Oslo	2775
+		Romodan		UA	18					49.99135	33.32626	Europe/Kyiv	2771
+		Rollegem		BE	VLG					50.76565	3.26317	Europe/Brussels	2770
+		Rooiberg		ZA	09					-24.77777	27.73337	Africa/Johannesburg	2767
+		Rotava		CZ	81					50.29627	12.57341	Europe/Prague	2753
+rogoznik		Rogoźnik		PL	83					50.39106	19.03776	Europe/Warsaw	2753
+ronnede		Rønnede		DK	20					55.2571	12.02125	Europe/Copenhagen	2746
+rodding		Rødding		DK	21					55.36569	9.06316	Europe/Copenhagen	2739
+		Round Lake Heights		US	IL					42.38002	-88.10425	America/Chicago	2718
+		Roseau		US	MN					48.84609	-95.76277	America/Chicago	2715
+		Rotonda		PH	12					6.49179	124.88616	Asia/Manila	2712
+		Rogers City		US	MI					45.4214	-83.81833	America/Detroit	2712
+		Roelofarendsveen		NL	11					52.20333	4.63333	Europe/Amsterdam	2710
+		Rohrbach bei Mattersburg		AT	01					47.7052	16.43005	Europe/Vienna	2707
+		Rosita South		US	TX					28.62375	-100.42837	America/Chicago	2704
+		Rome		US	WI					44.2206	-89.80843	America/Chicago	2697
+		Roccadaspide		IT	04					40.42333	15.19118	Europe/Rome	2686
+		Rosetta		AU	06					-42.82105	147.25258	Australia/Hobart	2684
+		Rosa Blanca		MX	18					21.12258	-104.35826	America/Mazatlan	2668
+		Rossmoor		US	NJ					40.3365	-74.47349	America/New_York	2666
+		Rosenberg		DE	01					49.01892	10.0296	Europe/Berlin	2656
+		Roissy-en-France		FR	11					49.00443	2.51703	Europe/Paris	2651
+		Roitzsch		DE	14					51.57526	12.26331	Europe/Berlin	2650
+		Roslyn		NZ	F3					-40.33817	175.62521	Pacific/Auckland	2650
+		Roggenburg		DE	02					48.27588	10.23136	Europe/Berlin	2642
+rouille		Rouillé		FR	75					46.42042	0.04032	Europe/Paris	2641
+		Robegano		IT	20					45.54253	12.11924	Europe/Rome	2640
+		Robertville		BE	WAL					50.45406	6.12205	Europe/Brussels	2633
+roeze-sur-sarthe		Roézé-sur-Sarthe		FR	52					47.89578	0.06662	Europe/Paris	2626
+rozan		Różan		PL	78					52.88757	21.39105	Europe/Warsaw	2619
+rorvik		Rørvik		NO	21					64.86201	11.23734	Europe/Oslo	2615
+rodriguez		Rodríguez		UY	16					-34.381	-56.53797	America/Montevideo	2604
+		Rock Rapids		US	IA					43.42719	-96.17586	America/Chicago	2602
+		Roiffieux		FR	84					45.22655	4.65441	Europe/Paris	2599
+rosia		Roşia		RO	05					46.8	22.4	Europe/Bucharest	2594
+		Rosema		ST	02					0.3509	6.56948	Africa/Sao_Tome	2587
+		Rognan		NO	09					67.10021	15.39086	Europe/Oslo	2584
+		Rockbank		AU	07					-37.73353	144.67003	Australia/Melbourne	2583
+		Royston		US	GA					34.28705	-83.11015	America/New_York	2574
+		Rosia		IT	16					43.24611	11.22176	Europe/Rome	2573
+		Romito Magra		IT	08					44.09838	9.9318	Europe/Rome	2558
+		Rossiglione		IT	08					44.56358	8.66956	Europe/Rome	2556
+		Rockville		US	IN					39.76254	-87.22918	America/Indiana/Indianapolis	2545
+		Rockledge		US	PA					40.08122	-75.08962	America/New_York	2541
+		Roaring Spring		US	PA					40.33591	-78.39085	America/New_York	2537
+		Rovetta		IT	09					45.89178	9.98212	Europe/Rome	2534
+		Roche		GB	ENG					50.40808	-4.83373	Europe/London	2517
+		Rostrevor		GB	NIR					54.1	-6.2	Europe/London	2515
+		Rothenberg		DE	05					49.49917	8.91917	Europe/Berlin	2515
+		Rockville		US	MN					45.47191	-94.34083	America/Chicago	2514
+		Roshnik Qender		AL	40					40.73278	20.03944	Europe/Tirane	2513
+		Rokietnica		PL	80					49.89983	22.64171	Europe/Warsaw	2500
+		Roggwil		CH	TG					47.49981	9.3958	Europe/Zurich	2500
+		Robonkon		PH	09					7.7535	123.4187	Asia/Manila	2494
+		Rombiolo		IT	03					38.59535	16.00237	Europe/Rome	2494
+		Romanovci		MK	D7					42.09472	21.69306	Europe/Skopje	2492
+		Rominimbang		PH	14					7.5	124.3	Asia/Manila	2485
+roevershagen		Rövershagen		DE	12					54.17668	12.24276	Europe/Berlin	2483
+		Ross		US	CA					37.96242	-122.55498	America/Los_Angeles	2479
+		Rokytnice nad Jizerou		CZ	83					50.72561	15.43357	Europe/Prague	2478
+		Roccagorga		IT	07					41.52511	13.1551	Europe/Rome	2477
+		Rokytne		UA	03					48.32978	26.19039	Europe/Kyiv	2468
+		Roasio		IT	12					45.60457	8.28482	Europe/Rome	2462
+roebaeck		Röbäck		SE	23					63.80879	20.18901	Europe/Stockholm	2460
+		Rouillon		FR	52					48.00629	0.13527	Europe/Paris	2460
+		Roosevelt Gardens		US	FL					26.14087	-80.18027	America/New_York	2456
+		Roccavione		IT	12					44.31355	7.47845	Europe/Rome	2454
+roumazieres-loubert		Roumazières-Loubert		FR	75					45.8869	0.58125	Europe/Paris	2453
+rohrbach in oberoesterreich		Rohrbach in Oberösterreich		AT	04					48.57275	13.98834	Europe/Vienna	2432
+		Roaring Creek		BZ	02					17.25947	-88.79617	America/Belize	2430
+		Roselies		BE	WAL					50.43028	4.57203	Europe/Brussels	2424
+romhany		Romhány		HU	14					47.92618	19.25723	Europe/Budapest	2421
+		Ronshausen		DE	05					50.95	9.85	Europe/Berlin	2409
+rocheserviere		Rocheservière		FR	52					46.93851	-1.5098	Europe/Paris	2404
+roslau		Röslau		DE	02					50.08333	11.98333	Europe/Berlin	2402
+		Romanovka		RU	59					43.23365	132.45633	Asia/Vladivostok	2399
+		Rovito		IT	03					39.30636	16.31746	Europe/Rome	2398
+		Rottne		SE	12					57.01667	14.9	Europe/Stockholm	2395
+		Rochester		US	WA					46.82177	-123.09625	America/Los_Angeles	2388
+rossla		Roßla		DE	14					51.46331	11.07576	Europe/Berlin	2378
+		Rosairinho		PT	19					38.67734	-9.00836	Europe/Lisbon	2377
+		Roxheim		DE	08					49.86374	7.8098	Europe/Berlin	2375
+		Rocroi		FR	44					49.9261	4.5222	Europe/Paris	2375
+		Rochegda		RU	06					62.6678	43.4133	Europe/Moscow	2362
+		Roxana		CR	06					10.26712	-83.7511	America/Costa_Rica	2351
+		Roggentin		DE	12					54.0707	12.20424	Europe/Berlin	2348
+		Roccamonfina		IT	04					41.28683	13.97905	Europe/Rome	2338
+rouge		Rougé		FR	52					47.78291	-1.44782	Europe/Paris	2328
+		Rothbury		GB	ENG					55.31059	-1.90845	Europe/London	2326
+roknabad		Roknābād		IR	40					32.19567	54.05501	Asia/Tehran	2324
+		Rodulfo Figueroa		MX	05					15.91976	-91.90399	America/Mexico_City	2321
+		Rosario		PH	06					11.5832	122.3019	Asia/Manila	2318
+		Roade		GB	ENG					52.15824	-0.89745	Europe/London	2312
+		Roquecourbe		FR	76					43.66482	2.29072	Europe/Paris	2310
+		Rosetown		CA	11					51.5501	-108.00136	America/Regina	2309
+		Roccastrada		IT	16					43.00888	11.16762	Europe/Rome	2301
+		Robassomero		IT	12					45.19841	7.56754	Europe/Rome	2298
+		Rolador		BR	23					-28.25667	-54.81611	America/Sao_Paulo	2291
+		Rochedo de Minas		BR	15					-21.62972	-43.01972	America/Sao_Paulo	2291
+		Rossmore		AU	02					-33.94046	150.77281	Australia/Sydney	2286
+rogatz		Rogätz		DE	14					52.31667	11.76667	Europe/Berlin	2283
+		Rouans		FR	52					47.1854	-1.86022	Europe/Paris	2283
+roesti		Roeşti		RO	39					44.91667	24.08333	Europe/Bucharest	2280
+		Rossett		GB	WLS					53.10921	-2.94478	Europe/London	2279
+		Romney Marsh		GB	ENG					51.02299	0.91504	Europe/London	2279
+		Roa		ES	55					41.69699	-3.92782	Europe/Madrid	2251
+		Rososh		UA	25					48.49695	23.14428	Europe/Kyiv	2250
+		Rollingen		LU	ME					49.74167	6.11444	Europe/Luxembourg	2245
+		Rosenthal Heights		AU	04					-28.24013	152.01327	Australia/Brisbane	2237
+		Rossmoyne		US	OH					39.21367	-84.38688	America/New_York	2230
+		Roura		GF	GF					4.72874	-52.32495	America/Cayenne	2229
+		Rogue River		US	OR					42.43595	-123.172	America/Los_Angeles	2227
+		Rockport		US	IN					37.88311	-87.04944	America/Chicago	2223
+		Royal City		US	WA					46.90097	-119.63059	America/Los_Angeles	2220
+		Rosemont		US	MD					39.30443	-76.67054	America/New_York	2220
+rotgesbuttel		Rötgesbüttel		DE	06					52.41651	10.53313	Europe/Berlin	2216
+rohrbach-les-bitche		Rohrbach-lès-Bitche		FR	44					49.04424	7.26759	Europe/Paris	2212
+		Rottenmann		AT	06					47.52529	14.35747	Europe/Vienna	2209
+		Rosenthal		DE	05					50.97439	8.86736	Europe/Berlin	2209
+		Roebuck		US	SC					34.87957	-81.96621	America/New_York	2200
+		Rottenacker		DE	01					48.23485	9.68956	Europe/Berlin	2192
+		Rossum		NL	03					51.80083	5.33333	Europe/Amsterdam	2190
+rosshaupten		Roßhaupten		DE	02					48.42943	10.46911	Europe/Berlin	2189
+rosieres		Rosières		BE	WAL					50.73097	4.54473	Europe/Brussels	2184
+		Roccapalumba		IT	15					37.80825	13.63671	Europe/Rome	2175
+		Rouses Point		US	NY					44.99393	-73.36486	America/New_York	2169
+		Rosche		DE	06					52.98663	10.75184	Europe/Berlin	2157
+		Roeschwoog		FR	44					48.82676	8.03684	Europe/Paris	2156
+		Rockwell		US	NC					35.55125	-80.40645	America/New_York	2144
+		Rockwell City		US	IA					42.39526	-94.63387	America/Chicago	2141
+rosiori		Roşiori		RO	04					46.71667	27.08333	Europe/Bucharest	2137
+		Rogowo		PL	73					52.72449	17.65117	Europe/Warsaw	2127
+		Rososhany		UA	03					48.39905	27.00197	Europe/Kyiv	2125
+rokytnice v orlickych horach		Rokytnice v Orlických Horách		CZ	82					50.16473	16.46567	Europe/Prague	2125
+		Rosemount		US	OH					38.78619	-82.97906	America/New_York	2112
+rodopoli		Rodópoli		GR	ESYE31					38.11669	23.87572	Europe/Athens	2110
+rosiori		Roșiori		RO	22					44.61265	26.53496	Europe/Bucharest	2107
+		Rothenthurm		CH	SZ					47.1042	8.67585	Europe/Zurich	2098
+		Rohrendorf bei Krems		AT	03					48.41935	15.65772	Europe/Vienna	2091
+		Rochefort-sur-Loire		FR	52					47.35691	-0.65569	Europe/Paris	2090
+		Rona de Jos		RO	25					47.91667	24.01667	Europe/Bucharest	2089
+		Robecco d'Oglio		IT	09					45.25851	10.07718	Europe/Rome	2087
+		Rockport		US	IN					39.88087	-87.2789	America/Chicago	2085
+		Roanoke		US	IL					40.79615	-89.1973	America/Chicago	2073
+rodolivos		Rodolívos		GR	ESYE12					40.92055	23.97489	Europe/Athens	2072
+		Robesonia		US	PA					40.35176	-76.13439	America/New_York	2064
+		Rotunda		RO	34					47.48745	26.52466	Europe/Bucharest	2060
+roche-lez-beaupre		Roche-lez-Beaupré		FR	27					47.28333	6.11667	Europe/Paris	2051
+		Roquefort		FR	75					44.03419	-0.32196	Europe/Paris	2050
+		Robertsbridge		GB	ENG					50.98569	0.47253	Europe/London	2047
+		Rolling Fork		US	MS					32.90652	-90.87816	America/Chicago	2038
+		Rottenbach		DE	15					50.68782	11.16674	Europe/Berlin	2036
+		Roreto		IT	12					44.66932	7.83423	Europe/Rome	2031
+		Robertsfors		SE	23					64.19324	20.84806	Europe/Stockholm	2030
+rozsaszentmarton		Rózsaszentmárton		HU	11					47.782	19.7421	Europe/Budapest	2028
+		Roisel		FR	32					49.94768	3.09973	Europe/Paris	2022
+		Rouhling		FR	44					49.13888	7.00446	Europe/Paris	2020
+		Rosewell		GB	SCT					55.85075	-3.13625	Europe/London	2020
+		Rode Heath		GB	ENG					53.11387	-2.29186	Europe/London	2019
+		Roodt-sur-Syre		LU	GR					49.66591	6.30257	Europe/Luxembourg	2017
+		Rothwesten		DE	05					51.38523	9.52266	Europe/Berlin	2009
+rozborz		Rozbórz		PL	80					50.05615	22.54686	Europe/Warsaw	2005
+		Rozumivka		UA	26					47.75392	35.13938	Europe/Kyiv	1989
+		Rochemaure		FR	84					44.58747	4.70391	Europe/Paris	1989
+		Ronan		US	MT					47.52882	-114.1015	America/Denver	1981
+romanesti		Românești		RO	30					44.86667	26.06667	Europe/Bucharest	1977
+		Rothenbuch		DE	02					49.96528	9.39389	Europe/Berlin	1976
+		Rozhdestveno		RU	42					59.32457	29.94901	Europe/Moscow	1968
+		Rovagnate		IT	09					45.73692	9.37111	Europe/Rome	1968
+		Rohrdorf		DE	01					48.56667	8.7	Europe/Berlin	1959
+		Rosemont East		US	MD					39.35557	-76.53841	America/New_York	1959
+		Robilante		IT	12					44.29288	7.51367	Europe/Rome	1957
+		Roberts Creek		CA	02					49.42359	-123.64778	America/Vancouver	1949
+		Rockdale		US	IL					41.50614	-88.1145	America/Chicago	1948
+		Rouvroy		BE	WAL					49.53771	5.49031	Europe/Brussels	1946
+roethis		Röthis		AT	08					47.29332	9.65484	Europe/Vienna	1942
+		Rocca Imperiale Marina		IT	03					40.09962	16.61336	Europe/Rome	1939
+rodby		Rødby		DK	20					54.69495	11.38885	Europe/Copenhagen	1927
+		Rosenau		FR	44					47.63688	7.53598	Europe/Paris	1926
+		Roccelletta		IT	03					38.81126	16.5982	Europe/Rome	1914
+		Romanu		RO	08					45.28333	27.73333	Europe/Bucharest	1913
+		Rodatychi		UA	15					49.79862	23.53336	Europe/Kyiv	1912
+		Roosbeek		BE	VLG					50.83608	4.86282	Europe/Brussels	1908
+		Roncanova		IT	20					45.14318	11.10349	Europe/Rome	1904
+		Rokietnica		PL	86					52.51245	16.7457	Europe/Warsaw	1900
+		Roxbury		US	WI					43.24943	-89.6754	America/Chicago	1897
+		Rose Lodge		US	OR					45.01039	-123.88039	America/Los_Angeles	1894
+		Rolling Hills		US	CA					33.75739	-118.35752	America/Los_Angeles	1893
+roemhild		Römhild		DE	15					50.39639	10.53889	Europe/Berlin	1888
+		Rockcliffe Park		CA	08					45.4501	-75.68264	America/Toronto	1888
+		Rosult		FR	32					50.45888	3.35902	Europe/Paris	1884
+roemerswil		Römerswil		CH	LU					47.16881	8.24528	Europe/Zurich	1882
+		Rocchetta Sant'Antonio		IT	13					41.10326	15.45993	Europe/Rome	1870
+		Rottofreno		IT	05					45.05527	9.55007	Europe/Rome	1869
+		Roseville		US	OH					39.80729	-82.07125	America/New_York	1853
+		Rosvik		SE	14					65.43333	21.7	Europe/Stockholm	1848
+		Roman Forest		US	TX					30.1791	-95.16243	America/Chicago	1847
+		Rosal de la Frontera		ES	51					37.96754	-7.21889	Europe/Madrid	1846
+		Rouxmesnil-Bouteilles		FR	28					49.90633	1.07976	Europe/Paris	1843
+		Roundup		US	MT					46.44524	-108.5418	America/Denver	1836
+		Rosslea		AU	04					-19.29871	146.79824	Australia/Brisbane	1828
+		Rouillac		FR	75					45.77553	-0.06392	Europe/Paris	1824
+		Roseneath		NZ	G2					-41.2909	174.80081	Pacific/Auckland	1820
+		Rogiet		GB	WLS					51.58854	-2.77868	Europe/London	1813
+romagne		Romagné		FR	53					48.34181	-1.27697	Europe/Paris	1806
+		Roja		LV	28					57.50146	22.80881	Europe/Riga	1800
+		Robertson		AU	02					-34.58742	150.59116	Australia/Sydney	1800
+		Roppen		AT	07					47.21667	10.81667	Europe/Vienna	1800
+rozdrazew		Rozdrażew		PL	86					51.78218	17.50491	Europe/Warsaw	1800
+		Rorbas		CH	ZH					47.53092	8.57555	Europe/Zurich	1797
+rodvig		Rødvig		DK	20					55.2554	12.37936	Europe/Copenhagen	1783
+rothenbach		Röthenbach		DE	02					47.62303	9.97387	Europe/Berlin	1783
+		Rotmanka		PL	82					54.27425	18.6038	Europe/Warsaw	1782
+		Rocky Top		US	TN					36.21786	-84.15465	America/New_York	1781
+		Rouvreux		BE	WAL					50.48984	5.65006	Europe/Brussels	1777
+		Romney		US	WV					39.34204	-78.75668	America/New_York	1773
+		Rottenbuch		DE	02					47.73333	10.96667	Europe/Berlin	1771
+		Rosersberg		SE	26					59.58333	17.88333	Europe/Stockholm	1765
+		Rosedale		US	MS					33.85344	-91.02789	America/Chicago	1756
+rojiste		Rojiște		RO	17					44.06683	23.93898	Europe/Bucharest	1755
+roschenz		Röschenz		CH	BL					47.42366	7.48024	Europe/Zurich	1753
+		Rodnykivka		UA	10					48.74982	32.08302	Europe/Kyiv	1752
+		Ropice		CZ	85					49.70536	18.61345	Europe/Prague	1752
+		Ronceverte		US	WV					37.74984	-80.46285	America/New_York	1752
+		Roylyanka		UA	17					46.28821	29.79365	Europe/Kyiv	1746
+		Roccaforzata		IT	13					40.437	17.38986	Europe/Rome	1746
+romaneche-thorins		Romanèche-Thorins		FR	27					46.18402	4.74242	Europe/Paris	1743
+		Rock Hill		US	NY					41.62593	-74.59766	America/New_York	1742
+		Rome		US	IL					40.88309	-89.50259	America/Chicago	1738
+		Romuli		RO	06					47.53333	24.43333	Europe/Bucharest	1737
+		Romme		SE	10					60.43333	15.5	Europe/Stockholm	1735
+rodriguez pena		Rodríguez Peña		AR	13					-33.12044	-68.59516	America/Argentina/Mendoza	1735
+		Roodhouse		US	IL					39.48394	-90.37151	America/Chicago	1730
+		Roblada Grande		MX	05					16.48909	-93.19499	America/Mexico_City	1729
+		Rooiboklaagte A		ZA	07					-24.62853	31.08247	Africa/Johannesburg	1723
+		Rozdory		UA	04					48.32936	35.71204	Europe/Kyiv	1721
+rollbach		Röllbach		DE	02					49.77306	9.24611	Europe/Berlin	1719
+		Roanoke		US	IN					40.96255	-85.37331	America/Indiana/Indianapolis	1701
+		Rotonda		IT	02					39.95215	16.03904	Europe/Rome	1699
+		Rohrbach		DE	08					49.13667	8.12861	Europe/Berlin	1699
+		Rokovci		HR	18					45.23111	18.74389	Europe/Zagreb	1692
+		Roujan		FR	76					43.50471	3.31063	Europe/Paris	1684
+		Romoland		US	CA					33.74585	-117.17503	America/Los_Angeles	1684
+rottingen		Röttingen		DE	02					49.50969	9.97082	Europe/Berlin	1679
+		Roche		FR	84					45.58723	5.16223	Europe/Paris	1679
+		Rosental an der Kainach		AT	06					47.05192	15.122	Europe/Vienna	1678
+		Ronsberg		DE	02					47.8958	10.41571	Europe/Berlin	1675
+		Rodleben		DE	14					51.89607	12.20061	Europe/Berlin	1673
+		Rondissone		IT	12					45.2463	7.96426	Europe/Rome	1669
+		Ronov nad Doubravou		CZ	86					49.88825	15.53144	Europe/Prague	1668
+		Rose Hill		US	NC					34.82822	-78.02304	America/New_York	1665
+		Roncocesi		IT	05					44.73843	10.57816	Europe/Rome	1662
+roche-a-bateau		Roche-à-Bateau		HT	12					18.18182	-74.00345	America/Port-au-Prince	1662
+rosia de secas		Roşia de Secaş		RO	01					46.05	23.88333	Europe/Bucharest	1660
+		Romaine		AU	06					-41.09944	145.89376	Australia/Hobart	1658
+		Rofrano		IT	04					40.21277	15.42848	Europe/Rome	1655
+		Rothau		FR	44					48.45687	7.20772	Europe/Paris	1653
+rozgalovice		Rožďalovice		CZ	88					50.30476	15.16962	Europe/Prague	1648
+		Rozprza		PL	74					51.30266	19.6457	Europe/Warsaw	1646
+		Roquetoire		FR	32					50.67029	2.34307	Europe/Paris	1643
+		Ronchis		IT	06					45.80792	12.99545	Europe/Rome	1643
+		Rohan		FR	53					48.06885	-2.75307	Europe/Paris	1639
+		Roberts		US	WI					44.98386	-92.55603	America/Chicago	1638
+		Rosepine		US	LA					30.91991	-93.28239	America/Chicago	1634
+		Rossville		US	IN					40.41698	-86.59472	America/Indiana/Indianapolis	1631
+		Roksolany		UA	17					46.17608	30.4568	Europe/Kyiv	1630
+		Roslin		GB	SCT					55.85749	-3.16895	Europe/London	1630
+		Rowhedge		GB	ENG					51.85738	0.94534	Europe/London	1626
+		Rospez		FR	53					48.72943	-3.38453	Europe/Paris	1621
+		Rogoz		RO	25					47.46749	23.93214	Europe/Bucharest	1620
+		Rosedale		AU	07					-38.15452	146.7886	Australia/Melbourne	1620
+		Royston		CA	02					49.64703	-124.9467	America/Vancouver	1616
+roeykkae		Röykkä		FI	01					60.48767	24.64937	Europe/Helsinki	1614
+		Roblin		CA	03					51.22999	-101.3565	America/Winnipeg	1614
+roches-premarie-andille		Roches-Prémarie-Andillé		FR	75					46.48451	0.36979	Europe/Paris	1602
+		Rocky Point		US	NC					34.43517	-77.88776	America/New_York	1602
+		Rock Creek		US	MN					45.75746	-92.96243	America/Chicago	1600
+		Rottleberode		DE	14					51.51636	10.94658	Europe/Berlin	1599
+		Romenay		FR	27					46.50208	5.06904	Europe/Paris	1599
+		Rocklea		AU	04					-27.53917	153.00402	Australia/Brisbane	1596
+		Roksem		BE	VLG					51.16885	3.0329	Europe/Brussels	1594
+		Rothem		NL	05					50.87667	5.73889	Europe/Amsterdam	1590
+		Rouffiac-Tolosan		FR	76					43.66576	1.52521	Europe/Paris	1590
+		Roseville Chase		AU	02					-33.77852	151.19677	Australia/Sydney	1588
+		Rosebud		US	SD					43.23278	-100.85348	America/Chicago	1587
+		Rolampont		FR	44					47.94951	5.2856	Europe/Paris	1584
+		Rocca San Casciano		IT	05					44.05871	11.84274	Europe/Rome	1583
+		Roydon		GB	ENG					51.7718	0.0403	Europe/London	1582
+		Rowledge		GB	ENG					51.1846	-0.82367	Europe/London	1578
+		Rosciano		IT	10					43.8162	12.99992	Europe/Rome	1576
+rodriguez tejeda		Rodríguez Tejeda		MX	30					18.63283	-96.41513	America/Mexico_City	1571
+		Ross		AU	03					-23.74424	133.90358	Australia/Darwin	1571
+rovere della luna		Roverè della Luna		IT	17					46.25008	11.17233	Europe/Rome	1565
+		Rocky Point		US	WA					47.59287	-122.66848	America/Los_Angeles	1564
+roquebilliere		Roquebillière		FR	93					44.01203	7.30727	Europe/Paris	1563
+		Rogalinek		PL	86					52.24945	16.89989	Europe/Warsaw	1563
+		Rogatec		SI	A8					46.22771	15.69861	Europe/Ljubljana	1558
+rosia montana		Roșia Montană		RO	01					46.30669	23.13373	Europe/Bucharest	1556
+		Rodigo		IT	09					45.19912	10.62527	Europe/Rome	1555
+		Roth		DE	08					50.7623	7.70016	Europe/Berlin	1554
+roennaeng		Rönnäng		SE	28					57.93333	11.58333	Europe/Stockholm	1551
+		Roseto		US	PA					40.88065	-75.21462	America/New_York	1549
+		Rosslare		IE	L					52.27184	-6.38989	Europe/Dublin	1547
+		Roccamena		IT	15					37.83824	13.15513	Europe/Rome	1544
+		Rollingwood		US	TX					30.27687	-97.79112	America/Chicago	1543
+		Rosemount		AU	04					-26.6303	152.9997	Australia/Brisbane	1540
+rodelsee		Rödelsee		DE	02					49.7284	10.2436	Europe/Berlin	1536
+		Rognel Heights		US	MD					39.294	-76.6858	America/New_York	1535
+		Rokytnice		CZ	84					49.46592	17.3912	Europe/Prague	1532
+		Rouffignac-Saint-Cernin-de-Reilhac		FR	75					45.05	0.96667	Europe/Paris	1508
+		Ronco		IT	09					45.59611	10.13531	Europe/Rome	1508
+		Rotherfield Peppard		GB	ENG					51.53064	-0.97847	Europe/London	1500
+rogow		Rogów		PL	74					51.81758	19.88654	Europe/Warsaw	1500
+		Rotunda		RO	28					47.0221	26.96266	Europe/Bucharest	1498
+romanesti		Românești		RO	07					47.73141	27.24027	Europe/Bucharest	1497
+		Roztoky		UA	03					48.17414	25.13305	Europe/Kyiv	1496
+		Rosedale		CA	01					51.06356	-114.07908	America/Edmonton	1495
+		Rochfortbridge		IE	L					53.41417	-7.29611	Europe/Dublin	1494
+		Rokiciny		PL	77					49.57243	19.92302	Europe/Warsaw	1491
+		Rohrenfels		DE	02					48.68654	11.15619	Europe/Berlin	1489
+		Rodney Village		US	DE					39.13206	-75.53242	America/New_York	1487
+		Rozendaal		NL	03					52.00583	5.9625	Europe/Amsterdam	1485
+		Roxana		US	IL					38.84838	-90.07622	America/Chicago	1483
+		Romagnano		IT	17					46.01807	11.10563	Europe/Rome	1481
+		Rougemont		CA	10					45.43338	-73.04914	America/Toronto	1481
+		Roccasecca		IT	07					41.55132	13.66711	Europe/Rome	1479
+		Roaming Shores		US	OH					41.64311	-80.82342	America/New_York	1477
+		Ro		IT	05					44.94695	11.76006	Europe/Rome	1473
+		Roseland		US	FL					27.83586	-80.49311	America/New_York	1472
+		Rotondella		IT	02					40.17136	16.52491	Europe/Rome	1467
+		Rogova		RO	26					44.47167	22.80667	Europe/Bucharest	1464
+		Roigheim		DE	01					49.36472	9.34	Europe/Berlin	1462
+		Roccabruna		IT	12					44.47453	7.34373	Europe/Rome	1460
+		Rock Creek		US	AL					33.47705	-87.08027	America/Chicago	1456
+rodbyhavn		Rødbyhavn		DK	20					54.65944	11.35504	Europe/Copenhagen	1445
+		Rotan		US	TX					32.85205	-100.46566	America/Chicago	1442
+rodi		Rodì		IT	15					38.10823	15.16933	Europe/Rome	1436
+		Rothenstein		DE	15					50.85	11.6	Europe/Berlin	1432
+		Romashkino		UA	11					45.25647	33.25517	Europe/Simferopol	1427
+		Robersonville		US	NC					35.82516	-77.24913	America/New_York	1424
+		Rozogi		PL	85					53.48549	21.36223	Europe/Warsaw	1418
+		Rots		FR	28					49.21235	-0.47319	Europe/Paris	1417
+		Rosslyn Park		AU	05					-34.92194	138.67553	Australia/Adelaide	1417
+		Rowley		US	MA					42.71676	-70.87866	America/New_York	1416
+		Rottevalle		NL	02					53.14523	6.10411	Europe/Amsterdam	1415
+		Roa		CI	94					5.29763	-3.33048	Africa/Abidjan	1414
+		Rosthern		CA	11					52.66679	-106.33446	America/Regina	1405
+roeux		Rœux		FR	32					50.29526	2.90073	Europe/Paris	1403
+		Rovnoye		UA	11					45.35134	34.3523	Europe/Simferopol	1399
+		Rogoza		SI	H1					46.5	15.68333	Europe/Ljubljana	1390
+		Roverchiara		IT	20					45.26799	11.2451	Europe/Rome	1390
+		Rohrbach		CH	BE					47.13521	7.81334	Europe/Zurich	1386
+		Rome City		US	IN					41.49616	-85.37665	America/Indiana/Indianapolis	1377
+		Rosalejo		ES	57					39.4366	-4.90821	Europe/Madrid	1376
+rosieres		Rosières		FR	84					45.13287	3.98826	Europe/Paris	1376
+		Rosebud		US	TX					31.07296	-96.9786	America/Chicago	1373
+		Rovensko pod Troskami		CZ	83					50.53532	15.25941	Europe/Prague	1371
+		Roviano		IT	07					42.02643	12.9939	Europe/Rome	1370
+		Rodd Point		AU	02					-33.86662	151.13995	Australia/Sydney	1370
+ronquieres		Ronquières		BE	WAL					50.60853	4.22081	Europe/Brussels	1369
+		Rosice		CZ	86					49.92226	15.95127	Europe/Prague	1368
+		Routot		FR	28					49.378	0.73346	Europe/Paris	1367
+		Rodrigo M. Quevedo		MX	06					29.92056	-107.52062	America/Chihuahua	1367
+rosiori		Roșiori		RO	07					47.76095	26.72167	Europe/Bucharest	1366
+		Roccabianca		IT	05					45.00772	10.21824	Europe/Rome	1365
+		Roybon		FR	84					45.25851	5.24502	Europe/Paris	1364
+		Roebuck		AU	08					-18.1713	122.50116	Australia/Perth	1363
+		Romsley		GB	ENG					52.41996	-2.05695	Europe/London	1360
+rozerieulles		Rozérieulles		FR	44					49.10668	6.08198	Europe/Paris	1360
+		Roan Mountain		US	TN					36.19623	-82.0704	America/New_York	1360
+		Rossum		NL	15					52.35167	6.92222	Europe/Amsterdam	1355
+		Roncone		IT	17					45.9827	10.66817	Europe/Rome	1352
+		Rose Park		AU	05					-34.93039	138.62825	Australia/Adelaide	1351
+		Rosendale Village		US	NY					41.85038	-74.07379	America/New_York	1349
+		Romagnieu		FR	84					45.57061	5.64096	Europe/Paris	1348
+		Rozivka		UA	25					48.57662	22.27989	Europe/Kyiv	1348
+		Rockaway Beach		US	OR					45.61344	-123.94291	America/Los_Angeles	1347
+		Rocherath		BE	WAL					50.43706	6.30049	Europe/Brussels	1340
+		Rovinjsko Selo		HR	04					45.10639	13.71556	Europe/Zagreb	1339
+		Rodersdorf		CH	SO					47.48082	7.45767	Europe/Zurich	1338
+		Roggione		IT	09					45.18378	9.80739	Europe/Rome	1337
+		Rozdolne		UA	08					46.15729	33.23413	Europe/Kyiv	1336
+		Rollegem-Kapelle		BE	VLG					50.8687	3.14635	Europe/Brussels	1335
+		Rozier-en-Donzy		FR	84					45.80069	4.27736	Europe/Paris	1335
+		Rolla		US	ND					48.85778	-99.61792	America/Chicago	1325
+		Roscoe		US	TX					32.44595	-100.53872	America/Chicago	1325
+		Roncaro		IT	09					45.22817	9.27545	Europe/Rome	1324
+		Rozsishky		UA	01					48.77695	30.03666	Europe/Kyiv	1323
+		Rochegude		FR	84					44.24414	4.82719	Europe/Paris	1322
+		Rosehearty		GB	SCT					57.697	-2.11322	Europe/London	1320
+		Ronta		IT	16					44.0031	11.42894	Europe/Rome	1313
+		Romerillo		MX	05					16.76528	-92.5675	America/Mexico_City	1310
+		Roland		US	IA					42.16637	-93.50188	America/Chicago	1304
+		Rock Hall		US	MD					39.13817	-76.23495	America/New_York	1303
+rogow		Rogów		PL	84					51.20414	20.43483	Europe/Warsaw	1300
+		Rokiciny-Kolonia		PL	74					51.66468	19.78312	Europe/Warsaw	1300
+ronca		Roncà		IT	20					45.47987	11.29323	Europe/Rome	1294
+		Robeasca		RO	11					45.16	27.141	Europe/Bucharest	1290
+royitika		Royítika		GR	ESYE23					38.18268	21.68414	Europe/Athens	1288
+		Rodrigo		MX	24					21.89158	-100.95363	America/Mexico_City	1284
+rougemont-le-chateau		Rougemont-le-Château		FR	27					47.73532	6.9669	Europe/Paris	1282
+		Rogerville		FR	28					49.50296	0.26516	Europe/Paris	1282
+		Rossville		US	IL					40.3792	-87.66863	America/Chicago	1282
+		Roskow		DE	11					52.47237	12.71886	Europe/Berlin	1281
+romani		Români		RO	39					44.9731	24.20513	Europe/Bucharest	1280
+		Rotta		IT	09					45.16242	9.14564	Europe/Rome	1278
+rotova		Rótova		ES	60					38.93205	-0.25765	Europe/Madrid	1277
+		Royalston		US	MA					42.67759	-72.18786	America/New_York	1276
+		Rockanje		NL	11					51.87167	4.07083	Europe/Amsterdam	1275
+		Rosemont Homeowners/Tenants		US	MD					39.29434	-76.65759	America/New_York	1273
+		Rockway		CA	08					43.43525	-80.46226	America/Toronto	1266
+		Roslyn Estates		US	NY					40.79427	-73.66041	America/New_York	1265
+		Roztoka		UA	25					48.8945	22.87823	Europe/Kyiv	1264
+		Romanswiller		FR	44					48.64556	7.40762	Europe/Paris	1262
+		Roquefort		FR	75					44.17412	0.55871	Europe/Paris	1261
+		Rosneath		GB	SCT					56.00985	-4.80151	Europe/London	1260
+roknaes		Roknäs		SE	14					65.35	21.2	Europe/Stockholm	1259
+		Roussillon		FR	93					43.90239	5.29274	Europe/Paris	1254
+		Romashki		RU	42					60.72115	29.80833	Europe/Moscow	1253
+		Roncegno		IT	17					46.04934	11.40824	Europe/Rome	1252
+		Roisin		BE	WAL					50.33237	3.69553	Europe/Brussels	1251
+		Ronago		IT	09					45.83228	8.98364	Europe/Rome	1251
+		Rodeano		IT	06					46.11085	13.0111	Europe/Rome	1241
+		Rosishka		UA	25					47.98809	24.06881	Europe/Kyiv	1240
+		Rongy		BE	WAL					50.50724	3.3895	Europe/Brussels	1240
+		Roncofreddo-Santa Paola		IT	05					44.04251	12.31523	Europe/Rome	1237
+		Rose		IT	03					39.39932	16.29446	Europe/Rome	1235
+rozsretszolo		Rozsrétszőlő		HU	18					47.9	21.7	Europe/Budapest	1234
+		Rougemont		FR	27					47.48211	6.35574	Europe/Paris	1234
+		Rock Port		US	MO					40.41111	-95.51693	America/Chicago	1232
+		Rogersville		US	AL					34.82578	-87.29676	America/Chicago	1231
+		Rothes		GB	SCT					57.52624	-3.20663	Europe/London	1230
+		Rosegaferro		IT	20					45.34361	10.80854	Europe/Rome	1229
+		Rowde		GB	ENG					51.36325	-2.03098	Europe/London	1223
+		Rosa Sanchez		PR	151					18.06163	-65.9135	America/Puerto_Rico	1221
+roscani		Roșcani		RO	34					47.53346	26.54909	Europe/Bucharest	1220
+		Roccaraso		IT	01					41.84872	14.07846	Europe/Rome	1218
+rosiori		Roșiori		RO	26					44.25633	22.92838	Europe/Bucharest	1217
+		Rosenow		DE	12					53.62966	13.03849	Europe/Berlin	1215
+		Royalton		US	MN					45.82997	-94.29361	America/Chicago	1215
+		Rovine		RO	22					44.6954	27.09364	Europe/Bucharest	1214
+		Rosales		MX	26					27.13239	-109.44021	America/Hermosillo	1214
+		Rosenau am Sonntagberg		AT	03					48.00778	14.73927	Europe/Vienna	1213
+		Rogers		US	TX					30.93157	-97.22666	America/Chicago	1211
+		Rouchovany		CZ	80					49.07036	16.1076	Europe/Prague	1210
+rovies		Roviés		GR	ESYE24					38.80971	23.23073	Europe/Athens	1206
+		Roclenge-sur-Geer		BE	WAL					50.75688	5.59444	Europe/Brussels	1203
+		Roseland		US	LA					30.76491	-90.51176	America/Chicago	1203
+		Roseboro		US	NC					34.95295	-78.50862	America/New_York	1203
+		Rock		GB	ENG					50.54978	-4.90462	Europe/London	1203
+rogozno		Rogóźno		PL	80					50.07367	22.37486	Europe/Warsaw	1200
+rohrbach an der goelsen		Rohrbach an der Gölsen		AT	03					48.04699	15.74169	Europe/Vienna	1199
+		Roye		FR	27					47.66995	6.54139	Europe/Paris	1195
+rochetaillee-sur-saone		Rochetaillée-sur-Saône		FR	84					45.85	4.85	Europe/Paris	1194
+		Rogersville		CA	04					46.73452	-65.42705	America/Moncton	1193
+		Rovantsi		UA	24					50.7291	25.34611	Europe/Kyiv	1188
+		Robbins		US	NC					35.43403	-79.58697	America/New_York	1184
+		Ronco Biellese		IT	12					45.57846	8.09072	Europe/Rome	1181
+rofingen		Röfingen		DE	02					48.42442	10.44268	Europe/Berlin	1179
+		Romero de Torres		MX	16					20.02465	-102.25345	America/Mexico_City	1179
+romero de guzman		Romero de Guzmán		MX	16					20.03023	-102.25803	America/Mexico_City	1177
+		Royston Park		AU	05					-34.89757	138.6315	Australia/Adelaide	1177
+		Rodengo		IT	17					46.8	11.7	Europe/Rome	1170
+		Robins Air Force Base		US	GA					32.60911	-83.58444	America/New_York	1170
+		Rolleville		FR	28					49.58232	0.21177	Europe/Paris	1164
+		Ropewalk Lane		CA	05					47.55674	-52.73588	America/St_Johns	1163
+rosiori		Roșiori		RO	05					47.25677	21.95209	Europe/Bucharest	1162
+		Rodengo - Rodeneck		IT	17					46.77953	11.69048	Europe/Rome	1157
+		Rosemont		CA	01					51.07797	-114.09079	America/Edmonton	1155
+rogozno		Rogóźno		PL	75					50.46417	23.39041	Europe/Warsaw	1153
+		Rosharon		US	TX					29.35218	-95.46022	America/Chicago	1152
+		Roz-Landrieux		FR	53					48.54326	-1.81558	Europe/Paris	1151
+		Rougiers		FR	93					43.39233	5.85112	Europe/Paris	1148
+		Robecq		FR	32					50.59608	2.56262	Europe/Paris	1147
+		Roseto Valfortore		IT	13					41.37544	15.09824	Europe/Rome	1145
+		Rota Greca		IT	03					39.46703	16.11412	Europe/Rome	1143
+		Roccanova		IT	02					40.2125	16.20429	Europe/Rome	1142
+		Rohr im Kremstal		AT	04					48.06864	14.19306	Europe/Vienna	1142
+rodotopi		Rodotópi		GR	ESYE21					39.70822	20.72656	Europe/Athens	1140
+		Royalton		US	IL					37.87699	-89.11452	America/Chicago	1138
+		Rossville		US	KS					39.13611	-95.95166	America/Chicago	1137
+		Roumare		FR	28					49.51008	0.97422	Europe/Paris	1131
+		Ross Creek		AU	07					-37.65	143.75	Australia/Melbourne	1125
+		Roosteren		NL	05					51.08333	5.81806	Europe/Amsterdam	1125
+		Rokytne		UA	18					49.14189	33.53137	Europe/Kyiv	1124
+		Rosario		IT	03					39.29104	16.23125	Europe/Rome	1122
+		Roddi		IT	12					44.67964	7.97544	Europe/Rome	1121
+		Rochelle		US	GA					31.95101	-83.45627	America/New_York	1120
+rozna dolina		Rožna Dolina		SI	L6					45.94194	13.66779	Europe/Ljubljana	1118
+		Rocksprings		US	TX					30.01576	-100.20536	America/Chicago	1116
+rosh zurim		Rosh Ẕurim		PS	WE					31.66796	35.12634	Asia/Jerusalem	1115
+		Ronco		IT	09					45.52668	9.35921	Europe/Rome	1115
+rotgla y corbera		Rotglá y Corbera		ES	60					39.00465	-0.56482	Europe/Madrid	1114
+		Rohovce		SK	07					47.99612	17.41142	Europe/Bratislava	1114
+		Rockford		US	OH					40.68783	-84.64663	America/New_York	1107
+		Rodero		IT	09					45.82398	8.91523	Europe/Rome	1102
+		Rozoy-sur-Serre		FR	32					49.70956	4.12902	Europe/Paris	1101
+		Rozwadza		PL	79					50.43493	18.0998	Europe/Warsaw	1100
+		Rockford		US	OH					40.47701	-81.30844	America/New_York	1100
+		Rosenhayn		US	NJ					39.47817	-75.13129	America/New_York	1098
+		Robe		AU	05					-37.16387	139.76026	Australia/Adelaide	1096
+		Rokitno Szlacheckie		PL	83					50.43195	19.43293	Europe/Warsaw	1094
+		Roana		IT	20					45.87696	11.45274	Europe/Rome	1093
+		Roslyn Harbor		US	NY					40.81649	-73.63707	America/New_York	1093
+		Roxton		CA	10					45.55084	-72.51516	America/Toronto	1093
+		Roden		DE	02					49.89556	9.62639	Europe/Berlin	1089
+		Rozdrojovice		CZ	78					49.25464	16.50993	Europe/Prague	1089
+		Rothenfels		DE	02					49.89135	9.5926	Europe/Berlin	1088
+		Rouziers-de-Touraine		FR	24					47.5172	0.64848	Europe/Paris	1084
+		Rocchetta a Volturno		IT	11					41.62582	14.08902	Europe/Rome	1083
+		Rocherlea		AU	06					-41.38083	147.15738	Australia/Hobart	1083
+		Rocca di Mezzo		IT	01					42.20441	13.5184	Europe/Rome	1082
+		Rosiclare		US	IL					37.42366	-88.34615	America/Chicago	1082
+		Rohrsen		DE	06					52.70463	9.23967	Europe/Berlin	1080
+rojas de cuauhtemoc		Rojas de Cuauhtémoc		MX	20					17.00628	-96.61856	America/Mexico_City	1080
+		Roncherolles-sur-le-Vivier		FR	28					49.46667	1.18333	Europe/Paris	1076
+		Romagny		FR	28					48.63931	-0.96605	Europe/Paris	1076
+		Rotello		IT	11					41.74776	15.00608	Europe/Rome	1072
+		Roghudi		IT	03					37.92499	15.76537	Europe/Rome	1066
+		Roata Rossi		IT	12					44.44383	7.52572	Europe/Rome	1063
+		Rohr		DE	15					50.57644	10.49725	Europe/Berlin	1062
+		Roscommon		US	MI					44.49835	-84.59197	America/Detroit	1061
+		Rothienorman		GB	SCT					57.41145	-2.46455	Europe/London	1060
+		Roussay		FR	52					47.09011	-1.06417	Europe/Paris	1060
+		Roulans		FR	27					47.31553	6.22901	Europe/Paris	1052
+		Rowland		US	NC					34.53655	-79.29143	America/New_York	1050
+		Rozkvit		UA	17					47.12262	30.61618	Europe/Kyiv	1050
+		Roztoky		CZ	88					50.02671	13.86787	Europe/Prague	1048
+		Rottanova		IT	20					45.14361	12.01849	Europe/Rome	1046
+		Roccavivi		IT	01					41.81214	13.53662	Europe/Rome	1046
+rosieres		Rosières		FR	84					44.48325	4.25763	Europe/Paris	1044
+		Rosendale		US	WI					43.80776	-88.67483	America/Chicago	1043
+		Roz-sur-Couesnon		FR	53					48.58842	-1.59255	Europe/Paris	1038
+rostamabad		Rostamābād		IR	03					32.08913	50.54655	Asia/Tehran	1037
+		Ronchi di Campanile		IT	20					45.4579	11.77483	Europe/Rome	1037
+rovisce		Rovišće		HR	01					45.94472	16.735	Europe/Zagreb	1033
+		Roggendorf		DE	12					53.69292	11.0144	Europe/Berlin	1029
+		Roscanvel		FR	53					48.3152	-4.54937	Europe/Paris	1027
+		Rode		GB	ENG					51.2839	-2.28141	Europe/London	1025
+		Royalton		US	PA					40.18731	-76.72997	America/New_York	1023
+		Robert Lee		US	TX					31.89237	-100.48482	America/Chicago	1020
+		Rockwell		US	IA					42.98524	-93.19187	America/Chicago	1019
+		Rome		US	ME					44.58506	-69.86922	America/New_York	1019
+		Roitham		AT	04					48.02432	13.82166	Europe/Vienna	1017
+		Rozivka		UA	17					46.04445	29.89882	Europe/Kyiv	1010
+		Rozdolne		UA	11					45.36068	34.85468	Europe/Simferopol	1008
+		Rolfs		SE	14					65.85	23.11667	Europe/Stockholm	1001
+		Rowley Regis		GB	ENG					52.48292	-2.04376	Europe/London	1001
+		Roesbrugge-Haringe		BE	VLG					50.9181	2.62538	Europe/Brussels	1001
+		Rohrbach an der Lafnitz		AT	06					47.38333	16.0	Europe/Vienna	994
+		Rocchetta Tanaro		IT	12					44.85865	8.34564	Europe/Rome	987
+roccaforte mondovi		Roccaforte Mondovì		IT	12					44.31721	7.74426	Europe/Rome	975
+		Rock Sound		BS	52					24.86618	-76.15996	America/Nassau	961
+rogozno		Rogóźno		PL	73					53.53587	18.92859	Europe/Warsaw	960
+		Rogoznica		HR	13					43.53433	15.96824	Europe/Zagreb	960
+		Rotenturm an der Pinka		AT	01					47.25	16.25	Europe/Vienna	954
+		Ronzo-Chienis		IT	17					45.8896	10.95008	Europe/Rome	949
+		Roshchino		UA	11					45.60916	34.37992	Europe/Simferopol	928
+		Roccamandolfi		IT	11					41.49583	14.35217	Europe/Rome	913
+		Roure		IT	12					45.00214	7.13161	Europe/Rome	897
+		Rocca Santo Stefano		IT	07					41.91052	13.02379	Europe/Rome	889
+		Rometta		IT	15					38.17007	15.41429	Europe/Rome	867
+		Rota d'Imagna		IT	09					45.83088	9.51225	Europe/Rome	856
+		Rovescala		IT	09					45.00696	9.34586	Europe/Rome	852
+		Roos		GB	ENG					53.75292	-0.04463	Europe/London	846
+		Roccagloriosa		IT	04					40.10628	15.43642	Europe/Rome	816
+		Roscigno		IT	04					40.39997	15.34585	Europe/Rome	815
+		Rosendal		NO	46					59.98589	6.01157	Europe/Oslo	804
+		Rosalie		DM	03					15.36667	-61.26667	America/Dominica	802
+		Rocca Imperiale		IT	03					40.11014	16.57822	Europe/Rome	799
+		Rozdol		UA	26					47.28277	35.39226	Europe/Kyiv	770
+		Rokitno		PL	75					52.12142	23.29514	Europe/Warsaw	747
+		Roccasecca dei Volsci		IT	07					41.47852	13.2128	Europe/Rome	740
+		Roccavivara		IT	11					41.83336	14.60013	Europe/Rome	739
+roveredo di gua		Roveredo di Guà		IT	20					45.27309	11.4442	Europe/Rome	737
+		Roletto		IT	12					44.92444	7.33232	Europe/Rome	734
+		Roccaspinalveti-Santa Giusta		IT	01					41.94233	14.47092	Europe/Rome	732
+		Romeno		IT	17					46.39452	11.1192	Europe/Rome	731
+roperuelos del paramo		Roperuelos del Páramo		ES	55					42.2378	-5.78235	Europe/Madrid	725
+		Roiate		IT	07					41.87332	13.06627	Europe/Rome	724
+		Rovasenda		IT	12					45.53866	8.31592	Europe/Rome	721
+		Roccavignale		IT	08					44.36124	8.19055	Europe/Rome	710
+		Roccavaldina		IT	15					38.18296	15.37402	Europe/Rome	709
+		Rondos		PE	10					-9.98395	-76.68904	America/Lima	709
+		Roeser		LU	ES					49.53721	6.14629	Europe/Luxembourg	708
+		Rokiciny		PL	74					51.65078	19.80191	Europe/Warsaw	699
+		Rocca di Botte		IT	01					42.03102	13.07185	Europe/Rome	695
+		Roccella Valdemone		IT	15					37.93289	15.00997	Europe/Rome	691
+roscani		Roșcani		RO	23					47.45581	27.40021	Europe/Bucharest	683
+		Rosport		LU	EC					49.8047	6.50532	Europe/Luxembourg	681
+roeschitz		Röschitz		AT	03					48.66569	15.88659	Europe/Vienna	675
+rosciszewo		Rościszewo		PL	78					52.90331	19.77419	Europe/Warsaw	668
+		Rocca San Giovanni		IT	01					42.24604	14.46162	Europe/Rome	666
+		Robres		ES	52					41.86746	-0.46094	Europe/Madrid	664
+		Rossana		IT	12					44.5447	7.43193	Europe/Rome	625
+		Roby		US	TX					32.74483	-100.37761	America/Chicago	621
+		Rosciano		IT	01					42.32227	14.04555	Europe/Rome	620
+		Rocchetta Nuova		IT	11					41.62375	14.08574	Europe/Rome	608
+		Rocca Canavese		IT	12					45.3087	7.57875	Europe/Rome	605
+		Roseto Capo Spulico		IT	03					39.98643	16.60363	Europe/Rome	604
+		Robbinsville		US	NC					35.32287	-83.8074	America/New_York	598
+		Rodello		IT	12					44.62854	8.05684	Europe/Rome	593
+		Romana		IT	14					40.48439	8.58571	Europe/Rome	578
+		Rohrberg		AT	07					47.23333	11.91667	Europe/Vienna	574
+		Roccacasale		IT	01					42.12249	13.88758	Europe/Rome	566
+		Roskoshnoye		UA	11					45.65187	34.11552	Europe/Simferopol	559
+		Rogolo		IT	09					46.13721	9.48528	Europe/Rome	555
+		Rosasco		IT	09					45.25031	8.5793	Europe/Rome	547
+		Rogowo		PL	73					52.97712	19.38486	Europe/Warsaw	540
+rollan		Rollán		ES	55					40.9623	-5.91753	Europe/Madrid	538
+		Roccabascerana		IT	04					41.01842	14.71684	Europe/Rome	534
+		Robleda		ES	55					40.38469	-6.60726	Europe/Madrid	533
+		Roccasicura		IT	11					41.69676	14.23065	Europe/Rome	531
+		Roppolo		IT	12					45.42056	8.06972	Europe/Rome	530
+		Roccaforte del Greco		IT	03					38.04751	15.89198	Europe/Rome	520
+rondon		Rondón		CO	36					5.35642	-73.20918	America/Bogota	504
+		Ronsecco		IT	12					45.25284	8.27749	Europe/Rome	503
+		Rotzo		IT	20					45.8619	11.39619	Europe/Rome	503
+		Rosaspata		PE	21					-15.23443	-69.52738	America/Lima	478
+		Rohr im Gebirge		AT	03					47.89471	15.73603	Europe/Vienna	476
+		Robleda-Cervantes		ES	55					42.08246	-6.59414	Europe/Madrid	475
+		Rosegg		AT	02					46.58833	14.01718	Europe/Vienna	468
+		Robledillo de Trujillo		ES	57					39.26956	-5.98001	Europe/Madrid	462
+		Rohrau		AT	03					48.06667	16.85	Europe/Vienna	451
+		Rockford		US	AL					32.88957	-86.21969	America/Chicago	449
+rouge		Rõuge		EE	21					57.72778	26.90972	Europe/Tallinn	442
+		Robledo		ES	54					38.75807	-2.45042	Europe/Madrid	420
+		Roccasparvera		IT	12					44.34213	7.44153	Europe/Rome	410
+		Rotella		IT	10					42.95435	13.55849	Europe/Rome	406
+		Rovira Arriba		PA	02					8.6389	-82.50341	America/Panama	403
+		Rosignano Monferrato		IT	12					45.08055	8.39974	Europe/Rome	400
+		Rocca Massima		IT	07					41.67907	12.92116	Europe/Rome	392
+		Roccamorice		IT	01					42.21274	14.02531	Europe/Rome	388
+		Ronzone		IT	17					46.42437	11.15275	Europe/Rome	385
+		Robledollano		ES	57					39.60962	-5.50855	Europe/Madrid	380
+		Rohr im Burgenland		AT	01					47.11667	16.16667	Europe/Vienna	380
+		Roccascalegna		IT	01					42.06212	14.30802	Europe/Rome	378
+		Rossi		IT	08					44.00029	8.05884	Europe/Rome	364
+		Rocca San Felice		IT	04					40.95014	15.16656	Europe/Rome	358
+roens		Röns		AT	08					47.21667	9.7	Europe/Vienna	352
+		Roxton		GB	ENG					52.17756	-0.31594	Europe/London	348
+		Rognano		IT	09					45.28847	9.09025	Europe/Rome	347
+		Rodezno		ES	27					42.52576	-2.84597	Europe/Madrid	335
+		Rocca Grimalda		IT	12					44.67145	8.64845	Europe/Rome	330
+		Rocca di Cambio		IT	01					42.23755	13.48906	Europe/Rome	320
+		Robledillo de la Vera		ES	57					40.10093	-5.58896	Europe/Madrid	314
+		Roccaromana		IT	04					41.2736	14.2219	Europe/Rome	302
+		Roccantica		IT	07					42.32073	12.69398	Europe/Rome	300
+rondocan		Rondocán		PE	08					-13.77931	-71.78189	America/Lima	289
+rovere veronese		Roverè Veronese		IT	20					45.59329	11.06999	Europe/Rome	281
+		Roccagiovine		IT	07					42.05069	12.89925	Europe/Rome	280
+royuela de rio franco		Royuela de Río Franco		ES	55					42.00217	-3.95547	Europe/Madrid	279
+		Rocca d'Arazzo		IT	12					44.87205	8.28464	Europe/Rome	274
+		Rocchetta Nervina		IT	08					43.88988	7.60071	Europe/Rome	268
+		Roncola		IT	09					45.76868	9.56065	Europe/Rome	268
+		Rosora		IT	10					43.48336	13.06819	Europe/Rome	264
+		Roccalbegna		IT	16					42.7863	11.50788	Europe/Rome	260
+		Romagnese		IT	09					44.84131	9.3281	Europe/Rome	259
+		Robecco Pavese		IT	09					45.04836	9.15015	Europe/Rome	256
+		Rocchetta		IT	04					41.23716	14.15765	Europe/Rome	255
+royrvik		Røyrvik		NO	21					64.88394	13.56256	Europe/Oslo	254
+rogasovci		Rogašovci		SI	A6					46.79781	16.03608	Europe/Ljubljana	254
+		Roncobello		IT	09					45.95569	9.75235	Europe/Rome	246
+		Roapiana		IT	12					44.34079	7.82329	Europe/Rome	245
+		Roccafiorita		IT	15					37.93086	15.26739	Europe/Rome	228
+		Royuela		ES	52					40.37846	-1.51337	Europe/Madrid	222
+		Robliza de Cojos		ES	55					40.86766	-5.97786	Europe/Madrid	221
+		Rosello		IT	01					41.90116	14.34919	Europe/Rome	212
+roethelstein		Röthelstein		AT	06					47.31667	15.36667	Europe/Vienna	201
+		Rocca di Cave		IT	07					41.84589	12.94509	Europe/Rome	200
+		Rocca Pia		IT	01					41.93429	13.97726	Europe/Rome	183
+		Roburent		IT	12					44.30633	7.89224	Europe/Rome	183
+		Rocca Canterano		IT	07					41.95652	13.02179	Europe/Rome	179
+		Ronco Canavese		IT	12					45.50081	7.54702	Europe/Rome	177
+		Rocca Pietore		IT	20					46.43392	11.97679	Europe/Rome	174
+		Romangordo		ES	57					39.74199	-5.70081	Europe/Madrid	158
+		Roio del Sangro		IT	01					41.91153	14.37382	Europe/Rome	158
+		Rocca d'Arce		IT	07					41.58712	13.58511	Europe/Rome	157
+roehrenbach		Röhrenbach		AT	03					48.65	15.5	Europe/Vienna	152
+		Robledillo de Gata		ES	57					40.32234	-6.47129	Europe/Madrid	150
+		Rocchetta di Vara		IT	08					44.25059	9.75791	Europe/Rome	149
+		Roddino		IT	12					44.57384	8.01914	Europe/Rome	146
+		Rodeo Viejo		PA	10					8.11506	-81.31593	America/Panama	140
+		Rocchetta Palafea		IT	12					44.70744	8.34534	Europe/Rome	139
+		Rocca Sinibalda		IT	07					42.27215	12.92469	Europe/Rome	136
+		Romanones		ES	54					40.57149	-2.99072	Europe/Madrid	131
+		Roda de Eresma		ES	55					41.02852	-4.1813	Europe/Madrid	128
+		Robledillo de Mohernando		ES	54					40.85118	-3.23162	Europe/Madrid	122
+		Roaschia		IT	12					44.27023	7.45573	Europe/Rome	120
+		Rossa		IT	12					45.83327	8.12432	Europe/Rome	117
+		Rocchetta Belbo		IT	12					44.63604	8.17534	Europe/Rome	115
+		Romanos		ES	52					41.12636	-1.27502	Europe/Madrid	114
+		Robledo de Corpes		ES	54					41.11838	-2.95	Europe/Madrid	107
+		Rocchetta Ligure		IT	12					44.70655	9.05046	Europe/Rome	107
+		Robladillo		ES	55					41.60838	-4.90992	Europe/Madrid	106
+		Robella		IT	12					45.10165	8.10193	Europe/Rome	105
+rora		Rorà		IT	12					44.79214	7.19902	Europe/Rome	105
+		Robledillo de la Jara		ES	29					40.95054	-3.52181	Europe/Madrid	102
+		Rovegno		IT	08					44.57675	9.27917	Europe/Rome	98
+rozalen del monte		Rozalén del Monte		ES	54					39.99083	-2.80525	Europe/Madrid	94
+		Rocca De' Baldi		IT	12					44.42363	7.76114	Europe/Rome	93
+rodenas		Ródenas		ES	52					40.64076	-1.51617	Europe/Madrid	91
+		Rosazza		IT	12					45.67576	7.97712	Europe/Rome	87
+		Rojas		ES	55					42.57781	-3.44195	Europe/Madrid	81
+		Roatto		IT	12					44.95205	8.02693	Europe/Rome	71
+		Roccaverano		IT	12					44.59224	8.27214	Europe/Rome	65
+rocca ciglie		Rocca Cigliè		IT	12					44.44523	7.95094	Europe/Rome	60
+		Romanillos de Atienza		ES	54					41.26667	-2.9	Europe/Madrid	59
+		Ronchi Valsugana		IT	17					46.06841	11.43519	Europe/Rome	58
+		Rollamienta		ES	55					41.92592	-2.53125	Europe/Madrid	49
+		Rondanina		IT	08					44.56325	9.21806	Europe/Rome	41
+		Robres del Castillo		ES	27					42.27593	-2.29245	Europe/Madrid	39
+		Roturas		ES	55					41.66791	-4.11901	Europe/Madrid	32
+		Roccaforte Ligure		IT	12					44.6778	9.028	Europe/Rome	26
+		Rongelap		MH	350					11.16351	166.89408	Pacific/Majuro	19
+		Roascio		IT	12					44.41714	8.02234	Europe/Rome	4
+	रोल्पा	Rolpa	रोल्पा	NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.38442	82.62542	Asia/Kathmandu	0
+romanesti		Româneşti		RO	23					47.28333	27.31667	Europe/Bucharest	0
+romanasi		Românaşi		RO	31					47.1	23.18333	Europe/Bucharest	0
+		Rotmistrivka		UA	01					49.14828	31.71277	Europe/Kyiv	0
+		Rozsosha		UA	09					49.34036	26.8863	Europe/Kyiv	0
+		Romanivka		UA	27					50.57708	27.76105	Europe/Kyiv	0
+		Rokytne		UA	13					49.68698	30.47249	Europe/Kyiv	0
+		Rossosz		PL	75					51.85836	23.1374	Europe/Warsaw	0
+roshtqal'a		Roshtqal’a		TJ	01					37.25827	71.82591	Asia/Dushanbe	0
+rolebas		Rolebās		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.71467	83.83229	Asia/Kathmandu	0
+		Roghun		TJ	RR					38.69331	69.73692	Asia/Dushanbe	0
+		Rostovka		RU	54					55.01685	73.58118	Asia/Omsk	0
+		Rong Kham		TH	23					16.26943	103.74689	Asia/Bangkok	0
+		Rokan		ID	37					0.5698	100.4075	Asia/Jakarta	0
+		Robatal		ID	08					-7.0009	113.28	Asia/Jakarta	0
+		Rosario		PH	01					16.2304	120.4863	Asia/Manila	0
+		Rosario		PH	40					14.41827	120.8577	Asia/Manila	0
+		Rosario		PH	40					13.84544	121.20478	Asia/Manila	0
+		Rosario		PH	08					12.5223	124.425	Asia/Manila	0
+		Rosario		PH	13					8.38694	126.00333	Asia/Manila	0
+		Ronda		PH	07					9.999	123.4095	Asia/Manila	0
+		Rongshui		CN	16					25.06641	109.25049	Asia/Shanghai	0
+		Rongmei		CN	12					29.89333	110.02611	Asia/Shanghai	0
+		Rongjiawan		CN	11					29.15	113.10243	Asia/Shanghai	0
+		Rongjiang		CN	03					25.66247	114.75034	Asia/Shanghai	0
+		Rongcheng		CN	10					39.053	115.85989	Asia/Shanghai	0
+		Rongcheng		CN	01					30.64281	117.83515	Asia/Shanghai	0
+		Rongxian		CN	16					22.85794	110.55079	Asia/Shanghai	0
+rong'an		Rong’an		CN	16					25.22052	109.40274	Asia/Shanghai	0
+		Roni		NG	39					12.65862	8.26505	Africa/Lagos	0
+		Rogo		NG	29					11.55237	7.82253	Africa/Lagos	0
+		Rouadi		MA	01					35.14119	-4.13631	Africa/Casablanca	0
+		Rowlstone		GB	ENG					51.93333	-2.91667	Europe/London	0
+		Rothley		GB	ENG					55.18333	-1.91667	Europe/London	0
+		Rossington		GB	ENG					53.47931	-1.0619	Europe/London	0
+		Romsley		GB	ENG					52.45	-2.31667	Europe/London	0
+		Romaldkirk		GB	ENG					54.5944	-2.01058	Europe/London	0
+		Rokeby		GB	ENG					54.51667	-1.86667	Europe/London	0
+		Rochester		GB	ENG					55.2752	-2.2649	Europe/London	0
+ronninge		Rönninge		SE	26					59.2	17.73333	Europe/Stockholm	0
+		Rozas de Puerto Real		ES	29					40.31667	-4.48333	Europe/Madrid	0
+		Rois		ES	58					42.76295	-8.70528	Europe/Madrid	0
+		Robregordo		ES	29					41.10657	-3.59369	Europe/Madrid	0
+		Roales		ES	55					41.5517	-5.77211	Europe/Madrid	0
+rost		Røst		NO	09					67.51754	12.1176	Europe/Oslo	0
+		Rollag		NO	04					59.98431	9.29644	Europe/Oslo	0
+		Roa		NO	01					60.29093	10.61585	Europe/Oslo	0
+		Rodeio		BR	26					-26.92278	-49.36639	America/Sao_Paulo	0
+		Rocafuerte		EC	09					1.06735	-79.37374	America/Guayaquil	0
+		Roque		PE	22					-6.4	-76.8	America/Lima	0
+		Rocchacc		PE	03					-13.44028	-73.60023	America/Lima	0
+		Rottenschwil		CH	AG					47.31375	8.36137	Europe/Zurich	0
+		Rowokangkung		ID	08					-8.1945	113.3297	Asia/Jakarta	0
+rodberg		Rødberg		NO	04					60.26722	8.94721	Europe/Oslo	0
+		Rolkholagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.183	81.1978	Asia/Kathmandu	0
+		Roktawa		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.10762	86.95759	Asia/Kathmandu	0
+		Rolla		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.93865	86.98334	Asia/Kathmandu	0
+		Roktang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.97086	87.12755	Asia/Kathmandu	0
+		Rokegalli		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.09442	87.15016	Asia/Kathmandu	0
+		Rodinagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.61008	84.28502	Asia/Kathmandu	0
+		Rodkatya		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30902	80.54555	Asia/Kathmandu	0
+		Rodange		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2677	80.50808	Asia/Kathmandu	0
+		Rodange		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26027	80.5135	Asia/Kathmandu	0
+		Rokholagaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32299	80.62753	Asia/Kathmandu	0
+		Rolli		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3296	80.55425	Asia/Kathmandu	0
+		Rola		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34162	80.56	Asia/Kathmandu	0
+		Rokhayebada		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.86813	81.61934	Asia/Kathmandu	0
+		Rowati		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.76478	81.73221	Asia/Kathmandu	0
+		Rotali		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.83349	81.85341	Asia/Kathmandu	0
+		Rol		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.06228	81.48072	Asia/Kathmandu	0
+		Rohati		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.06766	81.51051	Asia/Kathmandu	0
+		Rokayabada		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.98429	81.514	Asia/Kathmandu	0
+		Roti Pokhari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.19225	82.20357	Asia/Kathmandu	0
+		Rokindanda		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.97401	82.66972	Asia/Kathmandu	0
+		Rokindada		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.96813	82.66699	Asia/Kathmandu	0
+		Rohaniwa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.85544	82.38318	Asia/Kathmandu	0
+		Roinighari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.1653	82.23445	Asia/Kathmandu	0
+		Rohani		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.8922	82.64315	Asia/Kathmandu	0
+		Rol		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.72486	80.50623	Asia/Kathmandu	0
+		Rotes		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75707	84.78568	Asia/Kathmandu	0
+		Rooah		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.74945	84.71237	Asia/Kathmandu	0
+		Robang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75289	84.69371	Asia/Kathmandu	0
+		Rolte		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20569	81.40592	Asia/Kathmandu	0
+		Rojinai		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.69968	86.00748	Asia/Kathmandu	0
+		Rolwaling		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.88875	86.52334	Asia/Kathmandu	0
+		Rolkharikhola		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.70689	85.95444	Asia/Kathmandu	0
+		Rosi		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.6362	86.25883	Asia/Kathmandu	0
+		Roka Bada		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.00772	82.66625	Asia/Kathmandu	0
+		Rotepani		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.02243	83.20471	Asia/Kathmandu	0
+		Rokayagaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41495	80.91151	Asia/Kathmandu	0
+		Rol		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30234	80.9111	Asia/Kathmandu	0
+		Rokaya Nara		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3391	80.93655	Asia/Kathmandu	0
+		Rodin		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34593	80.86355	Asia/Kathmandu	0
+		Rol		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01863	80.8983	Asia/Kathmandu	0
+		Rowa		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38645	81.03152	Asia/Kathmandu	0
+		Ropeway Station		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.18952	84.71697	Asia/Kathmandu	0
+		Rohatepani		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.00347	84.61611	Asia/Kathmandu	0
+		Rogdiswara		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.95217	84.58373	Asia/Kathmandu	0
+		Ropway Station		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.2004	84.73854	Asia/Kathmandu	0
+		Rokachaur		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.1101	83.15666	Asia/Kathmandu	0
+		Rokaya Bada		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.64445	81.75086	Asia/Kathmandu	0
+		Rodikot		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.82273	81.96125	Asia/Kathmandu	0
+		Robang		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.42182	82.9703	Asia/Kathmandu	0
+		Rokaye Bada		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.66552	81.85895	Asia/Kathmandu	0
+		Rohote		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.12527	83.60954	Asia/Kathmandu	0
+		Ropali		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.81796	82.12892	Asia/Kathmandu	0
+		Rokagaun		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.76209	82.1231	Asia/Kathmandu	0
+		Rokayagaun		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.67933	82.18283	Asia/Kathmandu	0
+		Roli		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.86691	82.43862	Asia/Kathmandu	0
+		Rokayagaun		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.95536	82.23978	Asia/Kathmandu	0
+		Rotgaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.44679	82.05152	Asia/Kathmandu	0
+		Rokaya Bada		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.39466	81.97825	Asia/Kathmandu	0
+		Rokaya Bada		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.26762	82.13018	Asia/Kathmandu	0
+		Rotte		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.22912	81.63346	Asia/Kathmandu	0
+		Rokathar		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22644	83.65593	Asia/Kathmandu	0
+		Roharaula		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.66098	82.78807	Asia/Kathmandu	0
+		Romi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.41512	83.80739	Asia/Kathmandu	0
+		Rotepani		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20761	84.11138	Asia/Kathmandu	0
+		Rohigaun		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.30376	84.0944	Asia/Kathmandu	0
+		Rohatepani		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.24661	83.97442	Asia/Kathmandu	0
+		Roekopakha		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.34072	83.97336	Asia/Kathmandu	0
+		Rohini Bhanjyang		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.69246	85.53271	Asia/Kathmandu	0
+		Rohini		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.70187	85.53475	Asia/Kathmandu	0
+		Roshibazar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.57311	85.49354	Asia/Kathmandu	0
+		Roshi		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.57566	85.45028	Asia/Kathmandu	0
+		Rositar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.54037	85.58009	Asia/Kathmandu	0
+		Roksing Bhanjyang		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.06769	86.86193	Asia/Kathmandu	0
+		Rosa Bhanjyang		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.08001	86.79265	Asia/Kathmandu	0
+		Roja		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.23688	84.32662	Asia/Kathmandu	0
+		Rohotepani		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.14098	84.35206	Asia/Kathmandu	0
+		Rogata		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37523	80.38125	Asia/Kathmandu	0
+		Rogata		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37422	80.3845	Asia/Kathmandu	0
+		Rogata		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37757	80.37833	Asia/Kathmandu	0
+		Rotekhali		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03364	81.30811	Asia/Kathmandu	0
+		Roseragaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58203	80.41692	Asia/Kathmandu	0
+		Rodsheschok		NP	1	Morang	मोरङ	Koshi	कोशी	26.4455	87.28207	Asia/Kathmandu	0
+		Rosankholagaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.39112	80.79347	Asia/Kathmandu	0
+		Rokaya Bado		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.6077	81.86103	Asia/Kathmandu	0
+		Rolagechaur		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.65651	82.53296	Asia/Kathmandu	0
+		Rolgaun		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.53091	81.9202	Asia/Kathmandu	0
+		Rohote		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.37232	83.48663	Asia/Kathmandu	0
+		Rodigadh		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47784	80.72596	Asia/Kathmandu	0
+		Rodigadh		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47015	80.72867	Asia/Kathmandu	0
+		Ro		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.50872	83.43954	Asia/Kathmandu	0
+		Romadi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.792	83.88132	Asia/Kathmandu	0
+		Rolebas		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.71601	83.83726	Asia/Kathmandu	0
+		Rolsi		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9604	81.30866	Asia/Kathmandu	0
+		Rocha		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.65166	80.66048	Asia/Kathmandu	0
+		Rol		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42226	80.24922	Asia/Kathmandu	0
+		Rohote		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.15268	83.70592	Asia/Kathmandu	0
+		Roda		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46125	80.51792	Asia/Kathmandu	0
+		Rodi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47674	80.35269	Asia/Kathmandu	0
+		Rohate Chisapani		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.22827	83.69221	Asia/Kathmandu	0
+		Rohote		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.21225	83.73155	Asia/Kathmandu	0
+		Rotepani		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.22339	82.92683	Asia/Kathmandu	0
+		Rotepani		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.12003	82.92204	Asia/Kathmandu	0
+		Rotepani		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15593	82.98519	Asia/Kathmandu	0
+		Ronmakholagaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.96986	82.91416	Asia/Kathmandu	0
+		Rosi		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.55445	86.36289	Asia/Kathmandu	0
+		Rolini		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.40102	86.02726	Asia/Kathmandu	0
+		Rokayagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25754	81.26614	Asia/Kathmandu	0
+		Rohote		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.52992	86.24196	Asia/Kathmandu	0
+		Roptari		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.49498	86.05636	Asia/Kathmandu	0
+		Rock Fall		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.3001	85.69638	Asia/Kathmandu	0
+		Rodin		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43154	80.86475	Asia/Kathmandu	0
+		Rokkadanda		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.55032	82.56623	Asia/Kathmandu	0
+		Roti		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.65987	82.59504	Asia/Kathmandu	0
+		Rotipani		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.61315	82.54649	Asia/Kathmandu	0
+		Robang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.60877	82.6342	Asia/Kathmandu	0
+		Rokaja		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.78267	82.52257	Asia/Kathmandu	0
+		Rotagado		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52603	80.8996	Asia/Kathmandu	0
+		Roinihawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.40392	83.29251	Asia/Kathmandu	0
+		Rotepani		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.42217	82.22811	Asia/Kathmandu	0
+		Rokcha		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.3019	82.07869	Asia/Kathmandu	0
+		Rolpalitara		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.17825	82.09432	Asia/Kathmandu	0
+		Rokchi		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.3653	82.36025	Asia/Kathmandu	0
+		Rokcha		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.3569	82.35739	Asia/Kathmandu	0
+		Rogagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.54531	82.09571	Asia/Kathmandu	0
+		Robesa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.61978	87.26684	Asia/Kathmandu	0
+		Rol		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16501	81.33739	Asia/Kathmandu	0
+		Rohuwa		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.8392	85.42535	Asia/Kathmandu	0
+		Rokahatar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22816	86.33926	Asia/Kathmandu	0
+		Rokatol		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.79619	85.51319	Asia/Kathmandu	0
+		Rotepingdanda		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.81431	85.59708	Asia/Kathmandu	0
+		Rodhani Mahatotal		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.7732	86.42856	Asia/Kathmandu	0
+		Rocham		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.514	86.73185	Asia/Kathmandu	0
+		Rongdingma		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.7017	86.70529	Asia/Kathmandu	0
+		Rok		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.48404	86.81773	Asia/Kathmandu	0
+		Rokul		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.51087	86.64282	Asia/Kathmandu	0
+		Rolim		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.38144	86.6763	Asia/Kathmandu	0
+		Roshi		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.50456	86.5777	Asia/Kathmandu	0
+		Rokaya Bada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58183	81.29948	Asia/Kathmandu	0
+		Rokayan		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.62737	82.02029	Asia/Kathmandu	0
+		Rotepani		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.48916	81.91263	Asia/Kathmandu	0
+		Rohani Bada		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54199	81.74113	Asia/Kathmandu	0
+		Rogga		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62497	81.67196	Asia/Kathmandu	0
+		Rolpali Tol		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.49508	81.74293	Asia/Kathmandu	0
+		Rolpali Tol		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.48776	81.73005	Asia/Kathmandu	0
+		Rojikholagaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02453	83.85745	Asia/Kathmandu	0
+		Rodikhola		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99182	83.96572	Asia/Kathmandu	0
+		Rogdi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.93613	83.78272	Asia/Kathmandu	0
+		Rogdithati		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.93638	83.78966	Asia/Kathmandu	0
+		Romung		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.86353	84.23757	Asia/Kathmandu	0
+		Rotbas		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.10044	86.60245	Asia/Kathmandu	0
+		Rolpalikhuti		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.99277	82.01164	Asia/Kathmandu	0
+		Rosanpurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.86891	81.87889	Asia/Kathmandu	0
+		Rokagaun		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.70359	85.41326	Asia/Kathmandu	0
+rohini bhanjyari		Rohi̇̄ṇi̇̄ Bhañjyāri̇̄		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.69105	85.53156	Asia/Kathmandu	0
+rotepindada		Roṭepiṅḍā̃ḍā		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.8123	85.59421	Asia/Kathmandu	0
+roktan		Roktāṅ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.97012	87.12337	Asia/Kathmandu	0
+romun		Romuṅ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.86226	84.23329	Asia/Kathmandu	0
+roban		Robāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75202	84.69286	Asia/Kathmandu	0
+		Rochefort		CH	NE					46.97768	6.80835	Europe/Zurich	0
+rojinagar		Roji̇̄nagar		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.35624	84.5755	Asia/Kathmandu	0
+rokaya		Rokāyā̃		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.62675	82.02055	Asia/Kathmandu	0
+rogagau		Rogāgāũ		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.54358	82.09325	Asia/Kathmandu	0
+rokkadada		Rokkāḍā̃ḍā		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.54838	82.56409	Asia/Kathmandu	0
+rokagau		Rokāgāũ		NP	6			Karnali Pradesh	कर्णाली	28.75991	82.12163	Asia/Kathmandu	0
+rolgau		Rolgāũ		NP	6			Karnali Pradesh	कर्णाली	29.52754	81.92093	Asia/Kathmandu	0
+rotgau		Rotgāũ		NP	6			Karnali Pradesh	कर्णाली	29.44526	82.0493	Asia/Kathmandu	0
+roban		Robāṅ		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.60776	82.63262	Asia/Kathmandu	0
+roban		Robāṅ		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.41856	82.96479	Asia/Kathmandu	0
+		Rolim de Moura		BR	24					-11.7256	-61.77813	America/Porto_Velho	0
+rote		Roṭe		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.64245	81.06671	Asia/Kathmandu	0
+		Rosario		PE	09					-12.72115	-74.58245	America/Lima	0
+		Roje		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37497	80.64595	Asia/Kathmandu	0

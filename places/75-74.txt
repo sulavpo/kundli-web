@@ -1,0 +1,146 @@
+		Utsunomiya		JP	38					36.56667	139.88333	Asia/Tokyo	518757
+		Utrecht		NL	09					52.09083	5.12222	Europe/Amsterdam	376435
+		Utica		US	NY					43.1009	-75.23266	America/New_York	61100
+		Uttaradit		TH	10					17.62557	100.09421	Asia/Bangkok	58313
+		Utrera		ES	51					37.18516	-5.78093	Europe/Madrid	52617
+		Utengule		TZ	09					-8.9	33.33333	Africa/Dar_es_Salaam	50000
+		Uttar Char Fasson		BD	82					22.22647	90.71275	Asia/Dhaka	48305
+		Uto		JP	21					32.68333	130.66667	Asia/Tokyo	37442
+		Utmanzai		PK	03					34.18775	71.76274	Asia/Karachi	34257
+uttamapalaiyam		Uttamapālaiyam		IN	25					9.80701	77.32718	Asia/Kolkata	29050
+		Utan		ID	04					-6.17694	106.94667	Asia/Jakarta	28745
+		Utraula		IN	36					27.31933	82.41872	Asia/Kolkata	28437
+		Utena		LT	64					55.4978	25.60462	Europe/Vilnius	25397
+uttiramerur		Uttiramerūr		IN	25					12.61433	79.75748	Asia/Kolkata	25194
+		Uthai Thani		TH	15					15.37939	100.0245	Asia/Bangkok	22219
+		Utinga		BR	05					-12.08167	-41.09444	America/Bahia	19256
+		Utazu		JP	17					34.3	133.81667	Asia/Tokyo	18699
+uttangarai		Ūttangarai		IN	25					12.26713	78.53783	Asia/Kolkata	18470
+		Utebo		ES	52					41.70826	-0.99916	Europe/Madrid	17677
+uttarkashi		Uttarkāshi		IN	39					30.72986	78.44342	Asia/Kolkata	17123
+		Uthal		PK	02					25.80722	66.62194	Asia/Karachi	16483
+uttukuli		Ūttukuli		IN	25					10.65193	76.9778	Asia/Kolkata	16354
+utnur		Utnūr		IN	40					19.36798	78.77608	Asia/Kolkata	16005
+utran		Utrān		IN	09					21.23333	72.86667	Asia/Kolkata	14855
+		Uttoxeter		GB	ENG					52.89838	-1.86488	Europe/London	14014
+		Uthukkottai		IN	25					13.33551	79.89	Asia/Kolkata	12740
+		Utiel		ES	60					39.56667	-1.2	Europe/Madrid	12420
+		Utete		TZ	02					-7.98598	38.75795	Africa/Dar_es_Salaam	11888
+		Utekhol		IN	16					18.24391	73.2867	Asia/Kolkata	11380
+		Uttar Champamura		IN	26					23.83118	91.33994	Asia/Kolkata	11359
+uttukkuli		Ūttukkuli		IN	25					11.16892	77.45431	Asia/Kolkata	10130
+		Utuado		PR	141					18.26551	-66.70045	America/Puerto_Rico	9844
+		Utai		IN	37					21.11667	81.38333	Asia/Kolkata	8752
+		Utrecht		ZA	02					-27.65862	30.32166	Africa/Johannesburg	8486
+		Uttar Krishnapur Part-I		IN	03					24.79064	92.7934	Asia/Kolkata	6960
+		Uta		IT	14					39.29186	8.95234	Europe/Rome	6831
+		Uttar Athiabari		IN	03					26.52327	90.96194	Asia/Kolkata	6091
+		Uttar Krishnapur Pt III		IN	03					24.77592	92.79242	Asia/Kolkata	5187
+		Utashinai		JP	12					43.51667	142.05	Asia/Tokyo	5162
+		Utica		US	MI					42.62614	-83.03354	America/Detroit	4942
+		Utarlai		IN	24					25.81407	71.46615	Asia/Kolkata	4603
+		Utevka		RU	65					52.9035	50.9495	Europe/Samara	4556
+		Uttenreuth		DE	02					49.59675	11.07216	Europe/Berlin	4545
+		Utqiagvik		US	AK					71.29058	-156.78872	America/Anchorage	4384
+		Utkonosivka		UA	17					45.49523	28.95951	Europe/Kyiv	4318
+		Utting am Ammersee		DE	02					48.02608	11.08612	Europe/Berlin	3983
+		Uttenweiler		DE	01					48.15	9.61667	Europe/Berlin	3770
+		Utamysh		RU	17					42.40718	47.75109	Europe/Moscow	3714
+		Uturoa		PF	02					-16.73022	-151.44256	Pacific/Tahiti	3668
+		Utzenstorf		CH	BE					47.13248	7.55355	Europe/Zurich	3625
+		Utsmiyurt		RU	17					43.53481	46.46952	Europe/Moscow	3464
+		Utrillas		ES	52					40.81267	-0.84545	Europe/Madrid	3219
+utica		Útica		CO	33					5.18727	-74.48105	America/Bogota	2945
+		Utabi		PH	05					12.6417	123.9092	Asia/Manila	2833
+utajaervi		Utajärvi		FI	17					64.7625	26.41944	Europe/Helsinki	2447
+		Utica		US	OH					40.23423	-82.45127	America/New_York	2196
+		Uttendorf		AT	05					47.28333	12.56667	Europe/Vienna	1789
+		Uttigen		CH	BE					46.79435	7.57789	Europe/Zurich	1673
+		Utvin		RO	36					45.71298	21.13011	Europe/Bucharest	1672
+		Utuhina		NZ	E8					-38.1436	176.23092	Pacific/Auckland	1620
+		Utorgosh		RU	52					58.28127	30.25344	Europe/Moscow	1500
+		Uttwil		CH	TG					47.5844	9.34101	Europe/Zurich	1492
+		Utica		US	SC					34.67816	-82.93154	America/New_York	1489
+		Uttar Char Lakshmi		BD	85					21.94714	90.55137	Asia/Dhaka	1420
+		Uttendorf		AT	04					48.15887	13.1218	Europe/Vienna	1361
+		Utakarra		AU	08					-28.78333	114.65	Australia/Perth	1346
+		Utkivka		UA	07					49.79389	36.01867	Europe/Kyiv	1272
+		Uthleben		DE	15					51.44912	10.838	Europe/Berlin	1219
+		Utschtal		AT	06					47.4	15.2	Europe/Vienna	1202
+		Utrechtsebuurt-Zuid		NL	07					52.36152	4.8993	Europe/Amsterdam	1190
+		Utsjoki		FI	19					69.90864	27.02843	Europe/Helsinki	1127
+		Uthlede		DE	06					53.31119	8.57861	Europe/Berlin	1020
+		Utwe		FM	01					5.27486	162.97656	Pacific/Kosrae	781
+		Utzenaich		AT	04					48.27622	13.46091	Europe/Vienna	631
+		Utcurarca		PE	22					-6.66306	-76.28667	America/Lima	443
+		Utrik		MH	410					11.22778	169.84739	Pacific/Majuro	409
+utira		Utirá		PA	10					7.9749	-81.21726	America/Panama	312
+		Uticyacu		PE	06					-6.60659	-78.79384	America/Lima	201
+		Utsira		NO	14					59.3057	4.8862	Europe/Oslo	188
+		Uterga		ES	32					42.70981	-1.76004	Europe/Madrid	170
+		Utco		PE	06					-6.89644	-78.06331	America/Lima	80
+		Utande		ES	54					40.84832	-2.9277	Europe/Madrid	52
+		Uthumphon Phisai		TH	30					15.11161	104.14011	Asia/Bangkok	0
+		Uthai		TH	36					14.36278	100.67203	Asia/Bangkok	0
+		Utan		ID	17					-8.4129	117.1332	Asia/Makassar	0
+		Uta		ID	PT					-4.5536	136.0339	Asia/Jayapura	0
+		Utu Etim Ekpo		NG	21					5.00485	7.61028	Africa/Lagos	0
+		Uttarkheda		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05112	80.47214	Asia/Kathmandu	0
+		Uttiseni		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04271	80.40689	Asia/Kathmandu	0
+		Utisini		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.90655	81.87953	Asia/Kathmandu	0
+		Utisini		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.91012	81.87158	Asia/Kathmandu	0
+		Uttar Khilatpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.19536	82.15896	Asia/Kathmandu	0
+		Uttar Karmatuwa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.03023	82.36113	Asia/Kathmandu	0
+		Uttar Malawar		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05412	82.29594	Asia/Kathmandu	0
+		Uttar Ghusuri		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.14154	82.33186	Asia/Kathmandu	0
+		Uttar Amrai		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.04992	82.42999	Asia/Kathmandu	0
+		Uttar Bhelahi		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.07922	82.33471	Asia/Kathmandu	0
+		Uttar Kurahariya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.06942	82.3037	Asia/Kathmandu	0
+		Uttar Jamira		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.07785	82.3553	Asia/Kathmandu	0
+		Uttar Kapradevi		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.1185	82.31415	Asia/Kathmandu	0
+		Uttar Kalle		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.23384	82.30109	Asia/Kathmandu	0
+		Uttarpani		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.01317	87.298	Asia/Kathmandu	0
+		Utimpur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.78708	86.0111	Asia/Kathmandu	0
+		Utimpur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.82845	86.10498	Asia/Kathmandu	0
+		Utgada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07988	81.06497	Asia/Kathmandu	0
+		Uttise		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14907	80.65164	Asia/Kathmandu	0
+		Uttar Ganga		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.48477	83.0376	Asia/Kathmandu	0
+		Uttare Nawami		NP	1	Ilam	इलाम	Koshi	कोशी	26.99052	87.71553	Asia/Kathmandu	0
+		Uttise		NP	1	Ilam	इलाम	Koshi	कोशी	26.86453	87.68379	Asia/Kathmandu	0
+		Uttare		NP	1	Ilam	इलाम	Koshi	कोशी	26.82993	87.71181	Asia/Kathmandu	0
+		Uttar Pani		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.35766	83.36459	Asia/Kathmandu	0
+		Uttar Khurkhuriya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.73239	80.76829	Asia/Kathmandu	0
+		Uttarpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.7561	80.90331	Asia/Kathmandu	0
+		Uttar Danduwa		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.73938	80.94197	Asia/Kathmandu	0
+		Uttar Lathuwa		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.73005	80.98919	Asia/Kathmandu	0
+		Uttarpurwa		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.78434	80.61102	Asia/Kathmandu	0
+		Uttar Karma		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.50802	83.1699	Asia/Kathmandu	0
+		Uttarpani		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.37517	84.98108	Asia/Kathmandu	0
+		Uttarpani		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.38581	84.98403	Asia/Kathmandu	0
+		Uttare Bhanjyang		NP	1	Morang	मोरङ	Koshi	कोशी	26.80649	87.59815	Asia/Kathmandu	0
+		Uttispata		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.67346	80.72137	Asia/Kathmandu	0
+		Utikharka		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.8242	83.90481	Asia/Kathmandu	0
+		Uttane		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.02833	87.70408	Asia/Kathmandu	0
+		Uttaredanda		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.15005	87.96337	Asia/Kathmandu	0
+		Uttise		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.31704	82.96857	Asia/Kathmandu	0
+		Utringtar		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.31526	86.04041	Asia/Kathmandu	0
+		Utter		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.57787	83.35455	Asia/Kathmandu	0
+		Uttarchauridih		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.37363	83.30079	Asia/Kathmandu	0
+		Uttar Barauli		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.68845	83.26371	Asia/Kathmandu	0
+		Uttarbaritol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.59996	86.89282	Asia/Kathmandu	0
+		Uttarbaritol		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.62288	86.43373	Asia/Kathmandu	0
+		Utgadi		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46323	80.95789	Asia/Kathmandu	0
+		Uttar Jamtoki		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.74324	87.19818	Asia/Kathmandu	0
+		Uttarbaritol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.53488	86.97098	Asia/Kathmandu	0
+		Uttartol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.51777	87.23041	Asia/Kathmandu	0
+		Uttarganga		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.59634	81.58545	Asia/Kathmandu	0
+		Utak		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.88353	83.80481	Asia/Kathmandu	0
+		Uttar Bandi		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.01634	81.70622	Asia/Kathmandu	0
+		Uttartol Deuri		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.81413	86.65327	Asia/Kathmandu	0
+		Uttar Ladhaura		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.24039	81.64898	Asia/Kathmandu	0
+		Uttar Bhakari		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.23739	81.54944	Asia/Kathmandu	0
+		Uttar Manau		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.45445	81.19764	Asia/Kathmandu	0
+		Uttar Kalabanjar		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.40912	81.18413	Asia/Kathmandu	0
+		Uttar Khairi		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.38279	81.18927	Asia/Kathmandu	0
+utrintar		Utri̇̄ṅṭār		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.31393	86.03937	Asia/Kathmandu	0
+		Uttar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.57665	83.35203	Asia/Kathmandu	0

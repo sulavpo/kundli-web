@@ -1,0 +1,6 @@
+c-32 (licenciado francisco trujillo gurria)		C-32 (Licenciado Francisco Trujillo Gurría)		MX	27					17.96833	-93.50139	America/Mexico_City	3917
+		C-41 (Licenciado Carlos A. Madrazo)		MX	27					17.92306	-93.44806	America/Mexico_City	3680
+		C-Gaun		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.6648	80.65222	Asia/Kathmandu	0
+		C-Gaun		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.63992	80.69835	Asia/Kathmandu	0
+c-gau		C-Gāũ		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.66297	80.64713	Asia/Kathmandu	0
+c-gau		C-Gāũ		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.63823	80.69421	Asia/Kathmandu	0

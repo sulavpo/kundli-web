@@ -1,0 +1,23 @@
+		Ntuzuma		ZA	02					-29.739	30.949	Africa/Johannesburg	125394
+		Ntoum		GA	01					0.39051	9.76096	Africa/Libreville	62445
+		Ntcheu		MW	C					-14.82027	34.63586	Africa/Blantyre	23956
+		Ntungamo		UG	W					-0.87944	30.26417	Africa/Kampala	20900
+		Ntandabale		ZM	09					-15.38958	28.42201	Africa/Lusaka	20254
+		Ntungamo		UG	W					-0.88333	29.65	Africa/Kampala	16915
+		Ntossoni		ML	06					12.5304	-5.77003	Africa/Bamako	8700
+		Nthrowane		ZA	07					-26.74777	28.75015	Africa/Johannesburg	8336
+		Ntchisi		MW	C					-13.52775	33.9149	Africa/Blantyre	7918
+		Ntui		CM	11					4.45	11.63333	Africa/Douala	6185
+		Nthabalala		ZA	09					-23.21959	29.99269	Africa/Johannesburg	5969
+		Ntokou-Raymondville		CG	13					0.0	16.39083	Africa/Brazzaville	5909
+		Ntabankulu		ZA	05					-30.95901	29.30297	Africa/Johannesburg	3913
+		Ntabozuko		ZA	05					-32.88304	27.58186	Africa/Johannesburg	3650
+		Ntsoudjini		KM	02					-11.66077	43.27157	Indian/Comoro	3559
+		Ntulelei		KE	41					-1.09573	36.08559	Africa/Nairobi	3390
+		Nthabiseng		ZA	09					-23.48258	29.91478	Africa/Johannesburg	3210
+ntsaoueni		Ntsaouéni		KM	02					-11.46583	43.26278	Indian/Comoro	2760
+		Ntopadrikro		CI	81					6.8332	-4.43139	Africa/Abidjan	1470
+		Ntoroko		UG	W					1.04111	30.48111	Africa/Kampala	0
+		Nto Edino		NG	21					5.25704	7.57569	Africa/Lagos	0
+		Nteje		NG	25					6.2681	6.92062	Africa/Lagos	0
+		Ntfonjeni		SZ	01					-25.82659	31.3273	Africa/Mbabane	0

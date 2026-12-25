@@ -1,0 +1,14 @@
+		Mhow		IN	35					22.5589	75.76543	Asia/Kolkata	81702
+		Mharal Bk		IN	16					19.24588	73.1771	Asia/Kolkata	29462
+		Mhalamba		TZ	28					-2.5812	32.00991	Africa/Dar_es_Salaam	25000
+		Mhaswad		IN	16					17.63359	74.78773	Asia/Kolkata	24120
+		Mhango		TZ	15					-3.28333	32.85	Africa/Dar_es_Salaam	21553
+		Mhamid		MA	08					29.82	-5.72	Africa/Casablanca	10000
+		Mhasla		IN	16					18.1334	73.11162	Asia/Kolkata	9679
+		Mhlambanyatsi		ZA	07					-25.66205	31.5159	Africa/Johannesburg	9219
+mhasal		Mhāsāl		IN	16					20.75044	78.63634	Asia/Kolkata	8883
+		Mhlume		SZ	02					-26.02607	31.81423	Africa/Mbabane	8652
+		Mhangura		ZW	05					-16.89387	30.16828	Africa/Harare	6503
+		Mhangura Mine		ZW	05					-16.89196	30.15902	Africa/Harare	2930
+		Mhlambanyatsi		SZ	03					-26.45174	31.05248	Africa/Mbabane	2886
+		Mhaipi		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.72957	85.31186	Asia/Kathmandu	0

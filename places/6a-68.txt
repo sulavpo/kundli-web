@@ -1,0 +1,886 @@
+		Jhang Sadr		PK	04					31.26981	72.31687	Asia/Karachi	606533
+jhansi		Jhānsi		IN	36					25.45887	78.57994	Asia/Kolkata	412927
+		Jhelum		PK	04					32.93448	73.73102	Asia/Karachi	190425
+jhunjhunun		Jhunjhunūn		IN	24					28.12559	75.39797	Asia/Kolkata	118473
+		Jharsuguda		IN	21					21.85531	84.00698	Asia/Kolkata	97730
+		Jhumri Telaiya		IN	38					24.4349	85.52951	Asia/Kolkata	87867
+		Jharia		IN	38					23.74079	86.41456	Asia/Kolkata	86938
+jhalawar		Jhālāwār		IN	24					24.59633	76.16499	Asia/Kolkata	66919
+jhargram		Jhārgrām		IN	28					22.45384	86.99497	Asia/Kolkata	57796
+		Jhajjar		IN	10					28.6063	76.6565	Asia/Kolkata	48424
+jhingergacha		Jhingergācha		BD	82					23.11134	89.09061	Asia/Dhaka	41957
+		Jhajha		IN	34					24.77107	86.37888	Asia/Kolkata	40646
+jhalrapatan		Jhālrapātan		IN	24					24.54205	76.17242	Asia/Kolkata	37506
+jhabua		Jhābua		IN	35					22.76772	74.59087	Asia/Kolkata	35753
+jhanjharpur		Jhanjhārpur		IN	34					26.26467	86.27993	Asia/Kolkata	31283
+jhalod		Jhālod		IN	09					23.10097	74.15536	Asia/Kolkata	28720
+		Jhadeshwar		IN	09					21.71361	73.03231	Asia/Kolkata	28148
+		Jhawarian		PK	04					32.36192	72.62275	Asia/Karachi	27893
+jhinjhak		Jhīnjhak		IN	36					26.56093	79.73423	Asia/Kolkata	23499
+jharoda mazra burari		Jharoda Mazra Burāri		IN	07					28.73014	77.20911	Asia/Kolkata	22878
+jhalu		Jhālu		IN	36					29.33609	78.22608	Asia/Kolkata	20356
+jhinjhana		Jhinjhāna		IN	36					29.52118	77.2247	Asia/Kolkata	19711
+jharoda kalan		Jharoda Kalān		IN	07					28.65264	76.95208	Asia/Kolkata	19578
+		Jhol		PK	05					25.95533	68.88871	Asia/Karachi	19363
+jhalida		Jhalidā		IN	28					23.36545	85.97643	Asia/Kolkata	18057
+jhusi		Jhūsi		IN	36					25.43745	81.9055	Asia/Kolkata	16642
+		Jhinkpani		IN	38					22.42176	85.74619	Asia/Kolkata	13068
+		Jhundpura		IN	35					26.3473	77.50098	Asia/Kolkata	9803
+		Jhagra Pt.III		IN	03					26.0399	89.95918	Asia/Kolkata	8838
+		Jhulasan		IN	09					23.3286	72.47314	Asia/Kolkata	8000
+		Jhakal Mandi		IN	10					29.80759	75.82485	Asia/Kolkata	7788
+		Jhagrakhand		IN	37					23.1942	82.19756	Asia/Kolkata	7680
+		Jhompra		IN	21					21.82547	85.56839	Asia/Kolkata	6064
+		Jhagarwas		IN	24					26.91483	74.31406	Asia/Kolkata	5728
+		Jhinghipahari		IN	38					23.81473	86.3027	Asia/Kolkata	4550
+jhab		Jhāb		IN	24					25.02358	71.83389	Asia/Kolkata	4349
+		Jhahura		IN	34					26.04902	86.6688	Asia/Kolkata	3435
+		Jhingra		IN	28					22.69858	88.10762	Asia/Kolkata	1606
+	झापा	Jhapa	झापा	NP	1	Jhapa	झापा	Koshi	कोशी	26.54404	88.09436	Asia/Kathmandu	0
+jhunga chok		Jhuṅgā Chok		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.62777	81.15258	Asia/Kathmandu	0
+jhi		Jhi̇̃		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.41836	83.5162	Asia/Kathmandu	0
+jhinkabasti		Jhiṅkābasti̇̄		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19347	80.99029	Asia/Kathmandu	0
+jhuwani		Jhuwāni̇̄		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.58762	84.52828	Asia/Kathmandu	0
+jharkham		Jhārkhām		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02356	83.77908	Asia/Kathmandu	0
+jhapa bajar		Jhāpā Bajār		NP	1	Jhapa	झापा	Koshi	कोशी	26.48052	87.85401	Asia/Kathmandu	0
+jhala		Jhālā		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.84014	80.25099	Asia/Kathmandu	0
+		Jhang City		PK	04					31.30568	72.32594	Asia/Karachi	0
+		Jharkot		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.81937	83.84811	Asia/Kathmandu	0
+		Jhanta		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16843	81.43525	Asia/Kathmandu	0
+		Jhyanu Pokhari		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.30931	87.14769	Asia/Kathmandu	0
+		Jhumagadhi		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.37868	87.03413	Asia/Kathmandu	0
+		Jhankrithan		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.15433	87.10652	Asia/Kathmandu	0
+		Jhankrisalla		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.13407	87.06755	Asia/Kathmandu	0
+		Jhuwani		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.58821	84.531	Asia/Kathmandu	0
+		Jhaulaiya		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.5776	84.56881	Asia/Kathmandu	0
+		Jhalnachi		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04589	81.28677	Asia/Kathmandu	0
+		Jhanjhane		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.68549	84.3351	Asia/Kathmandu	0
+		Jhurjhure		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.59841	84.67255	Asia/Kathmandu	0
+		Jharkanda		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07124	80.51349	Asia/Kathmandu	0
+		Jhyankholi		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05064	80.54936	Asia/Kathmandu	0
+		Jhota		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13489	80.48079	Asia/Kathmandu	0
+		Jharta		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27936	80.65142	Asia/Kathmandu	0
+		Jhurkali		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31479	80.58557	Asia/Kathmandu	0
+		Jhadigaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32504	80.62074	Asia/Kathmandu	0
+		Jhatada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31734	80.7213	Asia/Kathmandu	0
+		Jhusulyani		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13248	81.10589	Asia/Kathmandu	0
+		Jhuskana		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35896	80.49585	Asia/Kathmandu	0
+		Jhingani		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33529	80.46714	Asia/Kathmandu	0
+		Jhurkada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16152	80.55412	Asia/Kathmandu	0
+		Jhurkada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.15159	80.55536	Asia/Kathmandu	0
+		Jhigana		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27286	80.32942	Asia/Kathmandu	0
+		Jhale		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23698	80.42389	Asia/Kathmandu	0
+		Jhigna		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20366	80.3454	Asia/Kathmandu	0
+		Jhakrethar		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.95078	81.8044	Asia/Kathmandu	0
+		Jhankridhungga		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.79601	81.69516	Asia/Kathmandu	0
+		Jhilkegarkha		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.8595	81.76969	Asia/Kathmandu	0
+		Jhapad		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.77422	81.66871	Asia/Kathmandu	0
+		Jhandi		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.68021	81.64097	Asia/Kathmandu	0
+		Jhadgaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.78672	81.8705	Asia/Kathmandu	0
+		Jhegade		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.75409	81.82864	Asia/Kathmandu	0
+		Jharalkharka		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.99909	81.6447	Asia/Kathmandu	0
+		Jhyanje		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.65221	81.74025	Asia/Kathmandu	0
+		Jhuj		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.68274	81.77493	Asia/Kathmandu	0
+		Jhyauresal		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.82178	81.71486	Asia/Kathmandu	0
+		Jhadgaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.83104	81.58015	Asia/Kathmandu	0
+		Jhujgaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.96372	81.49356	Asia/Kathmandu	0
+		Jhingaha		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.8018	82.53987	Asia/Kathmandu	0
+		Jharbaira		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.83235	82.51622	Asia/Kathmandu	0
+		Jhunde		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.90977	82.76391	Asia/Kathmandu	0
+		Jhundi		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.91634	82.69642	Asia/Kathmandu	0
+		Jharbaira		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05718	82.42025	Asia/Kathmandu	0
+		Jhumketari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.0793	82.40828	Asia/Kathmandu	0
+		Jhirbas		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.97979	83.2491	Asia/Kathmandu	0
+		Jhinni		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.97873	82.48479	Asia/Kathmandu	0
+		Jhinni		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.97793	82.49275	Asia/Kathmandu	0
+		Jhinni		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.97782	82.47785	Asia/Kathmandu	0
+		Jhinga		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.9671	82.67533	Asia/Kathmandu	0
+		Jhalkhol		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.97773	82.70134	Asia/Kathmandu	0
+		Jhingahi		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.08338	82.36402	Asia/Kathmandu	0
+		Jhar Gajari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13834	82.12014	Asia/Kathmandu	0
+		Jhagrekhet		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.06016	82.5313	Asia/Kathmandu	0
+		Jhagrawa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.10656	82.27153	Asia/Kathmandu	0
+		Jhangawa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.02245	82.45811	Asia/Kathmandu	0
+		Jhingaura		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.04217	82.47197	Asia/Kathmandu	0
+		Jhumare		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13617	82.30955	Asia/Kathmandu	0
+		Jhirbas		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.94351	83.08053	Asia/Kathmandu	0
+		Jhamariya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05907	82.23417	Asia/Kathmandu	0
+		Jharkanda		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.68961	80.52774	Asia/Kathmandu	0
+		Jhardebya		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.69872	80.51974	Asia/Kathmandu	0
+		Jhankrisalla		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.88397	83.20553	Asia/Kathmandu	0
+		Jhasku		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.81368	80.59248	Asia/Kathmandu	0
+		Jhusku		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.82281	80.87345	Asia/Kathmandu	0
+		Jheske		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.9602	83.09427	Asia/Kathmandu	0
+		Jhadbe		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.67959	80.40553	Asia/Kathmandu	0
+		Jharke		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.67363	80.51732	Asia/Kathmandu	0
+		Jheri		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.00019	83.15715	Asia/Kathmandu	0
+		Jhagre		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.79705	84.74592	Asia/Kathmandu	0
+		Jhirati		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7334	84.81369	Asia/Kathmandu	0
+		Jharuwa		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.89767	84.76642	Asia/Kathmandu	0
+		Jhagare		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.94626	84.87163	Asia/Kathmandu	0
+		Jhagare		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.74539	84.88699	Asia/Kathmandu	0
+		Jharlangditar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.86334	84.78024	Asia/Kathmandu	0
+		Jhyamtebar		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.93405	87.34132	Asia/Kathmandu	0
+		Jhankrikharka		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.88827	87.37043	Asia/Kathmandu	0
+		Jhularam		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.8956	87.29282	Asia/Kathmandu	0
+		Jhalhara		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.90478	87.25777	Asia/Kathmandu	0
+		Jhojunge		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.02302	87.23496	Asia/Kathmandu	0
+		Jheske		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.96812	83.08602	Asia/Kathmandu	0
+		Jhas Tola		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.93757	83.20183	Asia/Kathmandu	0
+		Jhatiyahi		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.77958	86.05616	Asia/Kathmandu	0
+		Jhojhi		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.68599	85.98379	Asia/Kathmandu	0
+		Jhitkahiya		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.73108	86.0204	Asia/Kathmandu	0
+		Jhijha		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.66228	86.10133	Asia/Kathmandu	0
+		Jhule		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.57514	86.12706	Asia/Kathmandu	0
+		Jhule		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.5748	86.122	Asia/Kathmandu	0
+		Jhyangmaring		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.72483	86.20925	Asia/Kathmandu	0
+		Jhangreli		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.74356	86.17858	Asia/Kathmandu	0
+		Jhyaku		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.72082	86.17415	Asia/Kathmandu	0
+		Jhagarpur		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64321	86.14586	Asia/Kathmandu	0
+		Jhorungtol		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.79503	86.14948	Asia/Kathmandu	0
+		Jhirra		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.86363	83.1262	Asia/Kathmandu	0
+		Jhor		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.56596	85.99795	Asia/Kathmandu	0
+		Jhamarsi		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.71583	86.13418	Asia/Kathmandu	0
+		Jhoreni		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.66637	86.2731	Asia/Kathmandu	0
+		Jhisepu		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.57203	86.1869	Asia/Kathmandu	0
+		Jhari Kharka		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.8459	83.16922	Asia/Kathmandu	0
+		Jhyanglung Bhanjyang		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.63416	83.03569	Asia/Kathmandu	0
+		Jhyarkoi Bhanjyang		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.14585	83.27202	Asia/Kathmandu	0
+		Jhyankot		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.13052	82.56739	Asia/Kathmandu	0
+		Jhadigaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32289	80.95163	Asia/Kathmandu	0
+		Jhinkabasti		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1958	80.99283	Asia/Kathmandu	0
+		Jharekholagaun		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.38239	83.26282	Asia/Kathmandu	0
+		Jhajhar		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36086	80.93492	Asia/Kathmandu	0
+		Jhingrana		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34223	81.04721	Asia/Kathmandu	0
+		Jhopadibans		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.96883	80.97	Asia/Kathmandu	0
+		Jhankri Dhunga		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.41456	83.28163	Asia/Kathmandu	0
+		Jhadgaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09909	80.96703	Asia/Kathmandu	0
+		Jhurkada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14197	80.58645	Asia/Kathmandu	0
+		Jhogada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03494	80.97147	Asia/Kathmandu	0
+		Jhuda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35836	80.84945	Asia/Kathmandu	0
+		Jhadi Maura		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20856	80.82233	Asia/Kathmandu	0
+		Jhadi Maura		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21719	80.83325	Asia/Kathmandu	0
+		Jhangarsain		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08702	80.98378	Asia/Kathmandu	0
+		Jhyamtola		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04696	80.99742	Asia/Kathmandu	0
+		Jhad		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23152	80.78542	Asia/Kathmandu	0
+		Jhakredanda		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.37738	83.11772	Asia/Kathmandu	0
+		Jhadimelo		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31366	80.99233	Asia/Kathmandu	0
+		Jhingate		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.01388	84.70186	Asia/Kathmandu	0
+		Jhirbas		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.96477	84.49371	Asia/Kathmandu	0
+		Jhankra		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.95912	84.4906	Asia/Kathmandu	0
+		Jhahare		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77836	84.79641	Asia/Kathmandu	0
+		Jhyamdanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.89021	84.55494	Asia/Kathmandu	0
+		Jhyallaphant		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.12806	84.67783	Asia/Kathmandu	0
+		Jhulunge		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.17099	84.70939	Asia/Kathmandu	0
+		Jhakriswanra		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.1403	84.72987	Asia/Kathmandu	0
+		Jhargaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.08358	84.62559	Asia/Kathmandu	0
+		Jhargaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.0886	84.62107	Asia/Kathmandu	0
+		Jhulunge Bajar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.05994	84.64836	Asia/Kathmandu	0
+		Jhyalla		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.10845	84.67757	Asia/Kathmandu	0
+		Jhimrek		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.10173	84.56477	Asia/Kathmandu	0
+		Jhyalkholagaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.1996	84.72552	Asia/Kathmandu	0
+		Jharbasgaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.11608	83.52726	Asia/Kathmandu	0
+		Jharkharka		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.14662	83.38666	Asia/Kathmandu	0
+		Jhuleni		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.14609	83.36056	Asia/Kathmandu	0
+		Jharsandhi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.36021	83.24618	Asia/Kathmandu	0
+		Jhar sandhi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.35815	83.25369	Asia/Kathmandu	0
+		Jhapakgaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.09993	83.43298	Asia/Kathmandu	0
+		Jharlyangkot		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.99329	83.55656	Asia/Kathmandu	0
+		Jherdi Gaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.03838	83.37145	Asia/Kathmandu	0
+		Jhirbas Gaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.06476	83.30198	Asia/Kathmandu	0
+		Jhirbas Gaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.05708	83.31158	Asia/Kathmandu	0
+		Jhamadigaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.96984	83.42098	Asia/Kathmandu	0
+		Jhoritun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.98069	83.52717	Asia/Kathmandu	0
+		Jhurma		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.10357	83.35159	Asia/Kathmandu	0
+		Jhekigaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.17587	83.3085	Asia/Kathmandu	0
+		Jhulbang Kharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.44471	83.10796	Asia/Kathmandu	0
+		Jhimjhimpani		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.11899	81.40848	Asia/Kathmandu	0
+		Jhulenichaur		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.92342	82.34947	Asia/Kathmandu	0
+		Jhilke		NP	1	Ilam	इलाम	Koshi	कोशी	26.75402	87.76275	Asia/Kathmandu	0
+		Jhimma		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.44306	82.93391	Asia/Kathmandu	0
+		Jhimma		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.44044	82.94109	Asia/Kathmandu	0
+		Jhimma		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.43497	82.94427	Asia/Kathmandu	0
+		Jhandidanda		NP	1	Ilam	इलाम	Koshi	कोशी	26.69796	87.89352	Asia/Kathmandu	0
+		Jhulukharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.52397	82.92154	Asia/Kathmandu	0
+		Jhyau Pokhari		NP	1	Ilam	इलाम	Koshi	कोशी	27.03418	87.9036	Asia/Kathmandu	0
+		Jhilkegaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.94204	87.86697	Asia/Kathmandu	0
+		Jhutre		NP	1	Ilam	इलाम	Koshi	कोशी	26.97854	87.86035	Asia/Kathmandu	0
+		Jhilkegaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.84229	87.82377	Asia/Kathmandu	0
+		Jhilkebesi		NP	1	Ilam	इलाम	Koshi	कोशी	26.84208	87.81645	Asia/Kathmandu	0
+		Jhilkegaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.83596	87.81403	Asia/Kathmandu	0
+		Jhumma		NP	1	Ilam	इलाम	Koshi	कोशी	26.83416	87.83909	Asia/Kathmandu	0
+		Jhankri Salla		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.65734	82.11758	Asia/Kathmandu	0
+		Jhingchaur		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.65566	82.12796	Asia/Kathmandu	0
+		Jhangrisalla		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.68074	82.02472	Asia/Kathmandu	0
+		Jhinggra		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.81638	82.05583	Asia/Kathmandu	0
+		Jhalohalne		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.68775	82.11134	Asia/Kathmandu	0
+		Jhandahanekharka		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.83394	82.06408	Asia/Kathmandu	0
+		Jharagaun		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.83601	82.09055	Asia/Kathmandu	0
+		Jhapreni		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.17993	83.53302	Asia/Kathmandu	0
+		Jhanjibari		NP	1	Jhapa	झापा	Koshi	कोशी	26.64046	88.00784	Asia/Kathmandu	0
+		Jhamakchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.5333	87.76519	Asia/Kathmandu	0
+		Jhapachok		NP	1	Jhapa	झापा	Koshi	कोशी	26.54397	88.09753	Asia/Kathmandu	0
+		Jhamkechok		NP	1	Jhapa	झापा	Koshi	कोशी	26.72083	88.01704	Asia/Kathmandu	0
+		Jhoda		NP	1	Jhapa	झापा	Koshi	कोशी	26.59307	88.07237	Asia/Kathmandu	0
+		Jhada		NP	1	Jhapa	झापा	Koshi	कोशी	26.58617	87.95778	Asia/Kathmandu	0
+		Jhhunnabari		NP	1	Jhapa	झापा	Koshi	कोशी	26.61301	87.77922	Asia/Kathmandu	0
+		Jhadbadi		NP	1	Jhapa	झापा	Koshi	कोशी	26.60711	87.90858	Asia/Kathmandu	0
+		Jhantutol		NP	1	Jhapa	झापा	Koshi	कोशी	26.42412	87.93117	Asia/Kathmandu	0
+		Jhodabasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.44525	87.9694	Asia/Kathmandu	0
+		Jhakuwatoli		NP	1	Jhapa	झापा	Koshi	कोशी	26.40995	87.97894	Asia/Kathmandu	0
+		Jhoda		NP	1	Jhapa	झापा	Koshi	कोशी	26.45944	88.0222	Asia/Kathmandu	0
+		Jhadkanbasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.50979	88.00088	Asia/Kathmandu	0
+		Jhoda		NP	1	Jhapa	झापा	Koshi	कोशी	26.50409	87.98985	Asia/Kathmandu	0
+		Jhoda		NP	1	Jhapa	झापा	Koshi	कोशी	26.3993	88.00834	Asia/Kathmandu	0
+		Jharka		NP	1	Jhapa	झापा	Koshi	कोशी	26.59468	87.67151	Asia/Kathmandu	0
+		Jharka		NP	1	Jhapa	झापा	Koshi	कोशी	26.58969	87.66264	Asia/Kathmandu	0
+		Jharbari		NP	1	Jhapa	झापा	Koshi	कोशी	26.64909	87.73202	Asia/Kathmandu	0
+		Jharbari		NP	1	Jhapa	झापा	Koshi	कोशी	26.64458	87.73114	Asia/Kathmandu	0
+		Jharbari		NP	1	Jhapa	झापा	Koshi	कोशी	26.63863	87.72856	Asia/Kathmandu	0
+		Jhankristhan		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.21912	83.47028	Asia/Kathmandu	0
+		Jhoda		NP	1	Jhapa	झापा	Koshi	कोशी	26.69062	88.10156	Asia/Kathmandu	0
+		Jhakuwatoli		NP	1	Jhapa	झापा	Koshi	कोशी	26.55044	87.81645	Asia/Kathmandu	0
+		Jhartoli		NP	1	Jhapa	झापा	Koshi	कोशी	26.54767	87.82574	Asia/Kathmandu	0
+		Jhartoli		NP	1	Jhapa	झापा	Koshi	कोशी	26.55533	87.82998	Asia/Kathmandu	0
+		Jhiljhile Bajar		NP	1	Jhapa	झापा	Koshi	कोशी	26.64389	87.81458	Asia/Kathmandu	0
+		Jharanabasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.6436	87.84505	Asia/Kathmandu	0
+		Jhule		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.15892	83.52392	Asia/Kathmandu	0
+		Jhatitol		NP	1	Jhapa	झापा	Koshi	कोशी	26.56598	87.88384	Asia/Kathmandu	0
+		Jhagatoli		NP	1	Jhapa	झापा	Koshi	कोशी	26.532	87.87553	Asia/Kathmandu	0
+		Jhati		NP	1	Jhapa	झापा	Koshi	कोशी	26.54238	87.86469	Asia/Kathmandu	0
+		Jhagatoli		NP	1	Jhapa	झापा	Koshi	कोशी	26.52909	87.87219	Asia/Kathmandu	0
+		Jhalkubari		NP	1	Jhapa	झापा	Koshi	कोशी	26.56929	87.86871	Asia/Kathmandu	0
+		Jhadugaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.58123	87.83049	Asia/Kathmandu	0
+		Jharbari		NP	1	Jhapa	झापा	Koshi	कोशी	26.61526	87.85185	Asia/Kathmandu	0
+		Jharbari		NP	1	Jhapa	झापा	Koshi	कोशी	26.60613	87.85097	Asia/Kathmandu	0
+		Jhati		NP	1	Jhapa	झापा	Koshi	कोशी	26.50906	87.86329	Asia/Kathmandu	0
+		Jhapa Bajar		NP	1	Jhapa	झापा	Koshi	कोशी	26.4826	87.85894	Asia/Kathmandu	0
+		Jhantibasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.49824	87.85909	Asia/Kathmandu	0
+		Jhimare		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.24824	82.29805	Asia/Kathmandu	0
+		Jhuledanda		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.25159	83.25803	Asia/Kathmandu	0
+		Jhadgidi		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.23111	82.16707	Asia/Kathmandu	0
+		Jhulani		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.41694	82.07533	Asia/Kathmandu	0
+		Jhuledanda		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.24938	83.2537	Asia/Kathmandu	0
+		Jhawati		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.42373	81.9733	Asia/Kathmandu	0
+		Jhawate Bada		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.40502	81.96495	Asia/Kathmandu	0
+		Jharal Paira		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.3138	82.39227	Asia/Kathmandu	0
+		Jhunga chok		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.63015	81.15325	Asia/Kathmandu	0
+		Jhudiya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.63698	81.09155	Asia/Kathmandu	0
+		Jhil		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.79513	80.72581	Asia/Kathmandu	0
+		Jhil		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.79238	80.7192	Asia/Kathmandu	0
+		Jhil Chauraha		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.78956	80.72211	Asia/Kathmandu	0
+		Jhagadpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.67062	81.04464	Asia/Kathmandu	0
+		Jhalari		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.7543	80.57316	Asia/Kathmandu	0
+		Jhallari		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.74712	80.57321	Asia/Kathmandu	0
+		Jhala Bisanpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.59337	80.81329	Asia/Kathmandu	0
+		Jhabahi		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.5552	81.04961	Asia/Kathmandu	0
+		Jhapti		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.55836	81.08625	Asia/Kathmandu	0
+		Jhorakha		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.72088	80.89623	Asia/Kathmandu	0
+		Jhundiya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.70868	80.98585	Asia/Kathmandu	0
+		Jhimtala		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02913	80.63406	Asia/Kathmandu	0
+		Jhustara		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.79094	81.06404	Asia/Kathmandu	0
+		Jhiljhile		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.78407	81.11665	Asia/Kathmandu	0
+		Jhanjhatpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.49295	81.10679	Asia/Kathmandu	0
+		Jhanjhatpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.66355	80.82119	Asia/Kathmandu	0
+		Jhaje		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.17555	81.7734	Asia/Kathmandu	0
+		Jharumaura		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.20204	83.37941	Asia/Kathmandu	0
+		Jhule		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.19715	83.40232	Asia/Kathmandu	0
+		Jharna Sagar		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.77829	80.30712	Asia/Kathmandu	0
+		Jhilmilabasti		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.77546	80.28817	Asia/Kathmandu	0
+		Jhabrikhet		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.18605	83.6215	Asia/Kathmandu	0
+		Jhalari (Bilaspur)		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9126	80.34539	Asia/Kathmandu	0
+		Jhalari		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.90568	80.34649	Asia/Kathmandu	0
+		Jhandabhoj		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.95339	80.37165	Asia/Kathmandu	0
+		Jhala		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.83997	80.25476	Asia/Kathmandu	0
+		Jhajpura		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.97802	80.21472	Asia/Kathmandu	0
+		Jhusiya		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.60756	82.974	Asia/Kathmandu	0
+		Jhanda		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.66674	83.13808	Asia/Kathmandu	0
+		Jhirka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23377	83.37849	Asia/Kathmandu	0
+		Jhingaha		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.55762	82.78973	Asia/Kathmandu	0
+		Jhirka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23118	83.37358	Asia/Kathmandu	0
+		Jhaure		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.25001	84.1674	Asia/Kathmandu	0
+		Jhaure		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.25825	84.15851	Asia/Kathmandu	0
+		Jhagre		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.29401	83.85881	Asia/Kathmandu	0
+		Jhinje		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.32093	83.84175	Asia/Kathmandu	0
+		Jhinudanda		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.41082	83.81924	Asia/Kathmandu	0
+		Jhijirka		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.29725	83.92447	Asia/Kathmandu	0
+		Jhajharmare		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.21213	84.07192	Asia/Kathmandu	0
+		Jhuliswanra		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.27464	83.88449	Asia/Kathmandu	0
+		Jharkot		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.27155	83.78945	Asia/Kathmandu	0
+		Jhobang		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.29411	83.77384	Asia/Kathmandu	0
+		Jhalkane Bhir		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.24534	84.11387	Asia/Kathmandu	0
+		Jhankriban		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.71564	85.20541	Asia/Kathmandu	0
+		Jhanglejhiti		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.72325	85.22277	Asia/Kathmandu	0
+		Jhyane		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.14518	83.58401	Asia/Kathmandu	0
+		Jhorgaun		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.80249	85.33917	Asia/Kathmandu	0
+		Jhule		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.77969	85.4935	Asia/Kathmandu	0
+		Jhuldol		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.75907	85.32796	Asia/Kathmandu	0
+		Jhulkedanda		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.21404	83.34636	Asia/Kathmandu	0
+		Jhyaldhunga		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.21791	83.33726	Asia/Kathmandu	0
+		Jharsandi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.20238	83.35216	Asia/Kathmandu	0
+		Jhingedanda		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.45521	85.42638	Asia/Kathmandu	0
+		Jhankritol		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.5177	85.51739	Asia/Kathmandu	0
+		Jhagaredanda		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.68182	85.65672	Asia/Kathmandu	0
+		Jhagaredandabesi		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.67002	85.64453	Asia/Kathmandu	0
+		Jhingatigaun		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.6036	85.46196	Asia/Kathmandu	0
+		Jhapa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.1585	86.46799	Asia/Kathmandu	0
+		Jhapa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.15292	86.46257	Asia/Kathmandu	0
+		Jhankribas		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.39562	86.77215	Asia/Kathmandu	0
+		Jhisepu		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.21948	86.78464	Asia/Kathmandu	0
+		Jhagarpur		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.21891	86.908	Asia/Kathmandu	0
+		Jhulekhola Kharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.49037	83.1948	Asia/Kathmandu	0
+		Jhamte		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.90234	86.87671	Asia/Kathmandu	0
+		Jhiljhile		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.89135	86.79932	Asia/Kathmandu	0
+		Jhakridanda		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.52149	85.30077	Asia/Kathmandu	0
+		Jhimpa		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.3902	83.04433	Asia/Kathmandu	0
+		Jhapakthali		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.4817	85.40211	Asia/Kathmandu	0
+		Jhalungtar		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.58896	85.33176	Asia/Kathmandu	0
+		Jhiwakhola		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.3797	83.05216	Asia/Kathmandu	0
+		Jhangalkotbesi		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.53592	85.24062	Asia/Kathmandu	0
+		Jhangolkot		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.54097	85.24606	Asia/Kathmandu	0
+		Jhangalkot		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.54207	85.25445	Asia/Kathmandu	0
+		Jharuwarasi		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.61905	85.34728	Asia/Kathmandu	0
+		Jhamsikhel		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.68453	85.3074	Asia/Kathmandu	0
+		Jhyalpati		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.6119	85.32624	Asia/Kathmandu	0
+		Jhaghare		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.1495	84.48899	Asia/Kathmandu	0
+		Jhumswara		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.25961	84.51396	Asia/Kathmandu	0
+		Jhaprikhet		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.20666	84.38239	Asia/Kathmandu	0
+		Jhankriswanra		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.20985	84.4128	Asia/Kathmandu	0
+		Jhagare		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.2013	84.3356	Asia/Kathmandu	0
+		Jhimaude Tjar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48665	80.54809	Asia/Kathmandu	0
+		Jhapaul		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.86522	85.85321	Asia/Kathmandu	0
+		Jhalla		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	27.07817	85.78659	Asia/Kathmandu	0
+		Jhyaure		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	27.10739	85.83691	Asia/Kathmandu	0
+		Jhingasthan		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.76793	85.78515	Asia/Kathmandu	0
+		Jhingasthan		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.76424	85.77715	Asia/Kathmandu	0
+		Jhagaredanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.68484	84.98815	Asia/Kathmandu	0
+		Jhyarithum		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.49366	84.98186	Asia/Kathmandu	0
+		Jhalla		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.26239	85.28627	Asia/Kathmandu	0
+		Jhurjhure Chaukidamar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.32332	85.41409	Asia/Kathmandu	0
+		Jhurjhure Thali		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.31588	85.40999	Asia/Kathmandu	0
+		Jhyage		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.56617	84.94981	Asia/Kathmandu	0
+		Jhinhari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.59831	84.81028	Asia/Kathmandu	0
+		Jhalla		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.42846	85.09471	Asia/Kathmandu	0
+		Jhanka		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54139	80.37232	Asia/Kathmandu	0
+		Jhalkane		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.51401	85.08081	Asia/Kathmandu	0
+		Jhikeni		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.53407	84.86951	Asia/Kathmandu	0
+		Jhankriban		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.4339	85.26935	Asia/Kathmandu	0
+		Jhapre		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.69086	85.09685	Asia/Kathmandu	0
+		Jhagartol		NP	1	Morang	मोरङ	Koshi	कोशी	26.52761	87.43772	Asia/Kathmandu	0
+		Jhapa Baijanathpur		NP	1	Morang	मोरङ	Koshi	कोशी	26.50534	87.31353	Asia/Kathmandu	0
+		Jhapa Hussaintol		NP	1	Morang	मोरङ	Koshi	कोशी	26.50413	87.3223	Asia/Kathmandu	0
+		Jhoda		NP	1	Morang	मोरङ	Koshi	कोशी	26.49938	87.31824	Asia/Kathmandu	0
+		Jhauwabani		NP	1	Morang	मोरङ	Koshi	कोशी	26.58426	87.36696	Asia/Kathmandu	0
+		Jhunkholagaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59128	80.51921	Asia/Kathmandu	0
+		Jhije		NP	1	Morang	मोरङ	Koshi	कोशी	26.78587	87.44339	Asia/Kathmandu	0
+		Jhatiyahi		NP	1	Morang	मोरङ	Koshi	कोशी	26.40396	87.29754	Asia/Kathmandu	0
+		Jhatiyahi Phadani		NP	1	Morang	मोरङ	Koshi	कोशी	26.39192	87.29378	Asia/Kathmandu	0
+		Jhamanpur		NP	1	Morang	मोरङ	Koshi	कोशी	26.52873	87.49335	Asia/Kathmandu	0
+		Jhamanpur		NP	1	Morang	मोरङ	Koshi	कोशी	26.5227	87.48752	Asia/Kathmandu	0
+		Jhamanpur		NP	1	Morang	मोरङ	Koshi	कोशी	26.515	87.48536	Asia/Kathmandu	0
+		Jhagartol		NP	1	Morang	मोरङ	Koshi	कोशी	26.51284	87.45868	Asia/Kathmandu	0
+		Jhapadtal		NP	1	Morang	मोरङ	Koshi	कोशी	26.45172	87.57979	Asia/Kathmandu	0
+		Jhapalitol		NP	1	Morang	मोरङ	Koshi	कोशी	26.49225	87.56357	Asia/Kathmandu	0
+		Jharanaghutu		NP	1	Morang	मोरङ	Koshi	कोशी	26.54358	87.48109	Asia/Kathmandu	0
+		Jhoda		NP	1	Morang	मोरङ	Koshi	कोशी	26.67819	87.39647	Asia/Kathmandu	0
+		Jharanagaun		NP	1	Morang	मोरङ	Koshi	कोशी	26.57374	87.62682	Asia/Kathmandu	0
+		Jharanagaun		NP	1	Morang	मोरङ	Koshi	कोशी	26.56431	87.62841	Asia/Kathmandu	0
+		Jhunabari		NP	1	Morang	मोरङ	Koshi	कोशी	26.53489	87.64192	Asia/Kathmandu	0
+		Jhunabari		NP	1	Morang	मोरङ	Koshi	कोशी	26.52863	87.63933	Asia/Kathmandu	0
+		Jharana		NP	1	Morang	मोरङ	Koshi	कोशी	26.57119	87.61553	Asia/Kathmandu	0
+		Jharana		NP	1	Morang	मोरङ	Koshi	कोशी	26.57199	87.62114	Asia/Kathmandu	0
+		Jharana		NP	1	Morang	मोरङ	Koshi	कोशी	26.56076	87.62243	Asia/Kathmandu	0
+		Jhorahat		NP	1	Morang	मोरङ	Koshi	कोशी	26.52461	87.33715	Asia/Kathmandu	0
+		Jhangrahi		NP	1	Morang	मोरङ	Koshi	कोशी	26.52225	87.34493	Asia/Kathmandu	0
+		Jhurkiya		NP	1	Morang	मोरङ	Koshi	कोशी	26.4342	87.64084	Asia/Kathmandu	0
+		Jhijhoda		NP	1	Morang	मोरङ	Koshi	कोशी	26.46452	87.29987	Asia/Kathmandu	0
+		Jhangrahi		NP	1	Morang	मोरङ	Koshi	कोशी	26.47923	87.32123	Asia/Kathmandu	0
+		Jhapa Paschimtol		NP	1	Morang	मोरङ	Koshi	कोशी	26.51214	87.30063	Asia/Kathmandu	0
+		Jharsadi		NP	1	Morang	मोरङ	Koshi	कोशी	26.69729	87.63307	Asia/Kathmandu	0
+		Jhumraha		NP	1	Morang	मोरङ	Koshi	कोशी	26.68492	87.62914	Asia/Kathmandu	0
+		Jhostol		NP	1	Morang	मोरङ	Koshi	कोशी	26.53176	87.35133	Asia/Kathmandu	0
+		Jhuggitol		NP	1	Morang	मोरङ	Koshi	कोशी	26.46181	87.52406	Asia/Kathmandu	0
+		Jhilketar		NP	1	Morang	मोरङ	Koshi	कोशी	26.80761	87.52437	Asia/Kathmandu	0
+		Jhaprabaritar		NP	1	Morang	मोरङ	Koshi	कोशी	26.83865	87.36411	Asia/Kathmandu	0
+		Jhongpala Bhanjyang		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.50772	82.72268	Asia/Kathmandu	0
+		Jhaulek		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66127	80.58758	Asia/Kathmandu	0
+		Jhyari		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.51074	82.12086	Asia/Kathmandu	0
+		Jhakot		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.52853	82.19287	Asia/Kathmandu	0
+		Jhugala		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.51864	81.78306	Asia/Kathmandu	0
+		Jhong		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.24432	83.9731	Asia/Kathmandu	0
+		Jhaite		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.02871	83.85156	Asia/Kathmandu	0
+		Jhong		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.82777	83.85516	Asia/Kathmandu	0
+		Jhong		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.76757	83.68526	Asia/Kathmandu	0
+		Jhodage		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.72239	83.65285	Asia/Kathmandu	0
+		Jhi		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.42097	83.51602	Asia/Kathmandu	0
+		Jharmaling		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.58104	83.26964	Asia/Kathmandu	0
+		Jhamarka		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.50967	83.39453	Asia/Kathmandu	0
+		Jhurbang		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.39485	83.31315	Asia/Kathmandu	0
+		Jharbang		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.45388	83.67564	Asia/Kathmandu	0
+		Jhabang		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.45899	83.35707	Asia/Kathmandu	0
+		Jhojhad		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.60287	84.10947	Asia/Kathmandu	0
+		Jhalbas		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.69273	84.06296	Asia/Kathmandu	0
+		Jhakrebas		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.71542	84.16792	Asia/Kathmandu	0
+		Jhakro		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.69595	84.21918	Asia/Kathmandu	0
+		Jhapardi		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.70976	84.39584	Asia/Kathmandu	0
+		Jhigu Bhar		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.52217	83.78407	Asia/Kathmandu	0
+		Jhededanda		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.82148	84.09971	Asia/Kathmandu	0
+		Jhulanipur		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.47809	83.66955	Asia/Kathmandu	0
+		Jhyaltung Danda		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.64205	83.94241	Asia/Kathmandu	0
+		Jherudi		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.70216	83.87004	Asia/Kathmandu	0
+		Jhyalimali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48418	80.59456	Asia/Kathmandu	0
+		Jhilkeshwar Mahadevdanda		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.83096	85.0498	Asia/Kathmandu	0
+		Jhingatichaur		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.9212	85.25667	Asia/Kathmandu	0
+		Jhokali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54129	80.50991	Asia/Kathmandu	0
+		Jharlang		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.94385	85.06995	Asia/Kathmandu	0
+		Jhigatithok		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.85971	85.31177	Asia/Kathmandu	0
+		Jhannggre		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.38816	86.2462	Asia/Kathmandu	0
+		Jhagarpur		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.33404	86.45007	Asia/Kathmandu	0
+		Jholi		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.38117	86.26113	Asia/Kathmandu	0
+		Jhirbas		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.91353	83.34956	Asia/Kathmandu	0
+		Jhir Bhanjyang		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.8845	83.56748	Asia/Kathmandu	0
+		Jhenla		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76387	83.43513	Asia/Kathmandu	0
+		Jhenla		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76531	83.44063	Asia/Kathmandu	0
+		Jhirtung		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.7117	83.57583	Asia/Kathmandu	0
+		Jhokhedi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85903	83.70255	Asia/Kathmandu	0
+		Jhokwa		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.80713	83.89853	Asia/Kathmandu	0
+		Jhimrunn		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.84558	83.74693	Asia/Kathmandu	0
+		Jhurkali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44365	80.40842	Asia/Kathmandu	0
+		Jharaudi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.80116	83.67311	Asia/Kathmandu	0
+		Jhadewa		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.78162	83.68068	Asia/Kathmandu	0
+		Jhirubas		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.79142	83.93612	Asia/Kathmandu	0
+		Jherudi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.77398	83.98086	Asia/Kathmandu	0
+		Jhungapara		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82501	83.31933	Asia/Kathmandu	0
+		Jhekre		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.80094	83.32209	Asia/Kathmandu	0
+		Jharlangdi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.75809	83.78107	Asia/Kathmandu	0
+		Jhirchhap		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85944	83.82806	Asia/Kathmandu	0
+		Jhirbas		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81452	83.47527	Asia/Kathmandu	0
+		Jhaltung		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.771	83.90769	Asia/Kathmandu	0
+		Jheskang		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.87813	83.65938	Asia/Kathmandu	0
+		Jherke		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81297	83.2716	Asia/Kathmandu	0
+		Jhankridanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85315	83.70863	Asia/Kathmandu	0
+		Jhyau Pokhari		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.22159	87.98546	Asia/Kathmandu	0
+		Jhusil		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41287	80.44291	Asia/Kathmandu	0
+		Jharsandhi		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.05155	87.78363	Asia/Kathmandu	0
+		Jhakalekhop		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.0974	87.82043	Asia/Kathmandu	0
+		Jhagretar		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.24673	87.83941	Asia/Kathmandu	0
+		Jhilibrang		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.34114	83.73315	Asia/Kathmandu	0
+		Jhaklak		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.17812	83.66288	Asia/Kathmandu	0
+		Jhaurikuna		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.22609	83.75038	Asia/Kathmandu	0
+		Jhakhra		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.11871	84.74715	Asia/Kathmandu	0
+		Jhongar		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.17759	84.88539	Asia/Kathmandu	0
+		Jhabraha		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.17054	84.92458	Asia/Kathmandu	0
+		Jhulitar		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.16086	84.9176	Asia/Kathmandu	0
+		Jhauwan		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.02203	84.81098	Asia/Kathmandu	0
+		Jhauwan Chhotitola		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.02653	84.80489	Asia/Kathmandu	0
+		Jhalamahiya		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.05701	84.66129	Asia/Kathmandu	0
+		Jhilibang		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.9116	82.88521	Asia/Kathmandu	0
+		Jhakeli		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13551	82.77078	Asia/Kathmandu	0
+		Jhupakot		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.16909	82.75661	Asia/Kathmandu	0
+		Jhunkholagaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13072	82.82002	Asia/Kathmandu	0
+		Jhulechaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.26671	82.88841	Asia/Kathmandu	0
+		Jhankrigaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15652	82.80374	Asia/Kathmandu	0
+		Jhungdi		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.20749	82.93624	Asia/Kathmandu	0
+		Jhungdi		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.19972	82.93726	Asia/Kathmandu	0
+		Jhimp		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.23597	82.93564	Asia/Kathmandu	0
+		Jhupeli		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.10303	82.66188	Asia/Kathmandu	0
+		Jholgaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.17982	82.72304	Asia/Kathmandu	0
+		Jhurbang		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.12553	82.61415	Asia/Kathmandu	0
+		Jhibang		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.29458	82.9592	Asia/Kathmandu	0
+		Jhankritol		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.6221	86.31315	Asia/Kathmandu	0
+		Jhagaregaun		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.52662	86.23327	Asia/Kathmandu	0
+		Jharapdi		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.28799	86.21236	Asia/Kathmandu	0
+		Jhakritol		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.43123	85.90883	Asia/Kathmandu	0
+		Jhingmali		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.49922	86.29782	Asia/Kathmandu	0
+		Jhingamali		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.50236	86.29674	Asia/Kathmandu	0
+		Jhadiwaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53028	80.65755	Asia/Kathmandu	0
+		Jharapdi		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.28714	86.17519	Asia/Kathmandu	0
+		Jhorenikhani		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.55273	86.21252	Asia/Kathmandu	0
+		Jhilmile		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.53394	86.21514	Asia/Kathmandu	0
+		Jhyaisalla		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98283	81.23372	Asia/Kathmandu	0
+		Jhitkaihiya		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.82189	85.31515	Asia/Kathmandu	0
+		Jhanjhanetol		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.10712	85.35096	Asia/Kathmandu	0
+		Jhunkhunama		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.81745	85.29569	Asia/Kathmandu	0
+		Jhauwan		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.01215	85.23703	Asia/Kathmandu	0
+		Jhebang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.30149	82.41936	Asia/Kathmandu	0
+		Jhakrikholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.28635	82.73939	Asia/Kathmandu	0
+		Jhumpadhara		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.30252	82.74012	Asia/Kathmandu	0
+		Jhebang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.34777	82.74165	Asia/Kathmandu	0
+		Jhiribang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33634	82.74725	Asia/Kathmandu	0
+		Jhuse Bhwa		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40433	80.64293	Asia/Kathmandu	0
+		Jharbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.34933	82.91494	Asia/Kathmandu	0
+		Jharbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.34319	82.90915	Asia/Kathmandu	0
+		Jhirbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.337	82.9069	Asia/Kathmandu	0
+		Jhyalgung		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37337	82.88718	Asia/Kathmandu	0
+		Jhyalgung		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37535	82.90117	Asia/Kathmandu	0
+		Jhyalgung		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37796	82.88979	Asia/Kathmandu	0
+		Jhyachara		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37483	82.50328	Asia/Kathmandu	0
+		Jhyachara		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37691	82.50784	Asia/Kathmandu	0
+		Jhinwa		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.35257	82.44987	Asia/Kathmandu	0
+		Jharibang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.31619	82.79497	Asia/Kathmandu	0
+		Jhibangdhara		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.42817	82.55929	Asia/Kathmandu	0
+		Jhaubang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.41664	82.54913	Asia/Kathmandu	0
+		Jhenam		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.22861	82.45854	Asia/Kathmandu	0
+		Jhakrisalla		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.4314	82.40178	Asia/Kathmandu	0
+		Jhaulek		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46674	80.66134	Asia/Kathmandu	0
+		Jhyam		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.41264	82.3859	Asia/Kathmandu	0
+		Jhyam		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39864	82.36671	Asia/Kathmandu	0
+		Jhakrisalla		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3416	82.45414	Asia/Kathmandu	0
+		Jhempu		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.26156	82.64892	Asia/Kathmandu	0
+		Jhilibang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33946	82.59247	Asia/Kathmandu	0
+		Jhingsil		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33543	82.55828	Asia/Kathmandu	0
+		Jhakrikholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.49424	82.62847	Asia/Kathmandu	0
+		Jhelar		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.10319	82.6053	Asia/Kathmandu	0
+		Jhyampuja		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.1528	82.55865	Asia/Kathmandu	0
+		Jhunlung		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.29272	82.47187	Asia/Kathmandu	0
+		Jhunglung		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.2868	82.46623	Asia/Kathmandu	0
+		Jhumma Bisauna		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.51943	82.53674	Asia/Kathmandu	0
+		Jhankrisalla		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.46874	82.42655	Asia/Kathmandu	0
+		Jhyapkholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43759	82.56328	Asia/Kathmandu	0
+		Jhulaune Neti		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.50296	82.46396	Asia/Kathmandu	0
+		Jhanjharkholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.50211	82.45705	Asia/Kathmandu	0
+		Jhanjarkholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.49658	82.45649	Asia/Kathmandu	0
+		Jhyanatdanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.34306	82.82011	Asia/Kathmandu	0
+		Jhingja		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.32713	82.82256	Asia/Kathmandu	0
+		Jhakibang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.5061	82.70838	Asia/Kathmandu	0
+		Jhinsil		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.50538	82.72724	Asia/Kathmandu	0
+		Jhimling		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.40268	82.59197	Asia/Kathmandu	0
+		Jhinuwa		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.38278	82.44197	Asia/Kathmandu	0
+		Jhingnachaur		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.76491	82.38852	Asia/Kathmandu	0
+		Jhakrishala		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.76641	82.37498	Asia/Kathmandu	0
+		Jhar Pokharadanda		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.6093	82.34184	Asia/Kathmandu	0
+		Jhankri Salla		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.61791	82.3561	Asia/Kathmandu	0
+		Jhar Pokhara		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.60759	82.3625	Asia/Kathmandu	0
+		Jhimru		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.66731	82.50862	Asia/Kathmandu	0
+		Jharyang		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.58845	82.44739	Asia/Kathmandu	0
+		Jhimdanda		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.63209	82.40567	Asia/Kathmandu	0
+		Jhula		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.68293	82.45616	Asia/Kathmandu	0
+		Jhingkot		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.59178	82.67926	Asia/Kathmandu	0
+		Jhakale		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23408	81.20679	Asia/Kathmandu	0
+		Jhyubang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.52694	82.768	Asia/Kathmandu	0
+		Jhaledhunga		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.52826	82.74315	Asia/Kathmandu	0
+		Jhulka		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.54623	82.45792	Asia/Kathmandu	0
+		Jharachaur		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.66987	82.24584	Asia/Kathmandu	0
+		Jhadachaur		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.67591	82.25407	Asia/Kathmandu	0
+		Jhamchhetri		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.53857	82.6865	Asia/Kathmandu	0
+		Jhilmile		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.52749	82.70822	Asia/Kathmandu	0
+		Jhunglabang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.58173	82.68857	Asia/Kathmandu	0
+		Jhankhani		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.55351	82.37816	Asia/Kathmandu	0
+		Jhulneta		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.551	82.38649	Asia/Kathmandu	0
+		Jhanpekholagaun		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.59896	82.30485	Asia/Kathmandu	0
+		Jhangthala		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.73421	82.60533	Asia/Kathmandu	0
+		Jhilibang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.71729	82.60736	Asia/Kathmandu	0
+		Jhimma		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.58694	82.57108	Asia/Kathmandu	0
+		Jhaddari		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.55738	82.50116	Asia/Kathmandu	0
+		Jhulkhet		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.57	82.4985	Asia/Kathmandu	0
+		Jhulkhet		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.59995	82.49601	Asia/Kathmandu	0
+		Jhijagaun		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.60755	82.49143	Asia/Kathmandu	0
+		Jharsadi		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.74309	82.67288	Asia/Kathmandu	0
+		Jhalke		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.62032	82.59557	Asia/Kathmandu	0
+		Jhimka		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.57183	82.61447	Asia/Kathmandu	0
+		Jhimkatham		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.56787	82.60997	Asia/Kathmandu	0
+		Jhankripani		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.60246	82.58496	Asia/Kathmandu	0
+		Jhangri		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.58395	82.59327	Asia/Kathmandu	0
+		Jhankridanda		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.64891	82.52551	Asia/Kathmandu	0
+		Jhungapar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.6245	83.3029	Asia/Kathmandu	0
+		Jhota		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4748	81.00344	Asia/Kathmandu	0
+		Jharbaira		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.68653	83.35031	Asia/Kathmandu	0
+		Jharbaira		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.60655	83.24458	Asia/Kathmandu	0
+		Jhugapara		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.73393	83.25825	Asia/Kathmandu	0
+		Jhimjhimiya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.71773	83.25564	Asia/Kathmandu	0
+		Jhutera		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5151	81.06524	Asia/Kathmandu	0
+		Jharkoirala		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.57827	82.0154	Asia/Kathmandu	0
+		Jhuleri		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.56924	82.28065	Asia/Kathmandu	0
+		Jhar Pokhara		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.57918	82.33523	Asia/Kathmandu	0
+		Jhyaribang		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.56239	82.32252	Asia/Kathmandu	0
+		Jhagri Jatra		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.53501	82.04512	Asia/Kathmandu	0
+		Jhanana		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48173	81.02655	Asia/Kathmandu	0
+		jhakrikhuti		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.23065	81.98039	Asia/Kathmandu	0
+		Jhigani		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.30546	82.02802	Asia/Kathmandu	0
+		Jhaprepani		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.31051	82.15771	Asia/Kathmandu	0
+		Jhimpe		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.35668	82.30366	Asia/Kathmandu	0
+		Jhangkhani		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.32688	82.34214	Asia/Kathmandu	0
+		Jhirghat		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.27486	82.14701	Asia/Kathmandu	0
+		Jhimman		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.2049	82.38784	Asia/Kathmandu	0
+		Jhuleneta		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.21385	82.36638	Asia/Kathmandu	0
+		Jhargaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.45038	82.17338	Asia/Kathmandu	0
+		Jhurelamai		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.15125	81.29823	Asia/Kathmandu	0
+		Jharigaun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.63598	81.29001	Asia/Kathmandu	0
+		Jhalahi		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.52949	86.77089	Asia/Kathmandu	0
+		Jhankatta		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.62692	86.92776	Asia/Kathmandu	0
+		Jhutaki		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.47576	86.6614	Asia/Kathmandu	0
+		Jhigaikoiritol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.99921	85.44629	Asia/Kathmandu	0
+		Jhigar		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.98919	85.44449	Asia/Kathmandu	0
+		Jhingiyahitol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.00472	85.44894	Asia/Kathmandu	0
+		Jharjhara		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.08832	85.73443	Asia/Kathmandu	0
+		Jharjharadanda		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.09221	85.75978	Asia/Kathmandu	0
+		Jhalkane		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.30046	85.85101	Asia/Kathmandu	0
+		Jhagarpur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27468	86.0475	Asia/Kathmandu	0
+		Jhunga		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.12524	86.07611	Asia/Kathmandu	0
+		Jhilkeni		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.13965	86.03179	Asia/Kathmandu	0
+		Jhapa		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.60765	80.85208	Asia/Kathmandu	0
+		Jhankrikharak		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.19954	85.84988	Asia/Kathmandu	0
+		Jhapatedamar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.00483	86.18327	Asia/Kathmandu	0
+		Jhankritar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.05677	86.35854	Asia/Kathmandu	0
+		Jhinge		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.01754	86.36006	Asia/Kathmandu	0
+		Jhandadadan		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20714	85.70571	Asia/Kathmandu	0
+		Jhapali		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45695	81.07415	Asia/Kathmandu	0
+		Jhagare		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17274	86.22975	Asia/Kathmandu	0
+		Jhapasi		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16229	85.50245	Asia/Kathmandu	0
+		Jhabasi		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.15762	85.49576	Asia/Kathmandu	0
+		Jhagaredanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.35761	85.74368	Asia/Kathmandu	0
+		Jhunga		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.03711	86.07614	Asia/Kathmandu	0
+		Jhanjhane		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23078	85.50106	Asia/Kathmandu	0
+		Jhanjhani		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2304	85.49542	Asia/Kathmandu	0
+		Jhuwari		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.19537	85.49227	Asia/Kathmandu	0
+		Jhakridanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22533	85.99878	Asia/Kathmandu	0
+		Jhakridanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20877	85.99048	Asia/Kathmandu	0
+		Jharlangtar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16803	86.01896	Asia/Kathmandu	0
+		Jhagarebesi		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22134	86.3407	Asia/Kathmandu	0
+		Jhangjhang		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20911	86.31163	Asia/Kathmandu	0
+		Jhangjhang		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20273	86.31044	Asia/Kathmandu	0
+		Jhakot		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.10508	86.20165	Asia/Kathmandu	0
+		Jhyale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.06997	86.202	Asia/Kathmandu	0
+		Jholange		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.14074	86.21537	Asia/Kathmandu	0
+		Jhirgaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.86765	85.77589	Asia/Kathmandu	0
+		Jhirgaunn		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.87142	85.7814	Asia/Kathmandu	0
+		Jholunge		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.73209	85.67601	Asia/Kathmandu	0
+		Jhankrigaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.79844	85.53087	Asia/Kathmandu	0
+		Jhirpu		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.9139	85.93087	Asia/Kathmandu	0
+		Jhulkedanda		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.92953	85.76889	Asia/Kathmandu	0
+		Jhyan Bagar		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49715	81.0863	Asia/Kathmandu	0
+		Jhara Katera Goth		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62895	81.32651	Asia/Kathmandu	0
+		Jhyandikharka		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.74396	85.68761	Asia/Kathmandu	0
+		Jhyangri		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.70761	85.67846	Asia/Kathmandu	0
+		Jhuthi		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.77125	86.4543	Asia/Kathmandu	0
+		Jhanjhpatti		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.58728	86.40786	Asia/Kathmandu	0
+		Jhyalsa		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.62869	86.54393	Asia/Kathmandu	0
+		Jhareni		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.46366	86.67165	Asia/Kathmandu	0
+		Jharsandi		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.46625	86.53002	Asia/Kathmandu	0
+		Jharsandi		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.47876	86.66717	Asia/Kathmandu	0
+		Jhadkhet		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46815	80.93712	Asia/Kathmandu	0
+		Jhanpre		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.44303	86.47938	Asia/Kathmandu	0
+		Jhadgaun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58131	81.28345	Asia/Kathmandu	0
+		Jhoda Yadavtol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.58668	87.20634	Asia/Kathmandu	0
+		Jhoda Sitaramtol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.57215	87.18419	Asia/Kathmandu	0
+		Jharana		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.58348	87.13941	Asia/Kathmandu	0
+		Jharnahi		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.7297	87.21557	Asia/Kathmandu	0
+		Jhangartol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.47748	87.11194	Asia/Kathmandu	0
+		Jhumka Bajar		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.673	87.21128	Asia/Kathmandu	0
+		Jhorapatta		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.64716	87.21118	Asia/Kathmandu	0
+		Jhoda Bangkulawa		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.6252	87.12155	Asia/Kathmandu	0
+		Jhagartol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.59492	87.07184	Asia/Kathmandu	0
+		Jhunki		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.61295	87.23455	Asia/Kathmandu	0
+		Jhakanjhoda		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.62393	87.18966	Asia/Kathmandu	0
+		Jhakanjhoda Magartol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.61089	87.18173	Asia/Kathmandu	0
+		Jhorapatta		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.63493	87.20391	Asia/Kathmandu	0
+		Jhakanjhora		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.62751	87.18985	Asia/Kathmandu	0
+		Jhangadhtol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.63948	87.05027	Asia/Kathmandu	0
+		Jhatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.47818	87.13686	Asia/Kathmandu	0
+		Jhanjharpur		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.75618	87.14878	Asia/Kathmandu	0
+		Jhoratol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.71884	87.16184	Asia/Kathmandu	0
+		Jhanjhanpur		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.74711	87.15153	Asia/Kathmandu	0
+		Jhangartol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.58396	87.10221	Asia/Kathmandu	0
+		Jharanatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.58718	87.1115	Asia/Kathmandu	0
+		Jhabartol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.55182	87.11126	Asia/Kathmandu	0
+		Jhadigaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23993	81.34406	Asia/Kathmandu	0
+		Jhapatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.61823	87.0635	Asia/Kathmandu	0
+		Jhagrahi		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.60626	87.06834	Asia/Kathmandu	0
+		Jhalahitol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.60512	87.02396	Asia/Kathmandu	0
+		Jhoda Bantartol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.5741	87.18064	Asia/Kathmandu	0
+		Jharanatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.56981	87.23383	Asia/Kathmandu	0
+		Jhullebag		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61566	81.22154	Asia/Kathmandu	0
+		Jhyam		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.59759	81.98222	Asia/Kathmandu	0
+		Jhala		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.83963	81.22876	Asia/Kathmandu	0
+		Jhilmile		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.44612	81.73985	Asia/Kathmandu	0
+		Jhilmile		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.44335	81.73446	Asia/Kathmandu	0
+		Jhusu Koirela		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62951	81.10665	Asia/Kathmandu	0
+		Jhyankreghari		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.43811	81.89218	Asia/Kathmandu	0
+		Jhyalekanda		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.87388	81.30121	Asia/Kathmandu	0
+		Jharela		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.56197	81.88348	Asia/Kathmandu	0
+		Jharela		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.56166	81.89047	Asia/Kathmandu	0
+		Jhugala		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52095	81.7743	Asia/Kathmandu	0
+		Jhinikharka		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52439	81.75433	Asia/Kathmandu	0
+		Jhigni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.42563	81.80221	Asia/Kathmandu	0
+		Jhyangreghari		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.42036	81.80905	Asia/Kathmandu	0
+		Jhyalsekholagaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.66554	81.6697	Asia/Kathmandu	0
+		Jhupra		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.63107	81.67799	Asia/Kathmandu	0
+		Jhale Pahara		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.40946	81.93079	Asia/Kathmandu	0
+		Jhallara		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.81907	81.46102	Asia/Kathmandu	0
+		Jharkhet		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.78444	81.45631	Asia/Kathmandu	0
+		Jhyabirdanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95996	83.5038	Asia/Kathmandu	0
+		Jharkholagaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.16336	83.78006	Asia/Kathmandu	0
+		Jhirubas		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98614	83.97671	Asia/Kathmandu	0
+		Jharunkholagaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02111	83.78358	Asia/Kathmandu	0
+		Jharlyandi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96719	83.81337	Asia/Kathmandu	0
+		Jhakridanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.0613	83.91198	Asia/Kathmandu	0
+		Jhirubas		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99376	83.63417	Asia/Kathmandu	0
+		Jhapakot		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.0683	83.80957	Asia/Kathmandu	0
+		Jhaurikhet		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.1159	83.86496	Asia/Kathmandu	0
+		Jhakithan		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.10464	83.78631	Asia/Kathmandu	0
+		Jhagridanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09525	83.96791	Asia/Kathmandu	0
+		Jhalunge Bajar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98035	83.72049	Asia/Kathmandu	0
+		Jholpe		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97185	83.72093	Asia/Kathmandu	0
+		Jharlyandi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99224	83.8101	Asia/Kathmandu	0
+		Jharepung		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.89362	84.51331	Asia/Kathmandu	0
+		Jhadup		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.89768	84.31764	Asia/Kathmandu	0
+		Jhapri		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92107	84.41044	Asia/Kathmandu	0
+		Jhargaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91068	84.4491	Asia/Kathmandu	0
+		Jhalgaun		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35645	81.35284	Asia/Kathmandu	0
+		Jhakkas		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.9696	84.12531	Asia/Kathmandu	0
+		Jhakkas		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.97059	84.12224	Asia/Kathmandu	0
+		Jhirbas		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.99746	84.1224	Asia/Kathmandu	0
+		Jharkhani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.76506	84.45875	Asia/Kathmandu	0
+		Jhirbas		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.06075	84.02068	Asia/Kathmandu	0
+		Jharlandi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.0848	84.01314	Asia/Kathmandu	0
+		Jhagaredanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.09132	84.00453	Asia/Kathmandu	0
+		Jhagadetar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00597	84.32154	Asia/Kathmandu	0
+		Jhimirethok		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.99829	84.20408	Asia/Kathmandu	0
+		Jhaputar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96876	84.2734	Asia/Kathmandu	0
+		Jhakridhad		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90307	84.2666	Asia/Kathmandu	0
+		Jhuprang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.07568	84.13303	Asia/Kathmandu	0
+		Jhakrikhop		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.81025	84.37807	Asia/Kathmandu	0
+		Jhali		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35377	81.31526	Asia/Kathmandu	0
+		Jhinuwaphant		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05653	84.4712	Asia/Kathmandu	0
+		Jhatare		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.87508	84.18037	Asia/Kathmandu	0
+		Jhyapultar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.85108	84.13138	Asia/Kathmandu	0
+		Jhirubas		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.93342	84.14254	Asia/Kathmandu	0
+		Jhiraudi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.9431	84.14752	Asia/Kathmandu	0
+		Jharaule		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44259	81.50802	Asia/Kathmandu	0
+		Jharaulya		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45647	81.49211	Asia/Kathmandu	0
+		Jhinuwatar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04342	84.29699	Asia/Kathmandu	0
+		Jhalga		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44353	81.49623	Asia/Kathmandu	0
+		Jhingsang La		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.86715	88.16285	Asia/Kathmandu	0
+		Jhorapata		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.79101	86.90946	Asia/Kathmandu	0
+		Jhilkethumka		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.08241	86.4021	Asia/Kathmandu	0
+		Jhilkiya		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.04799	86.57505	Asia/Kathmandu	0
+		Jhakre		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.00316	86.62651	Asia/Kathmandu	0
+		Jhirdanda		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.94295	86.63774	Asia/Kathmandu	0
+		Jhankridanda		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.92299	86.45753	Asia/Kathmandu	0
+		Jhagatar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.1243	86.42082	Asia/Kathmandu	0
+		Jhorapata		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.8297	86.96817	Asia/Kathmandu	0
+		Jhora		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.78657	86.5694	Asia/Kathmandu	0
+		Jhora Khoriyatol		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.84013	86.64613	Asia/Kathmandu	0
+		Jhilketol		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.81102	86.67874	Asia/Kathmandu	0
+		Jhakrikhop		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.87775	86.54346	Asia/Kathmandu	0
+		Jhariya		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.07985	81.70093	Asia/Kathmandu	0
+		Jhala		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.17575	81.67722	Asia/Kathmandu	0
+		Jharkatti		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.1617	81.68943	Asia/Kathmandu	0
+		Jhandahawa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.17331	81.66927	Asia/Kathmandu	0
+		Jharbaira		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.01148	81.75657	Asia/Kathmandu	0
+		Jhagarpur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.04195	81.68418	Asia/Kathmandu	0
+		Jhingaura		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.17863	81.5421	Asia/Kathmandu	0
+		Jhitkaiya		NP	2	Bara	बारा	Madhesh	मधेश	27.06425	85.01792	Asia/Kathmandu	0
+		Jhitkaiya		NP	2	Bara	बारा	Madhesh	मधेश	26.94058	84.98973	Asia/Kathmandu	0
+		Jhitkaiya		NP	2	Bara	बारा	Madhesh	मधेश	26.93699	84.99405	Asia/Kathmandu	0
+		Jhapti		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.41665	81.18412	Asia/Kathmandu	0
+		Jhakkipur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.31307	81.31392	Asia/Kathmandu	0
+		Jhanjhatpurwa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.28085	81.38701	Asia/Kathmandu	0
+		Jhundipur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.28059	81.37505	Asia/Kathmandu	0
+		Jhanjhatpurwa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.36149	81.27657	Asia/Kathmandu	0
+		Jhundi		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.5191	81.21139	Asia/Kathmandu	0
+		Jhaptipur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.36892	81.18609	Asia/Kathmandu	0
+		Jhanjhatpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.42117	81.0892	Asia/Kathmandu	0
+		Jharsaila		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.18768	81.51943	Asia/Kathmandu	0
+		Jhaukhel		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.69703	85.43546	Asia/Kathmandu	0
+		Jhulaghat		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56774	80.38447	Asia/Kathmandu	0
+jhaluntar		Jhaluṅṭār		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.5884	85.32914	Asia/Kathmandu	0
+jhankridada		Jhānkri̇̄ḍāḍā		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.52068	85.2987	Asia/Kathmandu	0
+jharlan		Jhārlāṅ		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.94245	85.06775	Asia/Kathmandu	0
+jhyanmarin		Jhyāṅmāriṅ		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.7228	86.20733	Asia/Kathmandu	0
+jhoruntol		Jhoruṅṭol		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.79387	86.15605	Asia/Kathmandu	0
+jhandadada		Jhaṇḍāḍā̃ḍā		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20725	85.70541	Asia/Kathmandu	0
+jhankridada		Jhānkri̇̄ḍā̃ḍā		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22447	85.99725	Asia/Kathmandu	0
+jhankridada		Jhānkri̇̄ḍā̃ḍā		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20876	85.9911	Asia/Kathmandu	0
+jhakritol		Jhā̃kri̇̄ṭol		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.42913	85.90653	Asia/Kathmandu	0
+jhor khola		Jhor Kholā		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25929	85.87786	Asia/Kathmandu	0
+		Jhimile		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.532	86.21274	Asia/Kathmandu	0
+jhinmali		Jhiṅmali̇̄		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.49678	86.29629	Asia/Kathmandu	0
+jharlantar		Jharlaṅṭār		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16644	86.01262	Asia/Kathmandu	0
+jhanjhan		Jhāṅjhāṅ		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20544	86.307	Asia/Kathmandu	0
+jhigatigau		Jhigati̇̄gāũ		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.60127	85.45929	Asia/Kathmandu	0
+jhawani		Jhawāni̇̄		NP	2	Bara	बारा	Madhesh	मधेश	26.87966	85.12169	Asia/Kathmandu	0
+jharsadi		Jhārsā̃di̇̄		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.46538	86.53244	Asia/Kathmandu	0
+jhakribas		Jhā̃kribās		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.39747	86.7673	Asia/Kathmandu	0
+jhigai		Jhigāi̇̄		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.98808	85.44183	Asia/Kathmandu	0
+jhajibari		Jhā̃jibāri̇̄		NP	1	Jhapa	झापा	Koshi	कोशी	26.63905	88.00491	Asia/Kathmandu	0
+jhawantol		Jhawanṭol		NP	1	Morang	मोरङ	Koshi	कोशी	26.43802	87.62542	Asia/Kathmandu	0
+jhapa		Jhāpā		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.62835	87.07006	Asia/Kathmandu	0
+jhagartol		Jhā̃garṭol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.58339	87.09932	Asia/Kathmandu	0
+jhada		Jhadā		NP	1	Morang	मोरङ	Koshi	कोशी	26.63506	87.48784	Asia/Kathmandu	0
+jhajhpatti		Jhā̃jhpaṭṭi̇̄		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.58597	86.40384	Asia/Kathmandu	0
+jhora nayagau		Jhorā Nayā̃gāũ		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.82456	86.63875	Asia/Kathmandu	0
+jhirdada		Jhirḍā̃ḍā		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.94225	86.63419	Asia/Kathmandu	0
+jhutki		Jhuṭki̇̄		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.76923	86.45194	Asia/Kathmandu	0
+jhakridada		Jhā̃kri̇̄ḍā̃ḍā		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.92324	86.45566	Asia/Kathmandu	0
+jhorietun		Jhorietuṅ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.97932	83.52823	Asia/Kathmandu	0
+jhaltun		Jhālṭuṅ		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76982	83.90629	Asia/Kathmandu	0
+jhoda		Jhoḍā		NP	1	Jhapa	झापा	Koshi	कोशी	26.58526	87.95485	Asia/Kathmandu	0
+jhagartol		Jhā̃garṭol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.47661	87.10886	Asia/Kathmandu	0
+jhargau		Jhārgāũ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91083	84.44467	Asia/Kathmandu	0
+jhakra		Jhā̃krā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.95741	84.487	Asia/Kathmandu	0
+jhyamdada		Jhyāmḍā̃ḍā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.88993	84.55782	Asia/Kathmandu	0
+jhinjhari		Jhiṅjhāri̇̄		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.59686	84.80766	Asia/Kathmandu	0
+jhilkeni		Jhilkeni̇̄		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.53286	84.87116	Asia/Kathmandu	0
+jhauwa		Jhauwā̃		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.02025	84.80719	Asia/Kathmandu	0
+jholunge		Jholuṅge		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.02165	87.2322	Asia/Kathmandu	0
+jharsadhi		Jhārsā̃dhi̇̄		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.05046	87.77911	Asia/Kathmandu	0
+jhujgau		Jhujgāũ		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.96288	81.49083	Asia/Kathmandu	0
+jhadgau		Jhāḍgāũ		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.82844	81.58242	Asia/Kathmandu	0
+jhakridhunga		Jhā̃kriḍhuṅgā		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.79525	81.69485	Asia/Kathmandu	0
+jhadgau		Jhāḍgāũ		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.78544	81.86852	Asia/Kathmandu	0
+jhyaje		Jhyā̃je		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.65223	81.74004	Asia/Kathmandu	0
+jhyanreghari		Jhyāṅreghāri̇̄		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.41395	81.80272	Asia/Kathmandu	0
+jhalepar		Jhālepar		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.41491	81.91583	Asia/Kathmandu	0
+jhuga		Jhũgā		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.45409	81.05473	Asia/Kathmandu	0
+jhinchaur		Jhiṅchaur		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.65474	82.12486	Asia/Kathmandu	0
+jhimdada		Jhimḍā̃ḍā		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62915	82.40489	Asia/Kathmandu	0
+jhapekholagau		Jhā̃pekholāgāũ		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.59862	82.30503	Asia/Kathmandu	0
+jharyan		Jharyāṅ		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.58723	82.44454	Asia/Kathmandu	0
+jhijagau		Jhi̇̃jāgāũ		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.60556	82.4871	Asia/Kathmandu	0
+jhakridada		Jhā̃kri̇̄ḍā̃ḍā		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.64873	82.52246	Asia/Kathmandu	0
+jhanthala		Jhāṅthalā		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.7326	82.6028	Asia/Kathmandu	0
+jhingri		Jhiṅgri̇̄		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.58305	82.59275	Asia/Kathmandu	0
+jhargau		Jhārgāũ		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.44773	82.17225	Asia/Kathmandu	0
+jhajarkholagau		Jhā̃jarkholāgāũ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.49763	82.45244	Asia/Kathmandu	0
+jheban		Jhebāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.2995	82.41682	Asia/Kathmandu	0
+jhunlun		Jhuṅluṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.28778	82.4671	Asia/Kathmandu	0
+jhimlin		Jhimliṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.40158	82.58929	Asia/Kathmandu	0
+jhinsil		Jhiṅsil		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33175	82.55555	Asia/Kathmandu	0
+jhariban		Jhari̇̄bāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.31251	82.79232	Asia/Kathmandu	0
+jhinja		Jhiṅjā		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.32542	82.82041	Asia/Kathmandu	0
+jhakrigau		Jhā̃kri̇̄gāũ		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15498	82.80622	Asia/Kathmandu	0
+jharkada		Jharkā̃ḍā		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.68747	80.52581	Asia/Kathmandu	0
+jhinudada		Jhinuḍā̃ḍā		NP	4			Gandaki Pradesh	गण्डकी	28.40943	83.82402	Asia/Kathmandu	0
+jhuliswara		Jhuli̇̄swā̃rā		NP	4			Gandaki Pradesh	गण्डकी	28.27144	83.88531	Asia/Kathmandu	0
+jhoban		Jhobāṅ		NP	4			Gandaki Pradesh	गण्डकी	28.29289	83.77087	Asia/Kathmandu	0
+jhon		Jhoṅ		NP	4			Gandaki Pradesh	गण्डकी	29.24316	83.96836	Asia/Kathmandu	0
+jhon		Jhoṅ		NP	4			Gandaki Pradesh	गण्डकी	28.7658	83.68219	Asia/Kathmandu	0
+jhyause		Jhyāuse		NP	4			Gandaki Pradesh	गण्डकी	28.90725	83.65396	Asia/Kathmandu	0
+jhinikarka		Jhini̇̄karka		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.52207	81.75038	Asia/Kathmandu	0
+jhyakot		Jhyā̃koṭ		NP	6			Karnali Pradesh	कर्णाली	29.12869	82.56146	Asia/Kathmandu	0
+jharigau		Jhāri̇̄gāũ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.63336	81.28464	Asia/Kathmandu	0
+jhadgau		Jhāḍgāũ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.57919	81.28183	Asia/Kathmandu	0
+jhaka		Jhā̃kā		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.54025	80.37086	Asia/Kathmandu	0
+jhyaltun dada		Jhyāltuṅ Ḍā̃ḍā		NP	4			Gandaki Pradesh	गण्डकी	27.64021	83.9425	Asia/Kathmandu	0
+jharlandi		Jharlāṅdi̇̄		NP	5			Lumbini Province	लुम्बिनी	27.75818	83.77717	Asia/Kathmandu	0
+jhulanipur		Jhulani̇̄pur		NP	5			Lumbini Province	लुम्बिनी	27.43211	83.80681	Asia/Kathmandu	0
+jhirtun		Jhirtuṅ		NP	5			Lumbini Province	लुम्बिनी	27.71013	83.57371	Asia/Kathmandu	0
+jhakridada		Jhākri̇̄ḍā̃ḍā		NP	5			Lumbini Province	लुम्बिनी	27.85132	83.70575	Asia/Kathmandu	0
+jhimrun		Jhimruṅ		NP	5			Lumbini Province	लुम्बिनी	27.84509	83.7439	Asia/Kathmandu	0
+jhunlaban		Jhuṅlabāṅ		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.58029	82.68594	Asia/Kathmandu	0
+jhata		Jhā̃tā		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16718	81.43555	Asia/Kathmandu	0
+jheban		Jhebān		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.34696	82.73864	Asia/Kathmandu	0
+jharsadhi		Jhārsā̃dhī		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.51315	83.64609	Asia/Kathmandu	0
+jhon		Jhoṅ		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.82783	83.85515	Asia/Kathmandu	0
+jhiban		Jhibāṅ		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.29267	82.95697	Asia/Kathmandu	0
+jharban		Jhārbāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33845	82.90421	Asia/Kathmandu	0
+jhalakot		Jhalākoṭ		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.57129	80.44449	Asia/Kathmandu	0
+jhundi		Jhunḍi̇̄		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.19887	82.93489	Asia/Kathmandu	0
+jhundi		Jhuṅḍi̇̄		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.20642	82.93601	Asia/Kathmandu	0
+jhalse		Jhālse		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44186	81.49453	Asia/Kathmandu	0
+jhaban		Jhāban		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.19311	81.57151	Asia/Kathmandu	0
+jharsadi		Jhārsā̃di̇̄		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.20187	83.34969	Asia/Kathmandu	0
+jhusyakharka		Jhusyākharka		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53733	81.12028	Asia/Kathmandu	0
+jhakriswara		Jhā̃kri̇̄swā̃rā		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.20951	84.41318	Asia/Kathmandu	0
+jhad pokhara		Jhaḍ Pokharā		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28697	80.41906	Asia/Kathmandu	0

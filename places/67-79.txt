@@ -1,0 +1,98 @@
+		Gyeongsan-si		KR	14					35.82333	128.73778	Asia/Seoul	266951
+		Gyeongju		KR	14					35.84278	129.21167	Asia/Seoul	245365
+gyanpur		Gyānpur		IN	36					25.33268	82.46637	Asia/Kolkata	200000
+gyor		Győr		HU	09					47.68333	17.63512	Europe/Budapest	129301
+		Gyumri		AM	07					40.79305	43.84635	Asia/Yerevan	114667
+gyoda		Gyōda		JP	34					36.14074	139.46011	Asia/Tokyo	86343
+		Gyzylarbat		TM	02					38.97723	56.27778	Asia/Ashgabat	48558
+gyongyos		Gyöngyös		HU	11					47.78257	19.928	Europe/Budapest	32938
+		Gyula		HU	03					46.65	21.28333	Europe/Budapest	32269
+		Gympie		AU	04					-26.18979	152.66499	Australia/Brisbane	22424
+gyal		Gyál		HU	16					47.38449	19.2214	Europe/Budapest	21937
+gyomaendrod		Gyomaendrőd		HU	03					46.93333	20.83333	Europe/Budapest	15194
+gyomro		Gyömrő		HU	16					47.42733	19.40133	Europe/Budapest	14155
+		Gymea		AU	02					-34.03637	151.08528	Australia/Sydney	7489
+gyardulo		Gyárdűlő		HU	05					47.47591	19.12041	Europe/Budapest	7486
+		Gypsum		US	CO					39.64693	-106.95171	America/Denver	6922
+		Gymea Bay		AU	02					-34.05209	151.08795	Australia/Sydney	6725
+gyorujbarat		Győrújbarát		HU	09					47.60643	17.64875	Europe/Budapest	4603
+gytheio		Gýtheio		GR	ESYE25					36.755	22.56417	Europe/Athens	4279
+gyzylgaya		Gyzylgaýa		TM	04					38.7964	63.91661	Asia/Ashgabat	4278
+		Gyalshing		IN	29					27.28952	88.25764	Asia/Kolkata	4013
+gyzylbayyr		Gyzylbaýyr		TM	02					38.21994	55.65308	Asia/Ashgabat	3516
+		Gyan Chak		IN	34					25.54961	85.24231	Asia/Kolkata	3392
+gyongyossolymos		Gyöngyössolymos		HU	11					47.81724	19.93619	Europe/Budapest	3160
+gyorszemere		Győrszemere		HU	09					47.55256	17.56356	Europe/Budapest	2964
+gyenesdias		Gyenesdiás		HU	24					46.77058	17.2866	Europe/Budapest	2796
+gyongyospata		Gyöngyöspata		HU	11					47.81505	19.78925	Europe/Budapest	2724
+gyongyoshalasz		Gyöngyöshalász		HU	11					47.74161	19.92876	Europe/Budapest	2585
+gyongyostarjan		Gyöngyöstarján		HU	11					47.81369	19.86724	Europe/Budapest	2463
+		Gyhum		DE	06					53.21955	9.30996	Europe/Berlin	2454
+		Gyaung Waing Gyi		MM	17					16.78501	96.09334	Asia/Yangon	2288
+		Gytsjerk		NL	02					53.24293	5.89502	Europe/Amsterdam	2225
+gyonk		Gyönk		HU	21					46.55603	18.47694	Europe/Budapest	2148
+gyulahaza		Gyulaháza		HU	18					48.13333	22.11667	Europe/Budapest	2059
+		Gyulagarak		AM	06					40.96528	44.47128	Asia/Yerevan	1614
+		Gyundyukoru		TR	72					37.14207	40.50149	Europe/Istanbul	1507
+		Gyzylymam		TM	02					38.14662	56.03957	Asia/Ashgabat	1396
+		Gy		FR	27					47.40588	5.81226	Europe/Paris	1043
+		Gyovren		BG	57					41.66326	24.37557	Europe/Sofia	1040
+		Gyigang		CN	14					28.66667	97.51667	Asia/Shanghai	0
+		Gyangkar		CN	14					28.4	87.8	Asia/Shanghai	0
+		Gyamotang		CN	14					31.53333	95.43333	Asia/Shanghai	0
+		Gyuam		KR	17					36.27549	126.88418	Asia/Seoul	0
+		Gyalthum		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.0731	87.13384	Asia/Kathmandu	0
+		Gyaja		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77225	84.78034	Asia/Kathmandu	0
+		Gyalgune		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.69955	84.94936	Asia/Kathmandu	0
+		Gyawagaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.67816	84.87846	Asia/Kathmandu	0
+		Gyalma		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.88595	84.80134	Asia/Kathmandu	0
+		Gyalmadobhan		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.85951	84.77336	Asia/Kathmandu	0
+		Gyastar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.82015	84.79928	Asia/Kathmandu	0
+		Gyalwasin		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.84094	86.0721	Asia/Kathmandu	0
+		Gyalsungtol		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.77993	86.17259	Asia/Kathmandu	0
+		Gyalsung		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.78473	86.1714	Asia/Kathmandu	0
+		Gyamsetkharka		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.5364	85.00615	Asia/Kathmandu	0
+		Gyaja		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.86751	84.73491	Asia/Kathmandu	0
+		Gyaja		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.79588	84.76744	Asia/Kathmandu	0
+		Gyajhadanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.87906	84.57014	Asia/Kathmandu	0
+		Gyaji		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.08553	84.73312	Asia/Kathmandu	0
+		Gyabintar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.86006	84.67772	Asia/Kathmandu	0
+		Gyaw		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.00242	83.39042	Asia/Kathmandu	0
+		Gyahan		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.99123	83.4078	Asia/Kathmandu	0
+		Gyaw		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.99997	83.39193	Asia/Kathmandu	0
+		Gyaukharka		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.36895	81.60354	Asia/Kathmandu	0
+		Gyuthang		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.0796	81.37401	Asia/Kathmandu	0
+		Gyagruk		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.96198	81.88557	Asia/Kathmandu	0
+		Gyarjati		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.241	83.96676	Asia/Kathmandu	0
+		Gyaneshwar		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.71065	85.33187	Asia/Kathmandu	0
+		Gyanrang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.58539	84.8117	Asia/Kathmandu	0
+		Gyami		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.0786	83.68881	Asia/Kathmandu	0
+		Gyangna		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.58615	82.39767	Asia/Kathmandu	0
+		Gyabatol		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.65692	85.87002	Asia/Kathmandu	0
+		Gyalthung Maitar		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.8761	85.54211	Asia/Kathmandu	0
+		Gyalthung		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.87921	85.53073	Asia/Kathmandu	0
+		Gyalasing		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	28.00536	85.71862	Asia/Kathmandu	0
+		Gyalsing		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.99546	85.67677	Asia/Kathmandu	0
+		Gyachungkhang		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	28.09775	86.73631	Asia/Kathmandu	0
+		Gyuchha Goth		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66245	81.69966	Asia/Kathmandu	0
+		Gyundanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09489	83.89356	Asia/Kathmandu	0
+		Gyajha		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.94925	84.01448	Asia/Kathmandu	0
+		Gyajatar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.86126	84.41161	Asia/Kathmandu	0
+		Gyampa		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.89219	84.40157	Asia/Kathmandu	0
+		Gyajha		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96538	84.26865	Asia/Kathmandu	0
+		Gyajha		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92787	84.25495	Asia/Kathmandu	0
+		Gyajha		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90922	84.29692	Asia/Kathmandu	0
+		Gyarsing		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04768	84.10489	Asia/Kathmandu	0
+		Gyarsing		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04184	84.11257	Asia/Kathmandu	0
+		Gyanja		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90111	84.03671	Asia/Kathmandu	0
+		Gyamchu		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58182	81.77065	Asia/Kathmandu	0
+		Gyabla		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.61597	87.8744	Asia/Kathmandu	0
+		Gyodong		KR	12					37.78272	126.28117	Asia/Seoul	0
+gyalthun		Gyālthuṅ		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.87633	85.52734	Asia/Kathmandu	0
+gyalsin		Gyālsiṅ		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.99346	85.6742	Asia/Kathmandu	0
+gyaja		Gyā̃jā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90065	84.03617	Asia/Kathmandu	0
+gyajhadada		Gyājhāḍā̃ḍā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.87745	84.56676	Asia/Kathmandu	0
+gyanran		Gyāṅrāṅ		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.58406	84.80887	Asia/Kathmandu	0
+		Gyeombaek		KR	16					34.82987	127.15181	Asia/Seoul	0
+gyanna		Gyāṅnā		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.58509	82.39493	Asia/Kathmandu	0
+gyudada		Gyuḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.0943	83.89348	Asia/Kathmandu	0

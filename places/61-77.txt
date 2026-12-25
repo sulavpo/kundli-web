@@ -1,0 +1,62 @@
+		Awasa		ET	SI					7.06205	38.47635	Africa/Addis_Ababa	422200
+		Awka		NG	25					6.21269	7.07199	Africa/Lagos	167738
+awsim		Awsīm		EG	08					30.12303	31.13571	Africa/Cairo	94174
+		Awaji		JP	13					34.47769	134.93065	Asia/Tokyo	42597
+		Aweil		SS	05					8.76194	27.39194	Africa/Juba	38745
+awash		Āwash		ET	45					8.99364	40.16637	Africa/Addis_Ababa	36500
+		Awa		JP	39					34.09205	134.28452	Asia/Tokyo	34713
+awlad saqr		Awlād Şaqr		EG	14					30.93055	31.69864	Africa/Cairo	32840
+		Awoshi		GH	01					5.58385	-0.27787	Africa/Accra	32426
+		Awara		JP	06					36.22309	136.19236	Asia/Tokyo	27524
+		Awati		CN	13					38.60838	77.3964	Asia/Urumqi	25119
+		Awgu		NG	47					6.07278	7.47739	Africa/Lagos	23175
+		Awendo		KE	36					-0.90711	34.52895	Africa/Nairobi	16815
+		Awendo		KE	17					-0.5	34.4	Africa/Nairobi	16815
+		Awuliya		CN	13					43.93033	81.69317	Asia/Shanghai	15427
+		Awantipur		IN	12					33.91978	75.01515	Asia/Kolkata	12647
+		Awu		CN	15					34.28654	104.14893	Asia/Shanghai	9677
+		Awapuni		NZ	F3					-40.37624	175.58384	Pacific/Auckland	9050
+		Awans		BE	WAL					50.66774	5.46329	Europe/Brussels	8612
+		Awang		PH	14					7.15306	124.22111	Asia/Manila	8417
+		Awancang		CN	15					33.77093	101.69716	Asia/Shanghai	6619
+		Awjilah		LY	83					29.10806	21.28694	Africa/Tripoli	5125
+		Awasi		KE	26					-0.16769	35.08239	Africa/Nairobi	5052
+		Awano		JP	26					35.35	137.8	Asia/Tokyo	4299
+awalezo		Awalézo		CI	95					5.54602	-5.20729	Africa/Abidjan	3778
+		Awsworth		GB	ENG					52.98912	-1.28354	Europe/London	2634
+		Awahikro		CI	92					8.30037	-3.95188	Africa/Abidjan	2562
+		Awakeri		NZ	E8					-38.0	176.9	Pacific/Auckland	2289
+		Awallan		PH	02					17.92439	121.91305	Asia/Manila	2144
+		Awala-Yalimapo		GF	GF					5.73636	-53.90869	America/Cayenne	1549
+		Awendaw		US	SC					33.03767	-79.61313	America/New_York	1371
+		Awirs		BE	WAL					50.60014	5.40627	Europe/Brussels	1308
+		Awarua Plains		NZ	F8					-46.48333	168.38333	Pacific/Auckland	1020
+		Awaran		PK	02					26.45677	65.23144	Asia/Karachi	0
+		Awat		CN	13					40.64092	80.39151	Asia/Shanghai	0
+		Awo-Idemili		NG	28					5.82648	6.93374	Africa/Lagos	0
+		Awo		NG	42					7.76767	4.39528	Africa/Lagos	0
+		Awe		NG	56					8.10445	9.14011	Africa/Lagos	0
+		Awal Parajul		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.73222	81.70113	Asia/Kathmandu	0
+		Awaldanda		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.08983	82.41838	Asia/Kathmandu	0
+		Awalabas		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.02854	82.5705	Asia/Kathmandu	0
+		Awang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.22178	85.13547	Asia/Kathmandu	0
+		Awadi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.29135	83.40308	Asia/Kathmandu	0
+		Awol		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04512	80.86695	Asia/Kathmandu	0
+		Awasthigaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13661	80.70377	Asia/Kathmandu	0
+		Awa		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.41936	84.90378	Asia/Kathmandu	0
+		Awar Kanda		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.07621	83.21792	Asia/Kathmandu	0
+		Awalrija		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.92436	82.14957	Asia/Kathmandu	0
+		Awal Gela		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.10293	81.71175	Asia/Kathmandu	0
+		Awadhanagar		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.56611	82.99403	Asia/Kathmandu	0
+		Awadhnagar		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.53281	83.19971	Asia/Kathmandu	0
+		Awal		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.91462	83.49786	Asia/Kathmandu	0
+		Awal		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.91356	83.5004	Asia/Kathmandu	0
+		Awaldanda		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.57124	82.6542	Asia/Kathmandu	0
+		Awadhitol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.48317	87.24283	Asia/Kathmandu	0
+		Awal Parajul		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.44799	81.66672	Asia/Kathmandu	0
+		Awaregaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.09029	84.11763	Asia/Kathmandu	0
+		Awajundanda		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.39443	87.59925	Asia/Kathmandu	0
+		Awayan		ID	12					-2.4622	115.6538	Asia/Makassar	0
+awan		Awāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.22018	85.13348	Asia/Kathmandu	0
+awajundada		Āwājuṅḍā̃ḍā		NP	1			Koshi	कोशी	27.39279	87.59591	Asia/Kathmandu	0
+awaldada		Awalḍā̃ḍā		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.56969	82.65221	Asia/Kathmandu	0

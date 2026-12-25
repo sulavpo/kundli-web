@@ -1,0 +1,1880 @@
+		Songjiang		CN	23					31.03443	121.22326	Asia/Shanghai	1973500
+		Soweto		ZA	06					-26.26781	27.85849	Africa/Johannesburg	1695047
+		South Tangerang		ID	33					-6.28862	106.71789	Asia/Jakarta	1429529
+		Sofia		BG	42					42.69751	23.32415	Europe/Sofia	1152556
+		Sokoto		NG	51					13.06269	5.24322	Africa/Lagos	1040000
+		Soshanguve		ZA	06					-25.47288	28.09919	Africa/Johannesburg	872309
+		Sorocaba		BR	27					-23.50167	-47.45806	America/Sao_Paulo	762172
+		Soacha		CO	33					4.57937	-74.21682	America/Bogota	655025
+		South Boston		US	MA					42.33343	-71.04949	America/New_York	571281
+		Soledad		CO	04					10.91843	-74.76459	America/Bogota	342556
+soledad de graciano sanchez		Soledad de Graciano Sánchez		MX	24					22.18912	-100.93792	America/Mexico_City	332072
+		Soyapango		SV	10					13.71024	-89.13989	America/El_Salvador	329708
+		Sochi		RU	38					43.59699	39.72477	Europe/Moscow	327608
+		Solwezi		ZM	06					-12.1688	26.38938	Africa/Lusaka	301370
+		South Dublin		IE	L					53.29026	-6.34151	Europe/Dublin	301075
+		Southend-on-Sea		GB	ENG					51.53782	0.71433	Europe/London	295310
+sonipat		Sonīpat		IN	10					28.99478	77.01937	Asia/Kolkata	289333
+		Songea		TZ	14					-10.68333	35.65	Africa/Dar_es_Salaam	286285
+		Southampton		GB	ENG					50.90395	-1.40428	Europe/London	269781
+		Sohag		EG	24					26.55695	31.69478	Africa/Cairo	266944
+soka		Sōka		JP	34					35.83643	139.79957	Asia/Tokyo	249645
+son tay		Sơn Tây		VN	01					21.14053	105.50686	Asia/Bangkok	230577
+		Sosnowiec		PL	83					50.28682	19.10385	Europe/Warsaw	227295
+		Somerset West		ZA	11					-34.08401	18.82113	Africa/Johannesburg	225289
+		Sousse		TN	23					35.82539	10.63699	Africa/Tunis	221715
+		Soyo		AO	16					-6.1349	12.36894	Africa/Luanda	221555
+soc trang		Sóc Trăng		VN	92					9.59995	105.97193	Asia/Ho_Chi_Minh	221430
+		Sorong		ID	PD					-0.87956	131.26104	Asia/Jayapura	219958
+		Sobral		BR	06					-3.68611	-40.34972	America/Fortaleza	216519
+		Sodo		ET	56					6.86	37.76159	Africa/Addis_Ababa	204100
+		Sorsogon		PH	05					12.97389	123.99333	Asia/Manila	187670
+sopara		Sopāra		IN	16					19.41578	72.80076	Asia/Kolkata	184664
+		Songcheng		CN	07					26.88194	120.00111	Asia/Shanghai	165730
+		Solingen		DE	07					51.17343	7.0845	Europe/Berlin	164359
+		Souk Ahras		DZ	52					36.28639	7.95111	Africa/Algiers	153479
+		Songnim-ni		KP	07					38.76349	125.64096	Asia/Pyongyang	152425
+		Sollentuna		SE	26					59.42804	17.95093	Europe/Stockholm	139606
+soubre		Soubré		CI	76					5.78377	-6.59388	Africa/Abidjan	131181
+sonargaon		Sonārgaon		BD	81					23.65	90.61667	Asia/Dhaka	130000
+		Songnan		CN	23					31.35043	121.48218	Asia/Shanghai	127347
+soedermalm		Södermalm		SE	26					59.31278	18.07577	Europe/Stockholm	127323
+		Solihull		GB	ENG					52.41426	-1.78094	Europe/London	126577
+		Sorriso		BR	14					-12.54528	-55.71139	America/Cuiaba	124665
+		Solntsevo		RU	48					55.63711	37.38115	Europe/Moscow	120000
+sokode		Sokodé		TG	22					8.98333	1.13333	Africa/Lome	117811
+		Soreang		ID	30					-7.03306	107.51833	Asia/Jakarta	116780
+		Somaroboro		ZA	07					-25.34604	28.83431	Africa/Johannesburg	114369
+		Songyuan		CN	05					45.12902	124.82769	Asia/Shanghai	113611
+		Sogamoso		CO	36					5.71434	-72.93391	America/Bogota	111336
+		Sohar		OM	11					24.34745	56.70937	Asia/Muscat	108274
+		South Fulton		US	GA					33.59259	-84.67294	America/New_York	107436
+son la		Sơn La		VN	14					21.3256	103.91882	Asia/Bangkok	106052
+soyibug		Soyībug		IN	12					34.07677	74.7057	Asia/Kolkata	104000
+		South Bend		US	IN					41.68338	-86.25001	America/Indiana/Indianapolis	101516
+		Solikamsk		RU	90					59.66686	56.74267	Asia/Yekaterinburg	100812
+		Soma		TR	45					39.18554	27.60945	Europe/Istanbul	98714
+		Soligorsk		BY	05					52.78981	27.53583	Europe/Minsk	96418
+		South Gate		US	CA					33.95474	-118.21202	America/Los_Angeles	96401
+song cau		Sông Cầu		VN	66					13.4556	109.22348	Asia/Ho_Chi_Minh	94066
+		Southport		GB	ENG					53.64581	-3.01008	Europe/London	91703
+		Soran		IQ	11					36.65558	44.54217	Asia/Baghdad	91589
+son tra		Sơn Trà		VN	48					16.06068	108.23256	Asia/Ho_Chi_Minh	86890
+soc son		Sóc Sơn		VN	01					21.25782	105.84894	Asia/Bangkok	85431
+		South Shields		GB	ENG					54.99859	-1.4323	Europe/London	83655
+		Sobradinho II		BR	07					-15.63361	-47.83478	America/Sao_Paulo	82785
+		Sokcho		KR	06					38.20701	128.59181	Asia/Seoul	81164
+		South Suffolk		US	VA					36.71709	-76.59023	America/New_York	80690
+		Somerville		US	MA					42.3876	-71.0995	America/New_York	80318
+		Songlou		CN	04					34.57231	116.60239	Asia/Shanghai	79763
+		Southall		GB	ENG					51.50896	-0.3713	Europe/London	78253
+		Songling		CN	04					31.1933	120.71758	Asia/Shanghai	77566
+		South Surrey		CA	02					49.05	-122.79167	America/Vancouver	77170
+		South Ozone Park		US	NY					40.6701	-73.81902	America/New_York	75878
+		Souk El Arbaa		MA	04					34.68473	-6.00344	Africa/Casablanca	75635
+		South Lawndale		US	IL					41.84364	-87.71255	America/Chicago	73826
+		Solok		ID	24					-0.8006	100.6571	Asia/Jakarta	73438
+		Southfield		US	MI					42.47337	-83.22187	America/Detroit	73156
+socopo		Socopó		VE	05					8.23062	-70.82198	America/Caracas	72352
+		Sobradinho		BR	07					-15.64713	-47.79315	America/Sao_Paulo	72273
+		Solana		PH	02					17.6528	121.691	Asia/Manila	71475
+		Sopur		IN	12					34.28671	74.47228	Asia/Kolkata	71292
+		Sougueur		DZ	13					35.18568	1.49612	Africa/Algiers	71036
+soedertaelje		Södertälje		SE	26					59.19554	17.62525	Europe/Stockholm	70777
+soja		Sōja		JP	31					34.67534	133.75091	Asia/Tokyo	69030
+		Sosnovyy Bor		RU	42					59.8996	29.08574	Europe/Moscow	68563
+soeke		Söke		TR	09					37.7482	27.40614	Europe/Istanbul	68230
+		Songjianghe		CN	05					42.1859	127.47895	Asia/Shanghai	67672
+		South San Francisco		US	CA					37.65466	-122.40775	America/Los_Angeles	67271
+		Sousa		BR	17					-6.75917	-38.22806	America/Fortaleza	67259
+		Solna		SE	26					59.36004	18.00086	Europe/Stockholm	66909
+		South Jordan		US	UT					40.56217	-111.92966	America/Denver	66648
+		Sokaraja		ID	07					-7.45806	109.28806	Asia/Jakarta	66482
+		Sosnovka		RU	66					60.01667	30.35	Europe/Moscow	66227
+		Souq Sebt Oulad Nemma		MA	05					32.2973	-6.70301	Africa/Casablanca	65601
+		Sokhumi		GE	02					43.00697	40.9893	Europe/Moscow	65439
+		Sodegaura		JP	04					35.41368	140.02135	Asia/Tokyo	64901
+		Sorgun		TR	66					39.81012	35.18596	Europe/Istanbul	62862
+		Songyang		CN	09					34.45549	113.03194	Asia/Shanghai	62375
+		Sopron		HU	09					47.68501	16.59049	Europe/Budapest	62246
+		Songkhla		TH	68					7.19882	100.5951	Asia/Bangkok	61758
+		Soroti		UG	E					1.71464	33.61113	Africa/Kampala	60900
+		Sonsonate		SV	13					13.71726	-89.72304	America/El_Salvador	59468
+		Solnechnogorsk		RU	47					56.17527	36.97082	Europe/Moscow	58891
+		South Vineland		US	NJ					39.44595	-75.02879	America/New_York	58122
+		South Whittier		US	CA					33.95015	-118.03917	America/Los_Angeles	57156
+sokol'niki		Sokol’niki		RU	48					55.80202	37.67159	Europe/Moscow	57000
+		Sokol		RU	48					55.8	37.51667	Europe/Moscow	57000
+		South Croydon		GB	ENG					51.36217	-0.09421	Europe/London	55198
+		Sotsmisto		UA	05					48.73663	37.59075	Europe/Kyiv	53370
+		Southaven		US	MS					34.98898	-90.01259	America/Chicago	52589
+		South Hill		US	WA					47.14121	-122.27012	America/Los_Angeles	52431
+		Songlingcun		CN	10					40.29394	118.27143	Asia/Shanghai	52277
+		South Shore		US	IL					41.76198	-87.57783	America/Chicago	51451
+		South Peabody		US	MA					42.50982	-70.94949	America/New_York	50293
+		Sorokyne		UA	14					48.29329	39.7332	Europe/Kyiv	49352
+		Soloma		GT	08					15.65841	-91.42994	America/Guatemala	49030
+		South Bel Air		US	MD					39.53316	-76.33746	America/New_York	48828
+		South Benfleet		GB	ENG					51.55295	0.55962	Europe/London	48824
+		Sombor		RS	VO					45.77417	19.11222	Europe/Belgrade	48454
+		Sosnovaya Polyana		RU	66					59.83528	30.14667	Europe/Moscow	48271
+		Sonaguera		HN	03					15.63333	-86.33333	America/Tegucigalpa	48087
+		Soest		DE	07					51.57558	8.10619	Europe/Berlin	48037
+sowme'eh sara		Ṣowme‘eh Sarā		IR	08					37.30134	49.31504	Asia/Tehran	47083
+solola		Sololá		GT	19					14.7707	-91.18344	America/Guatemala	45373
+		Soccavo		IT	04					40.8455	14.19262	Europe/Rome	45314
+		Soliman		TN	19					36.69639	10.49167	Africa/Tunis	45053
+		Soest		NL	09					52.17333	5.29167	Europe/Amsterdam	45021
+		Songhwa		KP	06					38.36028	125.13722	Asia/Pyongyang	44274
+		Sonqor		IR	13					34.78187	47.59945	Asia/Tehran	44256
+souq larb'a al gharb		Souq Larb’a al Gharb		MA	04					34.68664	-6.00272	Africa/Casablanca	44059
+		Sour el Ghozlane		DZ	21					36.14766	3.69123	Africa/Algiers	43985
+		Southington		US	CT					41.59649	-72.8776	America/New_York	43501
+		Sovetsk		RU	23					55.08392	21.87851	Europe/Kaliningrad	43309
+		Sojat		IN	24					25.92493	73.66633	Asia/Kolkata	43023
+		Soavinandriana		MG	13					-19.16667	46.73333	Indian/Antananarivo	42410
+		Southglenn		US	CO					39.58721	-104.95276	America/Denver	42268
+		Sokol		RU	85					59.46167	40.12056	Europe/Moscow	42174
+		Sorel-Tracy		CA	10					46.04178	-73.11358	America/Toronto	41629
+		Socorro		BR	27					-22.59139	-46.52889	America/Sao_Paulo	41352
+		South Valley		US	NM					35.01005	-106.67808	America/Denver	40976
+		Souma		DZ	20					36.51833	2.90528	Africa/Algiers	40745
+		Sonyachnyi		UA	05					48.72284	37.5981	Europe/Kyiv	40650
+		Solan		IN	11					30.90908	77.10869	Asia/Kolkata	40283
+		Soe		ID	18					-9.86071	124.28395	Asia/Makassar	40190
+		Soanierana Ivongo		MG	32					-16.91667	49.58333	Indian/Antananarivo	39271
+		Soria		ES	55					41.76401	-2.46883	Europe/Madrid	39112
+		Sochaczew		PL	78					52.22944	20.23838	Europe/Warsaw	38267
+songwon		Songwŏn		KP	01					40.37704	125.87867	Asia/Pyongyang	38051
+songwon-up		Songwŏn-ŭp		KP	01					40.37278	126.30833	Asia/Pyongyang	38051
+		Socorro		BR	27					-23.68528	-46.71372	America/Sao_Paulo	38051
+		Sonepur		IN	34					25.69608	85.16669	Asia/Kolkata	37776
+		South Jordan Heights		US	UT					40.56384	-111.94938	America/Denver	37141
+		South Miami Heights		US	FL					25.59761	-80.38061	America/New_York	36770
+		Sohna		IN	10					28.24737	77.06544	Asia/Kolkata	36552
+		Solano		PH	02					16.51918	121.18124	Asia/Manila	36222
+		Sokolohirsk		UA	14					48.6279	38.52389	Europe/Kyiv	36091
+sosa		Sōsa		JP	04					35.71541	140.55309	Asia/Tokyo	35674
+		Sopot		PL	82					54.4418	18.56003	Europe/Warsaw	35049
+soma		Sōma		JP	08					37.79283	140.92941	Asia/Tokyo	34865
+soyagaon		Soyāgaon		IN	16					20.5525	74.50687	Asia/Kolkata	34341
+		Somanda		TZ	31					-3.36667	33.95	Africa/Dar_es_Salaam	33932
+sonson		Sonsón		CO	02					5.71062	-75.31069	America/Bogota	33598
+		Soo		JP	18					31.64637	130.99068	Asia/Tokyo	33310
+		Somerton		US	PA					40.12344	-75.01489	America/New_York	33247
+		Socorro		US	TX					31.65456	-106.30331	America/Denver	33222
+		Southport		AU	04					-27.96724	153.39796	Australia/Brisbane	32965
+		Soro		IN	21					21.27851	86.68833	Asia/Kolkata	32531
+		Solomyanka		UA	12					50.42838	30.45211	Europe/Kyiv	32500
+		Somma Vesuviana		IT	04					40.87329	14.43865	Europe/Rome	32484
+		Sosnovoborsk		RU	91					56.1218	93.33814	Asia/Krasnoyarsk	31632
+		Songo		AO	15					-7.35207	14.84629	Africa/Luanda	31382
+		Souk et Tnine Jorf el Mellah		MA	04					34.49162	-5.50846	Africa/Casablanca	31318
+		Songbai		CN	12					31.75685	110.67252	Asia/Shanghai	31207
+		Songo		MZ	08					-15.59583	32.76472	Africa/Maputo	31101
+		Soissons		FR	32					49.38167	3.32361	Europe/Paris	31100
+		South Kingstown		US	RI					41.44718	-71.52494	America/New_York	30826
+		Sorochinsk		RU	55					52.42882	53.15025	Asia/Yekaterinburg	30731
+sotteville-les-rouen		Sotteville-lès-Rouen		FR	28					49.40972	1.09005	Europe/Paris	30619
+		Socorro		CO	26					6.46838	-73.26022	America/Bogota	29997
+		Sombrio		BR	26					-29.11389	-49.61667	America/Sao_Paulo	29991
+		Soledade		BR	23					-28.81833	-52.51028	America/Sao_Paulo	29991
+		Southlake		US	TX					32.94124	-97.13418	America/Chicago	29941
+		Soledad		VE	02					8.16206	-63.5654	America/Caracas	29763
+sovetskaya gavan'		Sovetskaya Gavan’		RU	30					48.97215	140.28881	Asia/Vladivostok	29740
+		South Gate		US	MD					39.129	-76.6258	America/New_York	29658
+		Sola		NO	14					58.88854	5.65285	Europe/Oslo	29541
+		South Horizons		HK	HSO					22.24383	114.14828	Asia/Hong_Kong	29391
+		Sosnogorsk		RU	34					63.59669	53.89178	Europe/Moscow	29343
+		Southgate		US	MI					42.21393	-83.19381	America/Detroit	29293
+		South Horizons (Estate)		HK	HSO					22.24411	114.14616	Asia/Hong_Kong	29180
+		Soron		IN	36					27.89055	78.74621	Asia/Kolkata	28683
+		Socorro Mission Number 1 Colonia		US	TX					31.63622	-106.29054	America/Denver	28637
+sonamukhi		Sonāmukhi		IN	28					23.30521	87.41336	Asia/Kolkata	28334
+		South Chicago		US	IL					41.73977	-87.55425	America/Chicago	28095
+		South Riverdale		CA	08					43.64929	-79.33565	America/Toronto	27876
+sonderborg		Sønderborg		DK	21					54.90896	9.78917	Europe/Copenhagen	27766
+		Sofifi		ID	29					0.73729	127.5588	Asia/Jayapura	27591
+		Soroca		MD	87					48.15659	28.28489	Europe/Chisinau	27423
+sol'-iletsk		Sol’-Iletsk		RU	55					51.16239	54.99157	Asia/Yekaterinburg	27419
+sonbong		Sŏnbong		KP	18					42.35118	130.38307	Asia/Pyongyang	27331
+		Songadh		IN	09					21.16966	73.56357	Asia/Kolkata	26515
+		Sooretama		BR	08					-19.19694	-40.09778	America/Sao_Paulo	26502
+		South Pasadena		US	CA					34.11612	-118.15035	America/Los_Angeles	26151
+		South Laurel		US	MD					39.06983	-76.85025	America/New_York	26112
+		Sofiivska Borschahivka		UA	13					50.40931	30.35908	Europe/Kyiv	25882
+		Sokoni		TZ	21					-6.43333	39.55	Africa/Dar_es_Salaam	25821
+		Soure		BR	16					-0.71667	-48.52333	America/Belem	25565
+		South Portland		US	ME					43.64147	-70.24088	America/New_York	25556
+		Soko		ID	08					-7.48315	112.42704	Asia/Jakarta	25494
+		South Yarra		AU	07					-37.83834	144.99149	Australia/Melbourne	25237
+sohagpur		Sohāgpur		IN	35					22.70055	78.19522	Asia/Kolkata	25040
+		Soledad		US	CA					36.42469	-121.32632	America/Los_Angeles	25003
+		Souza Gare		CM	05					4.2344	9.6164	Africa/Douala	24994
+		South Morang		AU	07					-37.65	145.1	Australia/Melbourne	24989
+		Soignies		BE	WAL					50.57904	4.07129	Europe/Brussels	24869
+		South Granville		CA	02					49.2602	-123.13946	America/Vancouver	24820
+		South Salt Lake		US	UT					40.71884	-111.88827	America/Denver	24788
+		Solenzo		BF	01					12.1808	-4.07826	Africa/Ouagadougou	24783
+		South Windsor		US	CT					41.82371	-72.6212	America/New_York	24412
+		Sotouboua		TG	22					8.5634	0.98399	Africa/Lome	24332
+		South Plainfield		US	NJ					40.57927	-74.41154	America/New_York	24290
+		South Riding		US	VA					38.92094	-77.50388	America/New_York	24256
+		Songgang		CN	30					22.77866	113.8454	Asia/Shanghai	24201
+someshvara		Sōmēshvara		IN	19					12.80351	74.86472	Asia/Kolkata	24066
+		Sonneberg		DE	15					50.3592	11.17463	Europe/Berlin	23908
+		South Portland Gardens		US	ME					43.63897	-70.31533	America/New_York	23893
+		Sora		IT	07					41.71829	13.61356	Europe/Rome	23758
+		Sovetskiy		RU	32					61.36139	63.58417	Asia/Yekaterinburg	23685
+		Songwa		TZ	15					-3.51667	33.51667	Africa/Dar_es_Salaam	23618
+		Sobue		JP	01					35.25	136.71667	Asia/Tokyo	23372
+		Soygaon		IN	16					20.59606	75.61765	Asia/Kolkata	23320
+		Sobradinho		BR	05					-9.47184	-40.80155	America/Bahia	23233
+		South Old Bridge		US	NJ					40.40816	-74.35432	America/New_York	23233
+		Solon		US	OH					41.38978	-81.44123	America/New_York	23043
+		Southbank		AU	07					-37.8228	144.96434	Australia/Melbourne	22631
+		Somerset East		ZA	05					-32.72173	25.58804	Africa/Johannesburg	22553
+		South Ockendon		GB	ENG					51.50799	0.28333	Europe/London	22440
+		Sofo-Birnin-Gwari		NG	23					11.01537	6.78036	Africa/Lagos	22380
+		South Elgin		US	IL					41.99419	-88.2923	America/Chicago	22365
+		South Bradenton		US	FL					27.4631	-82.58176	America/New_York	22178
+		Someshwar		IN	19					13.49112	75.06646	Asia/Kolkata	22137
+		Somerset		US	NJ					40.4976	-74.48849	America/New_York	22083
+		South Holland		US	IL					41.60087	-87.60699	America/Chicago	22043
+		Soltau		DE	06					52.98537	9.83983	Europe/Berlin	21945
+		Sokolov		CZ	81					50.1813	12.6401	Europe/Prague	21908
+		South Parkdale		CA	08					43.6367	-79.43934	America/Toronto	21849
+		Sondershausen		DE	15					51.36973	10.87011	Europe/Berlin	21802
+		South Euclid		US	OH					41.52311	-81.51846	America/New_York	21794
+		South Lake Tahoe		US	CA					38.93324	-119.98435	America/Los_Angeles	21706
+		Sombrerete		MX	32					23.63138	-103.64134	America/Mexico_City	21702
+		Sonthofen		DE	02					47.51821	10.28262	Europe/Berlin	21285
+		South Milwaukee		US	WI					42.91057	-87.86064	America/Chicago	21233
+		Soanindrariny		MG	12					-19.9	47.23333	Indian/Antananarivo	21000
+		Solin		HR	15					43.5432	16.49314	Europe/Zagreb	20996
+		South El Monte		US	CA					34.05195	-118.04673	America/Los_Angeles	20878
+soemmerda		Sömmerda		DE	15					51.15914	11.11524	Europe/Berlin	20853
+		Sonepur		IN	21					20.83333	83.91667	Asia/Kolkata	20770
+		Sortavala		RU	28					61.71233	30.70953	Europe/Moscow	20760
+		South San Jose Hills		US	CA					34.01279	-117.90478	America/Los_Angeles	20551
+		Sobinka		RU	83					55.99003	40.02052	Europe/Moscow	20458
+		Sokal		UA	15					50.47452	24.28088	Europe/Kyiv	20373
+		Somoto		NI	09					13.4841	-86.58229	America/Managua	20316
+		South Saint Paul		US	MN					44.89274	-93.03494	America/Chicago	20160
+		Sook Kalan		PK	04					32.59702	74.14652	Asia/Karachi	20000
+		Socastee		US	SC					33.6835	-78.99837	America/New_York	19952
+		Southbury		US	CT					41.48148	-73.21317	America/New_York	19836
+sonari		Sonāri		IN	03					27.02462	95.01629	Asia/Kolkata	19810
+		Soho		GB	ENG					51.5144	-0.13535	Europe/London	19634
+sojitra		Sojītra		IN	09					22.53884	72.71984	Asia/Kolkata	19403
+		Sobradinho		BR	05					-12.83333	-39.1	America/Bahia	19304
+		Sondrio		IT	09					46.16852	9.87134	Europe/Rome	19208
+sokolka		Sokółka		PL	81					53.40715	23.50228	Europe/Warsaw	19079
+		Southbridge		US	MA					42.0751	-72.03341	America/New_York	19030
+		So Uk		HK	KSS					22.34131	114.15679	Asia/Hong_Kong	18956
+		Somandepalle		IN	02					14.00774	77.60846	Asia/Kolkata	18895
+		South Elmsall		GB	ENG					53.59709	-1.28034	Europe/London	18835
+		Solsumba		IN	09					20.15749	72.78913	Asia/Kolkata	18796
+		South Burlington		US	VT					44.46699	-73.17096	America/New_York	18791
+		Sompeta		IN	02					18.94419	84.58449	Asia/Kolkata	18778
+		So Uk Estate		HK	KSS					22.34153	114.15653	Asia/Hong_Kong	18748
+		Sorgues		FR	93					44.01023	4.87381	Europe/Paris	18681
+		Southsea		GB	ENG					50.78351	-1.09071	Europe/London	18514
+solonopole		Solonópole		BR	06					-5.73333	-39.0075	America/Fortaleza	18357
+sokolow podlaski		Sokołów Podlaski		PL	78					52.40677	22.25307	Europe/Warsaw	18241
+		Somerset		US	MA					41.76955	-71.12866	America/New_York	18165
+		Souzas		BR	27					-22.87917	-46.96444	America/Sao_Paulo	18152
+		Son Rapinya		ES	07					39.58932	2.61899	Europe/Madrid	17993
+		Sovetsk		RU	33					57.58937	48.95525	Europe/Kirov	17869
+		South Hadley		US	MA					42.25842	-72.57453	America/New_York	17652
+		South Houston		US	TX					29.66301	-95.23549	America/Chicago	17544
+		Soisy-sous-Montmorency		FR	11					48.98813	2.30156	Europe/Paris	17436
+solrod strand		Solrød Strand		DK	20					55.53285	12.22227	Europe/Copenhagen	17337
+		South Orange		US	NJ					40.74899	-74.26126	America/New_York	17295
+		Sonobe		JP	33					33.42379	130.49925	Asia/Tokyo	17250
+		Souto Soares		BR	05					-12.08861	-41.63778	America/Bahia	17050
+solanea		Solânea		BR	17					-6.75459	-35.66449	America/Fortaleza	17030
+		South Ogden		US	UT					41.19189	-111.97133	America/Denver	16955
+		South Ruislip		GB	ENG					51.55518	-0.40867	Europe/London	16800
+		Solothurn		CH	SO					47.20791	7.53714	Europe/Zurich	16777
+		Sonkach		IN	35					22.97166	76.34667	Asia/Kolkata	16545
+		South Norwood		GB	ENG					51.39944	-0.07469	Europe/London	16518
+		South River		US	NJ					40.44649	-74.38598	America/New_York	16399
+		Sodhri		PK	04					32.46211	74.18207	Asia/Karachi	15977
+		Southchase		US	FL					28.39306	-81.3834	America/New_York	15921
+		Sonpet		IN	16					19.02594	76.47394	Asia/Kolkata	15765
+		Soba		NG	23					10.98133	8.05749	Africa/Lagos	15715
+		South Hayling		GB	ENG					50.78773	-0.97697	Europe/London	15485
+		Sonzacate		SV	13					13.73417	-89.71472	America/El_Salvador	15446
+		Somotillo		NI	03					13.04387	-86.90506	America/Managua	15385
+		Solhan		TR	12					38.96525	41.05443	Europe/Istanbul	15303
+		Sofrino		RU	47					56.15	37.93333	Europe/Moscow	15265
+		Soumagne		BE	WAL					50.61385	5.74679	Europe/Brussels	15237
+		South Yuba City		US	CA					39.11656	-121.63913	America/Los_Angeles	15217
+		Soma		GM	02					13.43333	-15.53333	Africa/Banjul	15210
+		Soalala		MG	41					-16.1	45.31667	Indian/Antananarivo	15174
+		Southwest Waterfront		US	DC					38.87934	-77.01758	America/New_York	15129
+		Solec Kujawski		PL	73					53.08371	18.22572	Europe/Warsaw	15125
+		Sorada		IN	21					19.76082	84.42997	Asia/Kolkata	15117
+		Soledade		BR	17					-7.05722	-36.36278	America/Fortaleza	15102
+		Sooke		CA	02					48.37463	-123.72762	America/Vancouver	15086
+		Somerton		US	AZ					32.59644	-114.70968	America/Phoenix	15048
+soernaeinen		Sörnäinen		FI	01					60.18643	24.96506	Europe/Helsinki	14999
+		Songon		CI	93					5.3196	-4.25415	Africa/Abidjan	14977
+		Somma Lombardo		IT	09					45.68213	8.70759	Europe/Rome	14851
+somampalaiyam		Somāmpālaiyam		IN	25					11.04843	76.8973	Asia/Kolkata	14787
+		Soyatkalan		IN	35					24.1886	76.1778	Asia/Kolkata	14781
+		Sokone		SN	09					13.87821	-16.3682	Africa/Dakar	14745
+		Sorrento		IT	04					40.62678	14.37771	Europe/Rome	14724
+		Sobhodero		PK	05					27.30475	68.39715	Asia/Karachi	14623
+		Sonora		BR	11					-17.57694	-54.75778	America/Campo_Grande	14516
+		South Farmingdale		US	NY					40.72066	-73.44012	America/New_York	14486
+		So Kwun Wat		HK	NTM					22.37594	114.00682	Asia/Hong_Kong	14475
+		Southgate		GB	ENG					51.61667	-0.1	Europe/London	14454
+		Songgai		CN	33					29.05762	105.89209	Asia/Shanghai	14270
+		Solnechnyy		RU	30					50.72498	136.63562	Asia/Vladivostok	14227
+		Sobradinho		BR	23					-29.42139	-53.02861	America/Sao_Paulo	14226
+		Soeng Sang		TH	27					14.42642	102.46058	Asia/Bangkok	14138
+soller		Sóller		ES	07					39.76623	2.71521	Europe/Madrid	14041
+		Solnechnyy		RU	30					50.58333	137.03333	Asia/Vladivostok	13993
+soroksar		Soroksár		HU	05					47.40515	19.12441	Europe/Budapest	13985
+		South Venice		US	FL					27.05311	-82.42426	America/New_York	13949
+		Soalkuchi		IN	03					26.16806	91.57111	Asia/Kolkata	13917
+		Solap		IN	28					22.12778	88.15861	Asia/Kolkata	13751
+		Somovo		RU	86					51.7422	39.3659	Europe/Moscow	13729
+		Southern Pines		US	NC					35.17405	-79.39225	America/New_York	13539
+		Solana Beach		US	CA					32.99115	-117.27115	America/Los_Angeles	13449
+		South Park Township		US	PA					40.29864	-79.99405	America/New_York	13416
+		Solaro		IT	09					44.8799	9.17315	Europe/Rome	13409
+		South Sioux City		US	NE					42.47388	-96.41364	America/Chicago	13319
+		Solms		DE	05					50.5362	8.40704	Europe/Berlin	13250
+		Souk Lahad		TN	31					33.77579	8.85992	Africa/Tunis	13218
+		Sovetskoye		KG	03					41.05178	72.73965	Asia/Bishkek	13178
+		Soddy-Daisy		US	TN					35.2359	-85.19079	America/New_York	13171
+socuellamos		Socuéllamos		ES	54					39.28581	-2.79205	Europe/Madrid	13163
+		South Kannanur		IN	25					10.91938	78.74012	Asia/Kolkata	13073
+solnechnodol'sk		Solnechnodol’sk		RU	70					45.3179	41.5407	Europe/Moscow	13068
+		South Charleston		US	WV					38.36843	-81.69957	America/New_York	13045
+		Sorsk		RU	31					54.00126	90.25154	Asia/Krasnoyarsk	13035
+		Songan		CI	94					6.10929	-3.20843	Africa/Abidjan	12947
+		Southern River		AU	08					-32.10658	115.95896	Australia/Perth	12852
+		Sonoyta		MX	26					31.86323	-112.85012	America/Hermosillo	12849
+		South Slope		CA	02					49.21667	-123.0	America/Vancouver	12782
+songnae-ri		Sŏngnae-ri		KP	17					42.81243	130.15401	Asia/Pyongyang	12650
+		Sonegaon		IN	16					20.62915	78.69207	Asia/Kolkata	12614
+		South Perth		AU	08					-31.98333	115.86667	Australia/Perth	12596
+		South Daytona		US	FL					29.16582	-81.0045	America/New_York	12584
+soghad		Şoghād		IR	07					31.19295	52.51802	Asia/Tehran	12582
+		South Upi		PH	14					6.83333	124.15	Asia/Manila	12538
+		Sosenskiy		RU	25					54.05899	35.96228	Europe/Moscow	12484
+		Soni		TZ	18					-4.85	38.36667	Africa/Dar_es_Salaam	12402
+		Soledad de Doblado		MX	30					19.04637	-96.42142	America/Mexico_City	12398
+		Solonytsivka		UA	07					49.99682	36.03464	Europe/Kyiv	12378
+		Sopela		ES	59					43.37891	-2.98313	Europe/Madrid	12359
+		Sosnovka		RU	33					56.25496	51.28419	Europe/Kirov	12354
+		Somain		FR	32					50.35961	3.28108	Europe/Paris	12310
+soederhamn		Söderhamn		SE	03					61.30373	17.05921	Europe/Stockholm	12259
+		South Miami		US	FL					25.7076	-80.29338	America/New_York	12242
+		Son Servera		ES	07					39.62073	3.36008	Europe/Madrid	12215
+		Somerville		US	NJ					40.57427	-74.60988	America/New_York	12202
+		Sobrado		BR	05					-9.29636	-40.81871	America/Bahia	12155
+		Solaro		IT	09					45.61427	9.08304	Europe/Rome	12105
+sollies-pont		Solliès-Pont		FR	93					43.19009	6.04115	Europe/Paris	12052
+		Solofra		IT	04					40.83343	14.83705	Europe/Rome	11886
+		Somerville		AU	07					-38.21667	145.16667	Australia/Melbourne	11767
+		Somersworth		US	NH					43.26175	-70.86534	America/New_York	11759
+		South Lyon		US	MI					42.46059	-83.65161	America/Detroit	11722
+		South Penrith		AU	02					-33.77349	150.69466	Australia/Sydney	11691
+		Songshu		CN	15					34.93302	106.05661	Asia/Shanghai	11581
+		South Melbourne		AU	07					-37.83333	144.96667	Australia/Melbourne	11548
+		Sovata		RO	27					46.58333	25.06667	Europe/Bucharest	11465
+		Sofiyivka		UA	05					48.2638	38.15928	Europe/Kyiv	11458
+		Somerset		US	KY					37.09202	-84.60411	America/New_York	11439
+		Sorso		IT	14					40.79949	8.5757	Europe/Rome	11419
+		Sorab		IN	19					14.38144	75.09183	Asia/Kolkata	11332
+sonamura		Sonāmura		IN	26					23.47547	91.2659	Asia/Kolkata	11285
+		Sonseca		ES	54					39.67747	-3.97448	Europe/Madrid	11265
+		Southwest Center City Philadelphia		US	PA					39.94281	-75.18086	America/New_York	11228
+		Soyaux		FR	75					45.64052	0.19752	Europe/Paris	11220
+		Sobreda		PT	19					38.64961	-9.18977	Europe/Lisbon	11146
+		South Yarmouth		US	MA					41.66678	-70.18474	America/New_York	11092
+		Soldato-Aleksandrovskoye		RU	70					44.26588	43.75314	Europe/Moscow	11059
+		South Hedland		AU	08					-20.40655	118.60069	Australia/Perth	11046
+		Sonoma		US	CA					38.29186	-122.45804	America/Los_Angeles	11037
+soata		Soatá		CO	36					6.33369	-72.68283	America/Bogota	10945
+		Solim		IN	33					15.61521	73.7674	Asia/Kolkata	10936
+		Soritor		PE	22					-6.13917	-77.10389	America/Lima	10858
+		Sosnivka		UA	15					50.2897	24.25139	Europe/Kyiv	10838
+		Someren		NL	06					51.385	5.71111	Europe/Amsterdam	10690
+		Somers Point		US	NJ					39.31762	-74.5946	America/New_York	10688
+		Sovetskiy		RU	45					56.76209	48.47568	Europe/Moscow	10674
+		Solnechnyy		RU	91					56.11583	92.92528	Asia/Krasnoyarsk	10641
+sol'tsy		Sol’tsy		RU	52					58.12229	30.31831	Europe/Moscow	10625
+		Soto la Marina		MX	28					23.76922	-98.20525	America/Monterrey	10620
+		Soledar		UA	05					48.6921	38.07098	Europe/Kyiv	10490
+		Sosnovka		RU	72					53.23088	41.36562	Europe/Moscow	10475
+		Sortland		NO	09					68.69569	15.40498	Europe/Oslo	10468
+		Solano		CO	08					0.69937	-75.25353	America/Bogota	10331
+		Sovetskaya		RU	38					44.77694	41.17222	Europe/Moscow	10166
+sogam		Sogām		IN	12					34.50137	74.38228	Asia/Kolkata	10166
+		Sotkamo		FI	18					64.13333	28.41667	Europe/Helsinki	10164
+		South Clearbrook		CA	02					49.04065	-122.32794	America/Vancouver	10120
+		Solnechniy		RU	32					61.27944	73.18139	Asia/Yekaterinburg	10103
+		Songgangdong		KR	19					36.43387	127.37587	Asia/Seoul	10000
+		South Huron		CA	08					43.31679	-81.51647	America/Toronto	9982
+		Song		MY	11					2.01667	112.55	Asia/Kuching	9961
+		Sorkheh		IR	25					35.4633	53.214	Asia/Tehran	9951
+		Sowerby Bridge		GB	ENG					53.70903	-1.90929	Europe/London	9948
+		Sodesucre Village		CI	87					9.50652	-5.27788	Africa/Abidjan	9933
+		Soham		GB	ENG					52.33543	0.33654	Europe/London	9834
+		Soeda		JP	07					33.57177	130.85403	Asia/Tokyo	9802
+		Socorro		PH	13					9.61806	125.96598	Asia/Manila	9743
+		Southborough		US	MA					42.30565	-71.52451	America/New_York	9686
+		Soquel		US	CA					36.98801	-121.95663	America/Los_Angeles	9644
+sos'va		Sos’va		RU	71					59.17662	61.85579	Asia/Yekaterinburg	9595
+		Sokolovo-Kundryuchenskiy		RU	61					47.83536	39.94711	Europe/Moscow	9585
+sopiste		Sopište		MK	92					41.95561	21.42942	Europe/Skopje	9460
+		Somers		US	WI					42.6403	-87.91036	America/Chicago	9454
+		Southwick		US	MA					42.05482	-72.77037	America/New_York	9444
+		South Huntington		US	NY					40.82371	-73.39873	America/New_York	9422
+		Sonegaon		IN	16					21.13669	78.99728	Asia/Kolkata	9387
+sohana		Sohāna		IN	23					30.68871	76.70659	Asia/Kolkata	9306
+solymar		Solymár		HU	16					47.59246	18.93212	Europe/Budapest	9242
+		Sophia Antipolis		FR	93					43.62235	7.04721	Europe/Paris	9102
+		Souq Al Had Bradya		MA	05					32.44928	-6.5366	Africa/Casablanca	9080
+		Sokilnyky		UA	15					49.7816	23.98152	Europe/Kyiv	9021
+sohagi		Sohāgi		IN	35					24.98181	81.69558	Asia/Kolkata	9009
+sogne		Søgne		NO	42					58.09328	7.78294	Europe/Oslo	9000
+soelvesborg		Sölvesborg		SE	02					56.05205	14.57525	Europe/Stockholm	8972
+		Sohbatpur		PK	02					28.52038	68.54298	Asia/Karachi	8940
+		Sokyryany		UA	03					48.44913	27.41138	Europe/Kyiv	8877
+		South Amboy		US	NJ					40.47788	-74.2907	America/New_York	8846
+		Sokolac		BA	02					43.93817	18.80079	Europe/Sarajevo	8842
+soltanabad		Solţānābād		IR	07					29.52922	52.54362	Asia/Tehran	8734
+		Socorro		US	NM					34.0584	-106.89142	America/Denver	8722
+		Sotomayor		CO	20					1.49474	-77.52136	America/Bogota	8703
+		Soresina		IT	09					45.28819	9.85862	Europe/Rome	8700
+		Sovet		TJ	02					38.0467	69.58822	Asia/Dushanbe	8695
+		Soto del Real		ES	29					40.75257	-3.78019	Europe/Madrid	8694
+		Southwater		GB	ENG					51.02369	-0.35173	Europe/London	8692
+		Southwest Schuylkill		US	PA					39.94483	-75.20379	America/New_York	8666
+		South Brisbane		AU	04					-27.48034	153.02049	Australia/Brisbane	8658
+		Solotvyno		UA	25					47.94728	23.87433	Europe/Kyiv	8632
+		Sontra		DE	05					51.07171	9.93558	Europe/Berlin	8624
+		Sorisole		IT	09					45.7314	9.63715	Europe/Rome	8614
+		Southside		US	AL					33.92454	-86.02247	America/Chicago	8572
+soeguetlue mahallesi		Söğütlü Mahallesi		TR	88					39.92122	44.05236	Europe/Istanbul	8568
+		Sononzo		CI	97					8.62639	-6.13	Africa/Abidjan	8551
+		Sortino		IT	15					37.15881	15.02998	Europe/Rome	8532
+		South Kensington		US	MD					39.013	-77.071	America/New_York	8462
+		Soko		CI	92					7.99173	-2.74435	Africa/Abidjan	8427
+		Somero		FI	02					60.61667	23.53333	Europe/Helsinki	8423
+		Soure		PT	07					40.05989	-8.62605	Europe/Lisbon	8416
+sopo		Sopó		CO	33					4.9075	-73.9384	America/Bogota	8396
+sohlde		Söhlde		DE	06					52.18898	10.23239	Europe/Berlin	8361
+		Solsona		ES	56					41.99395	1.51706	Europe/Madrid	8343
+		South Lockport		US	NY					43.15006	-78.6967	America/New_York	8324
+		Somerset		CA	01					50.89583	-114.08611	America/Edmonton	8320
+		Sogod		PH	08					10.3847	124.9814	Asia/Manila	8303
+		Sorala		IN	21					19.13084	84.75089	Asia/Kolkata	8258
+		Soliera		IT	05					44.73387	10.92177	Europe/Rome	8251
+		Sobrado		BR	17					-7.14528	-35.23639	America/Fortaleza	8236
+		Sosnovskoye		RU	51					55.80623	43.1719	Europe/Moscow	8207
+		Sol		ES	29					40.41664	-3.70327	Europe/Madrid	8164
+		South Bunbury		AU	08					-33.3491	115.63359	Australia/Perth	8071
+		South San Gabriel		US	CA					34.04915	-118.09462	America/Los_Angeles	8070
+		Soukka		FI	01					60.14155	24.67134	Europe/Helsinki	8069
+sodankylae		Sodankylä		FI	19					67.41667	26.6	Europe/Helsinki	8067
+		Soplaviento		CO	35					10.39306	-75.14083	America/Bogota	8067
+soeguetlue		Söğütlü		TR	54					40.9059	30.47448	Europe/Istanbul	8051
+		South Beach		US	NY					40.58329	-74.07609	America/New_York	8029
+		Sol Posto		PT	02					40.63339	-8.61794	Europe/Lisbon	8026
+		South End		NI	18					12.17	-83.041	America/Managua	8011
+soro		Sorø		DK	20					55.43184	11.55547	Europe/Copenhagen	7999
+		South Boston		US	VA					36.69875	-78.9014	America/New_York	7976
+		South Cambie		CA	02					49.25	-123.11667	America/Vancouver	7970
+		Sonnenberg		DE	05					50.09799	8.26165	Europe/Berlin	7960
+		Son Ferriol		ES	07					39.56667	2.71667	Europe/Madrid	7942
+souq khmis ait yadine		Souq Khmis Aït Yadine		MA	04					33.9716	-6.01689	Africa/Casablanca	7908
+		Sovetskaya		RU	70					44.02667	44.05	Europe/Moscow	7886
+		Southwest Ranches		US	FL					26.0587	-80.33727	America/New_York	7852
+		Sosnytsia		UA	02					51.52387	32.49985	Europe/Kyiv	7825
+sonogishukugo		Sonogishukugō		JP	27					33.03689	129.91964	Asia/Tokyo	7721
+sosua		Sosúa		DO	18					19.7522	-70.51995	America/Santo_Domingo	7713
+		Sopwell		GB	ENG					51.73853	-0.33033	Europe/London	7700
+		Soltvadkert		HU	01					46.57889	19.39389	Europe/Budapest	7695
+		Sololo		KE	03					3.56392	38.64321	Africa/Nairobi	7683
+		Sohland		DE	13					51.04089	14.41897	Europe/Berlin	7682
+		South Beloit		US	IL					42.49307	-89.03678	America/Chicago	7680
+sona		Soná		PA	10					8.00877	-81.31727	America/Panama	7669
+		Southwood Acres		US	CT					41.9626	-72.57148	America/New_York	7657
+soltaniyeh		Solţānīyeh		IR	36					36.43318	48.79471	Asia/Tehran	7638
+		Sovico		IT	09					45.64598	9.26275	Europe/Rome	7624
+		Sorbhog		IN	03					26.48612	90.8859	Asia/Kolkata	7614
+		Sound Beach		US	NY					40.95621	-72.96788	America/New_York	7612
+somcuta mare		Şomcuta Mare		RO	25					47.51667	23.46667	Europe/Bucharest	7584
+		Solone		UA	04					48.20907	34.87585	Europe/Kyiv	7557
+		Sovetsk		RU	76					53.93601	37.62774	Europe/Moscow	7556
+		Soisy-sur-Seine		FR	11					48.64875	2.45223	Europe/Paris	7552
+		Sorbiers		FR	84					45.49111	4.44163	Europe/Paris	7549
+		Soesterberg		NL	09					52.11833	5.28611	Europe/Amsterdam	7535
+		South Pointe		CA	03					49.77918	-97.17979	America/Winnipeg	7535
+		South Terwillegar		CA	01					53.44006	-113.57893	America/Edmonton	7532
+		South Arm		CA	02					49.14032	-123.12483	America/Vancouver	7503
+		South Berwick		US	ME					43.23453	-70.8095	America/New_York	7480
+		Sombreffe		BE	WAL					50.52865	4.60087	Europe/Brussels	7452
+		Solway		NZ	G2					-40.95827	175.6102	Pacific/Auckland	7430
+soederkoeping		Söderköping		SE	16					58.48057	16.32221	Europe/Stockholm	7418
+solleftea		Sollefteå		SE	24					63.16667	17.26667	Europe/Stockholm	7399
+sobeslav		Soběslav		CZ	79					49.25993	14.71861	Europe/Prague	7308
+		Sosnovoborsk		RU	57					53.29066	46.24849	Europe/Moscow	7299
+		Sommacampagna		IT	20					45.40528	10.84382	Europe/Rome	7258
+		Southport		US	NY					42.0548	-76.81912	America/New_York	7238
+somvarpet		Somvārpet		IN	19					12.59698	75.84957	Asia/Kolkata	7227
+		Solarino		IT	15					37.10136	15.11988	Europe/Rome	7220
+		Southeast Gate		CN	30					22.58532	113.88342	Asia/Shanghai	7215
+		Soroa		CU	AR					22.79837	-83.01253	America/Havana	7205
+		Southgate		US	FL					27.3081	-82.50982	America/New_York	7173
+		Sorrento		AU	08					-31.82533	115.75248	Australia/Perth	7148
+		Sorbolo		IT	05					44.84587	10.44375	Europe/Rome	7137
+		Somerfield		NZ	E9					-43.55931	172.63131	Pacific/Auckland	7070
+sojas		Sojās		IR	36					36.23914	48.54899	Asia/Tehran	7037
+		Sori		KE	36					-0.8409	34.15978	Africa/Nairobi	7020
+		Soverato Marina		IT	03					38.68498	16.54991	Europe/Rome	6990
+		Solt		HU	01					46.80101	19.00098	Europe/Budapest	6984
+		South Weber		US	UT					41.13244	-111.93022	America/Denver	6971
+		Soultz-Haut-Rhin		FR	44					47.88849	7.2286	Europe/Paris	6963
+		Sommatino		IT	15					37.33471	13.99739	Europe/Rome	6934
+		Sohela		IN	21					21.30153	83.39797	Asia/Kolkata	6917
+		South Cleveland		US	TN					35.106	-84.89	America/New_York	6912
+sobotka		Sobótka		PL	72					50.89992	16.74441	Europe/Warsaw	6906
+		Soligalich		RU	37					59.0784	42.28713	Europe/Moscow	6886
+		Sondu		KE	21					-0.3906	35.01266	Africa/Nairobi	6869
+sogel		Sögel		DE	06					52.84116	7.51914	Europe/Berlin	6825
+		Soanpeta		IN	40					18.96995	78.35627	Asia/Kolkata	6820
+		Sormiou		FR	93					43.20959	5.41872	Europe/Paris	6809
+		Solesino		IT	20					45.17922	11.74647	Europe/Rome	6794
+		Southwell		GB	ENG					53.07804	-0.95538	Europe/London	6757
+		Souderton		US	PA					40.31177	-75.32518	America/New_York	6747
+		Soustons		FR	75					43.75165	-1.32977	Europe/Paris	6738
+souda		Soúda		GR	ESYE43					35.48717	24.07344	Europe/Athens	6729
+		Sobrado		PT	17					41.21041	-8.45488	Europe/Lisbon	6703
+sorkhrud-e gharbi		Sorkhrūd-e Gharbī		IR	35					36.67881	52.45182	Asia/Tehran	6699
+		South Hill		US	NY					42.406	-76.485	America/New_York	6673
+		Southampton Parish		BM	10					32.25164	-64.85474	Atlantic/Bermuda	6633
+		South Tamworth		AU	02					-31.11	150.92254	Australia/Sydney	6627
+		Souq at Tlata des Loulad		MA	06					32.99471	-7.11982	Africa/Casablanca	6614
+		Sofiyivka		UA	04					48.04734	33.87237	Europe/Kyiv	6601
+		Sovetskiy		RU	42					60.53945	28.67756	Europe/Moscow	6574
+		Sofiyivska Borschagivka		UA	13					50.41005	30.36724	Europe/Kyiv	6571
+		Southam		GB	ENG					52.25266	-1.3884	Europe/London	6567
+		Southeast Arcadia		US	FL					27.18629	-81.8521	America/New_York	6554
+		Soltepec		MX	21					19.12111	-97.70861	America/Mexico_City	6547
+		South Mackay		AU	04					-21.16288	149.17751	Australia/Brisbane	6494
+sokol'skoye		Sokol’skoye		RU	51					57.13947	43.16263	Europe/Moscow	6474
+		South Monroe		US	MI					41.89588	-83.41771	America/Detroit	6433
+		Solvay		US	NY					43.05812	-76.20743	America/New_York	6425
+		Soleuvre		LU	ES					49.52148	5.93781	Europe/Luxembourg	6420
+		Souffelweyersheim		FR	44					48.6354	7.74141	Europe/Paris	6344
+		South Wentworthville		AU	02					-33.8185	150.96344	Australia/Sydney	6336
+soedra sandby		Södra Sandby		SE	27					55.71677	13.34659	Europe/Stockholm	6306
+		South Williamsport		US	PA					41.23202	-76.99913	America/New_York	6281
+son loc		Sơn Lộc		VN	42					18.37189	105.77953	Asia/Bangkok	6263
+		Sorokino		RU	04					53.75	84.91667	Asia/Barnaul	6203
+souk el arba des ait baha		Souk El Arba Des Aït Baha		MA	09					30.06958	-9.15465	Africa/Casablanca	6189
+		Sokolovyy		RU	67					51.56857	45.83312	Europe/Saratov	6183
+		South Grafton		AU	02					-29.7076	152.92627	Australia/Sydney	6164
+soldanesti		Şoldăneşti		MD	86					47.81618	28.79841	Europe/Chisinau	6160
+		Sottrum		DE	06					53.11357	9.23228	Europe/Berlin	6131
+		Southwood		CA	01					50.9561	-114.08495	America/Edmonton	6095
+		Son Ferrer		ES	07					39.49666	2.50102	Europe/Madrid	6054
+soroksar-ujtelep		Soroksár-Ujtelep		HU	05					47.41557	19.13197	Europe/Budapest	6043
+		Somerset		US	PA					40.00841	-79.07808	America/New_York	6032
+		Souppes-sur-Loing		FR	11					48.18297	2.73521	Europe/Paris	6002
+		Sonta		RS	VO					45.59427	19.09719	Europe/Belgrade	5991
+		South Valley Stream		US	NY					40.65594	-73.71763	America/New_York	5962
+sodra sandby		Södra Sandby		SE	09					56.56667	16.61667	Europe/Stockholm	5941
+		Sokol		RU	11					51.80036	107.44437	Asia/Irkutsk	5928
+soelderholz		Sölderholz		DE	07					51.48246	7.59334	Europe/Berlin	5925
+		Sosnovo		RU	42					60.55145	30.21441	Europe/Moscow	5923
+		Sosnovka		KG	02					42.63707	73.89608	Asia/Bishkek	5885
+sorumsand		Sørumsand		NO	01					59.98621	11.24154	Europe/Oslo	5878
+		South Patrick Shores		US	FL					28.20223	-80.6095	America/New_York	5875
+		South Windsor		AU	02					-33.61808	150.80443	Australia/Sydney	5855
+		Sobrance		SK	03					48.74455	22.18136	Europe/Bratislava	5848
+sosnovo-ozerskoye		Sosnovo-Ozërskoye		RU	11					52.52289	111.53845	Asia/Irkutsk	5840
+		Soconusco		MX	30					17.96315	-94.88097	America/Mexico_City	5825
+		Sorrento		HK	KYT					22.30641	114.16226	Asia/Hong_Kong	5802
+		South Lake		AU	08					-32.11125	115.83873	Australia/Perth	5774
+		Sokur		RU	53					55.2093	83.319	Asia/Novosibirsk	5753
+		Southold		US	NY					41.06482	-72.4262	America/New_York	5748
+		Soukourougban		CI	97					7.84873	-5.93504	Africa/Abidjan	5747
+		South Oroville		US	CA					39.481	-121.536	America/Los_Angeles	5742
+		Solvang		US	CA					34.59582	-120.13765	America/Los_Angeles	5741
+		South Apopka		US	FL					28.66194	-81.50952	America/New_York	5728
+		South Tucson		US	AZ					32.19952	-110.96842	America/Phoenix	5715
+souanke		Souanké		CG	10					2.05966	14.13219	Africa/Brazzaville	5693
+		South Gate Ridge		US	FL					27.28644	-82.49676	America/New_York	5688
+		Sommariva del Bosco		IT	12					44.77257	7.78177	Europe/Rome	5685
+		Sontheim an der Brenz		DE	01					48.55235	10.29097	Europe/Berlin	5656
+		Soledade de Minas		BR	15					-22.06	-45.045	America/Sao_Paulo	5613
+soelde		Sölde		DE	07					51.49691	7.5879	Europe/Berlin	5605
+		Sotsmistechko		UA	05					48.00655	37.80825	Europe/Kyiv	5600
+		Southside		AU	04					-26.20997	152.64719	Australia/Brisbane	5595
+		South Toowoomba		AU	04					-27.57101	151.9465	Australia/Brisbane	5560
+		Soriano nel Cimino		IT	07					42.4182	12.23414	Europe/Rome	5553
+		Sotuta		MX	31					20.59666	-89.00798	America/Merida	5548
+		Sources Chaudes		HT	14					18.48392	-74.28673	America/Port-au-Prince	5544
+		Socorro		PH	41					13.0669	121.39858	Asia/Manila	5543
+		South Granville		AU	02					-33.85864	151.01066	Australia/Sydney	5484
+		Southampton		US	MA					42.22926	-72.73009	America/New_York	5481
+		Somerdale		US	NJ					39.844	-75.02267	America/New_York	5460
+		Somone		SN	07					14.48649	-17.07524	Africa/Dakar	5448
+		Sovetskoye		RU	04					52.28838	85.41165	Asia/Barnaul	5441
+		Sonsbeck		DE	07					51.60741	6.37916	Europe/Berlin	5430
+		South Coogee		AU	02					-33.93106	151.25599	Australia/Sydney	5421
+		Soyung		PH	02					16.7001	121.6655	Asia/Manila	5418
+		South Hooksett		US	NH					43.02647	-71.43534	America/New_York	5418
+		Soncino		IT	09					45.40033	9.86845	Europe/Rome	5416
+		Souassi		TN	15					35.34325	10.54745	Africa/Tunis	5381
+		Solbiate Olona		IT	09					45.65028	8.88198	Europe/Rome	5380
+		South District		GI						36.11397	-5.34657	Europe/Gibraltar	5380
+		Somerton Park		AU	05					-34.99705	138.52155	Australia/Adelaide	5356
+		Sonnefeld		DE	02					50.21667	11.13333	Europe/Berlin	5345
+		Southlands		CA	05					47.49313	-52.8238	America/St_Johns	5340
+		Songnong		CN	33					28.67557	109.10473	Asia/Shanghai	5327
+		South Gastonia		US	NC					35.2193	-81.20563	America/New_York	5312
+		South Haven		US	IN					41.54198	-87.13726	America/Chicago	5282
+		Songping		CN	15					33.60251	105.91054	Asia/Shanghai	5277
+		Southdale		CA	08					43.43363	-80.49117	America/Toronto	5267
+		South Hobart		AU	06					-42.89459	147.30924	Australia/Hobart	5221
+solidao		Solidão		BR	30					-7.60028	-37.65194	America/Recife	5210
+		South Highpoint		US	FL					27.91697	-82.71288	America/New_York	5195
+		So Kwun Wat Tsuen		HK	NTM					22.3849	114.00448	Asia/Hong_Kong	5172
+sobralia		Sobrália		BR	15					-19.23472	-42.09833	America/Sao_Paulo	5137
+		Soteapan		MX	30					18.23391	-94.87296	America/Mexico_City	5118
+		Sotnikovskoye		RU	70					45.00389	43.77722	Europe/Moscow	5116
+		South Molton		GB	ENG					51.01667	-3.83333	Europe/London	5108
+		South Hurstville		AU	02					-33.97756	151.1055	Australia/Sydney	5102
+		South Bay		US	FL					26.66396	-80.71617	America/New_York	5101
+		Sok Kwu Wan		HK	NIS					22.20453	114.13159	Asia/Hong_Kong	5100
+		Soleto		IT	13					40.18781	18.2063	Europe/Rome	5098
+		South Pasadena		US	FL					27.75503	-82.7376	America/New_York	5081
+		Soum		SN	09					14.08179	-16.48127	Africa/Dakar	5044
+		Sollenau		AT	03					47.89834	16.24833	Europe/Vienna	5038
+		Soave		IT	20					45.41955	11.24594	Europe/Rome	5035
+		Son Roca		ES	07					39.60449	2.60663	Europe/Madrid	5010
+		Sorrento Valley		US	CA					32.89991	-117.19451	America/Los_Angeles	5000
+		Sonyachnyi		UA	05					48.50811	37.68049	Europe/Kyiv	5000
+		South Amherst		US	MA					42.34037	-72.50509	America/New_York	4994
+		Soolakkarai		IN	25					9.536	77.95055	Asia/Kolkata	4990
+		Solesmes		FR	32					50.18468	3.49799	Europe/Paris	4963
+		South Sarasota		US	FL					27.28616	-82.53288	America/New_York	4950
+		Son		NL	06					51.51136	5.49282	Europe/Amsterdam	4930
+		Souto		PT	02					40.98496	-8.62185	Europe/Lisbon	4922
+		Soubalo Mbouba		SN	14					16.20055	-14.01081	Africa/Dakar	4896
+soltysowice		Sołtysowice		PL	72					51.15282	17.07103	Europe/Warsaw	4879
+		Socoltenango		MX	05					16.24498	-92.35008	America/Mexico_City	4863
+		South Bound Brook		US	NJ					40.55344	-74.53154	America/New_York	4863
+		South West Rocks		AU	02					-30.88553	153.04126	Australia/Sydney	4847
+		Sovere		IT	09					45.81188	10.03438	Europe/Rome	4838
+		Solbjerg		DK	18					56.04271	10.08631	Europe/Copenhagen	4832
+		Sonning Common		GB	ENG					51.51873	-0.97753	Europe/London	4821
+		Sonora		US	CA					37.98409	-120.38214	America/Los_Angeles	4818
+		South Kalgoorlie		AU	08					-30.76507	121.47334	Australia/Perth	4811
+		Soestdijk		NL	09					52.19083	5.28472	Europe/Amsterdam	4780
+		Solina		BA	01					44.56226	18.69322	Europe/Sarajevo	4780
+		Soribadougou		CI	82					6.54882	-3.77689	Africa/Abidjan	4765
+sollies-toucas		Solliès-Toucas		FR	93					43.20579	6.02485	Europe/Paris	4751
+		Southwood		CA	08					43.34382	-80.33148	America/Toronto	4751
+		Soledad		PH	03					15.42838	120.98355	Asia/Manila	4728
+		Soloneshnoye		RU	04					51.65582	84.31976	Asia/Barnaul	4716
+soert		Sört		MN	21					49.31751	104.38196	Asia/Ulaanbaatar	4700
+		Sona		IT	20					45.43271	10.8399	Europe/Rome	4697
+		Soldatskaya		RU	22					43.81806	43.81583	Europe/Moscow	4651
+		Soufflenheim		FR	44					48.83026	7.96268	Europe/Paris	4648
+		Sockburn		NZ	E9					-43.53263	172.55731	Pacific/Auckland	4580
+		South Barrington		US	IL					42.09142	-88.12174	America/Chicago	4565
+		Soldotna		US	AK					60.48778	-151.05833	America/Anchorage	4544
+		South Calgary		CA	01					51.02795	-114.10383	America/Edmonton	4540
+		South Sanford		US	ME					43.41119	-70.74256	America/New_York	4536
+		South Launceston		AU	06					-41.45506	147.14556	Australia/Hobart	4536
+		Somme-Leuze		BE	WAL					50.33699	5.36705	Europe/Brussels	4532
+		South Hill		US	VA					36.72653	-78.12889	America/New_York	4527
+		Sollana		ES	60					39.2783	-0.38238	Europe/Madrid	4515
+		Sozopol		BG	39					42.41801	27.6956	Europe/Sofia	4500
+		Sochaux		FR	27					47.50808	6.82748	Europe/Paris	4500
+		Somova		RO	37					45.18333	28.66667	Europe/Bucharest	4463
+		Sobralinho		PT	14					38.91703	-9.02656	Europe/Lisbon	4453
+sotira		Sotíra		CY	05					34.71189	32.8634	Asia/Nicosia	4444
+sougne-remouchamps		Sougné-Remouchamps		BE	WAL					50.48242	5.70757	Europe/Brussels	4437
+		Souillac		MU	20					-20.51667	57.51667	Indian/Mauritius	4434
+sorgala		Şorgala		TM	01					38.10758	58.03077	Asia/Ashgabat	4432
+		Sonkovo		RU	77					57.78184	37.16458	Europe/Moscow	4431
+		Sorobango		CI	92					8.17239	-2.70814	Africa/Abidjan	4430
+		Somerville		AU	08					-30.76979	121.45438	Australia/Perth	4426
+sona		Şona		RO	01					46.21667	24.01667	Europe/Bucharest	4425
+		Songkan		CN	18					28.54972	106.85972	Asia/Shanghai	4400
+		Sotnikovo		RU	11					51.88448	107.4825	Asia/Irkutsk	4396
+		Solca		RO	34					47.7	25.85	Europe/Bucharest	4391
+		Social Circle		US	GA					33.65623	-83.71823	America/New_York	4383
+		Solntsevo		RU	41					51.41552	36.75667	Europe/Moscow	4374
+		Sokol		RU	44					59.9218	150.74395	Asia/Magadan	4374
+		Sokolo		ML	05					14.7328	-6.1219	Africa/Bamako	4374
+		South Haven		US	MI					42.40309	-86.27364	America/Detroit	4359
+		South Lebanon		US	OH					39.37089	-84.21327	America/New_York	4346
+		Sovetabad		AZ	36					39.33667	49.21414	Asia/Baku	4308
+		Somerton		GB	ENG					51.95421	-1.27613	Europe/London	4225
+		Sobreira		PT	21					41.52371	-7.80234	Europe/Lisbon	4219
+		Sovetskoye		RU	17					41.72989	48.32729	Europe/Moscow	4217
+		South Greeley		US	WY					41.09693	-104.80636	America/Denver	4217
+		Sokyrnytsia		UA	25					48.12233	23.39997	Europe/Kyiv	4207
+		Sotik		KE	11					-0.69069	35.11102	Africa/Nairobi	4194
+		Sotillo de la Adrada		ES	55					40.2912	-4.58385	Europe/Madrid	4188
+		Souvret		BE	WAL					50.4486	4.34569	Europe/Brussels	4158
+soufli		Souflí		GR	ESYE11					41.19194	26.29944	Europe/Athens	4149
+soporna		Šoporňa		SK	07					48.2537	17.81659	Europe/Bratislava	4143
+socorro do piaui		Socorro do Piauí		BR	20					-7.86349	-42.50283	America/Fortaleza	4141
+		South Chicago Heights		US	IL					41.48087	-87.63782	America/Chicago	4138
+		Souto da Carpalhosa		PT	13					39.84867	-8.83506	Europe/Lisbon	4130
+		South Plympton		AU	05					-34.97682	138.55588	Australia/Adelaide	4129
+sorup		Sörup		DE	10					54.71667	9.66667	Europe/Berlin	4118
+		Soto del Barco		ES	34					43.53288	-6.06984	Europe/Madrid	4108
+sostohegy		Sóstóhegy		HU	18					48.01667	21.75	Europe/Budapest	4097
+		Soyataco		MX	27					18.20974	-93.07445	America/Mexico_City	4046
+		Southminster		GB	ENG					51.66228	0.82968	Europe/London	4025
+		Solnechnoye		RU	17					43.276	46.50697	Europe/Moscow	4024
+soyalo		Soyaló		MX	05					16.8905	-92.92401	America/Mexico_City	4014
+		South Brooksville		US	FL					28.53582	-82.38403	America/New_York	4007
+sommieres		Sommières		FR	76					43.78457	4.09	Europe/Paris	4003
+		Soumahorodougou		CI	76					5.20941	-6.54747	Africa/Abidjan	3999
+		Sogndal		NO	46					61.22908	7.09674	Europe/Oslo	3995
+sochos		Sochós		GR	ESYE12					40.81788	23.35546	Europe/Athens	3987
+sokolow malopolski		Sokołów Małopolski		PL	80					50.22909	22.11968	Europe/Warsaw	3975
+		Solakut		IN	12					34.53909	74.25529	Asia/Kolkata	3973
+		Soledad Atzompa		MX	30					18.72559	-97.18447	America/Mexico_City	3964
+sogucak		Soğucak		TR	09					37.78244	27.2971	Europe/Istanbul	3950
+		Souillac		FR	76					44.89788	1.4738	Europe/Paris	3947
+		South Kinangop		KE	43					-0.7264	36.65258	Africa/Nairobi	3929
+		South Point		US	OH					38.41786	-82.58627	America/New_York	3924
+		Sovkhoznyy		RU	38					45.29462	38.11384	Europe/Moscow	3916
+soyatitan		Soyatitán		MX	05					16.29427	-92.42402	America/Mexico_City	3904
+		South Cave		GB	ENG					53.76987	-0.60107	Europe/London	3879
+		South Baltimore		US	MD					39.2704	-76.61507	America/New_York	3871
+solont		Solonţ		RO	04					46.55	26.51667	Europe/Bucharest	3866
+solesti		Soleşti		RO	38					46.76667	27.78333	Europe/Bucharest	3862
+		Southgate		US	KY					39.072	-84.47272	America/New_York	3856
+		Society Hill		US	NJ					40.53399	-74.45793	America/New_York	3829
+		South Russell		US	OH					41.43144	-81.36539	America/New_York	3826
+		Sogliano Cavour		IT	13					40.14827	18.19741	Europe/Rome	3823
+		Somerset		AU	06					-41.04065	145.83055	Australia/Hobart	3772
+		Southern Shops		US	SC					34.98595	-81.99455	America/New_York	3767
+		Sobolivka		UA	23					48.61533	29.48805	Europe/Kyiv	3752
+		South Toms River		US	NJ					39.94206	-74.20431	America/New_York	3736
+		Soci		IT	16					43.72821	11.81096	Europe/Rome	3733
+		Solotvyn		UA	06					48.7063	24.42164	Europe/Kyiv	3729
+		Solsona		PH	01					18.09333	120.76972	Asia/Manila	3726
+song loc		Song Lộc		VN	42					18.48036	105.67873	Asia/Bangkok	3704
+		Sonnewalde		DE	11					51.69223	13.6473	Europe/Berlin	3692
+		Sovizzo		IT	20					45.52669	11.4461	Europe/Rome	3690
+		Southwold		GB	ENG					52.32721	1.68017	Europe/London	3680
+		Soullans		FR	52					46.79624	-1.90106	Europe/Paris	3676
+		South Dennis		US	MA					41.68956	-70.15641	America/New_York	3643
+		South Vacherie		US	LA					29.94283	-90.69348	America/Chicago	3642
+		Somerset		US	CA					38.64768	-120.68576	America/Los_Angeles	3642
+soell		Söll		AT	07					47.50378	12.19221	Europe/Vienna	3631
+		Sosnovka		RU	46					54.71161	43.29774	Europe/Moscow	3616
+		Soorts		FR	75					43.66462	-1.39628	Europe/Paris	3615
+		Solarolo		IT	09					45.55047	10.55489	Europe/Rome	3614
+		Sompolno		PL	86					52.38832	18.50282	Europe/Warsaw	3610
+		Soko		CI	97					8.3372	-6.98278	Africa/Abidjan	3599
+		South Glens Falls		US	NY					43.29924	-73.63512	America/New_York	3580
+sonkajaervi		Sonkajärvi		FI	11					63.66667	27.51667	Europe/Helsinki	3551
+		Sohren		DE	08					49.93333	7.31667	Europe/Berlin	3551
+		South Eliot		US	ME					43.10814	-70.77755	America/New_York	3550
+		Sovkhoznyy		RU	71					56.5599	61.426	Asia/Yekaterinburg	3546
+		South Nyack		US	NY					41.08315	-73.92014	America/New_York	3535
+sotrile		Şotrile		RO	30					45.21667	25.71667	Europe/Bucharest	3530
+		Sosa		MX	21					19.80111	-97.39611	America/Mexico_City	3530
+		Somersham		GB	ENG					52.38333	0.0	Europe/London	3524
+		Sohatu		RO	41					44.31667	26.5	Europe/Bucharest	3511
+		Sorbara		IT	05					44.74808	11.00731	Europe/Rome	3505
+soimus		Şoimuş		RO	21					45.91667	22.9	Europe/Bucharest	3502
+		South Beach		US	FL					27.59115	-80.34422	America/New_York	3501
+		Sovetskoye		RU	67					51.44281	46.74336	Europe/Saratov	3490
+soldanu		Şoldanu		RO	41					44.21667	26.51667	Europe/Bucharest	3488
+		Sofiyivka		UA	11					45.09456	34.00133	Europe/Simferopol	3481
+		Soungasa		CI	97					8.01919	-6.15639	Africa/Abidjan	3479
+		Southport		US	NC					33.91821	-78.01933	America/New_York	3475
+		Soborne		UA	17					46.22514	29.20016	Europe/Kyiv	3410
+sobral de monte agraco		Sobral de Monte Agraço		PT	14					39.01958	-9.15081	Europe/Lisbon	3406
+		Sovky		UA	12					50.40638	30.48116	Europe/Kyiv	3400
+		Soucieu-en-Jarrest		FR	84					45.67771	4.70379	Europe/Paris	3395
+		Solonka		UA	15					49.75621	24.01028	Europe/Kyiv	3391
+		Southport		CA	09					46.22652	-63.10428	America/Halifax	3368
+		South Alamo		US	TX					26.15702	-98.10862	America/Chicago	3361
+sonderso		Søndersø		DK	21					55.48526	10.2554	Europe/Copenhagen	3360
+		South Duxbury		US	MA					42.02316	-70.68281	America/New_York	3360
+		Socha Viejo		CO	36					5.9817	-72.71503	America/Bogota	3353
+		Sonnino		IT	07					41.41673	13.24592	Europe/Rome	3350
+		South Tuxedo		CA	03					49.85188	-97.22024	America/Winnipeg	3350
+sossego		Sossêgo		BR	17					-6.76944	-36.25333	America/Fortaleza	3345
+		Songculan		PH	07					9.62965	123.82897	Asia/Manila	3335
+		Soragna		IT	05					44.92686	10.12013	Europe/Rome	3308
+		Sotto il Monte Giovanni XXIII		IT	09					45.70568	9.50345	Europe/Rome	3305
+		Sokolovo		RU	04					52.5318	84.7896	Asia/Barnaul	3281
+		Soluno-Dmitriyevskoye		RU	70					44.4074	42.724	Europe/Moscow	3270
+		Southampton		US	NY					40.88427	-72.38953	America/New_York	3265
+		South Jacksonville		US	IL					39.70866	-90.22818	America/Chicago	3261
+		South Guildford		AU	08					-31.9122	115.96825	Australia/Perth	3248
+solakli		Solaklı		TR	81					36.81246	35.33561	Europe/Istanbul	3244
+		South Hempstead		US	NY					40.68094	-73.61541	America/New_York	3243
+		South New Brighton		NZ	E9					-43.51833	172.73013	Pacific/Auckland	3234
+		Sokol		RU	64					47.24404	142.75376	Asia/Sakhalin	3228
+		Solkan		SI	84					45.97139	13.64944	Europe/Ljubljana	3227
+		South Gladstone		AU	04					-23.86221	151.26801	Australia/Brisbane	3218
+		Sokala-Sobara		CI	90					8.44227	-4.5141	Africa/Abidjan	3208
+		Soues		FR	76					43.20687	0.0991	Europe/Paris	3192
+		South Blooming Grove		US	NY					41.37337	-74.17843	America/New_York	3188
+		Solyanka		RU	07					46.3889	48.01755	Europe/Astrakhan	3173
+		Somokoro		CI	97					8.4796	-5.99951	Africa/Abidjan	3172
+soften		Søften		DK	18					56.23801	10.0851	Europe/Copenhagen	3169
+soedra sunderbyn		Södra Sunderbyn		SE	14					65.65983	21.94004	Europe/Stockholm	3162
+		Sollstedt		DE	15					51.30976	10.4881	Europe/Berlin	3154
+		Sordio		IT	09					45.34217	9.36385	Europe/Rome	3149
+		Sokolovskoye		RU	38					45.25833	40.67972	Europe/Moscow	3138
+		Soba		CI	97					8.56524	-6.61543	Africa/Abidjan	3135
+soimari		Şoimari		RO	30					45.18333	26.2	Europe/Bucharest	3127
+		Sourdeval		FR	28					48.72312	-0.92223	Europe/Paris	3127
+		Solton		RU	04					52.84307	86.48019	Asia/Barnaul	3122
+		South Pittsburg		US	TN					35.0123	-85.70441	America/Chicago	3114
+		Solomenskoye		RU	70					44.21667	44.35278	Europe/Moscow	3096
+		Sospiro		IT	09					45.10762	10.15853	Europe/Rome	3094
+		Somerville		US	TN					35.2437	-89.35007	America/Chicago	3094
+		Soperton		US	GA					32.37712	-82.59236	America/New_York	3087
+		Soubise		FR	75					45.92398	-1.009	Europe/Paris	3068
+		Solovjevsk		RU	05					54.23333	124.43333	Asia/Yakutsk	3066
+		Solo		PH	40					13.74691	120.90119	Asia/Manila	3065
+		South Petherton		GB	ENG					50.94829	-2.80708	Europe/London	3064
+		South Fremantle		AU	08					-32.06907	115.75453	Australia/Perth	3046
+		Solarolo		IT	05					44.35892	11.84661	Europe/Rome	3045
+		Sospel		FR	93					43.87792	7.44788	Europe/Paris	3034
+		South Turramurra		AU	02					-33.74941	151.11257	Australia/Sydney	3034
+sobedoufla		Sobédoufla		CI	96					7.73504	-6.40209	Africa/Abidjan	3032
+		Soulac-sur-Mer		FR	75					45.51068	-1.12524	Europe/Paris	3021
+		Solbiate Arno		IT	09					45.7196	8.81372	Europe/Rome	3016
+soskut		Sóskút		HU	16					47.40665	18.82247	Europe/Budapest	2998
+somes-odorhei		Someş-Odorhei		RO	31					47.31667	23.26667	Europe/Bucharest	2993
+		Solopaca		IT	04					41.19535	14.54767	Europe/Rome	2993
+		Solana		PH	10					8.62306	124.77056	Asia/Manila	2984
+		Sober		ES	58					42.46127	-7.5864	Europe/Madrid	2983
+		Souq al Had		MA	03					33.2923	-5.49078	Africa/Casablanca	2973
+		Sovkhoznyy		RU	71					56.76374	60.54938	Asia/Yekaterinburg	2968
+		Sogod		PH	07					10.75083	123.99472	Asia/Manila	2968
+		Sogod		PH	05					13.83333	123.31667	Asia/Manila	2960
+soimi		Şoimi		RO	05					46.68333	22.11667	Europe/Bucharest	2951
+		South Yunderup		AU	08					-32.5851	115.78015	Australia/Perth	2949
+		Soda Springs		US	ID					42.65437	-111.60467	America/Boise	2944
+sorede		Sorède		FR	76					42.53069	2.95708	Europe/Paris	2941
+		South Wave Court		HK	HSO					22.24463	114.16623	Asia/Hong_Kong	2939
+		Sokoro		CI	77					10.20374	-7.8317	Africa/Abidjan	2937
+		Southdale		CA	07					44.66467	-63.54877	America/Halifax	2925
+		Sokozoa		CI	76					6.24267	-6.61674	Africa/Abidjan	2920
+soufriere		Soufrière		LC	09					13.85616	-61.0566	America/St_Lucia	2918
+		Sowa		BW	18					-20.564	26.224	Africa/Gaborone	2914
+		South Townsville		AU	04					-19.26618	146.83331	Australia/Brisbane	2903
+		Sossano		IT	20					45.35754	11.50819	Europe/Rome	2902
+		Sori		IT	08					44.37301	9.1047	Europe/Rome	2888
+		South Padre Island		US	TX					26.10369	-97.16469	America/Chicago	2884
+sostanj		Šoštanj		SI	C7					46.38	15.04861	Europe/Ljubljana	2880
+		South Fallsburg		US	NY					41.708	-74.632	America/New_York	2870
+		Southern Shores		US	NC					36.13905	-75.73157	America/New_York	2867
+		Sonora		US	TX					30.56685	-100.64343	America/Chicago	2863
+		Soukou-Obou		CI	82					5.72988	-4.6209	Africa/Abidjan	2860
+		Sorell		AU	06					-42.78161	147.56267	Australia/Hobart	2848
+		Sonina		PL	80					50.06089	22.26551	Europe/Warsaw	2836
+		South Rosemary		US	NC					36.45154	-77.6972	America/New_York	2836
+solis de mataojo		Solís de Mataojo		UY	08					-34.59951	-55.46808	America/Montevideo	2825
+		Southern Gateway		US	VA					38.34507	-77.50352	America/New_York	2805
+		Soloni		CI	87					10.11156	-5.5672	Africa/Abidjan	2803
+solovastru		Solovăstru		RO	27					46.76667	24.76667	Europe/Bucharest	2800
+		South Hackensack		US	NJ					40.8626	-74.04792	America/New_York	2771
+		Somaglia		IT	09					45.14947	9.63346	Europe/Rome	2771
+		Soldiers Hill		AU	07					-37.54962	143.85872	Australia/Melbourne	2757
+		Sonaco		GW	10					12.4	-14.48333	Africa/Bissau	2753
+sobetsu		Sōbetsu		JP	12					42.55583	140.88611	Asia/Tokyo	2743
+		Someren-Eind		NL	06					51.3575	5.73333	Europe/Amsterdam	2725
+		Soyen		DE	02					48.10808	12.21006	Europe/Berlin	2712
+		Southfield		JM	11					17.8878	-77.66713	America/Jamaica	2695
+		Somerset		US	WI					45.12441	-92.67354	America/Chicago	2693
+		Southwood Park		CA	04					45.92478	-66.62633	America/Moncton	2691
+		Sorbas		ES	51					37.09761	-2.12349	Europe/Madrid	2679
+soultz-sous-forets		Soultz-sous-Forêts		FR	44					48.93693	7.8811	Europe/Paris	2662
+		Solre-sur-Sambre		BE	WAL					50.30809	4.15429	Europe/Brussels	2650
+		Sondalo		IT	09					46.32983	10.3269	Europe/Rome	2642
+		South Collingham		GB	ENG					53.13333	-0.76667	Europe/London	2637
+		South Cerney		GB	ENG					51.67319	-1.93097	Europe/London	2632
+		Sommariva Perno		IT	12					44.74564	7.90063	Europe/Rome	2626
+sochtenau		Söchtenau		DE	02					47.93118	12.22959	Europe/Berlin	2616
+sorkhab		Sorkhāb		IR	44					35.8806	50.7137	Asia/Tehran	2615
+		Solana de los Barros		ES	57					38.72527	-6.53899	Europe/Madrid	2608
+		Souleman		CI	92					7.49375	-3.12271	Africa/Abidjan	2573
+		Sokourani		CI	87					9.29835	-6.66519	Africa/Abidjan	2567
+		South Hetton		GB	ENG					54.79906	-1.40671	Europe/London	2561
+		South Brent		GB	ENG					50.42654	-3.83426	Europe/London	2559
+		South Hutchinson		US	KS					38.02807	-97.94033	America/Chicago	2556
+		Southern Victoria		CA	04					46.77378	-67.72136	America/Moncton	2550
+		Solon		US	IA					41.80723	-91.49406	America/Chicago	2545
+		Somita		GM	05					13.20583	-16.30556	Africa/Banjul	2541
+		South Dunedin		NZ	F7					-45.88838	170.4901	Pacific/Auckland	2540
+		Socond		RO	32					47.56667	22.95	Europe/Bucharest	2535
+sofronea		Şofronea		RO	02					46.26667	21.3	Europe/Bucharest	2527
+		Soconusco		MX	05					15.31576	-92.72617	America/Mexico_City	2502
+		Sokoro		CI	87					9.53232	-5.22167	Africa/Abidjan	2500
+		Sontheim		DE	02					48.00704	10.35461	Europe/Berlin	2490
+sourpi		Soúrpi		GR	ESYE14					39.10319	22.89789	Europe/Athens	2485
+		Soukoussoukou		CI	94					6.47536	-3.34107	Africa/Abidjan	2485
+		Solotcha		RU	62					54.7897	39.83336	Europe/Moscow	2481
+		Sokrogbo		CI	82					6.04424	-4.96467	Africa/Abidjan	2477
+		South End		CA	02					49.15189	-123.93386	America/Vancouver	2475
+sol'vychegodsk		Sol’vychegodsk		RU	06					61.33046	46.91559	Europe/Moscow	2465
+		Soba		CI	78					7.80556	-7.31731	Africa/Abidjan	2460
+		South Brighton		AU	05					-35.02765	138.52798	Australia/Adelaide	2442
+		South End		CA	04					45.26715	-66.05461	America/Moncton	2442
+son thuy		Sơn Thủy		VN	46					16.25282	107.27268	Asia/Ho_Chi_Minh	2437
+soreze		Sorèze		FR	76					43.45292	2.06683	Europe/Paris	2435
+		Soriano Calabro		IT	03					38.60038	16.22205	Europe/Rome	2424
+		Sovetskiy		RU	34					67.48333	64.41667	Europe/Moscow	2415
+		Sontecomapan		MX	30					18.50266	-95.03564	America/Mexico_City	2413
+		South Sumter		US	SC					33.881	-80.345	America/New_York	2411
+		Sosnovka		RU	29					53.6676	87.1527	Asia/Novokuznetsk	2404
+		Solaize		FR	84					45.6397	4.84038	Europe/Paris	2397
+		Soblahov		SK	06					48.8644	18.07262	Europe/Bratislava	2391
+		South Congaree		US	SC					33.91099	-81.13565	America/New_York	2388
+soedel		Södel		DE	05					50.39382	8.80474	Europe/Berlin	2380
+		Songassou		CI	81					6.63212	-4.61797	Africa/Abidjan	2376
+soeraker		Söråker		SE	24					62.50561	17.51032	Europe/Stockholm	2374
+		Solomons		US	MD					38.31846	-76.45412	America/New_York	2368
+		Sopuerta		ES	59					43.26239	-3.15505	Europe/Madrid	2361
+		Sonquil		PH	01					15.98814	120.39057	Asia/Manila	2347
+		South Kempsey		AU	02					-31.12302	152.83253	Australia/Sydney	2336
+		Souampleu		CI	78					7.01152	-8.03802	Africa/Abidjan	2335
+		Soveria Mannelli		IT	03					39.07784	16.37708	Europe/Rome	2328
+		Sobrado		ES	58					43.03882	-8.02784	Europe/Madrid	2327
+sonder bjert		Sønder Bjert		DK	21					55.45272	9.56741	Europe/Copenhagen	2324
+sonawan		Sonāwān		IN	34					25.54449	85.23866	Asia/Kolkata	2322
+		Soucelles		FR	52					47.56948	-0.42052	Europe/Paris	2297
+somoskoujfalu		Somoskőújfalu		HU	14					48.16374	19.82303	Europe/Budapest	2296
+		Sovetskaya		RU	61					49.0093	42.12152	Europe/Moscow	2293
+		Solarussa		IT	14					39.95499	8.67393	Europe/Rome	2280
+		Sobotka		CZ	82					50.46741	15.17619	Europe/Prague	2274
+		South Paris		US	ME					44.22368	-70.51339	America/New_York	2267
+		South Fulton		US	TN					36.50089	-88.87534	America/Chicago	2261
+		Socodor		RO	02					46.51667	21.43333	Europe/Bucharest	2248
+		Southside		US	AR					35.69841	-91.62347	America/Chicago	2231
+		Socol		RO	12					44.86083	21.37028	Europe/Bucharest	2226
+		Sosa		DE	13					50.49917	12.6512	Europe/Berlin	2223
+		Souchez		FR	32					50.39291	2.73984	Europe/Paris	2222
+sollies-ville		Solliès-Ville		FR	93					43.18256	6.03849	Europe/Paris	2222
+		Sogod		PH	41					12.37635	122.66368	Asia/Manila	2221
+		Soulsbyville		US	CA					37.98465	-120.2638	America/Los_Angeles	2215
+song kon		Sông Kôn		VN	48					15.99395	107.76734	Asia/Ho_Chi_Minh	2207
+		Somonino		PL	82					54.27555	18.19885	Europe/Warsaw	2206
+soelden		Sölden		AT	07					46.96667	11.0	Europe/Vienna	2205
+		Sobolew		PL	78					51.7366	21.66349	Europe/Warsaw	2200
+		Soudan		FR	52					47.73805	-1.30589	Europe/Paris	2199
+		Sokolivka		UA	06					48.29414	25.00278	Europe/Kyiv	2193
+socota		Socotá		CO	36					6.04028	-72.63509	America/Bogota	2193
+		Sorata		BO	04					-15.77305	-68.64973	America/La_Paz	2190
+		Southworth		US	WA					47.51204	-122.5018	America/Los_Angeles	2185
+		Soultzmatt		FR	44					47.96188	7.23759	Europe/Paris	2183
+soyatlan del oro		Soyatlán del Oro		MX	14					20.30194	-104.28056	America/Mexico_City	2181
+		Southmont		US	PA					40.31063	-78.93864	America/New_York	2175
+		Sowo		CI	87					9.60352	-5.65828	Africa/Abidjan	2172
+		South Taft		US	CA					35.13469	-119.45623	America/Los_Angeles	2169
+		Sort		ES	56					42.41319	1.13045	Europe/Madrid	2164
+		Soignolles-en-Brie		FR	11					48.6535	2.69968	Europe/Paris	2138
+		Sopotnica		MK	D3					41.29594	21.15357	Europe/Skopje	2110
+		Sorigny		FR	24					47.24329	0.6952	Europe/Paris	2105
+		Songzhanzai		CN						22.4955	113.91302	Asia/Shanghai	2100
+		Solnice		CZ	82					50.20366	16.23762	Europe/Prague	2099
+		Soual		FR	76					43.55622	2.11677	Europe/Paris	2098
+		Soskovo		RU	56					52.74752	35.38277	Europe/Moscow	2094
+		Southwest Greensburg		US	PA					40.29118	-79.54698	America/New_York	2086
+		South Pottstown		US	PA					40.23954	-75.65102	America/New_York	2081
+soltanabad		Solţānābād		IR	42					35.63869	59.19353	Asia/Tehran	2078
+		Sours		FR	24					48.41043	1.59889	Europe/Paris	2071
+		South Greensburg		US	PA					40.2784	-79.54476	America/New_York	2054
+		Sohodol		RO	01					46.35581	23.02923	Europe/Bucharest	2038
+souebli		Souébli		CI	78					7.37677	-7.40741	Africa/Abidjan	2037
+		Solosuchiapa		MX	05					17.42893	-93.03217	America/Mexico_City	2035
+somogyvar		Somogyvár		HU	17					46.5814	17.66289	Europe/Budapest	2023
+		Sorodi		CI	87					10.06924	-5.43422	Africa/Abidjan	2011
+		Southgate		GB	WLS					51.56944	-4.08972	Europe/London	2004
+		Southowram		GB	ENG					53.70988	-1.83181	Europe/London	2003
+		Solak		AM	05					40.46252	44.70709	Asia/Yerevan	2002
+solrod		Solrød		DK	20					55.53628	12.1827	Europe/Copenhagen	2000
+somie		Somié		CM	10					6.45843	11.43299	Africa/Douala	2000
+		Southchurch Village		GB	ENG					51.54049	0.72935	Europe/London	2000
+		South Roxana		US	IL					38.82949	-90.06288	America/Chicago	1997
+		Soponya		HU	08					47.01485	18.45343	Europe/Budapest	1996
+		South Milford		GB	ENG					53.77672	-1.24609	Europe/London	1995
+		South Zanesville		US	OH					39.89923	-82.00625	America/New_York	1989
+		Souvigny		FR	84					46.5348	3.19205	Europe/Paris	1987
+		Sonnhalde		CH	ZH					47.45329	8.46091	Europe/Zurich	1984
+soto de vinuelas		Soto de Viñuelas		ES	29					40.61017	-3.68875	Europe/Madrid	1976
+		South Bowenfels		AU	02					-33.51667	150.11667	Australia/Sydney	1971
+		Sozimskiy		RU	33					59.74178	52.24821	Europe/Kirov	1968
+		Sokolniki		PL	80					50.63803	21.80649	Europe/Warsaw	1965
+		Solza		IT	09					45.67868	9.49075	Europe/Rome	1955
+		Soldiers Hill		AU	04					-20.70533	139.48988	Australia/Brisbane	1949
+		Sommerein		AT	03					47.98333	16.65	Europe/Vienna	1947
+		Sosnove		UA	19					50.82379	26.99845	Europe/Kyiv	1945
+		Sochocin		PL	78					52.68715	20.47259	Europe/Warsaw	1945
+		Solomon Linda		ZA	02					-28.55393	30.42642	Africa/Johannesburg	1942
+		Soapleu		CI	78					7.18641	-7.54955	Africa/Abidjan	1939
+		South Connellsville		US	PA					39.99674	-79.58587	America/New_York	1935
+		Southbroom		ZA	02					-30.91414	30.32701	Africa/Johannesburg	1934
+		South Kingsville		AU	07					-37.83018	144.8709	Australia/Melbourne	1933
+		Sorotona		CI	97					8.09333	-7.12806	Africa/Abidjan	1925
+		Soto de la Vega		ES	55					42.33227	-5.88225	Europe/Madrid	1923
+		South Nutfield		GB	ENG					51.01667	-0.13333	Europe/London	1920
+		Soshychne		UA	24					51.4707	24.87859	Europe/Kyiv	1917
+		Soledad Morelos		MX	21					18.82808	-98.48952	America/Mexico_City	1917
+		Socovos		ES	54					38.33232	-1.98485	Europe/Madrid	1909
+		South Harefield		GB	ENG					51.58975	-0.48046	Europe/London	1900
+		South Lancaster		US	MA					42.44454	-71.68701	America/New_York	1894
+		South Deerfield		US	MA					42.47731	-72.60787	America/New_York	1880
+		Souapleu		CI	78					6.74433	-8.36272	Africa/Abidjan	1878
+		Somonauk		US	IL					41.63364	-88.68119	America/Chicago	1877
+		Souris		CA	03					49.6172	-100.2612	America/Winnipeg	1876
+soars		Şoarş		RO	09					45.92859	24.92867	Europe/Bucharest	1870
+		Sourcieux-les-Mines		FR	84					45.80606	4.62254	Europe/Paris	1866
+		Somers		AU	07					-38.38134	145.15898	Australia/Melbourne	1857
+		Songori		CI	92					8.11106	-2.87918	Africa/Abidjan	1856
+		Sobradelo		ES	58					42.58333	-8.78333	Europe/Madrid	1856
+		Solosolo		WS	03					-13.87504	-171.64181	Pacific/Apia	1851
+		South Bloomfield		US	OH					39.7184	-82.98685	America/New_York	1851
+		Somapah		SG	00					1.34167	103.96361	Asia/Singapore	1850
+		South Nowra		AU	02					-34.90332	150.59827	Australia/Sydney	1843
+		Soly		BY	03					54.51301	26.19381	Europe/Minsk	1840
+		Southside Place		US	TX					29.70606	-95.43688	America/Chicago	1835
+		Soyons		FR	84					44.88914	4.85026	Europe/Paris	1826
+		Sohodol		RO	09					45.52829	25.40244	Europe/Bucharest	1825
+		Sokokro		CI	81					7.06893	-4.59864	Africa/Abidjan	1820
+		South Lismore		AU	02					-28.81629	153.25619	Australia/Sydney	1820
+		Soliers		FR	28					49.1344	-0.29613	Europe/Paris	1818
+		Solnhofen		DE	02					48.89582	10.9956	Europe/Berlin	1817
+soesdala		Sösdala		SE	27					56.03992	13.67811	Europe/Stockholm	1808
+		Solginskiy		RU	06					61.05	41.34278	Europe/Moscow	1802
+		Soini		FI	14					62.86667	24.21667	Europe/Helsinki	1793
+solre-le-chateau		Solre-le-Château		FR	32					50.17432	4.08898	Europe/Paris	1793
+		Somers		US	CT					41.98537	-72.4462	America/New_York	1789
+		South Belmar		US	NJ					40.17095	-74.02736	America/New_York	1789
+		South Floral Park		US	NY					40.71427	-73.70013	America/New_York	1787
+soeloez		Sölöz		TR	16					40.3948	29.41559	Europe/Istanbul	1785
+		South Browning		US	MT					48.54608	-113.01425	America/Denver	1785
+		Somerset		US	TX					29.22635	-98.6578	America/Chicago	1783
+sonqorabad		Sonqorābād		IR	44					35.8594	50.7864	Asia/Tehran	1777
+		Sour Lake		US	TX					30.14021	-94.41102	America/Chicago	1773
+sovang		Søvang		DK	17					55.56886	12.61608	Europe/Copenhagen	1772
+		Sociedad		SV	08					13.7	-88.01667	America/El_Salvador	1770
+		Solferino		IT	09					45.37236	10.56648	Europe/Rome	1767
+		Sokolnice		CZ	78					49.11392	16.72156	Europe/Prague	1761
+sostofuerdo		Sóstófürdő		HU	18					48.01667	21.73333	Europe/Budapest	1760
+		Sodus		US	NY					43.23784	-77.06136	America/New_York	1755
+		Southwick		GB	ENG					51.29694	-2.2325	Europe/London	1754
+		South Whitley		US	IN					41.08477	-85.62804	America/Indiana/Indianapolis	1743
+		Soca		UY	02					-34.68432	-55.702	America/Montevideo	1742
+		Soleminis		IT	14					39.3476	9.18127	Europe/Rome	1734
+		South Park		US	WY					43.42215	-110.79326	America/Denver	1731
+		Son Sardina		ES	07					39.62035	2.65708	Europe/Madrid	1729
+		Soungbonon-Bambarasso		CI	90					8.53333	-4.55	Africa/Abidjan	1721
+		Sonyachnyi		UA	20					44.78677	33.61786	Europe/Simferopol	1718
+		Sopleu		CI	78					7.15563	-8.24311	Africa/Abidjan	1716
+		Southport		US	IN					39.66505	-86.12776	America/Indiana/Indianapolis	1712
+sortova		Sortová		PA	02					8.55109	-82.65094	America/Panama	1706
+soederfors		Söderfors		SE	21					60.38333	17.23333	Europe/Stockholm	1704
+solalpan 1ra. seccion		Solalpan 1ra. Sección		MX	15					19.49278	-99.57444	America/Mexico_City	1699
+		Sovramonte		IT	20					46.05861	11.7866	Europe/Rome	1697
+		Sornay		FR	27					46.63023	5.17999	Europe/Paris	1695
+sosnicowice		Sośnicowice		PL	83					50.27214	18.52982	Europe/Warsaw	1691
+sofikon		Sofikón		GR	ESYE25					37.79412	23.05204	Europe/Athens	1679
+solonet		Soloneț		RO	34					47.68682	26.03222	Europe/Bucharest	1679
+		Sorgono		IT	14					40.02595	9.10203	Europe/Rome	1676
+		Solbiate		IT	09					45.78968	8.93314	Europe/Rome	1673
+		South Amherst		US	OH					41.35588	-82.25377	America/New_York	1668
+		Sopotnia Wielka		PL	83					49.56853	19.28289	Europe/Warsaw	1667
+somusca		Somușca		RO	04					46.40147	26.91189	Europe/Bucharest	1666
+		Sommerhausen		DE	02					49.70361	10.02605	Europe/Berlin	1664
+		South Charleston		US	OH					39.82534	-83.63437	America/New_York	1661
+		Soerendonk		NL	06					51.30083	5.575	Europe/Amsterdam	1660
+		Solagna		IT	20					45.81951	11.71787	Europe/Rome	1659
+solosnica		Sološnica		SK	02					48.46521	17.23073	Europe/Bratislava	1658
+somzee		Somzée		BE	WAL					50.29514	4.48209	Europe/Brussels	1657
+solec nad wisla		Solec Nad Wisłą		PL	78					51.13633	21.76563	Europe/Warsaw	1650
+		Soverato Superiore		IT	03					38.68993	16.53391	Europe/Rome	1649
+		South Rockwood		US	MI					42.06393	-83.26104	America/Detroit	1642
+		Sokourala		CI	78					7.85037	-7.75836	Africa/Abidjan	1639
+		Southern View		US	IL					39.75727	-89.65371	America/Chicago	1635
+		Soula		CI	97					8.36124	-7.99846	Africa/Abidjan	1634
+		Solignano Nuovo		IT	05					44.52746	10.92626	Europe/Rome	1632
+		Sonning		GB	ENG					51.47411	-0.91212	Europe/London	1631
+		Sorengo		CH	TI					45.99766	8.93783	Europe/Zurich	1629
+		Sonchamp		FR	11					48.5759	1.87753	Europe/Paris	1625
+		Sofiyivka		UA	10					48.78114	31.63301	Europe/Kyiv	1625
+		South Dos Palos		US	CA					36.96439	-120.65324	America/Los_Angeles	1620
+		South Bend		US	WA					46.66315	-123.80461	America/Los_Angeles	1612
+		Soiano		IT	09					45.52778	10.51267	Europe/Rome	1605
+		Solima		MX	07					25.66307	-103.27523	America/Monterrey	1602
+soderfors		Söderfors		SE	23					64.81667	18.05	Europe/Stockholm	1597
+socavon (el carmen)		Socavón (El Carmen)		MX	24					21.85139	-100.87184	America/Mexico_City	1588
+		Southport		US	CT					41.13649	-73.28345	America/New_York	1585
+		Soses		ES	56					41.53333	0.48333	Europe/Madrid	1583
+		Sorrento		US	LA					30.18436	-90.85926	America/Chicago	1582
+soerforsa		Sörforsa		SE	03					61.73333	16.98333	Europe/Stockholm	1581
+		Soap Lake		US	WA					47.38931	-119.49059	America/Los_Angeles	1580
+		South Willard		US	UT					41.36327	-112.03578	America/Denver	1571
+		South Littleton		GB	ENG					52.11416	-1.89014	Europe/London	1564
+souroti		Sourotí		GR	ESYE12					40.47274	23.09197	Europe/Athens	1560
+soelen		Şölen		TR	21					38.28402	39.89621	Europe/Istanbul	1556
+		Sokouraba		CI	77					10.11411	-7.05993	Africa/Abidjan	1554
+		South Wenatchee		US	WA					47.39012	-120.28958	America/Los_Angeles	1553
+		Southview		CA	01					51.03333	-113.98333	America/Edmonton	1550
+		Sohoa		YT	97605					-12.82233	45.10552	Indian/Mayotte	1545
+soyatlan de afuera		Soyatlán de Afuera		MX	14					19.69083	-103.28278	America/Mexico_City	1543
+		Souwaha		CI	87					9.97912	-5.88364	Africa/Abidjan	1538
+		Soderstorf		DE	06					53.14275	10.14807	Europe/Berlin	1536
+		South Bathurst		AU	02					-33.43839	149.57203	Australia/Sydney	1534
+		South Witham		GB	ENG					52.76476	-0.62811	Europe/London	1533
+		Sokorodougou		CI	77					9.02787	-7.58355	Africa/Abidjan	1530
+		Sokorogo		CI	90					8.31242	-4.59558	Africa/Abidjan	1529
+		Sonnen		DE	02					48.68333	13.71667	Europe/Berlin	1528
+		Sonyachna Dolyna		UA	11					44.87185	35.10622	Europe/Simferopol	1526
+		Sorel-Moussel		FR	24					48.83391	1.36699	Europe/Paris	1526
+		Soveria Simeri		IT	03					38.94986	16.67854	Europe/Rome	1525
+		Sourdun		FR	11					48.53688	3.352	Europe/Paris	1525
+		Sorrento		AU	07					-38.33958	144.74126	Australia/Melbourne	1522
+		Sokol		RU	90					57.9146	56.0456	Asia/Yekaterinburg	1505
+		Soleh Bon		IR	26					35.76841	52.56091	Asia/Tehran	1500
+sobotiste		Sobotište		SK	07					48.73511	17.40732	Europe/Bratislava	1492
+		South Coventry		US	CT					41.7701	-72.30508	America/New_York	1483
+		Sollebrunn		SE	28					58.11667	12.53333	Europe/Stockholm	1482
+		South Thomaston		US	ME					44.05147	-69.12782	America/New_York	1472
+		Southmont		US	NC					35.66792	-80.267	America/New_York	1470
+		South Albury		AU	02					-36.08654	146.90905	Australia/Sydney	1469
+		Solomontown		AU	05					-33.1853	138.02364	Australia/Adelaide	1464
+		Somerset		US	OH					39.80701	-82.29709	America/New_York	1464
+		Soussans		FR	75					45.05633	-0.6995	Europe/Paris	1460
+		Solomonovo		UA	25					48.43028	22.16124	Europe/Kyiv	1457
+sokoly		Sokoły		PL	81					52.99314	22.7005	Europe/Warsaw	1450
+		South Coatesville		US	PA					39.97427	-75.81995	America/New_York	1435
+		Sohland am Rotstein		DE	13					51.11643	14.78372	Europe/Berlin	1433
+		Sommerach		DE	02					49.82923	10.20792	Europe/Berlin	1432
+		Soinaste		EE	18					58.33889	26.68972	Europe/Tallinn	1430
+		Soldiers Point		AU	02					-32.7105	152.06979	Australia/Sydney	1427
+		Solero		IT	12					44.91835	8.50754	Europe/Rome	1426
+		South Palm Beach		US	FL					26.58896	-80.03865	America/New_York	1424
+		South Temple		US	PA					40.4	-75.922	America/New_York	1424
+		South Windham		US	CT					41.67954	-72.17036	America/New_York	1421
+		Solignac		FR	75					45.75518	1.27488	Europe/Paris	1417
+sovarna		Şovarna		RO	26					44.85361	22.7925	Europe/Bucharest	1416
+soufriere		Soufrière		DM	08					15.23374	-61.35881	America/Dominica	1416
+		Soucy		FR	27					48.24956	3.32385	Europe/Paris	1415
+		Soy		BE	WAL					50.286	5.51153	Europe/Brussels	1411
+sosnica		Sośnica		PL	80					49.90083	22.87469	Europe/Warsaw	1409
+		Soci		RO	23					47.18573	26.64446	Europe/Bucharest	1405
+		Sonzoriso		CI	87					9.02324	-5.88598	Africa/Abidjan	1398
+sopotu nou		Şopotu Nou		RO	12					44.81494	21.8578	Europe/Bucharest	1397
+soisy-sur-ecole		Soisy-sur-École		FR	11					48.47637	2.49301	Europe/Paris	1395
+		Sokourala		CI	97					8.32847	-7.50936	Africa/Abidjan	1390
+		Southboine		CA	03					49.86235	-97.30037	America/Winnipeg	1385
+		Sotelo		MX	11					20.45655	-101.07393	America/Mexico_City	1383
+		Somerville		US	TX					30.34604	-96.5283	America/Chicago	1383
+		Somozas		ES	58					43.53333	-7.93333	Europe/Madrid	1382
+		South Point		US	TX					25.86869	-97.38359	America/Chicago	1376
+		South Windham		US	ME					43.73619	-70.42366	America/New_York	1374
+		Soave		IT	09					45.19509	10.72365	Europe/Rome	1373
+		Soccher-Paiane-Casan-Arsie		IT	20					46.1812	12.31001	Europe/Rome	1371
+		Solnechnoye		RU	66					60.15612	29.94753	Europe/Moscow	1370
+		South Lynnmour		CA	02					49.30682	-123.04255	America/Vancouver	1367
+		Sovetskoye		RU	17					43.41036	46.34386	Europe/Moscow	1362
+souakpe		Souakpé		CI	78					7.35886	-7.31001	Africa/Abidjan	1361
+		South Uniontown		US	PA					39.89285	-79.74699	America/New_York	1360
+		Solers		FR	11					48.65919	2.71617	Europe/Paris	1357
+		Soings-en-Sologne		FR	24					47.41289	1.52452	Europe/Paris	1357
+soporu de campie		Soporu de Câmpie		RO	13					46.69618	24.00658	Europe/Bucharest	1356
+		Solokaha		CI	87					8.97696	-5.64114	Africa/Abidjan	1354
+sotaquira		Sotaquirá		CO	36					5.76483	-73.24758	America/Bogota	1352
+someru		Sõmeru		EE	08					59.36111	26.4375	Europe/Tallinn	1350
+		Soneja		ES	60					39.81667	-0.41667	Europe/Madrid	1347
+sollested		Søllested		DK	20					54.81019	11.27123	Europe/Copenhagen	1347
+		Sofiivka		UA	16					48.0814	31.06588	Europe/Kyiv	1343
+		South Maclean		AU	04					-27.79245	153.01603	Australia/Brisbane	1336
+sol		Sól		PL	83					49.48764	19.04171	Europe/Warsaw	1334
+		South Carthage		US	TN					36.242	-85.95193	America/Chicago	1334
+		Sovkhoznoye		UA	11					45.96005	33.77155	Europe/Simferopol	1330
+sokala-djelisso		Sokala-Djélisso		CI	90					8.3524	-4.54522	Africa/Abidjan	1327
+		Solesmes		FR	52					47.85127	-0.30163	Europe/Paris	1325
+		Solognougou		CI	87					10.13533	-6.07161	Africa/Abidjan	1324
+		Sonnaz		FR	84					45.61765	5.91505	Europe/Paris	1323
+		Soltanivka		UA	17					47.86065	30.1147	Europe/Kyiv	1319
+		Sophia		US	WV					37.70761	-81.25066	America/New_York	1318
+		Sorrento		CA	02					50.87808	-119.47067	America/Vancouver	1309
+		Solone		UA	25					48.12794	23.87575	Europe/Kyiv	1303
+		Sohodol		RO	19					45.05531	22.88194	Europe/Bucharest	1301
+sosnie		Sośnie		PL	86					51.47315	17.63383	Europe/Warsaw	1300
+somenasse		Soménassé		CI	92					8.37409	-3.75832	Africa/Abidjan	1296
+		Sonora		MX	30					19.11242	-96.63514	America/Mexico_City	1294
+		South Woodstock		US	CT					41.93899	-71.95952	America/New_York	1291
+		Sofiyivka		UA	16					47.68285	32.36155	Europe/Kyiv	1289
+		Somerset		US	MD					38.96594	-77.09609	America/New_York	1288
+		Sogo		CI	87					9.65308	-6.2925	Africa/Abidjan	1285
+		Sounoukana		CI	97					8.31111	-5.91806	Africa/Abidjan	1283
+		Sonneborn		DE	15					50.9927	10.59173	Europe/Berlin	1283
+		Songeons		FR	32					49.54916	1.85361	Europe/Paris	1268
+		Sobreposta		PT	04					41.55348	-8.33604	Europe/Lisbon	1267
+soroni		Soroní		GR	ESYE42					36.36212	28.00267	Europe/Athens	1265
+		Sodomeni		RO	23					47.22233	26.68805	Europe/Bucharest	1263
+		Sokolovo Brdo		RS	SE					43.13694	19.80556	Europe/Belgrade	1261
+		Soulaire		FR	52					47.57901	-0.55281	Europe/Paris	1257
+		Sokolyne		UA	11					44.55041	33.95897	Europe/Simferopol	1251
+		Soulaines-sur-Aubance		FR	52					47.3643	-0.5229	Europe/Paris	1249
+		Soltszentimre		HU	01					46.77136	19.28695	Europe/Budapest	1247
+		Sordevolo		IT	12					45.57346	7.97342	Europe/Rome	1245
+		Sokolo		CI	87					8.94334	-4.24796	Africa/Abidjan	1244
+		Sorihuela del Guadalimar		ES	51					38.24062	-3.0536	Europe/Madrid	1232
+		Sottevast		FR	28					49.52374	-1.59169	Europe/Paris	1232
+		Solnechnyy		RU	63					60.30217	137.55563	Asia/Vladivostok	1230
+		Sofibouafla		CI	96					7.46317	-5.97888	Africa/Abidjan	1227
+		Soucht		FR	44					48.95902	7.33434	Europe/Paris	1227
+		Sommerkahl		DE	02					50.06961	9.25676	Europe/Berlin	1222
+		South Barre		US	VT					44.17701	-72.50566	America/New_York	1219
+		Sokolce		SK	04					47.8517	17.82763	Europe/Bratislava	1215
+		Sourkoudougou		CI	90					8.40893	-4.69651	Africa/Abidjan	1214
+		South Henderson		US	NC					36.3082	-78.40666	America/New_York	1213
+		Solara		IT	05					44.77163	11.09287	Europe/Rome	1210
+		Souzga		RU	03					51.88722	85.84944	Asia/Barnaul	1200
+sosnowka		Sosnówka		PL	72					50.8183	15.72315	Europe/Warsaw	1200
+		Sokolniki		PL	74					51.30738	18.33275	Europe/Warsaw	1200
+		Sonechny		BY	05					53.97041	27.62137	Europe/Minsk	1200
+sorgenloch		Sörgenloch		DE	08					49.88306	8.20111	Europe/Berlin	1197
+solden		Sölden		DE	01					47.93333	7.81667	Europe/Berlin	1191
+		South Pender Harbour		CA	02					49.62202	-124.02484	America/Vancouver	1187
+		South Gull Lake		US	MI					42.38754	-85.39667	America/Detroit	1182
+		Sorsele		SE	23					65.53484	17.53702	Europe/Stockholm	1175
+		Sonzay		FR	24					47.52687	0.46203	Europe/Paris	1172
+		Sola		VU	07					-13.87611	167.55167	Pacific/Efate	1171
+		Soyata		MX	30					18.36889	-95.28222	America/Mexico_City	1168
+soltan ahmad		Solţān Aḩmad		IR	01					38.2089	44.93	Asia/Tehran	1165
+		Sorges		FR	75					45.30743	0.87352	Europe/Paris	1165
+		Soliyaga		CI	87					9.95026	-5.9993	Africa/Abidjan	1164
+		Southery		GB	ENG					52.52714	0.38783	Europe/London	1161
+souraide		Souraïde		FR	75					43.34214	-1.475	Europe/Paris	1161
+		Soledad Nueva		MX	11					21.27962	-100.92225	America/Mexico_City	1161
+		Souprosse		FR	75					43.78867	-0.70946	Europe/Paris	1157
+		Souesmes		FR	24					47.45638	2.17495	Europe/Paris	1155
+sobotin		Sobotín		CZ	84					50.01039	17.09129	Europe/Prague	1154
+		Sonyachnohirske		UA	11					44.74722	34.53999	Europe/Simferopol	1150
+		Soye		BE	WAL					50.44958	4.7303	Europe/Brussels	1150
+sorvagur		Sørvágur		FO	VG					62.07203	-7.30749	Atlantic/Faroe	1148
+		Soultzeren		FR	44					48.06394	7.10233	Europe/Paris	1145
+soedra vi		Södra Vi		SE	09					57.73993	15.79391	Europe/Stockholm	1134
+		Souatiesso		CI	97					7.95146	-7.53314	Africa/Abidjan	1130
+		Sofiyivka		UA	26					46.90595	36.32638	Europe/Kyiv	1128
+		Soyakrou		CI	92					7.24942	-3.04751	Africa/Abidjan	1126
+		South Murwillumbah		AU	02					-28.33895	153.40004	Australia/Sydney	1126
+		South Corning		US	NY					42.12174	-77.03719	America/New_York	1124
+		South Pekin		US	IL					40.49448	-89.65177	America/Chicago	1120
+		South River		CA	08					45.8334	-79.38293	America/Toronto	1114
+		Solochyn		UA	25					48.59947	22.958	Europe/Kyiv	1111
+		Sosnivka		UA	18					50.29202	34.00959	Europe/Kyiv	1110
+		Somers		US	MT					48.08023	-114.22151	America/Denver	1109
+		Sovkhoznoye		UA	11					45.03061	34.01068	Europe/Simferopol	1109
+		Sommersdorf		DE	14					52.16667	11.08333	Europe/Berlin	1108
+		Solignac-sur-Loire		FR	84					44.96833	3.88635	Europe/Paris	1108
+		South Shore		US	KY					38.72091	-82.95823	America/New_York	1101
+		Soyugbulag		AZ	05					41.32279	45.26974	Asia/Baku	1100
+		Sovicille		IT	16					43.28033	11.22828	Europe/Rome	1100
+		South Canal		US	OH					41.17728	-80.98676	America/New_York	1100
+		Sorifuro		CI	97					9.03531	-6.2835	Africa/Abidjan	1092
+		Soumoulou		FR	75					43.26675	-0.19029	Europe/Paris	1090
+		South Wingfield		GB	ENG					53.09593	-1.43998	Europe/London	1088
+		South Harting		GB	ENG					50.96924	-0.88388	Europe/London	1087
+		Sosnowice		PL	77					49.93995	19.71514	Europe/Warsaw	1087
+		Socetu		RO	35					44.19502	24.85421	Europe/Bucharest	1086
+		Soukourala		CI	97					8.0732	-6.16377	Africa/Abidjan	1085
+		Sokolova Balka		UA	18					49.19966	34.61542	Europe/Kyiv	1084
+souafe kan		Souafé Kan		CI	90					7.67295	-5.55527	Africa/Abidjan	1083
+		Sourzac		FR	75					45.0495	0.39553	Europe/Paris	1082
+		Sorobono		CI	87					10.52369	-6.32637	Africa/Abidjan	1081
+solorzano		Solórzano		ES	39					43.38233	-3.58785	Europe/Madrid	1081
+		Souris		CA	09					46.3501	-62.24862	America/Halifax	1079
+		Soltendieck		DE	06					52.87369	10.76162	Europe/Berlin	1076
+		Solgne		FR	44					48.96543	6.29429	Europe/Paris	1076
+sokolniky		Sokolníky		SK	04					48.38308	18.10901	Europe/Bratislava	1069
+		Soymy		UA	25					48.56806	23.47147	Europe/Kyiv	1068
+		Solanas		IT	14					39.93031	8.5534	Europe/Rome	1068
+		Sochiapa		MX	30					19.19292	-96.93989	America/Mexico_City	1067
+		South Ashburnham		US	MA					42.61037	-71.93897	America/New_York	1062
+souligne-sous-ballon		Souligné-sous-Ballon		FR	52					48.13988	0.2361	Europe/Paris	1060
+		South Kolan		AU	04					-24.93202	152.1679	Australia/Brisbane	1057
+		Solomon		US	KS					38.91944	-97.37114	America/Chicago	1054
+		Solontsi		UA	08					46.57736	32.67486	Europe/Kyiv	1051
+		Sooss		AT	03					47.98464	16.21737	Europe/Vienna	1050
+		Somersby		AU	02					-33.36667	151.28333	Australia/Sydney	1046
+		Soprabolzano		IT	17					46.52899	11.40408	Europe/Rome	1043
+		Sobatyn		UA	25					48.32417	22.99712	Europe/Kyiv	1041
+		Southshore		NZ	E9					-43.5513	172.74839	Pacific/Auckland	1041
+		Sonnay		FR	84					45.35809	4.90479	Europe/Paris	1035
+		Socx		FR	32					50.93571	2.42422	Europe/Paris	1034
+		Somondoco		CO	36					4.98495	-73.43238	America/Bogota	1029
+sondheim vor der rhoen		Sondheim vor der Rhön		DE	02					50.4651	10.15675	Europe/Berlin	1025
+		South Waverly		US	PA					41.99757	-76.53717	America/New_York	1025
+		Sokolovica		RS	SE					43.21528	20.31556	Europe/Belgrade	1022
+		Solosancho		ES	55					40.55294	-4.90479	Europe/Madrid	1021
+		South Chailey		GB	ENG					50.93831	-0.02105	Europe/London	1021
+soulge-sur-ouette		Soulgé-sur-Ouette		FR	52					48.06106	-0.57059	Europe/Paris	1018
+		Sola-Boni-Broukro		CI	90					7.58479	-5.22374	Africa/Abidjan	1018
+		Soda Bay		US	CA					39.00101	-122.78916	America/Los_Angeles	1016
+		Southmayd		US	TX					33.63038	-96.76916	America/Chicago	1015
+		Solnechnoye		UA	11					45.04767	34.0838	Europe/Simferopol	1015
+		Sobolo		CI	90					8.38793	-4.298	Africa/Abidjan	1012
+		Southbridge		NZ	E9					-43.81667	172.25	Pacific/Auckland	1010
+sosandra		Sosándra		GR	ESYE12					40.99894	22.03254	Europe/Athens	1008
+		Sottoselva		IT	06					45.91134	13.32416	Europe/Rome	1008
+		South Carnarvon		AU	08					-24.89348	113.65846	Australia/Perth	1006
+		Sopachiv		UA	19					51.41755	25.89007	Europe/Kyiv	1005
+		South Lebanon		US	OR					44.50623	-122.90314	America/Los_Angeles	1005
+		Solonytsia		UA	18					49.97375	33.03941	Europe/Kyiv	1002
+		Solto Collina		IT	09					45.7823	10.02638	Europe/Rome	1001
+		Sondor		PE	20					-5.31502	-79.41064	America/Lima	987
+sosno		Sośno		PL	73					53.38922	17.68713	Europe/Warsaw	980
+soto y amio		Soto y Amío		ES	55					42.77477	-5.88693	Europe/Madrid	980
+		Sozzago		IT	12					45.39832	8.72271	Europe/Rome	939
+		Sommo		IT	09					45.13316	9.08655	Europe/Rome	935
+solec-zdroj		Solec-Zdrój		PL	84					50.36594	20.88956	Europe/Warsaw	900
+		Sottocastello		IT	09					45.6672	10.39416	Europe/Rome	889
+sonsk		Sońsk		PL	78					52.78164	20.69901	Europe/Warsaw	881
+sobkow		Sobków		PL	84					50.69999	20.45062	Europe/Warsaw	870
+		Sonico		IT	09					46.1664	10.35071	Europe/Rome	851
+		Soprana		IT	12					45.63947	8.19892	Europe/Rome	835
+sodrazica		Sodražica		SI	M1					45.76133	14.63574	Europe/Ljubljana	832
+		Solarolo Rainerio		IT	09					45.08126	10.35711	Europe/Rome	831
+soraca		Soracá		CO	36					5.50055	-73.33299	America/Bogota	827
+		Soledad Atzompa		MX	30					18.75499	-97.1504	America/Mexico_City	785
+		Sorano		IT	16					42.68118	11.71943	Europe/Rome	779
+soedingberg		Södingberg		AT	06					47.10703	15.17169	Europe/Vienna	774
+		Socos		PE	05					-13.21454	-74.28924	America/Lima	758
+		Sobradiel		ES	52					41.73875	-1.03765	Europe/Madrid	754
+sorvilan		Sorvilán		ES	51					36.79505	-3.26769	Europe/Madrid	746
+		Solignano		IT	05					44.61306	9.97548	Europe/Rome	744
+sos del rey catolico		Sos del Rey Católico		ES	52					42.49686	-1.21514	Europe/Madrid	737
+soechau		Söchau		AT	06					47.03333	16.01667	Europe/Vienna	724
+		Sotoserrano		ES	55					40.43499	-6.03261	Europe/Madrid	715
+		Sorochuco		PE	06					-6.91169	-78.25513	America/Lima	713
+		Soraga		IT	17					46.39462	11.66619	Europe/Rome	713
+		Soriso		IT	12					45.74037	8.40953	Europe/Rome	704
+		Sobienie Jeziory		PL	78					51.93273	21.30335	Europe/Warsaw	700
+		Sospirolo		IT	20					46.14134	12.07365	Europe/Rome	700
+		Sogliano al Rubicone		IT	05					44.005	12.30122	Europe/Rome	682
+		Sosnowica		PL	75					51.52065	23.09215	Europe/Warsaw	678
+		Songavazzo		IT	09					45.87949	9.98956	Europe/Rome	668
+		Soldano		IT	08					43.82954	7.65627	Europe/Rome	664
+sorland		Sørland		NO	09					67.66564	12.69784	Europe/Oslo	640
+		Sorianello		IT	03					38.59415	16.23212	Europe/Rome	636
+		Sotresgudo		ES	55					42.57935	-4.17725	Europe/Madrid	626
+		Sostegno		IT	12					45.65287	8.26982	Europe/Rome	614
+		Sormano		IT	09					45.87803	9.24582	Europe/Rome	609
+		Sotillo de la Ribera		ES	55					41.77717	-3.82525	Europe/Madrid	602
+		Sorico		IT	09					46.17259	9.38404	Europe/Rome	599
+sora		Sorá		PA	13					8.63451	-80.0093	America/Panama	598
+somontin		Somontín		ES	51					37.39176	-2.38828	Europe/Madrid	552
+sorga		Sorgà		IT	20					45.21328	10.97989	Europe/Rome	552
+soplin vargas		Soplín Vargas		PE	16					-0.37293	-74.67558	America/Lima	537
+sosnowka		Sosnówka		PL	75					51.75084	23.33814	Europe/Warsaw	520
+		Sora		CO	36					5.56514	-73.45017	America/Bogota	508
+		Sorbo San Basile		IT	03					39.01939	16.5691	Europe/Rome	507
+		Sot de Ferrer		ES	60					39.8	-0.4	Europe/Madrid	504
+		Sonntagberg		AT	03					47.99561	14.76065	Europe/Vienna	488
+		Sopot		RO	17					44.41667	23.5	Europe/Bucharest	472
+		South Luffenham		GB	ENG					52.60857	-0.61232	Europe/London	455
+		Sorbo Serpico		IT	04					40.91685	14.88709	Europe/Rome	435
+		Sopje		HR	17					45.80111	17.7425	Europe/Zagreb	430
+		Sorradile		IT	14					40.10634	8.93236	Europe/Rome	412
+		Sot de Chera		ES	60					39.63333	-0.9	Europe/Madrid	381
+		Sokolovac		HR	06					46.11083	16.70639	Europe/Zagreb	381
+		Sorihuela		ES	55					40.44378	-5.67818	Europe/Madrid	357
+		Sobradillo		ES	55					40.91754	-6.79729	Europe/Madrid	323
+		Soverzene		IT	20					46.20331	12.30301	Europe/Rome	314
+		Sondorillo		PE	20					-5.33921	-79.42888	America/Lima	311
+		Soloco		PE	01					-6.26222	-77.74444	America/Lima	298
+		Soboth		AT	06					46.68139	15.07833	Europe/Vienna	291
+solfjellsjoen		Solfjellsjøen		NO	09					66.11667	12.48333	Europe/Oslo	281
+soportujar		Soportújar		ES	51					36.92863	-3.40542	Europe/Madrid	273
+		Sover		IT	17					46.22171	11.31568	Europe/Rome	270
+		Sotalbo		ES	55					40.5417	-4.84548	Europe/Madrid	267
+sodolovci		Šodolovci		HR	10					45.4	18.62028	Europe/Zagreb	267
+		Sorzano		ES	27					42.34307	-2.52872	Europe/Madrid	252
+sotillo del rincon		Sotillo del Rincón		ES	55					41.9322	-2.60297	Europe/Madrid	239
+		Sotillo de las Palomas		ES	54					40.10359	-4.82736	Europe/Madrid	215
+solcava		Solčava		SI	M2					46.41955	14.69369	Europe/Ljubljana	214
+		Somano		IT	12					44.53534	8.00784	Europe/Rome	213
+		Sottens		CH	VD					46.65521	6.74197	Europe/Zurich	209
+		Soto de Cerrato		ES	55					41.95312	-4.42998	Europe/Madrid	207
+		Sotragero		ES	55					42.40996	-3.71312	Europe/Madrid	199
+sotobanado y priorato		Sotobañado y Priorato		ES	55					42.58987	-4.44185	Europe/Madrid	175
+		Soto en Cameros		ES	27					42.28591	-2.42597	Europe/Madrid	174
+		Soraya		PE	03					-14.16496	-73.31498	America/Lima	147
+		Sottunga		AX	213					60.13023	20.66683	Europe/Mariehamn	144
+soddi		Soddì		IT	14					40.12991	8.87798	Europe/Rome	136
+		Soyopa		MX	26					28.76339	-109.63526	America/Hermosillo	130
+		Solanillos del Extremo		ES	54					40.75088	-2.69799	Europe/Madrid	120
+		Solti Hotel		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.87917	83.93988	Asia/Kathmandu	120
+		Sotosalbos		ES	55					41.03537	-3.94115	Europe/Madrid	118
+		Sojuela		ES	27					42.36988	-2.54525	Europe/Madrid	113
+		Soglio		IT	12					44.99625	8.07843	Europe/Rome	107
+		Solarana		ES	55					41.97168	-3.65876	Europe/Madrid	102
+		Solonghello		IT	12					45.12905	8.28323	Europe/Rome	88
+		Sotodosos		ES	54					40.92149	-2.39211	Europe/Madrid	67
+		Sotillo		ES	55					41.25846	-3.63729	Europe/Madrid	38
+		Sorlada		ES	32					42.61507	-2.21525	Europe/Madrid	38
+		Soliedra		ES	55					41.46932	-2.38164	Europe/Madrid	38
+		Somolinos		ES	54					41.24606	-3.06004	Europe/Madrid	36
+		Sordillos		ES	55					42.46197	-4.10726	Europe/Madrid	32
+		Sonsorol Village		PW	16					5.32608	132.21943	Pacific/Palau	30
+	सोलुखुम्बु	Solukhumbu	सोलुखुम्बु	NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.50383	86.58605	Asia/Kathmandu	0
+soltanabad		Solţānābād		IR	42					36.40352	58.03894	Asia/Tehran	0
+		Sombo		AO	18					-8.74482	20.98344	Africa/Luanda	0
+sofades		Sofádes		GR	ESYE14					39.33333	22.1	Europe/Athens	0
+soeguetlue		Söğütlü		TR	12					38.80019	40.66971	Europe/Istanbul	0
+soeguet		Söğüt		TR	11					40.0143	30.18486	Europe/Istanbul	0
+soeylemez		Söylemez		TR	25					39.76045	41.80153	Europe/Istanbul	0
+sotanga		Şotânga		RO	16					44.98333	25.36667	Europe/Bucharest	0
+soparlita		Şopârliţa		RO	29					44.28333	24.28333	Europe/Bucharest	0
+		Solobkivtsi		UA	09					49.08536	26.91686	Europe/Kyiv	0
+soeguetpinar		Söğütpınar		TR	16					40.33787	28.64945	Europe/Istanbul	0
+soeguetalan		Söğütalan		TR	16					40.06089	28.57231	Europe/Istanbul	0
+		Sopot		RS	SE					44.51972	20.57361	Europe/Belgrade	0
+		Soko Banja		RS	SE					43.64333	21.87111	Europe/Belgrade	0
+sozmah qal'ah		Sōzmah Qal‘ah		AF	33					36.09916	66.20823	Asia/Kabul	0
+		Sop Prap		TH	06					17.88053	99.337	Asia/Bangkok	0
+		Soem Ngam		TH	06					18.06506	99.24537	Asia/Bangkok	0
+		Sondi		ID	26					2.9735	98.8617	Asia/Jakarta	0
+		Somoniyon		TJ	RR					38.44173	68.77458	Asia/Dushanbe	0
+		Songmai		CN	32					28.71471	99.28633	Asia/Shanghai	0
+sorun		Soruṅ		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.10046	86.44189	Asia/Kathmandu	0
+sorukot		Sorukoṭ		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.63495	81.9452	Asia/Kathmandu	0
+		Sokuluk		KG	02					42.85401	74.30257	Asia/Bishkek	0
+son tinh		Sơn Tịnh		VN	51					15.15856	108.79582	Asia/Ho_Chi_Minh	0
+son ha		Sơn Hà		VN	51					15.04193	108.46973	Asia/Ho_Chi_Minh	0
+son duong		Sơn Dương		VN	08					21.69676	105.39901	Asia/Bangkok	0
+song ma		Sông Mã		VN	14					21.05091	103.74987	Asia/Bangkok	0
+		So Phisai		TH	81					18.0772	103.4432	Asia/Bangkok	0
+		Song Phi Nong		TH	51					14.22408	100.02094	Asia/Bangkok	0
+		Song		TH	07					18.47204	100.18346	Asia/Bangkok	0
+		Somdet		TH	23					16.70462	103.74935	Asia/Bangkok	0
+		Song Khwae		TH	04					19.35964	100.70042	Asia/Bangkok	0
+		Sorendiweri		ID	36					-0.73389	135.73611	Asia/Jayapura	0
+		Sonder		ID	31					1.25474	124.77945	Asia/Makassar	0
+		Somba		ID	41					-3.3772	118.8475	Asia/Makassar	0
+		Sokobanah		ID	08					-6.89	113.4347	Asia/Jakarta	0
+		Sodong Hilir		ID	30					-7.4894	108.0514	Asia/Jakarta	0
+		Songyuan		CN	02					27.62167	119.05917	Asia/Shanghai	0
+		Songyuan		CN	07					27.5273	118.77657	Asia/Shanghai	0
+		Songyang		CN	29					25.32511	103.02981	Asia/Shanghai	0
+		Song Xian		CN	09					34.13232	112.07964	Asia/Shanghai	0
+		Song Dao		TH	20					17.33628	103.47547	Asia/Bangkok	0
+		Sokarame		ID	08					-7.084	114.2856	Asia/Jakarta	0
+		Sobolevo		RU	92					54.30051	155.94772	Asia/Kamchatka	0
+		Soqueco		AO	12					-9.26243	15.80962	Africa/Luanda	0
+		Song		NG	35					9.82675	12.6238	Africa/Lagos	0
+		Sourgoubila		BF	11					12.41462	-1.80644	Africa/Ouagadougou	0
+		So-Ava		BJ	09					6.49245	2.40193	Africa/Porto-Novo	0
+		Southorpe		GB	ENG					52.61055	-0.40512	Europe/London	0
+		Southill		GB	ENG					52.06431	-0.32358	Europe/London	0
+		South Hill		GB	ENG					50.53333	-4.35	Europe/London	0
+		South Bank		GB	ENG					54.56667	-1.15	Europe/London	0
+		Sora		ES	56					42.11236	2.16083	Europe/Madrid	0
+		Somosierra		ES	29					41.13269	-3.58237	Europe/Madrid	0
+		Sobrado		ES	55					42.51667	-6.85	Europe/Madrid	0
+sogndalsfjora		Sogndalsfjøra		NO	46					61.22575	7.10178	Europe/Oslo	0
+		Soma Cuanza		AO	02					-13.5055	17.36439	Africa/Luanda	0
+		South Hill Village		AI	11205438					18.19201	-63.08779	America/Anguilla	0
+		Sojo		PE	20					-4.90083	-80.81583	America/Lima	0
+		Socota		PE	06					-6.31536	-78.69964	America/Lima	0
+		Soloy		PA	12					8.49692	-82.07202	America/Panama	0
+		Soras		PE	05					-14.115	-73.60444	America/Lima	0
+		Socabaya		PE	04					-16.47025	-71.52758	America/Lima	0
+		Sopeira		ES	52					42.31615	0.74632	Europe/Madrid	0
+		Sondika		ES	59					43.3002	-2.92442	Europe/Madrid	0
+		Solita		CO	08					0.87516	-75.61943	America/Bogota	0
+		Sop Pong		TH	01					19.51881	98.26042	Asia/Bangkok	0
+		Songgon		ID	08					-8.2351	114.20438	Asia/Jakarta	0
+		Soi Dao		TH	48					13.12894	102.21402	Asia/Bangkok	0
+		Soa		ID	18					-8.6981	121.0361	Asia/Makassar	0
+sorreisa		Sørreisa		NO	18					69.14527	18.15292	Europe/Oslo	0
+		Sorol		FM	04					8.1435	140.394	Pacific/Chuuk	0
+		Soryang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.22024	87.12916	Asia/Kathmandu	0
+		Soryang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.21206	87.12293	Asia/Kathmandu	0
+		Solakham		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.23138	87.07738	Asia/Kathmandu	0
+		Sombare		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.39212	87.09316	Asia/Kathmandu	0
+		Sodna		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23497	81.43541	Asia/Kathmandu	0
+		Sorbesan		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.80921	84.55158	Asia/Kathmandu	0
+		Sorthok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.86113	84.6061	Asia/Kathmandu	0
+		Sotikholagaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.84981	81.8519	Asia/Kathmandu	0
+		Sot		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.88637	81.76337	Asia/Kathmandu	0
+		Sonpurwa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.80506	82.58489	Asia/Kathmandu	0
+		Sotitola		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.91607	82.71667	Asia/Kathmandu	0
+		Sotighat		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.98584	82.97858	Asia/Kathmandu	0
+		Sotitola		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.96826	82.64905	Asia/Kathmandu	0
+		Sonpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.16198	82.12876	Asia/Kathmandu	0
+		Sonpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.15821	82.12192	Asia/Kathmandu	0
+		Sonpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.16192	82.24445	Asia/Kathmandu	0
+		Sonpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.15675	82.24245	Asia/Kathmandu	0
+		Sonpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.16693	82.25109	Asia/Kathmandu	0
+		Sorati		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.90795	82.55837	Asia/Kathmandu	0
+		Sorati		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.90172	82.56184	Asia/Kathmandu	0
+		Sonpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.84344	82.59407	Asia/Kathmandu	0
+		Sorhaghare		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.91488	84.93905	Asia/Kathmandu	0
+		Sokthali		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.08685	84.98132	Asia/Kathmandu	0
+		Sopyang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.72534	85.12048	Asia/Kathmandu	0
+		Somdang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.19436	85.20443	Asia/Kathmandu	0
+		Sokropa		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.87569	87.46332	Asia/Kathmandu	0
+		Sokarpa		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.87934	87.46961	Asia/Kathmandu	0
+		Sogum		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.94395	87.51398	Asia/Kathmandu	0
+		Soti		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.05	83.19335	Asia/Kathmandu	0
+		Sota		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.05183	83.20422	Asia/Kathmandu	0
+		Sonapara		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.70787	85.91381	Asia/Kathmandu	0
+		Sonapur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.83622	86.04488	Asia/Kathmandu	0
+		Sonapur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.81344	86.09382	Asia/Kathmandu	0
+		Sonapara		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.72845	86.14539	Asia/Kathmandu	0
+		Sonapur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.90502	85.92049	Asia/Kathmandu	0
+		Sohani		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.79255	85.92586	Asia/Kathmandu	0
+		Sohani		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.77913	85.92975	Asia/Kathmandu	0
+		Sohanitol		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.77685	85.9299	Asia/Kathmandu	0
+		Sonigama		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.73107	86.05717	Asia/Kathmandu	0
+		Soisang		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.79024	86.15837	Asia/Kathmandu	0
+		Soti		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.33932	83.32617	Asia/Kathmandu	0
+		Songmagaun		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.40007	83.26988	Asia/Kathmandu	0
+		Sokada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04374	80.85951	Asia/Kathmandu	0
+		Soda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.20997	84.72135	Asia/Kathmandu	0
+		Soranggaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.12484	84.82805	Asia/Kathmandu	0
+		Soti		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.1518	84.85994	Asia/Kathmandu	0
+		Sota Phant		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.06552	83.35871	Asia/Kathmandu	0
+		Sotaphat		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.06352	83.36658	Asia/Kathmandu	0
+		Sota		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.45853	82.95736	Asia/Kathmandu	0
+		Soktim		NP	1	Ilam	इलाम	Koshi	कोशी	26.8153	87.91021	Asia/Kathmandu	0
+		Sombarebesi		NP	1	Ilam	इलाम	Koshi	कोशी	26.97136	87.96773	Asia/Kathmandu	0
+		Soyak		NP	1	Ilam	इलाम	Koshi	कोशी	26.8476	87.88527	Asia/Kathmandu	0
+		Soyak		NP	1	Ilam	इलाम	Koshi	कोशी	26.84632	87.87059	Asia/Kathmandu	0
+		Soyang		NP	1	Ilam	इलाम	Koshi	कोशी	26.95065	88.00183	Asia/Kathmandu	0
+		Sota Bagar		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.71191	82.24603	Asia/Kathmandu	0
+		Sombare		NP	1	Jhapa	झापा	Koshi	कोशी	26.59744	87.9561	Asia/Kathmandu	0
+		Sorhaghare		NP	1	Jhapa	झापा	Koshi	कोशी	26.66581	88.06525	Asia/Kathmandu	0
+		Sodagandhi		NP	1	Jhapa	झापा	Koshi	कोशी	26.50602	87.9785	Asia/Kathmandu	0
+		Sonapur		NP	1	Jhapa	झापा	Koshi	कोशी	26.63826	87.71636	Asia/Kathmandu	0
+		Sonapur		NP	1	Jhapa	झापा	Koshi	कोशी	26.63052	87.71692	Asia/Kathmandu	0
+		Solbhentgaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.65769	88.09241	Asia/Kathmandu	0
+		Soltangaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.68381	88.10679	Asia/Kathmandu	0
+		Sombare		NP	1	Jhapa	झापा	Koshi	कोशी	26.46651	88.06895	Asia/Kathmandu	0
+		Solthap		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.12462	83.53733	Asia/Kathmandu	0
+		Solthap		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.12733	83.54096	Asia/Kathmandu	0
+		Sodandi		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.73672	80.55466	Asia/Kathmandu	0
+		Sotyas		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.92954	80.52583	Asia/Kathmandu	0
+		Sonpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.5886	81.06279	Asia/Kathmandu	0
+		Solta		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.77521	81.24008	Asia/Kathmandu	0
+		Solyan		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.36424	81.77766	Asia/Kathmandu	0
+		Sotargaun		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.14331	81.56288	Asia/Kathmandu	0
+		Songadh		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.71087	82.91924	Asia/Kathmandu	0
+		Sonbarsa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.50731	82.74497	Asia/Kathmandu	0
+		Sonabarsi		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.64159	82.89502	Asia/Kathmandu	0
+		Sonbarsi		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.49012	83.06363	Asia/Kathmandu	0
+		Sobaili		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.65451	83.12807	Asia/Kathmandu	0
+		Sonbarsa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.53336	82.96316	Asia/Kathmandu	0
+		Sonpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.61175	83.2089	Asia/Kathmandu	0
+		Sonpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.6708	82.83586	Asia/Kathmandu	0
+		Somdih		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.47029	82.98803	Asia/Kathmandu	0
+		Somdih		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.4668	82.98916	Asia/Kathmandu	0
+		Sondha		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.32545	84.08361	Asia/Kathmandu	0
+		Sormani		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.24705	83.36535	Asia/Kathmandu	0
+		Soltimod		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.69815	85.29538	Asia/Kathmandu	0
+		Sobhabhagawati		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.7166	85.29867	Asia/Kathmandu	0
+		Sorhakhutte		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.71987	85.30874	Asia/Kathmandu	0
+		Sotigaun		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.7241	85.24713	Asia/Kathmandu	0
+		Sokhel		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.61508	85.28789	Asia/Kathmandu	0
+		Sore		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.41572	85.72076	Asia/Kathmandu	0
+		Soche		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.52396	85.5415	Asia/Kathmandu	0
+		Solighopte		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.38606	85.61508	Asia/Kathmandu	0
+		Sola Bhanjyang		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.36816	85.58305	Asia/Kathmandu	0
+		Solma Byasitol		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.24252	86.79996	Asia/Kathmandu	0
+		Solma		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.24506	86.80599	Asia/Kathmandu	0
+		Solma		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.25464	86.80201	Asia/Kathmandu	0
+		Sommar		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.40788	83.21424	Asia/Kathmandu	0
+		Sobhe		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.98729	86.85859	Asia/Kathmandu	0
+		Sorachun		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.19151	86.5745	Asia/Kathmandu	0
+		Soti		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.27355	86.81224	Asia/Kathmandu	0
+		Solma		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.14516	86.90319	Asia/Kathmandu	0
+		Sorakhani		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.91051	86.89779	Asia/Kathmandu	0
+		Sorana		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.28377	86.90948	Asia/Kathmandu	0
+		Sokhu		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.37684	86.80774	Asia/Kathmandu	0
+		Sobing		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.96274	86.92723	Asia/Kathmandu	0
+		Solithum		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.4862	85.36252	Asia/Kathmandu	0
+		Soche		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.50632	85.31915	Asia/Kathmandu	0
+		Soti Dobhan		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.16556	84.49513	Asia/Kathmandu	0
+		Solgugaun		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.31222	84.32426	Asia/Kathmandu	0
+		Soti Pasal		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.1	84.28227	Asia/Kathmandu	0
+		Sonukhara		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.69911	85.83641	Asia/Kathmandu	0
+		Sonama		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.85716	85.74435	Asia/Kathmandu	0
+		Sonaul		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.75233	85.76154	Asia/Kathmandu	0
+		Sonaul		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.76	85.76326	Asia/Kathmandu	0
+		Solithum		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.46281	85.12707	Asia/Kathmandu	0
+		Solithum		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.46105	85.11075	Asia/Kathmandu	0
+		Sola Bhanjyang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.54155	85.15243	Asia/Kathmandu	0
+		Solighopte		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.54819	84.92799	Asia/Kathmandu	0
+		Solithum		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.44557	85.2727	Asia/Kathmandu	0
+		Soltugaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.64192	85.06383	Asia/Kathmandu	0
+		Sodhapakha		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.29832	85.16579	Asia/Kathmandu	0
+		Sopi		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.38612	85.25645	Asia/Kathmandu	0
+		Sombare		NP	1	Morang	मोरङ	Koshi	कोशी	26.58812	87.42329	Asia/Kathmandu	0
+		Sonapur Miyatol		NP	1	Morang	मोरङ	Koshi	कोशी	26.38475	87.6042	Asia/Kathmandu	0
+		Sonapur		NP	1	Morang	मोरङ	Koshi	कोशी	26.38575	87.59527	Asia/Kathmandu	0
+		Sonapur Majhitol		NP	1	Morang	मोरङ	Koshi	कोशी	26.40446	87.60401	Asia/Kathmandu	0
+		Soltikhet		NP	1	Morang	मोरङ	Koshi	कोशी	26.7334	87.57858	Asia/Kathmandu	0
+		Somtol		NP	1	Morang	मोरङ	Koshi	कोशी	26.55795	87.48853	Asia/Kathmandu	0
+		Sohal		NP	1	Morang	मोरङ	Koshi	कोशी	26.4415	87.34321	Asia/Kathmandu	0
+		Sohal		NP	1	Morang	मोरङ	Koshi	कोशी	26.44421	87.33684	Asia/Kathmandu	0
+		Sorabhag		NP	1	Morang	मोरङ	Koshi	कोशी	26.44532	87.42639	Asia/Kathmandu	0
+		Soldhara		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.35019	83.45483	Asia/Kathmandu	0
+		Solaban		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.50234	83.33583	Asia/Kathmandu	0
+		Someta		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.43744	83.68905	Asia/Kathmandu	0
+		Solbang		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.49875	83.34716	Asia/Kathmandu	0
+		Solbang		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.49599	83.35339	Asia/Kathmandu	0
+		Sonari		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.47748	83.62809	Asia/Kathmandu	0
+		Somnath Tol		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.60964	83.65214	Asia/Kathmandu	0
+		Solumuni		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.96524	85.29059	Asia/Kathmandu	0
+		Somran		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.96896	85.30755	Asia/Kathmandu	0
+		Sole Bajar		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.98232	85.18109	Asia/Kathmandu	0
+		Sobru		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.33356	86.49868	Asia/Kathmandu	0
+		Sotti		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.68974	80.68303	Asia/Kathmandu	0
+		Solungpakha		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.32252	86.428	Asia/Kathmandu	0
+		Solaghar		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.35495	86.55323	Asia/Kathmandu	0
+		Sobru		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.33002	86.50419	Asia/Kathmandu	0
+		Soleban		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.39465	86.31211	Asia/Kathmandu	0
+		Solakharka		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.37705	86.40872	Asia/Kathmandu	0
+		Sokmatar		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.16972	86.44395	Asia/Kathmandu	0
+		Sodhu		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.18923	86.49678	Asia/Kathmandu	0
+		Somahar		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85955	83.40392	Asia/Kathmandu	0
+		Sorhabisephat		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.88642	83.64052	Asia/Kathmandu	0
+		Somadi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.90703	83.38735	Asia/Kathmandu	0
+		Solumba		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.90841	87.63016	Asia/Kathmandu	0
+		Soladanda		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.26402	88.00385	Asia/Kathmandu	0
+		Sokpa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.96058	87.62686	Asia/Kathmandu	0
+		Sokpa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.96169	87.62164	Asia/Kathmandu	0
+		Sobagen		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.09834	87.71172	Asia/Kathmandu	0
+		Sokrumba		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.06087	87.73119	Asia/Kathmandu	0
+		Sole		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.05287	87.83308	Asia/Kathmandu	0
+		Soktin		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.16051	87.75493	Asia/Kathmandu	0
+		Soti		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.24496	83.6994	Asia/Kathmandu	0
+		Solakpur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.14511	84.93805	Asia/Kathmandu	0
+		Solakpur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.14044	84.93831	Asia/Kathmandu	0
+		Solakpur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.12171	84.80825	Asia/Kathmandu	0
+		Solakpur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.13993	84.79263	Asia/Kathmandu	0
+		Sohari		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.14867	84.74315	Asia/Kathmandu	0
+		Sothawal		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.18712	84.84782	Asia/Kathmandu	0
+		Sorhabigha		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.21012	84.73746	Asia/Kathmandu	0
+		Sonbarsa		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.20191	84.78523	Asia/Kathmandu	0
+		Sokhu		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.27782	83.08028	Asia/Kathmandu	0
+		Sotre		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.14621	82.73027	Asia/Kathmandu	0
+		Soradichaura		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45046	80.52141	Asia/Kathmandu	0
+		Sotarmu		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.56223	86.34126	Asia/Kathmandu	0
+		Solaban		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.52706	86.25647	Asia/Kathmandu	0
+		Solaban		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.53767	86.27832	Asia/Kathmandu	0
+		Sotreni		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.60032	86.30285	Asia/Kathmandu	0
+		Sotrekhani		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.58849	86.29687	Asia/Kathmandu	0
+		Sole		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.09193	85.27905	Asia/Kathmandu	0
+		Sonardih		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.07078	85.26488	Asia/Kathmandu	0
+		Sonarniya		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.93368	85.1853	Asia/Kathmandu	0
+		Sondogaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.35944	82.8538	Asia/Kathmandu	0
+		Sopa		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.50037	82.69093	Asia/Kathmandu	0
+		Sopa		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.50326	82.68986	Asia/Kathmandu	0
+		Sogar		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.63384	82.39809	Asia/Kathmandu	0
+		Sotikholagaun		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.65705	82.22609	Asia/Kathmandu	0
+		Soti		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.67505	82.21999	Asia/Kathmandu	0
+		Solabang		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.61754	82.45024	Asia/Kathmandu	0
+		Solabankharka		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.64605	82.69358	Asia/Kathmandu	0
+		Solabangkharka		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.6449	82.69434	Asia/Kathmandu	0
+		Solpala		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3578	80.34809	Asia/Kathmandu	0
+		Sonaret		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.54157	83.42895	Asia/Kathmandu	0
+		Sonbarsa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.51389	83.31119	Asia/Kathmandu	0
+		Sonbarsa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.50519	83.31354	Asia/Kathmandu	0
+		Sonbarsa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.35644	83.34967	Asia/Kathmandu	0
+		Sonbarsa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.34286	83.31369	Asia/Kathmandu	0
+		Sosidanda		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.34634	82.16306	Asia/Kathmandu	0
+		Sola		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61128	80.92077	Asia/Kathmandu	0
+		Solighopte Danda		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.30239	82.03855	Asia/Kathmandu	0
+		Sotaghar		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.4816	82.28587	Asia/Kathmandu	0
+		Sobhangma		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.48839	87.21579	Asia/Kathmandu	0
+		Sobak		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.48068	87.18521	Asia/Kathmandu	0
+		Soti		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.25116	87.37072	Asia/Kathmandu	0
+		Solakhani		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.52921	87.24468	Asia/Kathmandu	0
+		Solakhani		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.53133	87.25295	Asia/Kathmandu	0
+		Sonama		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57751	86.64955	Asia/Kathmandu	0
+		Sodiyahi		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.61892	86.91802	Asia/Kathmandu	0
+		Sonapur		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.53465	86.55298	Asia/Kathmandu	0
+		Sonara		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.55477	86.79246	Asia/Kathmandu	0
+		Sonara		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.56609	86.80266	Asia/Kathmandu	0
+		Solighopte		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.1191	85.66158	Asia/Kathmandu	0
+		Sorhaghare		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.05426	85.45225	Asia/Kathmandu	0
+		Solti Bajar		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.04862	85.46236	Asia/Kathmandu	0
+		Sombare		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16491	86.2027	Asia/Kathmandu	0
+		Soleghopte		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.34386	85.52813	Asia/Kathmandu	0
+		Sora		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16063	86.16751	Asia/Kathmandu	0
+		Sotitar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23065	85.90685	Asia/Kathmandu	0
+		Sokhubesi		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24407	86.2868	Asia/Kathmandu	0
+		Sokhu		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23543	86.28672	Asia/Kathmandu	0
+		Solidanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.13883	86.29739	Asia/Kathmandu	0
+		Solidanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.13567	86.28749	Asia/Kathmandu	0
+		Sokan		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25819	85.78432	Asia/Kathmandu	0
+		Sokangaun		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27219	85.50118	Asia/Kathmandu	0
+		Sokangaun		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.26424	85.49516	Asia/Kathmandu	0
+		Solithumka		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.266	86.00405	Asia/Kathmandu	0
+		Sokhudihitar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.18945	86.37867	Asia/Kathmandu	0
+		Somnambesi		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25291	86.1908	Asia/Kathmandu	0
+		Sola Bhanjyang		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.32617	85.76635	Asia/Kathmandu	0
+		Sontasi		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.89137	86.0201	Asia/Kathmandu	0
+		Sotang		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.83139	85.8946	Asia/Kathmandu	0
+		Sotre		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.68094	85.79334	Asia/Kathmandu	0
+		Sonchiraiya		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.74343	86.21297	Asia/Kathmandu	0
+		Sothiain		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.63084	86.45691	Asia/Kathmandu	0
+		Sobhapur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.73517	86.26228	Asia/Kathmandu	0
+		Sonapur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.74685	86.41804	Asia/Kathmandu	0
+		Soni		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.79144	86.25685	Asia/Kathmandu	0
+		Sohapur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.65846	86.36688	Asia/Kathmandu	0
+		Solaban		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.55062	86.74699	Asia/Kathmandu	0
+		Solaban		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.55084	86.7552	Asia/Kathmandu	0
+		Sombare		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.51686	86.68837	Asia/Kathmandu	0
+		Sorung		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.47348	86.87492	Asia/Kathmandu	0
+		Soso Goth		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.83235	86.75422	Asia/Kathmandu	0
+		Somsobuk		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.87683	86.80828	Asia/Kathmandu	0
+		Somseton Goth		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.8845	86.80613	Asia/Kathmandu	0
+		Sotang		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.49013	86.76396	Asia/Kathmandu	0
+		Sotang		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.50456	86.79978	Asia/Kathmandu	0
+		Solnasa		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.46555	86.48809	Asia/Kathmandu	0
+		SOS Balgram		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.661	87.24533	Asia/Kathmandu	0
+		Sonapur		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.71817	87.19301	Asia/Kathmandu	0
+		Sorha Nambar		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.67674	87.14543	Asia/Kathmandu	0
+		Sorha Nambar		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.66334	87.14171	Asia/Kathmandu	0
+		Sombare Hatiyatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.61094	87.1568	Asia/Kathmandu	0
+		Sonpuriyatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.48356	87.14175	Asia/Kathmandu	0
+		Soniyahi Mandaltol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.5547	87.10771	Asia/Kathmandu	0
+		Soniyahi Miyantol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.54578	87.08993	Asia/Kathmandu	0
+		Sombarechok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.67792	87.23376	Asia/Kathmandu	0
+		Sorha Nambar		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.67182	87.1378	Asia/Kathmandu	0
+		Sonapur		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.59705	87.27547	Asia/Kathmandu	0
+		Solighoptegaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.61455	81.58104	Asia/Kathmandu	0
+		Sotkholagaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.65701	81.60219	Asia/Kathmandu	0
+		Sotamanta		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43541	81.38556	Asia/Kathmandu	0
+		Sota		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.93969	81.0936	Asia/Kathmandu	0
+		Sotkholagaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.68497	81.56782	Asia/Kathmandu	0
+		Sorke		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.04176	83.85145	Asia/Kathmandu	0
+		Sota		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99679	83.6485	Asia/Kathmandu	0
+		Sorhaghar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.10555	83.82982	Asia/Kathmandu	0
+		Sota		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09185	83.76	Asia/Kathmandu	0
+		Solun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88212	84.31843	Asia/Kathmandu	0
+		Solighoptedanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.80374	84.4047	Asia/Kathmandu	0
+		Sotibesi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.09696	84.28368	Asia/Kathmandu	0
+		Somdanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05573	84.29727	Asia/Kathmandu	0
+		Sokhupa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.29267	87.90527	Asia/Kathmandu	0
+		Sobuwa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.32087	87.57851	Asia/Kathmandu	0
+		Soring		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.46863	87.59687	Asia/Kathmandu	0
+		Sogira		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.39927	87.70768	Asia/Kathmandu	0
+		Sogldup		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.39797	87.57965	Asia/Kathmandu	0
+		Sonam		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.47841	87.63434	Asia/Kathmandu	0
+		Solima		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.54999	87.84021	Asia/Kathmandu	0
+		Sorelun		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.35781	87.84891	Asia/Kathmandu	0
+		Soruwa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.45136	87.58407	Asia/Kathmandu	0
+		Sobebung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.29693	87.81904	Asia/Kathmandu	0
+		Sodan		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.19841	87.63452	Asia/Kathmandu	0
+		Sodan Bhirmuni		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.19532	87.62722	Asia/Kathmandu	0
+		Solma		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.1261	87.4889	Asia/Kathmandu	0
+		Solma		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.13136	87.49038	Asia/Kathmandu	0
+		Soklaha		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.9492	86.39521	Asia/Kathmandu	0
+		Sondole		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.85009	87.07102	Asia/Kathmandu	0
+		Sorakhu		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.04942	86.7056	Asia/Kathmandu	0
+		Solidhunga		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.84875	86.52271	Asia/Kathmandu	0
+		Sontepari		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.06349	81.82924	Asia/Kathmandu	0
+		Sota		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.12279	86.45024	Asia/Kathmandu	0
+		Sorungdandagaun		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.11144	86.42922	Asia/Kathmandu	0
+		Sota		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.1311	86.44381	Asia/Kathmandu	0
+		Sonawa		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.75917	86.70849	Asia/Kathmandu	0
+		Sonbarsa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.96746	81.76515	Asia/Kathmandu	0
+		Sonpur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.01911	81.7634	Asia/Kathmandu	0
+		Soltipur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.16151	81.59526	Asia/Kathmandu	0
+		Sonbarsa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.16143	81.55673	Asia/Kathmandu	0
+		Solakpur		NP	2	Bara	बारा	Madhesh	मधेश	26.91156	85.04389	Asia/Kathmandu	0
+		Sonarniya		NP	2	Bara	बारा	Madhesh	मधेश	27.06385	85.06428	Asia/Kathmandu	0
+		Sotarwa		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05189	81.29812	Asia/Kathmandu	0
+		Sonpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.47725	81.15017	Asia/Kathmandu	0
+		Sohariya		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.46003	81.14193	Asia/Kathmandu	0
+		Sonapur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.22336	81.31128	Asia/Kathmandu	0
+		Sonpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.33807	81.4042	Asia/Kathmandu	0
+		Sonahaphanta		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.4698	81.21181	Asia/Kathmandu	0
+		Sohali		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.396	81.14115	Asia/Kathmandu	0
+		Sohali		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.39132	81.14638	Asia/Kathmandu	0
+		Sohariya		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.45423	81.14381	Asia/Kathmandu	0
+		Sorha Bigha		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.3008	81.35028	Asia/Kathmandu	0
+		Sorahawa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.17937	81.50861	Asia/Kathmandu	0
+		Sonaha		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.38065	81.23835	Asia/Kathmandu	0
+		Somathali		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.70122	85.40871	Asia/Kathmandu	0
+		Soche		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.63651	85.44152	Asia/Kathmandu	0
+		Solokuro		ID	08					-6.9334	112.3561	Asia/Jakarta	0
+sonnberg im muehlkreis		Sonnberg im Mühlkreis		AT	04					48.4608	14.31167	Europe/Vienna	0
+song thao		Sông Thao		VN	25					21.4213	105.13374	Asia/Bangkok	0
+		Sop Moei		TH	01					17.96209	97.93288	Asia/Bangkok	0
+		Songlong		CN	04					31.1624	120.6384	Asia/Shanghai	0
+		Sorek		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.01775	83.75952	Asia/Kathmandu	0
+		Sonntag		AT	08					47.23857	9.89765	Europe/Vienna	0
+son thinh		Sơn Thịnh		VN	15					21.56252	104.5948	Asia/Bangkok	0
+		Songhae		KR	12					37.7636	126.46577	Asia/Seoul	0
+somdan		Somdāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.19311	85.20114	Asia/Kathmandu	0
+soisan		Soisāṅ		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.78914	86.15758	Asia/Kathmandu	0
+sotan		Sotāṅ		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.82977	85.89223	Asia/Kathmandu	0
+solunpakha		Soluṅpākhā		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.32124	86.42269	Asia/Kathmandu	0
+sorundadagau		Soruṅḍā̃ḍāgāũ		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.11075	86.42628	Asia/Kathmandu	0
+solithim		Soli̇̄thim		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.44791	85.27001	Asia/Kathmandu	0
+sorangau		Sorāṅgāũ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.12423	84.82662	Asia/Kathmandu	0
+sotan		Sotān		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.48989	86.76492	Asia/Kathmandu	0
+sorun		Soruṅ		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.46977	86.8738	Asia/Kathmandu	0
+		Soutr Nikom		KH	24					13.23879	104.13784	Asia/Phnom_Penh	0
+soyan		Soyāṅ		NP	1	Ilam	इलाम	Koshi	कोशी	26.95012	88.00376	Asia/Kathmandu	0
+sobin		Sobiṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.96304	86.92575	Asia/Kathmandu	0
+sorhabisephat		Sorhabisephā̃ṭ		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.88498	83.64076	Asia/Kathmandu	0
+		Son en Breugel		NL	06					51.51654	5.49608	Europe/Amsterdam	0
+		Songgwang		KR	16					34.97504	127.26377	Asia/Seoul	0
+sobhanma		Sobhāṅmā		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.48653	87.21313	Asia/Kathmandu	0
+soryan		Soryāṅ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.21285	87.1255	Asia/Kathmandu	0
+sodadi		Soḍā̃ḍī		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.73576	80.55078	Asia/Kathmandu	0
+		Sonari		IN	03					27.07344	95.02753	Asia/Kolkata	0
+sopetran		Sopetrán		CO	02					6.5018	-75.74309	America/Bogota	0
+		Socha		CO	36					5.99732	-72.69138	America/Bogota	0
+solaban		Solābāṅ		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.61465	82.44534	Asia/Kathmandu	0
+sosidada		Sosi̇̄ḍā̃ḍā		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.34538	82.16222	Asia/Kathmandu	0
+sopadada		Sopāḍā̃ḍā		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.48559	82.73217	Asia/Kathmandu	0
+sondogau		Soṅḍogāũ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.35718	82.85033	Asia/Kathmandu	0
+solya		Solyā̃		NP	6			Karnali Pradesh	कर्णाली	29.3656	81.78039	Asia/Kathmandu	0
+soladada		Solāḍā̃ḍā		NP	1			Koshi	कोशी	27.26193	88.00462	Asia/Kathmandu	0
+sobebun		Sobebuṅ		NP	1			Koshi	कोशी	27.29456	87.81506	Asia/Kathmandu	0
+sonmagau		Soṅmāgāũ		NP	6			Karnali Pradesh	कर्णाली	29.39828	83.26653	Asia/Kathmandu	0
+sorin		Soriṅ		NP	1			Koshi	कोशी	27.46742	87.59435	Asia/Kathmandu	0
+		Sogidup		NP	1			Koshi	कोशी	27.39686	87.5739	Asia/Kathmandu	0
+sodha		Sõdhā		NP	4			Gandaki Pradesh	गण्डकी	28.32405	84.08596	Asia/Kathmandu	0
+		Songbei		CN	08					45.80788	126.54667	Asia/Shanghai	0
+solgugau		Solgugāũ		NP	4			Gandaki Pradesh	गण्डकी	28.3107	84.32919	Asia/Kathmandu	0
+somani		Somani̇̄		NP	5			Lumbini Province	लुम्बिनी	27.44325	83.77474	Asia/Kathmandu	0
+sonakoni		Sonākoni̇̄		NP	5			Lumbini Province	लुम्बिनी	27.42709	83.76223	Asia/Kathmandu	0
+sonbarsa		Sonbarsā		NP	5			Lumbini Province	लुम्बिनी	27.45116	83.79828	Asia/Kathmandu	0
+sotte		Soṭṭe		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.6887	80.68094	Asia/Kathmandu	0
+		Solnechnyy		RU	91					55.28538	89.82829	Asia/Krasnoyarsk	0
+solban		Solbāṅ		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.49526	83.34823	Asia/Kathmandu	0
+sotan		Sotāṅ		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.50285	86.79922	Asia/Kathmandu	0

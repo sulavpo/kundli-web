@@ -1,0 +1,62 @@
+xalapa de enriquez		Xalapa de Enríquez		MX	30					19.53124	-96.91589	America/Mexico_City	424755
+		Xai-Xai		MZ	02					-25.05194	33.64417	Africa/Maputo	154356
+xacmaz		Xaçmaz		AZ	60					41.46426	48.80565	Asia/Baku	67600
+		Xam Nua		LA	03					20.4164	104.045	Asia/Vientiane	56900
+xanxere		Xanxerê		BR	26					-26.87694	-52.40417	America/Sao_Paulo	51607
+xanthi		Xánthi		GR	ESYE11					41.13488	24.888	Europe/Athens	48221
+		Xalisco		MX	18					21.44465	-104.8998	America/Mazatlan	35702
+xa long hai		Xã Long Hải		VN	79					10.38706	107.23884	Asia/Ho_Chi_Minh	35167
+		Xangongo		AO	07					-16.7444	14.97494	Africa/Luanda	35000
+		Xaxim		BR	26					-26.96167	-52.53472	America/Sao_Paulo	31918
+xativa		Xàtiva		ES	60					38.99042	-0.51852	Europe/Madrid	29386
+		Xanten		DE	07					51.65877	6.45297	Europe/Berlin	21587
+		Xambabazar		CN	13					36.88639	81.50972	Asia/Urumqi	19796
+		Xapuri		BR	01					-10.65167	-68.50444	America/Rio_Branco	18243
+xangri-la		Xangri-lá		BR	23					-29.80083	-50.04361	America/Sao_Paulo	16463
+		Xalatlaco		MX	15					19.18427	-99.41398	America/Mexico_City	15043
+xambioa		Xambioá		BR	31					-6.41111	-48.53639	America/Araguaina	11520
+		Xaloztoc		MX	29					19.40775	-98.04602	America/Mexico_City	10191
+xa binh gia		Xã Bình Giả		VN	79					10.65	107.26667	Asia/Ho_Chi_Minh	9780
+		Xaltepec		MX	21					18.88163	-97.60825	America/Mexico_City	8865
+		Xaltianguis		MX	12					17.09946	-99.71332	America/Mexico_City	6965
+xambre		Xambrê		BR	18					-23.73611	-53.49	America/Sao_Paulo	5798
+xa an ngai		Xã An Ngãi		VN	79					10.48333	107.23333	Asia/Ho_Chi_Minh	5740
+		Xalacapan de Lucke		MX	21					19.90403	-97.59047	America/Mexico_City	4398
+xarre		Xarrë		AL	51					39.72833	20.05444	Europe/Tirane	4263
+xalpatlahuac		Xalpatláhuac		MX	12					17.47111	-98.60574	America/Mexico_City	4255
+		Xaltepuxtla		MX	21					20.17546	-97.97208	America/Mexico_City	3761
+xaghra		Xagħra		MT	61					36.05003	14.26421	Europe/Malta	3680
+xalpatlahuac		Xalpatláhuac		MX	12					17.0214	-99.33013	America/Mexico_City	3668
+		Xavantina		BR	26					-27.06861	-52.34194	America/Sao_Paulo	3653
+		Xanthia		ZA	09					-24.83429	31.14858	Africa/Johannesburg	3615
+xamit ergaliyev awili		Xamït Erğalïyev awılı		KZ	06					47.35296	51.20102	Asia/Atyrau	3451
+		Xaltepec		MX	21					20.16495	-98.00128	America/Mexico_City	2583
+		Xalitzintla		MX	21					19.0817	-98.5162	America/Mexico_City	2196
+		Xalatzala		MX	12					17.47287	-98.57313	America/Mexico_City	2042
+		Xarardheere		SO	10					4.6544	47.8575	Africa/Mogadishu	2018
+		Xaya		MX	31					20.2958	-89.18687	America/Merida	1814
+		Xaibe		BZ	03					18.38654	-88.43393	America/Belize	1783
+xaaga		Xaagá		MX	20					16.90381	-96.32811	America/Mexico_City	1465
+xanaba		Xanabá		MX	31					20.83611	-89.01372	America/Merida	1440
+		Xalitla		MX	12					17.99873	-99.54182	America/Mexico_City	1350
+		Xalatlaco		MX	30					19.04972	-97.04111	America/Mexico_City	1228
+		Xalticpac		MX	21					19.84301	-97.59556	America/Mexico_City	1214
+xayacatlan de bravo		Xayacatlán de Bravo		MX	21					18.23712	-97.97524	America/Mexico_City	1156
+		Xacaxomulco		MX	21					19.18866	-97.14703	America/Mexico_City	1022
+		Xaltocan		MX	29					19.42427	-98.21033	America/Mexico_City	705
+		Xamavera		AO	CUB					-17.90497	20.44034	Africa/Luanda	0
+		Xarsingma		CN	14					27.49402	88.95296	Asia/Shanghai	0
+		Xangda		CN	06					32.20551	96.47809	Asia/Shanghai	0
+		Xandel		AO	12					-9.3864	17.19425	Africa/Luanda	0
+xa muteba		Xá Muteba		AO	17					-9.52337	17.80839	Africa/Luanda	0
+		Xassengue		AO	18					-10.45923	18.53331	Africa/Luanda	0
+xambioa		Xambioá		BR	16					-6.41137	-48.53103	America/Araguaina	0
+		Xamtay		LA	03					19.94515	104.51722	Asia/Vientiane	0
+		Xarlung		CN	14					29.9	93.3	Asia/Shanghai	0
+		Xaysetha		LA	01					14.81444	106.93444	Asia/Vientiane	0
+xa phuc tho		Xã Phúc Thọ		VN	68					11.80701	108.12875	Asia/Ho_Chi_Minh	0
+xa tan ha		Xã Tân Hà		VN	68					11.73475	108.2023	Asia/Ho_Chi_Minh	0
+xa tan van		Xã Tân Văn		VN	68					11.77545	108.22464	Asia/Ho_Chi_Minh	0
+xa hoai gjuc		Xã Hoài Đức		VN	68					11.74475	108.14689	Asia/Ho_Chi_Minh	0
+xa tan thanh		Xã Tân Thanh		VN	68					11.7522	108.06967	Asia/Ho_Chi_Minh	0
+xa gja k'nang		Xã Đạ K'Nàng		VN	68					11.89361	108.13481	Asia/Ho_Chi_Minh	0

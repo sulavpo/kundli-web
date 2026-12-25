@@ -1,0 +1,305 @@
+		Ahmedabad		IN	09					23.02579	72.58727	Asia/Kolkata	6357693
+		Ahvaz		IR	15					31.31901	48.6842	Asia/Tehran	841145
+		Ahilyanagar		IN	16					19.09457	74.73843	Asia/Kolkata	367140
+		Ahmadpur East		PK	04					29.14269	71.25771	Asia/Karachi	196718
+		Ahuntsic-Cartierville		CA	10					45.56667	-73.66667	America/Toronto	135336
+		Ahar		IR	33					38.4774	47.0699	Asia/Tehran	100641
+		Ahwatukee Foothills		US	AZ					33.34171	-111.98403	America/Phoenix	83464
+		Ahlat		TR	13					38.7489	42.48007	Europe/Istanbul	64695
+		Ahu		CN	04					34.37664	118.60308	Asia/Shanghai	55298
+		Ahlen		DE	07					51.76338	7.8887	Europe/Berlin	55280
+		Ahmadpur		IN	16					18.70622	76.93731	Asia/Kolkata	43936
+		Ahlone		MM	17					16.78897	96.12649	Asia/Yangon	41200
+		Ahaus		DE	07					52.07936	7.01344	Europe/Berlin	38165
+ahuachapan		Ahuachapán		SV	01					13.92403	-89.84344	America/El_Salvador	34102
+		Ahouanou		CI	82					5.50565	-4.8588	Africa/Abidjan	33939
+		Ahwiaa		GH	02					6.76051	-1.59402	Africa/Accra	32163
+		Ahmedgarh		IN	23					30.67731	75.82633	Asia/Kolkata	31302
+		Ahrensburg		DE	10					53.67661	10.23705	Europe/Berlin	30103
+		Ahmed Bel Hadj		DZ	37					36.80146	7.60811	Africa/Algiers	29629
+		Ahraura		IN	36					25.01579	83.03294	Asia/Kolkata	25075
+		Ahmadpur Sial		PK	04					30.67791	71.74344	Asia/Karachi	24889
+		Ah Lel		MM	17					16.9224	96.06344	Asia/Yangon	23214
+		Ahfir		MA	02					34.95368	-2.10027	Africa/Casablanca	21435
+ahiwara		Ahīwāra		IN	37					21.35799	81.41794	Asia/Kolkata	20384
+		Ahwiaa		GH	02					6.90306	-1.65199	Africa/Accra	19729
+ahigbe koffikro		Ahigbé Koffikro		CI	94					5.40755	-3.38023	Africa/Abidjan	19351
+ahmadbayli		Əhmədbəyli		AZ	45					39.88074	48.39158	Asia/Baku	17242
+		Ahor		IN	24					25.3687	72.78038	Asia/Kolkata	16867
+		Ahal		TM	01					38.21978	58.01605	Asia/Ashgabat	16025
+		Ahualulco de Mercado		MX	14					20.70137	-103.97461	America/Mexico_City	15512
+		Ahram		IR	22					28.8826	51.2746	Asia/Tehran	15198
+		Ahwa		IN	09					20.75718	73.68626	Asia/Kolkata	15004
+		Ahiri		IN	16					19.41386	80.00359	Asia/Kolkata	14609
+ahmad abad mostufi		Aḥmad Ābād Mostūfī		IR	26					35.63957	51.21273	Asia/Tehran	14077
+		Ahmedihani		TR	04					39.5489	44.08373	Europe/Istanbul	13175
+		Ah Twin Pa Dan		MM	17					16.87159	96.0295	Asia/Yangon	12972
+		Ahoada		NG	50					5.0828	6.64981	Africa/Lagos	12848
+		Ahero		KE	26					-0.17359	34.9189	Africa/Nairobi	11801
+		Ahmetli		TR	45					38.5196	27.93865	Europe/Istanbul	11377
+		Ahome		MX	25					25.91985	-109.17338	America/Mazatlan	11331
+		Ahlem		DE	06					52.37811	9.66436	Europe/Berlin	11167
+		Ah Pyin Pa Dan		MM	17					16.86061	96.02815	Asia/Yangon	10712
+ahirkheri		Ahīrkheri		IN	35					22.68	75.80482	Asia/Kolkata	10165
+ahus		Åhus		SE	27					55.91667	14.28333	Europe/Stockholm	9840
+		Ahmadpur		IN	28					23.83009	87.68661	Asia/Kolkata	8855
+ahrensbok		Ahrensbök		DE	10					54.00862	10.57434	Europe/Berlin	8643
+		Ahmadabad Cantonment		IN	09					23.04768	72.60987	Asia/Kolkata	7588
+ahuacatlan		Ahuacatlán		MX	18					21.0507	-104.48473	America/Mazatlan	6754
+ahizabre		Ahizabré		CI	95					6.04923	-6.09978	Africa/Abidjan	6499
+ahmet taner kislali		Ahmet Taner Kışlalı		TR	35					38.4977	27.08383	Europe/Istanbul	6354
+aheoua		Ahéoua		CI	82					6.36064	-3.86087	Africa/Abidjan	5680
+		Ahouakro		CI	82					6.11987	-4.87238	Africa/Abidjan	5380
+		Ahlerstedt		DE	06					53.40675	9.45392	Europe/Berlin	5063
+		Ahoskie		US	NC					36.28682	-76.98468	America/New_York	4910
+		Ahiroa		CI	82					6.17474	-4.63357	Africa/Abidjan	4649
+		Ahorn		DE	02					50.23762	10.95417	Europe/Berlin	4624
+		Ahronomichne		UA	23					49.18981	28.37212	Europe/Kyiv	4621
+		Ahualulco del Sonido Trece		MX	24					22.40019	-101.16614	America/Mexico_City	4492
+		Ahoutouagui		CI	76					5.33693	-6.47087	Africa/Abidjan	4415
+		Ahuatepec		MX	21					18.85831	-97.91764	America/Mexico_City	4366
+		Ah Lan Ga Po		MM	17					17.12326	96.34364	Asia/Yangon	4330
+		Ahuatempan		MX	21					18.41269	-98.0185	America/Mexico_City	4105
+ahi dasht		Āhī Dasht		IR	35					36.52398	53.06871	Asia/Tehran	4092
+ahoue		Ahoué		CI	93					5.4975	-3.94574	Africa/Abidjan	3851
+ahieremou		Ahiérémou		CI	82					6.21777	-4.93012	Africa/Abidjan	3796
+		Ah Shey Ah Yoe Taung		MM	17					16.6306	95.96894	Asia/Yangon	3769
+		Ahrarne		UA	11					45.01596	34.05725	Europe/Simferopol	3754
+		Ahuatitla		MX	13					21.16514	-98.66467	America/Mexico_City	3710
+		Ahoghill		GB	NIR					54.86667	-6.36667	Europe/London	3633
+		Ahondo		CI	82					6.30673	-5.15111	Africa/Abidjan	3611
+		Ahtanum		US	WA					46.55957	-120.62201	America/Los_Angeles	3601
+		Ahounan		CI	94					6.49535	-4.35452	Africa/Abidjan	3580
+		Ah Twin Yae Kyaw		MM	17					16.59729	95.89001	Asia/Yangon	3558
+		Ahuacuotzingo		MX	12					17.7142	-98.93453	America/Mexico_City	3517
+		Ah Hpyauk		MM	17					16.61644	96.04749	Asia/Yangon	3458
+		Ahlbeck		DE	12					53.66972	14.18622	Europe/Berlin	3444
+ahoutoue		Ahoutoué		CI	82					5.47429	-3.80419	Africa/Abidjan	3378
+ahmadabad		Aḩmadābād		IR	42					35.14296	59.30738	Asia/Tehran	2929
+		Ahmetli		TR	34					41.14608	29.57757	Europe/Istanbul	2875
+		Ahua		CI	81					6.66535	-4.67239	Africa/Abidjan	2875
+		Ah Se		MM	17					16.5967	96.46297	Asia/Yangon	2766
+		Ahueyahualco		MX	30					19.71994	-97.26234	America/Mexico_City	2639
+		Ahorosso		CI	94					6.68202	-4.20299	Africa/Abidjan	2481
+		Ahoussoukro		CI	81					6.82456	-4.52583	Africa/Abidjan	2464
+		Ahouati		CI	82					6.1096	-4.97304	Africa/Abidjan	2407
+		Ahuisculco		MX	14					20.56836	-103.70225	America/Mexico_City	2364
+		Ahuazotepec		MX	21					20.04535	-98.16332	America/Mexico_City	2351
+ahi'ezer		Aẖi‘ezer		IL	02					31.98231	34.87107	Asia/Jerusalem	2335
+		Ahmadpurjat		IN	36					27.26586	80.83834	Asia/Kolkata	2292
+ahuzzat baraq		Aẖuzzat Baraq		IL	03					32.64335	35.33828	Asia/Jerusalem	2279
+		Ahwahnee		US	CA					37.3655	-119.72627	America/Los_Angeles	2246
+		Aholming		DE	02					48.73542	12.90997	Europe/Berlin	2234
+ahmad sar gurab		Aḩmad Sar Gūrāb		IR	08					37.1306	49.36521	Asia/Tehran	2128
+		Aheloy		BG	39					42.64987	27.64838	Europe/Sofia	2112
+ahuatlan		Ahuatlán		MX	14					20.4182	-102.88814	America/Mexico_City	2069
+		Ahmetli		TR	21					37.75223	40.9476	Europe/Istanbul	2061
+		Ahmet Efendi		TR	35					38.521	27.039	Europe/Istanbul	2029
+		Aham		DE	02					48.34821	12.16156	Europe/Berlin	1957
+		Ahmed-i Hani		TR	04					39.21945	42.82482	Europe/Istanbul	1927
+		Ahlsdorf		DE	14					51.54543	11.46655	Europe/Berlin	1912
+ahuiran		Ahuirán		MX	16					19.66565	-102.07286	America/Mexico_City	1906
+		Ahuehuetitla		MX	13					20.08444	-98.41667	America/Mexico_City	1878
+ahmadabad		Aḩmadābād		IR	42					34.77086	59.90419	Asia/Tehran	1876
+ahuacatlan		Ahuacatlán		MX	21					20.13722	-98.0075	America/Mexico_City	1860
+ahuacatlan de guadalupe		Ahuacatlán de Guadalupe		MX	22					21.21472	-99.54056	America/Mexico_City	1815
+		Ahl Mohammed bin Ahmed		YE	01					13.27733	45.39048	Asia/Aden	1800
+ahituv		Aẖituv		IL	02					32.38718	34.99072	Asia/Jerusalem	1782
+		Ahausen		DE	06					53.06282	9.31336	Europe/Berlin	1769
+		Ah Ka La		MM	17					16.8944	95.86617	Asia/Yangon	1761
+		Ah Lat Chaung		MM	17					16.79787	96.10749	Asia/Yangon	1735
+		Aholfing		DE	02					48.94283	12.46857	Europe/Berlin	1735
+		Ahaymany		UA	08					46.66932	34.24449	Europe/Kyiv	1698
+		Ahougnanfoutou		CI	82					5.56936	-4.87974	Africa/Abidjan	1690
+		Ahnsbeck		DE	06					52.61071	10.28534	Europe/Berlin	1667
+ahmadabad		Aḩmadābād		IR	01					36.7801	46.4389	Asia/Tehran	1639
+ahu dasht		Āhū Dasht		IR	35					36.50132	52.15081	Asia/Tehran	1594
+		Ahun		FR	75					46.08578	2.04489	Europe/Paris	1583
+		Ahigal		ES	57					40.18954	-6.18815	Europe/Madrid	1583
+ahuacatlan		Ahuacatlán		MX	05					15.04034	-92.1806	America/Mexico_City	1583
+		Ah Waing West		MM	17					17.00645	96.25268	Asia/Yangon	1581
+ahuacatan		Ahuacatán		MX	30					19.78351	-97.2978	America/Mexico_City	1579
+		Ahlden		DE	06					52.75904	9.55063	Europe/Berlin	1573
+ahuacatlan		Ahuacatlán		MX	21					19.88275	-97.54495	America/Mexico_City	1540
+		Ahouaya		CI	82					5.47693	-4.50935	Africa/Abidjan	1480
+		Ahouanou		CI	94					6.51495	-4.6295	Africa/Abidjan	1477
+ahuille		Ahuillé		FR	52					48.02076	-0.87071	Europe/Paris	1451
+ahouekro		Ahouékro		CI	81					6.49684	-5.21863	Africa/Abidjan	1423
+		Ahetze		FR	75					43.40561	-1.57138	Europe/Paris	1422
+		Ahuy		FR	27					47.36944	5.02089	Europe/Paris	1408
+ahisamakh		Aẖisamakh		IL	02					31.93545	34.90844	Asia/Jerusalem	1399
+		Ahuehuetzingo		MX	17					18.68024	-99.30834	America/Mexico_City	1388
+		Ahuatepec de Camino		MX	21					19.04087	-97.43457	America/Mexico_City	1387
+ahuacatitlan		Ahuacatitlán		MX	15					18.89974	-99.70844	America/Mexico_City	1387
+		Ahougnassou-Allahou		CI	81					7.16231	-5.0622	Africa/Abidjan	1350
+		Ahuatepec Pueblo		MX	12					17.60617	-98.59087	America/Mexico_City	1337
+ahmadabad		Aḩmadābād		IR	28					32.43072	51.58661	Asia/Tehran	1325
+		Ahuihuiyuco		MX	12					17.62958	-99.22738	America/Mexico_City	1320
+ahuacachahue (ndog'yo itun tichi)		Ahuacachahue (Ndog'yo Itún Tichi)		MX	12					16.82861	-98.98556	America/Mexico_City	1313
+		Ahougnassou-N'Gbanou		CI	81					7.16208	-5.07639	Africa/Abidjan	1297
+		Ahokoi		CI	82					6.15882	-3.73841	Africa/Abidjan	1296
+ahuacatitlan cuarto y quinto cuartel		Ahuacatitlán Cuarto y Quinto Cuartel		MX	15					19.96222	-99.98694	America/Mexico_City	1269
+		Ahuikoi		CI	82					6.16573	-3.72067	Africa/Abidjan	1254
+		Ahnsen		DE	06					52.25466	9.10089	Europe/Berlin	1233
+		Ahitou-Kongonou		CI	81					7.31878	-5.12597	Africa/Abidjan	1231
+ahrbrueck		Ahrbrück		DE	08					50.48225	6.98804	Europe/Berlin	1228
+		Ahuajutla		MX	12					17.43043	-98.29029	America/Mexico_City	1215
+		Ahuehuetitla		MX	21					18.21272	-98.21949	America/Mexico_City	1210
+		Ahinikro		CI	94					6.52642	-3.60543	Africa/Abidjan	1210
+ahi mahalleh		Āhī Maḩalleh		IR	35					36.61129	52.328	Asia/Tehran	1204
+		Ahuehuepan		MX	12					18.0064	-99.50047	America/Mexico_City	1149
+ahuacatlan		Ahuacatlán		MX	21					20.00615	-97.85916	America/Mexico_City	1139
+ahuexotitlan		Ahuexotitlán		MX	12					17.52849	-99.24398	America/Mexico_City	1122
+		Ahtopol		BG	39					42.10013	27.94361	Europe/Sofia	1107
+		Ahillones		ES	57					38.26667	-5.85	Europe/Madrid	1101
+		Ahuaxintitla		MX	21					20.25325	-97.89561	America/Mexico_City	1096
+ahaq		Āhaq		IR	33					37.437	46.1557	Asia/Tehran	1095
+		Ahuehueyo Primero Centro		MX	24					21.345	-98.83722	America/Mexico_City	1095
+		Ahipara		NZ	F6					-35.16604	173.15563	Pacific/Auckland	1093
+ahmadabad		Aḩmadābād		IR	04					27.25018	60.87134	Asia/Tehran	1084
+		Ahuateno		MX	30					21.00222	-98.15048	America/Mexico_City	1043
+		Ahouakoi		CI	82					5.70295	-3.87047	Africa/Abidjan	1040
+		Ahronomiya		UA	16					47.77007	31.31184	Europe/Kyiv	1035
+ahuatlan		Ahuatlán		MX	21					18.57276	-98.25692	America/Mexico_City	1026
+		Ahuaycha		PE	09					-12.40738	-74.89145	America/Lima	794
+		Ahigal de los Aceiteros		ES	55					40.87231	-6.74702	Europe/Madrid	164
+		Ahorn		AT	04					48.52382	14.17408	Europe/Vienna	141
+		Ahigal de Villarino		ES	55					41.15819	-6.38037	Europe/Madrid	42
+ahwar		Aḩwar		YE	01					13.52019	46.71367	Asia/Aden	0
+		Ahmetli		TR	21					38.17817	39.85627	Europe/Istanbul	0
+ahirli		Ahırlı		TR	71					37.23874	32.11881	Europe/Istanbul	0
+		Ahau		FJ	04					-12.5	177.05	Pacific/Fiji	0
+		Ahuano		EC	23					-1.05868	-77.54592	America/Guayaquil	0
+		Ahuac		PE	12					-12.08575	-75.32076	America/Lima	0
+		Ahale		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.19353	87.06833	Asia/Kathmandu	0
+		Ahale		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.19075	87.04664	Asia/Kathmandu	0
+		Ahale		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.4065	87.00382	Asia/Kathmandu	0
+		Ahale		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.1427	86.95629	Asia/Kathmandu	0
+		Ahale		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.23127	87.00547	Asia/Kathmandu	0
+		Ahale		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.15938	87.01429	Asia/Kathmandu	0
+		Ahaltol		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.98138	87.14358	Asia/Kathmandu	0
+		Ahale		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.03655	87.10113	Asia/Kathmandu	0
+		Ahale		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.31126	87.10433	Asia/Kathmandu	0
+		Ahale		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.04198	84.87315	Asia/Kathmandu	0
+		Ahale Bhanjyang		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.88167	87.24081	Asia/Kathmandu	0
+		Ahale		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.89252	87.24704	Asia/Kathmandu	0
+		Ahale		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.89177	87.25042	Asia/Kathmandu	0
+		Ahaltol		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.97197	87.26388	Asia/Kathmandu	0
+		Ahale		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.09504	87.37677	Asia/Kathmandu	0
+		Ahale		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.09205	87.37461	Asia/Kathmandu	0
+		Ahale		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.04274	87.41879	Asia/Kathmandu	0
+		Ahale		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.02593	87.38676	Asia/Kathmandu	0
+		Ahaldanda		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.5477	86.05734	Asia/Kathmandu	0
+		Ahaletol		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.61944	86.21099	Asia/Kathmandu	0
+		Ahaldanda		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.69616	85.9443	Asia/Kathmandu	0
+		Ahale		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.66871	85.99205	Asia/Kathmandu	0
+		Ahale		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.52982	86.10833	Asia/Kathmandu	0
+		Ahale Bhaanjyang		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.98298	84.63875	Asia/Kathmandu	0
+		Ahaletar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.95024	84.56088	Asia/Kathmandu	0
+		Ahaldanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.12784	84.72146	Asia/Kathmandu	0
+		Ahale Bhanjyang Bajar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.02428	84.6691	Asia/Kathmandu	0
+		Ahale		NP	1	Ilam	इलाम	Koshi	कोशी	27.02657	87.90329	Asia/Kathmandu	0
+		Ahale		NP	1	Ilam	इलाम	Koshi	कोशी	26.90547	88.04872	Asia/Kathmandu	0
+		Ahale Bhanjyang		NP	1	Ilam	इलाम	Koshi	कोशी	27.00863	88.02141	Asia/Kathmandu	0
+		Ahale		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.18816	83.49394	Asia/Kathmandu	0
+		Ahirauli		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.58514	83.20563	Asia/Kathmandu	0
+		Ahale		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.1646	83.54584	Asia/Kathmandu	0
+		Ahale		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.21478	84.10269	Asia/Kathmandu	0
+		Ahale Banspur		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.36028	85.69111	Asia/Kathmandu	0
+		Ahaledanda		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.43168	85.54341	Asia/Kathmandu	0
+		Ahaledanda		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.42814	85.4946	Asia/Kathmandu	0
+		Ahale		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.18601	86.83943	Asia/Kathmandu	0
+		Ahale		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.1698	86.76227	Asia/Kathmandu	0
+		Ahale		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.01087	86.79567	Asia/Kathmandu	0
+		Ahale		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.34612	86.75576	Asia/Kathmandu	0
+		Ahale		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.14838	86.85096	Asia/Kathmandu	0
+		Ahale		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.16695	86.70055	Asia/Kathmandu	0
+		Ahale		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.95298	86.8355	Asia/Kathmandu	0
+		Ahale		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.94665	86.93602	Asia/Kathmandu	0
+		Ahaldanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.62424	85.00001	Asia/Kathmandu	0
+		Ahaldanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.61684	85.00276	Asia/Kathmandu	0
+		Ahaldanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.62253	85.00672	Asia/Kathmandu	0
+		Ahaldamar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.54312	84.85875	Asia/Kathmandu	0
+		Ahale		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.43383	85.24647	Asia/Kathmandu	0
+		Ahaldanda Deurqli		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.42564	85.22624	Asia/Kathmandu	0
+		Ahaldanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.41217	85.22583	Asia/Kathmandu	0
+		Ahaldandabesi		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.40226	85.21633	Asia/Kathmandu	0
+		Ahale		NP	1	Morang	मोरङ	Koshi	कोशी	26.79702	87.48248	Asia/Kathmandu	0
+		Ahale		NP	1	Morang	मोरङ	Koshi	कोशी	26.73522	87.53595	Asia/Kathmandu	0
+		Ahale		NP	1	Morang	मोरङ	Koshi	कोशी	26.74722	87.3779	Asia/Kathmandu	0
+		Ahale		NP	1	Morang	मोरङ	Koshi	कोशी	26.75062	87.36977	Asia/Kathmandu	0
+		Ahale		NP	1	Morang	मोरङ	Koshi	कोशी	26.8575	87.39422	Asia/Kathmandu	0
+		Ahale Bhanjyang		NP	1	Morang	मोरङ	Koshi	कोशी	26.81467	87.55475	Asia/Kathmandu	0
+		Aharauli		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.53549	83.71672	Asia/Kathmandu	0
+		Ahaldanda		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87897	85.42771	Asia/Kathmandu	0
+		Ahaldanda		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.88087	85.39008	Asia/Kathmandu	0
+		Ahale		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.97123	85.35391	Asia/Kathmandu	0
+		Ahale		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.3326	86.52797	Asia/Kathmandu	0
+		Ahaldanda		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.36379	86.39479	Asia/Kathmandu	0
+		Ahale		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.25987	86.46043	Asia/Kathmandu	0
+		Ahale		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.0272	87.57418	Asia/Kathmandu	0
+		Ahale		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.94071	87.63645	Asia/Kathmandu	0
+		Ahale		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.93421	87.62023	Asia/Kathmandu	0
+		Ahale Bhanjyang		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.20806	87.86008	Asia/Kathmandu	0
+		Ahale		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.13965	87.83081	Asia/Kathmandu	0
+		Ahale		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.08356	87.66682	Asia/Kathmandu	0
+		Ahale		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.16762	87.89025	Asia/Kathmandu	0
+		Ahale		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.0794	87.6157	Asia/Kathmandu	0
+		Ahale		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.11059	83.66698	Asia/Kathmandu	0
+		Ahalkholagaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.16144	83.00288	Asia/Kathmandu	0
+		Ahal		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.16257	82.99178	Asia/Kathmandu	0
+		Ahalkholagau		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15955	82.99397	Asia/Kathmandu	0
+		Ahaldanda		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.46731	85.88969	Asia/Kathmandu	0
+		Ahirandihitola		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.55065	83.29786	Asia/Kathmandu	0
+		Ahirauli		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.5323	83.31992	Asia/Kathmandu	0
+		Ahirauli		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.59788	83.2389	Asia/Kathmandu	0
+		Ahale		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.23274	87.28932	Asia/Kathmandu	0
+		Ahale		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.43466	87.25801	Asia/Kathmandu	0
+		Ahale		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.45961	87.19746	Asia/Kathmandu	0
+		Ahale		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.35838	87.3459	Asia/Kathmandu	0
+		Ahale		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.23987	87.41318	Asia/Kathmandu	0
+		Ahaledanda		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.09846	85.70057	Asia/Kathmandu	0
+		Ahaledamar		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.15023	85.77851	Asia/Kathmandu	0
+		Ahale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.11629	86.08266	Asia/Kathmandu	0
+		Ahale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09893	86.11881	Asia/Kathmandu	0
+		Ahale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.13857	86.15879	Asia/Kathmandu	0
+		Ahale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.04841	86.3133	Asia/Kathmandu	0
+		Ahalepakha		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.0553	86.33772	Asia/Kathmandu	0
+		Ahale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22774	85.88437	Asia/Kathmandu	0
+		Ahalekhop		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.19021	85.9485	Asia/Kathmandu	0
+		Ahale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.10848	86.18264	Asia/Kathmandu	0
+		Ahale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28039	85.75631	Asia/Kathmandu	0
+		Ahale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.3077	85.58016	Asia/Kathmandu	0
+		Ahale		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.80888	86.43822	Asia/Kathmandu	0
+		Ahaltar		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.82343	86.54084	Asia/Kathmandu	0
+		Ahale		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.81657	86.51839	Asia/Kathmandu	0
+		Ahale		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.13361	83.9121	Asia/Kathmandu	0
+		Ahale		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.11706	83.97983	Asia/Kathmandu	0
+		Ahaldanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.9511	84.09564	Asia/Kathmandu	0
+		Ahale		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05999	84.19964	Asia/Kathmandu	0
+		Ahale		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.08785	84.35305	Asia/Kathmandu	0
+		Ahale		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.31404	87.56851	Asia/Kathmandu	0
+		Ahale		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.51164	87.78258	Asia/Kathmandu	0
+		Ahale		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.18588	87.678	Asia/Kathmandu	0
+		Ahale		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.24324	87.6439	Asia/Kathmandu	0
+		Ahale		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.22941	87.58718	Asia/Kathmandu	0
+		Ahale		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.12519	86.59602	Asia/Kathmandu	0
+		Ahale		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.02332	86.67322	Asia/Kathmandu	0
+		Ahale		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.91356	86.68024	Asia/Kathmandu	0
+		Ahala		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.87048	87.12588	Asia/Kathmandu	0
+		Ahaledanda		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.87191	87.12058	Asia/Kathmandu	0
+		Ahale		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.04222	86.62729	Asia/Kathmandu	0
+		Ahale		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.98501	86.71894	Asia/Kathmandu	0
+		Ahaledanda		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.06113	86.43757	Asia/Kathmandu	0
+		Ahale		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.02045	86.42577	Asia/Kathmandu	0
+		Ahale		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.99932	86.48139	Asia/Kathmandu	0
+		Ahirapur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.99974	81.6621	Asia/Kathmandu	0
+ahaldada deurali		Āhālḍā̃ḍā Deurāli̇̄		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.42353	85.22734	Asia/Kathmandu	0
+ahaledada		Ahāleḍā̃ḍā		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.87057	87.11839	Asia/Kathmandu	0
+ahale bhanjyan		Āhāle Bhañjyāṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.8819	87.23846	Asia/Kathmandu	0
+ahaledagi		Ā̃hāleḍā̃gi̇̄		NP	1	Morang	मोरङ	Koshi	कोशी	26.75309	87.36968	Asia/Kathmandu	0
+ahaldada		Ahālḍā̃ḍā		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.61817	85.00186	Asia/Kathmandu	0
+ahaldada		Ahālḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.95027	84.09314	Asia/Kathmandu	0
+ahale bhanjyan		Āhāle Bhañjyāṅ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.98208	84.63688	Asia/Kathmandu	0
+ahadi		Ahāḍi̇̄		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.22951	84.03065	Asia/Kathmandu	0
+ahaldada		Āhālḍā̃ḍā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.12648	84.71788	Asia/Kathmandu	0

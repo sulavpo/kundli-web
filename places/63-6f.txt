@@ -1,0 +1,2636 @@
+		Coimbatore		IN	25					11.00555	76.96612	Asia/Kolkata	2136916
+cordoba		Córdoba		AR	05					-31.40648	-64.18853	America/Argentina/Cordoba	2106734
+		Conakry		GN	04					9.53795	-13.67729	Africa/Conakry	1928389
+		Copenhagen		DK	17					55.67594	12.56553	Europe/Copenhagen	1153615
+		Columbus		US	OH					39.96118	-82.99879	America/New_York	913175
+		Cochabamba		BO	02					-17.38195	-66.15995	America/La_Paz	841276
+		Cotonou		BJ	14					6.36536	2.41833	Africa/Porto-Novo	679012
+		Colombo		LK	36					6.93548	79.84868	Asia/Colombo	648034
+		Comilla		BD	84					23.46186	91.18503	Asia/Dhaka	634654
+		Contagem		BR	15					-19.93167	-44.05361	America/Sao_Paulo	627123
+coyoacan		Coyoacán		MX	09					19.3467	-99.16174	America/Mexico_City	614447
+		Colorado Springs		US	CO					38.83388	-104.82136	America/Denver	456568
+		Constantine		DZ	04					36.365	6.61472	Africa/Algiers	448028
+		Cotabato		PH	14					7.22361	124.24639	Asia/Manila	383383
+		Corrientes		AR	06					-27.46784	-58.8344	America/Argentina/Cordoba	346334
+		Coventry		GB	ENG					52.40656	-1.51217	Europe/London	345324
+cordoba		Córdoba		ES	51					37.89155	-4.77275	Europe/Madrid	325708
+constanta		Constanţa		RO	14					44.18073	28.63432	Europe/Bucharest	317832
+		Corpus Christi		US	TX					27.80058	-97.39638	America/Chicago	316239
+		Coatzacoalcos		MX	30					18.14905	-94.4447	America/Mexico_City	310698
+corum		Çorum		TR	19					40.54889	34.95333	Europe/Istanbul	269595
+cox's bazar		Cox’s Bāzār		BD	84					21.43973	92.00955	Asia/Dhaka	253788
+		Cotia		BR	27					-23.60389	-46.91917	America/Sao_Paulo	253608
+		Colonia del Valle		MX	09					19.38611	-99.16204	America/Mexico_City	250000
+		Coro		VE	11					11.40769	-69.67822	America/Caracas	246657
+		Colombo		BR	18					-25.29167	-49.22417	America/Sao_Paulo	232212
+		Cork		IE	M					51.89797	-8.47061	Europe/Dublin	224004
+concepcion		Concepción		CL	06					-36.82699	-73.04977	America/Santiago	223574
+		Commonwealth		PH	NCR					14.6969	121.08006	Asia/Manila	215034
+coban		Cobán		GT	01					15.47025	-90.37455	America/Guatemala	212047
+		Columbus		US	GA					32.46098	-84.98771	America/New_York	206922
+cordoba		Córdoba		MX	30					18.8842	-96.92559	America/Mexico_City	204721
+corlu		Çorlu		TR	59					41.16069	27.80093	Europe/Istanbul	202578
+		Concepcion		PH	03					15.32546	120.65723	Asia/Manila	178549
+comitan		Comitán		MX	05					16.24004	-92.13668	America/Merida	166178
+		Corona		US	CA					33.87529	-117.56644	America/Los_Angeles	164226
+		Coquimbo		CL	07					-29.95332	-71.33947	America/Santiago	161317
+		Coquitlam		CA	02					49.2846	-122.78217	America/Vancouver	148625
+		Colima		MX	08					19.24473	-103.7127	America/Mexico_City	146965
+		Colina		CL	12					-33.20443	-70.67474	America/Santiago	146207
+		Concordia		AR	08					-31.39195	-58.01706	America/Argentina/Cordoba	145210
+		Columbia		US	SC					34.00071	-81.03481	America/New_York	142416
+		Comodoro Rivadavia		AR	04					-45.86256	-67.494	America/Argentina/Catamarca	140850
+		Coimbra		PT	07					40.20686	-8.41996	Europe/Lisbon	140796
+		Conselheiro Lafaiete		BR	15					-20.66028	-43.78611	America/Sao_Paulo	138946
+		Colchester		GB	ENG					51.88921	0.90421	Europe/London	130245
+		Coral Springs		US	FL					26.27119	-80.2706	America/New_York	129485
+		Columbia		US	MO					38.95171	-92.33407	America/Chicago	129330
+		Colatina		BR	08					-19.53944	-40.63056	America/Sao_Paulo	129301
+copiapo		Copiapó		CL	05					-27.36737	-70.33219	America/Santiago	129280
+		Copacabana		BR	21					-22.96898	-43.18563	America/Sao_Paulo	128919
+		Concord		US	CA					37.97798	-122.03107	America/Los_Angeles	128667
+co gjo		Cờ Đỏ		VN	92					10.09377	105.42916	Asia/Ho_Chi_Minh	116576
+codo		Codó		BR	13					-4.45528	-43.88556	America/Fortaleza	114275
+		Costa Mesa		US	CA					33.64113	-117.91867	America/Los_Angeles	113204
+		Corona		US	NY					40.74705	-73.86014	America/New_York	109698
+		Coronel Fabriciano		BR	15					-19.51861	-42.62889	America/Sao_Paulo	108708
+		College Station		US	TX					30.62798	-96.33441	America/Chicago	107889
+		Coronel		CL	06					-37.03386	-73.14019	America/Santiago	107759
+		Coatepeque		GT	13					14.70413	-91.86426	America/Guatemala	105415
+		Colonia Lindavista		MX	15					19.49156	-99.12475	America/Mexico_City	100000
+		Columbia		US	MD					39.24038	-76.83942	America/New_York	99615
+corumba		Corumbá		BR	11					-19.00917	-57.65333	America/Campo_Grande	98751
+		Compton		US	CA					33.89585	-118.22007	America/Los_Angeles	98462
+concepcion		Concepción		VE	23					10.4119	-71.68919	America/Caracas	92463
+		Contai		IN	28					21.77985	87.74892	Asia/Kolkata	88702
+		Concord		US	NC					35.40888	-80.58158	America/New_York	87696
+cornella de llobregat		Cornellà de Llobregat		ES	56					41.35	2.08333	Europe/Madrid	87173
+		Coari		BR	04					-4.085	-63.14139	America/Manaus	85910
+		Courbevoie		FR	11					48.89672	2.25666	Europe/Paris	85158
+		Como		IT	09					45.80819	9.0832	Europe/Rome	84808
+		Cottbus		DE	11					51.75769	14.32888	Europe/Berlin	84754
+		Colombes		FR	11					48.91882	2.25404	Europe/Paris	82300
+		Coslada		ES	29					40.42378	-3.56129	Europe/Madrid	81860
+		Coffs Harbour		AU	02					-30.29626	153.11351	Australia/Sydney	78759
+colon		Colón		PA	04					9.36025	-79.90019	America/Panama	78000
+		Cozumel		MX	23					20.50038	-86.94272	America/Cancun	77236
+		Coyah		GN	D					9.70643	-13.38465	Africa/Conakry	77103
+concordia		Concórdia		BR	26					-27.23417	-52.02778	America/Sao_Paulo	75167
+cosmopolis		Cosmópolis		BR	27					-22.64583	-47.19611	America/Sao_Paulo	73474
+co gjo		Cổ Đô		VN	01					21.27964	105.36404	Asia/Bangkok	70706
+		Contramaestre		CU	15					20.29884	-76.24499	America/Havana	70438
+		Confederation		CA	11					52.13912	-106.70356	America/Regina	70192
+consolacion del sur		Consolación del Sur		CU	01					22.50545	-83.51309	America/Havana	69857
+		Cordova		US	TN					35.15565	-89.7762	America/Chicago	68779
+		Conroe		US	TX					30.31188	-95.45605	America/Chicago	68602
+		Corby		GB	ENG					52.49637	-0.68939	Europe/London	68164
+concepcion del uruguay		Concepción del Uruguay		AR	08					-32.48463	-58.23217	America/Argentina/Cordoba	67895
+conceicao do coite		Conceição do Coité		BR	05					-11.56389	-39.28278	America/Bahia	67825
+coroata		Coroatá		BR	13					-4.13	-44.12417	America/Fortaleza	65544
+		Colmar		FR	44					48.08078	7.35584	Europe/Paris	65405
+		Conway		US	AR					35.0887	-92.4421	America/Chicago	64980
+colon		Colón		CU	03					22.72108	-80.90368	America/Havana	63882
+		Cosenza		IT	03					39.2989	16.25307	Europe/Rome	63852
+		Collado-Villalba		ES	29					40.63506	-4.00486	Europe/Madrid	63074
+		Council Bluffs		US	IA					41.26194	-95.86083	America/Chicago	62597
+colon		Colón		VE	20					8.03125	-72.26053	America/Caracas	62513
+		Coon Rapids		US	MN					45.11997	-93.28773	America/Chicago	62240
+		Cortazar		MX	11					20.48301	-100.96352	America/Mexico_City	61658
+		Cogan		PH	07					10.59306	124.01778	Asia/Manila	60230
+		Coney Island		US	NY					40.57788	-73.99403	America/New_York	60000
+		Colonia Nativitas		MX	09					19.38119	-99.13685	America/Mexico_City	60000
+		Comitancillo		GT	17					15.08937	-91.74971	America/Guatemala	59489
+		Coconut Creek		US	FL					26.25175	-80.17894	America/New_York	59302
+		Comayagua		HN	04					14.45577	-87.63968	America/Tegucigalpa	58784
+colon		Colón		AR	08					-32.22312	-58.14426	America/Argentina/Cordoba	58219
+		Coruripe		BR	02					-10.12556	-36.17556	America/Maceio	57294
+		Colegiales		AR	07					-34.57365	-58.44924	America/Argentina/Buenos_Aires	57000
+		Corvallis		US	OR					44.56457	-123.26204	America/Los_Angeles	55780
+		Colton		US	CA					34.0739	-117.31365	America/Los_Angeles	54621
+		Commerce City		US	CO					39.80832	-104.93387	America/Denver	53696
+		Coatepec		MX	30					19.45229	-96.96148	America/Mexico_City	53621
+consolacao		Consolação		BR	27					-23.55242	-46.65735	America/Sao_Paulo	53249
+		Congonhas		BR	15					-20.50525	-43.8588	America/Sao_Paulo	52890
+		Cocorote		VE	22					10.31954	-68.78298	America/Caracas	52803
+		Colcapirhua		BO	02					-17.3857	-66.23814	America/La_Paz	52732
+		Corroios		PT	19					38.64004	-9.1508	Europe/Lisbon	52520
+		Corralillo		CU	16					22.98213	-80.58532	America/Havana	51881
+		Coronel Oviedo		PY	04					-25.44613	-56.43928	America/Asuncion	51286
+		Coral Gables		US	FL					25.72149	-80.26838	America/New_York	51117
+		Comal		ID	07					-6.9053	109.5347	Asia/Jakarta	51092
+		Coelho Neto		BR	13					-4.25667	-43.01278	America/Fortaleza	49621
+		Copacabana		CO	02					6.34633	-75.50888	America/Bogota	49169
+		Coeur d'Alene		US	ID					47.67768	-116.78047	America/Los_Angeles	49122
+		Covina		US	CA					34.09001	-117.89034	America/Los_Angeles	48984
+		Collierville		US	TN					35.04204	-89.66453	America/Chicago	48863
+		Cornwall		CA	08					45.01809	-74.72815	America/Toronto	48821
+		Consolacion		PH	07					10.3766	123.9573	Asia/Manila	48638
+		Cojutepeque		SV	04					13.71971	-88.93309	America/El_Salvador	48411
+concepcion		Concepción		PY	07					-23.39985	-57.43236	America/Asuncion	48123
+		Colonia del Sol		MX	03					22.91273	-109.92655	America/Mazatlan	48032
+conceicao do araguaia		Conceição do Araguaia		BR	16					-8.26441	-49.26982	America/Belem	47991
+cornelio procopio		Cornélio Procópio		BR	18					-23.18111	-50.64667	America/Sao_Paulo	47842
+		Colomba		GT	13					14.7073	-91.73167	America/Guatemala	47544
+		Cono Norte		PE	04					-16.32369	-71.58151	America/Lima	47347
+		Country Club		US	FL					25.94815	-80.317	America/New_York	47105
+		Columbus		US	IN					39.20144	-85.92138	America/Indiana/Indianapolis	46690
+		Collegno		IT	12					45.07873	7.56735	Europe/Rome	46524
+		Corato		IT	13					41.15171	16.41143	Europe/Rome	46505
+		Coyhaique		CL	02					-45.57524	-72.06619	America/Coyhaique	45787
+		Cologno Monzese		IT	09					45.53004	9.27795	Europe/Rome	45786
+		Coonoor		IN	25					11.34979	76.79375	Asia/Kolkata	45494
+		Contumo		GW	11					11.85	-15.61667	Africa/Bissau	45482
+		Cordovil		BR	21					-22.82528	-43.30396	America/Sao_Paulo	45202
+		Coachella		US	CA					33.6803	-116.17389	America/Los_Angeles	44635
+compiegne		Compiègne		FR	32					49.41794	2.82606	Europe/Paris	44243
+		Concord		US	NH					43.20814	-71.53757	America/New_York	43976
+		Coatbridge		GB	SCT					55.86216	-4.02469	Europe/London	43950
+		Colmenar Viejo		ES	29					40.65909	-3.76762	Europe/Madrid	43700
+cove		Cové		BJ	18					7.22097	2.34017	Africa/Porto-Novo	43554
+come		Comé		BJ	11					6.40764	1.88198	Africa/Porto-Novo	42586
+		Compostela		PH	11					7.67306	126.08889	Asia/Manila	42563
+concon		Concón		CL	01					-32.92203	-71.51619	America/Santiago	42152
+		Coburg		DE	02					50.25937	10.96384	Europe/Berlin	41901
+cotui		Cotuí		DO	21					19.05385	-70.15116	America/Santo_Domingo	41641
+		Comalcalco		MX	27					18.26496	-93.22432	America/Merida	41458
+		Coity		GB	WLS					51.522	-3.55531	Europe/London	41352
+		Colinas		BR	13					-6.02583	-44.24917	America/Fortaleza	41312
+constitucion		Constitución		CL	11					-35.33321	-72.41156	America/Santiago	41207
+		Coppell		US	TX					32.95457	-97.01501	America/Chicago	41159
+		Covington		US	KY					39.08367	-84.50855	America/New_York	40997
+		Corbeil-Essonnes		FR	11					48.60603	2.48757	Europe/Paris	40527
+		Corfu		GR	ESYE22					39.62441	19.92016	Europe/Athens	40047
+		Colniza		BR	14					-9.40917	-59.025	America/Cuiaba	39861
+		Corozal		CO	27					9.31847	-75.2933	America/Bogota	39800
+		Coram		US	NY					40.86871	-73.00149	America/New_York	39113
+		Condado		CU	14					21.87596	-79.84008	America/Havana	38248
+		Columbia Heights		US	DC					38.92567	-77.02942	America/New_York	38000
+		Coalville		GB	ENG					52.72247	-1.3702	Europe/London	37661
+		Columbia		US	TN					35.61507	-87.03528	America/Chicago	36800
+		Coesfeld		DE	07					51.94349	7.16809	Europe/Berlin	36631
+		Conflans-Sainte-Honorine		FR	11					49.00158	2.09694	Europe/Paris	36358
+		Commack		US	NY					40.84288	-73.29289	America/New_York	36124
+		Core Neighbourhoods		CA	11					52.13041	-106.67231	America/Regina	36088
+		Colinas do Tocantins		BR	31					-8.05917	-48.475	America/Araguaina	35957
+		Cottage Grove		US	MN					44.82774	-92.94382	America/Chicago	35918
+		Coyotepec		MX	15					19.77562	-99.20833	America/Mexico_City	35677
+		Coventry		US	RI					41.7001	-71.68284	America/New_York	35525
+		Cooper City		US	FL					26.05731	-80.27172	America/New_York	35364
+conceicao do jacuipe		Conceição do Jacuípe		BR	05					-12.31667	-38.76667	America/Bahia	35308
+		Cottonwood Heights		US	UT					40.61967	-111.81021	America/Denver	34343
+		Collinwood		US	OH					41.55838	-81.56929	America/New_York	34220
+		Coatzintla		MX	30					20.48699	-97.46823	America/Mexico_City	34036
+		Corinto		CO	09					3.17301	-76.26275	America/Bogota	33846
+concordia do para		Concórdia do Pará		BR	16					-2.00167	-47.94972	America/Belem	33781
+		Colgong		IN	34					25.26328	87.23264	Asia/Kolkata	33700
+		Corsico		IT	09					45.43099	9.11093	Europe/Rome	33669
+colider		Colíder		BR	14					-10.81778	-55.45083	America/Cuiaba	33649
+		Cobbs Creek		US	PA					39.94761	-75.24018	America/New_York	33373
+		Copperas Cove		US	TX					31.12406	-97.90308	America/Chicago	33081
+coronel suarez		Coronel Suárez		AR	01					-37.45859	-61.93294	America/Argentina/Buenos_Aires	32525
+		Correntina		BR	05					-13.34333	-44.63667	America/Bahia	32457
+		Comalapa		GT	03					14.74086	-90.88761	America/Guatemala	32312
+		College Park		US	MD					38.98067	-76.93692	America/New_York	32301
+		Cochrane		CA	01					51.18341	-114.46871	America/Edmonton	32199
+		Colonia del Sacramento		UY	04					-34.46262	-57.83976	America/Montevideo	32164
+		Coxim		BR	11					-18.50667	-54.76	America/Campo_Grande	32151
+		Cookeville		US	TN					36.16284	-85.50164	America/Chicago	32113
+		Confresa		BR	14					-10.64389	-51.56889	America/Cuiaba	31510
+cote-saint-luc		Côte-Saint-Luc		CA	10					45.46536	-73.66585	America/Toronto	31395
+		Colomiers		FR	76					43.61058	1.33467	Europe/Paris	31363
+co to		Cô Tô		VN	91					10.35	105.01667	Asia/Ho_Chi_Minh	31278
+		Conegliano		IT	20					45.88805	12.30201	Europe/Rome	30765
+coria del rio		Coria del Río		ES	51					37.28766	-6.0541	Europe/Madrid	30657
+		Cosamaloapan		MX	30					18.36759	-95.79857	America/Mexico_City	30577
+		Coyula		MX	14					20.6614	-103.22846	America/Mexico_City	29674
+		Constanza		DO	30					18.90919	-70.74499	America/Santo_Domingo	29481
+		Courcelles		BE	WAL					50.46379	4.3747	Europe/Brussels	29473
+		Collo		DZ	31					37.00563	6.56049	Africa/Algiers	29354
+		Cordova		PH	07					10.24394	123.94222	Asia/Manila	29289
+		Colwyn Bay		GB	WLS					53.29483	-3.72674	Europe/London	29275
+		Cocula		MX	14					20.36517	-103.82215	America/Mexico_City	29267
+codajas		Codajás		BR	04					-3.83667	-62.05694	America/Manaus	29168
+		Consett		GB	ENG					54.85404	-1.8316	Europe/London	29137
+		Coromandel		BR	15					-18.47333	-47.20028	America/Sao_Paulo	28894
+		Courtenay		CA	02					49.68657	-124.9936	America/Vancouver	28420
+conceicao das alagoas		Conceição das Alagoas		BR	15					-19.91472	-48.38833	America/Sao_Paulo	28381
+		Cocal		BR	20					-3.47194	-41.5575	America/Fortaleza	28212
+		Conchal		BR	27					-22.33028	-47.1725	America/Sao_Paulo	28101
+		Cornelius		US	NC					35.4868	-80.86007	America/New_York	28092
+		Contla		MX	29					19.32932	-98.1664	America/Mexico_City	27610
+conceicao da barra		Conceição da Barra		BR	08					-18.59333	-39.73222	America/Sao_Paulo	27458
+		College Point		US	NY					40.7876	-73.84597	America/New_York	27307
+		Corrente		BR	20					-10.44333	-45.16222	America/Fortaleza	27278
+		Conception Bay South		CA	05					47.49989	-52.99806	America/St_Johns	27168
+coracao de maria		Coração de Maria		BR	05					-12.23333	-38.75	America/Bahia	26692
+		Cobija		BO	06					-11.02671	-68.76918	America/La_Paz	26585
+		Coburg		AU	07					-37.75	144.96667	Australia/Melbourne	26574
+		Comiso		IT	15					36.94893	14.60731	Europe/Rome	26298
+		Colomadu		ID	07					-7.53333	110.75	Asia/Jakarta	26274
+		Congleton		GB	ENG					53.16314	-2.21253	Europe/London	26178
+colon		Colón		AR	01					-33.89713	-61.09942	America/Argentina/Buenos_Aires	26067
+		Costa Rica		BR	11					-18.54389	-53.12917	America/Campo_Grande	26037
+		Conde		BR	05					-11.81361	-37.61056	America/Bahia	26035
+		Coleraine		GB	NIR					55.13333	-6.66667	Europe/London	25681
+		Coquitlam West		CA	02					49.25702	-122.87883	America/Vancouver	25656
+		Concepcion Ibaba		PH	40					13.92309	121.46099	Asia/Manila	25628
+		Coulsdon		GB	ENG					51.32002	-0.14088	Europe/London	25530
+		Colonelganj		IN	36					27.13432	81.69868	Asia/Kolkata	25503
+		Colleyville		US	TX					32.88096	-97.15501	America/Chicago	25487
+coracao de jesus		Coração de Jesus		BR	15					-16.68528	-44.365	America/Sao_Paulo	25377
+		Coloncito		VE	20					8.32611	-72.08742	America/Caracas	25352
+		Coudekerque-Branche		FR	32					51.02288	2.39359	Europe/Paris	25201
+		Coihueco		CL	18					-36.62785	-71.83068	America/Santiago	25159
+		Conde		BR	17					-7.25972	-34.9075	America/Fortaleza	25010
+		Cobly		BJ	08					10.49222	0.99972	Africa/Porto-Novo	24878
+		Costa Rica		MX	25					24.5907	-107.38992	America/Mazatlan	24874
+		Coronado		US	CA					32.68589	-117.18309	America/Los_Angeles	24812
+		Collinsville		US	IL					38.67033	-89.98455	America/Chicago	24754
+cordeiropolis		Cordeirópolis		BR	27					-22.48194	-47.45667	America/Sao_Paulo	24514
+		Coronel Brandsen		AR	01					-35.16799	-58.23742	America/Argentina/Buenos_Aires	24487
+		Coral Terrace		US	FL					25.74593	-80.3045	America/New_York	24376
+		Coquitlam Town Centre		CA	02					49.27697	-122.79669	America/Vancouver	24282
+		Columbine		US	CO					39.58777	-105.06943	America/Denver	24280
+		Colonia Caroya		AR	05					-31.02202	-64.06172	America/Argentina/Cordoba	24197
+		Colorado		BR	18					-22.8375	-51.97306	America/Sao_Paulo	24145
+		Corsicana		US	TX					32.09543	-96.46887	America/Chicago	23952
+comanesti		Comăneşti		RO	04					46.42135	26.43645	Europe/Bucharest	23729
+		Comonfort		MX	11					20.72005	-100.7612	America/Mexico_City	23683
+		Corinto		BR	15					-18.38083	-44.45639	America/Sao_Paulo	23532
+		Copertino		IT	13					40.26821	18.0543	Europe/Rome	23489
+		Collipulli		CL	04					-37.95453	-72.43438	America/Santiago	23321
+coreau		Coreaú		BR	06					-3.55097	-40.65724	America/Fortaleza	23239
+		Colachel		IN	25					8.17938	77.25818	Asia/Kolkata	23227
+		Columbus		US	MS					33.49567	-88.42726	America/Chicago	23168
+conceicao do mato dentro		Conceição do Mato Dentro		BR	15					-19.03722	-43.425	America/Sao_Paulo	23163
+		Cooper's Camp		IN	28					23.16614	88.58949	Asia/Kolkata	23119
+		Copiague		US	NY					40.68149	-73.39984	America/New_York	22993
+		Comrat		MD	51					46.29488	28.65713	Europe/Chisinau	22911
+		Columbus		US	NE					41.42973	-97.36838	America/Chicago	22797
+		Comillas		ES	29					40.3935	-3.71196	Europe/Madrid	22721
+		Conversano		IT	13					40.96836	17.11329	Europe/Rome	22661
+		Cottage Lake		US	WA					47.74427	-122.07735	America/Los_Angeles	22494
+		Corcoran		US	CA					36.09801	-119.5604	America/Los_Angeles	22477
+		Cosoleacaque		MX	30					17.99913	-94.6359	America/Mexico_City	22454
+		Conil de la Frontera		ES	51					36.27719	-6.0885	Europe/Madrid	22427
+		Combs-la-Ville		FR	11					48.66497	2.56957	Europe/Paris	22322
+		Coswig		DE	13					51.13204	13.58312	Europe/Berlin	22304
+		Converse		US	TX					29.51801	-98.31612	America/Chicago	21987
+		Cormeilles-en-Parisis		FR	11					48.97111	2.20491	Europe/Paris	21973
+		Costillares		ES	29					40.47665	-3.66852	Europe/Madrid	21914
+coin		Coín		ES	51					36.65947	-4.75639	Europe/Madrid	21866
+		Collingwood		CA	08					44.4834	-80.21638	America/Toronto	21793
+conceicao de macabu		Conceição de Macabu		BR	21					-22.08528	-41.86833	America/Sao_Paulo	21769
+		Coronel Pringles		AR	01					-37.98567	-61.3504	America/Argentina/Buenos_Aires	21555
+		Cordeiro		BR	21					-22.02861	-42.36083	America/Sao_Paulo	21444
+		Concarneau		FR	53					47.87536	-3.91896	Europe/Paris	21397
+		Conda		AO	06					-11.10862	14.33621	Africa/Luanda	21260
+		Conda		US	ID					42.72825	-111.53245	America/Boise	21260
+		Cowes		GB	ENG					50.76252	-1.29781	Europe/London	21226
+		Conway		US	SC					33.836	-79.04781	America/New_York	21053
+		Corinth		US	TX					33.15401	-97.06473	America/Chicago	20998
+concepcion		Concepción		ES	29					40.43932	-3.64928	Europe/Madrid	20941
+		Contamana		PE	16					-7.33333	-75.01667	America/Lima	20900
+		Cognac		FR	75					45.69581	-0.32867	Europe/Paris	20868
+		Conselheiro Pena		BR	15					-19.17222	-41.47222	America/Sao_Paulo	20824
+conceicao da feira		Conceição da Feira		BR	05					-12.50583	-38.99861	America/Bahia	20800
+		Cockeysville		US	MD					39.48122	-76.64386	America/New_York	20776
+		Colleferro		IT	07					41.72722	13.00481	Europe/Rome	20736
+		Coligny		ZA	10					-26.33172	26.32065	Africa/Johannesburg	20701
+		Coralville		US	IA					41.6764	-91.58045	America/Chicago	20608
+		Coronel Vivida		BR	18					-25.97972	-52.56778	America/Sao_Paulo	20580
+		Codlea		RO	09					45.7	25.45	Europe/Bucharest	20534
+cocalzinho de goias		Cocalzinho de Goiás		BR	29					-15.79444	-48.77583	America/Sao_Paulo	20504
+		Cota		CO	33					4.80938	-74.098	America/Bogota	20462
+cojimar		Cojímar		CU	02					23.16481	-82.30116	America/Havana	20390
+cofradia		Cofradía		HN	06					15.4	-88.15	America/Tegucigalpa	20353
+		Colne		GB	ENG					53.85713	-2.16851	Europe/London	20118
+		Cornaredo		IT	09					45.50128	9.02681	Europe/Rome	20098
+		Colombia		CU	13					20.98553	-77.42555	America/Havana	20096
+		Coconut Grove		US	FL					25.7126	-80.25699	America/New_York	20076
+		Corabia		RO	29					43.77513	24.50146	Europe/Bucharest	20047
+		Cormano		IT	09					45.54917	9.15964	Europe/Rome	20031
+		Colfontaine		BE	WAL					50.4141	3.85569	Europe/Brussels	19964
+		Cortlandt Manor		US	NY					41.28	-73.87164	America/New_York	19929
+		Columbia Heights		US	MN					45.0408	-93.263	America/Chicago	19715
+		Corsica		IT	09					45.46337	9.23149	Europe/Rome	19658
+coueron		Couëron		FR	52					47.21473	-1.72452	Europe/Paris	19466
+		Corner Brook		CA	05					48.95001	-57.95202	America/St_Johns	19316
+		Covington		US	WA					47.35818	-122.12216	America/Los_Angeles	19197
+		Corinto		NI	03					12.4825	-87.17304	America/Managua	19183
+corquin		Corquín		HN	05					14.56667	-88.86667	America/Tegucigalpa	19145
+		Contenda		BR	18					-25.67916	-49.53718	America/Sao_Paulo	19128
+		Cole Harbour		CA	07					44.67244	-63.47506	America/Halifax	19096
+cosquin		Cosquín		AR	05					-31.24525	-64.46574	America/Argentina/Cordoba	19070
+conceicao		Conceição		BR	17					-7.56222	-38.50889	America/Fortaleza	19007
+		Columbia City		US	WA					47.56399	-122.2754	America/Los_Angeles	19000
+		Cortland		US	NY					42.60118	-76.18048	America/New_York	18907
+		Cournon-d'Auvergne		FR	84					45.74123	3.19643	Europe/Paris	18848
+		Cocos		BR	05					-14.18389	-44.53444	America/Bahia	18807
+		Compostela		PH	07					10.455	124.0106	Asia/Manila	18727
+		Colina		BR	27					-20.71333	-48.54083	America/Sao_Paulo	18486
+		Colomoncagua		HN	10					13.95	-88.28333	America/Tegucigalpa	18484
+		Comodoro		BR	14					-13.66306	-59.78583	America/Cuiaba	18461
+		Cotoca		BO	08					-17.81667	-63.05	America/La_Paz	18347
+coalcoman de vazquez pallares		Coalcomán de Vázquez Pallares		MX	16					18.7775	-103.16	America/Mexico_City	18156
+		Cobourg		CA	08					43.95977	-78.16515	America/Toronto	18099
+		Colonial Heights		US	VA					37.26804	-77.40726	America/New_York	17820
+		Colonia		US	NJ					40.57455	-74.30209	America/New_York	17795
+		Cocoa		US	FL					28.38612	-80.742	America/New_York	17711
+		Correntes		BR	30					-9.12889	-36.33028	America/Recife	17660
+colbun		Colbún		CL	11					-35.69494	-71.40568	America/Santiago	17619
+covilha		Covilhã		PT	06					40.28106	-7.50504	Europe/Lisbon	17610
+		Compostela		MX	18					21.23733	-104.90064	America/Mazatlan	17573
+		Coventry Hills		CA	01					51.16869	-114.05903	America/Edmonton	17350
+		Cocal do Sul		BR	26					-28.59914	-49.32334	America/Sao_Paulo	17240
+condeuba		Condeúba		BR	05					-14.89528	-41.96861	America/Bahia	17178
+corbelia		Corbélia		BR	18					-24.79889	-53.30667	America/Sao_Paulo	17117
+		Condeixa-a-Nova		PT	07					40.11283	-8.49804	Europe/Lisbon	17078
+		Conglin		CN	33					29.03028	106.97028	Asia/Shanghai	17053
+		Colchester		US	VT					44.54394	-73.14791	America/New_York	16986
+		Coronda		AR	21					-31.97365	-60.91935	America/Argentina/Cordoba	16975
+		Colwood		CA	02					48.43293	-123.48591	America/Vancouver	16859
+		Concord		US	MA					42.46037	-71.34895	America/New_York	16810
+		Country Club Hills		US	IL					41.56809	-87.72033	America/Chicago	16795
+		Cobham		GB	ENG					51.32997	-0.4113	Europe/London	16724
+		Colle di Val d'Elsa		IT	16					43.42107	11.12739	Europe/Rome	16625
+		Coalinga		US	CA					36.13968	-120.36015	America/Los_Angeles	16564
+		Coaraci		BR	05					-14.64083	-39.55111	America/Bahia	16549
+		Cohoes		US	NY					42.77424	-73.70012	America/New_York	16538
+co loa		Cổ Lóa		VN	01					21.11667	105.86667	Asia/Ho_Chi_Minh	16514
+		Cowley		GB	ENG					51.73213	-1.20631	Europe/London	16500
+		Concord		US	MO					38.5245	-90.35734	America/Chicago	16421
+		Cotorra		CO	12					9.03886	-75.78969	America/Bogota	16215
+		Coos Bay		US	OR					43.3665	-124.21789	America/Los_Angeles	16182
+		Concordia		CO	02					6.04639	-75.90705	America/Bogota	16095
+		Country Walk		US	FL					25.63399	-80.43228	America/New_York	15997
+		Coorparoo		AU	04					-27.49325	153.05826	Australia/Brisbane	15965
+		Cordenons		IT	06					45.9836	12.70038	Europe/Rome	15962
+		Corvera de Asturias		ES	34					43.53554	-5.88893	Europe/Madrid	15955
+colonia leopoldina		Colônia Leopoldina		BR	30					-8.90889	-35.725	America/Recife	15949
+		Codru		MD	57					46.97648	28.819	Europe/Chisinau	15934
+		Conisbrough		GB	ENG					53.48188	-1.23214	Europe/London	15934
+		Colima		CR	08					9.95532	-84.08235	America/Costa_Rica	15875
+		Conyers		US	GA					33.66761	-84.01769	America/New_York	15875
+conceicao do almeida		Conceição do Almeida		BR	05					-12.77944	-39.17	America/Bahia	15794
+		Correia Pinto		BR	26					-27.58472	-50.36111	America/Sao_Paulo	15727
+coronel joao sa		Coronel João Sá		BR	05					-10.28417	-37.92639	America/Bahia	15717
+		Coelemu		CL	18					-36.48741	-72.7032	America/Santiago	15711
+		Colorado do Oeste		BR	24					-13.11667	-60.54167	America/Porto_Velho	15663
+		Correggio		IT	05					44.76737	10.78345	Europe/Rome	15571
+		Colonia Wanda		AR	14					-25.97337	-54.56304	America/Argentina/Cordoba	15529
+		Coremas		BR	17					-7.01444	-37.94583	America/Fortaleza	15441
+		Condado		BR	30					-7.58583	-35.10583	America/Recife	15441
+		Coogee		AU	02					-33.9205	151.25522	Australia/Sydney	15333
+		Coulommiers		FR	11					48.81451	3.08498	Europe/Paris	15274
+corupa		Corupá		BR	26					-26.42528	-49.24306	America/Sao_Paulo	15267
+		Coscomatepec de Bravo		MX	30					19.07275	-97.04685	America/Mexico_City	15252
+		Conchas		BR	27					-23.01528	-48.01056	America/Sao_Paulo	15232
+		Corio		AU	07					-38.08333	144.38333	Australia/Melbourne	15215
+		Corigliano Scalo		IT	03					39.62713	16.51368	Europe/Rome	15136
+		Coishco		PE	02					-9.02306	-78.61556	America/Lima	15083
+		Col. Bosques de las Lomas		MX	09					19.37893	-99.26587	America/Mexico_City	15000
+conceicao do lago-acu		Conceição do Lago-Açu		BR	13					-3.83444	-44.89333	America/Fortaleza	14915
+		Concorezzo		IT	09					45.58854	9.33393	Europe/Rome	14910
+		Corinth		US	MS					34.93425	-88.52227	America/Chicago	14866
+		Coto De Caza		US	CA					33.60419	-117.58699	America/Los_Angeles	14866
+		Coronango		MX	21					19.1209	-98.30594	America/Mexico_City	14859
+		Courcouronnes		FR	11					48.61429	2.40762	Europe/Paris	14856
+		Comox		CA	02					49.68294	-124.93613	America/Vancouver	14806
+		Como		AU	08					-31.99119	115.86336	Australia/Perth	14786
+cocorna		Cocorná		CO	02					6.0573	-75.18524	America/Bogota	14743
+		Colesville		US	MD					39.07566	-77.00192	America/New_York	14647
+		College Park		US	GA					33.65344	-84.44937	America/New_York	14601
+		Coevorden		NL	01					52.66103	6.74046	Europe/Amsterdam	14600
+		Codogno		IT	09					45.16187	9.70216	Europe/Rome	14583
+		Cono Norte		PE	04					-16.30111	-71.61647	America/Lima	14542
+		Concord		AU	02					-33.84722	151.10381	Australia/Sydney	14353
+		Costa de Caparica		PT	19					38.64458	-9.23556	Europe/Lisbon	14231
+		Coribe		BR	05					-13.82917	-44.45444	America/Bahia	14149
+		Cobh		IE	M					51.85046	-8.2948	Europe/Dublin	14148
+		Corso Italia-Davenport		CA	08					43.67766	-79.44747	America/Toronto	14133
+		Copperfield		CA	01					50.91517	-113.92703	America/Edmonton	14095
+		Contumil		PT	17					41.16555	-8.57961	Europe/Lisbon	14000
+concepcion		Concepción		CR	02					9.92683	-84.00123	America/Costa_Rica	14000
+		Collingswood		US	NJ					39.91817	-75.07128	America/New_York	14000
+		Costa da Caparica		PT	19					38.64134	-9.23221	Europe/Lisbon	13968
+		Cossato		IT	12					45.57032	8.18471	Europe/Rome	13931
+		Covington		US	GA					33.59678	-83.86018	America/New_York	13916
+		Corbera de Llobregat		ES	56					41.41702	1.9197	Europe/Madrid	13843
+		Corbetta		IT	09					45.46723	8.91867	Europe/Rome	13801
+		Copley		US	OH					41.09894	-81.64457	America/New_York	13641
+		Columbia		CA	08					43.48468	-80.53349	America/Toronto	13635
+		Corralejo		ES	53					28.73079	-13.86749	Atlantic/Canary	13618
+combarbala		Combarbalá		CL	07					-31.17863	-71.00304	America/Santiago	13605
+coyuca de benitez		Coyuca de Benítez		MX	12					17.00763	-100.0879	America/Mexico_City	13566
+		Cotija de la Paz		MX	16					19.8101	-102.70212	America/Mexico_City	13560
+		Couvin		BE	WAL					50.05284	4.49495	Europe/Brussels	13518
+		Conway		US	FL					28.50278	-81.33062	America/New_York	13467
+		Congaz		MD	51					46.10744	28.59303	Europe/Chisinau	13406
+		Corsham		GB	ENG					51.43433	-2.18437	Europe/London	13369
+coquimatlan		Coquimatlán		MX	08					19.20355	-103.81054	America/Mexico_City	13358
+colotlan		Colotlán		MX	14					22.11316	-103.26658	America/Mexico_City	13256
+		Comarnic		RO	30					45.25	25.63333	Europe/Bucharest	13254
+		Colonial Park		US	PA					40.30064	-76.80969	America/New_York	13229
+		Coomera		AU	04					-27.84333	153.33901	Australia/Brisbane	13165
+		Coatesville		US	PA					39.98316	-75.82384	America/New_York	13148
+con gjao		Côn Đảo		VN	79					8.70287	106.64892	Asia/Ho_Chi_Minh	13112
+		Commerce		US	CA					34.00057	-118.15979	America/Los_Angeles	13081
+		Cotegipe		BR	05					-12.02833	-44.25778	America/Bahia	13063
+		Codcod		PH	06					10.46337	123.2495	Asia/Manila	13026
+		Connersville		US	IN					39.64116	-85.14107	America/Indiana/Indianapolis	13010
+		College		US	AK					64.85694	-147.80278	America/Anchorage	12964
+		Costa Rica		BR	11					-23.41667	-54.65	America/Campo_Grande	12930
+		Coria		ES	57					39.98406	-6.53603	Europe/Madrid	12896
+		Colares		BR	16					-0.93667	-48.28167	America/Belem	12868
+		Constant Spring		JM	08					18.05078	-76.79372	America/Jamaica	12830
+		Codroipo		IT	06					45.96469	12.97985	Europe/Rome	12811
+		Conneaut		US	OH					41.94756	-80.55424	America/New_York	12712
+		Costa Marques		BR	24					-12.445	-64.22722	America/Porto_Velho	12627
+		Comines		FR	32					50.7615	3.01063	Europe/Paris	12548
+conceicao do rio verde		Conceição do Rio Verde		BR	15					-21.88083	-45.08528	America/Sao_Paulo	12541
+		Colesberg		ZA	08					-30.71999	25.09718	Africa/Johannesburg	12423
+		Cornelius		US	OR					45.51984	-123.05983	America/Los_Angeles	12317
+		Coolidge		US	AZ					32.97784	-111.51762	America/Phoenix	12297
+		Comendador		DO	11					18.87755	-71.70321	America/Santo_Domingo	12070
+		Cowdenbeath		GB	SCT					56.11194	-3.34426	Europe/London	12030
+		Colva		IN	33					15.27976	73.92285	Asia/Kolkata	12000
+		Colchani		BO	07					-20.3	-66.93333	America/La_Paz	11988
+		Coamo		PR	043					18.07996	-66.35795	America/Puerto_Rico	11940
+conceicao do castelo		Conceição do Castelo		BR	08					-20.36833	-41.24389	America/Sao_Paulo	11937
+		Codsall		GB	ENG					52.62989	-2.20148	Europe/London	11860
+		Coronel Dorrego		AR	01					-38.71872	-61.28849	America/Argentina/Buenos_Aires	11850
+		Cottonwood		US	AZ					34.73919	-112.00988	America/Phoenix	11818
+		Colorado Triangle		US	DC					38.95614	-77.03331	America/New_York	11780
+cordoba (santa leticia)		Córdoba (Santa Leticia)		MX	30					18.90861	-96.97889	America/Mexico_City	11720
+		Cosne-Cours-sur-Loire		FR	27					47.41101	2.92528	Europe/Paris	11613
+		Cocoa Beach		US	FL					28.32055	-80.60922	America/New_York	11595
+		Cold Lake		CA	01					54.46525	-110.18154	America/Edmonton	11595
+		Colonia General Alfredo Stroessner		PY	04					-25.36395	-55.7069	America/Asuncion	11558
+		Condell Park		AU	02					-33.92458	151.01093	Australia/Sydney	11523
+		Corriverton		GY	13					5.933	-57.14939	America/Guyana	11488
+		Cocentaina		ES	60					38.73975	-0.43976	Europe/Madrid	11467
+		Couillet		BE	WAL					50.39139	4.45908	Europe/Brussels	11365
+concepcion		Concepción		PE	12					-11.91762	-75.31401	America/Lima	11330
+		Corozal		PR	047					18.34106	-66.31684	America/Puerto_Rico	11297
+		Communications Hill		US	CA					37.289	-121.8551	America/Los_Angeles	11267
+		Concesio		IT	09					45.60518	10.21697	Europe/Rome	11262
+		Coldstream		CA	02					50.21649	-119.20235	America/Vancouver	11171
+corumba de goias		Corumbá de Goiás		BR	29					-15.92361	-48.80861	America/Sao_Paulo	11169
+		Cologno al Serio		IT	09					45.57604	9.70892	Europe/Rome	11145
+		Coshocton		US	OH					40.27202	-81.85958	America/New_York	11121
+		Congonhal		BR	15					-22.15278	-46.03944	America/Sao_Paulo	11083
+		Cookstown		GB	NIR					54.64305	-6.74595	Europe/London	11081
+coite do noia		Coité do Nóia		BR	02					-9.63222	-36.57861	America/Maceio	11036
+		Condega		NI	05					13.36502	-86.39846	America/Managua	11000
+		Covasna		RO	15					45.85	26.18333	Europe/Bucharest	10979
+		Cordele		US	GA					31.96351	-83.78239	America/New_York	10943
+		Codicote		GB	ENG					51.85052	-0.2367	Europe/London	10938
+		Conjunto Habitacional Villas del Pedregal		MX	16					19.68361	-101.30361	America/Mexico_City	10934
+		Consuegra		ES	54					39.46246	-3.608	Europe/Madrid	10932
+		Corning		US	NY					42.14285	-77.05469	America/New_York	10897
+		Cowansville		CA	10					45.20008	-72.74913	America/Toronto	10887
+		Coroaci		BR	15					-18.62194	-42.28583	America/Sao_Paulo	10884
+conceicao dos ouros		Conceição dos Ouros		BR	15					-22.41306	-45.79806	America/Sao_Paulo	10880
+		Coldwater		US	MI					41.94033	-85.00052	America/Detroit	10844
+		Collegedale		US	TN					35.05313	-85.05023	America/New_York	10743
+costesti		Costeşti		RO	03					44.66667	24.88333	Europe/Bucharest	10654
+		Cofimvaba		ZA	05					-32.00115	27.58045	Africa/Johannesburg	10523
+cortes		Cortês		BR	30					-8.47028	-35.54111	America/Recife	10512
+		Colac		AU	07					-38.339	143.58489	Australia/Melbourne	10500
+		Corzuela		AR	03					-26.95135	-60.97036	America/Argentina/Cordoba	10470
+		Coal Harbour		CA	02					49.28977	-123.1232	America/Vancouver	10441
+		Coll d'en Rabassa		ES	07					39.55083	2.69468	Europe/Madrid	10434
+cotriguacu		Cotriguaçu		BR	14					-9.90231	-58.56846	America/Cuiaba	10398
+		Coronel Freitas		BR	26					-26.90861	-52.70306	America/Sao_Paulo	10388
+		Columbia		US	PA					40.03371	-76.50441	America/New_York	10388
+		Constantina		BR	23					-27.73472	-52.99222	America/Sao_Paulo	10385
+conceicao da aparecida		Conceição da Aparecida		BR	15					-21.09417	-46.20444	America/Sao_Paulo	10371
+		Complexe		CI	96					7.60288	-6.14386	Africa/Abidjan	10366
+courrieres		Courrières		FR	32					50.45701	2.94725	Europe/Paris	10330
+		Cockfosters		GB	ENG					51.64926	-0.14823	Europe/London	10300
+		Corleone		IT	15					37.81338	13.3017	Europe/Rome	10290
+		Coombabah		AU	04					-27.91073	153.37093	Australia/Brisbane	10270
+		Cormaia		RO	06					47.36667	24.68333	Europe/Bucharest	10254
+		Cosham		GB	ENG					50.84654	-1.06344	Europe/London	10226
+conde-sur-l'escaut		Condé-sur-l'Escaut		FR	32					50.45436	3.58884	Europe/Paris	10215
+		Columbia		US	IL					38.44366	-90.20122	America/Chicago	10191
+		Colts Neck		US	NJ					40.28761	-74.17237	America/New_York	10142
+		Collier Row		GB	ENG					51.59893	0.166	Europe/London	10100
+		Comstock Park		US	MI					43.03864	-85.67003	America/Detroit	10088
+		Countryside		US	VA					39.04094	-77.4136	America/New_York	10072
+		Cockington		GB	ENG					50.46335	-3.55691	Europe/London	10000
+		Cowra		AU	02					-33.83554	148.69663	Australia/Sydney	9996
+		Cottage Grove		US	OR					43.79762	-123.05952	America/Los_Angeles	9969
+colonia anahuac		Colonia Anáhuac		MX	06					28.48395	-106.74535	America/Chihuahua	9952
+		Covington		US	LA					30.47549	-90.10042	America/Chicago	9928
+		Corte Madera		US	CA					37.92548	-122.52748	America/Los_Angeles	9901
+		Condoto		CO	11					5.09191	-76.65049	America/Bogota	9897
+		Coral Hills		US	MD					38.87039	-76.92108	America/New_York	9895
+		Coello		CO	28					4.40306	-75.29417	America/Bogota	9887
+		Corral de Bustos		AR	05					-33.28377	-62.18581	America/Argentina/Cordoba	9882
+		Cogolin		FR	93					43.25294	6.52981	Europe/Paris	9838
+		Corozal		BZ	03					18.39375	-88.38849	America/Belize	9815
+		Cody		US	WY					44.52634	-109.05653	America/Denver	9792
+		Corbas		FR	84					45.66798	4.90198	Europe/Paris	9753
+colon		Colón		CR	08					9.91491	-84.2417	America/Costa_Rica	9687
+		Coffeyville		US	KS					37.0373	-95.61637	America/Chicago	9669
+		Cocoyoc		MX	17					18.88417	-98.98194	America/Mexico_City	9663
+		Coutances		FR	28					49.04541	-1.44518	Europe/Paris	9657
+		Coweta		US	OK					35.95177	-95.65081	America/Chicago	9559
+		Comala		MX	08					19.32374	-103.7609	America/Mexico_City	9442
+		Colimes		EC	10					-1.54566	-80.01158	America/Guayaquil	9384
+		Country Club		US	CA					37.96881	-121.34078	America/Los_Angeles	9379
+cocotitlan		Cocotitlán		MX	15					19.2328	-98.86514	America/Mexico_City	9365
+court-saint-etienne		Court-Saint-Étienne		BE	WAL					50.63378	4.56851	Europe/Brussels	9353
+		Coolum Beach		AU	04					-26.5283	153.08809	Australia/Brisbane	9346
+		Costeira do Pirajubae		BR	26					-27.63586	-48.5212	America/Sao_Paulo	9300
+		Comandante Luis Piedrabuena		AR	20					-49.98521	-68.91508	America/Argentina/Rio_Gallegos	9278
+		Coleford		GB	ENG					51.79535	-2.61354	Europe/London	9273
+		Comber		GB	NIR					54.54937	-5.74379	Europe/London	9190
+		Collingwood		AU	07					-37.80253	144.98872	Australia/Melbourne	9179
+corumbaiba		Corumbaíba		BR	29					-18.1425	-48.56139	America/Sao_Paulo	9164
+colmeia		Colméia		BR	31					-8.72944	-48.76472	America/Araguaina	9158
+		Cockermouth		GB	ENG					54.66209	-3.36086	Europe/London	9146
+		Coronel Du Graty		AR	03					-27.68216	-60.90443	America/Argentina/Cordoba	9140
+		Coulounieix-Chamiers		FR	75					45.15774	0.68798	Europe/Paris	9103
+		Coatetelco		MX	17					18.72963	-99.32619	America/Mexico_City	9094
+		Cortalim		IN	33					15.40247	73.90881	Asia/Kolkata	9080
+		College Place		US	WA					46.0493	-118.3883	America/Los_Angeles	9062
+		Comendador Levy Gasparian		BR	21					-22.02861	-43.205	America/Sao_Paulo	9044
+		Covington		US	TN					35.56425	-89.64647	America/Chicago	9036
+		Corocotan		PH	11					7.3998	125.7727	Asia/Manila	9025
+		Coqueiral		BR	15					-21.18944	-45.44056	America/Sao_Paulo	9023
+		Coppull		GB	ENG					53.62527	-2.65854	Europe/London	9014
+concepcion del norte		Concepción del Norte		HN	16					15.16667	-88.13333	America/Tegucigalpa	8989
+		Cobadin		RO	14					44.08333	28.21667	Europe/Bucharest	8979
+concepcion huista		Concepción Huista		GT	08					15.62378	-91.66521	America/Guatemala	8925
+		Cornate d'Adda		IT	09					45.62811	9.47378	Europe/Rome	8905
+		Concepcion		PH	06					10.692	123.0608	Asia/Manila	8903
+		Copparo		IT	05					44.89263	11.82287	Europe/Rome	8903
+		Colonia Nicolich		UY	02					-34.81516	-56.02435	America/Montevideo	8902
+		Commerce		US	TX					33.24706	-95.89997	America/Chicago	8892
+		Colonia Segovia		AR	13					-32.8476	-68.71411	America/Argentina/Mendoza	8885
+		Columbia City		US	IN					41.15727	-85.48831	America/Indiana/Indianapolis	8857
+		Concord		US	NY					40.60816	-74.08431	America/New_York	8857
+		Coatepec		MX	15					19.38531	-98.84796	America/Mexico_City	8841
+		Conning Towers-Nautilus Park		US	CT					41.38548	-72.06877	America/New_York	8834
+		Cocachacra		PE	04					-17.08833	-71.7575	America/Lima	8799
+		Conthey		CH	VS					46.2237	7.30283	Europe/Zurich	8792
+		Collingdale		US	PA					39.91178	-75.27713	America/New_York	8792
+		Columbus		US	NJ					40.07261	-74.72072	America/New_York	8783
+		Coruche		PT	18					38.95955	-8.52524	Europe/Lisbon	8776
+		Cowplain		GB	ENG					50.89411	-1.01824	Europe/London	8775
+		Conselve		IT	20					45.23154	11.87498	Europe/Rome	8768
+		Coron		PH	41					11.9986	120.2043	Asia/Manila	8723
+		Cosmorama		BR	27					-20.47778	-49.77778	America/Sao_Paulo	8719
+		Cortez		US	CO					37.34888	-108.58593	America/Denver	8715
+		Costa Volpino		IT	09					45.82768	10.10076	Europe/Rome	8705
+		Coronado		PT	17					41.28544	-8.5632	Europe/Lisbon	8697
+		Concordia Sagittaria		IT	20					45.76118	12.82362	Europe/Rome	8677
+		Corridonia		IT	10					43.24677	13.5069	Europe/Rome	8626
+colonia santa barbara		Colonia Santa Bárbara		MX	30					19.50191	-96.87817	America/Mexico_City	8617
+		Country Club Estates		US	GA					31.21273	-81.46427	America/New_York	8545
+		Cold Springs		US	NV					39.68019	-119.97659	America/Los_Angeles	8544
+colonia rincon viejo		Colonia Rincón Viejo		MX	20					16.88678	-95.04731	America/Mexico_City	8540
+		Conel		PH	12					6.20222	125.18722	Asia/Manila	8519
+		Corvinnegyed		HU	05					47.49021	19.071	Europe/Budapest	8508
+		Corrales		US	NM					35.23782	-106.60669	America/Denver	8502
+		Coswig		DE	14					51.88618	12.45009	Europe/Berlin	8495
+		Cogliate		IT	09					45.64597	9.07884	Europe/Rome	8450
+		Col San Martino		IT	20					45.9002	12.11575	Europe/Rome	8425
+		Coyutla		MX	30					20.2472	-97.65824	America/Mexico_City	8413
+cooper's town		Cooper’s Town		BS	46					26.87137	-77.51131	America/Nassau	8413
+		Comacchio		IT	05					44.69478	12.18194	Europe/Rome	8409
+		Colonia Aurora		AR	14					-27.4737	-54.52416	America/Argentina/Cordoba	8407
+		Congers		US	NY					41.15065	-73.94542	America/New_York	8363
+		Concordia		MX	25					23.28694	-106.06389	America/Mazatlan	8328
+		Congonhinhas		BR	18					-23.55111	-50.55361	America/Sao_Paulo	8320
+		Cosolapa		MX	20					18.60074	-96.6836	America/Mexico_City	8320
+		Colyton		AU	02					-33.78283	150.79679	Australia/Sydney	8285
+		Corbii Mari		RO	16					44.55	25.5	Europe/Bucharest	8257
+		Concord		CA	08					43.80011	-79.48291	America/Toronto	8255
+		Colditz		DE	13					51.12821	12.80295	Europe/Berlin	8249
+		Conover		US	NC					35.70652	-81.21869	America/New_York	8248
+		Coolangatta		AU	04					-28.16944	153.53471	Australia/Brisbane	8245
+		Cotacachi		EC	11					0.29947	-78.26565	America/Guayaquil	8238
+		Coaldale		CA	01					49.7167	-112.61854	America/Edmonton	8215
+		Coronel Murta		BR	15					-16.61889	-42.18222	America/Sao_Paulo	8200
+		Congress Heights		US	DC					38.84289	-77.00025	America/New_York	8180
+		Coluna		BR	15					-18.23389	-42.84028	America/Sao_Paulo	8163
+		Colonial Acres		CA	08					43.50107	-80.51774	America/Toronto	8163
+		Colonia Emiliano Zapata		MX	06					28.37134	-105.61172	America/Chihuahua	8161
+		Copoya		MX	05					16.71191	-93.12089	America/Mexico_City	8160
+		Coccaglio		IT	09					45.56399	9.97224	Europe/Rome	8135
+		Covelong		IN	25					12.78653	80.25065	Asia/Kolkata	8124
+		Coronel Moldes		AR	05					-33.622	-64.59702	America/Argentina/Cordoba	8104
+		Cordova Bay		CA	02					48.51667	-123.36667	America/Vancouver	8100
+concepcion chiquirichapa		Concepción Chiquirichapa		GT	13					14.8551	-91.6236	America/Guatemala	8080
+		Collecchio		IT	05					44.75197	10.2154	Europe/Rome	7988
+		Cotnari		RO	23					47.35	26.98333	Europe/Bucharest	7985
+		Conshohocken		US	PA					40.07928	-75.30157	America/New_York	7956
+		Coulaines		FR	52					48.02409	0.20411	Europe/Paris	7912
+		Colonie		US	NY					42.71786	-73.83346	America/New_York	7906
+		Colares		PT	14					38.79921	-9.44691	Europe/Lisbon	7905
+coppenbruegge		Coppenbrügge		DE	06					52.11852	9.5487	Europe/Berlin	7901
+		Comines		BE	WAL					50.7754	3.00119	Europe/Brussels	7899
+		Concordia		MX	07					25.78034	-103.11588	America/Monterrey	7858
+		Corod		RO	18					45.9	27.61667	Europe/Bucharest	7855
+concepcion de ataco		Concepción de Ataco		SV	01					13.87028	-89.84861	America/El_Salvador	7797
+cocorit		Cócorit		MX	26					27.5765	-109.95919	America/Hermosillo	7752
+		Condom		FR	76					43.95816	0.37199	Europe/Paris	7732
+		Collaroy		AU	02					-33.73205	151.30118	Australia/Sydney	7730
+		Comana		RO	42					44.17056	26.145	Europe/Bucharest	7717
+cobena		Cobeña		ES	29					40.56667	-3.5	Europe/Madrid	7702
+		Coutras		FR	75					45.04067	-0.12886	Europe/Paris	7682
+		Colipapa		PH	06					9.4726	122.5616	Asia/Manila	7680
+		Coristanco		ES	58					43.2	-8.75	Europe/Madrid	7674
+		Cornedo Vicentino		IT	20					45.61626	11.33225	Europe/Rome	7654
+		Colenso		ZA	02					-28.73933	29.82582	Africa/Johannesburg	7653
+		Colinton		GB	SCT					55.90739	-3.25609	Europe/London	7637
+		Costa Teguise		ES	53					28.99838	-13.49911	Atlantic/Canary	7629
+		Corralejos		ES	29					40.46414	-3.60727	Europe/Madrid	7626
+cornesti		Corneşti		RO	16					44.78333	25.86667	Europe/Bucharest	7616
+		Corella		ES	32					42.11507	-1.78563	Europe/Madrid	7576
+		Coronel Vidal		AR	01					-37.44652	-57.72939	America/Argentina/Buenos_Aires	7575
+		Cornillon		HT	11					18.67546	-71.95271	America/Port-au-Prince	7572
+		Confederation Park		CA	11					52.14032	-106.73673	America/Regina	7571
+		Coburg North		AU	07					-37.72867	144.96134	Australia/Melbourne	7562
+		Country Club Estates		US	GA					33.98928	-83.4096	America/New_York	7555
+		Corning		US	CA					39.92766	-122.17916	America/Los_Angeles	7548
+		Cordisburgo		BR	15					-19.125	-44.32083	America/Sao_Paulo	7547
+		Cordeiros		BR	05					-15.03861	-41.93472	America/Bahia	7546
+		Corumbiara		BR	24					-12.96194	-60.88667	America/Porto_Velho	7519
+		Connellsville		US	PA					40.01785	-79.58948	America/New_York	7515
+		Coxen Hole		HN	11					16.31553	-86.53966	America/Tegucigalpa	7514
+		Collado Mediano		ES	29					40.69326	-4.0228	Europe/Madrid	7463
+		Commentry		FR	84					46.28876	2.74163	Europe/Paris	7461
+		Cotati		US	CA					38.32686	-122.70721	America/Los_Angeles	7445
+		Coracora		PE	05					-15.03333	-73.78333	America/Lima	7420
+		Collie		AU	08					-33.36206	116.15617	Australia/Perth	7396
+		College Park		CA	02					49.28199	-122.87865	America/Vancouver	7396
+		Corbin		US	KY					36.9487	-84.09688	America/New_York	7389
+		Cohasset		US	MA					42.24177	-70.80365	America/New_York	7388
+		Colonia		FM	04					9.51638	138.12167	Pacific/Chuuk	7371
+		Confins		BR	15					-19.6325	-43.98278	America/Sao_Paulo	7350
+		Collinsville		US	VA					36.71514	-79.91532	America/New_York	7335
+		Coahuayana de Hidalgo		MX	16					18.70358	-103.66271	America/Mexico_City	7307
+coronel marcelino mariduena		Coronel Marcelino Maridueña		EC	10					-2.21025	-79.43734	America/Guayaquil	7303
+		Codegua		CL	08					-34.03563	-70.66876	America/Santiago	7290
+		Cornu Luncii		RO	34					47.46667	26.15	Europe/Bucharest	7288
+		Coatepec Harinas		MX	15					18.89492	-99.72153	America/Mexico_City	7243
+conego marinho		Cônego Marinho		BR	15					-15.29417	-44.41806	America/Sao_Paulo	7237
+		Coronation Park		CA	11					50.476	-104.623	America/Regina	7235
+		Corte		FR	94					42.30956	9.14917	Europe/Paris	7217
+concepcion del oro		Concepción del Oro		MX	32					24.61317	-101.42048	America/Mexico_City	7210
+		Cojasca		RO	16					44.71667	25.85	Europe/Bucharest	7205
+		Colico Piano		IT	09					46.13205	9.37714	Europe/Rome	7204
+		Cotgrave		GB	ENG					52.90859	-1.03752	Europe/London	7203
+colakli		Çolaklı		TR	07					36.83739	31.31842	Europe/Istanbul	7190
+		Colindres		ES	39					43.39667	-3.45361	Europe/Madrid	7179
+		Cornubia		AU	04					-27.66667	153.21667	Australia/Brisbane	7173
+		Colmenarejo		ES	29					40.56063	-4.01713	Europe/Madrid	7173
+		Conkal		MX	31					21.07499	-89.51945	America/Merida	7173
+		Cougar Ridge		CA	01					51.07113	-114.20842	America/Edmonton	7150
+		Commercy		FR	44					48.76128	5.59067	Europe/Paris	7138
+		Cottesloe		AU	08					-31.99426	115.75816	Australia/Perth	7136
+		Columbia Hills		CA	08					43.46987	-80.60084	America/Toronto	7125
+		Cordun		RO	28					46.95	26.86667	Europe/Bucharest	7124
+		Coimbra		BR	15					-20.85667	-42.80278	America/Sao_Paulo	7117
+		Colorno		IT	05					44.92572	10.37361	Europe/Rome	7106
+copalau		Copălău		RO	07					47.61667	26.83333	Europe/Bucharest	7086
+		Corredor		CR	07					8.64002	-82.946	America/Costa_Rica	7084
+coelbe		Cölbe		DE	05					50.85098	8.78092	Europe/Berlin	7083
+		Cove		GB	SCT					57.1	-2.08333	Europe/London	7060
+		Cogealac		RO	14					44.55	28.56667	Europe/Bucharest	7046
+		Coteau-du-Lac		CA	10					45.30008	-74.18253	America/Toronto	7044
+		Colombia		CO	16					3.37606	-74.8015	America/Bogota	7040
+		Cologne		IT	09					45.57862	9.9418	Europe/Rome	7032
+		Collingwood Park		AU	04					-27.61282	152.86008	Australia/Brisbane	7022
+		Coaticook		CA	10					45.13339	-71.79907	America/Toronto	7021
+colon		Colón		MX	22					20.78299	-100.05005	America/Mexico_City	7014
+		Comandante Nicanor Otamendi		AR	01					-38.11055	-57.84125	America/Argentina/Buenos_Aires	6991
+		Colmenar de Oreja		ES	29					40.10675	-3.38547	Europe/Madrid	6968
+cosereni		Coşereni		RO	22					44.68333	26.56667	Europe/Bucharest	6957
+		Colombiera-Molicciara		IT	08					44.0875	10.01037	Europe/Rome	6945
+		Couzeix		FR	75					45.87645	1.23842	Europe/Paris	6942
+		Colonial Heights		US	TN					36.4851	-82.5032	America/New_York	6934
+concepcion de la sierra		Concepción de la Sierra		AR	14					-27.98225	-55.5208	America/Argentina/Cordoba	6933
+		Cortland		US	OH					41.33033	-80.72536	America/New_York	6927
+		Constantia		ZA	11					-34.03139	18.41833	Africa/Johannesburg	6922
+		Costa del Este		AR	01					-36.61122	-56.69327	America/Argentina/Buenos_Aires	6916
+		Copalillo		MX	12					18.03298	-99.04166	America/Mexico_City	6910
+concepcion		Concepción		BO	08					-16.43333	-60.9	America/La_Paz	6900
+		Coacotla		MX	30					17.9358	-94.66422	America/Mexico_City	6873
+		Contes		FR	93					43.81278	7.31444	Europe/Paris	6864
+coyuca de catalan		Coyuca de Catalán		MX	12					18.32461	-100.6989	America/Mexico_City	6857
+		Coronon		PH	11					6.87917	125.44889	Asia/Manila	6854
+		Cottage Grove		US	WI					43.07611	-89.19956	America/Chicago	6854
+		Cookhouse		ZA	05					-32.74322	25.80037	Africa/Johannesburg	6837
+		Coacoatzintla		MX	30					19.65163	-96.94043	America/Mexico_City	6832
+con son		Côn Sơn		VN	79					8.68641	106.60824	Asia/Ho_Chi_Minh	6800
+		Cot		CR	02					9.89472	-83.8745	America/Costa_Rica	6784
+co to		Cô Tô		VN	22					20.97268	107.76578	Asia/Bangkok	6778
+		Cos Cob		US	CT					41.03343	-73.59957	America/New_York	6770
+		Concepcion		PH	06					11.2161	123.1073	Asia/Manila	6769
+cojumatlan de regules		Cojumatlán de Régules		MX	16					20.11829	-102.85149	America/Mexico_City	6763
+		Commerce		US	GA					34.204	-83.45711	America/New_York	6762
+		Constantina		ES	51					37.86667	-5.61667	Europe/Madrid	6757
+		Codigoro		IT	05					44.83093	12.11073	Europe/Rome	6752
+		Conquista		BR	15					-19.93722	-47.54167	America/Sao_Paulo	6694
+		Cooloongup		AU	08					-32.295	115.78	Australia/Perth	6670
+		Combani		YT	97611					-12.8	45.16667	Indian/Mayotte	6665
+		Comercinho		BR	15					-16.29611	-41.79333	America/Sao_Paulo	6660
+colombia		Colômbia		BR	27					-20.17583	-48.68889	America/Sao_Paulo	6629
+		Concordia		CO	38					9.83545	-74.45548	America/Bogota	6624
+		Copala		MX	12					16.60758	-98.97797	America/Mexico_City	6619
+		Cootamundra		AU	02					-34.64095	148.02838	Australia/Sydney	6618
+		Cologny		CH	GE					46.21672	6.18041	Europe/Zurich	6617
+		Country Hills West		CA	08					43.41111	-80.48653	America/Toronto	6615
+		Courtry		FR	11					48.91906	2.60431	Europe/Paris	6610
+cordoba		Córdoba		CO	35					9.58612	-74.82705	America/Bogota	6597
+		Cognin		FR	84					45.55952	5.89113	Europe/Paris	6577
+cosala		Cosalá		MX	25					24.41144	-106.69204	America/Mazatlan	6577
+		Cornwall		CA	09					46.22652	-63.21809	America/Halifax	6574
+		Cochituate		US	MA					42.32093	-71.36423	America/New_York	6569
+		Colina		ES	29					40.45805	-3.66031	Europe/Madrid	6569
+		Corlim		IN	33					15.49611	73.93387	Asia/Kolkata	6568
+		Cooma		AU	02					-36.23517	149.12408	Australia/Sydney	6555
+copainala		Copainalá		MX	05					17.09331	-93.21063	America/Mexico_City	6550
+		Cove		GB	ENG					51.29547	-0.79076	Europe/London	6548
+cosmesti		Cosmeşti		RO	18					45.87017	27.31115	Europe/Bucharest	6526
+		Corni		RO	07					47.65	26.58333	Europe/Bucharest	6521
+		Constancia		MX	25					25.96588	-108.9034	America/Mazatlan	6500
+cofradia		Cofradía		MX	08					19.43333	-103.55	America/Mexico_City	6495
+		Colombelles		FR	28					49.2049	-0.29571	Europe/Paris	6493
+		Collinsville		US	OK					36.36454	-95.83888	America/Chicago	6492
+		Corbie		FR	32					49.90672	2.50682	Europe/Paris	6486
+		Cormontreuil		FR	44					49.21667	4.05	Europe/Paris	6479
+		Covedale		US	OH					39.12117	-84.60633	America/New_York	6447
+		Cocalinho		BR	14					-14.39722	-50.99583	America/Sao_Paulo	6428
+		Corrimal		AU	02					-34.37864	150.90356	Australia/Sydney	6424
+		Corry		US	PA					41.92033	-79.64033	America/New_York	6420
+		Cox		ES	60					38.14164	-0.88736	Europe/Madrid	6411
+		Condor		BR	23					-28.20778	-53.48722	America/Sao_Paulo	6406
+		Cocal dos Alves		BR	20					-3.60147	-41.44311	America/Fortaleza	6386
+		Concord West		AU	02					-33.84809	151.08609	Australia/Sydney	6378
+		Countesthorpe		GB	ENG					52.55379	-1.14526	Europe/London	6377
+		Cori		IT	07					41.64358	12.91121	Europe/Rome	6376
+conde-sur-noireau		Condé-sur-Noireau		FR	28					48.84881	-0.55214	Europe/Paris	6364
+copan ruinas		Copán Ruinas		HN	05					14.83936	-89.15583	America/Tegucigalpa	6336
+		Coalisland		GB	NIR					54.5418	-6.70166	Europe/London	6323
+coxcatlan		Coxcatlán		MX	21					18.26709	-97.15078	America/Mexico_City	6300
+		Columbiana		US	OH					40.88839	-80.69396	America/New_York	6291
+		Corte Franca		IT	09					45.62998	9.98846	Europe/Rome	6282
+		Courdimanche		FR	11					49.03513	2.00096	Europe/Paris	6256
+		Columbia		US	MS					31.25184	-89.83758	America/Chicago	6229
+		Conley		US	GA					33.64483	-84.32576	America/New_York	6228
+		College Park		CA	11					52.12143	-106.59478	America/Regina	6208
+courcelles-les-lens		Courcelles-lès-Lens		FR	32					50.41667	3.01667	Europe/Paris	6205
+cofradia de juarez		Cofradía de Juárez		MX	08					18.96128	-103.95559	America/Mexico_City	6202
+		Conjunto Urbano la Loma I		MX	15					19.32639	-99.73194	America/Mexico_City	6192
+		Collepasso		IT	13					40.07115	18.16222	Europe/Rome	6178
+		Cold Spring		US	KY					39.02173	-84.43994	America/New_York	6170
+colonia do gurgueia		Colônia do Gurguéia		BR	20					-8.18194	-43.79194	America/Fortaleza	6150
+		Cobram		AU	07					-35.92069	145.64066	Australia/Melbourne	6148
+		Coronel Bicaco		BR	23					-27.71556	-53.70139	America/Sao_Paulo	6144
+corrego fundo		Córrego Fundo		BR	15					-20.44917	-45.555	America/Sao_Paulo	6133
+		Cosrou		CI	82					5.31906	-4.65889	Africa/Abidjan	6108
+		Concordia		MF	00					18.06489	-63.07794	America/Marigot	6102
+		Colonia Venustiano Carranza		MX	02					32.23017	-115.16751	America/Tijuana	6098
+		Cospicua		MT	06					35.88556	14.5275	Europe/Malta	6096
+		Corund		RO	20					46.46667	25.18333	Europe/Bucharest	6091
+concepcion tutuapa		Concepción Tutuapa		GT	17					15.2394	-91.8446	America/Guatemala	6006
+		Countryside		US	IL					41.78281	-87.87811	America/Chicago	6002
+		Cova da Moura		PT	14					39.05609	-9.34787	Europe/Lisbon	6000
+		Copacabana		BO	04					-16.1699	-69.07919	America/La_Paz	6000
+		Coulogne		FR	32					50.92463	1.88137	Europe/Paris	5979
+		Cogoleto		IT	08					44.38996	8.64692	Europe/Rome	5955
+		Corcova		RO	26					44.7	23.05	Europe/Bucharest	5946
+		Colusa		US	CA					39.21433	-122.00942	America/Los_Angeles	5935
+		Collombey		CH	VS					46.27385	6.94789	Europe/Zurich	5926
+		Cocoa West		US	FL					28.35942	-80.77109	America/New_York	5925
+		Cottenham		GB	ENG					52.28743	0.1254	Europe/London	5903
+coronel juan sola		Coronel Juan Solá		AR	17					-23.46667	-62.88333	America/Argentina/Salta	5876
+		Country Homes		US	WA					47.7485	-117.40439	America/Los_Angeles	5841
+		Contulmo		CL	06					-38.01556	-73.22991	America/Santiago	5838
+concepcion del bermejo		Concepción del Bermejo		AR	03					-26.60036	-60.94624	America/Argentina/Cordoba	5830
+		Colinas del Roble		MX	14					20.50417	-103.39833	America/Mexico_City	5830
+		Coco		PR	123					18.00719	-66.25933	America/Puerto_Rico	5803
+		Cormons		IT	06					45.95531	13.46683	Europe/Rome	5795
+		Corcolle		IT	07					41.90421	12.73654	Europe/Rome	5788
+		Condon		AU	04					-19.32968	146.71663	Australia/Brisbane	5777
+		Coatepeque		SV	11					13.92861	-89.50417	America/El_Salvador	5773
+concepcion jolalpan		Concepción Jolalpan		MX	15					19.58456	-98.84564	America/Mexico_City	5761
+		Coltauco		CL	08					-34.28846	-71.08374	America/Santiago	5755
+copalnic manastur		Copalnic Mănăştur		RO	25					47.5	23.68333	Europe/Bucharest	5747
+		Corral de Almaguer		ES	54					39.75987	-3.16452	Europe/Madrid	5743
+		Colovale		IN	33					15.63522	73.82426	Asia/Kolkata	5723
+		Coedpoeth		GB	WLS					53.05391	-3.06234	Europe/London	5723
+courthezon		Courthézon		FR	93					44.0876	4.88407	Europe/Paris	5723
+		Cochirleanca		RO	11					45.21667	27.03333	Europe/Bucharest	5712
+		Coqueiro Seco		BR	02					-9.63833	-35.80306	America/Maceio	5700
+		Cornuda		IT	20					45.83152	12.00598	Europe/Rome	5699
+		Corunna		CA	08					42.88338	-82.43313	America/Toronto	5686
+		Cournonterral		FR	76					43.55889	3.72	Europe/Paris	5682
+		Corona de Tucson		US	AZ					31.96536	-110.77564	America/Phoenix	5675
+		Costa Calma		ES	53					28.16155	-14.22691	Atlantic/Canary	5670
+		Cockenzie		GB	SCT					55.96823	-2.96562	Europe/London	5660
+		Covington		US	VA					37.79346	-79.99395	America/New_York	5658
+		Comandante Fontana		AR	09					-25.3354	-59.6825	America/Argentina/Cordoba	5655
+		Coronel Domingos Soares		BR	18					-26.22778	-52.03194	America/Sao_Paulo	5649
+		Coldstream Homestead Montebello		US	MD					39.32294	-76.59547	America/New_York	5638
+		Coursan		FR	76					43.2337	3.05712	Europe/Paris	5632
+		Corujeira de Dentro		PT	10					32.66667	-16.91667	Atlantic/Madeira	5627
+		Colonia Menno		PY	24					-22.36667	-59.81667	America/Asuncion	5615
+		Corbeni		RO	03					45.3	24.65	Europe/Bucharest	5613
+		Coral Springs		CA	01					51.10139	-113.93056	America/Edmonton	5610
+constanti		Constantí		ES	56					41.15392	1.21262	Europe/Madrid	5597
+		Coopers Plains		AU	04					-27.56463	153.04067	Australia/Brisbane	5596
+		Coraopolis		US	PA					40.5184	-80.16672	America/New_York	5590
+		Convoy Place		CA	07					44.66785	-63.61431	America/Halifax	5581
+		Combee Settlement		US	FL					28.05835	-81.90536	America/New_York	5577
+		Corcoran		US	MN					45.09524	-93.54746	America/Chicago	5552
+		Colorines		MX	15					19.17804	-100.2177	America/Mexico_City	5543
+		Colnbrook		GB	ENG					51.48384	-0.52142	Europe/London	5528
+		Corsano		IT	13					39.88911	18.36747	Europe/Rome	5526
+		Columbio		PH	12					6.69639	124.93722	Asia/Manila	5516
+couto magalhaes		Couto Magalhães		BR	31					-8.36102	-49.17784	America/Araguaina	5515
+		Coal City		US	IL					41.28781	-88.28562	America/Chicago	5489
+		College Heights		CA	08					48.44072	-89.23475	America/Toronto	5476
+		Colceag		RO	30					44.95	26.35	Europe/Bucharest	5473
+		Comstock Northwest		US	MI					42.32182	-85.51759	America/Detroit	5455
+		Connell		US	WA					46.66347	-118.86111	America/Los_Angeles	5446
+		Cortina d'Ampezzo		IT	20					46.5369	12.13903	Europe/Rome	5423
+		Cookham		GB	ENG					51.55936	-0.7081	Europe/London	5422
+		Colby		US	KS					39.39584	-101.05238	America/Chicago	5417
+cosesti		Coşeşti		RO	03					45.06667	24.86667	Europe/Bucharest	5416
+conceicao do para		Conceição do Pará		BR	15					-19.75306	-44.89667	America/Sao_Paulo	5415
+coka		Čoka		RS	VO					45.9425	20.14333	Europe/Belgrade	5414
+		Corigliano Calabro		IT	03					39.59553	16.51907	Europe/Rome	5402
+comisani		Comişani		RO	16					44.88333	25.58333	Europe/Bucharest	5401
+		Coroados		BR	27					-21.35194	-50.28139	America/Sao_Paulo	5400
+		Cochrane		CA	08					49.06689	-81.03307	America/Toronto	5390
+		Confey		IE	L					53.37923	-6.49052	Europe/Dublin	5389
+		Cooranbong		AU	02					-33.07622	151.45409	Australia/Sydney	5377
+		Contra Costa Centre		US	CA					37.92752	-122.05786	America/Los_Angeles	5364
+		Combourg		FR	53					48.40883	-1.75146	Europe/Paris	5362
+copsa mica		Copşa Mică		RO	33					46.11667	24.25	Europe/Bucharest	5349
+		Cookshire-Eaton		CA	10					45.41675	-71.6324	America/Toronto	5344
+cotusca		Coţuşca		RO	07					48.13333	26.85	Europe/Bucharest	5333
+		Corbasca		RO	04					46.28333	27.16667	Europe/Bucharest	5328
+		Corowa		AU	02					-35.99704	146.38552	Australia/Sydney	5317
+		Corigliano d'Otranto		IT	13					40.15925	18.25598	Europe/Rome	5313
+		Comblain-au-Pont		BE	WAL					50.47488	5.57711	Europe/Brussels	5308
+		Costa de Araujo		AR	13					-32.75828	-68.4011	America/Argentina/Mendoza	5306
+		Coevering		NL	06					51.41742	5.57463	Europe/Amsterdam	5290
+		Collegeville		US	PA					40.18566	-75.45157	America/New_York	5287
+		Cornebarrieu		FR	76					43.64967	1.32588	Europe/Paris	5256
+coralici		Ćoralići		BA	01					45.00694	15.87194	Europe/Sarajevo	5223
+		Concordia		US	KS					39.57084	-97.66254	America/Chicago	5218
+		Cochem		DE	08					50.14511	7.16379	Europe/Berlin	5215
+		Coolbellup		AU	08					-32.08124	115.80606	Australia/Perth	5209
+		Coolidge Corner		US	MA					42.34593	-71.1245	America/New_York	5197
+		Corbu		RO	14					44.38333	28.65	Europe/Bucharest	5180
+		Couva		TT	CTT					10.42248	-61.46748	America/Port_of_Spain	5178
+		Coronel Moldes		AR	17					-25.28041	-65.47788	America/Argentina/Salta	5177
+		Conduaga		PH	41					8.862	117.4893	Asia/Manila	5164
+		Corlette		AU	02					-32.72014	152.10846	Australia/Sydney	5147
+		Cosio Valtellino		IT	09					46.13509	9.55164	Europe/Rome	5135
+		Cotronei		IT	03					39.15935	16.77688	Europe/Rome	5121
+		Coronel Ezequiel		BR	22					-6.3825	-36.21472	America/Fortaleza	5117
+		Colona		US	IL					41.48392	-90.35318	America/Chicago	5100
+		Columbia Falls		US	MT					48.37246	-114.18152	America/Denver	5093
+		Corral		CL	17					-39.8873	-73.43101	America/Santiago	5084
+		Cold Spring Harbor		US	NY					40.87149	-73.45679	America/New_York	5070
+		Cornetu		RO	43					44.34167	25.94083	Europe/Bucharest	5063
+		Cobquecura		CL	18					-36.13251	-72.79401	America/Santiago	5043
+		Cosmopolitan Estate		HK	KYT					22.32161	114.16162	Asia/Hong_Kong	5035
+		Contwig		DE	08					49.25	7.43333	Europe/Berlin	5029
+cosoveni		Coşoveni		RO	17					44.25	23.93333	Europe/Bucharest	5024
+		Comoapan		MX	30					18.40692	-95.17456	America/Mexico_City	5009
+		Conklin		US	NY					42.03424	-75.8038	America/New_York	5008
+		Copthorne		GB	ENG					51.13929	-0.11742	Europe/London	5000
+		Corrego Grande		BR	26					-27.60141	-48.50593	America/Sao_Paulo	5000
+		College Park		CN	30					22.65303	113.83848	Asia/Shanghai	5000
+		Columbus		US	WI					43.33805	-89.01539	America/Chicago	4996
+		College Park East		CA	11					52.11949	-106.57561	America/Regina	4987
+		Concession		ZW	03					-17.38333	30.95	Africa/Harare	4983
+		Cordignano		IT	20					45.94936	12.41567	Europe/Rome	4974
+		Conder		AU	01					-35.45926	149.10422	Australia/Sydney	4971
+		Colby Village		CA	07					44.66509	-63.48483	America/Halifax	4934
+		Congo		BR	17					-7.79694	-36.65972	America/Fortaleza	4933
+conceicao do caninde		Conceição do Canindé		BR	20					-7.87778	-41.59694	America/Fortaleza	4932
+		Colonia Venustiano Carranza		MX	07					28.63861	-100.55667	America/Monterrey	4921
+courpiere		Courpière		FR	84					45.75689	3.54216	Europe/Paris	4918
+		Corinda		AU	04					-27.54381	152.98215	Australia/Brisbane	4915
+		Costuleni		RO	23					47.03333	27.85	Europe/Bucharest	4911
+		Cocal de Telha		BR	20					-4.55889	-41.97222	America/Fortaleza	4911
+		Coxe		AO	19					-8.47825	14.7902	Africa/Luanda	4904
+cosio		Cosío		MX	01					22.36622	-102.301	America/Mexico_City	4898
+		Combinado		BR	31					-12.79194	-46.53889	America/Araguaina	4896
+		Consuelo		PH	07					10.6348	124.301	Asia/Manila	4888
+		Contuboel		GW	01					12.39081	-14.57139	Africa/Bissau	4871
+		Colinas de Plata		MX	13					20.07833	-98.72667	America/Mexico_City	4852
+		Concordia sulla Secchia		IT	05					44.91258	10.98802	Europe/Rome	4832
+		Colorado City		US	AZ					36.99026	-112.97577	America/Phoenix	4832
+		Congonhas do Norte		BR	15					-18.80722	-43.68139	America/Sao_Paulo	4831
+		Country Hills		CA	08					43.415	-80.47389	America/Toronto	4821
+		Comillas		PH	03					15.39833	120.70045	Asia/Manila	4809
+		Cormelles-le-Royal		FR	28					49.15398	-0.33062	Europe/Paris	4808
+		Cologna Veneta		IT	20					45.30777	11.38032	Europe/Rome	4807
+concepcion		Concepción		AR	06					-28.3932	-57.88679	America/Argentina/Cordoba	4800
+codaesti		Codăeşti		RO	38					46.86667	27.75	Europe/Bucharest	4785
+		Corguinho		BR	11					-19.83167	-54.82944	America/Campo_Grande	4783
+		Colchester		US	CT					41.57565	-72.33203	America/New_York	4781
+		Cordilheira Alta		BR	26					-26.98444	-52.60333	America/Sao_Paulo	4781
+cotesti		Coteşti		RO	40					45.65	27.05	Europe/Bucharest	4780
+		Colle Verde		IT	07					41.97694	12.61855	Europe/Rome	4777
+		Cowes		AU	07					-38.45231	145.23865	Australia/Melbourne	4770
+comachuen		Comachuén		MX	16					19.57189	-101.90495	America/Mexico_City	4762
+		Cogua		CO	33					5.06051	-73.97925	America/Bogota	4755
+comlosu mare		Comloşu Mare		RO	36					45.89056	20.62722	Europe/Bucharest	4745
+concepcion de buenos aires		Concepción de Buenos Aires		MX	14					19.97844	-103.26055	America/Mexico_City	4744
+		Coubron		FR	11					48.91667	2.58333	Europe/Paris	4735
+		Coggeshall		GB	ENG					51.87077	0.68536	Europe/London	4727
+		Cottleville		US	MO					38.74616	-90.65401	America/Chicago	4723
+		Colville		US	WA					48.54657	-117.90554	America/Los_Angeles	4719
+		Collaroy Plateau		AU	02					-33.72884	151.29075	Australia/Sydney	4708
+costesti		Costeşti		RO	11					45.05	26.76667	Europe/Bucharest	4704
+		Concepcion		PH	41					12.3975	122.09361	Asia/Manila	4686
+		Colongulo		PH	12					6.33861	124.72167	Asia/Manila	4651
+comerio		Comerío		PR	045					18.21801	-66.226	America/Puerto_Rico	4649
+		Columbia		US	KY					37.10284	-85.30635	America/Chicago	4644
+cosautlan		Cosautlán		MX	30					19.33196	-96.9903	America/Mexico_City	4617
+		Cogo		GQ	08					1.08425	9.693	Africa/Malabo	4607
+		Colonia Elisa		AR	03					-26.93166	-59.51882	America/Argentina/Cordoba	4570
+		Cobleskill		US	NY					42.67785	-74.48542	America/New_York	4566
+		Comarna		RO	23					47.05	27.78333	Europe/Bucharest	4551
+		Consuelo		PH	06					9.9996	122.758	Asia/Manila	4543
+concaran		Concarán		AR	19					-32.56081	-65.24452	America/Argentina/San_Luis	4530
+		Coogee		AU	08					-32.11934	115.7665	Australia/Perth	4525
+		Cordon		PH	02					16.6744	121.4658	Asia/Manila	4514
+		Conches-en-Ouche		FR	28					48.95768	0.94052	Europe/Paris	4506
+		Cours-la-Ville		FR	84					46.1	4.31667	Europe/Paris	4501
+		Coldwater		US	OH					40.47977	-84.62829	America/New_York	4487
+		Conselice		IT	05					44.51163	11.82848	Europe/Rome	4486
+		Cordeaux Heights		AU	02					-34.44043	150.83748	Australia/Sydney	4486
+		Cowpen		GB	ENG					55.12728	-1.54033	Europe/London	4466
+collbato		Collbató		ES	56					41.57009	1.82712	Europe/Madrid	4458
+		Comarapa		BO	08					-17.91537	-64.53163	America/La_Paz	4445
+coignieres		Coignières		FR	11					48.7501	1.92082	Europe/Paris	4439
+		Colliers		KY	00					19.34097	-81.09179	America/Cayman	4426
+		Coronation		ZA	02					-27.66667	31.05	Africa/Johannesburg	4422
+		Colombaro-Timoline		IT	09					45.64405	9.99413	Europe/Rome	4416
+		Cortaillod		CH	NE					46.94306	6.8444	Europe/Zurich	4410
+conceicao de ipanema		Conceição de Ipanema		BR	15					-19.92806	-41.69389	America/Sao_Paulo	4409
+		Cockatoo		AU	07					-37.93677	145.49376	Australia/Melbourne	4408
+		Cornu de Sus		RO	30					45.16667	25.7	Europe/Bucharest	4402
+		Coopertown		US	TN					36.43755	-86.96722	America/Chicago	4401
+		Coleman		US	TX					31.82737	-99.42645	America/Chicago	4393
+		Coningsby		GB	ENG					53.10598	-0.17595	Europe/London	4388
+		Corbi		RO	03					45.28333	24.8	Europe/Bucharest	4381
+		Condat-sur-Vienne		FR	75					45.79336	1.23187	Europe/Paris	4372
+		Cochran		US	GA					32.38683	-83.35461	America/New_York	4363
+		Coopersville		US	MI					43.06391	-85.93477	America/Detroit	4351
+		Cojocna		RO	13					46.75	23.83333	Europe/Bucharest	4336
+contendas do sincora		Contendas do Sincorá		BR	05					-13.76278	-41.04111	America/Bahia	4333
+		Cortland		US	IL					41.92003	-88.6887	America/Chicago	4325
+		Cockrell Hill		US	TX					32.73624	-96.88695	America/Chicago	4316
+		Corgo		ES	58					42.94434	-7.4314	Europe/Madrid	4312
+		Cocula		MX	12					18.23599	-99.66103	America/Mexico_City	4310
+colonia los angeles		Colonia los Ángeles		MX	22					20.53523	-100.48828	America/Mexico_City	4309
+		Collebeato		IT	09					45.58118	10.21017	Europe/Rome	4305
+		Conejos		MX	13					19.97524	-99.24244	America/Mexico_City	4284
+		Coronel Macedo		BR	27					-23.63111	-49.31361	America/Sao_Paulo	4280
+corrego do bom jesus		Córrego do Bom Jesus		BR	15					-22.63028	-46.02	America/Sao_Paulo	4272
+coronel jose dias		Coronel José Dias		BR	20					-8.82613	-42.4788	America/Fortaleza	4250
+couto de magalhaes de minas		Couto de Magalhães de Minas		BR	15					-18.07401	-43.47329	America/Sao_Paulo	4245
+		Cortez		US	FL					27.46921	-82.68621	America/New_York	4241
+coronel joao pessoa		Coronel João Pessoa		BR	22					-6.25972	-38.44361	America/Fortaleza	4237
+		Cochoapa		MX	12					16.72209	-98.37444	America/Mexico_City	4237
+		Cornwall		US	PA					40.2737	-76.40607	America/New_York	4226
+		Cornelia		US	GA					34.51149	-83.52712	America/New_York	4223
+		Corenc		FR	84					45.21889	5.76497	Europe/Paris	4217
+		Cotulla		US	TX					28.43693	-99.23503	America/Chicago	4216
+		Corujeira		PT	17					41.1579	-8.58255	Europe/Lisbon	4200
+		Comanche		US	TX					31.89737	-98.60366	America/Chicago	4197
+corumbatai		Corumbataí		BR	27					-22.22	-47.62583	America/Sao_Paulo	4195
+		Contepec		MX	16					19.95519	-100.16338	America/Mexico_City	4184
+contrexeville		Contrexéville		FR	44					48.18424	5.89572	Europe/Paris	4181
+		Colleverde II		IT	07					41.97533	12.63191	Europe/Rome	4175
+		Cobar		AU	02					-31.49666	145.83439	Australia/Sydney	4173
+		Cockle Bay		NZ	E7					-36.8982	174.94019	Pacific/Auckland	4170
+		Columbiana		US	AL					33.17817	-86.60721	America/Chicago	4168
+		Coxquihui		MX	30					20.18398	-97.58568	America/Mexico_City	4160
+		Compuertas		MX	25					25.84173	-109.01942	America/Mazatlan	4156
+		Cocieri		MD	72					47.3017	29.11755	Europe/Chisinau	4151
+cortegaca		Cortegaça		PT	02					40.94883	-8.6213	Europe/Lisbon	4139
+		Concepcion		PH	03					15.44447	120.8007	Asia/Manila	4131
+corlateni		Corlăteni		RO	07					47.93333	26.55	Europe/Bucharest	4127
+		Coivaras		BR	20					-5.08944	-42.20333	America/Fortaleza	4117
+		Colorado City		US	TX					32.38817	-100.86456	America/Chicago	4117
+		Communay		FR	84					45.60442	4.83488	Europe/Paris	4110
+		Cool		US	CA					38.88722	-121.01472	America/Los_Angeles	4100
+		Cold Spring		US	MN					45.4558	-94.42888	America/Chicago	4094
+		Colonias Unidas		AR	03					-26.69831	-59.63029	America/Argentina/Cordoba	4093
+		Coromandel Valley		AU	05					-35.05	138.61667	Australia/Adelaide	4090
+		Comun Nuovo		IT	09					45.62291	9.662	Europe/Rome	4086
+		Coma-ruga		ES	56					41.17995	1.52538	Europe/Madrid	4074
+		College Park		CA	08					48.39442	-89.29047	America/Toronto	4072
+cordoba		Córdoba		CO	23					4.39107	-75.68682	America/Bogota	4063
+		Courseulles-sur-Mer		FR	28					49.33027	-0.45612	Europe/Paris	4061
+		Condove		IT	12					45.11591	7.30859	Europe/Rome	4057
+		Coroneo		MX	11					20.20001	-100.36546	America/Mexico_City	4024
+		Columbus		US	MN					45.26522	-93.05015	America/Chicago	4007
+		Coecillo		MX	11					20.97709	-101.45042	America/Mexico_City	4002
+colonia revolucion		Colonia Revolución		MX	06					28.24167	-105.44361	America/Chihuahua	3995
+		Coublevie		FR	84					45.35856	5.61146	Europe/Paris	3992
+		Cowan Heights		CA	05					47.53124	-52.77161	America/St_Johns	3985
+		Conchopata		PE	08					-14.46968	-71.19843	America/Lima	3977
+		Cotignola		IT	05					44.38572	11.93852	Europe/Rome	3970
+		Cornimont		FR	44					47.95998	6.83038	Europe/Paris	3966
+conceicao do tocantins		Conceição do Tocantins		BR	31					-12.21861	-47.29833	America/Araguaina	3956
+		Country Lake Estates		US	NJ					39.94262	-74.54404	America/New_York	3943
+		Constitution Hill		AU	02					-33.79259	150.97627	Australia/Sydney	3939
+		Colomi		BO	02					-17.35	-65.86667	America/La_Paz	3921
+corovode		Çorovodë		AL	40					40.50417	20.22722	Europe/Tirane	3918
+coye-la-foret		Coye-la-Forêt		FR	32					49.14233	2.47038	Europe/Paris	3914
+cochamo		Cochamó		CL	14					-41.49752	-72.30789	America/Santiago	3908
+		Coyaima		CO	28					3.79936	-75.19467	America/Bogota	3893
+		Como		AU	02					-33.99941	151.06389	Australia/Sydney	3890
+		Corstorphine		NZ	F7					-45.89838	170.4601	Pacific/Auckland	3890
+		Cocquio		IT	09					45.86288	8.68823	Europe/Rome	3883
+		Conquista d'Oeste		BR	14					-14.54118	-59.54122	America/Cuiaba	3874
+		Conwy		GB	WLS					53.28077	-3.83039	Europe/London	3873
+		Colunga		ES	34					43.48531	-5.27009	Europe/Madrid	3868
+		Coeneo de la Libertad		MX	16					19.82083	-101.58428	America/Mexico_City	3865
+		Cozad		US	NE					40.85973	-99.98734	America/Chicago	3863
+		Coleyville		JM	04					18.20783	-77.50754	America/Jamaica	3860
+		Coquille		US	OR					43.17705	-124.18761	America/Los_Angeles	3858
+		Cottonwood		US	CA					38.65824	-121.97108	America/Los_Angeles	3850
+cotipora		Cotiporã		BR	23					-28.99444	-51.69583	America/Sao_Paulo	3846
+colonia alvaro obregon tlalmimilolpan		Colonia Álvaro Obregón Tlalmimilolpan		MX	15					19.37741	-99.49393	America/Mexico_City	3843
+competa		Cómpeta		ES	51					36.83352	-3.9743	Europe/Madrid	3832
+		Coral Gables		KY	00					19.37329	-81.4142	America/Cayman	3831
+colibasi		Colibaşi		RO	42					44.20222	26.19472	Europe/Bucharest	3823
+		Cogon		PH	06					11.4641	122.803	Asia/Manila	3811
+costeiu		Coşteiu		RO	36					45.74111	21.84917	Europe/Bucharest	3805
+colonia lomas de san ramon (triquis)		Colonia Lomas de San Ramón (Triquis)		MX	02					30.70167	-116.00278	America/Tijuana	3805
+		Cowbridge		GB	WLS					51.46028	-3.44167	Europe/London	3804
+		Coodanup		AU	08					-32.55187	115.75352	Australia/Perth	3801
+		Corbeanca		RO	43					44.6	26.05	Europe/Bucharest	3786
+cordoba		Córdoba		CO	20					0.85362	-77.51817	America/Bogota	3784
+		Costa Masnaga		IT	09					45.76963	9.27632	Europe/Rome	3775
+		Colinas del Aeropuerto		MX	19					25.81705	-100.10258	America/Monterrey	3774
+corumbatai do sul		Corumbataí do Sul		BR	18					-24.10111	-52.11972	America/Sao_Paulo	3760
+contesti		Conţeşti		RO	35					43.8	25.48333	Europe/Bucharest	3754
+		Cooroy		AU	04					-26.41778	152.91149	Australia/Brisbane	3750
+coloso		Colosó		CO	27					9.49477	-75.35271	America/Bogota	3749
+		Coal Valley		US	IL					41.42865	-90.46096	America/Chicago	3748
+		Collinsville		US	CT					41.81288	-72.9201	America/New_York	3746
+		Cosby		GB	ENG					52.55127	-1.19395	Europe/London	3728
+		Cocora		RO	22					44.73333	27.05	Europe/Bucharest	3726
+		Cockburn Town		TC	00					21.46122	-71.14188	America/Grand_Turk	3720
+		Covelo		ES	58					42.23152	-8.363	Europe/Madrid	3710
+		Coacuilco		MX	13					21.10343	-98.58642	America/Mexico_City	3689
+		Corerepe		MX	25					25.62821	-108.71535	America/Mazatlan	3689
+		Courtenay		FR	24					48.03901	3.05851	Europe/Paris	3688
+		Covo		IT	09					45.49906	9.77068	Europe/Rome	3682
+		Copmanthorpe		GB	ENG					53.91419	-1.14209	Europe/London	3674
+		Copperopolis		US	CA					37.98104	-120.64187	America/Los_Angeles	3671
+		Country Hills		CA	01					51.16359	-114.05468	America/Edmonton	3660
+		Cortemaggiore		IT	05					44.99185	9.92844	Europe/Rome	3659
+		Colonia 2 de Septiembre		MX	15					19.70056	-99.11667	America/Mexico_City	3656
+		Cottage		MU	19					-20.05972	57.62917	Indian/Mauritius	3646
+		Columbus		US	TX					29.70662	-96.53969	America/Chicago	3629
+		Colonna		IT	07					41.83454	12.75495	Europe/Rome	3620
+costesti		Costeşti		RO	39					45.15	24.06667	Europe/Bucharest	3616
+		Condrieu		FR	84					45.463	4.76765	Europe/Paris	3615
+		Componistenkwartier		NL	03					52.18977	5.96609	Europe/Amsterdam	3615
+coulanges-les-nevers		Coulanges-lès-Nevers		FR	27					47.00509	3.18756	Europe/Paris	3610
+		Coto Laurel		PR	113					18.04969	-66.55128	America/Puerto_Rico	3606
+		Cobblebank		AU	07					-37.70636	144.60199	Australia/Melbourne	3601
+		Courtown		IE	L					52.64424	-6.22899	Europe/Dublin	3591
+coqui		Coquí		PR	123					17.97413	-66.22711	America/Puerto_Rico	3590
+		Contrecoeur		CA	10					45.85008	-73.23245	America/Toronto	3587
+		Connolly		AU	08					-31.74864	115.75053	Australia/Perth	3586
+colonias nuevo mexico		Colonias Nuevo México		MX	11					20.98502	-101.48389	America/Mexico_City	3585
+colonia benitez		Colonia Benítez		AR	03					-27.33026	-58.94579	America/Argentina/Cordoba	3584
+		Colonial Beach		US	VA					38.25457	-76.96358	America/New_York	3580
+		Cortes de la Frontera		ES	51					36.6171	-5.34266	Europe/Madrid	3579
+		Country Squire Lakes		US	IN					39.03478	-85.69858	America/Indiana/Indianapolis	3571
+		Colonia el Salado		MX	15					19.58389	-98.99139	America/Mexico_City	3567
+conceicao da barra de minas		Conceição da Barra de Minas		BR	15					-21.1287	-44.47304	America/Sao_Paulo	3560
+		Cornelia		ZA	03					-27.23227	28.85226	Africa/Johannesburg	3551
+costisa		Costişa		RO	28					46.75	26.65	Europe/Bucharest	3540
+		Combined Locks		US	WI					44.26582	-88.31427	America/Chicago	3532
+		Colotlipa		MX	12					17.41242	-99.16709	America/Mexico_City	3531
+		Collesalvetti		IT	16					43.59073	10.47523	Europe/Rome	3530
+		Comani		RO	29					44.18286	24.4916	Europe/Bucharest	3528
+		Coxhoe		GB	ENG					54.71475	-1.50356	Europe/London	3522
+		Collegeville		US	MN					45.59441	-94.36305	America/Chicago	3516
+		Colonia Lealtad		MX	30					17.96306	-94.9025	America/Mexico_City	3507
+contratacion		Contratación		CO	26					6.29005	-73.47354	America/Bogota	3505
+coqueiro castelao		Coqueiro Castelão		CV	14					14.93554	-23.4953	Atlantic/Cape_Verde	3497
+collonges-sous-saleve		Collonges-sous-Salève		FR	84					46.1416	6.15372	Europe/Paris	3493
+		Coronel Xavier Chaves		BR	15					-21.02444	-44.2233	America/Sao_Paulo	3486
+		Combapata		PE	08					-14.10111	-71.42944	America/Lima	3472
+		Copa		CI	82					6.24298	-4.11802	Africa/Abidjan	3472
+		Conselheiro Mairinck		BR	18					-23.62972	-50.16861	America/Sao_Paulo	3461
+		Cooks Hill		AU	02					-32.93244	151.77114	Australia/Sydney	3461
+		Colbitz		DE	14					52.31708	11.60534	Europe/Berlin	3443
+		Condobolin		AU	02					-33.08877	147.15139	Australia/Sydney	3440
+coana		Coaña		ES	34					43.51392	-6.75527	Europe/Madrid	3440
+		Confignon		CH	GE					46.17341	6.08437	Europe/Zurich	3425
+		Colden Common		GB	ENG					50.99483	-1.31143	Europe/London	3419
+costestii din vale		Costeştii din Vale		RO	16					44.65	25.48333	Europe/Bucharest	3417
+		Conguaco		GT	11					14.04417	-90.03111	America/Guatemala	3415
+		Cornu de Jos		RO	30					45.15665	25.70452	Europe/Bucharest	3410
+		Collesano		IT	15					37.91809	13.93702	Europe/Rome	3409
+		Contres		FR	24					47.41754	1.42849	Europe/Paris	3406
+		Corunna		US	MI					42.98197	-84.11775	America/Detroit	3404
+		Cocheren		FR	44					49.14384	6.85649	Europe/Paris	3378
+		Colonia Santa Cecilia (La Sauceda)		MX	14					21.2525	-102.35139	America/Mexico_City	3369
+		County Park		CA	08					48.45835	-89.24668	America/Toronto	3367
+		Coonabarabran		AU	02					-31.27734	149.27904	Australia/Sydney	3350
+		Combrit		FR	53					47.88719	-4.16051	Europe/Paris	3339
+		Consuegra		PH	08					11.2976	124.5124	Asia/Manila	3337
+colonia lazaro cardenas (los hornos)		Colonia Lázaro Cárdenas (Los Hornos)		MX	15					19.63167	-99.15333	America/Mexico_City	3337
+		Corral Nuevo		MX	30					18.11461	-95.11542	America/Mexico_City	3335
+		Colombier		MF	00					18.07193	-63.0601	America/Marigot	3335
+colinas de santa cruz segunda seccion		Colinas de Santa Cruz Segunda Sección		MX	22					20.62361	-100.46667	America/Mexico_City	3326
+colonia baron		Colonia Barón		AR	11					-36.15361	-63.8552	America/Argentina/Salta	3317
+		Cottonwood		US	CA					40.38571	-122.28084	America/Los_Angeles	3316
+		Colonia Libertad		MX	30					19.67748	-97.21312	America/Mexico_City	3308
+concepcion		Concepción		GT	19					14.78417	-91.14754	America/Guatemala	3292
+		Cornereva		RO	12					45.06667	22.41667	Europe/Bucharest	3291
+		Colonia Gustavo Baz Prada		MX	15					19.42139	-99.01361	America/Mexico_City	3291
+concepcion batres		Concepción Batres		SV	14					13.35	-88.36667	America/El_Salvador	3286
+		Cornville		US	AZ					34.7178	-111.92154	America/Phoenix	3280
+cotofanesti		Coţofăneşti		RO	04					46.15	26.98333	Europe/Bucharest	3279
+		Coach Hill		CA	01					51.05618	-114.18005	America/Edmonton	3275
+colon		Colón		CO	22					1.19034	-76.97369	America/Bogota	3269
+collegien		Collégien		FR	11					48.83571	2.67365	Europe/Paris	3261
+		Colorado		BR	23					-28.52389	-52.99417	America/Sao_Paulo	3258
+		Coundon		GB	ENG					54.6628	-1.62688	Europe/London	3256
+		Colonia Nueva Era		MX	02					30.50667	-115.9225	America/Tijuana	3256
+		Colonel Light Gardens		AU	05					-34.98628	138.59746	Australia/Adelaide	3238
+		Comaltepec		MX	21					19.85893	-97.59938	America/Mexico_City	3236
+		Colonia Valdense		UY	04					-34.33957	-57.26246	America/Montevideo	3235
+		Coplay		US	PA					40.6701	-75.49546	America/New_York	3229
+		Colmenar		ES	51					36.90519	-4.33557	Europe/Madrid	3227
+		Costabissara		IT	20					45.58252	11.48529	Europe/Rome	3217
+		Colonia Emiliano Zapata		MX	15					19.39111	-99.52528	America/Mexico_City	3213
+		Cogon		PH	07					10.26778	123.75861	Asia/Manila	3204
+cordislandia		Cordislândia		BR	15					-21.7925	-45.70083	America/Sao_Paulo	3200
+		Colombella		IT	18					43.15262	12.48239	Europe/Rome	3199
+		Concepcion		PH	03					15.22089	120.83114	Asia/Manila	3196
+cozmesti		Cozmeşti		RO	23					46.88333	27.98333	Europe/Bucharest	3192
+costesti		Costeşti		RO	38					46.5	27.75	Europe/Bucharest	3192
+		Coapilla		MX	05					17.13024	-93.15876	America/Merida	3187
+		Colomars		FR	93					43.7632	7.22191	Europe/Paris	3185
+		Coolaroo		AU	07					-37.65675	144.9346	Australia/Melbourne	3181
+		Cociuba Mare		RO	05					46.73333	22.0	Europe/Bucharest	3173
+		Cooktown		AU	04					-15.4657	145.24984	Australia/Brisbane	3173
+		Collioure		FR	76					42.52462	3.08235	Europe/Paris	3171
+cotu vames		Cotu Vameș		RO	28					46.906	26.95535	Europe/Bucharest	3168
+		Corning		US	AR					36.40784	-90.57983	America/Chicago	3162
+		Corinto		SV	08					13.81083	-87.97139	America/El_Salvador	3160
+		Corral de Barrancos		MX	01					21.95028	-102.33222	America/Mexico_City	3158
+		Coarnele Caprei		RO	23					47.38333	27.1	Europe/Bucharest	3156
+		Comillas Norte		PH	01					16.959	120.7469	Asia/Manila	3148
+		Columbus		US	KS					37.16923	-94.84412	America/Chicago	3146
+coahuitlan		Coahuitlán		MX	30					20.26027	-97.72972	America/Mexico_City	3145
+		Corydon		US	IN					38.21201	-86.12192	America/Kentucky/Louisville	3144
+		Consuelo		PH	10					8.90167	125.1875	Asia/Manila	3128
+		Corral Falso		MX	12					18.24472	-100.56	America/Mexico_City	3123
+		Compton		GB	ENG					51.21223	-0.78325	Europe/London	3120
+		Cosina		PH	10					8.10611	124.61972	Asia/Manila	3117
+		Corcagnano		IT	05					44.72103	10.30271	Europe/Rome	3115
+		Cocobeach		GA	01					1.00019	9.58229	Africa/Libreville	3114
+conde-sur-vire		Condé-sur-Vire		FR	28					49.05	-1.03333	Europe/Paris	3114
+copandaro de galeana		Copándaro de Galeana		MX	16					19.89315	-101.21388	America/Mexico_City	3112
+		Confolens		FR	75					46.01311	0.67195	Europe/Paris	3104
+		Cogollo del Cengio		IT	20					45.78397	11.42527	Europe/Rome	3095
+		Conservation		CA	08					43.48608	-80.58127	America/Toronto	3095
+		Colonia los Cedros		MX	15					19.31167	-99.54111	America/Mexico_City	3094
+		Concordia		US	NJ					40.31094	-74.44821	America/New_York	3092
+		Concordia		PH	06					10.50767	122.5496	Asia/Manila	3091
+		Courroux		CH	JU					47.36069	7.37371	Europe/Zurich	3085
+		Coyotillos		MX	15					20.0011	-99.15727	America/Mexico_City	3084
+		Cool Air		ZA	02					-29.36365	30.63398	Africa/Johannesburg	3079
+		Congresbury		GB	ENG					51.37135	-2.81018	Europe/London	3078
+		Coendersborg		NL	04					53.1941	6.58944	Europe/Amsterdam	3075
+		Cogtong		PH	07					9.8374	124.5291	Asia/Manila	3074
+		Combes		US	TX					26.24869	-97.73388	America/Chicago	3059
+		Corbera		ES	60					39.15	-0.35	Europe/Madrid	3057
+		Coles		ES	58					42.40071	-7.83526	Europe/Madrid	3049
+copaceni		Copăceni		RO	43					44.26297	26.09374	Europe/Bucharest	3043
+		Colonia Vista Bella (Lomas del Peaje)		MX	16					19.49083	-101.59389	America/Mexico_City	3040
+		Coconut Grove		AU	03					-12.39602	130.85186	Australia/Darwin	3037
+		Conchagua		SV	07					13.30778	-87.86472	America/El_Salvador	3034
+		Collingham		GB	ENG					53.91167	-1.41174	Europe/London	3033
+		Cortes		PH	13					9.27972	126.19111	Asia/Manila	3026
+		Coudoux		FR	93					43.558	5.24889	Europe/Paris	3024
+copaceni		Copăceni		RO	39					45.0	23.98333	Europe/Bucharest	3013
+		Corno di Rosazzo		IT	06					45.9911	13.44368	Europe/Rome	3005
+		Coventry Lake		US	CT					41.77232	-72.33258	America/New_York	2990
+		Costa di Mezzate		IT	09					45.66278	9.79556	Europe/Rome	2986
+cosbuc		Coşbuc		RO	06					47.3654	24.39115	Europe/Bucharest	2972
+		Cornwall		US	NY					41.44482	-74.0157	America/New_York	2966
+		Cologna Spiaggia		IT	01					42.72152	13.98311	Europe/Rome	2965
+		Coupvray		FR	11					48.89289	2.7967	Europe/Paris	2964
+		Coteana		RO	29					44.3	24.46667	Europe/Bucharest	2960
+corrego danta		Córrego Danta		BR	15					-19.82361	-45.90444	America/Sao_Paulo	2960
+		Colonia las Flores		MX	30					21.36167	-97.69306	America/Mexico_City	2959
+		Comanjilla		MX	11					21.0658	-101.47329	America/Mexico_City	2955
+		Corropoli		IT	01					42.8272	13.83471	Europe/Rome	2953
+		Corbridge		GB	ENG					54.97365	-2.01798	Europe/London	2946
+corazon		Corazón		PR	057					17.99274	-66.08489	America/Puerto_Rico	2925
+		Copanatoyac		MX	12					17.46235	-98.71331	America/Mexico_City	2924
+		Courchelettes		FR	32					50.34043	3.05938	Europe/Paris	2919
+		Colonia Morelos		MX	15					19.24473	-99.74566	America/Mexico_City	2915
+		Comagascas		PH	13					9.13972	125.55972	Asia/Manila	2914
+		Coppito		IT	01					42.3673	13.34358	Europe/Rome	2903
+		Cogon Cruz		PH	07					10.50944	123.96972	Asia/Manila	2901
+colonia de sant jordi		Colònia de Sant Jordi		ES	07					39.3181	2.99197	Europe/Madrid	2900
+		Cordell		US	OK					35.29061	-98.98841	America/Chicago	2892
+		Coubon		FR	84					44.99731	3.91783	Europe/Paris	2882
+colonia la asuncion		Colonia la Asunción		MX	15					19.69083	-99.06417	America/Mexico_City	2881
+		Colayrac-Saint-Cirq		FR	75					44.21996	0.55282	Europe/Paris	2880
+		Consell		ES	07					39.66861	2.81267	Europe/Madrid	2877
+corrego novo		Córrego Novo		BR	15					-19.83194	-42.39639	America/Sao_Paulo	2875
+		Colfax		US	WA					46.88017	-117.36435	America/Los_Angeles	2870
+		Cobisa		ES	54					39.80425	-4.02528	Europe/Madrid	2868
+		Commelle		FR	84					46.00086	4.05794	Europe/Paris	2868
+		Cochrane		CL	02					-47.2557	-72.5695	America/Coyhaique	2867
+		Concepcion		PH	11					7.75056	125.71194	Asia/Manila	2863
+cosse-le-vivien		Cossé-le-Vivien		FR	52					47.94538	-0.91184	Europe/Paris	2862
+		Corchiano		IT	07					42.34495	12.35688	Europe/Rome	2861
+		Courcelles-Chaussy		FR	44					49.1094	6.40153	Europe/Paris	2855
+		Corocito		HN	03					15.75	-85.78333	America/Tegucigalpa	2855
+		Constantin Daicoviciu		RO	12					45.55	22.15	Europe/Bucharest	2854
+		Conversion		PH	03					15.8984	121.1277	Asia/Manila	2853
+		Coatecas Altas		MX	20					16.53817	-96.66786	America/Mexico_City	2851
+		Colonias Pedernales		MX	30					20.04583	-97.05139	America/Mexico_City	2848
+codogne		Codognè		IT	20					45.86047	12.41284	Europe/Rome	2840
+		Cocucho		MX	16					19.6938	-102.1899	America/Mexico_City	2838
+		Couthuin		BE	WAL					50.5316	5.12323	Europe/Brussels	2826
+		Codaruina		IT	14					40.92847	8.82398	Europe/Rome	2825
+		Coronel Barros		BR	23					-28.38306	-54.06556	America/Sao_Paulo	2822
+		Courville-sur-Eure		FR	24					48.44899	1.24085	Europe/Paris	2820
+		Colonia Neuland		PY	24					-22.66667	-60.11667	America/Asuncion	2816
+		Couvet		CH	NE					46.92525	6.6327	Europe/Zurich	2811
+		Colotepec		MX	12					17.04081	-99.21234	America/Mexico_City	2808
+		Connells Point		AU	02					-33.98827	151.09094	Australia/Sydney	2806
+colonia juarez		Colonia Juárez		MX	20					16.20967	-95.02722	America/Mexico_City	2803
+		Cowichan Bay		CA	02					48.73366	-123.61739	America/Vancouver	2799
+		Colonia Nueva Coneta		AR	02					-28.57928	-65.8356	America/Argentina/Catamarca	2797
+		Cossonay		CH	VD					46.61443	6.50631	Europe/Zurich	2795
+		Courmayeur		IT	19					45.79659	6.96893	Europe/Rome	2794
+		Coazze		IT	12					45.05181	7.30063	Europe/Rome	2785
+		Corail		HT	14					18.56766	-73.88942	America/Port-au-Prince	2782
+		Contralmirante Cordero		AR	16					-38.75595	-68.09954	America/Argentina/Salta	2782
+		Communal		PH	03					13.2548	121.1366	Asia/Manila	2773
+		Comendador Gomes		BR	15					-19.69833	-49.08056	America/Sao_Paulo	2773
+		Colorines		MX	30					18.88472	-96.97833	America/Mexico_City	2773
+conceicao das pedras		Conceição das Pedras		BR	15					-22.16	-45.45472	America/Sao_Paulo	2772
+		Cotmon		PH	05					13.1175	123.6637	Asia/Manila	2770
+colonia tenhe		Colonia Teñhe		MX	13					20.19274	-99.17834	America/Mexico_City	2768
+		Coperchia		IT	04					40.72005	14.76654	Europe/Rome	2768
+		Cothen		NL	09					51.99667	5.30833	Europe/Amsterdam	2765
+		Condette		FR	32					50.65817	1.63386	Europe/Paris	2764
+		Coronel Pacheco		BR	15					-21.58778	-43.26556	America/Sao_Paulo	2762
+		Cocagne		CA	04					46.33494	-64.61504	America/Moncton	2757
+		Cook		AU	01					-35.26014	149.06566	Australia/Sydney	2748
+		Coonamble		AU	02					-30.95389	148.38881	Australia/Sydney	2747
+		Cordemais		FR	52					47.2914	-1.87887	Europe/Paris	2747
+		Cohasset		US	MN					47.26356	-93.62022	America/Chicago	2745
+coacoyula de alvarez		Coacoyula de Álvarez		MX	12					18.07682	-99.63011	America/Mexico_City	2744
+		Coamiles		MX	18					21.92332	-105.25333	America/Mazatlan	2741
+cosmesti		Cosmeşti		RO	35					44.3	25.38333	Europe/Bucharest	2735
+		Cokato		US	MN					45.0758	-94.18998	America/Chicago	2727
+constitucion		Constitución		MX	27					18.07278	-92.87194	America/Mexico_City	2721
+connerre		Connerré		FR	52					48.06003	0.49237	Europe/Paris	2719
+conjunto habitacional ecologico suteym		Conjunto Habitacional Ecológico SUTEYM		MX	15					19.36889	-99.77861	America/Mexico_City	2719
+		Constancia		PH	06					10.59596	122.6415	Asia/Manila	2713
+constitucion		Constitución		MX	06					29.92106	-106.79615	America/Chihuahua	2709
+		Copala		MX	14					19.61147	-103.7695	America/Mexico_City	2709
+		Cova do Minhoto		CV	14					14.90517	-23.52967	Atlantic/Cape_Verde	2708
+		Colonia San Luis Rey		MX	11					20.93556	-100.73611	America/Mexico_City	2707
+corne		Corné		FR	52					47.47091	-0.34992	Europe/Paris	2706
+		Colonia Progreso		MX	20					16.80111	-95.07972	America/Mexico_City	2703
+		Coxsackie		US	NY					42.35092	-73.8029	America/New_York	2701
+		Corlaer		NL	03					52.21639	5.46535	Europe/Amsterdam	2700
+		Cowie Hill		CA	07					44.63209	-63.62021	America/Halifax	2694
+		Coven		GB	ENG					52.65587	-2.1353	Europe/London	2694
+colonia agricola mexico (palmitas)		Colonia Agrícola México (Palmitas)		MX	25					25.10972	-107.94472	America/Mazatlan	2692
+		Combe Martin		GB	ENG					51.19873	-4.02343	Europe/London	2687
+combree		Combrée		FR	52					47.70446	-1.03003	Europe/Paris	2685
+		Comeana		IT	16					43.79334	11.05825	Europe/Rome	2683
+		Costigliole Saluzzo		IT	12					44.56453	7.48543	Europe/Rome	2681
+		Corps-Nuds		FR	53					47.97812	-1.58727	Europe/Paris	2679
+		Cour-Cheverny		FR	24					47.51033	1.45583	Europe/Paris	2675
+		Cocohital		MX	27					18.39742	-93.34469	America/Merida	2674
+		Colyton		GB	ENG					50.74006	-3.07021	Europe/London	2668
+		Coalhurst		CA	01					49.7464	-112.93246	America/Edmonton	2668
+		Coxilha		BR	23					-28.12722	-52.29611	America/Sao_Paulo	2667
+		Colonia Venustiano Carranza		MX	29					19.40005	-98.05822	America/Mexico_City	2665
+		Cocu		RO	03					44.86667	24.65	Europe/Bucharest	2662
+		Copacabana		AU	02					-33.48692	151.43587	Australia/Sydney	2656
+		Cordaville		US	MA					42.26898	-71.52395	America/New_York	2650
+		Courtisols		FR	44					48.9867	4.517	Europe/Paris	2644
+		Cowie		GB	SCT					56.07974	-3.86753	Europe/London	2640
+		Cordes Lakes		US	AZ					34.30781	-112.10349	America/Phoenix	2633
+		Coolock		IE	L					53.3887	-6.19998	Europe/Dublin	2632
+		Como		US	WI					42.61224	-88.48232	America/Chicago	2631
+		Covington		US	OH					40.11727	-84.35384	America/New_York	2625
+congregacion ortiz		Congregación Ortíz		MX	06					28.25375	-105.51922	America/Chihuahua	2620
+		Conflans-en-Jarnisy		FR	44					49.16725	5.85515	Europe/Paris	2619
+		Corinaldo		IT	10					43.64107	13.06004	Europe/Rome	2614
+covasint		Covăsinţ		RO	02					46.2	21.6	Europe/Bucharest	2613
+		Cochoapa el Grande		MX	12					17.1925	-98.45513	America/Mexico_City	2610
+		Cohuibampo		MX	25					25.94212	-109.15976	America/Mazatlan	2609
+		Cordovado		IT	06					45.84425	12.88537	Europe/Rome	2607
+coxcatlan		Coxcatlán		MX	24					21.54103	-98.90713	America/Mexico_City	2605
+		Correzzana		IT	09					45.66658	9.30755	Europe/Rome	2595
+cotofenii din dos		Coţofenii din Dos		RO	17					44.43333	23.61667	Europe/Bucharest	2594
+		Conrad		US	MT					48.17025	-111.94613	America/Denver	2593
+		Cordova		PH	06					10.73028	122.40139	Asia/Manila	2589
+		Colonia		PH	14					6.64361	122.1575	Asia/Manila	2587
+		Corbu		RO	29					44.48333	24.71667	Europe/Bucharest	2586
+		Costache Negri		RO	18					45.7	27.71667	Europe/Bucharest	2582
+		Colucan		MX	21					18.50905	-98.48078	America/Mexico_City	2577
+coex		Coëx		FR	52					46.69748	-1.7602	Europe/Paris	2571
+		Collins		US	MS					31.64544	-89.55535	America/Chicago	2570
+comuna radomiresti		Comuna Radomireşti		RO	29					44.08333	24.68333	Europe/Bucharest	2568
+		Covington		US	IN					40.1417	-87.39474	America/Indiana/Indianapolis	2568
+		Coahuixco		MX	21					19.80556	-97.41028	America/Mexico_City	2566
+		Cogon		PH	07					10.0372	123.4539	Asia/Manila	2564
+		Colerne		GB	ENG					51.43833	-2.2628	Europe/London	2564
+		Colonia Morelos		MX	15					19.63778	-99.33917	America/Mexico_City	2557
+		Comana de Sus		RO	09					45.9	25.26667	Europe/Bucharest	2556
+		Cooloola Cove		AU	04					-25.9864	152.99355	Australia/Brisbane	2555
+		Colwyn		US	PA					39.91234	-75.25379	America/New_York	2553
+		Country Hills East		CA	08					43.41801	-80.46677	America/Toronto	2546
+		Couzon-au-Mont-d'Or		FR	84					45.84436	4.82883	Europe/Paris	2545
+		Collefontana-Fontana Liri Inferiore		IT	07					41.61166	13.54945	Europe/Rome	2532
+concepcion		Concepción		CO	26					6.76619	-72.694	America/Bogota	2520
+conceicao		Conceição		PT	09					37.14789	-7.60426	Europe/Lisbon	2519
+		Corinth		US	NY					43.24452	-73.83234	America/New_York	2516
+concepcion capulac (la ex-hacienda)		Concepción Capulac (La Ex-Hacienda)		MX	21					19.09444	-98.06139	America/Mexico_City	2514
+		Cornforth		GB	ENG					54.70286	-1.51938	Europe/London	2501
+costinesti		Costineşti		RO	14					43.95	28.63333	Europe/Bucharest	2500
+		Coya		CL	08					-34.20557	-70.53138	America/Santiago	2493
+		Colonial Pine Hills		US	SD					44.00777	-103.31546	America/Denver	2493
+		Cosoba		RO	42					44.52268	25.81903	Europe/Bucharest	2490
+		Colipa		MX	30					19.92323	-96.72713	America/Mexico_City	2489
+		Colwich		GB	ENG					52.78764	-1.98206	Europe/London	2485
+		Commerce		US	OK					36.9334	-94.87301	America/Chicago	2483
+		Colchester		ZA	05					-33.69135	25.82199	Africa/Johannesburg	2483
+		Coudersport		US	PA					41.77479	-78.02056	America/New_York	2482
+		Corni		RO	18					45.85	27.76667	Europe/Bucharest	2481
+corcoue-sur-logne		Corcoué-sur-Logne		FR	52					46.96667	-1.58333	Europe/Paris	2480
+		Country Hills Village		CA	01					51.15833	-114.06528	America/Edmonton	2480
+		Cortoghiana		IT	14					39.21177	8.46548	Europe/Rome	2478
+		Coalfield		US	TN					36.02897	-84.42076	America/New_York	2463
+colonia paraiso escondido		Colonia Paraíso Escondido		MX	18					21.05333	-105.23833	America/Mazatlan	2463
+		Colonia Emiliano Zapata Ejido de Tenancingo		MX	15					18.95361	-99.55889	America/Mexico_City	2461
+		Corleto Perticara		IT	02					40.38214	16.03917	Europe/Rome	2459
+cosniga-zoppe		Cosniga-Zoppè		IT	20					45.8875	12.36028	Europe/Rome	2456
+corrego do ouro		Córrego do Ouro		BR	29					-16.29389	-50.54806	America/Sao_Paulo	2454
+		Comunanza		IT	10					42.95719	13.41341	Europe/Rome	2452
+		Country Club Village		US	MO					39.83222	-94.82163	America/Chicago	2449
+		Commequiers		FR	52					46.76264	-1.83815	Europe/Paris	2441
+		Coarraze		FR	75					43.16996	-0.22998	Europe/Paris	2440
+		Coquelles		FR	32					50.93461	1.7988	Europe/Paris	2439
+		Cousolre		FR	32					50.24607	4.14941	Europe/Paris	2433
+coronel tito hernandez		Coronel Tito Hernández		MX	21					20.45642	-97.73607	America/Mexico_City	2432
+		Comales		MX	28					26.1814	-98.91862	America/Monterrey	2429
+copacel		Copăcel		RO	05					46.98333	22.16667	Europe/Bucharest	2427
+		Cozieni		RO	11					45.33333	26.48333	Europe/Bucharest	2425
+		Coahuayana Viejo		MX	16					18.75174	-103.6677	America/Mexico_City	2425
+		Coullons		FR	24					47.62105	2.49258	Europe/Paris	2423
+		Colinas		BR	23					-29.38933	-51.86929	America/Sao_Paulo	2423
+		Coopersburg		US	PA					40.51149	-75.39046	America/New_York	2421
+		Colonia San Isidro		MX	29					19.41167	-98.11278	America/Mexico_City	2419
+corocaiesti		Corocăiești		RO	34					47.63333	26.48333	Europe/Bucharest	2412
+		Cosnac		FR	75					45.13423	1.58544	Europe/Paris	2412
+		Coats		US	NC					35.40794	-78.67196	America/New_York	2408
+		Colonia Dora		AR	22					-28.60036	-62.95238	America/Argentina/Cordoba	2406
+		Commandeurs		NL	07					52.50902	4.65843	Europe/Amsterdam	2405
+		Cogon		PH	07					10.7133	123.8284	Asia/Manila	2402
+		Conner		PH	15					17.79639	121.3275	Asia/Manila	2401
+		Coal Creek		US	CO					39.90638	-105.37749	America/Denver	2400
+		Colonia las Malvinas (Colonia Antorcha)		MX	16					19.87833	-102.22583	America/Mexico_City	2397
+		Conneaut Lakeshore		US	PA					41.62711	-80.31008	America/New_York	2395
+		Cortez		PH	06					11.5301	122.3975	Asia/Manila	2390
+		Concordia		US	MO					38.98335	-93.56855	America/Chicago	2390
+		Covolo-Levada		IT	20					45.84828	12.00515	Europe/Rome	2383
+		Costessey		GB	ENG					52.65914	1.2097	Europe/London	2381
+		Coulonges-sur-l'Autize		FR	75					46.4834	-0.59884	Europe/Paris	2373
+colonia mauricio jose troche		Colonia Mauricio José Troche		PY	10					-25.56667	-56.28333	America/Asuncion	2368
+concepcion hidalgo		Concepción Hidalgo		MX	29					19.3981	-97.81951	America/Mexico_City	2367
+		Colonia Campesina		MX	06					28.14028	-105.52667	America/Chihuahua	2365
+		Cotuit		US	MA					41.61678	-70.43697	America/New_York	2364
+		Comfort		US	TX					29.96771	-98.90503	America/Chicago	2363
+		Coroico		BO	04					-16.19386	-67.72998	America/La_Paz	2361
+		Coriano		IT	05					43.96907	12.60055	Europe/Rome	2359
+		Corbehem		FR	32					50.33141	3.04995	Europe/Paris	2355
+		Cortes de Baza		ES	51					37.65514	-2.77167	Europe/Madrid	2354
+		Coupar Angus		GB	SCT					56.54552	-3.26774	Europe/London	2350
+		Colombiers		FR	76					43.31317	3.13994	Europe/Paris	2348
+		Comberton		GB	ENG					52.18709	0.01905	Europe/London	2346
+		Colugna		IT	06					46.091	13.20282	Europe/Rome	2346
+		Comerio		IT	09					45.84191	8.74207	Europe/Rome	2342
+cofradia de morelos		Cofradía de Morelos		MX	08					18.86835	-103.83551	America/Mexico_City	2339
+		Cotton Tree		BZ	02					17.27357	-88.71397	America/Belize	2338
+		Cohuna		AU	07					-35.80697	144.21886	Australia/Melbourne	2336
+		Colstrip		US	MT					45.88416	-106.62364	America/Denver	2336
+		Colchester		CA	08					41.98339	-82.93314	America/Toronto	2334
+		Coxheath		CA	07					46.11684	-60.23175	America/Glace_Bay	2333
+colonia rio lerma (tic ti)		Colonia Río Lerma (Tic Ti)		MX	15					19.80556	-99.89722	America/Mexico_City	2331
+		Courlay		FR	75					46.77937	-0.56763	Europe/Paris	2330
+		Costa di Rovigo		IT	20					45.05181	11.6956	Europe/Rome	2326
+		Corralitos		US	CA					36.98856	-121.80634	America/Los_Angeles	2326
+coroiesti		Coroieşti		RO	38					46.24361	27.48783	Europe/Bucharest	2318
+colonia ricardo flores magon		Colonia Ricardo Flores Magón		MX	15					19.26833	-99.75833	America/Mexico_City	2315
+		Courrendlin		CH	JU					47.33853	7.37243	Europe/Zurich	2314
+		Constance Bay		CA	08					45.50011	-76.08267	America/Toronto	2314
+		Compton		GB	ENG					51.02385	-1.33713	Europe/London	2311
+		Coltishall		GB	ENG					52.72804	1.36653	Europe/London	2310
+		Colognola ai Colli		IT	20					45.43369	11.18429	Europe/Rome	2308
+		Colonia Guadalupe Victoria (La Capilla)		MX	15					19.40222	-99.45417	America/Mexico_City	2306
+		Corral del Risco (Punta de Mita)		MX	18					20.77361	-105.51667	America/Bahia_Banderas	2304
+		Corvera		ES	31					37.83102	-1.1573	Europe/Madrid	2299
+		Columbia		US	CA					38.03631	-120.40131	America/Los_Angeles	2297
+		Conop		RO	02					46.10186	21.8797	Europe/Bucharest	2296
+conde-sur-sarthe		Condé-sur-Sarthe		FR	28					48.43197	0.03398	Europe/Paris	2290
+		Collingwood		CA	01					51.08402	-114.1015	America/Edmonton	2290
+		Coutiches		FR	32					50.4552	3.20384	Europe/Paris	2286
+		Combloux		FR	84					45.8979	6.6442	Europe/Paris	2285
+		Colleville-Montgomery		FR	28					49.27528	-0.30052	Europe/Paris	2285
+condeesti		Condeești		RO	22					44.62761	26.69147	Europe/Bucharest	2284
+		Corquilleroy		FR	24					48.04212	2.70382	Europe/Paris	2272
+		Cowpens		US	SC					35.01679	-81.80399	America/New_York	2267
+colonia san ramon		Colonia San Ramón		MX	15					18.96833	-99.57222	America/Mexico_City	2264
+		Corozal		HN	01					15.8	-86.71667	America/Tegucigalpa	2261
+		Colonia		PH	07					10.6553	123.7911	Asia/Manila	2259
+courtetelle		Courtételle		CH	JU					47.34074	7.31827	Europe/Zurich	2248
+		Coatzingo		MX	21					18.61199	-98.17267	America/Mexico_City	2243
+consaca		Consacá		CO	20					1.20805	-77.46548	America/Bogota	2239
+		Cogon		PH	11					7.15083	125.71722	Asia/Manila	2238
+		Collantes		MX	20					16.18703	-97.97098	America/Mexico_City	2235
+		Corrooy		PH	01					16.7962	120.4453	Asia/Manila	2233
+		Cotmeana		RO	03					44.96667	24.61667	Europe/Bucharest	2230
+		Contigliano		IT	07					42.41058	12.77202	Europe/Rome	2230
+		Corinna		US	ME					44.92117	-69.26171	America/New_York	2230
+		Conques-sur-Orbiel		FR	76					43.26667	2.41667	Europe/Paris	2225
+		Cold Ash		GB	ENG					51.42426	-1.26463	Europe/London	2224
+		Country Knolls		US	NY					42.91508	-73.80512	America/New_York	2224
+		Cornas		FR	84					44.96382	4.84839	Europe/Paris	2222
+		Coniston		AU	02					-34.45	150.88333	Australia/Sydney	2217
+		Coqueiros do Sul		BR	23					-28.11875	-52.78185	America/Sao_Paulo	2211
+		Cournonsec		FR	76					43.54944	3.70556	Europe/Paris	2205
+		Coulon		FR	75					46.32401	-0.58489	Europe/Paris	2203
+		Coldstream		AU	07					-37.7249	145.37804	Australia/Melbourne	2199
+		Colonia Victoria		AR	14					-26.33124	-54.62141	America/Argentina/Cordoba	2198
+		Coaldale		US	PA					40.82287	-75.90687	America/New_York	2197
+		Cordova		US	AK					60.5432	-145.75867	America/Anchorage	2196
+		Colorado City		US	CO					37.94529	-104.83526	America/Denver	2193
+colonesti		Coloneşti		RO	29					44.65	24.66667	Europe/Bucharest	2186
+		Cotignac		FR	93					43.52876	6.14955	Europe/Paris	2186
+		Concepcion		PH	08					10.40528	124.78306	Asia/Manila	2180
+		Coylton		GB	SCT					55.44528	-4.5195	Europe/London	2180
+		Cooper		US	TX					31.24324	-95.58217	America/Chicago	2180
+cordareni		Cordăreni		RO	07					47.98333	26.58333	Europe/Bucharest	2172
+		Colonia Morelos (El Nueve)		MX	13					20.225	-99.14111	America/Mexico_City	2172
+		Cortona		IT	16					43.27467	11.98533	Europe/Rome	2167
+colonesti		Coloneşti		RO	04					46.56667	27.3	Europe/Bucharest	2162
+		Comillas		ES	39					43.38603	-4.29162	Europe/Madrid	2156
+collofedo di monte albano		Colloredo di Monte Albano		IT	06					46.16472	13.13861	Europe/Rome	2154
+		Conway		US	PA					40.65979	-80.23923	America/New_York	2150
+		Coates		GB	ENG					51.7075	-2.03389	Europe/London	2148
+		Coal Grove		US	OH					38.50341	-82.64711	America/New_York	2143
+		Colmberg		DE	02					49.3548	10.41157	Europe/Berlin	2142
+		Coufouleux		FR	76					43.81713	1.73078	Europe/Paris	2135
+		Coolamon		AU	02					-34.81641	147.19577	Australia/Sydney	2131
+		Colonia el Renacimiento		MX	30					19.21889	-96.21639	America/Mexico_City	2129
+		Coppet		CH	VD					46.31682	6.19114	Europe/Zurich	2124
+		Corsept		FR	52					47.27678	-2.06062	Europe/Paris	2116
+		Connerton		US	FL					28.31441	-82.47539	America/New_York	2116
+		Cosnes		FR	44					49.51964	5.7121	Europe/Paris	2110
+		Coripata		BO	04					-16.3	-67.6	America/La_Paz	2107
+		Combine		US	TX					32.58847	-96.5086	America/Chicago	2107
+		Coober Pedy		AU	05					-29.01415	134.75495	Australia/Adelaide	2106
+		Courgenay		CH	JU					47.40483	7.12522	Europe/Zurich	2106
+		Codognan		FR	76					43.73214	4.2195	Europe/Paris	2100
+		Cornea		RO	12					45.03333	22.31667	Europe/Bucharest	2098
+		Consolacion		PH	06					11.3284	122.6332	Asia/Manila	2092
+corbita		Corbiţa		RO	40					46.15	27.3	Europe/Bucharest	2091
+		Coajomulco		MX	17					19.03504	-99.20456	America/Mexico_City	2089
+		Colletorto		IT	11					41.66165	14.96773	Europe/Rome	2087
+		Council Grove		US	KS					38.66112	-96.49195	America/Chicago	2086
+		Compiobbi		IT	16					43.78485	11.35909	Europe/Rome	2085
+		Concord		US	WI					43.06945	-88.59871	America/Chicago	2070
+		Coronel Martins		BR	26					-26.51222	-52.66917	America/Sao_Paulo	2065
+		Colonia 18 de Marzo		MX	11					20.55556	-101.03556	America/Mexico_City	2065
+		Constantine		US	MI					41.84116	-85.6686	America/Detroit	2064
+		Columbus Grove		US	OH					40.9195	-84.05689	America/New_York	2063
+		Colfax		US	IA					41.67777	-93.2452	America/Chicago	2051
+concesti		Conceşti		RO	07					48.16667	26.55	Europe/Bucharest	2049
+		Corbara		IT	04					40.72278	14.59187	Europe/Rome	2045
+colonia felipe angeles		Colonia Felipe Ángeles		MX	13					20.05417	-98.41861	America/Mexico_City	2045
+		Coca		ES	55					41.21767	-4.52145	Europe/Madrid	2042
+		Columbus		US	MT					45.63661	-109.25211	America/Denver	2042
+		Contrada		IT	04					40.86811	14.77747	Europe/Rome	2041
+		Cobeja		ES	54					40.02076	-3.85599	Europe/Madrid	2037
+		Corral de Piedras de Arriba		MX	11					20.97749	-100.59389	America/Mexico_City	2037
+		Couilly-Pont-aux-Dames		FR	11					48.88473	2.85677	Europe/Paris	2033
+		Cooroibah		AU	04					-26.36316	152.98599	Australia/Brisbane	2031
+		Cobbitty		AU	02					-34.01592	150.67854	Australia/Sydney	2030
+		Covaleda		ES	55					41.93493	-2.88325	Europe/Madrid	2030
+coatlan del rio		Coatlán del Río		MX	17					18.7439	-99.43412	America/Mexico_City	2028
+		Cordova		US	AL					33.75983	-87.18333	America/Chicago	2028
+		Comunas		PR	151					18.08719	-65.84377	America/Puerto_Rico	2027
+		Connaught Heights		CA	02					49.2	-122.95	America/Vancouver	2027
+		Corteolona		IT	09					45.15787	9.37215	Europe/Rome	2023
+		Colonia Bod		RO	09					45.75588	25.5996	Europe/Bucharest	2012
+congis-sur-therouanne		Congis-sur-Thérouanne		FR	11					49.0	2.98333	Europe/Paris	2011
+		Cosne-d'Allier		FR	84					46.47514	2.83135	Europe/Paris	2006
+		Cortale		IT	03					38.84009	16.4096	Europe/Rome	2002
+		Colonia San Lorenzo		PY	11					-26.49324	-54.79989	America/Asuncion	2000
+		Coeburn		US	VA					36.94399	-82.46404	America/New_York	1999
+		Coleraine		US	MN					47.28883	-93.42771	America/Chicago	1999
+		Colfax		US	CA					39.10073	-120.95328	America/Los_Angeles	1995
+		Corupo		MX	16					19.60926	-102.23517	America/Mexico_City	1994
+		Consandolo		IT	05					44.65606	11.77524	Europe/Rome	1992
+		Cowarts		US	AL					31.20018	-85.30465	America/Chicago	1988
+		Colonia Hidalgo		MX	10					24.15822	-104.58355	America/Monterrey	1986
+		Coldstream		ZA	05					-33.96462	23.71516	Africa/Johannesburg	1985
+		Colonia Montemariana (Colonia Mariana)		MX	32					23.32639	-103.11222	America/Mexico_City	1978
+		Commodore Park		CA	07					44.68037	-63.53094	America/Halifax	1976
+		Congress		US	AZ					34.16253	-112.85074	America/Phoenix	1975
+		Collinsville		US	AL					34.26398	-85.86053	America/Chicago	1973
+		Combronde		FR	84					45.98099	3.08807	Europe/Paris	1972
+		Colonia Latinoamericana		MX	11					21.03028	-101.70583	America/Mexico_City	1972
+couhe		Couhé		FR	75					46.29982	0.18199	Europe/Paris	1968
+		Cozes		FR	75					45.58371	-0.83242	Europe/Paris	1966
+		Cold Spring		US	NY					41.42009	-73.95458	America/New_York	1964
+		Columbia City		US	OR					45.89011	-122.80705	America/Los_Angeles	1958
+constancio farfan (la pascuala)		Constancio Farfán (La Pascuala)		MX	17					18.74194	-98.95389	America/Mexico_City	1958
+		Colle Campano-Scrima		IT	07					41.62364	13.46336	Europe/Rome	1958
+		Cooper		US	TX					33.37344	-95.68829	America/Chicago	1957
+		Congomah		MU	16					-20.14889	57.59083	Indian/Mauritius	1956
+		Cottonport		US	LA					30.98408	-92.05346	America/Chicago	1953
+		Colli di Enea		IT	07					41.65554	12.49035	Europe/Rome	1952
+		Collinsville		US	MS					32.49792	-88.84588	America/Chicago	1948
+		Codiverno		IT	20					45.47583	11.94556	Europe/Rome	1948
+		Corneno-Galliano-Carella Mariaga		IT	09					45.81667	9.26667	Europe/Rome	1946
+		Coppabella		AU	04					-21.9471	148.3005	Australia/Brisbane	1946
+		Corbola		IT	20					45.00272	12.08567	Europe/Rome	1945
+corcubion		Corcubión		ES	58					42.94414	-9.1926	Europe/Madrid	1941
+		Consuelo Ulapa		MX	05					15.38608	-92.79276	America/Mexico_City	1937
+couffe		Couffé		FR	52					47.39191	-1.29151	Europe/Paris	1936
+		Collierville		US	CA					38.21464	-121.26884	America/Los_Angeles	1934
+		Colebee		AU	02					-33.72769	150.84743	Australia/Sydney	1929
+colibasi		Colibași		RO	03					44.93544	24.90905	Europe/Bucharest	1928
+		Corozal		MX	30					21.54681	-98.55484	America/Mexico_City	1927
+		Colpo		FR	53					47.81937	-2.81045	Europe/Paris	1922
+colonia agricola alvaro obregon		Colonia Agrícola Álvaro Obregón		MX	15					19.22806	-99.55583	America/Mexico_City	1922
+		Collemeto		IT	13					40.20885	18.10285	Europe/Rome	1919
+		Corbelin		FR	84					45.60733	5.54261	Europe/Paris	1912
+		Corroy-le-Grand		BE	WAL					50.66306	4.674	Europe/Brussels	1908
+		Colonia Tulteca Teopan		MX	15					19.56139	-98.84417	America/Mexico_City	1902
+		Comrie		GB	SCT					56.3688	-3.97882	Europe/London	1900
+		Colonna		IT	07					41.90803	12.48854	Europe/Rome	1898
+colonia agricola de ocotepec (colonia san jose)		Colonia Agrícola de Ocotepec (Colonia San José)		MX	21					18.92972	-98.54444	America/Mexico_City	1898
+		Cortil-Noirmont		BE	WAL					50.58111	4.64344	Europe/Brussels	1893
+		Collecorvino		IT	01					42.46024	14.01564	Europe/Rome	1887
+		Coupeville		US	WA					48.21982	-122.68628	America/Los_Angeles	1887
+colonia emiliano zapata (san juan zitacuaro)		Colonia Emiliano Zapata (San Juan Zitácuaro)		MX	16					19.44778	-100.30583	America/Mexico_City	1887
+		Conches-sur-Gondoire		FR	11					48.85624	2.71783	Europe/Paris	1886
+		Colquitt		US	GA					31.17129	-84.73325	America/New_York	1886
+		Colonia Diana Laura Riojas de Colosio		MX	07					26.97722	-101.48083	America/Monterrey	1885
+		Conyngham		US	PA					40.99203	-76.05659	America/New_York	1881
+		Corbigny		FR	27					47.25678	3.68285	Europe/Paris	1879
+		Corseul		FR	53					48.48155	-2.16979	Europe/Paris	1877
+		Corralito		AR	05					-32.02369	-64.19201	America/Argentina/Cordoba	1873
+		Coldstream		GB	SCT					55.65111	-2.25295	Europe/London	1870
+		Coalgate		US	OK					34.53815	-96.21861	America/Chicago	1867
+		Condon		US	TN					36.18119	-83.7938	America/New_York	1866
+		Contursi Terme		IT	04					40.65026	15.24163	Europe/Rome	1865
+		Columbus Junction		US	IA					41.28003	-91.36071	America/Chicago	1860
+cohuecan		Cohuecán		MX	21					18.78268	-98.72085	America/Mexico_City	1856
+cortanovci		Čortanovci		RS	VO					45.1546	20.01851	Europe/Belgrade	1853
+		Cootehill		IE	U					54.0725	-7.08194	Europe/Dublin	1853
+		Coushatta		US	LA					32.01488	-93.34212	America/Chicago	1852
+		Comana		RO	14					43.9	28.31667	Europe/Bucharest	1850
+		Cortemilia		IT	12					44.58044	8.19367	Europe/Rome	1845
+		Colrain		US	MA					42.67314	-72.69676	America/New_York	1845
+		Coppin Heights/Ash-Co-East		US	MD					39.307	-76.65725	America/New_York	1845
+		Cobatillas		ES	31					38.05545	-1.07683	Europe/Madrid	1842
+		Coronel Belisle		AR	16					-39.18688	-65.95422	America/Argentina/Salta	1841
+		Conway		US	MA					42.50981	-72.69953	America/New_York	1841
+		Coarsegold		US	CA					37.26217	-119.70098	America/Los_Angeles	1840
+		Cornetu		RO	40					45.50456	27.05305	Europe/Bucharest	1839
+		Concord		US	AL					33.46761	-87.03111	America/Chicago	1837
+		Colby		US	WI					44.90997	-90.31569	America/Chicago	1828
+		Coxixola		BR	17					-7.62667	-36.60583	America/Fortaleza	1824
+		Conway		US	NH					43.97924	-71.12035	America/New_York	1823
+colonia lazaro cardenas		Colonia Lázaro Cárdenas		MX	15					19.51306	-98.92	America/Mexico_City	1822
+		Coal City		US	WV					37.679	-81.21038	America/New_York	1815
+		Coyotillos		MX	22					20.59959	-100.20972	America/Mexico_City	1808
+		Corny-sur-Moselle		FR	44					49.03557	6.06084	Europe/Paris	1806
+colonia adolfo lopez mateos		Colonia Adolfo López Mateos		MX	15					19.40056	-99.45944	America/Mexico_City	1801
+		Cowaramup		AU	08					-33.85036	115.10379	Australia/Perth	1798
+cornesti		Corneşti		RO	13					47.03333	23.68333	Europe/Bucharest	1797
+cocorastii mislii		Cocorăștii Mislii		RO	30					45.08528	25.92206	Europe/Bucharest	1797
+		Coombs		AU	01					-35.31634	149.03941	Australia/Sydney	1797
+coemceli		Çömçeli		TR	21					37.63332	40.00478	Europe/Istanbul	1795
+		Copiano		IT	09					45.1975	9.32462	Europe/Rome	1794
+		Cooperstown		US	NY					42.70048	-74.92426	America/New_York	1792
+		Colonia el Refugio		MX	15					19.22694	-99.69417	America/Mexico_City	1790
+		Cogeasca		RO	23					47.16644	27.38537	Europe/Bucharest	1788
+		Combarro		ES	58					42.43188	-8.70649	Europe/Madrid	1786
+coamilpa de juarez		Coamilpa de Juárez		MX	15					19.19778	-99.44361	America/Mexico_City	1782
+		Coromandel		NZ	G1					-36.7611	175.49634	Pacific/Auckland	1780
+		Connor		GB	NIR					54.8	-6.2	Europe/London	1778
+		Cobb		US	CA					38.82213	-122.72305	America/Los_Angeles	1778
+		Cove Cliff		CA	02					49.32282	-122.94888	America/Vancouver	1778
+		Colonia Militar		MX	13					20.11139	-98.70306	America/Mexico_City	1778
+		Colmar		LU	ME					49.81028	6.09722	Europe/Luxembourg	1776
+		Connaux		FR	76					44.09127	4.59374	Europe/Paris	1776
+		Cordova		US	NC					34.91293	-79.822	America/New_York	1775
+		Coachiti		MX	11					20.55944	-100.58944	America/Mexico_City	1775
+colonia nicolas bravo (kilometro noventa y dos)		Colonia Nicolás Bravo (Kilómetro Noventa y Dos)		MX	06					28.09222	-105.52778	America/Chihuahua	1772
+cofradia		Cofradía		MX	14					20.47284	-103.5585	America/Mexico_City	1772
+		Costigliole d'Asti		IT	12					44.78517	8.18405	Europe/Rome	1771
+		Coacoyulillo		MX	12					17.33488	-99.64832	America/Mexico_City	1771
+		Colonia 28 de Mayo (Santa Rosa)		MX	13					20.16611	-98.39	America/Mexico_City	1769
+		Cobden		AU	07					-38.3286	143.07484	Australia/Melbourne	1768
+		Colonia Antorcha Campesina (Santa Rosa)		MX	16					19.68	-100.52611	America/Mexico_City	1761
+colonia san francisco de asis		Colonia San Francisco de Asís		MX	15					19.57861	-99.75444	America/Mexico_City	1757
+		Contessa Entellina		IT	15					37.73005	13.18425	Europe/Rome	1754
+cornatelu		Cornăţelu		RO	16					44.75	25.66667	Europe/Bucharest	1751
+		Corindi Beach		AU	02					-30.01668	153.18555	Australia/Sydney	1749
+		Corneilhan		FR	76					43.39962	3.19238	Europe/Paris	1747
+concepcion chimalpa		Concepción Chimalpa		MX	29					19.21639	-98.19806	America/Mexico_City	1747
+		Conlie		FR	52					48.12261	-0.01666	Europe/Paris	1746
+cofradia de suchitlan		Cofradía de Suchitlán		MX	08					19.4101	-103.70216	America/Mexico_City	1746
+		College Grove		AU	08					-33.37587	115.65906	Australia/Perth	1742
+		Colle di Fuori		IT	07					41.80091	12.80683	Europe/Rome	1740
+		Comblain-Fairon		BE	WAL					50.4462	5.5449	Europe/Brussels	1738
+		Corralero		MX	20					16.23787	-98.18874	America/Mexico_City	1735
+		Collalbo		IT	17					46.53661	11.46314	Europe/Rome	1733
+		Comano		CH	TI					46.03635	8.95526	Europe/Zurich	1729
+		Colchane		CL	15					-19.27588	-68.63763	America/Santiago	1728
+		Conty		FR	32					49.741	2.1512	Europe/Paris	1727
+		Colonia Adolfo Ruiz Cortines (Colonia Obrera)		MX	30					18.25694	-96.16139	America/Mexico_City	1724
+colonia ursulo galvan		Colonia Úrsulo Galván		MX	30					19.42894	-96.97833	America/Mexico_City	1722
+colonia cuauhtemoc		Colonia Cuauhtémoc		MX	15					19.25122	-99.79717	America/Mexico_City	1718
+		Colonia Guadalupe Victoria		MX	15					19.49917	-98.91917	America/Mexico_City	1718
+		Corvaro		IT	07					42.20538	13.26496	Europe/Rome	1715
+colonia agricola analco		Colonia Agrícola Analco		MX	15					19.34972	-99.475	America/Mexico_City	1712
+		Conon Bridge		GB	SCT					57.5663	-4.43678	Europe/London	1710
+concepcion cuautla		Concepción Cuautla		MX	21					18.86722	-97.98475	America/Mexico_City	1709
+		Colquechaca		BO	07					-18.70031	-66.00397	America/La_Paz	1706
+		Collings Lakes		US	NJ					39.59567	-74.88156	America/New_York	1706
+		Coray		FR	53					48.06089	-3.83035	Europe/Paris	1704
+		Cowan		US	TN					35.16453	-86.01054	America/Chicago	1704
+		Corminboeuf		CH	FR					46.81029	7.10535	Europe/Zurich	1702
+		Courchevel		FR	84					45.41538	6.63643	Europe/Paris	1700
+		Corsier		CH	GE					46.26297	6.22461	Europe/Zurich	1699
+		Colonia Ignacio Allende		MX	29					19.35667	-97.78389	America/Mexico_City	1693
+		Corneliano d'Alba		IT	12					44.73614	7.95723	Europe/Rome	1692
+		Cornholme		GB	ENG					53.7323	-2.13851	Europe/London	1690
+		Colotenango		GT	08					15.40602	-91.71267	America/Guatemala	1690
+coiros		Coirós		ES	58					43.25	-8.16667	Europe/Madrid	1689
+		Collinsville		US	TX					33.5615	-96.91111	America/Chicago	1687
+		Corrubbio		IT	20					45.48685	10.90359	Europe/Rome	1685
+		Couvron-et-Aumencourt		FR	32					49.64476	3.51857	Europe/Paris	1682
+		Colleret		FR	32					50.25693	4.08083	Europe/Paris	1682
+copacelu		Copăcelu		RO	39					45.06762	24.31161	Europe/Bucharest	1677
+coyotitan		Coyotitán		MX	25					23.79434	-106.60149	America/Mazatlan	1676
+		Courmelles		FR	32					49.34595	3.31215	Europe/Paris	1671
+		Cossack		AU	03					-14.45551	132.17482	Australia/Darwin	1671
+		Corcieux		FR	44					48.17236	6.88148	Europe/Paris	1662
+		Colonia Emiliano Zapata		MX	18					21.82861	-105.21972	America/Mazatlan	1657
+		Congosto		ES	55					42.61755	-6.52048	Europe/Madrid	1656
+		Coolbinia		AU	08					-31.9147	115.84894	Australia/Perth	1654
+collobrieres		Collobrières		FR	93					43.23718	6.30901	Europe/Paris	1651
+		Cote Lai		AR	03					-27.53022	-59.57346	America/Argentina/Cordoba	1650
+		Coaling		US	AL					33.15901	-87.34083	America/Chicago	1648
+		Corneilla-del-Vercol		FR	76					42.62454	2.95171	Europe/Paris	1646
+		Cookley		GB	ENG					52.31667	1.45	Europe/London	1637
+		Comallo		AR	16					-41.03005	-70.26932	America/Argentina/Salta	1635
+		Connelly Springs		US	NC					35.74291	-81.51343	America/New_York	1635
+		Contamine-sur-Arve		FR	84					46.14223	6.33215	Europe/Paris	1634
+		Copeland		US	OK					36.65591	-94.82829	America/Chicago	1629
+		Comanche		US	OK					34.36897	-97.96392	America/Chicago	1625
+		Columbus		US	NM					31.8276	-107.64002	America/Denver	1625
+contesti		Conțești		RO	23					47.3096	26.65605	Europe/Bucharest	1622
+		Cornberg		DE	05					51.0416	9.86051	Europe/Berlin	1621
+		Confienza		IT	09					45.33148	8.55886	Europe/Rome	1621
+colonia elia		Colonia Elía		AR	08					-32.67144	-58.32538	America/Argentina/Cordoba	1620
+		Cow Bay		CA	07					44.63141	-63.43218	America/Halifax	1619
+		Colonia Azteca		MX	15					19.07806	-99.65417	America/Mexico_City	1619
+		Colonia Aeropuerto		MX	12					17.62028	-101.45889	America/Mexico_City	1618
+		Comps		FR	76					43.85304	4.60567	Europe/Paris	1617
+		Coombs		CA	02					49.29963	-124.41946	America/Vancouver	1612
+		Coggiola		IT	12					45.6864	8.18252	Europe/Rome	1611
+		Commercial Point		US	OH					39.7684	-83.05713	America/New_York	1611
+		Collooney		IE	C					54.18382	-8.48911	Europe/Dublin	1610
+		Coldwater		US	MS					32.71486	-89.21423	America/Chicago	1608
+		Coronel Pilar		BR	23					-29.27222	-51.68583	America/Sao_Paulo	1607
+		Coal Point		AU	02					-33.04225	151.61159	Australia/Sydney	1607
+		Cormery		FR	24					47.26812	0.83583	Europe/Paris	1606
+		Cologne		US	MN					44.77163	-93.78135	America/Chicago	1605
+		Contadero		CO	20					0.90841	-77.5477	America/Bogota	1603
+		Coldwater		US	MS					34.69177	-89.97731	America/Chicago	1603
+		Cooran		AU	04					-26.33689	152.82246	Australia/Brisbane	1603
+		Colonia Terrazas		MX	06					28.23669	-105.46613	America/Chihuahua	1602
+		Coal Run Village		US	KY					37.51316	-82.55849	America/New_York	1602
+		Courcelles-sur-Seine		FR	28					49.18285	1.36008	Europe/Paris	1601
+		Comanca		RO	29					44.0779	24.35863	Europe/Bucharest	1598
+		Corsanico-Bargecchia		IT	16					43.90828	10.30621	Europe/Rome	1595
+		Cosmopolis		US	WA					46.95537	-123.77378	America/Los_Angeles	1594
+		Cologna-Caraverio		IT	09					45.75611	9.34579	Europe/Rome	1592
+corze		Corzé		FR	52					47.55956	-0.39062	Europe/Paris	1591
+cobansignaq		Çobansığnaq		AZ	58					40.75244	45.70645	Asia/Baku	1589
+		Corydon		US	IA					40.75695	-93.31882	America/Chicago	1589
+		Colo Vale		AU	02					-34.40095	150.48573	Australia/Sydney	1585
+coltau		Coltău		RO	25					47.59837	23.52459	Europe/Bucharest	1583
+		Cowpen		BZ	05					16.56667	-88.53333	America/Belize	1582
+		Coux		FR	84					44.73484	4.62057	Europe/Paris	1581
+		Concord		NZ	F7					-45.89838	170.4501	Pacific/Auckland	1580
+		Corbu		RO	20					46.98333	25.7	Europe/Bucharest	1579
+colonia veintitres de mayo		Colonia Veintitrés de Mayo		MX	14					21.01	-102.19778	America/Mexico_City	1579
+		Cornaiano		IT	17					46.46329	11.28115	Europe/Rome	1576
+		Corinthe		LC	06					14.04531	-60.9607	America/St_Lucia	1576
+		Corbreuse		FR	11					48.50065	1.95913	Europe/Paris	1575
+		Compton		GB	ENG					51.51585	-1.2551	Europe/London	1571
+		Couternon		FR	27					47.33333	5.15	Europe/Paris	1564
+consolacao		Consolação		BR	15					-22.55139	-45.92111	America/Sao_Paulo	1563
+		Corrales		CO	36					5.82968	-72.84332	America/Bogota	1561
+		Cornaux		CH	NE					47.0396	7.01872	Europe/Zurich	1557
+		Codevigo		IT	20					45.26628	12.09961	Europe/Rome	1555
+corlatel		Corlăţel		RO	26					44.39861	22.93306	Europe/Bucharest	1552
+		Colonia el Pedregal		MX	12					18.34961	-99.85642	America/Mexico_City	1551
+		Colonia Doctor Gustavo Baz		MX	15					19.41056	-99.92167	America/Mexico_City	1548
+		Coscomate del Progreso		MX	15					19.93416	-99.51902	America/Mexico_City	1547
+colatlan		Colatlán		MX	30					20.81704	-98.10033	America/Mexico_City	1545
+		Colomera		ES	51					37.37156	-3.71393	Europe/Madrid	1544
+		Colombe		FR	84					45.40024	5.45441	Europe/Paris	1544
+		Coredo		IT	17					46.34906	11.09001	Europe/Rome	1544
+colonia pedro maria anaya		Colonia Pedro María Anaya		MX	11					20.52611	-100.87778	America/Mexico_City	1543
+		Corrigan		US	TX					30.99686	-94.82715	America/Chicago	1539
+corneilla-la-riviere		Corneilla-la-Rivière		FR	76					42.69736	2.73007	Europe/Paris	1538
+		Colombier-Fontaine		FR	27					47.45224	6.6901	Europe/Paris	1538
+		Corning		US	IA					40.98999	-94.74081	America/Chicago	1537
+		Cockfield		GB	ENG					54.61373	-1.80897	Europe/London	1531
+		Colonia los Aguiluchos		MX	15					19.72611	-99.09028	America/Mexico_City	1530
+		Corcovado		PR	065					18.45856	-66.77629	America/Puerto_Rico	1527
+		Convoy		IE	U					54.86083	-7.66556	Europe/Dublin	1526
+		Colfax		US	LA					31.51906	-92.70682	America/Chicago	1524
+coacoyulichan		Coacoyulichán		MX	12					16.79475	-98.93547	America/Mexico_City	1522
+		Colma		US	CA					37.67688	-122.45969	America/Los_Angeles	1520
+cosani		Coșani		RO	39					45.00788	24.19188	Europe/Bucharest	1514
+concepcion		Concepción		CO	02					6.39408	-75.2583	America/Bogota	1513
+		Courfaivre		CH	JU					47.33461	7.28186	Europe/Zurich	1508
+		Coyuquilla Norte		MX	12					17.3797	-101.05584	America/Mexico_City	1507
+cozotlan norte		Cozotlán Norte		MX	15					19.70833	-98.86	America/Mexico_City	1505
+corgemont		Corgémont		CH	BE					47.19457	7.14517	Europe/Zurich	1503
+cofradia de navolato (cofradia de los rocha)		Cofradía de Navolato (Cofradía de los Rocha)		MX	25					24.76806	-107.64806	America/Mazatlan	1503
+corriente 1ra. seccion		Corriente 1ra. Sección		MX	27					18.15767	-92.99372	America/Mexico_City	1501
+cotofenii din fata		Coțofenii din Față		RO	17					44.45971	23.65688	Europe/Bucharest	1499
+courriere		Courrière		BE	WAL					50.38023	4.98608	Europe/Brussels	1496
+		Comanja		MX	16					19.74605	-101.6908	America/Mexico_City	1495
+		Corpo Reno		IT	05					44.75591	11.30794	Europe/Rome	1494
+		Comapa		GT	11					14.11282	-89.91471	America/Guatemala	1493
+		Compreignac		FR	75					45.99213	1.27455	Europe/Paris	1492
+		Condino		IT	17					45.88167	10.59366	Europe/Rome	1492
+		Cojata		PE	21					-15.01511	-69.36515	America/Lima	1490
+		Corcovado		MX	24					22.39517	-100.69337	America/Mexico_City	1490
+cotatcu		Coțatcu		RO	11					45.46643	27.01486	Europe/Bucharest	1489
+corni-albesti		Corni-Albești		RO	38					46.51813	27.87171	Europe/Bucharest	1486
+		Colonia 24 de Febrero		MX	25					25.64722	-108.64917	America/Mazatlan	1486
+		Colville		NZ	G1					-36.63333	175.46667	Pacific/Auckland	1485
+		Colijnsplaat		NL	10					51.59917	3.84861	Europe/Amsterdam	1485
+		Corio		IT	12					45.31222	7.53351	Europe/Rome	1482
+		Concepcion		BZ	03					18.32308	-88.47419	America/Belize	1481
+copandaro (copandaro del cuatro)		Copándaro (Copándaro del Cuatro)		MX	16					19.90057	-101.65945	America/Mexico_City	1479
+		Colonia Isidro Fabela		MX	15					19.30056	-99.52278	America/Mexico_City	1478
+conde-sainte-libiaire		Condé-Sainte-Libiaire		FR	11					48.89695	2.83904	Europe/Paris	1477
+		Corbeilles		FR	24					48.07201	2.5503	Europe/Paris	1476
+		Coahuayutla de Guerrero		MX	12					18.31515	-101.7355	America/Mexico_City	1473
+		Colonia Chalchihuecan		MX	30					19.21417	-96.21444	America/Mexico_City	1472
+concepcion de guasistagua		Concepción de Guasistagua		HN	04					14.60764	-87.65499	America/Tegucigalpa	1470
+		Coassolo Torinese		IT	12					45.29775	7.46041	Europe/Rome	1470
+		Colmar Manor		US	MD					38.93317	-76.94581	America/New_York	1469
+		Country Park		IT	04					40.88234	14.07786	Europe/Rome	1469
+		Coronation Park		CA	02					49.27992	-122.81876	America/Vancouver	1468
+		Costa Azul		MX	25					25.10212	-108.13686	America/Mazatlan	1466
+coroisanmartin		Coroisânmartin		RO	27					46.4	24.6	Europe/Bucharest	1464
+contesti		Conțești		RO	03					44.98494	25.01032	Europe/Bucharest	1464
+		Conscripto Bernardi		AR	08					-31.04686	-59.08404	America/Argentina/Cordoba	1464
+		Colle Brianza		IT	09					45.76238	9.36435	Europe/Rome	1464
+		Comares		ES	51					36.84929	-4.24664	Europe/Madrid	1463
+		Coubert		FR	11					48.67186	2.69733	Europe/Paris	1459
+		Colonia Palma		MX	15					19.56444	-99.42417	America/Mexico_City	1459
+		Concord		US	VA					37.34264	-78.97502	America/New_York	1458
+		Coloma		US	MI					42.18615	-86.30836	America/Detroit	1455
+cosna		Coșna		RO	34					47.37098	25.18133	Europe/Bucharest	1453
+		Courcy		FR	44					49.32361	4.00257	Europe/Paris	1453
+		Cotumba		RO	04					46.49743	26.19112	Europe/Bucharest	1451
+		Colzate		IT	09					45.81719	9.85615	Europe/Rome	1449
+		Combaillaux		FR	76					43.67666	3.76611	Europe/Paris	1446
+		Contoocook		US	NH					43.22202	-71.71397	America/New_York	1444
+colonia aviacion autopan		Colonia Aviación Autopan		MX	15					19.37917	-99.69278	America/Mexico_City	1444
+		Coleman		CA	01					49.63332	-114.502	America/Edmonton	1441
+conjunto habitacional el trebol		Conjunto Habitacional el Trébol		MX	16					19.76694	-101.15472	America/Mexico_City	1441
+cordau		Cordău		RO	05					46.95	21.98333	Europe/Bucharest	1440
+		Corbenay		FR	27					47.89275	6.33047	Europe/Paris	1440
+		Cornell		US	WI					45.16719	-91.14931	America/Chicago	1440
+		Costaroni		IT	07					42.07819	12.53712	Europe/Rome	1439
+		Colonia Libertad		AR	06					-30.04328	-57.82175	America/Argentina/Cordoba	1438
+		Cogenhoe		GB	ENG					52.23758	-0.78381	Europe/London	1436
+		Cozzana		IT	13					40.92025	17.22259	Europe/Rome	1435
+costesti		Costești		RO	07					47.80032	26.67584	Europe/Bucharest	1434
+		Corme-Royal		FR	75					45.74543	-0.8135	Europe/Paris	1434
+		Colleranesco		IT	01					42.72112	13.93732	Europe/Rome	1432
+		Corbins		ES	56					41.68333	0.7	Europe/Madrid	1431
+		Copper Canyon		US	TX					33.09595	-97.09668	America/Chicago	1431
+		Coalville		US	UT					40.91773	-111.39936	America/Denver	1431
+		Coursac		FR	75					45.12925	0.63837	Europe/Paris	1429
+		Colelia		RO	22					44.76112	27.00693	Europe/Bucharest	1428
+		Costa Sant'Abramo		IT	09					45.16667	9.96667	Europe/Rome	1427
+		Colonia Obrera		MX	05					15.09806	-92.49806	America/Mexico_City	1427
+		Coussac-Bonneval		FR	75					45.51117	1.32382	Europe/Paris	1423
+		Comapa		MX	30					19.16404	-96.8866	America/Mexico_City	1421
+		College Hill		CA	04					45.94711	-66.64471	America/Moncton	1421
+		Couches		FR	27					46.86667	4.56667	Europe/Paris	1420
+		Colombey-les-Belles		FR	44					48.5292	5.89451	Europe/Paris	1414
+		Coripe		ES	51					36.97335	-5.44022	Europe/Madrid	1411
+		Colonia las Arboledas		MX	17					18.78528	-98.93972	America/Mexico_City	1409
+		Colliano		IT	04					40.72293	15.28969	Europe/Rome	1408
+		Cozmeni		RO	20					46.22678	25.94209	Europe/Bucharest	1407
+		Copila		MX	21					20.273	-98.08294	America/Mexico_City	1406
+colonia abraham gonzalez (la quemada)		Colonia Abraham González (La Quemada)		MX	06					28.20667	-105.4075	America/Chihuahua	1404
+		Covasna		RO	23					47.00255	27.85106	Europe/Bucharest	1403
+		Couture-Saint-Germain		BE	WAL					50.67484	4.47255	Europe/Brussels	1396
+		Cours-de-Pile		FR	75					44.8413	0.54549	Europe/Paris	1395
+		Colebrook		US	NH					44.89449	-71.49592	America/New_York	1394
+		Coatepec		MX	21					18.66754	-98.55987	America/Mexico_City	1393
+		Cospeda		DE	15					50.94946	11.558	Europe/Berlin	1392
+		Cornil		FR	75					45.21062	1.69173	Europe/Paris	1392
+		Courpalay		FR	11					48.64947	2.96116	Europe/Paris	1391
+		Cornwells Heights		US	PA					40.07678	-74.94878	America/New_York	1391
+		Corona		MX	16					19.52648	-102.44876	America/Mexico_City	1390
+		Cowandilla		AU	05					-34.93221	138.55931	Australia/Adelaide	1390
+		Colonia Reforma Tlalmimilolpan		MX	15					19.38806	-99.48889	America/Mexico_City	1389
+		Corpus Christi		PY	19					-24.0804	-54.93933	America/Asuncion	1387
+contesti		Conțești		RO	16					44.68518	25.63879	Europe/Bucharest	1384
+		Comanda		RO	26					44.64863	23.16413	Europe/Bucharest	1384
+		Coron		FR	52					47.12763	-0.64703	Europe/Paris	1384
+		Coto Norte		PR	145					18.43078	-66.43989	America/Puerto_Rico	1381
+coas		Coaș		RO	25					47.53957	23.58584	Europe/Bucharest	1380
+		Colombaro		IT	05					44.55153	10.89628	Europe/Rome	1380
+comejen		Comején		MX	30					18.06061	-94.88536	America/Mexico_City	1380
+		Colwich		US	KS					37.77918	-97.53644	America/Chicago	1378
+		Colombiers		FR	75					46.77229	0.42508	Europe/Paris	1376
+		Cocoyotla		MX	17					18.75503	-99.45125	America/Mexico_City	1376
+		Corbais		BE	WAL					50.64609	4.65589	Europe/Brussels	1373
+		Columbus Air Force Base		US	MS					33.63239	-88.45153	America/Chicago	1373
+corlatesti		Corlătești		RO	30					44.91341	26.08726	Europe/Bucharest	1371
+congregacion hidalgo		Congregación Hidalgo		MX	30					17.9375	-94.97056	America/Mexico_City	1370
+		Cottage City		US	MD					38.93817	-76.94831	America/New_York	1370
+		Comazzo		IT	09					45.4419	9.46278	Europe/Rome	1369
+		Cortenuova		IT	09					45.53898	9.78786	Europe/Rome	1367
+		Cohoe		US	AK					60.36861	-151.30639	America/Anchorage	1364
+congregacion el tajin		Congregación el Tajín		MX	30					20.43047	-97.38183	America/Mexico_City	1363
+colonia gomez morin		Colonia Gómez Morín		MX	02					31.88167	-116.54389	America/Tijuana	1362
+		Colinas del Sol		MX	02					32.40306	-117.03056	America/Tijuana	1361
+		Collinsville		AU	04					-20.55223	147.84399	Australia/Brisbane	1360
+		Columbine Valley		US	CO					39.6011	-105.03221	America/Denver	1360
+coronel martinez		Coronel Martínez		PY	10					-25.75896	-56.61596	America/Asuncion	1359
+		Cortland West		US	NY					42.59431	-76.22587	America/New_York	1356
+		Colonia la Libertad		MX	15					19.18528	-99.50278	America/Mexico_City	1356
+		Corfe Castle		GB	ENG					50.63947	-2.05672	Europe/London	1355
+costana		Costâna		RO	34					47.69265	26.119	Europe/Bucharest	1351
+		Conemaugh		US	PA					40.326	-78.897	America/New_York	1350
+colonia ecologica asociacion de lucha social (lucha social)		Colonia Ecológica Asociación de Lucha Social (Lucha Social)		MX	16					19.68833	-100.60917	America/Mexico_City	1349
+		Coxolico		MX	21					18.45104	-97.02991	America/Mexico_City	1349
+		Corbarieu		FR	76					43.94422	1.36808	Europe/Paris	1348
+		Colonia Emiliano Zapata		MX	15					19.12417	-99.58083	America/Mexico_City	1348
+		Collepepe		IT	18					42.91548	12.39486	Europe/Rome	1347
+		Collinswood		AU	05					-34.8873	138.61224	Australia/Adelaide	1347
+colonia juarez		Colonia Juárez		MX	15					19.99583	-99.14944	America/Mexico_City	1345
+		Cobre		PT	14					38.71281	-9.43541	Europe/Lisbon	1344
+		Cousance		FR	27					46.53324	5.39214	Europe/Paris	1344
+		Conehatta		US	MS					32.45125	-89.28534	America/Chicago	1342
+corpolo		Corpolò		IT	05					44.01905	12.45266	Europe/Rome	1338
+		Colchester		US	IL					40.42643	-90.79263	America/Chicago	1337
+		Coes Creek		AU	04					-26.6472	152.94943	Australia/Brisbane	1337
+condembaro		Condémbaro		MX	16					19.29293	-102.30336	America/Mexico_City	1335
+		Coronel Baigorria		AR	05					-32.84861	-64.35967	America/Argentina/Cordoba	1334
+		Coronini		RO	12					44.68004	21.68552	Europe/Bucharest	1331
+		Court		CH	BE					47.23956	7.33655	Europe/Zurich	1328
+		Corralillos		MX	30					20.48337	-97.52548	America/Mexico_City	1328
+		Codrington		AG	01					17.6394	-61.82437	America/Antigua	1325
+cornesti		Cornești		RO	27					46.29218	24.21277	Europe/Bucharest	1324
+		Colonia Sesenta y Dos		MX	13					20.00528	-99.34583	America/Mexico_City	1324
+		Corral Falso		MX	12					17.17251	-100.45967	America/Mexico_City	1322
+		Cottingham		GB	ENG					52.50243	-0.7554	Europe/London	1320
+		Coulombs		FR	24					48.65253	1.54646	Europe/Paris	1320
+		Cornish		US	ME					43.8048	-70.80117	America/New_York	1319
+		Costa-Barco		IT	09					45.58337	10.03907	Europe/Rome	1319
+coetmieux		Coëtmieux		FR	53					48.49166	-2.60029	Europe/Paris	1317
+		Colonia Obrera		MX	17					18.93167	-99.03889	America/Mexico_City	1316
+corroy-le-chateau		Corroy-le-Château		BE	WAL					50.53896	4.66284	Europe/Brussels	1315
+		Corgeno		IT	09					45.74588	8.68797	Europe/Rome	1315
+		Colonia San Francisco (San Francisco)		MX	32					22.30361	-101.82056	America/Mexico_City	1314
+colti		Colţi		RO	11					45.38333	26.38333	Europe/Bucharest	1313
+coulans-sur-gee		Coulans-sur-Gée		FR	52					48.02145	0.01064	Europe/Paris	1313
+		Collelongo		IT	01					41.88659	13.5838	Europe/Rome	1313
+		Cochstedt		DE	14					51.88247	11.41085	Europe/Berlin	1311
+		Colonia Emiliano Zapata		MX	04					18.66504	-92.31088	America/Merida	1311
+copacele		Copăcele		RO	12					45.5	22.1	Europe/Bucharest	1309
+cozar		Cózar		ES	54					38.66219	-3.07205	Europe/Madrid	1305
+		Colonia San Juan		MX	13					20.19028	-99.28278	America/Mexico_City	1305
+cosula		Coșula		RO	07					47.6257	26.77827	Europe/Bucharest	1303
+		Cowfold		GB	ENG					50.98945	-0.27243	Europe/London	1301
+cofradia		Cofradía		HN	08					14.22399	-87.18014	America/Tegucigalpa	1301
+colonia juarez		Colonia Juárez		MX	15					19.28561	-99.46587	America/Mexico_City	1300
+comanesti		Comănești		RO	34					47.66939	25.98836	Europe/Bucharest	1299
+coseiu		Coşeiu		RO	31					47.31667	22.98333	Europe/Bucharest	1298
+		Cocoreni		RO	19					44.82772	23.31405	Europe/Bucharest	1298
+cocle		Coclé		PA	03					8.46515	-80.41547	America/Panama	1298
+		Cotorina		MX	01					21.75242	-102.2685	America/Mexico_City	1298
+cosmestii-vale		Cosmeștii-Vale		RO	18					45.86931	27.28771	Europe/Bucharest	1297
+concepcion las minas		Concepción Las Minas		GT	04					14.52173	-89.45717	America/Guatemala	1295
+		Conashaugh Lakes		US	PA					41.30593	-74.98962	America/New_York	1294
+comosteni		Comoșteni		RO	17					43.87405	23.86356	Europe/Bucharest	1293
+		Cormeray		FR	24					47.49195	1.4061	Europe/Paris	1293
+		Coraki		AU	02					-28.9926	153.28374	Australia/Sydney	1292
+		Coral Cove		AU	04					-24.88309	152.48266	Australia/Brisbane	1291
+		Conduratu		RO	30					44.97236	26.43365	Europe/Bucharest	1290
+		Coqueiro Baixo		BR	23					-29.17861	-52.09	America/Sao_Paulo	1290
+		Colonia Renacimiento		MX	12					16.76278	-98.18222	America/Mexico_City	1290
+		Coreno Ausonio		IT	07					41.34735	13.77648	Europe/Rome	1289
+		Colonia Bellavista		MX	15					19.2982	-99.80879	America/Mexico_City	1289
+		Costasacate		AR	05					-31.64816	-63.75963	America/Argentina/Cordoba	1288
+		Colonia Morelos		MX	13					19.89056	-98.81667	America/Mexico_City	1284
+		Couiza		FR	76					42.94299	2.2555	Europe/Paris	1281
+		Colonia 3 de Mayo (La Cruz)		MX	15					19.98083	-99.16361	America/Mexico_City	1279
+		Cooperstown		US	WI					44.31277	-87.77453	America/Chicago	1278
+		Colonia Veinte de Noviembre		MX	24					21.97917	-100.04981	America/Mexico_City	1276
+		Coleambally		AU	02					-34.80388	145.88036	Australia/Sydney	1276
+		Colli del Tronto		IT	10					42.8769	13.74745	Europe/Rome	1274
+		Cotswold Hills		AU	04					-27.52241	151.89516	Australia/Brisbane	1274
+		Cormeilles		FR	28					49.24803	0.37654	Europe/Paris	1273
+		Concordia		HN	15					14.61667	-86.65	America/Tegucigalpa	1272
+		Comalapa		NI	04					12.28345	-85.51081	America/Managua	1272
+		Country Club Hills		US	MO					38.72088	-90.27484	America/Chicago	1272
+		Coon Rapids		US	IA					41.87082	-94.67748	America/Chicago	1269
+		Corryong		AU	07					-36.19705	147.90256	Australia/Melbourne	1268
+		Comporta		PT	19					38.38059	-8.78608	Europe/Lisbon	1268
+		Coalburn		GB	SCT					55.59295	-3.88637	Europe/London	1267
+colonia yucatan		Colonia Yucatán		MX	31					21.21331	-87.72354	America/Merida	1264
+		Cottonwood		US	AL					31.04879	-85.30493	America/Chicago	1264
+colonia lazaro cardenas		Colonia Lázaro Cárdenas		MX	15					19.44611	-98.90472	America/Mexico_City	1263
+		Codisotto		IT	05					44.98278	10.7275	Europe/Rome	1262
+		Coccanile-Cesta		IT	05					44.91667	11.86667	Europe/Rome	1262
+cokesina		Čokešina		RS	SE					44.65319	19.39016	Europe/Belgrade	1262
+		Copaciu		RO	42					44.18178	25.76921	Europe/Bucharest	1261
+		Corral de Calatrava		ES	54					38.85793	-4.0814	Europe/Madrid	1261
+		Conestoga		US	PA					39.94066	-76.34635	America/New_York	1258
+		Colonia Obrera		MX	21					19.22944	-97.7975	America/Mexico_City	1258
+		Cornville		US	ME					44.83673	-69.67311	America/New_York	1256
+		Corte de Peleas		ES	57					38.72631	-6.67035	Europe/Madrid	1255
+		Covelo		US	CA					39.79327	-123.24922	America/Los_Angeles	1255
+colonia aquiles cordoba moran		Colonia Aquiles Córdoba Morán		MX	16					19.70667	-100.53528	America/Mexico_City	1255
+colonia felipe angeles		Colonia Felipe Ángeles		MX	06					28.38573	-105.51252	America/Chihuahua	1254
+		Copplestone		GB	ENG					50.81073	-3.74607	Europe/London	1253
+		Cornwall Heights		CA	05					47.54511	-52.73338	America/St_Johns	1252
+		Cowell		AU	05					-33.68227	136.92117	Australia/Adelaide	1250
+		Coetzala		MX	30					18.78521	-96.91697	America/Mexico_City	1250
+		Colloredo di Prato		IT	06					46.05124	13.14394	Europe/Rome	1249
+		Colonia Wenceslao Labra		MX	15					19.82773	-99.12435	America/Mexico_City	1248
+		Courtland		US	VA					36.71626	-77.06802	America/New_York	1246
+		Colsterworth		GB	ENG					52.8066	-0.62056	Europe/London	1245
+		Como		US	MS					34.51066	-89.93981	America/Chicago	1245
+		Codemondo-Quaresimo		IT	05					44.69082	10.55098	Europe/Rome	1244
+		Consdorf		LU	EC					49.78018	6.3395	Europe/Luxembourg	1241
+		Coosada		US	AL					32.49791	-86.33136	America/Chicago	1240
+		Cortenova		IT	09					46.00029	9.38454	Europe/Rome	1238
+		Conway Springs		US	KS					37.3903	-97.64227	America/Chicago	1237
+colonia angel bocanegra (adolfo lopez mateos)		Colonia Ángel Bocanegra (Adolfo López Mateos)		MX	17					18.92639	-99.02972	America/Mexico_City	1235
+		Colonia Hidalgo (El Tecolote)		MX	32					22.32972	-102.03583	America/Mexico_City	1235
+		Cornillon-Confoux		FR	93					43.56267	5.07162	Europe/Paris	1234
+		Coledale		AU	02					-34.29105	150.9447	Australia/Sydney	1233
+		Colle Umberto		IT	20					45.94238	12.34228	Europe/Rome	1233
+		Colonia Plenitud		MX	32					23.2325	-103.075	America/Mexico_City	1233
+		Coal Fork		US	WV					38.3176	-81.52095	America/New_York	1233
+		Colonia Guadalupe		MX	13					19.93917	-98.76556	America/Mexico_City	1233
+		Coolah		AU	02					-31.82787	149.71564	Australia/Sydney	1231
+		Converse		US	IN					40.57754	-85.87332	America/Indiana/Indianapolis	1231
+		Corbanese		IT	20					45.9457	12.24027	Europe/Rome	1228
+		Coronel Mollinedo		AR	17					-24.54042	-64.10101	America/Argentina/Salta	1228
+		Colle Mainello		IT	07					41.86975	12.78767	Europe/Rome	1228
+		Codrongianos		IT	14					40.65603	8.6814	Europe/Rome	1226
+		Colonia Michoacana		MX	25					24.72474	-107.6329	America/Mazatlan	1225
+		Couchey		FR	27					47.25991	4.98257	Europe/Paris	1224
+		Corte de' Frati		IT	09					45.21847	10.10187	Europe/Rome	1224
+		Coropceni		RO	23					46.94193	27.8371	Europe/Bucharest	1223
+constitucion mexicana		Constitución Mexicana		MX	20					17.34068	-95.37311	America/Mexico_City	1222
+		Cornersville		US	TN					35.36146	-86.83972	America/Chicago	1222
+colonia alvaro obregon		Colonia Álvaro Obregón		MX	24					22.25183	-99.67416	America/Mexico_City	1221
+		Cowbit		GB	ENG					52.74523	-0.12978	Europe/London	1220
+colonia arboledas (san andres)		Colonia Arboledas (San Andrés)		MX	15					19.2025	-99.58083	America/Mexico_City	1219
+colonia jose maria morelos		Colonia José María Morelos		MX	32					22.36794	-101.79449	America/Mexico_City	1215
+		Cookstown		CA	08					44.18341	-79.69964	America/Toronto	1214
+		Colonia Patria Nueva		MX	11					20.52833	-100.87944	America/Mexico_City	1214
+		Colonia Guadalupana		MX	14					20.56667	-103.21889	America/Mexico_City	1214
+conca		Concá		MX	22					21.44425	-99.63631	America/Mexico_City	1213
+		Cottonwood		US	MN					44.60885	-95.67419	America/Chicago	1212
+		Colobraro		IT	02					40.18841	16.4248	Europe/Rome	1209
+concepcion la venta		Concepción la Venta		MX	15					19.69102	-100.15138	America/Mexico_City	1209
+		Cockburn Central		AU	08					-32.12133	115.84776	Australia/Perth	1209
+		Costacabana		ES	51					36.83807	-2.38111	Europe/Madrid	1209
+		Coominya		AU	04					-27.39009	152.5006	Australia/Brisbane	1207
+		Colonia Nueva Germania		PY	17					-23.91137	-56.70091	America/Asuncion	1206
+		Coldbrook		CA	07					45.06685	-64.58207	America/Halifax	1206
+		Colonia los Remedios		MX	15					19.73444	-98.79111	America/Mexico_City	1206
+		Courzieu		FR	84					45.7427	4.57084	Europe/Paris	1205
+		Constancia del Rosario		MX	20					17.03824	-97.94105	America/Mexico_City	1205
+		Coleman		US	MI					43.75669	-84.58584	America/Detroit	1205
+		Colle Sannita		IT	04					41.36374	14.8345	Europe/Rome	1204
+conde-sur-huisne		Condé-sur-Huisne		FR	28					48.38103	0.85093	Europe/Paris	1202
+		Coligny		FR	84					46.38252	5.34554	Europe/Paris	1202
+		Colonia Luces en el Mar		MX	12					16.92222	-100.01735	America/Mexico_City	1200
+		Corpus		HN	02					13.28889	-87.03472	America/Tegucigalpa	1199
+		Coincy		FR	32					49.16036	3.42202	Europe/Paris	1198
+		Colubro		IT	07					41.73506	12.86726	Europe/Rome	1196
+concepcion del monte		Concepción del Monte		MX	15					19.65071	-100.1595	America/Mexico_City	1192
+		Coconi		RO	41					44.24769	26.88409	Europe/Bucharest	1188
+		Cool Valley		US	MO					38.72783	-90.31011	America/Chicago	1187
+colonia constitucion		Colonia Constitución		MX	12					17.53667	-98.59944	America/Mexico_City	1185
+		Covrigi		RO	19					44.73825	23.14921	Europe/Bucharest	1184
+		Colbert		US	OK					33.85316	-96.50249	America/Chicago	1183
+		Constantia		US	NY					43.24785	-76.0002	America/New_York	1182
+colonia jordan		Colonia Jordán		MX	20					16.38893	-95.20203	America/Mexico_City	1182
+		Colonnella		IT	01					42.8723	13.86987	Europe/Rome	1179
+		Corse		GB	ENG					51.95943	-2.30636	Europe/London	1178
+		Colonia Guadalupe		MX	15					19.71306	-99.24972	America/Mexico_City	1178
+		Corneville-sur-Risle		FR	28					49.34128	0.58628	Europe/Paris	1177
+correze		Corrèze		FR	75					45.37244	1.87513	Europe/Paris	1176
+		Consiglio di Rumo		IT	09					46.14299	9.29334	Europe/Rome	1175
+costesti		Costești		RO	23					47.23428	26.92622	Europe/Bucharest	1174
+		Colmenar del Arroyo		ES	29					40.41897	-4.19845	Europe/Madrid	1174
+courcon		Courçon		FR	75					46.24364	-0.81303	Europe/Paris	1173
+		Combrand		FR	75					46.86451	-0.68924	Europe/Paris	1171
+		Cove Creek		US	NC					35.60649	-83.01125	America/New_York	1171
+congenies		Congénies		FR	76					43.77804	4.15964	Europe/Paris	1168
+coesmes		Coësmes		FR	53					47.88338	-1.44112	Europe/Paris	1168
+		Colonia el Mirador		MX	15					19.67167	-99.35722	America/Mexico_City	1168
+		Cotaxtla		MX	30					18.83555	-96.3964	America/Mexico_City	1167
+		Coba		MX	23					20.48298	-87.73888	America/Cancun	1167
+		Colonia Francisco Javier Mina		MX	11					20.97944	-101.41639	America/Mexico_City	1167
+		Cobb Island		US	MD					38.25846	-76.84386	America/New_York	1166
+		Colonia Miguel Hidalgo		MX	16					19.78583	-101.10139	America/Mexico_City	1164
+		Courtelary		CH	BE					47.17822	7.07236	Europe/Zurich	1163
+		Correderos		HN	16					15.41778	-88.4552	America/Tegucigalpa	1162
+		Colombia de Guadalupe		MX	12					17.08858	-98.75882	America/Mexico_City	1161
+		Colfax		US	WI					44.99746	-91.72712	America/Chicago	1161
+		Cociu		RO	06					47.19926	24.23238	Europe/Bucharest	1160
+		Colon		US	MI					41.95838	-85.32498	America/Detroit	1159
+		Cottonwood Shores		US	TX					30.55575	-98.32391	America/Chicago	1158
+		Colonia de Guadalupe		MX	16					19.80083	-100.91556	America/Mexico_City	1153
+		Collio		IT	09					45.81088	10.33511	Europe/Rome	1151
+		Colonia Independencia		MX	16					19.61556	-100.32389	America/Mexico_City	1150
+		Connantre		FR	44					48.72657	3.92403	Europe/Paris	1149
+		Coudekerque-Village		FR	32					51.0	2.41667	Europe/Paris	1147
+		Costa Lambro		IT	09					45.68531	9.24728	Europe/Rome	1146
+		Coreses		ES	55					41.54794	-5.62252	Europe/Madrid	1145
+		Colinas del Sol		MX	02					32.46583	-117.03694	America/Tijuana	1145
+		Confederation Urban Centre		CA	11					52.13213	-106.72291	America/Regina	1145
+		Coyoles Central		HN	18					15.4	-86.66667	America/Tegucigalpa	1144
+		Colonia Morelos de Guadalupe de Rivera		MX	11					20.59556	-101.44833	America/Mexico_City	1144
+		Colonia el Pirame		MX	15					19.24083	-99.47194	America/Mexico_City	1144
+		Condat		FR	84					45.34093	2.75791	Europe/Paris	1143
+		Cours-les-Barres		FR	24					47.02513	3.03167	Europe/Paris	1142
+		Commer		FR	52					48.24009	-0.62025	Europe/Paris	1142
+congregacion calles		Congregación Calles		MX	19					25.22528	-99.93472	America/Monterrey	1142
+constitucion		Constitución		MX	04					18.62577	-90.13637	America/Merida	1142
+		Concerned Citizens Of Forest Park		US	MD					39.32314	-76.68369	America/New_York	1141
+		Cobden		US	IL					37.53144	-89.25342	America/Chicago	1139
+		Comer		US	GA					34.06372	-83.12543	America/New_York	1138
+colonia rincon villa del valle		Colonia Rincón Villa del Valle		MX	15					19.20966	-100.11917	America/Mexico_City	1138
+		Coldstream		US	KY					38.31479	-85.52385	America/Kentucky/Louisville	1137
+		Coyahualco		MX	12					17.74139	-98.56667	America/Mexico_City	1136
+		Cozia		RO	23					47.00319	27.89434	Europe/Bucharest	1133
+		Colonia Fabricii		RO	36					45.7662	22.31463	Europe/Bucharest	1133
+concepcion		Concepción		MX	05					16.80908	-92.96526	America/Mexico_City	1133
+		Colonia la Central		MX	20					18.08666	-96.51619	America/Mexico_City	1133
+congregacion reforma		Congregación Reforma		MX	05					14.78246	-92.31405	America/Mexico_City	1132
+corullon		Corullón		ES	55					42.57896	-6.81925	Europe/Madrid	1130
+		Coatepec Costales		MX	12					18.3398	-99.72176	America/Mexico_City	1130
+		Cordry Sweetwater Lakes		US	IN					39.30464	-86.11837	America/Indiana/Indianapolis	1128
+		Costano		IT	18					43.0442	12.5341	Europe/Rome	1127
+		Coutouvre		FR	84					46.07303	4.20535	Europe/Paris	1126
+		Collinsburg		US	PA					40.22424	-79.76838	America/New_York	1125
+		Collonges		FR	84					46.13819	5.90506	Europe/Paris	1124
+copaceni		Copăceni		RO	13					46.59675	23.73886	Europe/Bucharest	1120
+		Corte		IT	20					45.30835	12.07174	Europe/Rome	1119
+		Continental		US	OH					41.10033	-84.26634	America/New_York	1119
+		Cona		IT	05					44.80583	11.7069	Europe/Rome	1118
+		Colonia Padre Hidalgo		MX	11					21.17056	-100.93556	America/Mexico_City	1118
+cornatel		Cornățel		RO	03					44.57972	24.95487	Europe/Bucharest	1112
+		Cochranton		US	PA					41.52005	-80.04839	America/New_York	1109
+		Coyomeapan		MX	21					18.28206	-96.99336	America/Mexico_City	1108
+		Cold Spring		US	MD					39.34844	-76.65775	America/New_York	1108
+cola		Colà		IT	20					45.47428	10.74257	Europe/Rome	1107
+		Colonia 3 de Mayo		MX	15					18.82726	-99.69304	America/Mexico_City	1107
+		Cole Camp		US	MO					38.46002	-93.2027	America/Chicago	1105
+colonia san bartolome		Colonia San Bartolomé		AR	05					-31.52794	-62.72371	America/Argentina/Cordoba	1104
+cotenesti		Cotenești		RO	03					45.23462	25.18617	Europe/Bucharest	1103
+		Coyolito		MX	30					19.22777	-96.87039	America/Mexico_City	1103
+constitucion		Constitución		MX	05					17.07556	-92.52417	America/Mexico_City	1103
+		Comabbio		IT	09					45.77359	8.67833	Europe/Rome	1102
+		Colonia Morelos		MX	11					20.3677	-101.90061	America/Mexico_City	1102
+concepcion caro		Concepción Caro		MX	15					19.77139	-99.90917	America/Mexico_City	1102
+		Conrad		US	IA					42.22471	-92.87465	America/Chicago	1100
+		Cold Norton		GB	ENG					51.67209	0.66997	Europe/London	1099
+costesti		Costești		RO	19					44.73264	23.44491	Europe/Bucharest	1096
+conde-sur-vesgre		Condé-sur-Vesgre		FR	11					48.74199	1.66069	Europe/Paris	1095
+		Colacu		RO	16					44.66895	25.75881	Europe/Bucharest	1094
+		Coulee Dam		US	WA					47.96543	-118.97613	America/Los_Angeles	1093
+		Corvino San Quirico		IT	09					45.01086	9.16245	Europe/Rome	1092
+		Costa Azul		UY	14					-34.62925	-54.15307	America/Montevideo	1090
+		Corswarem		BE	WAL					50.71097	5.2137	Europe/Brussels	1088
+		Congrier		FR	52					47.81033	-1.1167	Europe/Paris	1087
+		Colonia Fraccionamiento el Puente		MX	11					20.52361	-100.89667	America/Mexico_City	1087
+		Coada Izvorului		RO	30					44.85766	25.81851	Europe/Bucharest	1086
+		Contern		LU	LU					49.58194	6.22667	Europe/Luxembourg	1083
+coucy-le-chateau-auffrique		Coucy-le-Château-Auffrique		FR	32					49.52083	3.32381	Europe/Paris	1082
+		Conscio		IT	20					45.61701	12.28219	Europe/Rome	1082
+		Cordes-sur-Ciel		FR	76					44.06667	1.95	Europe/Paris	1081
+		Coulombiers		FR	75					46.48615	0.18734	Europe/Paris	1080
+concentracion 5 de febrero		Concentración 5 de Febrero		MX	25					25.85639	-108.62944	America/Mazatlan	1080
+		Colonia Doctor Gustavo Baz		MX	15					19.01306	-99.39667	America/Mexico_City	1077
+		Colony Park		US	PA					40.34683	-75.9824	America/New_York	1076
+courcelles-les-montbeliard		Courcelles-lès-Montbéliard		FR	27					47.50113	6.78461	Europe/Paris	1073
+		Cormicy		FR	44					49.37071	3.89595	Europe/Paris	1071
+		Cobden		CA	08					45.63341	-76.88273	America/Toronto	1071
+		Convoy		US	OH					40.91672	-84.70274	America/New_York	1068
+		Colonia los Cerritos		MX	17					18.95389	-99.1925	America/Mexico_City	1068
+cornutel		Cornuțel		RO	12					45.43489	22.09556	Europe/Bucharest	1067
+		Cottesmore		GB	ENG					52.71384	-0.6633	Europe/London	1067
+		Corral de Piedra		MX	20					18.24528	-96.30556	America/Mexico_City	1066
+		Colonia Alberdi		AR	14					-27.36003	-55.23133	America/Argentina/Cordoba	1065
+		Controguerra		IT	01					42.85398	13.81775	Europe/Rome	1063
+cordobilla de lacara		Cordobilla de Lácara		ES	57					39.14763	-6.43619	Europe/Madrid	1062
+comisarovca noua		Comisarovca Nouă		MD	58					47.33056	29.34722	Europe/Chisinau	1059
+		Corbu Nou		RO	08					45.40996	27.59191	Europe/Bucharest	1058
+		Courgevaux		CH	FR					46.90648	7.11215	Europe/Zurich	1057
+cognac-la-foret		Cognac-la-Forêt		FR	75					45.83328	1.00989	Europe/Paris	1055
+colonia cuauhtemoc		Colonia Cuauhtémoc		MX	15					19.78361	-100.1344	America/Mexico_City	1055
+		Coburg		US	OR					44.13707	-123.06648	America/Los_Angeles	1055
+constantin brancoveanu		Constantin Brâncoveanu		RO	41					44.47842	27.41274	Europe/Bucharest	1054
+		Cova Figueira		CV	24					14.89054	-24.29343	Atlantic/Cape_Verde	1052
+		Compertrix		FR	44					48.94179	4.34631	Europe/Paris	1051
+		Couterne		FR	28					48.51318	-0.41538	Europe/Paris	1050
+		Concord		US	MI					42.17782	-84.64302	America/Detroit	1050
+		Corpeau		FR	27					46.92917	4.75226	Europe/Paris	1049
+concepcion del sur		Concepción del Sur		HN	16					14.8	-88.16667	America/Tegucigalpa	1049
+		Colacu		RO	34					47.5383	25.37211	Europe/Bucharest	1047
+		Coutts Crossing		AU	02					-29.82619	152.89156	Australia/Sydney	1046
+		Colfax		US	IL					40.56698	-88.61645	America/Chicago	1046
+		Coahuixtla		MX	17					18.57417	-99.37	America/Mexico_City	1046
+courcite		Courcité		FR	52					48.30601	-0.24984	Europe/Paris	1042
+		Courteilles		FR	28					48.77495	-0.19942	Europe/Paris	1041
+		Corno Giovine		IT	09					45.13415	9.75766	Europe/Rome	1041
+		Coaltown of Balgonie		GB	SCT					56.18474	-3.12578	Europe/London	1040
+		Cornier		FR	84					46.09304	6.29895	Europe/Paris	1039
+colonia felipe angeles		Colonia Felipe Ángeles		MX	32					22.5459	-102.79308	America/Mexico_City	1039
+		Colonia el Mirador (Llano del Ejido)		MX	16					19.67583	-100.55361	America/Mexico_City	1038
+		Corbu		RO	11					45.32108	26.24936	Europe/Bucharest	1036
+		Courlon-sur-Yonne		FR	27					48.33927	3.1666	Europe/Paris	1036
+colonia juarez		Colonia Juárez		MX	06					30.30869	-108.07587	America/Chihuahua	1035
+		Coral Harbour		CA	14					64.13829	-83.16539	America/Atikokan	1035
+comandau		Comandău		RO	15					45.76167	26.27667	Europe/Bucharest	1034
+		Coudun		FR	32					49.46146	2.81248	Europe/Paris	1034
+		Combita		CO	36					5.63333	-73.31667	America/Bogota	1034
+		Colturano		IT	09					45.38151	9.33443	Europe/Rome	1032
+costestii din deal		Costeștii din Deal		RO	16					44.68132	25.48938	Europe/Bucharest	1031
+		Conquereuil		FR	52					47.62486	-1.75112	Europe/Paris	1029
+		Corrales		ES	55					41.358	-5.72479	Europe/Madrid	1029
+		Conejeras		MX	15					20.013	-99.9622	America/Mexico_City	1028
+		Colonia San Luis		MX	20					16.38	-95.24111	America/Mexico_City	1027
+		Colle Isarco		IT	17					46.93857	11.44245	Europe/Rome	1026
+		Corralejo de Arriba		MX	11					20.89667	-100.65444	America/Mexico_City	1026
+		Cova Barro		ST	02					0.31499	6.7383	Africa/Sao_Tome	1026
+colombies		Colombiès		FR	76					44.3443	2.33673	Europe/Paris	1025
+		Coal Hill		US	AR					35.43731	-93.67297	America/Chicago	1025
+colonia nueva revolucion		Colonia Nueva Revolución		MX	12					16.89833	-99.80583	America/Mexico_City	1025
+colonia cuauhtemoc		Colonia Cuauhtémoc		MX	29					19.33182	-97.96487	America/Mexico_City	1022
+		Corlay		FR	53					48.31649	-3.05737	Europe/Paris	1021
+		Cookshire		CA	10					45.41536	-71.62962	America/Toronto	1021
+		Comana de Jos		RO	09					45.91375	25.23129	Europe/Bucharest	1020
+		Colonia Rafael Corrales Ayala		MX	11					20.90194	-101.51611	America/Mexico_City	1020
+		Cocoyol		MX	23					18.16448	-88.6908	America/Cancun	1019
+		Coise		FR	84					45.52822	6.14389	Europe/Paris	1018
+		Colonia Alborada		MX	12					16.88151	-99.81779	America/Mexico_City	1018
+		Colle del Pino		IT	07					41.74246	12.49644	Europe/Rome	1018
+		Compuertas		MX	07					25.74641	-103.30289	America/Monterrey	1017
+		Corby Glen		GB	ENG					52.81262	-0.51817	Europe/London	1017
+		Colle Spina		IT	07					41.78205	12.84723	Europe/Rome	1016
+		Colonia la Calzada (La Olla)		MX	11					20.50278	-100.95889	America/Mexico_City	1015
+		Corbolone		IT	20					45.74962	12.66969	Europe/Rome	1014
+concepcion de la barranca		Concepción de la Barranca		HN	05					15.16667	-88.71667	America/Tegucigalpa	1014
+		Cololaca		HN	13					14.3	-88.88333	America/Tegucigalpa	1014
+		Coachimalco		MX	12					17.62532	-98.68131	America/Mexico_City	1014
+		Colonia Palo Prieto (Chipitongo)		MX	17					18.70417	-99.11278	America/Mexico_City	1012
+		Coromoro		CO	26					6.29461	-73.04022	America/Bogota	1010
+		Colonia el Florido		MX	17					18.73833	-99.36722	America/Mexico_City	1008
+		Cominio		IT	01					42.31248	13.4325	Europe/Rome	1008
+		Cordon		FR	84					45.92099	6.60536	Europe/Paris	1006
+		Cooee Bay		AU	04					-23.14427	150.76113	Australia/Brisbane	1006
+		Cogny		FR	84					45.98747	4.62475	Europe/Paris	1004
+		Colonia San Francisco		MX	17					18.89611	-98.90361	America/Mexico_City	1004
+		Costitx		ES	07					39.65675	2.94953	Europe/Madrid	1001
+cortes de pallas		Cortes de Pallás		ES	60					39.25	-0.93333	Europe/Madrid	999
+		Columbus		US	NC					35.25317	-82.19706	America/New_York	994
+constancia		Constância		PT	18					39.47796	-8.33636	Europe/Lisbon	993
+		Corte de' Cortesi con Cignone		IT	09					45.27317	10.00787	Europe/Rome	993
+colonia manuel gonzalez		Colonia Manuel González		MX	30					19.11495	-96.85939	America/Mexico_City	982
+		Colasay		PE	06					-5.97878	-79.06868	America/Lima	975
+		Comas		PE	12					-11.71807	-75.0821	America/Lima	967
+		Colorina		IT	09					46.15369	9.72935	Europe/Rome	962
+		Cofrentes		ES	60					39.22926	-1.06061	Europe/Madrid	948
+		Cooperstown		US	ND					47.44444	-98.12398	America/Chicago	945
+		Collarmele		IT	01					42.06031	13.6267	Europe/Rome	941
+		Corfinio		IT	01					42.12149	13.8394	Europe/Rome	940
+		Cortaccia sulla Strada del Vino		IT	17					46.31401	11.22388	Europe/Rome	917
+		Commezzadura		IT	17					46.32171	10.83957	Europe/Rome	906
+		Cossoine		IT	14					40.43068	8.71578	Europe/Rome	900
+		Coldspring		US	TX					30.59242	-95.12938	America/Chicago	899
+		Comitini		IT	15					37.40735	13.6453	Europe/Rome	897
+		Cocconato		IT	12					45.08642	8.04019	Europe/Rome	895
+		Codogna-Cardano		IT	09					46.02769	9.20992	Europe/Rome	892
+		Colihaut		DM	11					15.48478	-61.46215	America/Dominica	890
+		Costermano		IT	20					45.58606	10.739	Europe/Rome	889
+		Collinas		IT	14					39.64059	8.83955	Europe/Rome	884
+		Commessaggio		IT	09					45.03754	10.54535	Europe/Rome	872
+		Cottonwood Falls		US	KS					38.37224	-96.54278	America/Chicago	872
+		Coneto de Comonfort		MX	10					24.97897	-104.76928	America/Monterrey	858
+		Cogeces del Monte		ES	55					41.5103	-4.31721	Europe/Madrid	856
+		Columbia		US	NC					35.91766	-76.25215	America/New_York	832
+		Cockburn Town		BS	35					24.05179	-74.53138	America/Nassau	831
+		Conco		IT	20					45.80043	11.60962	Europe/Rome	818
+		Coper		CO	36					5.47681	-74.04416	America/Bogota	814
+		Corrido		IT	09					46.04758	9.13554	Europe/Rome	810
+		Council		US	ID					44.72989	-116.4382	America/Boise	808
+		Corciano		IT	18					43.12821	12.28684	Europe/Rome	806
+		Coldwater		US	KS					37.26891	-99.32678	America/Chicago	806
+		Colere		IT	09					45.97522	10.08356	Europe/Rome	805
+		Conima		PE	21					-15.45769	-69.4379	America/Lima	803
+		Costanzana		IT	12					45.23742	8.36943	Europe/Rome	798
+		Coseano		IT	06					46.09636	13.02028	Europe/Rome	771
+		Coreglia Antelminelli		IT	16					44.06278	10.52426	Europe/Rome	769
+		Codevilla		IT	09					44.96353	9.05773	Europe/Rome	769
+		Coello		CO	28					4.28908	-74.89825	America/Bogota	769
+		Cogne		IT	19					45.60742	7.35803	Europe/Rome	767
+		Comiziano		IT	04					40.95163	14.55124	Europe/Rome	765
+		Cocachacra		PE	15					-11.91088	-76.5404	America/Lima	763
+		Corvara in Badia		IT	17					46.55037	11.87342	Europe/Rome	756
+		Comignago		IT	12					45.71487	8.56403	Europe/Rome	752
+		Colli a Volturno		IT	11					41.60039	14.10301	Europe/Rome	751
+		Conscenti		IT	08					44.34491	9.39537	Europe/Rome	742
+		Cogolo		IT	17					46.35252	10.69282	Europe/Rome	742
+		Cogollos de Guadix		ES	51					37.22521	-3.16094	Europe/Madrid	727
+		Corzano		IT	09					45.44378	10.00737	Europe/Rome	724
+		Cople		GB	ENG					52.12342	-0.38933	Europe/London	722
+		Colca		PE	05					-13.71264	-74.03439	America/Lima	714
+		Convent		US	LA					30.02076	-90.82982	America/Chicago	711
+		Colloredo di Monte Albano-Lauzzana		IT	06					46.15861	13.12278	Europe/Rome	710
+		Cornale		IT	09					45.04344	8.91096	Europe/Rome	707
+		Colera		ES	56					42.40394	3.15153	Europe/Madrid	702
+		Conflenti		IT	03					39.07169	16.2845	Europe/Rome	696
+		Condon		US	OR					45.2343	-120.18503	America/Los_Angeles	681
+		Congalla		PE	09					-12.95642	-74.49278	America/Lima	675
+		Controne		IT	04					40.51018	15.20404	Europe/Rome	666
+		Cogorno		IT	08					44.32074	9.37117	Europe/Rome	665
+cospan		Cospán		PE	06					-7.42703	-78.54233	America/Lima	665
+		Cobreros		ES	55					42.07323	-6.70053	Europe/Madrid	650
+		Cortina sulla Strada del Vino		IT	17					46.26941	11.22188	Europe/Rome	640
+		Cogolludo		ES	54					40.94691	-3.0893	Europe/Madrid	633
+		Cozma		RO	27					46.81667	24.53333	Europe/Bucharest	632
+		Collevecchio		IT	07					42.33368	12.55329	Europe/Rome	632
+		Collonce		PE	01					-6.28252	-78.21092	America/Lima	628
+		Corleto Monforte		IT	04					40.43756	15.38013	Europe/Rome	623
+		Covarrubias		ES	55					42.05927	-3.51956	Europe/Madrid	621
+cocorastii colt		Cocorăștii Colț		RO	30					44.83425	25.89937	Europe/Bucharest	611
+		Congas		PE	02					-10.33615	-77.44195	America/Lima	607
+coll de nargo		Coll de Nargó		ES	56					42.17473	1.31694	Europe/Madrid	601
+		Conca dei Marini		IT	04					40.61754	14.57311	Europe/Rome	597
+		Corpanqui		PE	02					-10.28515	-77.19904	America/Lima	597
+covarachia		Covarachía		CO	36					6.50563	-72.7331	America/Bogota	590
+		Cochabamba		PE	10					-9.09496	-76.83658	America/Lima	588
+		Correzzola		IT	20					45.23548	12.06739	Europe/Rome	586
+		Colmurano		IT	10					43.16485	13.35908	Europe/Rome	579
+		Colledara		IT	01					42.53918	13.67556	Europe/Rome	564
+		Colquepata		PE	08					-13.35955	-71.67331	America/Lima	559
+		Corpa		ES	29					40.42327	-3.26003	Europe/Madrid	547
+		Collepardo		IT	07					41.76417	13.36846	Europe/Rome	544
+		Coldragone		IT	07					41.55458	13.60399	Europe/Rome	544
+		Colleretto Giacosa		IT	12					45.43286	7.79852	Europe/Rome	541
+		Cotaruse		PE	03					-14.41578	-73.20516	America/Lima	539
+		Cornago		ES	27					42.06444	-2.09486	Europe/Madrid	535
+		Costacciaro		IT	18					43.35866	12.71262	Europe/Rome	533
+		Colcabamba		PE	03					-14.00594	-73.25451	America/Lima	532
+		Cocharcas		PE	03					-13.61103	-73.73917	America/Lima	529
+		Colonno		IT	09					45.95768	9.15294	Europe/Rome	529
+		Colli sul Velino		IT	07					42.49828	12.78153	Europe/Rome	524
+		Colla-Muggiasca		IT	09					45.98343	9.62277	Europe/Rome	522
+		Colle San Magno		IT	07					41.55019	13.69485	Europe/Rome	513
+		Colledimezzo		IT	01					41.98606	14.3869	Europe/Rome	512
+		Collingbourne Kingston		GB	ENG					51.30105	-1.65876	Europe/London	511
+		Compton Martin		GB	ENG					51.31056	-2.65528	Europe/London	508
+		Colle d'Anchise		IT	11					41.50986	14.51873	Europe/Rome	508
+		Costa Valle Imagna		IT	09					45.8028	9.50413	Europe/Rome	501
+		Cossogno		IT	12					45.96408	8.50962	Europe/Rome	497
+		Conquista		ES	51					38.4	-4.5	Europe/Madrid	494
+		Corston		GB	ENG					51.385	-2.44028	Europe/London	494
+		Copa		PE	02					-10.37181	-77.48744	America/Lima	491
+		Cochas		PE	12					-11.65992	-75.10217	America/Lima	488
+		Copa		PE	15					-10.38821	-77.07956	America/Lima	481
+		Costur		ES	60					40.11971	-0.17385	Europe/Madrid	474
+		Confines		CO	26					6.35625	-73.24131	America/Bogota	472
+		Cochabamba		PE	02					-9.49361	-77.85944	America/Lima	470
+		Corteno Golgi		IT	09					46.1662	10.24346	Europe/Rome	462
+		Coata		PE	21					-15.57057	-69.94922	America/Lima	460
+		Codorniz		ES	55					41.06745	-4.60021	Europe/Madrid	456
+		Coris		PE	02					-9.83333	-77.75	America/Lima	453
+		Cordillera		PA	02					8.70851	-82.60118	America/Panama	444
+		Covelo		IT	17					45.97919	11.06971	Europe/Rome	440
+		Colosimi		IT	03					39.11911	16.39909	Europe/Rome	438
+		Cochea Abajo		PA	02					8.50702	-82.36041	America/Panama	435
+		Colazza		IT	12					45.79257	8.50033	Europe/Rome	434
+		Corral-Rubio		ES	54					38.83462	-1.46034	Europe/Madrid	425
+		Cochamarca		PE	15					-10.86249	-77.12903	America/Lima	424
+		Corduente		ES	54					40.84304	-1.97841	Europe/Madrid	421
+conchan		Conchán		PE	06					-6.44431	-78.65594	America/Lima	419
+		Colle Santa Lucia		IT	20					46.44852	12.01399	Europe/Rome	418
+		Corte de' Cortesi		IT	09					45.27265	10.00738	Europe/Rome	408
+condro		Condrò		IT	15					38.17375	15.3266	Europe/Rome	402
+		Cosoleto		IT	03					38.27483	15.92814	Europe/Rome	399
+		Collagna		IT	05					44.34694	10.2735	Europe/Rome	399
+		Cosmina de Jos		RO	30					45.15	25.88333	Europe/Bucharest	397
+		Cogollos		ES	55					42.19982	-3.70005	Europe/Madrid	397
+		Cossignano		IT	10					42.98355	13.69026	Europe/Rome	396
+		Cotaparaco		PE	02					-9.99396	-77.58771	America/Lima	395
+		Cortes de Arenoso		ES	60					40.18812	-0.54195	Europe/Madrid	394
+		Collazzone		IT	18					42.90147	12.43582	Europe/Rome	392
+cocle del norte		Coclé del Norte		PA	04					9.0754	-80.57177	America/Panama	388
+		Cosuenda		ES	52					41.36559	-1.29867	Europe/Madrid	387
+cozmesti		Cozmești		RO	38					46.73375	27.50164	Europe/Bucharest	382
+		Columbia		US	LA					32.10516	-92.07791	America/Chicago	382
+		Cotton Ground		KN	12					17.16667	-62.61667	America/St_Kitts	381
+		Cosoltepec		MX	20					18.14217	-97.79052	America/Mexico_City	379
+cordova		Córdova		PE	09					-14.03972	-75.1843	America/Lima	379
+		Costarainera		IT	08					43.85477	7.94106	Europe/Rome	377
+		Coroieni		RO	25					47.36667	23.76667	Europe/Bucharest	376
+		Colle di Tora		IT	07					42.20809	12.94746	Europe/Rome	367
+concepcion		Concepción		PE	05					-13.53277	-73.87488	America/Lima	365
+		Coalaque		PE	18					-16.65056	-71.02139	America/Lima	365
+		Cotes		ES	60					39.0701	-0.57449	Europe/Madrid	363
+		Coayllo		PE	15					-12.73333	-76.46667	America/Lima	363
+		Colpas		PE	10					-10.26889	-76.41417	America/Lima	361
+		Colcabamba		PE	02					-9.59472	-77.80894	America/Lima	359
+		Conchamarca		PE	10					-10.03778	-76.21528	America/Lima	358
+		Corana		IT	09					45.06289	8.96952	Europe/Rome	353
+		Coassolo		IT	12					45.29838	7.46136	Europe/Rome	353
+		Collalto Sabino		IT	07					42.13522	13.04841	Europe/Rome	349
+		Cossombrato		IT	12					44.98976	8.13897	Europe/Rome	342
+		Corani		PE	21					-13.86871	-70.60418	America/Lima	340
+		Corna Imagna		IT	09					45.83068	9.54485	Europe/Rome	337
+		Cossano Canavese		IT	12					45.38776	7.99152	Europe/Rome	336
+		Costa di Serina		IT	09					45.83268	9.74165	Europe/Rome	333
+		Colta		PE	05					-15.16307	-73.29399	America/Lima	324
+		Cossano Belbo		IT	12					44.66884	8.19864	Europe/Rome	323
+		Cortiglione		IT	12					44.82225	8.35796	Europe/Rome	316
+		Coniolo Bricco		IT	12					45.14816	8.37093	Europe/Rome	314
+		Corozal		PA	11					8.20108	-77.59637	America/Panama	309
+		Collsuspina		ES	56					41.8258	2.17546	Europe/Madrid	308
+		Corculla		PE	05					-15.26192	-73.20017	America/Lima	303
+		Cozzo		IT	09					45.19213	8.61112	Europe/Rome	300
+		Cotai		MO						22.14082	113.5631	Asia/Macau	300
+		Costa de' Nobili		IT	09					45.13217	9.37886	Europe/Rome	297
+		Concerviano		IT	07					42.32214	12.98534	Europe/Rome	296
+		Coomonte		ES	55					42.11546	-5.81316	Europe/Madrid	294
+		Colbordolo		IT	10					43.82006	12.72105	Europe/Rome	294
+		Confrides		ES	60					38.68451	-0.2689	Europe/Madrid	285
+		Conzano		IT	12					45.02009	8.45554	Europe/Rome	278
+		Cosseria		IT	08					44.36774	8.23485	Europe/Rome	278
+		Comano		IT	16					44.29335	10.13109	Europe/Rome	277
+		Codos		ES	52					41.29266	-1.37425	Europe/Madrid	273
+		Conca Casale		IT	11					41.49512	14.00682	Europe/Rome	269
+		Colleretto Castelnuovo		IT	12					45.42236	7.67981	Europe/Rome	269
+		Coporaque		PE	08					-14.8	-71.5325	America/Lima	265
+		Corcos		ES	55					41.80946	-4.6927	Europe/Madrid	264
+		Cochas		PE	15					-12.2955	-76.15954	America/Lima	262
+		Corera		ES	27					42.34344	-2.22023	Europe/Madrid	260
+		Cortanze		IT	12					45.01404	8.08879	Europe/Rome	257
+cochapeti		Cochapetí		PE	02					-9.98708	-77.64621	America/Lima	255
+		Corbillos de los Oteros		ES	55					42.40769	-5.45963	Europe/Madrid	253
+		Contadora		PA	08					8.62483	-79.03748	America/Panama	253
+cobdar		Cóbdar		ES	51					37.26166	-2.21098	Europe/Madrid	251
+		Cornalba		IT	09					45.84927	9.74593	Europe/Rome	251
+		Collado de Contreras		ES	55					40.88743	-4.9314	Europe/Madrid	249
+		Conca della Campania		IT	04					41.33174	13.99142	Europe/Rome	242
+		Colonel Hill		BS	40					22.7545	-74.20415	America/Nassau	240
+		Colmenar de Montemayor		ES	55					40.39957	-5.95618	Europe/Madrid	239
+		Conquista de la Sierra		ES	57					39.3507	-5.73464	Europe/Madrid	238
+		Condofuri		IT	03					38.00447	15.8577	Europe/Rome	237
+		Colledimacine		IT	01					42.0037	14.20079	Europe/Rome	237
+		Cosio di Arroscia		IT	08					44.07743	7.83244	Europe/Rome	236
+		Collepietro		IT	01					42.22089	13.78101	Europe/Rome	235
+		Congosto de Valdavia		ES	55					42.71584	-4.63366	Europe/Madrid	231
+cordovin		Cordovín		ES	27					42.38557	-2.815	Europe/Madrid	217
+		Corniglio		IT	05					44.47425	10.09009	Europe/Rome	217
+		Cobos de Cerrato		ES	55					42.02808	-4.00251	Europe/Madrid	213
+		Comeglians		IT	06					46.51614	12.86619	Europe/Rome	206
+		Colldejou		ES	56					41.0997	0.88717	Europe/Madrid	196
+		Colcha		PE	08					-13.85194	-71.80333	America/Lima	194
+		Colonia		PE	15					-12.63278	-75.89056	America/Lima	190
+		Corozal		PA	10					8.08092	-81.43504	America/Panama	189
+		Condemios de Arriba		ES	54					41.21644	-3.12543	Europe/Madrid	187
+		Cocullo		IT	01					42.03283	13.775	Europe/Rome	186
+		Coviriali		PE	12					-11.2907	-74.6275	America/Lima	175
+		Collegiove		IT	07					42.17506	13.03844	Europe/Rome	167
+		Cotillas		ES	54					38.43115	-2.5055	Europe/Madrid	163
+		Constanzana		ES	55					40.93821	-4.87515	Europe/Madrid	163
+		Cornovecchio		IT	09					45.13667	9.79937	Europe/Rome	163
+cozuelos de fuentiduena		Cozuelos de Fuentidueña		ES	55					41.39086	-4.09564	Europe/Madrid	161
+coruna del conde		Coruña del Conde		ES	55					41.76566	-3.39059	Europe/Madrid	158
+		Cocas		PE	09					-13.27596	-75.37251	America/Lima	158
+		Collazos de Boedo		ES	55					42.62009	-4.48294	Europe/Madrid	157
+		Cottanello		IT	07					42.40811	12.68592	Europe/Rome	154
+		Collado Hermoso		ES	55					41.03869	-3.91859	Europe/Madrid	152
+		Configni		IT	07					42.42543	12.64431	Europe/Rome	148
+		Cortazzone		IT	12					44.97915	8.06123	Europe/Rome	134
+		Cordovilla		ES	55					40.95095	-5.40725	Europe/Madrid	133
+		Colungo		ES	52					42.17125	0.06812	Europe/Madrid	133
+		Cortino		IT	01					42.62186	13.50774	Europe/Rome	133
+		Corsione		IT	12					45.00095	8.14523	Europe/Rome	128
+		Coscurita		ES	55					41.43483	-2.47571	Europe/Madrid	127
+		Compiano		IT	05					44.49605	9.66207	Europe/Rome	125
+		Coca de Alba		ES	55					40.87833	-5.36537	Europe/Madrid	124
+		Corrales de Duero		ES	55					41.67205	-4.04817	Europe/Madrid	116
+		Cordovilla la Real		ES	55					42.07961	-4.25988	Europe/Madrid	115
+		Coazzolo		IT	12					44.72824	8.14514	Europe/Rome	115
+		Cobeta		ES	54					40.8656	-2.14211	Europe/Madrid	111
+cortes de aragon		Cortes de Aragón		ES	52					40.97366	-0.83575	Europe/Madrid	107
+		Cochamal		PE	01					-6.40639	-77.58333	America/Lima	104
+		Coreglia Ligure		IT	08					44.38775	9.26097	Europe/Rome	99
+		Cosa		ES	52					40.83392	-1.1365	Europe/Madrid	98
+		Contreras		ES	55					42.02004	-3.41084	Europe/Madrid	98
+		Coli		IT	05					44.74582	9.41468	Europe/Rome	98
+corral de ayllon		Corral de Ayllón		ES	55					41.39081	-3.45856	Europe/Madrid	96
+		Collobiano		IT	12					45.39665	8.3475	Europe/Rome	96
+		Costa Vescovato		IT	12					44.81615	8.92695	Europe/Rome	90
+corbalan		Corbalán		ES	52					40.40308	-0.98525	Europe/Madrid	86
+		Cortandone		IT	12					44.95915	8.05843	Europe/Rome	79
+collado del miron		Collado del Mirón		ES	55					40.55307	-5.35398	Europe/Madrid	62
+		Conejos		US	CO					37.08835	-106.01974	America/Denver	58
+cobos de fuentiduena		Cobos de Fuentidueña		ES	55					41.38265	-3.92723	Europe/Madrid	56
+		Corporales		ES	27					42.43208	-2.99535	Europe/Madrid	48
+		Congostrina		ES	54					41.03719	-2.98569	Europe/Madrid	48
+		Contamina		ES	52					41.30535	-1.91731	Europe/Madrid	47
+		Cogollor		ES	54					40.84818	-2.74425	Europe/Madrid	39
+		Condemios de Abajo		ES	54					41.21667	-3.1	Europe/Madrid	30
+		Cornedo All'Isarco		IT	17					46.4899	11.40647	Europe/Rome	23
+		Copernal		ES	54					40.86463	-3.05396	Europe/Madrid	21
+		Corvara		IT	01					42.27511	13.87363	Europe/Rome	15
+colakli		Çolaklı		TR	44					38.33351	38.51946	Europe/Istanbul	0
+cokak		Çokak		TR	46					37.73613	36.32865	Europe/Istanbul	0
+cobanlar		Çobanlar		TR	03					38.70139	30.78278	Europe/Istanbul	0
+cosambesti		Cosâmbeşti		RO	22					44.55929	27.43441	Europe/Bucharest	0
+		Corunca		RO	27					46.52075	24.61792	Europe/Bucharest	0
+coepkoey		Çöpköy		TR	22					41.21972	26.82278	Europe/Istanbul	0
+		Coka		CN	14					30.9054	94.6695	Asia/Shanghai	0
+colonelbari		Colonelbāri		NP	1	Jhapa	झापा	Koshi	कोशी	26.67365	87.97664	Asia/Kathmandu	0
+con cuong		Con Cuông		VN	40					19.04996	104.88124	Asia/Bangkok	0
+		Cortes		PH	07					9.722	123.88	Asia/Manila	0
+		Corella		PH	07					9.6875	123.9218	Asia/Manila	0
+		Corcuera		PH	41					12.78331	122.04851	Asia/Manila	0
+		Cortelazor		ES	51					37.93639	-6.62462	Europe/Madrid	0
+		Cortegana		ES	51					37.91116	-6.82045	Europe/Madrid	0
+corteconcepcion		Corteconcepción		ES	51					37.9	-6.5	Europe/Madrid	0
+		Cottingham		GB	ENG					53.78057	-0.41542	Europe/London	0
+		Corsley		GB	ENG					51.21933	-2.2464	Europe/London	0
+		Corsenside		GB	ENG					55.18333	-2.16667	Europe/London	0
+		Corris		GB	WLS					52.65145	-3.84315	Europe/London	0
+		Cooling		GB	ENG					51.45474	0.52395	Europe/London	0
+		Compton Dando		GB	ENG					51.37909	-2.51445	Europe/London	0
+		Colmworth		GB	ENG					52.21681	-0.37826	Europe/London	0
+		Collington		GB	ENG					52.25	-2.51667	Europe/London	0
+		Cold Ashton		GB	ENG					51.45083	-2.36139	Europe/London	0
+		Codford		GB	ENG					51.15	-2.05	Europe/London	0
+		Coddington		GB	ENG					53.08333	-2.81667	Europe/London	0
+		Cortes		ES	32					41.92269	-1.42045	Europe/Madrid	0
+		Cortegada		ES	58					42.20983	-8.1682	Europe/Madrid	0
+corca		Corçà		ES	56					41.98333	3.01667	Europe/Madrid	0
+cornella del terri		Cornellà del Terri		ES	56					42.08333	2.81667	Europe/Madrid	0
+		Conesa		ES	56					41.51667	1.3	Europe/Madrid	0
+		Colomers		ES	56					42.08333	2.98333	Europe/Madrid	0
+		Collado		ES	57					40.05729	-5.72052	Europe/Madrid	0
+conde		Condé		AO	06					-10.84542	14.67635	Africa/Luanda	0
+		Condado		BR	17					-6.91021	-37.6001	America/Fortaleza	0
+colonia do piaui		Colônia do Piauí		BR	20					-7.22889	-42.1785	America/Fortaleza	0
+		Coronel Sapucaia		BR	11					-23.27346	-55.53135	America/Campo_Grande	0
+		Colinas do Sul		BR	29					-14.1538	-48.07353	America/Sao_Paulo	0
+concepcion		Concepción		VE	23					10.8	-71.76667	America/Caracas	0
+		Cojedes		VE	08					9.62232	-68.91805	America/Caracas	0
+concepcion		Concepción		EC	05					0.6054	-78.12651	America/Guayaquil	0
+cotalo		Cotaló		EC	19					-1.4315	-78.51301	America/Guayaquil	0
+		Convento		EC	14					-0.27689	-80.03679	America/Guayaquil	0
+concepcion		Concepción		EC	09					1.03651	-78.82888	America/Guayaquil	0
+colon		Colón		EC	14					-1.11295	-80.41389	America/Guayaquil	0
+		Colaisaca		EC	12					-4.31809	-79.69301	America/Guayaquil	0
+cojimies		Cojimíes		EC	14					0.36644	-80.03592	America/Guayaquil	0
+covenas		Coveñas		CO	27					9.40254	-75.68029	America/Bogota	0
+convencion		Convención		CO	21					8.46902	-73.33733	America/Bogota	0
+		Concordia		CO	38					10.25757	-74.83333	America/Bogota	0
+combita		Cómbita		CO	36					5.63312	-73.32398	America/Bogota	0
+		Coconuco		CO	09					2.34249	-76.49581	America/Bogota	0
+		Corongo		PE	02					-8.58333	-77.91667	America/Lima	0
+contumaza		Contumazá		PE	06					-7.36633	-78.80505	America/Lima	0
+		Concordia		PE	16					-4.56667	-74.78333	America/Lima	0
+		Conchucos		PE	02					-8.26862	-77.85233	America/Lima	0
+		Colcamar		PE	01					-6.30111	-77.9725	America/Lima	0
+		Cochabamba		PE	06					-6.47418	-78.88554	America/Lima	0
+		Cocabamba		PE	01					-6.6	-78.01667	America/Lima	0
+		Coclecito		PA	04					8.81006	-80.55609	America/Panama	0
+colonia boa vista		Colônia Boa Vista		BR	04					-3.29688	-60.44086	America/Manaus	0
+		Cordero		VE	20					7.85665	-72.18146	America/Caracas	0
+colon eloy del maria		Colón Eloy del María		EC	09					1.0192	-78.90993	America/Guayaquil	0
+concepcion		Concepción		AR	24					-27.34127	-65.59636	America/Argentina/Tucuman	0
+		Cotoca		BO	08					-17.74959	-62.83442	America/La_Paz	0
+		Coyllurqui		PE	03					-13.8374	-72.43206	America/Lima	0
+		Coya		PE	08					-13.38806	-71.89972	America/Lima	0
+		Cotahuasi		PE	04					-15.21306	-72.88861	America/Lima	0
+		Cotabambas		PE	03					-13.7471	-72.35623	America/Lima	0
+		Corire		PE	04					-16.22361	-72.47111	America/Lima	0
+		Coporaque		PE	04					-15.62722	-71.64611	America/Lima	0
+		Condoroma		PE	08					-15.30046	-71.13805	America/Lima	0
+		Concho		PE	12					-11.72503	-75.57086	America/Lima	0
+		Conayca		PE	09					-12.51985	-75.00691	America/Lima	0
+		Colquemarca		PE	08					-14.2837	-72.04021	America/Lima	0
+		Colcabamba		PE	09					-12.41095	-74.68097	America/Lima	0
+		Colca		PE	12					-12.31787	-75.22306	America/Lima	0
+		Coasa		PE	21					-13.98739	-70.01834	America/Lima	0
+		Coatham Mundeville		GB	ENG					54.58002	-1.55645	Europe/London	0
+		Cota		AO	12					-9.26734	16.09595	Africa/Luanda	0
+		Coal Mine		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.2093	82.27068	Asia/Kathmandu	0
+		Corubesna		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42566	81.28887	Asia/Kathmandu	0
+co phuc		Cổ Phúc		VN	15					21.75585	104.82768	Asia/Bangkok	0
+co le		Cổ Lễ		VN	37					20.32336	106.26584	Asia/Bangkok	0
+		Cot Baroh		ID	01					5.21554	96.84084	Asia/Jakarta	0
+		Coronte		PA	12					8.74	-81.786	America/Panama	0
+		Courtbrack		IE	M					51.96677	-8.64611	Europe/Dublin	0
+		Corcelles-le-Jorat		CH	VD					46.60647	6.74273	Europe/Zurich	0
+		Conocoto		EC	18					-0.29341	-78.47569	America/Guayaquil	0
+comite del pueblo		Comité del Pueblo		EC	18					-0.09497	-78.52776	America/Guayaquil	0
+		Congtai		CN	10					36.6356	114.49019	Asia/Shanghai	0
+		Colniza		BR	14					-9.45533	-59.21848	America/Cuiaba	0
+		Corumbiara		BR	24					-12.99851	-60.9431	America/Porto_Velho	0
+		Conduriri		PE	21					-16.62165	-69.70908	America/Lima	0
+		Copani		PE	21					-16.3998	-69.04047	America/Lima	0
+		Cordoncillo		EC	08					-3.59246	-79.64823	America/Guayaquil	0
+		Combinado		BR	31					-12.81436	-46.54805	America/Araguaina	0
+		Construction of the dugout well for irrigation and domestic purposes, Majhenidamar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25039	85.83231	Asia/Kathmandu	0
+		Construction of the dugout well for irrigation and domestic purposes, Ghata Marin-5		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24522	85.77179	Asia/Kathmandu	0
+		Construction of the dugout well for irrigation and domestic purposes, Marin-4		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24366	85.72686	Asia/Kathmandu	0
+		Construction of the dugout well for irrigation and domestic purposes, Prasai Tole, Marin-4		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25735	85.69984	Asia/Kathmandu	0
+		Conservation ponds -Gaghar Sub Watershed-Kasai danda kamalamai 1		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20975	85.81113	Asia/Kathmandu	0
+		Conservation ponds -Jalkeni Sakhauri Sub Watershed-Samari kholsi Marin 2		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.29535	85.6209	Asia/Kathmandu	0
+		Conservation ponds -Jalkeni Sakhauri Sub Watershed-Sarpe khola Marin 2		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.29168	85.62627	Asia/Kathmandu	0
+		Conservation ponds -Jalkeni Sakhauri Sub Watershed-Tudke phat... Hariharpurgadi 5		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28808	85.56596	Asia/Kathmandu	0
+		Conservation ponds -Jalkeni Sakhauri Sub Watershed-Lowaso Hariharpurgadi 4		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.26633	85.54664	Asia/Kathmandu	0
+		Conservation ponds -Kyan Sub Watershed-Mathilo patharahi Hariharpurgadi 7		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.15624	85.59766	Asia/Kathmandu	0
+		Conservation ponds -Kyan Sub Watershed-Bhutaha Hariharpurgadi 7		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16907	85.64547	Asia/Kathmandu	0
+		Conservation ponds -Kyan Sub Watershed-Masino Khola, Tenjenbaari Hariharpurgadi 7		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16052	85.6475	Asia/Kathmandu	0
+		Commercial Farming of Tulsi Lagubitta Group		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28738	85.55359	Asia/Kathmandu	0
+		Compost Enterprises, Nawadurga CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2397	85.87691	Asia/Kathmandu	0
+		Construction of 13 recharge pits, Kalika devi CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27624	85.91749	Asia/Kathmandu	0
+		Construction of 13 recharge pits, Kalikadevi CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27473	85.91498	Asia/Kathmandu	0
+		Construction of 13 recharge pits, Nawadurga CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23263	85.87003	Asia/Kathmandu	0
+		Construction of 13 recharge pits, Panchakanya CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.26342	85.87978	Asia/Kathmandu	0
+		Construction of 13 recharge pits, chure deurali CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24826	85.87948	Asia/Kathmandu	0
+		Construction of 13 recharge pits, Barahi devi CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28225	85.9009	Asia/Kathmandu	0
+		Compound wall construction at Siddheswor Forest Nursery		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2066	85.9129	Asia/Kathmandu	0

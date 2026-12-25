@@ -1,0 +1,1779 @@
+		Dongguan		CN	30					23.01797	113.74866	Asia/Shanghai	9644871
+		Douala		CM	05					4.04827	9.70428	Africa/Douala	1338082
+		Dombivali		IN	16					19.21667	73.08333	Asia/Kolkata	1247327
+		Dongying		CN	25					37.46271	118.49165	Asia/Shanghai	998968
+		Donetsk		UA	05					48.023	37.80224	Europe/Kyiv	901645
+		Dodoma		TZ	03					-6.17221	35.73947	Africa/Dar_es_Salaam	765179
+		Dongcun		CN	25					36.77667	121.15972	Asia/Shanghai	658000
+		Dortmund		DE	07					51.51494	7.466	Europe/Berlin	588462
+		Dongsheng		CN	20					39.81609	109.97763	Asia/Shanghai	574242
+		Donghe		CN	20					40.56611	110.01972	Asia/Shanghai	484218
+		Doha		QA	01					25.28545	51.53096	Asia/Qatar	344939
+		Donghai		CN	30					22.94593	115.64204	Asia/Shanghai	264709
+		Dourados		BR	11					-22.22111	-54.80556	America/Campo_Grande	264017
+		Dongtai		CN	04					32.85231	120.30947	Asia/Shanghai	262873
+		Dosquebradas		CO	24					4.83659	-75.66926	America/Bogota	206693
+		Donaustadt		AT	09					48.2333	16.46002	Europe/Vienna	187007
+		Dongling		CN	19					41.81444	123.57583	Asia/Shanghai	171454
+dong ha		Ðông Hà		VN	44					16.81625	107.10031	Asia/Bangkok	164228
+doilungdeqen		Doilungdêqên		CN	14					29.65505	90.99177	Asia/Shanghai	137451
+		Dongyang		CN	02					29.26778	120.22528	Asia/Shanghai	130387
+		Dongxing		CN	16					21.55	107.96667	Asia/Shanghai	130000
+		Dokri		PK	05					27.37421	68.09715	Asia/Karachi	125000
+		Dos Hermanas		ES	51					37.28287	-5.92088	Europe/Madrid	122943
+dorud		Dorūd		IR	23					33.49218	49.0616	Asia/Tehran	121638
+		Dolisie		CG	07					-4.19834	12.66664	Africa/Brazzaville	121000
+		Dordrecht		NL	11					51.81	4.67361	Europe/Amsterdam	119260
+		Dohad		IN	09					22.83283	74.25986	Asia/Kolkata	118846
+		Downey		US	CA					33.94001	-118.13257	America/Los_Angeles	114219
+		Doncaster		GB	ENG					53.52285	-1.13116	Europe/London	113566
+		Douliu		TW	04					23.70944	120.54333	Asia/Taipei	107924
+		Donghae City		KR	06					37.54389	129.10694	Asia/Seoul	101128
+		Dorchester		US	MA					42.29732	-71.0745	America/New_York	97826
+		Dogonbadan		IR	05					30.3586	50.7981	Asia/Tehran	96728
+		Doddaballapura		IN	19					13.29452	77.53777	Asia/Kolkata	93105
+		Dongxia		CN	25					36.74918	118.58268	Asia/Shanghai	84083
+		Douar Hicher		TN	39					36.82657	10.08974	Africa/Tunis	82532
+		Dondo		MZ	05					-19.60944	34.74306	Africa/Maputo	82260
+		Donghe		CN	32					32.23341	106.30126	Asia/Shanghai	81953
+dogubayazit		Doğubayazıt		TR	04					39.54694	44.08417	Europe/Istanbul	81136
+		Dorsten		DE	07					51.66166	6.96514	Europe/Berlin	79981
+		Dosso		NE	03					13.049	3.1937	Africa/Niamey	79406
+		Donggongon		MY	16					5.90702	116.10146	Asia/Kuching	78086
+		Doral		US	FL					25.81954	-80.35533	America/New_York	75874
+doebling		Döbling		AT	09					48.25	16.33333	Europe/Vienna	75418
+		Don Carlos		PH	10					7.68	125.005	Asia/Manila	73592
+		Dongdu		CN	25					35.85	117.7	Asia/Shanghai	72957
+		Dongkan		CN	04					33.99972	119.83083	Asia/Shanghai	72789
+		Don Torcuato		AR	01					-34.49459	-58.62729	America/Argentina/Buenos_Aires	71356
+		Doba		TD	09					8.66389	16.85324	Africa/Ndjamena	70942
+		Dougnane		SN	07					14.95856	-16.86999	Africa/Dakar	69556
+		Dobrich		BG	40					43.56491	27.83138	Europe/Sofia	69434
+		Dothan		US	AL					31.22323	-85.39049	America/Chicago	68567
+		Dolgoprudnyy		RU	47					55.94958	37.50183	Europe/Moscow	68259
+		Dorogomilovo		RU	48					55.7418	37.54706	Europe/Moscow	68000
+		Dongfeng		CN	05					42.67387	125.52885	Asia/Shanghai	67820
+		Dolores Hidalgo		MX	11					21.15611	-100.9325	America/Mexico_City	67101
+		Dondo		AO	05					-9.68456	14.42788	Africa/Luanda	64643
+		Dondo		AO	05					-9.05	15.31667	Africa/Luanda	64643
+		Dormagen		DE	07					51.09683	6.83167	Europe/Berlin	63582
+		Dovzhansk		UA	14					48.07615	39.64744	Europe/Kyiv	62691
+		Dom Eliseu		BR	16					-4.285	-47.505	America/Belem	62322
+		Downtown Vancouver		CA	02					49.28277	-123.11935	America/Vancouver	62030
+		Dongning		CN	08					44.08436	131.11841	Asia/Shanghai	61440
+		Douane		TN	19					36.44766	10.7557	Africa/Tunis	60192
+		Dongxi		CN	33					28.76139	106.66111	Asia/Shanghai	58169
+doertyol		Dörtyol		TR	31					36.83917	36.23025	Europe/Istanbul	56513
+		Dongola		SD	43					19.18163	30.47689	Africa/Khartoum	56167
+		Dorbod		CN	08					46.86135	124.442	Asia/Shanghai	55316
+		Dompu		ID	17					-8.5365	118.4634	Asia/Makassar	54987
+		Domodedovo		RU	47					55.44223	37.75372	Europe/Moscow	53887
+		Downtown DC		US	DC					38.8935	-77.01991	America/New_York	52560
+		Dobo		ID	28					-5.76092	134.23405	Asia/Jayapura	52104
+		Donetsk		RU	61					48.33711	39.95229	Europe/Moscow	50850
+		Dogondoutchi		NE	03					13.6403	4.02649	Africa/Niamey	50037
+		Doetinchem		NL	03					51.965	6.28889	Europe/Amsterdam	49906
+		Downers Grove		US	IL					41.80892	-88.01117	America/Chicago	49732
+		Dornbirn		AT	08					47.41427	9.74195	Europe/Vienna	49278
+		Dongcheng		CN	31					19.70868	109.4561	Asia/Shanghai	49252
+		Dollard-Des Ormeaux		CA	10					45.49452	-73.82419	America/Toronto	48930
+		Dome		GH	01					5.65003	-0.2361	Africa/Accra	48285
+		Doropo		CI	92					9.80955	-3.34577	Africa/Abidjan	48225
+		Donggang		TW	04					22.46515	120.44927	Asia/Taipei	47746
+		Dondaicha		IN	16					21.3236	74.56804	Asia/Kolkata	46767
+		Douai		FR	32					50.37069	3.07922	Europe/Paris	46531
+		Dori		BF	12					14.03326	-0.03333	Africa/Ouagadougou	46512
+douera		Douéra		DZ	01					36.67	2.94444	Africa/Algiers	46266
+dohar		Dohār		BD	81					23.59311	90.14251	Asia/Dhaka	45543
+		Dois Vizinhos		BR	18					-25.73361	-53.05722	America/Sao_Paulo	44869
+		Dowleswaram		IN	02					16.94761	81.77987	Asia/Kolkata	44637
+		Dodola		ET	51					6.98333	39.18333	Africa/Addis_Ababa	43200
+		Dover		GB	ENG					51.12598	1.31257	Europe/London	41709
+		Dolo		ET	53					13.49923	39.63723	Africa/Addis_Ababa	41400
+		Dogbo		BJ	12					6.79911	1.78073	Africa/Porto-Novo	41341
+dohazari		Dohazāri		BD	84					22.16385	92.07333	Asia/Dhaka	40147
+		Dongyang		CN	33					29.83291	106.45066	Asia/Shanghai	40143
+		Dover		US	DE					39.15817	-75.52437	America/New_York	39403
+		Doctor Juan Eulogio Estigarribia		PY	04					-25.37184	-55.70457	America/Asuncion	38894
+dorcheh piaz		Dorcheh Pīāz		IR	28					32.61528	51.55556	Asia/Tehran	37462
+		Dongargarh		IN	37					21.18893	80.75459	Asia/Kolkata	37372
+		Domaa-Ahenkro		GH	13					7.27386	-2.87348	Africa/Accra	37354
+		Don Benito		ES	57					38.95627	-5.86162	Europe/Madrid	37010
+		Douentza		ML	04					15.00605	-2.9517	Africa/Bamako	37002
+		Dom Pedrito		BR	23					-30.98278	-54.67306	America/Sao_Paulo	36981
+		Dovercourt-Wallace Emerson-Junction		CA	08					43.66568	-79.43854	America/Toronto	36625
+		Domingos Martins		BR	08					-20.36333	-40.65917	America/Sao_Paulo	35416
+		Downsview-Roding-CFB		CA	08					43.73329	-79.49049	America/Toronto	35052
+		Douz		TN	31					33.46632	9.0203	Africa/Tunis	34221
+dowlatabad		Dowlatābād		IR	28					32.79978	51.69553	Asia/Tehran	33607
+		Dobryanka		RU	90					58.46484	56.41299	Asia/Yekaterinburg	33291
+		Douglasville		US	GA					33.7515	-84.74771	America/New_York	32897
+		Donskoy		RU	76					53.96796	38.33151	Europe/Moscow	31968
+		Doncaster East		AU	07					-37.78761	145.14888	Australia/Melbourne	30926
+		Dover		US	NH					43.19786	-70.87367	America/New_York	30880
+		Dorohoi		RO	07					47.95	26.4	Europe/Bucharest	30776
+dois irmaos		Dois Irmãos		BR	23					-29.58028	-51.08528	America/Sao_Paulo	30709
+		Dolores		AR	01					-36.31539	-57.67546	America/Argentina/Buenos_Aires	30372
+		Dongwenquan		CN	33					29.45609	106.85776	Asia/Shanghai	29134
+		Dobropillya		UA	05					48.46674	37.08567	Europe/Kyiv	28170
+		Dodge City		US	KS					37.7528	-100.01708	America/Chicago	27912
+		Dogomet		GN	F					10.58906	-11.17752	Africa/Conakry	27748
+		Dorstfeld		DE	07					51.50135	7.41085	Europe/Berlin	27655
+		Dotzheim		DE	05					50.07438	8.19503	Europe/Berlin	27557
+		Doboj		BA	02					44.73179	18.08698	Europe/Sarajevo	27235
+		Doreen		AU	07					-37.6	145.15	Australia/Melbourne	27122
+		Don Valley Village		CA	08					43.78329	-79.35364	America/Toronto	27051
+		Douglas		IE	M					51.87444	-8.435	Europe/Dublin	26883
+		Dougabougou		ML	05					13.82049	-6.12057	Africa/Bamako	26399
+		Douglas		IM	9782170					54.15	-4.48333	Europe/Isle_of_Man	26218
+		Dole		FR	27					47.09225	5.48966	Europe/Paris	25878
+		Downtown Halifax		CA	07					44.64826	-63.57762	America/Halifax	25555
+		Dongen		NL	06					51.62667	4.93889	Europe/Amsterdam	25464
+doraha		Dorāha		IN	23					30.79953	76.02355	Asia/Kolkata	25424
+		Dolynska		UA	10					48.11725	32.77691	Europe/Kyiv	25362
+		Donghol-Sigon		GN	L					11.8	-12.2167	Africa/Conakry	25222
+		Doncaster		AU	07					-37.78828	145.12373	Australia/Melbourne	25020
+		Dorset Park		CA	08					43.75386	-79.28215	America/Toronto	25003
+		Dombe Grande		AO	01					-12.95167	13.1025	Africa/Luanda	25000
+dois corregos		Dois Córregos		BR	27					-22.36611	-48.38028	America/Sao_Paulo	24510
+		Dok Kham Tai		TH	41					19.16242	99.99342	Asia/Bangkok	23824
+doebeln		Döbeln		DE	13					51.1221	13.11027	Europe/Berlin	23819
+		Dokolo		UG	N					1.89833	33.1775	Africa/Kampala	23700
+		Douako		GN	K					9.73333	-10.18333	Africa/Conakry	23416
+		Dolton		US	IL					41.63892	-87.60727	America/Chicago	23197
+		Dom Pedro		BR	13					-5.03825	-44.43746	America/Fortaleza	23053
+		Dooru Verinag		IN	12					33.5594	75.23222	Asia/Kolkata	22968
+		Dokuchayevsk		UA	05					47.7522	37.67761	Europe/Kyiv	22835
+		Dongta		CN	21					38.0814	106.34444	Asia/Shanghai	22040
+		Doda		IN	12					33.14916	75.54746	Asia/Kolkata	21605
+		Donaueschingen		DE	01					47.95514	8.49707	Europe/Berlin	21604
+		Douar Toulal		MA	03					33.88483	-5.59664	Africa/Casablanca	20831
+dombovar		Dombóvár		HU	21					46.37657	18.13696	Europe/Budapest	20748
+		Dolyna		UA	06					48.97158	23.96558	Europe/Kyiv	20417
+		Douglas		US	IL					41.83476	-87.61811	America/Chicago	20323
+		Doka		SD	39					13.51667	35.76667	Africa/Khartoum	19821
+		Doukouya		CI	95					6.42623	-5.55925	Africa/Abidjan	19290
+		Dorval		CA	10					45.4473	-73.75335	America/Toronto	18980
+		Dongobesh		TZ	27					-4.06667	35.38333	Africa/Dar_es_Salaam	18864
+		Dongjia		CN	33					30.22352	107.70574	Asia/Shanghai	18727
+		Dourbali		TD	15					11.80617	15.8669	Africa/Ndjamena	18604
+		Douar Tindja		TN	18					37.16667	9.75	Africa/Tunis	18551
+		Downtown Eastside		CA	02					49.2818	-123.09351	America/Vancouver	18477
+donauwoerth		Donauwörth		DE	02					48.71804	10.7793	Europe/Berlin	18364
+		Dover		US	NJ					40.88399	-74.5621	America/New_York	18346
+do'stlik shahri		Do’stlik Shahri		UZ	15					40.52881	68.03153	Asia/Samarkand	18300
+		Dongchuan		CN	06					37.36797	101.83565	Asia/Shanghai	17982
+		Dobrush		BY	02					52.41471	31.31429	Europe/Minsk	17901
+		Dormentes		BR	30					-8.44722	-40.77111	America/Recife	17850
+		Domodossola		IT	12					46.1165	8.29313	Europe/Rome	17778
+		Dorking		GB	ENG					51.23228	-0.3338	Europe/London	17747
+		Don Antonio		MX	13					19.87444	-98.93472	America/Mexico_City	17736
+dolny kubin		Dolný Kubín		SK	08					49.20983	19.30341	Europe/Bratislava	17660
+		Dolores		UY	17					-33.53009	-58.21701	America/Montevideo	17174
+		Dorchester		GB	ENG					50.71667	-2.43333	Europe/London	16879
+		Dour		BE	WAL					50.39583	3.77792	Europe/Brussels	16861
+		Dongjiang		CN	15					33.37923	104.95066	Asia/Shanghai	16816
+		Domont		FR	11					49.02782	2.32638	Europe/Paris	16684
+		Douglas		US	AZ					31.34455	-109.54534	America/Phoenix	16592
+		Douarnenez		FR	53					48.09542	-4.32904	Europe/Paris	16590
+		Donna		US	TX					26.17035	-98.05195	America/Chicago	16523
+domchanch		Domchānch		IN	38					24.47484	85.69213	Asia/Kolkata	15809
+		Docklands		AU	07					-37.8149	144.95052	Australia/Melbourne	15495
+		Dom Feliciano		BR	23					-30.70417	-52.1075	America/Sao_Paulo	15487
+		Donskoye		RU	70					45.45346	41.97244	Europe/Moscow	15469
+		Donghui		CN	29					22.44052	99.8001	Asia/Shanghai	15380
+		Dornakal		IN	40					17.44475	80.14905	Asia/Kolkata	15350
+		Donaghmede		IE	L					53.39845	-6.16179	Europe/Dublin	15299
+		Dologon		PH	10					7.84083	125.04444	Asia/Manila	15128
+		Domalanoan		PH	01					16.00292	120.21154	Asia/Manila	15108
+		Doma		NG	56					8.39307	8.35544	Africa/Lagos	15097
+		Dongshi		TW	04					23.45689	120.15003	Asia/Taipei	14968
+dogansehir		Doğanşehir		TR	44					38.08574	37.87116	Europe/Istanbul	14794
+		Donghe		CN	29					22.92415	100.06875	Asia/Shanghai	14771
+		Douglaston		US	NY					40.76871	-73.74708	America/New_York	14762
+		Dokpodon		CI	82					5.18955	-5.45087	Africa/Abidjan	14717
+		Dongargaon		IN	37					20.97172	80.85077	Asia/Kolkata	14693
+		Doembang Nangbuat		TH	51					14.83333	100.1	Asia/Bangkok	14671
+		Dos de Mayo		AR	14					-27.01998	-54.68462	America/Argentina/Cordoba	14544
+donmatias		Donmatías		CO	02					6.48569	-75.39496	America/Bogota	14208
+		Dostluk		TM	04					37.74548	65.33761	Asia/Ashgabat	13655
+		Donskoy		RU	61					47.41404	40.25742	Europe/Moscow	13627
+doehren		Döhren		DE	06					52.3379	9.76265	Europe/Berlin	13569
+		Dorfen		DE	02					48.27037	12.16056	Europe/Berlin	13487
+		Doonside		AU	02					-33.76667	150.86667	Australia/Sydney	13356
+domzale		Domžale		SI	G7					46.13774	14.59371	Europe/Ljubljana	13204
+		Downtown Dubai		AE	03					25.19408	55.2781	Asia/Dubai	13201
+		Doboka		IN	03					26.11647	92.86374	Asia/Kolkata	13118
+		Dorado		PR	051					18.45883	-66.26767	America/Puerto_Rico	13117
+		Douglasdale		CA	01					50.93889	-113.99306	America/Edmonton	12920
+		Dolbeau-Mistassini		CA	10					48.8786	-72.23142	America/Toronto	12916
+		Dover		US	OH					40.52062	-81.47401	America/New_York	12899
+doese		Döse		DE	06					53.88366	8.67359	Europe/Berlin	12773
+		Douping		CN	15					33.5165	105.46462	Asia/Shanghai	12772
+		Dostpur		IN	36					26.27486	82.47091	Asia/Kolkata	12688
+		Dokkum		NL	02					53.32224	5.99697	Europe/Amsterdam	12669
+		Dorog		HU	12					47.72095	18.73641	Europe/Budapest	12658
+		Donvale		AU	07					-37.7891	145.17488	Australia/Melbourne	12644
+dores do indaia		Dores do Indaiá		BR	15					-19.46333	-45.60167	America/Sao_Paulo	12630
+		Dommasandra		IN	19					12.87792	77.75345	Asia/Kolkata	12610
+		Downtown		CA	01					53.54021	-113.49907	America/Edmonton	12423
+		Don Sak		TH	60					9.31676	99.69184	Asia/Bangkok	12422
+		Downtown		US	HI					21.30249	-157.85837	Pacific/Honolulu	12381
+		Dorogobuzh		RU	69					54.91511	33.29877	Europe/Moscow	12293
+		Dordrecht		ZA	05					-31.372	27.04878	Africa/Johannesburg	12292
+		Domoni		KM	01					-12.26067	44.52947	Indian/Comoro	12262
+douague		Douagué		CI	78					7.47944	-7.13336	Africa/Abidjan	12022
+		Dolinsk		RU	64					47.32837	142.79626	Asia/Sakhalin	11989
+		Dongmazar		CN	13					43.83139	81.85056	Asia/Urumqi	11932
+dom basilio		Dom Basílio		BR	05					-13.76028	-41.77139	America/Bahia	11884
+		Douglas		US	GA					31.50881	-82.84987	America/New_York	11718
+		Dossenheim		DE	01					49.45028	8.67472	Europe/Berlin	11612
+		Dolneni		MK	28					41.42459	21.45455	Europe/Skopje	11534
+		Doon South		CA	08					43.37818	-80.43091	America/Toronto	11524
+		Doesburg		NL	03					52.0125	6.13889	Europe/Amsterdam	11480
+		Dover		SG						1.30458	103.78031	Asia/Singapore	11290
+dohrighat		Dohrighāt		IN	36					26.27217	83.50916	Asia/Kolkata	11180
+		Dobbs Ferry		US	NY					41.01454	-73.87264	America/New_York	11131
+dois irmaos do buriti		Dois Irmãos do Buriti		BR	11					-20.67972	-55.29611	America/Campo_Grande	11100
+		Donzdorf		DE	01					48.68544	9.81053	Europe/Berlin	11051
+		Dolhasca		RO	34					47.43333	26.6	Europe/Bucharest	11025
+		Doctor Phillips		US	FL					28.44945	-81.49229	America/New_York	10981
+domazlice		Domažlice		CZ	87					49.44049	12.92976	Europe/Prague	10973
+		Doraville		US	GA					33.89816	-84.28326	America/New_York	10896
+		Downham Market		GB	ENG					52.60714	0.38375	Europe/London	10884
+		Dover		CA	01					51.01991	-113.99294	America/Edmonton	10795
+		Dofteana		RO	04					46.31667	26.51667	Europe/Bucharest	10785
+		Donnybrook		IE	L					53.31375	-6.22274	Europe/Dublin	10645
+		Dongshan		CN	15					33.76081	104.43412	Asia/Shanghai	10639
+		Dolores		GT	12					16.51178	-89.41704	America/Guatemala	10604
+		Dobre Miasto		PL	85					53.98668	20.39749	Europe/Warsaw	10514
+		Downpatrick		GB	NIR					54.32814	-5.71529	Europe/London	10507
+dona ines		Dona Inês		BR	17					-6.60375	-35.62702	America/Fortaleza	10413
+		Doorn		NL	09					52.03343	5.34571	Europe/Amsterdam	10330
+		Douchy-les-Mines		FR	32					50.3008	3.3927	Europe/Paris	10296
+		Doctor Arroyo		MX	19					23.67216	-100.18233	America/Monterrey	10272
+		Dourdan		FR	11					48.52772	2.01113	Europe/Paris	10261
+		Douglas-Gilpin		CA	02					49.24438	-122.98215	America/Vancouver	10234
+		Dongou		CG	06					2.04806	18.05472	Africa/Brazzaville	10188
+		Doberlug-Kirchhain		DE	11					51.62578	13.56232	Europe/Berlin	10151
+		Dolna Banjica		MK	D4					41.78611	20.90611	Europe/Skopje	10147
+		Dobrinka		RU	43					52.16528	40.47306	Europe/Moscow	10063
+		Dores de Campos		BR	15					-21.10889	-44.02306	America/Sao_Paulo	10007
+		Dois Riachos		BR	02					-9.3925	-37.10056	America/Maceio	9906
+doganhisar		Doğanhisar		TR	71					38.1463	31.67648	Europe/Istanbul	9857
+dorverden		Dörverden		DE	06					52.84824	9.23698	Europe/Berlin	9710
+		Dong Khilek		TH	74					14.08383	101.42711	Asia/Bangkok	9640
+		Doveton		AU	07					-37.99346	145.23891	Australia/Melbourne	9603
+		Dombarovskiy		RU	55					50.75779	59.53864	Asia/Yekaterinburg	9556
+		Dongan Hills		US	NY					40.58844	-74.09625	America/New_York	9529
+		Dossor		KZ	06					47.53234	52.9709	Asia/Atyrau	9526
+donduseni		Donduşeni		MD	70					48.24268	27.6101	Europe/Chisinau	9435
+		Downtown St. John's		CA	05					47.56075	-52.711	America/St_Johns	9431
+dongxi zhen		Dōngxī Zhèn		CN	33					30.27186	108.06762	Asia/Shanghai	9339
+		Dorchester		CA	08					42.98339	-81.06643	America/Toronto	9329
+		Dolores		PH	08					12.0371	125.4825	Asia/Manila	9274
+		Dola		IN	35					23.2209	82.13317	Asia/Kolkata	9273
+		Dos Hermanas		PH	06					10.7421	123.0377	Asia/Manila	9270
+		Dombasle-sur-Meurthe		FR	44					48.61861	6.35538	Europe/Paris	9256
+		Dodong-ri		KR	14					37.49505	130.90434	Asia/Seoul	9169
+		Douradina		BR	18					-23.38083	-53.29167	America/Sao_Paulo	9161
+dom inocencio		Dom Inocêncio		BR	20					-9.00544	-41.97462	America/Fortaleza	9159
+		Donkamokam		IN	03					25.93338	92.70736	Asia/Kolkata	9116
+domerat		Domérat		FR	84					46.36036	2.53455	Europe/Paris	9015
+		Donets		UA	07					49.50762	36.56595	Europe/Kyiv	8893
+		Doaba		PK	03					33.4245	70.73676	Asia/Karachi	8893
+dobris		Dobříš		CZ	88					49.78113	14.16717	Europe/Prague	8828
+		Dolianova		IT	14					39.37791	9.17697	Europe/Rome	8778
+		Dobrada		BR	27					-21.51667	-48.39389	America/Sao_Paulo	8759
+dorentrup		Dörentrup		DE	07					52.04109	9.00278	Europe/Berlin	8713
+		Doumbiadougou		CI	78					6.60253	-7.31889	Africa/Abidjan	8595
+		Dobele		LV	08					56.62372	23.2751	Europe/Riga	8536
+		Douglas		AU	04					-19.32394	146.75234	Australia/Brisbane	8522
+		Dornstadt		DE	01					48.46697	9.94434	Europe/Berlin	8502
+		Dormont		US	PA					40.3959	-80.03311	America/New_York	8465
+		Dolo		IT	20					45.42528	12.08429	Europe/Rome	8410
+dommaranandyala		Dommaranandyāla		IN	02					14.86411	78.36408	Asia/Kolkata	8337
+		Doylestown		US	PA					40.31011	-75.12989	America/New_York	8301
+		Dottignies		BE	WAL					50.73333	3.3	Europe/Brussels	8299
+		Dougodou		CI	95					5.30101	-5.35141	Africa/Abidjan	8253
+doiwala		Doiwāla		IN	39					30.17667	78.11659	Asia/Kolkata	8247
+		Dongdai		CN	07					26.24366	119.61566	Asia/Shanghai	8240
+		Downtown Commercial Core		CA	01					51.0472	-114.06996	America/Edmonton	8225
+		Dornstetten		DE	01					48.47198	8.49817	Europe/Berlin	8215
+		Doubleview		AU	08					-31.89627	115.78155	Australia/Perth	8160
+		Dourado		BR	27					-22.1	-48.3175	America/Sao_Paulo	8096
+doue-la-fontaine		Doué-la-Fontaine		FR	52					47.19329	-0.27633	Europe/Paris	8089
+		Doctor Alberto Oviedo Mota		MX	02					32.22756	-115.16792	America/Tijuana	8064
+		Dowa		MW	C					-13.65399	33.93754	Africa/Blantyre	8047
+		Dondi		IN	37					20.48809	81.08708	Asia/Kolkata	8042
+		Donji Vakuf		BA	01					44.14361	17.4	Europe/Sarajevo	7955
+		Downingtown		US	PA					40.0065	-75.70327	America/New_York	7946
+		Dom Aquino		BR	14					-15.81023	-54.92058	America/Cuiaba	7915
+		Douglas		CA	02					49.10229	-122.65114	America/Vancouver	7867
+		Downtown Moncton		CA	04					46.09231	-64.78535	America/Moncton	7837
+		Dorridge		GB	ENG					52.37259	-1.75318	Europe/London	7800
+		Donaldsonville		US	LA					30.10114	-90.99412	America/Chicago	7792
+		Don Wun		MM	13					17.14201	97.27444	Asia/Yangon	7775
+		Dock Junction		US	GA					31.20245	-81.51677	America/New_York	7721
+		Donnycarney		IE	L					53.3735	-6.20976	Europe/Dublin	7660
+		Doha		IN	10					27.67826	76.93611	Asia/Kolkata	7642
+		Dolores		PH	40					14.02265	121.41008	Asia/Manila	7633
+		Dobanovci		RS	SE					44.82631	20.22487	Europe/Belgrade	7592
+donihue		Doñihue		CL	08					-34.22631	-70.96479	America/Santiago	7525
+doctor juan leon mallorquin		Doctor Juan León Mallorquín		PY	01					-25.43053	-55.25412	America/Asuncion	7481
+		Donabate		IE	L					53.48722	-6.15194	Europe/Dublin	7443
+		Donaghadee		GB	NIR					54.64126	-5.53591	Europe/London	7369
+doljesti		Doljeşti		RO	28					47.03333	26.98333	Europe/Bucharest	7359
+douar el caid el gueddari		Douar el Caïd el Gueddari		MA	04					34.42121	-6.09099	Africa/Casablanca	7254
+		Dokuchayevske		UA	07					49.89248	36.45158	Europe/Kyiv	7251
+		Dornapal		IN	37					18.15514	81.50858	Asia/Kolkata	7238
+		Donnacona		CA	10					46.68042	-71.7239	America/Toronto	7200
+dodoni		Dodóni		GR	ESYE21					39.54336	20.77283	Europe/Athens	7199
+		Dolzhanskaya		RU	38					46.63369	37.80246	Europe/Moscow	7194
+		Downtown		US	MD					39.29107	-76.61518	America/New_York	7171
+		Dolni Chiflik		BG	61					42.99296	27.71596	Europe/Sofia	7169
+		Douglas		US	MA					42.05426	-71.73951	America/New_York	7168
+		Dolores		ES	60					38.14002	-0.77088	Europe/Madrid	7132
+doke		Doké		CI	78					6.59281	-8.11205	Africa/Abidjan	7102
+dobruska		Dobruška		CZ	82					50.29201	16.16001	Europe/Prague	7085
+		Doxey		MX	13					20.09086	-99.24242	America/Mexico_City	7066
+		Dolores		NI	02					11.85624	-86.21582	America/Managua	7065
+		Downtown Brooklyn		US	NY					40.69371	-73.98596	America/New_York	7053
+		Doutor Severiano		BR	22					-6.09444	-38.37472	America/Fortaleza	7044
+		Dogana		SM	09					43.98034	12.49051	Europe/San_Marino	7000
+		Dolgoderevenskoye		RU	13					55.35013	61.34155	Asia/Yekaterinburg	6976
+doverlandia		Doverlândia		BR	29					-16.72028	-52.31944	America/Sao_Paulo	6956
+		Dores do Rio Preto		BR	08					-20.68889	-41.84528	America/Sao_Paulo	6885
+domene		Domène		FR	84					45.20289	5.83335	Europe/Paris	6882
+		Don Bosco		FR	93					43.70831	7.28049	Europe/Paris	6864
+		Dobroslav		UA	17					46.82095	30.94518	Europe/Kyiv	6847
+dong'an		Dong’an		CN	33					31.77756	109.08606	Asia/Shanghai	6834
+		Domat		CH	GR					46.83483	9.45075	Europe/Zurich	6817
+dor marunt		Dor Mărunt		RO	41					44.45	26.91667	Europe/Bucharest	6806
+		Doftana		RO	30					45.15	25.8	Europe/Bucharest	6777
+dovol'noye		Dovol’noye		RU	53					54.49457	79.66766	Asia/Novosibirsk	6774
+		Donges		FR	52					47.31824	-2.07538	Europe/Paris	6749
+		Downtown Dieppe		CA	04					46.09521	-64.74371	America/Moncton	6690
+		Donimalai Township		IN	19					15.06041	76.59217	Asia/Kolkata	6672
+		Dolores		HN	05					14.87459	-88.81637	America/Tegucigalpa	6652
+		Domobly		CI	78					6.5321	-7.57411	Africa/Abidjan	6647
+		Dondukovskaya		RU	01					44.8819	40.36271	Europe/Moscow	6609
+		Dokshytsy		BY	07					54.89097	27.76654	Europe/Minsk	6601
+dobroesti		Dobroeşti		RO	43					44.45	26.18333	Europe/Bucharest	6599
+		Domna		RU	93					51.89376	113.15237	Asia/Chita	6576
+		Downside		GB	ENG					51.31001	-0.41186	Europe/London	6564
+		Dovhe		UA	25					48.36651	23.28107	Europe/Kyiv	6541
+		Douglas		US	WY					42.75969	-105.38221	America/Denver	6531
+		Dorgali		IT	14					40.29221	9.58702	Europe/Rome	6498
+		Dornach		CH	SO					47.48038	7.61644	Europe/Zurich	6449
+dois irmaos do tocantins		Dois Irmãos do Tocantins		BR	31					-9.25833	-49.06444	America/Araguaina	6395
+domnesti-sarbi		Domneşti-Sârbi		RO	43					44.38333	25.91667	Europe/Bucharest	6393
+		Dobrotvir		UA	15					50.20526	24.3835	Europe/Kyiv	6381
+doganyol		Doğanyol		TR	44					38.30746	39.03431	Europe/Istanbul	6332
+		Doutor Camargo		BR	18					-23.55583	-52.21806	America/Sao_Paulo	6327
+		Dom Expedito Lopes		BR	20					-6.95944	-41.64111	America/Fortaleza	6320
+		Dongchong		CN	30					22.52356	114.02989	Asia/Shanghai	6302
+		Downtown Dartmouth		CA	07					44.66684	-63.56595	America/Halifax	6300
+		Doullens		FR	32					50.15724	2.34019	Europe/Paris	6295
+		Dog City		KY	00					19.30795	-81.38223	America/Cayman	6273
+		Donsol		PH	05					12.9055	123.5949	Asia/Manila	6198
+		Domusnovas		IT	14					39.32404	8.64921	Europe/Rome	6178
+		Dobczyce		PL	77					49.88109	20.08936	Europe/Warsaw	6171
+		Dornhan		DE	01					48.35008	8.50901	Europe/Berlin	6157
+		Dohna		DE	13					50.95621	13.85839	Europe/Berlin	6140
+dotlingen		Dötlingen		DE	06					52.93631	8.38157	Europe/Berlin	6122
+		Dongyuan		CN	07					24.91738	118.75236	Asia/Shanghai	6100
+dona euzebia		Dona Euzébia		BR	15					-21.31639	-42.81056	America/Sao_Paulo	6093
+		Dossobuono		IT	20					45.39333	10.91054	Europe/Rome	6087
+		Doornkop		ZA	07					-25.60828	29.43117	Africa/Johannesburg	6037
+		Domanivka		UA	16					47.62865	30.98648	Europe/Kyiv	5972
+domsod		Dömsöd		HU	16					47.09005	19.01106	Europe/Budapest	5942
+		Douglas		CA	04					45.97832	-66.73108	America/Moncton	5935
+		Dongditou		CN	28					39.26641	117.37273	Asia/Shanghai	5925
+		Dodworth		GB	ENG					53.54306	-1.52779	Europe/London	5870
+		Domingo Arenas		MX	21					19.13998	-98.45678	America/Mexico_City	5864
+		Dowagiac		US	MI					41.98421	-86.10862	America/Detroit	5851
+		Dosson		IT	20					45.63605	12.25409	Europe/Rome	5783
+dobrany		Dobřany		CZ	87					49.65482	13.29307	Europe/Prague	5779
+		Doun Yay		KH	21					10.77998	104.44382	Asia/Phnom_Penh	5773
+		Dourges		FR	32					50.43636	2.98589	Europe/Paris	5761
+		Dowzeyn		IR	37					37.12614	55.57906	Asia/Tehran	5737
+		Doutor Ulysses		BR	18					-24.56806	-49.41972	America/Sao_Paulo	5697
+		Douba		CN	15					33.25711	105.46812	Asia/Shanghai	5694
+		Douglass Hills		US	KY					38.23785	-85.55274	America/Kentucky/Louisville	5669
+		Dolgorukovo		RU	43					52.32319	38.35412	Europe/Moscow	5599
+doume		Doumé		CM	04					4.23333	13.45	Africa/Douala	5581
+		Douradina		BR	11					-22.04028	-54.61278	America/Campo_Grande	5578
+		Dobrovelychkivka		UA	10					48.38939	31.18039	Europe/Kyiv	5575
+dobresti		Dobreşti		RO	05					46.85	22.3	Europe/Bucharest	5573
+		Donja Mahala		BA	01					45.04327	18.66996	Europe/Sarajevo	5565
+		Dobroye		RU	43					52.8626	39.80506	Europe/Moscow	5550
+		Downtown Charlottetown		CA	09					46.23253	-63.12734	America/Halifax	5517
+douekpe		Douékpé		CI	78					7.1362	-7.32839	Africa/Abidjan	5511
+		Dokmoka		IN	03					26.21026	93.05174	Asia/Kolkata	5478
+		Dobrota		ME	10					42.45417	18.76833	Europe/Podgorica	5435
+domnesti		Domnești		RO	43					44.39919	25.91618	Europe/Bucharest	5423
+		Doornsteeg		NL	03					52.23	5.45417	Europe/Amsterdam	5400
+		Dol-de-Bretagne		FR	53					48.54976	-1.75104	Europe/Paris	5394
+		Donske		UA	05					47.51359	37.53734	Europe/Kyiv	5362
+		Dowsett Highlands		US	HI					21.33735	-157.83382	Pacific/Honolulu	5360
+dolni lutyne		Dolní Lutyně		CZ	85					49.89876	18.42815	Europe/Prague	5350
+		Domampot		PH	01					16.0	120.65	Asia/Manila	5340
+		Dorongan Punta		PH	01					15.81476	120.32266	Asia/Manila	5336
+		Donji Miholjac		HR	10					45.76083	18.16722	Europe/Zagreb	5330
+		Donovans		CA	05					47.52184	-52.83635	America/St_Johns	5302
+		Dompierre-sur-Mer		FR	75					46.18828	-1.06353	Europe/Paris	5295
+		Donsohouo		CI	95					6.44981	-5.6963	Africa/Abidjan	5288
+		Dosrius		ES	56					41.58333	2.41667	Europe/Madrid	5281
+		Dolni Dabnik		BG	50					43.4	24.43333	Europe/Sofia	5259
+		Dove Valley		US	CO					39.57771	-104.8294	America/Denver	5243
+dom silverio		Dom Silvério		BR	15					-20.16	-42.96778	America/Sao_Paulo	5228
+		Domeikava		LT	57					54.96758	23.91615	Europe/Vilnius	5215
+dojo		Dōjō		JP	34					35.85612	139.61314	Asia/Tokyo	5203
+		Douvrin		FR	32					50.50916	2.83053	Europe/Paris	5199
+		Downtown Fredericton		CA	04					45.96201	-66.64047	America/Moncton	5193
+		Dorgeli		RU	17					42.667	47.29435	Europe/Moscow	5185
+douvres-la-delivrande		Douvres-la-Délivrande		FR	28					49.29472	-0.38039	Europe/Paris	5182
+		Dornheim		DE	05					49.87778	8.48389	Europe/Berlin	5150
+dobsina		Dobšiná		SK	03					48.82073	20.36988	Europe/Bratislava	5143
+		Doctor Mora		MX	11					21.14204	-100.3211	America/Mexico_City	5140
+dogankent		Doğankent		TR	81					36.84432	35.34396	Europe/Istanbul	5130
+		Doschatoye		RU	51					55.3886	42.1032	Europe/Moscow	5125
+		Dos Palos		US	CA					36.98606	-120.62657	America/Los_Angeles	5125
+dobrotesti		Dobroteşti		RO	35					44.28333	24.88333	Europe/Bucharest	5096
+		Doffing		US	TX					26.27452	-98.38585	America/Chicago	5091
+		Dollymount		IE	L					53.36489	-6.18032	Europe/Dublin	5070
+		Donoratico		IT	16					43.16927	10.56744	Europe/Rome	5046
+		Dollyar-Dzhagir		AZ	51					40.88245	46.03665	Asia/Baku	5038
+dores de guanhaes		Dores de Guanhães		BR	15					-19.05833	-42.92917	America/Sao_Paulo	5029
+		Dondon		HT	09					19.52734	-72.24337	America/Port-au-Prince	5029
+		Doksy		CZ	83					50.56471	14.65553	Europe/Prague	5025
+dona mencia		Doña Mencía		ES	51					37.55346	-4.35602	Europe/Madrid	5019
+domanic		Domaniç		TR	43					39.80194	29.60918	Europe/Istanbul	5015
+		Donington le Heath		GB	ENG					52.70786	-1.37844	Europe/London	5001
+		Dolna Banya		BG	58					42.31093	23.76459	Europe/Sofia	4990
+		Dores do Turvo		BR	15					-20.97556	-43.18917	America/Sao_Paulo	4987
+doptala		Doptāla		IN	16					19.80182	79.34226	Asia/Kolkata	4945
+doewletli		Döwletli		TM	04					38.01102	65.56839	Asia/Ashgabat	4942
+dogansu		Doğansu		TR	04					39.13248	42.73249	Europe/Istanbul	4935
+dorpen		Dörpen		DE	06					52.96469	7.32273	Europe/Berlin	4933
+dowlatabad-e esfandaqeh		Dowlatābād-e Esfandaqeh		IR	29					28.7164	57.1419	Asia/Tehran	4930
+		Dom Cavati		BR	15					-19.37389	-42.10639	America/Sao_Paulo	4904
+		Dom Joaquim		BR	15					-18.96722	-43.25583	America/Sao_Paulo	4899
+dowrahak		Dowrāhak		IR	22					27.94693	51.96059	Asia/Tehran	4852
+dos rios		Dos Ríos		MX	30					18.94628	-97.02894	America/Mexico_City	4825
+		Domselaar		AR	01					-35.0722	-58.28833	America/Argentina/Buenos_Aires	4814
+dolni brezany		Dolní Břežany		CZ	88					49.96321	14.4585	Europe/Prague	4806
+		Doctor Juan Manuel Frutos		PY	04					-25.3838	-55.83215	America/Asuncion	4797
+		Dornum		DE	06					53.64648	7.42957	Europe/Berlin	4796
+		Dogozo		CI	95					5.69303	-5.05171	Africa/Abidjan	4758
+		Doolandella		AU	04					-27.61328	152.98547	Australia/Brisbane	4754
+doicesti		Doiceşti		RO	16					44.98333	25.4	Europe/Bucharest	4727
+donzere		Donzère		FR	84					44.44246	4.71134	Europe/Paris	4700
+		Donora		US	PA					40.1734	-79.85755	America/New_York	4663
+		Dodgeville		US	WI					42.96027	-90.13012	America/Chicago	4652
+		Double Bay		AU	02					-33.87782	151.24354	Australia/Sydney	4651
+dorna candrenilor		Dorna Cândrenilor		RO	34					47.35	25.25	Europe/Bucharest	4650
+doberschutz		Doberschütz		DE	13					51.4987	12.74792	Europe/Berlin	4612
+		Dolinka		KZ	12					49.67685	72.67822	Asia/Almaty	4543
+		Dobromyl		UA	15					49.57186	22.7854	Europe/Kyiv	4537
+		Dolores		PH	03					15.09498	120.52889	Asia/Manila	4522
+dobrzen wielki		Dobrzeń Wielki		PL	79					50.76844	17.84652	Europe/Warsaw	4500
+		Dougbafra		CI	95					6.34539	-5.40101	Africa/Abidjan	4498
+		Dorno		IT	09					45.15352	8.95076	Europe/Rome	4479
+		Donnington		GB	ENG					51.95135	-1.72142	Europe/London	4477
+		Doukouyo		CI	95					5.84233	-5.97134	Africa/Abidjan	4472
+doutor mauricio cardoso		Doutor Maurício Cardoso		BR	23					-27.50583	-54.36083	America/Sao_Paulo	4470
+		Doboz		HU	03					46.73333	21.25	Europe/Budapest	4466
+		Dodewaard		NL	03					51.9125	5.65556	Europe/Amsterdam	4465
+do kuhak		Do Kūhak		IR	07					29.79239	52.41634	Asia/Tehran	4453
+		Dongnigu		CN	28					39.01655	117.44396	Asia/Shanghai	4447
+		Dom Macedo Costa		BR	05					-12.905	-39.1925	America/Bahia	4407
+		Dorneyville		US	PA					40.5751	-75.51963	America/New_York	4406
+		Domfront		FR	28					48.59208	-0.64588	Europe/Paris	4402
+		Domangbeu		CI	96					6.98467	-7.01882	Africa/Abidjan	4394
+dornesti		Dorneşti		RO	34					47.87174	26.0043	Europe/Bucharest	4371
+		Doorwerth		NL	03					51.97917	5.79722	Europe/Amsterdam	4370
+		Dobbaspet		IN	19					13.22756	77.24305	Asia/Kolkata	4336
+dolni benesov		Dolní Benešov		CZ	85					49.92101	18.10835	Europe/Prague	4314
+		Dorokhovo		RU	47					55.55056	36.37444	Europe/Moscow	4313
+		Donskoye		RU	72					52.77495	41.47759	Europe/Moscow	4305
+		Douvaine		FR	84					46.30544	6.30375	Europe/Paris	4278
+dombrad		Dombrád		HU	18					48.23333	21.93333	Europe/Budapest	4276
+		Doufla		CI	96					7.45659	-6.74097	Africa/Abidjan	4254
+dos rios		Dos Ríos		MX	15					19.37418	-99.34407	America/Mexico_City	4249
+domaszek		Domaszék		HU	06					46.24917	20.01111	Europe/Budapest	4242
+dohlau		Döhlau		DE	02					50.28333	11.95	Europe/Berlin	4235
+		Dona Emma		BR	26					-26.98664	-49.72262	America/Sao_Paulo	4221
+dowlatabad		Dowlatābād		IR	29					28.60098	57.8082	Asia/Tehran	4196
+		Dovbysh		UA	27					50.37131	27.9883	Europe/Kyiv	4147
+		Dobri Dol		MK	B7					41.8652	20.89009	Europe/Skopje	4124
+dobrun'		Dobrun’		RU	10					53.18749	34.23958	Europe/Moscow	4123
+		Douasso		CI	87					10.08881	-6.6639	Africa/Abidjan	4104
+		Doveyreh		IR	22					29.07284	51.0696	Asia/Tehran	4096
+domingos mourao		Domingos Mourão		BR	20					-4.25389	-41.27028	America/Fortaleza	4075
+		Dolynske		UA	17					47.52914	29.92885	Europe/Kyiv	4036
+		Dotou		CI	76					4.82591	-6.9252	Africa/Abidjan	4034
+dobrodzien		Dobrodzień		PL	79					50.72874	18.44501	Europe/Warsaw	4014
+		Dongxi		CN	32					32.06577	106.24843	Asia/Shanghai	4000
+		Dongling		CN	07					24.98271	118.8979	Asia/Shanghai	4000
+		Dolores		HN	14					14.53333	-89.11667	America/Tegucigalpa	3997
+		Dobrinje		BA	01					44.05008	18.11958	Europe/Sarajevo	3987
+		Dolo		PH	11					6.81028	125.19167	Asia/Manila	3973
+		Dobryi Shlyakh		UA	12					50.3947	30.51959	Europe/Kyiv	3900
+		Douglas		CA	02					49.00278	-122.73555	America/Vancouver	3896
+dosanjh kalan		Dosanjh Kalān		IN	23					31.1732	75.84203	Asia/Kolkata	3883
+dowlatabad		Dowlatābād		IR	33					38.4544	45.8277	Asia/Tehran	3868
+		Donskoye		RU	43					52.6174	38.9738	Europe/Moscow	3860
+		Dodianyoa		CI	95					6.03326	-5.97138	Africa/Abidjan	3826
+		Dobrosloveni		RO	29					44.18333	24.36667	Europe/Bucharest	3821
+dobrichovice		Dobřichovice		CZ	88					49.92749	14.27469	Europe/Prague	3821
+		Dorp Antriol		BQ	BO					12.16631	-68.27042	America/Kralendijk	3811
+		Dobra		RO	16					44.78333	25.71667	Europe/Bucharest	3806
+donja medida		Donja Međiđa		BA	01					44.80235	18.40477	Europe/Sarajevo	3782
+dogansar		Doğanşar		TR	58					40.20841	37.53123	Europe/Istanbul	3781
+		Dover Heights		AU	02					-33.87083	151.27917	Australia/Sydney	3766
+		Dorogino		RU	53					54.3598	83.3198	Asia/Novosibirsk	3762
+		Donaustauf		DE	02					49.03258	12.20459	Europe/Berlin	3745
+dogankent		Doğankent		TR	28					40.8075	38.91722	Europe/Istanbul	3718
+		Dover		US	FL					27.99419	-82.21953	America/New_York	3702
+		Dom Bosco		BR	15					-16.65194	-46.27083	America/Sao_Paulo	3697
+		Dovera		IT	09					45.36428	9.54445	Europe/Rome	3659
+		Dorum		DE	06					53.6879	8.56734	Europe/Berlin	3658
+		Douar Sidi Bouafif		MA	01					35.17244	-3.86732	Africa/Casablanca	3658
+		Dobreni		RO	28					46.98333	26.41667	Europe/Bucharest	3641
+		Doutor Pedrinho		BR	26					-26.71444	-49.48333	America/Sao_Paulo	3637
+dona eugenia		Dona Eugénia		ST	02					0.13982	6.61121	Africa/Sao_Tome	3605
+		Douaville		CI	95					6.1179	-5.2999	Africa/Abidjan	3603
+doertdivan		Dörtdivan		TR	14					40.72052	32.06314	Europe/Istanbul	3595
+		Dorsalanam		PH	10					8.30667	124.58556	Asia/Manila	3595
+		Dobrljin		BA	02					45.15106	16.47869	Europe/Sarajevo	3582
+		Donk		NL	06					51.53843	5.62914	Europe/Amsterdam	3580
+		Dompierre-sur-Besbre		FR	84					46.52214	3.68106	Europe/Paris	3576
+		Downer		AU	01					-35.24457	149.14468	Australia/Sydney	3566
+		Donawitz		AT	06					47.38	15.065	Europe/Vienna	3536
+		Donetskyi		UA	14					48.6996	38.67627	Europe/Kyiv	3509
+dolne przedmiescie		Dolne Przedmieście		PL	83					49.83262	19.04124	Europe/Warsaw	3506
+		Downtown		CA	11					52.12636	-106.66369	America/Regina	3490
+		Donja Dubica		BA	01					45.07559	18.41023	Europe/Sarajevo	3489
+dondar quscu		Dondar Quşçu		AZ	58					40.9539	45.61942	Asia/Baku	3482
+		Dolna Mitropolia		BG	50					43.46667	24.53333	Europe/Sofia	3479
+		Dorp Nikiboko		BQ	BO					12.14444	-68.26121	America/Kralendijk	3475
+		Donville-les-Bains		FR	28					48.84608	-1.58315	Europe/Paris	3466
+dona remedios trinidad		Doña Remedios Trinidad		PH	03					15.0	121.08333	Asia/Manila	3463
+		Dobra		RO	21					45.91667	22.56667	Europe/Bucharest	3459
+		Dover Base Housing		US	DE					39.11763	-75.48393	America/New_York	3450
+		Dompierre-sur-Yon		FR	52					46.73861	-1.38785	Europe/Paris	3443
+dorobantu		Dorobanţu		RO	41					44.21667	26.95	Europe/Bucharest	3433
+		Dogliani		IT	12					44.53326	7.9451	Europe/Rome	3433
+dorolt		Dorolţ		RO	32					47.85	22.81667	Europe/Bucharest	3426
+		Dobrun		RO	29					44.26667	24.21667	Europe/Bucharest	3419
+		Dondi		CI	95					6.31472	-5.66547	Africa/Abidjan	3418
+		Doonan		AU	04					-26.43964	152.99204	Australia/Brisbane	3411
+		Dongo		IT	09					46.12999	9.28169	Europe/Rome	3407
+		Doyong		PH	01					15.97224	120.35386	Asia/Manila	3398
+		Dompleu		CI	78					7.34809	-7.5382	Africa/Abidjan	3398
+dolni chabry		Dolní Chabry		CZ	52					50.14633	14.44848	Europe/Prague	3382
+		Dolores Hidalgo		MX	15					19.65528	-99.92639	America/Mexico_City	3374
+		Donghu		CN	07					26.23453	119.5143	Asia/Shanghai	3360
+dobroste		Dobrošte		MK	E8					42.10333	21.07778	Europe/Skopje	3339
+		Dobreni		RO	35					44.41667	25.11667	Europe/Bucharest	3271
+dobra		Dobrá		CZ	85					49.67383	18.41393	Europe/Prague	3268
+		Dobrzyca		PL	86					51.86663	17.60336	Europe/Warsaw	3254
+		Dobrianka		UA	02					52.06238	31.18264	Europe/Kyiv	3250
+		Doddington		GB	ENG					52.49671	0.06017	Europe/London	3235
+		Do Boneh		IR	29					28.57394	57.792	Asia/Tehran	3217
+		Donskoye		RU	23					54.93842	19.96821	Europe/Kaliningrad	3212
+domnesti		Domneşti		RO	03					45.2	24.83333	Europe/Bucharest	3182
+		Dobiegniew		PL	76					52.96947	15.75362	Europe/Warsaw	3179
+		Dormans		FR	44					49.07392	3.63819	Europe/Paris	3177
+		Donnalucata		IT	15					36.76117	14.64022	Europe/Rome	3172
+		Dommitzsch		DE	13					51.64071	12.8794	Europe/Berlin	3163
+		Domagnano		SM	03					43.94961	12.46828	Europe/San_Marino	3161
+		Douandrou		CI	78					6.53436	-7.91502	Africa/Abidjan	3148
+		Doppl		AT	04					48.24811	14.25416	Europe/Vienna	3136
+		Donakakaha		CI	87					9.63206	-5.46919	Africa/Abidjan	3130
+		Dottikon		CH	AG					47.38437	8.23981	Europe/Zurich	3125
+		Downtown Cambridge		CA	08					43.36215	-80.3128	America/Toronto	3117
+dolus-d'oleron		Dolus-d'Oléron		FR	75					45.91667	-1.26667	Europe/Paris	3114
+dowlatabad		Dowlatābād		IR	29					28.3191	56.6398	Asia/Tehran	3111
+		Domaradz		PL	80					49.78675	21.94571	Europe/Warsaw	3100
+		Dobra		PL	77					49.71793	20.25347	Europe/Warsaw	3100
+		Dois Lajeados		BR	23					-28.9834	-51.84268	America/Sao_Paulo	3097
+dom vicoso		Dom Viçoso		BR	15					-22.25444	-45.16111	America/Sao_Paulo	3095
+		Dorf Mecklenburg		DE	12					53.84301	11.46321	Europe/Berlin	3088
+		Dos Arroyos		AR	14					-27.69946	-55.25207	America/Argentina/Cordoba	3079
+		Dona Francisca		BR	23					-29.62167	-53.35722	America/Sao_Paulo	3079
+		Double Oak		US	TX					33.06512	-97.11057	America/Chicago	3078
+		Doussard		FR	84					45.77512	6.22553	Europe/Paris	3076
+dolni bojanovice		Dolní Bojanovice		CZ	78					48.85861	17.02859	Europe/Prague	3076
+		Doylestown		US	OH					40.97005	-81.69652	America/New_York	3075
+		Dorndorf		DE	15					50.83472	10.08921	Europe/Berlin	3045
+dolna suca		Dolná Súča		SK	06					48.96079	18.03202	Europe/Bratislava	3024
+		Dommeldange		LU	LU					49.63411	6.13864	Europe/Luxembourg	3012
+		Dodan		PH	02					17.64107	121.79449	Asia/Manila	3002
+		Downtown		IO	00					-7.26229	72.37676	Indian/Chagos	3000
+		Dobroye		UA	11					44.86632	34.22661	Europe/Simferopol	2976
+		Doctor Domingo Chanona		MX	05					16.34611	-93.41667	America/Mexico_City	2962
+		Dolany		CZ	84					49.64987	17.3224	Europe/Prague	2961
+		Dongu		MX	15					19.84394	-99.58674	America/Mexico_City	2961
+		Dobrovice		CZ	88					50.36933	14.96233	Europe/Prague	2954
+dolavon		Dolavón		AR	04					-43.30684	-65.70651	America/Argentina/Catamarca	2929
+		Douleu		CI	78					7.17583	-7.80444	Africa/Abidjan	2927
+		Dokka		NO	34					60.835	10.07362	Europe/Oslo	2924
+		Donvagne		CI	92					8.20222	-3.23931	Africa/Abidjan	2910
+do borji		Do Borjī		IR	07					28.3068	55.1927	Asia/Tehran	2907
+dobarceni		Dobârceni		RO	07					47.81667	27.06667	Europe/Bucharest	2897
+doebernitz		Döbernitz		DE	13					51.51241	12.34753	Europe/Berlin	2896
+		Dos Hermanas		AR	14					-26.29315	-53.75616	America/Argentina/Cordoba	2883
+		Donnemarie-Dontilly		FR	11					48.47719	3.13162	Europe/Paris	2879
+		Dongbo		CI	82					5.40811	-4.83195	Africa/Abidjan	2870
+dolni nemci		Dolní Němčí		CZ	90					48.96837	17.58585	Europe/Prague	2866
+		Don Pedro		PH	01					15.88518	120.43036	Asia/Manila	2854
+		Dopiewo		PL	86					52.35726	16.67562	Europe/Warsaw	2848
+		Downtown West End		CA	01					51.04696	-114.08832	America/Edmonton	2825
+dolhesti		Dolheşti		RO	23					46.86667	27.9	Europe/Bucharest	2821
+dowlatabad-e ansari		Dowlatābād-e Anşārī		IR	29					28.9308	58.458	Asia/Tehran	2820
+dorudgah		Dorūdgāh		IR	22					29.3347	51.1125	Asia/Tehran	2820
+		Dover Gardens		AU	05					-35.024	138.53695	Australia/Adelaide	2809
+		Doima		CO	28					4.42692	-74.97548	America/Bogota	2808
+		Donington		GB	ENG					52.90461	-0.20505	Europe/London	2805
+		Dospat		BG	57					41.64462	24.15857	Europe/Sofia	2802
+dobresti		Dobreşti		RO	17					43.96667	23.95	Europe/Bucharest	2799
+		Douongopleu		CI	78					7.63834	-8.02984	Africa/Abidjan	2770
+		Doolittle		US	TX					26.35337	-98.11666	America/Chicago	2769
+		Doljo		PH	07					9.58745	123.73033	Asia/Manila	2760
+		Dordives		FR	24					48.14253	2.76775	Europe/Paris	2749
+		Doos		PH	08					10.46528	124.72944	Asia/Manila	2744
+		Dollar		GB	SCT					56.16245	-3.67135	Europe/London	2740
+		Doische		BE	WAL					50.13356	4.73545	Europe/Brussels	2739
+		Downton		GB	ENG					50.99366	-1.75129	Europe/London	2731
+		Doba		RO	32					47.73333	22.71667	Europe/Bucharest	2727
+		Do Asb		IR	36					36.7086	48.56577	Asia/Tehran	2726
+		Dobrianske		UA	25					48.06601	23.71474	Europe/Kyiv	2714
+		Donceel		BE	WAL					50.64827	5.32	Europe/Brussels	2712
+dolyns'ke		Dolyns’ke		UA	17					45.46878	28.32553	Europe/Kyiv	2705
+		Dollarton		CA	02					49.31667	-122.95	America/Vancouver	2692
+		Dodge Center		US	MN					44.02802	-92.85464	America/Chicago	2690
+		Dolgellau		GB	WLS					52.74222	-3.88611	Europe/London	2688
+		Donalsonville		US	GA					31.04046	-84.87909	America/New_York	2675
+		Donnybrook		AU	08					-33.5713	115.82446	Australia/Perth	2656
+dobra voda u ceskych budejovic		Dobrá Voda u Českých Budějovic		CZ	79					48.97158	14.53276	Europe/Prague	2652
+		Dorosaki		JP	26					36.76955	137.90358	Asia/Tokyo	2647
+dobrovat		Dobrovăţ		RO	23					46.95	27.7	Europe/Bucharest	2644
+		Donhio		CI	95					5.8949	-5.91651	Africa/Abidjan	2630
+		Dos Torres		ES	51					38.45	-4.9	Europe/Madrid	2628
+		Donegal		IE	U					54.65378	-8.11134	Europe/Dublin	2618
+		Dormelletto		IT	12					45.73627	8.56663	Europe/Rome	2613
+		Doudeville		FR	28					49.72268	0.78479	Europe/Paris	2611
+		Dobromir		RO	14					44.01667	27.78333	Europe/Bucharest	2597
+dolni dobrouc		Dolní Dobrouč		CZ	86					49.99273	16.49766	Europe/Prague	2597
+dong'erying		Dong’erying		CN	28					39.9575	117.27917	Asia/Shanghai	2583
+		Dolomieu		FR	84					45.6054	5.48571	Europe/Paris	2582
+dom pedro de alcantara		Dom Pedro de Alcântara		BR	23					-29.36944	-49.84972	America/Sao_Paulo	2562
+		Doong		PH	07					11.0786	123.6395	Asia/Manila	2554
+		Dormansland		GB	ENG					51.16024	0.00618	Europe/London	2550
+		Dorndorf-Steudnitz		DE	15					51.0084	11.68111	Europe/Berlin	2550
+		Domegge di Cadore		IT	20					46.45666	12.40724	Europe/Rome	2548
+doulayeko		Doulayéko		CI	76					4.81405	-6.42692	Africa/Abidjan	2536
+		Donji Seget		HR	15					43.51667	16.23333	Europe/Zagreb	2530
+		Dover-Foxcroft		US	ME					45.18339	-69.22699	America/New_York	2528
+doemitz		Dömitz		DE	12					53.1408	11.25017	Europe/Berlin	2522
+dohiriguekaha		Dohiriguékaha		CI	87					9.46436	-5.40324	Africa/Abidjan	2516
+		Dogtown		US	CA					38.21381	-121.08855	America/Los_Angeles	2506
+		Dobre		PL	73					52.68398	18.57762	Europe/Warsaw	2500
+dorzbach		Dörzbach		DE	01					49.38355	9.70732	Europe/Berlin	2465
+		Dongchongcun		CN	07					26.54001	119.83257	Asia/Shanghai	2440
+dolna krupa		Dolná Krupá		SK	07					48.48266	17.55112	Europe/Bratislava	2430
+dolno palciste		Dolno Palčište		MK	C7					41.96859	20.92899	Europe/Skopje	2414
+		Donji Milanovac		RS	SE					44.46593	22.1517	Europe/Belgrade	2410
+dolni kounice		Dolní Kounice		CZ	78					49.07011	16.46492	Europe/Prague	2403
+doruchow		Doruchów		PL	86					51.41719	18.07697	Europe/Warsaw	2400
+		Dodurga		TR	11					39.79972	29.91722	Europe/Istanbul	2398
+		Dortan		FR	84					46.31973	5.66028	Europe/Paris	2398
+		Don Juan		DO	32					18.82774	-69.94629	America/Santo_Domingo	2396
+		Doubs		FR	27					46.92788	6.35104	Europe/Paris	2384
+		Dougounoukouadiokro		CI	98					6.83378	-5.34593	Africa/Abidjan	2383
+		Dodges Ferry		AU	06					-42.85315	147.62263	Australia/Hobart	2381
+dombegyhaz		Dombegyház		HU	03					46.33333	21.13333	Europe/Budapest	2380
+		Dolores		PH	15					17.6477	120.7091	Asia/Manila	2378
+		Dobroszyce		PL	72					51.26776	17.34205	Europe/Warsaw	2376
+		Douapleu		CI	78					7.48904	-8.06097	Africa/Abidjan	2374
+		Dobbiaco		IT	17					46.72878	12.22225	Europe/Rome	2373
+		Donchery		FR	44					49.69584	4.87417	Europe/Paris	2369
+		Douatouo		CI	78					7.16462	-8.25947	Africa/Abidjan	2368
+		Donaji		MX	20					17.2295	-95.05295	America/Mexico_City	2362
+		Dobrzany		PL	87					53.35914	15.42886	Europe/Warsaw	2360
+		Domdidier		CH	FR					46.86716	7.01337	Europe/Zurich	2353
+dolne vestenice		Dolné Vestenice		SK	06					48.70344	18.39708	Europe/Bratislava	2346
+		Dogern		DE	01					47.60952	8.16713	Europe/Berlin	2337
+		Dobra		PL	87					53.58625	15.30977	Europe/Warsaw	2336
+		Dousman		US	WI					43.01418	-88.4726	America/Chicago	2335
+		Dollbergen		DE	06					52.40671	10.18098	Europe/Berlin	2331
+		Dorifla		CI	96					7.52528	-5.88806	Africa/Abidjan	2303
+dobarlau		Dobârlău		RO	15					45.73333	25.88333	Europe/Bucharest	2301
+		Dougoutiguidougou		CI	92					7.98257	-3.39731	Africa/Abidjan	2299
+		Dorlisheim		FR	44					48.52485	7.48624	Europe/Paris	2291
+		Dolzago		IT	09					45.76698	9.33934	Europe/Rome	2281
+		Donzenac		FR	75					45.22731	1.524	Europe/Paris	2277
+dolni bousov		Dolní Bousov		CZ	88					50.43825	15.12812	Europe/Prague	2275
+		Dobdoban		PH	41					12.5747	122.1138	Asia/Manila	2271
+dobrzyn nad wisla		Dobrzyń nad Wisłą		PL	73					52.63814	19.31875	Europe/Warsaw	2268
+		Dodici Morelli		IT	05					44.79234	11.29124	Europe/Rome	2267
+		Dobreni		RO	42					44.2543	26.21344	Europe/Bucharest	2265
+		Dolores		PH	08					11.06139	124.61333	Asia/Manila	2265
+		Dover		US	MA					42.24593	-71.28283	America/New_York	2265
+		Douanzra		CI	96					7.40259	-6.21903	Africa/Abidjan	2259
+dolni cernilov		Dolní Černilov		CZ	82					50.2611	15.96107	Europe/Prague	2255
+		Dobel		DE	01					48.8	8.5	Europe/Berlin	2252
+		Domantove		UA	01					49.67342	31.91402	Europe/Kyiv	2245
+		Doumbaro		CI	95					5.75811	-5.42044	Africa/Abidjan	2238
+		Dorp Soto		CW	00					12.27749	-69.1125	America/Curacao	2233
+dobsice		Dobšice		CZ	78					48.84834	16.08218	Europe/Prague	2225
+		Dosbarrios		ES	54					39.88199	-3.48419	Europe/Madrid	2223
+		Doctor Rodulfo Figueroa (Tierra Blanca)		MX	05					15.85083	-92.06222	America/Mexico_City	2218
+douedy		Douédy		CI	78					7.3592	-7.30992	Africa/Abidjan	2212
+dolcinopolis		Dolcinópolis		BR	27					-20.12306	-50.51333	America/Sao_Paulo	2207
+		Dohma		DE	13					50.91667	13.93333	Europe/Berlin	2190
+doge		Döge		HU	18					48.26246	22.06339	Europe/Budapest	2181
+		Donnery		FR	24					47.91486	2.10299	Europe/Paris	2172
+dolni pocernice		Dolní Počernice		CZ	52					50.0876	14.57199	Europe/Prague	2157
+		Dougba		CI	87					10.2725	-6.40889	Africa/Abidjan	2142
+		Dochia		RO	28					46.90731	26.56763	Europe/Bucharest	2135
+dogankavak		Doğankavak		TR	76					37.96265	41.22675	Europe/Istanbul	2132
+		Dolgeville		US	NY					43.1009	-74.77293	America/New_York	2132
+		Doroslovo		RS	VO					45.60699	19.18868	Europe/Belgrade	2131
+		Doslidne		UA	04					48.38504	35.03101	Europe/Kyiv	2126
+		Dobroteasa		RO	29					44.78333	24.38333	Europe/Bucharest	2121
+		Donja Stubica		HR	07					45.98333	15.96667	Europe/Zagreb	2121
+dobrokoz		Döbrököz		HU	21					46.42178	18.23953	Europe/Budapest	2120
+		Donnas		IT	19					45.60286	7.77491	Europe/Rome	2109
+		Dodeni		RO	28					46.92587	26.09277	Europe/Bucharest	2105
+dobrusevo		Dobruševo		MK	D9					41.16861	21.4825	Europe/Skopje	2103
+doganli		Doğanlı		TR	93					40.80091	31.23661	Europe/Istanbul	2102
+		Donji Andrijevci		HR	02					45.18833	18.29972	Europe/Zagreb	2097
+doctor gonzalez		Doctor González		MX	19					25.85849	-99.94219	America/Monterrey	2092
+doue		Doué		CI	78					7.81227	-7.64852	Africa/Abidjan	2090
+		Dolores Jaltenango		MX	05					15.89699	-92.77711	America/Mexico_City	2090
+dois irmaos das missoes		Dois Irmãos das Missões		BR	23					-27.65917	-53.53139	America/Sao_Paulo	2090
+		Doroshivka		UA	16					47.47765	31.46322	Europe/Kyiv	2083
+		Doornenburg		NL	03					51.89	6.0	Europe/Amsterdam	2075
+douele		Douélé		CI	78					7.21199	-7.58013	Africa/Abidjan	2050
+dozon		Dozón		ES	58					42.58333	-8.01667	Europe/Madrid	2041
+		Dolan Springs		US	AZ					35.59194	-114.27329	America/Phoenix	2033
+		Domony		HU	16					47.65552	19.43229	Europe/Budapest	2031
+		Dovercourt		CA	01					53.57409	-113.55885	America/Edmonton	2030
+		Dolice		PL	87					53.19081	15.20267	Europe/Warsaw	2028
+dolhestii-mari		Dolheștii-Mari		RO	34					47.4502	26.51326	Europe/Bucharest	2024
+		Doboua		CI	96					6.86253	-6.53228	Africa/Abidjan	2018
+		Dobrica		RS	VO					45.21339	20.84995	Europe/Belgrade	2006
+		Dobrynin Quarter		UA	13					51.52176	30.769	Europe/Kyiv	2000
+		Donske		UA	11					45.04509	34.21413	Europe/Simferopol	1997
+		Doxhicho		MX	15					19.89999	-99.55727	America/Mexico_City	1992
+		Doniphan		US	MO					36.62089	-90.82346	America/Chicago	1991
+		Dover		US	PA					40.00176	-76.85025	America/New_York	1991
+		Dodokoi		CI	82					6.21172	-4.00843	Africa/Abidjan	1983
+		Dognecea		RO	12					45.27417	21.75694	Europe/Bucharest	1982
+		Doclin		RO	12					45.29694	21.65389	Europe/Bucharest	1979
+		Donaghcloney		GB	NIR					54.41853	-6.25843	Europe/London	1977
+doctor cecilio baez		Doctor Cecilio Báez		PY	04					-25.06943	-56.24267	America/Asuncion	1977
+dogankoey		Doğanköy		TR	74					37.76246	42.79017	Europe/Istanbul	1969
+doganca		Doğanca		TR	74					37.79955	42.33099	Europe/Istanbul	1969
+		Dormitz		DE	02					49.59786	11.11765	Europe/Berlin	1966
+		Dobrnja		BA	01					44.57993	18.57906	Europe/Sarajevo	1966
+		Dorst		NL	06					51.59	4.85694	Europe/Amsterdam	1965
+dolni ujezd		Dolní Újezd		CZ	86					49.82562	16.25461	Europe/Prague	1963
+		Dora		US	AL					33.72872	-87.09028	America/Chicago	1960
+domoszlo		Domoszló		HU	11					47.83333	20.11667	Europe/Budapest	1955
+		Dominion		CA	07					46.21684	-60.01515	America/Glace_Bay	1953
+dolni poustevna		Dolní Poustevna		CZ	89					50.98251	14.28684	Europe/Prague	1941
+		Donnersdorf		DE	02					49.96667	10.41667	Europe/Berlin	1938
+		Dobryatino		RU	83					55.5055	41.3195	Europe/Moscow	1934
+		Doe Valley		US	KY					37.95665	-86.11653	America/New_York	1931
+doudleby nad orlici		Doudleby nad Orlicí		CZ	82					50.10742	16.26131	Europe/Prague	1926
+		Dorfprozelten		DE	02					49.78056	9.38028	Europe/Berlin	1911
+dolny stal		Dolný Štál		SK	07					47.93333	17.71667	Europe/Bratislava	1911
+		Dos Montes		MX	27					17.98608	-92.82765	America/Merida	1909
+		Domancy		FR	84					45.91205	6.65271	Europe/Paris	1904
+dousseba		Dousséba		CI	95					6.11433	-5.67738	Africa/Abidjan	1904
+dolni roven		Dolní Roveň		CZ	86					50.02927	15.96774	Europe/Prague	1899
+		Dolina		IT	06					45.6008	13.85929	Europe/Rome	1892
+		Dobieszowice		PL	83					50.39697	19.01304	Europe/Warsaw	1891
+		Doutor Ricardo		BR	23					-29.08583	-51.99167	America/Sao_Paulo	1888
+		Dobrooleksandrivka		UA	17					46.33747	30.48784	Europe/Kyiv	1886
+		Donisthorpe		GB	ENG					52.72401	-1.538	Europe/London	1886
+dobronin		Dobronín		CZ	80					49.47833	15.64992	Europe/Prague	1883
+		Dorp Rincon		BQ	BO					12.23762	-68.33059	America/Kralendijk	1875
+		Dorra		DJ	05					12.15028	42.47624	Africa/Djibouti	1873
+dogrular		Doğrular		TR	83					36.95618	37.76162	Europe/Istanbul	1871
+		Doblas		AR	11					-37.15047	-64.01153	America/Argentina/Salta	1860
+		Domio		IT	06					45.61049	13.83103	Europe/Rome	1860
+dohnany		Dohňany		SK	06					49.14867	18.28571	Europe/Bratislava	1858
+dommartin-les-remiremont		Dommartin-lès-Remiremont		FR	44					47.99902	6.64048	Europe/Paris	1854
+		Dos Arroyos		MX	12					17.02155	-99.64982	America/Mexico_City	1846
+dorobanti		Dorobanți		RO	02					46.35022	21.24441	Europe/Bucharest	1841
+		Dowsk		BY	02					53.1571	30.4601	Europe/Minsk	1840
+dorio		Dório		GR	ESYE25					37.28824	21.85625	Europe/Athens	1839
+		Douradoquara		BR	15					-18.43139	-47.60861	America/Sao_Paulo	1829
+dobresti		Dobreşti		RO	03					44.96667	25.13333	Europe/Bucharest	1820
+		Donnerskirchen		AT	01					47.89425	16.64635	Europe/Vienna	1810
+		Dom Shahr		IR	11					27.2704	57.0128	Asia/Tehran	1806
+dolni becva		Dolní Bečva		CZ	90					49.45498	18.19419	Europe/Prague	1805
+		Dorfchemnitz		DE	13					50.66363	12.83651	Europe/Berlin	1803
+		Dolfield		US	MD					39.33772	-76.68031	America/New_York	1799
+domagne		Domagné		FR	53					48.07074	-1.39214	Europe/Paris	1794
+		Donk		BE	VLG					50.93882	5.13719	Europe/Brussels	1793
+		Dotternhausen		DE	01					48.22848	8.79228	Europe/Berlin	1784
+		Douniani		KM	02					-11.42111	43.28889	Indian/Comoro	1778
+dowlatabad		Dowlatābād		IR	28					32.9154	50.75644	Asia/Tehran	1772
+dorobantu		Dorobanţu		RO	37					44.95	28.26667	Europe/Bucharest	1769
+		Dorobratovo		UA	25					48.35336	22.90329	Europe/Kyiv	1769
+		Doune		GB	SCT					56.18995	-4.05288	Europe/London	1760
+		Donethat		LA	22					20.25805	100.16258	Asia/Vientiane	1743
+		Dobrin		RO	31					47.28333	23.13333	Europe/Bucharest	1736
+donori		Donorì		IT	14					39.43182	9.12674	Europe/Rome	1736
+		Donji Vinjani		HR	15					43.44613	17.24064	Europe/Zagreb	1735
+dolni sloupnice		Dolní Sloupnice		CZ	86					49.92721	16.29401	Europe/Prague	1729
+		Dollern		DE	06					53.54098	9.54989	Europe/Berlin	1728
+		Dobre		UA	16					47.31032	32.44936	Europe/Kyiv	1727
+dolni dunajovice		Dolní Dunajovice		CZ	78					48.85447	16.59283	Europe/Prague	1715
+		Dostoyevka		RU	59					44.32554	133.48134	Asia/Vladivostok	1700
+donji dobric		Donji Dobrić		RS	SE					44.61183	19.33109	Europe/Belgrade	1695
+		Douglass		US	KS					37.51946	-97.01281	America/Chicago	1695
+dozule		Dozulé		FR	28					49.23132	-0.04454	Europe/Paris	1689
+dommartin-les-toul		Dommartin-lès-Toul		FR	44					48.66949	5.91005	Europe/Paris	1688
+		Donzy		FR	27					47.37066	3.12548	Europe/Paris	1687
+		Dorowa Mining Lease		ZW	01					-19.06667	31.75	Africa/Harare	1676
+dorobantu		Dorobanțu		RO	14					44.41035	28.32687	Europe/Bucharest	1674
+		Dos de Abril		MX	25					25.91156	-108.94022	America/Mazatlan	1669
+		Dosolo		IT	09					44.95259	10.6355	Europe/Rome	1667
+dombuhl		Dombühl		DE	02					49.25349	10.28542	Europe/Berlin	1660
+		Dombresson		CH	NE					47.07192	6.9592	Europe/Zurich	1659
+		Donja Dubrava		HR	09					46.31472	16.81194	Europe/Zagreb	1658
+		Dolega District		PA	02					8.56667	-82.41407	America/Panama	1653
+		Dolores Cuadrilla de Enmedio		MX	22					20.35241	-100.07915	America/Mexico_City	1642
+		Dornach		DE	02					48.15	11.68362	Europe/Berlin	1640
+doganyurt		Doğanyurt		TR	37					42.00457	33.46029	Europe/Istanbul	1634
+		Domalain		FR	53					47.99646	-1.24136	Europe/Paris	1628
+		Dobre		PL	78					52.32097	21.67881	Europe/Warsaw	1627
+do		Dô		CI	97					8.19167	-7.27	Africa/Abidjan	1625
+		Doveridge		GB	ENG					52.90526	-1.8248	Europe/London	1622
+		Dolembreux		BE	WAL					50.53763	5.62556	Europe/Brussels	1621
+dobrusa		Dobrușa		RO	39					44.62642	24.20779	Europe/Bucharest	1620
+		Dolls Point		AU	02					-33.99341	151.14474	Australia/Sydney	1619
+		Dongzhaogezhuang		CN	28					39.94889	117.37	Asia/Shanghai	1613
+		Dora Creek		AU	02					-33.08139	151.49677	Australia/Sydney	1613
+doruneh		Dorūneh		IR	42					35.17828	57.41494	Asia/Tehran	1603
+		Donja Lomnica		HR	20					45.71155	16.02137	Europe/Zagreb	1603
+		Dordunju Zobujug		AZ	18					39.5701	47.4019	Asia/Baku	1600
+		Dolev		IL						31.92609	35.13393	Asia/Jerusalem	1593
+		Dobson		US	NC					36.39569	-80.72257	America/New_York	1573
+dodesti		Dodești		RO	38					46.35455	27.89311	Europe/Bucharest	1572
+		Dobcross		GB	ENG					53.55639	-2.01325	Europe/London	1567
+		Dorchester		US	MD					39.33178	-76.68632	America/New_York	1565
+		Dob		SI	G7					46.15194	14.62861	Europe/Ljubljana	1563
+		Douglas		GB	SCT					55.55	-3.85	Europe/London	1560
+		Domarin		FR	84					45.58662	5.24599	Europe/Paris	1557
+		Dolceacqua		IT	08					43.84975	7.62373	Europe/Rome	1556
+		Doornspijk		NL	03					52.41833	5.81806	Europe/Amsterdam	1555
+		Doboko		CI	76					5.69705	-6.23065	Africa/Abidjan	1554
+		Dogneville		FR	44					48.22251	6.45944	Europe/Paris	1552
+		Dolinnoye		UA	11					44.7532	33.77766	Europe/Simferopol	1551
+dolni berkovice		Dolní Beřkovice		CZ	88					50.39313	14.45024	Europe/Prague	1546
+		Doroshivtsi		UA	03					48.59023	25.88633	Europe/Kyiv	1534
+domokos		Domokós		GR	ESYE24					39.12722	22.30028	Europe/Athens	1531
+		Dobrynivtsi		UA	03					48.48305	26.01971	Europe/Kyiv	1528
+		Dolsk		PL	86					51.9818	17.06273	Europe/Warsaw	1527
+do shakhkharat		Do Shakhkharāţ		IR	28					33.14869	50.44626	Asia/Tehran	1526
+		Dolla		CI	97					7.95374	-7.56707	Africa/Abidjan	1521
+		Douzy		FR	44					49.6708	5.04156	Europe/Paris	1517
+		Doghs		AM	03					40.22229	44.27228	Asia/Yerevan	1515
+		Doringbaai		ZA	11					-31.8171	18.23659	Africa/Johannesburg	1509
+		Donovan Estates		US	AZ					32.70935	-114.67822	America/Phoenix	1508
+		Doneztebe-Santesteban		ES	32					43.13333	-1.66667	Europe/Madrid	1506
+dobretu		Dobreţu		RO	29					44.5	23.95	Europe/Bucharest	1502
+dolhobyczow		Dołhobyczów		PL	75					50.58591	24.03594	Europe/Warsaw	1491
+		Dorotea		SE	23					64.26185	16.41306	Europe/Stockholm	1491
+		Dol pri Hrastniku		SI	34					46.14194	15.11278	Europe/Ljubljana	1491
+dorobanti		Dorobanți		RO	07					47.88234	26.64723	Europe/Bucharest	1489
+		Domessin		FR	84					45.54739	5.70495	Europe/Paris	1479
+		Doingt		FR	32					49.92113	2.96766	Europe/Paris	1477
+		Dohouba		CI	78					6.79984	-8.32471	Africa/Abidjan	1473
+dolni bukovsko		Dolní Bukovsko		CZ	79					49.17086	14.58127	Europe/Prague	1473
+		Donald		AU	07					-36.36864	142.98106	Australia/Melbourne	1469
+		Doomadgee		AU	04					-17.9435	138.82719	Australia/Brisbane	1468
+		Dowling		CA	08					46.59111	-81.33917	America/Toronto	1466
+doresopolis		Doresópolis		BR	15					-20.28749	-45.90294	America/Sao_Paulo	1461
+		Dover		US	TN					36.48783	-87.83836	America/Chicago	1457
+domasinec		Domašinec		HR	09					46.4325	16.6	Europe/Zagreb	1456
+		Donja Bistra		HR	20					45.90778	15.85444	Europe/Zagreb	1455
+		Dobra		PL	86					51.91664	18.61556	Europe/Warsaw	1450
+		Donji Stupnik		HR	20					45.73971	15.85975	Europe/Zagreb	1447
+domasnea		Domaşnea		RO	12					45.08333	22.31667	Europe/Bucharest	1446
+donsoe		Donsö		SE	28					57.6	11.79917	Europe/Stockholm	1446
+domasa		Domaša		SK	04					48.00632	18.65904	Europe/Bratislava	1446
+dolne oresany		Dolné Orešany		SK	07					48.43966	17.42942	Europe/Bratislava	1441
+		Dongtazhuang		CN	28					39.89389	117.33722	Asia/Shanghai	1440
+		Dover		US	VT					42.94369	-72.80399	America/New_York	1437
+		Dosso		IT	05					44.76806	11.33938	Europe/Rome	1436
+dolhesti		Dolhești		RO	28					47.21189	26.06738	Europe/Bucharest	1435
+		Domburg		NL	10					51.56333	3.49583	Europe/Amsterdam	1435
+		Dolno Srpci		MK	D9					41.1748	21.36464	Europe/Skopje	1433
+		Dornoch		GB	SCT					57.8805	-4.02879	Europe/London	1430
+		Doubo		CI	95					6.02868	-5.33962	Africa/Abidjan	1425
+		Doumorossi		CI	92					7.58952	-3.50005	Africa/Abidjan	1422
+		Dobwalls		GB	ENG					50.45768	-4.51735	Europe/London	1418
+dolna streda		Dolná Streda		SK	07					48.26914	17.74994	Europe/Bratislava	1410
+doboseni		Doboșeni		RO	15					46.12431	25.59347	Europe/Bucharest	1409
+		Donji Kraljevec		HR	09					46.36734	16.64936	Europe/Zagreb	1407
+		Dongjituo		CN	28					39.42194	117.57417	Asia/Shanghai	1400
+		Dover		US	AR					35.40147	-93.11434	America/Chicago	1398
+dobrotesti		Dobrotești		RO	17					43.96141	24.12405	Europe/Bucharest	1392
+		Dolmativka		UA	08					46.21462	32.46548	Europe/Kyiv	1390
+		Dongshan Dongzuxiang		CN	11					26.595	109.89667	Asia/Shanghai	1390
+		Dongara		AU	08					-29.238	114.927	Australia/Perth	1390
+		Doanca		RO	29					43.8487	24.64949	Europe/Bucharest	1388
+		Dokanou		CI	92					7.58334	-3.30512	Africa/Abidjan	1387
+		Dolynyany		UA	03					48.40715	26.42984	Europe/Kyiv	1383
+doellnitz		Döllnitz		DE	14					51.40777	12.02831	Europe/Berlin	1383
+dojc		Dojč		SK	07					48.6775	17.25432	Europe/Bratislava	1383
+		Domaso		IT	09					46.15284	9.3315	Europe/Rome	1383
+dobric		Dobrić		RS	SE					44.70224	19.57931	Europe/Belgrade	1375
+dolni cermna		Dolní Čermná		CZ	86					49.97954	16.56475	Europe/Prague	1371
+dorgos		Dorgoş		RO	02					46.05	21.83333	Europe/Bucharest	1368
+dobriv		Dobřív		CZ	87					49.71566	13.68681	Europe/Prague	1351
+		Dodougnoa		CI	95					6.0193	-5.80116	Africa/Abidjan	1350
+		Douglas Park		AU	02					-34.18496	150.71449	Australia/Sydney	1345
+		Dobadougou		CI	97					8.06704	-6.15832	Africa/Abidjan	1341
+douene		Douéné		CI	78					7.5422	-7.31873	Africa/Abidjan	1340
+		Dobre		UA	24					51.69179	24.78415	Europe/Kyiv	1339
+		Dobien		DE	14					51.90519	12.61068	Europe/Berlin	1339
+dobrejovice		Dobřejovice		CZ	88					49.98161	14.57826	Europe/Prague	1339
+dolni rychnov		Dolní Rychnov		CZ	81					50.16462	12.64507	Europe/Prague	1337
+		Doubravice nad Svitavou		CZ	78					49.43664	16.62937	Europe/Prague	1333
+		Dobra		RO	32					47.49477	22.82762	Europe/Bucharest	1330
+dobromerice		Dobroměřice		CZ	89					50.37009	13.79473	Europe/Prague	1329
+		Dohoupleu		CI	78					6.64748	-8.34718	Africa/Abidjan	1327
+		Dooms		US	VA					38.10902	-78.85752	America/New_York	1327
+		Dover Plains		US	NY					41.74121	-73.57652	America/New_York	1323
+doctor samuel leon brindis		Doctor Samuel León Brindis		MX	05					17.43528	-91.93194	America/Mexico_City	1320
+		Dos Ceibas		MX	27					18.04112	-93.03561	America/Mexico_City	1314
+dolhestii mici		Dolheștii Mici		RO	34					47.43633	26.55178	Europe/Bucharest	1310
+		Dorodioro		CI	92					7.89541	-3.71761	Africa/Abidjan	1309
+dolni lhota		Dolní Lhota		CZ	85					49.84236	18.09241	Europe/Prague	1308
+dos rios		Dos Ríos		MX	30					19.48417	-96.79944	America/Mexico_City	1307
+		Dobarce		MK	C3					41.9553	21.08875	Europe/Skopje	1306
+		Dolishniy Shepit		UA	03					48.00356	25.28075	Europe/Kyiv	1304
+		Dopleu		CI	78					6.82353	-8.31382	Africa/Abidjan	1296
+dobrita		Dobrița		RO	19					45.13504	23.17406	Europe/Bucharest	1295
+		Dollon		FR	52					48.03965	0.58653	Europe/Paris	1292
+		Dourgne		FR	76					43.48517	2.13841	Europe/Paris	1288
+donji prolozac		Donji Proložac		HR	15					43.46972	17.15639	Europe/Zagreb	1288
+doebriach		Döbriach		AT	02					46.78049	13.65738	Europe/Vienna	1285
+		Douglas		US	MI					42.64336	-86.20059	America/Detroit	1284
+dolni studenky		Dolní Studénky		CZ	84					49.93506	16.97107	Europe/Prague	1278
+dolno kolicani		Dolno Količani		MK	A2					41.88639	21.48556	Europe/Skopje	1276
+dorobantu		Dorobanțu		RO	41					44.35416	26.39341	Europe/Bucharest	1275
+		Donigala Fenugheddu		IT	14					39.93501	8.57311	Europe/Rome	1275
+		Dornava		SI	24					46.43565	15.95293	Europe/Ljubljana	1267
+		Doruklu		TR	80					37.34202	42.38251	Europe/Istanbul	1264
+		Dobbertin		DE	12					53.62306	12.07466	Europe/Berlin	1264
+		Dobersdorf		DE	10					54.31893	10.28011	Europe/Berlin	1259
+		Dorfhain		DE	13					50.93333	13.56667	Europe/Berlin	1255
+		Donsdale		CA	01					53.485	-113.63544	America/Edmonton	1250
+doncourt-les-conflans		Doncourt-lès-Conflans		FR	44					49.1425	5.93368	Europe/Paris	1247
+		Domecko		PL	79					50.61738	17.86221	Europe/Warsaw	1247
+dollstadt		Döllstädt		DE	15					51.08333	10.81667	Europe/Berlin	1246
+		Dorumali		TR	63					36.805	38.85306	Europe/Istanbul	1243
+		Dover Beaches North		US	NJ					39.99123	-74.06375	America/New_York	1239
+		Doctor Montes de Oca		MX	30					20.93455	-97.55558	America/Mexico_City	1238
+		Dolno Orizari		MK	06					41.05028	21.37944	Europe/Skopje	1236
+		Doloplazy		CZ	84					49.56876	17.41393	Europe/Prague	1235
+dolni dvoriste		Dolní Dvořiště		CZ	79					48.65642	14.45221	Europe/Prague	1235
+dolni cerekev		Dolní Cerekev		CZ	80					49.34449	15.45655	Europe/Prague	1233
+		Dovhopillya		UA	03					48.07154	24.98021	Europe/Kyiv	1227
+		Dorf		CH	ZH					47.239	8.73567	Europe/Zurich	1226
+		Dommelen		NL	06					51.34624	5.43394	Europe/Amsterdam	1220
+		Dornes		FR	27					46.716	3.35343	Europe/Paris	1220
+		Dollar Point		US	CA					39.18796	-120.09991	America/Los_Angeles	1215
+dolne kockovce		Dolné Kočkovce		SK	06					49.09435	18.32528	Europe/Bratislava	1214
+		Dobrushino		UA	11					45.37441	33.36547	Europe/Simferopol	1213
+dona ana		Doña Ana		US	NM					32.38954	-106.8139	America/Denver	1211
+dobron		Dobroń		PL	74					51.63885	19.24539	Europe/Warsaw	1210
+doelbau		Dölbau		DE	14					51.46701	12.05735	Europe/Berlin	1209
+		Dover Beaches South		US	NJ					39.95567	-74.0743	America/New_York	1209
+dolni zandov		Dolní Žandov		CZ	81					50.01794	12.55101	Europe/Prague	1204
+dobrzyniewo duze		Dobrzyniewo Duże		PL	81					53.20022	23.01129	Europe/Warsaw	1200
+doemoes		Dömös		HU	12					47.76163	18.9131	Europe/Budapest	1200
+dolni podluzi		Dolní Podluží		CZ	89					50.87988	14.59503	Europe/Prague	1199
+		Donji Vidovec		HR	09					46.32917	16.78667	Europe/Zagreb	1197
+doerfl		Dörfl		AT	04					48.01245	13.65472	Europe/Vienna	1195
+domsuehl		Domsühl		DE	12					53.48723	11.77099	Europe/Berlin	1194
+		Dorna-Arini		RO	34					47.33832	25.4074	Europe/Bucharest	1194
+		Domersleben		DE	14					52.09199	11.43757	Europe/Berlin	1192
+		Doyet		FR	84					46.33558	2.79718	Europe/Paris	1190
+		Doberschau		DE	13					51.15185	14.39553	Europe/Berlin	1187
+		Dovadola		IT	05					44.12211	11.88707	Europe/Rome	1186
+		Dorp Tera Kora		BQ	BO					12.13728	-68.26039	America/Kralendijk	1186
+		Dokuchayeve		UA	10					47.83002	32.63003	Europe/Kyiv	1185
+		Donaciano Ojeda		MX	16					19.49065	-100.28396	America/Mexico_City	1180
+dobrepa		Dobrépa		CI	95					6.2092	-5.88125	Africa/Abidjan	1179
+		Donnici Inferiore		IT	03					39.2502	16.29307	Europe/Rome	1178
+		Dobrotinet		RO	29					44.47957	24.3473	Europe/Bucharest	1177
+dolne obdokovce		Dolné Obdokovce		SK	04					48.31325	18.21048	Europe/Bratislava	1175
+		Doria		IT	03					39.73042	16.35597	Europe/Rome	1173
+domnesti-targ		Domnești-Târg		RO	40					46.01667	27.18333	Europe/Bucharest	1169
+		Dobrodol		HR	21					45.86091	16.09712	Europe/Zagreb	1165
+		Don		FR	32					50.54912	2.91817	Europe/Paris	1164
+dombas		Dombås		NO	34					62.07554	9.12785	Europe/Oslo	1163
+donji zabar		Donji Žabar		BA	02					44.94317	18.64673	Europe/Sarajevo	1157
+		Doksy		CZ	88					50.119	14.04782	Europe/Prague	1156
+		Dolna		MD	89					47.12189	28.27033	Europe/Chisinau	1155
+		Dommershausen		DE	08					50.15	7.4	Europe/Berlin	1155
+		Donja Trnova		BA	02					44.65778	19.10167	Europe/Sarajevo	1154
+		Doulourovogo		CI	87					9.65423	-5.48293	Africa/Abidjan	1152
+		Doagh		GB	NIR					54.75	-6.08333	Europe/London	1151
+		Dorrigo		AU	02					-30.34112	152.71394	Australia/Sydney	1150
+		Dossenheim-sur-Zinsel		FR	44					48.8059	7.40273	Europe/Paris	1146
+		Dowdej		IR	07					29.54277	52.97614	Asia/Tehran	1143
+dolni zivotice		Dolní Životice		CZ	85					49.89732	17.77969	Europe/Prague	1143
+		Dozza		IT	05					44.36195	11.63547	Europe/Rome	1142
+		Donkerbroek		NL	02					53.01734	6.23927	Europe/Amsterdam	1140
+		Doenrade		NL	05					50.9675	5.90694	Europe/Amsterdam	1140
+		Domart-en-Ponthieu		FR	32					50.07437	2.12596	Europe/Paris	1140
+		Dotegiare		MX	15					19.70745	-100.04364	America/Mexico_City	1139
+domvraina		Domvraína		GR	ESYE24					38.253	22.98211	Europe/Athens	1138
+dolni ujezd		Dolní Újezd		CZ	84					49.54597	17.53547	Europe/Prague	1138
+		Dohren		DE	06					52.65	7.58333	Europe/Berlin	1127
+		Doubrava		CZ	85					49.85873	18.48018	Europe/Prague	1125
+doxteje centro		Doxtejé Centro		MX	15					19.97207	-99.95237	America/Mexico_City	1121
+		Doxteje Centro		MX	15					19.97528	-99.95472	America/Mexico_City	1121
+		Donzella		IT	20					44.93047	12.33119	Europe/Rome	1119
+doueleu		Douéleu		CI	78					6.96005	-8.3062	Africa/Abidjan	1118
+domrustan		Domrūstān		IR	23					33.47371	47.22288	Asia/Tehran	1113
+		Dove Holes		GB	ENG					53.29828	-1.88775	Europe/London	1113
+dolni loucky		Dolní Loućky		CZ	78					49.36099	16.35871	Europe/Prague	1111
+		Dobric		RO	06					47.2469	24.12777	Europe/Bucharest	1110
+		Domgermain		FR	44					48.64276	5.82957	Europe/Paris	1109
+		Dollar Corner		US	WA					45.7803	-122.59994	America/Los_Angeles	1108
+		Dobrik		UA	25					48.0127	23.90146	Europe/Kyiv	1106
+		Dobrivliany		UA	15					49.4408	23.56673	Europe/Kyiv	1105
+		Donguikro		CI	81					7.52726	-4.0025	Africa/Abidjan	1101
+		Dormettingen		DE	01					48.23688	8.77327	Europe/Berlin	1101
+		Domaszowice		PL	79					51.0429	17.88875	Europe/Warsaw	1100
+		Dobra		RO	01					45.76913	23.64218	Europe/Bucharest	1096
+		Dos Bocas		MX	30					18.41137	-95.70785	America/Mexico_City	1091
+doelsach		Dölsach		AT	07					46.82833	12.84528	Europe/Vienna	1090
+		Domamyslice		CZ	84					49.46667	17.06667	Europe/Prague	1089
+		Dobropillia		UA	05					48.42115	37.04866	Europe/Kyiv	1084
+		Dolores Hidalgo		MX	21					18.75697	-97.86062	America/Mexico_City	1082
+		Dollar Bay		US	MI					47.11965	-88.51151	America/Detroit	1082
+		Don Samuel		MX	04					18.36	-90.85722	America/Merida	1081
+		Dodson Branch		US	TN					36.31256	-85.5322	America/Chicago	1074
+dolany		Doľany		SK	02					48.41611	17.3757	Europe/Bratislava	1071
+dousoulekana		Dousoulékana		CI	90					8.90745	-5.13725	Africa/Abidjan	1069
+dourougbe		Dourougbé		CI	97					8.43871	-6.96766	Africa/Abidjan	1069
+doganci		Doğancı		TR	14					40.77115	32.05919	Europe/Istanbul	1067
+domanesti		Domănești		RO	32					47.71071	22.58975	Europe/Bucharest	1066
+		Dobropillia		UA	08					46.23495	32.58121	Europe/Kyiv	1062
+		Dompierre-sur-Veyle		FR	84					46.07108	5.20232	Europe/Paris	1058
+		Double Springs		US	AL					34.14637	-87.40247	America/Chicago	1056
+		Dolynivka		UA	10					48.3821	29.918	Europe/Kyiv	1053
+		Doulaincourt-Saucourt		FR	44					48.31667	5.2	Europe/Paris	1051
+		Doesburg		NL	03					52.06667	5.61667	Europe/Amsterdam	1050
+dostat		Doştat		RO	01					45.96667	23.85	Europe/Bucharest	1049
+		Douchy		FR	24					47.94282	3.05392	Europe/Paris	1048
+		Dobratice		CZ	85					49.66039	18.49226	Europe/Prague	1047
+		Dom-le-Mesnil		FR	44					49.69012	4.80363	Europe/Paris	1046
+		Docelles		FR	44					48.14475	6.61289	Europe/Paris	1043
+doctor belisario dominguez (la barra)		Doctor Belisario Domínguez (La Barra)		MX	05					15.88947	-93.70404	America/Mexico_City	1043
+		Don Diego		MX	11					20.698	-100.90206	America/Mexico_City	1040
+		Dollerup		DE	10					54.77798	9.67981	Europe/Berlin	1035
+		Doha		IN	36					25.48234	80.47816	Asia/Kolkata	1033
+		Domicella		IT	04					40.88019	14.58716	Europe/Rome	1032
+		Doonheide		NL	06					51.56667	5.69444	Europe/Amsterdam	1030
+		Donje Ladanje		HR	16					46.30343	16.16904	Europe/Zagreb	1030
+		Doren		AT	08					47.49278	9.87972	Europe/Vienna	1029
+		Doue		FR	11					48.86641	3.16269	Europe/Paris	1029
+		Dondoni		CI	81					7.66279	-4.20752	Africa/Abidjan	1025
+		Dovzhok		UA	03					48.34201	26.33066	Europe/Kyiv	1023
+doirani		Doïráni		GR	ESYE12					41.17791	22.76108	Europe/Athens	1022
+		Dobrotu		RO	03					45.20633	24.65859	Europe/Bucharest	1021
+		Dobridor		RO	17					44.11866	23.16969	Europe/Bucharest	1020
+domanin		Domanín		CZ	78					49.00167	17.28476	Europe/Prague	1020
+		Doxteje Barrio Primero		MX	15					19.95972	-99.95861	America/Mexico_City	1020
+		Donduran		TR	09					37.83399	28.24257	Europe/Istanbul	1019
+douagere		Douagéré		CI	78					7.68833	-7.32139	Africa/Abidjan	1015
+		Domus de Maria		IT	14					38.94451	8.8625	Europe/Rome	1015
+		Doctor Miguel Silva (San Guillermo)		MX	16					19.96583	-101.17417	America/Mexico_City	1014
+		Domme		FR	75					44.80218	1.21459	Europe/Paris	1013
+dolna breznica		Dolná Breznica		SK	06					49.08058	18.26083	Europe/Bratislava	1011
+		Don Francisco		MX	11					20.90367	-100.91945	America/Mexico_City	1010
+		Domaszowice		PL	84					50.87488	20.68288	Europe/Warsaw	1003
+domnita		Domnița		RO	23					47.02091	27.335	Europe/Bucharest	1002
+dorrenbach		Dörrenbach		DE	08					49.08972	7.9614	Europe/Berlin	1002
+		Dovercourt		GB	ENG					51.93649	1.27831	Europe/London	1001
+		Donald		US	OR					45.22234	-122.83926	America/Los_Angeles	1001
+donja moticina		Donja Motičina		HR	10					45.49472	18.02417	Europe/Zagreb	990
+		Dobrovnik		SI	G5					46.65139	16.3525	Europe/Ljubljana	972
+		Dorfgastein		AT	05					47.24172	13.10223	Europe/Vienna	966
+donja voca		Donja Voća		HR	16					46.30083	16.105	Europe/Zagreb	958
+		Dobra		PL	87					53.48835	14.38617	Europe/Warsaw	950
+		Dobrova		SI	G4					46.0458	14.39186	Europe/Ljubljana	921
+doganpinar		Doğanpınar		TR	83					36.84321	37.61759	Europe/Istanbul	908
+		Domaniewice		PL	74					52.00623	19.80294	Europe/Warsaw	906
+doberdo del lago		Doberdò del Lago		IT	06					45.84444	13.53908	Europe/Rome	890
+		Dolenjske Toplice		SI	G6					45.75657	15.05917	Europe/Ljubljana	882
+dogantepe		Doğantepe		TR	05					40.59778	35.60417	Europe/Istanbul	880
+donja pusca		Donja Pušća		HR	20					45.91667	15.77778	Europe/Zagreb	846
+doninos de salamanca		Doñinos de Salamanca		ES	55					40.95978	-5.74349	Europe/Madrid	835
+		Dosimo		IT	09					45.18469	10.10362	Europe/Rome	834
+		Dobersberg		AT	03					48.9151	15.32188	Europe/Vienna	772
+		Dove Creek		US	CO					37.7661	-108.90594	America/Denver	697
+		Dolynske		UA	26					47.78721	34.94263	Europe/Kyiv	690
+		Donji Lapac		HR	08					44.55306	15.96194	Europe/Zagreb	677
+		Dolcedo		IT	08					43.90735	7.94943	Europe/Rome	646
+don alvaro		Don Álvaro		ES	57					38.84837	-6.27475	Europe/Madrid	625
+		Domanico		IT	03					39.21693	16.20721	Europe/Rome	590
+domeno		Domeño		ES	60					39.66115	-0.67077	Europe/Madrid	568
+		Dobrna		SI	G3					46.33708	15.22615	Europe/Ljubljana	548
+		Dominowo		PL	86					52.29158	17.35754	Europe/Warsaw	547
+donji muc		Donji Muć		HR	15					43.69444	16.46224	Europe/Zagreb	541
+		Dorohusk		PL	75					51.15475	23.80325	Europe/Warsaw	516
+		Dosso-Ville		IT	09					45.75251	10.27397	Europe/Rome	513
+		Dossena		IT	09					45.88029	9.69675	Europe/Rome	505
+dolce		Dolcè		IT	20					45.60069	10.85248	Europe/Rome	504
+domingo perez		Domingo Pérez		ES	54					39.97661	-4.50554	Europe/Madrid	501
+		Dos Aguas		ES	60					39.28333	-0.8	Europe/Madrid	441
+		Dovre		NO	34					61.9875	9.25556	Europe/Oslo	439
+		Dorzano		IT	12					45.42606	8.09852	Europe/Rome	420
+		Dorstone		GB	ENG					52.06667	-3.0	Europe/London	401
+		Donato		IT	12					45.52626	7.90962	Europe/Rome	387
+		Dogliola		IT	01					41.94238	14.63507	Europe/Rome	378
+		Dobrovo		SI	07					45.99743	13.52711	Europe/Ljubljana	334
+		Dorio		IT	09					46.1002	9.31883	Europe/Rome	323
+		Domanice		PL	78					52.03739	22.17642	Europe/Warsaw	304
+		Dorfbeuern		AT	05					48.01667	13.01667	Europe/Vienna	304
+		Dorsino		IT	17					46.0727	10.89737	Europe/Rome	303
+		Donnersbach		AT	06					47.46139	14.12972	Europe/Vienna	289
+		Downieville		US	CA					39.55934	-120.82689	America/Los_Angeles	282
+		Dosso del Liro		IT	09					46.16399	9.27294	Europe/Rome	275
+		Don		IT	17					46.38931	11.13647	Europe/Rome	248
+		Dol pri Ljubljani		SI	22					46.08859	14.60068	Europe/Ljubljana	241
+		Don		IT	20					46.22144	11.95598	Europe/Rome	221
+		Donji Kukuruzari		HR	14					45.26639	16.48333	Europe/Zagreb	188
+		Doppl		AT	04					48.28245	14.56851	Europe/Vienna	129
+		Donjimeno		ES	55					40.95978	-4.84627	Europe/Madrid	128
+		Dobje pri Planini		SI	G2					46.13747	15.39412	Europe/Ljubljana	114
+		Doues		IT	19					45.81916	7.306	Europe/Rome	114
+		Dogna		IT	06					46.44793	13.31502	Europe/Rome	100
+doninos de ledesma		Doñinos de Ledesma		ES	55					41.01251	-6.03412	Europe/Madrid	98
+		Dombay		TR	03					38.15421	30.20876	Europe/Istanbul	93
+		Donhierro		ES	55					41.11642	-4.6967	Europe/Madrid	93
+		Dobrinj		HR	12					45.12999	14.60381	Europe/Zagreb	89
+		Donvidas		ES	55					41.08954	-4.80634	Europe/Madrid	69
+		Dolegna del Collio		IT	06					46.03094	13.47885	Europe/Rome	50
+domingo garcia		Domingo García		ES	55					41.11528	-4.37927	Europe/Madrid	48
+dolus		Doluš		HR	12					45.50055	14.91448	Europe/Zagreb	5
+		Domaljevac		BA	01					45.0611	18.58612	Europe/Sarajevo	4
+	डोटी	Doti	डोटी	NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26083	80.94	Asia/Kathmandu	0
+	डोल्पा	Dolpa	डोल्पा	NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.95283	82.89424	Asia/Kathmandu	0
+	दोलखा	Dolakha	दोलखा	NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.66824	86.0519	Asia/Kathmandu	0
+dowlatabad		Dowlatābād		IR	42					35.28219	59.51972	Asia/Tehran	0
+doesemealti		Döşemealtı		TR	07					37.02333	30.60247	Europe/Istanbul	0
+		Dorutay		TR	65					38.79939	44.06726	Europe/Istanbul	0
+doganbeyli		Doğanbeyli		TR	24					39.69517	39.03499	Europe/Istanbul	0
+doganbey		Doğanbey		TR	71					37.8005	31.8911	Europe/Istanbul	0
+		Dolgoye		RU	56					52.05814	37.52491	Europe/Moscow	0
+		Dorosyni		UA	24					50.94728	25.00961	Europe/Kyiv	0
+		Dobrosyn		UA	15					50.13223	23.84187	Europe/Kyiv	0
+		Dokurcun		TR	54					40.5732	30.86784	Europe/Istanbul	0
+doekmetepe		Dökmetepe		TR	60					40.31224	36.2918	Europe/Istanbul	0
+doganyurt		Doğanyurt		TR	60					40.68806	36.71639	Europe/Istanbul	0
+dogancay		Doğançay		TR	54					40.62647	30.33557	Europe/Istanbul	0
+		Dodurga		TR	19					40.85489	34.80703	Europe/Istanbul	0
+		Doljevac		RS	SE					43.19817	21.83258	Europe/Belgrade	0
+		Douglas		ZA	08					-29.05531	23.7743	Africa/Johannesburg	0
+doshi		Dōshī		AF	03					35.60918	68.68473	Asia/Kabul	0
+dowlatyar		Dowlatyār		AF	09					34.55132	65.79302	Asia/Kabul	0
+dowlat shah		Dowlat Shāh		AF	35					34.9504	70.07102	Asia/Kabul	0
+dowlatabad		Dowlatābād		AF	30					36.98821	66.82069	Asia/Kabul	0
+dowlatabad		Dowlatābād		AF	07					36.43259	64.92071	Asia/Kabul	0
+dowr-e rabat		Dowr-e Rabāţ		AF	24					36.69132	68.79093	Asia/Kabul	0
+		Doi Tao		TH	02					17.95286	98.68458	Asia/Bangkok	0
+		Don Tum		TH	53					13.9609	100.07888	Asia/Bangkok	0
+		Doi Lo		TH	02					18.46098	98.77767	Asia/Bangkok	0
+		Dolok Sanggul		ID	26					2.2588	98.7501	Asia/Jakarta	0
+		Domartang		CN	14					30.93902	94.68908	Asia/Shanghai	0
+dobhan		Dobhān		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.36415	87.61688	Asia/Kathmandu	0
+dolalghat		Dolālghāt		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.63883	85.70751	Asia/Kathmandu	0
+dolakha		Dolakhā		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.67806	86.07793	Asia/Kathmandu	0
+doklan		Doklāṅ		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.04637	85.32221	Asia/Kathmandu	0
+dobata		Dobāṭā		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02872	80.49718	Asia/Kathmandu	0
+dob		Ḍob		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.94597	80.63817	Asia/Kathmandu	0
+		Don Tan		TH	78					16.31697	104.92	Asia/Bangkok	0
+		Dong Luang		TH	78					16.81589	104.538	Asia/Bangkok	0
+		Don Chedi		TH	51					14.63497	100.02097	Asia/Bangkok	0
+		Don Phut		TH	37					14.59135	100.62818	Asia/Bangkok	0
+		Donomulyo		ID	08					-8.2867	112.427	Asia/Jakarta	0
+		Dongko		ID	08					-8.1882	111.5746	Asia/Jakarta	0
+		Donggala		ID	21					-0.6723	119.7402	Asia/Makassar	0
+		Dofa		ID	29					-1.7952	125.3649	Asia/Jayapura	0
+		Dongsheng		CN	32					30.57383	103.92127	Asia/Shanghai	0
+		Donglai		CN	25					37.64707	120.5227	Asia/Shanghai	0
+		Doucun		CN	26					34.74809	109.17968	Asia/Shanghai	0
+		Douhudi		CN	12					30.06056	112.22417	Asia/Shanghai	0
+		Donglan		CN	16					24.51367	107.37295	Asia/Shanghai	0
+		Dongshan		CN	04					31.95568	118.83269	Asia/Shanghai	0
+		Dongshan		CN	03					25.79389	114.54256	Asia/Shanghai	0
+		Dongping		CN	25					35.93536	116.44442	Asia/Shanghai	0
+		Dongping		CN	11					28.37713	111.20753	Asia/Shanghai	0
+		Dongming Chengguanzhen		CN	25					35.29145	115.09019	Asia/Shanghai	0
+		Dongkou		CN	11					27.05272	110.5361	Asia/Shanghai	0
+		Donghuang		CN	18					28.33297	106.21557	Asia/Shanghai	0
+		Donghua		CN	15					35.2152	106.653	Asia/Shanghai	0
+		Dongguang		CN	10					37.88697	116.53535	Asia/Shanghai	0
+		Dongguan		CN	24					39.01732	111.12674	Asia/Shanghai	0
+		Dongcun		CN	24					38.29442	111.70352	Asia/Shanghai	0
+		Dongchuan		CN	29					25.47655	101.28468	Asia/Shanghai	0
+		Dongnae		KR	10					35.20159	129.08477	Asia/Seoul	0
+		Dongbok		KR	16					35.07	127.13028	Asia/Seoul	0
+		Dongcheng		CN	30					21.882	112.01022	Asia/Shanghai	0
+		Doloon		MN	14					44.42446	105.32078	Asia/Ulaanbaatar	0
+		Dombo wa Zanga		AO	12					-8.55624	15.88568	Africa/Luanda	0
+		Donga		NG	43					7.72175	10.04526	Africa/Lagos	0
+		Doko		GN	K					11.78333	-8.96667	Africa/Conakry	0
+		Doumba		ML	07					13.1042	-7.61121	Africa/Bamako	0
+domingo perez		Domingo Pérez		ES	51					37.49591	-3.50929	Europe/Madrid	0
+		Downton		GB	ENG					52.36667	-2.83333	Europe/London	0
+		Donnington		GB	ENG					52.0	-2.41667	Europe/London	0
+		Doddington		GB	ENG					55.58548	-2.00415	Europe/London	0
+		Dorfstetten		AT	03					48.32573	14.98218	Europe/Vienna	0
+		Donji Dubovik		BA	02					44.89021	16.3251	Europe/Sarajevo	0
+dobratici		Dobratići		BA	01					44.37792	17.41426	Europe/Sarajevo	0
+		Dongo		AO	09					-14.59525	15.71868	Africa/Luanda	0
+		Dolores		VE	05					8.28623	-69.56633	America/Caracas	0
+		Doctor Miguel Egas Cabezas		EC	11					0.2502	-78.24371	America/Guayaquil	0
+		Dos Pueblos		PE	20					-5.45	-80.76667	America/Lima	0
+dos rios		Dos Ríos		PA	02					8.53316	-82.3848	America/Panama	0
+		Dongzhen		CN	30					22.37971	110.93885	Asia/Shanghai	0
+		Don Mueang		TH	40					13.91338	100.58974	Asia/Bangkok	0
+		Dongi		KR	05					36.2844	127.6199	Asia/Seoul	0
+		Dole		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.83333	86.71667	Asia/Kathmandu	0
+		Donggo		ID	17					-8.4247	118.5952	Asia/Makassar	0
+		Doem Bang Nang Buat		TH	51					14.85428	100.09772	Asia/Bangkok	0
+		Don Chan		TH	23					16.45711	103.69558	Asia/Bangkok	0
+		Don Mot Daeng		TH	75					15.37903	105.02786	Asia/Bangkok	0
+		Dong Charoen		TH	13					16.02058	100.66286	Asia/Bangkok	0
+		Dogado		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16885	81.15965	Asia/Kathmandu	0
+		Dorasa		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.23347	86.94699	Asia/Kathmandu	0
+		Dobhane		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.38812	87.00775	Asia/Kathmandu	0
+		Dobhane		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.42637	87.00723	Asia/Kathmandu	0
+		Dopkile		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.05228	87.11978	Asia/Kathmandu	0
+		Dorangi		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.5892	84.51273	Asia/Kathmandu	0
+		Dobrekholagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.96972	81.36399	Asia/Kathmandu	0
+		Dodrihani		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.59958	84.29229	Asia/Kathmandu	0
+		Dodar		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21262	81.21254	Asia/Kathmandu	0
+		Dogra		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.15331	81.39632	Asia/Kathmandu	0
+		Dobate		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.65505	84.65297	Asia/Kathmandu	0
+		Dobato		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.65138	84.54958	Asia/Kathmandu	0
+		Dotegada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.15796	81.13415	Asia/Kathmandu	0
+		Dola		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36486	80.60137	Asia/Kathmandu	0
+		Dola		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12498	80.48216	Asia/Kathmandu	0
+		Dolakot		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10924	80.48666	Asia/Kathmandu	0
+		Dobato		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02999	80.49687	Asia/Kathmandu	0
+		Dob		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02403	80.50358	Asia/Kathmandu	0
+		Dodar		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.15429	80.47073	Asia/Kathmandu	0
+		Dola		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12725	80.47727	Asia/Kathmandu	0
+		Dola		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29119	80.65272	Asia/Kathmandu	0
+		Dogad		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20415	80.64658	Asia/Kathmandu	0
+		Dolagadgau		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37772	80.72576	Asia/Kathmandu	0
+		Dolekheda		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10244	80.26163	Asia/Kathmandu	0
+		Dote		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2161	81.23945	Asia/Kathmandu	0
+		Dola (Turtude)		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38034	80.57747	Asia/Kathmandu	0
+		Dogadakharka		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26766	81.37728	Asia/Kathmandu	0
+		Doli		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2273	80.42692	Asia/Kathmandu	0
+		Dogadagaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19689	80.43601	Asia/Kathmandu	0
+		Dopka		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.71191	81.65054	Asia/Kathmandu	0
+		Dobata		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.76355	81.8751	Asia/Kathmandu	0
+		Dobata		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.76349	81.87227	Asia/Kathmandu	0
+		Dogra		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.92325	81.65094	Asia/Kathmandu	0
+		Dopka		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.84834	81.73717	Asia/Kathmandu	0
+		Dobra		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.92724	81.21359	Asia/Kathmandu	0
+		Dobata		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.70687	81.60504	Asia/Kathmandu	0
+		Domatagaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.99734	81.49617	Asia/Kathmandu	0
+		Domategaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.99865	81.50048	Asia/Kathmandu	0
+		Dodhariya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.11848	82.34482	Asia/Kathmandu	0
+		Dolgaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.98308	82.43018	Asia/Kathmandu	0
+		Dongrahi		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05134	82.32691	Asia/Kathmandu	0
+		Dongdonge		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.03816	82.2882	Asia/Kathmandu	0
+		Dohote		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.95444	82.74542	Asia/Kathmandu	0
+		Dohate		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.952	82.75095	Asia/Kathmandu	0
+		Dokrena		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.08268	82.43608	Asia/Kathmandu	0
+		Dokrena		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05876	82.402	Asia/Kathmandu	0
+		Dokrena		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05301	82.39772	Asia/Kathmandu	0
+		Dokraina		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.09028	82.29908	Asia/Kathmandu	0
+		Dokraini		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.08203	82.30711	Asia/Kathmandu	0
+		Dodahi		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.84912	82.61639	Asia/Kathmandu	0
+		Doghare		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13407	82.28663	Asia/Kathmandu	0
+		Dorjin		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.93993	83.0489	Asia/Kathmandu	0
+		Dobata		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.68153	80.42652	Asia/Kathmandu	0
+		Dopakhe		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.78813	80.45232	Asia/Kathmandu	0
+		Dokat		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.95932	80.63526	Asia/Kathmandu	0
+		Dokhame		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.75851	80.62424	Asia/Kathmandu	0
+		Dohate		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.81925	80.84653	Asia/Kathmandu	0
+		Dobato		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.71232	80.46482	Asia/Kathmandu	0
+		Dobegaun		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66004	80.49193	Asia/Kathmandu	0
+		Dob		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.9482	80.63969	Asia/Kathmandu	0
+		Dobhantar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.79581	84.64799	Asia/Kathmandu	0
+		Dobhankharka		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.71809	84.95851	Asia/Kathmandu	0
+		Dobhankharka		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.71565	84.96629	Asia/Kathmandu	0
+		Dobhantar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.80931	84.84556	Asia/Kathmandu	0
+		Dobhangaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.70677	85.1519	Asia/Kathmandu	0
+		Dobhan		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.69892	85.14951	Asia/Kathmandu	0
+		Dobhanetar		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.92902	87.31439	Asia/Kathmandu	0
+		Dobhan		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.89029	87.27977	Asia/Kathmandu	0
+		Dokhpile		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.03658	87.25476	Asia/Kathmandu	0
+		Dohar		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.80095	85.91371	Asia/Kathmandu	0
+		Dokthali		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.68809	86.08212	Asia/Kathmandu	0
+		Doche		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.76433	86.25253	Asia/Kathmandu	0
+		Dobhan		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.60834	86.14127	Asia/Kathmandu	0
+		Dobhan		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.55646	86.0213	Asia/Kathmandu	0
+		Dobate		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.72046	85.9596	Asia/Kathmandu	0
+		Dorpa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.745	86.08352	Asia/Kathmandu	0
+		Dobhan		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.61118	86.28237	Asia/Kathmandu	0
+		Dobhan		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.6103	86.14515	Asia/Kathmandu	0
+		Dodkutta		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.87696	83.13324	Asia/Kathmandu	0
+		Dobate		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.58719	86.07386	Asia/Kathmandu	0
+		Dording		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.7348	86.23931	Asia/Kathmandu	0
+		Dohate		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.78983	83.06985	Asia/Kathmandu	0
+		Dohate		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.77608	83.08004	Asia/Kathmandu	0
+		Dobaj		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34048	80.92313	Asia/Kathmandu	0
+		Dobata		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.29152	83.41321	Asia/Kathmandu	0
+		Dogad		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1873	80.91397	Asia/Kathmandu	0
+		Dola		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.24691	81.02016	Asia/Kathmandu	0
+		Dokat		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33563	80.85293	Asia/Kathmandu	0
+		Dobata		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.27786	83.17927	Asia/Kathmandu	0
+		Dobada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14251	80.73109	Asia/Kathmandu	0
+		Dobke		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.99106	81.00167	Asia/Kathmandu	0
+		Dogadi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.3896	83.10661	Asia/Kathmandu	0
+		Dobhan		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.29512	84.91091	Asia/Kathmandu	0
+		Dorba		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.16504	84.88955	Asia/Kathmandu	0
+		Dobhan		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.05663	84.47929	Asia/Kathmandu	0
+		Dobilla		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.24062	83.51788	Asia/Kathmandu	0
+		Dobhan		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12194	83.32003	Asia/Kathmandu	0
+		Dohora		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12618	83.14719	Asia/Kathmandu	0
+		Dohora		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.11564	83.13852	Asia/Kathmandu	0
+		Dohali		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.17375	83.23567	Asia/Kathmandu	0
+		Dohaligaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.18482	83.21722	Asia/Kathmandu	0
+		Dobhan Kharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.37804	83.14648	Asia/Kathmandu	0
+		Dogadi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.39206	83.12811	Asia/Kathmandu	0
+		Dobanseraphant		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.10792	83.42326	Asia/Kathmandu	0
+		Dogadi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.39115	83.12261	Asia/Kathmandu	0
+		Dogadi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.38708	83.11459	Asia/Kathmandu	0
+		Dolik		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.90453	81.88668	Asia/Kathmandu	0
+		Dolikkhaka		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.89226	81.87712	Asia/Kathmandu	0
+		Dojam		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.95758	81.9315	Asia/Kathmandu	0
+		Dobhane		NP	1	Ilam	इलाम	Koshi	कोशी	26.71592	87.76448	Asia/Kathmandu	0
+		Dokandanda		NP	1	Ilam	इलाम	Koshi	कोशी	26.77589	88.03207	Asia/Kathmandu	0
+		Doraha		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.33964	83.40753	Asia/Kathmandu	0
+		Dogadi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.32487	83.40529	Asia/Kathmandu	0
+		Dobkilegaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.93847	88.00918	Asia/Kathmandu	0
+		Dobari		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.35307	83.36357	Asia/Kathmandu	0
+		Dobhan		NP	1	Ilam	इलाम	Koshi	कोशी	26.80027	88.00166	Asia/Kathmandu	0
+		Dobka		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	29.00517	82.52897	Asia/Kathmandu	0
+		Dokana		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.70596	82.10832	Asia/Kathmandu	0
+		Dokana		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.6963	82.08524	Asia/Kathmandu	0
+		Dobata		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.92301	82.22084	Asia/Kathmandu	0
+		Dogri		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.84906	82.07841	Asia/Kathmandu	0
+		Dokandanda		NP	1	Jhapa	झापा	Koshi	कोशी	26.6947	88.13275	Asia/Kathmandu	0
+		Doghare		NP	1	Jhapa	झापा	Koshi	कोशी	26.69308	87.66311	Asia/Kathmandu	0
+		Dokatola		NP	1	Jhapa	झापा	Koshi	कोशी	26.58026	87.93529	Asia/Kathmandu	0
+		Doramari		NP	1	Jhapa	झापा	Koshi	कोशी	26.55863	87.68476	Asia/Kathmandu	0
+		Doramari		NP	1	Jhapa	झापा	Koshi	कोशी	26.55229	87.68576	Asia/Kathmandu	0
+		Doramari		NP	1	Jhapa	झापा	Koshi	कोशी	26.54404	87.68779	Asia/Kathmandu	0
+		Doramari		NP	1	Jhapa	झापा	Koshi	कोशी	26.53551	87.68743	Asia/Kathmandu	0
+		Doramari		NP	1	Jhapa	झापा	Koshi	कोशी	26.52702	87.68094	Asia/Kathmandu	0
+		Doramari		NP	1	Jhapa	झापा	Koshi	कोशी	26.52253	87.67361	Asia/Kathmandu	0
+		Doramari		NP	1	Jhapa	झापा	Koshi	कोशी	26.51932	87.67915	Asia/Kathmandu	0
+		Dologaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.50262	88.10075	Asia/Kathmandu	0
+		Dosaki		NP	1	Jhapa	झापा	Koshi	कोशी	26.48922	87.86477	Asia/Kathmandu	0
+		Dosa		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.33744	82.28921	Asia/Kathmandu	0
+		Dochal		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.24949	82.2776	Asia/Kathmandu	0
+		Dochal		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.2535	82.28233	Asia/Kathmandu	0
+		Dobilla		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.26377	83.54314	Asia/Kathmandu	0
+		Dongapur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.61276	80.79217	Asia/Kathmandu	0
+		Doghara		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.73487	80.61432	Asia/Kathmandu	0
+		Dodhara		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.66225	81.06619	Asia/Kathmandu	0
+		Dogad		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.90223	80.60718	Asia/Kathmandu	0
+		Dongpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.51099	80.95054	Asia/Kathmandu	0
+		Dobake		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.83943	80.86663	Asia/Kathmandu	0
+		Dopai		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94783	80.70218	Asia/Kathmandu	0
+		Dodar		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.95269	80.68324	Asia/Kathmandu	0
+		Donda		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64836	80.93995	Asia/Kathmandu	0
+		Donda		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64457	80.94308	Asia/Kathmandu	0
+		Donpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.49458	81.09856	Asia/Kathmandu	0
+		Dori		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.35973	81.80006	Asia/Kathmandu	0
+		Dodhara Chandani		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.89236	80.08842	Asia/Kathmandu	0
+		Dodhara		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.84255	80.08638	Asia/Kathmandu	0
+		Doda		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.7718	80.36287	Asia/Kathmandu	0
+		Doda		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.76502	80.36066	Asia/Kathmandu	0
+		Dobilla		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.29428	83.51064	Asia/Kathmandu	0
+		Doheri		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.31132	83.51655	Asia/Kathmandu	0
+		Dohani		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.53339	83.09547	Asia/Kathmandu	0
+		Dohani		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.53853	83.09278	Asia/Kathmandu	0
+		Dogahawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.66877	83.15595	Asia/Kathmandu	0
+		Dodhari		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.59333	82.79272	Asia/Kathmandu	0
+		Dohani		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.4546	83.20571	Asia/Kathmandu	0
+		Dobata		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.78326	82.8431	Asia/Kathmandu	0
+		Dobata		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.78087	82.83792	Asia/Kathmandu	0
+		Dobhan		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.44215	83.20944	Asia/Kathmandu	0
+		Dobhan		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.21951	84.15883	Asia/Kathmandu	0
+		Dotelkuna		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.1109	84.13091	Asia/Kathmandu	0
+		Dobhan		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.47272	83.86636	Asia/Kathmandu	0
+		Dopahare		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.16311	83.95633	Asia/Kathmandu	0
+		Dobhankholagaun		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.19223	84.13733	Asia/Kathmandu	0
+		Dorang		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.28152	83.50069	Asia/Kathmandu	0
+		Doyokharka		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.4008	84.1102	Asia/Kathmandu	0
+		Dobilaghat		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.16325	84.0115	Asia/Kathmandu	0
+		Dobila		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.16552	84.00671	Asia/Kathmandu	0
+		Dobinde		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23485	83.35095	Asia/Kathmandu	0
+		Dobhang		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.15663	83.56953	Asia/Kathmandu	0
+		Dobhangaun		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.76115	85.4098	Asia/Kathmandu	0
+		Dollu		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.62963	85.26728	Asia/Kathmandu	0
+		Dobhan		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.41127	85.42545	Asia/Kathmandu	0
+		Dobase		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.61034	85.8684	Asia/Kathmandu	0
+		Dobela		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.20644	86.86021	Asia/Kathmandu	0
+		Dorpapiple		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.20862	86.83098	Asia/Kathmandu	0
+		Dorpa Chiuridanda		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.2007	86.83738	Asia/Kathmandu	0
+		Dorpa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.22335	86.83474	Asia/Kathmandu	0
+		Dorum		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.20302	86.82025	Asia/Kathmandu	0
+		Dokhewa		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.91882	86.89765	Asia/Kathmandu	0
+		Dole		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.3589	86.70385	Asia/Kathmandu	0
+		Dobata		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.37423	83.02507	Asia/Kathmandu	0
+		Dorku		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.39274	86.87803	Asia/Kathmandu	0
+		Dobata		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.37669	83.02481	Asia/Kathmandu	0
+		Dolchap		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.59337	85.31067	Asia/Kathmandu	0
+		Dobhankholagaun		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.28977	83.26151	Asia/Kathmandu	0
+		Dobhanchaur		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.31547	84.40577	Asia/Kathmandu	0
+		Dodhkhola		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.21922	84.34294	Asia/Kathmandu	0
+		Dobhan		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.17543	84.61329	Asia/Kathmandu	0
+		Dobhankharka		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.22355	84.57308	Asia/Kathmandu	0
+		Dopahare		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.11317	84.24006	Asia/Kathmandu	0
+		Donauli		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.6846	85.89971	Asia/Kathmandu	0
+		Dobata		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56444	80.64093	Asia/Kathmandu	0
+		Dothara		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.78961	85.84839	Asia/Kathmandu	0
+		Dolathi		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.79646	85.7972	Asia/Kathmandu	0
+		Dolathi		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.80336	85.79847	Asia/Kathmandu	0
+		Dostiyatol		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.8335	85.8478	Asia/Kathmandu	0
+		Dobhankharka		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.66164	85.01931	Asia/Kathmandu	0
+		Dobata		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.57727	80.60755	Asia/Kathmandu	0
+		Dokotar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.59381	84.89513	Asia/Kathmandu	0
+		Dobate		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.63012	85.08471	Asia/Kathmandu	0
+		Dothe Sukaura		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.43557	84.93566	Asia/Kathmandu	0
+		Dobhan		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.33113	85.13901	Asia/Kathmandu	0
+		Dodandhargaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.47142	85.23429	Asia/Kathmandu	0
+		Dogad		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49767	80.7939	Asia/Kathmandu	0
+		Doldanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.64207	84.8079	Asia/Kathmandu	0
+		Doldanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.63778	84.85403	Asia/Kathmandu	0
+		Dore		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.6513	84.82789	Asia/Kathmandu	0
+		Dohate		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.16394	85.47453	Asia/Kathmandu	0
+		Dobhan		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.32837	85.13831	Asia/Kathmandu	0
+		Dobhan		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.54133	85.23291	Asia/Kathmandu	0
+		Doriya Muslimtol		NP	1	Morang	मोरङ	Koshi	कोशी	26.40075	87.62826	Asia/Kathmandu	0
+		Doghare		NP	1	Morang	मोरङ	Koshi	कोशी	26.63756	87.41401	Asia/Kathmandu	0
+		Dogadadham		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5998	80.50728	Asia/Kathmandu	0
+		Domahana Bajar		NP	1	Morang	मोरङ	Koshi	कोशी	26.52308	87.51671	Asia/Kathmandu	0
+		Domahana Musahari		NP	1	Morang	मोरङ	Koshi	कोशी	26.5145	87.5173	Asia/Kathmandu	0
+		Doriya Bhansartol		NP	1	Morang	मोरङ	Koshi	कोशी	26.41385	87.64373	Asia/Kathmandu	0
+		Doriya Chaukitol		NP	1	Morang	मोरङ	Koshi	कोशी	26.40365	87.64195	Asia/Kathmandu	0
+		Dol		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62516	80.52917	Asia/Kathmandu	0
+		Dobhan		NP	1	Morang	मोरङ	Koshi	कोशी	26.82008	87.40786	Asia/Kathmandu	0
+		Dohulu		NP	1	Morang	मोरङ	Koshi	कोशी	26.59095	87.53709	Asia/Kathmandu	0
+		Dohulu		NP	1	Morang	मोरङ	Koshi	कोशी	26.58828	87.54274	Asia/Kathmandu	0
+		Dol		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62755	80.52844	Asia/Kathmandu	0
+		Dokanetol		NP	1	Morang	मोरङ	Koshi	कोशी	26.68869	87.32289	Asia/Kathmandu	0
+		Doghare		NP	1	Morang	मोरङ	Koshi	कोशी	26.6637	87.59111	Asia/Kathmandu	0
+		Dolphu		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.57919	82.53561	Asia/Kathmandu	0
+		Dob		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.54489	81.85154	Asia/Kathmandu	0
+		Dobta		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.35967	83.46929	Asia/Kathmandu	0
+		Dole		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.34397	83.5016	Asia/Kathmandu	0
+		Dokedanda		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.32354	83.51301	Asia/Kathmandu	0
+		Dobakhola Puchchhar		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.47176	83.62616	Asia/Kathmandu	0
+		Doba		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.47221	83.60881	Asia/Kathmandu	0
+		Doba Bagar		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.4738	83.62018	Asia/Kathmandu	0
+		Dosalle		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.43881	83.61685	Asia/Kathmandu	0
+		Dosalle Pairhagaug		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.42774	83.6094	Asia/Kathmandu	0
+		Dobhankharka		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.63053	83.38377	Asia/Kathmandu	0
+		Dolpa		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.58881	83.22289	Asia/Kathmandu	0
+		Doba		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47482	80.68179	Asia/Kathmandu	0
+		Dokholagaun		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.47512	83.63949	Asia/Kathmandu	0
+		Dokan		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.68535	84.20865	Asia/Kathmandu	0
+		Dob		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50223	80.58978	Asia/Kathmandu	0
+		Doriya		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.77134	84.264	Asia/Kathmandu	0
+		Dob		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49506	80.59001	Asia/Kathmandu	0
+		Dobhan		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.82572	85.22282	Asia/Kathmandu	0
+		Dotelbesi		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.92206	85.2795	Asia/Kathmandu	0
+		Dordore		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.92394	85.39722	Asia/Kathmandu	0
+		Dobhan Pati		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87026	85.27915	Asia/Kathmandu	0
+		Dobate		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.88736	85.24994	Asia/Kathmandu	0
+		Dobhantar		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.26821	86.6556	Asia/Kathmandu	0
+		Dolphu		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.35977	86.51738	Asia/Kathmandu	0
+		Dorepani		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.67099	80.766	Asia/Kathmandu	0
+		Dobre		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.43579	86.34262	Asia/Kathmandu	0
+		Dorkharka		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.45262	86.41911	Asia/Kathmandu	0
+		Dolu		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.51861	86.34815	Asia/Kathmandu	0
+		Dotali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59712	80.76447	Asia/Kathmandu	0
+		Dobate		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.37761	86.29949	Asia/Kathmandu	0
+		Dohara		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82688	83.63207	Asia/Kathmandu	0
+		Dobhan Gaun		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.74807	83.47973	Asia/Kathmandu	0
+		Dobhan Panthe		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.74655	83.46497	Asia/Kathmandu	0
+		Domabi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.80611	83.88108	Asia/Kathmandu	0
+		Dolimara		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.79309	83.73478	Asia/Kathmandu	0
+		Dondragaida		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81171	83.59596	Asia/Kathmandu	0
+		Dorkho		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.80853	83.83245	Asia/Kathmandu	0
+		Doghari		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.80232	84.0076	Asia/Kathmandu	0
+		Dobate		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.05278	87.71454	Asia/Kathmandu	0
+		Dorumba		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.26545	87.74995	Asia/Kathmandu	0
+		Dorumba		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.26673	87.76078	Asia/Kathmandu	0
+		Dopkile		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.19995	87.80857	Asia/Kathmandu	0
+		Dobhan		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.15956	87.71753	Asia/Kathmandu	0
+		Dobhane		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.3313	88.00784	Asia/Kathmandu	0
+		Doli		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.60774	80.47085	Asia/Kathmandu	0
+		Doma		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.32661	83.74805	Asia/Kathmandu	0
+		Dorma		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.07998	83.59338	Asia/Kathmandu	0
+		Dobilla		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.23142	83.71573	Asia/Kathmandu	0
+		Dobilla		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.33157	83.59823	Asia/Kathmandu	0
+		Dobara		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46016	80.55242	Asia/Kathmandu	0
+		Domarso		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2118	81.31718	Asia/Kathmandu	0
+		Dokaila		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.10051	84.84394	Asia/Kathmandu	0
+		Dohari		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.17495	84.85477	Asia/Kathmandu	0
+		Dobichaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.96742	82.77452	Asia/Kathmandu	0
+		Domai		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.1494	82.82514	Asia/Kathmandu	0
+		Dobata		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.24188	82.89833	Asia/Kathmandu	0
+		Dobhai		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15069	82.91154	Asia/Kathmandu	0
+		Dormu		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35858	80.2921	Asia/Kathmandu	0
+		Dodrebhir		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.2804	82.96386	Asia/Kathmandu	0
+		Dorlote		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.12212	83.01713	Asia/Kathmandu	0
+		Dokharpa		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.57034	86.35881	Asia/Kathmandu	0
+		Dobhantar		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.50495	85.81751	Asia/Kathmandu	0
+		Domila		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5426	80.61598	Asia/Kathmandu	0
+		Doramba		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.51176	85.93942	Asia/Kathmandu	0
+		Dongma		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.48814	85.87311	Asia/Kathmandu	0
+		Dobla		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.56063	85.87544	Asia/Kathmandu	0
+		Dorkhani		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.56977	85.87456	Asia/Kathmandu	0
+		Dosara		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42082	80.37005	Asia/Kathmandu	0
+		Dobate		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.52201	86.31503	Asia/Kathmandu	0
+		Dobhan		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.52865	86.20737	Asia/Kathmandu	0
+		Dohara		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52822	80.68738	Asia/Kathmandu	0
+		Dorje		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.57954	86.25884	Asia/Kathmandu	0
+		Doklang		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.04744	85.32418	Asia/Kathmandu	0
+		Dohartol		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.8957	85.26827	Asia/Kathmandu	0
+		Dogarban		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.19141	82.42824	Asia/Kathmandu	0
+		Dobata		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.31655	82.54702	Asia/Kathmandu	0
+		Domai		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.49152	82.60983	Asia/Kathmandu	0
+		Dobhan		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.25959	82.74105	Asia/Kathmandu	0
+		Doba		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43315	80.72216	Asia/Kathmandu	0
+		Dopti		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.49745	82.43046	Asia/Kathmandu	0
+		Dorkot		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.2616	82.83788	Asia/Kathmandu	0
+		Dokadung		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.4123	82.77614	Asia/Kathmandu	0
+		Dokadung		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39187	82.79517	Asia/Kathmandu	0
+		Dokang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.40245	82.82735	Asia/Kathmandu	0
+		Dopadanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.48644	82.73324	Asia/Kathmandu	0
+		Dobhan		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.44175	82.84696	Asia/Kathmandu	0
+		Dobke		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.73861	82.44351	Asia/Kathmandu	0
+		Dopaya		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.61893	82.39061	Asia/Kathmandu	0
+		Dobakya		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.66741	82.74373	Asia/Kathmandu	0
+		Dobhan		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.56568	82.64961	Asia/Kathmandu	0
+		Domai		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.52169	82.65196	Asia/Kathmandu	0
+		Dopka		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.57592	82.41703	Asia/Kathmandu	0
+		Dobai		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.69774	82.57796	Asia/Kathmandu	0
+		Dobato Pakho		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.66104	82.53007	Asia/Kathmandu	0
+		Dotko Lek		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.66213	82.58406	Asia/Kathmandu	0
+		Dobata		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.61665	82.70727	Asia/Kathmandu	0
+		Dogari Block		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.70832	83.06966	Asia/Kathmandu	0
+		Dogari Himal		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.76768	83.08951	Asia/Kathmandu	0
+		Domchan		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.56668	82.87779	Asia/Kathmandu	0
+		Dolpur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.49655	83.47339	Asia/Kathmandu	0
+		Dobke		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51392	80.98225	Asia/Kathmandu	0
+		Dogara		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.672	83.32546	Asia/Kathmandu	0
+		Dogahari		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.50347	83.40939	Asia/Kathmandu	0
+		Dogahara		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.51103	83.42739	Asia/Kathmandu	0
+		Dogana		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.62274	83.41001	Asia/Kathmandu	0
+		Dolai		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.60219	83.31874	Asia/Kathmandu	0
+		Dopki		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.55938	82.34483	Asia/Kathmandu	0
+		Dopki		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.55146	82.34393	Asia/Kathmandu	0
+		Dobke		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.46714	82.06102	Asia/Kathmandu	0
+		Dopke		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.57299	82.10113	Asia/Kathmandu	0
+		Dogara Goth		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.60188	81.35064	Asia/Kathmandu	0
+		Dogadi		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.60287	81.15253	Asia/Kathmandu	0
+		Dobhantar		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.35587	87.23612	Asia/Kathmandu	0
+		Dobhan		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.22094	87.24272	Asia/Kathmandu	0
+		Dobhantar		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.38891	87.15422	Asia/Kathmandu	0
+		Dobate		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.18781	87.36515	Asia/Kathmandu	0
+		Dobka		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55864	81.08967	Asia/Kathmandu	0
+		Donwaritol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.95475	85.60306	Asia/Kathmandu	0
+		Dote		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.15695	85.72065	Asia/Kathmandu	0
+		Dote		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.32805	85.8424	Asia/Kathmandu	0
+		Dopchan		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.26701	86.04364	Asia/Kathmandu	0
+		Dobhantar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.12118	86.11379	Asia/Kathmandu	0
+		Dobhantar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.06013	86.22709	Asia/Kathmandu	0
+		Dobhan		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.07887	86.23831	Asia/Kathmandu	0
+		Dobhantar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09338	86.00605	Asia/Kathmandu	0
+		Dobhandanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.39898	85.79227	Asia/Kathmandu	0
+		Dobhantar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.18032	86.0317	Asia/Kathmandu	0
+		Dore		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.21911	86.07979	Asia/Kathmandu	0
+		Dobhantar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.11544	86.19058	Asia/Kathmandu	0
+		Dolanse		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.81361	85.99702	Asia/Kathmandu	0
+		Domu		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.9581	85.78631	Asia/Kathmandu	0
+		Doring		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.96841	85.54037	Asia/Kathmandu	0
+		Dobate		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.98937	85.49084	Asia/Kathmandu	0
+		Dobate		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.86164	85.60764	Asia/Kathmandu	0
+		Dolisain Goth		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55425	81.29415	Asia/Kathmandu	0
+		Dobhang		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.6576	85.84572	Asia/Kathmandu	0
+		Dobhantar		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.83642	85.5768	Asia/Kathmandu	0
+		Dorpa		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.69149	85.80232	Asia/Kathmandu	0
+		Dohatiya		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.80359	86.33227	Asia/Kathmandu	0
+		Dohatiya		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.81189	86.33058	Asia/Kathmandu	0
+		Dobhankhutti		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.83556	86.43382	Asia/Kathmandu	0
+		Domtol		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.65871	86.47743	Asia/Kathmandu	0
+		Dokaha		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.7764	86.23588	Asia/Kathmandu	0
+		Donbaritol		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.6122	86.44228	Asia/Kathmandu	0
+		Dochhim		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.5832	86.40899	Asia/Kathmandu	0
+		Dorma		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.56624	86.39631	Asia/Kathmandu	0
+		Dojum Surke		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.53615	86.54658	Asia/Kathmandu	0
+		Dokle		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.43395	86.75272	Asia/Kathmandu	0
+		Dobate		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.41647	86.76684	Asia/Kathmandu	0
+		Dospu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.43451	86.68146	Asia/Kathmandu	0
+		Dorpu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.48494	86.58132	Asia/Kathmandu	0
+		Dodi		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.3771	86.62021	Asia/Kathmandu	0
+		Dogad		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56238	81.33587	Asia/Kathmandu	0
+		Dogada Goth		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56966	81.30054	Asia/Kathmandu	0
+		Dobhanchok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.80205	87.27448	Asia/Kathmandu	0
+		Dodatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.61622	87.24411	Asia/Kathmandu	0
+		Doripata		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61275	81.23456	Asia/Kathmandu	0
+		Dopke		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.63272	81.78558	Asia/Kathmandu	0
+		Dongdongeghat		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.91435	81.19632	Asia/Kathmandu	0
+		Doba		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45785	80.89432	Asia/Kathmandu	0
+		Dobata		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.85575	81.40623	Asia/Kathmandu	0
+		Dobata		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.44009	81.70847	Asia/Kathmandu	0
+		Dote		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.50698	81.8922	Asia/Kathmandu	0
+		Dope		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.51267	81.77778	Asia/Kathmandu	0
+		Dob		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.4091	81.96565	Asia/Kathmandu	0
+		Dobinna		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.74657	81.26708	Asia/Kathmandu	0
+		Dobka		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.46004	81.90654	Asia/Kathmandu	0
+		Dopka		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.60771	81.50645	Asia/Kathmandu	0
+		Dob		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.47878	81.94631	Asia/Kathmandu	0
+		Dob		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.47632	81.95214	Asia/Kathmandu	0
+		Dob		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.47255	81.95613	Asia/Kathmandu	0
+		Dotepata		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.70234	81.45486	Asia/Kathmandu	0
+		Dore		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.8968	81.08501	Asia/Kathmandu	0
+		Dopke		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.65206	81.81572	Asia/Kathmandu	0
+		Dobilla		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.62277	81.68121	Asia/Kathmandu	0
+		Dobka		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.59368	81.43387	Asia/Kathmandu	0
+		Dobka		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.59243	81.42345	Asia/Kathmandu	0
+		Dobata		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.01992	83.85521	Asia/Kathmandu	0
+		Dogada Goth		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54707	81.51344	Asia/Kathmandu	0
+		Dogar		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51363	81.4435	Asia/Kathmandu	0
+		Dogadi		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42258	81.29162	Asia/Kathmandu	0
+		Dogada		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41661	81.30005	Asia/Kathmandu	0
+		Dobhan		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.10629	83.91054	Asia/Kathmandu	0
+		Dobkan		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41297	81.31275	Asia/Kathmandu	0
+		Dobata		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.06883	83.82983	Asia/Kathmandu	0
+		Dobhandanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.13892	83.84417	Asia/Kathmandu	0
+		Dobate		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.00312	83.68724	Asia/Kathmandu	0
+		Dobilla		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.17052	83.78147	Asia/Kathmandu	0
+		Dobate		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.20575	83.81321	Asia/Kathmandu	0
+		Dora		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.84302	84.53835	Asia/Kathmandu	0
+		Dode		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90029	84.50546	Asia/Kathmandu	0
+		Dordor		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03372	84.44352	Asia/Kathmandu	0
+		Donarang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.82883	84.48457	Asia/Kathmandu	0
+		Donaranbesi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.82432	84.48316	Asia/Kathmandu	0
+		Doregaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.87062	84.44156	Asia/Kathmandu	0
+		Dopka		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06659	81.15821	Asia/Kathmandu	0
+		Dogrel Bada		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52157	81.63816	Asia/Kathmandu	0
+		Dobhanghat		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.968	84.27036	Asia/Kathmandu	0
+		Dogada Goth		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55572	81.65655	Asia/Kathmandu	0
+		Dode		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.77506	84.3226	Asia/Kathmandu	0
+		Dooda		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35976	81.31416	Asia/Kathmandu	0
+		Dotelphant		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05669	84.31195	Asia/Kathmandu	0
+		Domekhang		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.8771	88.14414	Asia/Kathmandu	0
+		Dobatakhal		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08937	81.20256	Asia/Kathmandu	0
+		Dobhan		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.366	87.6221	Asia/Kathmandu	0
+		Dokane		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.42286	87.67579	Asia/Kathmandu	0
+		Dol		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.44446	87.59995	Asia/Kathmandu	0
+		Dopkile		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.15372	87.41759	Asia/Kathmandu	0
+		Dorap		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.23801	87.61969	Asia/Kathmandu	0
+		Dobate		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.02914	87.49311	Asia/Kathmandu	0
+		Dopkile		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.10884	87.50087	Asia/Kathmandu	0
+		Dobato		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.04909	86.60548	Asia/Kathmandu	0
+		Dobahikhuti		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.1805	81.92556	Asia/Kathmandu	0
+		Dogade		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08388	81.44356	Asia/Kathmandu	0
+		Dondra		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.94396	81.7834	Asia/Kathmandu	0
+		Dohari		NP	2	Bara	बारा	Madhesh	मधेश	27.06032	85.02582	Asia/Kathmandu	0
+		Dohari Pakadi		NP	2	Bara	बारा	Madhesh	मधेश	27.05701	85.02367	Asia/Kathmandu	0
+		Dodiya		NP	2	Bara	बारा	Madhesh	मधेश	27.01185	84.98058	Asia/Kathmandu	0
+		Dodharpakatti		NP	2	Bara	बारा	Madhesh	मधेश	27.04484	85.13167	Asia/Kathmandu	0
+		Dongarpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.42877	81.17151	Asia/Kathmandu	0
+		Dorwa Gaurahi		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.23379	81.56533	Asia/Kathmandu	0
+		Dobata		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.90838	81.32913	Asia/Kathmandu	0
+		Dobhane		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.70167	85.46582	Asia/Kathmandu	0
+		Doreshwar		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.64326	85.43878	Asia/Kathmandu	0
+		Dongqu		CN	24					37.92021	112.20018	Asia/Shanghai	0
+		Dongjie		CN	07					26.08823	119.29449	Asia/Shanghai	0
+		Doi Luang		TH	03					20.11783	100.09919	Asia/Bangkok	0
+		Dongcheng		CN	02					28.89381	120.04024	Asia/Shanghai	0
+		Dongcheng		CN	02					28.6473	121.27106	Asia/Shanghai	0
+		Dovan		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.75444	83.46898	Asia/Kathmandu	0
+		Dongfeng		CN	08					46.82026	130.39456	Asia/Shanghai	0
+		Dongshan		CN	08					47.33582	130.30928	Asia/Shanghai	0
+dong'an		Dong’an		CN	08					44.57883	129.61865	Asia/Shanghai	0
+		Dongtundu		CN	11					28.18371	113.03209	Asia/Shanghai	0
+		Dolores		CO	28					3.5391	-74.89752	America/Bogota	0
+		Dongdajie		CN	15					37.92686	102.6343	Asia/Shanghai	0
+		Doom		ID	PD					-0.88718	131.23644	Asia/Jayapura	0
+		Dongnae		KR	06					37.84747	127.76164	Asia/Seoul	0
+		Dongping		CN	25					36.499	117.996	Asia/Shanghai	0
+		Dongmyeon		KR	06					38.20135	128.04327	Asia/Seoul	0
+dorin		Doriṅ		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.96657	85.53895	Asia/Kathmandu	0
+dordin		Dordiṅ		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.7333	86.23666	Asia/Kathmandu	0
+dolansa		Dolansā		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.81101	85.99846	Asia/Kathmandu	0
+dogruyol		Doğruyol		TR	86					41.06174	43.33409	Europe/Istanbul	0
+dokandada		Dokānḍā̃ḍā		NP	1	Jhapa	झापा	Koshi	कोशी	26.77576	88.0277	Asia/Kathmandu	0
+dokandada		Dokānḍā̃ḍā		NP	1	Jhapa	झापा	Koshi	कोशी	26.6931	88.1279	Asia/Kathmandu	0
+dologau		Ḍologāũ		NP	1	Jhapa	झापा	Koshi	कोशी	26.50119	88.09795	Asia/Kathmandu	0
+dodhane		Dodhāne		NP	1	Ilam	इलाम	Koshi	कोशी	26.71557	87.76286	Asia/Kathmandu	0
+		Dopo		KR	16					34.84601	126.64367	Asia/Seoul	0
+dolgau		Ḍolgāũ		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.98179	82.42857	Asia/Kathmandu	0
+dorjan		Dorjāṅ		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.93756	83.04708	Asia/Kathmandu	0
+doregau		Doregāũ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.87002	84.43916	Asia/Kathmandu	0
+		Donat		CH	GR					46.62843	9.4297	Europe/Zurich	0
+doldada		Ḍolḍā̃ḍā		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.6409	84.80865	Asia/Kathmandu	0
+doldada		Ḍolḍā̃ḍā		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.63704	84.85338	Asia/Kathmandu	0
+		Dongmyeon		KR	16					35.03069	127.03837	Asia/Seoul	0
+doda		Ḍõḍā		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64372	80.93951	Asia/Kathmandu	0
+donpur		Doṅpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.50475	80.94526	Asia/Kathmandu	0
+		Donggye		KR	03					35.44168	127.24264	Asia/Seoul	0
+dobegau		Ḍobegāū		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.65849	80.48877	Asia/Kathmandu	0
+dohato		Dohāṭo		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.81657	80.84613	Asia/Kathmandu	0
+		Dongchang		CN	05					41.69824	125.92184	Asia/Shanghai	0
+dopla		Doplā		NP	4			Gandaki Pradesh	गण्डकी	28.5895	83.22165	Asia/Kathmandu	0
+dobata		Dobāṭā		NP	6			Karnali Pradesh	कर्णाली	29.14039	82.08663	Asia/Kathmandu	0
+dogade		Dogāḍe		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.0435	81.28737	Asia/Kathmandu	0
+		Dongji		CN	05					42.89984	125.12872	Asia/Shanghai	0
+		Dongliao		CN	05					42.92395	124.98597	Asia/Shanghai	0
+dokan		Dokāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.40094	82.82378	Asia/Kathmandu	0
+dod kharka		Ḍoḍ Kharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.48994	82.96878	Asia/Kathmandu	0
+dothe		Ḍoṭhe		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.51037	83.64135	Asia/Kathmandu	0
+douna		Dounā		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59242	80.45583	Asia/Kathmandu	0
+		Dom Eliseu		BR	16					-4.29671	-47.55218	America/Belem	0
+dopka		Ḍopkā		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41297	81.30977	Asia/Kathmandu	0
+dogda		Ḍogḍā		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35773	81.31047	Asia/Kathmandu	0
+doran		Ḍorāṅ		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.27983	83.50064	Asia/Kathmandu	0
+dogdakharka		Ḍogḍākharka		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61828	81.02581	Asia/Kathmandu	0
+donrahi		Ḍoṅrahi̇̄		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.04969	82.32521	Asia/Kathmandu	0
+		Domai		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.1846	82.68304	Asia/Kathmandu	0
+dobhan		Dobhān		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.1549	83.56856	Asia/Kathmandu	0
+dogadaghat		Ḍogaḍāghāṭ		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35532	80.40413	Asia/Kathmandu	0
+dole		Ḍole		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.86695	86.73084	Asia/Kathmandu	0
+dogad		Dogāḍ		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22219	80.87051	Asia/Kathmandu	0

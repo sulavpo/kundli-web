@@ -1,0 +1,725 @@
+		Zaozhuang		CN	25					34.86472	117.55417	Asia/Shanghai	3855601
+		Zapopan		MX	14					20.72111	-103.38742	America/Mexico_City	1476491
+		Zamboanga		PH	09					6.91028	122.07389	Asia/Manila	1018849
+		Zaria		NG	23					11.11128	7.7227	Africa/Lagos	980000
+		Zarqa		JO	17					32.07275	36.08796	Asia/Amman	792665
+		Zaporizhzhya		UA	26					47.85167	35.11714	Europe/Kyiv	710052
+		Zanzibar		TZ	25					-6.16394	39.19793	Africa/Dar_es_Salaam	709809
+		Zaragoza		ES	52					41.65606	-0.87734	Europe/Madrid	686986
+		Zagreb		HR	21					45.81444	15.97798	Europe/Zagreb	663592
+		Zahedan		IR	04					29.4963	60.8629	Asia/Tehran	551980
+		Zaoyang		CN	12					32.12722	112.75417	Asia/Shanghai	481004
+		Zagazig		EG	14					30.58768	31.502	Africa/Cairo	430445
+		Zanjan		IR	36					36.67642	48.49628	Asia/Tehran	357471
+		Zaxo		IQ	08					37.14871	42.68591	Asia/Baghdad	297254
+		Zango		AO	20					-9.01212	13.38437	Africa/Luanda	198538
+		Zabrze		PL	83					50.32492	18.78576	Europe/Warsaw	192177
+		Zawiya		LY	68					32.75222	12.72778	Africa/Tripoli	186123
+		Zamora de Hidalgo		MX	16					19.98404	-102.28634	America/Mexico_City	186102
+		Zarichnyi		UA	21					50.90376	34.80933	Europe/Kyiv	150694
+		Zaanstad		NL	07					52.45313	4.81356	Europe/Amsterdam	140085
+		Zama		JP	19					35.4879	139.39101	Asia/Tokyo	132325
+		Zacatecas		MX	32					22.76843	-102.58141	America/Mexico_City	129011
+zabol		Zābol		IR	04					31.0306	61.4949	Asia/Tehran	121989
+zarate		Zárate		AR	01					-34.09584	-59.02423	America/Argentina/Buenos_Aires	99061
+		Zarzis		TN	28					33.50398	11.11215	Africa/Tunis	79316
+zahle		Zahlé		LB	08					33.84675	35.90203	Asia/Beirut	78145
+		Zahir Pir		PK	04					28.81284	70.52341	Asia/Karachi	76979
+		Zaraza		VE	12					9.35029	-65.32452	America/Caracas	74017
+		Zaandam		NL	07					52.43854	4.82643	Europe/Amsterdam	71708
+zahirabad		Zahirābād		IN	40					17.68138	77.60743	Asia/Kolkata	71166
+		Zadar		HR	19					44.11578	15.22514	Europe/Zagreb	67309
+zamosc		Zamość		PL	75					50.72314	23.25196	Europe/Warsaw	66034
+		Zarechnyy		RU	57					53.20356	45.19227	Europe/Moscow	63579
+		Zayed City		AE	01					23.65416	53.70522	Asia/Dubai	63482
+zagne		Zagné		CI	78					6.21016	-7.48284	Africa/Abidjan	63341
+		Zarechnyy		RU	57					53.13333	46.58333	Europe/Moscow	62139
+		Zalaegerszeg		HU	24					46.83695	16.84401	Europe/Budapest	61898
+		Zamora		ES	55					41.50633	-5.74456	Europe/Madrid	61827
+		Zacapa		GT	22					14.96867	-89.52732	America/Guatemala	60424
+		Zarand		IR	29					30.81271	56.56399	Asia/Tehran	58983
+zarrin shahr		Zarrīn Shahr		IR	28					32.39057	51.37654	Asia/Tehran	55817
+zamoskvorech'ye		Zamoskvorech’ye		RU	48					55.73333	37.63333	Europe/Moscow	55000
+		Zawiercie		PL	83					50.48766	19.41679	Europe/Warsaw	53159
+		Zaragoza		PH	03					15.44903	120.79627	Asia/Manila	53090
+zabid		Zabīd		YE	08					14.1951	43.31518	Asia/Aden	52590
+zalau		Zalău		RO	31					47.2	23.05	Europe/Bucharest	52359
+		Zarinsk		RU	04					53.70821	84.94307	Asia/Barnaul	52209
+		Zacapu		MX	16					19.81523	-101.79198	America/Mexico_City	50112
+		Zaranj		AF	19					30.95962	61.86037	Asia/Kabul	49851
+zajecar		Zaječar		RS	SE					43.90358	22.26405	Europe/Belgrade	49800
+		Zaafarana		EG	02					29.11007	32.66012	Africa/Cairo	46993
+		Zagora		MA	08					30.33241	-5.8384	Africa/Casablanca	43752
+zavolzh'ye		Zavolzh’ye		RU	51					56.64051	43.39446	Europe/Moscow	42900
+		Zacatelco		MX	29					19.21583	-98.23972	America/Mexico_City	42150
+		Zainsk		RU	73					55.3195	52.06942	Europe/Moscow	42044
+		Zacatecoluca		SV	06					13.50872	-88.87017	America/El_Salvador	39613
+zaio		Zaïo		MA	02					34.94282	-2.7329	Africa/Casablanca	39099
+zary		Żary		PL	76					51.64205	15.13727	Europe/Warsaw	38779
+zabehlice		Záběhlice		CZ	52					50.0573	14.5038	Europe/Prague	35228
+		Zalinjay		SD	61					12.90918	23.47058	Africa/Khartoum	35061
+		Zaida		PK	03					34.0595	72.4669	Asia/Karachi	34200
+zacatlan		Zacatlán		MX	21					19.9355	-97.96125	America/Mexico_City	33736
+		Zaidpur		IN	36					26.83093	81.32929	Asia/Kolkata	33397
+		Zapotlanejo		MX	14					20.62268	-103.06813	America/Mexico_City	32376
+zarqan		Zarqān		IR	07					29.77237	52.71891	Asia/Tehran	32261
+		Zaqatala		AZ	70					41.6316	46.64479	Asia/Baku	32171
+zamania		Zamānia		IN	36					25.41961	83.55786	Asia/Kolkata	32008
+		Zapala		AR	15					-38.90056	-70.06674	America/Argentina/Salta	31534
+		Zarhalol		TJ	02					37.46471	68.16947	Asia/Dushanbe	30689
+zagor'ye		Zagor’ye		RU	48					55.57657	37.66709	Europe/Moscow	30000
+		Zarzal		CO	29					4.3958	-76.07113	America/Bogota	28761
+		Zaventem		BE	VLG					50.88365	4.47298	Europe/Brussels	28188
+		Zanandore		BI	13					-3.2548	30.11404	Africa/Bujumbura	27867
+		Zarechnyy		RU	71					56.811	61.3254	Asia/Yekaterinburg	27758
+zawyat ech cheikh		Zawyat ech Cheïkh		MA	05					32.64445	-5.91826	Africa/Casablanca	27723
+		Zakopane		PL	77					49.29899	19.94885	Europe/Warsaw	27266
+		Zaliohouan		CI	96					6.79519	-6.2355	Africa/Abidjan	27050
+		Zarya		RU	47					55.75533	38.09578	Europe/Moscow	27000
+		Zambezi		ZM	06					-13.54323	23.10467	Africa/Lusaka	26885
+		Zaltbommel		NL	03					51.81	5.24444	Europe/Amsterdam	26383
+zawyat an nwacer		Zawyat an Nwaçer		MA	06					33.37981	-7.61932	Africa/Casablanca	25991
+zagan		Żagań		PL	76					51.61759	15.31486	Europe/Warsaw	25731
+		Zavodoukovsk		RU	78					56.50328	66.54672	Asia/Yekaterinburg	25682
+		Zanesville		US	OH					39.94035	-82.01319	America/New_York	25498
+zarnesti		Zărnești		RO	09					45.56093	25.31787	Europe/Bucharest	24926
+		Zafar		UZ	14					40.98333	68.9	Asia/Tashkent	24781
+		Zaraysk		RU	47					54.76327	38.88076	Europe/Moscow	24637
+		Zaragoza		CO	02					7.48971	-74.86919	America/Bogota	24067
+		Zaragoza		GT	03					14.64968	-90.89034	America/Guatemala	24022
+zabki		Ząbki		PL	78					52.29271	21.10539	Europe/Warsaw	23473
+zacualtipan		Zacualtipán		MX	13					20.64538	-98.654	America/Mexico_City	23125
+		Zafarwal		PK	04					32.34464	74.8999	Asia/Karachi	23078
+zambrow		Zambrów		PL	81					52.9855	22.24319	Europe/Warsaw	22857
+		Zapotiltic		MX	14					19.62749	-103.41752	America/Mexico_City	22833
+		Zarautz		ES	59					43.28444	-2.16992	Europe/Madrid	22627
+		Zalun		MM	03					17.47941	95.55924	Asia/Yangon	21947
+zabre		Zabré		BF	04					11.1825	-0.63222	Africa/Ouagadougou	21726
+		Zacatepec de Hidalgo		MX	17					18.65337	-99.19117	America/Mexico_City	21586
+		Zabrat		AZ	09					40.47746	49.94174	Asia/Baku	21396
+		Zaouiet Sousse		TN	23					35.78553	10.62725	Africa/Tunis	20992
+		Zaghouan		TN	37					36.40291	10.14292	Africa/Tunis	20798
+zavety il'icha		Zavety Il’icha		RU	47					56.04284	37.85153	Europe/Moscow	20000
+zabovresky		Žabovřesky		CZ	78					49.21395	16.57253	Europe/Prague	19387
+zatec		Žatec		CZ	89					50.32717	13.54577	Europe/Prague	18984
+zapresic		Zaprešić		HR	20					45.85639	15.80778	Europe/Zagreb	18768
+		Zastron		ZA	03					-30.30225	27.08395	Africa/Johannesburg	18699
+zakiyah		Zākīyah		SY	08					33.33406	36.1588	Asia/Damascus	18553
+		Zacoalco de Torres		MX	14					20.22627	-103.56981	America/Mexico_City	18172
+		Zapolyarnyy		RU	49					69.426	30.811	Europe/Moscow	17789
+		Zaysan		KZ	15					47.46657	84.87144	Asia/Almaty	17600
+zaibo		Zaïbo		CI	96					6.9893	-6.66673	Africa/Abidjan	17406
+		Zaslawye		BY	05					54.0114	27.2695	Europe/Minsk	17166
+		Zarumilla		PE	24					-3.50306	-80.27306	America/Lima	16907
+		Zaragoza		MX	21					19.77097	-97.55506	America/Mexico_City	16752
+		Zachary		US	LA					30.64852	-91.1565	America/Chicago	16448
+		Zafra		ES	57					38.42539	-6.41734	Europe/Madrid	16424
+		Zandvoort		NL	07					52.37125	4.53306	Europe/Amsterdam	16325
+zabbar		Żabbar		MT	64					35.87687	14.53592	Europe/Malta	15648
+		Zamora		EC	20					-4.06446	-78.95123	America/Guayaquil	15276
+zabkowice slaskie		Ząbkowice Śląskie		PL	72					50.58969	16.81239	Europe/Warsaw	15004
+		Zavodskoy		RU	59					43.45916	132.28384	Asia/Vladivostok	14865
+zabianka-wejhera-jelitkowo-tysiaclecia		Żabianka-Wejhera-Jelitkowo-Tysiąclecia		PL	82					54.42307	18.57445	Europe/Warsaw	14540
+zavidovici		Zavidovići		BA	01					44.44583	18.14972	Europe/Sarajevo	14380
+zaltan		Zalţan		LY	67					32.94699	11.86668	Africa/Tripoli	14131
+		Zag		MA	10					28.0221	-9.29397	Africa/Casablanca	13936
+zarghun shahr		Zarghūn Shahr		AF	29					32.84734	68.44573	Asia/Kabul	13737
+zaozersk		Zaozërsk		RU	49					69.40135	32.44837	Europe/Moscow	13429
+zaouia ait ishak		Zaouïa Aït Ishak		MA	05					32.76181	-5.72535	Africa/Casablanca	13299
+		Zavitinsk		RU	05					50.11105	129.44035	Asia/Yakutsk	13198
+zabreh		Zábřeh		CZ	84					49.8826	16.87223	Europe/Prague	13157
+		Zangguy		CN	13					37.28333	78.76667	Asia/Shanghai	13027
+		Zavolzhsk		RU	21					57.48198	42.13821	Europe/Moscow	12847
+		Zara		TR	58					39.89778	37.75833	Europe/Istanbul	12797
+zagoreta		Zagoréta		CI	96					6.6756	-6.15347	Africa/Abidjan	12705
+zaguieta		Zaguiéta		CI	96					6.78815	-6.06288	Africa/Abidjan	12690
+		Zaprudnya		RU	47					56.56667	37.43333	Europe/Moscow	12517
+		Zaruma		EC	08					-3.69227	-79.61254	America/Guayaquil	12505
+		Zaspa-Rozstaje		PL	82					54.39672	18.61299	Europe/Warsaw	12446
+zaspa-mlyniec		Zaspa-Młyniec		PL	82					54.39127	18.59848	Europe/Warsaw	12376
+		Zango		NG	24					13.05313	8.48574	Africa/Lagos	12371
+		Zala		AO	19					-7.83837	14.06028	Africa/Luanda	12313
+		Zandhoven		BE	VLG					51.21488	4.66164	Europe/Brussels	12306
+		Zakamensk		RU	11					50.37627	103.28706	Asia/Irkutsk	12250
+		Zajas		MK	43					41.60722	20.93833	Europe/Skopje	12218
+		Zaranou		CI	94					6.4265	-3.36171	Africa/Abidjan	12116
+		Zalanga		NG	46					10.61432	10.17647	Africa/Lagos	12070
+		Zaragoza		SV	05					13.58944	-89.28889	America/El_Salvador	11749
+zarach		Zārach		IR	40					31.99111	54.23194	Asia/Tehran	11691
+		Zakynthos		GR	ESYE22					37.78022	20.89555	Europe/Athens	11541
+zawitah		Zāwītah		IQ	08					36.90547	43.14478	Asia/Baghdad	11537
+		Zamiin Uud		MN	07					43.7193	111.90777	Asia/Ulaanbaatar	11527
+		Zagarolo		IT	07					41.84159	12.8154	Europe/Rome	11509
+		Zata		CI	98					6.87914	-5.40398	Africa/Abidjan	10877
+zakrzow		Zakrzów		PL	72					51.16624	17.13688	Europe/Warsaw	10737
+		Zardob		AZ	71					40.2184	47.71214	Asia/Baku	10612
+zabaykal'sk		Zabaykal’sk		RU	93					49.65137	117.32674	Asia/Chita	10563
+		Zayukovo		RU	22					43.61611	43.33389	Europe/Moscow	10559
+		Zaki Biam		NG	26					7.50671	9.6104	Africa/Lagos	10470
+		Zaragoza		MX	07					28.4932	-100.9223	America/Monterrey	10461
+		Za Yat Kwin		MM	17					17.15188	96.31343	Asia/Yangon	10439
+		Zaozyornyy		RU	91					55.9618	94.707	Asia/Krasnoyarsk	10336
+		Zadonsk		RU	43					52.3904	38.9261	Europe/Moscow	10326
+		Zambakro		CI	98					6.73322	-5.41117	Africa/Abidjan	10301
+		Zacatepec		MX	21					19.26631	-97.5328	America/Mexico_City	10204
+		Zalukokoazhe		RU	22					43.90063	43.2143	Europe/Moscow	9997
+		Zapadnaya Dvina		RU	77					56.25901	32.07454	Europe/Moscow	9962
+		Zarechnyy		RU	11					51.84928	107.521	Asia/Irkutsk	9806
+		Zalari		RU	20					53.55879	102.50909	Asia/Irkutsk	9781
+zahed shahr		Zāhed Shahr		IR	07					28.75001	53.80216	Asia/Tehran	9719
+		Zaragoza		MX	30					17.95783	-94.64231	America/Mexico_City	9639
+		Zambrano		CO	35					9.7474	-74.81572	America/Bogota	9565
+zangue		Zangué		CI	95					6.43055	-5.35551	Africa/Abidjan	9538
+zav'yalovo		Zav’yalovo		RU	04					52.83817	80.91921	Asia/Barnaul	9500
+		Zall-Herr		AL	50					41.38944	19.8275	Europe/Tirane	9389
+		Zay Kone East		MM	17					16.88353	96.10963	Asia/Yangon	9327
+		Zacualpa		GT	14					15.02681	-90.87815	America/Guatemala	9241
+		Zafferana Etnea		IT	15					37.67895	15.10432	Europe/Rome	9214
+		Zaadi		CI	95					6.33317	-5.73659	Africa/Abidjan	9158
+		Zarzir		IL	03					32.72754	35.21381	Asia/Jerusalem	9149
+zavety il'icha		Zavety Il’icha		RU	30					49.03484	140.25938	Asia/Vladivostok	9144
+zafarabad		Zafarābād		IN	36					25.69867	82.73354	Asia/Kolkata	9106
+		Zalishchyky		UA	22					48.64098	25.7317	Europe/Kyiv	8928
+		Zaoxia		CN	30					22.68833	113.80095	Asia/Shanghai	8918
+		Zaandijk		NL	07					52.47494	4.80686	Europe/Amsterdam	8868
+		Zaza del Medio		CU	14					21.99707	-79.36678	America/Havana	8667
+zangiabad		Zangīābād		IR	29					30.4102	56.9172	Asia/Tehran	8568
+zabalj		Žabalj		RS	VO					45.37222	20.06389	Europe/Belgrade	8503
+		Zawadzkie		PL	79					50.60503	18.48467	Europe/Warsaw	8439
+		Zacapoaxtla		MX	21					19.87271	-97.58899	America/Mexico_City	8384
+		Zalla		ES	59					43.23333	-3.13333	Europe/Madrid	8379
+		Zayam		AZ	51					40.9033	45.88564	Asia/Baku	8300
+		Zaporizhzhya-Live		UA	26					47.86944	35.21111	Europe/Kyiv	8300
+		Zangbawa		CN	15					34.87725	103.8617	Asia/Shanghai	8063
+zazeran		Zāzerān		IR	28					32.60368	51.49825	Asia/Tehran	7962
+		Zalesovo		RU	04					53.99295	84.74432	Asia/Barnaul	7936
+		Zastavna		UA	03					48.52137	25.8426	Europe/Kyiv	7896
+		Zaouiat Djedidi		TN	19					36.64375	10.57428	Africa/Tunis	7886
+		Zaterechnyy		RU	70					44.79306	45.20972	Europe/Moscow	7835
+		Zavodske		UA	18					50.40065	33.40118	Europe/Kyiv	7832
+		Zayda		MA	08					32.81921	-4.96099	Africa/Casablanca	7831
+zabre		Zabré		CI	76					5.31012	-6.27536	Africa/Abidjan	7807
+zalaszentgrot		Zalaszentgrót		HU	24					46.94474	17.07925	Europe/Budapest	7796
+zargan-e karaneh		Zargān-e Karāneh		IR	15					31.36588	48.76018	Asia/Tehran	7744
+		Zagoryanskiy		RU	47					55.9325	37.95806	Europe/Moscow	7514
+		Zadawa		NG	46					11.4496	10.3672	Africa/Lagos	7495
+		Zangilan		AZ	69					39.08371	46.65988	Asia/Baku	7483
+		Zavidovo		RU	77					56.53333	36.53333	Europe/Moscow	7400
+		Zaragoza		PH	01					16.3871	119.9443	Asia/Manila	7391
+zarah sharan		Zaṟah Sharan		AF	29					33.14641	68.79213	Asia/Kabul	7366
+		Zarichne		UA	19					51.81385	26.13085	Europe/Kyiv	7336
+zanfouenou		Zanfouénou		CI	94					6.70516	-4.10607	Africa/Abidjan	7281
+		Zanica		IT	09					45.64088	9.68566	Europe/Rome	7242
+		Zacamulpa		MX	15					19.35668	-99.3304	America/Mexico_City	7097
+		Zaojiacheng		CN	28					39.27706	117.43574	Asia/Shanghai	7071
+		Zarandona		ES	31					38.0097	-1.11106	Europe/Madrid	7020
+		Zacapechpan		MX	21					19.05441	-98.35109	America/Mexico_City	6959
+zaural'skiy		Zaural’skiy		RU	13					54.7855	61.2421	Asia/Yekaterinburg	6878
+		Zaodrou		CI	78					7.15835	-7.1848	Africa/Abidjan	6865
+zarow		Żarów		PL	72					50.94116	16.49466	Europe/Warsaw	6719
+		Zaouiet Kountech		TN	16					35.63333	10.76667	Africa/Tunis	6713
+		Zavetnoye		RU	61					47.11894	43.88945	Europe/Moscow	6711
+zane		Zanè		IT	20					45.722	11.44932	Europe/Rome	6600
+		Zaokskiy		RU	76					54.73028	37.39729	Europe/Moscow	6480
+		Zagorje ob Savi		SI	E7					46.13179	14.99694	Europe/Ljubljana	6439
+		Zahirogbeu		CI	96					6.76219	-6.88421	Africa/Abidjan	6309
+za'tarah		Za‘tarah		PS	WE					31.67361	35.25662	Asia/Hebron	6210
+		Zawoja		PL	77					49.64396	19.54227	Europe/Warsaw	6200
+		Zarichne		UA	04					48.73251	35.30929	Europe/Kyiv	6191
+		Zamboanguita		PH	07					9.1025	123.1996	Asia/Manila	6164
+zarech'ye		Zarech’ye		RU	47					55.68667	37.3924	Europe/Moscow	6144
+zanesti		Zăneşti		RO	28					46.81667	26.55	Europe/Bucharest	6077
+		Zapatoca		CO	26					6.81532	-73.26768	America/Bogota	6052
+		Zarasai		LT	64					55.73225	26.25115	Europe/Vilnius	6051
+		Zavodskoy		KZ	03					52.47031	72.01514	Asia/Almaty	6043
+zaviyeh		Zāviyeh		IR	34					35.38133	50.56764	Asia/Tehran	6027
+		Zanaga		CG	05					-2.85028	13.82611	Africa/Brazzaville	5941
+		Zaguinasso		CI	87					10.04886	-6.35999	Africa/Abidjan	5934
+zagh marz		Zāgh Marz		IR	35					36.80457	53.30256	Asia/Tehran	5932
+zalegoshch'		Zalegoshch’		RU	56					52.89907	36.88961	Europe/Moscow	5925
+		Zaouiet ed Debarh		DZ	TM					29.69905	0.71274	Africa/Algiers	5915
+zacharo		Zacháro		GR	ESYE23					37.48333	21.65	Europe/Athens	5894
+zakueoua		Zakuéoua		CI	76					6.24931	-6.50741	Africa/Abidjan	5883
+		Zarkesh		IR	42					36.40799	59.50386	Asia/Tehran	5780
+zamberk		Žamberk		CZ	86					50.08601	16.46738	Europe/Prague	5770
+zakamenne		Zákamenné		SK	08					49.38859	19.29294	Europe/Bratislava	5738
+zarnovica		Žarnovica		SK	01					48.48123	18.71565	Europe/Bratislava	5699
+		Zadioa		CI	96					6.43153	-6.39783	Africa/Abidjan	5685
+zarrin rud		Zarrīn Rūd		IR	36					35.75925	48.47848	Asia/Tehran	5664
+		Zarat		TN	29					33.66655	10.34896	Africa/Tunis	5661
+		Zavoronezhskoye		RU	72					52.8801	40.5526	Europe/Moscow	5645
+zakarekro		Zakarékro		CI	76					5.10965	-5.60241	Africa/Abidjan	5522
+		Zaigrayevo		RU	11					51.83121	108.25943	Asia/Irkutsk	5512
+zarnesti		Zărneşti		RO	11					45.3	26.86667	Europe/Bucharest	5459
+		Zagon		RO	15					45.76667	26.11667	Europe/Bucharest	5416
+		Zaragoza de Guadalupe		MX	15					19.14809	-99.64612	America/Mexico_City	5393
+		Zahia		CI	96					6.91672	-6.57811	Africa/Abidjan	5370
+		Zaouiet Medien		TN	17					36.76767	9.08894	Africa/Tunis	5356
+		Zarnaq		IR	33					38.0911	47.0828	Asia/Tehran	5343
+		Zandberg		NL	06					51.57333	4.78472	Europe/Amsterdam	5300
+		Za'abeel		AE	03					25.22536	55.305	Asia/Dubai	5283
+		Zahesi		GE	69					41.82458	44.75361	Asia/Tbilisi	5200
+		Zakharivka		UA	17					47.33134	29.754	Europe/Kyiv	5142
+zagorz		Zagórz		PL	80					49.51457	22.26706	Europe/Warsaw	5129
+		Zapata		US	TX					26.90726	-99.27143	America/Chicago	5089
+		Zaouiet Azmour		TN	19					36.92441	11.0078	Africa/Tunis	5057
+		Zapfendorf		DE	02					50.01783	10.93243	Europe/Berlin	5017
+zapotlan de juarez		Zapotlán de Juárez		MX	13					19.97625	-98.86418	America/Mexico_City	4961
+zalec		Žalec		SI	N5					46.25151	15.16482	Europe/Ljubljana	4943
+		Zaymishche		RU	10					52.7264	32.2334	Europe/Moscow	4942
+		Zakan-Yurt		RU	12					43.26224	45.42307	Europe/Moscow	4939
+		Zalizne		UA	05					48.37083	37.8855	Europe/Kyiv	4928
+		Zacoalpan		MX	12					16.74317	-98.28827	America/Mexico_City	4900
+		Zacualpan		MX	18					21.24808	-105.1658	America/Mazatlan	4893
+		Zacatepec		MX	20					16.76369	-97.99028	America/Mexico_City	4854
+		Zakogbeu		CI	96					6.78305	-6.81606	Africa/Abidjan	4827
+zahony		Záhony		HU	18					48.40906	22.17614	Europe/Budapest	4807
+		Zator		PL	77					49.99604	19.43799	Europe/Warsaw	4779
+		Zasechnoye		RU	57					53.1092	45.07936	Europe/Moscow	4733
+		Zaykovo		RU	71					57.5613	62.75681	Asia/Yekaterinburg	4731
+zabala		Zăbala		RO	15					45.9	26.18333	Europe/Bucharest	4729
+zabierzow		Zabierzów		PL	77					50.11425	19.79788	Europe/Warsaw	4689
+		Zalafa		IL	04					32.55109	35.18653	Asia/Jerusalem	4639
+		Zavallya		UA	10					48.21674	30.01741	Europe/Kyiv	4623
+		Zamaka		CI	94					6.911	-3.41532	Africa/Abidjan	4622
+zakroguhe		Zakroguhé		CI	96					6.34387	-6.47286	Africa/Abidjan	4561
+		Zasullia		UA	18					49.991	33.02812	Europe/Kyiv	4544
+zavosht		Zāvosht		IR	33					37.3667	46.0753	Asia/Tehran	4539
+zatreni		Zătreni		RO	39					44.76667	23.85	Europe/Bucharest	4524
+		Za Bougrine		MA	03					33.85524	-4.48813	Africa/Casablanca	4490
+		Zavetnyy		RU	38					44.9316	41.1373	Europe/Moscow	4486
+		Zapolyarnyy		RU	34					67.49552	63.73275	Europe/Moscow	4476
+zawilah		Zawīlah		LY	73					26.16188	15.12522	Africa/Tripoli	4434
+zabrani		Zăbrani		RO	02					46.06667	21.55	Europe/Bucharest	4392
+zarki		Żarki		PL	83					50.62518	19.36357	Europe/Warsaw	4363
+		Zabolottya		UA	24					51.6299	24.25261	Europe/Kyiv	4333
+		Zaozerne		UA	11					45.15816	33.27866	Europe/Simferopol	4332
+		Zasosna		RU	09					50.63072	38.3965	Europe/Moscow	4287
+zangiabad		Zangīābād		IR	07					29.97596	52.85408	Asia/Tehran	4273
+		Zalamea de la Serena		ES	57					38.65131	-5.66063	Europe/Madrid	4273
+zabrisce		Zabrišće		BA	01					43.79224	16.94224	Europe/Sarajevo	4261
+zabno		Żabno		PL	77					50.13334	20.88615	Europe/Warsaw	4250
+zapodeni		Zăpodeni		RO	38					46.75	27.65	Europe/Bucharest	4207
+zavoi		Zăvoi		RO	12					45.51667	22.41667	Europe/Bucharest	4205
+zawidow		Zawidów		PL	83					51.02546	15.06213	Europe/Warsaw	4180
+zangiyan		Zangīyān		IR	04					27.33462	62.37838	Asia/Tehran	4159
+zahar		Zaḩar		JO	18					32.5667	35.77811	Asia/Amman	4150
+		Zacisze-Zalesie-Szczytniki		PL	72					51.11439	17.07409	Europe/Warsaw	4059
+zamanabad		Zamānābād		IR	26					35.5476	51.5164	Asia/Tehran	4000
+		Zafreh		IR	28					32.50384	51.49653	Asia/Tehran	4000
+		Zabolotiv		UA	06					48.467	25.28523	Europe/Kyiv	3998
+		Zaitseve		UA	05					48.39478	38.02945	Europe/Kyiv	3995
+		Zacate Colorado		MX	30					20.49771	-97.52534	America/Mexico_City	3952
+		Zaffelare		BE	VLG					51.13385	3.86357	Europe/Brussels	3949
+		Zarichchia		UA	25					48.28488	22.99232	Europe/Kyiv	3939
+		Zavetnoye		RU	70					44.7492	41.5995	Europe/Moscow	3932
+		Zanzansso		CI	81					7.37356	-3.87782	Africa/Abidjan	3890
+		Zambrano		HN	08					14.26667	-87.4	America/Tegucigalpa	3873
+		Zaberfeld		DE	01					49.05611	8.92694	Europe/Berlin	3843
+		Zarichchia		UA	06					48.51828	24.64681	Europe/Kyiv	3832
+zarki		Żarki		PL	77					50.08259	19.35199	Europe/Warsaw	3793
+zahanah		Zahānah		TN	18					37.03959	10.03876	Africa/Tunis	3765
+		Zanoufla		CI	96					6.79667	-6.00278	Africa/Abidjan	3761
+		Zawlnuam		IN	31					24.13466	92.33194	Asia/Kolkata	3733
+		Zagra		RO	06					47.33333	24.28333	Europe/Bucharest	3725
+zagyvarekas		Zagyvarékas		HU	20					47.26667	20.13333	Europe/Budapest	3700
+		Zaplavnoye		RU	84					48.7048	45.0229	Europe/Volgograd	3693
+		Zahourayo		CI	76					5.4748	-6.03742	Africa/Abidjan	3646
+		Zahna		DE	14					51.9141	12.78561	Europe/Berlin	3623
+		Zavet		BG	52					43.76036	26.68063	Europe/Sofia	3589
+		Zacango		MX	15					18.95611	-99.69806	America/Mexico_City	3586
+		Zanzra		CI	96					7.47962	-6.21069	Africa/Abidjan	3580
+		Zarza de Alange		ES	57					38.81814	-6.21756	Europe/Madrid	3580
+		Zarcero		CR	01					10.18455	-84.39163	America/Costa_Rica	3559
+		Zandak		RU	12					43.0571	46.45566	Europe/Moscow	3549
+		Zahvizdia		UA	06					48.92266	24.66356	Europe/Kyiv	3546
+		Zatyshshya		UA	17					47.33497	29.87797	Europe/Kyiv	3538
+zapotitlan de vadillo		Zapotitlán de Vadillo		MX	14					19.5493	-103.81111	America/Mexico_City	3530
+		Zalamea la Real		ES	51					37.68012	-6.65977	Europe/Madrid	3506
+		Zacualpan de Amilpas		MX	17					18.78389	-98.76583	America/Mexico_City	3492
+		Zaliznychne		UA	17					45.74876	28.61436	Europe/Kyiv	3487
+		Zandvoorde		BE	VLG					51.19942	2.9722	Europe/Brussels	3484
+zavoaia		Zăvoaia		RO	08					44.95	27.48333	Europe/Bucharest	3482
+zapotitan de hidalgo		Zapotitán de Hidalgo		MX	14					20.3253	-103.47944	America/Mexico_City	3449
+		Zabok		HR	07					46.02626	15.90391	Europe/Zagreb	3408
+		Zall-Bastar		AL	50					41.42972	19.93028	Europe/Tirane	3380
+zagorochoria		Zagorochória		GR	ESYE21					39.88089	20.87334	Europe/Athens	3374
+		Zavodske		UA	22					48.99888	25.85369	Europe/Kyiv	3352
+		Zakroczym		PL	78					52.43351	20.61207	Europe/Warsaw	3347
+		Zandweg-Oostwaard		NL	09					52.13638	5.05196	Europe/Amsterdam	3345
+zamutov		Zámutov		SK	05					48.90144	21.55698	Europe/Bratislava	3337
+		Zachepylivka		UA	07					49.20018	35.2375	Europe/Kyiv	3317
+		Zabolotovka		RU	86					50.27798	39.31439	Europe/Moscow	3308
+		Zarozhany		UA	03					48.41546	26.29894	Europe/Kyiv	3284
+zapotlan del rey		Zapotlán del Rey		MX	14					20.46639	-102.92611	America/Mexico_City	3280
+		Zarraga		PH	06					10.81972	122.60806	Asia/Manila	3253
+		Zarrentin am Schaalsee		DE	12					53.54886	10.91669	Europe/Berlin	3243
+		Zamudio		ES	59					43.286	-2.87	Europe/Madrid	3236
+		Zapponeta		IT	13					41.4571	15.95615	Europe/Rome	3206
+zalalovo		Zalalövő		HU	24					46.84802	16.5875	Europe/Budapest	3195
+zagorzyce		Zagórzyce		PL	80					50.0169	21.67517	Europe/Warsaw	3182
+		Zamostea		RO	34					47.86667	26.2	Europe/Bucharest	3177
+		Zadiayo		CI	95					6.15696	-6.24583	Africa/Abidjan	3164
+		Zaton		RU	04					53.29361	83.80722	Asia/Barnaul	3157
+		Zams		AT	07					47.15844	10.5897	Europe/Vienna	3148
+zabnica		Żabnica		PL	83					49.58139	19.15621	Europe/Warsaw	3120
+zalakomar		Zalakomár		HU	24					46.53795	17.18094	Europe/Budapest	3103
+zalesie gorne		Zalesie Górne		PL	78					52.02768	21.03659	Europe/Warsaw	3099
+zacler		Žacléř		CZ	82					50.66329	15.91063	Europe/Prague	3097
+		Zabrzeg		PL	83					49.91619	18.94292	Europe/Warsaw	3090
+zasova		Zašová		CZ	90					49.4741	18.04436	Europe/Prague	3082
+		Zarechnyy		RU	62					53.7306	39.59437	Europe/Moscow	3069
+zayta		Zaytā		PS	WE					32.3856	35.05122	Asia/Hebron	3052
+		Zabeltitz		DE	13					51.35147	13.50462	Europe/Berlin	3047
+		Zaliznychne		UA	18					49.57234	34.59524	Europe/Kyiv	3035
+		Zandanakaha		CI	87					10.05314	-5.2573	Africa/Abidjan	3028
+		Zaouia		DZ	34					26.70201	1.38889	Africa/Algiers	3026
+		Zahnitkiv		UA	17					48.04749	28.88694	Europe/Kyiv	3024
+zaklikow		Zaklików		PL	80					50.75769	22.10226	Europe/Warsaw	3000
+		Zapopan2		MX	14					20.7167	-103.4	America/Mexico_City	3000
+		Zamora		HN	03					15.63333	-86.06667	America/Tegucigalpa	2999
+		Zaamslag		NL	10					51.3125	3.9125	Europe/Amsterdam	2980
+zagorow		Zagórów		PL	86					52.16835	17.89561	Europe/Warsaw	2974
+		Zacualpan		MX	15					18.71896	-99.7759	America/Mexico_City	2970
+		Zacazonapan		MX	15					19.07354	-100.25668	America/Mexico_City	2968
+zagorze		Zagórze		PL	77					50.09449	19.40357	Europe/Warsaw	2963
+		Zarichne		UA	05					49.0234	37.93161	Europe/Kyiv	2950
+zavod		Závod		SK	02					48.54494	17.03028	Europe/Bratislava	2931
+zakupy		Zákupy		CZ	83					50.68475	14.64522	Europe/Prague	2907
+		Zakharovo		RU	62					54.36821	39.27678	Europe/Moscow	2882
+zapotlan		Zapotlán		MX	15					19.54667	-98.90306	America/Mexico_City	2849
+		Zantongouin		CI	78					7.5827	-7.78805	Africa/Abidjan	2815
+		Zahinos		ES	57					38.33135	-6.95533	Europe/Madrid	2805
+		Zacaola		MX	21					18.88099	-97.84762	America/Mexico_City	2791
+zakanyszek		Zákányszék		HU	06					46.27453	19.88975	Europe/Budapest	2747
+zanjireh-ye 'olya		Zanjīreh-ye ‘Olyā		IR	10					33.8085	46.5673	Asia/Tehran	2724
+		Zapoapan		MX	30					18.83926	-96.99205	America/Mexico_City	2716
+zapotitlan		Zapotitlán		MX	21					18.3296	-97.47399	America/Mexico_City	2700
+		Zacarias		BR	27					-21.05222	-50.05083	America/Sao_Paulo	2692
+zaipobli		Zaïpobli		CI	78					5.95402	-7.47469	Africa/Abidjan	2675
+zawyat umm ar rakham		Zāwyat Umm ar Rakham		EG	22					31.39596	27.04526	Africa/Cairo	2643
+zarand		Zărand		RO	02					46.4	21.65	Europe/Bucharest	2629
+		Zavar		SK	07					48.35277	17.67377	Europe/Bratislava	2622
+		Zanaplidougou		CI	87					10.10162	-5.1805	Africa/Abidjan	2602
+		Zahattia		UA	25					48.39801	22.95036	Europe/Kyiv	2578
+zaros		Zarós		GR	ESYE43					35.1303	24.90412	Europe/Athens	2565
+		Zarzecze		PL	80					50.52767	22.19522	Europe/Warsaw	2549
+		Zaliztsi		UA	22					49.80074	25.38387	Europe/Kyiv	2540
+zavaraq		Zavāraq		IR	33					37.29748	46.07953	Asia/Tehran	2539
+		Zalisne		UA	14					48.03104	38.80934	Europe/Kyiv	2539
+		Zamostochye		BY	05					53.8198	27.8685	Europe/Minsk	2500
+zastavka		Zastávka		CZ	78					49.188	16.3631	Europe/Prague	2495
+		Zaborze		PL	77					50.02175	19.24067	Europe/Warsaw	2489
+		Zacualpan		MX	12					17.08933	-100.3264	America/Mexico_City	2488
+		Zarubino		RU	59					42.64524	131.06666	Asia/Vladivostok	2479
+zabludow		Zabłudów		PL	81					53.01442	23.33831	Europe/Warsaw	2452
+		Zarnaq		IR	33					37.9811	46.4303	Asia/Tehran	2415
+zaratan		Zaratán		ES	55					41.65971	-4.78417	Europe/Madrid	2395
+zau de campie		Zau de Câmpie		RO	27					46.61382	24.1308	Europe/Bucharest	2393
+zagora		Zagorá		GR	ESYE14					39.45	23.1	Europe/Athens	2385
+zarrinabad		Zarrīnābād		IR	36					36.42622	48.28158	Asia/Tehran	2374
+zarki-letnisko		Żarki-Letnisko		PL	83					50.62295	19.27508	Europe/Warsaw	2344
+		Zalom		UA	25					48.25283	23.32331	Europe/Kyiv	2323
+zalesie		Zálesie		SK	02					48.16614	17.27497	Europe/Bratislava	2297
+		Zarichovo		UA	25					48.77045	22.51968	Europe/Kyiv	2283
+zalesie		Zálesie		SK	05					49.32607	20.38744	Europe/Bratislava	2243
+		Zavorychi		UA	13					50.70587	31.14122	Europe/Kyiv	2241
+		Zalas		PL	77					50.08033	19.62132	Europe/Warsaw	2240
+zabele		Zabelê		BR	17					-8.07556	-37.09833	America/Fortaleza	2228
+		Zavet-Leninskiy		UA	11					45.86258	34.3916	Europe/Simferopol	2222
+		Zarxoq		TJ	03					40.26665	70.56596	Asia/Dushanbe	2216
+		Zala		CI	96					7.33296	-6.69131	Africa/Abidjan	2212
+zamardi		Zamárdi		HU	17					46.88488	17.95366	Europe/Budapest	2211
+zaniemysl		Zaniemyśl		PL	86					52.15561	17.16228	Europe/Warsaw	2200
+zamoly		Zámoly		HU	08					47.31667	18.4081	Europe/Budapest	2194
+		Zafarraya		ES	51					36.97554	-4.14442	Europe/Madrid	2181
+		Zachenberg		DE	02					48.96667	13.0	Europe/Berlin	2173
+		Zamou		CI	92					8.55646	-3.76894	Africa/Abidjan	2170
+		Zagkliveri		GR	ESYE12					40.57146	23.28878	Europe/Athens	2169
+		Zahibohio		CI	00					6.45	-5.95	Africa/Abidjan	2158
+		Zacatepec		MX	20					17.16005	-95.91455	America/Mexico_City	2151
+		Zarren		BE	VLG					51.01844	2.95814	Europe/Brussels	2150
+		Zalamea		MX	14					20.31341	-102.51004	America/Mexico_City	2148
+		Zam		RO	21					46.0	22.45	Europe/Bucharest	2121
+zagornik		Zagórnik		PL	77					49.8371	19.37868	Europe/Warsaw	2119
+		Zartonk		AM	03					40.10828	44.16388	Asia/Yerevan	2117
+		Zalewo		PL	85					53.84534	19.60519	Europe/Warsaw	2112
+		Zamostia		UA	03					48.35372	25.42106	Europe/Kyiv	2106
+		Zay Kone West		MM	17					16.88589	96.10177	Asia/Yangon	2101
+zayta jamma'in		Zaytā Jammā‘īn		PS	WE					32.13698	35.18595	Asia/Hebron	2092
+		Zandobbio		IT	09					45.68613	9.85785	Europe/Rome	2089
+zagyvaszanto		Zagyvaszántó		HU	11					47.77703	19.67092	Europe/Budapest	2067
+zadareni		Zădăreni		RO	02					46.13274	21.21821	Europe/Bucharest	2032
+		Zarechnoye		UA	11					44.85048	34.26426	Europe/Simferopol	2022
+		Zambujeira do Mar		PT	03					37.52799	-8.78483	Europe/Lisbon	2011
+		Zanasso		CI	87					10.59658	-6.39456	Africa/Abidjan	1995
+zahuatlan de morelos (san jose)		Zahuatlán de Morelos (San José)		MX	21					18.98333	-97.8675	America/Mexico_City	1972
+		Zatoka		UA	17					46.07016	30.46265	Europe/Kyiv	1959
+zabljak		Žabljak		ME	21					43.15423	19.12325	Europe/Podgorica	1937
+		Zagorskie Dali		RU	47					56.39101	37.99201	Europe/Moscow	1935
+zandov		Žandov		CZ	83					50.71394	14.39623	Europe/Prague	1907
+		Zacualpan		MX	08					19.3637	-103.82331	America/Mexico_City	1905
+		Zaroko		CI	95					6.13911	-5.30224	Africa/Abidjan	1904
+zangbople		Zangboplé		CI	87					9.32082	-5.85694	Africa/Abidjan	1879
+		Zandt		DE	02					49.15	12.73333	Europe/Berlin	1875
+zambreasca		Zâmbreasca		RO	35					44.31667	24.98333	Europe/Bucharest	1871
+		Zacapuato		MX	12					18.66871	-100.60664	America/Mexico_City	1860
+zahorska ves		Záhorská Ves		SK	02					48.38071	16.84882	Europe/Bratislava	1858
+zawata		Zawātā		PS	WE					32.24611	35.2265	Asia/Hebron	1855
+		Zawichost		PL	84					50.80743	21.85408	Europe/Warsaw	1853
+		Zalazzia		UA	24					51.72906	25.17076	Europe/Kyiv	1844
+		Za		CI	96					6.71535	-6.4345	Africa/Abidjan	1844
+		Zaporozhye		KZ	03					51.61297	67.42492	Asia/Almaty	1835
+		Zacatla		MX	30					19.00554	-97.13512	America/Mexico_City	1830
+		Zarechnoye		UA	11					45.73636	34.48345	Europe/Simferopol	1820
+		Zapson		UA	25					48.28034	22.47468	Europe/Kyiv	1799
+		Zaisenhausen		DE	01					49.10667	8.81278	Europe/Berlin	1776
+		Zacamulpa Tlalmimilolpan		MX	15					19.3886	-99.4458	America/Mexico_City	1776
+zaidin		Zaidín		ES	52					41.60402	0.26429	Europe/Madrid	1774
+		Zacisze		PL	72					51.12303	17.07465	Europe/Warsaw	1773
+		Zaluzhzhia		UA	25					48.3586	22.85247	Europe/Kyiv	1768
+zasmuky		Zásmuky		CZ	88					49.9547	15.03058	Europe/Prague	1763
+		Zandbergen		BE	VLG					50.80279	3.96636	Europe/Brussels	1750
+		Zalakaros		HU	24					46.56514	17.12488	Europe/Budapest	1748
+zapotitlan		Zapotitlán		MX	21					20.00209	-97.71385	America/Mexico_City	1747
+		Zarza de Granadilla		ES	57					40.23723	-6.0485	Europe/Madrid	1744
+		Zamora Pico de Oro		MX	05					16.33205	-90.7656	America/Mexico_City	1734
+zagnansk		Zagnańsk		PL	84					50.98037	20.66314	Europe/Warsaw	1726
+		Zacapalco		MX	17					18.63917	-98.95944	America/Mexico_City	1714
+zapotitlan tablas		Zapotitlán Tablas		MX	12					17.42417	-98.78056	America/Mexico_City	1713
+zakopcie		Zákopčie		SK	08					49.40728	18.73178	Europe/Bratislava	1710
+zabierzow bochenski		Zabierzów Bocheński		PL	77					50.06821	20.31896	Europe/Warsaw	1700
+		Zarya		RU	04					52.59696	85.1757	Asia/Barnaul	1700
+		Zanakaha		CI	87					9.63872	-5.63665	Africa/Abidjan	1685
+zabcice		Žabčice		CZ	78					49.0116	16.60257	Europe/Prague	1664
+		Zavydovo		UA	25					48.39384	22.90402	Europe/Kyiv	1647
+		Zaratamo		ES	59					43.21667	-2.86667	Europe/Madrid	1643
+		Zavetnoye		UA	11					45.32697	34.80837	Europe/Simferopol	1628
+		Zagrodno		PL	72					51.19134	15.86533	Europe/Warsaw	1626
+		Zakrzewo		PL	86					53.41186	17.15472	Europe/Warsaw	1620
+zapotitlan		Zapotitlán		GT	11					14.13917	-89.82628	America/Guatemala	1617
+zagoue		Zagoué		CI	78					7.48018	-7.49731	Africa/Abidjan	1615
+		Zarubino		RU	52					58.735	33.47556	Europe/Moscow	1612
+		Zappendorf		DE	14					51.51024	11.79514	Europe/Berlin	1592
+		Zarzecze		PL	80					49.98633	22.53716	Europe/Warsaw	1589
+		Zaaydarivka		UA	14					49.56471	39.10109	Europe/Kyiv	1586
+		Zarpen		DE	10					53.87039	10.51623	Europe/Berlin	1577
+		Zangokro		CI	90					7.85	-5.57099	Africa/Abidjan	1575
+		Zahara		ES	51					36.84055	-5.39128	Europe/Madrid	1571
+		Zambana		IT	17					46.1517	11.09618	Europe/Rome	1569
+zajeci		Zaječí		CZ	78					48.87295	16.76646	Europe/Prague	1567
+		Zagarise		IT	03					38.99985	16.6642	Europe/Rome	1553
+zabrge		Zabrđe		BA	02					44.70667	18.9925	Europe/Sarajevo	1551
+		Zaragoza		MX	29					19.31861	-98.26389	America/Mexico_City	1548
+zadverice-rakova		Zádveřice-Raková		CZ	90					49.21629	17.80499	Europe/Prague	1546
+zaziwil		Zäziwil		CH	BE					46.90196	7.66185	Europe/Zurich	1535
+		Zakliczyn		PL	77					49.85589	20.80935	Europe/Warsaw	1534
+		Zaliznyy Port		UA	08					46.12337	32.29892	Europe/Kyiv	1528
+		Zacacoyuca		MX	12					18.25057	-99.52776	America/Mexico_City	1526
+zagoue-guiane		Zagoué-Guiané		CI	78					7.86789	-7.43064	Africa/Abidjan	1521
+		Zar		AM	05					40.25848	44.73328	Asia/Yerevan	1517
+zanoaga		Zănoaga		RO	17					44.15511	24.09832	Europe/Bucharest	1508
+		Zacualtipanito		MX	13					21.15381	-98.79943	America/Mexico_City	1502
+		Zamch		PL	75					50.31713	23.02786	Europe/Warsaw	1500
+zabele		Zabelê		BR	22					-5.37405	-35.73825	America/Fortaleza	1500
+		Zarza la Mayor		ES	57					39.87692	-6.86211	Europe/Madrid	1481
+zapotitlan lagunas		Zapotitlán Lagunas		MX	20					17.75621	-98.38958	America/Mexico_City	1477
+		Zavodouspenskoye		RU	71					56.86256	65.01553	Asia/Yekaterinburg	1441
+zajecov		Zaječov		CZ	88					49.77435	13.84072	Europe/Prague	1435
+		Zan Hounien		CI	78					7.11636	-8.12395	Africa/Abidjan	1425
+		Zaliznytsia		UA	24					51.69531	25.57198	Europe/Kyiv	1423
+		Zashkiv		UA	15					49.95376	23.98657	Europe/Kyiv	1411
+		Zamachihue		MX	24					22.50986	-99.6562	America/Mexico_City	1408
+zarjan		Zarjān		IR	07					28.9376	53.2145	Asia/Tehran	1400
+zakrzowek		Zakrzówek		PL	75					50.95124	22.38138	Europe/Warsaw	1400
+		Zarala		CI	92					8.27819	-2.53031	Africa/Abidjan	1397
+		Zapolice		PL	74					51.54319	18.88335	Europe/Warsaw	1394
+		Zaritap		AM	10					39.63892	45.51111	Asia/Yerevan	1386
+		Zaragoza		MX	20					16.66923	-97.79322	America/Mexico_City	1386
+		Zakupne		UA	09					49.11721	26.33256	Europe/Kyiv	1384
+		Zaragoza (Puerto de Medina)		MX	16					19.87389	-100.11778	America/Mexico_City	1383
+zapoapan de cabanas		Zapoapan de Cabañas		MX	30					18.33327	-95.09713	America/Mexico_City	1382
+zacatonal de juarez		Zacatonal de Juárez		MX	05					17.27097	-92.79936	America/Mexico_City	1361
+		Zangarro (Zangarro Nuevo)		MX	11					20.85806	-101.27278	America/Mexico_City	1360
+zadni mostek		Zadní Mostek		CZ	82					50.4967	15.69804	Europe/Prague	1350
+		Zavodivka		UA	17					47.22533	30.81498	Europe/Kyiv	1349
+		Zaniza		MX	20					16.65531	-97.33785	America/Mexico_City	1342
+		Zarechnyy		RU	21					57.46931	42.28431	Europe/Moscow	1335
+zarnestii de slanic		Zărneștii de Slănic		RO	11					45.27708	26.75549	Europe/Bucharest	1333
+		Zarzalejo		ES	29					40.54811	-4.18176	Europe/Madrid	1327
+		Zangohoba		CI	77					9.30196	-7.20137	Africa/Abidjan	1322
+		Zabanandougou		CI	97					8.27009	-8.16712	Africa/Abidjan	1317
+		Zacacuautla		MX	13					20.21586	-98.22885	America/Mexico_City	1317
+		Zamishevo		RU	10					52.5395	32.0129	Europe/Moscow	1316
+zablocie		Zabłocie		PL	83					49.90282	18.78147	Europe/Warsaw	1316
+		Zacatula		MX	12					18.00733	-102.1784	America/Mexico_City	1312
+zaviyeh-e hasan khan		Zāvīyeh-e Ḩasan Khān		IR	01					38.5615	44.8782	Asia/Tehran	1311
+zagare		Žagarė		LT	61					56.36149	23.25094	Europe/Vilnius	1309
+		Zapote de Peralta		MX	11					20.45068	-101.39481	America/Mexico_City	1307
+zakiabad		Zakīābād		IR	44					35.83179	50.67486	Asia/Tehran	1306
+		Zalesie i Stadion		PL	72					51.1197	17.09194	Europe/Warsaw	1301
+		Zakoua		CI	96					6.80149	-6.4518	Africa/Abidjan	1297
+		Zaoxia		CN	30					22.56566	113.89864	Asia/Shanghai	1289
+		Zaisho		JP	47					25.83158	131.23039	Asia/Tokyo	1285
+		Zamarski		PL	83					49.78254	18.66972	Europe/Warsaw	1279
+zavat-e sharq		Z̄avāt-e Sharq		IR	35					36.6275	51.38139	Asia/Tehran	1276
+zahutyn		Zahutyń		PL	80					49.52989	22.23358	Europe/Warsaw	1267
+		Zapuyo		MX	24					21.35472	-98.92139	America/Mexico_City	1267
+zaragoza la montana		Zaragoza la Montaña		MX	05					16.41653	-92.20512	America/Mexico_City	1263
+		Zadvorsko		HR	21					45.71978	15.9088	Europe/Zagreb	1260
+		Zaragoua		CI	96					6.79276	-6.40022	Africa/Abidjan	1258
+zabia wola		Żabia Wola		PL	78					52.03169	20.69112	Europe/Warsaw	1256
+		Zabrod'		UA	25					48.92712	22.45846	Europe/Kyiv	1250
+		Zabrid		UA	25					48.29171	23.57497	Europe/Kyiv	1250
+		Zacamixtle		MX	30					21.24759	-97.72191	America/Mexico_City	1248
+zapotitlan palmas		Zapotitlán Palmas		MX	20					17.88965	-97.8179	America/Mexico_City	1246
+		Zangagleu		CI	78					7.45466	-8.30066	Africa/Abidjan	1243
+		Zahidougba		CI	95					5.78713	-5.75686	Africa/Abidjan	1234
+		Zaakro		CI	81					6.59968	-5.07086	Africa/Abidjan	1217
+		Zanakaha		CI	90					8.70167	-5.53533	Africa/Abidjan	1208
+		Zakoa		CI	95					6.19962	-6.2397	Africa/Abidjan	1201
+		Zahara de los Atunes		ES	51					36.1369	-5.84591	Europe/Madrid	1200
+		Zarzecze		PL	77					50.36715	19.69591	Europe/Warsaw	1200
+zagar		Zagăr		RO	27					46.35	24.61667	Europe/Bucharest	1197
+zaguedia		Zaguédia		CI	96					6.67672	-6.42838	Africa/Abidjan	1197
+		Zarudchi		UA	24					51.77341	25.52589	Europe/Kyiv	1190
+		Za Yat Kone		MM	17					16.64705	96.02258	Asia/Yangon	1187
+		Zaherpur		BD	H					24.68214	91.17969	Asia/Dhaka	1186
+		Zamarovce		SK	06					48.91092	18.04977	Europe/Bratislava	1182
+		Zavetnoye		UA	11					45.12305	36.39965	Europe/Simferopol	1175
+		Zalesie		PL	80					50.01226	22.53262	Europe/Warsaw	1171
+		Zangakatun		AM	02					39.82233	45.04169	Asia/Yerevan	1170
+zator		Zátor		CZ	85					50.03413	17.59296	Europe/Prague	1169
+zauan		Zăuan		RO	31					47.22495	22.66328	Europe/Bucharest	1163
+		Zaragoza		MX	05					17.00906	-91.64033	America/Mexico_City	1163
+		Zaitseve		UA	05					48.52675	38.07086	Europe/Kyiv	1162
+		Zalissia		UA	24					51.5479	24.94876	Europe/Kyiv	1159
+zavisice		Závišice		CZ	85					49.61326	18.103	Europe/Prague	1156
+		Zalha		RO	31					47.18333	23.53333	Europe/Bucharest	1152
+zaval		Zăval		RO	17					43.84717	23.84208	Europe/Bucharest	1151
+zabrusany		Zabrušany		CZ	89					50.60495	13.78748	Europe/Prague	1146
+zaryby		Záryby		CZ	88					50.22058	14.62588	Europe/Prague	1143
+		Zanikro		CI	90					7.81792	-5.29676	Africa/Abidjan	1142
+		Zacatal		MX	20					16.93982	-95.20312	America/Mexico_City	1141
+zakrzow		Zakrzów		PL	77					49.82558	19.64973	Europe/Warsaw	1133
+		Zarrendorf		DE	12					54.23689	13.10094	Europe/Berlin	1127
+		Zamora		MX	30					18.58101	-95.48361	America/Mexico_City	1127
+zabieniec		Żabieniec		PL	78					52.05856	21.04817	Europe/Warsaw	1126
+zapotan		Zapotán		MX	18					21.08789	-104.86268	America/Mazatlan	1125
+		Zapote de Cestau		MX	11					20.48372	-101.67539	America/Mexico_City	1125
+		Zarzecze		PL	83					49.71932	19.17526	Europe/Warsaw	1121
+		Zapotanito		MX	18					21.30514	-104.60931	America/Mazatlan	1116
+		Zapote de Palomas		MX	11					20.58444	-101.115	America/Mexico_City	1108
+zarki		Zarkī		IR	42					36.35685	59.64557	Asia/Tehran	1107
+		Zarszyn		PL	80					49.58178	22.01283	Europe/Warsaw	1101
+		Zarih		UA	18					49.81295	32.65603	Europe/Kyiv	1100
+		Zaliznychne		UA	26					47.64855	36.16715	Europe/Kyiv	1099
+		Zacate Colorado Segundo (Fraternidad)		MX	30					18.68333	-95.97111	America/Mexico_City	1099
+		Zambla		ML	06					10.24245	-6.98682	Africa/Abidjan	1099
+		Zaitseve		UA	04					48.42832	35.6728	Europe/Kyiv	1095
+		Zaafrane		TN	31					33.44269	8.92065	Africa/Tunis	1094
+		Zagra		ES	51					37.25561	-4.16905	Europe/Madrid	1092
+		Zadnistryanske		UA	06					49.18532	24.69126	Europe/Kyiv	1088
+		Zavadka		UA	25					48.787	23.12673	Europe/Kyiv	1087
+zavoiu		Zăvoiu		RO	16					44.66038	25.4035	Europe/Bucharest	1076
+		Zacualpa		MX	05					15.16831	-92.62694	America/Mexico_City	1076
+		Zaporizhzhya		UA	26					47.15214	35.74246	Europe/Kyiv	1073
+		Zacapala		MX	21					18.59415	-98.06583	America/Mexico_City	1071
+		Zapote de Barajas		MX	11					20.37548	-101.69991	America/Mexico_City	1069
+		Zalesye		UA	11					44.88687	34.10168	Europe/Simferopol	1063
+		Zapotillo de Mogotes		MX	11					20.37871	-101.24883	America/Mexico_City	1057
+		Zagavia		RO	23					47.41911	26.8979	Europe/Bucharest	1056
+zall-dardhe		Zall-Dardhë		AL	41					41.80667	20.33611	Europe/Tirane	1051
+		Zamora		MX	26					29.26158	-110.88627	America/Hermosillo	1049
+		Za Hung		VN	48					15.89226	107.67665	Asia/Ho_Chi_Minh	1048
+		Zapoapan de Amapan		MX	30					18.23753	-95.18376	America/Mexico_City	1043
+zahorovice		Záhorovice		CZ	90					49.02266	17.77922	Europe/Prague	1037
+		Zacamulpa		MX	13					20.00583	-99.25694	America/Mexico_City	1034
+		Zagersdorf		AT	01					47.76471	16.51382	Europe/Vienna	1027
+		Zaton		HR	03					42.69083	18.03806	Europe/Zagreb	1024
+		Zangberg		DE	02					48.2748	12.42311	Europe/Berlin	1021
+		Zasip		SI	03					46.39284	14.10869	Europe/Ljubljana	1019
+		Zaporizke		UA	04					47.6472	33.81143	Europe/Kyiv	1017
+zarech'ye		Zarech’ye		RU	25					53.73078	35.63246	Europe/Moscow	1013
+		Zaperedillia		UA	25					48.47727	23.50783	Europe/Kyiv	1011
+		Zacalaca		MX	23					20.0624	-88.59606	America/Cancun	1010
+		Zabukovica		SI	N5					46.21408	15.15954	Europe/Ljubljana	1009
+		Zarlardinge		BE	VLG					50.76214	3.8285	Europe/Brussels	1008
+		Zaborze		PL	83					49.87279	18.8037	Europe/Warsaw	1005
+zanka		Zánka		HU	23					46.87146	17.68473	Europe/Budapest	1003
+		Zaleszany		PL	80					50.64799	21.89069	Europe/Warsaw	1000
+		Zatory		PL	78					52.59929	21.18258	Europe/Warsaw	970
+		Zawidz		PL	78					52.82745	19.87367	Europe/Warsaw	956
+zabor		Zabór		PL	76					51.95194	15.71676	Europe/Warsaw	950
+zarnow		Żarnów		PL	74					51.24607	20.17476	Europe/Warsaw	870
+		Zaccanopoli		IT	03					38.66548	15.92874	Europe/Rome	779
+		Zapatero		PE	22					-6.531	-76.49134	America/Lima	766
+zall-rec		Zall-Reç		AL	41					41.87611	20.32	Europe/Tirane	681
+		Zagvozd		HR	15					43.3975	17.05694	Europe/Zagreb	640
+		Zacualpan		MX	30					20.43332	-98.3483	America/Mexico_City	633
+		Zakrzew		PL	75					50.89004	22.59115	Europe/Warsaw	630
+		Zautla		MX	21					19.71475	-97.67146	America/Mexico_City	614
+zarza de montanchez		Zarza de Montánchez		ES	57					39.25756	-6.03248	Europe/Madrid	608
+		Zambrone		IT	03					38.69878	15.98982	Europe/Rome	558
+		Zarzuela del Pinar		ES	55					41.26018	-4.18457	Europe/Madrid	553
+		Zarzuela del Monte		ES	55					40.80888	-4.33613	Europe/Madrid	510
+		Zadzim		PL	74					51.77666	18.84928	Europe/Warsaw	500
+		Zavattarello		IT	09					44.86766	9.26662	Europe/Rome	500
+		Zarra		ES	60					39.09175	-1.07532	Europe/Madrid	442
+zaluski		Załuski		PL	78					52.51152	20.52864	Europe/Warsaw	402
+		Zapotillo		PA	10					8.00719	-81.50917	America/Panama	375
+		Zambrana		ES	59					42.66102	-2.87909	Europe/Madrid	367
+		Zakrzew		PL	78					51.44095	21.00105	Europe/Warsaw	339
+		Zadvarje		HR	15					43.43139	16.88972	Europe/Zagreb	289
+		Zazuar		ES	55					41.69528	-3.55451	Europe/Madrid	269
+		Zarza de Tajo		ES	54					40.01591	-3.12877	Europe/Madrid	267
+		Zagorska Sela		HR	07					46.09694	15.635	Europe/Zagreb	263
+		Zarzuela		ES	54					40.25902	-2.11034	Europe/Madrid	262
+zarraton		Zarratón		ES	27					42.51649	-2.88094	Europe/Madrid	248
+		Zaorejas		ES	54					40.76209	-2.2012	Europe/Madrid	195
+zamayon		Zamayón		ES	55					41.14861	-5.83054	Europe/Madrid	190
+zafra de zancara		Zafra de Záncara		ES	54					39.89203	-2.55786	Europe/Madrid	169
+zapardiel de la canada		Zapardiel de la Cañada		ES	55					40.60648	-5.33791	Europe/Madrid	157
+zakanje		Žakanje		HR	05					45.60992	15.33706	Europe/Zagreb	142
+		Zamarra		ES	55					40.51893	-6.45248	Europe/Madrid	136
+		Zafrilla		ES	54					40.2	-1.61667	Europe/Madrid	126
+		Zael		ES	55					42.10587	-3.82623	Europe/Madrid	126
+		Zapardiel de la Ribera		ES	55					40.35554	-5.32826	Europe/Madrid	123
+		Zarapicos		ES	55					41.0383	-5.84526	Europe/Madrid	111
+zavrc		Zavrč		SI	E9					46.39048	16.05004	Europe/Ljubljana	73
+		Zarzuela de Jadraque		ES	54					41.06838	-3.04436	Europe/Madrid	49
+		Zarzosa		ES	27					42.18294	-2.34297	Europe/Madrid	14
+zalmah al `ulya		Z̧almah al ‘Ulyā		YE	23					14.1023	44.09404	Asia/Aden	0
+zarajah		Zarājah		YE	11					14.86692	44.37868	Asia/Aden	0
+zabah		Z̧abah		YE	11					14.49052	44.13108	Asia/Aden	0
+		Zakhim		YE	20					14.29496	44.68504	Asia/Aden	0
+zav'yalovo		Zav’yalovo		RU	80					56.79196	53.37612	Europe/Samara	0
+		Zaturtsi		UA	24					50.78224	24.85036	Europe/Kyiv	0
+		Zabrody		UA	24					51.66675	24.60284	Europe/Kyiv	0
+		Zabolottsi		UA	15					50.03233	24.9746	Europe/Kyiv	0
+		Zalesie		PL	75					52.03743	23.3636	Europe/Warsaw	0
+zavaline		Zavalinë		AL	43					40.98083	20.28083	Europe/Tirane	0
+		Zapod		AL	47					42.05056	20.5525	Europe/Tirane	0
+zagubica		Žagubica		RS	SE					44.19685	21.78838	Europe/Belgrade	0
+zabari		Žabari		RS	SE					44.35611	21.215	Europe/Belgrade	0
+zaybak		Zaybāk		AF	01					36.52947	71.3441	Asia/Kabul	0
+zamto kelay		Zamtō Kêlay		AF	23					32.3726	66.17708	Asia/Kabul	0
+		Zaindainxoi		CN	14					31.85	93.66667	Asia/Shanghai	0
+zargaran		Zargarān		AF	13					34.78764	69.05878	Asia/Kabul	0
+		Zarbdor Shaharchasi		UZ	15					40.08083	68.16454	Asia/Samarkand	0
+		Zafarobod Shaharchasi		UZ	15					40.38903	67.82169	Asia/Samarkand	0
+		Zafarobod		TJ	03					40.17603	68.84679	Asia/Dushanbe	0
+		Zaoqiang		CN	10					37.51177	115.72523	Asia/Shanghai	0
+		Zanhuang		CN	10					37.65813	114.38647	Asia/Shanghai	0
+		Zagunao		CN	32					31.44618	103.17662	Asia/Shanghai	0
+		Zakirai		NG	29					12.10033	8.88524	Africa/Lagos	0
+		Zagnanado		BJ	18					7.22097	2.38335	Africa/Porto-Novo	0
+		Zas		ES	58					43.09885	-8.91558	Europe/Madrid	0
+zaldivia		Zaldibia		ES	59					43.0372	-2.1506	Europe/Madrid	0
+		Zaldibar		ES	59					43.16667	-2.53333	Europe/Madrid	0
+		Zapotal		CR	03					10.0	-85.3	America/Costa_Rica	0
+		Zambi		EC	12					-3.91445	-79.53616	America/Guayaquil	0
+		Zawit Al Bour		MA	09					30.67478	-8.17424	Africa/Casablanca	0
+		Zatyshne		UA	04					48.20509	34.24611	Europe/Kyiv	0
+		Zasluchne		UA	09					49.66325	26.77169	Europe/Kyiv	0
+		Zainsk		RU	73					55.28359	51.99865	Europe/Moscow	0

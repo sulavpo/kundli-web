@@ -1,0 +1,24 @@
+		Zvishavane		ZW	08					-20.32674	30.06648	Africa/Harare	59717
+		Zvyahel		UA	27					50.59141	27.60884	Europe/Kyiv	55925
+		Zvolen		SK	01					48.57442	19.15324	Europe/Bratislava	39844
+		Zverevo		RU	61					48.02708	40.12305	Europe/Moscow	24978
+zvecan		Zvečan		XK	10097358					42.9075	20.84028	Europe/Belgrade	17000
+		Zvenyhorodka		UA	01					49.07765	30.96074	Europe/Kyiv	16490
+		Zvenigorod		RU	47					55.73401	36.85918	Europe/Moscow	16395
+		Zvenigovo		RU	45					55.97484	48.0178	Europe/Moscow	12484
+zvezdnyy		Zvëzdnyy		RU	90					57.7325	56.31472	Asia/Yekaterinburg	9800
+		Zvornik		BA	02					44.38605	19.10247	Europe/Sarajevo	8026
+zvoristea		Zvoriştea		RO	34					47.83333	26.28333	Europe/Bucharest	6275
+zvezdnyy gorodok		Zvëzdnyy Gorodok		RU	47					55.87794	38.11262	Europe/Moscow	5622
+zvecka		Zvečka		RS	SE					44.64025	20.16432	Europe/Belgrade	5321
+		Zvirynets		UA	12					50.41626	30.5492	Europe/Kyiv	4500
+		Zverinogolovskoye		RU	40					54.45397	64.85242	Asia/Yekaterinburg	4400
+		Zvole		CZ	88					49.93466	14.41769	Europe/Prague	1964
+		Zvanivka		UA	05					48.81204	38.07797	Europe/Kyiv	1345
+		Zvenyhorod		UA	15					49.73626	24.24904	Europe/Kyiv	1200
+zvezdnyy		Zvëzdnyy		RU	20					56.7492	106.4799	Asia/Irkutsk	1200
+		Zvenyhorodka		UA	10					48.61935	33.13631	Europe/Kyiv	1108
+zvoncin		Zvončín		SK	07					48.4007	17.50648	Europe/Bratislava	1039
+		Zvirove		UA	05					48.25057	37.12879	Europe/Kyiv	1037
+		Zvony		RU	60					56.62409	28.81604	Europe/Moscow	0
+		Zvezdara		RS	SE					44.77465	20.53207	Europe/Belgrade	0

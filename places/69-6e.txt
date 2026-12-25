@@ -1,0 +1,535 @@
+		Incheon		KR	12					37.45646	126.70515	Asia/Seoul	3015482
+		Indore		IN	35					22.71792	75.8333	Asia/Kolkata	1994397
+		Indianapolis		US	IN					39.76838	-86.15804	America/Indiana/Indianapolis	887642
+		Indaiatuba		BR	27					-23.08842	-47.2119	America/Sao_Paulo	256223
+		Insein		MM	17					16.88874	96.10257	Asia/Yangon	247675
+		Inisa		NG	42					7.84855	4.32981	Africa/Lagos	164161
+		Industrialnyi		UA	07					49.95458	36.36915	Europe/Kyiv	157900
+		Ingombota		AO	20					-8.81806	13.22889	Africa/Luanda	144911
+		Inezgane		MA	09					30.35535	-9.53639	Africa/Casablanca	142320
+		Inazawa		JP	01					35.25	136.78333	Asia/Tokyo	134751
+inegol		İnegol		TR	16					40.07806	29.51333	Europe/Istanbul	133959
+		Innsbruck		AT	07					47.26266	11.39454	Europe/Vienna	132493
+		Indramayu		ID	30					-6.32639	108.32	Asia/Jakarta	123263
+		Ingolstadt		DE	02					48.76508	11.42372	Europe/Berlin	120658
+		International City		AE	03					25.16383	55.40987	Asia/Dubai	120000
+		Independence		US	MO					39.09112	-94.41551	America/Chicago	117255
+		Inkisi		CD	08					-5.13122	15.0541	Africa/Kinshasa	115317
+		Inglewood		US	CA					33.96168	-118.35313	America/Los_Angeles	111666
+		Inzai		JP	04					35.83479	140.16361	Asia/Tokyo	105463
+inda silase		Inda Silasē		ET	53					14.10307	38.28289	Africa/Addis_Ababa	100100
+		Inhambane		MZ	03					-23.865	35.38333	Africa/Maputo	95388
+		Inagi		JP	40					35.63295	139.49967	Asia/Tokyo	93151
+		Indio		US	CA					33.7207	-116.21677	America/Los_Angeles	87533
+inowroclaw		Inowrocław		PL	73					52.79886	18.26387	Europe/Warsaw	77597
+		Inuyama		JP	01					35.37995	136.94295	Asia/Tokyo	73995
+		Indaial		BR	26					-26.89778	-49.23167	America/Sao_Paulo	70900
+		Inaruwa		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.60675	87.1478	Asia/Kathmandu	70093
+		Indang		PH	40					14.19528	120.87694	Asia/Manila	70092
+		Inongo		CD	24					-1.9275	18.2881	Africa/Kinshasa	68852
+		Ina		JP	26					35.82756	137.95378	Asia/Tokyo	68177
+		Inhulets		UA	04					47.7301	33.25189	Europe/Kyiv	62173
+		Invercargill		NZ	F8					-46.4	168.35	Pacific/Auckland	58000
+		Inada		JP	14					36.43333	140.51667	Asia/Tokyo	53502
+		Inhumas		BR	29					-16.35778	-49.49611	America/Sao_Paulo	52204
+		Inabanga		PH	07					10.0307	124.0671	Asia/Manila	48534
+		Inverness		GB	SCT					57.47908	-4.22398	Europe/London	47790
+		Injibara		ET	46					11.0	36.91667	Africa/Addis_Ababa	47500
+		Inashiki		JP	14					35.95633	140.32356	Asia/Tokyo	46994
+		Inabe		JP	23					35.11344	136.57205	Asia/Tokyo	44973
+		Innisfil		CA	08					44.30011	-79.64964	America/Toronto	43326
+		Indralaya		ID	32					-3.25249	104.67555	Asia/Jakarta	42498
+		Inhambupe		BR	05					-11.78444	-38.35306	America/Bahia	40333
+ingeniero pablo nogues		Ingeniero Pablo Nogués		AR	01					-34.47775	-58.70652	America/Argentina/Buenos_Aires	38470
+		Indi		IN	19					17.17735	75.9526	Asia/Kolkata	38217
+		Indian Trail		US	NC					35.07681	-80.66924	America/New_York	37073
+		Inver Grove Heights		US	MN					44.84802	-93.04272	America/Chicago	34857
+		In Salah		DZ	IS					27.19678	2.47913	Africa/Algiers	32518
+		Inta		RU	34					66.03169	60.16594	Europe/Moscow	32080
+inseno		Insēno		ET	55					8.06667	38.46667	Africa/Addis_Ababa	30500
+incirli		İncirli		TR	68					39.98431	32.84317	Europe/Istanbul	30440
+		Inami		JP	13					34.74807	134.91284	Asia/Tokyo	30268
+		Infernetto		IT	07					41.73456	12.36159	Europe/Rome	29838
+		Ingenio		ES	53					27.91855	-15.43433	Atlantic/Canary	29319
+		Inca		ES	07					39.7211	2.91093	Europe/Madrid	29308
+		Inkhil		SY	06					33.01809	36.12828	Asia/Damascus	29076
+		Inozemtsevo		RU	70					44.09264	43.09113	Europe/Moscow	28779
+inaja		Inajá		BR	30					-8.90167	-37.82389	America/Recife	27488
+		Independence		US	KY					38.94312	-84.54411	America/New_York	26819
+indapur		Indāpur		IN	16					18.3	73.25	Asia/Kolkata	26752
+		Indre By		DK	17					55.67772	12.57302	Europe/Copenhagen	26223
+		Innoshima		JP	11					34.28333	133.18333	Asia/Tokyo	26141
+		Inner Huai Khwang		TH	40					13.78152	100.58382	Asia/Bangkok	25879
+indapur		Indāpur		IN	16					18.11529	75.02885	Asia/Kolkata	25515
+		Ingelheim am Rhein		DE	08					49.97078	8.05883	Europe/Berlin	24998
+		Inkster		US	MI					42.2942	-83.30993	America/Detroit	24672
+ingija		Inđija		RS	VO					45.04816	20.08165	Europe/Belgrade	24450
+independencia		Independência		BR	06					-5.39639	-40.30861	America/Fortaleza	24024
+		Injambakkam		IN	25					12.9162	80.2488	Asia/Kolkata	23346
+		Indargarh		IN	35					25.9109	78.56193	Asia/Kolkata	23045
+		Inglewood-Finn Hill		US	WA					47.72049	-122.23167	America/Los_Angeles	22707
+		Inhapim		BR	15					-19.54917	-42.12	America/Sao_Paulo	22692
+		Ino		JP	20					33.55	133.43333	Asia/Tokyo	22155
+intich'o		Intich’o		ET	53					14.27889	39.15	Africa/Addis_Ababa	21800
+		Indabaguna		ET	53					13.94944	38.18417	Africa/Addis_Ababa	21400
+		Inopacan		PH	08					10.4997	124.7405	Asia/Manila	21389
+		Ingabu		MM	03					17.81192	95.27044	Asia/Yangon	19876
+		Inza		RU	81					53.85342	46.3513	Europe/Ulyanovsk	19737
+incirliova		İncirliova		TR	09					37.85222	27.72361	Europe/Istanbul	18572
+		Inhapi		BR	02					-9.22139	-37.74861	America/Maceio	18392
+		Inam Maniyachi		IN	25					9.17056	77.85115	Asia/Kolkata	18258
+		Indiaroba		BR	28					-11.51917	-37.51167	America/Maceio	18149
+inga		Ingá		BR	17					-7.28083	-35.60444	America/Fortaleza	17692
+		Indri		IN	10					29.87999	77.05972	Asia/Kolkata	17487
+		Indergarh		IN	36					26.93521	79.6712	Asia/Kolkata	17366
+		Indiara		BR	29					-17.13806	-49.98806	America/Sao_Paulo	17061
+		Innere Stadt		AT	09					48.20906	16.37135	Europe/Vienna	16450
+		Inokashira		JP	40					35.69313	139.5834	Asia/Tokyo	15853
+		Indianola		US	IA					41.35805	-93.55744	America/Chicago	15467
+		Inhuma		BR	20					-6.66833	-41.70778	America/Fortaleza	15319
+		Inokura		JP	07					33.80101	130.68422	Asia/Tokyo	15080
+		Ingleburn		AU	02					-34.0	150.86667	Australia/Sydney	14994
+		Inala		AU	04					-27.59715	152.97432	Australia/Brisbane	14840
+		Inverurie		GB	SCT					57.28446	-2.37736	Europe/London	14660
+		Ingleby Greenhow		GB	ENG					54.44983	-1.10687	Europe/London	14608
+		Indiana		US	PA					40.62146	-79.15253	America/New_York	14100
+		Inawashiro		JP	08					37.56667	140.11667	Asia/Tokyo	13810
+intibuca		Intibucá		HN	10					14.31226	-88.17608	America/Tegucigalpa	13741
+		Inba		JP	04					35.77549	140.2022	Asia/Tokyo	13731
+		Ingersoll		CA	08					43.03339	-80.88302	America/Toronto	13693
+		Inskoy		RU	29					54.4297	86.44	Asia/Novokuznetsk	13326
+		Inderbor		KZ	06					48.55	51.78333	Asia/Atyrau	13254
+		Inhassoro		MZ	03					-21.53472	35.20222	Africa/Maputo	13122
+		Inbawhkon		MM	11					20.4459	96.89594	Asia/Yangon	12481
+		Inverell		AU	02					-29.77403	151.11166	Australia/Sydney	12057
+		Indooroopilly		AU	04					-27.50302	152.97518	Australia/Brisbane	11987
+		Inhangapi		BR	16					-1.42972	-47.91972	America/Belem	11861
+		Inyonga		TZ	29					-6.71667	32.06667	Africa/Dar_es_Salaam	11790
+		Inhaminga		MZ	05					-18.41528	35.0225	Africa/Maputo	11564
+		Inatori		JP	37					34.77574	139.04087	Asia/Tokyo	11488
+		Ince-in-Makerfield		GB	ENG					53.53333	-2.61667	Europe/London	11185
+		Indaw		MM	10					24.22052	96.14232	Asia/Yangon	10706
+		Inn Taing		MM	17					17.1153	96.3228	Asia/Yangon	10675
+		Ingelmunster		BE	VLG					50.92081	3.25571	Europe/Brussels	10603
+ingeniero guillermo n. juarez		Ingeniero Guillermo N. Juárez		AR	09					-23.89861	-61.85502	America/Argentina/Cordoba	10357
+		Inzhavino		RU	72					52.31976	42.49154	Europe/Moscow	10278
+		Induno Olona		IT	09					45.84571	8.84056	Europe/Rome	10258
+		Inkerman		UA	20					44.61391	33.6098	Europe/Simferopol	10204
+		Inwood		US	NY					40.86566	-73.9268	America/New_York	10082
+		Ineu		RO	02					46.43372	21.84048	Europe/Bucharest	10051
+		Inanda		ZA	02					-29.61392	30.92816	Africa/Johannesburg	10032
+		Inzari		PK	03					34.66879	71.3888	Asia/Karachi	10000
+		Inayauan		PH	06					9.9005	122.434	Asia/Manila	9963
+		Indianola		US	MS					33.45095	-90.65509	America/Chicago	9943
+inebolu		İnebolu		TR	37					41.97893	33.76012	Europe/Istanbul	9935
+		Initao		PH	10					8.49972	124.30389	Asia/Manila	9922
+		Inwood		US	NY					40.62205	-73.7468	America/New_York	9792
+		Ingleside		US	TX					27.8778	-97.21166	America/Chicago	9695
+inacio martins		Inácio Martins		BR	18					-25.57111	-51.07889	America/Sao_Paulo	9670
+		Indwe		ZA	05					-31.46667	27.33333	Africa/Johannesburg	9505
+		Inharrime		MZ	03					-24.47694	35.03028	Africa/Maputo	9415
+		Independence		US	OR					44.85123	-123.18677	America/Los_Angeles	9227
+ingore		Ingoré		GW	06					12.40528	-15.7975	Africa/Bissau	9189
+intorsura buzaului		Întorsura Buzăului		RO	15					45.68333	26.03333	Europe/Bucharest	9026
+		Independence		US	KS					37.22424	-95.70831	America/Chicago	8958
+		Insar		RU	46					53.86722	44.36915	Europe/Moscow	8837
+		Incline Village		US	NV					39.2513	-119.97297	America/Los_Angeles	8777
+inekar		Inékar		ML	12070577					15.95944	3.14111	Africa/Bamako	8714
+		Ingle Farm		AU	05					-34.83333	138.63333	Australia/Adelaide	8679
+		In Buri		TH	33					15.00731	100.32529	Asia/Bangkok	8586
+		Inverigo		IT	09					45.73795	9.21836	Europe/Rome	8475
+		Indian Harbour Beach		US	FL					28.1489	-80.58839	America/New_York	8471
+inocencia		Inocência		BR	11					-19.72556	-51.93	America/Campo_Grande	8404
+		Inyati		ZW	06					-19.67563	28.84687	Africa/Harare	8402
+		Intendente Alvear		AR	11					-35.23468	-63.59209	America/Argentina/Salta	8295
+		Ingeniero Jacobacci		AR	16					-41.3292	-69.55015	America/Argentina/Salta	8088
+ingre		Ingré		FR	24					47.91995	1.82778	Europe/Paris	8001
+		Innaloo		AU	08					-31.89272	115.79508	Australia/Perth	7999
+		Inzago		IT	09					45.53991	9.48343	Europe/Rome	7973
+		Ingenbohl		CH	SZ					46.9988	8.61529	Europe/Zurich	7967
+		Inami		JP	43					33.80914	135.22052	Asia/Tokyo	7949
+		Inonu		TR	35					38.53283	27.05639	Europe/Istanbul	7881
+		Inakadate		JP	03					40.63096	140.55471	Asia/Tokyo	7766
+		Inden		DE	07					50.84306	6.36004	Europe/Berlin	7683
+		Innisfail		CA	01					52.02688	-113.95071	America/Edmonton	7672
+		Inner Harbour		CA	08					44.2379	-76.48351	America/Toronto	7600
+		Inverness		US	IL					42.11808	-88.09619	America/Chicago	7583
+		Indargarh		IN	24					25.72816	76.19036	Asia/Kolkata	7444
+		Independent Hill		US	VA					38.63595	-77.43776	America/New_York	7419
+		Inimutaba		BR	15					-18.72917	-44.36056	America/Sao_Paulo	7371
+		Inveruno		IT	09					45.51399	8.84954	Europe/Rome	7342
+		Interlaken		US	CA					36.95134	-121.73384	America/Los_Angeles	7321
+insuratei		Însurăţei		RO	08					44.91667	27.6	Europe/Bucharest	7309
+		Inconfidentes		BR	15					-22.31694	-46.32778	America/Sao_Paulo	7301
+inirida		Inírida		CO	15					3.86528	-67.92389	America/Bogota	7298
+		Independencia		MX	17					18.87716	-99.12237	America/Mexico_City	7282
+		Inverness		US	FL					28.83582	-82.33037	America/New_York	7233
+		Inlet Centre		CA	02					49.27611	-122.84538	America/Vancouver	7232
+		Independence		US	OH					41.36866	-81.6379	America/New_York	7135
+		Inari		FI	19					68.90596	27.02881	Europe/Helsinki	7049
+		In Guezzam		DZ	IG					19.57361	5.76806	Africa/Algiers	7045
+		Inda Chhoi		IN	10					29.64042	75.79041	Asia/Kolkata	7000
+		Indaparapeo		MX	16					19.78967	-100.96851	America/Mexico_City	6791
+		Insaca		MZ	07					-15.19783	35.87091	Africa/Maputo	6668
+		Inayagan		PH	07					10.23478	123.769	Asia/Manila	6610
+		Inverness Highlands South		US	FL					28.80055	-82.3371	America/New_York	6542
+		Indre Arna		NO	46					60.41768	5.47087	Europe/Oslo	6536
+		Ingeniero Luis A. Huergo		AR	16					-39.07146	-67.2379	America/Argentina/Salta	6483
+independencia		Independência		BR	23					-27.83333	-54.18833	America/Sao_Paulo	6427
+		Inwood		US	FL					28.03697	-81.76508	America/New_York	6403
+		Indaiabira		BR	15					-15.49167	-42.19722	America/Sao_Paulo	6346
+		Inglewood		CA	01					53.56203	-113.53598	America/Edmonton	6255
+inhauma		Inhaúma		BR	15					-19.49111	-44.38972	America/Sao_Paulo	6239
+		Indian River Estates		US	FL					27.36449	-80.30977	America/New_York	6220
+		Inniswold		US	LA					30.40491	-91.08344	America/Chicago	6180
+indianopolis		Indianópolis		BR	15					-19.03861	-47.91694	America/Sao_Paulo	6171
+		International Falls		US	MN					48.60105	-93.41098	America/Chicago	6158
+		Indiantown		US	FL					27.02728	-80.48561	America/New_York	6083
+		Independence		US	IA					42.4686	-91.88934	America/Chicago	6028
+inaciolandia		Inaciolândia		BR	29					-18.48806	-49.98722	America/Sao_Paulo	5954
+		Ingelfingen		DE	01					49.30028	9.65303	Europe/Berlin	5914
+		Infantes		ES	54					38.73669	-3.01219	Europe/Madrid	5835
+		Ingenio		PR	137					18.44217	-66.226	America/Puerto_Rico	5664
+		Indian Hills		US	NV					39.08602	-119.78407	America/Los_Angeles	5627
+		Ingatestone		GB	ENG					51.67027	0.38359	Europe/London	5620
+incek		İncek		TR	68					39.80701	32.69816	Europe/Istanbul	5578
+inoenue		İnönü		TR	78					37.31667	33.76667	Europe/Istanbul	5552
+		Inglewood		AU	08					-31.91663	115.8798	Australia/Perth	5529
+		Inahiri		CI	76					5.14007	-6.21354	Africa/Abidjan	5500
+inga		Ingå		FI	01					60.04587	24.00459	Europe/Helsinki	5416
+		Intendente		PT	14					38.72212	-9.13539	Europe/Lisbon	5392
+		Inawayan		PH	11					6.96083	125.47333	Asia/Manila	5345
+		Infanta		PH	40					14.74495	121.64953	Asia/Manila	5321
+		Indian Wells		US	CA					33.71791	-116.34311	America/Los_Angeles	5289
+		Inverloch		AU	07					-38.62659	145.7226	Australia/Melbourne	5257
+		Inverkeithing		GB	SCT					56.03297	-3.39555	Europe/London	5220
+		Indiana		BR	27					-22.17444	-51.25167	America/Sao_Paulo	5090
+		Interlaken		CH	BE					46.68387	7.86638	Europe/Zurich	5067
+		Ingazeira		BR	30					-8.63333	-38.65	America/Recife	4959
+		Independence and Mango Creek		BZ	05					16.5344	-88.41878	America/Belize	4878
+independenta		Independenţa		RO	18					45.48333	27.75	Europe/Bucharest	4728
+		Ingeniero Luiggi		AR	11					-35.38847	-64.46737	America/Argentina/Salta	4671
+		Indipur		IN	21					20.66067	85.52475	Asia/Kolkata	4656
+		Incisa in Val d'Arno		IT	16					43.6548	11.44901	Europe/Rome	4566
+		Ingham		AU	04					-18.64552	146.16248	Australia/Brisbane	4557
+		Indpur		IN	11					32.15279	75.72693	Asia/Kolkata	4534
+indianopolis		Indianópolis		BR	18					-23.47639	-52.69611	America/Sao_Paulo	4448
+		In Zghmir		DZ	34					27.09684	-0.11477	Africa/Algiers	4442
+		Incourt		BE	WAL					50.69151	4.79816	Europe/Brussels	4395
+		Inzer		RU	08					54.2167	57.5556	Asia/Yekaterinburg	4388
+		Indian Mountain Lake		US	PA					41.00314	-75.50824	America/New_York	4372
+		Ingersheim		FR	44					48.09803	7.30308	Europe/Paris	4368
+		Iniesta		ES	54					39.43333	-1.75	Europe/Madrid	4352
+		Inzell		DE	02					47.76302	12.75146	Europe/Berlin	4320
+inarcs		Inárcs		HU	16					47.262	19.327	Europe/Budapest	4262
+		Indian River Shores		US	FL					27.7167	-80.38422	America/New_York	4156
+		Inglewood		CA	01					51.03924	-114.02195	America/Edmonton	4130
+		Indian Rocks Beach		US	FL					27.8753	-82.85122	America/New_York	4113
+		Inning am Ammersee		DE	02					48.07636	11.15232	Europe/Berlin	4111
+		Ingwiller		FR	44					48.87284	7.4798	Europe/Paris	4098
+		Ingiri		GE	71					42.49632	41.81218	Asia/Tbilisi	4049
+indiapora		Indiaporã		BR	27					-19.98	-50.28972	America/Sao_Paulo	4035
+		Inderka		RU	57					53.24846	46.25823	Europe/Moscow	4031
+inoenue		Inönü		TR	84					40.33209	42.59219	Europe/Istanbul	4010
+		Ineu		RO	05					47.08333	22.11667	Europe/Bucharest	4007
+		Independencia		PE	15					-11.99	-77.04583	America/Lima	3987
+		Ingoldmells		GB	ENG					53.19414	0.33358	Europe/London	3975
+		Inglewood		NZ	F9					-39.15824	174.1802	Pacific/Auckland	3960
+		Invergordon		GB	SCT					57.6886	-4.16745	Europe/London	3930
+		Indre		FR	52					47.2	-1.66667	Europe/Paris	3897
+independenta		Independenţa		RO	41					44.28333	27.15	Europe/Bucharest	3863
+		Indian Head		US	MD					38.59971	-77.15643	America/New_York	3857
+		Indian Head Park		US	IL					41.77031	-87.90228	America/Chicago	3824
+		Innere Stadt		AT	06					47.0665	15.44051	Europe/Vienna	3818
+		Inriville		AR	05					-32.94413	-62.22983	America/Argentina/Cordoba	3778
+		Institution Hill		SG						1.30049	103.83257	Asia/Singapore	3760
+		Independence		US	MN					45.02524	-93.70746	America/Chicago	3741
+		Indian River		CA	02					49.32262	-122.96117	America/Vancouver	3684
+		Ineangan		PH	02					16.3181	121.093	Asia/Manila	3670
+inubia paulista		Inúbia Paulista		BR	27					-21.76972	-50.96194	America/Sao_Paulo	3615
+		Inanam		MY	16					5.9922	116.1321	Asia/Kuching	3604
+		Inzing		AT	07					47.2737	11.19751	Europe/Vienna	3566
+intipuca		Intipucá		SV	07					13.19694	-88.05444	America/El_Salvador	3540
+		Invorio		IT	12					45.75679	8.48741	Europe/Rome	3510
+		Indianola		US	WA					47.74704	-122.52569	America/Los_Angeles	3500
+		Insrom		ID	36					-1.14473	136.03134	Asia/Jayapura	3452
+		Invermere		CA	02					50.51666	-116.03538	America/Edmonton	3391
+		Indulang		PH	10					8.09028	124.58444	Asia/Manila	3387
+		Incekum		TR	07					36.64434	31.73522	Europe/Istanbul	3345
+		India Hook		US	SC					35.00737	-81.02174	America/New_York	3328
+		Ingalls Park		US	IL					41.52253	-88.04283	America/Chicago	3314
+		Ingram		US	PA					40.44618	-80.06755	America/New_York	3281
+inwald		Inwałd		PL	77					49.86355	19.39276	Europe/Warsaw	3254
+		Inuvik		CA	13					68.36166	-133.72817	America/Inuvik	3243
+		Inangatan		PH	08					11.25	124.4	Asia/Manila	3215
+		In Ga Lone		MM	17					16.4844	96.06002	Asia/Yangon	3166
+		Infanta		PH	01					15.8264	119.9077	Asia/Manila	3161
+independenta		Independenţa		RO	14					43.96667	28.08333	Europe/Bucharest	3145
+		Indiantown		CA	04					45.27515	-66.07847	America/Moncton	3078
+		Inverkip		GB	SCT					55.90831	-4.87051	Europe/London	3060
+		Inarajan Village		GU	IN					13.27363	144.74845	Pacific/Guam	3052
+		Invermay		AU	06					-41.42036	147.13358	Australia/Hobart	3042
+		Innerleithen		GB	SCT					55.61927	-3.06301	Europe/London	3040
+		Indian Heights		US	IN					40.42726	-86.12555	America/Indiana/Indianapolis	3011
+inza		Inzá		CO	09					2.55452	-76.06722	America/Bogota	2972
+		Inzigkofen		DE	01					48.07034	9.17998	Europe/Berlin	2961
+		Indian Hills		US	KY					38.27257	-85.66274	America/Kentucky/Louisville	2959
+		Inwood		US	WV					39.35788	-78.04	America/New_York	2954
+		Indialantic		US	FL					28.08946	-80.56561	America/New_York	2837
+		Inabaan Sur		PH	01					16.263	120.4781	Asia/Manila	2831
+		Ins		CH	BE					47.00584	7.10609	Europe/Zurich	2826
+inhisar		İnhisar		TR	11					40.04932	30.38521	Europe/Istanbul	2718
+		Inapatan		PH	05					13.3964	123.3227	Asia/Manila	2698
+		Ingonish		CA	07					46.70014	-60.36516	America/Halifax	2673
+		Insiza		ZW	07					-19.78333	29.2	Africa/Harare	2645
+		Ingoldingen		DE	01					48.02552	9.74195	Europe/Berlin	2632
+		Inzlingen		DE	01					47.58851	7.69094	Europe/Berlin	2611
+		Indian Hills		US	TX					26.21285	-97.91639	America/Chicago	2591
+ingai		Ingaí		BR	15					-21.40111	-44.91722	America/Sao_Paulo	2580
+		Inner Harbor		US	MD					39.28356	-76.6063	America/New_York	2580
+		Inicbulan		PH	40					13.82043	120.98345	Asia/Manila	2570
+		Inobulan		PH	10					8.88639	124.79472	Asia/Manila	2561
+inaja		Inajá		BR	18					-22.74917	-52.19806	America/Sao_Paulo	2536
+		Indian Springs Village		US	AL					33.35539	-86.75443	America/Chicago	2523
+intioe		Intiö		FI	17					65.01538	25.49871	Europe/Helsinki	2485
+		Innbygda		NO	34					61.31484	12.26374	Europe/Oslo	2433
+		Indian Springs		US	GA					33.24262	-83.92074	America/New_York	2413
+		Inverness Highlands North		US	FL					28.8642	-82.37688	America/New_York	2401
+		Inchenhofen		DE	02					48.51288	11.11458	Europe/Berlin	2390
+		Ingalls		US	IN					39.95699	-85.80526	America/Indiana/Indianapolis	2382
+		Ingooigem		BE	VLG					50.82013	3.43373	Europe/Brussels	2367
+		Infiernillo (Morelos de Infiernillo)		MX	16					18.2825	-101.90111	America/Mexico_City	2363
+		Ina		US	IL					38.15116	-88.90396	America/Chicago	2360
+		Insch		GB	SCT					57.34273	-2.61321	Europe/London	2320
+		Inverbervie		GB	SCT					56.84463	-2.27997	Europe/London	2310
+		Inya		RU	04					53.5044	82.6712	Asia/Barnaul	2300
+		Inman		US	SC					35.04706	-82.09011	America/New_York	2273
+		Indian Springs		US	GA					34.95785	-85.1644	America/New_York	2241
+		Innes Park		AU	04					-24.86833	152.47992	Australia/Brisbane	2238
+		Intampilan		PH	06					11.4813	122.7434	Asia/Manila	2226
+		Insheim		DE	08					49.15806	8.14722	Europe/Berlin	2203
+indiavai		Indiavaí		BR	14					-15.49444	-58.57278	America/Cuiaba	2194
+		Inwil		CH	LU					47.1253	8.34885	Europe/Zurich	2163
+insjon		Insjön		SE	23					64.4	17.48333	Europe/Stockholm	2150
+inotesti		Inotești		RO	30					44.96146	26.35782	Europe/Bucharest	2148
+insjoen		Insjön		SE	10					60.67688	15.09487	Europe/Stockholm	2141
+		Inez		US	TX					28.90388	-96.78804	America/Chicago	2098
+		Ingaung		MM	11					20.6989	96.76668	Asia/Yangon	2086
+		Inguiniel		FR	53					47.97712	-3.282	Europe/Paris	2042
+		Incisa Scapaccino		IT	12					44.80805	8.37584	Europe/Rome	2031
+incukalns		Inčukalns		LV	C7					57.09867	24.6863	Europe/Riga	2028
+		Inhulka		UA	16					47.19683	32.22748	Europe/Kyiv	2025
+inhacora		Inhacorá		BR	23					-27.88306	-54.01694	America/Sao_Paulo	2014
+insko		Ińsko		PL	87					53.43613	15.5502	Europe/Warsaw	2002
+		Inya		RU	03					50.45611	86.62667	Asia/Barnaul	2000
+		Institut		AZ	52					40.71906	46.41206	Asia/Baku	2000
+		Indian River		US	MI					45.41251	-84.61254	America/Detroit	1959
+		Introbio		IT	09					45.97387	9.44998	Europe/Rome	1954
+		Independencia		MX	05					16.08646	-92.83855	America/Mexico_City	1953
+intorsura		Întorsura		RO	17					44.11226	23.57574	Europe/Bucharest	1936
+		Ineu		RO	20					46.5453	25.76357	Europe/Bucharest	1929
+		Inchinnan		GB	SCT					55.88995	-4.43842	Europe/London	1910
+inlice		İnlice		TR	02					37.98755	38.43333	Europe/Istanbul	1851
+		Ingrave		GB	ENG					51.60416	0.34058	Europe/London	1846
+		Industry		US	PA					40.26451	-79.79227	America/New_York	1846
+		Inola		US	OK					36.15121	-95.50942	America/Chicago	1834
+		Ingram		US	TX					30.07743	-99.24032	America/Chicago	1822
+		Inukjuak		CA	10					58.45468	-78.10139	America/Toronto	1821
+		Inkerman		US	PA					41.29897	-75.81269	America/New_York	1819
+		Independence		US	LA					30.63551	-90.50335	America/Chicago	1810
+inagbehio		Inagbéhio		CI	95					5.79262	-6.10723	Africa/Abidjan	1792
+		Industry		US	PA					40.64451	-80.41618	America/New_York	1791
+		Infiesto		ES	34					43.34821	-5.36407	Europe/Madrid	1789
+		Ingleton		GB	ENG					54.15392	-2.46849	Europe/London	1772
+		Invergowrie		GB	SCT					56.46111	-3.06158	Europe/London	1770
+		Ingelstad		SE	12					56.75	14.91667	Europe/Stockholm	1762
+		Indios		PR	059					17.99413	-66.81934	America/Puerto_Rico	1739
+		Innernzell		DE	02					48.8515	13.27539	Europe/Berlin	1722
+		Invermay Park		AU	07					-37.53063	143.85798	Australia/Melbourne	1712
+		Ingared		SE	28					57.85989	12.45161	Europe/Stockholm	1703
+		Ingleton		GB	ENG					54.57952	-1.73532	Europe/London	1678
+incesu		İncesu		TR	75					38.16468	33.80384	Europe/Istanbul	1654
+		Indian Head		CA	11					50.53336	-103.66775	America/Regina	1642
+		Inagauan		PH	41					9.54889	118.64722	Asia/Manila	1623
+incehidir		İncehıdır		TR	21					38.02254	39.63614	Europe/Istanbul	1622
+		Inverness		US	AL					32.01488	-85.74606	America/Chicago	1621
+		Independencia		PY	10					-25.691	-56.26781	America/Asuncion	1575
+		Ingwavuma		ZA	02					-27.13313	31.99705	Africa/Johannesburg	1561
+		Inkberrow		GB	ENG					52.21284	-1.98093	Europe/London	1552
+instituto de biociencias		Instituto de Biociências		BR	27					-23.56444	-46.7299	America/Sao_Paulo	1551
+		Inverness		US	CO					39.57738	-104.86135	America/Denver	1532
+inoenu		İnönu		TR	04					39.2328	42.86394	Europe/Istanbul	1512
+inli		İnli		TR	03					38.51583	30.78944	Europe/Istanbul	1508
+		Ingrandes		FR	52					47.4051	-0.92275	Europe/Paris	1503
+		Indura		BY	03					53.4605	23.8823	Europe/Minsk	1500
+		Ingyi		MM	10					23.79699	96.52687	Asia/Yangon	1500
+		Intercity		CA	08					48.40893	-89.25479	America/Toronto	1486
+		Incheville		FR	28					50.01239	1.49438	Europe/Paris	1475
+		Indian Shores		US	FL					27.8628	-82.84844	America/New_York	1470
+		Inning am Holz		DE	02					48.34687	12.07506	Europe/Berlin	1429
+		Inverleigh		AU	07					-38.10177	144.05132	Australia/Melbourne	1423
+		Inman		US	KS					38.23195	-97.77338	America/Chicago	1361
+		Interlachen		US	FL					29.62421	-81.89256	America/New_York	1355
+		Indurkani		BD	85					22.4875	89.96869	Asia/Dhaka	1350
+		Independence		US	WI					44.35691	-91.42043	America/Chicago	1341
+		Innisfail Estate		AU	04					-17.5183	146.04474	Australia/Brisbane	1341
+		Inglis		US	FL					29.03025	-82.66872	America/New_York	1311
+		Inverness		US	CA					38.10103	-122.85694	America/Los_Angeles	1304
+		Ingeniero Giagnoni		AR	13					-33.124	-68.412	America/Argentina/Mendoza	1283
+		Indian Hills		US	CO					39.61665	-105.23721	America/Denver	1280
+		Intercourse		US	PA					40.0376	-76.10495	America/New_York	1274
+		Innisfail		AU	04					-17.52209	146.03102	Australia/Brisbane	1241
+		Inverness		CA	07					46.23344	-61.29852	America/Halifax	1228
+		Inchture		GB	SCT					56.44551	-3.16956	Europe/London	1220
+inbie		Inbié		CI	92					9.21133	-2.85722	Africa/Abidjan	1205
+		In Gyin Thay Taw		MM	08					21.04227	95.45295	Asia/Yangon	1200
+		Inishcrone		IE	C					54.21591	-9.09197	Europe/Dublin	1156
+		Insingen		DE	02					49.3	10.16667	Europe/Berlin	1144
+incesu		İncesu		TR	55					41.16431	35.32527	Europe/Istanbul	1117
+		Inzersdorf im Kremstal		AT	04					47.92808	14.08104	Europe/Vienna	1111
+incesu		İncesu		TR	83					37.21898	37.2898	Europe/Istanbul	1107
+		Indented Head		AU	07					-38.14305	144.71343	Australia/Melbourne	1105
+		Inyokern		US	CA					35.6469	-117.81257	America/Los_Angeles	1099
+		Independencia		MX	06					29.08995	-107.54242	America/Chihuahua	1088
+inanoez		İnanöz		TR	21					37.708	39.96842	Europe/Istanbul	1083
+		Ingen		NL	03					51.95917	5.48472	Europe/Amsterdam	1080
+		Indian Creek		BZ	04					17.75224	-88.71922	America/Belize	1080
+		Innenheim		FR	44					48.49659	7.57439	Europe/Paris	1076
+		Inverno e Monteleone		IT	09					45.19787	9.38526	Europe/Rome	1069
+		Ingersleben		DE	15					50.92167	10.93646	Europe/Berlin	1065
+		Inman Mills		US	SC					35.04151	-82.10428	America/New_York	1050
+		Industriegebiet		DE	01					47.67583	9.14933	Europe/Berlin	1048
+		Inarzo		IT	09					45.78578	8.73563	Europe/Rome	1038
+		Indian Hills Cherokee Section		US	KY					38.27951	-85.64996	America/Kentucky/Louisville	1011
+		Innerbraz		AT	08					47.15	9.91667	Europe/Vienna	994
+		Innerschwand		AT	04					47.83333	13.4	Europe/Vienna	985
+		Ingenio		PE	12					-11.89019	-75.26641	America/Lima	963
+inapari		Iñapari		PE	17					-10.95465	-69.58162	America/Lima	959
+		Introdacqua		IT	01					42.00968	13.89779	Europe/Rome	939
+		Innervillgraten		AT	07					46.81194	12.37472	Europe/Vienna	938
+		Independence		US	VA					36.62245	-81.15309	America/New_York	927
+		Intregalde		RO	01					46.25	23.41667	Europe/Bucharest	860
+inowlodz		Inowłódz		PL	74					51.52717	20.223	Europe/Warsaw	795
+		Incuyo		PE	05					-15.24935	-73.57051	America/Lima	776
+		Inverso Pinasca		IT	12					44.94564	7.21841	Europe/Rome	743
+		Inez		US	KY					37.86648	-82.53876	America/New_York	684
+inde		Indé		MX	10					25.91344	-105.22299	America/Monterrey	659
+		Inndyr		NO	09					67.03353	14.02663	Europe/Oslo	649
+		Inverno		IT	09					45.19859	9.38429	Europe/Rome	647
+		Incahuasi		PE	14					-6.23725	-79.31524	America/Lima	644
+		Introd		IT	19					45.69306	7.1824	Europe/Rome	550
+instincion		Instinción		ES	51					36.99344	-2.66046	Europe/Madrid	522
+		Ince Blundell		GB	ENG					53.52429	-3.02733	Europe/London	516
+		Inguilpata		PE	01					-6.24083	-77.95722	America/Lima	410
+		Incudine		IT	09					46.2203	10.35876	Europe/Rome	399
+		Inzenhof		AT	01					47.01667	16.31667	Europe/Vienna	334
+inioe		Iniö		FI	02					60.4	21.4	Europe/Helsinki	279
+		Inchupalla		PE	21					-15.00941	-69.6825	America/Lima	267
+		Introzzo		IT	09					46.08119	9.34094	Europe/Rome	137
+		Intragna		IT	12					45.99468	8.57392	Europe/Rome	120
+iniestola		Iniéstola		ES	54					40.994	-2.37063	Europe/Madrid	16
+		Ingria		IT	12					45.4665	7.57119	Europe/Rome	11
+inoenue		İnönü		TR	26					39.81534	30.14549	Europe/Istanbul	0
+incesu		İncesu		TR	38					38.6224	35.18261	Europe/Istanbul	0
+		Inzhich-Chukun		RU	27					44.0616	41.78639	Europe/Moscow	0
+intepe		İntepe		TR	17					40.01333	26.33287	Europe/Istanbul	0
+inecik		İnecik		TR	59					40.93518	27.28118	Europe/Istanbul	0
+inece		İnece		TR	39					41.67454	27.06799	Europe/Istanbul	0
+injil		Injīl		AF	11					34.30157	62.2465	Asia/Kabul	0
+inarwa		Īnarwā		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.50516	86.84252	Asia/Kathmandu	0
+		Ingettolgoy		MN	21					49.46167	103.97417	Asia/Ulaanbaatar	0
+		Inder		CN	20					46.7	122.93333	Asia/Shanghai	0
+		Inhuca		AO	03					-4.85	12.4	Africa/Luanda	0
+		Ingawa		NG	24					12.64138	8.05162	Africa/Lagos	0
+		Ince		GB	ENG					53.28333	-2.83333	Europe/London	0
+		Inahuaya		PE	16					-7.15	-75.28333	America/Lima	0
+		Independencia		BO	02					-17.08389	-66.81804	America/La_Paz	0
+		Independencia		PE	11					-13.7	-76.03333	America/Lima	0
+		Indrabasti		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.43302	84.39402	Asia/Kathmandu	0
+		Inarbaruwa		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.46186	84.31581	Asia/Kathmandu	0
+		Inarpani		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.81051	84.57991	Asia/Kathmandu	0
+		Indrapurichok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.63413	84.39713	Asia/Kathmandu	0
+		Indrapuri		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.6276	84.38271	Asia/Kathmandu	0
+		Inardanda		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.73727	85.05664	Asia/Kathmandu	0
+		Indu		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.04076	84.93751	Asia/Kathmandu	0
+		Inami		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.90601	87.40722	Asia/Kathmandu	0
+		Inarwa		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.61206	86.14833	Asia/Kathmandu	0
+		Inarwa		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.79545	86.05392	Asia/Kathmandu	0
+		Indra Chok		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26512	80.97615	Asia/Kathmandu	0
+		Inada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03995	81.09518	Asia/Kathmandu	0
+		Indur		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.3116	84.90779	Asia/Kathmandu	0
+		Indregauda		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12584	83.32196	Asia/Kathmandu	0
+		Indrachok		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.11946	83.38508	Asia/Kathmandu	0
+		Indra		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.1453	83.128	Asia/Kathmandu	0
+		Ingala		NP	1	Ilam	इलाम	Koshi	कोशी	27.01642	87.99681	Asia/Kathmandu	0
+		Ingla		NP	1	Ilam	इलाम	Koshi	कोशी	27.01392	88.00313	Asia/Kathmandu	0
+		Indrapur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.76665	80.8437	Asia/Kathmandu	0
+		Inchaur		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.2365	83.40249	Asia/Kathmandu	0
+		Ini		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.80723	81.0783	Asia/Kathmandu	0
+		Indraiya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.47733	81.0852	Asia/Kathmandu	0
+		Institute Of Forest		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18896	83.99697	Asia/Kathmandu	0
+		Industrial Area		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.2061	84.01402	Asia/Kathmandu	0
+		Indrasthan		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.72313	85.23934	Asia/Kathmandu	0
+		Indrachok		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.70697	85.31234	Asia/Kathmandu	0
+		Industrial Estate		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.72865	85.30309	Asia/Kathmandu	0
+		Indugari		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45327	80.31416	Asia/Kathmandu	0
+		Inarwa		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.847	85.81271	Asia/Kathmandu	0
+		Indrajhoda Gaighat		NP	1	Morang	मोरङ	Koshi	कोशी	26.5701	87.63935	Asia/Kathmandu	0
+		Ingle Dhuri		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.56957	83.21511	Asia/Kathmandu	0
+		Inarpati		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.89179	85.1464	Asia/Kathmandu	0
+		Inarwa		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.10346	84.8846	Asia/Kathmandu	0
+		Inarwa		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.0613	84.88811	Asia/Kathmandu	0
+		Inarwa		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.05783	84.88626	Asia/Kathmandu	0
+		Inarwa		NP	2	Parsa	पर्सा	Madhesh	मधेश	26.994	84.86981	Asia/Kathmandu	0
+		Inarwa		NP	2	Parsa	पर्सा	Madhesh	मधेश	26.99276	84.86215	Asia/Kathmandu	0
+		Indredanda		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.11382	82.85281	Asia/Kathmandu	0
+		Inarwa		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.96284	85.35346	Asia/Kathmandu	0
+		Inarwa		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.90417	85.23921	Asia/Kathmandu	0
+		Inarwari		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.88227	85.23142	Asia/Kathmandu	0
+		Inabang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.40347	82.514	Asia/Kathmandu	0
+		Inmilabari		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62431	82.23332	Asia/Kathmandu	0
+		Inbha		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.46209	87.28199	Asia/Kathmandu	0
+		Inbha		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.47322	87.27701	Asia/Kathmandu	0
+		Inaruwa		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.4886	86.69149	Asia/Kathmandu	0
+		Inarwa		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.51018	86.84859	Asia/Kathmandu	0
+		Inarwa Dangrahi		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.59526	86.63537	Asia/Kathmandu	0
+		Inarwa Jaggamadartol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.5058	86.68146	Asia/Kathmandu	0
+		Inarwa		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.8521	85.49224	Asia/Kathmandu	0
+		Inarwa		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.8484	85.36392	Asia/Kathmandu	0
+		Inarpani		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09774	85.96789	Asia/Kathmandu	0
+		Inarwa		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.58682	86.46663	Asia/Kathmandu	0
+		Inarwa Koriyanitol		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.57949	86.46435	Asia/Kathmandu	0
+		Inarwa		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.61407	86.15716	Asia/Kathmandu	0
+		Inarwa		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.48782	87.24251	Asia/Kathmandu	0
+		Inarwa		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.48139	87.23567	Asia/Kathmandu	0
+		Indrapur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.58107	81.67183	Asia/Kathmandu	0
+		Indra Chok		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.48428	81.81676	Asia/Kathmandu	0
+		Inaskot		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94263	83.83804	Asia/Kathmandu	0
+		Indev		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33251	81.71118	Asia/Kathmandu	0
+		Inar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96879	84.36635	Asia/Kathmandu	0
+		Inlagaun		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.56941	87.79075	Asia/Kathmandu	0
+		Inladauda		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.58623	87.8007	Asia/Kathmandu	0
+		Inmakham		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.38794	87.77743	Asia/Kathmandu	0
+		Inkham		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.4539	87.57608	Asia/Kathmandu	0
+		Iname		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.04747	86.58145	Asia/Kathmandu	0
+		Indragaun		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.07825	81.61243	Asia/Kathmandu	0
+		Intta Nalabasti		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.23254	81.68303	Asia/Kathmandu	0
+		Inarwa  Mal		NP	2	Bara	बारा	Madhesh	मधेश	26.94273	85.13795	Asia/Kathmandu	0
+		Inarwa		NP	2	Bara	बारा	Madhesh	मधेश	27.08148	84.99394	Asia/Kathmandu	0
+		Inarwa		NP	2	Bara	बारा	Madhesh	मधेश	26.85912	85.05849	Asia/Kathmandu	0
+		Indraban		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2224	81.17669	Asia/Kathmandu	0
+		Inarwa		NP	2	Bara	बारा	Madhesh	मधेश	27.0103	84.96878	Asia/Kathmandu	0
+		Inarbari		NP	2	Bara	बारा	Madhesh	मधेश	27.00452	84.97061	Asia/Kathmandu	0
+		Inarwa (Kurmitola)		NP	2	Bara	बारा	Madhesh	मधेश	26.97075	85.05351	Asia/Kathmandu	0
+		Inarwa		NP	2	Bara	बारा	Madhesh	मधेश	26.96612	85.05113	Asia/Kathmandu	0
+		Indrapur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.19013	81.37088	Asia/Kathmandu	0
+		Indrapur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.2737	81.29747	Asia/Kathmandu	0
+		Indrapur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.41826	81.24385	Asia/Kathmandu	0
+		Independencia		VE	22					10.33432	-68.75512	America/Caracas	0
+		Inuotose		JP	03					40.60176	141.32662	Asia/Tokyo	0
+		Indrapuri		ID	01					5.47704	95.41736	Asia/Jakarta	0
+		Indiana		PE	16					-3.49989	-73.05136	America/Lima	0
+indragau		Indragāũ		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.07652	81.60853	Asia/Kathmandu	0
+inaban		Inābāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.40149	82.51618	Asia/Kathmandu	0
+		Ingye		KR	03					35.41261	127.14135	Asia/Seoul	0
+inantola		Inanṭolā		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05433	80.81759	Asia/Kathmandu	0

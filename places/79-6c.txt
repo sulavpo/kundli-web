@@ -1,0 +1,13 @@
+yloejaervi		Ylöjärvi		FI	06					61.55632	23.59606	Europe/Helsinki	33731
+		Ylivieska		FI	17					64.08333	24.55	Europe/Helsinki	15375
+yliskylae		Yliskylä		FI	01					60.1767	25.05358	Europe/Helsinki	13563
+ylae-malmi		Ylä-Malmi		FI	01					60.25425	25.00858	Europe/Helsinki	6623
+ylaestoe		Ylästö		FI	01					60.28417	24.9139	Europe/Helsinki	5509
+		Ylitornio		FI	19					66.30893	23.67734	Europe/Helsinki	3697
+		Ylikiiminki		FI	17					65.08333	26.25	Europe/Helsinki	3386
+		Yli-maaria		FI	02					60.55015	22.3089	Europe/Helsinki	3023
+ylihaermae		Ylihärmä		FI	14					63.15	22.78333	Europe/Helsinki	2836
+		Yli-Ii		FI	17					65.37181	25.8458	Europe/Helsinki	2235
+ylaene		Yläne		FI	02					60.88333	22.41667	Europe/Helsinki	2148
+ylae-pispala		Ylä-Pispala		FI	06					61.50152	23.71763	Europe/Helsinki	1693
+ylaemaa		Ylämaa		FI	09					60.8	28.0	Europe/Helsinki	1415

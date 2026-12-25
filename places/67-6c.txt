@@ -1,0 +1,364 @@
+		Glasgow		GB	SCT					55.86515	-4.25763	Europe/London	626410
+		Glendale		US	AZ					33.53865	-112.18599	America/Phoenix	240126
+		Glendale		US	CA					34.14251	-118.25508	America/Los_Angeles	201020
+		Gliwice		PL	83					50.29761	18.67658	Europe/Warsaw	198835
+		Gloucester		CA	08					45.35	-75.63333	America/Toronto	150012
+		Gloucester		GB	ENG					51.86568	-2.2431	Europe/London	132416
+		Glazov		RU	80					58.14	52.65619	Europe/Samara	100676
+glyfada		Glyfáda		GR	ESYE31					37.86289	23.75802	Europe/Athens	87305
+		Gladbeck		DE	07					51.57077	6.98593	Europe/Berlin	75499
+		Glen Burnie		US	MD					39.16261	-76.62469	America/New_York	67639
+glogow		Głogów		PL	72					51.66361	16.0845	Europe/Warsaw	65400
+		Glogovac		XK	10097360					42.62833	20.89389	Europe/Belgrade	58579
+		Glendora		US	CA					34.13612	-117.86534	America/Los_Angeles	52009
+		Glenview		US	IL					42.06975	-87.78784	America/Chicago	47446
+		Gladstone		AU	04					-23.84852	151.25775	Australia/Brisbane	45185
+		Glen Waverley		AU	07					-37.87811	145.16476	Australia/Melbourne	42642
+		Glenrothes		GB	SCT					56.19514	-3.17316	Europe/London	38360
+		Glendale		US	NY					40.70149	-73.8868	America/New_York	34389
+		Glendale Heights		US	IL					41.9146	-88.06486	America/Chicago	34208
+		Gligbeuadji		CI	76					5.2	-6.7	Africa/Abidjan	32380
+		Glastonbury		US	CT					41.71232	-72.60815	America/New_York	31876
+		Glenfield-Jane Heights		CA	08					43.74564	-79.51347	America/Toronto	30491
+gloria do goita		Glória do Goitá		BR	30					-8.00167	-35.29278	America/Recife	30370
+		Gloucester		US	MA					42.61405	-70.66313	America/New_York	29781
+		Glenville		US	NY					42.92924	-74.05207	America/New_York	29326
+		Glen Ellyn		US	IL					41.87753	-88.06701	America/Chicago	28201
+		Glen Cove		US	NY					40.86232	-73.63374	America/New_York	27400
+		Gladstone		US	MO					39.20389	-94.55468	America/Chicago	26861
+		Glen Iris		AU	07					-37.86667	145.06667	Australia/Melbourne	26131
+		Glan		PH	12					5.82417	125.20333	Asia/Manila	24256
+		Glenroy		AU	07					-37.7	144.93333	Australia/Melbourne	23792
+		Glenville		US	OH					41.53338	-81.61735	America/New_York	23559
+		Glostrup		DK	17					55.6666	12.40377	Europe/Copenhagen	23128
+		Glenmore Park		AU	02					-33.79068	150.6693	Australia/Sydney	22863
+		Glauchau		DE	13					50.81987	12.54493	Europe/Berlin	21442
+		Glenferrie		AU	07					-37.83333	145.05	Australia/Melbourne	21177
+		Glencoe		ZA	02					-28.17827	30.14702	Africa/Johannesburg	21024
+		Glen Avon		US	CA					34.01168	-117.48477	America/Los_Angeles	20199
+glazoue		Glazoué		BJ	11					7.97252	2.22176	Africa/Porto-Novo	20036
+		Glassboro		US	NJ					39.70289	-75.11184	America/New_York	19216
+		Glugor		MY	09					5.37215	100.30708	Asia/Kuala_Lumpur	18662
+		Glossop		GB	ENG					53.44325	-1.949	Europe/London	17825
+		Glassmanor		US	MD					38.819	-76.99859	America/New_York	17295
+		Glanerbrug		NL	15					52.21583	6.97083	Europe/Amsterdam	17260
+		Glen Parva		GB	ENG					52.58527	-1.17062	Europe/London	17189
+		Glace Bay		CA	07					46.19695	-59.95698	America/Glace_Bay	16915
+		Glenvar Heights		US	FL					25.7076	-80.32561	America/New_York	16898
+		Glinde		DE	10					53.54046	10.21301	Europe/Berlin	16210
+		Glenwood		AU	02					-33.73333	150.93284	Australia/Sydney	16040
+gloria		Glória		BR	05					-9.33806	-38.25472	America/Bahia	15234
+glucholazy		Głuchołazy		PL	79					50.31505	17.38355	Europe/Warsaw	15120
+glowno		Głowno		PL	74					51.96463	19.71565	Europe/Warsaw	15103
+		Gloversville		US	NY					43.05285	-74.34375	America/New_York	15023
+		Glen Allen		US	VA					37.66598	-77.50637	America/New_York	14774
+		Glasgow		US	KY					36.99588	-85.91192	America/Chicago	14470
+		Glasgow		US	DE					39.60483	-75.74521	America/New_York	14303
+		Glens Falls		US	NY					43.30952	-73.64401	America/New_York	14291
+glubczyce		Głubczyce		PL	79					50.20086	17.82858	Europe/Warsaw	13697
+		Glenmont		US	MD					39.05789	-77.0497	America/New_York	13529
+		Glenn Dale		US	MD					38.98761	-76.82053	America/New_York	13466
+		Glenpool		US	OK					35.95537	-96.00888	America/Chicago	13225
+		Glen Carbon		US	IL					38.74838	-89.98316	America/Chicago	12966
+		Glendale		US	WI					43.13529	-87.93564	America/Chicago	12870
+		Gladenbach		DE	05					50.76847	8.58085	Europe/Berlin	12482
+		Glarus		CH	GL					47.04057	9.06804	Europe/Zurich	12425
+glueckstadt		Glückstadt		DE	10					53.78819	9.42408	Europe/Berlin	12121
+		Glenn Heights		US	TX					32.54875	-96.85667	America/Chicago	12042
+		Glen Rock		US	NJ					40.96288	-74.13292	America/New_York	11999
+		Gladstone		US	OR					45.38068	-122.59481	America/Los_Angeles	11986
+		Glen Cairn		CA	08					45.29278	-75.88	America/Toronto	11836
+		Glenharvie		ZA	06					-26.38989	27.61592	Africa/Johannesburg	11763
+		Gladesville		AU	02					-33.83333	151.13333	Australia/Sydney	11673
+		Gladeview		US	FL					25.83926	-80.2356	America/New_York	11535
+		Glebe		AU	02					-33.87884	151.18426	Australia/Sydney	11525
+		Glenwood		CA	02					49.27338	-122.78003	America/Vancouver	11437
+		Gloucester City		US	NJ					39.89281	-75.12041	America/New_York	11329
+		Glubokiy		RU	61					48.52713	40.33135	Europe/Moscow	11225
+		Glubokoye		KZ	15					50.13887	82.31114	Asia/Almaty	11192
+		Glenorchy		AU	06					-42.83343	147.27593	Australia/Hobart	10647
+		Gland		CH	VD					46.42082	6.2701	Europe/Zurich	10641
+		Glodeni		MD	76					47.77467	27.51753	Europe/Chisinau	10146
+		Glenfield		GB	ENG					52.6466	-1.19493	Europe/London	10000
+		Glenwood Springs		US	CO					39.55054	-107.32478	America/Denver	9906
+		Glendale		ZW	03					-17.35514	31.06718	Africa/Harare	9798
+		Glen Innes		NZ	E7					-36.8682	174.86019	Pacific/Auckland	9730
+		Glenfield		AU	02					-33.96667	150.9	Australia/Sydney	9538
+		Gloucester Point		US	VA					37.25403	-76.49689	America/New_York	9402
+		Glienicke		DE	11					52.63353	13.32564	Europe/Berlin	9144
+		Glendowie		NZ	E7					-36.8582	174.87019	Pacific/Auckland	9050
+		Glenwood		US	IL					41.54253	-87.60227	America/Chicago	8996
+		Glenshaw		US	PA					40.53285	-79.96755	America/New_York	8981
+		Glen Cairn		CA	04					46.11667	-64.85	America/Moncton	8960
+		Glencoe		US	IL					42.13503	-87.75812	America/Chicago	8945
+		Glastonbury		GB	ENG					51.14745	-2.72075	Europe/London	8932
+		Glanmire		IE	M					51.91583	-8.39972	Europe/Dublin	8924
+gleize		Gleizé		FR	84					45.98916	4.69708	Europe/Paris	8749
+		Glens Falls North		US	NY					43.33506	-73.68251	America/New_York	8443
+		Gloplou		CI	78					7.11261	-7.35152	Africa/Abidjan	8418
+		Glenside		US	PA					40.10233	-75.15212	America/New_York	8384
+		Glendene		NZ	E7					-36.8882	174.64019	Pacific/Auckland	8350
+		Gladstone Park		AU	07					-37.68742	144.88675	Australia/Melbourne	8260
+		Gleno		TL	ER					-8.72389	125.43611	Asia/Dili	8133
+		Glover Park		US	DC					38.92094	-77.0772	America/New_York	8124
+		Glusk		BY	06					52.90197	28.68308	Europe/Minsk	7800
+		Glen		US	MD					39.35632	-76.69066	America/New_York	7766
+		Glen Ridge		US	NJ					40.80538	-74.20376	America/New_York	7660
+		Glorinha		BR	23					-29.88056	-50.78306	America/Sao_Paulo	7658
+		Glusburn		GB	ENG					53.9	-2.0	Europe/London	7425
+		Globe		US	AZ					33.39422	-110.7865	America/Phoenix	7396
+		Glastonbury Center		US	CT					41.70093	-72.59953	America/New_York	7387
+		Glenmarie Estate		MY	12					3.08333	101.58333	Asia/Kuala_Lumpur	7265
+		Glenbrook		CA	01					51.02971	-114.14561	America/Edmonton	7240
+		Glina		RO	43					44.38333	26.25	Europe/Bucharest	7227
+		Glenmore		ZA	07					-26.26469	30.84358	Africa/Johannesburg	7180
+		Glenolden		US	PA					39.90011	-75.28907	America/New_York	7173
+gluszyca		Głuszyca		PL	72					50.68743	16.37173	Europe/Warsaw	6897
+		Glandorf		DE	06					52.08474	7.99944	Europe/Berlin	6867
+		Gloriett-telep		HU	05					47.43182	19.19292	Europe/Budapest	6672
+		Glazunovka		RU	56					52.50057	36.31997	Europe/Moscow	6666
+		Glen Oaks		US	NY					40.74705	-73.71152	America/New_York	6655
+		Gleneagle		US	CO					39.04527	-104.82442	America/Denver	6611
+glanie		Glanié		CI	78					7.75948	-8.0813	Africa/Abidjan	6581
+		Glamorgan		CA	01					51.01775	-114.14675	America/Edmonton	6575
+		Gloleu		CI	78					7.12901	-7.76901	Africa/Abidjan	6506
+		Gladewater		US	TX					32.53653	-94.94272	America/Chicago	6432
+		Gleisdorf		AT	06					47.10559	15.71011	Europe/Vienna	6418
+		Glenhaven		AU	02					-33.7	151.0	Australia/Sydney	6402
+		Glenarden		US	MD					38.92928	-76.86164	America/New_York	6326
+		Glenvale		AU	04					-27.56818	151.8934	Australia/Brisbane	6238
+gluecksburg		Glücksburg		DE	10					54.83503	9.55218	Europe/Berlin	6220
+		Glenelg North		AU	05					-34.9679	138.51751	Australia/Adelaide	6166
+		Gloria		PH	41					12.98333	121.46667	Asia/Manila	6137
+		Glen Innes		AU	02					-29.73485	151.7385	Australia/Sydney	6093
+		Glenrosa		CA	02					49.85	-119.66667	America/Vancouver	6039
+		Glastonbury		CA	01					53.50332	-113.66985	America/Edmonton	5991
+		Glenham-Belhar		US	MD					39.35003	-76.54858	America/New_York	5981
+		Glendale		US	MO					38.59589	-90.37706	America/Chicago	5927
+		Gloubli		CI	78					6.89842	-7.77758	Africa/Abidjan	5786
+glogowek		Głogówek		PL	79					50.35355	17.86405	Europe/Warsaw	5755
+		Glad		PH	12					7.14833	124.51806	Asia/Manila	5746
+		Glushkovo		RU	41					51.34066	34.63915	Europe/Moscow	5618
+		Glencoe		US	MN					44.76913	-94.15164	America/Chicago	5521
+		Glessen		DE	07					50.96742	6.74934	Europe/Berlin	5520
+		Glendive		US	MT					47.10529	-104.71246	America/Denver	5490
+glogow malopolski		Głogów Małopolski		PL	80					50.15122	21.96287	Europe/Warsaw	5451
+		Glasgow Village		US	MO					38.75366	-90.19844	America/Chicago	5429
+		Glyn-neath		GB	WLS					51.7475	-3.61833	Europe/London	5419
+glashutten		Glashütten		DE	05					50.21667	8.4	Europe/Berlin	5382
+		Glenwood		US	IA					41.04694	-95.74251	America/Chicago	5253
+		Glendale		US	CO					39.70499	-104.93359	America/Denver	5198
+		Glengowrie		AU	05					-34.98708	138.53674	Australia/Adelaide	5185
+		Glencoe		US	AL					33.95704	-85.93247	America/Chicago	5153
+		Glendenning		AU	02					-33.7483	150.85411	Australia/Sydney	5131
+		Glenfield Park		AU	02					-35.13725	147.33285	Australia/Sydney	5122
+		Glennville		US	GA					31.93659	-81.92845	America/New_York	5086
+		Glabbeek		BE	VLG					50.87267	4.95615	Europe/Brussels	5070
+		Glen Willow		US	PA					40.03483	-75.22574	America/New_York	5012
+		Glass House Mountains		AU	04					-26.89758	152.95319	Australia/Brisbane	4998
+		Glen Huntly		AU	07					-37.89237	145.04135	Australia/Melbourne	4946
+		Glenbrook		AU	02					-33.76667	150.61667	Australia/Sydney	4913
+		Glenbrooke North		CA	02					49.21667	-122.91667	America/Vancouver	4882
+		Gladstone		US	MI					45.85274	-87.0218	America/Detroit	4830
+		Glenwood		CA	01					53.53612	-113.60155	America/Edmonton	4823
+		Glendora		US	NJ					39.83956	-75.07351	America/New_York	4750
+		Gloggnitz		AT	03					47.67487	15.93893	Europe/Vienna	4730
+		Glen Head		US	NY					40.83538	-73.62374	America/New_York	4697
+glodeanu-sarat		Glodeanu-Sărat		RO	11					44.86667	26.65	Europe/Bucharest	4683
+		Glaou		CI	78					6.62573	-7.37005	Africa/Abidjan	4656
+glashuette		Glashütte		DE	13					50.85196	13.77977	Europe/Berlin	4601
+		Glendale		NZ	G2					-41.24827	174.95019	Pacific/Auckland	4590
+glodeanu-silistea		Glodeanu-Siliştea		RO	11					44.83333	26.8	Europe/Bucharest	4585
+		Glen Alpine		AU	02					-34.086	150.78512	Australia/Sydney	4508
+		Glacis		SC	12					-4.57578	55.4368	Indian/Mahe	4496
+		Glamang		PH	12					6.16255	125.08392	Asia/Manila	4467
+		Glassport		US	PA					40.32479	-79.89227	America/New_York	4420
+		Glodeni		RO	16					45.01667	25.46667	Europe/Bucharest	4367
+		Glonn		DE	02					47.98751	11.86721	Europe/Berlin	4317
+		Glenella		AU	04					-21.11768	149.14453	Australia/Brisbane	4297
+		Gleniti		NZ	E9					-44.38333	171.2	Pacific/Auckland	4270
+		Glyadyanskoye		RU	40					54.90973	65.08843	Asia/Yekaterinburg	4237
+		Glanamman		GB	WLS					51.8	-3.93333	Europe/London	4168
+		Glinishchevo		RU	10					53.30332	34.07158	Europe/Moscow	4156
+glicerio		Glicério		BR	27					-21.37611	-50.20583	America/Sao_Paulo	4138
+		Gliesmarode		DE	06					52.27892	10.55726	Europe/Berlin	4071
+		Glina		HR	14					45.33806	16.08806	Europe/Zagreb	4028
+glamoc		Glamoč		BA	01					44.04583	16.84861	Europe/Sarajevo	4016
+		Glenwood Landing		US	NY					40.83066	-73.63874	America/New_York	3779
+glavanesti		Glăvăneşti		RO	04					46.25	27.38333	Europe/Bucharest	3760
+		Glodeni		RO	27					46.65	24.6	Europe/Bucharest	3719
+		Glan Peidu		PH	12					5.855	125.21861	Asia/Manila	3716
+		Glenelg East		AU	05					-34.9764	138.52962	Australia/Adelaide	3698
+		Gldani		GE	51					41.82208	44.83014	Asia/Tbilisi	3669
+		Glasnevin		IE	L					53.37851	-6.28028	Europe/Dublin	3633
+		Glenelg		AU	05					-34.98079	138.515	Australia/Adelaide	3623
+		Glavice		HR	15					43.71181	16.66154	Europe/Zagreb	3597
+		Glengarry		NZ	F8					-46.39842	168.37009	Pacific/Auckland	3540
+		Glubokiy		RU	38					44.94673	41.01845	Europe/Moscow	3513
+		Glenora		CA	01					53.54617	-113.55125	America/Edmonton	3508
+		Glattbach		DE	02					50.0076	9.1499	Europe/Berlin	3506
+		Glenorie		AU	02					-33.60177	151.00886	Australia/Sydney	3424
+		Glasgow		US	MT					48.19696	-106.63671	America/Denver	3414
+		Glemsford		GB	ENG					52.10351	0.66912	Europe/London	3382
+		Glenridge Crescent		CA	05					47.57847	-52.7105	America/St_Johns	3328
+		Glamsbjerg		DK	21					55.27237	10.10483	Europe/Copenhagen	3308
+		Glebychevo		RU	42					60.43868	28.71826	Europe/Moscow	3243
+		Glenroy		AU	02					-36.05021	146.91058	Australia/Sydney	3179
+		Glauburg		DE	05					50.31667	9.0	Europe/Berlin	3147
+		Glinojeck		PL	78					52.81983	20.29198	Europe/Warsaw	3117
+		Glendale		AU	02					-32.93194	151.64103	Australia/Sydney	3067
+		Glotovka		RU	81					53.94906	46.70422	Europe/Ulyanovsk	3039
+		Gleichamberg		DE	15					50.37068	10.59822	Europe/Berlin	2997
+		Glandore		AU	05					-34.96154	138.56832	Australia/Adelaide	2952
+		Gloucester Courthouse		US	VA					37.40986	-76.52662	America/New_York	2951
+glaucilandia		Glaucilândia		BR	15					-16.84972	-43.69722	America/Sao_Paulo	2928
+		Glen Eden		AU	04					-23.89738	151.27133	Australia/Brisbane	2918
+		Glen Iris		AU	08					-33.33713	115.6743	Australia/Perth	2911
+		Gleed		US	WA					46.65818	-120.6134	America/Los_Angeles	2906
+		Glengarry		CA	01					53.59617	-113.47967	America/Edmonton	2906
+		Glain		BE	WAL					50.64772	5.5438	Europe/Brussels	2905
+gloria d'oeste		Glória d’Oeste		BR	14					-15.76852	-58.31013	America/Cuiaba	2899
+		Gloucester		AU	02					-32.0077	151.9633	Australia/Sydney	2891
+		Gladwin		US	MI					43.98085	-84.4864	America/Detroit	2880
+		Glaudina		ZA	10					-27.03679	25.63026	Africa/Johannesburg	2837
+		Gloverville		US	SC					33.52597	-81.83011	America/New_York	2831
+		Glossodia		AU	02					-33.53618	150.7739	Australia/Sydney	2807
+glogoczow		Głogoczów		PL	77					49.89452	19.8741	Europe/Warsaw	2800
+		Glopaoudi		CI	78					6.5443	-7.63274	Africa/Abidjan	2796
+		Glenboig		GB	SCT					55.89422	-4.04619	Europe/London	2780
+		Glen Raven		US	NC					36.11319	-79.47641	America/New_York	2750
+		Glendale		CA	01					51.03287	-114.14477	America/Edmonton	2715
+		Glen Forrest		AU	08					-31.91929	116.10726	Australia/Perth	2704
+		Glen Oaks		US	MD					39.36483	-76.59647	America/New_York	2678
+glepleu		Glépleu		CI	78					6.68173	-8.30832	Africa/Abidjan	2671
+		Glattbrugg		CH	ZH					47.4313	8.56272	Europe/Zurich	2642
+		Glons		BE	WAL					50.75307	5.54578	Europe/Brussels	2637
+		Glenrock		US	WY					42.86136	-105.87223	America/Denver	2598
+		Glencoe		US	FL					29.02582	-80.972	America/New_York	2582
+		Glen Rose		US	TX					32.23459	-97.75531	America/Chicago	2580
+		Glattfelden		CH	ZH					47.55871	8.50167	Europe/Zurich	2578
+		Glenwood		US	MN					45.65024	-95.38976	America/Chicago	2568
+		Gladzor		AM	10					39.7807	45.34729	Asia/Yerevan	2524
+		Gladstone		NZ	F8					-46.38841	168.35009	Pacific/Auckland	2520
+glusci		Glušci		RS	SE					44.89021	19.54913	Europe/Belgrade	2512
+		Glenside		AU	05					-34.94275	138.63375	Australia/Adelaide	2488
+glozan		Gložan		RS	VO					45.27954	19.56838	Europe/Belgrade	2487
+		Glendalough		AU	08					-31.91991	115.81945	Australia/Perth	2424
+		Glanleu		CI	78					6.84888	-8.2511	Africa/Abidjan	2420
+		Glatten		DE	01					48.44246	8.51116	Europe/Berlin	2331
+		Glenville		US	CT					41.03538	-73.65985	America/New_York	2327
+		Glen Moir		CA	07					44.71867	-63.68074	America/Halifax	2294
+		Glenmavis		GB	SCT					55.88913	-3.98726	Europe/London	2290
+glumso		Glumsø		DK	20					55.35679	11.68557	Europe/Copenhagen	2269
+		Glavinitsa		BG	55					43.91667	26.83333	Europe/Sofia	2220
+		Glapwell		GB	ENG					53.18917	-1.28334	Europe/London	2202
+		Glenelg South		AU	05					-34.98964	138.51425	Australia/Adelaide	2188
+		Glendale		US	OH					41.397	-81.54234	America/New_York	2164
+		Glanegg		AT	05					47.75	13.0	Europe/Vienna	2154
+		Glendale		US	OH					39.27061	-84.45939	America/New_York	2153
+		Glenwood		US	AR					34.32677	-93.55074	America/Chicago	2141
+		Glencoe		CA	08					42.75009	-81.71648	America/Toronto	2126
+glodenii gandului		Glodenii Gândului		RO	23					46.95158	27.29938	Europe/Bucharest	2117
+		Glen Mill		ZA	02					-29.29371	31.1397	Africa/Johannesburg	2106
+		Glo Djekro		CI	81					7.19903	-4.83359	Africa/Abidjan	2102
+		Glasco		US	NY					42.0437	-73.94736	America/New_York	2099
+glumsloev		Glumslöv		SE	27					55.94091	12.80929	Europe/Stockholm	2093
+		Gladstone		US	NJ					40.7226	-74.66544	America/New_York	2086
+		Glen Rock		US	PA					39.79316	-76.73025	America/New_York	2031
+		Glen Osmond		AU	05					-34.9596	138.64873	Australia/Adelaide	2023
+		Glenunga		AU	05					-34.95013	138.63841	Australia/Adelaide	2006
+		Gladmer Park		CA	11					50.43621	-104.60158	America/Regina	2005
+		Gllogjan		XK	10096859					42.50722	20.36278	Europe/Belgrade	2000
+		Glenmoor		US	OH					40.66617	-80.62313	America/New_York	1987
+		Glogova		RO	19					44.92806	22.90667	Europe/Bucharest	1980
+		Glenning Valley		AU	02					-33.35369	151.42623	Australia/Sydney	1967
+		Glinka		RU	69					54.6435	32.87299	Europe/Moscow	1964
+		Glenayre		CA	02					49.27437	-122.8756	America/Vancouver	1964
+		Glaubitz		DE	13					51.32498	13.37817	Europe/Berlin	1962
+glowczyce		Główczyce		PL	82					54.61935	17.3723	Europe/Warsaw	1950
+		Glovertown		CA	05					48.68321	-54.03141	America/St_Johns	1948
+		Glenwood		NZ	E9					-44.37835	171.1901	Pacific/Auckland	1930
+		Glynde		AU	05					-34.89605	138.65253	Australia/Adelaide	1903
+		Glendale		CA	05					47.51438	-52.81712	America/St_Johns	1901
+		Glen Lyon		US	PA					41.17508	-76.07465	America/New_York	1873
+		Glenalta		AU	05					-35.00792	138.62592	Australia/Adelaide	1873
+		Gladstone Central		AU	04					-23.84281	151.24887	Australia/Brisbane	1871
+		Gleneagle		AU	04					-27.93333	152.98333	Australia/Brisbane	1870
+		Glimboca		RO	12					45.48333	22.31667	Europe/Bucharest	1865
+		Glouster		US	OH					39.50313	-82.08459	America/New_York	1797
+		Glide		US	OR					43.30151	-123.10118	America/Los_Angeles	1795
+		Glattbrugg / Rohr/Platten-Balsberg		CH	ZH					47.43721	8.56642	Europe/Zurich	1780
+		Glinton		GB	ENG					52.63921	-0.29629	Europe/London	1740
+		Glafirovka		RU	38					46.76378	38.40785	Europe/Moscow	1700
+glangouale		Glangoualé		CI	78					7.92103	-7.98655	Africa/Abidjan	1670
+		Glen Gardner		US	NJ					40.69677	-74.94072	America/New_York	1663
+		Glendale		US	MS					31.36462	-89.30617	America/Chicago	1657
+		Glavina Donja		HR	15					43.445	17.19889	Europe/Zagreb	1625
+		Glasenbach		AT	05					47.76667	13.08333	Europe/Vienna	1605
+		Glandwr		GB	WLS					51.92833	-4.63333	Europe/London	1586
+glashutten		Glashütten		DE	02					49.88739	11.4487	Europe/Berlin	1569
+glattbrugg / wydacker/bettacker/laettenwiesen		Glattbrugg / Wydacker/Bettacker/Lättenwiesen		CH	ZH					47.42908	8.56657	Europe/Zurich	1551
+		Glenville		US	WV					38.93426	-80.8376	America/New_York	1543
+		Glomel		FR	53					48.22288	-3.39526	Europe/Paris	1535
+		Glendale		US	WV					39.94924	-80.75425	America/New_York	1526
+gluchow		Głuchów		PL	80					50.08171	22.27135	Europe/Warsaw	1500
+		Glen Alpine		US	NC					35.72902	-81.77927	America/New_York	1500
+		Glenmore		ZA	05					-33.13235	26.87483	Africa/Johannesburg	1491
+glimakra		Glimåkra		SE	27					56.3	14.13333	Europe/Stockholm	1466
+		Glade Spring		US	VA					36.79122	-81.77123	America/New_York	1453
+		Gleason		US	TN					36.21367	-88.61255	America/Chicago	1407
+		Glyndon		US	MN					46.87524	-96.57896	America/Chicago	1380
+		Glindenberg		DE	14					52.23857	11.68361	Europe/Berlin	1347
+		Glenmora		US	LA					30.97658	-92.58514	America/Chicago	1320
+		Glorie		IT	05					44.46994	12.07707	Europe/Rome	1306
+		Glenariff		GB	NIR					55.05	-6.06667	Europe/London	1286
+gluszyca gorna		Głuszyca Górna		PL	72					50.66606	16.37585	Europe/Warsaw	1278
+		Glod		RO	16					45.24163	25.44994	Europe/Bucharest	1276
+		Glenns Ferry		US	ID					42.9549	-115.3009	America/Boise	1229
+		Gloleu		CI	78					7.22149	-7.52095	Africa/Abidjan	1227
+		Glenwood City		US	WI					45.05857	-92.17241	America/Chicago	1219
+glan-munchweiler		Glan-Münchweiler		DE	08					49.47222	7.44204	Europe/Berlin	1200
+		Glovelier		CH	JU					47.33534	7.20556	Europe/Zurich	1199
+		Glenview		AU	04					-26.76667	153.01667	Australia/Brisbane	1192
+		Glodeni		RO	16					45.06345	25.45342	Europe/Bucharest	1187
+		Gliaca		IT	15					38.16317	14.84768	Europe/Rome	1185
+		Glenmore		US	WI					44.38583	-87.92732	America/Chicago	1142
+glott		Glött		DE	02					48.5	10.48333	Europe/Berlin	1135
+		Glareu		CI	78					6.6728	-8.27193	Africa/Abidjan	1134
+		Glidden		US	IA					42.05693	-94.72887	America/Chicago	1127
+		Glasgow		US	VA					37.63402	-79.45031	America/New_York	1115
+		Glasgow		US	MO					39.22725	-92.84658	America/Chicago	1103
+		Glyncorrwg		GB	WLS					51.67944	-3.62806	Europe/London	1096
+		Glenavy		GB	NIR					54.59231	-6.21371	Europe/London	1089
+		Glomfjord		NO	09					66.81663	13.94404	Europe/Oslo	1089
+		Gliouieu		CI	78					6.63143	-8.30519	Africa/Abidjan	1088
+		Glommen		SE	06					56.93333	12.35	Europe/Stockholm	1082
+gloethe		Glöthe		DE	14					51.91	11.67471	Europe/Berlin	1082
+		Glazebury		GB	ENG					53.47078	-2.49823	Europe/London	1068
+		Glimmen		NL	04					53.13917	6.62917	Europe/Amsterdam	1065
+		Glengarry		AU	07					-38.11667	146.56667	Australia/Melbourne	1052
+glavile		Glăvile		RO	39					44.81667	24.15	Europe/Bucharest	1046
+		Glenmore		CA	02					49.3625	-123.12222	America/Vancouver	1028
+		Gleixhe		BE	WAL					50.61391	5.39008	Europe/Brussels	1021
+		Glazovka		UA	11					45.38792	36.57965	Europe/Simferopol	1018
+		Glowe		DE	12					54.56911	13.4655	Europe/Berlin	1015
+gleinstaetten		Gleinstätten		AT	06					46.75361	15.36972	Europe/Vienna	1010
+		Glandorf		US	OH					41.02894	-84.07911	America/New_York	1006
+		Glasford		US	IL					40.57254	-89.81344	America/Chicago	1003
+gluchow		Głuchów		PL	74					51.77947	20.07666	Europe/Warsaw	1000
+		Glorenza		IT	17					46.67105	10.55684	Europe/Rome	835
+gloednitz		Glödnitz		AT	02					46.87398	14.11915	Europe/Vienna	321
+		Gladstad		NO	09					65.67683	11.96218	Europe/Oslo	300
+		Glinzendorf		AT	03					48.24605	16.6406	Europe/Vienna	295
+		Globasnitz		AT	02					46.55694	14.70278	Europe/Vienna	293
+		Glanegg		AT	02					46.72259	14.19893	Europe/Vienna	245
+		Glanica		XK	10097360					42.54933	21.06336	Europe/Belgrade	243
+		Glojach		AT	06					46.86667	15.66667	Europe/Vienna	18
+		Glubokoye		RU	60					56.6089	29.02066	Europe/Moscow	0
+		Glembochino		RU	60					56.18811	28.37961	Europe/Moscow	0
+		Glumbang		ID	32					-3.23949	104.43725	Asia/Jakarta	0
+gloria de dourados		Glória de Dourados		BR	11					-22.41564	-54.23005	America/Campo_Grande	0
+		Glementho (Ghalegaun)		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.02118	85.08735	Asia/Kathmandu	0
+		Glyeng Kyaba Goth		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.87949	86.73954	Asia/Kathmandu	0
+		Glagahwero		ID	08					-8.177	113.6188	Asia/Jakarta	0
+		Glementho		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.01948	85.08385	Asia/Kathmandu	0

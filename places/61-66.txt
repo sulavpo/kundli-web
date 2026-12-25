@@ -1,0 +1,77 @@
+		Afyonkarahisar		TR	03					38.75667	30.54333	Europe/Istanbul	251799
+		Aflou		DZ	25					34.11279	2.10228	Africa/Algiers	93585
+		Afikpo		NG	53					5.89258	7.93534	Africa/Lagos	71866
+		Aflao		GH	08					6.11982	1.19012	Africa/Accra	66546
+		Afgooye		SO	14					2.1381	45.1212	Africa/Mogadishu	65461
+		Afragola		IT	04					40.92298	14.30935	Europe/Rome	64470
+		Afula		IL	03					32.60907	35.2892	Asia/Jerusalem	64452
+		Affery		CI	82					6.32035	-3.95235	Africa/Abidjan	47109
+		Afif		SA	10					23.9065	42.91724	Asia/Riyadh	45525
+		Afogados da Ingazeira		BR	30					-7.75083	-37.63917	America/Recife	42407
+afsin		Afşin		TR	46					38.24769	36.91399	Europe/Istanbul	39613
+afua		Afuá		BR	16					-0.15667	-50.38667	America/Belem	39567
+af'abet		Af’abet		ER	02					16.18834	38.68729	Africa/Asmara	35673
+		Afurada de Baixo		PT	17					41.14389	-8.64639	Europe/Lisbon	34332
+afonso claudio		Afonso Cláudio		BR	08					-20.07417	-41.12389	America/Sao_Paulo	30684
+		Afzalgarh		IN	36					29.3937	78.67393	Asia/Kolkata	27753
+		Afzalpur		IN	19					17.19986	76.36018	Asia/Kolkata	27088
+		Affton		US	MO					38.55061	-90.33317	America/Chicago	20307
+afranio		Afrânio		BR	30					-8.515	-41.005	America/Recife	19409
+		Afipskiy		RU	38					44.90005	38.84265	Europe/Moscow	18209
+		Afourer		MA	05					32.20721	-6.53824	Africa/Casablanca	14397
+		Affoltern am Albis		CH	ZH					47.27743	8.45128	Europe/Zurich	12226
+		Afonso Bezerra		BR	22					-5.49833	-36.50556	America/Fortaleza	10839
+		Afanyangan		TG	24					6.48333	1.65	Africa/Lome	8912
+afere		Aféré		CI	94					6.90283	-4.08374	Africa/Abidjan	8590
+		Affalikro		CI	94					6.64548	-3.38381	Africa/Abidjan	8575
+affienou		Affiénou		CI	94					5.41118	-2.92478	Africa/Abidjan	8502
+afumati		Afumaţi		RO	43					44.51667	26.26667	Europe/Bucharest	6696
+		Afis		SY	12					35.9069	36.80419	Asia/Damascus	6338
+		Afonso Cunha		BR	13					-4.13278	-43.32417	America/Fortaleza	6144
+afantou		Afántou		GR	ESYE42					36.29354	28.16225	Europe/Athens	5562
+		Afaahiti		PF	01					-17.74395	-149.32444	Pacific/Tahiti	5186
+		Affing		DE	02					48.46667	10.98333	Europe/Berlin	5171
+		Affalterbach		DE	01					48.92267	9.32362	Europe/Berlin	4623
+		Affaltrach		DE	01					49.13706	9.38217	Europe/Berlin	4500
+afidnes		Afidnés		GR	ESYE31					38.20332	23.83982	Europe/Athens	3739
+afus		Afūs		IR	28					33.02361	50.09278	Asia/Tehran	3696
+		Afusing Centro		PH	02					17.8526	121.6269	Asia/Manila	3541
+		Africo Vecchio		IT	03					38.06667	15.98333	Europe/Rome	3349
+afumati		Afumaţi		RO	17					44.0	23.46667	Europe/Bucharest	3247
+		Afareaitu		PF	01					-17.55	-149.78333	Pacific/Tahiti	3213
+		Africo Nuovo		IT	03					38.05067	16.1332	Europe/Rome	3210
+		Afonino		RU	51					56.26201	44.09503	Europe/Moscow	3182
+		Afton		US	MN					44.90275	-92.78354	America/Chicago	2966
+		Affounvassou		CI	82					6.18518	-4.59979	Africa/Abidjan	2689
+		Afotobo		CI	90					7.67025	-5.46342	Africa/Abidjan	2564
+		Afa		FR	94					41.98396	8.79833	Europe/Paris	2157
+		Affeltrangen		CH	TG					47.52581	9.03307	Europe/Zurich	2135
+		Affoltern / Unterdorf		CH	ZH					47.28277	8.45409	Europe/Zurich	1989
+		Afiny		UA	05					47.29639	37.61085	Europe/Kyiv	1979
+		Afton		US	WY					42.72493	-110.93187	America/Denver	1972
+		Afega		WS	10					-13.79726	-171.85308	Pacific/Apia	1895
+		Afrikanda		RU	49					67.44289	32.78279	Europe/Moscow	1800
+		Affoltern / Oberdorf		CH	ZH					47.27852	8.45651	Europe/Zurich	1759
+		Affi		IT	20					45.55297	10.7864	Europe/Rome	1733
+affoltern / hasenbueel		Affoltern / Hasenbüel		CH	ZH					47.27324	8.45218	Europe/Zurich	1690
+afjan		Afjān		IR	28					32.80866	50.97092	Asia/Tehran	1491
+africa 70		África 70		CV	08					16.76107	-22.93594	Atlantic/Cape_Verde	1462
+afshan		Afshān		IR	04					26.6515	61.6913	Asia/Tehran	1459
+afration		Afrátion		GR	ESYE24					38.45212	23.68775	Europe/Athens	1405
+		Afferden		NL	03					51.88	5.63472	Europe/Amsterdam	1405
+		Affile		IT	07					41.88435	13.09853	Europe/Rome	1320
+		Affoltern / Sonnenberg		CH	ZH					47.28055	8.46008	Europe/Zurich	1262
+afytos		Áfytos		GR	ESYE12					40.09915	23.4367	Europe/Athens	1178
+		Afiqim		IL	03					32.68064	35.57719	Asia/Jerusalem	1140
+afanas'yeva		Afanas’yeva		RU	20					54.63958	100.61755	Asia/Irkutsk	1100
+		Afoumvassou		CI	90					7.86344	-4.96409	Africa/Abidjan	1091
+		Afton		US	OK					36.69369	-94.96302	America/Chicago	1050
+		Aflenz Kurort		AT	06					47.54211	15.23898	Europe/Vienna	1017
+afanas'yevo		Afanas’yevo		RU	33					58.86548	53.25804	Europe/Kirov	0
+afaqi		Āfāqī		AF	26					36.66172	69.35095	Asia/Kabul	0
+		Afor-Oru		NG	28					5.5411	7.26845	Africa/Lagos	0
+		Afaha Ikot Ebak		NG	21					5.12504	7.65716	Africa/Lagos	0
+		Afuze		NG	37					6.96945	6.04254	Africa/Lagos	0
+		Afon		NG	30					8.31313	4.52738	Africa/Lagos	0
+		Afam		NG	50					4.79004	7.31187	Africa/Lagos	0
+		Afaha Offiong		NG	21					4.86226	7.90626	Africa/Lagos	0

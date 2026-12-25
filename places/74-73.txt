@@ -1,0 +1,198 @@
+		Tshikapa		CD	18					-6.41621	20.79995	Africa/Lubumbashi	634529
+		Tseung Kwan O		HK	NSK					22.32789	114.24992	Asia/Hong_Kong	412900
+		Tsuen Wan		HK	NTW					22.37137	114.11329	Asia/Hong_Kong	318916
+		Tsu		JP	23					34.73333	136.51667	Asia/Tokyo	274537
+		Tsukuba		JP	14					36.08333	140.11667	Asia/Tokyo	241656
+		Tsing Yi Town		HK	NKT					22.35	114.1	Asia/Hong_Kong	182100
+		Tsentralnyi		UA	05					47.09833	37.54838	Europe/Kyiv	179582
+		Tsuchiura		JP	14					36.09047	140.21047	Asia/Tokyo	144399
+		Tsuruoka		JP	44					38.72167	139.82167	Asia/Tokyo	125389
+		Tsaritsyno		RU	48					55.6254	37.65032	Europe/Moscow	123000
+		Tsentralno-Miskyi		UA	05					48.30237	38.03165	Europe/Kyiv	118283
+		Tshilenge		CD	22					-10.96667	22.9	Africa/Lubumbashi	116073
+		Tsuyama		JP	31					35.05215	133.99885	Asia/Tokyo	102294
+		Tsentralno-Miskyi		UA	05					48.06167	37.97157	Europe/Kyiv	94417
+		Tsubame		JP	29					37.6645	138.92518	Asia/Tokyo	77382
+		Tsurusaki		JP	30					33.24528	131.69165	Asia/Tokyo	76968
+		Tsurugashima		JP	34					35.95996	139.40283	Asia/Tokyo	70117
+		Tsuruga		JP	06					35.653	136.06331	Asia/Tokyo	68482
+		Tsushima		JP	01					35.16667	136.71667	Asia/Tokyo	67658
+		Tshela		CD	08					-4.99707	12.9484	Africa/Kinshasa	64210
+tsevie		Tsévié		TG	24					6.42611	1.21333	Africa/Lome	55775
+		Tsukubamirai		JP	14					35.98411	140.00929	Asia/Tokyo	49872
+		Tsiroanomandidy		MG	14					-18.76969	46.04653	Indian/Antananarivo	47087
+		Tsubata		JP	15					36.67012	136.7403	Asia/Tokyo	37694
+		Tsz Wan Shan		HK	KWT					22.35247	114.20016	Asia/Hong_Kong	37242
+		Tsuma		JP	25					32.1	131.4	Asia/Tokyo	34318
+ts'khinvali		Ts’khinvali		GE	73					42.22764	43.96861	Asia/Tbilisi	32180
+		Tsuru		JP	46					35.54731	138.90959	Asia/Tokyo	31016
+		Tsugaru		JP	03					40.80357	140.40299	Asia/Tokyo	30934
+		Tsiombe		MG	52					-25.3	45.48333	Indian/Antananarivo	29825
+		Tsushima		JP	27					34.20634	129.29076	Asia/Tokyo	28502
+		Tsaratanana		MG	43					-16.79706	47.65165	Indian/Antananarivo	26446
+		Tsim Sha Tsui		HK	KKC					22.3	114.16667	Asia/Hong_Kong	24557
+		Tsumeb		NA	38					-19.24842	17.71345	Africa/Windhoek	22845
+		Tsirang		BT	07					27.0219	90.12291	Asia/Thimphu	22376
+		Tsurugi-asahimachi		JP	15					36.45	136.63333	Asia/Tokyo	22042
+		Tsz Ching Estate		HK	KWT					22.35099	114.20056	Asia/Hong_Kong	21845
+		Tsukumiura		JP	30					33.07539	131.86907	Asia/Tokyo	21658
+		Tsetserleg		MN	01					47.475	101.45417	Asia/Ulaanbaatar	21620
+		Tsawwassen		CA	02					49.01667	-123.08333	America/Vancouver	21588
+		Tsuruda		JP	18					31.95	130.48333	Asia/Tokyo	20243
+		Tshitereke		ZA	09					-22.88416	30.49358	Africa/Johannesburg	19092
+		Tsukawaki		JP	30					33.27668	131.15628	Asia/Tokyo	18371
+		Tsuha		JP	47					26.65753	128.09412	Asia/Tokyo	17969
+		Tshiame		ZA	03					-28.33057	28.99087	Africa/Johannesburg	17800
+		Tsuiki		JP	07					33.67307	131.03776	Asia/Tokyo	17189
+		Tsotsin-Yurt		RU	12					43.24206	46.00013	Europe/Moscow	15970
+		Tsimlyansk		RU	61					47.64801	42.09345	Europe/Moscow	15341
+		Tsogni		GA	05					-2.80365	10.16058	Africa/Libreville	13725
+tsivil'sk		Tsivil’sk		RU	16					55.86974	47.47874	Europe/Moscow	13252
+		Tsuruta		JP	03					40.75221	140.43198	Asia/Tokyo	12870
+		Tsimbeo		KM	01					-12.20583	44.46472	Indian/Comoro	12590
+		Tshabong		BW	04					-26.05	22.45	Africa/Gaborone	11651
+tsrar sharif		Tsrār Sharīf		IN	12					33.86319	74.76524	Asia/Kolkata	11533
+		Tselina		RU	61					46.53421	41.03158	Europe/Moscow	11075
+		Tsui Chuk Garden		HK	KWT					22.34639	114.18766	Asia/Hong_Kong	10071
+tsuno		Tsunō		JP	25					32.25	131.56667	Asia/Tokyo	10028
+		Tsugawa		JP	29					37.68105	139.45826	Asia/Tokyo	9965
+		Tsafe		NG	57					11.95775	6.92083	Africa/Lagos	9367
+		Tsakani		ZA	07					-24.61933	31.05133	Africa/Johannesburg	8907
+		Tsengel		MN	13					49.47833	100.88944	Asia/Ulaanbaatar	8348
+		Tsukiji		JP	40					35.66487	139.77004	Asia/Tokyo	8268
+		Tsingoni		YT	97617					-12.78722	45.10278	Indian/Mayotte	7602
+		Tsarychanka		UA	04					48.94186	34.48601	Europe/Kyiv	7328
+		Tsiolkovskiy		RU	05					51.76872	128.12018	Asia/Yakutsk	7194
+tsqnet'i		Tsqnet’i		GE	68					41.69472	44.69861	Asia/Tbilisi	7166
+		Tsqaltubo		GE	66					42.32858	42.59808	Asia/Tbilisi	7104
+		Tsz Hong Estate		HK	KWT					22.34747	114.20274	Asia/Hong_Kong	7079
+		Tsuwano		JP	36					34.46667	131.76667	Asia/Tokyo	6875
+		Tsolo		ZA	05					-31.30781	28.75541	Africa/Johannesburg	6860
+		Tseminyu		IN	20					25.92474	94.21615	Asia/Kolkata	6315
+		Tsui Wan Estate		HK	HEA					22.2682	114.24028	Asia/Hong_Kong	6288
+		Tsyrkuny		UA	07					50.08438	36.38724	Europe/Kyiv	6284
+		Tsarevo		BG	39					42.16955	27.84541	Europe/Sofia	6085
+		Tsur Itshak		IL	02					32.24047	34.99788	Asia/Jerusalem	6044
+		Tsementnyy		RU	71					57.4693	60.1536	Asia/Yekaterinburg	5972
+		Tsz Man Estate		HK	KWT					22.34816	114.20287	Asia/Hong_Kong	5936
+		Tsuruhashi		JP	32					34.66505	135.53009	Asia/Tokyo	5897
+		Tshandama		ZA	09					-22.74567	30.50933	Africa/Johannesburg	5842
+		Tselinnoye		RU	04					53.07588	85.65897	Asia/Barnaul	5836
+		Tsagan Aman		RU	24					47.56276	46.72014	Europe/Moscow	5769
+		Tselinnoye		RU	40					54.5039	63.67647	Asia/Yekaterinburg	5711
+		Tsentoroy		RU	12					43.00658	46.22235	Europe/Moscow	5670
+		Tsoundzou 1		YT	97611					-12.80615	45.2023	Indian/Mayotte	5570
+tseri		Tséri		CY	04					35.07307	33.32344	Asia/Nicosia	5498
+		Tsetsebjwe		BW	01					-22.41595	28.39797	Africa/Gaborone	5248
+		Tsymbaliv Yar		UA	12					50.39527	30.52403	Europe/Kyiv	5000
+		Tsararano		YT	97607					-12.83528	45.17355	Indian/Mayotte	4838
+		Tsnori		GE	67					41.618	45.979	Asia/Tbilisi	4767
+tsurhadassa		Tsur Hadassa		IL	06					31.71912	35.09708	Asia/Jerusalem	4700
+tsidje		Tsidjé		KM	02					-11.70137	43.27057	Indian/Comoro	4600
+		Tsunagi		JP	21					32.23616	130.47617	Asia/Tokyo	4574
+		Tsovinar		AM	04					40.15959	45.46786	Asia/Yerevan	4550
+		Tsibanobalka		RU	38					44.98034	37.34384	Europe/Moscow	4548
+		Tsudikong		IN	20					26.67979	94.64357	Asia/Kolkata	4416
+		Tsovagyugh		AM	04					40.63348	44.96112	Asia/Yerevan	4356
+tsil'na		Tsil’na		RU	81					54.59533	48.1414	Europe/Ulyanovsk	4122
+		Tsintsabis		NA	38					-18.76936	17.9629	Africa/Windhoek	4000
+		Tsar Kaloyan		BG	52					43.61667	26.25	Europe/Sofia	3994
+		Tsalka		GE	68					41.59822	44.09112	Asia/Tbilisi	3900
+		Tsukigata		JP	12					43.33528	141.66944	Asia/Tokyo	3691
+		Tsyelyakhany		BY	01					52.5175	25.8429	Europe/Minsk	3625
+		Tsybli		UA	13					49.99352	31.56234	Europe/Kyiv	3512
+		Tsybuliv		UA	01					49.07185	29.84459	Europe/Kyiv	3469
+tsentral'nyy		Tsentral’nyy		RU	51					56.297	42.78869	Europe/Moscow	2958
+		Tsalenjikha		GE	71					42.60857	42.06693	Asia/Tbilisi	2938
+		Tsovasar		AM	04					40.1382	45.19096	Asia/Yerevan	2891
+		Tsakkar		AM	04					40.17354	45.22201	Asia/Yerevan	2881
+		Tsimasham		BT	06					27.0989	89.53604	Asia/Thimphu	2855
+		Tsebrykove		UA	17					47.14665	30.10792	Europe/Kyiv	2806
+		Tsur Moshe		IL	02					32.29833	34.91242	Asia/Jerusalem	2769
+		Tsa Kholo		LS	00					-29.66918	27.15164	Africa/Maseru	2688
+		Tsvetochnoye		UA	11					45.08655	34.38521	Europe/Simferopol	2681
+ts'inandali		Ts’inandali		GE	67					41.89315	45.57129	Asia/Tbilisi	2675
+tsotili		Tsotíli		GR	ESYE13					40.26147	21.32533	Europe/Athens	2619
+		Tsoundzou 2		YT	97611					-12.81845	45.1972	Indian/Mayotte	2559
+		Tsurui		JP	12					43.24967	144.29645	Asia/Tokyo	2558
+		Tsomo		ZA	05					-32.03679	27.81994	Africa/Johannesburg	2525
+		Tsovak		AM	04					40.18254	45.63286	Asia/Yerevan	2276
+		Tsenovo		BG	53					43.53588	25.65764	Europe/Sofia	2229
+		Tsaghkahovit		AM	01					40.63883	44.22252	Asia/Yerevan	2225
+		Tschagguns		AT	08					47.07391	9.90267	Europe/Vienna	2195
+		Tsementnozavodskiy		RU	34					67.62834	64.08965	Europe/Moscow	2135
+		Tshituni		ZA	09					-22.90384	30.03487	Africa/Johannesburg	2039
+		Tsovazard		AM	04					40.4751	45.05011	Asia/Yerevan	2032
+		Tses		NA	31					-25.88489	18.12469	Africa/Windhoek	2000
+		Tsumori		JP	32					34.64652	135.48128	Asia/Tokyo	1948
+		Tsurib		RU	17					42.23826	46.8343	Europe/Moscow	1915
+		Tsybulivka		UA	23					48.38637	29.11759	Europe/Kyiv	1888
+		Tsybuleve		UA	10					48.8138	32.49243	Europe/Kyiv	1797
+		Tsukuryne		UA	05					48.08376	37.30982	Europe/Kyiv	1745
+		Tsumkwe		NA	39					-19.59363	20.50203	Africa/Windhoek	1664
+		Tswafeng		ZA	07					-24.77028	30.97528	Africa/Johannesburg	1660
+		Tschernitz		DE	11					51.58333	14.61667	Europe/Berlin	1630
+tsiflikopoulo		Tsiflikópoulo		GR	ESYE21					39.65624	20.83882	Europe/Athens	1571
+tsikalaria		Tsikalariá		GR	ESYE43					35.47623	24.06274	Europe/Athens	1545
+tsaritsani		Tsarítsani		GR	ESYE14					39.88117	22.22758	Europe/Athens	1519
+		Tsikhisdziri		GE	04					41.76659	41.75517	Asia/Tbilisi	1500
+		Tsukabaru		JP	25					32.51667	131.33333	Asia/Tokyo	1486
+		Tsaghkunk		AM	03					40.18048	44.27228	Asia/Yerevan	1481
+		Tsleil-Waututh		CA	02					49.30968	-122.98128	America/Vancouver	1410
+		Tsau		BW	11					-20.16458	22.45573	Africa/Gaborone	1409
+		Tsimkoura		YT	97606					-12.93934	45.13739	Indian/Mayotte	1406
+		Tsentralne		UA	02					51.47552	30.6851	Europe/Kyiv	1362
+		Tsiatsan		AM	03					40.1861	44.26947	Asia/Yerevan	1361
+		Tsaghkalanj		AM	03					40.20007	44.23053	Asia/Yerevan	1352
+		Tsofit		IL	02					32.19389	34.9205	Asia/Jerusalem	1287
+		Tsrufa		IL	04					32.64828	34.94726	Asia/Jerusalem	1287
+ts'inubani		Ts’inubani		GE	51					41.70138	45.01173	Asia/Tbilisi	1274
+		Tsaghkaber		AM	06					40.79849	44.10144	Asia/Yerevan	1243
+		Tsabit		DZ	34					28.35049	-0.22401	Africa/Algiers	1224
+		Tsyr		UA	24					51.82142	25.28608	Europe/Kyiv	1207
+		Tsaile		US	AZ					36.3033	-109.21566	America/Denver	1205
+		Tsvitkove		UA	01					49.1549	31.53192	Europe/Kyiv	1157
+		Tsvitne		UA	10					48.95623	32.49926	Europe/Kyiv	1137
+tsuri'el		Tsuri’el		IL	03					33.00681	35.31361	Asia/Jerusalem	1130
+		Tsaghkadzor		AM	05					40.5325	44.72323	Asia/Yerevan	1127
+		Tselafon		IL	06					31.80462	34.9321	Asia/Jerusalem	1115
+ts'avk'isi		Ts’avk’isi		GE	51					41.66786	44.743	Asia/Tbilisi	1083
+		Tsandi		NA	36					-17.74292	14.88575	Africa/Windhoek	1056
+		Tsaghkunk		AM	04					40.57788	44.87793	Asia/Yerevan	1049
+tsada		Tsáda		CY	06					34.83862	32.47499	Asia/Nicosia	1043
+		Tsageri		GE	70					42.64534	42.76911	Asia/Tbilisi	1014
+		Tsentralne		UA	16					46.90711	32.47042	Europe/Kyiv	1012
+		Tsupivka		UA	07					50.27004	36.18167	Europe/Kyiv	1010
+		Tsippori		IL	03					32.74535	35.28003	Asia/Jerusalem	1002
+		Tselinnoye		UA	11					45.90633	34.18063	Europe/Simferopol	900
+		Tschanigraben		AT	01					47.006	16.315	Europe/Vienna	62
+		Tsuman		UA	24					50.83059	25.88336	Europe/Kyiv	0
+tsowkey		Tsowkêy		AF	34					34.69246	70.92688	Asia/Kabul	0
+tsaperai		Tsapêraī		AF	36					33.83003	69.9192	Asia/Kabul	0
+tsamkani		Tsamkanī		AF	36					33.80298	69.81671	Asia/Kabul	0
+		Tsetserleg		MN	19					49.27128	94.85836	Asia/Hovd	0
+		Tsetsegnuur		MN	12					46.6	93.26667	Asia/Hovd	0
+		Tsenher		MN	12					46.91667	92.11667	Asia/Hovd	0
+		Tseel		MN	10					45.56667	95.86667	Asia/Hovd	0
+		Tsalgar		MN	19					49.71667	93.26667	Asia/Hovd	0
+		Tsahir		MN	01					48.07972	98.85167	Asia/Ulaanbaatar	0
+tsagaantungi		Tsagaantüngi		MN	03					49.05	90.45	Asia/Hovd	0
+		Tsagaan-Olom		MN	10					46.71327	96.52588	Asia/Hovd	0
+		Tsagaanchuluut		MN	09					47.11196	96.67145	Asia/Hovd	0
+		Tsagaanhayrhan		MN	19					49.4	94.23333	Asia/Hovd	0
+		Tsagaannuur		MN	13					51.35639	99.34444	Asia/Ulaanbaatar	0
+		Tsul-Ulaan		MN	21					47.83333	104.5	Asia/Ulaanbaatar	0
+		Tsoohor		MN	14					43.30657	104.07417	Asia/Ulaanbaatar	0
+		Tsomog		MN	07					45.91667	109.06667	Asia/Ulaanbaatar	0
+		Tsant		MN	08					46.18333	106.71667	Asia/Ulaanbaatar	0
+		Tsagaan-Ovoo		MN	15					45.96404	101.45977	Asia/Ulaanbaatar	0
+		Tsagaan-Ovoo		MN	08					45.50719	105.75594	Asia/Ulaanbaatar	0
+tsagaandorvolj		Tsagaandörvölj		MN	07					45.79817	109.31826	Asia/Ulaanbaatar	0
+		Tsagaanders		MN	06					48.05	114.36667	Asia/Ulaanbaatar	0
+		Tsagaan-Owoo		MN	06					48.4	113.43333	Asia/Ulaanbaatar	0
+		Tsanyawa		NG	29					12.29559	7.98654	Africa/Lagos	0
+		Tse-Agberagba		NG	26					7.07668	8.66551	Africa/Lagos	0
+		Tsho Karpo Kang		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.37065	82.77582	Asia/Kathmandu	0
+		Tsaurabong		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.69127	83.38471	Asia/Kathmandu	0
+		Tsada - Tremithousa - Tala (Borders)		CY	06					34.8343	32.45363	Europe/Athens	0
+		Tsunta		RU	17					42.20093	45.93744	Europe/Moscow	0

@@ -1,0 +1,549 @@
+		Plovdiv		BG	51					42.15387	24.75001	Europe/Sofia	329489
+		Plano		US	TX					33.01984	-96.69889	America/Chicago	283558
+		Plymouth		GB	ENG					50.37153	-4.14305	Europe/London	260203
+		Plano Piloto		BR	07					-15.79411	-47.8825	America/Sao_Paulo	198697
+		Planaltina		BR	07					-15.61791	-47.64874	America/Sao_Paulo	189412
+ploiesti		Ploieşti		RO	30					44.95	26.01667	Europe/Bucharest	180540
+		Plumbon		ID	30					-6.705	108.47278	Asia/Jakarta	167105
+		Playa del Carmen		MX	23					20.6274	-87.07987	America/Cancun	149923
+plaza de la revolucion		Plaza de la Revolución		CU	02					23.11936	-82.39197	America/Havana	139135
+plock		Płock		PL	78					52.54682	19.70638	Europe/Warsaw	127474
+		Plaridel		PH	03					14.88722	120.85722	Asia/Manila	120939
+		Pleiku		VN	52					13.98333	108.0	Asia/Ho_Chi_Minh	114225
+		Planaltina		BR	29					-15.45278	-47.61417	America/Sao_Paulo	112304
+		Plantation		US	FL					26.13421	-80.23184	America/New_York	92560
+		Pleven		BG	50					43.41791	24.61666	Europe/Sofia	90209
+		Pleasanton		US	CA					37.66243	-121.87468	America/Los_Angeles	79510
+		Plymouth		US	MN					45.01052	-93.45551	America/Chicago	75907
+		Planeta Rica		CO	12					8.4115	-75.58508	America/Bogota	69708
+		Plauen		DE	13					50.4973	12.13782	Europe/Berlin	66412
+		Placetas		CU	16					22.31377	-79.65384	America/Havana	55408
+		Placentia		US	CA					33.87224	-117.87034	America/Los_Angeles	52495
+		Plottier		AR	15					-38.96667	-68.23333	America/Argentina/Salta	52291
+		Plainfield		US	NJ					40.63371	-74.40737	America/New_York	51217
+		Plato		CO	38					9.79029	-74.78244	America/Bogota	48606
+		Plainfield		US	IL					41.62697	-88.20395	America/Chicago	42527
+		Plasencia		ES	57					40.03116	-6.08845	Europe/Madrid	40141
+		Placilla		CL	01					-33.1144	-71.56806	America/Santiago	39344
+		Plettenberg Bay		ZA	11					-34.05274	23.3716	Africa/Johannesburg	38126
+		Pleasant Grove		US	UT					40.36412	-111.73854	America/Denver	38052
+		Plant City		US	FL					28.01888	-82.11469	America/New_York	37406
+		Plaisir		FR	11					48.82319	1.9541	Europe/Paris	36121
+		Pleebo City		LR	13					4.58953	-7.67218	Africa/Monrovia	35423
+		Pleasant Hill		US	CA					37.94798	-122.0608	America/Los_Angeles	34810
+		Placas		BR	16					-3.86778	-54.22	America/Santarem	31659
+		Plainfield		US	IN					39.70421	-86.39944	America/Indiana/Indianapolis	30590
+		Playas		EC	10					-2.63199	-80.38808	America/Guayaquil	30564
+		Plettenberg		DE	07					51.20949	7.87261	Europe/Berlin	28206
+		Plaque		GW	11					11.88333	-15.61667	Africa/Bissau	27633
+		Plum		US	PA					40.50035	-79.74949	America/New_York	27505
+		Planalto		BR	05					-14.66972	-40.47111	America/Bahia	26426
+		Plainview		US	NY					40.77649	-73.46735	America/New_York	26217
+		Pleasure Ridge Park		US	KY					38.14535	-85.8583	America/Kentucky/Louisville	25813
+		Plymstock		GB	ENG					50.35999	-4.09049	Europe/London	24103
+plonsk		Płońsk		PL	78					52.62348	20.37552	Europe/Warsaw	22217
+		Playas del Rosario		MX	27					17.85289	-92.93243	America/Mexico_City	21893
+		Planadas		CO	28					3.19698	-75.64506	America/Bogota	21557
+		Plaine du Var		FR	93					43.68248	7.20179	Europe/Paris	21228
+		Pleasant Plains		US	DC					38.927	-77.023	America/New_York	21174
+		Plainview		US	TX					34.18479	-101.70684	America/Chicago	20919
+		Pleasantville		US	NJ					39.38984	-74.52404	America/New_York	20755
+		Pleasant Prairie		US	WI					42.55308	-87.93341	America/Chicago	20726
+		Ploemeur		FR	53					47.73512	-3.42952	Europe/Paris	20652
+		Plattsburgh		US	NY					44.69949	-73.45291	America/New_York	19806
+		Pljevlja		ME	14					43.3567	19.35843	Europe/Podgorica	19489
+		Plunge		LT	63					55.91139	21.84417	Europe/Vilnius	18904
+		Plaisance-du-Touch		FR	76					43.56554	1.29645	Europe/Paris	18501
+		Pleszew		PL	86					51.89636	17.78549	Europe/Warsaw	17640
+		Plainville		US	CT					41.67454	-72.85816	America/New_York	17328
+		Playa del Ingles		ES	53					27.7567	-15.5787	Atlantic/Canary	17158
+		Plast		RU	13					54.36914	60.81361	Asia/Yekaterinburg	17050
+		Plavsk		RU	76					53.7084	37.29457	Europe/Moscow	16763
+		Plumstead		GB	ENG					51.48333	0.08333	Europe/London	16736
+placido de castro		Plácido de Castro		BR	01					-10.33528	-67.18556	America/Rio_Branco	16560
+		Pleasant View		CA	08					43.78609	-79.33502	America/Toronto	15818
+		Plainfield		US	CT					41.67649	-71.91507	America/New_York	15498
+		Plochingen		DE	01					48.71067	9.41949	Europe/Berlin	14611
+		Plumtree		ZW	07					-20.48333	27.81667	Africa/Harare	14460
+		Planalto		BR	18					-25.71611	-53.76611	America/Sao_Paulo	14374
+plerin		Plérin		FR	53					48.53451	-2.76975	Europe/Paris	13860
+		Plougastel-Daoulas		FR	53					48.37368	-4.36978	Europe/Paris	13679
+		Plac Grunwaldzki		PL	72					51.11164	17.06005	Europe/Warsaw	13187
+plouzane		Plouzané		FR	53					48.38131	-4.61805	Europe/Paris	13118
+ploen		Plön		DE	10					54.16202	10.42765	Europe/Berlin	13068
+		Platteville		US	WI					42.73416	-90.47846	America/Chicago	12572
+		Plattling		DE	02					48.77866	12.87509	Europe/Berlin	12390
+		Plover		US	WI					44.45636	-89.54401	America/Chicago	12319
+		Plymouth		US	CT					41.67204	-73.05289	America/New_York	12284
+		Plaza Huincul		AR	15					-38.93012	-69.20778	America/Argentina/Salta	12273
+		Platnirovskaya		RU	38					45.39531	39.3842	Europe/Moscow	11710
+		Plan de Ayala		MX	30					20.54745	-97.47482	America/Mexico_City	11657
+		Ploufragan		FR	53					48.49005	-2.79605	Europe/Paris	11577
+plaenterwald		Plänterwald		DE	16					52.48106	13.47276	Europe/Berlin	11299
+		Plano		US	IL					41.66281	-88.53702	America/Chicago	11282
+		Planura		BR	15					-20.13778	-48.70194	America/Sao_Paulo	11145
+		Plan-de-Cuques		FR	93					43.34753	5.46398	Europe/Paris	11125
+		Plesetsk		RU	06					62.71165	40.29104	Europe/Moscow	10870
+		Plaine Magnien		MU	14					-20.42967	57.66968	Indian/Mauritius	10778
+platon sanchez		Platón Sánchez		MX	30					21.27182	-98.37456	America/Mexico_City	10758
+		Placerville		US	CA					38.72963	-120.79855	America/Los_Angeles	10650
+		Plan-les-Ouates		CH	GE					46.16789	6.11664	Europe/Zurich	10540
+		Planegg		DE	02					48.10672	11.42483	Europe/Berlin	10510
+		Placer		PH	13					9.65814	125.60153	Asia/Manila	10443
+		Planalto		BR	23					-27.32889	-53.05861	America/Sao_Paulo	10406
+		Pleasant Grove		US	AL					33.49094	-86.97027	America/Chicago	10260
+		Plymouth		US	IN					41.34366	-86.30973	America/Indiana/Indianapolis	10035
+		Playa Blanca		ES	53					28.86426	-13.82814	Atlantic/Canary	10000
+		Pleasanton		US	TX					28.96719	-98.47863	America/Chicago	9829
+		Plantagenet		CA	08					45.5326	-74.99369	America/Toronto	9680
+		Pliezhausen		DE	01					48.55934	9.20749	Europe/Berlin	9618
+		Plastunovskaya		RU	38					45.29432	39.26505	Europe/Moscow	9604
+plombieres		Plombières		BE	WAL					50.73656	5.95922	Europe/Brussels	9596
+pluderhausen		Plüderhausen		DE	01					48.79875	9.59587	Europe/Berlin	9559
+		Pleasant Hill		US	IA					41.58388	-93.51994	America/Chicago	9314
+		Pleasant View		US	UT					41.31828	-111.99216	America/Denver	9273
+		Plankstadt		DE	01					49.39444	8.59611	Europe/Berlin	9211
+		Plumpton		AU	02					-33.75184	150.83686	Australia/Sydney	9208
+		Playa Vicente		MX	30					17.83107	-95.81189	America/Mexico_City	9083
+		Plymouth		US	MI					42.37143	-83.47021	America/Detroit	8905
+		Plympton		GB	ENG					50.39074	-4.06022	Europe/London	8892
+		Plainedge		US	NY					40.71732	-73.48374	America/New_York	8817
+		Plymouth		US	WI					43.74861	-87.97704	America/Chicago	8505
+ploermel		Ploërmel		FR	53					47.93167	-2.39746	Europe/Paris	8422
+		Pleasant Hill		US	MO					38.78751	-94.26939	America/Chicago	8289
+		Pleasant Hills		US	PA					40.33563	-79.96061	America/New_York	8252
+		Plaine 2		FR	11					48.91543	2.36405	Europe/Paris	8115
+		Planaltino		BR	05					-13.25889	-40.36889	America/Bahia	8022
+platy		Platý		GR	ESYE12					40.64241	22.53458	Europe/Athens	7978
+		Plaine des Papayes		MU	16					-20.065	57.5725	Indian/Mauritius	7925
+		Plaistow		US	NH					42.83648	-71.09478	America/New_York	7885
+		Plainville		US	MA					42.00427	-71.33283	America/New_York	7817
+		Playter Estates-Danforth		CA	08					43.6797	-79.35489	America/Toronto	7804
+		Plyeshchanitsy		BY	05					54.4235	27.8301	Europe/Minsk	7800
+		Plopeni		RO	30					45.04955	25.95202	Europe/Bucharest	7718
+		Plabennec		FR	53					48.50234	-4.42615	Europe/Paris	7585
+		Plymouth		US	MA					41.95844	-70.66726	America/New_York	7494
+		Pleinfeld		DE	02					49.10473	10.98194	Europe/Berlin	7482
+platykampos		Platýkampos		GR	ESYE14					39.61667	22.53333	Europe/Athens	7207
+		Pleasantville		US	NY					41.13287	-73.79263	America/New_York	7173
+		Playa de San Juan		ES	53					28.18159	-16.81689	Atlantic/Canary	7036
+		Playa Baracoa		CU	AR					23.04601	-82.56723	America/Havana	7000
+		Plaquemine		US	LA					30.29005	-91.23497	America/Chicago	6871
+platja d'alcudia		Platja d'Alcúdia		ES	07					39.83383	3.1206	Europe/Madrid	6683
+		Plessisville		CA	10					46.21856	-71.76201	America/Toronto	6677
+plopsoru		Plopşoru		RO	19					44.78333	23.35	Europe/Bucharest	6576
+		Plattsmouth		US	NE					41.01139	-95.88223	America/Chicago	6462
+		Plosca		RO	35					44.03333	25.13333	Europe/Bucharest	6404
+		Plain City		US	UT					41.298	-112.08605	America/Denver	6299
+		Pleyel		FR	11					48.91964	2.34327	Europe/Paris	6232
+		Pleidelsheim		DE	01					48.9592	9.20311	Europe/Berlin	6217
+		Plymouth Meeting		US	PA					40.10233	-75.27435	America/New_York	6177
+		Plaine 3		FR	11					48.90523	2.36312	Europe/Paris	6149
+		Plastun		RU	59					44.75997	136.28421	Asia/Vladivostok	6082
+		Placer		PH	05					11.8687	123.9184	Asia/Manila	5969
+		Plau am See		DE	12					53.45821	12.26246	Europe/Berlin	5883
+		Plouguerneau		FR	53					48.60676	-4.50638	Europe/Paris	5883
+		Plewiska		PL	86					52.36706	16.80985	Europe/Warsaw	5861
+		Plumas Lake		US	CA					39.02073	-121.55802	America/Los_Angeles	5853
+		Plymouth		US	PA					41.24036	-75.94464	America/New_York	5832
+		Plaidt		DE	08					50.3926	7.39251	Europe/Berlin	5797
+		Pluvigner		FR	53					47.77524	-3.01049	Europe/Paris	5775
+pledran		Plédran		FR	53					48.44561	-2.7461	Europe/Paris	5550
+plana		Planá		CZ	87					49.86816	12.74378	Europe/Prague	5450
+		Playarrica		CO	28					4.05694	-75.41028	America/Bogota	5381
+plenita		Pleniţa		RO	17					44.21667	23.18333	Europe/Bucharest	5260
+ploudalmezeau		Ploudalmézeau		FR	53					48.54042	-4.65792	Europe/Paris	5243
+		Plakhtiyivka		UA	17					46.095	29.7189	Europe/Kyiv	5237
+		Pleasant Hill		CA	11					52.1256	-106.6995	America/Regina	5169
+		Plouay		FR	53					47.91466	-3.33482	Europe/Paris	5166
+		Plan de Ayala		MX	11					21.07129	-101.72319	America/Mexico_City	5134
+		Plaridel		PH	06					10.8974	123.4894	Asia/Manila	5110
+plagiari		Plagiári		GR	ESYE12					40.47276	22.9579	Europe/Athens	5091
+ploneour-lanvern		Plonéour-Lanvern		FR	53					47.90324	-4.28346	Europe/Paris	5038
+		Pleurtuit		FR	53					48.57939	-2.05984	Europe/Paris	4989
+		Plotnikovo		RU	29					55.02472	85.94361	Asia/Novokuznetsk	4983
+		Placitas		US	NM					35.30698	-106.42475	America/Denver	4977
+		Pleasant Run		US	OH					39.29978	-84.56356	America/New_York	4953
+		Plantation		US	FL					27.06811	-82.37287	America/New_York	4919
+		Plateros		MX	32					23.22936	-102.84098	America/Mexico_City	4902
+plomari		Plomári		GR	ESYE41					38.97527	26.37137	Europe/Athens	4852
+		Platte City		US	MO					39.37028	-94.78246	America/Chicago	4833
+plourin-les-morlaix		Plourin-lès-Morlaix		FR	53					48.53333	-3.78333	Europe/Paris	4815
+		Pliening		DE	02					48.19556	11.80069	Europe/Berlin	4812
+plopii slavitesti		Plopii Slăviţeştí		RO	35					43.96667	24.68333	Europe/Bucharest	4716
+		Pleasant Garden		US	NC					35.96208	-79.76225	America/New_York	4715
+ploce		Ploče		HR	03					43.05611	17.43278	Europe/Zagreb	4711
+		Plympton		AU	05					-34.962	138.55496	Australia/Adelaide	4682
+		Plaine 1		FR	11					48.91981	2.35339	Europe/Paris	4659
+		Pleasant Run Farm		US	OH					39.30311	-84.548	America/New_York	4654
+		Plaisance		SC	18					-4.64085	55.46179	Indian/Mahe	4622
+		Ploumagoar		FR	53					48.54532	-3.13221	Europe/Paris	4603
+		Planada		US	CA					37.29077	-120.31852	America/Los_Angeles	4584
+		Plasnica		MK	80					41.46786	21.12272	Europe/Skopje	4574
+		Ploaghe		IT	14					40.67068	8.74962	Europe/Rome	4516
+		Plymouth		US	NH					43.75702	-71.68813	America/New_York	4456
+		Plouha		FR	53					48.6761	-2.92795	Europe/Paris	4435
+pleasa		Pleașa		RO	30					45.00583	26.07211	Europe/Bucharest	4434
+		Plouhinec		FR	53					48.01443	-4.48688	Europe/Paris	4428
+		Planalto		BR	27					-21.03444	-49.92917	America/Sao_Paulo	4389
+		Ploegsteert		BE	WAL					50.72659	2.88019	Europe/Brussels	4352
+		Plains		US	PA					41.27536	-75.8502	America/New_York	4335
+		Plumpton		AU	07					-37.68701	144.69082	Australia/Melbourne	4320
+		Plomelin		FR	53					47.93566	-4.15336	Europe/Paris	4318
+		Plouigneau		FR	53					48.56726	-3.70142	Europe/Paris	4311
+		Plain City		US	OH					40.10756	-83.26742	America/New_York	4302
+		Placencia		BZ	05					16.51419	-88.36647	America/Belize	4300
+		Pleasant View		US	TN					36.39422	-87.03667	America/Chicago	4295
+		Plescop		FR	53					47.69803	-2.80633	Europe/Paris	4275
+plataresti		Plătăreşti		RO	41					44.35	26.36667	Europe/Bucharest	4260
+		Ploeren		FR	53					47.65619	-2.86592	Europe/Paris	4245
+		Plaines des Roches		MU	19					-20.118	57.696	Indian/Mauritius	4218
+		Plaridel		PH	40					13.9551	122.0208	Asia/Manila	4216
+		Plaisance		HT	09					19.59795	-72.46994	America/Port-au-Prince	4152
+plandiste		Plandište		RS	VO					45.22722	21.12167	Europe/Belgrade	4122
+ploty		Płoty		PL	87					53.80182	15.2667	Europe/Warsaw	4093
+planaltina do parana		Planaltina do Paraná		BR	18					-23.02303	-52.91616	America/Sao_Paulo	4070
+		Plattenburg		DE	11					52.95919	12.02951	Europe/Berlin	4049
+		Pleumeur-Bodou		FR	53					48.77309	-3.51735	Europe/Paris	4027
+plaza		Płaza		PL	77					50.09988	19.46451	Europe/Warsaw	4000
+		Pluneret		FR	53					47.67558	-2.95887	Europe/Paris	3987
+pleneuf-val-andre		Pléneuf-Val-André		FR	53					48.59111	-2.54846	Europe/Paris	3942
+		Pleyben		FR	53					48.22598	-3.96972	Europe/Paris	3938
+		Ploudaniel		FR	53					48.53693	-4.31146	Europe/Paris	3910
+		Plaridel		PH	08					10.5667	124.7645	Asia/Manila	3904
+		Plouescat		FR	53					48.65668	-4.17471	Europe/Paris	3891
+plesse		Plessé		FR	52					47.54178	-1.88725	Europe/Paris	3833
+		Plobsheim		FR	44					48.46979	7.72442	Europe/Paris	3829
+		Plainwell		US	MI					42.44004	-85.6489	America/Detroit	3822
+		Platonovka		RU	72					52.71058	41.95199	Europe/Moscow	3761
+		Plyussa		RU	60					58.42583	29.36644	Europe/Moscow	3749
+		Pleshanovo		RU	55					52.84671	53.48848	Asia/Yekaterinburg	3746
+		Pleasantview		CA	01					53.49167	-113.50833	America/Edmonton	3745
+plutarco elias calles (la y griega)		Plutarco Elías Calles (La Y Griega)		MX	26					30.80194	-112.71833	America/Hermosillo	3725
+		Placid Lakes		US	FL					27.24144	-81.40702	America/New_York	3716
+plestin-les-greves		Plestin-les-Grèves		FR	53					48.65783	-3.63071	Europe/Paris	3700
+		Plugari		RO	23					47.48333	27.1	Europe/Bucharest	3694
+		Plaintel		FR	53					48.40754	-2.8179	Europe/Paris	3693
+		Plate		DE	12					53.55145	11.50927	Europe/Berlin	3686
+		Plymouth		US	NC					35.86683	-76.74856	America/New_York	3658
+		Plav		ME	13					42.5969	19.94415	Europe/Podgorica	3615
+plataies		Plataiés		GR	ESYE24					38.21357	23.2675	Europe/Athens	3602
+		Plougasnou		FR	53					48.69597	-3.79179	Europe/Paris	3575
+		Pliego		ES	31					37.98946	-1.50444	Europe/Madrid	3543
+		Ploubazlanec		FR	53					48.80039	-3.03194	Europe/Paris	3536
+plossberg		Plößberg		DE	02					49.91977	11.86883	Europe/Berlin	3531
+		Planovskoye		RU	22					43.39846	44.1949	Europe/Moscow	3482
+		Plomeur		FR	53					47.84025	-4.28457	Europe/Paris	3402
+		Pleasant Hills		US	MD					39.47955	-76.39413	America/New_York	3379
+		Pluguffan		FR	53					47.98044	-4.17873	Europe/Paris	3370
+plesoiu		Pleşoiu		RO	29					44.46667	24.26667	Europe/Bucharest	3365
+		Plouvien		FR	53					48.52956	-4.45233	Europe/Paris	3346
+plumeliau		Pluméliau		FR	53					47.95805	-2.97351	Europe/Paris	3327
+plouezec		Plouézec		FR	53					48.74894	-2.98466	Europe/Paris	3321
+		Plopana		RO	04					46.68333	27.21667	Europe/Bucharest	3291
+		Placentia		CA	05					47.2332	-53.96483	America/St_Johns	3289
+		Planalto da Serra		BR	14					-14.66281	-54.77561	America/Cuiaba	3287
+		Plessa		DE	11					51.46667	13.61667	Europe/Berlin	3283
+		Plougonven		FR	53					48.52124	-3.7129	Europe/Paris	3261
+		Plainview		US	MN					44.16497	-92.17156	America/Chicago	3237
+		Plympton Park		AU	05					-34.98071	138.54918	Australia/Adelaide	3225
+plelan-le-grand		Plélan-le-Grand		FR	53					48.00186	-2.09935	Europe/Paris	3220
+		Pleasant Valley		US	WV					39.45536	-80.14175	America/New_York	3196
+		Pleuro		CI	87					8.97305	-5.77152	Africa/Abidjan	3194
+		Plobannalec-Lesconil		FR	53					47.81667	-4.21667	Europe/Paris	3182
+		Plan de Ayala		MX	05					16.47152	-92.02735	America/Mexico_City	3164
+plemet		Plémet		FR	53					48.17713	-2.59433	Europe/Paris	3161
+		Plumergat		FR	53					47.74192	-2.91751	Europe/Paris	3156
+		Playa Azul		MX	16					17.9826	-102.35028	America/Mexico_City	3139
+plana nad luznici		Planá nad Lužnicí		CZ	79					49.35444	14.70147	Europe/Prague	3128
+		Pleslin-Trigavou		FR	53					48.53333	-2.06667	Europe/Paris	3087
+ploeuc-sur-lie		Plœuc-sur-Lié		FR	53					48.35	-2.75	Europe/Paris	3061
+		Pleasant Valley		US	MO					39.21639	-94.48412	America/Chicago	3056
+		Plavni		UA	17					45.39632	28.58239	Europe/Kyiv	3029
+		Platina		BR	27					-22.63778	-50.20389	America/Sao_Paulo	3025
+		Plougonvelin		FR	53					48.34059	-4.71846	Europe/Paris	3009
+playa de las americas		Playa de las Américas		ES	53					28.06403	-16.73012	Atlantic/Canary	3000
+		Plogonnec		FR	53					48.078	-4.19488	Europe/Paris	2974
+		Plaridel		PH	10					8.6214	123.7101	Asia/Manila	2972
+		Planalto Alegre		BR	26					-27.07028	-52.86556	America/Sao_Paulo	2946
+		Plan de Arroyos		MX	30					19.89332	-97.10968	America/Mexico_City	2915
+		Pleyber-Christ		FR	53					48.50491	-3.87556	Europe/Paris	2903
+plozevet		Plozévet		FR	53					47.98546	-4.4261	Europe/Paris	2901
+		Pleternica		HR	11					45.28861	17.80639	Europe/Zagreb	2895
+		Plasy		CZ	87					49.93449	13.39035	Europe/Prague	2888
+		Pleasant Gap		US	PA					40.86812	-77.74667	America/New_York	2879
+plavinas		Pļaviņas		LV	01					56.6178	25.72552	Europe/Riga	2864
+plouer-sur-rance		Plouër-sur-Rance		FR	53					48.5275	-2.00325	Europe/Paris	2848
+		Plaridel		PH	03					15.65853	121.02009	Asia/Manila	2842
+platicevo		Platičevo		RS	VO					44.82213	19.79487	Europe/Belgrade	2812
+		Pleubian		FR	53					48.84219	-3.13935	Europe/Paris	2804
+		Plyos		RU	21					57.45862	41.51579	Europe/Moscow	2790
+		Plaridel		PH	41					9.3786	118.50174	Asia/Manila	2789
+		Ploubezre		FR	53					48.70396	-3.44849	Europe/Paris	2762
+plelo		Plélo		FR	53					48.55605	-2.94732	Europe/Paris	2745
+		Plains		GB	SCT					55.88044	-3.92349	Europe/London	2740
+plopis		Plopiş		RO	31					47.13333	22.68333	Europe/Bucharest	2731
+		Pleystein		DE	02					49.64907	12.40631	Europe/Berlin	2730
+		Plouvorn		FR	53					48.57875	-4.03746	Europe/Paris	2725
+		Plainsboro Center		US	NJ					40.33177	-74.5946	America/New_York	2712
+plancoet		Plancoët		FR	53					48.5232	-2.23427	Europe/Paris	2703
+plouedern		Plouédern		FR	53					48.48442	-4.24551	Europe/Paris	2700
+plaka dilesi		Pláka Dílesi		GR	ESYE24					38.3495	23.65056	Europe/Athens	2696
+		Plopeni		RO	34					47.65874	26.33913	Europe/Bucharest	2691
+plombieres-les-dijon		Plombières-lès-Dijon		FR	27					47.33333	4.96667	Europe/Paris	2688
+ploiestiori		Ploieștiori		RO	30					44.98157	26.01795	Europe/Bucharest	2685
+		Plympton		US	MA					41.95288	-70.81448	America/New_York	2683
+		Pleasantside		CA	02					49.29167	-122.85	America/Vancouver	2671
+		Pleasant Hill		US	PA					40.3362	-76.44163	America/New_York	2643
+		Plumsteadville		US	PA					40.38733	-75.14656	America/New_York	2637
+		Platteville		US	CO					40.21498	-104.82275	America/Denver	2619
+		Pleudihen-sur-Rance		FR	53					48.51667	-1.96667	Europe/Paris	2618
+		Pleuven		FR	53					47.90606	-4.04384	Europe/Paris	2598
+plavecky stvrtok		Plavecký Štvrtok		SK	02					48.37512	16.99863	Europe/Bratislava	2598
+		Plouarzel		FR	53					48.43413	-4.731	Europe/Paris	2596
+ploscuteni		Ploscuțeni		RO	40					46.07859	27.27032	Europe/Bucharest	2557
+		Plainfield Village		US	CT					41.67686	-71.92489	America/New_York	2557
+		Pleasant Ridge		US	MI					42.47115	-83.14215	America/Detroit	2556
+		Plumelec		FR	53					47.83797	-2.64074	Europe/Paris	2553
+		Plainevaux		BE	WAL					50.54562	5.52329	Europe/Brussels	2508
+		Ploubalay		FR	53					48.58018	-2.14166	Europe/Paris	2506
+		Platagata		PH	06					11.303	123.1567	Asia/Manila	2504
+plouenan		Plouénan		FR	53					48.62844	-3.9877	Europe/Paris	2499
+		Plaine du Nord		HT	09					19.67707	-72.26969	America/Port-au-Prince	2492
+		Plappeville		FR	44					49.13019	6.12471	Europe/Paris	2468
+plounevez-lochrist		Plounévez-Lochrist		FR	53					48.61734	-4.21184	Europe/Paris	2463
+		Pleiskirchen		DE	02					48.30713	12.59832	Europe/Berlin	2407
+plenee-jugon		Plénée-Jugon		FR	53					48.36451	-2.40015	Europe/Paris	2405
+plouguernevel		Plouguernével		FR	53					48.24028	-3.25442	Europe/Paris	2343
+		Ploemel		FR	53					47.65169	-3.07182	Europe/Paris	2340
+plonevez-du-faou		Plonévez-du-Faou		FR	53					48.25333	-3.8256	Europe/Paris	2332
+		Pleumeleuc		FR	53					48.18449	-1.91922	Europe/Paris	2330
+		Plenty		AU	07					-37.66667	145.11667	Australia/Melbourne	2315
+		Plattsburg		US	MO					39.56555	-94.44801	America/Chicago	2291
+		Plouagat		FR	53					48.53638	-2.99908	Europe/Paris	2288
+		Plopu		RO	30					45.01667	26.15	Europe/Bucharest	2282
+		Plumlov		CZ	84					49.46614	17.01502	Europe/Prague	2271
+		Ploumilliau		FR	53					48.68046	-3.52361	Europe/Paris	2268
+		Plouaret		FR	53					48.61206	-3.47262	Europe/Paris	2207
+		Plan de las Hayas		MX	30					19.76078	-96.67569	America/Mexico_City	2199
+		Playita		PR	151					18.04469	-65.90738	America/Puerto_Rico	2192
+plesivec		Plešivec		SK	03					48.5458	20.40218	Europe/Bratislava	2138
+plan guanajuato (la sandia)		Plan Guanajuato (La Sandía)		MX	11					20.92167	-101.69694	America/Mexico_City	2136
+		Plimmerton		NZ	G2					-41.08333	174.86667	Pacific/Auckland	2130
+plechatel		Pléchâtel		FR	53					47.89492	-1.74878	Europe/Paris	2128
+		Plomodiern		FR	53					48.18119	-4.23238	Europe/Paris	2108
+		Plourivo		FR	53					48.74561	-3.07112	Europe/Paris	2094
+plati		Platì		IT	03					38.22149	16.0453	Europe/Rome	2076
+		Plainview		US	TN					36.17731	-83.79534	America/New_York	2061
+		Plouguin		FR	53					48.52425	-4.60134	Europe/Paris	2058
+		Plouisy		FR	53					48.5787	-3.18379	Europe/Paris	2053
+playon chico		Playón Chico		PA	09					9.31128	-78.2327	America/Panama	2042
+		Playa Fortuna		PR	089					18.37967	-65.74516	America/Puerto_Rico	2037
+		Plateau		US	AL					30.73562	-88.06063	America/Chicago	2000
+		Plaue		DE	15					50.77835	10.89969	Europe/Berlin	1995
+		Plancarte		MX	11					20.58781	-100.79732	America/Mexico_City	1980
+		Plerguer		FR	53					48.5269	-1.84862	Europe/Paris	1967
+		Plouguiel		FR	53					48.79698	-3.2412	Europe/Paris	1962
+		Plain View		US	NC					35.2485	-78.55529	America/New_York	1961
+planany		Plaňany		CZ	88					50.0501	15.02944	Europe/Prague	1947
+plombieres-les-bains		Plombières-les-Bains		FR	44					47.96337	6.45758	Europe/Paris	1943
+		Plaffeien		CH	FR					46.74198	7.28666	Europe/Zurich	1938
+		Plentywood		US	MT					48.77475	-104.56246	America/Denver	1923
+		Plean		GB	SCT					56.06516	-3.87596	Europe/London	1920
+		Plumelin		FR	53					47.86224	-2.88731	Europe/Paris	1900
+		Plainville		US	KS					39.23473	-99.29816	America/Chicago	1895
+plesna		Pleśna		PL	77					49.92642	20.94526	Europe/Warsaw	1890
+plesna		Plesná		CZ	81					50.2207	12.34669	Europe/Prague	1890
+		Plougoumelen		FR	53					47.65175	-2.91801	Europe/Paris	1885
+		Plantation		US	FL					24.97624	-80.55228	America/New_York	1885
+		Plouider		FR	53					48.60835	-4.29887	Europe/Paris	1855
+		Plekhanovo		RU	43					52.63822	39.84729	Europe/Moscow	1850
+		Pleaux		FR	84					45.13479	2.22652	Europe/Paris	1838
+		Plouharnel		FR	53					47.59856	-3.11442	Europe/Paris	1812
+		Pli Akakro		CI	90					7.84264	-5.56297	Africa/Abidjan	1809
+		Plouguenast		FR	53					48.28136	-2.70464	Europe/Paris	1806
+		Plogastel-Saint-Germain		FR	53					47.98375	-4.27186	Europe/Paris	1804
+		Plymouth		US	OH					40.99561	-82.66712	America/New_York	1802
+		Pluduno		FR	53					48.53128	-2.26832	Europe/Paris	1798
+		Plessala		FR	53					48.27642	-2.61876	Europe/Paris	1795
+pleine-fougeres		Pleine-Fougères		FR	53					48.53406	-1.56375	Europe/Paris	1795
+		Plainfaing		FR	44					48.17284	7.01539	Europe/Paris	1783
+		Platanillo		MX	12					17.06497	-99.91074	America/Mexico_City	1783
+platanos		Plátanos		GR	ESYE23					37.66731	21.61108	Europe/Athens	1764
+		Plan de Agua Prieta		MX	05					16.13111	-92.79139	America/Mexico_City	1752
+		Pleasant Grove		US	OH					39.95201	-81.95902	America/New_York	1742
+		Ploumoguer		FR	53					48.40322	-4.72305	Europe/Paris	1726
+		Plankenau		AT	05					47.32673	13.19282	Europe/Vienna	1722
+		Plougoulm		FR	53					48.66401	-4.04539	Europe/Paris	1718
+		Plancher-Bas		FR	27					47.71977	6.73041	Europe/Paris	1680
+		Playita Cortada		PR	133					17.98497	-66.43906	America/Puerto_Rico	1677
+		Plaimpied-Givaudins		FR	24					46.998	2.45428	Europe/Paris	1669
+		Pleasantville		US	IA					41.38583	-93.26937	America/Chicago	1669
+		Plailly		FR	32					49.10288	2.58549	Europe/Paris	1661
+		Plogoff		FR	53					48.037	-4.66606	Europe/Paris	1649
+plevnik-drienove		Plevník-Drienové		SK	06					49.16667	18.5	Europe/Bratislava	1638
+		Pleasantville		CA	05					47.58799	-52.68295	America/St_Johns	1630
+planice		Plánice		CZ	87					49.38993	13.47106	Europe/Prague	1627
+		Placeres del Oro		MX	12					18.23773	-100.90147	America/Mexico_City	1622
+		Plains		US	TX					33.18871	-102.82799	America/Chicago	1616
+		Planguenoual		FR	53					48.533	-2.57642	Europe/Paris	1614
+		Plancenoit		BE	WAL					50.66228	4.42835	Europe/Brussels	1603
+		Plouezoc'h		FR	53					48.63944	-3.82308	Europe/Paris	1596
+		Plan de Iguala		MX	24					22.03638	-98.46457	America/Mexico_City	1596
+		Pleucadeuc		FR	53					47.7588	-2.37563	Europe/Paris	1595
+		Plopeni		RO	30					45.06552	25.98114	Europe/Bucharest	1590
+plemy		Plémy		FR	53					48.33595	-2.6822	Europe/Paris	1585
+		Plan de Ayala		MX	28					22.54028	-98.76722	America/Monterrey	1578
+plelan-le-petit		Plélan-le-Petit		FR	53					48.43421	-2.21907	Europe/Paris	1575
+plouneventer		Plounéventer		FR	53					48.51392	-4.21264	Europe/Paris	1567
+		Plainland		AU	04					-27.56667	152.41667	Australia/Brisbane	1566
+		Plaisance		FR	76					43.60562	0.04589	Europe/Paris	1560
+		Plopu		RO	08					45.14847	27.51387	Europe/Bucharest	1555
+		Plaudren		FR	53					47.77929	-2.69359	Europe/Paris	1549
+		Plum Creek		US	VA					37.12984	-80.5006	America/New_York	1524
+		Playa Honda		ES	31					37.62796	-0.72965	Europe/Madrid	1515
+ploneis		Plonéis		FR	53					48.01731	-4.21049	Europe/Paris	1504
+pluzine		Plužine		ME	15					43.15211	18.83902	Europe/Podgorica	1494
+plotzkau		Plötzkau		DE	14					51.75	11.68333	Europe/Berlin	1486
+plescuta		Pleşcuţa		RO	02					46.3	22.43333	Europe/Bucharest	1471
+		Pleasant Point		NZ	E9					-44.26667	171.13333	Pacific/Auckland	1470
+		Plan de Ayala		MX	05					17.47379	-93.48762	America/Mexico_City	1463
+		Plougrescant		FR	53					48.84026	-3.22886	Europe/Paris	1462
+		Plouasne		FR	53					48.30188	-2.00836	Europe/Paris	1451
+		Plestan		FR	53					48.42391	-2.44753	Europe/Paris	1447
+		Plan de Ayala		MX	05					14.98368	-92.47656	America/Mexico_City	1443
+plouzevede		Plouzévédé		FR	53					48.59593	-4.11223	Europe/Paris	1429
+		Plandome		US	NY					40.80677	-73.70346	America/New_York	1405
+		Pleugueneuc		FR	53					48.39755	-1.90328	Europe/Paris	1403
+ploerdut		Ploërdut		FR	53					48.08732	-3.28713	Europe/Paris	1400
+plounevez-moedec		Plounévez-Moëdec		FR	53					48.55676	-3.44561	Europe/Paris	1398
+		Plotycha		UA	22					49.62429	25.56264	Europe/Kyiv	1390
+		Pleak		US	TX					29.48913	-95.80773	America/Chicago	1366
+		Plattsville		CA	08					43.30794	-80.61618	America/Toronto	1366
+		Plattsburgh West		US	NY					44.68315	-73.50295	America/New_York	1364
+plaza de caisan		Plaza de Caisán		PA	02					8.74346	-82.82066	America/Panama	1363
+		Plevna		RO	11					45.37815	27.0131	Europe/Bucharest	1360
+plan del rio		Plan del Río		MX	30					19.40184	-96.6525	America/Mexico_City	1331
+		Plan de Ayala (Campo Cinco)		MX	25					25.7691	-109.04121	America/Mazatlan	1323
+		Plaine 4		FR	11					48.92156	2.36477	Europe/Paris	1311
+		Plymouth		US	ME					44.76729	-69.21033	America/New_York	1307
+		Plaza Nueva		MX	15					18.92944	-99.43444	America/Mexico_City	1292
+pledeliac		Plédéliac		FR	53					48.44962	-2.38861	Europe/Paris	1284
+		Plurien		FR	53					48.62644	-2.40383	Europe/Paris	1283
+		Plopi		MD	58					47.95977	29.16068	Europe/Chisinau	1277
+		Playa Chica		MX	20					18.06139	-96.51833	America/Mexico_City	1273
+		Platte		US	SD					43.38694	-98.84453	America/Chicago	1266
+		Pliska		BG	54					43.36667	27.11667	Europe/Sofia	1263
+		Plaine-Haute		FR	53					48.44524	-2.855	Europe/Paris	1262
+		Plantation Mobile Home Park		US	FL					26.70312	-80.13227	America/New_York	1260
+		Plattekill		US	NY					41.61759	-74.07598	America/New_York	1260
+plouneour-trez		Plounéour-Trez		FR	53					48.65066	-4.31797	Europe/Paris	1238
+		Plainfeld		AT	05					47.83333	13.18333	Europe/Vienna	1237
+		Pluwig		DE	08					49.68976	6.71239	Europe/Berlin	1237
+		Plopeni		RO	14					43.95089	28.19452	Europe/Bucharest	1236
+ploezal		Ploëzal		FR	53					48.7166	-3.20337	Europe/Paris	1230
+plouneour-menez		Plounéour-Ménez		FR	53					48.43917	-3.89159	Europe/Paris	1229
+		Plainview		US	NE					42.34973	-97.79201	America/Chicago	1221
+		Pluherlin		FR	53					47.69645	-2.36329	Europe/Paris	1219
+		Pleasant Hill		US	OH					40.05172	-84.34439	America/New_York	1219
+		Playa de Chachalacas		MX	30					19.42247	-96.32346	America/Mexico_City	1214
+		Plougourvest		FR	53					48.55484	-4.08609	Europe/Paris	1207
+pleasov		Pleașov		RO	35					43.84971	24.74886	Europe/Bucharest	1202
+plawno		Pławno		PL	74					50.97772	19.45524	Europe/Warsaw	1200
+		Pleumartin		FR	75					46.73754	0.76592	Europe/Paris	1196
+		Pleugriffet		FR	53					47.98705	-2.68538	Europe/Paris	1194
+		Playa de la Libertad		MX	30					19.08306	-96.09778	America/Mexico_City	1192
+plutonita		Plutonița		RO	34					47.48081	25.79145	Europe/Bucharest	1191
+		Pleumeur-Gautier		FR	53					48.80234	-3.15737	Europe/Paris	1186
+plehedel		Pléhédel		FR	53					48.69645	-3.00859	Europe/Paris	1180
+		Plan-d'Aups-Sainte-Baume		FR	93					43.33333	5.71667	Europe/Paris	1176
+		Pleasanton		US	KS					38.17781	-94.71135	America/Chicago	1175
+plostina		Ploștina		RO	19					44.82398	22.98791	Europe/Bucharest	1166
+plesoi		Pleșoi		RO	17					44.35077	23.53345	Europe/Bucharest	1163
+		Plantersville		US	MS					34.21344	-88.6645	America/Chicago	1163
+		Pleasant Valley		US	NY					41.74454	-73.82124	America/New_York	1145
+plouec-du-trieux		Plouëc-du-Trieux		FR	53					48.68333	-3.2	Europe/Paris	1133
+		Plopu		RO	04					46.39256	26.50268	Europe/Bucharest	1132
+		Plumieux		FR	53					48.1031	-2.58372	Europe/Paris	1131
+		Plumpton Green		GB	ENG					50.9342	-0.0612	Europe/London	1123
+		Plano		US	KY					36.88032	-86.41832	America/Chicago	1117
+		Plibo		CI	90					7.97728	-5.40529	Africa/Abidjan	1109
+		Plouray		FR	53					48.14591	-3.38805	Europe/Paris	1105
+		Plugova		RO	12					44.9625	22.35864	Europe/Bucharest	1101
+plounevez-quintin		Plounévez-Quintin		FR	53					48.28995	-3.23134	Europe/Paris	1101
+		Plateliai		LT	63					56.04657	21.81615	Europe/Vilnius	1100
+		Plahankro		CI	90					8.00673	-5.28992	Africa/Abidjan	1092
+plavalari		Plăvălari		RO	34					47.56832	26.35925	Europe/Bucharest	1091
+		Plodovoye		UA	11					44.87156	33.85615	Europe/Simferopol	1090
+		Plancher-les-Mines		FR	27					47.7615	6.74308	Europe/Paris	1090
+		Plains		US	KS					37.2603	-100.59265	America/Chicago	1088
+		Pleasant Hill		US	NC					35.87347	-79.48169	America/New_York	1087
+		Ploske		UA	25					48.6649	22.89684	Europe/Kyiv	1080
+		Plavy		CZ	83					50.70324	15.31736	Europe/Prague	1077
+		Plains		US	MT					47.46021	-114.88291	America/Denver	1051
+pleguien		Pléguien		FR	53					48.63507	-2.93968	Europe/Paris	1049
+plounevezel		Plounévézel		FR	53					48.29422	-3.59399	Europe/Paris	1046
+plopsoru		Plopșoru		RO	42					44.0119	25.99306	Europe/Bucharest	1042
+		Plumaugat		FR	53					48.25538	-2.23876	Europe/Paris	1041
+		Pleudaniel		FR	53					48.76825	-3.14187	Europe/Paris	1041
+ploetzky		Plötzky		DE	14					52.05207	11.80202	Europe/Berlin	1040
+plaski		Plaški		HR	05					45.07639	15.36806	Europe/Zagreb	1031
+		Plauzat		FR	84					45.62157	3.14896	Europe/Paris	1030
+		Pluzunet		FR	53					48.64097	-3.37046	Europe/Paris	1029
+		Plum Grove		US	TX					32.1957	-96.98945	America/Chicago	1027
+		Plandome Heights		US	NY					40.8026	-73.7043	America/New_York	1026
+		Plummer		US	ID					47.33518	-116.88851	America/Los_Angeles	1019
+plato		Platô		CV	14					14.91843	-23.50784	Atlantic/Cape_Verde	1019
+		Plesching		AT	04					48.32099	14.33802	Europe/Vienna	1016
+planos		Plános		GR	ESYE22					37.81635	20.86437	Europe/Athens	1011
+		Plaster Rock		CA	04					46.90654	-67.38997	America/Moncton	1002
+platonesti		Platonești		RO	22					44.60712	27.69706	Europe/Bucharest	995
+		Platania		IT	03					39.0062	16.32194	Europe/Rome	921
+		Planes		ES	60					38.78524	-0.34271	Europe/Madrid	798
+		Plataci		IT	03					39.90042	16.43272	Europe/Rome	752
+		Plankinton		US	SD					43.71555	-98.48509	America/Chicago	714
+		Placanica		IT	03					38.41078	16.45274	Europe/Rome	695
+		Pluma Hidalgo		MX	20					15.92574	-96.41931	America/Mexico_City	587
+		Playa Leona		PA	13					8.78868	-79.77237	America/Panama	556
+plateria		Platería		PE	21					-15.94858	-69.83321	America/Lima	554
+		Plesio		IT	09					46.04742	9.22882	Europe/Rome	550
+		Plasenzuela		ES	57					39.38194	-6.04786	Europe/Madrid	543
+pluznica		Płużnica		PL	73					53.29672	18.77692	Europe/Warsaw	543
+		Plaus		IT	17					46.65623	11.04178	Europe/Rome	490
+		Plan de Chorcha		PA	12					8.46507	-82.16439	America/Panama	490
+		Planken		LI	05					47.18516	9.54437	Europe/Vaduz	478
+		Plan d'Introd		IT	19					45.69203	7.18328	Europe/Rome	443
+plasencia de jalon		Plasencia de Jalón		ES	52					41.68154	-1.22996	Europe/Madrid	366
+ploniawy-bramura		Płoniawy-Bramura		PL	78					52.9778	21.07178	Europe/Warsaw	359
+ploscos		Ploscoș		RO	13					46.64303	23.84663	Europe/Bucharest	337
+		Plan		ES	52					42.58126	0.33742	Europe/Madrid	311
+		Plenas		ES	52					41.11209	-0.96442	Europe/Madrid	127
+		Playa Chiquita		PA	04					9.5662	-79.29185	America/Panama	105
+		Pleitas		ES	52					41.71135	-1.20251	Europe/Madrid	62
+		Plodio		IT	08					44.35394	8.24725	Europe/Rome	52
+		Plou		ES	52					40.99274	-0.85441	Europe/Madrid	49
+		Pleyne		IT	12					44.58063	7.01712	Europe/Rome	12
+		Pluzhne		UA	09					50.18042	26.56244	Europe/Kyiv	0
+		Plysky		UA	02					51.11592	32.43102	Europe/Kyiv	0
+		Plai Phraya		TH	63					8.53278	98.8637	Asia/Bangkok	0
+plei kan		Plei Kần		VN	51					14.70495	107.6862	Asia/Ho_Chi_Minh	0
+		Pluak Daeng		TH	47					12.97167	101.2147	Asia/Bangkok	0
+		Pla Pak		TH	73					17.18064	104.52606	Asia/Bangkok	0
+		Plaeng Yao		TH	44					13.58455	101.28585	Asia/Bangkok	0
+		Plampang		ID	17					-8.7974	117.7791	Asia/Makassar	0
+		Plentzia		ES	59					43.4053	-2.94794	Europe/Madrid	0
+		Planoles		ES	56					42.31667	2.1	Europe/Madrid	0
+		Plymouth		MS	01					16.70555	-62.21292	America/Montserrat	0
+		Playa Grande		GT	14					15.9855	-90.77292	America/Guatemala	0
+		Playa de Oro		EC	09					0.87582	-78.79493	America/Guayaquil	0
+		Pleta		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38662	80.66095	Asia/Kathmandu	0
+		Plesikharka		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.21221	84.69445	Asia/Kathmandu	0
+		Plot		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.77045	80.26589	Asia/Kathmandu	0
+		Plamne		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.54219	84.37885	Asia/Kathmandu	0
+		Plyani		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44899	80.47913	Asia/Kathmandu	0
+		Plenplen		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.98101	85.07581	Asia/Kathmandu	0
+		Pleta		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42874	80.51703	Asia/Kathmandu	0
+		Plengthang		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.9918	85.66467	Asia/Kathmandu	0
+		Plaun Goth		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.9197	86.80659	Asia/Kathmandu	0
+		Platanillo		PA	05					8.81962	-78.38267	America/Panama	0
+plenthan		Pleṅthāṅ		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.9892	85.66327	Asia/Kathmandu	0

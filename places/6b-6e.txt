@@ -1,0 +1,68 @@
+		Knoxville		US	TN					35.96064	-83.92074	America/New_York	190740
+		Knysna		ZA	11					-34.03627	23.04713	Africa/Johannesburg	68659
+knurow		Knurów		PL	83					50.21971	18.65067	Europe/Warsaw	39744
+		Knokke-Heist		BE	VLG					51.35	3.26667	Europe/Brussels	33781
+		Knjazevac		RS	SE					43.56634	22.25701	Europe/Belgrade	25000
+		Knyahynyn		UA	06					48.93561	24.71307	Europe/Kyiv	16554
+		Knowledge Village		AE	03					25.10223	55.16433	Asia/Dubai	15000
+		Knik-Fairview		US	AK					61.51262	-149.60012	America/Anchorage	14923
+		Knaresborough		GB	ENG					54.0091	-1.46851	Europe/London	14740
+		Knocklyon		IE	L					53.2803	-6.3313	Europe/Dublin	14628
+		Knokke		BE	VLG					51.35113	3.28744	Europe/Brussels	14449
+		Knotty Ash		GB	ENG					53.4162	-2.89646	Europe/London	14355
+		Knightdale		US	NC					35.78765	-78.48056	America/New_York	14256
+		Knottingley		GB	ENG					53.70778	-1.25639	Europe/London	13804
+		Knutsford		GB	ENG					53.30289	-2.37482	Europe/London	13191
+		Knittelfeld		AT	06					47.21667	14.81667	Europe/Vienna	11521
+		Knightsbridge and Belgravia		GB	ENG					51.5044	-0.16675	Europe/London	11028
+		Knowle		GB	ENG					52.38333	-1.73333	Europe/London	10823
+		Knyaze-Volkonskoye		RU	30					48.46532	135.45477	Asia/Vladivostok	8936
+		Knaphill		GB	ENG					51.3201	-0.61584	Europe/London	8635
+		Knin		HR	13					44.04063	16.19662	Europe/Zagreb	8262
+		Knivsta		SE	21					59.72564	17.78753	Europe/Stockholm	7977
+		Knesselare		BE	VLG					51.13932	3.41282	Europe/Brussels	7889
+		Knoxfield		AU	07					-37.88978	145.24962	Australia/Melbourne	7645
+		Knittlingen		DE	01					49.02487	8.75606	Europe/Berlin	7454
+		Knoxville		US	IA					41.32083	-93.10937	America/Chicago	7248
+		Knyaginino		RU	51					55.82213	45.03482	Europe/Moscow	6923
+		Knezha		BG	50					43.5	24.08333	Europe/Sofia	6889
+knezevo		Kneževo		BA	02					44.49071	17.38161	Europe/Sarajevo	6866
+		Knetzgau		DE	02					49.98333	10.55	Europe/Berlin	6647
+		Knottsville		US	KY					37.77172	-86.90416	America/Chicago	6270
+		Knarvik		NO	46					60.5453	5.28208	Europe/Oslo	5875
+		Knyazhichi		UA	13					50.46275	30.78369	Europe/Kyiv	5207
+knezica		Knežica		BA	02					45.10548	16.67668	Europe/Sarajevo	4792
+		Knevichi		RU	59					43.40219	132.1871	Asia/Vladivostok	4605
+		Knebworth		GB	ENG					51.86674	-0.18394	Europe/London	4155
+		Knutange		FR	44					49.33895	6.03898	Europe/Paris	3767
+		Knighton		GB	WLS					52.34251	-3.04708	Europe/London	3719
+		Knox		US	IN					41.29588	-86.62501	America/Indiana/Knox	3597
+		Knislinge		SE	27					56.18333	14.08333	Europe/Stockholm	3144
+		Knoxville		US	IL					40.90837	-90.28485	America/Chicago	2836
+		Knob Noster		US	MO					38.76668	-93.55855	America/Chicago	2762
+		Knyszyn		PL	81					53.31406	22.91963	Europe/Warsaw	2758
+knezmost		Kněžmost		CZ	88					50.48917	15.03829	Europe/Prague	2331
+knicanin		Knićanin		RS	VO					45.18675	20.319	Europe/Belgrade	2226
+		Knightstown		US	IN					39.7956	-85.52636	America/Indiana/Indianapolis	2120
+		Knyazhdvir		UA	06					48.55924	24.92406	Europe/Kyiv	1875
+		Knollwood		US	IL					42.28613	-87.88563	America/Chicago	1747
+		Knutwil		CH	LU					47.19953	8.07315	Europe/Zurich	1722
+		Knappskog		NO	46					60.37906	5.05602	Europe/Oslo	1640
+		Knightsen		US	CA					37.96881	-121.66801	America/Los_Angeles	1568
+		Knegsel		NL	06					51.39917	5.34583	Europe/Amsterdam	1435
+		Kniazhychi		UA	13					50.32753	30.14053	Europe/Kyiv	1347
+knezevi vinogradi		Kneževi Vinogradi		HR	10					45.75028	18.73306	Europe/Zagreb	1332
+knezice		Kněžice		CZ	80					49.27078	15.67216	Europe/Prague	1233
+knaered		Knäred		SE	06					56.51861	13.32423	Europe/Stockholm	1211
+		Knox City		US	TX					33.41815	-99.81898	America/Chicago	1183
+		Knappstad		NO	13					59.62424	11.03274	Europe/Oslo	1133
+		Knabstrup		DK	20					55.66423	11.55129	Europe/Copenhagen	1105
+		Knox		US	PA					41.23451	-79.53727	America/New_York	1100
+knezpole		Kněžpole		CZ	90					49.09855	17.51671	Europe/Prague	1089
+		Knonau		CH	ZH					47.2235	8.46197	Europe/Zurich	1077
+kninicky		Kníničky		CZ	78					49.23604	16.52739	Europe/Prague	1066
+knezdub		Kněždub		CZ	78					48.88666	17.39546	Europe/Prague	1044
+		Knittelsheim		DE	08					49.19167	8.25139	Europe/Berlin	1026
+		Knoxville		US	GA					32.72431	-83.99769	America/New_York	69
+knic		Knić		RS	SE					43.92694	20.71889	Europe/Belgrade	0
+		Knowsley		GB	ENG					53.45401	-2.85396	Europe/London	0

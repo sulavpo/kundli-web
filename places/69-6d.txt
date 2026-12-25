@@ -1,0 +1,152 @@
+		Imus		PH	40					14.42972	120.93667	Asia/Manila	481949
+		Imphal		IN	17					24.80805	93.9442	Asia/Kolkata	277196
+		Imperatriz		BR	13					-5.52639	-47.49167	America/Fortaleza	273110
+		Imabari		JP	05					34.07001	133.00023	Asia/Tokyo	170986
+		Imizu		JP	42					36.76835	137.12572	Asia/Tokyo	90742
+		Imerintsiatosika		MG	13					-18.98333	47.31667	Indian/Antananarivo	74085
+		Imola		IT	05					44.35916	11.7132	Europe/Rome	69953
+		Imaichi		JP	38					36.71667	139.68333	Asia/Tokyo	64323
+imaricho-ko		Imarichō-kō		JP	33					33.27362	129.87877	Asia/Tokyo	57940
+		Impasugong		PH	10					8.30972	125.00194	Asia/Manila	55901
+		Imara Daima Estate		KE	05					-1.32323	36.88021	Africa/Nairobi	52837
+		Imbituba		BR	26					-28.24	-48.67028	America/Sao_Paulo	52579
+		Impfondo		CG	06					1.61804	18.05981	Africa/Brazzaville	48939
+		Imperia		IT	08					43.88917	8.03933	Europe/Rome	42328
+		Imzouren		MA	01					35.14637	-3.85063	Africa/Casablanca	40000
+		Imishli		AZ	24					39.87095	48.05995	Asia/Baku	34178
+		Imbituva		BR	18					-25.23	-50.60444	America/Sao_Paulo	32940
+		Imperial		PE	15					-13.05927	-76.35269	America/Lima	32344
+imamoglu		İmamoğlu		TR	81					37.26506	35.65717	Europe/Istanbul	31916
+		Imperial Beach		US	CA					32.58394	-117.11308	America/Los_Angeles	27408
+imbe		Imbé		BR	23					-29.97528	-50.12806	America/Sao_Paulo	26824
+		Imsil		KR	03					35.61306	127.27944	Asia/Seoul	25693
+		Imatra		FI	09					61.17185	28.75242	Europe/Helsinki	24581
+		Immokalee		US	FL					26.41869	-81.4173	America/New_York	24154
+		Imi-n-Tanout		MA	07					31.17213	-8.84728	Africa/Casablanca	22753
+		Imperial		ES	29					40.40619	-3.71836	Europe/Madrid	22385
+		Imouzzer Kandar		MA	03					33.72871	-5.01092	Africa/Casablanca	20884
+		Imperial		US	CA					32.84755	-115.56944	America/Los_Angeles	17095
+		Imerimandroso		MG	33					-17.43333	48.58333	Indian/Antananarivo	15095
+		Imandipur		BD	81					23.83915	90.26754	Asia/Dhaka	14740
+		Imanshahr		IR	28					32.47352	51.47704	Asia/Tehran	14633
+immenstadt im allgau		Immenstadt im Allgäu		DE	02					47.55996	10.21394	Europe/Berlin	14431
+imbau		Imbaú		BR	18					-24.445	-50.76083	America/Sao_Paulo	14249
+		Imsida		MT	23					35.8925	14.48278	Europe/Malta	13713
+imarui		Imaruí		BR	26					-28.34139	-48.82	America/Sao_Paulo	11881
+		Imaculada		BR	17					-7.38972	-37.50917	America/Fortaleza	11848
+imrahor		İmrahor		TR	34					41.21695	28.74401	Europe/Istanbul	11706
+		Immingham		GB	ENG					53.6142	-0.21579	Europe/London	10750
+		Imeni Morozova		RU	42					59.97572	31.03762	Europe/Moscow	10623
+		Imst		AT	07					47.24504	10.73974	Europe/Vienna	10504
+imam sahib		Imām Şāḩib		AF	24					37.18897	68.93644	Asia/Kabul	9659
+		Imeni Sverdlova		RU	42					59.79611	30.66583	Europe/Moscow	9151
+		Imeko		NG	16					7.44888	2.84289	Africa/Lagos	8627
+		Imielin		PL	83					50.14534	19.18599	Europe/Warsaw	8057
+		Imbert		DO	18					19.75371	-70.82906	America/Santo_Domingo	8024
+		Imeni Karla Libknekhta		RU	41					51.6195	35.4763	Europe/Moscow	7773
+		Immenhausen		DE	05					51.42763	9.48017	Europe/Berlin	7348
+imranli		İmranlı		TR	58					39.87544	38.11358	Europe/Istanbul	7192
+imbe de minas		Imbé de Minas		BR	15					-19.59806	-41.96969	America/Sao_Paulo	6986
+		Imuris		MX	26					30.78955	-110.84596	America/Hermosillo	6841
+		Imbuia		BR	26					-27.49278	-49.42389	America/Sao_Paulo	5982
+		Immenstaad am Bodensee		DE	01					47.66667	9.36667	Europe/Berlin	5946
+		Immendingen		DE	01					47.93333	8.73333	Europe/Berlin	5945
+		Imelda		PH	10					7.64703	122.95349	Asia/Manila	5640
+		Imeni Vorovskogo		RU	47					55.7319	38.32368	Europe/Moscow	5303
+		Imota		NG	05					6.66362	3.66945	Africa/Lagos	5240
+		Imperoyal		CA	07					44.63618	-63.5273	America/Halifax	5102
+		Imagane		JP	12					42.42306	140.00861	Asia/Tokyo	5072
+		Imperial		US	MO					38.36978	-90.37845	America/Chicago	4709
+		Imouzzer des Marmoucha		MA	03					33.47024	-4.29571	Africa/Casablanca	4600
+		Impruneta		IT	16					43.68453	11.25434	Europe/Rome	4576
+		Imeni Babushkina		RU	85					59.75727	43.12847	Europe/Moscow	4026
+		Imotski		HR	15					43.44667	17.21667	Europe/Zagreb	4008
+		Imeni Tsyurupy		RU	47					55.49567	38.65064	Europe/Moscow	3926
+		Imphy		FR	27					46.93619	3.26037	Europe/Paris	3823
+imgarr		Imġarr		MT	21					35.92148	14.365	Europe/Malta	3802
+		Im. Telmana Posyolok		RU	47					55.56444	38.03902	Europe/Moscow	3673
+		Imlay City		US	MI					43.02475	-83.07772	America/Detroit	3573
+		Imelda		PH	05					14.03333	122.88333	Asia/Manila	3466
+		Imigrante		BR	23					-29.35442	-51.77786	America/Sao_Paulo	3080
+		Imbery		PR	017					18.43689	-66.55239	America/Puerto_Rico	3021
+		Imper		RO	20					46.21667	26.1	Europe/Bucharest	2936
+imeni vladimira il'icha lenina		Imeni Vladimira Il’icha Lenina		RU	81					53.56422	46.9801	Europe/Ulyanovsk	2889
+		Imstychovo		UA	25					48.29577	23.19458	Europe/Kyiv	2729
+		Imtarfa		MT	24					35.89243	14.39819	Europe/Malta	2615
+		Imabetsu		JP	03					41.175	140.48444	Asia/Tokyo	2562
+		Imperial		US	PA					40.44951	-80.2445	America/New_York	2541
+		Imbatug		PH	10					8.05444	125.28389	Asia/Manila	2480
+		Imeni Poliny Osipenko		RU	30					52.4242	136.48681	Asia/Vladivostok	2479
+		Impalutao		PH	10					8.25778	125.0275	Asia/Manila	2431
+		Imeni Stepana Razina		RU	51					54.8932	44.29627	Europe/Moscow	2415
+immatin		Immātīn		PS	WE					32.19164	35.15836	Asia/Hebron	2368
+		Imlili		MA	12					23.23441	-16.08041	Africa/El_Aaiun	2269
+		Imbersago		IT	09					45.70588	9.44445	Europe/Rome	2224
+		Imeni Vorovskogo		RU	83					55.7237	41.119	Europe/Moscow	2110
+		Imperial		US	NE					40.51694	-101.64323	America/Denver	2056
+		Imbang		PH	06					10.7967	123.0213	Asia/Manila	2038
+		Imeni M. I. Kalinina		RU	51					56.17926	44.33098	Europe/Moscow	2012
+imel		Imeľ		SK	04					47.90403	18.14169	Europe/Bratislava	1972
+		Immenreuth		DE	02					49.9	11.86667	Europe/Berlin	1901
+		Imeni Stepana Bandery		UA	05					48.05114	38.01269	Europe/Kyiv	1900
+		Immelborn		DE	15					50.79229	10.27812	Europe/Berlin	1860
+imues		Imués		CO	20					1.05516	-77.49669	America/Bogota	1736
+imrahor		İmrahor		TR	07					37.0534	30.21667	Europe/Istanbul	1672
+imrish		Imrīsh		PS	WE					31.46895	35.00819	Asia/Hebron	1640
+		Impe		BE	VLG					50.96048	3.9501	Europe/Brussels	1634
+		Imai		JP	28					34.51324	136.12393	Asia/Tokyo	1295
+imobiliaria fundiaria e habitat		Imobiliária Fundiária e Habitat		CV	08					16.75279	-22.94434	Atlantic/Cape_Verde	1288
+		Imeni Zhelyabova		RU	85					58.9544	36.5956	Europe/Moscow	1261
+		Imer		IT	17					46.14931	11.78919	Europe/Rome	1114
+		Imsbach		DE	08					49.58333	7.88333	Europe/Berlin	1049
+		Imsterberg		AT	07					47.20517	10.69605	Europe/Vienna	777
+		Imielno		PL	84					50.58569	20.44813	Europe/Warsaw	300
+		Imdina		MT	20					35.88636	14.40312	Europe/Malta	193
+		Imposte		IT	01					42.68634	13.52829	Europe/Rome	136
+		Imeong Hamlet		PW	13					7.53134	134.52713	Pacific/Palau	132
+		Impendle		ZA	02					-29.60049	29.86561	Africa/Johannesburg	0
+imaliya		Imaliyā		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.79401	80.24453	Asia/Kathmandu	0
+		Imider		MA	08					31.37324	-5.79384	Africa/Casablanca	0
+		Imilchil		MA	08					32.15309	-5.62453	Africa/Casablanca	0
+		Impulo		AO	09					-13.90155	13.67659	Africa/Luanda	0
+		Imantag		EC	11					0.35716	-78.24871	America/Guayaquil	0
+		Imilepani		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.85267	81.55131	Asia/Kathmandu	0
+		Imilibagad		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02589	81.1598	Asia/Kathmandu	0
+		Imarang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.71851	84.91817	Asia/Kathmandu	0
+		Imektol		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.02896	87.39519	Asia/Kathmandu	0
+		Imanetar		NP	1	Ilam	इलाम	Koshi	कोशी	26.75333	87.69448	Asia/Kathmandu	0
+		Imile Kundo		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.83464	81.15004	Asia/Kathmandu	0
+		Imari		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.12455	81.7002	Asia/Kathmandu	0
+		Imaliya		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.79574	80.24652	Asia/Kathmandu	0
+		Imiliya		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.67741	82.98844	Asia/Kathmandu	0
+		Imiliya		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.54533	83.15821	Asia/Kathmandu	0
+		Imiliyakhark		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.6278	82.79832	Asia/Kathmandu	0
+		Imle		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.368	83.81669	Asia/Kathmandu	0
+		Imu		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.36827	83.88752	Asia/Kathmandu	0
+		Imakhel		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.69655	85.22446	Asia/Kathmandu	0
+		Imikhim		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.9542	86.85962	Asia/Kathmandu	0
+		Imadol		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.66817	85.34436	Asia/Kathmandu	0
+		Ima		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.55509	82.16073	Asia/Kathmandu	0
+		Imbung		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.05264	87.76109	Asia/Kathmandu	0
+		Imbun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.05618	87.74714	Asia/Kathmandu	0
+		Imkhim		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.17482	87.98516	Asia/Kathmandu	0
+		Imaswa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.15375	87.90202	Asia/Kathmandu	0
+		Imichaur		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.04758	83.56491	Asia/Kathmandu	0
+		Imedanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.41837	82.79903	Asia/Kathmandu	0
+		Imilabari		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62746	82.22073	Asia/Kathmandu	0
+		Imalihawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.47509	83.58141	Asia/Kathmandu	0
+		Imile		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.43273	82.02833	Asia/Kathmandu	0
+		Imchung		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.47649	87.19362	Asia/Kathmandu	0
+		Imkhe		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.50036	87.16928	Asia/Kathmandu	0
+		Imsil Deurali		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95501	83.58614	Asia/Kathmandu	0
+		Imsilgaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94465	83.58533	Asia/Kathmandu	0
+		Imbir		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91237	84.18075	Asia/Kathmandu	0
+		Imek		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.16716	87.5456	Asia/Kathmandu	0
+		Imari		JP	33					33.29036	129.88998	Asia/Tokyo	0
+imaran		Imārāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.71746	84.91516	Asia/Kathmandu	0
+imchun		Īmchuṅ		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.47645	87.19122	Asia/Kathmandu	0
+		Imja		KR	16					35.08457	126.11105	Asia/Seoul	0
+imakham		Ĩmākhām		NP	1			Koshi	कोशी	27.38517	87.77224	Asia/Kathmandu	0
+imilablari		Ĩmilāblāri̇̄		NP	6			Karnali Pradesh	कर्णाली	28.62267	82.22875	Asia/Kathmandu	0
+imbe		Imbé		BR	23					-29.93314	-50.1063	America/Sao_Paulo	0
+imedada		Ĩmeḍā̃ḍā		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.41646	82.79428	Asia/Kathmandu	0

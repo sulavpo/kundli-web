@@ -1,0 +1,264 @@
+		Yokohama		JP	19					35.43333	139.65	Asia/Tokyo	3777491
+		Yongzhou		CN	11					26.42389	111.61306	Asia/Shanghai	1020715
+		Yola		NG	35					9.20839	12.48146	Africa/Lagos	460000
+		Yongji		CN	24					34.86611	110.44028	Asia/Shanghai	452000
+		Yokosuka		JP	19					35.28361	139.66722	Asia/Tokyo	409478
+		Yogyakarta		ID	10					-7.80139	110.36472	Asia/Jakarta	375699
+		Yokkaichi		JP	23					34.96667	136.61667	Asia/Tokyo	305424
+		Yoshkar-Ola		RU	45					56.63877	47.89078	Europe/Moscow	268272
+		Yongkang		TW	04					23.02444	120.25556	Asia/Taipei	233730
+		Yonkers		US	NY					40.9304	-73.89789	America/New_York	201116
+		Yongchuan		CN	33					29.35376	105.89392	Asia/Shanghai	192954
+		Yopal		CO	32					5.33573	-72.3939	America/Bogota	168433
+		York		GB	ENG					53.95763	-1.08271	Europe/London	156135
+		Yonago		JP	41					35.43333	133.33333	Asia/Tokyo	148720
+yong'an		Yong’an		CN	33					31.01894	109.45949	Asia/Shanghai	144314
+		Youkaichi		JP	35					35.11626	136.19768	Asia/Tokyo	112819
+		Yono		JP	34					35.88333	139.63333	Asia/Tokyo	102364
+yotsukaido		Yotsukaidō		JP	04					35.65	140.16667	Asia/Tokyo	95266
+		Yonezawa		JP	44					37.91	140.11667	Asia/Tokyo	94486
+		Yoff		SN	01					14.74671	-17.49003	Africa/Dakar	89442
+		Yozgat		TR	66					39.82	34.80444	Europe/Istanbul	87881
+		Yokote		JP	02					39.31691	140.55034	Asia/Tokyo	85555
+		Youhao		CN	08					47.85306	128.83565	Asia/Shanghai	78402
+		Yotsuya		JP	40					35.68972	139.71641	Asia/Tokyo	74800
+		Youssoufia		MA	07					32.24634	-8.52941	Africa/Casablanca	73848
+		Yoshikawa		JP	34					35.89232	139.84184	Asia/Tokyo	73262
+		Yongfeng		CN	11					27.45493	112.16943	Asia/Shanghai	70783
+		Yokota		JP	40					35.75	139.38333	Asia/Tokyo	69550
+		Yorba Linda		US	CA					33.88863	-117.81311	America/Los_Angeles	67973
+		Youngstown		US	OH					41.09978	-80.64952	America/New_York	64628
+		Youxi		CN	33					29.20936	106.14428	Asia/Shanghai	63386
+		Yongning		CN	16					22.76101	108.48359	Asia/Shanghai	61690
+		Yongbei		CN	29					26.64623	100.78073	Asia/Shanghai	60099
+		Yongqing		CN	15					34.74806	106.12694	Asia/Shanghai	55595
+		Yongjian		CN	29					25.42543	100.21244	Asia/Shanghai	53970
+		Yousuo		CN	29					26.02527	100.06771	Asia/Shanghai	53233
+		Yokkaichi		JP	30					33.53537	131.32808	Asia/Tokyo	52771
+		Yongxin		CN	33					28.96667	106.53333	Asia/Shanghai	49951
+yoch'im-dong		Yŏch’im-dong		KP	01					40.36174	126.65852	Asia/Pyongyang	47460
+		Youting		CN	33					29.43128	105.73757	Asia/Shanghai	44363
+		York		US	PA					39.9626	-76.72774	America/New_York	43992
+		Yomitan		JP	47					26.40167	127.74503	Asia/Tokyo	41206
+		Yoshinogawa		JP	39					34.03858	134.29207	Asia/Tokyo	38772
+yonsa-up		Yŏnsa-ŭp		KP	17					41.90806	129.01111	Asia/Pyongyang	37876
+yoloeten		Yolöten		TM	05					37.29886	62.35975	Asia/Ashgabat	37705
+		Yongjing		TW	04					23.92148	120.54594	Asia/Taipei	35365
+		Yokadouma		CM	04					3.51667	15.05	Africa/Douala	32900
+		Yorii		JP	34					36.11567	139.19429	Asia/Tokyo	32851
+yokaichiba		Yōkaichiba		JP	04					35.7	140.55	Asia/Tokyo	32651
+		Yongxing		CN	33					28.98968	106.17612	Asia/Shanghai	32535
+youri kourtere		Youri Kourtéré		NE	09					13.3342	2.2475	Africa/Niamey	31598
+		Yoshioka		JP	24					38.44139	140.87639	Asia/Tokyo	28786
+		York University Heights		CA	08					43.76574	-79.48888	America/Toronto	27593
+		Yong Peng		MY	01					2.0136	103.0659	Asia/Kuala_Lumpur	27138
+yong'an		Yong’an		CN	33					30.3531	107.51289	Asia/Shanghai	26390
+		Yoshii		JP	10					36.25	138.98333	Asia/Tokyo	25655
+yoshida-kasugacho		Yoshida-kasugachō		JP	29					37.68333	138.88333	Asia/Tokyo	25500
+yonmu		Yŏnmu		KR	17					36.12944	127.1	Asia/Seoul	25015
+yoqne'am 'illit		Yoqne‘am ‘Illit		IL	03					32.64661	35.09202	Asia/Jerusalem	24928
+		Yoyogi		JP	40					35.67855	139.69146	Asia/Tokyo	24125
+yonan-up		Yŏnan-ŭp		KP	06					37.90889	126.16111	Asia/Pyongyang	22665
+		Yongle		CN	33					31.01048	109.50479	Asia/Shanghai	22434
+		Yongjia		CN	33					29.5719	106.00134	Asia/Shanghai	22377
+		Yongxing		CN	15					34.20778	105.32889	Asia/Shanghai	22079
+		Yokoshiba		JP	04					35.65	140.48333	Asia/Tokyo	22075
+yonggwang-up		Yŏnggwang-ŭp		KP	03					40.01833	127.45472	Asia/Pyongyang	21882
+		Yongning		CN	29					27.83333	100.66667	Asia/Shanghai	20852
+		Yotsutsuji		JP	22					35.53333	135.1	Asia/Tokyo	20092
+		Yorito		HN	18					15.06667	-87.28333	America/Tegucigalpa	19824
+		Yomra		TR	61					40.95326	39.85546	Europe/Istanbul	19770
+		Yonabaru		JP	47					26.20437	127.75267	Asia/Tokyo	19695
+		Yoichi		JP	12					43.20389	140.77028	Asia/Tokyo	18993
+		Yorkville		US	IL					41.64114	-88.44729	America/Chicago	18451
+		Yongping		CN	15					34.28994	105.27225	Asia/Shanghai	18279
+		Yono		JP	32					34.92194	135.4952	Asia/Tokyo	18279
+		Youchou		CN	33					28.96346	109.14147	Asia/Shanghai	17763
+		Yongcheng		CN	33					29.02133	106.82012	Asia/Shanghai	17634
+yondo		Yondó		CO	02					7.00621	-73.90972	America/Bogota	17597
+		Yovon		TJ	02					38.31408	69.03784	Asia/Dushanbe	17471
+		Yorosso		ML	06					12.35811	-4.77688	Africa/Bamako	17447
+		Young		UY	12					-32.69844	-57.62693	America/Montevideo	16756
+		Yorkton		CA	11					51.2167	-102.46766	America/Regina	16343
+yoga		Yōga		JP	40					35.6253	139.63891	Asia/Tokyo	15817
+		Yoro		HN	18					15.13824	-87.12838	America/Tegucigalpa	15774
+		Yongxi		CN	33					29.73853	105.97941	Asia/Shanghai	15213
+		Yorkdale-Glen Park		CA	08					43.71467	-79.45711	America/Toronto	14804
+		Yongrong		CN	33					29.33898	105.65778	Asia/Shanghai	14305
+		Yongcong		CN	18					26.04222	109.13139	Asia/Shanghai	13670
+		York Beach		US	ME					43.17148	-70.60894	America/New_York	12854
+		Yokine		AU	08					-31.90113	115.85319	Australia/Perth	12706
+		Yongsan-dong		KR	11					37.5445	126.9837	Asia/Seoul	12612
+		Yonge-St.Clair		CA	08					43.68786	-79.39787	America/Toronto	12528
+yocon		Yocón		HN	15					15.01667	-86.7	America/Tegucigalpa	12182
+		Yol Cantonment		IN	11					32.18446	76.38158	Asia/Kolkata	12028
+		Youngsville		US	LA					30.09965	-91.99012	America/Chicago	11961
+		Yonge-Eglinton		CA	08					43.70469	-79.40359	America/Toronto	11817
+		Yol		IN	11					32.16423	76.19622	Asia/Kolkata	11314
+		Yorktown		US	IN					40.17365	-85.49414	America/Indiana/Indianapolis	11231
+		Yongping		CN	33					30.15108	107.43452	Asia/Shanghai	10315
+		Young		AU	02					-34.3135	148.30107	Australia/Sydney	10160
+		Yongning		CN	15					33.83956	106.18865	Asia/Shanghai	9999
+yongbyon		Yŏngbyŏn		KP	11					39.81333	125.80417	Asia/Pyongyang	9584
+yomju		Yŏmju		KP	11					39.89297	124.59756	Asia/Pyongyang	9437
+yoshino-cho		Yoshino-chō		JP	28					34.39611	135.85768	Asia/Tokyo	8829
+		Yokokawa		JP	40					35.70484	139.8156	Asia/Tokyo	8697
+		Yomou		GN	N					7.56748	-9.26283	Africa/Conakry	8674
+		Yongning		CN	07					24.68	118.69	Asia/Shanghai	8460
+		Yotoco		CO	29					3.86009	-76.38301	America/Bogota	8362
+		York		US	SC					34.9943	-81.24202	America/New_York	8009
+		Yokoze		JP	34					35.9845	139.0946	Asia/Tokyo	7979
+		Youghal		IE	M					51.95	-7.85056	Europe/Dublin	7963
+		Youkounkoun		GN	B					12.5311	-13.1224	Africa/Conakry	7952
+		York		US	NE					40.86807	-97.592	America/Chicago	7864
+		Yongdong		CN	33					28.61108	109.12219	Asia/Shanghai	7643
+		Yorkshire		US	VA					38.79317	-77.44777	America/New_York	7541
+		Yoshitomi		JP	07					33.60247	131.17599	Asia/Tokyo	6875
+		Youngtown		US	AZ					33.59393	-112.30294	America/Phoenix	6613
+		Yorketown		US	NJ					40.30789	-74.33765	America/New_York	6535
+yokoboue		Yokoboué		CI	95					5.26933	-5.10658	Africa/Abidjan	6520
+		Yona Village		GU	YN					13.40974	144.77697	Pacific/Guam	6484
+yolombo		Yolombó		CO	02					6.59841	-75.0114	America/Bogota	6033
+		Yoakum		US	TX					29.28775	-97.15193	America/Chicago	6016
+		Yoshino		JP	20					33.31667	133.13333	Asia/Tokyo	6002
+		Yougu		PK	07					35.18434	76.15882	Asia/Karachi	6000
+		Yonedacho Sendo		JP	13					34.7756	134.82551	Asia/Tokyo	6000
+		Yorodougou		CI	78					7.78356	-7.88024	Africa/Abidjan	5996
+		Yorktown		US	PA					39.97345	-75.15296	America/New_York	5909
+		Yorobodi		CI	92					8.11913	-3.68191	Africa/Abidjan	5841
+		Yomala		AX	212					60.16689	19.93341	Europe/Mariehamn	5789
+yolbasi		Yolbaşı		TR	72					37.38736	41.3166	Europe/Istanbul	5400
+		Yoko		CM	11					5.53333	12.31667	Africa/Douala	5269
+		Yopohua		CI	95					6.39596	-5.82952	Africa/Abidjan	5247
+		Yosemite Lakes		US	CA					37.19106	-119.77265	America/Los_Angeles	4952
+		Yokose		JP	39					33.93333	134.48333	Asia/Tokyo	4837
+		Youndouo		CI	92					8.82541	-2.95745	Africa/Abidjan	4717
+		Yorii		JP	39					33.96667	134.35	Asia/Tokyo	4647
+youoredoula		Youorédoula		CI	96					7.31758	-6.71288	Africa/Abidjan	4441
+		Yokohama		JP	03					41.08333	141.25	Asia/Tokyo	4412
+		Youngstown		US	FL					30.36436	-85.43826	America/Chicago	4324
+yolmeh salian		Yolmeh Sālīān		IR	37					37.18456	54.73264	Asia/Tehran	4103
+		Youngtown		AU	06					-41.48332	147.17067	Australia/Hobart	3923
+		Youhoulil		CI	82					5.4234	-4.48806	Africa/Abidjan	3868
+		York		CA	01					53.60371	-113.42757	America/Edmonton	3836
+		Yogonon		CI	96					7.67433	-6.43261	Africa/Abidjan	3747
+		Yoshib		MX	05					16.84528	-92.44611	America/Mexico_City	3722
+yokorea ii		Yokoréa II		CI	96					6.7029	-6.64593	Africa/Abidjan	3680
+		Yonibana		SL	02					8.44347	-12.23929	Africa/Freetown	3589
+yoloxochitl		Yoloxóchitl		MX	12					16.81598	-98.68625	America/Mexico_City	3191
+		Yokuts Valley		US	CA					36.74023	-119.24679	America/Los_Angeles	3162
+		Yoboki		DJ	06					11.51139	42.10639	Africa/Djibouti	3147
+		York Harbor		US	ME					43.13676	-70.64561	America/New_York	3033
+		Yountville		US	CA					38.40158	-122.36081	America/Los_Angeles	3017
+		Yobouessou		CI	81					6.92748	-4.04531	Africa/Abidjan	3015
+		Yowie Bay		AU	02					-34.05116	151.10228	Australia/Sydney	2982
+		Youngwood		US	PA					40.24035	-79.57671	America/New_York	2956
+		Yoya		CI	78					6.58013	-8.04296	Africa/Abidjan	2901
+		Yorkeys Knob		AU	04					-16.80278	145.72083	Australia/Brisbane	2879
+		Yook		PH	41					13.22608	121.964	Asia/Manila	2820
+		Yomidji		CI	82					5.53894	-4.53322	Africa/Abidjan	2793
+		Yomogita		JP	03					40.98015	140.65455	Asia/Tokyo	2740
+		Yorkville		US	NY					43.11285	-75.271	America/New_York	2634
+yolagzi		Yolağzı		TR	76					37.5248	41.35308	Europe/Istanbul	2600
+		Yolotepec		MX	13					20.38975	-99.07754	America/Mexico_City	2487
+		York		AU	08					-31.88809	116.7678	Australia/Perth	2472
+		York		US	AL					32.48625	-88.29642	America/Chicago	2399
+		Youwasso		CI	76					4.70464	-6.9666	Africa/Abidjan	2313
+		Yonango		CI	92					7.44031	-3.0641	Africa/Abidjan	2302
+		Yoho		CI	96					6.92297	-5.57969	Africa/Abidjan	2272
+		Yotholin		MX	31					20.32786	-89.45429	America/Merida	2267
+		Yordaneshty		UA	03					48.10486	25.80992	Europe/Kyiv	2263
+		Youampleu		CI	78					6.79954	-8.28196	Africa/Abidjan	2230
+		Yorktown		US	TX					28.98109	-97.50277	America/Chicago	2145
+		Yoleu		CI	78					7.19543	-8.18102	Africa/Abidjan	2106
+		Youkou		CI	76					5.27423	-7.31232	Africa/Abidjan	1971
+		Youngstown		US	NY					43.24728	-79.05005	America/New_York	1921
+		Yorklyn		US	PA					39.99232	-76.64635	America/New_York	1912
+		Yo Creek		BZ	04					18.09098	-88.64607	America/Belize	1885
+		Yomian Kouadiokro		CI	90					7.83302	-5.165	Africa/Abidjan	1866
+		Yobain		MX	31					21.23435	-89.11488	America/Merida	1820
+		Yorktown Heights		US	NY					41.27093	-73.77763	America/New_York	1781
+yoboueagui		Yobouéagui		CI	76					5.30081	-6.64875	Africa/Abidjan	1744
+		Youngsville		US	PA					40.78121	-75.47685	America/New_York	1732
+		Yonakuni		JP	47					24.46667	123.0	Asia/Tokyo	1684
+		Youngsville		US	PA					41.85228	-79.31866	America/New_York	1665
+		Yosypivka		UA	10					48.35938	30.21216	Europe/Kyiv	1640
+		Yoxall		GB	ENG					52.76659	-1.79068	Europe/London	1638
+		Young America (historical)		US	MN					44.78274	-93.91358	America/Chicago	1530
+		Youngs Crossing		CA	04					45.96681	-66.59888	America/Moncton	1514
+		Youguzhuang		CN	28					39.90583	117.24611	Asia/Shanghai	1470
+		Yosypivka		UA	17					46.407	30.43552	Europe/Kyiv	1429
+		Yomya		CI	92					7.81667	-2.93333	Africa/Abidjan	1419
+		Yoqneam		IL	03					32.65497	35.11381	Asia/Jerusalem	1398
+		Yodolo		CI	87					8.90354	-4.23518	Africa/Abidjan	1396
+yosphi		Yosphí		MX	22					20.17083	-99.95222	America/Mexico_City	1386
+yoboue-n'zue		Yoboué-N'Zué		CI	90					7.59147	-5.47954	Africa/Abidjan	1331
+		Young Harris		US	GA					34.93315	-83.84712	America/New_York	1325
+yolmeh khandan		Yolmeh Khandān		IR	37					37.02042	54.4991	Asia/Tehran	1313
+		Youbou		CA	02					48.86632	-124.20271	America/Vancouver	1302
+		Yonghe		CN	28					39.07528	117.47556	Asia/Shanghai	1286
+		Yogana		MX	20					16.4616	-96.78842	America/Mexico_City	1284
+		Yoogali		AU	02					-34.29944	146.08443	Australia/Sydney	1236
+		Yomakrou		CI	92					7.51627	-3.51582	Africa/Abidjan	1235
+		Youngsville		US	NC					36.02487	-78.47444	America/New_York	1217
+		Yorkshire		US	NY					42.53006	-78.4728	America/New_York	1180
+		Yoman Kouahipla		CI	97					7.92166	-5.77963	Africa/Abidjan	1153
+yotenere		Yoténéré		CI	92					9.54522	-3.3252	Africa/Abidjan	1147
+		Youyupu		CN	18					27.5517	109.135	Asia/Shanghai	1124
+		Yoncalla		US	OR					43.59845	-123.28342	America/Los_Angeles	1053
+		Yopi		MX	21					19.82667	-97.38028	America/Mexico_City	1045
+		Yorkville		US	OH					40.15452	-80.71036	America/New_York	1044
+		Youx		FR	84					46.14467	2.79903	Europe/Paris	1040
+		Yosemite Valley		US	CA					37.74075	-119.57788	America/Los_Angeles	1035
+		Youlgreave		GB	ENG					53.17399	-1.69044	Europe/London	1018
+		Yoe Gwa		MM	17					16.95817	95.96383	Asia/Yangon	1017
+		Yoe		US	PA					39.90899	-76.63691	America/New_York	1011
+		Yorktown		US	VA					37.23858	-76.50894	America/New_York	195
+yoncali		Yoncalı		TR	44					39.00913	38.2532	Europe/Istanbul	0
+		Yolboyu		TR	21					37.89764	40.00086	Europe/Istanbul	0
+yogun		Yoğun		TR	21					38.09906	39.51321	Europe/Istanbul	0
+yoguntas		Yoğuntaş		TR	39					41.83081	27.06971	Europe/Istanbul	0
+		Youdian		CN	29					24.82894	99.59232	Asia/Shanghai	0
+		Yozyovon		UZ	03					40.66139	71.74361	Asia/Tashkent	0
+		Yosowilangun		ID	08					-8.2391	113.3136	Asia/Jakarta	0
+		Yongtai		CN	07					25.8713	118.9277	Asia/Shanghai	0
+		Youxian Chengguanzhen		CN	11					26.99168	113.36062	Asia/Shanghai	0
+		Youxi		CN	07					26.17361	118.17889	Asia/Shanghai	0
+		Yongxing Chengguanzhen		CN	11					26.12408	113.12852	Asia/Shanghai	0
+		Yongqing		CN	10					39.3107	116.49181	Asia/Shanghai	0
+		Yongning		CN	03					28.52449	114.36576	Asia/Shanghai	0
+		Yongfu		CN	16					24.99204	109.99167	Asia/Shanghai	0
+		Yongding		CN	29					26.04122	101.68642	Asia/Shanghai	0
+		Yongding		CN	29					25.1986	102.46189	Asia/Shanghai	0
+		Yongdeng Chengguanzhen		CN	15					36.73361	103.25931	Asia/Shanghai	0
+		Yongchun		CN	07					25.32493	118.28982	Asia/Shanghai	0
+		Yongchang Chengguanzhen		CN	15					38.27053	102.02017	Asia/Shanghai	0
+yong'an		Yong’an		CN	07					25.96367	117.36025	Asia/Shanghai	0
+		Yongle		CN	32					33.26465	104.23278	Asia/Shanghai	0
+		Yongshan		CN	29					28.23571	103.63388	Asia/Shanghai	0
+yong'an		Yong’an		CN	24					39.69571	113.68708	Asia/Shanghai	0
+yong'an		Yong’an		CN	24					36.65762	111.56643	Asia/Shanghai	0
+		Yonghwa		KR	05					36.0213	127.7665	Asia/Seoul	0
+		Yongan		KR	03					36.11962	126.95283	Asia/Seoul	0
+		Youyi		CN	08					46.76499	131.80022	Asia/Shanghai	0
+		Youwarou		ML	04					15.3684	-4.2628	Africa/Bamako	0
+		Yorongos		PE	22					-6.13972	-77.14389	America/Lima	0
+		Yongyang		CN	04					31.65811	119.02772	Asia/Shanghai	0
+		Yongsan		KR	05					36.2603	127.8285	Asia/Seoul	0
+		Yongchang		CN	32					31.66574	104.43726	Asia/Shanghai	0
+		Yogiyada		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.69515	86.05153	Asia/Kathmandu	0
+		Yonjekharka		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.63397	85.04796	Asia/Kathmandu	0
+		Yogidih		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.63322	82.9109	Asia/Kathmandu	0
+		Yorapli		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.39314	84.07514	Asia/Kathmandu	0
+		Yomu		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.38799	83.98058	Asia/Kathmandu	0
+		Yongdenkharka		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.99549	85.46212	Asia/Kathmandu	0
+		Yogidanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.17754	82.459	Asia/Kathmandu	0
+		Yokharka		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.66018	82.8863	Asia/Kathmandu	0
+		Yongdep		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.51016	87.15753	Asia/Kathmandu	0
+		Yogiya		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.60976	86.60298	Asia/Kathmandu	0
+		Yokma		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.44057	87.6335	Asia/Kathmandu	0
+		Yokma		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.46935	87.609	Asia/Kathmandu	0
+		Youganning		CN	06					34.73564	101.61141	Asia/Shanghai	0
+yondep		Yoṅdep		NP	1			Koshi	कोशी	27.50904	87.14763	Asia/Kathmandu	0
+yomo		Yõmo		NP	4			Gandaki Pradesh	गण्डकी	28.38738	83.9779	Asia/Kathmandu	0
+		Youjiang		CN	16					23.90427	106.61552	Asia/Shanghai	0

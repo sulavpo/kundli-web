@@ -1,0 +1,854 @@
+		Cebu City		PH	07					10.31672	123.89071	Asia/Manila	965332
+		Central Coast		AU	02					-33.42979	151.37144	Australia/Sydney	346596
+		Celaya		MX	11					20.52181	-100.81399	America/Mexico_City	340387
+ceilandia		Ceilândia		BR	07					-15.8091	-48.13096	America/Sao_Paulo	287023
+		Centurion		ZA	06					-25.85891	28.18577	Africa/Johannesburg	236580
+		Centralniy		RU	66					59.93111	30.36072	Europe/Moscow	214625
+		Cergy-Pontoise		FR	11					49.03894	2.07805	Europe/Paris	183430
+		Centro Habana		CU	02					23.13488	-82.36893	America/Havana	158151
+		Cerro		CU	02					23.10789	-82.38356	America/Havana	132351
+		Cedar Rapids		US	IA					42.00833	-91.64407	America/Chicago	130405
+		Centennial		US	CO					39.57916	-104.87692	America/Denver	109741
+		Cesena		IT	05					44.1391	12.24315	Europe/Rome	97137
+		Ceyhan		TR	81					37.02472	35.8175	Europe/Istanbul	96303
+cerete		Cereté		CO	12					8.88479	-75.79052	America/Bogota	94935
+ceske budejovice		České Budějovice		CZ	79					48.97447	14.47434	Europe/Prague	93426
+		Cela		AO	06					-11.42173	15.12345	Africa/Luanda	90000
+		Centro		ES	53					28.1272	-15.4314	Atlantic/Canary	88546
+cerkezkoey		Çerkezköy		TR	59					41.28629	27.99939	Europe/Istanbul	84234
+		Ceuta		ES	CE					35.88919	-5.32042	Europe/Madrid	83179
+ceara-mirim		Ceará-Mirim		BR	22					-5.63444	-35.42556	America/Fortaleza	79115
+		Centreville		US	VA					38.84039	-77.42888	America/New_York	71135
+		Celle		DE	06					52.62264	10.08047	Europe/Berlin	71010
+		Cedar Park		US	TX					30.5052	-97.82029	America/Chicago	65945
+		Celina		US	TX					33.32456	-96.78444	America/Chicago	64427
+		Cerro de Pasco		PE	19					-10.66577	-76.25309	America/Lima	58899
+cerdanyola del valles		Cerdanyola del Vallès		ES	56					41.49109	2.14079	Europe/Madrid	58747
+		Central City		US	AZ					33.44001	-112.05805	America/Phoenix	58161
+		Cergy		FR	11					49.03645	2.07613	Europe/Paris	57576
+		Center City		US	PA					39.9512	-75.15923	America/New_York	57239
+		Cepu		ID	07					-7.1475	111.5906	Asia/Jakarta	55055
+		Cerignola		IT	13					41.26523	15.89559	Europe/Rome	54056
+		Cerritos		US	CA					33.85835	-118.06479	America/Los_Angeles	49975
+		Cedar Hill		US	TX					32.58847	-96.95612	America/Chicago	48507
+		Centenario		AR	15					-38.82955	-68.1318	America/Argentina/Salta	48101
+		Ceres		US	CA					37.59493	-120.95771	America/Los_Angeles	47963
+		Centenario		PE	02					-9.51656	-77.53045	America/Lima	47581
+centar zupa		Centar Župa		MK	18					41.47849	20.55945	Europe/Skopje	45412
+		Cerquilho		BR	27					-23.165	-47.74361	America/Sao_Paulo	44695
+		Ceres		ZA	11					-33.36889	19.31095	Africa/Johannesburg	41596
+		Cedar Falls		US	IA					42.52776	-92.44547	America/Chicago	41255
+		Centre City		CA	01					51.04512	-114.07431	America/Edmonton	41000
+cegled		Cegléd		HU	16					47.17266	19.79952	Europe/Budapest	39287
+		Celje		SI	11					46.23092	15.26044	Europe/Ljubljana	38059
+		Centar		HR	21					45.81313	15.97753	Europe/Zagreb	37000
+		Cesano Maderno		IT	09					45.62915	9.15189	Europe/Rome	36986
+ceska lipa		Česká Lípa		CZ	83					50.68551	14.53764	Europe/Prague	36364
+		Cenisia		IT	12					45.06885	7.65052	Europe/Rome	36044
+		Central Islip		US	NY					40.79065	-73.20178	America/New_York	34450
+		Ceerigaabo		SO	12					10.61616	47.36795	Africa/Mogadishu	33853
+cesme		Çeşme		TR	35					38.32614	26.30574	Europe/Istanbul	33259
+		Cendajuru		BI	11					-3.289	30.6011	Africa/Bujumbura	32458
+		Centro Familiar la Soledad		MX	11					21.135	-101.74972	America/Mexico_City	32159
+		Centereach		US	NY					40.85843	-73.09955	America/New_York	31578
+ceylanpinar		Ceylanpınar		TR	63					36.84722	40.05	Europe/Istanbul	31488
+		Cedar City		US	UT					37.67748	-113.06189	America/Denver	30184
+		Cernusco sul Naviglio		IT	09					45.52526	9.33297	Europe/Rome	29078
+		Cervia		IT	05					44.26204	12.34812	Europe/Rome	28700
+		Ceper		ID	07					-7.67417	110.67889	Asia/Jakarta	28646
+		Central		US	LA					30.55435	-91.03677	America/Chicago	28295
+		Ceeldheer		SO	05					3.84878	47.18064	Africa/Mogadishu	26562
+		Central 14th Street / Spring Road		US	DC					38.93707	-77.03265	America/New_York	25899
+cesky tesin		Český Těšín		CZ	85					49.74613	18.62613	Europe/Prague	25750
+		Centretown		CA	08					45.41534	-75.69639	America/Toronto	25687
+		Centerville		US	OH					39.62839	-84.15938	America/New_York	23882
+		Cesano Boscone		IT	09					45.44207	9.09445	Europe/Rome	23368
+		Cessnock		AU	02					-32.83211	151.35623	Australia/Sydney	23211
+ceadir-lunga		Ceadîr-Lunga		MD	51					46.06169	28.83078	Europe/Chisinau	22700
+cerny most		Černý Most		CZ	52					50.10475	14.57974	Europe/Prague	22466
+		Cenon		FR	75					44.85614	-0.53355	Europe/Paris	22393
+		Cedro		BR	06					-6.60667	-39.06222	America/Fortaleza	22344
+		Cerro Azul		MX	30					21.192	-97.74088	America/Mexico_City	22268
+		Ceres		BR	29					-15.30833	-49.59833	America/Sao_Paulo	22046
+		Cecina		IT	16					43.30621	10.51729	Europe/Rome	22018
+		Central St. John's		CA	05					47.57302	-52.71924	America/St_Johns	21827
+cerqueira cesar		Cerqueira César		BR	27					-23.03556	-49.16611	America/Sao_Paulo	21469
+cermik		Çermik		TR	21					38.13538	39.445	Europe/Istanbul	20975
+		Celbridge		IE	L					53.34165	-6.54419	Europe/Dublin	20288
+		Centro		IT	12					45.07119	7.68376	Europe/Rome	20285
+		Central Falls		US	RI					41.89066	-71.39228	America/New_York	19303
+cesario lange		Cesário Lange		BR	27					-23.22667	-47.95306	America/Sao_Paulo	19048
+		Cesenatico		IT	05					44.19987	12.3991	Europe/Rome	18925
+		Centrale		IT	09					45.48691	9.20614	Europe/Rome	18831
+cernavoda		Cernavodă		RO	14					44.33957	28.03273	Europe/Bucharest	18502
+		Central Lonsdale		CA	02					49.32574	-123.07234	America/Vancouver	18485
+		Cento		IT	05					44.73099	11.28716	Europe/Rome	18191
+		Cestas		FR	75					44.74471	-0.68194	Europe/Paris	18036
+		Central Point		US	OR					42.37596	-122.91643	America/Los_Angeles	17995
+		Cerro Azul		BR	18					-24.82361	-49.26111	America/Sao_Paulo	17833
+		Cercola		IT	04					40.86043	14.35733	Europe/Rome	17821
+cerkes		Çerkeş		TR	82					40.81164	32.89358	Europe/Istanbul	17802
+		Centre de Flacq		MU	13					-20.18972	57.71444	Indian/Mauritius	17710
+		Central Saanich		CA	02					48.56634	-123.41932	America/Vancouver	17385
+		Centerville		US	UT					40.918	-111.87216	America/Denver	16877
+		Centralia		US	WA					46.71621	-122.9543	America/Los_Angeles	16753
+		Center Point		US	AL					33.64566	-86.6836	America/Chicago	16655
+		Ceglie Messapica		IT	13					40.6462	17.51661	Europe/Rome	16536
+		Central		BR	05					-11.13556	-42.11278	America/Bahia	16348
+centro novo do maranhao		Centro Novo do Maranhão		BR	13					-2.14092	-46.12387	America/Fortaleza	16267
+cesson-sevigne		Cesson-Sévigné		FR	53					48.1212	-1.603	Europe/Paris	16222
+		Cerejeiras		BR	24					-13.18889	-60.81222	America/Porto_Velho	15890
+		Cerveteri		IT	07					41.9908	12.09082	Europe/Rome	15883
+		Central Coquitlam		CA	02					49.26028	-122.83815	America/Vancouver	15480
+		Cetinje		ME	06					42.39063	18.91417	Europe/Podgorica	15137
+cehegin		Cehegín		ES	31					38.09242	-1.7985	Europe/Madrid	15022
+cesis		Cēsis		LV	05					57.31188	25.27456	Europe/Riga	15020
+ceska trebova		Česká Třebová		CZ	86					49.90436	16.44413	Europe/Prague	14982
+		Ceccano		IT	07					41.57236	13.32901	Europe/Rome	14805
+		Cerritos		MX	24					22.42835	-100.28474	America/Mexico_City	14804
+celendin		Celendín		PE	06					-6.86544	-78.14552	America/Lima	14660
+		Cedar Mill		US	OR					45.52484	-122.81093	America/Los_Angeles	14546
+cerrik		Cërrik		AL	43					41.03167	19.97583	Europe/Tirane	14269
+cengelkoey		Çengelköy		TR	34					41.05062	29.0551	Europe/Istanbul	13801
+		Cerro Largo		BR	23					-28.14861	-54.73806	America/Sao_Paulo	13705
+		Cesate		IT	09					45.59587	9.07574	Europe/Rome	13531
+		Centennial Scarborough		CA	08					43.78238	-79.15084	America/Toronto	13362
+		Ceyu		CN	10					37.79222	114.08639	Asia/Shanghai	13161
+centro de readaptacion social		Centro de Readaptación Social		MX	14					20.55444	-103.19361	America/Mexico_City	13071
+		Ceres		AR	21					-29.88113	-61.94521	America/Argentina/Cordoba	13063
+cey		Çey		TR	70					37.2621	44.04086	Asia/Baghdad	13000
+		Certaldo		IT	16					43.54768	11.03924	Europe/Rome	12981
+celikhan		Çelikhan		TR	02					38.0256	38.23665	Europe/Istanbul	12961
+		Cerea		IT	20					45.18936	11.21661	Europe/Rome	12869
+cesky krumlov		Český Krumlov		CZ	79					48.81091	14.31521	Europe/Prague	12658
+		Centralia		US	IL					38.52505	-89.1334	America/Chicago	12655
+		Central		CA	08					43.46475	-80.52185	America/Toronto	12650
+		Cedral		BR	27					-20.90278	-49.26833	America/Sao_Paulo	12618
+		Cegrane		MK	D4					41.83889	20.97583	Europe/Skopje	12523
+celakovice		Čelákovice		CZ	88					50.16038	14.75005	Europe/Prague	12474
+		Cedar Grove		US	NJ					40.85177	-74.22903	America/New_York	12457
+		Centro do Guilherme		BR	13					-2.45097	-46.03854	America/Fortaleza	12342
+		Cervignano del Friuli		IT	06					45.82082	13.33929	Europe/Rome	12275
+		Cedarbrook		US	PA					40.07799	-75.17675	America/New_York	12219
+		Central Business District		CA	11					52.13032	-106.66228	America/Regina	12101
+		Cerro Maggiore		IT	09					45.59366	8.95428	Europe/Rome	12027
+		Centerton		US	AR					36.3598	-94.28521	America/Chicago	12023
+		Cedar Lake		US	IN					41.36476	-87.44115	America/Chicago	12000
+ceu azul		Céu Azul		BR	18					-25.14667	-53.84861	America/Sao_Paulo	11819
+cefalu		Cefalù		IT	15					38.03856	14.02285	Europe/Rome	11613
+		Cedarburg		US	WI					43.29667	-87.98759	America/Chicago	11482
+		Cedral		MX	24					23.82099	-100.72527	America/Mexico_City	11468
+celldomolk		Celldömölk		HU	22					47.25713	17.15027	Europe/Budapest	11421
+		Central 14th Street / WMATA Northern Bus Barn		US	DC					38.94467	-77.03262	America/New_York	11147
+		Cernay		FR	44					47.8097	7.17699	Europe/Paris	11127
+		Central		HK	HCW					22.28299	114.15846	Asia/Hong_Kong	11077
+cerro cora		Cerro Corá		BR	22					-6.04556	-36.34583	America/Fortaleza	11000
+		Cedro		BR	30					-7.72167	-39.23889	America/Recife	10843
+centenario do sul		Centenário do Sul		BR	18					-22.82111	-51.59528	America/Sao_Paulo	10764
+		Cedral		BR	13					-2.00028	-44.53611	America/Fortaleza	10693
+cervien		Červień		BY	05					53.7059	28.4313	Europe/Minsk	10617
+cekerek		Çekerek		TR	66					40.07306	35.49472	Europe/Istanbul	10585
+		Centreville Chicopee		CA	08					43.43556	-80.4281	America/Toronto	10434
+		Celina		US	OH					40.54894	-84.57023	America/New_York	10387
+		Cedar Hills		US	UT					40.41412	-111.75854	America/Denver	10265
+		Centralina		BR	15					-18.58389	-49.19944	America/Sao_Paulo	10207
+		Ceuti		ES	31					38.07859	-1.27467	Europe/Madrid	10174
+		Cervinara		IT	04					41.02042	14.61444	Europe/Rome	10150
+		Celano		IT	01					42.08077	13.517	Europe/Rome	9966
+		Cedartown		US	GA					34.01123	-85.25593	America/New_York	9750
+		Cernica		RO	43					44.41667	26.28333	Europe/Bucharest	9530
+celtik		Çeltik		TR	71					39.02444	31.79056	Europe/Istanbul	9429
+		Centerville		US	MA					41.64872	-70.34808	America/New_York	9190
+		Cerro Grande do Sul		BR	23					-30.59722	-51.75121	America/Sao_Paulo	9178
+		Cecchina		IT	07					41.70161	12.64972	Europe/Rome	9141
+		Ceelbuur		SO	05					4.68501	46.6176	Africa/Mogadishu	9031
+		Cermenate		IT	09					45.70198	9.08361	Europe/Rome	8995
+		Cervera		ES	56					41.67003	1.2721	Europe/Madrid	8724
+		Cedar Park		US	PA					39.95039	-75.2274	America/New_York	8653
+		Cesa		IT	04					40.96287	14.23081	Europe/Rome	8496
+cerveny kostelec		Červený Kostelec		CZ	82					50.47626	16.09289	Europe/Prague	8441
+		Centobuchi		IT	10					42.89521	13.84809	Europe/Rome	8384
+		Center Line		US	MI					42.48504	-83.0277	America/Detroit	8320
+		Cedar Hills		US	OR					45.50484	-122.79843	America/Los_Angeles	8300
+		Ceret		FR	76					42.48533	2.74804	Europe/Paris	8171
+cebazat		Cébazat		FR	84					45.8314	3.09992	Europe/Paris	8114
+		Cezarina		BR	29					-16.97194	-49.77583	America/Sao_Paulo	8090
+		Cedar Valley		CA	02					49.16172	-122.31047	America/Vancouver	8080
+		Central Moncton		CA	04					46.09696	-64.79623	America/Moncton	8023
+cepin		Čepin		HR	10					45.52403	18.57762	Europe/Zagreb	8001
+celaliye		Celâliye		TR	34					41.05151	28.41956	Europe/Istanbul	7788
+cernosice		Černošice		CZ	88					49.96008	14.31979	Europe/Prague	7712
+		Centennial Place		CA	04					46.08333	-64.81667	America/Moncton	7698
+		Cerro de Ortega		MX	08					18.75017	-103.719	America/Mexico_City	7598
+		Center Moriches		US	NY					40.80038	-72.78982	America/New_York	7580
+		Cee		ES	58					42.95466	-9.188	Europe/Madrid	7576
+		Centerville		US	GA					32.63014	-83.68963	America/New_York	7575
+		Cesson		FR	11					48.56204	2.60816	Europe/Paris	7557
+		Cedeira		ES	58					43.66044	-8.05719	Europe/Madrid	7455
+		Celebration		US	FL					28.32529	-81.53313	America/New_York	7427
+		Centelles		ES	56					41.79746	2.21902	Europe/Madrid	7423
+		Cerese		IT	09					45.11814	10.78877	Europe/Rome	7368
+cesky brod		Český Brod		CZ	88					50.0742	14.86081	Europe/Prague	7355
+cervello		Cervelló		ES	56					41.39587	1.95917	Europe/Madrid	7151
+central do maranhao		Central do Maranhão		BR	13					-2.19861	-44.82556	America/Fortaleza	7094
+		Cerro de San Antonio		CO	38					10.32585	-74.86933	America/Bogota	7057
+		Central York		CA	04					46.0051	-66.90803	America/Moncton	6930
+		Cecil Hills		AU	02					-33.88917	150.85137	Australia/Sydney	6924
+celestun		Celestún		MX	31					20.86031	-90.39741	America/Merida	6810
+		Cernobbio		IT	09					45.84307	9.07194	Europe/Rome	6790
+		Cercedilla		ES	29					40.74101	-4.05644	Europe/Madrid	6747
+		Cellino San Marco		IT	13					40.47133	17.96427	Europe/Rome	6696
+cernovice		Černovice		CZ	78					49.18232	16.63716	Europe/Prague	6692
+		Cedarhurst		US	NY					40.62288	-73.7243	America/New_York	6682
+celinac		Čelinac		BA	02					44.72453	17.32431	Europe/Sarajevo	6670
+		Centerville		US	SC					34.53205	-82.70402	America/New_York	6586
+		Ceiba		PR	143					18.44634	-66.35073	America/Puerto_Rico	6576
+		Cesano		IT	07					42.07375	12.33711	Europe/Rome	6549
+		Cerano		MX	11					20.10803	-101.3869	America/Mexico_City	6530
+		Cents		LU	LU					49.61707	6.16413	Europe/Luxembourg	6517
+		Cerano		IT	12					45.40915	8.78351	Europe/Rome	6499
+		Cenes de la Vega		ES	51					37.16006	-3.53548	Europe/Madrid	6295
+		Ceiba		PR	037					18.26412	-65.6485	America/Puerto_Rico	6277
+		Cefa		RO	05					46.91667	21.73333	Europe/Bucharest	6206
+		Central de Minas		BR	15					-18.76194	-41.30639	America/Sao_Paulo	6171
+		Cedar Cove		CA	02					49.28648	-123.06077	America/Vancouver	6000
+		Centenary Heights		AU	04					-27.58684	151.96249	Australia/Brisbane	5980
+		Ceparana-Carpena		IT	08					44.16667	9.88333	Europe/Rome	5951
+		Cedarbrae		CA	01					50.95648	-114.12975	America/Edmonton	5935
+cesmeli		Çeşmeli		TR	32					36.68599	34.42189	Europe/Istanbul	5925
+		Cetate		RO	17					44.1	23.05	Europe/Bucharest	5908
+		Central City		US	KY					37.29393	-87.12333	America/Chicago	5892
+		Ceyrat		FR	84					45.73265	3.06323	Europe/Paris	5880
+		Cerrito		BR	23					-31.85639	-52.81278	America/Sao_Paulo	5808
+cestepe		Çeştepe		TR	09					37.82522	27.85166	Europe/Istanbul	5787
+		Cellole		IT	04					41.20338	13.85332	Europe/Rome	5765
+		Centerville		US	IA					42.09276	-93.93551	America/Chicago	5745
+		Ceprano		IT	07					41.54572	13.51473	Europe/Rome	5740
+		Center		US	TX					31.51073	-96.4247	America/Chicago	5727
+		Cenxi		CN	33					28.33803	109.10878	Asia/Shanghai	5611
+		Cessole		FR	93					43.7127	7.25525	Europe/Paris	5580
+		Celanova		ES	58					42.15303	-7.95513	Europe/Madrid	5533
+		Century City		US	CA					34.05557	-118.41786	America/Los_Angeles	5513
+		Centerport		US	NY					40.88538	-73.37623	America/New_York	5508
+		Celica		EC	12					-4.10304	-79.95598	America/Guayaquil	5499
+		Ceggia		IT	20					45.687	12.64228	Europe/Rome	5493
+ceska kamenice		Česká Kamenice		CZ	89					50.7978	14.41767	Europe/Prague	5475
+		Cerro Gordo		MX	11					20.59321	-101.12661	America/Mexico_City	5460
+		Centerport		US	NY					43.0409	-76.59272	America/New_York	5457
+		Cebuano		PH	12					6.38794	124.96841	Asia/Manila	5430
+ceska skalice		Česká Skalice		CZ	82					50.39467	16.04276	Europe/Prague	5402
+ceroux-mousty		Céroux-Mousty		BE	WAL					50.66089	4.5207	Europe/Brussels	5397
+cedro de sao joao		Cedro de São João		BR	28					-10.25167	-36.88444	America/Maceio	5391
+		Centerville		US	IA					40.73418	-92.87409	America/Chicago	5372
+		Certeze		RO	32					47.9	23.46667	Europe/Bucharest	5330
+		Celaru		RO	17					44.05	24.13333	Europe/Bucharest	5326
+		Cerro Azul		AR	14					-27.63363	-55.49746	America/Argentina/Cordoba	5323
+		Cercado Abajo		DO	23					18.72681	-71.51742	America/Santo_Domingo	5316
+		Centerville		US	SC					32.99573	-80.17037	America/New_York	5288
+		Cedarville		ZA	02					-30.38419	29.04164	Africa/Johannesburg	5286
+		Center		US	TX					31.79545	-94.17909	America/Chicago	5211
+		Cellamare		IT	13					41.01969	16.92741	Europe/Rome	5209
+		Ceptura de Sus		RO	30					45.01667	26.31667	Europe/Bucharest	5204
+		Cervantes		AR	16					-39.05444	-67.39426	America/Argentina/Salta	5173
+		Central		US	SC					34.72427	-82.78125	America/New_York	5167
+		Ceriale		IT	08					44.09128	8.22893	Europe/Rome	5152
+		Ceriano Laghetto		IT	09					45.62928	9.08017	Europe/Rome	5149
+		Cerda		IT	15					37.90578	13.81496	Europe/Rome	5129
+		Cessange		LU	LU					49.58944	6.10694	Europe/Luxembourg	5111
+cerasu		Ceraşu		RO	30					45.31667	26.03333	Europe/Bucharest	5105
+		Centreville		US	IL					38.58338	-90.12511	America/Chicago	5027
+		Cerceda		ES	29					40.69893	-3.93365	Europe/Madrid	5023
+		Ceglie del Campo		IT	13					41.05	16.86667	Europe/Rome	5018
+celarevo		Čelarevo		RS	VO					45.26999	19.52484	Europe/Belgrade	5017
+		Centuripe		IT	15					37.62336	14.74049	Europe/Rome	4910
+		Cervo		ES	58					43.67019	-7.41013	Europe/Madrid	4908
+		Central Lynn		CA	02					49.33897	-123.03751	America/Vancouver	4850
+		Cerizay		FR	75					46.8215	-0.66492	Europe/Paris	4777
+		Cenei		RO	36					45.71583	20.90389	Europe/Bucharest	4754
+celopek		Čelopek		MK	12					41.93167	21.01333	Europe/Skopje	4731
+cegledbercel		Ceglédbercel		HU	16					47.2237	19.66828	Europe/Budapest	4710
+		Central McDougall		CA	01					53.55417	-113.5	America/Edmonton	4694
+		Centreville		US	MD					39.04178	-76.06633	America/New_York	4627
+ceplenita		Cepleniţa		RO	23					47.38333	27.01667	Europe/Bucharest	4533
+		Celle Ligure		IT	08					44.34509	8.54685	Europe/Rome	4510
+		Cerfontaine		BE	WAL					50.17047	4.41028	Europe/Brussels	4500
+		Celada		PR	063					18.27162	-65.966	America/Puerto_Rico	4435
+		Ceva		IT	12					44.38505	8.02769	Europe/Rome	4378
+		Central Gardens		US	TX					29.99549	-94.01406	America/Chicago	4347
+		Central Valley (historical)		US	CA					40.68043	-122.37112	America/Los_Angeles	4340
+		Central Park Heights		US	MD					39.34368	-76.67106	America/New_York	4339
+		Ceek		SO	19					8.99907	45.35824	Africa/Mogadishu	4325
+		Cerna		RO	37					45.08333	28.31667	Europe/Bucharest	4279
+		Cereso del Hongo		MX	02					32.48417	-116.25056	America/Tijuana	4278
+		Ceanu Mare		RO	13					46.66667	23.95	Europe/Bucharest	4247
+		Century City		ZA	11					-33.89115	18.51274	Africa/Johannesburg	4239
+cerat		Cerăt		RO	17					44.06667	23.66667	Europe/Bucharest	4226
+		Cenad		RO	36					46.13333	20.58333	Europe/Bucharest	4218
+		Centralia		US	MO					39.21032	-92.13795	America/Chicago	4194
+		Cedarville		US	OH					39.74423	-83.80854	America/New_York	4177
+		Cervaro		IT	07					41.48278	13.90218	Europe/Rome	4141
+		Cevicos		DO	21					19.00449	-69.97896	America/Santo_Domingo	4064
+		Ceica		RO	05					46.85	22.18333	Europe/Bucharest	4028
+		Cetraro Marina		IT	03					39.51701	15.9346	Europe/Rome	4019
+		Cerknica		SI	13					45.79703	14.36263	Europe/Ljubljana	4018
+celestynow		Celestynów		PL	78					52.06093	21.39107	Europe/Warsaw	4007
+		Cedar Knolls		US	NJ					40.82204	-74.44876	America/New_York	4000
+cernatesti		Cernăteşti		RO	11					45.26667	26.76667	Europe/Bucharest	3982
+		Cernat		RO	15					45.95	26.03333	Europe/Bucharest	3963
+cernisoara		Cernişoara		RO	39					45.03333	23.98333	Europe/Bucharest	3948
+		Centallo		IT	12					44.50153	7.58783	Europe/Rome	3939
+		Centerville		US	MN					45.16302	-93.05578	America/Chicago	3930
+cevrik		Çevrik		TR	93					40.86979	30.95713	Europe/Istanbul	3910
+cecava		Čečava		BA	02					44.67961	17.7578	Europe/Sarajevo	3847
+		Cene		IT	09					45.78062	9.82657	Europe/Rome	3843
+		Cetariu		RO	05					47.13333	22.01667	Europe/Bucharest	3819
+		Central Frederick		CA	08					43.45466	-80.47902	America/Toronto	3808
+		Cerro Branco		BR	23					-29.65444	-52.93361	America/Sao_Paulo	3802
+		Ceyreste		FR	93					43.21352	5.62946	Europe/Paris	3798
+		Cernusco Lombardone		IT	09					45.69088	9.39925	Europe/Rome	3789
+		Cercal		PT	19					37.80129	-8.674	Europe/Lisbon	3772
+		Ceranesi		IT	08					44.50563	8.89343	Europe/Rome	3762
+cernesti		Cerneşti		RO	25					47.51667	23.75	Europe/Bucharest	3760
+		Cerro La Calera		MX	15					19.18333	-99.81667	America/Mexico_City	3740
+		Ceballos		MX	10					26.52415	-104.13015	America/Monterrey	3730
+		Cerrah		TR	16					40.07124	29.44661	Europe/Istanbul	3707
+		Cedar Springs		US	MI					43.22336	-85.55142	America/Detroit	3624
+		Cerro Verde		PE	04					-16.45026	-71.61552	America/Lima	3602
+		Celles-sur-Belle		FR	75					46.26183	-0.2118	Europe/Paris	3600
+		Centerville		US	TN					35.77896	-87.46696	America/Chicago	3584
+		Centre		US	AL					34.15204	-85.67885	America/Chicago	3570
+		Centre Square		CA	11					50.44264	-104.60814	America/Regina	3565
+		Cellatica		IT	09					45.58198	10.18017	Europe/Rome	3515
+		Cerreto d'Esi		IT	10					43.31668	12.98771	Europe/Rome	3491
+ceske velenice		České Velenice		CZ	79					48.76851	14.96368	Europe/Prague	3479
+		Certeju de Sus		RO	21					45.96667	22.96667	Europe/Bucharest	3422
+		Cedar Grove		US	FL					30.17103	-85.6252	America/Chicago	3397
+		Centenary		ZW	03					-16.72289	31.11462	Africa/Harare	3388
+celra		Celrà		ES	56					42.03333	2.88333	Europe/Madrid	3372
+		Cerny		FR	11					48.47796	2.32815	Europe/Paris	3365
+		Cervenia		RO	35					43.83333	25.46667	Europe/Bucharest	3360
+		Certosa di Pavia		IT	09					45.2542	9.1329	Europe/Rome	3320
+		Cerro Negro		BR	26					-27.79528	-50.87583	America/Sao_Paulo	3317
+		Cevizli		TR	20					37.01722	29.29861	Europe/Istanbul	3299
+		Cebolla		ES	54					39.94897	-4.57175	Europe/Madrid	3274
+		Cenotillo		MX	31					20.96592	-88.60478	America/Merida	3272
+		Celestial Heights		HK	KKC					22.31922	114.18556	Asia/Hong_Kong	3265
+		Cela		PT	13					39.54075	-9.03449	Europe/Lisbon	3264
+cerneti		Cerneți		RO	26					44.63476	22.70931	Europe/Bucharest	3263
+		Cebreros		ES	55					40.45835	-4.46433	Europe/Madrid	3226
+centa		Čenta		RS	VO					45.10814	20.38947	Europe/Belgrade	3192
+		Centerville		US	PA					40.04535	-79.97561	America/New_York	3191
+cervena voda		Červená Voda		CZ	86					50.04029	16.74268	Europe/Prague	3180
+		Cedonia		US	MD					39.33221	-76.53206	America/New_York	3168
+		Cepagatti		IT	01					42.36506	14.07424	Europe/Rome	3131
+		Cerza		IT	15					37.54297	15.1051	Europe/Rome	3124
+		Cervantes		PH	01					16.9909	120.7359	Asia/Manila	3099
+cervera del rio alhama		Cervera del Río Alhama		ES	27					42.00517	-1.95531	Europe/Madrid	3099
+		Cepeda		MX	31					20.50815	-90.11014	America/Merida	3064
+cetateni		Cetăţeni		RO	03					45.2	25.18333	Europe/Bucharest	3032
+		Ceresane-Curanuova		IT	12					45.52435	8.00708	Europe/Rome	3023
+		Cerna		HR	18					45.18194	18.68944	Europe/Zagreb	3019
+		Cea		ES	58					42.4749	-7.98739	Europe/Madrid	2960
+cercany		Čerčany		CZ	88					49.85293	14.70299	Europe/Prague	2923
+		Central Waterford		US	CT					41.34504	-72.12948	America/New_York	2887
+		Central City		US	NE					41.11585	-98.00172	America/Chicago	2886
+certegui		Cértegui		CO	11					5.37148	-76.60406	America/Bogota	2854
+ceglow		Cegłów		PL	78					52.14782	21.73739	Europe/Warsaw	2846
+		Cece		HU	08					46.77056	18.62826	Europe/Budapest	2843
+		Cedar		CA	02					49.11633	-123.8527	America/Vancouver	2836
+		Cella		ES	52					40.45325	-1.2875	Europe/Madrid	2820
+		Cermei		RO	02					46.55	21.85	Europe/Bucharest	2811
+		Celso Ramos		BR	26					-27.63444	-51.33639	America/Sao_Paulo	2805
+		Cerca la Source		HT	07					19.16696	-71.79015	America/Port-au-Prince	2792
+		Cernele		RO	17					44.33363	23.7414	Europe/Bucharest	2788
+celtikci		Çeltikçi		TR	07					36.79693	31.48265	Europe/Istanbul	2753
+		Cedar Vale		AU	04					-27.88923	153.02891	Australia/Brisbane	2750
+centenario		Centenário		BR	23					-27.76139	-51.99889	America/Sao_Paulo	2721
+		Centreville		US	AL					32.9462	-87.11669	America/Chicago	2704
+		Cervera de Pisuerga		ES	55					42.86676	-4.49796	Europe/Madrid	2699
+cesky dub		Český Dub		CZ	83					50.66054	14.99617	Europe/Prague	2698
+		Cenate di Sotto		IT	09					45.69898	9.82636	Europe/Rome	2687
+		Central		US	TN					35.80369	-89.5373	America/Chicago	2686
+		Central Park		US	WA					46.97343	-123.69239	America/Los_Angeles	2685
+		Cerrillos (Campo 35)		MX	25					25.87806	-108.90139	America/Mazatlan	2677
+ceyzeriat		Ceyzériat		FR	84					46.18126	5.31977	Europe/Paris	2639
+		Cedar Hill		CA	08					43.44455	-80.48453	America/Toronto	2633
+		Ceptura de Jos		RO	30					45.02088	26.32722	Europe/Bucharest	2613
+		Cenobio Moreno		MX	16					19.09572	-102.50341	America/Mexico_City	2609
+		Cerreto Guidi		IT	16					43.75851	10.88191	Europe/Rome	2602
+		Ceamurlia de Jos		RO	37					44.73333	28.71667	Europe/Bucharest	2596
+		Centerville		US	IN					39.81782	-84.99635	America/Indiana/Indianapolis	2576
+cerans-foulletourte		Cérans-Foulletourte		FR	52					47.82742	0.07549	Europe/Paris	2561
+		Central Heights-Midland City		US	AZ					33.40372	-110.81541	America/Phoenix	2534
+		Cedmont		US	MD					39.34668	-76.53452	America/New_York	2524
+		Center Point		US	IA					42.19083	-91.78518	America/Chicago	2521
+		Cervantes		PH	06					10.8726	123.5209	Asia/Manila	2520
+		Cessy		FR	84					46.32032	6.07477	Europe/Paris	2513
+certesti		Cerţeşti		RO	18					46.01667	27.61667	Europe/Bucharest	2506
+		Cerisano		IT	03					39.27715	16.17654	Europe/Rome	2493
+		Cecil-Bishop		US	PA					40.31819	-80.19331	America/New_York	2476
+cernilov		Černilov		CZ	82					50.26265	15.92254	Europe/Prague	2469
+ceahlau		Ceahlău		RO	28					47.05	25.96667	Europe/Bucharest	2458
+		Celio		IT	07					41.88637	12.49901	Europe/Rome	2439
+		Cerrito		CO	26					6.84315	-72.69404	America/Bogota	2435
+centro de readaptacion social		Centro de Readaptación Social		MX	30					19.625	-97.22028	America/Mexico_City	2424
+		Cesuras		ES	58					43.17282	-8.20061	Europe/Madrid	2422
+		Cerro Grande		BR	23					-27.60611	-53.16667	America/Sao_Paulo	2379
+cesinovo		Češinovo		MK	19					41.87148	22.28961	Europe/Skopje	2377
+		Cerro al Lambro		IT	09					45.32997	9.33905	Europe/Rome	2373
+cejkovice		Čejkovice		CZ	78					48.90592	16.9423	Europe/Prague	2360
+		Ceruh		MY	06					3.9042	101.8132	Asia/Kuala_Lumpur	2350
+cesaro		Cesarò		IT	15					37.84476	14.71308	Europe/Rome	2345
+		Cervantes		PH	08					12.36861	124.65972	Asia/Manila	2344
+		Centennial Park		AU	02					-33.89794	151.23364	Australia/Sydney	2300
+		Ceauru		RO	19					45.01175	23.20211	Europe/Bucharest	2295
+		Cessieu		FR	84					45.56371	5.37607	Europe/Paris	2292
+		Central		US	TN					36.32622	-82.28958	America/New_York	2279
+ceska ves		Česká Ves		CZ	84					50.25736	17.22805	Europe/Prague	2258
+		Cereso 14 (El Amate)		MX	05					16.59472	-93.80278	America/Mexico_City	2243
+		Cepoy		FR	24					48.04795	2.73782	Europe/Paris	2236
+		Cesana Brianza		IT	09					45.81678	9.29954	Europe/Rome	2221
+		Celico		IT	03					39.31009	16.33989	Europe/Rome	2218
+		Center		US	CO					37.75306	-106.10864	America/Denver	2204
+cernatesti		Cernăteşti		RO	17					44.45	23.43333	Europe/Bucharest	2203
+centro de readaptacion social nuevo		Centro de Readaptación Social Nuevo		MX	26					31.18444	-110.96778	America/Hermosillo	2203
+		Cellettes		FR	24					47.52758	1.38102	Europe/Paris	2199
+		Cezieni		RO	29					44.18333	24.26667	Europe/Bucharest	2187
+		Cedaredge		US	CO					38.90165	-107.92645	America/Denver	2183
+		Cendras		FR	76					44.15	4.06667	Europe/Paris	2155
+celadna		Čeladná		CZ	85					49.54873	18.33759	Europe/Prague	2152
+centenario		Centenário		BR	31					-8.95056	-47.33583	America/Araguaina	2135
+		Centro1, Santa. Rosa 1, Baco, Oriental Mindoro		PH	41					13.37442	121.06289	Asia/Manila	2129
+cenej		Čenej		RS	VO					45.36826	19.80423	Europe/Belgrade	2125
+		Cerro Gordo		MX	24					21.97448	-100.80661	America/Mexico_City	2123
+cecejovce		Čečejovce		SK	03					48.59499	21.06514	Europe/Bratislava	2119
+		Cetronia		US	PA					40.58676	-75.52963	America/New_York	2115
+		Cedar Grove		US	WI					43.56972	-87.82342	America/Chicago	2112
+		Cercy-la-Tour		FR	27					46.86203	3.64652	Europe/Paris	2111
+cerna hora		Černá Hora		CZ	78					49.41361	16.5814	Europe/Prague	2110
+		Ceduna		AU	05					-32.1266	133.67271	Australia/Adelaide	2091
+		Cenaia		IT	16					43.60637	10.53571	Europe/Rome	2086
+		Cenate Sopra		IT	09					45.71298	9.82216	Europe/Rome	2082
+cefereso numero 3		CEFERESO Número 3		MX	28					25.84722	-97.63333	America/Matamoros	2082
+		Cernier		CH	NE					47.05878	6.9004	Europe/Zurich	2080
+ceclavin		Ceclavín		ES	57					39.82231	-6.77329	Europe/Madrid	2076
+		Cedillo del Condado		ES	54					40.1126	-3.92127	Europe/Madrid	2070
+		Cervignano d'Adda		IT	09					45.37387	9.42405	Europe/Rome	2069
+		Centerburg		US	OH					40.30451	-82.69628	America/New_York	2052
+		Cers		FR	76					43.32345	3.30474	Europe/Paris	2037
+		Cetara		IT	04					40.64756	14.70091	Europe/Rome	2034
+cetatea de balta		Cetatea de Baltă		RO	01					46.24794	24.17244	Europe/Bucharest	2031
+		Cenicero		ES	27					42.4813	-2.64412	Europe/Madrid	2020
+		Cedar Grove		AU	04					-27.86667	152.98333	Australia/Brisbane	2018
+		Celles-sur-Durolle		FR	84					45.85829	3.6354	Europe/Paris	2011
+		Centinarola		IT	10					43.83117	12.98962	Europe/Rome	2001
+		Cerreto Sannita		IT	04					41.28296	14.56147	Europe/Rome	1998
+		Cerami		IT	15					37.80953	14.5066	Europe/Rome	1995
+		Cerro Gordo		MX	22					20.37343	-99.91406	America/Mexico_City	1987
+		Cecilia		US	LA					30.33714	-91.85317	America/Chicago	1980
+cebin		Čebín		CZ	78					49.31324	16.47791	Europe/Prague	1978
+		Cerro Veronese		IT	20					45.57449	11.04159	Europe/Rome	1978
+		Cehal		RO	32					47.38333	22.6	Europe/Bucharest	1976
+		Cessenon-sur-Orb		FR	76					43.45011	3.05154	Europe/Paris	1966
+		Ceton		FR	28					48.22631	0.74968	Europe/Paris	1955
+		Cerbara		IT	18					43.49913	12.21113	Europe/Rome	1955
+		Cervino		IT	04					41.04001	14.42403	Europe/Rome	1942
+cesar chavez		César Chávez		US	TX					26.3034	-98.11529	America/Chicago	1929
+		Cerhenice		CZ	88					50.07127	15.07203	Europe/Prague	1924
+cecilio teran		Cecilio Terán		MX	30					18.81445	-97.22477	America/Mexico_City	1914
+ceiba 1ra. seccion (jahuactal)		Ceiba 1ra. Sección (Jahuactal)		MX	27					18.06222	-93.11306	America/Mexico_City	1912
+cernovice		Černovice		CZ	80					49.37265	14.96089	Europe/Prague	1863
+cenac		Cénac		FR	75					44.77977	-0.4605	Europe/Paris	1854
+cezac		Cézac		FR	75					45.09019	-0.41963	Europe/Paris	1850
+		Cevio		CH	TI					46.31479	8.60332	Europe/Zurich	1844
+		Cerro las Iguanas		MX	30					18.41083	-95.19972	America/Mexico_City	1844
+		Cernay-la-Ville		FR	11					48.67324	1.97422	Europe/Paris	1841
+		Cenon-sur-Vienne		FR	75					46.77409	0.53663	Europe/Paris	1835
+		Ceranova		IT	09					45.26027	9.24315	Europe/Rome	1831
+cele		Çele		TR	93					40.77112	31.28895	Europe/Istanbul	1821
+		Central Square		US	NY					43.28674	-76.14604	America/New_York	1813
+		Central Valley		US	NY					41.33176	-74.12098	America/New_York	1810
+cerences		Cérences		FR	28					48.91667	-1.4347	Europe/Paris	1802
+		Cembra		IT	17					46.17489	11.22174	Europe/Rome	1802
+		Cedar Bluff		US	AL					34.22009	-85.60774	America/Chicago	1802
+		Cercenasco		IT	12					44.86204	7.49822	Europe/Rome	1795
+		Century		US	FL					30.97324	-87.26386	America/Chicago	1762
+cerenany		Čereňany		SK	06					48.64477	18.48735	Europe/Bratislava	1757
+		Centane		ZA	05					-32.50598	28.31578	Africa/Johannesburg	1744
+		Cessalto		IT	20					45.71356	12.61302	Europe/Rome	1734
+cergau mic		Cergău Mic		RO	01					46.08438	23.94039	Europe/Bucharest	1722
+		Cedar Hill		US	MO					38.35339	-90.64124	America/Chicago	1721
+		Cekcyn		PL	73					53.57294	18.01123	Europe/Warsaw	1710
+		Cerklje na Gorenjskem		SI	12					46.25007	14.4862	Europe/Ljubljana	1710
+		Cernetu		RO	35					43.90727	25.45688	Europe/Bucharest	1701
+		Celenza Valfortore		IT	13					41.56048	14.97898	Europe/Rome	1691
+		Cewice		PL	82					54.43551	17.73485	Europe/Warsaw	1687
+centro de readaptacion social		Centro de Readaptación Social		MX	30					18.13667	-94.51861	America/Mexico_City	1684
+		Cepina		IT	09					46.43609	10.35713	Europe/Rome	1670
+		Cesinali		IT	04					40.89711	14.82774	Europe/Rome	1657
+ceuasu de campie		Ceuașu de Câmpie		RO	27					46.63333	24.51667	Europe/Bucharest	1656
+		Centre District		CA	08					43.45113	-80.49176	America/Toronto	1656
+		Cesarolo		IT	20					45.71884	13.01555	Europe/Rome	1651
+cerveny ujezd		Červený Újezd		CZ	88					50.0697	14.16591	Europe/Prague	1650
+		Cervera de la Marenda		FR	76					42.44094	3.16518	Europe/Paris	1628
+		Cedynia		PL	87					52.87931	14.20249	Europe/Warsaw	1622
+		Cerchio		IT	01					42.06357	13.60006	Europe/Rome	1621
+cervene pecky		Červené Pečky		CZ	88					49.97822	15.20856	Europe/Prague	1617
+cebollati		Cebollatí		UY	14					-33.26703	-53.79425	America/Montevideo	1609
+		Cerbaia		IT	16					43.68519	11.12889	Europe/Rome	1606
+ceske mezirici		České Meziříčí		CZ	82					50.2868	16.04428	Europe/Prague	1603
+cerilly		Cérilly		FR	84					46.61791	2.8208	Europe/Paris	1597
+		Cerkno		SI	14					46.12533	13.98266	Europe/Ljubljana	1596
+		Cervione		FR	94					42.32835	9.49343	Europe/Paris	1589
+		Central Aguirre		PR	123					17.95358	-66.22294	America/Puerto_Rico	1588
+cechovice		Čechovice		CZ	84					49.46798	17.08381	Europe/Prague	1584
+cestereg		Čestereg		RS	VO					45.56361	20.53194	Europe/Belgrade	1581
+		Cerdac		RO	04					46.23794	26.51638	Europe/Bucharest	1571
+ceceluibo		Cécéluibo		CI	94					7.19556	-3.54522	Africa/Abidjan	1571
+		Cerfignano		IT	13					40.06107	18.44291	Europe/Rome	1570
+		Cerro Punta		PA	02					8.85217	-82.57363	America/Panama	1568
+		Centreville		US	MS					31.08962	-91.06844	America/Chicago	1560
+		Cerro Gordo		MX	30					19.43375	-96.70042	America/Mexico_City	1557
+		Cerocahui		MX	06					27.29822	-108.05543	America/Chihuahua	1556
+		Cetraro		IT	03					39.5166	15.94158	Europe/Rome	1555
+		Cenlle		ES	58					42.34183	-8.08982	Europe/Madrid	1555
+		Cerchezu		RO	14					43.81667	28.1	Europe/Bucharest	1548
+		Cementon		US	PA					40.68926	-75.50768	America/New_York	1538
+		Cerdido		ES	58					43.62063	-7.99959	Europe/Madrid	1535
+		Cerro del Aire		MX	20					16.11012	-97.20438	America/Mexico_City	1535
+		Ceresara		IT	09					45.26228	10.56958	Europe/Rome	1522
+		Cerro de San Francisco		MX	15					19.37038	-99.35162	America/Mexico_City	1518
+		Cellieu		FR	84					45.51866	4.54332	Europe/Paris	1513
+		Cerinza		CO	36					5.95568	-72.94783	America/Bogota	1499
+		Celina		US	TN					36.55006	-85.50525	America/Chicago	1494
+centro historico		Centro Histórico		CV	18					14.89544	-24.49911	Atlantic/Cape_Verde	1493
+		Cerro de Piedra		MX	12					16.77538	-99.62871	America/Mexico_City	1487
+cepet		Cépet		FR	76					43.74979	1.43089	Europe/Paris	1471
+		Ceacu		RO	41					44.2653	27.25213	Europe/Bucharest	1469
+		Cereda-Cozza Cornedo		IT	20					45.60181	11.3674	Europe/Rome	1465
+cerons		Cérons		FR	75					44.63122	-0.33701	Europe/Paris	1461
+cervenka		Červenka		CZ	84					49.72068	17.07773	Europe/Prague	1445
+		Cernik		HR	02					45.28861	17.38194	Europe/Zagreb	1426
+cerncice		Černčice		CZ	89					50.36138	13.84521	Europe/Prague	1423
+		Cernu		RO	04					46.46999	26.58477	Europe/Bucharest	1421
+		Cedar Glen Lakes		US	NJ					39.95234	-74.39987	America/New_York	1421
+		Ceramida-Pellegrina		IT	03					38.29667	15.82572	Europe/Rome	1418
+		Cerlongo		IT	09					45.27862	10.64985	Europe/Rome	1418
+		Centreville		US	MI					41.92338	-85.52832	America/Detroit	1415
+		Certines		FR	84					46.13244	5.26525	Europe/Paris	1413
+cechtice		Čechtice		CZ	88					49.62403	15.04824	Europe/Prague	1410
+		Ceibas		AR	08					-33.49911	-58.80015	America/Argentina/Cordoba	1405
+		Cenderiang		MY	07					4.26667	101.23333	Asia/Kuala_Lumpur	1400
+		Cedro de la Manzana		MX	15					19.69677	-100.11515	America/Mexico_City	1399
+		Cerritos		MX	30					19.13324	-96.60956	America/Mexico_City	1397
+		Cegani		RO	22					44.46279	27.90175	Europe/Bucharest	1396
+		Ceredo		US	WV					38.39647	-82.55877	America/New_York	1388
+		Cesa		IT	16					43.31624	11.81262	Europe/Rome	1387
+		Centerfield		US	UT					39.12524	-111.81909	America/Denver	1387
+cebadilla 1ra. seccion		Cebadilla 1ra. Sección		MX	05					14.86381	-92.27969	America/Mexico_City	1384
+cerro guzman		Cerro Guzmán		MX	30					19.23561	-96.37833	America/Mexico_City	1370
+		Cedarville		US	AR					35.56981	-94.36688	America/Chicago	1368
+		Central City		US	IL					41.23781	-88.28173	America/Chicago	1359
+		Cerro Gordo		US	IL					39.89059	-88.72813	America/Chicago	1353
+		Cerello-Battuello		IT	09					45.44716	8.93105	Europe/Rome	1346
+		Centola		IT	04					40.0698	15.31191	Europe/Rome	1334
+celechovice na hane		Čelechovice na Hané		CZ	84					49.51626	17.09379	Europe/Prague	1329
+		Cefn Cribwr		GB	WLS					51.53167	-3.65278	Europe/London	1324
+cetince		Çetince		TR	33					38.18444	31.21361	Europe/Istanbul	1322
+		Ceresole Alba		IT	12					44.79974	7.82243	Europe/Rome	1321
+		Central Garage		US	VA					37.74403	-77.13164	America/New_York	1318
+		Cervere		IT	12					44.63428	7.78884	Europe/Rome	1310
+		Cerasolo		IT	05					43.98805	12.52988	Europe/Rome	1309
+		Cerritos		MX	13					20.35306	-99.01222	America/Mexico_City	1306
+		Cedar Point		US	NC					34.68766	-77.07245	America/New_York	1304
+cengilli		Çengilli		TR	84					40.12434	42.915	Europe/Istanbul	1300
+		Cerratina		IT	01					42.39007	14.10338	Europe/Rome	1297
+ceric		Cerić		HR	18					45.31139	18.85611	Europe/Zagreb	1292
+		Ceardac		RO	40					45.66967	27.16611	Europe/Bucharest	1288
+		Cerro Azul		PA	08					9.15735	-79.42097	America/Panama	1287
+		Cetona		IT	16					42.96655	11.90268	Europe/Rome	1283
+ceauce		Ceaucé		FR	28					48.49436	-0.62526	Europe/Paris	1279
+cevrimova		Çevrimova		TR	76					37.84003	41.27288	Europe/Istanbul	1276
+		Cernik		HR	12					45.3513	14.49392	Europe/Zagreb	1274
+		Cerro Cama		PA	13					9.02802	-79.90744	America/Panama	1274
+		Cerro Gordo		MX	30					19.56934	-96.64853	America/Mexico_City	1273
+cernelavci		Černelavci		SI	80					46.66667	16.13333	Europe/Ljubljana	1272
+		Central City		US	IA					42.20388	-91.52406	America/Chicago	1269
+		Cedar Glen West		US	NJ					40.04206	-74.29265	America/New_York	1267
+		Cerro Armadillo Grande		MX	20					17.86611	-96.30861	America/Mexico_City	1266
+		Centennial Park		US	AZ					36.95381	-112.98132	America/Phoenix	1264
+		Cerkwica		PL	87					54.00777	15.10903	Europe/Warsaw	1261
+		Cerva		IT	03					39.02397	16.74538	Europe/Rome	1258
+cechynce		Čechynce		SK	04					48.25489	18.15958	Europe/Bratislava	1254
+cernozice		Černožice		CZ	82					50.31863	15.87403	Europe/Prague	1253
+		Ceregnano		IT	20					45.04811	11.86792	Europe/Rome	1253
+cejc		Čejč		CZ	78					48.94653	16.96511	Europe/Prague	1252
+		Cementeras del Pital		MX	30					20.17694	-96.89583	America/Mexico_City	1247
+		Celles		BE	WAL					50.65441	5.24666	Europe/Brussels	1245
+		Cerro Grande		MX	30					20.23861	-97.68194	America/Mexico_City	1245
+		Centre Hall		US	PA					40.84756	-77.68611	America/New_York	1243
+		Celerina		CH	GR					46.51217	9.85794	Europe/Zurich	1241
+		Ceguaca		HN	16					14.80232	-88.20387	America/Tegucigalpa	1239
+cernay-les-reims		Cernay-lès-Reims		FR	44					49.26375	4.10216	Europe/Paris	1233
+		Centrale		IT	20					45.72737	11.48031	Europe/Rome	1231
+		Cerritos del Pilar		MX	15					19.44498	-100.0195	America/Mexico_City	1228
+		CERESO Nuevo		MX	25					25.89139	-109.04222	America/Mazatlan	1227
+celtiksuyu		Çeltiksuyu		TR	12					38.85681	40.57758	Europe/Istanbul	1220
+		Cerrito de Gasca		MX	11					20.61863	-101.06311	America/Mexico_City	1214
+cereste		Céreste		FR	93					43.8558	5.58685	Europe/Paris	1213
+		Cesvaine		LV	20					56.96754	26.30764	Europe/Riga	1210
+		Ceuta		MX	25					23.90186	-106.92828	America/Mazatlan	1208
+		Cellore		IT	20					45.48646	11.17831	Europe/Rome	1207
+		Cenizate		ES	54					39.3	-1.65	Europe/Madrid	1204
+		Cerrito de Zavala		MX	24					22.5369	-100.97683	America/Mexico_City	1203
+		Cedegolo		IT	09					46.07398	10.35141	Europe/Rome	1198
+		Cerelles		FR	24					47.50168	0.68333	Europe/Paris	1196
+		Center Hill		US	FL					28.64999	-81.99258	America/New_York	1194
+		Cerexhe-Heuseux		BE	WAL					50.65409	5.72602	Europe/Brussels	1189
+		Cerenzia		IT	03					39.24554	16.78758	Europe/Rome	1188
+		Cemaes Bay		GB	WLS					53.41211	-4.4519	Europe/London	1187
+		Cellere		IT	07					42.51024	11.77079	Europe/Rome	1186
+		Central High		US	OK					34.62313	-98.08976	America/Chicago	1184
+		Cencenighe Agordino		IT	20					46.35184	11.96823	Europe/Rome	1183
+		Cecchini		IT	06					45.86551	12.6222	Europe/Rome	1175
+		Cerro Blanco		HN	04					14.66321	-87.78535	America/Tegucigalpa	1169
+		Cerreto Laziale		IT	07					41.94332	12.98169	Europe/Rome	1163
+		Cepari		RO	29					44.49733	24.17122	Europe/Bucharest	1162
+		Centreville		CA	07					45.13345	-64.53207	America/Halifax	1159
+cerro cora		Cerro Corá		AR	14					-27.51377	-55.60895	America/Argentina/Cordoba	1153
+		Ceritler		TR	81					37.46917	35.3875	Europe/Istanbul	1141
+celle-levescault		Celle-Lévescault		FR	75					46.42358	0.18733	Europe/Paris	1139
+		Cervasca		IT	12					44.38093	7.47123	Europe/Rome	1139
+cenac		Cénac		FR	75					44.79982	1.20431	Europe/Paris	1133
+		Cercoux		FR	75					45.12954	-0.20571	Europe/Paris	1132
+		Cedar Ridge		US	CA					38.06576	-120.27686	America/Los_Angeles	1132
+		Cerrito de Jaral		MX	24					22.22361	-101.0625	America/Mexico_City	1131
+cechy pod kosirem		Čechy pod Kosířem		CZ	84					49.55096	17.03767	Europe/Prague	1129
+		Central City		US	IL					38.54894	-89.12701	America/Chicago	1129
+		Cerro Quemado		MX	20					18.15417	-96.575	America/Mexico_City	1122
+		Cermes		IT	17					46.63277	11.14696	Europe/Rome	1119
+		Celayita		MX	15					20.2406	-99.86074	America/Mexico_City	1119
+		Centreville-Wareham-Trinity		CA	05					49.011	-53.889	America/St_Johns	1116
+celemli		Çelemli		TR	81					36.84799	35.64867	Europe/Istanbul	1113
+		Celle di Bulgheria		IT	04					40.0954	15.40324	Europe/Rome	1105
+cenkovce		Čenkovce		SK	07					48.10616	17.43007	Europe/Bratislava	1099
+cerritos de cardenas		Cerritos de Cárdenas		MX	15					19.96928	-100.02223	America/Mexico_City	1099
+cernosin		Černošín		CZ	87					49.81613	12.88381	Europe/Prague	1097
+		Central Forest Park		US	MD					39.32677	-76.68833	America/New_York	1097
+		Cerro Colorado		MX	15					19.16388	-100.08282	America/Mexico_City	1094
+		Cerro Grande		HN	08					13.81667	-87.25	America/Tegucigalpa	1093
+		Cerro Colorado		MX	16					19.31734	-100.46573	America/Mexico_City	1091
+cezy		Cézy		FR	27					47.99265	3.34067	Europe/Paris	1089
+		Celmira		PA	02					8.54508	-82.80207	America/Panama	1087
+cely		Cély		FR	11					48.45959	2.53245	Europe/Paris	1086
+		Ceja de Bravo		MX	22					20.38129	-100.39016	America/Mexico_City	1086
+cerova		Cerová		SK	07					48.587	17.38077	Europe/Bratislava	1085
+		Cerchiara di Calabria		IT	03					39.85978	16.38368	Europe/Rome	1084
+		Centerfield		US	UT					40.69134	-111.89799	America/Denver	1084
+		Cerquotti-Madonna del Piano		IT	07					41.64194	13.21316	Europe/Rome	1082
+cedro do abaete		Cedro do Abaeté		BR	15					-19.14833	-45.71139	America/Sao_Paulo	1081
+cerro del murcielago		Cerro del Murciélago		MX	15					19.28194	-99.75472	America/Mexico_City	1079
+		Cedar Bluff		US	VA					37.08761	-81.759	America/New_York	1076
+		Central City		US	PA					40.11063	-78.80197	America/New_York	1073
+		Celoron		US	NY					42.1095	-79.2831	America/New_York	1070
+		Cerdon		FR	24					47.63571	2.36277	Europe/Paris	1068
+		Cendon		IT	20					45.63804	12.32505	Europe/Rome	1068
+cerova		Cerová		SK	06					48.56997	18.52066	Europe/Bratislava	1065
+		Centro de Arriba		MX	01					21.73166	-102.49909	America/Mexico_City	1064
+		Center Harbor		US	NH					43.7098	-71.46035	America/New_York	1061
+		Cedar Bluff		US	VA					37.26403	-79.93532	America/New_York	1057
+celadice		Čeľadice		SK	04					48.32918	18.23903	Europe/Bratislava	1051
+		Cerani		BA	02					44.87837	17.85931	Europe/Sarajevo	1043
+		Cedros		HN	08					14.6	-87.11667	America/Tegucigalpa	1041
+centro de readaptacion social		Centro de Readaptación Social		MX	30					18.83806	-96.93944	America/Mexico_City	1041
+		Cetatea		RO	42					43.95105	25.9345	Europe/Bucharest	1039
+		Cerro Colorado		MX	11					20.40123	-101.32363	America/Mexico_City	1039
+		Cehei		RO	31					47.25632	22.77507	Europe/Bucharest	1038
+cergau mare		Cergău Mare		RO	01					46.09869	23.92284	Europe/Bucharest	1037
+		Cerrito		PY	13					-27.34215	-57.64119	America/Asuncion	1036
+cerrce		Cerrcë		XK	10097359					42.77972	20.45306	Europe/Belgrade	1032
+		Cervarese Santa Croce		IT	20					45.42439	11.6879	Europe/Rome	1026
+		Cerisy-la-Salle		FR	28					49.02622	-1.28283	Europe/Paris	1024
+		Cervesina		IT	09					45.06054	9.01676	Europe/Rome	1023
+		Cervo		IT	08					43.92572	8.11529	Europe/Rome	1021
+		Cerrito de la Cruz		MX	32					22.65692	-102.27217	America/Mexico_City	1021
+		Cerritos		MX	11					20.88497	-100.59911	America/Mexico_City	1015
+		Cedros		MX	32					24.67845	-101.77236	America/Mexico_City	1013
+		Cedry Wielkie		PL	82					54.24707	18.84567	Europe/Warsaw	1007
+		Ceamurlia de Sus		RO	37					44.76373	28.60881	Europe/Bucharest	1006
+		Cenobio Aguilar (La Trinidad)		MX	05					17.40472	-92.31944	America/Mexico_City	1006
+cesky rudolec		Český Rudolec		CZ	79					49.06835	15.32437	Europe/Prague	1004
+		Cerro Agudo		MX	25					25.59726	-107.96294	America/Mazatlan	1003
+		Cerro de la Cruz		MX	22					20.81473	-100.50073	America/Mexico_City	1003
+ceska		Česká		CZ	78					49.28008	16.5654	Europe/Prague	1001
+		Cenade		RO	01					46.05	24.01667	Europe/Bucharest	994
+		Cercemaggiore		IT	11					41.4613	14.72402	Europe/Rome	968
+		Ceneselli		IT	20					45.01377	11.36936	Europe/Rome	934
+		Celleno		IT	07					42.56039	12.12442	Europe/Rome	932
+cermeno		Cermeño		PA	13					8.74243	-79.84367	America/Panama	928
+		Celenza sul Trigno		IT	01					41.87198	14.57893	Europe/Rome	924
+		Ceriana		IT	08					43.88091	7.77476	Europe/Rome	915
+		Centerville		US	TX					31.25796	-95.97829	America/Chicago	903
+ceminac		Čeminac		HR	10					45.68639	18.6675	Europe/Zagreb	865
+		Cesiomaggiore		IT	20					46.08675	11.98539	Europe/Rome	843
+ceranow		Ceranów		PL	78					52.63082	22.22826	Europe/Warsaw	810
+		Cevo		IT	09					46.08089	10.36952	Europe/Rome	761
+cervia de ter		Cervià de Ter		ES	56					42.0665	2.90743	Europe/Madrid	756
+		Ceatalchioi		RO	37					45.28333	28.78333	Europe/Bucharest	744
+		Cevizli		TR	07					37.19694	31.76333	Europe/Istanbul	735
+		Central City		US	CO					39.80193	-105.51416	America/Denver	724
+		Cergnago		IT	09					45.19826	8.77164	Europe/Rome	718
+		Cetina		ES	52					41.29208	-1.96281	Europe/Madrid	715
+		Cersosimo		IT	02					40.04703	16.35059	Europe/Rome	706
+		Cessaniti		IT	03					38.66395	16.02959	Europe/Rome	687
+cerbal		Cerbăl		RO	21					45.78333	22.71667	Europe/Bucharest	655
+		Cerzeto		IT	03					39.50789	16.11603	Europe/Rome	655
+cefala diana		Cefalà Diana		IT	15					37.91565	13.46325	Europe/Rome	641
+		Cerveno		IT	09					46.00176	10.3283	Europe/Rome	639
+		Cercivento		IT	06					46.52745	12.99219	Europe/Rome	637
+cebrones del rio		Cebrones del Río		ES	55					42.25726	-5.82622	Europe/Madrid	633
+		Center City		US	MN					45.39385	-92.8166	America/Chicago	628
+		Cervera del Maestre		ES	60					40.45366	0.27659	Europe/Madrid	627
+		Cesana Torinese		IT	12					44.9534	6.79199	Europe/Rome	617
+		Cerro Tanaro		IT	12					44.87335	8.35874	Europe/Rome	615
+		Cermignano		IT	01					42.59131	13.7954	Europe/Rome	614
+		Ceraso		IT	04					40.1943	15.25606	Europe/Rome	612
+		Cellino Attanasio		IT	01					42.58574	13.8605	Europe/Rome	605
+		Cedillo		ES	57					39.65099	-7.49817	Europe/Madrid	574
+		Cerreto Castello		IT	12					45.56446	8.16082	Europe/Rome	568
+ceparii pamanteni		Ceparii Pământeni		RO	03					45.21667	24.56667	Europe/Bucharest	564
+		Center		US	ND					47.11638	-101.29959	America/North_Dakota/Center	564
+		Cevico de la Torre		ES	55					41.85113	-4.40973	Europe/Madrid	562
+		Centro Urbano		IT	04					40.81986	15.31953	Europe/Rome	522
+		Cedrillas		ES	52					40.43708	-0.8515	Europe/Madrid	515
+		Cenadi		IT	03					38.71934	16.41582	Europe/Rome	504
+		Ceppaloni		IT	04					41.04523	14.76102	Europe/Rome	500
+		Cerro Banco		PA	12					8.4603	-82.03186	America/Panama	487
+		Cestica		HR	16					46.37167	16.12528	Europe/Zagreb	479
+		Cellarengo		IT	12					44.86435	7.94533	Europe/Rome	474
+		Cepeda		ES	55					40.466	-6.041	Europe/Madrid	471
+		Cesara		IT	12					45.83379	8.36777	Europe/Rome	445
+		Cervicati		IT	03					39.54237	16.12682	Europe/Rome	436
+		Cedrasco		IT	09					46.14932	9.76803	Europe/Rome	422
+		Cerete Alto		IT	09					45.86729	9.99466	Europe/Rome	412
+		Cerrione		IT	12					45.46933	8.0684	Europe/Rome	409
+		Ceres		IT	12					45.31336	7.38961	Europe/Rome	405
+		Cerano d'Intelvi		IT	09					45.94447	9.08767	Europe/Rome	397
+		Cerecinos de Campos		ES	55					41.90017	-5.48605	Europe/Madrid	388
+cepita		Cepitá		CO	26					6.75427	-72.9744	America/Bogota	377
+		Cellara		IT	03					39.21849	16.3348	Europe/Rome	371
+ceru-bacainti		Ceru-Băcăinţi		RO	01					45.98333	23.25	Europe/Bucharest	367
+		Cerreto di Spoleto		IT	18					42.82188	12.92032	Europe/Rome	366
+		Centrache		IT	03					38.72872	16.43101	Europe/Rome	358
+		Cella Monte		IT	12					45.07405	8.39154	Europe/Rome	358
+		Cervera de los Montes		ES	54					40.05182	-4.81072	Europe/Madrid	346
+		Cervatos de la Cueza		ES	55					42.29054	-4.76947	Europe/Madrid	334
+cervera de la canada		Cervera de la Cañada		ES	52					41.43301	-1.73568	Europe/Madrid	328
+		Cercepiccola		IT	11					41.45982	14.66487	Europe/Rome	328
+cerro cana		Cerro Caña		PA	12					8.34883	-81.61539	America/Panama	319
+		Celle Enomondo		IT	12					44.85685	8.12373	Europe/Rome	318
+		Cerrina		IT	12					45.12135	8.21383	Europe/Rome	314
+		Cellio		IT	12					45.75505	8.31185	Europe/Rome	302
+		Cerro al Volturno		IT	11					41.65418	14.10321	Europe/Rome	297
+		Cervera del Llano		ES	54					39.78312	-2.42019	Europe/Madrid	294
+		Cetingrad		HR	05					45.15972	15.73944	Europe/Zagreb	293
+celtikci		Çeltikçi		TR	68					40.32194	32.45569	Europe/Istanbul	291
+cerda		Cerdà		ES	60					38.98333	-0.56667	Europe/Madrid	291
+		Cereseto		IT	12					45.08685	8.31817	Europe/Rome	279
+		Ceinos de Campos		ES	55					42.03284	-5.15007	Europe/Madrid	273
+		Ceto		IT	09					46.00259	10.35196	Europe/Rome	272
+		Certosa		IT	17					46.7045	10.91088	Europe/Rome	263
+		Cerro Viejo		PA	02					8.25399	-81.57524	America/Panama	253
+		Cevico Navero		ES	55					41.86112	-4.18498	Europe/Madrid	251
+		Cedessano		IT	09					45.68858	10.43395	Europe/Rome	251
+		Ceppo Morelli		IT	12					45.97114	8.06688	Europe/Rome	250
+		Cerralbo		ES	55					40.97347	-6.5871	Europe/Madrid	231
+		Cebanico		ES	55					42.72526	-5.02568	Europe/Madrid	221
+		Cella Dati		IT	09					45.09527	10.22148	Europe/Rome	203
+		Cervara di Roma		IT	07					41.98822	13.06799	Europe/Rome	202
+		Cerreto Grue		IT	12					44.84255	8.93035	Europe/Rome	201
+		Cerezo de Abajo		ES	55					41.21817	-3.59126	Europe/Madrid	200
+		Cerezo		ES	57					40.23678	-6.22764	Europe/Madrid	197
+		Cerovlje		HR	04					45.27806	14.01222	Europe/Zagreb	197
+		Centerville		US	MO					37.43505	-90.95846	America/Chicago	188
+		Cerezo de Arriba		ES	55					41.2389	-3.55846	Europe/Madrid	186
+		Ceretto Lomellina		IT	09					45.24496	8.67244	Europe/Rome	180
+		Celle di San Vito		IT	13					41.32593	15.18104	Europe/Rome	176
+		Cernadilla		ES	55					42.02083	-6.41701	Europe/Madrid	173
+		Cerro Largo		PA	06					7.83898	-80.83082	America/Panama	170
+		Cerro Plata		PA	12					8.47733	-81.54585	America/Panama	162
+		Cerreto d'Asti		IT	12					45.05215	8.03513	Europe/Rome	158
+		Cerecinos del Carrizal		ES	55					41.68384	-5.65303	Europe/Madrid	157
+centa san nicolo		Centa San Nicolò		IT	17					45.9693	11.23238	Europe/Rome	155
+		Cesio		IT	08					44.00803	7.97515	Europe/Rome	153
+		Centrale		IT	17					46.16118	11.30293	Europe/Rome	141
+		Cessole		IT	12					44.64877	8.24438	Europe/Rome	138
+		Cercino		IT	09					46.15809	9.50814	Europe/Rome	138
+		Cervillego de la Cruz		ES	55					41.18783	-4.94966	Europe/Madrid	137
+		Cerkvenjak		SI	F9					46.56796	15.94374	Europe/Ljubljana	135
+		Cervera de Buitrago		ES	29					40.91988	-3.52702	Europe/Madrid	130
+cerezal de penahorcada		Cerezal de Peñahorcada		ES	55					41.13071	-6.65357	Europe/Madrid	127
+		Cessapalombo		IT	10					43.10825	13.25758	Europe/Rome	126
+		Cepeda la Mora		ES	55					40.4578	-5.04833	Europe/Madrid	106
+		Cedillo de la Torre		ES	55					41.42482	-3.60577	Europe/Madrid	105
+		Celada del Camino		ES	55					42.26359	-3.93362	Europe/Madrid	102
+		Centenera		ES	54					40.65064	-3.0512	Europe/Madrid	98
+		Cereceda de la Sierra		ES	55					40.56627	-6.0914	Europe/Madrid	97
+		Cerro de San Pedro		MX	24					22.2178	-100.79961	America/Mexico_City	97
+		Cecima		IT	09					44.85066	9.08036	Europe/Rome	96
+		Center		US	NE					42.60945	-97.87673	America/Chicago	93
+		Cedro Arriba		PA	07					7.78146	-80.53109	America/Panama	93
+		Cerignale		IT	05					44.67785	9.35077	Europe/Rome	92
+		Celat-San Tomaso Agordino		IT	20					46.38072	11.97439	Europe/Rome	80
+		Cerreto Langhe		IT	12					44.57484	8.09794	Europe/Rome	73
+		Cendejas de la Torre		ES	54					40.97916	-2.85053	Europe/Madrid	64
+		Cebrecos		ES	55					41.98408	-3.59661	Europe/Madrid	64
+		Cengio Alto		IT	08					44.38443	8.19758	Europe/Rome	58
+cerraton de juarros		Cerratón de Juarros		ES	55					42.42227	-3.37347	Europe/Madrid	56
+		Ceresole Reale		IT	12					45.43235	7.23506	Europe/Rome	46
+cerbon		Cerbón		ES	55					41.92934	-2.16895	Europe/Madrid	45
+		Cerveruela		ES	52					41.21567	-1.21525	Europe/Madrid	32
+		Centenera de Andaluz		ES	55					41.50679	-2.71813	Europe/Madrid	23
+		Cellorigo		ES	27					42.62703	-3.00016	Europe/Madrid	23
+		Cervatto		IT	12					45.88297	8.16232	Europe/Rome	22
+celic		Čelić		BA	01					44.72524	18.81474	Europe/Sarajevo	4
+		Cevizlik		TR	74					38.17554	42.22602	Europe/Istanbul	0
+cetinkaya		Çetinkaya		TR	58					39.26178	37.62603	Europe/Istanbul	0
+		Cengerli		TR	24					39.79426	38.84814	Europe/Istanbul	0
+cemisgezek		Çemişgezek		TR	62					39.05539	38.90754	Europe/Istanbul	0
+celtikci		Çeltikçi		TR	15					37.52947	30.48028	Europe/Istanbul	0
+celebi		Çelebi		TR	79					39.46418	33.5241	Europe/Istanbul	0
+celalli		Celâlli		TR	58					39.6925	37.42389	Europe/Istanbul	0
+		Cehu Silvaniei		RO	31					47.41177	23.17489	Europe/Bucharest	0
+cerciler		Çerçiler		TR	57					41.3945	35.23665	Europe/Istanbul	0
+		Cemilbey		TR	19					40.34529	35.05136	Europe/Istanbul	0
+cekmekoey		Çekmeköy		TR	34					41.04118	29.17838	Europe/Istanbul	0
+		Cerava		AL	46					40.85139	20.725	Europe/Tirane	0
+cepan		Çepan		AL	40					40.42056	20.26056	Europe/Tirane	0
+		Celala		ID	01					4.5955	96.692	Asia/Jakarta	0
+		Cermee		ID	08					-7.7772	114.0487	Asia/Jakarta	0
+		Cerenti		ID	37					-0.5086	101.8689	Asia/Jakarta	0
+		Cempaka		ID	32					-3.73235	104.66759	Asia/Jakarta	0
+		Cenxi		CN	16					22.92336	110.9842	Asia/Shanghai	0
+cerca		Cêrca		AO	05					-9.05886	14.5688	Africa/Luanda	0
+		Celorico de Basto		PT	04					41.38714	-8.00101	Europe/Lisbon	0
+		Celorico da Beira		PT	11					40.63723	-7.39037	Europe/Lisbon	0
+cestona		Zestoa		ES	59					43.23973	-2.2579	Europe/Madrid	0
+cerezo de rio tiron		Cerezo de Río Tirón		ES	55					42.4914	-3.136	Europe/Madrid	0
+		Cerceda		ES	58					43.18333	-8.48333	Europe/Madrid	0
+cerain		Zerain		ES	59					43.01237	-2.27264	Europe/Madrid	0
+		Cenicientos		ES	29					40.26459	-4.46683	Europe/Madrid	0
+cegama		Zegama		ES	59					42.97556	-2.29091	Europe/Madrid	0
+celinac		Čelinac		BA	02					44.73998	17.31881	Europe/Sarajevo	0
+		Cevallos		EC	19					-1.35496	-78.6164	America/Guayaquil	0
+		Cebadas		EC	06					-1.91184	-78.64389	America/Guayaquil	0
+		Cerro Venado		PA	12					8.22818	-81.57421	America/Panama	0
+		Cerro Silvestre		PA	13					8.9402	-79.67991	America/Panama	0
+		Cerro Plata		PA	10					8.28607	-81.36602	America/Panama	0
+		Cerro Iglesia		PA	12					8.29122	-81.79701	America/Panama	0
+		Cerro Iglesia		PA	02					8.29048	-81.56557	America/Panama	0
+		Cempa Pasar		ID	38					-3.7486	119.5842	Asia/Makassar	0
+		Central Jail		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.69756	85.31184	Asia/Kathmandu	0
+		Cement Factory		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91389	84.50913	Asia/Kathmandu	0
+		Cemaga		ID	40					3.78333	108.36528	Asia/Jakarta	0
+		Cerro Pelado		PA	12					8.16247	-81.53917	America/Panama	0

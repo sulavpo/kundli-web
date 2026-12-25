@@ -1,0 +1,438 @@
+		Sydney		AU	02					-33.86785	151.20732	Australia/Sydney	5638830
+		Syktyvkar		RU	34					61.66393	50.8163	Europe/Moscow	245083
+		Sylhet		BD	86					24.89904	91.87198	Asia/Dhaka	237000
+		Syzran		RU	65					53.1585	48.4681	Europe/Samara	189338
+		Sykhiv		UA	15					49.79427	24.06284	Europe/Kyiv	151131
+		Syracuse		US	NY					43.04812	-76.14742	America/New_York	144142
+		Sydney		CA	07					46.1351	-60.1831	America/Glace_Bay	105968
+		Sylmar		US	CA					34.30778	-118.44925	America/Los_Angeles	79614
+		Syrets		UA	12					50.47955	30.44491	Europe/Kyiv	45600
+sykies		Sykiés		GR	ESYE12					40.64944	22.95083	Europe/Athens	44955
+		Synelnykove		UA	04					48.32362	35.52612	Europe/Kyiv	30556
+		Syracuse		US	UT					41.08939	-112.06467	America/Denver	27395
+		Sydney Central Business District		AU	02					-33.86482	151.20773	Australia/Sydney	25654
+		Syke		DE	06					52.91345	8.82209	Europe/Berlin	24274
+sysert'		Sysert’		RU	71					56.50171	60.81978	Asia/Yekaterinburg	21942
+		Sylvania		US	OH					41.71894	-83.71299	America/New_York	18965
+		Syosset		US	NY					40.82621	-73.50207	America/New_York	18829
+		Sycamore		US	IL					41.98892	-88.68675	America/Chicago	17712
+		Sylvan Lake		CA	01					52.311	-114.08375	America/Edmonton	17477
+syas'stroy		Syas’stroy		RU	42					60.13669	32.56906	Europe/Moscow	13300
+		Sylacauga		US	AL					33.17317	-86.25164	America/Chicago	12657
+		Sydney Mines		CA	07					46.23669	-60.21767	America/Glace_Bay	12353
+		Syston		GB	ENG					52.68333	-1.06667	Europe/London	11508
+		Syeverne		UA	05					48.09555	38.68357	Europe/Kyiv	11314
+sycow		Syców		PL	72					51.30814	17.71979	Europe/Warsaw	10809
+		Sydenham		AU	07					-37.7	144.76667	Australia/Melbourne	10578
+		Sylvania		AU	02					-34.01242	151.09718	Australia/Sydney	10422
+sychevka		Sychëvka		RU	69					55.82956	34.27699	Europe/Moscow	8510
+		Sylva		RU	90					58.0327	56.7713	Asia/Yekaterinburg	7655
+		Synyoozernyi Masyv		UA	12					50.51076	30.4052	Europe/Kyiv	6300
+		Sydenham		NZ	E9					-43.54696	172.63594	Pacific/Auckland	6243
+		Sylvester		US	GA					31.53092	-83.83693	America/New_York	6049
+		Syumsi		RU	80					57.11108	51.61494	Europe/Samara	5582
+		Syenitsa		BY	05					53.8313	27.5343	Europe/Minsk	5000
+		Synevyr		UA	25					48.49278	23.62139	Europe/Kyiv	4623
+		Sykesville		US	MD					39.37371	-76.96776	America/New_York	4412
+		Syvaske		UA	08					46.38503	34.54683	Europe/Kyiv	4242
+		Syrtych		RU	17					41.83388	48.22901	Europe/Moscow	4185
+		Syamzha		RU	85					60.01577	41.06139	Europe/Moscow	3856
+		Syava		RU	51					58.01457	46.32216	Europe/Moscow	3776
+		Sydenham		CA	08					44.22693	-76.48806	America/Toronto	3600
+		Syrskoye		RU	43					52.571	39.531	Europe/Moscow	3454
+sysmae		Sysmä		FI	07					61.5	25.68333	Europe/Helsinki	3393
+		Sydenham		CA	08					44.56679	-80.79972	America/Toronto	3249
+		Syrynia		PL	83					50.02004	18.34597	Europe/Warsaw	3138
+		Sylvania Waters		AU	02					-34.01868	151.1086	Australia/Sydney	3127
+sychevo		Sychëvo		RU	47					55.06196	38.71384	Europe/Moscow	3000
+sychevo		Sychëvo		RU	47					55.95771	36.22785	Europe/Moscow	2947
+		Syracuse		US	IN					41.42783	-85.75249	America/Indiana/Indianapolis	2877
+		Sylva		US	NC					35.37371	-83.22598	America/New_York	2617
+		Sylvania		US	GA					32.75044	-81.63678	America/New_York	2538
+symi		Sými		GR	ESYE42					36.61547	27.83619	Europe/Athens	2354
+sykourio		Sykoúrio		GR	ESYE14					39.75947	22.58	Europe/Athens	2318
+		Sydney Olympic Park		AU	02					-33.84983	151.06828	Australia/Sydney	2277
+sykia		Sykiá		GR	ESYE12					40.03874	23.94046	Europe/Athens	2276
+		Sytkivtsi		UA	23					48.90932	29.19871	Europe/Kyiv	2223
+sychevka		Sychëvka		RU	04					52.0512	84.7788	Asia/Barnaul	2200
+		Syrovice		CZ	78					49.07981	16.54646	Europe/Prague	2126
+		Syracuse		US	NE					40.65722	-96.1864	America/Chicago	1993
+		Sylvania		US	AL					34.56231	-85.81247	America/Chicago	1854
+		Syntul		RU	62					55.00327	41.29711	Europe/Moscow	1842
+		Sylvan Lake		US	MI					42.61142	-83.32855	America/Detroit	1785
+		Symoniv		UA	19					50.57399	26.62962	Europe/Kyiv	1776
+		Syrau		DE	13					50.54297	12.07933	Europe/Berlin	1754
+		Sychavka		UA	17					46.64195	31.10454	Europe/Kyiv	1722
+		Syniukhyn Brid		UA	16					48.14486	30.81909	Europe/Kyiv	1708
+		Syracuse		US	KS					37.98071	-101.7543	America/Denver	1663
+		Syrotyne		UA	14					48.9162	38.51457	Europe/Kyiv	1619
+		Syrove		UA	16					47.89552	30.45692	Europe/Kyiv	1565
+		Sylvan Springs		US	AL					33.51566	-87.01499	America/Chicago	1524
+		Syomkava		BY	05					54.0101	27.441	Europe/Minsk	1522
+synoikismos chavariou		Synoikismós Chavaríou		GR	ESYE23					37.85575	21.38789	Europe/Athens	1466
+		Syburg		DE	07					51.42549	7.4889	Europe/Berlin	1390
+		Synevyrska Poliana		UA	25					48.58484	23.6891	Europe/Kyiv	1355
+		Sylva		RU	71					57.3092	58.7734	Asia/Yekaterinburg	1330
+		Sypniewo		PL	86					53.46823	16.60583	Europe/Warsaw	1300
+		Sypniewo		PL	73					53.36981	17.3269	Europe/Warsaw	1300
+		Syrostan		RU	13					55.0634	59.9002	Asia/Yekaterinburg	1200
+		Syfteland		NO	46					60.23803	5.45285	Europe/Oslo	1170
+		Sykesville		US	PA					41.05034	-78.82225	America/New_York	1135
+		Sydenham		AU	02					-33.91669	151.16798	Australia/Sydney	1132
+		Sywell		GB	ENG					52.29856	-0.79728	Europe/London	1117
+		Sydney Forks		CA	07					46.0604	-60.30385	America/Glace_Bay	1081
+		Sylvan Beach		US	NY					42.46479	-77.1083	America/New_York	1059
+		Symington		GB	SCT					55.55176	-4.55835	Europe/London	1050
+		Sypaldouo		CI	92					9.15881	-2.95076	Africa/Abidjan	1038
+		Synya		RU	34					65.37185	58.03874	Europe/Moscow	1011
+		Sypniewo		PL	78					53.0058	21.3073	Europe/Warsaw	480
+	स्याङ्जा	Syangja	स्याङ्जा	NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.0955	83.87464	Asia/Kathmandu	0
+		Synivka		UA	21					50.54241	34.1011	Europe/Kyiv	0
+syanja		Syāṅjā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09912	83.8728	Asia/Kathmandu	0
+syan		Syāṅ		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.77449	83.70688	Asia/Kathmandu	0
+syabru bensi		Syābru Bensi		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.16558	85.3486	Asia/Kathmandu	0
+syuri		Syuri̇̄		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.35413	82.81294	Asia/Kathmandu	0
+		Synej		AL	50					41.18	19.5425	Europe/Tirane	0
+		Sykkylven		NO	08					62.39594	6.5875	Europe/Oslo	0
+		Syano Bhulke		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.10371	87.00797	Asia/Kathmandu	0
+		Syamma		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.38364	87.00823	Asia/Kathmandu	0
+		Syaksila		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.42999	87.08736	Asia/Kathmandu	0
+		Syalekara Bajar		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.99145	81.41308	Asia/Kathmandu	0
+		Syangdi		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.75724	84.55024	Asia/Kathmandu	0
+		Syauli		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.78724	84.45171	Asia/Kathmandu	0
+		Syaulibas		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.43089	84.35255	Asia/Kathmandu	0
+		Syaule		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29418	80.61719	Asia/Kathmandu	0
+		Syudi		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.17662	81.12111	Asia/Kathmandu	0
+		Syudi		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16467	81.12194	Asia/Kathmandu	0
+		Syaltadi		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.39017	80.44836	Asia/Kathmandu	0
+		Syaule		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20194	81.37691	Asia/Kathmandu	0
+		Syali		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33937	80.68599	Asia/Kathmandu	0
+		Syaunekandh		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2383	81.3816	Asia/Kathmandu	0
+		Syalkot		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.15431	80.38364	Asia/Kathmandu	0
+		Syaltada		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.7621	81.65184	Asia/Kathmandu	0
+		Syala Parajul		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.75278	81.7022	Asia/Kathmandu	0
+		Syala		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.91838	81.88128	Asia/Kathmandu	0
+		Syalbata		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.76773	81.80494	Asia/Kathmandu	0
+		Syantada		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.78508	81.82476	Asia/Kathmandu	0
+		Syalakatiya		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.86799	81.70307	Asia/Kathmandu	0
+		Syanglaban Kholagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98987	81.18329	Asia/Kathmandu	0
+		Syanglaban Kholagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98492	81.18704	Asia/Kathmandu	0
+		Syaule		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.93529	81.61003	Asia/Kathmandu	0
+		Syalakatera		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.82724	81.85862	Asia/Kathmandu	0
+		Syalagau		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.94439	81.8201	Asia/Kathmandu	0
+		Syalti		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0216	81.15136	Asia/Kathmandu	0
+		Syaule Kanda		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.00803	81.50535	Asia/Kathmandu	0
+		Syani Damar		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.1146	82.37771	Asia/Kathmandu	0
+		Syani Damar		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.11128	82.3568	Asia/Kathmandu	0
+		Syalpanigaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.14831	82.38847	Asia/Kathmandu	0
+		Syano Ghumna		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.84926	82.55213	Asia/Kathmandu	0
+		Syamari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.82703	82.52979	Asia/Kathmandu	0
+		Syano Dodiya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.80233	82.58702	Asia/Kathmandu	0
+		Syano Bauharwa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.76225	82.72361	Asia/Kathmandu	0
+		Syaldanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.03824	83.19248	Asia/Kathmandu	0
+		Syani Damar		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.09952	82.46123	Asia/Kathmandu	0
+		Syanigaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.03399	82.40583	Asia/Kathmandu	0
+		Syalapani		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.01368	82.51686	Asia/Kathmandu	0
+		Syaule		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.93954	82.1307	Asia/Kathmandu	0
+		Syaulekholagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.93954	82.12346	Asia/Kathmandu	0
+		Syaulekhuti		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.9368	82.11617	Asia/Kathmandu	0
+		Syaule		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.95624	82.2353	Asia/Kathmandu	0
+		Syuja		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.06515	82.60677	Asia/Kathmandu	0
+		Syangtaghat		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.8976	80.57553	Asia/Kathmandu	0
+		Syaule		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.73067	80.45756	Asia/Kathmandu	0
+		Syadul Bhanjyang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7661	84.77996	Asia/Kathmandu	0
+		Syadul		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76996	84.77239	Asia/Kathmandu	0
+		Syaldandagaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.868	84.97038	Asia/Kathmandu	0
+		Syangmai		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7698	84.93204	Asia/Kathmandu	0
+		Syudeni		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7355	84.95561	Asia/Kathmandu	0
+		Syakhutar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.84672	84.85602	Asia/Kathmandu	0
+		Syupchet		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.14171	85.03593	Asia/Kathmandu	0
+		Syakhu		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.84589	86.11595	Asia/Kathmandu	0
+		Syabrung		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.60646	85.98344	Asia/Kathmandu	0
+		Syanbodanda		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.56446	86.05296	Asia/Kathmandu	0
+		Syasi		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.67976	85.97784	Asia/Kathmandu	0
+		Syalu		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.84469	86.21264	Asia/Kathmandu	0
+		Syawa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.62293	86.26074	Asia/Kathmandu	0
+		Syamling Gumba		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.4341	82.90915	Asia/Kathmandu	0
+		Syaule		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.19049	83.30742	Asia/Kathmandu	0
+		Syalibarau		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.99435	80.85105	Asia/Kathmandu	0
+		Syaligaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02696	80.8083	Asia/Kathmandu	0
+		Syaltadi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02063	80.80792	Asia/Kathmandu	0
+		Syalphunga		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05297	80.96071	Asia/Kathmandu	0
+		Syalagaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22374	80.96491	Asia/Kathmandu	0
+		Syalpakha		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.50086	83.03787	Asia/Kathmandu	0
+		Syarang		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.53968	84.87612	Asia/Kathmandu	0
+		Syal pakha		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.5036	83.04318	Asia/Kathmandu	0
+		Syogaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.57063	84.72753	Asia/Kathmandu	0
+		Syauli Bajar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.95758	84.5628	Asia/Kathmandu	0
+		Syalagaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.57648	84.67139	Asia/Kathmandu	0
+		Syamer		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.22442	84.74643	Asia/Kathmandu	0
+		Syaulekhand		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07736	81.29869	Asia/Kathmandu	0
+		Syalphukugaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.04477	83.35932	Asia/Kathmandu	0
+		Syala		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.9525	81.92641	Asia/Kathmandu	0
+		Syanla Bada		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.91539	81.88057	Asia/Kathmandu	0
+		Syakup Lagna		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.02569	81.62299	Asia/Kathmandu	0
+		Syakarpu		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.06856	81.62188	Asia/Kathmandu	0
+		Syala		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.8515	81.9647	Asia/Kathmandu	0
+		Syamane		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.96221	81.83225	Asia/Kathmandu	0
+		Syamane		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.9614	81.84107	Asia/Kathmandu	0
+		Syanda		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.98579	81.76972	Asia/Kathmandu	0
+		Syarp		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.44389	82.94654	Asia/Kathmandu	0
+		Syanla		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.86079	81.94191	Asia/Kathmandu	0
+		Syaltara		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.87529	82.03196	Asia/Kathmandu	0
+		Syanlapani		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.67428	82.16829	Asia/Kathmandu	0
+		Syanla		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.64174	82.18437	Asia/Kathmandu	0
+		Syala		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.70109	82.21776	Asia/Kathmandu	0
+		Syalepani		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.73254	82.19813	Asia/Kathmandu	0
+		Syala		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.73434	82.22672	Asia/Kathmandu	0
+		Syali		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.81393	82.30046	Asia/Kathmandu	0
+		Syala		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.83296	81.93506	Asia/Kathmandu	0
+		Syalagaun		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.81872	82.06663	Asia/Kathmandu	0
+		Syala Mulsam		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.98433	82.19507	Asia/Kathmandu	0
+		Syala		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.91375	82.30319	Asia/Kathmandu	0
+		Syapi		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.65268	82.01827	Asia/Kathmandu	0
+		Syakri		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.81403	82.11219	Asia/Kathmandu	0
+		Syangjyangtar		NP	1	Jhapa	झापा	Koshi	कोशी	26.76955	88.13569	Asia/Kathmandu	0
+		Syaldagi		NP	1	Jhapa	झापा	Koshi	कोशी	26.5174	87.78936	Asia/Kathmandu	0
+		Syalipakha		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.27977	82.21728	Asia/Kathmandu	0
+		SyalaLumshera		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.22646	82.0068	Asia/Kathmandu	0
+		Syanlagadhi		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.28272	82.34873	Asia/Kathmandu	0
+		Syanla Phal		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.30502	82.37656	Asia/Kathmandu	0
+		Syaule		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.37414	82.08846	Asia/Kathmandu	0
+		Syaule Bajar		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64477	81.10566	Asia/Kathmandu	0
+		Syauli bajar		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.79614	80.62919	Asia/Kathmandu	0
+		Syauli Bajar		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.7966	80.62097	Asia/Kathmandu	0
+		Syale		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.0966	81.92079	Asia/Kathmandu	0
+		Syala Jade		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.35776	81.84908	Asia/Kathmandu	0
+		Syanla		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.1639	81.61772	Asia/Kathmandu	0
+		Syuna		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.2562	81.64977	Asia/Kathmandu	0
+		Syanla		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.11702	81.61894	Asia/Kathmandu	0
+		Syali Kothar		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93756	80.21467	Asia/Kathmandu	0
+		Syalghari		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.27784	83.99077	Asia/Kathmandu	0
+		Syaurung		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.09948	84.05191	Asia/Kathmandu	0
+		Syadi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.12032	84.0232	Asia/Kathmandu	0
+		Syauli Bhatti		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.33001	83.79094	Asia/Kathmandu	0
+		Syalche		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.31583	83.83971	Asia/Kathmandu	0
+		Syauli Bajar		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.33758	83.79639	Asia/Kathmandu	0
+		Syaklung		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18432	84.15672	Asia/Kathmandu	0
+		Syartung		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.16427	83.96628	Asia/Kathmandu	0
+		SyauliBajar		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18769	84.13979	Asia/Kathmandu	0
+		Syaupakha		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.31122	83.78288	Asia/Kathmandu	0
+		Syanswanri		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.22568	84.20963	Asia/Kathmandu	0
+		Syaldule		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.19623	83.98126	Asia/Kathmandu	0
+		Syani Patan		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18597	83.99602	Asia/Kathmandu	0
+		Syani Patan		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18687	84.00185	Asia/Kathmandu	0
+		Syanphe		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.34704	83.89865	Asia/Kathmandu	0
+		Syaldanda		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.11911	84.20936	Asia/Kathmandu	0
+		Syange		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.25725	84.09394	Asia/Kathmandu	0
+		Syarchok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.26934	84.09375	Asia/Kathmandu	0
+		Syastri		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.155	84.21887	Asia/Kathmandu	0
+		Syuchatar		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.70569	85.27346	Asia/Kathmandu	0
+		Syanla		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.25398	83.30018	Asia/Kathmandu	0
+		Syantol		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.67067	85.57871	Asia/Kathmandu	0
+		Syale		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.5109	85.63301	Asia/Kathmandu	0
+		Syaule Bhanjyang		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.14033	86.47779	Asia/Kathmandu	0
+		Syangsila		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.94967	86.84913	Asia/Kathmandu	0
+		Syauri Thumko		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.45845	85.33314	Asia/Kathmandu	0
+		Syauri		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.45486	85.33623	Asia/Kathmandu	0
+		Syal Bhanjyang		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.44018	85.36422	Asia/Kathmandu	0
+		Syauridanda		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.49595	85.34039	Asia/Kathmandu	0
+		Syauda		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.33262	84.25851	Asia/Kathmandu	0
+		Syalme		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.20777	84.60214	Asia/Kathmandu	0
+		Syangse		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.17687	84.34384	Asia/Kathmandu	0
+		Syaut		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.21117	84.44214	Asia/Kathmandu	0
+		Syali Bajar		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.17414	84.26848	Asia/Kathmandu	0
+		Syare		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.20563	84.32208	Asia/Kathmandu	0
+		Syauli		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.13832	84.36796	Asia/Kathmandu	0
+		Syamghali Tar		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.0935	84.23343	Asia/Kathmandu	0
+		Syage		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.38924	84.3998	Asia/Kathmandu	0
+		Syansirangdanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.54468	84.91682	Asia/Kathmandu	0
+		Syansirang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.55938	84.92496	Asia/Kathmandu	0
+		Syalthum		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.42822	85.35289	Asia/Kathmandu	0
+		Syarse		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.51985	84.99778	Asia/Kathmandu	0
+		Syarsedanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.51962	84.98542	Asia/Kathmandu	0
+		Syamryang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.54422	84.89131	Asia/Kathmandu	0
+		Syarkyu		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.54575	84.29565	Asia/Kathmandu	0
+		Syale		NP	1	Morang	मोरङ	Koshi	कोशी	26.85365	87.48192	Asia/Kathmandu	0
+		Syalmaratol		NP	1	Morang	मोरङ	Koshi	कोशी	26.67174	87.34652	Asia/Kathmandu	0
+		Syanath		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.61639	82.56935	Asia/Kathmandu	0
+		Syanli Bagar		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.52094	81.81197	Asia/Kathmandu	0
+		Syaldanda		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.92325	85.02917	Asia/Kathmandu	0
+		Syale		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.96857	85.19191	Asia/Kathmandu	0
+		Syaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.86282	85.206	Asia/Kathmandu	0
+		Syaule		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.88705	85.34245	Asia/Kathmandu	0
+		Syangchit		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.94633	85.29989	Asia/Kathmandu	0
+		Syanle		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.95265	85.27765	Asia/Kathmandu	0
+		Syaltada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.68878	80.70653	Asia/Kathmandu	0
+		Syardin		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.40743	86.45541	Asia/Kathmandu	0
+		Syaban		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.2747	86.57278	Asia/Kathmandu	0
+		Syabu		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89922	83.72948	Asia/Kathmandu	0
+		Syanju		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89285	83.71793	Asia/Kathmandu	0
+		Syamdanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81489	83.95396	Asia/Kathmandu	0
+		Syaldhoti		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.11681	87.88087	Asia/Kathmandu	0
+		Syaldhoti		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.1173	87.87302	Asia/Kathmandu	0
+		Syala		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9762	81.29099	Asia/Kathmandu	0
+		Syaldhan		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.17409	87.94839	Asia/Kathmandu	0
+		Syaudanda		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.09767	87.80148	Asia/Kathmandu	0
+		Syabrumba		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.0748	87.5987	Asia/Kathmandu	0
+		Syarga		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.36262	83.69622	Asia/Kathmandu	0
+		Syarga		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.33207	83.67217	Asia/Kathmandu	0
+		Syanakhet		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.19254	83.69271	Asia/Kathmandu	0
+		Syamthumka		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.02748	83.6274	Asia/Kathmandu	0
+		Syaule Kharka		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28908	81.11863	Asia/Kathmandu	0
+		Syani Tham		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.03109	82.93745	Asia/Kathmandu	0
+		Syani Lekh		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.08563	82.93369	Asia/Kathmandu	0
+		Syalpakha		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.12114	82.90662	Asia/Kathmandu	0
+		Syaule		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.2227	82.83691	Asia/Kathmandu	0
+		Syani lekh		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.18758	82.7287	Asia/Kathmandu	0
+		Syaltada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53706	80.61351	Asia/Kathmandu	0
+		Syo		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.15614	85.31472	Asia/Kathmandu	0
+		Syaltara		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.17312	82.40188	Asia/Kathmandu	0
+		Syatajempo		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36654	82.90444	Asia/Kathmandu	0
+		Syeri		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.35736	82.76579	Asia/Kathmandu	0
+		Syalgaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.32699	82.42234	Asia/Kathmandu	0
+		Syanla		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.52867	82.53679	Asia/Kathmandu	0
+		Syani pokhari		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.54134	82.52608	Asia/Kathmandu	0
+		Syalpani		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.26877	82.83287	Asia/Kathmandu	0
+		Syalanaga		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.48742	82.44563	Asia/Kathmandu	0
+		Syuri		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.35889	82.81493	Asia/Kathmandu	0
+		Syanihana		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.7733	82.30004	Asia/Kathmandu	0
+		Syanla		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.69774	82.44157	Asia/Kathmandu	0
+		Syalkholagaun		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.66525	82.202	Asia/Kathmandu	0
+		Syanla		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.53087	82.55243	Asia/Kathmandu	0
+		Syanla		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.67494	82.37724	Asia/Kathmandu	0
+		Syala		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.67384	82.37402	Asia/Kathmandu	0
+		Syalgaun		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.84868	82.48682	Asia/Kathmandu	0
+		Syarchi		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.65573	82.75301	Asia/Kathmandu	0
+		Syanokholagaun		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.64336	82.28911	Asia/Kathmandu	0
+		Syamje		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.66982	82.61441	Asia/Kathmandu	0
+		Syamje		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.66486	82.62187	Asia/Kathmandu	0
+		Syakuja		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.592	82.73539	Asia/Kathmandu	0
+		Syaltarang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.61585	82.72562	Asia/Kathmandu	0
+		Syano Kharka		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.57284	82.46453	Asia/Kathmandu	0
+		Syala		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.79503	82.48995	Asia/Kathmandu	0
+		Syalpakha		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.65073	82.51703	Asia/Kathmandu	0
+		Syalpakha		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.64456	82.51757	Asia/Kathmandu	0
+		Syalagaun		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.5879	82.84881	Asia/Kathmandu	0
+		Syalpan		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.3717	82.2009	Asia/Kathmandu	0
+		Syalpani		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.37907	82.19892	Asia/Kathmandu	0
+		Syala Takuri		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.42228	82.1985	Asia/Kathmandu	0
+		Syalagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.58427	82.34618	Asia/Kathmandu	0
+		Syala		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.44202	82.17205	Asia/Kathmandu	0
+		Syani Pipli		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.59883	82.18036	Asia/Kathmandu	0
+		Syani Jharkanda		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.59374	82.25016	Asia/Kathmandu	0
+		Syani Jharkanda		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.59002	82.2442	Asia/Kathmandu	0
+		Syan Dham		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.34902	81.96506	Asia/Kathmandu	0
+		Syale		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.32995	82.07221	Asia/Kathmandu	0
+		Syala		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.24726	82.16044	Asia/Kathmandu	0
+		Syani Payeri		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.38551	82.16693	Asia/Kathmandu	0
+		Syanijaru		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.30698	82.24401	Asia/Kathmandu	0
+		Syalgaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.45887	82.33896	Asia/Kathmandu	0
+		Syani Hiware		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.26252	82.13356	Asia/Kathmandu	0
+		Syani  Panyari		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.5426	82.20595	Asia/Kathmandu	0
+		Syanla		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.5381	82.11477	Asia/Kathmandu	0
+		Syalagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.43481	82.30246	Asia/Kathmandu	0
+		Syala		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.4325	82.20763	Asia/Kathmandu	0
+		Syano Dangri		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.36622	82.22913	Asia/Kathmandu	0
+		Syanikhal		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.3871	82.24826	Asia/Kathmandu	0
+		Syaksila		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.68316	87.36079	Asia/Kathmandu	0
+		Syamdangaun		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.40591	87.17618	Asia/Kathmandu	0
+		Syaldhoti		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.32966	87.45711	Asia/Kathmandu	0
+		Syangbadandagaun		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.11244	85.65138	Asia/Kathmandu	0
+		Syangtangtol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.09381	85.65938	Asia/Kathmandu	0
+		Syangkti		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.15262	86.18744	Asia/Kathmandu	0
+		Syngabatol		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.78231	85.71555	Asia/Kathmandu	0
+		Syamsatu		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.84977	85.87846	Asia/Kathmandu	0
+		Syangbokhor		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.88124	85.59025	Asia/Kathmandu	0
+		Syangbotol		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.83869	85.60942	Asia/Kathmandu	0
+		Syaule		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.81433	85.69621	Asia/Kathmandu	0
+		Syauli		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46928	81.10656	Asia/Kathmandu	0
+		Syalja Goth		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.90054	86.85138	Asia/Kathmandu	0
+		Sylkyo		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.89699	86.85187	Asia/Kathmandu	0
+		Syomare		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.86758	86.80131	Asia/Kathmandu	0
+		Syaginikholagaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.88061	81.39753	Asia/Kathmandu	0
+		Syala		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.61942	81.75198	Asia/Kathmandu	0
+		Syalakholagaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.67001	81.64605	Asia/Kathmandu	0
+		Syanokholagaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.54145	81.8106	Asia/Kathmandu	0
+		Syaule		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.74071	81.53281	Asia/Kathmandu	0
+		Syaule		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.60592	81.81558	Asia/Kathmandu	0
+		Syamthumka		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95544	83.67981	Asia/Kathmandu	0
+		Syalbas		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99884	83.61399	Asia/Kathmandu	0
+		Syani Baidi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.10777	83.85865	Asia/Kathmandu	0
+		Syani Pokhari		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.1031	83.86154	Asia/Kathmandu	0
+		Syana Kaule		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.11388	83.79436	Asia/Kathmandu	0
+		Syani Barage		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.15431	83.83413	Asia/Kathmandu	0
+		Syanja		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.975	83.75324	Asia/Kathmandu	0
+		Syauledanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98487	83.83198	Asia/Kathmandu	0
+		Syauli		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.02509	84.38457	Asia/Kathmandu	0
+		Syaglung		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.87458	84.40321	Asia/Kathmandu	0
+		Syauli Bajar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.07272	84.06406	Asia/Kathmandu	0
+		Syanigaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.08402	84.08188	Asia/Kathmandu	0
+		Syauli Bajar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01715	84.09245	Asia/Kathmandu	0
+		Syanglung		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.93199	84.22057	Asia/Kathmandu	0
+		Syangdi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01322	84.17361	Asia/Kathmandu	0
+		Syani Bhanjyang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05863	83.96733	Asia/Kathmandu	0
+		Syamghabesi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04577	84.22425	Asia/Kathmandu	0
+		Syamghahatiya		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05451	84.20494	Asia/Kathmandu	0
+		Syali Katiyan		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49179	81.62421	Asia/Kathmandu	0
+		Syakunthok		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04887	84.33634	Asia/Kathmandu	0
+		Syamtar		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.32908	87.9972	Asia/Kathmandu	0
+		Syajungma		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.59899	87.86703	Asia/Kathmandu	0
+		Syo		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.47198	87.62745	Asia/Kathmandu	0
+		Syangu		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.23834	87.66038	Asia/Kathmandu	0
+		Syakhuk		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.20649	87.62746	Asia/Kathmandu	0
+		Syalkhor		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.00305	86.52855	Asia/Kathmandu	0
+		Syalkadada		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.98411	86.51144	Asia/Kathmandu	0
+		Syauli Bajar		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.20159	81.67018	Asia/Kathmandu	0
+		Syaldupak		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16045	81.25387	Asia/Kathmandu	0
+		Syauli Bajar		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.18587	81.43499	Asia/Kathmandu	0
+		Syanjalipur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.48146	81.19732	Asia/Kathmandu	0
+		Syauli Bajar		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.47462	81.21039	Asia/Kathmandu	0
+syanchit		Syāṅchit		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.94608	85.29735	Asia/Kathmandu	0
+syanbokhor		Syāṅbokhor		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.87915	85.58667	Asia/Kathmandu	0
+syara		Syārā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.53721	84.87352	Asia/Kathmandu	0
+syanbatol		Syāṅbāṭol		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.7807	85.71098	Asia/Kathmandu	0
+syanbotol		Syāṅboṭol		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.83671	85.60881	Asia/Kathmandu	0
+syale		Syā̃le		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.50986	85.62995	Asia/Kathmandu	0
+syantantol		Syāṅtāṅṭol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.093	85.65615	Asia/Kathmandu	0
+syankti		Syāṅkti̇̄		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.15215	86.18293	Asia/Kathmandu	0
+syanjantar		Syāṅjāṅṭār		NP	1	Jhapa	झापा	Koshi	कोशी	26.76795	88.13348	Asia/Kathmandu	0
+syansila		Syāṅsilā		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.94825	86.84819	Asia/Kathmandu	0
+syamdada		Syāmḍā̃ḍā		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81445	83.95116	Asia/Kathmandu	0
+syau		Syāũ		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.85986	85.20276	Asia/Kathmandu	0
+syanlun		Syāṅluṅ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.93083	84.21781	Asia/Kathmandu	0
+syandi		Syāṅdi̇̄		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.75714	84.54872	Asia/Kathmandu	0
+syaldadagau		Syālḍā̃ḍāgāũ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.86603	84.96596	Asia/Kathmandu	0
+syaldhap		Syāldhāp		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.17318	87.94658	Asia/Kathmandu	0
+syaudada		Syāuḍā̃ḍā		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.0954	87.7987	Asia/Kathmandu	0
+syala		Syā̃lā		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.85984	81.93714	Asia/Kathmandu	0
+syalapani		Syā̃lāpāni̇̄		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.67192	82.16751	Asia/Kathmandu	0
+syala		Syā̃lā		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.64011	82.18256	Asia/Kathmandu	0
+syala		Syā̃lā		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.53612	82.11174	Asia/Kathmandu	0
+syala		Syā̃lā		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.69421	82.43871	Asia/Kathmandu	0
+syarbas		Syārbās		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.55355	82.38509	Asia/Kathmandu	0
+syala		Syā̃lā		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.52806	82.53414	Asia/Kathmandu	0
+syala		Syā̃lā		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.52918	82.55085	Asia/Kathmandu	0
+syalagau		Syālāgāũ		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.45745	82.33639	Asia/Kathmandu	0
+syalagau		Syālāgāũ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.32473	82.42303	Asia/Kathmandu	0
+syalagadhi		Syā̃lāgaḍhi̇̄		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.27968	82.35385	Asia/Kathmandu	0
+syansirandada		Syānsi̇̄rāṅḍā̃ḍā		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.54391	84.91357	Asia/Kathmandu	0
+syalagau		Syālāgāũ		NP	6			Karnali Pradesh	कर्णाली	28.81482	82.06597	Asia/Kathmandu	0
+syaphe		Syā̃phe		NP	4			Gandaki Pradesh	गण्डकी	28.34599	83.89385	Asia/Kathmandu	0
+		Syojap		NP	1			Koshi	कोशी	27.86418	86.64409	Asia/Kathmandu	0
+syajunma		Syājuṅmā		NP	1			Koshi	कोशी	27.59983	87.86445	Asia/Kathmandu	0
+syogau		Syogāũ		NP	4			Gandaki Pradesh	गण्डकी	28.56816	84.72688	Asia/Kathmandu	0
+syalkyo		Syālkyo		NP	1			Koshi	कोशी	27.89648	86.85062	Asia/Kathmandu	0
+syaku		Syāku		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.9516	80.60234	Asia/Kathmandu	0
+syage		Syā̃ge		NP	4			Gandaki Pradesh	गण्डकी	28.25435	84.09227	Asia/Kathmandu	0
+syada		Syā̃ḍā		NP	6			Karnali Pradesh	कर्णाली	29.98396	81.76767	Asia/Kathmandu	0
+syutalakharka		Syutālākharka		NP	6			Karnali Pradesh	कर्णाली	29.29557	81.65661	Asia/Kathmandu	0
+syal katiya		Syāl Kātiyā̃		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.49021	81.62836	Asia/Kathmandu	0
+syalagau		Syā̃lāgāũ		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.58343	82.84264	Asia/Kathmandu	0
+syala		Syā̃lā		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.16291	81.61273	Asia/Kathmandu	0
+syala		Syā̃lā		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.1142	81.61884	Asia/Kathmandu	0
+syaule kadh		Syāule Kā̃dh		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.00628	81.50839	Asia/Kathmandu	0
+syala		Syā̃lā		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.25262	83.29893	Asia/Kathmandu	0
+syaldada		Syālḍā̃ḍā		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.11868	84.2072	Asia/Kathmandu	0
+syandi		Syāṅdi̇̄		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01122	84.16975	Asia/Kathmandu	0
+syanse		Syā̃ṅse		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.17616	84.34253	Asia/Kathmandu	0

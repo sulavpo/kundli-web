@@ -1,0 +1,5 @@
+gdansk		Gdańsk		PL	82					54.35227	18.64912	Europe/Warsaw	487371
+		Gdynia		PL	82					54.51889	18.53188	Europe/Warsaw	257000
+		Gdyel		DZ	09					35.78111	-0.42581	Africa/Algiers	32774
+		Gdov		RU	60					58.74439	27.81959	Europe/Moscow	5521
+gdow		Gdów		PL	77					49.90818	20.19879	Europe/Warsaw	4500

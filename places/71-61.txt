@@ -1,0 +1,159 @@
+		Qazvin		IR	38					36.26877	50.0041	Asia/Tehran	333635
+		Qarshi		UZ	08					38.86056	65.78905	Asia/Samarkand	278300
+		Qarchak		IR	26					35.42873	51.57757	Asia/Tehran	251834
+qa'em shahr		Qā’em Shahr		IR	35					36.46671	52.86762	Asia/Tehran	204953
+		Qadirpur Ran		PK	04					30.29184	71.67164	Asia/Karachi	200000
+		Qalyub		EG	12					30.17922	31.2056	Africa/Cairo	156363
+qal'at sukkar		Qal‘at Sukkar		IQ	09					31.8632	46.07321	Asia/Baghdad	110000
+qasr bin ghashir		Qaşr Bin Ghashīr		LY	77					32.68333	13.18333	Africa/Tripoli	100069
+qaracuxur		Qaraçuxur		AZ	09					40.39667	49.97361	Asia/Baku	87349
+		Qamdo		CN	14					31.1304	97.17982	Asia/Shanghai	86280
+		Qarasu		CN	13					44.20276	80.41639	Asia/Shanghai	71446
+		Qaraqash		CN	13					37.27246	79.73438	Asia/Urumqi	66541
+		Qabula		PK	04					30.17784	73.0651	Asia/Karachi	52495
+qasr al qarabulli		Qaşr al Qarabūllī		LY	77					32.74506	13.71467	Africa/Tripoli	49610
+		Qayroqqum		TJ	03					40.26598	69.79585	Asia/Dushanbe	49200
+		Qabqa		CN	06					36.28139	100.61306	Asia/Shanghai	46907
+qalqilyah		Qalqīlyah		PS	WE					32.18966	34.97063	Asia/Hebron	43212
+qa'en		Qā’en		IR	41					33.72654	59.18439	Asia/Tehran	42323
+qal'at salih		Qal‘at Şāliḩ		IQ	14					31.52802	47.29362	Asia/Baghdad	39698
+qasr-e qand		Qaşr-e Qand		IR	04					26.24833	60.7525	Asia/Tehran	37722
+qaha		Qahā		EG	12					30.28011	31.20531	Africa/Cairo	36225
+		Qarek		CN	13					38.37222	76.99028	Asia/Urumqi	29946
+qahderijan		Qahderījān		IR	28					32.5773	51.45367	Asia/Tehran	29392
+qa'emiyeh		Qā’emīyeh		IR	07					29.85176	51.5879	Asia/Tehran	26918
+qarah zia' od din		Qarah Ẕīā’ od Dīn		IR	01					38.8915	45.0255	Asia/Tehran	26767
+qacha's nek		Qacha’s Nek		LS	17					-30.11537	28.68936	Africa/Maseru	25573
+qarawul		Qarāwul		AF	24					37.21959	68.7802	Asia/Kabul	24544
+		Qadian		IN	23					31.82198	75.37663	Asia/Kolkata	23632
+		Qaisumah		SA	06					28.31117	46.12729	Asia/Riyadh	20685
+qarah		Qārah		SY	08					34.15558	36.74284	Asia/Damascus	20656
+qaryat suluq		Qaryat Sulūq		LY	69					31.66818	20.25205	Africa/Tripoli	19918
+		Qandala		SO	03					11.47197	49.87282	Africa/Mogadishu	19300
+qabatiyah		Qabāţīyah		PS	WE					32.41035	35.28087	Asia/Hebron	19127
+qatana		Qaţanā		SY	08					33.43757	36.07888	Asia/Damascus	18511
+qasr-e shirin		Qaşr-e Shīrīn		IR	13					34.5156	45.5791	Asia/Tehran	18473
+qarquzah		Qarqūzah		LY	68					32.74572	12.84234	Africa/Tripoli	17350
+		Qalansuwa		IL	02					32.28493	34.98106	Asia/Jerusalem	16898
+qasr khiyar		Qaşr Khiyār		LY	77					32.69677	13.84634	Africa/Tripoli	16708
+qarqin		Qarqīn		AF	31					37.41853	66.04358	Asia/Kabul	15018
+qaderabad		Qāderābād		IR	07					30.2778	53.26569	Asia/Tehran	14973
+		Qarazhal		KZ	12510145					48.01085	70.80058	Asia/Almaty	13807
+qarah bagh		Qarah Bāgh		AF	11					34.94023	61.77589	Asia/Kabul	12412
+qalat		Qalāt		AF	28					32.10575	66.90833	Asia/Kabul	12191
+qabbasin		Qabbāsīn		SY	09					36.30774	38.15598	Asia/Damascus	12000
+		Qax		AZ	39					41.41826	46.92043	Asia/Baku	11992
+		Qabala		AZ	38					40.98139	47.84583	Asia/Baku	11867
+qanavat		Qanavāt		IR	39					34.61331	51.02563	Asia/Tehran	11667
+		Qashar		KZ	13					53.36799	62.86839	Asia/Qostanay	10285
+qana		Qâna		LB	06					33.20899	35.29932	Asia/Beirut	10000
+qazigund		Qāzigund		IN	12					33.63828	75.14261	Asia/Kolkata	9871
+		Qarabalyq		KZ	13					53.75019	62.0584	Asia/Qostanay	9838
+qahjavarestan		Qahjāvarestān		IR	28					32.70247	51.83882	Asia/Tehran	9712
+		Qala i Naw		AF	02					34.98735	63.12891	Asia/Kabul	9000
+qarchi gak		Qarchī Gak		AF	30					37.03999	66.78891	Asia/Kabul	8942
+qaminis		Qamīnis		LY	69					31.6576	20.01697	Africa/Tripoli	8688
+qaffin		Qaffīn		PS	WE					32.43274	35.08266	Asia/Hebron	8489
+qanawat		Qanawāt		SY	05					32.75403	36.61449	Asia/Damascus	8324
+		Qarqaraly		KZ	12					49.41244	75.47228	Asia/Almaty	8195
+qaryat 'umar al mukhtar		Qaryat ‘Umar al Mukhtār		LY	63					32.62978	21.67651	Africa/Tripoli	8031
+qandulah		Qandūlah		LY	63					32.53798	21.57525	Africa/Tripoli	7760
+qal'ah-ye shahr		Qal‘ah-ye Shahr		AF	33					35.54729	65.5676	Asia/Kabul	7756
+qaryat manarat shabak		Qaryat Manārat Shabak		IQ	15					36.31701	43.33102	Asia/Baghdad	7745
+		Qarne Shomeron		PS	WE					32.16667	35.08333	Asia/Jerusalem	7713
+qalaqayin		Qalaqayın		AZ	46					39.98365	48.4836	Asia/Baku	7631
+qatanah		Qaţanah		PS	WE					31.83366	35.11894	Asia/Hebron	7274
+qabalan		Qabalān		PS	WE					32.10182	35.28938	Asia/Hebron	7043
+		Qabilanbek		KZ	10					41.49407	69.27649	Asia/Almaty	6447
+qasr libiya		Qaşr Lībiyā		LY	63					32.63333	21.41667	Africa/Tripoli	5975
+qaryat al bayyadah		Qaryat al Bayyāḑah		LY	66					32.56501	21.25415	Africa/Tripoli	5538
+		Qarah Chopoq		IR	33					37.31549	46.0208	Asia/Tehran	5456
+qal'eh now khaleseh		Qal‘eh Now Khāleseh		IR	26					35.5125	51.5154	Asia/Tehran	5352
+qasr al farafirah		Qaşr al Farāfirah		EG	13					27.0568	27.96979	Africa/Cairo	5000
+		Qasr Abu Hadi		LY	76					31.05926	16.65905	Africa/Tripoli	4890
+qafqafa		Qafqafā		JO	22					32.34851	35.93864	Asia/Amman	4402
+qaracala		Qaraçala		AZ	49					39.81614	48.93792	Asia/Baku	4211
+qalat		Qalāt		IR	07					28.36931	53.15488	Asia/Tehran	3959
+qalat		Qalāt		IR	07					29.81693	52.32453	Asia/Tehran	3953
+qamsar		Qamşar		IR	28					33.75	51.43202	Asia/Tehran	3877
+qaryat al qi'an		Qaryat al Qī‘ān		LY	74					32.05572	11.54302	Africa/Tripoli	3797
+qarawat bani hasan		Qarāwat Banī Ḩasan		PS	WE					32.12568	35.10061	Asia/Hebron	3761
+qalansiyah		Qalansīyah		YE	28					12.68958	53.48709	Asia/Aden	3500
+qazi jahan		Qāẕī Jahān		IR	33					37.7758	45.9413	Asia/Tehran	3359
+		Qaqortoq		GL	04					60.71839	-46.03561	America/Nuuk	3224
+qaraxanli		Qaraxanlı		AZ	58					41.04358	45.65527	Asia/Baku	3166
+qarah baba		Qarah Bābā		IR	33					37.7562	46.8574	Asia/Tehran	3085
+qal'eh sheykh		Qal‘eh Sheykh		IR	26					35.5026	51.3664	Asia/Tehran	3078
+qaxbas		Qaxbaş		AZ	39					41.43254	46.9646	Asia/Baku	2983
+qasemabad-e sofla		Qāsemābād-e Soflá		IR	08					36.99937	50.48859	Asia/Tehran	2850
+qazian bala mahalleh		Qāẕīān Bālā Maḩalleh		IR	08					37.08542	49.68374	Asia/Tehran	2836
+qazanchi		Qazānchī		IR	13					34.44163	47.02407	Asia/Tehran	2755
+qax ingiloy		Qax İngiloy		AZ	39					41.42412	46.93859	Asia/Baku	2747
+qarah qashli		Qarah Qāshlī		IR	37					36.89674	54.17388	Asia/Tehran	2731
+		Qala		AZ	09					40.44256	50.16759	Asia/Baku	2709
+qarawat bani zayd		Qarāwat Banī Zayd		PS	WE					32.0547	35.12908	Asia/Hebron	2673
+		Qahurt		CN	13					46.33379	89.59236	Asia/Urumqi	2567
+qal'eh-ye hoseyniyeh		Qal‘eh-ye Ḩoseynīyeh		IR	36					36.24733	49.16966	Asia/Tehran	2534
+qaryut		Qaryūt		PS	WE					32.07004	35.29432	Asia/Hebron	2399
+qareh chal		Qareh Chāl		IR	33					37.11996	46.12593	Asia/Tehran	2391
+qaramanli		Qaramanlı		AZ	67					40.48135	46.99339	Asia/Baku	2230
+qanqarmeh		Qānqarmeh		IR	37					37.01311	54.50634	Asia/Tehran	2197
+qarnabad		Qarnābād		IR	37					36.82185	54.59186	Asia/Tehran	1961
+		Qala		MT	42					36.03611	14.30944	Europe/Malta	1929
+qasemabad-e gorji		Qāsemābād-e Gorjī		IR	44					35.8309	50.7425	Asia/Tehran	1928
+qal'eh-ye shian		Qal‘eh-ye Shīān		IR	13					34.0656	46.69834	Asia/Tehran	1923
+qasemabad-e kuchak		Qāsemābād-e Kūchak		IR	44					35.9118	50.6722	Asia/Tehran	1901
+		Qaryat al Lakk		IQ	15					36.30156	43.26257	Asia/Baghdad	1889
+qal'eh jiq		Qal‘eh Jīq		IR	33					37.1732	46.16073	Asia/Tehran	1863
+qarajeh-ye feyzollah		Qarājeh-ye Feyẕollāh		IR	33					38.478	45.5281	Asia/Tehran	1842
+qareh khezer		Qareh Kheẕer		IR	33					37.02643	46.16407	Asia/Tehran	1813
+qahrizjan		Qahrīzjān		IR	28					32.81533	50.90119	Asia/Tehran	1779
+		Qarsaqbay		KZ	12510145					47.83678	66.72639	Asia/Almaty	1668
+		Qandax		AZ	70					41.47546	46.54128	Asia/Baku	1654
+		Qalaikhumb		TJ	01					38.45373	70.78902	Asia/Dushanbe	1611
+qafemal		Qafëmal		AL	49					42.09333	20.09056	Europe/Tirane	1548
+qal'eh now		Qal‘eh Now		IR	07					28.2938	55.2068	Asia/Tehran	1530
+qadimabad		Qadīmābād		IR	38					36.18062	49.97378	Asia/Tehran	1469
+qayah bashi		Qayah Bāshī		IR	33					39.1101	47.2183	Asia/Tehran	1456
+qandhar		Qandhār		IR	33					37.0343	46.1894	Asia/Tehran	1436
+qal'eh bin		Qal‘eh Bīn		IR	08					37.94109	48.9131	Asia/Tehran	1436
+qarah mosalla		Qarah Moşallá		IR	43					37.55941	56.87765	Asia/Tehran	1311
+qabaqcol		Qabaqçöl		AZ	10					41.75259	46.27052	Asia/Baku	1293
+qal'eh-ye nazer		Qal‘eh-ye Nāz̧er		IR	28					32.88414	50.81743	Asia/Tehran	1241
+qalandiya		Qalandiyā		PS	WE					31.86289	35.20815	Asia/Hebron	1169
+qaratlu		Qarātlū		IR	33					37.4834	46.4251	Asia/Tehran	1157
+		Qalqas		PS	WE					31.49212	35.09535	Asia/Hebron	1132
+		Qasigiannguit		GL	11839534					68.81926	-51.19221	America/Nuuk	1081
+qarah aghaj		Qarah Āghāj		IR	33					37.2187	47.2167	Asia/Tehran	0
+qa`tabah		Qa‘ţabah		YE	18					13.85493	44.7058	Asia/Aden	0
+qaryat al qabil		Qaryat al Qābil		YE	26					15.45033	44.12768	Asia/Aden	0
+qal`eh ganj		Qal‘eh Ganj		IR	29					27.5236	57.8811	Asia/Tehran	0
+qal`eh-ye khvajeh		Qal‘eh-ye Khvājeh		IR	15					32.20622	49.44526	Asia/Tehran	0
+qastal ma`af		Qasţal Ma‘āf		SY	02					35.82439	35.95193	Asia/Damascus	0
+qal`at al madiq		Qal‘at al Maḑīq		SY	10					35.41465	36.39085	Asia/Damascus	0
+qadsayya		Qadsayyā		SY	08					33.54832	36.21563	Asia/Damascus	0
+qanliko`l		Qanliko‘l		UZ	09					42.8395	59.00093	Asia/Samarkand	0
+qashqal		Qāshqāl		AF	40					35.03975	69.00685	Asia/Kabul	0
+qaisar		Qaīşār		AF	07					35.68747	64.29318	Asia/Kabul	0
+qarghah'i		Qarghah’ī		AF	35					34.55402	70.24292	Asia/Kabul	0
+qarah bagh		Qarah Bāgh		AF	08					33.19801	68.10798	Asia/Kabul	0
+qal'ah-ye kuf		Qal‘ah-ye Kūf		AF	01					38.04119	70.47298	Asia/Kabul	0
+qal'ah-ye kuhnah		Qal‘ah-ye Kuhnah		AF	06					32.61591	63.66681	Asia/Kabul	0
+qal'ah-ye shahi		Qal‘ah-ye Shāhī		AF	18					34.64921	70.5914	Asia/Kabul	0
+qadis		Qādis		AF	02					34.8085	63.43003	Asia/Kabul	0
+qal'ah-ye farsi		Qal‘ah-ye Fārsī		AF	11					33.78529	63.24735	Asia/Kabul	0
+qasr-e qand		Qaşr-e Qand		IR	04					26.23244	60.73932	Asia/Tehran	0
+		Qaghiliq		CN	13					37.88256	77.41255	Asia/Shanghai	0
+		Qagan Us		CN	06					36.39719	98.01222	Asia/Shanghai	0
+		Qamashi Shahri		UZ	08					38.81998	66.46441	Asia/Samarkand	0
+qarah bagh bazar		Qarah Bāgh Bāzār		AF	13					34.8529	69.17062	Asia/Kabul	0
+qaranghu toghai		Qaranghū Tōghaī		AF	30					37.21528	67.63972	Asia/Kabul	0
+qaram qol		Qaram Qōl		AF	07					36.83006	65.04299	Asia/Kabul	0
+qal'ah-ye na'im		Qal‘ah-ye Na‘īm		AF	13					34.39951	69.16705	Asia/Kabul	0
+		Qasym Qaysenov		KZ	15					49.87386	82.49485	Asia/Almaty	0
+		Qamysty		KZ	13					51.96382	61.78641	Asia/Qostanay	0
+		Qaramengdi		KZ	13					51.65708	64.22535	Asia/Qostanay	0
+		Qasq		CN	20					40.71222	111.12889	Asia/Shanghai	0
+qaryat ad da`is		Qaryat ad Da‘īs		YE	23					13.9877	44.2749	Asia/Aden	0
+qa'em shahr		Qā’em Shahr		IR	35					36.48216	52.88694	Asia/Tehran	0
+		Qarabura		CN	13					46.20493	82.98518	Asia/Shanghai	0

@@ -1,0 +1,70 @@
+gjong gja		Đống Đa		VN	01					21.013	105.825	Asia/Bangkok	371606
+gjien ban		Điện Bàn		VN	48					15.88853	108.25447	Asia/Ho_Chi_Minh	226564
+gjong xoai		Đồng Xoài		VN	75					11.53495	106.88324	Asia/Ho_Chi_Minh	168000
+gjuc trong		Đưc Trọng		VN	68					11.73559	108.3733	Asia/Ho_Chi_Minh	161232
+gjuc pho		Đức Phổ		VN	51					14.81355	108.95931	Asia/Ho_Chi_Minh	155743
+gjong hoi		Đồng Hới		VN	44					17.46885	106.62226	Asia/Bangkok	133672
+gjakove		Gjakovë		XK	10096859					42.38028	20.43083	Europe/Belgrade	94158
+gjinh cong		Định Công		VN	01					20.98389	105.82694	Asia/Bangkok	85502
+gjong ngac		Đông Ngạc		VN	01					21.08063	105.77397	Asia/Bangkok	83544
+		Gjilan		XK	10097357					42.46045	21.46986	Europe/Belgrade	51912
+gjo son		Đố Sơn		VN	31					20.71361	106.78944	Asia/Ho_Chi_Minh	51417
+gjorce petro		Gjorče Petro		MK	F6					42.00778	21.35306	Europe/Skopje	41000
+gjan phuong		Đan Phượng		VN	01					21.08917	105.6625	Asia/Bangkok	39917
+gjong phu		Đông Phú		VN	48					15.67356	108.2201	Asia/Ho_Chi_Minh	34122
+gjirokaster		Gjirokastër		AL	45					40.07583	20.13889	Europe/Tirane	23437
+gjovik		Gjøvik		NO	34					60.79574	10.69155	Europe/Oslo	17596
+gjakovo		Đakovo		HR	10					45.30833	18.41056	Europe/Zagreb	16875
+gjai loc		Đại Lộc		VN	48					15.88214	108.12092	Asia/Ho_Chi_Minh	16215
+gjinh van		Đinh Văn		VN	68					11.78624	108.24282	Asia/Ho_Chi_Minh	16036
+gjuc tho		Đức Thọ		VN	42					18.53957	105.58302	Asia/Bangkok	11728
+		Gjellerup		DK	18					56.15683	10.13008	Europe/Copenhagen	11406
+gjai nghia		Đại Nghĩa		VN	48					15.87901	108.08903	Asia/Ho_Chi_Minh	10808
+gjai quang		Đại Quang		VN	48					15.86667	108.05	Asia/Ho_Chi_Minh	10666
+gjai gjong		Đại Đồng		VN	48					15.87439	108.02133	Asia/Ho_Chi_Minh	10659
+gjai cuong		Đại Cường		VN	48					15.85	108.08333	Asia/Ho_Chi_Minh	8436
+gjuong lam		Đường Lâm		VN	01					21.1533	105.4712	Asia/Bangkok	8329
+gjong loc		Đồng Lộc		VN	42					18.37606	105.71747	Asia/Ho_Chi_Minh	6076
+gjai tan		Đại Tân		VN	48					15.83333	108.05	Asia/Ho_Chi_Minh	5881
+gjurgevac		Đurđevac		HR	06					46.04111	17.06972	Europe/Zagreb	5834
+		Gjellerup		DK	18					56.14616	9.05467	Europe/Copenhagen	3731
+		Gjinkar		AL	45					40.19944	20.40611	Europe/Tirane	3243
+gjader, dajc		Gjadër, Dajc		AL	48					41.88	19.59139	Europe/Tirane	2000
+		Gjinoc		XK	10097361					42.31833	20.81861	Europe/Belgrade	1571
+		Gjern		DK	18					56.23023	9.73912	Europe/Copenhagen	1553
+		Gjoa Haven		CA	14					68.62602	-95.87836	America/Cambridge_Bay	1349
+gjong son		Đông Sơn		VN	46					16.11259	107.31998	Asia/Ho_Chi_Minh	1081
+gjerbes		Gjerbës		AL	40					40.62917	20.25111	Europe/Tirane	813
+		Gjerstad		NO	42					58.88083	9.01861	Europe/Oslo	289
+gjorica e siperme		Gjorica e Sipërme		AL	41					41.53444	20.45	Europe/Tirane	0
+		Gjinar		AL	43					41.0225	20.18889	Europe/Tirane	0
+		Gjinaj		AL	47					42.11806	20.43583	Europe/Tirane	0
+		Gjergjan		AL	43					41.04306	20.02972	Europe/Tirane	0
+		Gjegjan		AL	49					41.93778	20.01111	Europe/Tirane	0
+gjam doi		Đầm Dơi		VN	96					8.99214	105.19602	Asia/Ho_Chi_Minh	0
+gjuc phong		Đức Phong		VN	75					11.81346	107.24433	Asia/Ho_Chi_Minh	0
+gjak mil		Đắk Mil		VN	68					12.44957	107.62237	Asia/Ho_Chi_Minh	0
+gjong xuan		Đồng Xuân		VN	66					13.37732	109.10807	Asia/Ho_Chi_Minh	0
+gjong mo		Đồng Mỏ		VN	20					21.65701	106.57832	Asia/Bangkok	0
+gjoan hung		Đoan Hùng		VN	25					21.62254	105.18462	Asia/Bangkok	0
+gjinh lap		Đình Lập		VN	20					21.54633	107.09812	Asia/Bangkok	0
+gjak song		Đắk Song		VN	68					12.25518	107.60924	Asia/Ho_Chi_Minh	0
+gjak to		Đắk Tô		VN	51					14.66092	107.8389	Asia/Ho_Chi_Minh	0
+gjocaj		Gjoçaj		AL	43					41.02556	19.72389	Europe/Tirane	0
+		Gjepalaj		AL	42					41.33306	19.57806	Europe/Tirane	0
+gjoi ngo		Đồi Ngô		VN	24					21.30626	106.38673	Asia/Bangkok	0
+gjien bien gjong		Điện Biên Đông		VN	11					21.29673	103.22009	Asia/Bangkok	0
+gja bac		Đà Bắc		VN	25					20.87714	105.25417	Asia/Bangkok	0
+gjong hung		Đông Hưng		VN	33					20.55651	106.35532	Asia/Bangkok	0
+gju		Đu		VN	19					21.73847	105.70388	Asia/Bangkok	0
+gjai nghia		Đại Nghĩa		VN	01					20.68667	105.74471	Asia/Bangkok	0
+gjong anh		Đông Anh		VN	01					21.13962	105.84926	Asia/Bangkok	0
+gjong le		Đồng Lê		VN	44					17.88389	106.02536	Asia/Bangkok	0
+gjak glei		Đắk Glei		VN	51					15.08642	107.73577	Asia/Ho_Chi_Minh	0
+gjak ha		Đắk Hà		VN	51					14.51345	107.92102	Asia/Ho_Chi_Minh	0
+gjak rve		Đắk Rve		VN	51					14.50717	108.2473	Asia/Ho_Chi_Minh	0
+gjak gjoa		Đăk Đoa		VN	52					13.99501	108.11207	Asia/Ho_Chi_Minh	0
+gjak mam		Đắk Mâm		VN	68					12.45789	107.86246	Asia/Ho_Chi_Minh	0
+gjong nai		Đồng Nai		VN	68					11.57981	107.36518	Asia/Ho_Chi_Minh	0
+gja teh		Đạ Tẻh		VN	68					11.51148	107.49092	Asia/Ho_Chi_Minh	0
+gjong thanh		Đông Thành		VN	80					10.89221	106.30614	Asia/Ho_Chi_Minh	0

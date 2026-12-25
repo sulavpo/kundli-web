@@ -1,0 +1,103 @@
+		Ogbia		NG	52					4.68836	6.31525	Africa/Lagos	549774
+		Ogbomoso		NG	32					8.13373	4.24014	Africa/Lagos	433030
+ogaki		Ōgaki		JP	09					35.35	136.61667	Asia/Tokyo	161539
+		Ogden		US	UT					41.223	-111.97383	America/Denver	85444
+		Ogaminana		NG	41					7.59383	6.21798	Africa/Lagos	84373
+ogori		Ogōri		JP	07					33.38738	130.54865	Asia/Tokyo	59360
+		Ogawa		JP	01					34.96667	136.96667	Asia/Tokyo	49596
+		Ogi		JP	33					33.28028	130.19503	Asia/Tokyo	43952
+		Ogoja		NG	22					6.6584	8.79923	Africa/Lagos	37466
+		Ogawamachi		JP	34					36.05342	139.26612	Asia/Tokyo	28971
+		Ogwashi-Uku		NG	36					6.17811	6.52461	Africa/Lagos	26137
+		Ogikubo		JP	40					35.69822	139.62372	Asia/Tokyo	25609
+		Oga		JP	02					39.871	139.84926	Asia/Tokyo	25154
+oguchi		Ōguchi		JP	01					35.34146	136.91108	Asia/Tokyo	24305
+ogori-shimogo		Ogōri-shimogō		JP	45					34.1	131.4	Asia/Tokyo	23516
+		Ogre		LV	21					56.8162	24.61401	Europe/Riga	22767
+		Ogura		JP	10					36.4569	138.99513	Asia/Tokyo	21792
+		Oguta		NG	28					5.71044	6.80936	Africa/Lagos	21639
+		Oghi		PK	03					34.49847	73.01399	Asia/Karachi	21129
+		Ogembo		KE	25					-0.80116	34.72579	Africa/Nairobi	20000
+		Ogoudou		CI	95					5.89674	-5.15792	Africa/Abidjan	19158
+ogushi		Ōgushi		JP	34					36.02234	139.4664	Asia/Tokyo	18192
+ogi		Ōgi		JP	40					35.76666	139.77137	Asia/Tokyo	15733
+		Ogawa		JP	38					36.75	140.13333	Asia/Tokyo	15215
+		Ogontz		US	PA					40.05178	-75.15129	America/New_York	14740
+ogijares		Ogíjares		ES	51					37.11913	-3.60772	Europe/Madrid	13119
+oguzeli		Oğuzeli		TR	83					36.96572	37.51339	Europe/Istanbul	11527
+		Ogose		JP	34					35.95889	139.29	Asia/Tokyo	11352
+		Ogano		JP	34					36.02191	139.00301	Asia/Tokyo	11192
+		Ogdensburg		US	NY					44.69423	-75.48634	America/New_York	10883
+		Ogurugu		NG	41					6.78636	6.95017	Africa/Lagos	9135
+		Ogden		CA	01					50.99306	-114.01389	America/Edmonton	8315
+		Oggiono		IT	09					45.79133	9.34815	Europe/Rome	8177
+		Ogunimachi		JP	44					38.06153	139.74809	Asia/Tokyo	7376
+		Ogulin		HR	05					45.26611	15.22861	Europe/Zagreb	7374
+		Ogunja		KE	46					0.19019	34.29916	Africa/Nairobi	7060
+		Ogden		US	NC					34.27239	-77.81859	America/New_York	6766
+oguz		Oğuz		AZ	37					41.07128	47.46528	Asia/Baku	6600
+		Oguzhan		TM	05					37.31817	61.08618	Asia/Ashgabat	6430
+		Ogrezeni		RO	42					44.41972	25.76833	Europe/Bucharest	4893
+		Ogallala		US	NE					41.12805	-101.71962	America/Denver	4570
+		Ogrodzieniec		PL	83					50.45177	19.51987	Europe/Warsaw	4467
+		Oggiona con Santo Stefano		IT	09					45.70427	8.81653	Europe/Rome	4288
+		Ogies		ZA	07					-26.04877	29.06391	Africa/Johannesburg	4265
+		Oglesby		US	IL					41.29531	-89.05953	America/Chicago	3647
+		Oghlwapo		CI	82					5.40253	-3.74355	Africa/Abidjan	3446
+		Oglinzi		RO	28					47.25055	26.35026	Europe/Bucharest	3391
+ogimi		Ōgimi		JP	47					26.70119	128.11731	Asia/Tokyo	3092
+		Ogod		PH	05					12.9009	123.617	Asia/Manila	2948
+		Ogasawara		JP	40					27.09688	142.20377	Asia/Tokyo	2929
+oghlu		Oghlū		IR	33					38.177	46.2227	Asia/Tehran	2651
+		Ograda		RO	22					44.61457	27.57047	Europe/Bucharest	2646
+		Ogmore Vale		GB	WLS					51.6023	-3.54217	Europe/London	2436
+		Ogra		RO	27					46.43333	24.31667	Europe/Bucharest	2403
+		Ogdensburg		US	NJ					41.08176	-74.59238	America/New_York	2286
+		Ogtongon		PH	06					10.77334	123.52	Asia/Manila	2201
+		Ogden		US	KS					39.11111	-96.70612	America/Chicago	2104
+		Ogden		US	IA					42.03915	-94.02773	America/Chicago	2041
+		Ogurlu		TR	55					41.10393	35.1747	Europe/Istanbul	1992
+		Oggau		AT	01					47.83333	16.66667	Europe/Vienna	1739
+		Ognyovka		KZ	15					49.68368	83.01687	Asia/Almaty	1722
+		Oglanly		TM	02					39.84849	54.4943	Asia/Ashgabat	1715
+oglakli		Oğlaklı		TR	21					37.87703	39.94203	Europe/Istanbul	1692
+		Ogliastro Cilento		IT	04					40.35113	15.04638	Europe/Rome	1690
+		Ogari		CI	87					9.5368	-5.92474	Africa/Abidjan	1594
+		Ogawa		JP	28					34.40498	135.9702	Asia/Tokyo	1502
+		Oglala		US	SD					43.18859	-102.73962	America/Denver	1290
+		Ogunquit		US	ME					43.24898	-70.59922	America/New_York	1275
+		Oglethorpe		US	GA					32.29377	-84.06102	America/New_York	1211
+		Ognjaci		MK	00					41.92167	21.58306	Europe/Skopje	1145
+		Ogden Dunes		US	IN					41.62281	-87.1917	America/Chicago	1115
+		Ogeu-les-Bains		FR	75					43.14724	-0.50458	Europe/Paris	1112
+		Ognes		FR	32					49.61244	3.1934	Europe/Paris	1110
+ogulbey		Oğulbey		TR	68					39.68666	32.82635	Europe/Istanbul	1104
+oguedoume		Oguédoumé		CI	82					5.37753	-3.77504	Africa/Abidjan	1050
+oguz		Oğuz		TR	72					37.17902	40.95455	Europe/Istanbul	1029
+		Ogretin		RO	30					45.26483	26.09169	Europe/Bucharest	1002
+		Ogilvie Ridge		CA	01					53.46402	-113.56394	America/Edmonton	1001
+		Oglianico		IT	12					45.34154	7.69196	Europe/Rome	973
+		Oggebbio		IT	12					45.99088	8.64663	Europe/Rome	836
+oguzkoey		Oğuzköy		TR	24					39.52263	38.83598	Europe/Istanbul	63
+oguz		Oğuz		TR	76					37.81487	41.37425	Europe/Istanbul	0
+oguzlar		Oğuzlar		TR	19					40.75353	34.70275	Europe/Istanbul	0
+		Ogotua		ID	21					0.95928	120.26367	Asia/Makassar	0
+ogoomor		Ögöömör		MN	14					43.78336	104.48067	Asia/Ulaanbaatar	0
+		Oguma		NG	41					7.89635	7.06229	Africa/Lagos	0
+		Ogu		NG	50					4.72247	7.19859	Africa/Lagos	0
+		Ogidi		NG	25					6.15209	6.86343	Africa/Lagos	0
+		Ogbere		NG	16					6.73948	4.16102	Africa/Lagos	0
+		Ogbede		NG	47					6.67295	7.37441	Africa/Lagos	0
+		Oghara		NG	36					5.93554	5.6661	Africa/Lagos	0
+		Ogrena		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.12751	82.50826	Asia/Kathmandu	0
+		Ogarekhan		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1336	81.00435	Asia/Kathmandu	0
+		Ogsimariya Goth		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.7379	81.80006	Asia/Kathmandu	0
+		Ogaliya		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.81277	81.84719	Asia/Kathmandu	0
+		Ogreni		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.21086	82.31815	Asia/Kathmandu	0
+		Ogemba		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.14756	87.91772	Asia/Kathmandu	0
+		Ogaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.45923	82.50476	Asia/Kathmandu	0
+		Ogaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.4567	82.47419	Asia/Kathmandu	0
+		Ogle		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.7749	82.56027	Asia/Kathmandu	0
+		Oganlima		ID	15					-4.86736	104.70308	Asia/Jakarta	0
+ogau		Ogāũ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.45484	82.47216	Asia/Kathmandu	0
+ogau		Ogāũ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.45841	82.50525	Asia/Kathmandu	0

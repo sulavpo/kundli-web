@@ -1,0 +1,9 @@
+		Yverdon-les-Bains		CH	VD					46.77852	6.64115	Europe/Zurich	30157
+		Yvetot		FR	28					49.61744	0.75814	Europe/Paris	11232
+		Yvoir		BE	WAL					50.3279	4.88059	Europe/Brussels	8169
+		Yvonand		CH	VD					46.80034	6.74249	Europe/Zurich	2401
+		Yvrac		FR	75					44.88063	-0.4618	Europe/Paris	2357
+yvre-le-polin		Yvré-le-Pôlin		FR	52					47.81953	0.15253	Europe/Paris	1747
+yves-gomezee		Yves-Gomezée		BE	WAL					50.23926	4.49344	Europe/Brussels	1680
+		Yves		FR	75					46.01909	-1.04806	Europe/Paris	1128
+		Yvignac-la-Tour		FR	53					48.35	-2.18333	Europe/Paris	1124

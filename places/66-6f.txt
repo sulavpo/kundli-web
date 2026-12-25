@@ -1,0 +1,713 @@
+		Foshan		CN	30					23.02677	113.13148	Asia/Shanghai	9042509
+		Fortaleza		BR	06					-3.71722	-38.54306	America/Fortaleza	2400000
+		Fort Worth		US	TX					32.72541	-97.32085	America/Chicago	1008106
+foz do iguacu		Foz do Iguaçu		BR	18					-25.54778	-54.58806	America/Sao_Paulo	297352
+		Fort Wayne		US	IN					41.1306	-85.12886	America/Indiana/Indianapolis	260326
+		Formosa		AR	09					-26.18489	-58.17313	America/Argentina/Cordoba	222226
+		Fontana		US	CA					34.09223	-117.43505	America/Los_Angeles	212704
+		Fort Lauderdale		US	FL					26.12231	-80.14338	America/New_York	183146
+		Fontanar		CU	02					23.02389	-82.408	America/Havana	178601
+		Fort Collins		US	CO					40.58526	-105.08442	America/Denver	170924
+		Fortechnyi		UA	10					48.49865	32.25365	Europe/Kyiv	167451
+		Foggia		IT	13					41.45845	15.55188	Europe/Rome	137032
+		Foumban		CM	08					5.72662	10.89865	Africa/Douala	130287
+forli		Forlì		IT	05					44.22177	12.04144	Europe/Rome	116696
+		Formosa		BR	29					-15.53722	-47.33444	America/Sao_Paulo	115901
+		Fort Garry		CA	03					49.81341	-97.17605	America/Winnipeg	99715
+		Fordham		US	NY					40.85927	-73.89847	America/New_York	94678
+		Fort-de-France		MQ	MQ					14.60365	-61.07418	America/Martinique	89995
+		Fort Smith		US	AR					35.38592	-94.39855	America/Chicago	88194
+		Fort Abbas		PK	04					29.19344	72.85525	Asia/Karachi	83192
+		Folsom		US	CA					38.67796	-121.17606	America/Los_Angeles	76375
+		Foumbot		CM	08					5.50803	10.6325	Africa/Douala	74319
+		Fort Myers		US	FL					26.62168	-81.84059	America/New_York	74013
+		Fordon		PL	73					53.14821	18.17036	Europe/Warsaw	70000
+		Formiga		BR	15					-20.46444	-45.42639	America/Sao_Paulo	68248
+		Forest Hills		US	NY					40.71621	-73.85014	America/New_York	67714
+focsani		Focșani		RO	40					45.7	27.18333	Europe/Bucharest	66648
+		Fort McMurray		CA	01					56.72676	-111.38103	America/Edmonton	66573
+		Folkestone		GB	ENG					51.08169	1.16734	Europe/London	66429
+		Fochville		ZA	10					-26.48862	27.49387	Africa/Johannesburg	62416
+		Fort Portal		UG	W					0.66174	30.2748	Africa/Kampala	60800
+		Fountainebleau		US	FL					25.77288	-80.34783	America/New_York	59764
+		Fort Beaufort		ZA	05					-32.77477	26.63376	Africa/Johannesburg	58419
+		Fountain Valley		US	CA					33.70918	-117.95367	America/Los_Angeles	56987
+		Foligno		IT	18					42.95488	12.70268	Europe/Rome	56918
+		Forest		BE	BRU					50.81678	4.32775	Europe/Brussels	56254
+		Fontenay-sous-Bois		FR	11					48.85442	2.48268	Europe/Paris	52075
+		Forbesganj		IN	34					26.30253	87.26556	Asia/Kolkata	50475
+		Fouchana		TN	27					36.70048	10.1685	Africa/Tunis	45107
+		Fort Pierce		US	FL					27.44671	-80.32561	America/New_York	44484
+		Fond du Lac		US	WI					43.775	-88.43883	America/Chicago	42933
+		Fontem		CM	09					5.4685	9.8818	Africa/Douala	42689
+		Fondi		IT	07					41.35787	13.42718	Europe/Rome	39762
+		Fort Lee		US	NJ					40.85093	-73.97014	America/New_York	36672
+		Folweni		ZA	02					-29.99569	30.80724	Africa/Johannesburg	36425
+		Formigine		IT	05					44.57268	10.84737	Europe/Rome	34328
+		Foster City		US	CA					37.55855	-122.27108	America/Los_Angeles	33477
+		Foothill Farms		US	CA					38.67877	-121.35114	America/Los_Angeles	33121
+		Fonseca		CO	17					10.88606	-72.8487	America/Bogota	32220
+		Fort Pienc		ES	56					41.39458	2.17946	Europe/Madrid	31693
+folie mericourt		Folie Méricourt		FR	11					48.86625	2.37142	Europe/Paris	31299
+		Foya Kamara		LR	20					8.36028	-10.20639	Africa/Monrovia	31052
+		Fort Erie		CA	08					42.90012	-78.93286	America/Toronto	30710
+		Forchheim		DE	02					49.71754	11.05877	Europe/Berlin	30442
+		Fort Cavazos		US	TX					31.13489	-97.77561	America/Chicago	29589
+		Fort Bragg		US	NC					35.139	-79.00603	America/New_York	29183
+		Fort Hamilton		US	NY					40.61872	-74.0332	America/New_York	28966
+foca		Foça		TR	35					38.6703	26.75656	Europe/Istanbul	28594
+		Formia		IT	07					41.25632	13.60888	Europe/Rome	28521
+		Fountain		US	CO					38.68222	-104.70081	America/Denver	27767
+		Forquilhinha		BR	26					-28.7475	-49.47222	America/Sao_Paulo	27211
+		Fontana		AR	03					-27.42039	-59.03731	America/Argentina/Cordoba	26745
+		Fortuna Foothills		US	AZ					32.65783	-114.41189	America/Phoenix	26265
+		Four Corners		US	FL					28.33287	-81.64738	America/New_York	26116
+		Forest Hills		US	MI					42.95947	-85.48975	America/Detroit	25867
+		Formosa do Rio Preto		BR	05					-11.04833	-45.19306	America/Bahia	25857
+		Fokino		RU	59					42.97096	132.41035	Asia/Vladivostok	25827
+		Forze Armate		IT	09					45.46182	9.11418	Europe/Rome	24871
+		Fontenay-aux-Roses		FR	11					48.79325	2.29275	Europe/Paris	24680
+		Fort Dodge		US	IA					42.49747	-94.16802	America/Chicago	24649
+		Fontaine		FR	84					45.19275	5.68821	Europe/Paris	24588
+		Forest Grove		US	OR					45.51984	-123.11066	America/Los_Angeles	24457
+		Forquilha		BR	06					-3.79833	-40.26056	America/Fortaleza	24173
+		Fountain Hills		US	AZ					33.61171	-111.71736	America/Phoenix	23899
+fougeres		Fougères		FR	53					48.35157	-1.19961	Europe/Paris	23719
+		Fort Washington		US	MD					38.70734	-77.02303	America/New_York	23717
+forecariah		Forécariah		GN	D					9.43056	-13.08806	Africa/Conakry	23350
+		Formby		GB	ENG					53.55838	-3.06999	Europe/London	23329
+		Forst		DE	11					51.73544	14.63971	Europe/Berlin	22843
+		Forest Lake		AU	04					-27.62563	152.96883	Australia/Brisbane	22581
+		Foggy Bottom		US	DC					38.899	-77.053	America/New_York	22146
+		Fo Tan		HK	NST					22.39846	114.19293	Asia/Hong_Kong	22127
+		Fort Walton Beach		US	FL					30.42059	-86.61707	America/Chicago	21817
+		Fort St. John		CA	02					56.24988	-120.85292	America/Dawson_Creek	21465
+fortin de las flores		Fortín de las Flores		MX	30					18.90806	-97.0	America/Mexico_City	21370
+		Forbach		FR	44					49.18848	6.89255	Europe/Paris	21358
+		Follonica		IT	16					42.92779	10.76451	Europe/Rome	21163
+		Foso		GH	04					5.70119	-1.28657	Africa/Accra	20078
+		Fomento		CU	14					22.10349	-79.71984	America/Havana	19991
+		Fox Chase		US	PA					40.08122	-75.08017	America/New_York	19730
+		Fontainebleau		FR	11					48.40908	2.70177	Europe/Paris	19717
+		Forest Lake		US	MN					45.27886	-92.98522	America/Chicago	19618
+		Forest Park		US	GA					33.62205	-84.36909	America/New_York	19383
+		Fossano		IT	12					44.55077	7.71922	Europe/Rome	18773
+		Forest Park		US	OH					39.29034	-84.50411	America/New_York	18676
+		Forney		US	TX					32.74818	-96.47193	America/Chicago	18418
+		Formoso do Araguaia		BR	31					-11.79667	-49.52889	America/Araguaina	18399
+		Fort Gloster		IN	28					22.50444	88.18333	Asia/Kolkata	18350
+		Fond Parisien		HT	11					18.50547	-71.98122	America/Port-au-Prince	18256
+		Formosa da Serra Negra		BR	13					-6.44458	-46.18883	America/Fortaleza	17719
+fontarron		Fontarrón		ES	29					40.40141	-3.64678	Europe/Madrid	17333
+		Fos-sur-Mer		FR	93					43.43774	4.94457	Europe/Paris	17317
+		Fomboni		KM	03					-12.28759	43.74344	Indian/Comoro	17291
+		Fornacelle		IT	16					43.92377	11.03525	Europe/Rome	17278
+		Foley		US	AL					30.40659	-87.6836	America/Chicago	17218
+		Footscray		AU	07					-37.8	144.9	Australia/Melbourne	17131
+fot		Fót		HU	16					47.6177	19.1887	Europe/Budapest	16770
+		Fortim		BR	06					-4.45194	-37.79722	America/Fortaleza	16631
+		Fort Thomas		US	KY					39.07506	-84.44716	America/New_York	16398
+		Forssa		FI	05					60.81462	23.62146	Europe/Helsinki	16368
+		Fontenay-le-Comte		FR	52					46.46671	-0.80624	Europe/Paris	16316
+		Fonte Boa		BR	04					-2.51389	-66.09167	America/Manaus	16060
+		Fort Hunt		US	VA					38.73289	-77.05803	America/New_York	16045
+		Forio		IT	04					40.73757	13.86003	Europe/Rome	15969
+		Four Corners		US	OR					44.9279	-122.98371	America/Los_Angeles	15947
+		Fort William		GB	SCT					56.81648	-5.11208	Europe/London	15757
+		Forest Heights		CA	08					43.41944	-80.52333	America/Toronto	15581
+		Fortuna		BR	13					-5.73333	-44.15833	America/Fortaleza	15567
+		Fouriesburg		ZA	03					-28.61961	28.20966	Africa/Johannesburg	15544
+		Fortress Hill		HK	HEA					22.28858	114.19417	Asia/Hong_Kong	15464
+		Fords		US	NJ					40.52927	-74.31598	America/New_York	15187
+		Fort Leonard Wood		US	MO					37.70573	-92.15717	America/Chicago	15061
+		Fort Saskatchewan		CA	01					53.69814	-113.21382	America/Edmonton	14957
+		Forest Hill		GB	ENG					51.4462	-0.04189	Europe/London	14854
+		Forrest City		US	AR					35.00815	-90.78983	America/Chicago	14672
+foca		Foča		BA	02					43.50646	18.77854	Europe/Sarajevo	14615
+		Fourmies		FR	32					50.01532	4.04784	Europe/Paris	14151
+		Fort Payne		US	AL					34.44425	-85.71969	America/Chicago	14150
+		Forest Park		US	IL					41.87948	-87.81367	America/Chicago	14123
+		Forfar		GB	SCT					56.64382	-2.89001	Europe/London	13970
+		Forest City		US	FL					28.66678	-81.44334	America/New_York	13854
+		Fort Carson		US	CO					38.73749	-104.78886	America/Denver	13813
+		Fort Campbell North		US	KY					36.65429	-87.46056	America/Chicago	13685
+		Fort Mill		US	SC					35.00737	-80.94508	America/New_York	13662
+		Forster		AU	02					-32.18136	152.51715	Australia/Sydney	13660
+		Forrestfield		AU	08					-31.98277	116.00673	Australia/Perth	13181
+		Fostoria		US	OH					41.157	-83.41687	America/New_York	13167
+		Fontanafredda		IT	06					45.97556	12.56833	Europe/Rome	12987
+		Fort Drum		US	NY					44.05843	-75.76189	America/New_York	12955
+		Forest Hill		US	TX					32.67208	-97.26918	America/Chicago	12881
+		Foxrock		IE	L					53.26667	-6.17417	Europe/Dublin	12870
+		Forest Hill North		CA	08					43.70422	-79.42814	America/Toronto	12806
+		Fortaleza dos Nogueiras		BR	13					-6.96389	-46.17722	America/Fortaleza	12640
+		Fontenay-le-Fleury		FR	11					48.81253	2.04863	Europe/Paris	12611
+		Fort Atkinson		US	WI					42.92889	-88.83705	America/Chicago	12426
+		Four Corners		US	TX					29.66857	-95.65772	America/Chicago	12382
+		Forestville		US	MD					38.84511	-76.87497	America/New_York	12353
+		Fort Richmond		CA	03					49.79187	-97.1444	America/Winnipeg	12290
+		Foya		CN	15					33.4378	105.27333	Asia/Shanghai	12155
+		Fortuna		US	CA					40.59819	-124.15728	America/Los_Angeles	12000
+		Foothill Ranch		US	CA					33.68641	-117.66088	America/Los_Angeles	11698
+fort liberte		Fort Liberté		HT	10					19.66254	-71.8351	America/Port-au-Prince	11465
+		Fort Morgan		US	CO					40.25026	-103.79995	America/Denver	11319
+		Foz do Douro		PT	17					41.15119	-8.67125	Europe/Lisbon	10997
+		Forest Hill		AU	07					-37.83333	145.18333	Australia/Melbourne	10780
+		Forrest Hill		NZ	E7					-36.76447	174.74773	Pacific/Auckland	10750
+		Forest Hill South		CA	08					43.69453	-79.41432	America/Toronto	10732
+		Fort Madison		US	IA					40.62976	-91.31515	America/Chicago	10717
+		Forest Acres		US	SC					34.01932	-80.98981	America/New_York	10615
+		Fosses		FR	11					49.09808	2.50957	Europe/Paris	10543
+		Forestville		US	OH					39.07506	-84.34494	America/New_York	10532
+		Fox Lake		US	IL					42.39669	-88.1837	America/Chicago	10518
+forde		Førde		NO	46					61.45217	5.85717	Europe/Oslo	10339
+		Forestdale		US	AL					33.57011	-86.89638	America/Chicago	10162
+		Fort Knox		US	KY					37.89113	-85.96363	America/New_York	10124
+		Fort Salonga		US	NY					40.9126	-73.30095	America/New_York	10008
+		Forres		GB	SCT					57.60997	-3.62115	Europe/London	9900
+		Fort Lee		US	VA					37.24694	-77.33442	America/New_York	9874
+		Foix		FR	76					42.96535	1.60705	Europe/Paris	9860
+		Foum Zguid		MA	09					30.08792	-6.87119	Africa/Casablanca	9812
+		Fort Oglethorpe		US	GA					34.94896	-85.2569	America/New_York	9803
+		Fortitude Valley		AU	04					-27.45706	153.03178	Australia/Brisbane	9708
+		Fondettes		FR	24					47.4035	0.59686	Europe/Paris	9684
+		Foz		ES	58					43.5692	-7.25441	Europe/Madrid	9642
+		Fontoura Xavier		BR	23					-28.98278	-52.34583	America/Sao_Paulo	9550
+		Fort George G Mead Junction		US	MD					39.12594	-76.78914	America/New_York	9505
+		Forlimpopoli		IT	05					44.19107	12.12873	Europe/Rome	9392
+		Fort Meade		US	MD					39.10815	-76.74323	America/New_York	9327
+fontaine-les-dijon		Fontaine-lès-Dijon		FR	27					47.34238	5.02007	Europe/Paris	9234
+		Forest		US	VA					37.36375	-79.28975	America/New_York	9106
+		Fosses-la-Ville		BE	WAL					50.39517	4.69623	Europe/Brussels	9062
+		Fort Polk South		US	LA					31.0511	-93.21578	America/Chicago	9038
+		Fort Irwin		US	CA					35.26275	-116.68475	America/Los_Angeles	8845
+		Forest Hills		CA	07					44.68009	-63.48823	America/Halifax	8822
+fontaine-l'eveque		Fontaine-l'Évêque		BE	WAL					50.40907	4.32427	Europe/Brussels	8730
+		Fouesnant		FR	53					47.89342	-4.0124	Europe/Paris	8722
+		Fort Stockton		US	TX					30.89404	-102.87932	America/Chicago	8649
+		Fougamou		GA	04					-1.21544	10.58378	Africa/Libreville	8629
+		Fort Valley		US	GA					32.55376	-83.88741	America/New_York	8597
+		Fort Bliss		US	TX					31.81357	-106.41224	America/Denver	8591
+fonde elimane		Fondé Elimane		MR	05					16.31684	-13.91911	Africa/Nouakchott	8500
+		Forbes		AU	02					-33.38436	148.0076	Australia/Sydney	8481
+		Folsom		US	PA					39.88983	-75.32519	America/New_York	8323
+		Fountain Inn		US	SC					34.68901	-82.19567	America/New_York	8317
+		Fort Mitchell		US	KY					39.0595	-84.54744	America/New_York	8306
+		Fojnica		BA	01					43.95952	17.90288	Europe/Sarajevo	8244
+		Forestville		AU	02					-33.76667	151.20833	Australia/Sydney	8185
+		Formoso		BR	15					-14.94667	-46.23194	America/Sao_Paulo	7949
+		Four Corners		US	MD					39.02039	-77.01275	America/New_York	7945
+		Fortuna		ES	31					38.1814	-1.1259	Europe/Madrid	7943
+		Fort Scott		US	KS					37.83976	-94.7083	America/Chicago	7838
+		Fort Lupton		US	CO					40.08471	-104.81303	America/Denver	7822
+		Fort Riley North		US	KS					39.11081	-96.81392	America/Chicago	7761
+		Fonsorbes		FR	76					43.539	1.22882	Europe/Paris	7745
+		Fort Frances		CA	08					48.61667	-93.4003	America/Winnipeg	7739
+		Fort Dix		US	NJ					40.02984	-74.61849	America/New_York	7716
+		Forte dei Marmi		IT	16					43.96388	10.17478	Europe/Rome	7656
+		Ford Island		US	HI					21.34981	-157.95924	Pacific/Honolulu	7651
+		Formosa do Oeste		BR	18					-24.29278	-53.3125	America/Sao_Paulo	7635
+		Forst		DE	01					49.15861	8.58083	Europe/Berlin	7539
+		Fort Lee		US	VA					37.4957	-77.33526	America/New_York	7520
+		Fort Bragg		US	CA					39.44572	-123.80529	America/Los_Angeles	7289
+		Forest City		US	NC					35.33401	-81.8651	America/New_York	7282
+		Forest Lawn		CA	01					51.0375	-113.97222	America/Edmonton	7230
+fontaines-sur-saone		Fontaines-sur-Saône		FR	84					45.83572	4.8449	Europe/Paris	7129
+		Fort Belvoir		US	VA					38.7119	-77.14589	America/New_York	7100
+fouquieres-les-lens		Fouquières-lès-Lens		FR	32					50.42842	2.91321	Europe/Paris	7008
+		Fort Myers Beach		US	FL					26.45271	-81.95011	America/New_York	6983
+		Foundiougne		SN	09					14.12272	-16.46916	Africa/Dakar	6824
+		Fossombrone		IT	10					43.69017	12.81173	Europe/Rome	6808
+		Fox Point		US	WI					43.15751	-87.90175	America/Chicago	6755
+		Fouillard		FR	53					48.1582	-1.57915	Europe/Paris	6737
+		Folha Fede		ST	02					0.284	6.684	Africa/Sao_Tome	6685
+		Fonavi		PE	11					-14.03282	-75.73697	America/Lima	6654
+		Folcroft		US	PA					39.89095	-75.2838	America/New_York	6637
+		Forest Glen		US	MD					39.01455	-77.0547	America/New_York	6582
+		Fort Pierce North		US	FL					27.47364	-80.3593	America/New_York	6474
+		Forest Hills		US	PA					40.41979	-79.85005	America/New_York	6443
+		Formigueiro		BR	23					-30.00028	-53.49917	America/Sao_Paulo	6413
+		Fockbek		DE	10					54.30501	9.59884	Europe/Berlin	6380
+		Fort Lincoln		US	DC					38.92233	-76.95636	America/New_York	6367
+		Forshaga		SE	22					59.52541	13.48127	Europe/Stockholm	6361
+foum jam'a		Foum Jam’a		MA	05					31.96166	-6.98354	Africa/Casablanca	6359
+		Foz do Sousa		PT	17					41.09668	-8.50184	Europe/Lisbon	6315
+		Fowler		US	CA					36.63051	-119.67847	America/Los_Angeles	6266
+		Fontanka		UA	17					46.56864	30.85916	Europe/Kyiv	6260
+		Forest Hills		CA	08					43.42778	-80.50917	America/Toronto	6238
+		Foiano della Chiana		IT	16					43.25318	11.81647	Europe/Rome	6215
+		Forest Village Lakhipathar		IN	03					27.45334	95.58126	Asia/Kolkata	6129
+		Fontaniva		IT	20					45.63516	11.75381	Europe/Rome	6081
+		Fordingbridge		GB	ENG					50.92747	-1.79029	Europe/London	6066
+		Foios		ES	60					39.53333	-0.35	Europe/Madrid	6035
+		Focuri		RO	23					47.35	27.21667	Europe/Bucharest	6030
+		Fontanelas		PT	14					38.84806	-9.43942	Europe/Lisbon	6001
+		Forest Heights		CA	01					51.04941	-113.97012	America/Edmonton	5985
+		Fort Meade		US	FL					27.75225	-81.80175	America/New_York	5975
+		Forest Grove		CA	11					52.14199	-106.59089	America/Regina	5957
+		Foindu		SL	03					7.40906	-11.54328	Africa/Freetown	5868
+		Fornacette		IT	16					43.67023	10.58512	Europe/Rome	5868
+		Fond du Sac		MU	16					-20.04732	57.584	Indian/Mauritius	5796
+		Fort Wright		US	KY					39.05173	-84.53411	America/New_York	5781
+		Forest		US	MS					32.36459	-89.47423	America/Chicago	5695
+		Four Marks		GB	ENG					51.10735	-1.04945	Europe/London	5674
+		Fountainhead-Orchard Hills		US	MD					39.68636	-77.71901	America/New_York	5666
+		Forchies-la-Marche		BE	WAL					50.4369	4.32115	Europe/Brussels	5649
+fonte ines		Fonte Inês		CV	11					16.89056	-24.97806	Atlantic/Cape_Verde	5630
+		Foxborough		US	MA					42.06538	-71.24783	America/New_York	5625
+		Fort Myers Shores		US	FL					26.70924	-81.74592	America/New_York	5487
+		Forbach		DE	01					48.68333	8.35	Europe/Berlin	5477
+		Fort Washington		US	PA					40.14178	-75.20906	America/New_York	5446
+fomeque		Fómeque		CO	33					4.48797	-73.89749	America/Bogota	5389
+		Fox Chapel		US	PA					40.5134	-79.87977	America/New_York	5383
+		Folkston		US	GA					30.83095	-82.01131	America/New_York	5247
+		Forked River		US	NJ					39.83984	-74.19014	America/New_York	5244
+foret		Forêt		BE	WAL					50.58387	5.7	Europe/Brussels	5240
+		Fort-Shevchenko		KZ	09					44.50654	50.26388	Asia/Aqtau	5213
+fonyod		Fonyód		HU	17					46.74303	17.55754	Europe/Budapest	5199
+		Formello		IT	07					42.06246	12.39435	Europe/Rome	5143
+		Forchtenberg		DE	01					49.28867	9.56026	Europe/Berlin	5105
+		Fort Pierce South		US	FL					27.40962	-80.35483	America/New_York	5062
+		Foulayronnes		FR	75					44.24029	0.64516	Europe/Paris	5055
+fontenay-tresigny		Fontenay-Trésigny		FR	11					48.70647	2.87047	Europe/Paris	5047
+		Forest Hills		US	TN					36.06839	-86.84417	America/Chicago	5039
+fosso		Fossò		IT	20					45.3858	12.04627	Europe/Rome	5021
+		Fonsagrada		ES	58					43.12398	-7.0679	Europe/Madrid	4999
+		Forest Lodge		AU	02					-33.88137	151.18	Australia/Sydney	4965
+foz do jordao		Foz do Jordão		BR	18					-25.73715	-52.11844	America/Sao_Paulo	4926
+		Fort Stewart		US	GA					31.87217	-81.61001	America/New_York	4924
+forasti		Forăşti		RO	34					47.35	26.46667	Europe/Bucharest	4912
+		Fourchambault		FR	27					47.01667	3.08333	Europe/Paris	4874
+		Fornosovo		RU	42					59.56889	30.55444	Europe/Moscow	4841
+		Fontane-Zurane-Gresine		IT	09					45.63336	10.0472	Europe/Rome	4806
+		Foxton		NZ	F3					-40.47277	175.28601	Pacific/Auckland	4780
+		Folschviller		FR	44					49.07732	6.68358	Europe/Paris	4777
+		Forcalquier		FR	93					43.95927	5.77945	Europe/Paris	4729
+		Fox River Grove		US	IL					42.20086	-88.21453	America/Chicago	4686
+		Formoso		BR	29					-13.65361	-48.88194	America/Sao_Paulo	4660
+		Fort Novosel		US	AL					31.34282	-85.71538	America/Chicago	4636
+		Fountain Hill		US	PA					40.60149	-75.39518	America/New_York	4629
+		Forestbrook		US	SC					33.72239	-78.95809	America/New_York	4612
+		Fortul		CO	03					6.79261	-71.77596	America/Bogota	4607
+		Foster		US	RI					41.85371	-71.75812	America/New_York	4598
+		Fortune Estate		HK	KSS					22.33556	114.15373	Asia/Hong_Kong	4587
+foglas		Foglaş		RO	05					47.25	22.53333	Europe/Bucharest	4517
+		Fortaleza dos Valos		BR	23					-28.79722	-53.22278	America/Sao_Paulo	4477
+		Fourqueux		FR	11					48.88693	2.06367	Europe/Paris	4433
+foldes		Földes		HU	10					47.3	21.36667	Europe/Budapest	4345
+		Ford City		US	CA					35.15441	-119.45623	America/Los_Angeles	4278
+		Fougerolles		FR	27					47.88542	6.40454	Europe/Paris	4242
+		Forde		AU	01					-35.16823	149.14607	Australia/Sydney	4231
+		Fosforitnyy		RU	47					55.32892	38.89509	Europe/Moscow	4158
+		Foumbolo		CI	90					8.64189	-4.64539	Africa/Abidjan	4132
+		Fouras		FR	75					45.98839	-1.09336	Europe/Paris	4127
+		Forty Fort		US	PA					41.27897	-75.87825	America/New_York	4126
+		Forestdale		US	MA					41.69177	-70.49947	America/New_York	4099
+		Fohorem		TL	CO					-9.28361	125.08944	Asia/Dili	4086
+		Fort Gibson		US	OK					35.7976	-95.25052	America/Chicago	4083
+		Fontanella		IT	09					45.46903	9.80248	Europe/Rome	4028
+		Fordyce		US	AR					33.81372	-92.41293	America/Chicago	4027
+		Forest City		US	IA					43.26246	-93.63716	America/Chicago	4018
+		Forsyth		US	GA					33.0343	-83.93824	America/New_York	4013
+		Fonni		IT	14					40.11932	9.25347	Europe/Rome	4002
+		Forest City		MY	01					1.33884	103.58876	Asia/Kuala_Lumpur	4000
+		Fort McKinley		US	OH					39.79756	-84.25355	America/New_York	3989
+		Fortville		US	IN					39.93226	-85.84804	America/Indiana/Indianapolis	3957
+		Forest Heights		CA	01					53.54633	-113.44972	America/Edmonton	3931
+		Fontanellato		IT	05					44.88187	10.17631	Europe/Rome	3897
+		Forest Oaks		US	NC					35.98819	-79.70614	America/New_York	3890
+		Fortress Garden		HK	HEA					22.28744	114.19411	Asia/Hong_Kong	3860
+		Fort-Mardyck		FR	32					51.02899	2.30724	Europe/Paris	3845
+		Fossalta di Piave		IT	20					45.64497	12.50902	Europe/Rome	3842
+		Fort Langley		CA	02					49.16838	-122.58004	America/Vancouver	3836
+		Foki		RU	90					56.693	54.34985	Asia/Yekaterinburg	3792
+		Forges-les-Eaux		FR	28					49.61391	1.54449	Europe/Paris	3775
+		Forks		US	WA					47.95036	-124.38549	America/Los_Angeles	3747
+		Fort Shawnee		US	OH					40.68672	-84.13773	America/New_York	3726
+		Fossignano		IT	07					41.59226	12.56333	Europe/Rome	3718
+		Forjadores de Pachuca		MX	13					20.055	-98.76333	America/Mexico_City	3706
+		Forest Row		GB	ENG					51.09641	0.03262	Europe/London	3704
+		Forges-les-Bains		FR	11					48.62942	2.10264	Europe/Paris	3694
+foeritz		Föritz		DE	15					50.34174	11.2318	Europe/Berlin	3693
+fortaleza do tabocao		Fortaleza do Tabocão		BR	31					-9.05722	-48.51889	America/Araguaina	3676
+		Fox Farm-College		US	WY					41.11203	-104.78546	America/Denver	3647
+		Fossacesia		IT	01					42.24198	14.48339	Europe/Rome	3644
+		Forino		MK	D4					41.82334	20.96174	Europe/Skopje	3637
+		Fox Island		US	WA					47.25149	-122.62902	America/Los_Angeles	3633
+		Fort Defiance		US	AZ					35.74446	-109.07648	America/Denver	3624
+		Fontvieille		MC	00					43.72687	7.41766	Europe/Monaco	3602
+		Forsyth		US	IL					39.93254	-88.95119	America/Chicago	3584
+		Fossoli		IT	05					44.8216	10.88977	Europe/Rome	3578
+		Fouanga		CI	97					7.76316	-6.08752	Africa/Abidjan	3506
+		Fortaleza de Minas		BR	15					-20.84917	-46.71806	America/Sao_Paulo	3477
+		Forstinning		DE	02					48.16866	11.91244	Europe/Berlin	3473
+		Forno Canavese		IT	12					45.34287	7.58951	Europe/Rome	3438
+		Forino		IT	04					40.85829	14.73254	Europe/Rome	3401
+		Foumbouni		KM	02					-11.86537	43.49529	Indian/Comoro	3386
+		Fortuneswell		GB	ENG					50.5603	-2.44243	Europe/London	3381
+		Fontvieille		FR	93					43.72806	4.70953	Europe/Paris	3332
+fonte frances		Fonte Francês		CV	11					16.87861	-24.98056	Atlantic/Cape_Verde	3331
+		Fontaine-le-Comte		FR	75					46.53136	0.26226	Europe/Paris	3316
+foltesti		Folteşti		RO	18					45.75	28.05	Europe/Bucharest	3294
+		Forestville		US	CA					38.47352	-122.89027	America/Los_Angeles	3293
+		Fox Run		US	PA					40.70229	-80.08284	America/New_York	3282
+		Fort Edward		US	NY					43.26702	-73.58456	America/New_York	3277
+		Fontenilles		FR	76					43.5535	1.19142	Europe/Paris	3266
+foldeak		Földeák		HU	06					46.31667	20.5	Europe/Budapest	3255
+		Fontoy		FR	44					49.35597	5.9925	Europe/Paris	3250
+		Fort Hall		US	ID					43.03325	-112.43831	America/Boise	3201
+		Four Corners		US	MT					45.66	-111.185	America/Denver	3146
+		Focene		IT	07					41.81367	12.21354	Europe/Rome	3143
+		Fortuna de Minas		BR	15					-19.56139	-44.44727	America/Sao_Paulo	3093
+		Foxtrap		CA	05					47.50891	-52.983	America/St_Johns	3087
+		Forest Hills		CA	04					45.31242	-66.0122	America/Moncton	3084
+		Fort Macleod		CA	01					49.71671	-113.41857	America/Edmonton	3060
+		Fornovo di Taro		IT	05					44.69465	10.10178	Europe/Rome	3029
+		Fornovo San Giovanni		IT	09					45.49742	9.67739	Europe/Rome	2951
+		Fohnsdorf		AT	06					47.20798	14.67586	Europe/Vienna	2947
+		Fonbeauzard		FR	76					43.6783	1.4344	Europe/Paris	2914
+		Fort-Coulonge		CA	10					45.842	-76.739	America/Toronto	2911
+		Fowlerville		US	MI					42.66059	-84.07301	America/Detroit	2895
+		Follansbee		US	WV					40.32757	-80.59591	America/New_York	2887
+		Ford City		US	PA					40.77229	-79.52977	America/New_York	2878
+		Fontaines-Saint-Martin		FR	84					45.8442	4.85305	Europe/Paris	2873
+		Fort Polk North		US	LA					31.10302	-93.17913	America/Chicago	2864
+		Fornaci		IT	20					45.6517	12.43738	Europe/Rome	2856
+		Foresto Sparso		IT	09					45.69088	9.92006	Europe/Rome	2847
+		Fonondara		CI	87					9.47083	-6.27139	Africa/Abidjan	2835
+		Fort Branch		US	IN					38.25116	-87.58113	America/Chicago	2809
+		Foug		FR	44					48.68385	5.78735	Europe/Paris	2805
+		Forchtenstein		AT	01					47.71161	16.34525	Europe/Vienna	2796
+		Forresters Beach		AU	02					-33.407	151.476	Australia/Sydney	2796
+		Fourques		FR	76					43.6945	4.60932	Europe/Paris	2791
+		Fonds Verrettes		HT	11					18.39566	-71.85634	America/Port-au-Prince	2789
+		Fossalta di Portogruaro		IT	20					45.79329	12.90998	Europe/Rome	2775
+		Folly Beach		US	SC					32.65518	-79.94037	America/New_York	2774
+		Ford Heights		US	IL					41.50642	-87.59171	America/Chicago	2773
+		Formentera de Segura		ES	60					38.08509	-0.74604	Europe/Madrid	2765
+		Fordham		GB	ENG					52.31129	0.39057	Europe/London	2712
+		Formosa do Sul		BR	26					-26.64694	-52.79417	America/Sao_Paulo	2682
+		Fontany		UA	11					44.89717	34.07297	Europe/Simferopol	2681
+		Foley		US	MN					45.66469	-93.9097	America/Chicago	2656
+		Fond des Blancs		HT	12					18.27782	-73.12733	America/Port-au-Prince	2653
+foehren		Föhren		DE	08					49.85929	6.7648	Europe/Berlin	2649
+		Fontanil-Cornillon		FR	84					45.2528	5.66308	Europe/Paris	2642
+		Fontaine-la-Mallet		FR	28					49.536	0.14625	Europe/Paris	2640
+		Fort Nelson		CA	02					58.80533	-122.7002	America/Fort_Nelson	2611
+		Fogliano		IT	05					44.64751	10.64505	Europe/Rome	2607
+		Fox Lake Hills		US	IL					42.40808	-88.13175	America/Chicago	2591
+		Foglianise		IT	04					41.16127	14.67112	Europe/Rome	2573
+		Forest Heights		US	MD					38.80956	-76.99803	America/New_York	2573
+		Folonfokaha		CI	90					8.57671	-5.20799	Africa/Abidjan	2564
+		Fort Smith		CA	13					60.00439	-111.88871	America/Edmonton	2542
+foungouesso		Foungouésso		CI	97					7.9489	-7.67664	Africa/Abidjan	2538
+		Fonte Filipe		CV	11					16.88846	-24.98236	Atlantic/Cape_Verde	2524
+		Fornaci		IT	12					45.02816	7.59869	Europe/Rome	2503
+		Forestdale		AU	04					-27.66334	153.00383	Australia/Brisbane	2493
+		Fort Kent		US	ME					47.25865	-68.58949	America/New_York	2488
+		Forest Hill		AU	02					-35.1481	147.46707	Australia/Sydney	2482
+forropuszta		Forrópuszta		HU	16					47.45504	19.66001	Europe/Budapest	2473
+		Fox Creek		CA	01					54.40007	-116.80238	America/Edmonton	2457
+		Forsyth		US	MO					36.68506	-93.1199	America/Chicago	2431
+		Forest		CA	08					43.10008	-81.9998	America/Toronto	2429
+		Fobes Hill		US	WA					47.94899	-122.11985	America/Los_Angeles	2418
+		Forquetinha		BR	23					-29.38056	-52.09444	America/Sao_Paulo	2393
+foersloev		Förslöv		SE	27					56.35	12.81667	Europe/Stockholm	2386
+		Fornaci di Barga		IT	16					44.04899	10.47111	Europe/Rome	2357
+		Forestville		CA	10					48.73808	-69.08478	America/Toronto	2333
+foloi		Folói		GR	ESYE23					37.78978	21.71975	Europe/Athens	2293
+forraskut		Forráskút		HU	06					46.36528	19.90973	Europe/Budapest	2287
+		Foglizzo		IT	12					45.27361	7.82087	Europe/Rome	2278
+		Fowler		US	IN					40.6167	-87.32085	America/Indiana/Indianapolis	2274
+		Formerie		FR	32					49.64928	1.73106	Europe/Paris	2272
+		Founex		CH	VD					46.33277	6.19243	Europe/Zurich	2254
+		Fort Plain		US	NY					42.93146	-74.62264	America/New_York	2248
+		Forth		GB	SCT					55.76502	-3.68874	Europe/London	2240
+		Four Seasons		US	MO					38.19809	-92.71102	America/Chicago	2217
+		Fossbergom		NO	34					61.83772	8.56842	Europe/Oslo	2211
+		Formica		IT	05					44.46838	11.01337	Europe/Rome	2209
+		Foxton Beach		NZ	F3					-40.46384	175.22716	Pacific/Auckland	2190
+		Folignano		IT	10					42.8207	13.63273	Europe/Rome	2171
+		Fontaines		FR	27					46.84905	4.77036	Europe/Paris	2166
+		Fowey		GB	ENG					50.33634	-4.6386	Europe/London	2131
+		Fort Pierre		US	SD					44.35359	-100.37374	America/Chicago	2117
+		Fogo Island		CA	05					49.71649	-54.16981	America/St_Johns	2117
+		Fontcouverte		FR	75					45.77196	-0.59141	Europe/Paris	2100
+		Forserum		SE	08					57.7	14.46667	Europe/Stockholm	2080
+		Fornelos de Montes		ES	58					42.34126	-8.45291	Europe/Madrid	2063
+		Forlev		DK	20					55.37445	11.25966	Europe/Copenhagen	2058
+foecy		Foëcy		FR	24					47.17618	2.16257	Europe/Paris	2053
+		Four Oaks		US	NC					35.44488	-78.42695	America/New_York	2050
+foerderstedt		Förderstedt		DE	14					51.89717	11.63349	Europe/Berlin	2045
+forud		Forūd		IR	07					29.22897	52.73574	Asia/Tehran	2043
+		Follainville-Dennemont		FR	11					49.02194	1.71331	Europe/Paris	2021
+		Fontanarosa		IT	04					41.01812	15.02055	Europe/Rome	2008
+		Fossambault-sur-le-Lac		CA	10					46.87662	-71.61541	America/Toronto	2000
+		Fournes-en-Weppes		FR	32					50.58497	2.88793	Europe/Paris	1997
+		Fornase		IT	20					45.47586	12.16273	Europe/Rome	1996
+		Follina		IT	20					45.95352	12.11985	Europe/Rome	1975
+		Formignana		IT	05					44.8423	11.85935	Europe/Rome	1974
+		Fort Qu'Appelle		CA	11					50.76677	-103.80103	America/Regina	1972
+		Fords Prairie		US	WA					46.741	-122.995	America/Los_Angeles	1959
+		Fonzaso		IT	20					46.0164	11.79897	Europe/Rome	1947
+		Fontwell		GB	ENG					50.8552	-0.64831	Europe/London	1941
+		Forsyth		US	MT					46.26638	-106.67781	America/Denver	1892
+		Font-Romeu-Odeillo-Via		FR	76					42.50552	2.04011	Europe/Paris	1889
+		Forotic		RO	12					45.23028	21.5875	Europe/Bucharest	1855
+		Folsom		US	NJ					39.60206	-74.84267	America/New_York	1851
+		Foros		UA	11					44.39312	33.78816	Europe/Simferopol	1844
+fotolivos		Fotolívos		GR	ESYE11					41.06013	24.04724	Europe/Athens	1844
+		Foum el Oued		EH						27.17357	-13.39886	Africa/El_Aaiun	1844
+		Foieni		RO	32					47.6976	22.3805	Europe/Bucharest	1836
+		Forenza		IT	02					40.86041	15.85457	Europe/Rome	1831
+		Foucherans		FR	27					47.08094	5.45503	Europe/Paris	1827
+		Forrest		AU	01					-35.31499	149.12859	Australia/Sydney	1827
+		Fort Fairfield		US	ME					46.77227	-67.83391	America/New_York	1825
+		Fornells de la Selva		ES	56					41.93159	2.80907	Europe/Madrid	1823
+		Forest City		US	PA					41.65147	-75.46657	America/New_York	1809
+		Fontenay-en-Parisis		FR	11					49.05371	2.45156	Europe/Paris	1806
+		Forcalqueiret		FR	93					43.33618	6.08346	Europe/Paris	1800
+fontenay-les-briis		Fontenay-lès-Briis		FR	11					48.61962	2.15276	Europe/Paris	1797
+		Forcoli		IT	16					43.60374	10.70514	Europe/Rome	1780
+		Fonadhoo		MV	05					1.83243	73.50257	Indian/Maldives	1773
+		Fontanelle		IT	20					45.83345	12.46625	Europe/Rome	1766
+fontaine-etoupefour		Fontaine-Étoupefour		FR	28					49.146	-0.45522	Europe/Paris	1762
+		Fort Washakie		US	WY					43.00635	-108.88235	America/Denver	1759
+		Forsbacka		SE	03					60.61667	16.88333	Europe/Stockholm	1754
+		Fort Hancock		US	TX					31.29846	-105.84525	America/Denver	1750
+		Forsbacka		SE	23					64.76667	20.5	Europe/Stockholm	1748
+		Fonte Umano-San Martino Alta		IT	01					42.52084	14.1076	Europe/Rome	1743
+		Foster		AU	07					-38.65275	146.20073	Australia/Melbourne	1740
+		Fontana		US	WI					42.55141	-88.5751	America/Chicago	1720
+		Fogliano		IT	06					45.86556	13.48222	Europe/Rome	1715
+		Foissiat		FR	84					46.3715	5.17525	Europe/Paris	1705
+		Foeni		RO	36					45.49861	20.87583	Europe/Bucharest	1695
+		Fontaine-Notre-Dame		FR	32					50.16681	3.15812	Europe/Paris	1693
+		Fochabers		GB	SCT					57.61445	-3.09947	Europe/London	1690
+		Fort Wadsworth		US	NY					40.60113	-74.05738	America/New_York	1669
+		Forest Lake		US	IL					42.20752	-88.05563	America/Chicago	1659
+		Fodonition		CI	87					9.49843	-5.64127	Africa/Abidjan	1650
+		Fontainemelon		CH	NE					47.05495	6.8868	Europe/Zurich	1647
+		Fougerolles-du-Plessis		FR	52					48.4747	-0.97354	Europe/Paris	1646
+		Fodio		CI	87					9.515	-6.22223	Africa/Abidjan	1643
+		Forest Parish		GG	6417223					49.42983	-2.60168	Europe/Guernsey	1624
+		Fox Chase		US	PA					40.39557	-75.96216	America/New_York	1622
+		Fort William		CA	05					47.57133	-52.70177	America/St_Johns	1611
+		Folgaria		IT	17					45.91543	11.1682	Europe/Rome	1601
+		Forest-sur-Marque		FR	32					50.63341	3.18939	Europe/Paris	1594
+fokto		Foktő		HU	01					46.52752	18.91933	Europe/Budapest	1590
+		Fort Montgomery		US	NY					41.33148	-73.98681	America/New_York	1571
+		Forano		IT	07					42.29768	12.59469	Europe/Rome	1544
+		Fossalunga		IT	20					45.6916	12.0532	Europe/Rome	1539
+		Fontenay-le-Marmion		FR	28					49.09346	-0.35294	Europe/Paris	1530
+		Fontenay-sur-Loing		FR	24					48.10365	2.77542	Europe/Paris	1529
+		Folzano		IT	09					45.49587	10.2065	Europe/Rome	1529
+		Foula		CI	77					9.33892	-7.78958	Africa/Abidjan	1521
+forutaqeh		Forūtaqeh		IR	42					35.21402	58.51039	Asia/Tehran	1515
+		Forsheda		SE	08					57.16415	13.83016	Europe/Stockholm	1510
+		Folembray		FR	32					49.54334	3.29119	Europe/Paris	1500
+		Fosston		US	MN					47.57635	-95.75141	America/Chicago	1498
+		Fontevraud-l'Abbaye		FR	52					47.18252	0.04897	Europe/Paris	1497
+		Fontaine-le-Bourg		FR	28					49.56451	1.16391	Europe/Paris	1492
+		Fort Loramie		US	OH					40.35144	-84.37384	America/New_York	1491
+		Forno di Zoldo		IT	20					46.3501	12.17913	Europe/Rome	1485
+		Foresthill		US	CA					39.02018	-120.81799	America/Los_Angeles	1483
+		Fox Lake		US	WI					43.56554	-88.9065	America/Chicago	1478
+fontaine-les-luxeuil		Fontaine-lès-Luxeuil		FR	27					47.85592	6.33482	Europe/Paris	1477
+		Fort Benton		US	MT					47.8183	-110.66744	America/Denver	1460
+		Fornosh		UA	25					48.36122	22.74147	Europe/Kyiv	1455
+		Fosca		CO	33					4.33916	-73.93852	America/Bogota	1451
+		Forest		US	OH					40.80172	-83.51048	America/New_York	1441
+		Folkling		FR	44					49.14756	6.89482	Europe/Paris	1439
+		Four Crosses		GB	WLS					52.75941	-3.08106	Europe/London	1438
+		Fourouna		CI	97					8.13357	-6.62362	Africa/Abidjan	1436
+		Fort Recovery		US	OH					40.41282	-84.77635	America/New_York	1429
+		Four Lanes		GB	ENG					50.20163	-5.24014	Europe/London	1416
+		Forest Glen		AU	04					-26.68864	153.00453	Australia/Brisbane	1416
+		Foro Foro		CI	90					7.98399	-5.05851	Africa/Abidjan	1414
+		Fors		FR	75					46.23622	-0.40967	Europe/Paris	1406
+		Fort Dick		US	CA					41.86789	-124.14897	America/Los_Angeles	1405
+		Fortrose		GB	SCT					57.58087	-4.13263	Europe/London	1400
+		Fognano		IT	05					44.20509	11.73782	Europe/Rome	1400
+		Fontanar		ES	54					40.72466	-3.17309	Europe/Madrid	1393
+fortin olavarria		Fortín Olavarría		AR	01					-35.70255	-63.02385	America/Argentina/Buenos_Aires	1386
+		Fort St. James		CA	02					54.45597	-124.26275	America/Vancouver	1386
+		Fort Ashby		US	WV					39.50315	-78.76863	America/New_York	1380
+		Forreston		US	IL					42.12614	-89.57928	America/Chicago	1377
+		Forville		BE	WAL					50.57424	4.99861	Europe/Brussels	1374
+		Foscoe		US	NC					36.16179	-81.76566	America/New_York	1370
+		Fosse		BE	WAL					50.34001	5.84083	Europe/Brussels	1354
+		Forestville		AU	05					-34.94946	138.57845	Australia/Adelaide	1347
+forrieres		Forrières		BE	WAL					50.13132	5.28268	Europe/Brussels	1345
+		Fossa		IT	05					44.92304	11.02356	Europe/Rome	1344
+		Foz do Arelho		PT	13					39.43672	-9.21374	Europe/Lisbon	1339
+		Forche		IT	05					44.63646	10.57316	Europe/Rome	1330
+		Fosso Ghiaia		IT	05					44.35525	12.2543	Europe/Rome	1326
+		Foxford		IE	C					53.9807	-9.11551	Europe/Dublin	1315
+		Foro		CI	87					9.41106	-5.71389	Africa/Abidjan	1309
+		Fontannes		FR	84					45.30149	3.76366	Europe/Paris	1308
+		Fort Covington Hamlet		US	NY					44.97178	-74.50757	America/New_York	1308
+		Fornole		IT	18					42.54218	12.45576	Europe/Rome	1308
+		Fort Belknap Agency		US	MT					48.4825	-108.76544	America/Denver	1293
+		Fontenais		CH	JU					47.40292	7.08108	Europe/Zurich	1289
+		Fortune		CA	05					47.06665	-55.83164	America/St_Johns	1285
+		Folgoso de la Ribera		ES	55					42.64693	-6.32035	Europe/Madrid	1284
+foussais-payre		Foussais-Payré		FR	52					46.53333	-0.68333	Europe/Paris	1283
+		Fort Thompson		US	SD					44.0686	-99.43788	America/Chicago	1282
+		Fonte Bastardo		PT	23					38.69201	-27.07942	Atlantic/Azores	1278
+		Forchheim		DE	01					48.16667	7.7	Europe/Berlin	1268
+		Forest Park		US	MD					39.32594	-76.68191	America/New_York	1255
+		Fourques-sur-Garonne		FR	75					44.44857	0.15838	Europe/Paris	1254
+		Fontevivo		IT	05					44.85942	10.17281	Europe/Rome	1254
+		Foster Brook		US	PA					41.97506	-78.61725	America/New_York	1251
+		Fochriw		GB	WLS					51.74003	-3.29861	Europe/London	1250
+		Forest Meadows		US	CA					38.16851	-120.40659	America/Los_Angeles	1249
+foto-kouamekro		Foto-Kouamékro		CI	90					7.56834	-5.13085	Africa/Abidjan	1248
+		Fort Totten		US	ND					47.98	-98.9929	America/Chicago	1243
+		Fort Deposit		US	AL					31.98459	-86.57859	America/Chicago	1240
+		Fonollosa		ES	56					41.76303	1.66867	Europe/Madrid	1239
+		Fontezuelas		MX	13					20.489	-98.87392	America/Mexico_City	1236
+		Fondachelli-Fantina		IT	15					37.98476	15.17519	Europe/Rome	1235
+		Fort Clark Springs		US	TX					29.30607	-100.42202	America/Chicago	1228
+		Fombio		IT	09					45.14126	9.68043	Europe/Rome	1227
+		Fowler		US	MI					43.0017	-84.73972	America/Detroit	1225
+		Foresta		IT	03					39.09939	16.81287	Europe/Rome	1218
+		Fontanelice		IT	05					44.25932	11.55852	Europe/Rome	1207
+		Fowlmere		GB	ENG					52.09343	0.07433	Europe/London	1206
+		Fontaneto D'Agogna		IT	12					45.64347	8.47879	Europe/Rome	1204
+		Fort Davis		US	TX					30.58821	-103.89463	America/Chicago	1201
+		Fond Bassin Bleu		HT	03					19.79445	-72.79949	America/Port-au-Prince	1184
+		Forest Ranch		US	CA					39.88211	-121.67275	America/Los_Angeles	1184
+fouquieres-les-bethune		Fouquières-lès-Béthune		FR	32					50.51534	2.60999	Europe/Paris	1182
+		Fontanetto Po		IT	12					45.19436	8.19206	Europe/Rome	1181
+		Forrest		US	IL					40.75198	-88.41116	America/Chicago	1177
+		Foulridge		GB	ENG					53.87579	-2.16864	Europe/London	1159
+		Fonelas		ES	51					37.41042	-3.17158	Europe/Madrid	1158
+		Fort-Mahon-Plage		FR	32					50.33955	1.55984	Europe/Paris	1158
+		Fowler		US	CO					38.12917	-104.02329	America/Denver	1148
+		Forges		BE	WAL					50.02569	4.32765	Europe/Brussels	1141
+		Fornace Zarattini		IT	05					44.41667	12.13333	Europe/Rome	1138
+		Foam Lake		CA	11					51.65001	-103.53431	America/Regina	1138
+		Fondo		IT	17					46.4388	11.13723	Europe/Rome	1135
+forau		Forău		RO	05					46.7107	22.20113	Europe/Bucharest	1133
+		Fontaine-au-Pire		FR	32					50.1325	3.37667	Europe/Paris	1130
+		Fort Gaines		US	GA					31.60924	-85.04933	America/New_York	1129
+		Formicola		IT	04					41.21084	14.23462	Europe/Rome	1119
+		Fontaine-la-Guyon		FR	24					48.4727	1.31417	Europe/Paris	1100
+		Fort Simpson		CA	13					61.86269	-121.35159	America/Edmonton	1100
+		Fonteblanda		IT	16					42.56463	11.17325	Europe/Rome	1088
+		Fountain Green		US	UT					39.62996	-111.6352	America/Denver	1083
+		Forest Park		US	OK					35.50423	-97.44615	America/Chicago	1074
+		Foucarmont		FR	28					49.84682	1.56899	Europe/Paris	1072
+		Fontaine-Valmont		BE	WAL					50.31994	4.21467	Europe/Brussels	1071
+		Fontenay		FR	28					49.55993	0.18391	Europe/Paris	1069
+		Fornace		IT	17					46.11805	11.20751	Europe/Rome	1067
+		Forette		IT	20					45.34221	10.9446	Europe/Rome	1065
+		Fossato Ionico-Fossatello-San Luca Marcelluzzo		IT	03					38.01065	15.76302	Europe/Rome	1062
+		Fort Shafter		US	HI					21.34411	-157.88628	Pacific/Honolulu	1060
+		Fonz		ES	52					42.01015	0.25878	Europe/Madrid	1050
+		Fouquereuil		FR	32					50.51885	2.60024	Europe/Paris	1045
+		Forrestdale		AU	08					-32.1552	115.93417	Australia/Perth	1039
+fonfria		Fonfría		ES	55					41.63493	-6.14081	Europe/Madrid	1029
+		Fontignano		IT	18					43.02436	12.1919	Europe/Rome	1029
+		Fontaine-le-Dun		FR	28					49.81182	0.85095	Europe/Paris	1025
+		Fozi'ao		CN	30					22.64927	113.83217	Asia/Shanghai	1024
+		Foulsham		GB	ENG					52.78182	1.01049	Europe/London	1021
+		Forua		ES	59					43.33343	-2.67504	Europe/Madrid	1017
+		Fortschwihr		FR	44					48.08825	7.4505	Europe/Paris	1015
+foederlach i		Föderlach I		AT	02					46.59998	13.96128	Europe/Vienna	1012
+		Fortaleny		ES	60					39.18333	-0.3	Europe/Madrid	1010
+		Foiano di Val Fortore		IT	04					41.35283	14.97635	Europe/Rome	1010
+		Fonteana		CV	15					15.11546	-23.67678	Atlantic/Cape_Verde	1008
+forestiere		Forestière		LC	03					13.95947	-60.96253	America/St_Lucia	1003
+		Fontanars dels Alforins		ES	60					38.78423	-0.78667	Europe/Madrid	996
+		Forni di Sopra		IT	06					46.42028	12.58312	Europe/Rome	966
+fondon		Fondón		ES	51					36.9802	-2.85957	Europe/Madrid	947
+		Fontiveros		ES	55					40.92997	-4.96445	Europe/Madrid	935
+		Fort Sumner		US	NM					34.47173	-104.24553	America/Denver	932
+		Fontana		MT	10					36.03804	14.23595	Europe/Malta	922
+		Fordongianus		IT	14					39.99436	8.81019	Europe/Rome	910
+		Forcola		IT	09					46.15859	9.66034	Europe/Rome	874
+		Fontellas		ES	32					42.02694	-1.57648	Europe/Madrid	810
+		Forgaria nel Friuli		IT	06					46.22036	12.9747	Europe/Rome	776
+		Fonda		US	NY					42.95452	-74.37652	America/New_York	765
+		Formigara		IT	09					45.22307	9.77076	Europe/Rome	750
+		Force		IT	10					42.96095	13.48768	Europe/Rome	722
+		Fontegreca		IT	04					41.45653	14.18385	Europe/Rome	707
+		Fornalutx		ES	07					39.78232	2.74107	Europe/Madrid	698
+		Ford		GB	ENG					52.71693	-2.86881	Europe/London	697
+		Fornelli		IT	11					41.60678	14.14041	Europe/Rome	694
+		Fortezza		IT	17					46.78963	11.60998	Europe/Rome	688
+folegandros		Folégandros		GR	ESYE42					36.62794	24.92021	Europe/Athens	667
+		Fonteno		IT	09					45.75859	10.01856	Europe/Rome	665
+foegloe		Föglö		AX	213					60.01392	20.41377	Europe/Mariehamn	632
+		Forchia		IT	04					41.03144	14.53573	Europe/Rome	615
+		Fornaci		IT	09					45.19872	9.67794	Europe/Rome	604
+		Forni di Sotto		IT	06					46.39379	12.6721	Europe/Rome	602
+fortia		Fortià		ES	56					42.2432	3.03881	Europe/Madrid	558
+		Fossa		IT	01					42.29273	13.48779	Europe/Rome	546
+		Forstau		AT	05					47.37842	13.55558	Europe/Vienna	540
+		Forcall		ES	60					40.64542	-0.19992	Europe/Madrid	532
+forli del sannio		Forlì del Sannio		IT	11					41.69593	14.17952	Europe/Rome	525
+forza d'agro		Forza d'Agrò		IT	15					37.91539	15.33409	Europe/Rome	516
+		Forman		US	ND					46.10774	-97.63649	America/Chicago	513
+		Folldal		NO	34					62.13246	9.9968	Europe/Oslo	497
+		Fossato Serralta		IT	03					38.99629	16.5796	Europe/Rome	463
+		Fossil		US	OR					44.99819	-120.21614	America/Los_Angeles	449
+		Formazza		IT	12					46.37689	8.42571	Europe/Rome	448
+		Fontanella-Ozino		IT	12					45.61963	8.16927	Europe/Rome	444
+		Forni Avoltri		IT	06					46.58615	12.7751	Europe/Rome	441
+		Fossato di Vico		IT	18					43.29644	12.76121	Europe/Rome	421
+		Fossalto		IT	11					41.67293	14.54573	Europe/Rome	419
+		Fosdinovo		IT	16					44.1332	10.01778	Europe/Rome	403
+		Formigliana		IT	12					45.42926	8.29193	Europe/Rome	371
+		Fontanile		IT	12					44.75295	8.42134	Europe/Rome	369
+foixa		Foixà		ES	56					42.03626	3.00021	Europe/Madrid	334
+		Fontecchio		IT	01					42.23027	13.60613	Europe/Rome	323
+		Fossby		NO	13					59.22218	11.69928	Europe/Oslo	318
+		Foza		IT	20					45.89703	11.63053	Europe/Rome	293
+		Fontanarejo		ES	54					39.22014	-4.51753	Europe/Madrid	291
+		Foz-Calanda		ES	52					40.92208	-0.26483	Europe/Madrid	289
+		Fontana delle Monache		IT	16					44.11386	10.27943	Europe/Rome	266
+		Forchach		AT	07					47.41667	10.58333	Europe/Vienna	259
+		Fombellida		ES	55					41.76693	-4.18409	Europe/Madrid	245
+		Fontechiari		IT	07					41.66788	13.67504	Europe/Rome	241
+		Fontanafredda		IT	20					45.29159	11.66172	Europe/Rome	236
+		Forfoleda		ES	55					41.09779	-5.74979	Europe/Madrid	234
+		Fornach		AT	04					48.02277	13.42941	Europe/Vienna	223
+		Fontana Nuova-Bevia		IT	17					46.41159	10.96843	Europe/Rome	222
+		Fortanete		ES	52					40.50533	-0.52283	Europe/Madrid	215
+		Foppolo		IT	09					46.04297	9.75775	Europe/Rome	197
+		Fort Yates		US	ND					46.08694	-100.63013	America/Chicago	191
+		Formiche Alto		ES	52					40.32367	-0.89241	Europe/Madrid	186
+		Fontanigorda		IT	08					44.5454	9.30548	Europe/Rome	182
+		Fonzaleche		ES	27					42.58114	-3.01218	Europe/Madrid	163
+		Fosciandora		IT	16					44.11495	10.4585	Europe/Rome	161
+		Fompedraza		ES	55					41.53541	-4.14483	Europe/Madrid	140
+		Fontainemore		IT	19					45.64746	7.85952	Europe/Rome	121
+		Fort Wellington		GY	15					6.39185	-57.59628	America/Guyana	118
+fornoles		Fórnoles		ES	52					40.89359	-0.00383	Europe/Madrid	105
+		Foncea		ES	27					42.61529	-3.03897	Europe/Madrid	103
+		Fontioso		ES	55					41.94273	-3.73872	Europe/Madrid	65
+		Fobello		IT	12					45.89002	8.15799	Europe/Rome	60
+		Fortunago		IT	09					44.9216	9.18471	Europe/Rome	51
+		Fontihoyuelo		ES	55					42.16192	-5.05791	Europe/Madrid	43
+fonfria		Fonfría		ES	52					40.99566	-1.08475	Europe/Madrid	29
+		Fombuena		ES	52					41.14442	-1.19266	Europe/Madrid	13
+		Fokino		RU	10					53.45472	34.41345	Europe/Moscow	0
+		Fortios		PT	16					39.32494	-7.50057	Europe/Lisbon	0
+		Foula Mori		GN	B					12.16667	-13.85	Africa/Conakry	0
+		Ford		GB	ENG					55.63333	-2.08333	Europe/London	0
+		Fornos de Algodres		PT	11					40.62807	-7.54064	Europe/Lisbon	0
+fores		Forès		ES	56					41.48333	1.23333	Europe/Madrid	0
+		Fontcoberta		ES	56					42.13333	2.8	Europe/Madrid	0
+		Fontanilles		ES	56					42.01117	3.10776	Europe/Madrid	0
+fogars de montclus		Fogars de Montclús		ES	56					41.73333	2.45	Europe/Madrid	0
+fosnavag		Fosnavåg		NO	08					62.34194	5.63396	Europe/Oslo	0
+		Four Cross Roads		BB	05					13.17018	-59.52186	America/Barbados	0
+		Forcarei		ES	58					42.59233	-8.3509	Europe/Madrid	0
+		Ford(March to June)		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.17315	84.6176	Asia/Kathmandu	0
+		Ford(March to June)		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.14227	84.54799	Asia/Kathmandu	0
+fournoi		Foúrnoi		GR	ESYE41					37.5785	26.48069	Europe/Athens	0
+font-rubi		Font-Rubí		ES	56					41.4343	1.59096	Europe/Madrid	0
+		Fontscaldes		ES	56					41.33237	1.23246	Europe/Madrid	0

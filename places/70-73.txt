@@ -1,0 +1,30 @@
+		Pskov		RU	60					57.81922	28.33181	Europe/Moscow	210501
+		Psie Pole		PL	72					51.14595	17.03519	Europe/Warsaw	95615
+		Psie Pole Zawidawie		PL	72					51.14756	17.11438	Europe/Warsaw	29606
+		Pszczyna		PL	83					49.98037	18.95382	Europe/Warsaw	25288
+pszow		Pszów		PL	83					50.03994	18.39472	Europe/Warsaw	14028
+		Psebay		RU	38					44.1234	40.8107	Europe/Moscow	10700
+psychiko		Psychikó		GR	ESYE31					38.01324	23.77223	Europe/Athens	9529
+		Psedakh		RU	19					43.46722	44.56917	Europe/Moscow	6964
+		Psygansu		RU	22					43.41338	43.79066	Europe/Moscow	6885
+		Psyzh		RU	27					44.23306	42.01833	Europe/Moscow	6840
+psachna		Psachná		GR	ESYE24					38.57852	23.64326	Europe/Athens	5828
+psie pole poludnie-kielczow		Psie Pole Południe-Kiełczów		PL	72					51.14783	17.12744	Europe/Warsaw	5263
+		Pshekhskaya		RU	38					44.69597	39.79665	Europe/Moscow	4979
+psary		Psáry		CZ	88					49.93622	14.51276	Europe/Prague	4322
+pszczolki		Pszczółki		PL	82					54.17304	18.69787	Europe/Warsaw	4053
+		Pshada		RU	38					44.47097	38.40317	Europe/Moscow	2875
+		Psary		PL	83					50.37964	19.11548	Europe/Warsaw	2717
+		Pshatavan		AM	03					40.03888	44.06671	Asia/Yerevan	2274
+		Pszczew		PL	76					52.47724	15.7816	Europe/Warsaw	1826
+		Psimolofou		CY	04					35.0625	33.2625	Asia/Nicosia	1686
+		Pskhu		GE	02					43.39306	40.81472	Asia/Tbilisi	1659
+		Psary		PL	77					50.17242	19.52953	Europe/Warsaw	1429
+		Psary		PL	83					50.6147	18.96991	Europe/Warsaw	1304
+psevdas		Psevdás		CY	03					34.94478	33.46072	Asia/Nicosia	1070
+pstruzi		Pstruží		CZ	85					49.56483	18.34754	Europe/Prague	1061
+		Psary		PL	72					51.18712	17.03173	Europe/Warsaw	1018
+		Pshenichnoye		UA	11					45.64627	34.83767	Europe/Simferopol	868
+psara		Psará		GR	ESYE41					38.54097	25.56287	Europe/Athens	454
+		PSC Meeting		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.43598	84.99772	Asia/Kathmandu	0
+		PSC & PMU meeting & National Level Project Inception | DNPWC		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.69118	85.32434	Asia/Kathmandu	0

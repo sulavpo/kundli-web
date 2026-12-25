@@ -1,0 +1,34 @@
+		Ijebu Ode		NG	16					6.81944	3.91731	Africa/Lagos	360000
+		Ijero-Ekiti		NG	54					7.81514	5.06716	Africa/Lagos	167632
+		Ijebu-Igbo		NG	16					6.97198	3.99938	Africa/Lagos	109261
+		Ijok		MY	12					3.31667	101.4	Asia/Kuala_Lumpur	100899
+ijui		Ijuí		BR	23					-28.38778	-53.91472	America/Sao_Paulo	84780
+		Ijebu-Jesa		NG	42					7.68287	4.81769	Africa/Lagos	51730
+		IJsselstein		NL	09					52.02	5.04306	Europe/Amsterdam	33886
+		IJmuiden		NL	07					52.4603	4.61048	Europe/Amsterdam	31925
+ijuin		Ijūin		JP	18					31.61667	130.4	Asia/Tokyo	25217
+		Ijevan		AM	09					40.88037	45.14776	Asia/Yerevan	19500
+		Ijoko		NG	16					6.74241	3.26217	Africa/Lagos	16529
+		IJsselmuiden		NL	15					52.5649	5.92901	Europe/Amsterdam	12670
+ijaji		Ījajī		ET	51					9.0	37.31667	Africa/Addis_Ababa	12533
+		Ijara		KE	16					-1.59517	40.51444	Africa/Nairobi	11792
+		Ijaci		BR	15					-21.17	-44.92528	America/Sao_Paulo	7003
+		Ijiegwu maa clan		NG	22					6.82396	8.8699	Africa/Lagos	7000
+ij		Īj		IR	07					29.0214	54.2459	Asia/Tehran	6246
+		Ijebu-Ife		NG	16					6.77837	4.03386	Africa/Lagos	5733
+		IJlst		NL	02					53.01009	5.62312	Europe/Amsterdam	2880
+		IJzendijke		NL	10					51.32167	3.61667	Europe/Amsterdam	1785
+		Ijuw		NR	10					-0.521	166.95813	Pacific/Nauru	180
+		Ijadanga		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19319	80.48752	Asia/Kathmandu	0
+		Ijarapher		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.68493	80.53682	Asia/Kathmandu	0
+		Ijara		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.9086	84.91064	Asia/Kathmandu	0
+		Ijar		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.69337	81.94575	Asia/Kathmandu	0
+		Ijar		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.15118	84.22675	Asia/Kathmandu	0
+		Ijardanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.77481	83.65901	Asia/Kathmandu	0
+		Ijar Katal		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.39384	80.65463	Asia/Kathmandu	0
+		Ijakot		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.1751	82.56079	Asia/Kathmandu	0
+		Ijarko Danda Goth		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.57602	81.48849	Asia/Kathmandu	0
+ijara		Ījārā		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.07312	86.77297	Asia/Kathmandu	0
+ijar		Ījar		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.80602	80.93882	Asia/Kathmandu	0
+ijarako dada goth		Ījarāko Ḍā̃ḍā Goṭh		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.57382	81.48505	Asia/Kathmandu	0
+ijardada		Ijārḍā̃ḍā		NP	5			Lumbini Province	लुम्बिनी	27.77346	83.65578	Asia/Kathmandu	0

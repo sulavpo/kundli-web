@@ -1,0 +1,128 @@
+		Ibadan		NG	32					7.37756	3.90591	Africa/Lagos	3649000
+		Ibb		YE	23					13.96667	44.18333	Asia/Aden	771514
+ibague		Ibagué		CO	28					4.43573	-75.20289	America/Bogota	529635
+		Ibaraki		JP	32					34.81641	135.56828	Asia/Tokyo	287730
+		Ibarra		EC	11					0.34881	-78.12462	America/Guayaquil	221149
+ibirite		Ibirité		BR	15					-20.02194	-44.05889	America/Sao_Paulo	179582
+		Ibanda		UG	W					-0.13398	30.49616	Africa/Kampala	117700
+ibshaway		Ibshawāy		EG	04					29.35896	30.68061	Africa/Cairo	86186
+ibiuna		Ibiúna		BR	27					-23.65639	-47.2225	America/Sao_Paulo	75605
+		Ibitinga		BR	27					-21.75778	-48.82889	America/Sao_Paulo	60600
+ibipora		Ibiporã		BR	18					-23.26917	-51.04806	America/Sao_Paulo	51603
+		Ibbenbueren		DE	07					52.27964	7.71457	Europe/Berlin	50577
+		Ibiza		ES	07					38.90883	1.43296	Europe/Madrid	49727
+		Ibara		JP	31					34.6	133.46667	Asia/Tokyo	41460
+		Ibusuki		JP	18					31.23333	130.65	Asia/Tokyo	39011
+ibate		Ibaté		BR	27					-21.95472	-47.99667	America/Sao_Paulo	32178
+		Ibaiti		BR	18					-23.84861	-50.18778	America/Sao_Paulo	31644
+ibrahimpatnam		Ibrāhīmpatnam		IN	02					16.58303	80.51432	Asia/Kolkata	29432
+		Ibimirim		BR	30					-8.54056	-37.69028	America/Recife	28825
+		Ibo Town		GM	01					13.43528	-16.67639	Africa/Banjul	27353
+		Ibotirama		BR	05					-12.18528	-43.22056	America/Bahia	27003
+		Ibnat		ET	46					12.13333	38.05	Africa/Addis_Ababa	27000
+		Iba		PH	03					15.3276	119.978	Asia/Manila	26935
+		Ibatiba		BR	08					-20.23389	-41.51056	America/Sao_Paulo	25380
+ibra'		Ibrā’		OM	12					22.69057	58.53337	Asia/Muscat	25265
+		Ibi		ES	60					38.62533	-0.57225	Europe/Madrid	24113
+		Ibiapina		BR	06					-3.92333	-40.88944	America/Fortaleza	23965
+		Ibirapitanga		BR	05					-14.16417	-39.37361	America/Bahia	23404
+		Ibi		NG	43					8.18122	9.74431	Africa/Lagos	22757
+ibia		Ibiá		BR	15					-19.47833	-46.53889	America/Sao_Paulo	22229
+ibiruba		Ibirubá		BR	23					-28.6275	-53.08972	America/Sao_Paulo	21583
+		Ibiza		ES	29					40.41888	-3.67434	Europe/Madrid	21492
+ibicarai		Ibicaraí		BR	05					-14.865	-39.5875	America/Bahia	21378
+		Ibirama		BR	26					-27.05694	-49.51778	America/Sao_Paulo	19862
+		Ibicoara		BR	05					-13.41316	-41.28572	America/Bahia	19786
+		Ibi		JP	09					35.48333	136.56667	Asia/Tokyo	19529
+		Ibipeba		BR	05					-11.64083	-42.01111	America/Bahia	18319
+ibitita		Ibititá		BR	05					-11.54722	-41.9775	America/Bahia	17080
+		Ibitiara		BR	05					-12.65222	-42.21778	America/Bahia	16403
+ibicui		Ibicuí		BR	05					-14.84167	-39.98667	America/Bahia	16230
+		Ibeto		NG	31					10.48536	5.14501	Africa/Lagos	15565
+		Ibipitanga		BR	05					-12.88222	-42.48583	America/Bahia	14947
+		Ibirataia		BR	05					-14.06694	-39.64056	America/Bahia	14882
+		Ibenga		ZM	08					-13.36667	28.43333	Africa/Lusaka	14056
+		Ibateguara		BR	02					-8.9725	-35.93944	America/Maceio	13731
+		Ibaretama		BR	06					-4.82065	-38.82294	America/Fortaleza	13369
+		Ibicuitinga		BR	06					-4.97389	-38.63889	America/Fortaleza	12629
+ibrahimpatan		Ibrāhīmpatan		IN	40					17.19573	78.65101	Asia/Kolkata	12349
+ibiracu		Ibiraçu		BR	08					-19.83194	-40.36972	America/Sao_Paulo	11723
+ibira		Ibirá		BR	27					-21.08028	-49.24083	America/Sao_Paulo	11690
+		Ibiraci		BR	15					-20.46222	-47.12222	America/Sao_Paulo	10948
+ibrahimpur		Ibrāhīmpur		IN	07					28.77566	77.17771	Asia/Kolkata	10614
+		Ibitirama		BR	08					-20.54139	-41.66722	America/Sao_Paulo	9520
+		Ibaan		PH	40					13.8176	121.133	Asia/Manila	9430
+		Ibresi		RU	16					55.3011	47.038	Europe/Moscow	9113
+ibiassuce		Ibiassucê		BR	05					-14.25944	-42.25694	America/Bahia	9031
+ibirapua		Ibirapuã		BR	05					-17.68778	-40.10917	America/Bahia	8896
+ibradi		İbradı		TR	07					37.09694	31.59917	Europe/Istanbul	8883
+		Ibarreta		AR	09					-25.2144	-59.8582	America/Argentina/Cordoba	8687
+		Ibirajuba		BR	30					-8.58056	-36.17944	America/Recife	7344
+iboguhe		Iboguhé		CI	96					6.5481	-6.84419	Africa/Abidjan	7280
+ibrany		Ibrány		HU	18					48.12329	21.70953	Europe/Budapest	6880
+		Ibiraiaras		BR	23					-28.37	-51.63639	America/Sao_Paulo	6776
+		Ibirarema		BR	27					-22.8175	-50.0725	America/Sao_Paulo	6385
+ibiai		Ibiaí		BR	15					-16.86111	-44.91444	America/Sao_Paulo	6286
+		Ibema		BR	18					-25.11929	-53.00706	America/Sao_Paulo	6218
+		Ibo		MZ	01					-12.3426	40.5859	Africa/Maputo	5701
+		Ibstock		GB	ENG					52.68554	-1.39965	Europe/London	5650
+		Ibiara		BR	17					-7.50139	-38.40472	America/Fortaleza	5631
+		Ibabang Tayuman		PH	40					13.4042	122.5165	Asia/Manila	5276
+		Ibertioga		BR	15					-21.43	-43.96306	America/Sao_Paulo	5198
+		Ibiracatu		BR	15					-15.66361	-44.16389	America/Sao_Paulo	5081
+		Iba		PH	03					15.45392	120.41048	Asia/Manila	4574
+ibiaca		Ibiaçá		BR	23					-28.05694	-51.85472	America/Sao_Paulo	4527
+		Ibung		PH	02					16.60938	121.18614	Asia/Manila	4462
+ibanesti		Ibăneşti		RO	27					46.76667	24.93333	Europe/Bucharest	4434
+		Iberia		PE	17					-11.40613	-69.49267	America/Lima	4386
+ibanesti		Ibăneşti		RO	07					48.06667	26.36667	Europe/Bucharest	4196
+		Ibarama		BR	23					-29.41944	-53.13472	America/Sao_Paulo	3732
+		Ibiquera		BR	05					-12.65111	-40.93361	America/Bahia	3725
+ibirapuita		Ibirapuitã		BR	23					-28.62472	-52.51139	America/Sao_Paulo	3723
+		Ibisikululwa		ZA	02					-30.41119	29.89194	Africa/Johannesburg	3554
+		Ibach		CH	SZ					47.01105	8.64538	Europe/Zurich	3500
+ibitiura de minas		Ibitiúra de Minas		BR	15					-22.06226	-46.43977	America/Sao_Paulo	3365
+ibicare		Ibicaré		BR	26					-27.09194	-51.365	America/Sao_Paulo	3269
+		Ibarac		ME	17					42.83611	20.16194	Europe/Podgorica	3135
+		Ibarra		PH	08					10.12472	124.88417	Asia/Manila	3065
+		Ibros		ES	51					38.02106	-3.50313	Europe/Madrid	3007
+ibtin		Ibṭīn		IL	04					32.7615	35.11402	Asia/Jerusalem	2835
+		Ibituruna		BR	15					-21.1525	-44.74778	America/Sao_Paulo	2698
+		Ibajay		PH	06					11.8199	122.162	Asia/Manila	2654
+		Ibos		FR	76					43.23339	0.00123	Europe/Paris	2643
+		Iboundji		GA	01					0.86985	9.5864	Africa/Libreville	2123
+		Ibarrilla		MX	11					21.18655	-101.6461	America/Mexico_City	2054
+		Ibiam		BR	26					-27.18139	-51.23694	America/Sao_Paulo	2008
+		Ibarra		MX	16					20.23021	-102.62335	America/Mexico_City	1799
+		Ibeas de Juarros		ES	55					42.33088	-3.53519	Europe/Madrid	1279
+iballe		Iballë		AL	49					42.1875	20.0025	Europe/Tirane	1129
+		Ibrianu		RO	16					44.77509	25.84375	Europe/Bucharest	1029
+ibanesti		Ibănești		RO	38					46.39482	27.62548	Europe/Bucharest	720
+		Ibahernando		ES	57					39.32538	-5.91833	Europe/Madrid	587
+		Ibdes		ES	52					41.21667	-1.83333	Europe/Madrid	550
+		Ibarrangelu		ES	59					43.39027	-2.63423	Europe/Madrid	541
+ibanesti-padure		Ibănești-Pădure		RO	27					46.75893	24.98676	Europe/Bucharest	492
+		Ibieca		ES	52					42.16079	-0.20855	Europe/Madrid	120
+		Ibrillos		ES	55					42.45431	-3.08238	Europe/Madrid	89
+ibriktepe		İbriktepe		TR	22					41.01037	26.50343	Europe/Istanbul	0
+ibrahim khan		Ibrāhīm Khān		AF	40					35.05352	69.25654	Asia/Kabul	0
+		Ibrat		UZ	03					40.55389	71.14667	Asia/Tashkent	0
+		Ibokun		NG	42					7.78737	4.72958	Africa/Lagos	0
+		Iboko		NG	53					6.40655	8.23329	Africa/Lagos	0
+		Ibagwa-Aka		NG	47					6.91854	7.39895	Africa/Lagos	0
+		Ibarra		ES	59					43.13127	-2.06487	Europe/Madrid	0
+		Iberia		PE	16					-5.66667	-74.15	America/Lima	0
+ibrahim al khalil		Ibrāhīm al Khalīl		IQ	08					37.13963	42.56995	Asia/Baghdad	0
+		Ibiaku Ntok Okpo		NG	21					5.30857	7.71106	Africa/Lagos	0
+		Ibithan		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.7335	86.23317	Asia/Kathmandu	0
+		Ibhang		NP	1	Ilam	इलाम	Koshi	कोशी	26.87523	87.75993	Asia/Kathmandu	0
+		Ibhang		NP	1	Ilam	इलाम	Koshi	कोशी	26.87744	87.74573	Asia/Kathmandu	0
+		Ibhang		NP	1	Ilam	इलाम	Koshi	कोशी	26.87749	87.75228	Asia/Kathmandu	0
+		Ibhek		NP	1	Ilam	इलाम	Koshi	कोशी	26.83728	87.80322	Asia/Kathmandu	0
+		Ibar		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.68527	82.17376	Asia/Kathmandu	0
+		Ibargand		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.67428	82.19197	Asia/Kathmandu	0
+		Iba		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.12027	85.35995	Asia/Kathmandu	0
+		Ibe		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.46615	87.21634	Asia/Kathmandu	0
+ibhan		Ībhāṅ		NP	1	Ilam	इलाम	Koshi	कोशी	26.87617	87.75194	Asia/Kathmandu	0
+ibargad		Ībargāḍ		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.6721	82.19393	Asia/Kathmandu	0
+ibha		Ĩbhā		NP	1			Koshi	कोशी	27.46547	87.2756	Asia/Kathmandu	0

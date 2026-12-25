@@ -1,0 +1,302 @@
+		Zeytinburnu		TR	34					40.99441	28.90417	Europe/Istanbul	280896
+		Zelenograd		RU	48					55.9825	37.18139	Europe/Moscow	215727
+		Zenica		BA	01					44.20169	17.90397	Europe/Sarajevo	164423
+		Zemun		RS	SE					44.8458	20.40116	Europe/Belgrade	155591
+		Zefta		EG	05					30.7142	31.24425	Africa/Cairo	111700
+		Zelenodolsk		RU	73					55.84376	48.51784	Europe/Moscow	99600
+		Zerakpur		IN	23					30.65622	76.82093	Asia/Kolkata	95553
+		Zelenogorsk		RU	91					56.10921	94.58698	Asia/Krasnoyarsk	71354
+		Zeist		NL	09					52.09	5.23333	Europe/Amsterdam	60949
+		Zehlendorf		DE	16					52.43333	13.25	Europe/Berlin	54328
+		Zepu		CN	13					38.18867	77.27075	Asia/Urumqi	51691
+		Zelenokumsk		RU	70					44.41044	43.88007	Europe/Moscow	41306
+ze doca		Zé Doca		BR	13					-3.27472	-45.65833	America/Fortaleza	40801
+		Zeghanghane		MA	02					35.15561	-3.00236	Africa/Casablanca	37154
+zentsujicho		Zentsujichó		JP	17					34.22699	133.77791	Asia/Tokyo	31631
+zegoua		Zégoua		ML	06					10.48804	-5.64943	Africa/Bamako	31593
+		Zernograd		RU	61					46.84862	40.31164	Europe/Moscow	29268
+		Zeitz		DE	14					51.04962	12.1369	Europe/Berlin	28328
+		Zeya		RU	05					53.73586	127.25598	Asia/Yakutsk	26999
+		Zevenaar		NL	03					51.93	6.07083	Europe/Amsterdam	26063
+		Zelino		MK	C3					41.98028	21.06417	Europe/Skopje	25422
+		Zee Kone		MM	17					16.94964	96.10227	Asia/Yangon	24948
+		Zeribet el Oued		DZ	19					34.68284	6.51109	Africa/Algiers	23187
+		Zekeriya		TR	34					41.19806	29.03028	Europe/Istanbul	22558
+		Zedelgem		BE	VLG					51.14236	3.1368	Europe/Brussels	21968
+		Zemoura		DZ	51					35.72251	0.75509	Africa/Algiers	21770
+		Zerbst		DE	14					51.9662	12.08517	Europe/Berlin	21124
+		Zelenchukskaya		RU	27					43.85495	41.59019	Europe/Moscow	21117
+		Zemst		BE	VLG					50.98318	4.46079	Europe/Brussels	21096
+		Zele		BE	VLG					51.06566	4.0403	Europe/Brussels	20236
+		Zestaponi		GE	66					42.10752	43.03291	Asia/Tbilisi	20183
+		Zeerust		ZA	10					-25.53695	26.07512	Africa/Johannesburg	19154
+		Zeewolde		NL	16					52.33	5.54167	Europe/Amsterdam	19022
+		Zemio		CF	05					5.03144	25.13614	Africa/Bangui	17829
+		Zeralda		DZ	01					36.71169	2.84244	Africa/Algiers	17563
+ze		Zé		BJ	09					6.78333	2.3	Africa/Porto-Novo	16903
+		Zeramedine		TN	16					35.57525	10.73456	Africa/Tunis	16806
+zeaglo		Zéaglo		CI	78					6.56297	-7.8172	Africa/Abidjan	15873
+		Zeulenroda-Triebes		DE	15					50.65033	11.98377	Europe/Berlin	15677
+		Zelenogradsk		RU	23					54.95893	20.47668	Europe/Kaliningrad	15644
+		Zengfu		CN	33					29.51066	106.98577	Asia/Shanghai	15527
+		Zelenogorsk		RU	66					60.19968	29.70183	Europe/Moscow	14958
+		Zehdenick		DE	11					52.97852	13.33165	Europe/Berlin	14809
+		Zephyrhills		US	FL					28.23362	-82.18119	America/New_York	14611
+		Zemamra		MA	06					32.62287	-8.70227	Africa/Casablanca	14500
+		Zehak		IR	04					30.894	61.6804	Asia/Tehran	14324
+		Zegban		CI	76					5.16369	-5.58882	Africa/Abidjan	13843
+		Zeulenroda		DE	15					50.65278	11.98377	Europe/Berlin	13763
+		Zelenodolsk		UA	04					47.55498	33.65905	Europe/Kyiv	12692
+		Zetland		AU	02					-33.90748	151.20857	Australia/Sydney	12622
+		Zeven		DE	06					53.29567	9.27562	Europe/Berlin	12607
+zeregbo		Zérégbo		CI	78					7.07081	-7.91012	Africa/Abidjan	12334
+		Zella-Mehlis		DE	15					50.65642	10.66046	Europe/Berlin	12157
+		Zevio		IT	20					45.37209	11.12929	Europe/Rome	12035
+		Zemetchino		RU	57					53.4973	42.61632	Europe/Moscow	11928
+		Zelzate		BE	VLG					51.18963	3.80777	Europe/Brussels	11901
+		Zetel		DE	06					53.41583	7.96775	Europe/Berlin	11684
+zejtun		Żejtun		MT	67					35.85547	14.53341	Europe/Malta	11549
+		Zellik		BE	VLG					50.88408	4.27325	Europe/Brussels	10874
+zega		Zéga		CI	96					6.50061	-6.42126	Africa/Abidjan	10404
+		Zeuthen		DE	11					52.34803	13.62174	Europe/Berlin	10084
+		Zefyri		GR	ESYE31					38.06647	23.71701	Europe/Athens	9901
+zeydabad		Zeydābād		IR	29					29.59995	55.53697	Asia/Tehran	9112
+		Zea		VE	14					8.37706	-71.78398	America/Caracas	8713
+zepce		Žepče		BA	01					44.42667	18.03778	Europe/Sarajevo	8502
+		Zell		DE	01					48.69235	8.06301	Europe/Berlin	8043
+zelow		Zelów		PL	74					51.46452	19.21972	Europe/Warsaw	8003
+zekrezinssou		Zékrézinssou		CI	81					7.07158	-4.28036	Africa/Abidjan	7952
+		Zell am See		AT	05					47.32306	12.79839	Europe/Vienna	7619
+		Zelenoborskiy		RU	49					66.845	32.36222	Europe/Moscow	7207
+		Zemer		IL	02					32.36488	35.03782	Asia/Jerusalem	7094
+zepreguhe		Zépréguhé		CI	96					6.90617	-6.3704	Africa/Abidjan	6963
+zehkalut		Zehkalūt		IR	29					27.79245	58.5876	Asia/Tehran	6835
+		Zempoala		MX	13					19.91511	-98.66853	America/Mexico_City	6798
+		Zermatt		CH	VS					46.01998	7.74863	Europe/Zurich	6629
+zeliezovce		Želiezovce		SK	04					48.05075	18.65421	Europe/Bratislava	6588
+zeriberi		Zéribéri		CI	76					5.38418	-5.44369	Africa/Abidjan	6493
+zeale		Zéalé		CI	78					6.98846	-8.16097	Africa/Abidjan	6491
+zelezny brod		Železný Brod		CZ	83					50.64274	15.25408	Europe/Prague	6442
+		Zellingen		DE	02					49.89737	9.81746	Europe/Berlin	6365
+		Zell im Wiesental		DE	01					47.70555	7.85248	Europe/Berlin	6206
+zel'va		Zel’va		BY	03					53.14931	24.81201	Europe/Minsk	6193
+		Zelo Buon Persico		IT	09					45.4117	9.43171	Europe/Rome	6140
+		Zeil		DE	02					50.00986	10.5947	Europe/Berlin	6016
+		Zephyrhills West		US	FL					28.23081	-82.20556	America/New_York	5865
+		Zeitlarn		DE	02					49.07848	12.11174	Europe/Berlin	5849
+		Zeithain		DE	13					51.33356	13.33809	Europe/Berlin	5839
+		Zero Branco		IT	20					45.59952	12.16381	Europe/Rome	5838
+zeljezno polje		Željezno Polje		BA	01					44.39875	17.94103	Europe/Sarajevo	5783
+		Zelenivka		UA	08					46.71717	32.65697	Europe/Kyiv	5775
+		Zelhem		NL	03					52.00667	6.34861	Europe/Amsterdam	5760
+		Zetea		RO	20					46.38333	25.36667	Europe/Bucharest	5670
+zebetin		Žebětín		CZ	78					49.20706	16.4879	Europe/Prague	5646
+		Zeeland		US	MI					42.81252	-86.01865	America/Detroit	5626
+		Zeelst		NL	06					51.42421	5.41566	Europe/Amsterdam	5280
+		Zephyrhills South		US	FL					28.21492	-82.18873	America/New_York	5276
+		Zelarino		IT	20					45.51508	12.2079	Europe/Rome	5260
+		Zelenogorskiy		RU	29					55.03333	87.0	Asia/Novokuznetsk	5249
+zemes		Zemeş		RO	04					46.58333	26.41667	Europe/Bucharest	5171
+		Zebrzydowice		PL	83					49.87793	18.61127	Europe/Warsaw	5046
+		Zebulon		US	NC					35.82432	-78.31472	America/New_York	4964
+		Zee Hpyu Kone		MM	10					25.99045	95.69677	Asia/Yangon	4960
+zebra		Zébra		CI	96					6.92126	-6.52948	Africa/Abidjan	4900
+		Zeeland		NL	06					51.6975	5.67639	Europe/Amsterdam	4750
+zemongokaha		Zémongokaha		CI	87					9.6465	-5.6198	Africa/Abidjan	4682
+		Zerarda		MA	03					33.97	-4.38	Africa/Casablanca	4573
+		Zey		TR	02					37.78653	38.24371	Europe/Istanbul	4535
+		Zey		TR	02					37.80789	38.2495	Europe/Istanbul	4535
+		Zeltweg		AT	06					47.18333	14.75	Europe/Vienna	4463
+zehuki		Zehūkī		IR	11					27.07671	57.06437	Asia/Tehran	4451
+		Zell		DE	08					50.02918	7.18232	Europe/Berlin	4402
+zevgolateio		Zevgolateió		GR	ESYE25					37.93333	22.8	Europe/Athens	4363
+		Zerqan		AL	41					41.50222	20.36056	Europe/Tirane	4111
+zelechow		Żelechów		PL	78					51.81051	21.89721	Europe/Warsaw	4087
+		Zell am Main		DE	02					49.81214	9.86962	Europe/Berlin	4035
+zegreboue		Zégréboué		CI	76					5.37348	-5.91773	Africa/Abidjan	4021
+		Zelenikovo		MK	C2					41.88381	21.58962	Europe/Skopje	4020
+zerniki		Żerniki		PL	72					51.12342	16.92016	Europe/Warsaw	3961
+zele		Zélé		CI	78					7.36715	-7.58429	Africa/Abidjan	3943
+		Zeebrugge		BE	VLG					51.32901	3.18188	Europe/Brussels	3865
+zeredoukou		Zérédoukou		CI	95					5.92746	-5.04637	Africa/Abidjan	3791
+		Zelienople		US	PA					40.79451	-80.13673	America/New_York	3709
+zebenou		Zébénou		CI	94					6.82131	-3.56757	Africa/Abidjan	3640
+zeyabar		Zeyābar		IR	08					37.4261	49.2459	Asia/Tehran	3603
+		Zepperen		BE	VLG					50.82139	5.24769	Europe/Brussels	3577
+		Zesgehuchten		NL	06					51.41667	5.55	Europe/Amsterdam	3460
+zego		Zégo		CI	95					6.14078	-5.19226	Africa/Abidjan	3452
+zeregouine		Zérégouiné		CI	78					7.56495	-7.96769	Africa/Abidjan	3422
+zernica		Żernica		PL	83					50.2477	18.61547	Europe/Warsaw	3400
+zehiri		Zéhiri		CI	95					6.02477	-5.2328	Africa/Abidjan	3360
+zelenec		Zeleneč		CZ	88					50.13362	14.6607	Europe/Prague	3197
+zeytindag		Zeytindağ		TR	35					38.96722	27.07222	Europe/Istanbul	3192
+zeo		Zéo		CI	78					7.12039	-7.46935	Africa/Abidjan	3160
+		Zebrzydowice		PL	83					50.1	18.5	Europe/Warsaw	3150
+		Zenzeli		RU	07					45.92407	47.04739	Europe/Astrakhan	3147
+		Zemlyansk		RU	86					51.9041	38.7334	Europe/Moscow	3111
+zelesso		Zélésso		CI	87					10.50427	-6.50188	Africa/Abidjan	3094
+zelezniki		Železniki		SI	F1					46.22482	14.17205	Europe/Ljubljana	3075
+		Zelenets		RU	34					61.88485	50.74892	Europe/Moscow	3040
+		Zetten		NL	03					51.92833	5.71389	Europe/Amsterdam	2985
+		Zell unter Aichelberg		DE	01					48.64882	9.57137	Europe/Berlin	2984
+		Zelem		BE	VLG					50.97739	5.10687	Europe/Brussels	2917
+		Zemmer		DE	08					49.9	6.7	Europe/Berlin	2900
+		Zembrzyce		PL	77					49.77517	19.6012	Europe/Warsaw	2900
+		Zellwood		US	FL					28.73111	-81.60118	America/New_York	2817
+		Zergbeu		CI	76					5.90092	-6.59468	Africa/Abidjan	2767
+		Zeytinliova		TR	45					38.99118	27.67635	Europe/Istanbul	2750
+zehra		Žehra		SK	03					48.9796	20.7917	Europe/Bratislava	2707
+zerifla		Zérifla		CI	96					7.67908	-5.99009	Africa/Abidjan	2614
+zelenyy bor		Zelënyy Bor		RU	91					53.62178	91.61528	Asia/Krasnoyarsk	2604
+		Zephyrhills North		US	FL					28.25172	-82.16557	America/New_York	2600
+zelenec		Zeleneč		SK	07					48.32897	17.59535	Europe/Bratislava	2559
+		Zell		AT	07					47.58333	12.15	Europe/Vienna	2551
+		Zegveld		NL	09					52.115	4.83611	Europe/Amsterdam	2348
+		Zeguetiela		CI	77					9.81189	-7.20922	Africa/Abidjan	2345
+zelistrzewo		Żelistrzewo		PL	82					54.6777	18.41738	Europe/Warsaw	2340
+		Zeltingen-Rachtig		DE	08					49.95	7.01667	Europe/Berlin	2321
+		Zeddam		NL	03					51.90333	6.25972	Europe/Amsterdam	2305
+		Zeilarn		DE	02					48.30003	12.8426	Europe/Berlin	2291
+		Zevenhuizen		NL	03					52.21816	5.97841	Europe/Amsterdam	2290
+		Zeiskam		DE	08					49.23278	8.24722	Europe/Berlin	2283
+		Zeveneken		BE	VLG					51.10781	3.89048	Europe/Brussels	2281
+zemianska olca		Zemianska Olča		SK	04					47.80808	17.86652	Europe/Bratislava	2281
+		Zelenoborsk		RU	32					61.47088	64.04344	Asia/Yekaterinburg	2252
+		Zeitlofs		DE	02					50.26189	9.67243	Europe/Berlin	2228
+		Zevenhoven		NL	11					52.18167	4.77917	Europe/Amsterdam	2200
+		Zelenogradskiy		RU	47					56.1	37.91667	Europe/Moscow	2155
+zebrak		Žebrák		CZ	88					49.87574	13.89735	Europe/Prague	2139
+zemne		Zemné		SK	04					47.9836	17.99492	Europe/Bratislava	2136
+zerkow		Żerków		PL	86					52.06877	17.56349	Europe/Warsaw	2127
+		Zemen		BG	49					42.47889	22.74917	Europe/Sofia	2107
+		Zeda Sakara		GE	66					42.1439	43.06559	Asia/Tbilisi	2099
+zerole		Zérolé		CI	78					7.74424	-7.31802	Africa/Abidjan	2089
+		Zelyony Gorod		RU	51					56.17833	44.0744	Europe/Moscow	2032
+		Zelena		UA	03					48.36385	26.73497	Europe/Kyiv	1980
+zemenefla		Zéménéfla		CI	96					6.64117	-5.83219	Africa/Abidjan	1952
+		Zell		CH	LU					47.13673	7.92495	Europe/Zurich	1943
+		Zebrzydowice		PL	77					49.89032	19.67291	Europe/Warsaw	1939
+		Zelenyy Hay		UA	03					48.2251	26.21241	Europe/Kyiv	1891
+		Zelenogorskoye		UA	11					45.01249	34.46848	Europe/Simferopol	1877
+		Zeillern		AT	03					48.13029	14.8076	Europe/Vienna	1865
+zelechovice nad drevnici		Želechovice nad Dřevnicí		CZ	90					49.21736	17.74477	Europe/Prague	1859
+		Zell im Fichtelgebirge		DE	02					50.13532	11.82266	Europe/Berlin	1857
+		Zebil		RO	37					44.946	28.76873	Europe/Bucharest	1853
+		Zerkegem		BE	VLG					51.16645	3.06994	Europe/Brussels	1791
+zendeh jan		Zendeh Jān		IR	42					35.25254	58.40565	Asia/Tehran	1786
+		Zeilberg		NL	06					51.45469	5.81878	Europe/Amsterdam	1775
+zebbug		Żebbuġ		MT	66					36.07187	14.23705	Europe/Malta	1770
+		Zevergem		BE	VLG					50.97931	3.69319	Europe/Brussels	1766
+		Zeigler		US	IL					37.89949	-89.05202	America/Chicago	1765
+		Zell am Ziller		AT	07					47.23333	11.88333	Europe/Vienna	1758
+zezra		Zézra		CI	96					7.69136	-6.50621	Africa/Abidjan	1755
+		Zefreh		IR	28					32.90393	52.28681	Asia/Tehran	1750
+zemianske kostolany		Zemianske Kostoľany		SK	06					48.68761	18.52677	Europe/Bratislava	1725
+		Zee Pin Wea		MM	17					17.08361	96.21991	Asia/Yangon	1719
+		Zemlianky		UA	05					48.1295	37.91331	Europe/Kyiv	1712
+		Zepponami		IT	07					42.52518	12.05411	Europe/Rome	1707
+		Zernien		DE	06					53.06845	10.88325	Europe/Berlin	1695
+		Zerf		DE	08					49.6	6.68333	Europe/Berlin	1683
+zemenefla		Zéménéfla		CI	96					6.54333	-5.78906	Africa/Abidjan	1681
+zelezna ruda		Železná Ruda		CZ	87					49.13743	13.2352	Europe/Prague	1580
+		Zegge		NL	06					51.55667	4.51806	Europe/Amsterdam	1575
+zeletava		Želetava		CZ	80					49.14187	15.673	Europe/Prague	1573
+		Zeccone		IT	09					45.25787	9.20115	Europe/Rome	1568
+		Zemunik Donji		HR	19					44.10667	15.38056	Europe/Zagreb	1557
+zedekan		Zédékan		CI	90					7.62877	-5.56916	Africa/Abidjan	1552
+		Zempoala		MX	21					20.0867	-97.9985	America/Mexico_City	1550
+zepo		Zépo		CI	92					8.11867	-3.21108	Africa/Abidjan	1541
+		Zell-Arzberg		AT	03					47.95191	14.79322	Europe/Vienna	1536
+zegocina		Żegocina		PL	77					49.81395	20.41964	Europe/Warsaw	1500
+zebowice		Zębowice		PL	79					50.7629	18.34434	Europe/Warsaw	1500
+		Zelenohirske		UA	17					47.87793	30.09844	Europe/Kyiv	1493
+zenivand		Zenīvand		IR	35					36.79539	53.32058	Asia/Tehran	1484
+zebizekou		Zébizékou		CI	95					6.34871	-5.94055	Africa/Abidjan	1449
+		Zerind		RO	02					46.61667	21.51667	Europe/Bucharest	1442
+		Zelo Surrigone		IT	09					45.38767	8.98504	Europe/Rome	1441
+zerniki wroclawskie		Żerniki Wrocławskie		PL	72					51.03308	17.05662	Europe/Warsaw	1427
+		Zegbao		CI	77					9.43271	-7.27227	Africa/Abidjan	1419
+		Zeytinbeli		TR	81					36.81219	35.74015	Europe/Istanbul	1398
+		Zekharya		IL	06					31.70927	34.94488	Asia/Jerusalem	1392
+		Zeyne		TR	32					36.4446	33.52902	Europe/Istanbul	1388
+		Zeri		IT	16					44.35375	9.76318	Europe/Rome	1382
+		Zeiselmauer		AT	03					48.32852	16.17565	Europe/Vienna	1376
+ze		Zé		CI	78					7.38654	-7.46917	Africa/Abidjan	1354
+		Zengjia		CN	32					32.61957	106.10118	Asia/Shanghai	1350
+		Zeppelinheim		DE	05					50.03538	8.61333	Europe/Berlin	1350
+		Zeytinli		TR	81					36.99333	35.13397	Europe/Istanbul	1336
+zedeguhe		Zédéguhé		CI	96					6.52028	-6.7775	Africa/Abidjan	1328
+zegata		Zégata		CI	96					6.97561	-5.58863	Africa/Abidjan	1317
+zezayo		Zézayo		CI	96					6.3656	-6.24437	Africa/Abidjan	1306
+zemaiciu naumiestis		Žemaičių Naumiestis		LT	58					55.35941	21.70364	Europe/Vilnius	1284
+zelesice		Želešice		CZ	78					49.11689	16.58137	Europe/Prague	1284
+zebenin		Zébénin		CI	77					9.31612	-7.32087	Africa/Abidjan	1274
+zelazkow		Żelazków		PL	86					51.85418	18.1743	Europe/Warsaw	1250
+		Zevenbergschen Hoek		NL	06					51.6725	4.67917	Europe/Amsterdam	1245
+		Zermeghedo		IT	20					45.47585	11.37438	Europe/Rome	1245
+		Zell an der Pram		AT	04					48.31625	13.62923	Europe/Vienna	1228
+		Zegerscappel		FR	32					50.88333	2.4	Europe/Paris	1228
+zeynabi		Zeynabī		IR	11					26.8845	55.9586	Asia/Tehran	1207
+zebegeny		Zebegény		HU	16					47.79977	18.911	Europe/Budapest	1204
+		Zequentic		MX	05					16.71694	-92.82667	America/Mexico_City	1201
+		Zetan		IL	02					31.97631	34.88868	Asia/Jerusalem	1191
+		Zenting		DE	02					48.79128	13.25968	Europe/Berlin	1179
+		Zegata-Gouro		CI	96					6.79198	-6.05655	Africa/Abidjan	1169
+		Zeanuri		ES	59					43.1	-2.75	Europe/Madrid	1163
+		Zemo-Barghebi		GE	02					42.56661	41.65418	Asia/Tbilisi	1159
+		Zebulon		US	GA					33.10235	-84.3427	America/New_York	1153
+zeliv		Želiv		CZ	80					49.52984	15.22181	Europe/Prague	1152
+zetrozon		Zétrozon		CI	78					7.04853	-7.16985	Africa/Abidjan	1149
+		Zellerndorf		AT	03					48.69657	15.95841	Europe/Vienna	1144
+		Zelenyi Hai		UA	16					46.94244	32.24178	Europe/Kyiv	1128
+		Zerfaliu		IT	14					39.96088	8.70971	Europe/Rome	1125
+zetrud-lumay		Zétrud-Lumay		BE	WAL					50.75715	4.88711	Europe/Brussels	1119
+		Zell-Markt		AT	03					47.95878	14.78318	Europe/Vienna	1119
+zeguere		Zéguéré		CI	87					9.84503	-6.01422	Africa/Abidjan	1112
+zereguhe		Zéréguhé		CI	96					6.43194	-6.54333	Africa/Abidjan	1110
+zelocotitlan		Zelocotitlán		MX	12					17.44774	-99.10773	America/Mexico_City	1109
+		Zemo Gulripshi		GE	02					42.94916	41.13684	Asia/Tbilisi	1106
+zeleznice		Železnice		CZ	82					50.47274	15.38459	Europe/Prague	1094
+		Zenson di Piave		IT	20					45.67971	12.48913	Europe/Rome	1086
+zede-n'drebo		Zédé-N'Drébo		CI	90					7.50895	-5.50808	Africa/Abidjan	1055
+		Zernez		CH	GR					46.69862	10.09268	Europe/Zurich	1053
+		Zemo Eshera		GE	02					43.0747	40.87855	Asia/Tbilisi	1052
+		Zetaquira		CO	36					5.28215	-73.16896	America/Bogota	1047
+zeravice		Žeravice		CZ	78					49.02288	17.23726	Europe/Prague	1043
+zemplinska siroka		Zemplínska Široká		SK	03					48.69252	21.97695	Europe/Bratislava	1043
+		Zeddiani		IT	14					39.98898	8.5958	Europe/Rome	1035
+zeitouo		Zéitouo		CI	78					6.6294	-8.3606	Africa/Abidjan	1034
+		Zena		US	NY					42.01676	-74.07625	America/New_York	1031
+zerzavatci		Zerzavatçı		TR	34					41.12811	29.15918	Europe/Istanbul	1028
+		Zernovoye		UA	11					45.32364	34.48099	Europe/Simferopol	1023
+		Zeme		IT	09					45.19686	8.66733	Europe/Rome	1023
+		Zelenikovo		MK	C2					41.87333	21.60306	Europe/Skopje	1005
+		Zencani		RO	20					46.927	25.33411	Europe/Bucharest	1001
+		Zernovoye		UA	11					45.28838	33.86414	Europe/Simferopol	944
+zerbolo		Zerbolò		IT	09					45.20676	9.01441	Europe/Rome	861
+		Zelene		UA	06					48.04745	24.74974	Europe/Kyiv	814
+		Zemlyanichnoye		UA	11					44.97444	34.83553	Europe/Simferopol	660
+		Zell am Moos		AT	04					47.9	13.31667	Europe/Vienna	631
+		Zederhaus		AT	05					47.1557	13.50576	Europe/Vienna	583
+zelechlinek		Żelechlinek		PL	74					51.71214	20.0346	Europe/Warsaw	474
+		Zettling		AT	06					46.9522	15.4342	Europe/Vienna	444
+		Zerbo		IT	09					45.11046	9.39606	Europe/Rome	435
+zetale		Žetale		SI	N6					46.27356	15.82658	Europe/Ljubljana	392
+		Zellberg		AT	07					47.23333	11.85	Europe/Vienna	383
+		Zerlach		AT	06					46.94593	15.65093	Europe/Vienna	361
+		Zelene		UA	11					44.59583	34.00921	Europe/Simferopol	280
+		Zeutschach		AT	06					47.06667	14.36667	Europe/Vienna	213
+		Zell am Pettenfirst		AT	04					48.08009	13.59936	Europe/Vienna	193
+		Zelbio		IT	09					45.90458	9.18054	Europe/Rome	181
+		Zeytinlik		TR	08					41.11812	41.85579	Europe/Istanbul	159
+		Zenevredo		IT	09					45.05391	9.32667	Europe/Rome	141
+		Zerba		IT	05					44.66551	9.28795	Europe/Rome	60
+zelmeni		Zelmeņi		LV	08					56.45167	23.35194	Europe/Riga	0
+		Zelenyi Pid		UA	08					46.67806	33.78288	Europe/Kyiv	0
+		Zelenikovo		BG	51					42.4	25.08333	Europe/Sofia	0
+zeytinbagi		Zeytinbağı		TR	16					40.39083	28.79639	Europe/Istanbul	0
+		Zerenda		KZ	03					52.90599	69.15593	Asia/Almaty	0
+		Zenza do Itombe		AO	05					-9.28726	14.21138	Africa/Luanda	0
+		Zerkten		MA	07					31.4447	-7.39224	Africa/Casablanca	0
+		Zejmen		AL	48					41.70778	19.68917	Europe/Tirane	0
+		Zepita		PE	21					-16.49719	-69.10324	America/Lima	0

@@ -1,0 +1,8 @@
+		Njeru		UG	C					0.44166	33.17917	Africa/Kampala	201484
+		Njombe		TZ	30					-9.34917	34.77167	Africa/Dar_es_Salaam	92537
+		Njoro		KE	39					-0.33024	35.94445	Africa/Nairobi	42173
+		Njala		SL	03					8.23231	-12.01558	Africa/Freetown	40000
+njombe		Njombé		CM	05					4.58056	9.66472	Africa/Douala	27130
+		Njinikom		CM	07					6.23333	10.28333	Africa/Douala	8247
+		Njurundabommen		SE	24					62.26339	17.38354	Europe/Stockholm	1959
+		Njivice		HR	12					45.15806	14.53861	Europe/Zagreb	1115

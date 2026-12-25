@@ -1,0 +1,3 @@
+dhankuta	धनकुटा	Dhankutā	धनकुटा	NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.98333	87.33333	Asia/Kathmandu	22084
+	धनुषा	Dhanusa	धनुषा	NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.72882	85.92628	Asia/Kathmandu	0
+	धनकुटा	Dhankuta	धनकुटा	NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.98333	87.33333	Asia/Kathmandu	0

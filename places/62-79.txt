@@ -1,0 +1,138 @@
+		Bydgoszcz		PL	73					53.1235	18.00762	Europe/Warsaw	330038
+		Bytom		PL	83					50.34802	18.93282	Europe/Warsaw	189186
+		Byasanagar		IN	21					20.95569	86.12643	Asia/Kolkata	56946
+		Byumba		RW	13					-1.5763	30.0675	Africa/Kigali	43134
+byadgi		Byādgi		IN	19					14.67325	75.4868	Asia/Kolkata	30014
+		Byaroza		BY	01					52.53129	24.9782	Europe/Minsk	27986
+		Bystrc		CZ	78					49.22645	16.5303	Europe/Prague	24655
+		Byblos		LB	05					34.12111	35.64806	Asia/Beirut	20784
+		Byndoor		IN	19					13.86667	74.63333	Asia/Kolkata	20323
+		Byford		AU	08					-32.22099	116.009	Australia/Perth	18878
+bytow		Bytów		PL	82					54.17057	17.49187	Europe/Warsaw	16724
+		Bykhov		BY	06					53.52131	30.23078	Europe/Minsk	16296
+		Byureghavan		AM	05					40.31335	44.59685	Asia/Yerevan	11819
+		Byarozawka		BY	03					53.72406	25.49709	Europe/Minsk	11800
+		Byram		US	MS					32.17932	-90.24537	America/Chicago	11509
+bytca		Bytča		SK	08					49.22404	18.55878	Europe/Bratislava	11491
+		Byelaazyorsk		BY	01					52.4731	25.1784	Europe/Minsk	10984
+		Bykovo		RU	47					55.63614	38.08027	Europe/Moscow	10700
+bystrzyca klodzka		Bystrzyca Kłodzka		PL	72					50.30179	16.64231	Europe/Warsaw	10375
+		Byala Slatina		BG	64					43.46667	23.93333	Europe/Sofia	10282
+bystrice nad pernstejnem		Bystřice nad Pernštejnem		CZ	80					49.52295	16.26147	Europe/Prague	8996
+		Bykovo		RU	84					49.76544	45.38742	Europe/Volgograd	8268
+bystrice pod hostynem		Bystřice pod Hostýnem		CZ	90					49.39924	17.67401	Europe/Prague	7911
+		Byakabanda		UG	C					-0.7425	31.40639	Africa/Kampala	7608
+		Byron Bay		AU	02					-28.64989	153.61246	Australia/Sydney	6330
+		Byron Center		US	MI					42.81225	-85.72281	America/Detroit	5822
+		Bylbasivka		UA	05					48.83929	37.50185	Europe/Kyiv	5807
+		Byron		US	MN					44.03274	-92.64546	America/Chicago	5328
+		Bychawa		PL	75					51.01608	22.53296	Europe/Warsaw	5297
+bystrice		Bystřice		CZ	85					49.63657	18.72038	Europe/Prague	5262
+		Byron		US	GA					32.65376	-83.75963	America/New_York	5105
+		Bykov		RU	64					47.31816	142.56565	Asia/Sakhalin	4672
+		Bystryy Istok		RU	04					52.37329	84.38596	Asia/Barnaul	4455
+bytosh'		Bytosh’		RU	10					53.81861	34.09116	Europe/Moscow	4425
+bytom odrzanski		Bytom Odrzański		PL	76					51.73062	15.82362	Europe/Warsaw	4408
+		Bytkiv		UA	06					48.63092	24.47118	Europe/Kyiv	4354
+		Byurakan		AM	01					40.33894	44.27275	Asia/Yerevan	4334
+		Byram		US	CT					41.00426	-73.65374	America/New_York	4146
+		Bystrom		US	CA					37.62076	-120.98577	America/Los_Angeles	4008
+bystrice		Bystřice		CZ	88					49.73213	14.6674	Europe/Prague	3993
+		Bystra		PL	83					49.76042	19.05973	Europe/Warsaw	3887
+		Bystrogorskiy		RU	61					48.20813	41.14097	Europe/Moscow	3859
+		Bystrany		SK	03					48.9487	20.75976	Europe/Bratislava	3729
+		Byczyna		PL	79					51.11387	18.21413	Europe/Warsaw	3665
+		Byron		US	IL					42.12697	-89.25566	America/Chicago	3648
+		ByWard Market		CA	08					45.4271	-75.69234	America/Toronto	3063
+		Byala Cherkva		BG	62					43.2	25.3	Europe/Sofia	3010
+		Bystra		PL	77					49.64796	19.77994	Europe/Warsaw	2900
+		Byrnes Mill		US	MO					38.43783	-90.58179	America/Chicago	2888
+		Bykivnia		UA	12					50.47292	30.67139	Europe/Kyiv	2700
+byahoml'		Byahoml’		BY	07					54.7316	28.0577	Europe/Minsk	2457
+		Byesville		US	OH					39.96979	-81.53651	America/New_York	2375
+		Byron		US	NY					43.07978	-78.0639	America/New_York	2369
+		Byala		BG	61					42.87426	27.88865	Europe/Sofia	2327
+		Bystrzyca		PL	72					50.96048	17.39702	Europe/Warsaw	2200
+		Bylym		RU	22					43.46286	43.04345	Europe/Moscow	2064
+		Bylas		US	AZ					33.13428	-110.12004	America/Phoenix	1962
+		Bykivka		UA	27					50.29285	27.98314	Europe/Kyiv	1911
+bystrany		Bystřany		CZ	89					50.62867	13.86419	Europe/Prague	1840
+		Bystryanka		RU	04					52.28611	85.82833	Asia/Barnaul	1838
+		Bynum		US	AL					33.61316	-85.96108	America/Chicago	1795
+		Byske		SE	23					64.95258	21.2058	Europe/Stockholm	1785
+		Byrlivka		UA	01					50.08402	32.07545	Europe/Kyiv	1730
+bystricany		Bystričany		SK	06					48.65967	18.51533	Europe/Bratislava	1724
+		Bykovo		RU	47					55.62075	38.0797	Europe/Moscow	1721
+bystre		Bystré		CZ	86					49.62846	16.34679	Europe/Prague	1681
+		Byauk Yoe		MM	17					16.78312	96.05259	Asia/Yangon	1674
+		Bystra		PL	77					49.66235	21.08628	Europe/Warsaw	1519
+bysice		Byšice		CZ	88					50.31044	14.61136	Europe/Prague	1450
+		Byram		GB	ENG					53.72394	-1.26128	Europe/London	1406
+		Byera Village		VC	01					13.25636	-61.11954	America/St_Vincent	1365
+		Bywong		AU	02					-35.16476	149.32892	Australia/Sydney	1287
+		Byfield		GB	ENG					52.17546	-1.24566	Europe/London	1277
+		Byron		US	CA					37.86715	-121.63801	America/Los_Angeles	1277
+		Byhalia		US	MS					34.87232	-89.69064	America/Chicago	1255
+		Byuravan		AM	02					40.01604	44.51889	Asia/Yerevan	1206
+		Bytnica		PL	76					52.15066	15.16946	Europe/Warsaw	1200
+		Byng		US	OK					34.8612	-96.66557	America/Chicago	1191
+		Bykhiv		UA	24					51.75361	25.28245	Europe/Kyiv	1172
+		Byers		US	CO					39.71137	-104.22774	America/Denver	1160
+byst		Býšť		CZ	86					50.13243	15.91116	Europe/Prague	1115
+		Bystrytsia		UA	25					48.46885	22.83313	Europe/Kyiv	1086
+bystrec		Bystřec		CZ	86					50.01168	16.619	Europe/Prague	1084
+		Bystrytsia		UA	06					48.45979	24.246	Europe/Kyiv	1016
+		Byrdstown		US	TN					36.57451	-85.12884	America/Chicago	814
+		Byrum		DK	19					57.25679	10.99738	Europe/Copenhagen	444
+byton		Bytoń		PL	73					52.55757	18.59522	Europe/Warsaw	436
+		Byshiv		UA	13					50.26611	29.88337	Europe/Kyiv	0
+bytyc		Bytyç		AL	47					42.31	20.20278	Europe/Tirane	0
+		Bygland		NO	42					58.8285	7.79616	Europe/Oslo	0
+		Byeonggok		KR	20					35.53064	127.68155	Asia/Seoul	0
+		Byangtar		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.89893	86.98398	Asia/Kathmandu	0
+		Byartes		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.75987	84.64138	Asia/Kathmandu	0
+		Bysuran		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03741	80.47576	Asia/Kathmandu	0
+		Byuryapani		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14042	80.312	Asia/Kathmandu	0
+		Byarthok		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.99402	84.92469	Asia/Kathmandu	0
+		Byadegaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64473	86.12711	Asia/Kathmandu	0
+		Byaregaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64429	86.12373	Asia/Kathmandu	0
+		Byas		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.92415	82.98724	Asia/Kathmandu	0
+		Byas Risi		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.99023	82.99125	Asia/Kathmandu	0
+		Byakharka		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.11471	84.60677	Asia/Kathmandu	0
+		Byapcha		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.81147	81.97533	Asia/Kathmandu	0
+		Byawasthi Nagar		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.59905	81.1495	Asia/Kathmandu	0
+		Byushah Katan		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.71957	80.73431	Asia/Kathmandu	0
+		Byureni		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.77465	81.13381	Asia/Kathmandu	0
+		Bywasaya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.5128	81.12667	Asia/Kathmandu	0
+		Byushah		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.73503	80.71471	Asia/Kathmandu	0
+		Byushah		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.7272	80.72273	Asia/Kathmandu	0
+		Byala		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.3041	81.70592	Asia/Kathmandu	0
+		Byangdhunga		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.66279	85.50584	Asia/Kathmandu	0
+		Byakta		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.17582	86.51449	Asia/Kathmandu	0
+		Byun		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.47923	85.31644	Asia/Kathmandu	0
+		Byatar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.51971	85.03533	Asia/Kathmandu	0
+		Byanchuk		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.31725	86.35751	Asia/Kathmandu	0
+		Byasi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4287	80.46962	Asia/Kathmandu	0
+		Byngkholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36236	82.51133	Asia/Kathmandu	0
+		Byauri		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.64673	83.2621	Asia/Kathmandu	0
+		Byasi		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53007	81.06499	Asia/Kathmandu	0
+		Byunara		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.57825	82.00718	Asia/Kathmandu	0
+		Byureni		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.55798	82.1054	Asia/Kathmandu	0
+		Byarejtol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.53021	86.91994	Asia/Kathmandu	0
+		Byarej		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.94945	85.45647	Asia/Kathmandu	0
+		Byase		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.78484	85.82675	Asia/Kathmandu	0
+		Byarsa		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.65926	85.89929	Asia/Kathmandu	0
+		Byarejtol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.51842	86.93507	Asia/Kathmandu	0
+		Byangtung		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96411	83.78396	Asia/Kathmandu	0
+		Byahagna		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.83692	84.32945	Asia/Kathmandu	0
+		Byahagna		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.83216	84.32976	Asia/Kathmandu	0
+		Byas Cave		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.97133	84.26883	Asia/Kathmandu	0
+		Byangri		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.88987	86.64767	Asia/Kathmandu	0
+		Byarekdanda		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.45422	81.17211	Asia/Kathmandu	0
+byandhunga		Byāṅḍhuṅgā		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.66033	85.50164	Asia/Kathmandu	0
+byase		Byā̃se		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.78274	85.82416	Asia/Kathmandu	0
+byantar		Byāṅṭār		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.89719	86.98284	Asia/Kathmandu	0
+byantun		Byāṅtuṅ		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96247	83.78244	Asia/Kathmandu	0
+		Byeollyang		KR	16					34.87479	127.45159	Asia/Seoul	0
+byankholagau		Byāṅkholāgāũ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36098	82.50915	Asia/Kathmandu	0
+byauran		Byaurān		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0357	80.47382	Asia/Kathmandu	0

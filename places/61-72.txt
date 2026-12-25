@@ -1,0 +1,1876 @@
+		Arequipa		PE	04					-16.39899	-71.53747	America/Lima	1195700
+		Arifwala		PK	04					30.29058	73.06574	Asia/Karachi	854462
+		Aracaju		BR	28					-10.91111	-37.07167	America/Maceio	664908
+		Arusha		TZ	26					-3.36667	36.68333	Africa/Dar_es_Salaam	617631
+		Ar Raqqah		SY	04					35.95283	39.00788	Asia/Damascus	531952
+arak		Arāk		IR	34					34.09493	49.69809	Asia/Tehran	503647
+ardabil		Ardabīl		IR	32					38.2498	48.2933	Asia/Tehran	410753
+		Arlington		US	TX					32.73569	-97.10807	America/Chicago	388125
+arkhangel'sk		Arkhangel’sk		RU	06					64.5461	40.55183	Europe/Moscow	349742
+		Armenia		CO	23					4.53656	-75.67263	America/Bogota	304314
+arhus		Århus		DK	18					56.15674	10.21076	Europe/Copenhagen	285273
+		Artux		CN	13					39.70842	76.17971	Asia/Shanghai	285000
+ar rayyan		Ar Rayyān		QA	06					25.29194	51.42444	Asia/Qatar	272465
+		Arrah		IN	34					25.55629	84.66335	Asia/Kolkata	261430
+		Arapiraca		BR	02					-9.7525	-36.66111	America/Maceio	243906
+		Arica		CL	16					-18.47552	-70.30058	America/Santiago	241653
+		Arakawa		JP	40					35.73825	139.78047	Asia/Tokyo	216900
+		Archway		GB	ENG					51.56733	-0.13415	Europe/London	215667
+		Arroyo Naranjo		CU	02					23.03811	-82.37703	America/Havana	210053
+aracatuba		Araçatuba		BR	27					-21.20889	-50.43278	America/Sao_Paulo	208415
+		Arlington		US	VA					38.88101	-77.10428	America/New_York	207627
+		Arba Minch		ET	56					6.03333	37.55	Africa/Addis_Ababa	201000
+		Armavir		RU	38					44.99849	41.11472	Europe/Moscow	199548
+arish		Arīsh		EG	27					31.13159	33.79844	Africa/Cairo	199243
+arnavutkoey		Arnavutköy		TR	34					41.18355	28.7402	Europe/Istanbul	198165
+araguaina		Araguaína		BR	31					-7.19111	-48.20722	America/Araguaina	183024
+		Araure		VE	18					9.58144	-69.23851	America/Caracas	181820
+		Arad		RO	02					46.18333	21.31667	Europe/Bucharest	169065
+		Araraquara		BR	27					-21.79444	-48.17556	America/Sao_Paulo	168468
+		Arnhem		NL	03					51.98	5.91111	Europe/Amsterdam	162424
+araucaria		Araucária		BR	18					-25.59306	-49.41028	America/Sao_Paulo	162247
+		Arif Wala		PK	02					26.32478	66.29587	Asia/Karachi	157063
+ar ramtha		Ar Ramthā		JO	18					32.55873	36.00816	Asia/Amman	155693
+arabi		Ārabī		ET	52					9.96278	42.49278	Africa/Addis_Ababa	148933
+		Arganzuela		ES	29					40.40021	-3.69618	Europe/Madrid	148797
+		Arar		SA	15					30.97531	41.03808	Asia/Riyadh	148540
+		Araruama		BR	21					-22.87278	-42.34306	America/Sao_Paulo	137906
+		Araras		BR	27					-22.35694	-47.38417	America/Sao_Paulo	135744
+		Arcahaie		HT	11					18.77019	-72.51226	America/Port-au-Prince	130306
+		Aral		CN	13					40.54184	81.26566	Asia/Shanghai	126259
+		Arapongas		BR	18					-23.41944	-51.42444	America/Sao_Paulo	124838
+		Arabkir		AM	11					40.20624	44.50365	Asia/Yerevan	119300
+araxa		Araxá		BR	15					-19.59333	-46.94056	America/Sao_Paulo	118786
+		Araguari		BR	15					-18.64722	-48.18722	America/Sao_Paulo	117808
+ar rifa'		Ar Rifā‘		BH	17					26.13	50.555	Asia/Bahrain	115495
+		Arvada		US	CO					39.80276	-105.08748	America/Denver	115368
+		Aryanah		TN	38					36.86012	10.19337	Africa/Tunis	114486
+		Arsuz		TR	31					36.41305	35.89033	Europe/Istanbul	109550
+		Arzamas		RU	51					55.39563	43.8381	Europe/Moscow	109479
+		Arlit		NE	01					18.73694	7.38528	Africa/Niamey	106448
+		Arjawinangun		ID	30					-6.64528	108.41028	Asia/Jakarta	105845
+		Artur Alvim		BR	27					-23.54015	-46.48581	America/Sao_Paulo	104864
+artem		Artëm		RU	59					43.35757	132.19137	Asia/Vladivostok	102300
+		Argenteuil		FR	11					48.94788	2.24744	Europe/Paris	101475
+		Arezzo		IT	16					43.46276	11.88068	Europe/Rome	100734
+		Arsi Negele		ET	51					7.3547	38.67465	Africa/Addis_Ababa	98100
+		Ariquemes		BR	24					-9.91333	-63.04083	America/Porto_Velho	96833
+		Aracruz		BR	08					-19.82028	-40.27333	America/Sao_Paulo	94765
+		Arden-Arcade		US	CA					38.6025	-121.37854	America/Los_Angeles	92186
+aruja		Arujá		BR	27					-23.39611	-46.32083	America/Sao_Paulo	91157
+		Araripina		BR	30					-7.57611	-40.49833	America/Recife	90504
+		Aricanduva		BR	27					-23.57381	-46.51561	America/Sao_Paulo	89574
+		Arayat		PH	03					15.1505	120.7697	Asia/Manila	87987
+		Arecibo		PR	013					18.47245	-66.71573	America/Puerto_Rico	87754
+		Aruppukkottai		IN	25					9.5096	78.09588	Asia/Kolkata	87722
+		Ar Rumaylah		AE	02					25.40338	55.4334	Asia/Dubai	86000
+		Arauca		CO	03					7.08471	-70.75908	America/Bogota	85585
+areka		Āreka		ET	56					7.06667	37.7	Africa/Addis_Ababa	84500
+		Arcoverde		BR	30					-8.41889	-37.05389	America/Recife	82487
+		Ar Rass		SA	08					25.86944	43.4973	Asia/Riyadh	81728
+		Arakkonam		IN	25					13.08449	79.67053	Asia/Kolkata	79080
+araria		Arāria		IN	34					26.14934	87.51323	Asia/Kolkata	79021
+		Armant		EG	23					25.61988	32.54305	Africa/Cairo	78695
+		Arona		ES	53					28.09962	-16.68102	Atlantic/Canary	78614
+arraijan		Arraiján		PA	13					8.9398	-79.64038	America/Panama	76815
+		Arlington Heights		US	IL					42.08836	-87.98063	America/Chicago	75926
+		Arnsberg		DE	07					51.38333	8.08333	Europe/Berlin	74879
+		Aramoko-Ekiti		NG	54					7.70483	5.04054	Africa/Lagos	74491
+		Arua		UG	N					3.02013	30.91105	Africa/Kampala	72400
+ararangua		Araranguá		BR	26					-28.93575	-49.49538	America/Sao_Paulo	71922
+		Artemisa		CU	AR					22.81366	-82.75814	America/Havana	68073
+ardesen		Ardeşen		TR	53					41.19064	40.97935	Europe/Istanbul	67965
+		Arenella		IT	04					40.85734	14.2228	Europe/Rome	67634
+aran bidgol		Ārān Bīdgol		IR	28					34.05751	51.48291	Asia/Tehran	65404
+		Arni		IN	25					12.66771	79.28529	Asia/Kolkata	63671
+		Arrecife		ES	53					28.96302	-13.54769	Atlantic/Canary	61351
+arambagh		Arāmbāgh		IN	28					22.88333	87.78333	Asia/Kolkata	60639
+		Ara Damansara		MY	12					3.11898	101.58656	Asia/Kuala_Lumpur	60000
+ardakan		Ardakān		IR	40					32.31001	54.01747	Asia/Tehran	58834
+arsen'yev		Arsen’yev		RU	59					44.15695	133.27331	Asia/Vladivostok	58700
+		Arcadia		US	CA					34.13973	-118.03534	America/Los_Angeles	58408
+		Arzew		DZ	09					35.85048	-0.318	Africa/Algiers	58162
+ar rumaythiyah		Ar Rumaythīyah		KW	08					29.31167	48.07417	Asia/Kuwait	58135
+		Arcot		IN	25					12.90569	79.31897	Asia/Kolkata	55955
+		Artur Nogueira		BR	27					-22.57306	-47.1725	America/Sao_Paulo	55340
+		Aranjuez		ES	29					40.03108	-3.60246	Europe/Madrid	54055
+		Arao		JP	21					32.97888	130.44572	Asia/Tokyo	53675
+		Arles		FR	93					43.67681	4.63031	Europe/Paris	53431
+		Arsikere		IN	19					13.31446	76.25704	Asia/Kolkata	53216
+		Ar Rastan		SY	11					34.92667	36.73241	Asia/Damascus	53152
+		Arandas		MX	14					20.70551	-102.34514	America/Mexico_City	52175
+		Ar Riqqah		KW	04					29.14583	48.09472	Asia/Kuwait	52068
+		Arwal		IN	34					25.24281	84.66571	Asia/Kolkata	51849
+		Arganda		ES	29					40.30076	-3.43722	Europe/Madrid	51489
+		Arjona		CO	35					10.25444	-75.34389	America/Bogota	50405
+		Arashiyama		JP	22					35.01481	135.67755	Asia/Tokyo	50000
+		Araci		BR	05					-11.33333	-38.96667	America/Bahia	48294
+		Ar Rumaythah		IQ	03					31.52845	45.20377	Asia/Baghdad	47248
+		Arras		FR	32					50.29301	2.78186	Europe/Paris	47052
+		Aribinda		BF	12					14.22963	-0.86537	Africa/Ouagadougou	45818
+		Argungu		NG	40					12.74482	4.52514	Africa/Lagos	45584
+		Aru		CD	17					2.86218	30.84138	Africa/Lubumbashi	45516
+ar rahmaniyah		Ar Raḩmānīyah		EG	03					31.10483	30.64135	Africa/Cairo	44482
+		Aracati		BR	06					-4.56167	-37.76972	America/Fortaleza	44293
+		Arcella		IT	20					45.42178	11.88755	Europe/Rome	44000
+		Artigas		UY	01					-30.40431	-56.46926	America/Montevideo	43897
+		Arcos		BR	15					-20.28194	-45.53944	America/Sao_Paulo	43653
+		Arlington		US	MA					42.41537	-71.15644	America/New_York	42844
+arvi		Ārvi		IN	16					20.99585	78.22914	Asia/Kolkata	42822
+armacao dos buzios		Armação dos Búzios		BR	21					-22.74694	-41.88167	America/Sao_Paulo	42442
+		Arkalyk		KZ	13					50.25031	66.90384	Asia/Qostanay	42000
+		Aracataca		CO	38					10.59181	-74.18983	America/Bogota	41872
+arantangi		Arantāngi		IN	25					10.17235	78.99118	Asia/Kolkata	40814
+		Ara-dong		KR	01					33.46889	126.5275	Asia/Seoul	40448
+		Arawa		PG	07					-6.22977	155.56598	Pacific/Bougainville	40266
+		Araquari		BR	26					-26.37	-48.72222	America/Sao_Paulo	39524
+		Aroor		IN	13					9.8694	76.30498	Asia/Kolkata	39214
+		Araioses		BR	13					-2.89	-41.90306	America/Fortaleza	39052
+ar rashidiyah		Ar Rāshidīyah		AE	03					25.22499	55.38947	Asia/Dubai	38425
+		Arnold		GB	ENG					53.0	-1.13333	Europe/London	37873
+		Arrah		CI	94					6.67342	-3.96938	Africa/Abidjan	37432
+aracuai		Araçuaí		BR	15					-16.84972	-42.07028	America/Sao_Paulo	36712
+		Arris		DZ	03					35.25881	6.34706	Africa/Algiers	36641
+		Ar Rahad		SD	56					12.71667	30.65	Africa/Khartoum	36518
+ar rabiyah		Ar Rābiyah		KW	02					29.295	47.93306	Asia/Kuwait	36447
+		Arys		KZ	10					42.43015	68.8087	Asia/Almaty	36285
+		Arucas		ES	53					28.11983	-15.52325	Atlantic/Canary	36259
+		Aroa		VE	22					10.43949	-68.89496	America/Caracas	35508
+		Arima		TT	01					10.63737	-61.28228	America/Port_of_Spain	35000
+		Arzano		IT	04					40.90959	14.26519	Europe/Rome	34933
+		Arshyntseve		UA	11					45.30109	36.42687	Europe/Simferopol	34500
+argyroupoli		Argyroúpoli		GR	ESYE31					37.90594	23.75035	Europe/Athens	34097
+		Aragua de Barcelona		VE	02					9.45588	-64.82928	America/Caracas	34048
+		Arcola East		CA	11					50.43308	-104.53601	America/Regina	33725
+artemovskiy		Artëmovskiy		RU	71					57.35422	61.87121	Asia/Yekaterinburg	33700
+aracoiaba da serra		Araçoiaba da Serra		BR	27					-23.50528	-47.61417	America/Sao_Paulo	33656
+		Araguatins		BR	31					-5.65084	-48.11119	America/Araguaina	33205
+		Aranda de Duero		ES	55					41.67041	-3.6892	Europe/Madrid	33187
+		Aral		KZ	14					46.80174	61.66312	Asia/Qyzylorda	33017
+		Arraial do Cabo		BR	21					-22.96611	-42.02778	America/Sao_Paulo	32794
+		Arfoud		MA	08					31.4353	-4.23258	Africa/Casablanca	31971
+		Arroyomolinos		ES	29					40.26951	-3.91946	Europe/Madrid	31396
+ar-rawdah		Ar-Rawḍah		EG	20					31.32336	31.76122	Africa/Cairo	31240
+		Arcos de la Frontera		ES	51					36.75075	-5.81056	Europe/Madrid	31210
+		Arendal		NO	42					58.46151	8.77253	Europe/Oslo	30916
+		Arrecifes		AR	01					-34.06306	-60.10261	America/Argentina/Buenos_Aires	30397
+		Arrentela		PT	19					38.625	-9.10151	Europe/Lisbon	30156
+		Arivonimamo		MG	13					-19.01667	47.18333	Indian/Antananarivo	29997
+		Arari		BR	13					-3.45361	-44.78	America/Fortaleza	29932
+arakli		Araklı		TR	61					40.93854	40.05842	Europe/Istanbul	29917
+		Aringay		PH	01					16.394	120.3545	Asia/Manila	29825
+ariyankuppam		Ariyānkuppam		IN	22					11.89532	79.80709	Asia/Kolkata	29808
+		Arteixo		ES	58					43.30482	-8.50749	Europe/Madrid	29762
+		Armavir		AM	03					40.15553	44.0388	Asia/Yerevan	29700
+arangaon		Ārangaon		IN	16					19.02681	74.71487	Asia/Kolkata	29591
+		Arad		IL	01					31.25882	35.21282	Asia/Jerusalem	29504
+		Arvayheer		MN	15					46.26389	102.775	Asia/Ulaanbaatar	29420
+ariyalur		Ariyalūr		IN	25					11.13849	79.07556	Asia/Kolkata	29144
+		Arapoti		BR	18					-24.15778	-49.82667	America/Sao_Paulo	28300
+		Argun		RU	12					43.29289	45.86691	Europe/Moscow	28100
+aron		Āron		IN	35					24.38109	77.41739	Asia/Kolkata	28010
+		Arai		JP	29					37.00059	138.2259	Asia/Tokyo	27481
+		Aravaca		ES	29					40.45772	-3.78282	Europe/Madrid	27445
+		Arumuganeri		IN	25					8.5688	78.09091	Asia/Kolkata	27266
+		Ar Rudayyif		TN	30					34.3827	8.15549	Africa/Tunis	26976
+		Arida		JP	43					34.08089	135.11905	Asia/Tokyo	26755
+armentieres		Armentières		FR	32					50.68568	2.88214	Europe/Paris	26646
+ariguani		Ariguaní		CO	10					10.25	-74.0	America/Bogota	26246
+		Arlon		BE	WAL					49.68333	5.81667	Europe/Brussels	26179
+		Areraj		IN	34					26.5503	84.6801	Asia/Kolkata	26014
+		Arenillas		EC	08					-3.55399	-80.06682	America/Guayaquil	26000
+		Artvin		TR	08					41.18161	41.82172	Europe/Istanbul	25841
+		Arnstadt		DE	15					50.84048	10.95198	Europe/Berlin	25678
+		Aracoiaba		BR	06					-4.37111	-38.81417	America/Fortaleza	25553
+		Arame		BR	13					-4.88583	-46.005	America/Fortaleza	25517
+		Arcos		ES	29					40.42122	-3.61759	Europe/Madrid	25354
+		Arizona		HN	01					15.63333	-87.31667	America/Tegucigalpa	25320
+		Ardmore		US	OK					34.17426	-97.14363	America/Chicago	25176
+		Ar Ruways		AE	01					24.11028	52.73056	Asia/Dubai	25000
+argueelles		Argüelles		ES	29					40.42821	-3.71785	Europe/Madrid	24997
+ar ram wa dahiyat al barid		Ar Rām wa Ḑāḩiyat al Barīd		PS	WE					31.84945	35.2342	Asia/Hebron	24838
+		Arauco		CL	06					-37.2463	-73.31752	America/Santiago	24659
+		Arriaga		MX	05					16.23557	-93.89972	America/Mexico_City	24447
+		Armyansk		UA	11					46.10919	33.69206	Europe/Simferopol	24442
+arangelovac		Aranđelovac		RS	SE					44.30694	20.56	Europe/Belgrade	24309
+ar riyad		Ar Riyāḑ		EG	21					31.24193	30.94504	Africa/Cairo	24254
+		Arapiles		ES	29					40.4344	-3.70803	Europe/Madrid	24190
+		Areia Branca		BR	22					-4.95611	-37.13694	America/Fortaleza	24093
+		Arhribs		DZ	14					36.79361	4.31158	Africa/Algiers	23958
+		Araya		VE	19					10.57998	-64.25548	America/Caracas	23693
+		Arbroath		GB	SCT					56.56317	-2.58736	Europe/London	23640
+		Arnold		US	MD					39.03206	-76.50274	America/New_York	23106
+		Arerti		ET	45					13.95	40.66667	Africa/Addis_Ababa	23000
+		Ara Ali		ET	51					5.96667	41.03333	Africa/Addis_Ababa	23000
+aradippou		Aradíppou		CY	03					34.94779	33.58813	Asia/Nicosia	22934
+		Ardahan		TR	86					41.10871	42.70222	Europe/Istanbul	22927
+		Arcos de Valdevez		PT	20					41.84668	-8.41905	Europe/Lisbon	22847
+		Aramboli		IN	25					8.24962	77.52161	Asia/Kolkata	22846
+		Artashat		AM	02					39.95484	44.54874	Asia/Yerevan	22800
+aripuana		Aripuanã		BR	14					-10.17647	-59.44913	America/Cuiaba	22714
+		Areia		BR	17					-6.96333	-35.69167	America/Fortaleza	22633
+		Ariyallur		IN	13					11.08328	75.84904	Asia/Kolkata	22558
+ar rutbah		Ar Ruţbah		IQ	01					33.03718	40.28586	Asia/Baghdad	22370
+argos		Árgos		GR	ESYE25					37.63333	22.73333	Europe/Athens	22209
+aracariguama		Araçariguama		BR	27					-23.43861	-47.06139	America/Sao_Paulo	22168
+arrasate / mondragon		Arrasate / Mondragón		ES	59					43.06441	-2.48977	Europe/Madrid	22019
+		Arroio do Meio		BR	23					-29.40111	-51.945	America/Sao_Paulo	21958
+artemida		Artémida		GR	ESYE31					37.96727	23.99684	Europe/Athens	21924
+arta		Árta		GR	ESYE21					39.16014	20.98561	Europe/Athens	21895
+		Armilla		ES	51					37.14386	-3.62534	Europe/Madrid	21380
+		Arnold		US	MO					38.43283	-90.37762	America/Chicago	21357
+		Armidale		AU	02					-30.50123	151.66553	Australia/Sydney	21312
+		Arzignano		IT	20					45.52027	11.33446	Europe/Rome	21247
+		Areeiro		PT	14					38.741	-9.138	Europe/Lisbon	21160
+		Arouca		PT	02					40.93057	-8.24488	Europe/Lisbon	21146
+		Arvin		US	CA					35.20913	-118.82843	America/Los_Angeles	20876
+		Ar Rayna		IL	03					32.7222	35.3156	Asia/Jerusalem	20653
+		Arroyo Seco		AR	21					-33.15365	-60.51168	America/Argentina/Cordoba	20620
+		Ariel		IL	WE					32.1065	35.18449	Asia/Jerusalem	20540
+		Arbutus		US	MD					39.25455	-76.69997	America/New_York	20483
+aragarcas		Aragarças		BR	29					-15.8975	-52.25083	America/Sao_Paulo	20273
+		Aranyaprathet		TH	80					13.69276	102.50128	Asia/Bangkok	20236
+		Arewusitang		CN	13					43.79773	81.52435	Asia/Shanghai	19986
+aracoiaba		Araçoiaba		BR	30					-7.79028	-35.09083	America/Recife	19936
+		Arun Amarin		TH	40					13.76693	100.48258	Asia/Bangkok	19882
+		Araripe		BR	06					-7.21337	-40.137	America/Fortaleza	19783
+		Arroyito		AR	05					-31.41917	-63.05084	America/Argentina/Cordoba	19577
+		Arese		IT	09					45.55048	9.07741	Europe/Rome	19138
+		Arang		IN	37					21.19639	81.96912	Asia/Kolkata	19091
+		Arita		JP	33					33.18333	129.9	Asia/Tokyo	19010
+		Arlington		US	WA					48.19871	-122.12514	America/Los_Angeles	18949
+		Aroeiras		BR	17					-7.54528	-35.7075	America/Fortaleza	18705
+		Arcelia		MX	12					18.31765	-100.28201	America/Mexico_City	18685
+art khwajah		Ārt Khwājah		AF	26					37.08571	69.47958	Asia/Kabul	18623
+		Ardon		RU	68					43.17888	44.29464	Europe/Moscow	18313
+		Argentan		FR	28					48.74441	-0.02023	Europe/Paris	18230
+		Archena		ES	31					38.11631	-1.30043	Europe/Madrid	18202
+		Artik		AM	07					40.61918	43.97207	Asia/Yerevan	18145
+		Arroyo Grande		US	CA					35.11859	-120.59073	America/Los_Angeles	18108
+		Areia Branca		BR	28					-10.75778	-37.31528	America/Maceio	18081
+		Arukutti		IN	13					9.86667	76.35	Asia/Kolkata	17944
+		Arix		CN	13					36.75541	81.60765	Asia/Urumqi	17941
+		Arele		CN	13					36.81295	81.66687	Asia/Shanghai	17941
+		Arcata		US	CA					40.86652	-124.08284	America/Los_Angeles	17843
+		Arheilgen		DE	05					49.9128	8.65695	Europe/Berlin	17819
+		Arroyo de la Miel		ES	51					36.59917	-4.53505	Europe/Madrid	17763
+		Arpino		IT	04					40.88882	14.32015	Europe/Rome	17760
+arsanjan		Arsanjān		IR	07					29.9124	53.3085	Asia/Tehran	17706
+		Ararat		AM	02					39.85494	44.6947	Asia/Yerevan	17598
+		Arroio Grande		BR	23					-32.2375	-53.08694	America/Sao_Paulo	17558
+		Ariccia		IT	07					41.72063	12.6723	Europe/Rome	17487
+		Arbatache		DZ	40					36.63773	3.37127	Africa/Algiers	17481
+		Arta		DJ	08					11.52639	42.85194	Africa/Djibouti	17477
+		Arele		CN	13					38.38008	77.31324	Asia/Shanghai	17398
+		Arcueil		FR	11					48.79993	2.33256	Europe/Paris	17308
+		Arinos		BR	15					-15.91694	-46.10556	America/Sao_Paulo	17272
+		Arsk		RU	73					56.09254	49.87819	Europe/Moscow	17243
+		Araruna		BR	17					-6.55833	-35.74167	America/Fortaleza	17189
+		Ardea		IT	07					41.60742	12.54158	Europe/Rome	17078
+		Arai		JP	37					34.68333	137.56667	Asia/Tokyo	16975
+		Artesia		US	CA					33.86585	-118.08312	America/Los_Angeles	16961
+arkalgud		Arkalgūd		IN	19					12.76171	76.06035	Asia/Kolkata	16810
+arsta		Årsta		SE	26					59.2978	18.0514	Europe/Stockholm	16807
+		Arcore		IT	09					45.62675	9.32454	Europe/Rome	16690
+aracagi		Araçagi		BR	17					-6.85306	-35.38111	America/Fortaleza	16646
+		Ario de Rosales		MX	16					19.2083	-101.70904	America/Mexico_City	16595
+arfa moussaia		Arfa Moussaïa		GN	F					10.76667	-11.36667	Africa/Conakry	16561
+		Armdale		CA	07					44.63593	-63.62636	America/Halifax	16502
+		Arumanai		IN	25					8.36696	77.24333	Asia/Kolkata	16283
+		Arhavi		TR	08					41.35121	41.30456	Europe/Istanbul	16217
+ar radisiyah qibli		Ar Radīsīyah Qiblī		EG	02					24.90652	32.88563	Africa/Cairo	16190
+		Arsin		TR	61					40.95271	39.92674	Europe/Istanbul	16148
+ardestan		Ardestān		IR	28					33.37939	52.36981	Asia/Tehran	16058
+		Arzgir		RU	70					45.37411	44.2198	Europe/Moscow	15838
+		Arenys de Mar		ES	56					41.5819	2.54936	Europe/Madrid	15307
+		Arbutus Ridge		CA	02					49.24966	-123.16934	America/Vancouver	15295
+		Aramil		RU	71					56.6977	60.8369	Asia/Yekaterinburg	15237
+ar rayayinah		Ar Rayāyinah		LY	80					32.02684	12.35643	Africa/Tripoli	15031
+		Armenia		SV	13					13.74361	-89.49889	America/El_Salvador	14997
+arriana		Arrianá		GR	ESYE11					41.08131	25.69494	Europe/Athens	14905
+		Araputanga		BR	14					-15.47111	-58.35306	America/Cuiaba	14854
+		Armagh		GB	NIR					54.35	-6.66667	Europe/London	14801
+ardakan		Ārdaḵān		IR	07					30.25961	51.98491	Asia/Tehran	14633
+		Arbon		CH	TG					47.51667	9.43333	Europe/Zurich	14631
+aristobulo del valle		Aristóbulo del Valle		AR	14					-27.09571	-54.89344	America/Argentina/Cordoba	14608
+		Areosa		PT	17					41.18146	-8.58777	Europe/Lisbon	14500
+		Arnedo		ES	27					42.228	-2.10083	Europe/Madrid	14457
+		Arkadak		RU	67					51.93752	43.50404	Europe/Saratov	14392
+		Artsyz		UA	17					45.98526	29.43286	Europe/Kyiv	14355
+		Arcozelo		PT	17					41.06187	-8.63192	Europe/Lisbon	14352
+		Arroio dos Ratos		BR	23					-30.07722	-51.72917	America/Sao_Paulo	14177
+		Arverne		US	NY					40.59122	-73.79597	America/New_York	14120
+		Araruna		BR	18					-23.93167	-52.49639	America/Sao_Paulo	14000
+		Arvika		SE	22					59.65528	12.58518	Europe/Stockholm	13926
+		Areado		BR	15					-21.35861	-46.14556	America/Sao_Paulo	13881
+		Arauco		AR	12					-28.58071	-66.7925	America/Argentina/La_Rioja	13720
+		Arti		RU	71					56.41962	58.53911	Asia/Yekaterinburg	13564
+ara		Arā		IN	38					23.76041	85.5415	Asia/Kolkata	13547
+		Ar Rommani		MA	04					33.52838	-6.60348	Africa/Casablanca	13428
+		Armadale		AU	08					-32.14607	116.0093	Australia/Perth	13415
+		Arroio do Tigre		BR	23					-29.33278	-53.09333	America/Sao_Paulo	13413
+		Arklow		IE	L					52.79443	-6.14958	Europe/Dublin	13399
+ares		Arês		BR	22					-6.19444	-35.16028	America/Fortaleza	13251
+		Aracatu		BR	05					-14.4275	-41.46194	America/Bahia	13045
+		Arrochar		US	NY					40.59844	-74.07264	America/New_York	13010
+		Ar Rams		AE	05					25.87658	56.01862	Asia/Dubai	13000
+		Arona		IT	12					45.7589	8.55715	Europe/Rome	12970
+		Armthorpe		GB	ENG					53.53518	-1.05341	Europe/London	12911
+aratoko		Aratokō		JP	44					38.18444	140.09306	Asia/Tokyo	12890
+arachinovo		Арачиново		MK	01					42.02679	21.56276	Europe/Skopje	12800
+		Arnouville		FR	11					48.98333	2.41667	Europe/Paris	12783
+		Armadale		GB	SCT					55.88333	-3.7	Europe/London	12720
+		Aroma		SD	52					15.81667	36.13333	Africa/Khartoum	12708
+		Artondale		US	WA					47.29954	-122.62069	America/Los_Angeles	12653
+arumbavur		Arumbāvūr		IN	25					11.38096	78.72965	Asia/Kolkata	12467
+		Ardmore		US	PA					40.00678	-75.28546	America/New_York	12455
+		Arrigorriaga		ES	59					43.21006	-2.88562	Europe/Madrid	12435
+		Aravakkurichchi		IN	25					10.77598	77.90869	Asia/Kolkata	12412
+		Arcachon		FR	75					44.66126	-1.17255	Europe/Paris	12321
+		Arendonk		BE	VLG					51.32267	5.08289	Europe/Brussels	12247
+		Areal		BR	21					-22.23056	-43.10556	America/Sao_Paulo	12236
+		Arara		BR	17					-6.82833	-35.75833	America/Fortaleza	12212
+		Arkansas City		US	KS					37.06197	-97.03837	America/Chicago	12136
+		Arco		IT	17					45.91772	10.88672	Europe/Rome	12072
+		Arouca		TT	TUP					10.62877	-61.33487	America/Port_of_Spain	12054
+		Artesia		US	NM					32.84233	-104.4033	America/Denver	12036
+arachchalur		Arachchalūr		IN	25					11.1627	77.70072	Asia/Kolkata	12034
+		Arkavaz		IR	10					33.3828	46.5983	Asia/Tehran	11977
+		Arwani		IN	12					33.78226	75.06739	Asia/Kolkata	11815
+		Armero-Guyabal		CO	28					4.96701	-74.90294	America/Bogota	11720
+		Arroyo de la Encomienda		ES	55					41.60956	-4.79692	Europe/Madrid	11716
+		Argentona		ES	56					41.55336	2.40114	Europe/Madrid	11633
+		Arlington		US	TN					35.2962	-89.66147	America/Chicago	11625
+		Arcadas		BR	27					-22.72333	-46.84528	America/Sao_Paulo	11614
+		Arganil		PT	07					40.21826	-8.05403	Europe/Lisbon	11596
+		Archdale		US	NC					35.91458	-79.97198	America/New_York	11564
+aracas		Araçás		BR	05					-12.21111	-38.2025	America/Bahia	11557
+arasur		Arasūr		IN	25					11.08663	77.1146	Asia/Kolkata	11510
+		Arenzano		IT	08					44.40521	8.68315	Europe/Rome	11226
+		Aratuba		BR	06					-4.41833	-39.045	America/Fortaleza	11224
+aregua		Areguá		PY	06					-25.31239	-57.38495	America/Asuncion	11222
+		Armstrong		AR	21					-32.78487	-61.60321	America/Argentina/Cordoba	11181
+araguana		Araguanã		BR	13					-2.94639	-45.66098	America/Fortaleza	11181
+arvand kenar		Arvand Kenār		IR	15					29.97775	48.51777	Asia/Tehran	11173
+archaia olympia		Archaía Olympía		GR	ESYE23					37.64788	21.6271	Europe/Athens	11153
+		Araban		TR	83					37.42667	37.689	Europe/Istanbul	11128
+		Arzl		AT	07					47.28333	11.43333	Europe/Vienna	11082
+		Arroio do Sal		BR	23					-29.55139	-49.88889	America/Sao_Paulo	11057
+ararenda		Ararendá		BR	06					-4.75278	-40.83278	America/Fortaleza	10959
+		Arboga		SE	25					59.39387	15.83882	Europe/Stockholm	10841
+		Artena		IT	07					41.74126	12.90667	Europe/Rome	10805
+		Arochukwu		NG	45					5.38941	7.91235	Africa/Lagos	10776
+		Aral Moreira		BR	11					-22.93389	-55.63528	America/Campo_Grande	10748
+arenapolis		Arenápolis		BR	14					-14.45028	-56.84611	America/Cuiaba	10747
+		Arkadelphia		US	AR					34.12093	-93.05378	America/Chicago	10745
+		Arshakunti		IN	19					13.07849	77.42247	Asia/Kolkata	10567
+		Arteaga		MX	16					18.35679	-102.29113	America/Mexico_City	10537
+		Arraias		BR	31					-12.93139	-46.93833	America/Araguaina	10534
+		Arncliffe		AU	02					-33.93627	151.14819	Australia/Sydney	10523
+		Ardrossan		GB	SCT					55.65018	-4.80659	Europe/London	10500
+aragoiania		Aragoiânia		BR	29					-16.91194	-49.45139	America/Sao_Paulo	10496
+		Arizona City		US	AZ					32.75589	-111.67096	America/Phoenix	10475
+		Arkhara		RU	05					49.42449	130.08426	Asia/Yakutsk	10430
+		Arvorezinha		BR	23					-28.87222	-52.17528	America/Sao_Paulo	10423
+		Arluno		IT	09					45.50344	8.94222	Europe/Rome	10362
+		Arbour Lake		CA	01					51.13472	-114.20278	America/Edmonton	10335
+arateh		Araţeh		IR	35					36.49093	52.95056	Asia/Tehran	10327
+areiopolis		Areiópolis		BR	27					-22.66806	-48.665	America/Sao_Paulo	10257
+		Arataca		BR	05					-15.26333	-39.41444	America/Bahia	10191
+		Ardal		IR	03					31.99969	50.66231	Asia/Tehran	10113
+		Argayash		RU	13					55.48847	60.87364	Asia/Yekaterinburg	10096
+		Aradas		PT	02					40.62084	-8.64195	Europe/Lisbon	10087
+		Arundel		AU	04					-27.93768	153.36302	Australia/Brisbane	10085
+		Argeles		FR	76					42.54714	3.02253	Europe/Paris	10044
+		Arapgir		TR	44					39.04117	38.49516	Europe/Istanbul	10022
+		Arambol		IN	33					15.68681	73.70449	Asia/Kolkata	10000
+ar-rahaibat		Ar-Raḥaībāt		LY	80					31.84637	11.8436	Africa/Tripoli	9989
+		Arden Hills		US	MN					45.05024	-93.15661	America/Chicago	9951
+		Arauquita		CO	03					7.02917	-71.42806	America/Bogota	9950
+araua		Arauá		BR	28					-11.26222	-37.61972	America/Maceio	9947
+		Aranzazu		CO	37					5.27101	-75.49028	America/Bogota	9854
+		Arth		CH	SZ					47.06337	8.52349	Europe/Zurich	9850
+		Aramari		BR	05					-12.08167	-38.49917	America/Bahia	9833
+argostolion		Argostólion		GR	ESYE22					38.18109	20.48903	Europe/Athens	9820
+		Ariano Irpino-Martiri		IT	04					41.16024	15.10625	Europe/Rome	9779
+		Arpajon		FR	11					48.58875	2.24672	Europe/Paris	9742
+		Arsande		IN	38					23.42965	85.35143	Asia/Kolkata	9582
+		Aradeo		IT	13					40.12921	18.12951	Europe/Rome	9570
+		Arques		FR	32					50.73375	2.30237	Europe/Paris	9551
+araxa		Araxá		BR	03					0.0	-51.06204	America/Belem	9520
+		Arue		PF	01					-17.52764	-149.53437	Pacific/Tahiti	9458
+		Artarmon		AU	02					-33.81667	151.18333	Australia/Sydney	9392
+		Armadale		AU	07					-37.85544	145.02052	Australia/Melbourne	9368
+		Arlesheim		CH	BL					47.49412	7.61979	Europe/Zurich	9301
+		Aricagua		VE	19					10.23861	-63.89761	America/Caracas	9272
+araujos		Araújos		BR	15					-19.94806	-45.16556	America/Sao_Paulo	9199
+		Arceburgo		BR	15					-21.36417	-46.94	America/Sao_Paulo	9177
+		Ardooie		BE	VLG					50.9757	3.19736	Europe/Brussels	9161
+arloev		Arlöv		SE	27					55.63248	13.07141	Europe/Stockholm	9108
+		Arimalam		IN	25					10.25498	78.88403	Asia/Kolkata	8948
+		Arenys de Munt		ES	56					41.61424	2.53972	Europe/Madrid	8838
+armazem		Armazém		BR	26					-28.26194	-49.0175	America/Sao_Paulo	8834
+		Arnprior		CA	08					45.43341	-76.34939	America/Toronto	8795
+		Arcen		NL	05					51.47667	6.18056	Europe/Amsterdam	8793
+		Aragona		IT	15					37.39904	13.61974	Europe/Rome	8779
+aricestii-rahtivani		Ariceştii-Rahtivani		RO	30					44.95	25.83333	Europe/Bucharest	8764
+		Argoncilhe		PT	02					41.02541	-8.53885	Europe/Lisbon	8743
+		Arbora		PK	03					34.46235	73.05705	Asia/Karachi	8715
+		Ardatov		RU	51					55.23923	43.09557	Europe/Moscow	8710
+aratuipe		Aratuípe		BR	05					-13.07889	-39.00167	America/Bahia	8677
+		Ardatov		RU	46					54.84474	46.24399	Europe/Moscow	8584
+arkalochori		Arkalochóri		GR	ESYE43					35.14634	25.26538	Europe/Athens	8547
+		Aransas Pass		US	TX					27.90947	-97.14999	America/Chicago	8530
+ararica		Araricá		BR	23					-29.61361	-50.925	America/Sao_Paulo	8525
+		Archidona		ES	51					37.09654	-4.38869	Europe/Madrid	8506
+		Ararat		AU	07					-37.28542	142.92728	Australia/Melbourne	8500
+arapora		Araporã		BR	15					-18.43611	-49.185	America/Sao_Paulo	8479
+ario de rayon		Ario de Rayón		MX	16					20.02632	-102.34698	America/Mexico_City	8464
+		Arteaga		MX	07					25.44528	-100.84667	America/Monterrey	8446
+		Arnstein		DE	02					49.97767	9.96983	Europe/Berlin	8409
+		Arboletes		CO	02					8.85051	-76.42694	America/Bogota	8380
+aruana		Aruanã		BR	29					-14.92028	-51.08306	America/Sao_Paulo	8300
+		Arab		US	AL					34.31815	-86.49582	America/Chicago	8295
+		Ararat village		AM	02					39.83166	44.70489	Asia/Yerevan	8287
+		Arealva		BR	27					-22.02861	-48.91111	America/Sao_Paulo	8280
+araguacu		Araguaçu		BR	31					-12.93056	-49.82639	America/Araguaina	8273
+		Argudan		RU	22					43.41602	43.91129	Europe/Moscow	8250
+		Ar Riqqah		AE	03					25.26797	55.31272	Asia/Dubai	8222
+		Arkhipo-Osipovka		RU	38					44.37194	38.52972	Europe/Moscow	8170
+		Araponga		BR	15					-20.66667	-42.52083	America/Sao_Paulo	8048
+		Arjyapalli Marine		IN	21					19.3167	84.97373	Asia/Kolkata	8001
+		Arkhonskaya		RU	68					43.11	44.5125	Europe/Moscow	7991
+		Aritao		PH	02					16.2979	121.0345	Asia/Manila	7971
+		Arcadia		US	FL					27.21588	-81.85842	America/New_York	7851
+archangelos		Archángelos		GR	ESYE42					36.21492	28.11487	Europe/Athens	7786
+		Arandas		MX	11					20.72457	-101.37321	America/Mexico_City	7722
+		Argo		SD	43					19.51667	30.41667	Africa/Khartoum	7716
+arevalo		Arévalo		ES	55					41.06255	-4.72042	Europe/Madrid	7689
+		Ariranha		BR	27					-21.18778	-48.78694	America/Sao_Paulo	7653
+		Arcisate		IT	09					45.85578	8.86823	Europe/Rome	7645
+		Arinj		AM	05					40.23356	44.58209	Asia/Yerevan	7626
+		Arroyo		PR	015					17.9658	-66.06128	America/Puerto_Rico	7520
+		Argos Orestiko		GR	ESYE13					40.45354	21.25889	Europe/Athens	7473
+		Arneiroz		BR	06					-6.32361	-40.16056	America/Fortaleza	7429
+		Areaks Tnaot		KH	02					12.36698	105.63799	Asia/Phnom_Penh	7389
+		Aracena		ES	51					37.89396	-6.56116	Europe/Madrid	7351
+		Archidona		EC	23					-0.9095	-77.80772	America/Guayaquil	7309
+arpacbahsis		Arpaçbahşiş		TR	32					36.64552	34.35077	Europe/Istanbul	7285
+		Arabianranta		FI	01					60.20727	24.97956	Europe/Helsinki	7278
+		Ariyur		IN	25					12.87558	79.10339	Asia/Kolkata	7251
+armasesti		Armăşeşti		RO	22					44.75	26.58333	Europe/Bucharest	7243
+arges		Argés		ES	54					39.80625	-4.05702	Europe/Madrid	7178
+		Aramecina		HN	17					13.74222	-87.71028	America/Tegucigalpa	7173
+		Araguapaz		BR	29					-15.09083	-50.63222	America/Sao_Paulo	7153
+		Areial		BR	17					-7.06139	-35.92583	America/Fortaleza	7128
+		Argenta		IT	05					44.61397	11.83547	Europe/Rome	7064
+		Arandu		BR	27					-23.13444	-49.05389	America/Sao_Paulo	7050
+		Arrifes		PT	23					37.76667	-25.7	Atlantic/Azores	6981
+		Archbald		US	PA					41.4948	-75.53685	America/New_York	6960
+		Arias		AR	05					-33.64037	-62.40272	America/Argentina/Cordoba	6928
+		Arrifana		PT	02					40.91565	-8.49657	Europe/Lisbon	6927
+		Argamasilla de Alba		ES	54					39.12917	-3.09247	Europe/Madrid	6902
+		Arcos		PT	04					41.52185	-8.42151	Europe/Lisbon	6805
+		Arilje		RS	SE					43.75306	20.09556	Europe/Belgrade	6762
+		Arbore		RO	34					47.73333	25.93333	Europe/Bucharest	6736
+		Arcos		PT	02					40.44779	-8.44171	Europe/Lisbon	6725
+		Aran		AZ	67					40.62528	46.97556	Asia/Baku	6724
+		Arenal		MX	15					19.38111	-98.94278	America/Mexico_City	6700
+		Arana Hills		AU	04					-27.39808	152.95797	Australia/Brisbane	6672
+		Arroyo de la Luz		ES	57					39.48511	-6.58401	Europe/Madrid	6671
+arzua		Arzúa		ES	58					42.93333	-8.15	Europe/Madrid	6597
+artigues-pres-bordeaux		Artigues-près-Bordeaux		FR	75					44.85887	-0.49718	Europe/Paris	6582
+		Aragatsavan		AM	01					40.32121	43.66205	Asia/Yerevan	6580
+		Arnstorf		DE	02					48.5584	12.81674	Europe/Berlin	6570
+aridaia		Aridaía		GR	ESYE12					40.97306	22.05639	Europe/Athens	6561
+		Arenas de San Pedro		ES	55					40.21041	-5.08694	Europe/Madrid	6539
+		Aratiba		BR	23					-27.39417	-52.30028	America/Sao_Paulo	6483
+		Arconate		IT	09					45.54134	8.84891	Europe/Rome	6475
+		Artern		DE	15					51.36431	11.29167	Europe/Berlin	6462
+ar rujban		Ar Rujbān		LY	80					31.95	12.16667	Africa/Tripoli	6419
+		Ardud		RO	32					47.63333	22.88333	Europe/Bucharest	6357
+		Arlington Heights		US	PA					40.99009	-75.21629	America/New_York	6333
+		Aretxabaleta		ES	59					43.03414	-2.50456	Europe/Madrid	6319
+		Arenas		VE	19					10.27931	-63.93725	America/Caracas	6312
+arta		Artà		ES	07					39.69315	3.34979	Europe/Madrid	6287
+		Arbuzynka		UA	16					47.90791	31.31701	Europe/Kyiv	6266
+aradan		Ārādān		IR	25					35.24941	52.49422	Asia/Tehran	6252
+		Artova		TR	60					40.11578	36.3001	Europe/Istanbul	6231
+		Arzachena		IT	14					41.0762	9.39055	Europe/Rome	6199
+arpadfoeld		Árpádföld		HU	16					47.53258	19.19689	Europe/Budapest	6186
+		Arruda dos Vinhos		PT	14					38.98411	-9.07746	Europe/Lisbon	6170
+		Ara Nova		IT	07					41.933	12.2398	Europe/Rome	6158
+arumbanur		Arumbanūr		IN	25					9.99437	78.19245	Asia/Kolkata	6148
+		Arak		IN	34					25.61159	84.22165	Asia/Kolkata	6147
+		Arandis		NA	29					-22.41749	14.97385	Africa/Windhoek	6127
+		Argao		PH	07					9.87944	123.59556	Asia/Manila	6108
+		Argyle Park		CA	11					50.49032	-104.62833	America/Regina	6095
+		Arzberg		DE	02					50.05774	12.18676	Europe/Berlin	6075
+		Araguacema		BR	31					-8.80361	-49.55639	America/Araguaina	6039
+arcman		Arçman		TM	01					38.54346	57.15711	Asia/Ashgabat	6014
+armacao de pera		Armação de Pêra		PT	09					37.10256	-8.35695	Europe/Lisbon	6003
+		Artist Village		IN	16					19.03227	73.04276	Asia/Kolkata	6000
+		Arnage		FR	52					47.92619	0.18726	Europe/Paris	5991
+		Arcola		IT	08					44.11778	9.91175	Europe/Rome	5941
+		Arazede		PT	07					40.28627	-8.64999	Europe/Lisbon	5906
+		Arbus		IT	14					39.52616	8.5997	Europe/Rome	5892
+		Arsodiya		IN	09					23.24898	72.52122	Asia/Kolkata	5859
+aralik		Aralık		TR	88					39.87278	44.51917	Europe/Istanbul	5809
+arpajon-sur-cere		Arpajon-sur-Cère		FR	84					44.90391	2.45664	Europe/Paris	5744
+arakandanallur		Arakandanallūr		IN	25					11.97202	79.22276	Asia/Kolkata	5713
+		Arbaa Laaounate		MA	06					32.7434	-8.19501	Africa/Casablanca	5661
+artes		Artés		ES	56					41.798	1.95428	Europe/Madrid	5648
+		Arjona		ES	51					37.93493	-4.05478	Europe/Madrid	5645
+arac		Araç		TR	37					41.24222	33.32767	Europe/Istanbul	5590
+		Arlesey		GB	ENG					52.00713	-0.26565	Europe/London	5584
+		Aromashevo		RU	78					56.86753	68.64507	Asia/Yekaterinburg	5573
+		Arapoema		BR	31					-7.65778	-49.06389	America/Araguaina	5553
+		Aramina		BR	27					-20.09028	-47.78583	America/Sao_Paulo	5526
+ardanuc		Ardanuç		TR	08					41.11955	42.06882	Europe/Istanbul	5432
+		Arafo		ES	53					28.33971	-16.42244	Atlantic/Canary	5375
+		Argamasilla de Calatrava		ES	54					38.72985	-4.07627	Europe/Madrid	5371
+		Aroazes		BR	20					-6.11889	-41.79306	America/Fortaleza	5369
+		Aragominas		BR	31					-7.15972	-48.5275	America/Araguaina	5360
+		Arenal		CO	35					8.4589	-73.94162	America/Bogota	5346
+		Ares		ES	58					43.42995	-8.24254	Europe/Madrid	5342
+		Argenton-sur-Creuse		FR	24					46.58997	1.51981	Europe/Paris	5335
+		Arienzo		IT	04					41.02734	14.4977	Europe/Rome	5333
+		Artane		IE	L					53.38712	-6.2138	Europe/Dublin	5328
+		Armstrong		CA	02					50.44979	-119.20235	America/Vancouver	5323
+arbelaez		Arbeláez		CO	33					4.27254	-74.41513	America/Bogota	5252
+		Arbor Creek		CA	11					52.13154	-106.57185	America/Regina	5226
+		Arradon		FR	53					47.62616	-2.82288	Europe/Paris	5206
+arvore		Árvore		PT	17					41.33922	-8.71806	Europe/Lisbon	5196
+		Arbolada los Sauces		MX	15					19.81583	-99.04417	America/Mexico_City	5190
+		Aruvankad		IN	25					11.36315	76.7579	Asia/Kolkata	5175
+aricak		Arıcak		TR	23					38.5634	40.1248	Europe/Istanbul	5168
+		Arbizzano-Santa Maria		IT	20					45.49489	10.93831	Europe/Rome	5148
+		Ars-sur-Moselle		FR	44					49.07791	6.0742	Europe/Paris	5116
+		Aras-asan		PH	13					8.88781	126.3112	Asia/Manila	5099
+		Ard		IR	07					27.7278	53.62702	Asia/Tehran	5094
+ares		Arès		FR	75					44.76576	-1.13421	Europe/Paris	5081
+		Arkula		IN	19					12.8743	74.94345	Asia/Kolkata	5077
+		Arnemuiden		NL	10					51.50167	3.675	Europe/Amsterdam	5075
+		Arempudi		IN	02					17.26963	82.37514	Asia/Kolkata	5073
+ardaq		Ardāq		IR	38					36.05273	49.82412	Asia/Tehran	5043
+		Arteche		PH	08					12.2645	125.4048	Asia/Manila	5025
+		Arquata Scrivia		IT	12					44.6883	8.88682	Europe/Rome	4992
+		Arnold		US	PA					40.58007	-79.76672	America/New_York	4988
+		Arobo		CI	94					6.89341	-3.85799	Africa/Abidjan	4964
+		Arosio		IT	09					45.71933	9.20816	Europe/Rome	4960
+		Ardee		IE	L					53.85972	-6.54056	Europe/Dublin	4928
+arsen'yevo		Arsen’yevo		RU	76					53.73794	36.66749	Europe/Moscow	4915
+		Argetoaia		RO	17					44.51667	23.36667	Europe/Bucharest	4862
+aroes		Arões		PT	04					41.45553	-8.21419	Europe/Lisbon	4855
+		Arjunda		IN	37					20.94605	81.202	Asia/Kolkata	4851
+areza		Āreza		ER	02					14.92694	38.56583	Africa/Asmara	4774
+ar'ya		Ar’ya		RU	51					57.49146	45.96691	Europe/Moscow	4760
+		Aricanduva		BR	15					-17.86722	-42.55694	America/Sao_Paulo	4719
+		Arlington		ZA	03					-28.02881	27.85335	Africa/Johannesburg	4714
+		Armizonskoye		RU	78					55.94875	67.68438	Asia/Yekaterinburg	4711
+		Archer Lodge		US	NC					35.69404	-78.37556	America/New_York	4708
+		Arsago Seprio		IT	09					45.68764	8.73509	Europe/Rome	4667
+		Arvidsjaur		SE	14					65.59033	19.16682	Europe/Stockholm	4655
+		Armitage		GB	ENG					52.74193	-1.88266	Europe/London	4650
+		Aralgoria		IN	38					23.75194	86.36428	Asia/Kolkata	4647
+		Ardsley		US	NY					41.01065	-73.84375	America/New_York	4638
+		Areosa		PT	20					41.71779	-8.85707	Europe/Lisbon	4626
+		Archers Post		KE	45					0.63967	37.66596	Africa/Nairobi	4620
+		Arcene		IT	09					45.57717	9.61461	Europe/Rome	4556
+		Aranui		NZ	E9					-43.50833	172.70013	Pacific/Auckland	4550
+		Arraial		BR	20					-6.65472	-42.53167	America/Fortaleza	4520
+		Aranas Sur		PH	06					11.5635	122.3901	Asia/Manila	4479
+aragueita		Aragüita		VE	02					9.91252	-65.19197	America/Caracas	4463
+aruq		Ārūq		IR	33					37.13718	46.14604	Asia/Tehran	4462
+arslev		Årslev		DK	21					55.30353	10.46428	Europe/Copenhagen	4427
+arabuta		Arabutã		BR	26					-27.16028	-52.14167	America/Sao_Paulo	4378
+		Aranos		NA	30					-24.14126	19.11754	Africa/Windhoek	4365
+		Archbold		US	OH					41.52144	-84.30717	America/New_York	4341
+araguana		Araguanã		BR	31					-6.58111	-48.64444	America/Araguaina	4338
+		Armonk		US	NY					41.12648	-73.71402	America/New_York	4330
+		Arshaluys		AM	03					40.16949	44.21393	Asia/Yerevan	4300
+		Arceto		IT	05					44.61762	10.72461	Europe/Rome	4285
+		Argelia		CO	09					2.25563	-77.24876	America/Bogota	4262
+arraguie		Arraguié		CI	82					6.01258	-4.14541	Africa/Abidjan	4257
+		Arroyo Leyes		AR	21					-31.57159	-60.53111	America/Argentina/Cordoba	4257
+		Ardres		FR	32					50.85786	1.98168	Europe/Paris	4240
+		Ar Rabbah		JO	09					31.26923	35.73829	Asia/Amman	4229
+		Armstrong Creek		AU	07					-38.23121	144.37374	Australia/Melbourne	4175
+		Ardross		AU	08					-32.02696	115.83548	Australia/Perth	4165
+		Armona		US	CA					36.31578	-119.70846	America/Los_Angeles	4156
+		Aramus		AM	05					40.25095	44.66351	Asia/Yerevan	4129
+		Arapgala		TM	01					37.34566	59.52993	Asia/Ashgabat	4125
+arnoe		Arnö		SE	18					58.72675	17.02322	Europe/Stockholm	4124
+		Arcahaie		HT	03					19.81667	-72.91667	America/Port-au-Prince	4119
+arambare		Arambaré		BR	23					-30.915	-51.49778	America/Sao_Paulo	4112
+		Arenas		PH	03					15.17042	120.68571	Asia/Manila	4108
+		Aramon		FR	76					43.89113	4.68058	Europe/Paris	4101
+		Argo		US	AL					33.68778	-86.50051	America/Chicago	4071
+		Arlington		US	NY					41.69593	-73.8968	America/New_York	4061
+arroyo de san servan		Arroyo de San Serván		ES	57					38.85443	-6.45402	Europe/Madrid	4048
+		Aro Valley		NZ	G2					-41.29412	174.76089	Pacific/Auckland	4040
+		Araouane		ML	12070575					18.90476	-3.52649	Africa/Bamako	4026
+argentre-du-plessis		Argentré-du-Plessis		FR	53					48.05697	-1.14601	Europe/Paris	4007
+		Arbois		FR	27					46.90311	5.77454	Europe/Paris	4007
+		Arbent		FR	84					46.29221	5.6789	Europe/Paris	3986
+		Arbo		ES	58					42.11667	-8.31667	Europe/Madrid	3973
+		Arbazh		RU	33					57.67949	48.3061	Europe/Kirov	3943
+		Arslanbey		TR	41					40.69047	30.03063	Europe/Istanbul	3927
+arno		Arnö		SE	26					60.11667	18.63333	Europe/Stockholm	3925
+		Arjonilla		ES	51					37.97422	-4.10677	Europe/Madrid	3910
+		Arani		BO	02					-17.56854	-65.76883	America/La_Paz	3906
+		Argyle		US	TX					33.12123	-97.18335	America/Chicago	3905
+		Arcila		MX	22					20.41053	-100.10927	America/Mexico_City	3881
+ardicli		Ardıçlı		TR	31					36.72962	36.51808	Europe/Istanbul	3860
+		Arnold		US	CA					38.25547	-120.35103	America/Los_Angeles	3843
+		Aradac		RS	VO					45.38346	20.30137	Europe/Belgrade	3825
+		Arriate		ES	51					36.80005	-5.1408	Europe/Madrid	3821
+aracu		Araçu		BR	29					-16.3575	-49.68111	America/Sao_Paulo	3799
+		Armistead Gardens		US	MD					39.30177	-76.54941	America/New_York	3779
+arikli		Arıklı		TR	72					37.03919	40.19026	Europe/Istanbul	3770
+arasanj-e bala		Ārāsanj-e Bālā		IR	38					35.6965	50.0899	Asia/Tehran	3740
+		Arcadia		CA	04					45.8081	-66.06383	America/Moncton	3700
+		Armenia		PH	05					12.25324	123.74361	Asia/Manila	3658
+		Artesa de Segre		ES	56					41.89467	1.04625	Europe/Madrid	3657
+		Arcole		IT	20					45.36125	11.2875	Europe/Rome	3654
+		Ariogala		LT	57					55.262	23.477	Europe/Vilnius	3653
+		Aragats		AM	01					40.48889	44.3529	Asia/Yerevan	3643
+		Arabi		US	LA					29.95437	-90.00535	America/Chicago	3635
+		Arteni		AM	01					40.2973	43.76672	Asia/Yerevan	3625
+		Areias		BR	27					-22.57972	-44.69694	America/Sao_Paulo	3625
+		Arroyohondo		CO	35					10.2522	-75.0198	America/Bogota	3622
+arkhangel'skoye		Arkhangel’skoye		RU	47					55.85486	35.32873	Europe/Moscow	3600
+arkhangel'skoye		Arkhangel’skoye		RU	47					55.78791	37.29984	Europe/Moscow	3600
+		Aramawayan		PH	41					9.34247	118.1623	Asia/Manila	3586
+		Ardore Marina		IT	03					38.16667	16.2	Europe/Rome	3580
+arnavutkoey		Arnavutköy		TR	34					41.06826	29.04335	Europe/Istanbul	3574
+		Arundel		US	ME					43.38259	-70.47783	America/New_York	3571
+		Arroio Trinta		BR	26					-26.93278	-51.33917	America/Sao_Paulo	3556
+artas		Arţās		PS	WE					31.68939	35.18681	Asia/Hebron	3552
+are		Åre		SE	07					63.39911	13.07995	Europe/Stockholm	3552
+arshan'		Arshan’		RU	24					46.2732	44.22	Europe/Moscow	3542
+		Ardino		BG	44					41.58322	25.13371	Europe/Sofia	3531
+aria		Aría		GR	ESYE25					37.62019	22.55223	Europe/Athens	3529
+arapua		Arapuã		BR	18					-24.31611	-51.78694	America/Sao_Paulo	3527
+argeles-gazost		Argelès-Gazost		FR	76					43.00271	-0.09914	Europe/Paris	3516
+		Aroroy		PH	05					12.5111	123.3977	Asia/Manila	3513
+		Araguaiana		BR	14					-15.73389	-51.83139	America/Sao_Paulo	3512
+		Aramayuan		PH	41					9.17008	118.1872	Asia/Manila	3487
+		Argelia		CO	02					5.73127	-75.14257	America/Bogota	3474
+		Arcangel		PH	06					11.5395	122.3455	Asia/Manila	3470
+		Arminia		PH	03					15.43563	120.56379	Asia/Manila	3468
+arlo		Arló		HU	04					48.18333	20.26667	Europe/Budapest	3454
+		Arcade		IT	20					45.78428	12.21972	Europe/Rome	3430
+		Armavir		AM	03					40.08298	44.05777	Asia/Yerevan	3428
+		Argelia		CO	29					4.72692	-76.12101	America/Bogota	3418
+		Arzni		AM	05					40.29636	44.5958	Asia/Yerevan	3417
+artemisio		Artemísio		GR	ESYE24					39.00963	23.22804	Europe/Athens	3410
+		Argences		FR	28					49.12635	-0.16644	Europe/Paris	3405
+ar rihiyah		Ar Rīḩīyah		PS	WE					31.4695	35.07781	Asia/Hebron	3369
+		Artix		FR	75					43.39667	-0.57256	Europe/Paris	3356
+		Ardentes		FR	24					46.74191	1.83428	Europe/Paris	3356
+		Ar Ruways		QA	08					26.13978	51.21493	Asia/Qatar	3334
+		Arnas		FR	84					46.02361	4.7083	Europe/Paris	3332
+		Arbaoua		MA	04					34.90239	-5.94871	Africa/Casablanca	3330
+		Arboledas Paso Blanco [Fraccionamiento]		MX	01					21.96361	-102.30194	America/Mexico_City	3313
+arjaeng		Årjäng		SE	22					59.39217	12.13336	Europe/Stockholm	3302
+		Arki		IN	11					31.15196	76.96675	Asia/Kolkata	3293
+arnes		Årnes		NO	01					60.12237	11.47005	Europe/Oslo	3289
+		Arundel		GB	ENG					50.85423	-0.55393	Europe/London	3285
+		Arguvan		TR	44					38.77375	38.26328	Europe/Istanbul	3282
+		Aroona		AU	04					-26.78173	153.11652	Australia/Brisbane	3282
+arroyo del maiz uno		Arroyo del Maíz Uno		MX	30					20.53667	-97.41528	America/Mexico_City	3257
+arup		Årup		DK	21					55.37315	10.04131	Europe/Copenhagen	3254
+		Arakura		NZ	G2					-41.22827	174.95019	Pacific/Auckland	3250
+		Argel		AM	05					40.37116	44.59618	Asia/Yerevan	3245
+		Arco da Calheta		PT	10					32.71502	-17.14974	Atlantic/Madeira	3241
+ar ramadin		Ar Ramāḑīn		PS	WE					31.37952	34.91246	Asia/Hebron	3232
+		Arroyo Vista Hermosa		MX	15					19.33831	-99.54947	America/Mexico_City	3208
+		Arronches		PT	16					39.12242	-7.28619	Europe/Lisbon	3165
+armenoi		Arménoi		GR	ESYE43					35.4292	24.15842	Europe/Athens	3159
+		Arquennes		BE	WAL					50.56765	4.27341	Europe/Brussels	3130
+		Arvert		FR	75					45.7406	-1.12793	Europe/Paris	3112
+		Argentat		FR	75					45.09325	1.93778	Europe/Paris	3112
+		Araceli		PH	41					10.5529	119.9913	Asia/Manila	3111
+		Ardeer		AU	07					-37.77586	144.80144	Australia/Melbourne	3102
+		Aranda		PH	06					10.2365	122.9467	Asia/Manila	3100
+		Artyshta		RU	29					54.1222	86.2909	Asia/Novokuznetsk	3090
+		Artsvanist		AM	04					40.14857	45.50874	Asia/Yerevan	3084
+		Arlington		US	MD					39.34857	-76.68324	America/New_York	3065
+		Arsaki		RU	83					56.37993	38.47472	Europe/Moscow	3059
+		Arsac		FR	75					44.99725	-0.68892	Europe/Paris	3059
+		Arras		AL	41					41.73583	20.32417	Europe/Tirane	3055
+arena 1ra. seccion		Arena 1ra. Sección		MX	27					18.20139	-93.36694	America/Mexico_City	3053
+		Ardenno		IT	09					46.16714	9.64729	Europe/Rome	3051
+		Aratashen		AM	03					40.12824	44.22803	Asia/Yerevan	3031
+		Arles		FR	76					42.45654	2.63457	Europe/Paris	3028
+		Arbuckle		US	CA					39.0174	-122.05775	America/Los_Angeles	3028
+		Arevik		AM	03					40.1001	44.09448	Asia/Yerevan	3018
+		Aroche		ES	51					37.94213	-6.9576	Europe/Madrid	2991
+		Arcadia		US	WI					44.25274	-91.50154	America/Chicago	2991
+		Armenta		HN	06					15.5	-88.05	America/Tegucigalpa	2989
+arc-les-gray		Arc-lès-Gray		FR	27					47.45701	5.58547	Europe/Paris	2986
+		Arkel		NL	11					51.86417	4.99444	Europe/Amsterdam	2980
+		Arpke		DE	06					52.38597	10.10047	Europe/Berlin	2962
+		Arnold		US	MN					46.88022	-92.09047	America/Chicago	2960
+		Artogne		IT	09					45.85437	10.16646	Europe/Rome	2955
+		Arcis-sur-Aube		FR	44					48.53387	4.14085	Europe/Paris	2948
+		Arcangues		FR	75					43.43684	-1.52138	Europe/Paris	2947
+arenopolis		Arenópolis		BR	29					-16.38611	-51.56028	America/Sao_Paulo	2946
+		Aroneanu		RO	23					47.2	27.6	Europe/Bucharest	2916
+		Arantina		BR	15					-21.91111	-44.25583	America/Sao_Paulo	2915
+		Arada		HN	16					14.84582	-88.30108	America/Tegucigalpa	2913
+		Arenoso		DO	06					19.18732	-69.85917	America/Santo_Domingo	2897
+		Arthon-en-Retz		FR	52					47.11655	-1.9392	Europe/Paris	2888
+		Arcola		US	IL					39.68476	-88.30644	America/Chicago	2884
+		Arviat		CA	14					61.10883	-94.05848	America/Rankin_Inlet	2864
+		Arcadia		US	LA					32.54904	-92.92016	America/Chicago	2861
+		Arce		ES	39					43.40953	-3.94221	Europe/Madrid	2859
+		Aragats		AM	03					40.21948	44.23328	Asia/Yerevan	2835
+		Araluen		AU	03					-23.69601	133.854	Australia/Darwin	2820
+		Arou		CN	06					38.06332	100.44308	Asia/Shanghai	2799
+		Artsvaberd		AM	09					40.83947	45.47033	Asia/Yerevan	2797
+ardon'		Ardon’		RU	10					52.73524	32.30857	Europe/Moscow	2775
+		Arrach		DE	02					49.19149	12.99387	Europe/Berlin	2769
+		Armbouts-Cappel		FR	32					50.97682	2.35352	Europe/Paris	2762
+		Aresing		DE	02					48.27704	12.60538	Europe/Berlin	2741
+arpasu de jos		Arpaşu de Jos		RO	33					45.78333	24.61667	Europe/Bucharest	2733
+		Arroyo Cabral		AR	05					-32.49144	-63.40037	America/Argentina/Cordoba	2727
+		Ar Rayn		SA	10					23.54267	45.51524	Asia/Riyadh	2726
+		Arsiero		IT	20					45.80422	11.35582	Europe/Rome	2720
+		Arantepacua		MX	16					19.59507	-101.96909	America/Mexico_City	2707
+		Arboledas		CO	21					7.64233	-72.79944	America/Bogota	2702
+		Aroeiras do Itaim		BR	20					-7.27951	-41.56358	America/Fortaleza	2690
+		Argirita		BR	15					-21.61	-42.83611	America/Sao_Paulo	2688
+		Armash		AM	02					39.76672	44.8111	Asia/Yerevan	2678
+		Aralez		AM	02					39.90005	44.65086	Asia/Yerevan	2661
+ariqiran		Arıqıran		AZ	19					40.53971	45.61414	Asia/Baku	2659
+		Arroyo del Ojanco		ES	51					38.32065	-2.89486	Europe/Madrid	2656
+arallu		Ārāllū		IR	32					38.1444	48.424	Asia/Tehran	2650
+		Aromas		US	CA					36.88856	-121.643	America/Los_Angeles	2650
+		Arzakan		AM	05					40.45007	44.60828	Asia/Yerevan	2648
+		Armsheim		DE	08					49.80972	8.05667	Europe/Berlin	2645
+		Arleux		FR	32					50.28037	3.10448	Europe/Paris	2637
+		Arcadia		US	SC					34.95818	-81.99066	America/New_York	2634
+		Ardales		ES	51					36.87804	-4.84694	Europe/Madrid	2631
+arapua		Arapuá		BR	15					-19.03389	-46.15556	America/Sao_Paulo	2631
+		Araal		PH	06					10.4195	123.0437	Asia/Manila	2630
+		Argelato		IT	05					44.64009	11.34359	Europe/Rome	2626
+		Arsbeck		DE	07					51.14336	6.2119	Europe/Berlin	2621
+argha		Arghā		IR	42					35.23586	58.2194	Asia/Tehran	2620
+		Argavand		AM	03					40.0611	44.09448	Asia/Yerevan	2617
+		Arboleas		ES	51					37.35024	-2.07384	Europe/Madrid	2614
+armenis		Armeniş		RO	12					45.2	22.31667	Europe/Bucharest	2613
+		Arzago d'Adda		IT	09					45.48137	9.56415	Europe/Rome	2613
+		Arsenal		MU	16					-20.10556	57.53528	Indian/Mauritius	2599
+		Arroio do Padre		BR	23					-31.44139	-52.42389	America/Sao_Paulo	2599
+		Arques-la-Bataille		FR	28					49.88122	1.12875	Europe/Paris	2594
+		Artegna		IT	06					46.23929	13.15399	Europe/Rome	2588
+		Arola-Preazzano		IT	04					40.63333	14.43333	Europe/Rome	2583
+		Arnesano		IT	13					40.33679	18.09145	Europe/Rome	2552
+		Arzergrande		IT	20					45.27278	12.0484	Europe/Rome	2545
+		Arial		US	SC					34.84595	-82.64152	America/New_York	2543
+		Aramberri		MX	19					24.098	-99.81546	America/Monterrey	2538
+arkul'		Arkul’		RU	33					57.28085	50.044	Europe/Kirov	2537
+		Ardeoani		RO	04					46.53333	26.6	Europe/Bucharest	2532
+arranho		Arranhó		PT	14					38.95378	-9.13465	Europe/Lisbon	2531
+		Argentine		US	MI					42.79142	-83.84634	America/Detroit	2525
+		Argent-sur-Sauldre		FR	24					47.55847	2.4441	Europe/Paris	2522
+		Arden		DK	19					56.76899	9.86184	Europe/Copenhagen	2516
+		Ardusat		RO	25					47.65	23.36667	Europe/Bucharest	2513
+		Arvoredo		BR	26					-27.07444	-52.45583	America/Sao_Paulo	2510
+		Argir		FO	ST					61.99595	-6.77154	Atlantic/Faroe	2504
+armacao		Armação		BR	26					-27.74963	-48.50713	America/Sao_Paulo	2500
+		Arcugnano-Torri		IT	20					45.49579	11.5477	Europe/Rome	2499
+arnot		Arnót		HU	04					48.13058	20.85832	Europe/Budapest	2493
+		Arzana		IT	14					39.91742	9.52766	Europe/Rome	2465
+argentre		Argentré		FR	52					48.08435	-0.64106	Europe/Paris	2462
+		Arevashogh		AM	06					40.86039	44.27438	Asia/Yerevan	2460
+		Arroyos y Esteros		PY	08					-25.05505	-57.09728	America/Asuncion	2455
+		Arikokro		CI	81					7.15163	-4.07106	Africa/Abidjan	2451
+arachova		Aráchova		GR	ESYE24					38.47958	22.5835	Europe/Athens	2439
+		Armenia		BZ	02					17.1553	-88.7464	America/Belize	2421
+		Arudy		FR	75					43.1064	-0.43333	Europe/Paris	2417
+		Arc-sur-Tille		FR	27					47.34349	5.18666	Europe/Paris	2412
+		Arijejen		NR	01					-0.52545	166.91247	Pacific/Nauru	2381
+		Arguedas		ES	32					42.17759	-1.59719	Europe/Madrid	2380
+arapei		Arapeí		BR	27					-22.67389	-44.44778	America/Sao_Paulo	2355
+		Arsimont		BE	WAL					50.42859	4.63872	Europe/Brussels	2343
+		Arnside		GB	ENG					54.20179	-2.83374	Europe/London	2334
+ariranha do ivai		Ariranha do Ivaí		BR	18					-24.38639	-51.58528	America/Sao_Paulo	2329
+		Ardesio		IT	09					45.93613	9.9295	Europe/Rome	2315
+		Aranda		AU	01					-35.25817	149.0804	Australia/Sydney	2310
+		Arosa		CH	GR					46.77793	9.67621	Europe/Zurich	2307
+armardeh		Ārmardeh		IR	16					35.9324	45.796	Asia/Tehran	2305
+		Ardon		CH	VS					46.20951	7.26012	Europe/Zurich	2305
+		Arzberg		DE	13					51.52887	13.12565	Europe/Berlin	2304
+arthes		Arthès		FR	76					43.95592	2.20796	Europe/Paris	2301
+arnaia		Arnaía		GR	ESYE12					40.48652	23.59537	Europe/Athens	2300
+		Arthur		US	IL					39.71476	-88.47228	America/Chicago	2288
+		Arlington Heights		US	WA					48.20205	-122.06208	America/Los_Angeles	2284
+		Artannes-sur-Indre		FR	24					47.27451	0.60036	Europe/Paris	2283
+		Artek		UA	11					44.55443	34.30498	Europe/Simferopol	2281
+		Arbatax		IT	14					39.93444	9.70556	Europe/Rome	2272
+arpacay		Arpaçay		TR	84					40.84522	43.32747	Europe/Istanbul	2264
+		Arbat		AM	02					40.13892	44.40289	Asia/Yerevan	2257
+		Arberg		DE	02					49.14428	10.61722	Europe/Berlin	2247
+		Aranga		ES	58					43.23469	-8.01705	Europe/Madrid	2246
+		Area Produttiva		IT	07					41.68211	12.50697	Europe/Rome	2234
+ariqdam		Arıqdam		AZ	19					40.59313	45.799	Asia/Baku	2200
+		Arzon		FR	53					47.54943	-2.89588	Europe/Paris	2193
+		Arrufo		AR	21					-30.23306	-61.72841	America/Argentina/Cordoba	2190
+		Argivai		PT	17					41.37744	-8.72987	Europe/Lisbon	2187
+aracai		Araçaí		BR	15					-19.19861	-44.24806	America/Sao_Paulo	2181
+		Artemovsk		RU	91					54.34833	93.43556	Asia/Krasnoyarsk	2179
+		Arroyo Hondo		MX	30					20.02311	-96.87501	America/Mexico_City	2178
+		Arboledas		MX	30					19.20722	-96.21444	America/Mexico_City	2171
+		Arlington		US	MN					44.6083	-94.08053	America/Chicago	2169
+arapara		Ārāpāra		BD	81					23.85529	90.24981	Asia/Dhaka	2167
+arconnay		Arçonnay		FR	52					48.39716	0.08743	Europe/Paris	2166
+		Arce		IT	07					41.57787	13.58571	Europe/Rome	2154
+		Arrowtown		NZ	F7					-44.93837	168.81007	Pacific/Auckland	2151
+aranyosapati		Aranyosapáti		HU	18					48.20595	22.25916	Europe/Budapest	2142
+		Arroyo del Medio		AR	14					-27.69748	-55.40376	America/Argentina/Cordoba	2142
+		Araks		AM	03					40.05548	44.30292	Asia/Yerevan	2115
+arukuela		Aruküla		EE	01					59.36686	25.07618	Europe/Tallinn	2113
+		Aratoca		CO	26					6.69432	-73.01868	America/Bogota	2101
+		Artimet		AM	03					40.15008	44.26672	Asia/Yerevan	2098
+		Arcanum		US	OH					39.99005	-84.55329	America/New_York	2087
+		Aria		GR	ESYE25					37.57372	22.83539	Europe/Athens	2080
+		Arnoldstein		AT	02					46.54611	13.71	Europe/Vienna	2080
+		Arno		MH	040					7.06691	171.55413	Pacific/Majuro	2068
+		Arino		IT	20					45.43854	12.05443	Europe/Rome	2063
+		Arnschwang		DE	02					49.27663	12.81595	Europe/Berlin	2058
+		Arbeca		ES	56					41.54153	0.92457	Europe/Madrid	2058
+aroysund		Årøysund		NO	20					59.18321	10.45743	Europe/Oslo	2052
+		Aracitaba		BR	15					-21.3425	-43.37833	America/Sao_Paulo	2049
+		Arnbruck		DE	02					49.13012	12.9982	Europe/Berlin	2048
+arco-iris		Arco-Íris		BR	27					-21.7725	-50.465	America/Sao_Paulo	2044
+		Argavand		AM	02					40.15289	44.4389	Asia/Yerevan	2041
+		Armenia		CO	02					6.15639	-75.78722	America/Bogota	2035
+		Arizzano		IT	12					45.95738	8.58292	Europe/Rome	2033
+		Arcidosso		IT	16					42.87162	11.53599	Europe/Rome	2018
+		Arevashat		AM	03					40.13984	44.3744	Asia/Yerevan	2016
+areia de baraunas		Areia de Baraúnas		BR	17					-7.12278	-36.94111	America/Fortaleza	2005
+arikoey		Arıköy		TR	34					41.23044	29.00425	Europe/Istanbul	2000
+		Areni		AM	10					39.72205	45.18392	Asia/Yerevan	1997
+		Arroyo Salado		DO	14					19.5	-69.9	America/Santo_Domingo	1990
+		Arnay-le-Duc		FR	27					47.13202	4.48595	Europe/Paris	1986
+		Arcade		US	NY					42.53395	-78.42307	America/New_York	1986
+		Arsura		RO	38					46.81333	28.02222	Europe/Bucharest	1984
+		Arquillos		ES	51					38.18148	-3.42827	Europe/Madrid	1979
+		Arenas del Rey		ES	51					36.95799	-3.89362	Europe/Madrid	1978
+		Aroab		NA	31					-26.79744	19.6527	Africa/Windhoek	1967
+arbra		Arbrå		SE	03					61.46667	16.38333	Europe/Stockholm	1961
+		Argalant		MN	18					47.94211	105.89584	Asia/Ulaanbaatar	1955
+		Arden on the Severn		US	MD					39.06594	-76.57885	America/New_York	1953
+arkhaia korinthos		Arkhaía Kórinthos		GR	ESYE25					37.90953	22.88353	Europe/Athens	1939
+		Arkoma		US	OK					35.35454	-94.4341	America/Chicago	1925
+		Arzier		CH	VD					46.45962	6.20813	Europe/Zurich	1919
+		Arevshat		AM	07					40.65345	44.04419	Asia/Yerevan	1906
+arenas de iguna		Arenas de Iguña		ES	39					43.18293	-4.04729	Europe/Madrid	1906
+		Arborea		IT	14					39.77276	8.58129	Europe/Rome	1896
+		Arzl im Pitztal		AT	07					47.20712	10.76261	Europe/Vienna	1896
+		Arlanc		FR	84					45.41389	3.72528	Europe/Paris	1895
+		Arpaia		IT	04					41.03678	14.55175	Europe/Rome	1886
+		Aranza		MX	16					19.66315	-102.02406	America/Mexico_City	1881
+araches-la-frasse		Arâches-la-Frasse		FR	84					46.04297	6.63145	Europe/Paris	1879
+arieseni		Arieşeni		RO	01					46.47641	22.75741	Europe/Bucharest	1876
+		Arzbach		DE	08					50.37902	7.74948	Europe/Berlin	1874
+		Artesia		BW	05					-24.01242	26.31957	Africa/Gaborone	1871
+arcos de jalon		Arcos de Jalón		ES	55					41.21592	-2.2747	Europe/Madrid	1867
+		Artenay		FR	24					48.08246	1.88098	Europe/Paris	1855
+		Artana		ES	60					39.89104	-0.25758	Europe/Madrid	1850
+		Arcavacata		IT	03					39.35846	16.20844	Europe/Rome	1831
+		Arrou		FR	24					48.09768	1.12851	Europe/Paris	1830
+arpara		Arpāra		BD	82					23.76186	89.02078	Asia/Dhaka	1825
+		Arjeplog		SE	14					66.05173	17.88606	Europe/Stockholm	1822
+arimis		Arimís		HN	15					14.78333	-86.0	America/Tegucigalpa	1817
+		Arches		FR	44					48.11856	6.52806	Europe/Paris	1815
+		Arkhanhelske		UA	08					47.43329	33.40506	Europe/Kyiv	1810
+		Arcade		US	GA					34.07789	-83.56155	America/New_York	1799
+		Arveyres		FR	75					44.88399	-0.284	Europe/Paris	1793
+		Arroyo Seco		US	NM					36.51669	-105.56918	America/Denver	1785
+		Aromatne		UA	11					45.03678	34.39921	Europe/Simferopol	1772
+		Ariano		IT	20					44.94604	12.12448	Europe/Rome	1762
+aralik		Aralık		TR	21					37.82945	40.68025	Europe/Istanbul	1756
+artemio trevino		Artemio Treviño		MX	19					25.83528	-100.14278	America/Monterrey	1756
+		Arneburg		DE	14					52.67565	12.00514	Europe/Berlin	1754
+		Archer City		US	TX					33.59566	-98.62561	America/Chicago	1754
+		Arazap		AM	03					40.04169	44.14728	Asia/Yerevan	1749
+		Armada		US	MI					42.8442	-82.88437	America/Detroit	1744
+		Arkhipovka		RU	21					56.66292	41.25434	Europe/Moscow	1741
+		Arkum		TR	32					36.35191	34.05673	Europe/Istanbul	1737
+		Arboleda		CO	20					1.49766	-77.13587	America/Bogota	1736
+		Arenal		HN	18					15.35	-86.83333	America/Tegucigalpa	1722
+arqua polesine		Arquà Polesine		IT	20					45.01008	11.73981	Europe/Rome	1721
+		Arnold Line		US	MS					31.33517	-89.3734	America/Chicago	1719
+		Arizpe		MX	26					30.33698	-110.16632	America/Hermosillo	1718
+		Arevshat		AM	02					40.03963	44.54179	Asia/Yerevan	1717
+		Ariano		IT	04					40.65668	15.02481	Europe/Rome	1704
+armeni		Arméni		GR	ESYE14					39.488	22.69758	Europe/Athens	1701
+aristomenis		Aristoménis		GR	ESYE25					37.08632	21.83959	Europe/Athens	1696
+		Argos		US	IN					41.2378	-86.21465	America/Indiana/Indianapolis	1691
+armebe		Armébé		CI	82					5.34693	-4.33779	Africa/Abidjan	1676
+		Ardglass		GB	NIR					54.26312	-5.60981	Europe/London	1676
+		Arcola		US	TX					29.49607	-95.46578	America/Chicago	1668
+archis		Archiş		RO	02					46.48333	22.05	Europe/Bucharest	1667
+		Arcadia		US	IN					40.17587	-86.02165	America/Indiana/Indianapolis	1666
+		Art-sur-Meurthe		FR	44					48.6575	6.26708	Europe/Paris	1660
+		Arapahoe		US	WY					42.96218	-108.48983	America/Denver	1656
+		Argenthal		DE	08					49.96667	7.6	Europe/Berlin	1645
+		Arenc		FR	93					43.31583	5.36698	Europe/Paris	1645
+		Arroyo Hondo Abejonal		MX	27					17.97727	-93.41037	America/Mexico_City	1643
+		Aron		FR	52					48.29745	-0.55862	Europe/Paris	1642
+		Artlenburg		DE	06					53.37182	10.48793	Europe/Berlin	1640
+		Artajona		ES	32					42.58867	-1.76504	Europe/Madrid	1639
+		Araks		AM	03					40.09729	43.95569	Asia/Yerevan	1633
+		Arcinas		MX	10					25.77556	-103.40913	America/Monterrey	1629
+		Armeno		IT	12					45.82078	8.44557	Europe/Rome	1627
+		Ardanovo		UA	25					48.3323	22.94962	Europe/Kyiv	1615
+arnieres-sur-iton		Arnières-sur-Iton		FR	28					48.99678	1.10384	Europe/Paris	1607
+arya		Ārya		IN	35					22.92137	76.94294	Asia/Kolkata	1603
+		Arevik		AM	07					40.7417	43.9043	Asia/Yerevan	1600
+arthez-de-bearn		Arthez-de-Béarn		FR	75					43.46455	-0.61535	Europe/Paris	1599
+		Arikokaha		CI	90					8.78763	-5.19306	Africa/Abidjan	1598
+araya		Araia		ES	59					42.89345	-2.31314	Europe/Madrid	1583
+		Arbia		IT	16					43.29342	11.40978	Europe/Rome	1582
+		Aranguren		AR	08					-32.24314	-60.16068	America/Argentina/Cordoba	1581
+arroyo choapam		Arroyo Choápam		MX	20					17.97028	-96.15722	America/Mexico_City	1576
+		Arch		CH	BE					47.16533	7.43139	Europe/Zurich	1574
+		Archennes		BE	WAL					50.75261	4.66962	Europe/Brussels	1571
+arthur's seat		Arthur’s Seat		ZA	07					-24.65076	31.02247	Africa/Johannesburg	1569
+		Artenara		ES	53					28.02055	-15.64693	Atlantic/Canary	1565
+		Arcabuco		CO	36					5.75463	-73.43669	America/Bogota	1564
+arbatan		Arbaţān		IR	33					38.4838	45.7172	Asia/Tehran	1563
+		Arenal Santa Ana		MX	30					17.78951	-95.77075	America/Mexico_City	1551
+		Arroyo de Enmedio		MX	20					18.4975	-96.54722	America/Mexico_City	1541
+		Artemivske		UA	05					48.70277	37.57561	Europe/Kyiv	1540
+		Arisdorf		CH	BL					47.51323	7.76515	Europe/Zurich	1538
+		Arpino		IT	07					41.64705	13.61155	Europe/Rome	1535
+		Arenas Valley		US	NM					32.79396	-108.18421	America/Denver	1522
+		Arrone		IT	18					42.58266	12.76714	Europe/Rome	1520
+		Arniston		ZA	11					-34.66739	20.23086	Africa/Johannesburg	1518
+arneke		Arnèke		FR	32					50.83219	2.40943	Europe/Paris	1517
+aravissos		Aravissós		GR	ESYE12					40.84352	22.30178	Europe/Athens	1513
+		Arapi		AM	07					40.78276	43.80583	Asia/Yerevan	1501
+argeselu		Argeșelu		RO	03					44.9274	24.87115	Europe/Bucharest	1501
+		Arsoli		IT	07					42.04158	13.01606	Europe/Rome	1497
+arak		Ārak		IN	16					20.30163	77.27609	Asia/Kolkata	1490
+		Armenia		HN	18					15.46667	-86.36667	America/Tegucigalpa	1488
+		Arbonne		FR	75					43.4322	-1.55149	Europe/Paris	1479
+		Arlate		IT	09					45.72363	9.44242	Europe/Rome	1472
+		Arlington		US	OH					40.89366	-83.65021	America/New_York	1453
+		Arma		US	KS					37.54394	-94.70024	America/Chicago	1451
+		Artas		FR	84					45.53717	5.16352	Europe/Paris	1446
+ars-en-re		Ars-en-Ré		FR	75					46.20799	-1.51595	Europe/Paris	1444
+araro		Araró		MX	16					19.91106	-100.82495	America/Mexico_City	1427
+		Arroyo Seco		MX	22					21.54793	-99.68888	America/Mexico_City	1425
+		Arcani		RO	19					45.08333	23.13333	Europe/Bucharest	1424
+		Arinsal		AD	04					42.57205	1.48453	Europe/Andorra	1419
+		Arcelia del Progreso		MX	12					16.73647	-98.64481	America/Mexico_City	1419
+		Arc-et-Senans		FR	27					47.03127	5.77027	Europe/Paris	1417
+		Ardnacrusha		IE	M					52.70908	-8.61431	Europe/Dublin	1414
+artesiano		Artesianó		GR	ESYE14					39.40194	21.89649	Europe/Athens	1412
+artjaervi		Artjärvi		FI	07					60.74544	26.07084	Europe/Helsinki	1412
+arman'		Arman’		RU	44					59.67144	150.13055	Asia/Magadan	1411
+		Arta Terme		IT	06					46.48021	13.0204	Europe/Rome	1408
+		Arcevia		IT	10					43.50177	12.945	Europe/Rome	1406
+		Arlington		US	GA					31.4399	-84.72492	America/New_York	1406
+		Aratichanguio		MX	12					18.48004	-101.36083	America/Mexico_City	1401
+		Arzano		FR	53					47.90116	-3.4404	Europe/Paris	1398
+		Artillerie		NC	02					-22.27972	166.43897	Pacific/Noumea	1398
+arsenio		Arsénio		GR	ESYE12					40.71412	22.15923	Europe/Athens	1389
+arroyo limon		Arroyo Limón		MX	20					17.90021	-95.96199	America/Mexico_City	1389
+		Arevabuyr		AM	02					40.03607	44.46948	Asia/Yerevan	1383
+		Arellano		MX	01					21.80051	-102.27495	America/Mexico_City	1382
+argonos		Argoños		ES	39					43.4574	-3.49013	Europe/Madrid	1380
+argasi		Argási		GR	ESYE22					37.76251	20.92357	Europe/Athens	1379
+ardalstangen		Årdalstangen		NO	46					61.23581	7.7037	Europe/Oslo	1375
+		Araci		RO	15					45.81187	25.65482	Europe/Bucharest	1373
+arnissa		Árnissa		GR	ESYE12					40.79555	21.83577	Europe/Athens	1370
+		Archamps		FR	84					46.13195	6.12551	Europe/Paris	1368
+		Arroyo del Potrero		MX	30					20.14547	-97.06554	America/Mexico_City	1367
+		Arroyos		MX	24					22.05455	-100.9052	America/Mexico_City	1367
+articulo primero constitucional		Artículo Primero Constitucional		MX	21					18.97412	-98.15848	America/Mexico_City	1360
+		Argenton		AU	02					-32.93505	151.63064	Australia/Sydney	1359
+		Arcadia		AU	02					-33.61667	151.03333	Australia/Sydney	1352
+		Arroyo Granizo		MX	05					17.03716	-91.42563	America/Mexico_City	1349
+		Artiguelouve		FR	75					43.31754	-0.47557	Europe/Paris	1346
+		Aristocrat Ranchettes		US	CO					40.10915	-104.76247	America/Denver	1344
+		Arcadia vale		AU	02					-33.06052	151.58408	Australia/Sydney	1335
+		Arre		IT	20					45.21748	11.92858	Europe/Rome	1327
+		Aritzo		IT	14					39.95903	9.19265	Europe/Rome	1321
+armentieres-en-brie		Armentières-en-Brie		FR	11					48.97775	3.02073	Europe/Paris	1321
+		Argeliers		FR	76					43.3118	2.91016	Europe/Paris	1321
+		Ardrishaig		GB	SCT					56.01566	-5.44806	Europe/London	1320
+		Aristau		CH	AG					47.28692	8.36356	Europe/Zurich	1313
+argyropouli		Argyropoúli		GR	ESYE14					39.82567	22.30689	Europe/Athens	1311
+arenal de alvarez (arenal de paco)		Arenal de Álvarez (Arenal de Paco)		MX	12					17.12611	-100.455	America/Mexico_City	1311
+		Armissan		FR	76					43.18778	3.0966	Europe/Paris	1309
+arkoudi		Arkoúdi		GR	ESYE23					37.84681	21.11022	Europe/Athens	1305
+		Artemivka		UA	07					49.92997	37.08167	Europe/Kyiv	1304
+		Ariza		ES	52					41.31442	-2.05332	Europe/Madrid	1302
+		Arefu		RO	03					45.33333	24.6	Europe/Bucharest	1300
+		Arne		GB	ENG					50.69272	-2.0403	Europe/London	1297
+		Arini		RO	04					46.35	27.18333	Europe/Bucharest	1295
+		Arthaz-Pont-Notre-Dame		FR	84					46.15941	6.26598	Europe/Paris	1294
+argalasti		Argalastí		GR	ESYE14					39.22627	23.21868	Europe/Athens	1285
+arfara		Arfará		GR	ESYE25					37.15619	22.04485	Europe/Athens	1285
+		Aruch		AM	01					40.28749	44.07798	Asia/Yerevan	1284
+arpasu de sus		Arpașu de Sus		RO	33					45.73436	24.61906	Europe/Bucharest	1283
+		Arthurs Point		NZ	F7					-44.98333	168.66667	Pacific/Auckland	1280
+		Arborg		CA	03					50.90721	-97.21757	America/Winnipeg	1279
+		Arzfeld		DE	08					50.08957	6.27069	Europe/Berlin	1276
+		Arnac-Pompadour		FR	75					45.40975	1.36993	Europe/Paris	1273
+		Arinthod		FR	27					46.39339	5.56616	Europe/Paris	1273
+		Arenthon		FR	84					46.10697	6.33316	Europe/Paris	1271
+		Arena de Hidalgo		MX	27					17.4573	-91.58779	America/Merida	1270
+		Arroyo de Banco		MX	20					17.80342	-96.34771	America/Mexico_City	1267
+		Arzene		IT	06					45.99965	12.85034	Europe/Rome	1263
+aroania		Aroanía		GR	ESYE23					37.88467	22.01222	Europe/Athens	1259
+		Aran		TR	72					37.44797	40.74804	Europe/Istanbul	1256
+arturo martinez adame		Arturo Martínez Adame		MX	10					25.83157	-103.38539	America/Monterrey	1251
+		Arimatea		MX	05					17.34139	-91.87639	America/Mexico_City	1251
+		Ardingly		GB	ENG					51.04865	-0.07716	Europe/London	1250
+		Argenteau		BE	WAL					50.70211	5.68448	Europe/Brussels	1249
+arcus		Arcuș		RO	15					45.90077	25.77673	Europe/Bucharest	1248
+		Arlington		US	NE					41.4525	-96.35113	America/Chicago	1246
+		Aragon		US	GA					34.04565	-85.05606	America/New_York	1243
+		Ardrossan		CA	01					53.55014	-113.13529	America/Edmonton	1238
+		Arnolds Park		US	IA					43.37274	-95.12388	America/Chicago	1234
+		Arroyo Chical (Nuevo Arroyo Chicali)		MX	20					18.21611	-96.33667	America/Mexico_City	1230
+armenonville-les-gatineaux		Armenonville-les-Gâtineaux		FR	24					48.54365	1.6475	Europe/Paris	1228
+		Arcey		FR	27					47.52258	6.66222	Europe/Paris	1218
+		Arghira		RO	34					47.45412	26.4725	Europe/Bucharest	1214
+		Ardmore		US	TN					34.99203	-86.84667	America/Chicago	1213
+		Arlington		US	VT					43.0748	-73.154	America/New_York	1213
+		Ars-sur-Formans		FR	84					45.99491	4.81986	Europe/Paris	1209
+		Arata		AR	11					-35.63895	-64.35621	America/Argentina/Salta	1202
+		Archie		US	MO					38.48168	-94.35439	America/Chicago	1201
+		Artybash		RU	03					51.79278	87.27611	Asia/Barnaul	1200
+		Arenas		ES	51					36.81625	-4.04411	Europe/Madrid	1200
+archontochori		Archontochóri		GR	ESYE23					38.70053	21.03896	Europe/Athens	1194
+arinis		Ariniş		RO	25					47.5	23.23333	Europe/Bucharest	1192
+		Arzo		CH	TI					45.87606	8.94103	Europe/Zurich	1188
+		Arette		FR	75					43.09529	-0.71711	Europe/Paris	1185
+		Ardin		FR	75					46.47417	-0.5577	Europe/Paris	1185
+arthur's town		Arthur’s Town		BS	06					24.6224	-75.67151	America/Nassau	1175
+		Arroyo Zapotillo		MX	20					18.07639	-96.54417	America/Mexico_City	1174
+		Archer		US	FL					29.52997	-82.519	America/New_York	1173
+		Arroyo Grande		MX	05					17.19122	-92.87207	America/Mexico_City	1172
+		Artashar		AM	03					40.11108	44.18329	Asia/Yerevan	1169
+arroniz		Arróniz		ES	32					42.58823	-2.09237	Europe/Madrid	1168
+		Armetta		IT	07					41.8128	12.68782	Europe/Rome	1166
+		Arpi		AM	10					39.73889	45.26672	Asia/Yerevan	1161
+arauli		Araulí		HN	07					13.973	-86.545	America/Tegucigalpa	1160
+		Aragyugh		AM	05					40.40289	44.54449	Asia/Yerevan	1158
+arena 6ta. seccion (la bolsa)		Arena 6ta. Sección (La Bolsa)		MX	27					18.16218	-93.39539	America/Mexico_City	1158
+		Ardrossan		AU	05					-34.42217	137.91907	Australia/Adelaide	1151
+		Argine		IT	05					44.77494	10.63432	Europe/Rome	1146
+aros		Åros		NO	01					59.7061	10.51092	Europe/Oslo	1142
+		Arzanaq		IR	33					37.9915	47.2172	Asia/Tehran	1139
+		Arroyo Palenque		MX	05					17.39167	-92.10444	America/Mexico_City	1137
+		Arkhanhelska Sloboda		UA	08					46.63569	33.70496	Europe/Kyiv	1136
+		Argancy		FR	44					49.19543	6.20157	Europe/Paris	1130
+arediou		Aredioú		CY	04					35.04844	33.1961	Asia/Nicosia	1129
+		Arjomand		IR	26					35.81499	52.51177	Asia/Tehran	1124
+		Ardole San Marino		IT	09					45.15633	10.10546	Europe/Rome	1121
+arasanj-e pa'in		Ārāsanj-e Pā’īn		IR	38					35.7108	50.079	Asia/Tehran	1117
+arokto		Ároktő		HU	04					47.73333	20.95	Europe/Budapest	1116
+		Ardersier		GB	SCT					57.56681	-4.03784	Europe/London	1110
+		Arbus		FR	75					43.33314	-0.50562	Europe/Paris	1107
+		Arvenza Uno		MX	05					16.77972	-92.72028	America/Mexico_City	1107
+		Arcinazzo Romano		IT	07					41.87972	13.11439	Europe/Rome	1105
+		Artres		FR	32					50.29482	3.54013	Europe/Paris	1092
+		Armutlu		TR	75					38.19417	33.8951	Europe/Istanbul	1091
+		Arivaca Junction		US	AZ					31.72731	-111.0612	America/Phoenix	1090
+		Archis		AM	09					41.16351	44.87631	Asia/Yerevan	1088
+		Arjut		AM	06					40.86118	44.37587	Asia/Yerevan	1086
+		Arenas de San Juan		ES	54					39.21861	-3.50211	Europe/Madrid	1083
+		Arbolillo		MX	30					18.81658	-95.83653	America/Mexico_City	1082
+		Artemare		FR	84					45.87441	5.69366	Europe/Paris	1081
+argaka		Argáka		CY	06					35.06586	32.49226	Asia/Nicosia	1078
+arma		Árma		GR	ESYE24					38.35121	23.48599	Europe/Athens	1078
+		Arcadia		US	MD					39.33385	-76.56774	America/New_York	1077
+argenton-les-vallees		Argenton-les-Vallées		FR	75					46.9852	-0.44988	Europe/Paris	1076
+		Arzens		FR	76					43.19947	2.20962	Europe/Paris	1074
+		Arnaudville		US	LA					30.3977	-91.93151	America/Chicago	1069
+arisvi		Arísvi		GR	ESYE11					41.07	25.59041	Europe/Athens	1068
+		Ardagger Stift		AT	03					48.15	14.83333	Europe/Vienna	1061
+		Argel		RO	34					47.76136	25.47049	Europe/Bucharest	1059
+		Archigny		FR	75					46.67323	0.65218	Europe/Paris	1054
+		Armoy		FR	84					46.35079	6.51703	Europe/Paris	1049
+		Archettes		FR	44					48.1232	6.53723	Europe/Paris	1046
+		Arba		IT	06					46.14611	12.79009	Europe/Rome	1041
+		Arum		NL	02					53.12952	5.47643	Europe/Amsterdam	1040
+aris		Áris		GR	ESYE25					37.0992	22.00443	Europe/Athens	1036
+arbonne-la-foret		Arbonne-la-Forêt		FR	11					48.41405	2.56677	Europe/Paris	1036
+		Arroyo San Isidro		MX	30					18.48667	-95.41333	America/Mexico_City	1032
+		Arci-Empolitana		IT	07					41.94766	12.82502	Europe/Rome	1024
+argithea		Argithéa		GR	ESYE31					37.97506	23.88556	Europe/Athens	1024
+		Arnac-la-Poste		FR	75					46.26609	1.37338	Europe/Paris	1021
+		Arville		BE	WAL					50.03203	5.31665	Europe/Brussels	1019
+		Arenshausen		DE	15					51.37613	9.9687	Europe/Berlin	1014
+		Ardmore		CA	02					48.63854	-123.46933	America/Vancouver	1014
+		Arlesega		IT	20					45.46126	11.71942	Europe/Rome	1013
+arsunda		Årsunda		SE	03					60.51644	16.73436	Europe/Stockholm	1012
+		Arapahoe		US	NE					40.30417	-99.9004	America/Chicago	1010
+		Arbouans		FR	27					47.49944	6.79505	Europe/Paris	1009
+		Araguainha		BR	14					-16.85611	-53.0325	America/Cuiaba	1006
+		Arthon		FR	24					46.69361	1.69857	Europe/Paris	1002
+aricestii zeletin		Ariceștii Zeletin		RO	30					45.22221	26.17957	Europe/Bucharest	982
+		Arnad		IT	19					45.64726	7.71701	Europe/Rome	975
+		Arbizu		ES	32					42.91545	-2.03917	Europe/Madrid	973
+		Ardauli		IT	14					40.08436	8.91228	Europe/Rome	946
+arsie		Arsiè		IT	20					45.98211	11.75794	Europe/Rome	929
+		Arena		IT	03					38.56235	16.2106	Europe/Rome	914
+		Arapa		PE	21					-15.13902	-70.10957	America/Lima	907
+arino		Ariño		ES	52					41.03019	-0.59206	Europe/Madrid	902
+arqua petrarca		Arquà Petrarca		IT	20					45.26911	11.72045	Europe/Rome	878
+		Aromatne		UA	11					44.80373	33.87005	Europe/Simferopol	872
+		Arganza		ES	55					42.64077	-6.68627	Europe/Madrid	861
+		Arco		US	ID					43.63657	-113.30028	America/Boise	857
+		Arlena di Castro		IT	07					42.46559	11.8209	Europe/Rome	856
+		Arnfels		AT	06					46.67639	15.40306	Europe/Vienna	837
+		Arborio		IT	12					45.49586	8.38755	Europe/Rome	830
+		Arapaho		US	OK					35.57783	-98.96453	America/Chicago	826
+		Ardning		AT	06					47.5912	14.36372	Europe/Vienna	797
+		Ariany		ES	07					39.65048	3.11055	Europe/Madrid	750
+		Arivechi		MX	26					28.9281	-109.18727	America/Hermosillo	743
+		Arvier		IT	19					45.70205	7.16267	Europe/Rome	738
+		Aricapampa		PE	13					-7.80609	-77.72023	America/Lima	734
+		Armour		US	SD					43.3186	-98.34675	America/Chicago	686
+		Arbesbach		AT	03					48.49337	14.95308	Europe/Vienna	669
+		Arignano		IT	12					45.03966	7.90189	Europe/Rome	668
+arcicollar		Arcicóllar		ES	54					40.05517	-4.11638	Europe/Madrid	662
+ardon		Ardón		ES	55					42.43629	-5.56048	Europe/Madrid	637
+		Arielli		IT	01					42.26003	14.31004	Europe/Rome	623
+		Argegno		IT	09					45.94218	9.12635	Europe/Rome	612
+		Ardara		IT	14					40.6214	8.80987	Europe/Rome	611
+		Armento		IT	02					40.3066	16.0655	Europe/Rome	588
+		Archi		IT	01					42.09135	14.3827	Europe/Rome	580
+		Arredondo		ES	39					43.27325	-3.60031	Europe/Madrid	572
+		Arnasco		IT	08					44.07823	8.10745	Europe/Rome	563
+		Arena Po		IT	09					45.09427	9.36312	Europe/Rome	554
+		Arroyomolinos de la Vera		ES	57					40.05277	-5.85111	Europe/Madrid	553
+		Arnett		US	OK					36.13504	-99.77484	America/Chicago	532
+		Arapiles		ES	55					40.89366	-5.64494	Europe/Madrid	509
+		Arzberg		AT	06					47.25	15.51667	Europe/Vienna	503
+arrubal		Arrúbal		ES	27					42.43485	-2.25143	Europe/Madrid	501
+		Armungia		IT	14					39.52154	9.38066	Europe/Rome	488
+		Arnedillo		ES	27					42.21221	-2.23602	Europe/Madrid	483
+		Ari		IT	01					42.28967	14.25856	Europe/Rome	482
+arandiga		Arándiga		ES	52					41.50872	-1.50074	Europe/Madrid	481
+		Arpaise		IT	04					41.02977	14.74387	Europe/Rome	474
+		Ardore		IT	03					38.19173	16.16734	Europe/Rome	447
+archez		Árchez		ES	51					36.83992	-3.99208	Europe/Madrid	432
+arlanzon		Arlanzón		ES	55					42.32267	-3.45784	Europe/Madrid	421
+		Aranzueque		ES	54					40.49094	-3.07448	Europe/Madrid	394
+		Arancay		PE	10					-9.17227	-76.74895	America/Lima	394
+		Argusto		IT	03					38.68051	16.43627	Europe/Rome	392
+		Argelaguer		ES	56					42.21563	2.64193	Europe/Madrid	371
+		Arahuay		PE	15					-11.62222	-76.66944	America/Lima	356
+		Arauzo de Miel		ES	55					41.85878	-3.38773	Europe/Madrid	354
+		Arrabalde		ES	55					42.1076	-5.89441	Europe/Madrid	351
+		Argujillo		ES	55					41.31156	-5.58763	Europe/Madrid	344
+		Arriach		AT	02					46.72921	13.85046	Europe/Vienna	329
+		Armadillo de los Infante		MX	24					22.2449	-100.6558	America/Mexico_City	328
+		Arkansas City		US	AR					33.60872	-91.20678	America/Chicago	327
+		Arnara		IT	07					41.58452	13.3884	Europe/Rome	326
+armuna de almanzora		Armuña de Almanzora		ES	51					37.3503	-2.4115	Europe/Madrid	315
+arit		Arıt		TR	87					41.68706	32.62396	Europe/Istanbul	310
+		Arcenillas		ES	55					41.45641	-5.68512	Europe/Madrid	310
+		Armenteros		ES	55					40.5932	-5.44806	Europe/Madrid	305
+		Areso		ES	32					43.08209	-1.95198	Europe/Madrid	298
+		Arma		PE	09					-13.12602	-75.54194	America/Lima	284
+		Arcos de la Polvorosa		ES	55					41.94389	-5.69731	Europe/Madrid	274
+		Arcones		ES	55					41.11817	-3.72384	Europe/Madrid	266
+		Argente		ES	52					40.68841	-1.16217	Europe/Madrid	254
+		Ariola		IT	04					40.62795	15.43453	Europe/Rome	254
+		Arenzana de Abajo		ES	27					42.38599	-2.7194	Europe/Madrid	252
+		Arsita		IT	01					42.50266	13.78516	Europe/Rome	250
+armuna		Armuña		ES	55					41.07715	-4.31949	Europe/Madrid	244
+		Arola		IT	12					45.80867	8.35808	Europe/Rome	232
+		Ares del Maestre		ES	60					40.45675	-0.13267	Europe/Madrid	227
+		Arevut		AM	01					40.36394	43.81025	Asia/Yerevan	226
+arenys de lledo / arens de lledo		Arenys de Lledó / Arens de Lledó		ES	52					40.99244	0.27092	Europe/Madrid	224
+		Aras		ES	32					42.56172	-2.356	Europe/Madrid	221
+		Aranda de Moncayo		ES	52					41.57749	-1.79171	Europe/Madrid	214
+		Arija		ES	55					42.9935	-3.94497	Europe/Madrid	198
+arbancon		Arbancón		ES	54					40.96434	-3.11505	Europe/Madrid	197
+		Arandilla		ES	55					41.73778	-3.42914	Europe/Madrid	188
+aranuel		Arañuel		ES	60					40.06667	-0.48333	Europe/Madrid	187
+		Arellano		ES	32					42.60598	-2.04653	Europe/Madrid	186
+		Arama		ES	59					43.06335	-2.1654	Europe/Madrid	161
+		Arguisuelas		ES	54					39.83333	-1.81667	Europe/Madrid	160
+arminon		Armiñón		ES	59					42.72313	-2.87172	Europe/Madrid	157
+		Arquillinos		ES	55					41.7099	-5.65708	Europe/Madrid	155
+aragues del puerto		Aragüés del Puerto		ES	52					42.70641	-0.66999	Europe/Madrid	143
+		Arnreit		AT	04					48.52513	13.99487	Europe/Vienna	141
+armuna de tajuna		Armuña de Tajuña		ES	54					40.52884	-3.02819	Europe/Madrid	129
+		Arosemena		PA	13					8.97343	-79.96527	America/Panama	127
+		Arcos de las Salinas		ES	52					39.98333	-1.03333	Europe/Madrid	126
+		Argavieso		ES	52					42.05275	-0.27834	Europe/Madrid	125
+		Argelita		ES	60					40.05	-0.35	Europe/Madrid	120
+		Arthur		US	NE					41.57165	-101.69156	America/Denver	117
+		Arcos de la Sierra		ES	54					40.34664	-2.1131	Europe/Madrid	109
+		Aramengo		IT	12					45.10085	8.00003	Europe/Rome	109
+arancon		Arancón		ES	55					41.80017	-2.28141	Europe/Madrid	108
+		Arauzo de Torre		ES	55					41.79818	-3.42314	Europe/Madrid	106
+		Arcediano		ES	55					41.09379	-5.56055	Europe/Madrid	104
+		Arruazu		ES	32					42.92186	-2.00157	Europe/Madrid	103
+		Artazu		ES	32					42.69228	-1.83954	Europe/Madrid	100
+		Argecilla		ES	54					40.88151	-2.82181	Europe/Madrid	98
+		Arquata del Tronto		IT	10					42.7717	13.29389	Europe/Rome	97
+		Arenas		PA	10					7.37003	-80.85949	America/Panama	97
+arevalo de la sierra		Arévalo de la Sierra		ES	55					41.94723	-2.40033	Europe/Madrid	95
+		Arvigo		CH	GR					46.30211	9.113	Europe/Zurich	92
+arganin		Argañín		ES	55					41.43948	-6.20827	Europe/Madrid	86
+		Aranarache		ES	32					42.77979	-2.22924	Europe/Madrid	82
+		Armo		IT	08					44.08773	7.91545	Europe/Rome	81
+armananzas		Armañanzas		ES	32					42.55963	-2.28476	Europe/Madrid	78
+		Arauzo de Salce		ES	55					41.81919	-3.41191	Europe/Madrid	76
+		Aria		ES	32					42.95283	-1.26584	Europe/Madrid	68
+		Armallones		ES	54					40.7358	-2.30257	Europe/Madrid	60
+		Arguis		ES	52					42.31476	-0.43967	Europe/Madrid	60
+		Arbeteta		ES	54					40.66999	-2.40236	Europe/Madrid	59
+		Arahuetes		ES	55					41.13762	-3.85664	Europe/Madrid	58
+		Arraya de Oca		ES	55					42.41488	-3.39781	Europe/Madrid	50
+		Arconada		ES	55					42.32774	-4.49617	Europe/Madrid	50
+		Arroyo de las Fraguas		ES	54					41.10246	-3.13005	Europe/Madrid	42
+		Arevalillo de Cega		ES	55					41.16174	-3.88911	Europe/Madrid	41
+		Arrancacepas		ES	54					40.3032	-2.35899	Europe/Madrid	39
+		Arandilla del Arroyo		ES	54					40.51056	-2.38355	Europe/Madrid	36
+		Arenzana de Arriba		ES	27					42.38745	-2.69494	Europe/Madrid	32
+		Arenillas		ES	55					41.34706	-2.84618	Europe/Madrid	29
+		Arguello		IT	12					44.58274	8.11084	Europe/Rome	8
+	अर्घाखाँची	Arghakhanchi	अर्घाखाँची	NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.97764	83.12977	Asia/Kathmandu	0
+		Ar Rawnah		YE	25					13.75638	43.80286	Asia/Aden	0
+ar ramadi		Ar Ramādī		YE	23					13.95641	43.78457	Asia/Aden	0
+		Ar Raydah		YE	04					15.035	50.47917	Asia/Aden	0
+ar rawdah		Ar Rawḑah		YE	26					15.43251	44.22399	Asia/Aden	0
+ar rawdah		Ar Rawḑah		YE	05					14.46725	47.27638	Asia/Aden	0
+ar riyad		Ar Riyāḑ		IQ	13					35.26964	43.91067	Asia/Baghdad	0
+ar rifa'i		Ar Rifā‘ī		IQ	09					31.72079	46.10778	Asia/Baghdad	0
+ar riqama		Ar Riqāmā		SY	11					34.53879	36.91909	Asia/Damascus	0
+ar ra`i		Ar Rā‘ī		SY	09					36.61182	37.4478	Asia/Damascus	0
+ar rawdah		Ar Rawḑah		SY	14					35.07204	35.91375	Asia/Damascus	0
+arwad		Arwād		SY	14					34.85604	35.85854	Asia/Damascus	0
+ar ruhaybah		Ar Ruḩaybah		SY	08					33.74424	36.70394	Asia/Damascus	0
+armanaz		Armanāz		SY	12					36.08363	36.5031	Asia/Damascus	0
+ariha		Arīḩā		SY	12					35.81374	36.60964	Asia/Damascus	0
+		Ar Ruwayshid		JO	15					32.50152	38.20405	Asia/Amman	0
+ar rusayfah		Ar Ruşayfah		JO	17					32.01727	36.03271	Asia/Amman	0
+arslankoey		Arslanköy		TR	32					37.01884	34.28741	Europe/Istanbul	0
+argithani		Argıthanı		TR	71					38.29259	31.71452	Europe/Istanbul	0
+		Aras		TR	25					39.98821	42.30628	Europe/Istanbul	0
+ar rishah		Ar Rīshah		JO	21					30.22435	35.21671	Asia/Amman	0
+		Ar Rujum		YE	10					15.45776	43.63226	Asia/Aden	0
+ar rawd		Ar Rawḑ		YE	21					16.06145	44.81012	Asia/Aden	0
+ar rubu`		Ar Rubū‘		YE	25					13.78024	43.86901	Asia/Aden	0
+ar rida'i		Ar Riḑā’ī		YE	23					14.01712	44.39409	Asia/Aden	0
+ar radmah		Ar Raḑmah		YE	23					14.21973	44.58657	Asia/Aden	0
+arkhangel'skoye		Arkhangel’skoye		RU	08					54.40575	56.78064	Asia/Yekaterinburg	0
+arkhangel'skoye		Arkhangel’skoye		RU	76					53.25977	37.6963	Europe/Moscow	0
+		Armutlu		TR	92					40.51944	28.82806	Europe/Istanbul	0
+		Arifiye		TR	54					40.70036	30.35076	Europe/Istanbul	0
+arren		Arrën		AL	47					41.91306	20.28833	Europe/Tirane	0
+arughat		Ārughāṭ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.04473	84.81121	Asia/Kathmandu	0
+arghakot		Arghākoṭ		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.01889	83.1014	Asia/Kathmandu	0
+		Arshaly		KZ	03					50.83112	72.17995	Asia/Almaty	0
+		Arykbalyk		KZ	16					52.95625	68.20185	Asia/Almaty	0
+		Aravan		KG	08					40.51608	72.4996	Asia/Bishkek	0
+		Arosbaya		ID	08					-6.9442	112.839	Asia/Jakarta	0
+		Armopa		ID	36					-2.3409	139.6335	Asia/Jayapura	0
+		Arjasa		ID	08					-8.12104	113.74689	Asia/Jakarta	0
+		Arjasa		ID	08					-6.8596	115.2852	Asia/Jakarta	0
+		Argamakmur		ID	03					-3.4232	102.1891	Asia/Jakarta	0
+		Arhust		MN	18					47.79425	107.88334	Asia/Ulaanbaatar	0
+		Arguut		MN	15					45.46278	102.42056	Asia/Ulaanbaatar	0
+		Argatay		MN	08					45.76667	107.98333	Asia/Ulaanbaatar	0
+		Ar-Asgat		MN	18					48.26222	105.41194	Asia/Ulaanbaatar	0
+		Arso		ID	36					-2.9028	140.7657	Asia/Jayapura	0
+		Arraiolos		PT	08					38.72363	-7.98478	Europe/Lisbon	0
+		Araromi-Opin		NG	30					8.0652	5.25575	Africa/Lagos	0
+arroyomolinos de leon		Arroyomolinos de León		ES	51					38.01667	-6.41667	Europe/Madrid	0
+		Argana		MA	09					30.7825	-9.11968	Africa/Casablanca	0
+		Arazane		MA	09					30.50346	-8.60637	Africa/Casablanca	0
+		Armamar		PT	22					41.10765	-7.69139	Europe/Lisbon	0
+		Areatza		ES	59					43.11667	-2.76667	Europe/Madrid	0
+arzua		Arzúa		ES	58					42.9281	-8.1641	Europe/Madrid	0
+		Artieda		ES	52					42.58538	-0.98422	Europe/Madrid	0
+		Arnuero		ES	39					43.47756	-3.56959	Europe/Madrid	0
+		Aribe		ES	32					42.95	-1.25	Europe/Madrid	0
+		Arcos		ES	55					42.26664	-3.75458	Europe/Madrid	0
+arbucies		Arbúcies		ES	56					41.81667	2.51667	Europe/Madrid	0
+		Arano		ES	32					43.19956	-1.89569	Europe/Madrid	0
+		Arantza		ES	32					43.19623	-1.72494	Europe/Madrid	0
+arnes		Årnes		NO	21					63.96114	10.22601	Europe/Oslo	0
+		Armen		AL	51					40.53639	19.59611	Europe/Tirane	0
+		Aranitas		AL	44					40.59444	19.80667	Europe/Tirane	0
+		Arismendi		VE	05					8.47974	-68.36996	America/Caracas	0
+		Aricagua		VE	14					8.22432	-71.13721	America/Caracas	0
+		Arauquita		VE	05					8.70833	-69.65722	America/Caracas	0
+		Aragua		VE	16					9.97026	-63.48727	America/Caracas	0
+		Arajuno		EC	17					-1.23302	-77.6875	America/Guayaquil	0
+		Arenal		PE	20					-4.88333	-81.0275	America/Lima	0
+		Aramango		PE	01					-5.41639	-78.43583	America/Lima	0
+		Arco Iris		PA	04					9.33818	-79.89245	America/Panama	0
+		Arapuey		VE	14					9.25934	-70.95248	America/Caracas	0
+arraga		Árraga		AR	22					-28.05129	-64.22379	America/Argentina/Cordoba	0
+areny de noguera / aren		Areny de Noguera / Arén		ES	52					42.25817	0.72141	Europe/Madrid	0
+		Arubote		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.01975	86.99292	Asia/Kathmandu	0
+		Archale		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.3222	87.17948	Asia/Kathmandu	0
+		Archale		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.31876	87.17733	Asia/Kathmandu	0
+		Arubote		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.32301	87.14502	Asia/Kathmandu	0
+		Arukharka		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.1555	87.21514	Asia/Kathmandu	0
+		Arubote		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.36039	87.14165	Asia/Kathmandu	0
+		Aruswara		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.16379	86.98327	Asia/Kathmandu	0
+		Archale		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.08886	87.09088	Asia/Kathmandu	0
+		Arkhaule		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.17538	87.10669	Asia/Kathmandu	0
+		Arubot		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.80826	84.45424	Asia/Kathmandu	0
+		Arubot		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.78334	84.51911	Asia/Kathmandu	0
+		Arkuda		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30323	80.44188	Asia/Kathmandu	0
+		Arkattegaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30167	80.67696	Asia/Kathmandu	0
+		Arali		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34435	80.68268	Asia/Kathmandu	0
+		Arjam		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.89554	81.68215	Asia/Kathmandu	0
+		Armase		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.92097	81.66269	Asia/Kathmandu	0
+		Arnepani		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.70589	81.80628	Asia/Kathmandu	0
+		Arsain		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.83413	81.84282	Asia/Kathmandu	0
+		Arsina		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.82062	81.86704	Asia/Kathmandu	0
+		Arsina		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.82982	81.84015	Asia/Kathmandu	0
+		Arusain		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.95572	81.4835	Asia/Kathmandu	0
+		Arukhuti		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.22359	82.18063	Asia/Kathmandu	0
+		Arnahawa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.8707	82.53806	Asia/Kathmandu	0
+		Arnahawa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.86905	82.53109	Asia/Kathmandu	0
+		Arugaira		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.05223	83.17916	Asia/Kathmandu	0
+		Arjungaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.96284	82.68096	Asia/Kathmandu	0
+		Arghu		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.06803	82.45027	Asia/Kathmandu	0
+		Arja		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.99236	82.61582	Asia/Kathmandu	0
+		Arbung		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.97517	83.26407	Asia/Kathmandu	0
+		Arugaira		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.96574	82.66019	Asia/Kathmandu	0
+		Arladi		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.97491	83.19168	Asia/Kathmandu	0
+		Arbaruwa naka		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.8064	82.26315	Asia/Kathmandu	0
+		Arnbot		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.96472	83.20272	Asia/Kathmandu	0
+		Arjunkholagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.88519	82.50267	Asia/Kathmandu	0
+		Arnanpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.8301	82.65675	Asia/Kathmandu	0
+		Arjun		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.03154	82.99475	Asia/Kathmandu	0
+		Ar Okhad		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.84449	80.8793	Asia/Kathmandu	0
+		Arpali		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66715	80.42206	Asia/Kathmandu	0
+		Arukharka		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7365	85.0145	Asia/Kathmandu	0
+		Arukharka		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.96163	84.84174	Asia/Kathmandu	0
+		Archaletol		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.06065	85.00912	Asia/Kathmandu	0
+		Aryalgaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.92152	84.8161	Asia/Kathmandu	0
+		Arukhet		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.06907	84.97161	Asia/Kathmandu	0
+		Arukharka		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.84592	84.96849	Asia/Kathmandu	0
+		Archale		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.834	84.96653	Asia/Kathmandu	0
+		Argale		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.9366	84.98881	Asia/Kathmandu	0
+		Arukharka		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.96576	84.98372	Asia/Kathmandu	0
+		Arlanga		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.00374	83.2392	Asia/Kathmandu	0
+		Archale		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.01985	84.96878	Asia/Kathmandu	0
+		Arukharka		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.05236	84.8691	Asia/Kathmandu	0
+		Archakenalan		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.85503	84.85035	Asia/Kathmandu	0
+		Arugairachhap		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.88521	84.85864	Asia/Kathmandu	0
+		Archale		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7229	85.13298	Asia/Kathmandu	0
+		Archalepani		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.05233	84.9026	Asia/Kathmandu	0
+		Archale		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.74744	84.90041	Asia/Kathmandu	0
+		Arubas		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.83414	84.83256	Asia/Kathmandu	0
+		Arsatar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.81153	84.8231	Asia/Kathmandu	0
+		Arghauta		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.98868	84.80742	Asia/Kathmandu	0
+		Arubutta		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.05569	83.15218	Asia/Kathmandu	0
+		Arubaritol		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.8884	87.25159	Asia/Kathmandu	0
+		Arkhaule Subeditol		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.10308	87.33633	Asia/Kathmandu	0
+		Arubotegaun		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.87458	87.36178	Asia/Kathmandu	0
+		Archang		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.08881	87.24789	Asia/Kathmandu	0
+		Arubote		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.89666	87.43023	Asia/Kathmandu	0
+		Arbhaka		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.92989	83.24852	Asia/Kathmandu	0
+		Arjanma		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.85155	85.95595	Asia/Kathmandu	0
+		Arukharka		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.52918	86.02095	Asia/Kathmandu	0
+		Arubote		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.61659	86.12698	Asia/Kathmandu	0
+		Aru Bhanjyang		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.59184	86.15358	Asia/Kathmandu	0
+		Arswanra		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.55694	86.16285	Asia/Kathmandu	0
+		Archale		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.56624	86.09738	Asia/Kathmandu	0
+		Arubote		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.77663	86.16214	Asia/Kathmandu	0
+		Arkhole		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.51871	86.12301	Asia/Kathmandu	0
+		Arupate		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.619	86.17125	Asia/Kathmandu	0
+		Arra Tari		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.00773	83.19034	Asia/Kathmandu	0
+		Archale		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.19433	83.64958	Asia/Kathmandu	0
+		Arsu		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22686	80.83178	Asia/Kathmandu	0
+		Argeja Tola		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.39933	83.08928	Asia/Kathmandu	0
+		Argeja Tola		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.40193	83.08546	Asia/Kathmandu	0
+		Arbang		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.09475	84.80488	Asia/Kathmandu	0
+		Arbik		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.10555	84.79417	Asia/Kathmandu	0
+		Arkhet Bajar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.10074	84.8293	Asia/Kathmandu	0
+		Arutar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.05592	84.81429	Asia/Kathmandu	0
+		Arughat		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.04717	84.81112	Asia/Kathmandu	0
+		Archanbas		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.83616	84.68315	Asia/Kathmandu	0
+		Arubote		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.04068	84.5766	Asia/Kathmandu	0
+		Archale		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.95375	84.4974	Asia/Kathmandu	0
+		Aruswanra		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.0193	84.65328	Asia/Kathmandu	0
+		Arubot		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.89867	84.70201	Asia/Kathmandu	0
+		Arjale		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.83408	84.72886	Asia/Kathmandu	0
+		Arubote		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.89192	84.66714	Asia/Kathmandu	0
+		Arubot		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.9103	84.56375	Asia/Kathmandu	0
+		Archale		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.92773	84.71241	Asia/Kathmandu	0
+		Archale		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.02787	84.50287	Asia/Kathmandu	0
+		Arukot		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.07072	84.74546	Asia/Kathmandu	0
+		Argumle		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.97949	84.64731	Asia/Kathmandu	0
+		Archale		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.12536	84.69944	Asia/Kathmandu	0
+		Arubot		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.11968	84.71322	Asia/Kathmandu	0
+		Archale		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.12813	84.69855	Asia/Kathmandu	0
+		Arukul		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.10072	84.66063	Asia/Kathmandu	0
+		Arukholagaun		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.26558	83.44622	Asia/Kathmandu	0
+		Arsal		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.28091	83.45748	Asia/Kathmandu	0
+		Archale		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.09936	84.67247	Asia/Kathmandu	0
+		Arukharka		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.09018	84.66497	Asia/Kathmandu	0
+		Arubote		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.03621	84.69913	Asia/Kathmandu	0
+		Arubot		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.1068	84.58345	Asia/Kathmandu	0
+		Armala		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.15621	84.86297	Asia/Kathmandu	0
+		Arwathok		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.97587	83.30501	Asia/Kathmandu	0
+		Arbenigaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.00693	83.59715	Asia/Kathmandu	0
+		Arbenigaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.00071	83.59722	Asia/Kathmandu	0
+		Arjegaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.19198	83.18261	Asia/Kathmandu	0
+		Arkhale		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.08219	83.2395	Asia/Kathmandu	0
+		Arkhabang		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.22211	83.12687	Asia/Kathmandu	0
+		Arkhabanggaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.23433	83.1213	Asia/Kathmandu	0
+		Arkhabang		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.22376	83.12299	Asia/Kathmandu	0
+		Arlangkot		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.17994	83.3546	Asia/Kathmandu	0
+		Arlangkot		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.17051	83.36033	Asia/Kathmandu	0
+		Arupata Phant		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.15626	83.29228	Asia/Kathmandu	0
+		Ardi Gaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.08527	83.31964	Asia/Kathmandu	0
+		Arlungtung		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12148	83.51827	Asia/Kathmandu	0
+		Aruk Danda		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.01068	83.31515	Asia/Kathmandu	0
+		Ardanda		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.00508	83.32186	Asia/Kathmandu	0
+		Archyanggaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.17924	83.16135	Asia/Kathmandu	0
+		Archaur		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.34097	83.24616	Asia/Kathmandu	0
+		Arjewa		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.13318	83.36495	Asia/Kathmandu	0
+		Arukharkagaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.11006	83.4689	Asia/Kathmandu	0
+		Arunga Bajar		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.02274	83.43786	Asia/Kathmandu	0
+		Arjenbas		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.99048	83.3194	Asia/Kathmandu	0
+		Arupata		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.17866	83.27515	Asia/Kathmandu	0
+		Aruchaur		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.22441	83.20656	Asia/Kathmandu	0
+		Argalegaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.0463	83.34966	Asia/Kathmandu	0
+		Arewagaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.21475	83.24414	Asia/Kathmandu	0
+		Arewagaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.21029	83.25176	Asia/Kathmandu	0
+		Aru Pokhara		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12547	83.42764	Asia/Kathmandu	0
+		Arjyagaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.0932	83.40961	Asia/Kathmandu	0
+		Arkhale		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.01988	83.27093	Asia/Kathmandu	0
+		Archhunggaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.19261	83.30908	Asia/Kathmandu	0
+		Ardangkhola		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.23681	81.57873	Asia/Kathmandu	0
+		Arubote		NP	1	Ilam	इलाम	Koshi	कोशी	26.95847	87.9369	Asia/Kathmandu	0
+		Arubote		NP	1	Ilam	इलाम	Koshi	कोशी	27.02792	87.84995	Asia/Kathmandu	0
+		Arnakhadi		NP	1	Ilam	इलाम	Koshi	कोशी	26.6766	87.76418	Asia/Kathmandu	0
+		Arubote		NP	1	Ilam	इलाम	Koshi	कोशी	26.90972	87.73857	Asia/Kathmandu	0
+		Arthetar		NP	1	Ilam	इलाम	Koshi	कोशी	26.93463	88.12655	Asia/Kathmandu	0
+		Arubote		NP	1	Ilam	इलाम	Koshi	कोशी	26.90682	88.05643	Asia/Kathmandu	0
+		Argal		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.34625	83.36265	Asia/Kathmandu	0
+		Archhani		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.85425	82.13001	Asia/Kathmandu	0
+		Arudanda		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.91986	81.9793	Asia/Kathmandu	0
+		Arupate		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.25171	83.60658	Asia/Kathmandu	0
+		Arbak		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23054	83.62097	Asia/Kathmandu	0
+		Armaudi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23483	83.60438	Asia/Kathmandu	0
+		Arupata		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.19325	83.59262	Asia/Kathmandu	0
+		Arjundhara		NP	1	Jhapa	झापा	Koshi	कोशी	26.68494	87.98642	Asia/Kathmandu	0
+		Aryaltol		NP	1	Jhapa	झापा	Koshi	कोशी	26.62054	87.66954	Asia/Kathmandu	0
+		Arnakhari		NP	1	Jhapa	झापा	Koshi	कोशी	26.65775	87.6553	Asia/Kathmandu	0
+		Arnakot		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.33543	83.14206	Asia/Kathmandu	0
+		Arnak		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.33245	83.14537	Asia/Kathmandu	0
+		Arukharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22086	83.46074	Asia/Kathmandu	0
+		Arupata		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.13291	83.5141	Asia/Kathmandu	0
+		Archamas		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.14794	83.61892	Asia/Kathmandu	0
+		Arjuntola		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.76146	80.65237	Asia/Kathmandu	0
+		Arunaphanta		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.42957	81.0508	Asia/Kathmandu	0
+		Arupata		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.26853	83.13197	Asia/Kathmandu	0
+		Arupata		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.15337	81.62481	Asia/Kathmandu	0
+		Arjuni		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.91885	80.32322	Asia/Kathmandu	0
+		Arnikobasti		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.66883	80.45579	Asia/Kathmandu	0
+		Armaha		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.20968	83.65427	Asia/Kathmandu	0
+		Arukharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23362	83.63397	Asia/Kathmandu	0
+		Arba		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.22592	84.03911	Asia/Kathmandu	0
+		Armala Dihi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.27401	83.99118	Asia/Kathmandu	0
+		Armala Dihi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.2771	84.00104	Asia/Kathmandu	0
+		Armalakot		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.27889	84.01212	Asia/Kathmandu	0
+		Armala Patle		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.28439	83.99996	Asia/Kathmandu	0
+		Armala Ryale		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.28398	84.01225	Asia/Kathmandu	0
+		Arubote		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.22555	83.89177	Asia/Kathmandu	0
+		Argha		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20055	84.08821	Asia/Kathmandu	0
+		Arupata		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.19403	84.07705	Asia/Kathmandu	0
+		Arupata		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.16731	83.56759	Asia/Kathmandu	0
+		Archale		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18316	84.13069	Asia/Kathmandu	0
+		Arghau Pauwa		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18251	84.04862	Asia/Kathmandu	0
+		Archale		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.19858	84.07334	Asia/Kathmandu	0
+		Archalephedi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.19324	84.06025	Asia/Kathmandu	0
+		Arukot		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20577	84.13049	Asia/Kathmandu	0
+		Argui		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.34666	84.10699	Asia/Kathmandu	0
+		Argal		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.29238	83.42367	Asia/Kathmandu	0
+		Archalbot		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.19117	83.94024	Asia/Kathmandu	0
+		Arukharka		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.10031	84.18801	Asia/Kathmandu	0
+		Aryaltar		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.7579	85.28829	Asia/Kathmandu	0
+		Arubari		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.73296	85.3774	Asia/Kathmandu	0
+		Aryalgaun		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.7178	85.38953	Asia/Kathmandu	0
+		Arubari		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.73666	85.3744	Asia/Kathmandu	0
+		Aryaghat		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.71141	85.35175	Asia/Kathmandu	0
+		Arubote		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.66388	85.81835	Asia/Kathmandu	0
+		Arle		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.19912	83.352	Asia/Kathmandu	0
+		Arubote		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.36952	85.56774	Asia/Kathmandu	0
+		Arubot		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.53652	85.80258	Asia/Kathmandu	0
+		Arubot		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.59411	85.60063	Asia/Kathmandu	0
+		Arimpata		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.24699	83.53379	Asia/Kathmandu	0
+		Arkhaule		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.22576	86.6725	Asia/Kathmandu	0
+		Arubote		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.16373	86.51212	Asia/Kathmandu	0
+		Arantar		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.8826	86.83418	Asia/Kathmandu	0
+		Arubote		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.00453	86.9231	Asia/Kathmandu	0
+		Arubote		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.24361	86.66389	Asia/Kathmandu	0
+		Arkhutar		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.90178	86.86017	Asia/Kathmandu	0
+		Arubote		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.9622	86.82543	Asia/Kathmandu	0
+		Arubot		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.61244	85.34761	Asia/Kathmandu	0
+		Arubot		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.62603	85.37852	Asia/Kathmandu	0
+		Archalbot		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.15925	84.45372	Asia/Kathmandu	0
+		Arubote		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.1967	84.41815	Asia/Kathmandu	0
+		Archalyani		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.15593	84.37135	Asia/Kathmandu	0
+		Archale		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.16466	84.60598	Asia/Kathmandu	0
+		Archale		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.12118	84.31118	Asia/Kathmandu	0
+		Arikoshi		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.19393	84.25565	Asia/Kathmandu	0
+		Arubot		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.20411	84.49691	Asia/Kathmandu	0
+		Arubotbesi		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.20073	84.49385	Asia/Kathmandu	0
+		Arubote		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.20428	84.50099	Asia/Kathmandu	0
+		Arkhale		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.3374	84.39432	Asia/Kathmandu	0
+		Arukharka		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.14936	84.40312	Asia/Kathmandu	0
+		Arnegau		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	27.11574	85.90978	Asia/Kathmandu	0
+		Arandanda		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	27.06	85.81697	Asia/Kathmandu	0
+		Arnadamar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.30858	85.30852	Asia/Kathmandu	0
+		Arnadamar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.37765	85.34057	Asia/Kathmandu	0
+		Arampur		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.37345	85.1374	Asia/Kathmandu	0
+		Arkhaule		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.52332	85.21063	Asia/Kathmandu	0
+		Arubari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.41074	85.18496	Asia/Kathmandu	0
+		Arubote		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.56359	84.96827	Asia/Kathmandu	0
+		Arkhaule		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.37082	85.30696	Asia/Kathmandu	0
+		Artadhabi		NP	1	Morang	मोरङ	Koshi	कोशी	26.53782	87.42673	Asia/Kathmandu	0
+		Arubotte		NP	1	Morang	मोरङ	Koshi	कोशी	26.81274	87.4573	Asia/Kathmandu	0
+		Aryanagar		NP	1	Morang	मोरङ	Koshi	कोशी	26.43205	87.28833	Asia/Kathmandu	0
+		Arukhada		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.48198	82.15802	Asia/Kathmandu	0
+		Arka		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.21977	83.97715	Asia/Kathmandu	0
+		Arali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55606	80.46839	Asia/Kathmandu	0
+		Arman		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.36775	83.43491	Asia/Kathmandu	0
+		Arthunga		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.34731	83.55834	Asia/Kathmandu	0
+		Arkuti		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.36201	83.49167	Asia/Kathmandu	0
+		Arbhang		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.35974	83.48179	Asia/Kathmandu	0
+		Aran Tol		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.36267	83.46814	Asia/Kathmandu	0
+		Arje		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.36868	83.50092	Asia/Kathmandu	0
+		Arkhala		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.46881	83.39616	Asia/Kathmandu	0
+		Arate		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.38828	83.54233	Asia/Kathmandu	0
+		Arche		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.55219	83.32874	Asia/Kathmandu	0
+		Aribhara		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.41317	83.35803	Asia/Kathmandu	0
+		Arjam		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.3194	83.57643	Asia/Kathmandu	0
+		Arbunath		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.3902	83.33245	Asia/Kathmandu	0
+		Arbaje		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.81517	84.25904	Asia/Kathmandu	0
+		Arainima		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66267	80.56776	Asia/Kathmandu	0
+		Arungkhola		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.61923	83.95475	Asia/Kathmandu	0
+		Arung Khola Gaun		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.73384	83.84838	Asia/Kathmandu	0
+		Arping		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.82461	84.06291	Asia/Kathmandu	0
+		Arkhala		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.81434	84.16118	Asia/Kathmandu	0
+		Archale		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.91588	85.40229	Asia/Kathmandu	0
+		Arukharka		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.81817	85.18614	Asia/Kathmandu	0
+		Archale		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.89125	85.11052	Asia/Kathmandu	0
+		Archale		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.82656	85.07331	Asia/Kathmandu	0
+		Archalbot		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.85367	85.1128	Asia/Kathmandu	0
+		Archale		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.94451	85.23369	Asia/Kathmandu	0
+		Arpa		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.99311	85.14103	Asia/Kathmandu	0
+		Aruwachet		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.00715	85.13777	Asia/Kathmandu	0
+		Aranchet		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.04122	85.05498	Asia/Kathmandu	0
+		Archale		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.01846	85.18427	Asia/Kathmandu	0
+		Arkhaule		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.826	85.33932	Asia/Kathmandu	0
+		Arubote		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.86678	85.00197	Asia/Kathmandu	0
+		Aruchaur		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.85825	85.25971	Asia/Kathmandu	0
+		Aru Bhanjyang		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.26564	86.309	Asia/Kathmandu	0
+		Arubote		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.41598	86.49728	Asia/Kathmandu	0
+		Arubote		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.3017	86.55882	Asia/Kathmandu	0
+		Arubot		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.20179	86.44242	Asia/Kathmandu	0
+		Archale		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.78633	83.86333	Asia/Kathmandu	0
+		Arhamare Phant		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.73681	83.85857	Asia/Kathmandu	0
+		Argeli		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.92533	83.45916	Asia/Kathmandu	0
+		Artun		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.92516	83.49417	Asia/Kathmandu	0
+		Archale		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.88484	83.53814	Asia/Kathmandu	0
+		Arsaudi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.92497	83.34277	Asia/Kathmandu	0
+		Arepanidanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81016	83.37619	Asia/Kathmandu	0
+		Arephan		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81995	83.3579	Asia/Kathmandu	0
+		Aredanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81985	83.36662	Asia/Kathmandu	0
+		Arepanidanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81312	83.36098	Asia/Kathmandu	0
+		Argaliya		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.70994	83.68595	Asia/Kathmandu	0
+		Argaliya		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.69284	83.6923	Asia/Kathmandu	0
+		Archandanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.73264	83.63162	Asia/Kathmandu	0
+		Argedanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76169	83.73536	Asia/Kathmandu	0
+		Archanga		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76095	83.63912	Asia/Kathmandu	0
+		Arhamar		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.74754	83.82546	Asia/Kathmandu	0
+		Arunnkhola Pakha		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.75125	83.6284	Asia/Kathmandu	0
+		Arabhsing		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.84357	83.80607	Asia/Kathmandu	0
+		Arukharka		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82885	83.55682	Asia/Kathmandu	0
+		Arkhale		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.7902	83.46716	Asia/Kathmandu	0
+		Arkhale		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.78802	83.47683	Asia/Kathmandu	0
+		Arya Bhanjyang		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76789	83.90196	Asia/Kathmandu	0
+		Arya Bhannjyang		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85473	83.61206	Asia/Kathmandu	0
+		Arya Bhanjyang		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85168	83.62093	Asia/Kathmandu	0
+		Arkhaledanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82458	83.80578	Asia/Kathmandu	0
+		Archale		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.95406	83.38165	Asia/Kathmandu	0
+		Arkichour		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81094	83.81405	Asia/Kathmandu	0
+		Aragi Danda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81988	83.80884	Asia/Kathmandu	0
+		Argidanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.80884	83.80222	Asia/Kathmandu	0
+		Arbathok		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.86875	83.52059	Asia/Kathmandu	0
+		Archale		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.84949	83.5661	Asia/Kathmandu	0
+		Armalang		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82958	84.02219	Asia/Kathmandu	0
+		Arubote		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.92243	87.62888	Asia/Kathmandu	0
+		Arkhaule		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.20852	87.82123	Asia/Kathmandu	0
+		Arubote		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.21008	87.89875	Asia/Kathmandu	0
+		Arubote		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.89185	87.59773	Asia/Kathmandu	0
+		Archale		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.26084	87.78413	Asia/Kathmandu	0
+		Arigaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.07714	87.83137	Asia/Kathmandu	0
+		Arubote		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.19661	87.77881	Asia/Kathmandu	0
+		Arthar		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.21225	83.7723	Asia/Kathmandu	0
+		Armana Sarlahat		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.17252	83.6696	Asia/Kathmandu	0
+		Armana korlohat		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.17045	83.67433	Asia/Kathmandu	0
+		Argaudi		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.08015	83.65699	Asia/Kathmandu	0
+		Aruchaur		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.11314	83.68494	Asia/Kathmandu	0
+		Armali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45848	80.55109	Asia/Kathmandu	0
+		Artharbesi		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.22372	83.76001	Asia/Kathmandu	0
+		Aran Tol		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.03107	83.60226	Asia/Kathmandu	0
+		Artoli		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47441	80.34828	Asia/Kathmandu	0
+		Armadi		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.24081	83.65477	Asia/Kathmandu	0
+		Archale		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.16121	83.6872	Asia/Kathmandu	0
+		Archale		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.19581	83.72971	Asia/Kathmandu	0
+		Arjokit		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.20226	83.7254	Asia/Kathmandu	0
+		Arthun Bajar		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.03421	83.6477	Asia/Kathmandu	0
+		Arnas		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.03242	83.64515	Asia/Kathmandu	0
+		Arkatte		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52342	80.58877	Asia/Kathmandu	0
+		Artabang		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.25345	83.03887	Asia/Kathmandu	0
+		Artubang		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.24483	83.03503	Asia/Kathmandu	0
+		Arlabang		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.01486	82.94343	Asia/Kathmandu	0
+		Arbang		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.08584	82.95321	Asia/Kathmandu	0
+		Arauti		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.09066	82.94718	Asia/Kathmandu	0
+		Arneta		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.12171	82.80108	Asia/Kathmandu	0
+		Argeli		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.05581	82.93854	Asia/Kathmandu	0
+		Arudanda		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.16269	82.82812	Asia/Kathmandu	0
+		Arupata		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15696	82.97881	Asia/Kathmandu	0
+		Arjam		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.99449	82.91341	Asia/Kathmandu	0
+		Arjam		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.00559	82.90294	Asia/Kathmandu	0
+		Ardus		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.06773	82.80439	Asia/Kathmandu	0
+		Arkhale		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.97385	82.7704	Asia/Kathmandu	0
+		Argali		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.14484	82.94859	Asia/Kathmandu	0
+		Archale		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.38395	86.12752	Asia/Kathmandu	0
+		Archale		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.38416	86.12114	Asia/Kathmandu	0
+		Archale		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.55455	85.85634	Asia/Kathmandu	0
+		Arubote		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.49713	86.09215	Asia/Kathmandu	0
+		Archale		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.34632	86.1358	Asia/Kathmandu	0
+		Arubote		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.58322	86.27395	Asia/Kathmandu	0
+		Arubata		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50473	80.65986	Asia/Kathmandu	0
+		Arukharka		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.02323	85.26839	Asia/Kathmandu	0
+		Arukharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.20112	82.75029	Asia/Kathmandu	0
+		Ares		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.2017	82.76348	Asia/Kathmandu	0
+		Arukharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.15949	82.47545	Asia/Kathmandu	0
+		Aruchaur		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.18704	82.42	Asia/Kathmandu	0
+		Arubata		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42013	80.62589	Asia/Kathmandu	0
+		Arakholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.51639	82.51594	Asia/Kathmandu	0
+		Arubata		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42148	80.62275	Asia/Kathmandu	0
+		Aruwakholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.46586	82.46484	Asia/Kathmandu	0
+		Arkale		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.24693	82.55634	Asia/Kathmandu	0
+		Arkhale		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3385	82.81004	Asia/Kathmandu	0
+		Aruba		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.41335	82.47586	Asia/Kathmandu	0
+		Arukharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.21133	82.77613	Asia/Kathmandu	0
+		Arukharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.46949	82.78374	Asia/Kathmandu	0
+		Armadanda Pokhara		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62001	82.33325	Asia/Kathmandu	0
+		Armadanda		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62183	82.34996	Asia/Kathmandu	0
+		Armadanda		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.6283	82.34785	Asia/Kathmandu	0
+		Artarkholi Bajar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.39675	80.62017	Asia/Kathmandu	0
+		Argalikharka		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.62274	82.95862	Asia/Kathmandu	0
+		Ardana		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.57154	82.7202	Asia/Kathmandu	0
+		Arsekada		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.67804	82.23366	Asia/Kathmandu	0
+		Arjalgaun		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.67823	82.81624	Asia/Kathmandu	0
+		Argawa		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.68448	82.88633	Asia/Kathmandu	0
+		Ardauli		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.42518	83.28157	Asia/Kathmandu	0
+		Ardauli		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.43304	83.27729	Asia/Kathmandu	0
+		Archale		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.36242	81.82408	Asia/Kathmandu	0
+		Arugaira		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.44098	82.15902	Asia/Kathmandu	0
+		Aringgale		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.3174	82.16037	Asia/Kathmandu	0
+		Aruchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.26537	82.18725	Asia/Kathmandu	0
+		Aryalchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.44284	82.1018	Asia/Kathmandu	0
+		Archaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.29659	82.1146	Asia/Kathmandu	0
+		Ara		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.37781	82.10681	Asia/Kathmandu	0
+		Arechaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.46441	82.20002	Asia/Kathmandu	0
+		Archale		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.3196	87.2734	Asia/Kathmandu	0
+		Arunthan		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.28721	87.29709	Asia/Kathmandu	0
+		Arubote		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.37846	87.3754	Asia/Kathmandu	0
+		Arubote		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.37374	87.36468	Asia/Kathmandu	0
+		Archale		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.36831	87.19422	Asia/Kathmandu	0
+		Arubote		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.38969	87.17344	Asia/Kathmandu	0
+		Arunthan		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.42437	87.18497	Asia/Kathmandu	0
+		Arubote		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.36601	87.25998	Asia/Kathmandu	0
+		Arnaha		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57479	86.64132	Asia/Kathmandu	0
+		Arnahachok		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57068	86.64081	Asia/Kathmandu	0
+		Arnaha Batarahitol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.56793	86.63947	Asia/Kathmandu	0
+		Arji		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.56648	86.86522	Asia/Kathmandu	0
+		Arji		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57091	86.88187	Asia/Kathmandu	0
+		Arnaha Bhansartol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.78542	85.4006	Asia/Kathmandu	0
+		Arnaha		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.78389	85.38681	Asia/Kathmandu	0
+		Arnaha Phulbariyatol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.77831	85.39358	Asia/Kathmandu	0
+		Arnaha Bhagawanpur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.77158	85.38012	Asia/Kathmandu	0
+		Aranedandagaun		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.11582	85.73323	Asia/Kathmandu	0
+		Arnedanda		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.11118	85.75722	Asia/Kathmandu	0
+		Arundanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.07414	86.28644	Asia/Kathmandu	0
+		Archale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.14476	86.17549	Asia/Kathmandu	0
+		Arthumke		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.08297	86.27259	Asia/Kathmandu	0
+		Archale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.40795	85.84109	Asia/Kathmandu	0
+		Arkhaule		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.12079	86.31977	Asia/Kathmandu	0
+		Arubote		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17862	86.29773	Asia/Kathmandu	0
+		Arubote		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.34673	85.92531	Asia/Kathmandu	0
+		Archale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.34641	85.72557	Asia/Kathmandu	0
+		Arubote		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.18159	86.28974	Asia/Kathmandu	0
+		Arubot		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.35203	85.75886	Asia/Kathmandu	0
+		Arubote		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20964	86.08158	Asia/Kathmandu	0
+		Arubote		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.18148	86.18866	Asia/Kathmandu	0
+		Arukharka		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.83234	85.56137	Asia/Kathmandu	0
+		Archale		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.74845	85.71179	Asia/Kathmandu	0
+		Arubote		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.81099	85.58231	Asia/Kathmandu	0
+		Archale		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.77262	85.64799	Asia/Kathmandu	0
+		Archale		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.82931	85.71653	Asia/Kathmandu	0
+		Arjelgaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.85158	85.54531	Asia/Kathmandu	0
+		Arnama		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.69396	86.29013	Asia/Kathmandu	0
+		Arnama		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.73509	86.21732	Asia/Kathmandu	0
+		Aridamar		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.81203	86.51841	Asia/Kathmandu	0
+		Arang		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.79227	86.20844	Asia/Kathmandu	0
+		Archale		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.84615	87.173	Asia/Kathmandu	0
+		Arnama		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.467	87.09786	Asia/Kathmandu	0
+		Artajhora		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.64714	87.12672	Asia/Kathmandu	0
+		Artajhora		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.66548	87.13163	Asia/Kathmandu	0
+		Artajhora		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.6568	87.13123	Asia/Kathmandu	0
+		Artajhoda		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.65634	87.12177	Asia/Kathmandu	0
+		Artajhoda		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.64123	87.12122	Asia/Kathmandu	0
+		Arukharka		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.63939	81.78878	Asia/Kathmandu	0
+		Arudada		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.53059	81.943	Asia/Kathmandu	0
+		Arukharka		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.39558	81.97797	Asia/Kathmandu	0
+		Arukharka		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.4384	81.64573	Asia/Kathmandu	0
+		Arukharka		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.66685	81.69226	Asia/Kathmandu	0
+		Aran Tuda		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.5752	81.71344	Asia/Kathmandu	0
+		Arantura		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.56171	81.75301	Asia/Kathmandu	0
+		Arjun Chaupari		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09477	83.77809	Asia/Kathmandu	0
+		Aruchaur		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.14136	83.73258	Asia/Kathmandu	0
+		Arukharka		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.17425	83.87527	Asia/Kathmandu	0
+		Arukharka		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.17499	83.86967	Asia/Kathmandu	0
+		Arbang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.08842	83.91088	Asia/Kathmandu	0
+		Archale		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02715	83.90205	Asia/Kathmandu	0
+		Archale		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96882	83.54854	Asia/Kathmandu	0
+		Arukharka		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.05813	83.74079	Asia/Kathmandu	0
+		Arkhale		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.13934	83.91403	Asia/Kathmandu	0
+		Arupata		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97671	83.81639	Asia/Kathmandu	0
+		Arbhaudi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.92299	83.64646	Asia/Kathmandu	0
+		Arupata		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.05316	83.92135	Asia/Kathmandu	0
+		Arjandi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95052	83.75631	Asia/Kathmandu	0
+		Arghaudi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.12461	83.76887	Asia/Kathmandu	0
+		Arghaudigaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.12096	83.77139	Asia/Kathmandu	0
+		Arghaudi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.12668	83.76551	Asia/Kathmandu	0
+		Arbadi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.08004	83.81295	Asia/Kathmandu	0
+		Ariyale		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.16632	83.81414	Asia/Kathmandu	0
+		Arukharaka		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96837	83.59693	Asia/Kathmandu	0
+		Archalekholahgaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.00242	83.754	Asia/Kathmandu	0
+		Arkhalbas		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.00291	83.72161	Asia/Kathmandu	0
+		Armangdi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99372	83.72174	Asia/Kathmandu	0
+		Arlung		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98151	83.73182	Asia/Kathmandu	0
+		Arkhalbas		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.00072	83.71731	Asia/Kathmandu	0
+		Arjundanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98428	83.74614	Asia/Kathmandu	0
+		Aranikharka		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46706	81.42441	Asia/Kathmandu	0
+		Argadi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.17777	83.79951	Asia/Kathmandu	0
+		Arkhala Bhanjyang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.97697	84.05868	Asia/Kathmandu	0
+		Arthumka		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91939	84.37123	Asia/Kathmandu	0
+		Archale Bhanjyang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05235	84.38913	Asia/Kathmandu	0
+		Arukharka		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.06845	84.41395	Asia/Kathmandu	0
+		Arabdi Simle		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01813	84.05892	Asia/Kathmandu	0
+		Archaldi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.85555	84.25873	Asia/Kathmandu	0
+		Arukharka		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.08893	84.42213	Asia/Kathmandu	0
+		Arkhudi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05848	84.0251	Asia/Kathmandu	0
+		Arabdi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.10729	84.01039	Asia/Kathmandu	0
+		Archale		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96636	84.35098	Asia/Kathmandu	0
+		Archale		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03639	84.10945	Asia/Kathmandu	0
+		Arubot		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.78713	84.35938	Asia/Kathmandu	0
+		Arkhalachhap		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92472	84.18205	Asia/Kathmandu	0
+		Arubot		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05246	84.25838	Asia/Kathmandu	0
+		Archal Bhanjyang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96337	84.05109	Asia/Kathmandu	0
+		Archale		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.02138	84.18362	Asia/Kathmandu	0
+		Arkhalepani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.93723	84.31828	Asia/Kathmandu	0
+		Archaledhara		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.08906	84.45136	Asia/Kathmandu	0
+		Archale		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.93794	84.14248	Asia/Kathmandu	0
+		Archambas		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92034	84.02055	Asia/Kathmandu	0
+		Aramkot		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91223	84.03102	Asia/Kathmandu	0
+		Arghauti		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03152	84.32195	Asia/Kathmandu	0
+		Archalchaur		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.02931	84.31342	Asia/Kathmandu	0
+		Archalthumki		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00708	84.27193	Asia/Kathmandu	0
+		Archale		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.1021	84.14006	Asia/Kathmandu	0
+		Aruswanra		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.09808	84.14871	Asia/Kathmandu	0
+		Arubaje		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.09252	84.38136	Asia/Kathmandu	0
+		Archale		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.08801	84.37915	Asia/Kathmandu	0
+		Arkhaule		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.34247	87.69075	Asia/Kathmandu	0
+		Arubote		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.39313	87.52575	Asia/Kathmandu	0
+		Arubote		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.31239	87.64015	Asia/Kathmandu	0
+		Arubote		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.33055	87.77252	Asia/Kathmandu	0
+		Archale		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.22289	87.72798	Asia/Kathmandu	0
+		Arubote		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.121	87.55031	Asia/Kathmandu	0
+		Archale		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.1613	87.66716	Asia/Kathmandu	0
+		Arubote		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.10941	86.60872	Asia/Kathmandu	0
+		Arkyantar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.95902	86.56005	Asia/Kathmandu	0
+		Arna		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.05254	86.39105	Asia/Kathmandu	0
+		Arubote		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.05834	86.52775	Asia/Kathmandu	0
+		Aranga		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.85989	87.11426	Asia/Kathmandu	0
+		Archale		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.89612	86.51969	Asia/Kathmandu	0
+		Arnegaun		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.91082	86.46	Asia/Kathmandu	0
+		Arne		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.85331	86.54626	Asia/Kathmandu	0
+		Arjasari		ID	30					-7.3367	108.1011	Asia/Jakarta	0
+		Argasari		ID	30					-7.3247	108.2057	Asia/Jakarta	0
+		Arbais		ID	36					-1.7393	138.4043	Asia/Jayapura	0
+		Arafat		MR	15					18.04639	-15.97194	Africa/Nouakchott	0
+aruboto		Āruboṭo		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.36653	85.56616	Asia/Kathmandu	0
+arunthakur		Aruṇṭhākur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.04883	86.23444	Asia/Kathmandu	0
+arun thakur		Aruṅ Ṭhākur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.06231	86.28596	Asia/Kathmandu	0
+armadamar		Armādamār		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.30875	85.30687	Asia/Kathmandu	0
+arban		Arbāṅ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.09271	84.80274	Asia/Kathmandu	0
+		Arosuka		ID	24					-0.95221	100.621	Asia/Jakarta	0
+arasatar		Ārasaṭār		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.81107	84.81946	Asia/Kathmandu	0
+arnkhadi		Arṅkhāḍi̇̄		NP	1	Ilam	इलाम	Koshi	कोशी	26.67815	87.75915	Asia/Kathmandu	0
+arubote		Ārubote		NP	1	Ilam	इलाम	Koshi	कोशी	26.8363	87.99184	Asia/Kathmandu	0
+arnegau		Arnegāũ		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.91044	86.45733	Asia/Kathmandu	0
+aran		Araṅ		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.79054	86.20494	Asia/Kathmandu	0
+arji birajitol		Arji̇̄ Birāji̇̄ṭol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57128	86.87562	Asia/Kathmandu	0
+arukharka		Ārukharka		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96771	83.59288	Asia/Kathmandu	0
+armandi		Armāṅdi̇̄		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99228	83.71988	Asia/Kathmandu	0
+arjundada		Arjunḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98326	83.74378	Asia/Kathmandu	0
+arlun		Arluṅ		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98168	83.72979	Asia/Kathmandu	0
+arunkhola		Aruṅkholā		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.61428	83.95566	Asia/Kathmandu	0
+armalan		Armalāṅ		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82854	84.01986	Asia/Kathmandu	0
+arpin		Ārpiṅ		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.82278	84.06017	Asia/Kathmandu	0
+archan		Ārchāṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.08752	87.24685	Asia/Kathmandu	0
+arudada		Āruḍā̃ḍā		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.91835	81.97776	Asia/Kathmandu	0
+armadada		Armāḍā̃ḍā		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62324	82.34686	Asia/Kathmandu	0
+arudada		Āruḍā̃ḍā		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.16135	82.82493	Asia/Kathmandu	0
+arlaban		Arlabāṅ		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.01394	82.93937	Asia/Kathmandu	0
+arban		Arbāṅ		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.08572	82.95114	Asia/Kathmandu	0
+		Argensola		ES	56					41.598	1.44511	Europe/Madrid	0
+arpha goth		Ārphā Goṭh		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.60964	81.70268	Asia/Kathmandu	0
+arya bhanjyan		Ārya Bhañjyāṅ		NP	5			Lumbini Province	लुम्बिनी	27.8546	83.60981	Asia/Kathmandu	0
+arhamare		Arhamāre		NP	5			Lumbini Province	लुम्बिनी	27.74591	83.82352	Asia/Kathmandu	0
+argedada		Ārgeḍā̃ḍā		NP	5			Lumbini Province	लुम्बिनी	27.76096	83.7321	Asia/Kathmandu	0
+argidada		Ārgi̇̄ḍā̃ḍā		NP	5			Lumbini Province	लुम्बिनी	27.80848	83.80269	Asia/Kathmandu	0
+arun khola gau		Aruṅ Kholā Gāū̃		NP	4			Gandaki Pradesh	गण्डकी	27.7312	83.84758	Asia/Kathmandu	0
+ardada		Arḍā̃ḍā		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.00262	83.31901	Asia/Kathmandu	0
+arbun		Arbuṅ		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.97357	83.26131	Asia/Kathmandu	0
+argale gau		Argale Gāū̃		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.04486	83.35071	Asia/Kathmandu	0
+archhungau		Archhuṅgāũ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.19221	83.30743	Asia/Kathmandu	0
+arlankot		Arlāṅkoṭ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.17484	83.35474	Asia/Kathmandu	0
+arupata		Ārupāṭā		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.2508	83.60238	Asia/Kathmandu	0
+archyangau		Archyāṅgāũ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.17785	83.15745	Asia/Kathmandu	0
+arkhabangau		Arkhābāṅgāũ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.23362	83.11584	Asia/Kathmandu	0
+aruma		Ārumā		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55497	80.53092	Asia/Kathmandu	0
+arbhan		Ārbhāṅ		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.35722	83.47967	Asia/Kathmandu	0
+arluntun		Arluṅtuṅ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.11974	83.51728	Asia/Kathmandu	0
+arjikot		Arji̇̄koṭ		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.20149	83.72216	Asia/Kathmandu	0
+archalekholagau		Archalekholāgāũ		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.00228	83.75351	Asia/Kathmandu	0
+arban		Arbāṅ		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.08634	83.9088	Asia/Kathmandu	0
+aradi		Arāḍi̇̄		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26445	80.4434	Asia/Kathmandu	0
+		Arcapamba		EC	08					-3.64804	-79.61741	America/Guayaquil	0
+ara		Ārā		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13204	80.69604	Asia/Kathmandu	0

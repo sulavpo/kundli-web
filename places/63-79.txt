@@ -1,0 +1,18 @@
+		Cypress		US	TX					29.96911	-95.69717	America/Chicago	200839
+		Cyberjaya		MY	12					2.92281	101.65718	Asia/Kuala_Lumpur	79200
+		Cypress Hills		US	NY					40.67705	-73.89125	America/New_York	54944
+		Cypress		US	CA					33.81696	-118.03729	America/Los_Angeles	49290
+		Cyangugu		RW	14					-2.4846	28.9075	Africa/Kigali	43866
+		Cyato		RW	14					-2.3871	29.1929	Africa/Kigali	26996
+		Cypress Lake		US	FL					26.53813	-81.89925	America/New_York	11846
+		Cypress Village		US	CA					33.68787	-117.75916	America/Los_Angeles	9610
+		Cypress Gardens		US	FL					27.99391	-81.69008	America/New_York	8917
+		Cynthiana		US	KY					38.39035	-84.2941	America/New_York	6423
+		Cysoing		FR	32					50.56939	3.21627	Europe/Paris	4344
+		Cybinka		PL	76					52.19446	14.79567	Europe/Warsaw	2655
+		Cylburn		US	MD					39.34762	-76.66408	America/New_York	2212
+		Cygnet		AU	06					-43.15333	147.07253	Australia/Hobart	1539
+		Cypress Quarters		US	FL					27.25199	-80.81395	America/New_York	1215
+cycow		Cyców		PL	75					51.29928	23.14124	Europe/Warsaw	1200
+cynkow		Cynków		PL	83					50.56203	19.11956	Europe/Warsaw	1198
+		Cyril		US	OK					34.89646	-98.2006	America/Chicago	1046

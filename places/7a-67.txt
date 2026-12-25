@@ -1,0 +1,15 @@
+		Zgierz		PL	74					51.85561	19.40623	Europe/Warsaw	58036
+		Zgorzelec		PL	72					51.14942	15.00835	Europe/Warsaw	33247
+zgar nad sazavou		Žďár nad Sázavou		CZ	80					49.56263	15.93924	Europe/Prague	20247
+		Zgorzelisko		PL	72					51.13833	17.13365	Europe/Warsaw	11967
+		Zgornji Duplek		SI	26					46.51361	15.72083	Europe/Ljubljana	1824
+zglobien		Zgłobień		PL	80					50.0127	21.8549	Europe/Warsaw	1542
+		Zgornje Bitnje		SI	52					46.22	14.33667	Europe/Ljubljana	1480
+zgornje pirnice		Zgornje Pirniče		SI	71					46.14251	14.43158	Europe/Ljubljana	1267
+		Zgornja Polskava		SI	L8					46.42556	15.61222	Europe/Ljubljana	1208
+zgar		Žďár		CZ	88					50.54366	15.08034	Europe/Prague	1181
+		Zgornja Hajdina		SI	G9					46.40609	15.83837	Europe/Ljubljana	858
+		Zgornje Jezersko		SI	H5					46.3941	14.50659	Europe/Ljubljana	568
+		Zgornja Kungota		SI	55					46.63867	15.61489	Europe/Ljubljana	535
+		Zgornje Gorje		SI	O2					46.37962	14.06937	Europe/Ljubljana	500
+zgharta		Zghartā		LB	09					34.39739	35.89493	Asia/Beirut	0

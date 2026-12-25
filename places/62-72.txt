@@ -1,0 +1,1591 @@
+		Brisbane		AU	04					-27.46794	153.02809	Australia/Brisbane	2780063
+		Brooklyn		US	NY					40.6501	-73.94958	America/New_York	2736074
+brasilia		Brasília		BR	07					-15.77972	-47.92972	America/Sao_Paulo	2207718
+		Brazzaville		CG	12					-4.26613	15.28318	Africa/Brazzaville	1982000
+		Brussels		BE	BRU					50.85045	4.34878	Europe/Brussels	1019022
+		Brampton		CA	08					43.68341	-79.76633	America/Toronto	656480
+		Bremen		DE	03					53.07582	8.80717	Europe/Berlin	546501
+		Bristol		GB	ENG					51.45523	-2.59665	Europe/London	479024
+		Bryansk		RU	10					53.27096	34.32143	Europe/Moscow	427236
+		Bratislava		SK	02					48.14816	17.10674	Europe/Bratislava	423737
+		Brno		CZ	78					49.19522	16.60796	Europe/Prague	404296
+		Bradford		GB	ENG					53.79391	-1.75206	Europe/London	366187
+		Brahmapur		IN	21					19.31151	84.7929	Asia/Kolkata	356598
+		Brest		BY	01					52.10894	23.71749	Europe/Minsk	347138
+		Brent		GB	ENG					51.55306	-0.3023	Europe/London	329100
+		Brakpan		ZA	06					-26.23656	28.36938	Africa/Johannesburg	305692
+		Brighton		GB	ENG					50.82838	-0.13947	Europe/London	283870
+brahmanbaria		Brāhmanbāria		BD	84					23.97464	91.11228	Asia/Dhaka	279485
+		Bratsk		RU	20					56.1325	101.61417	Asia/Irkutsk	256600
+brasov		Braşov		RO	09					45.64861	25.60613	Europe/Bucharest	253200
+		Braunschweig		DE	06					52.26594	10.52673	Europe/Berlin	244715
+		Brasilandia		BR	27					-23.44859	-46.68839	America/Sao_Paulo	243273
+		Brescia		IT	09					45.53558	10.21472	Europe/Rome	200423
+		Braga		PT	04					41.5514	-8.42311	Europe/Lisbon	193324
+		Brownsville		US	TX					25.90175	-97.49748	America/Chicago	186738
+		Breda		NL	06					51.58656	4.77596	Europe/Amsterdam	184126
+braganca paulista		Bragança Paulista		BR	27					-22.9527	-46.54418	America/Sao_Paulo	176811
+		Brusque		BR	26					-27.09795	-48.91281	America/Sao_Paulo	155307
+braila		Brăila		RO	08					45.27152	27.97429	Europe/Bucharest	154686
+		Bridgeport		US	CT					41.17923	-73.18945	America/New_York	147629
+		Brest		FR	53					48.39029	-4.48628	Europe/Paris	144899
+braganca		Bragança		BR	16					-1.05361	-46.76556	America/Belem	132489
+		Brits		ZA	10					-25.63473	27.78022	Africa/Johannesburg	122497
+		Bremerhaven		DE	03					53.55357	8.57553	Europe/Berlin	118610
+		Brugge		BE	VLG					51.20892	3.22424	Europe/Brussels	118509
+		Breves		BR	16					-1.68222	-50.48028	America/Belem	116058
+		Brovary		UA	13					50.51097	30.79106	Europe/Kyiv	109806
+		Broken Arrow		US	OK					36.0526	-95.79082	America/Chicago	106563
+		Brantford		CA	08					43.1334	-80.26636	America/Toronto	104688
+		Brandon		US	FL					27.9378	-82.28592	America/New_York	103483
+		Brateyevo		RU	48					55.63755	37.76438	Europe/Moscow	102000
+		Bridgetown		BB	08					13.10732	-59.62021	America/Barbados	98511
+		Brikama		GM	05					13.27136	-16.64944	Africa/Banjul	97233
+		Brockton		US	MA					42.08343	-71.01838	America/New_York	95314
+		Brindisi		IT	13					40.63215	17.93607	Europe/Rome	87141
+		Brigittenau		AT	09					48.24275	16.37551	Europe/Vienna	86967
+brno stred		Brno střed		CZ	78					49.19343	16.60712	Europe/Prague	86685
+		Bryan		US	TX					30.67436	-96.36996	America/Chicago	82118
+brena		Breña		PE	15					-12.05605	-77.05295	America/Lima	81909
+		Brajarajnagar		IN	21					21.81667	83.91667	Asia/Kolkata	80403
+		Brooklyn Park		US	MN					45.09413	-93.35634	America/Chicago	79149
+		Brookes Point		PH	41					8.77201	117.8371	Asia/Manila	76715
+		Bracknell		GB	ENG					51.41363	-0.75054	Europe/London	76103
+		Brick		US	NJ					40.05928	-74.13708	America/New_York	76021
+		Brownsville		US	NY					40.66094	-73.92014	America/New_York	74497
+		Bromma		SE	26					59.34	17.94	Europe/Stockholm	72000
+		Brumado		BR	05					-14.20361	-41.66528	America/Bahia	70268
+		Brossard		CA	10					45.45008	-73.46583	America/Toronto	69575
+		Breu Branco		BR	16					-4.00092	-49.5068	America/Belem	67332
+		Brixton		GB	ENG					51.46593	-0.10652	Europe/London	66300
+		Broomfield		US	CO					39.92054	-105.08665	America/Denver	65065
+		Brighouse-City Centre		CA	02					49.16667	-123.13333	America/Vancouver	62855
+		Brentwood		US	NY					40.78121	-73.24623	America/New_York	60664
+		Bristol		US	CT					41.67176	-72.94927	America/New_York	60452
+		Brandenburg an der Havel		DE	11					52.41667	12.55	Europe/Berlin	59826
+		Brentwood		US	CA					37.93187	-121.69579	America/Los_Angeles	58968
+		Brookline		US	MA					42.33176	-71.12116	America/New_York	58732
+brazlandia		Brazlândia		BR	07					-15.67941	-48.19667	America/Sao_Paulo	55561
+		Bradenton		US	FL					27.49893	-82.57482	America/New_York	54437
+		Briarwood		US	NY					40.70935	-73.81529	America/New_York	53877
+		Braintree		GB	ENG					51.87819	0.55292	Europe/London	53477
+		Brive-la-Gaillarde		FR	75					45.1589	1.53326	Europe/Paris	53466
+		Brentwood		GB	ENG					51.62127	0.30556	Europe/London	52586
+		Brookhaven		US	GA					33.85844	-84.3402	America/New_York	51910
+		Brejo da Madre de Deus		BR	30					-8.14583	-36.37111	America/Recife	51308
+		Brejo Santo		BR	06					-7.49333	-38.98722	America/Fortaleza	49842
+		Bridgend		GB	WLS					51.50583	-3.57722	Europe/London	49597
+		Brandon		CA	03					49.84692	-99.95306	America/Winnipeg	48859
+		Bruchsal		DE	01					49.12426	8.59804	Europe/Berlin	47784
+		Bria		CF	03					6.54233	21.98633	Africa/Bangui	47226
+		Brighton		US	MA					42.3501	-71.15644	America/New_York	45977
+		Bryanka		UA	14					48.511	38.67222	Europe/Kyiv	44760
+		Bridgewater		US	NJ					40.60079	-74.64815	America/New_York	44464
+		Brighton Park		US	IL					41.81892	-87.69894	America/Chicago	44202
+bruehl		Brühl		DE	07					50.82928	6.90499	Europe/Berlin	44137
+		Britz		DE	16					52.44293	13.43388	Europe/Berlin	42846
+		Brea		US	CA					33.91668	-117.90006	America/Los_Angeles	41944
+		Brentwood		US	TN					36.03312	-86.78278	America/Chicago	41763
+		Bridgwater		GB	ENG					51.12837	-3.00356	Europe/London	41276
+		Bronkhorstspruit		ZA	06					-25.81015	28.74248	Africa/Johannesburg	41209
+		Bremerton		US	WA					47.56732	-122.63264	America/Los_Angeles	39520
+brcko		Brčko		BA	BRC					44.87162	18.8163	Europe/Sarajevo	38968
+		Brumadinho		BR	15					-20.14333	-44.19972	America/Sao_Paulo	38915
+		Bragado		AR	01					-35.11557	-60.48965	America/Argentina/Buenos_Aires	38794
+bras		Brás		BR	27					-23.55	-46.61667	America/Sao_Paulo	38750
+		Brzeg		PL	79					50.86079	17.4674	Europe/Warsaw	38259
+		Bradford		CA	08					44.11681	-79.56632	America/Toronto	38128
+		Brookfield		US	WI					43.06057	-88.10648	America/Chicago	38025
+		Bron		FR	84					45.73865	4.91303	Europe/Paris	37825
+		Brighton		US	CO					39.98526	-104.82053	America/Denver	37585
+		Braine-l'Alleud		BE	WAL					50.68363	4.36784	Europe/Brussels	37512
+		Braintree		US	MA					42.20384	-71.00215	America/New_York	37297
+		Brasschaat		BE	VLG					51.2912	4.49182	Europe/Brussels	37040
+		Brejo		BR	13					-3.68444	-42.75028	America/Fortaleza	36651
+		Brighton		US	NY					43.14756	-77.55055	America/New_York	36609
+		Bramhapuri		IN	16					20.61107	79.86103	Asia/Kolkata	36025
+braganca		Bragança		PT	05					41.80716	-6.75898	Europe/Lisbon	35341
+		Briton Ferry		GB	WLS					51.63106	-3.81898	Europe/London	35179
+		Bridlington		GB	ENG					54.08306	-0.19192	Europe/London	35154
+		Bromsgrove		GB	ENG					52.33574	-2.05983	Europe/London	34755
+		Brunswick		US	OH					41.23811	-81.8418	America/New_York	34689
+		Brant		CA	08					43.1334	-80.34967	America/Toronto	34415
+		Bridgeport		US	IL					41.83809	-87.65116	America/Chicago	33878
+braco do norte		Braço do Norte		BR	26					-28.275	-49.16556	America/Sao_Paulo	33773
+		Bray		IE	L					53.20278	-6.09833	Europe/Dublin	33512
+		Brentwood		US	CA					34.05195	-118.47397	America/Los_Angeles	33312
+		Brugherio		IT	09					45.55301	9.29907	Europe/Rome	33061
+		Brighouse		GB	ENG					53.70322	-1.78428	Europe/London	32872
+brasilia de minas		Brasília de Minas		BR	15					-16.20639	-44.43333	America/Sao_Paulo	32025
+		Brighton Beach		US	NY					40.57788	-73.95958	America/New_York	31462
+		Brentwood Estates		US	TN					36.02506	-86.77917	America/Chicago	31279
+		Brooklyn Center		US	MN					45.07608	-93.33273	America/Chicago	30770
+		Bretten		DE	01					49.03685	8.70745	Europe/Berlin	30274
+		Bregenz		AT	08					47.50311	9.7471	Europe/Vienna	29806
+		Branford		US	CT					41.27954	-72.8151	America/New_York	29438
+		Brunssum		NL	05					50.94667	5.97083	Europe/Amsterdam	29254
+		Bramsche		DE	06					52.40881	7.97288	Europe/Berlin	28220
+		Brierley Hill		GB	ENG					52.48173	-2.12139	Europe/London	28000
+		Brufut		GM	05					13.38885	-16.75005	Africa/Banjul	27664
+		Brodnica		PL	73					53.25967	19.39653	Europe/Warsaw	27341
+		Brilon		DE	07					51.39462	8.57146	Europe/Berlin	27030
+brasileia		Brasiléia		BR	01					-11.01611	-68.74806	America/Rio_Branco	26702
+		Bristol		US	TN					36.59511	-82.18874	America/New_York	26666
+		Brawley		US	CA					32.97866	-115.53027	America/Los_Angeles	25897
+breclav		Břeclav		CZ	78					48.75897	16.88203	Europe/Prague	25789
+		Bresso		IT	09					45.53792	9.18921	Europe/Rome	25712
+		Brodowski		BR	27					-20.99139	-47.65861	America/Sao_Paulo	25201
+		Bridgeton		US	NJ					39.42734	-75.23408	America/New_York	25031
+		Brooklin		CA	08					43.95833	-78.95972	America/Toronto	25000
+		Brownsburg		US	IN					39.84338	-86.39777	America/Indiana/Indianapolis	24996
+		Brackel		DE	07					51.52573	7.54438	Europe/Berlin	24930
+		Brunswick		AU	07					-37.76667	144.96667	Australia/Melbourne	24896
+brahmana periya agraharam		Brāhmana Periya Agrahāram		IN	25					11.36904	77.70633	Asia/Kolkata	24798
+		Brasil Novo		BR	16					-3.30708	-52.53863	America/Santarem	24718
+bruay-la-buissiere		Bruay-la-Buissière		FR	32					50.48333	2.55	Europe/Paris	24474
+		Bridlewood		CA	08					45.28522	-75.8569	America/Toronto	24400
+bretigny-sur-orge		Brétigny-sur-Orge		FR	11					48.61135	2.30593	Europe/Paris	24317
+		Brunoy		FR	11					48.6942	2.49223	Europe/Paris	24096
+		Bra		IT	12					44.69776	7.85128	Europe/Rome	24072
+		Brotas		BR	27					-22.28417	-48.12667	America/Sao_Paulo	23898
+		Brockville		CA	08					44.59132	-75.68705	America/Toronto	23886
+		Brookings		US	SD					44.31136	-96.79839	America/Chicago	23657
+		Brandon		US	MS					32.2732	-89.98592	America/Chicago	23529
+		Broadstairs		GB	ENG					51.35845	1.44185	Europe/London	23283
+		Brighton		AU	07					-37.90561	145.00279	Australia/Melbourne	23252
+		Brody		UA	15					50.08854	25.14606	Europe/Kyiv	23134
+		Broadmoor		CA	02					49.15	-123.13333	America/Vancouver	23050
+		Bristol		US	RI					41.67705	-71.26616	America/New_York	22795
+		Bryukhovetskaya		RU	38					45.79962	38.9967	Europe/Moscow	22309
+		Brent		US	FL					30.46881	-87.23608	America/Chicago	21804
+		Brushy Creek		US	TX					30.51353	-97.73973	America/Chicago	21764
+		Brummen		NL	03					52.09	6.15556	Europe/Amsterdam	21344
+brandys nad labem-stara boleslav		Brandýs nad Labem-Stará Boleslav		CZ	88					50.18709	14.66326	Europe/Prague	20926
+		Bressuire		FR	75					46.84158	-0.49042	Europe/Paris	20743
+bruchkoebel		Bruchköbel		DE	05					50.17853	8.92315	Europe/Berlin	20509
+		Brooklyn Heights		US	NY					40.69538	-73.99375	America/New_York	20256
+		Braine-le-Comte		BE	WAL					50.60979	4.14658	Europe/Brussels	20133
+brondbyvester		Brøndbyvester		DK	17					55.6455	12.41008	Europe/Copenhagen	20000
+		Bryant		US	AR					34.59593	-92.48905	America/Chicago	19986
+		Brough		GB	ENG					53.72861	-0.57215	Europe/London	19904
+		Brezno		SK	01					48.80431	19.63631	Europe/Bratislava	19866
+		Brickworks Estate		SG	00					1.28722	103.80833	Asia/Singapore	19820
+bremervoerde		Bremervörde		DE	06					53.48513	9.14644	Europe/Berlin	19268
+		Broadview Heights		US	OH					41.31394	-81.68513	America/New_York	19229
+		Brezina		DZ	42					33.09892	1.26082	Africa/Algiers	19084
+		Bronte		IT	15					37.78863	14.83377	Europe/Rome	19074
+		Brownwood		US	TX					31.70932	-98.99116	America/Chicago	19031
+		Brookfield		US	IL					41.82392	-87.85173	America/Chicago	18944
+		Brook Park		US	OH					41.39838	-81.80458	America/New_York	18809
+		Brigham City		US	UT					41.51021	-112.0155	America/Denver	18752
+		Bronnitsy		RU	47					55.42112	38.26188	Europe/Moscow	18645
+		Bredasdorp		ZA	11					-34.53215	20.04031	Africa/Johannesburg	18599
+		Brera		IT	09					45.47154	9.18763	Europe/Rome	18492
+		Braniewo		PL	85					54.37971	19.81959	Europe/Warsaw	18356
+		Brymbo		GB	WLS					53.06667	-3.06667	Europe/London	18111
+		Breaza		RO	30					45.18333	25.66667	Europe/Bucharest	17949
+		Brakel		DE	07					51.7175	9.18596	Europe/Berlin	17808
+branik		Braník		CZ	52					50.03498	14.41518	Europe/Prague	17777
+		Brookhaven-Amesbury		CA	08					43.70133	-79.48559	America/Toronto	17757
+		Brightwood		US	DC					38.96122	-77.02748	America/New_York	17624
+		Brasnorte		BR	14					-12.1201	-58.00274	America/Cuiaba	17496
+		Broken Hill		AU	02					-31.9652	141.4512	Australia/Broken_Hill	17456
+		Bramhall		GB	ENG					53.35801	-2.16539	Europe/London	17195
+		Breyten		ZA	07					-26.30176	29.98696	Africa/Johannesburg	17189
+		Brockley		GB	ENG					51.46369	-0.03652	Europe/London	17156
+		Bristol		US	VA					36.59649	-82.18847	America/New_York	17141
+		Broad Ripple		US	IN					39.86671	-86.14165	America/Indiana/Indianapolis	17041
+		Bredbury		GB	ENG					53.41667	-2.11667	Europe/London	17040
+		Brzesko		PL	77					49.96911	20.60606	Europe/Warsaw	16866
+		Braunstone		GB	ENG					52.61835	-1.17904	Europe/London	16850
+		Brighton East		AU	07					-37.90232	145.01734	Australia/Melbourne	16757
+		Brocklehurst		CA	02					50.70825	-120.41337	America/Vancouver	16713
+		Bracken Ridge		AU	04					-27.3171	153.03097	Australia/Brisbane	16701
+		Brixham		GB	ENG					50.39431	-3.51585	Europe/London	16693
+		Brenham		US	TX					30.16688	-96.39774	America/Chicago	16579
+		Bridgeview		US	IL					41.75003	-87.80422	America/Chicago	16407
+		Brvenica		MK	12					41.96707	20.98091	Europe/Skopje	16267
+		Bry-sur-Marne		FR	11					48.83811	2.52488	Europe/Paris	16226
+		Brak		LY	78					27.54956	14.27139	Africa/Tripoli	16200
+		Braemar Hill		HK	HEA					22.28282	114.20034	Asia/Hong_Kong	16171
+		Brunswick		US	GA					31.15013	-81.49147	America/New_York	16157
+		Brake (Unterweser)		DE	06					53.33333	8.48333	Europe/Berlin	16150
+bruggen		Brüggen		DE	07					51.24053	6.18376	Europe/Berlin	16105
+		Bracebridge		CA	08					45.03341	-79.31633	America/Toronto	16010
+		Brad		RO	21					46.13333	22.78333	Europe/Bucharest	15988
+		Broxburn		GB	SCT					55.93415	-3.47133	Europe/London	15970
+		Brie-Comte-Robert		FR	11					48.69247	2.6109	Europe/Paris	15892
+		Bressanone		IT	17					46.71503	11.65598	Europe/Rome	15868
+bruckmuhl		Bruckmühl		DE	02					47.87859	11.91098	Europe/Berlin	15851
+		Bryn Mawr-Skyway		US	WA					47.4943	-122.24092	America/Los_Angeles	15645
+		Bradley		US	IL					41.14198	-87.86115	America/Chicago	15617
+brahmanan di bari		Brāhmanān di Bāri		IN	12					32.64398	74.91099	Asia/Kolkata	15453
+		Brownsville		US	FL					25.82176	-80.24116	America/New_York	15313
+		Brusciano		IT	04					40.92237	14.42386	Europe/Rome	15238
+		Brunswick		US	ME					43.91452	-69.96533	America/New_York	15175
+		Brackenheim		DE	01					49.07787	9.06601	Europe/Berlin	15083
+		Brignoles		FR	93					43.4058	6.06172	Europe/Paris	15027
+brasilandia de minas		Brasilândia de Minas		BR	15					-17.01037	-46.00851	America/Sao_Paulo	15020
+		Brynmawr		GB	WLS					51.8	-3.18333	Europe/London	14924
+		Bredene		BE	VLG					51.23489	2.97559	Europe/Brussels	14862
+		Bromborough		GB	ENG					53.3485	-2.97935	Europe/London	14850
+bruntal		Bruntál		CZ	85					49.98844	17.4647	Europe/Prague	14791
+		Breo		IT	12					44.39865	7.81903	Europe/Rome	14772
+		Brunswick West		AU	07					-37.76461	144.94383	Australia/Melbourne	14746
+		Brokopondo		SR	10					5.05594	-54.98043	America/Paramaribo	14662
+		Broome		AU	08					-17.95538	122.23922	Australia/Perth	14660
+		Bruz		FR	53					48.02459	-1.74709	Europe/Paris	14533
+		Breukelen		NL	09					52.17417	5.00139	Europe/Amsterdam	14498
+		Brooks		CA	01					50.58341	-111.88509	America/Edmonton	14451
+		Bridgetown		US	OH					39.15311	-84.63717	America/New_York	14407
+		Brahmakulam		IN	13					10.58145	76.06926	Asia/Kolkata	14390
+		Brooklyn Park		US	MD					39.22844	-76.61636	America/New_York	14373
+		Breisach am Rhein		DE	01					48.03279	7.58294	Europe/Berlin	14367
+		Bree		BE	VLG					51.14152	5.5969	Europe/Brussels	14363
+		Brookside		US	DE					39.66706	-75.72688	America/New_York	14353
+bruhl		Brühl		DE	01					49.39722	8.53361	Europe/Berlin	14262
+		Briar Hill-Belgravia		CA	08					43.69902	-79.45285	America/Toronto	14257
+brazopolis		Brazópolis		BR	15					-22.47361	-45.6075	America/Sao_Paulo	14246
+		Brejo do Cruz		BR	17					-6.34861	-37.49833	America/Fortaleza	14206
+		Bradley Gardens		US	NJ					40.56288	-74.6546	America/New_York	14206
+		Briceni		MD	70					48.35628	27.70293	Europe/Chisinau	14132
+		Brecht		BE	VLG					51.35024	4.63829	Europe/Brussels	14007
+brunsbuettel		Brunsbüttel		DE	10					53.8962	9.10459	Europe/Berlin	13950
+		Brisas del Suchiate		MX	05					14.5361	-92.22369	America/Mexico_City	13743
+		Brownhills		GB	ENG					52.63333	-1.93333	Europe/London	13441
+		Brecksville		US	OH					41.31978	-81.62679	America/New_York	13440
+		Brainerd		US	MN					46.35802	-94.20083	America/Chicago	13371
+		Bras-Panon		RE	RE					-20.99667	55.67823	Indian/Reunion	13344
+		Brookswood		CA	02					49.06667	-122.66667	America/Vancouver	13336
+		Broxbourne		GB	ENG					51.74712	-0.01923	Europe/London	13298
+		Brunswick East		AU	07					-37.77255	144.97241	Australia/Melbourne	13279
+		Brus Laguna		HN	09					15.75	-84.48333	America/Tegucigalpa	13224
+		Brandermill		US	VA					37.43209	-77.64971	America/New_York	13173
+		Brackley		GB	ENG					52.03333	-1.15	Europe/London	13018
+		Broadfield		GB	ENG					51.09714	-0.20664	Europe/London	13000
+		Brejetuba		BR	08					-20.14611	-41.29028	America/Sao_Paulo	12985
+brejoes		Brejões		BR	05					-13.10444	-39.79583	America/Bahia	12943
+		Bridgnorth		GB	ENG					52.53661	-2.42033	Europe/London	12657
+		Bruges		FR	75					44.88287	-0.61222	Europe/Paris	12650
+		Bressoux		BE	WAL					50.63988	5.60629	Europe/Brussels	12588
+bronderslev		Brønderslev		DK	19					57.27021	9.94102	Europe/Copenhagen	12549
+		Bridlewood		CA	01					50.89979	-114.10812	America/Edmonton	12545
+		Broadmeadows		AU	07					-37.68015	144.91877	Australia/Melbourne	12524
+		Brzeg Dolny		PL	72					51.27299	16.70815	Europe/Warsaw	12511
+		Bryne		NO	14					58.73536	5.64766	Europe/Oslo	12465
+		Brenes		ES	51					37.54944	-5.87139	Europe/Madrid	12460
+		Bracciano		IT	07					42.10271	12.16565	Europe/Rome	12459
+		Brixton Hill		GB	ENG					51.45213	-0.123	Europe/London	12458
+		Brignais		FR	84					45.67383	4.75418	Europe/Paris	12427
+		Brookhaven		US	MS					31.57906	-90.44065	America/Chicago	12414
+brwinow		Brwinów		PL	78					52.14269	20.71697	Europe/Warsaw	12315
+		Broadlands		US	VA					39.01816	-77.52027	America/New_York	12313
+		Bridport		GB	ENG					50.7338	-2.75831	Europe/London	12295
+		Brzeziny		PL	74					51.80023	19.75144	Europe/Warsaw	12289
+		Brunico		IT	17					46.79942	11.93429	Europe/Rome	12282
+		Brejinho		BR	22					-6.19083	-35.35667	America/Fortaleza	12202
+		Bretzfeld		DE	01					49.17944	9.43833	Europe/Berlin	12162
+		Brown Deer		US	WI					43.16334	-87.96453	America/Chicago	12102
+		Brickfields		MY	14					3.12966	101.68424	Asia/Kuala_Lumpur	12000
+brondby strand		Brøndby Strand		DK	17					55.61782	12.42219	Europe/Copenhagen	11915
+		Brunn am Gebirge		AT	03					48.10697	16.28466	Europe/Vienna	11864
+		Bridgeton		US	MO					38.767	-90.41151	America/Chicago	11786
+		Bruay-sur-l'Escaut		FR	32					50.39918	3.54379	Europe/Paris	11690
+brasilandia		Brasilândia		BR	11					-21.25583	-52.03694	America/Campo_Grande	11579
+briancon		Briançon		FR	93					44.89978	6.64201	Europe/Paris	11577
+		Braunfels		DE	05					50.51545	8.38918	Europe/Berlin	11510
+		Broadview North		CA	08					43.68883	-79.35563	America/Toronto	11499
+		Branson		US	MO					36.64367	-93.21851	America/Chicago	11431
+		Brentwood Village		US	DC					38.92094	-76.98442	America/New_York	11359
+		Broussard		US	LA					30.14715	-91.96123	America/Chicago	11303
+		Brand-Erbisdorf		DE	13					50.86643	13.32285	Europe/Berlin	11284
+		Breakers		KY	00					19.2961	-81.19844	America/Cayman	11247
+		Brinkmann		AR	05					-30.86651	-62.04311	America/Argentina/Cordoba	11241
+		Browns Mills		US	NJ					39.97261	-74.58293	America/New_York	11223
+		Brugg		CH	AG					47.48096	8.20869	Europe/Zurich	11177
+		Brumunddal		NO	34					60.88095	10.93948	Europe/Oslo	11019
+brzezno gdanskie		Brzeźno Gdańskie		PL	82					54.40365	18.63144	Europe/Warsaw	10938
+		Brzeszcze		PL	77					49.98203	19.15157	Europe/Warsaw	10935
+		Brou akpaousso		CI	94					6.90916	-4.05582	Africa/Abidjan	10914
+		Breaza de Sus		RO	30					45.19879	25.65578	Europe/Bucharest	10903
+		Brooklyn		US	OH					41.43977	-81.73541	America/New_York	10899
+		Broomall		US	PA					39.9815	-75.35658	America/New_York	10789
+		Brookfield		AU	07					-37.7008	144.56025	Australia/Melbourne	10782
+		Browns Bay		NZ	E7					-36.71926	174.73666	Pacific/Auckland	10760
+		Brentford		GB	ENG					51.48619	-0.3083	Europe/London	10750
+		Brassall		AU	04					-27.59753	152.74755	Australia/Brisbane	10741
+		Bramhabarada		IN	21					20.7426	86.24454	Asia/Kolkata	10721
+		Brow of the Hill		CA	02					49.20213	-122.92015	America/Vancouver	10631
+		Brachenfeld-Ruthenberg		DE	10					54.07154	10.0092	Europe/Berlin	10573
+		Brentwood Park		CA	02					49.275	-122.99167	America/Vancouver	10500
+		Bredy		RU	13					52.41986	60.33684	Asia/Yekaterinburg	10450
+		Broudoukou-Kpenda		CI	95					5.52314	-5.51411	Africa/Abidjan	10408
+		Brobo		CI	90					7.64026	-4.82541	Africa/Abidjan	10382
+		Brieselang		DE	11					52.58856	12.99466	Europe/Berlin	10379
+brahmani		Brāhmani		IN	16					21.24767	78.90647	Asia/Kolkata	10341
+		Broadstone		GB	ENG					50.75717	-1.99406	Europe/London	10289
+		Brierfield		GB	ENG					53.82468	-2.23415	Europe/London	10271
+brotas de macaubas		Brotas de Macaúbas		BR	05					-11.99889	-42.62583	America/Bahia	10130
+		Bray Park		AU	04					-27.29246	152.96783	Australia/Brisbane	10099
+		Bradwell		GB	ENG					52.57353	1.69979	Europe/London	10000
+		Brinkleys		KY	00					19.34909	-81.2409	America/Cayman	9987
+		Briceni		MD	63					48.36302	27.07847	Europe/Chisinau	9900
+		Brownsville		US	TN					35.59397	-89.26229	America/Chicago	9876
+		Brandon		US	SD					43.5947	-96.57199	America/Chicago	9856
+		Brambleton		US	VA					38.98205	-77.5386	America/New_York	9845
+		Braddell Heights Estate		SG	00					1.34528	103.86528	Asia/Singapore	9810
+		Branquinha		BR	02					-9.24556	-36.01528	America/Maceio	9786
+		Brisas de Zicatela		MX	20					15.83694	-97.04194	America/Mexico_City	9771
+		Bryndwr		NZ	E9					-43.49833	172.59013	Pacific/Auckland	9760
+		Brownfield		US	TX					33.1812	-102.27435	America/Chicago	9736
+		Brandis		DE	13					51.33597	12.61024	Europe/Berlin	9728
+		Brechten		DE	07					51.57606	7.4674	Europe/Berlin	9635
+braine-le-chateau		Braine-le-Château		BE	WAL					50.6799	4.27385	Europe/Brussels	9627
+		Bristol		US	PA					40.10067	-74.85183	America/New_York	9569
+		Brandon		GB	ENG					54.75	-1.61667	Europe/London	9566
+		Brock Hall		US	MD					38.85011	-76.76108	America/New_York	9552
+		Brooklyn		US	MD					39.23039	-76.60219	America/New_York	9549
+		Brouafla-nattis		CI	96					7.59623	-6.51838	Africa/Abidjan	9529
+		Braunton		GB	ENG					51.10847	-4.16131	Europe/London	9525
+		Brentwood		US	PA					40.37063	-79.97477	America/New_York	9512
+		Braselton		US	GA					34.10927	-83.76267	America/New_York	9476
+		Brisbane central business district		AU	04					-27.47134	153.02736	Australia/Brisbane	9460
+		Brumath		FR	44					48.73398	7.71095	Europe/Paris	9459
+brejao		Brejão		BR	30					-9.03028	-36.56861	America/Recife	9399
+		Bruderholz		CH	BS					47.5296	7.59902	Europe/Zurich	9397
+		Brighton		AU	04					-27.29582	153.05721	Australia/Brisbane	9361
+		Braslav		BY	07					55.64387	27.05715	Europe/Minsk	9338
+		Braybrook		AU	07					-37.78671	144.85484	Australia/Melbourne	9338
+		Brewerytown		US	PA					39.97706	-75.18185	America/New_York	9291
+		Bradford on Avon		GB	ENG					51.34772	-2.25065	Europe/London	9274
+		Bridle Path-Sunnybrook-York Mills		CA	08					43.73101	-79.37891	America/Toronto	9266
+		Brod		BA	02					45.13747	17.98722	Europe/Sarajevo	9249
+		Brookdale		US	NJ					40.83371	-74.18292	America/New_York	9239
+		Brewer		US	ME					44.79674	-68.76142	America/New_York	9232
+		Brejo de Areia		BR	13					-4.3309	-45.58489	America/Fortaleza	9218
+		Breckerfeld		DE	07					51.25926	7.46807	Europe/Berlin	9217
+		Brigantine		US	NJ					39.41012	-74.36459	America/New_York	9204
+		Bramcote		GB	ENG					52.93333	-1.25	Europe/London	9200
+brejolandia		Brejolândia		BR	05					-12.48563	-43.96099	America/Bahia	9108
+branesti		Brăneşti		RO	16					45.03333	25.41667	Europe/Bucharest	9094
+		Bruck an der Mur		AT	06					47.406	15.258	Europe/Vienna	9093
+brizeboua		Brizéboua		CI	96					7.00954	-6.46905	Africa/Abidjan	9070
+		Breitenfeld		DE	13					51.40354	12.34177	Europe/Berlin	9043
+		Brihi		CI	95					6.45027	-5.91893	Africa/Abidjan	8996
+		Broukro		CI	94					6.6464	-4.22305	Africa/Abidjan	8954
+		Broughton Astley		GB	ENG					52.52787	-1.21768	Europe/London	8940
+		Bristow		US	VA					38.72289	-77.5361	America/New_York	8910
+		Bracquegnies		BE	WAL					50.47094	4.1197	Europe/Brussels	8880
+		Bridgewater		CA	07					44.37856	-64.51882	America/Halifax	8790
+		Broadbeach		AU	04					-28.02782	153.43343	Australia/Brisbane	8738
+		Bradbury		AU	02					-34.0854	150.81541	Australia/Sydney	8730
+branesti		Brăneşti		RO	43					44.45	26.33333	Europe/Bucharest	8645
+		Brighton-Le-Sands		AU	02					-33.96009	151.1511	Australia/Sydney	8515
+		Bradford		US	PA					41.9559	-78.64392	America/New_York	8507
+		Broadwater		GB	ENG					50.82887	-0.37594	Europe/London	8442
+		Brandon		GB	ENG					52.38432	-1.3996	Europe/London	8440
+		Bryan		US	OH					41.47477	-84.55245	America/New_York	8436
+		Broni		IT	09					45.06394	9.25993	Europe/Rome	8420
+		Brazii de Sus		RO	30					44.86667	26.01667	Europe/Bucharest	8406
+		Breaux Bridge		US	LA					30.27353	-91.89928	America/Chicago	8395
+		Brandizzo		IT	12					45.17706	7.83581	Europe/Rome	8373
+		Bridgeport		US	WV					39.28648	-80.2562	America/New_York	8359
+		Brockport		US	NY					43.21367	-77.93918	America/New_York	8357
+		Bridgeman Downs		AU	04					-27.35538	152.99432	Australia/Brisbane	8277
+		Bragadiru		RO	43					44.37111	25.9775	Europe/Bucharest	8274
+		Bro		SE	26					59.51667	17.63333	Europe/Stockholm	8266
+		Brookland		US	DC					38.93289	-76.98414	America/New_York	8259
+		Brecon		GB	WLS					51.94612	-3.38887	Europe/London	8250
+		Brazil		US	IN					39.52365	-87.12502	America/Indiana/Indianapolis	8109
+		Brookhaven		US	PA					39.86928	-75.38241	America/New_York	8078
+		Brightlingsea		GB	ENG					51.81164	1.02336	Europe/London	8076
+		Bruino		IT	12					45.01506	7.47754	Europe/Rome	8070
+		Brentwood		US	MO					38.61755	-90.34928	America/Chicago	8057
+		Briarcliff Manor		US	NY					41.14565	-73.82375	America/New_York	8028
+		Brevik		SE	26					59.35	18.2	Europe/Stockholm	8024
+		Brejinho		BR	30					-9.1	-38.28333	America/Recife	8010
+		Bridge City		US	TX					30.02077	-93.84573	America/Chicago	7941
+		Broadview		US	IL					41.86392	-87.85339	America/Chicago	7918
+		Brooke		KE	21					-0.33408	35.32537	Africa/Nairobi	7896
+bromoella		Bromölla		SE	27					56.07551	14.46958	Europe/Stockholm	7854
+		Brooksville		US	FL					28.55554	-82.38991	America/New_York	7854
+		Brejo Grande		BR	28					-10.42944	-36.46611	America/Maceio	7841
+		Bridgewater		US	MA					41.99038	-70.97504	America/New_York	7841
+brzozow		Brzozów		PL	80					49.69501	22.01926	Europe/Warsaw	7836
+		Broadbeach Waters		AU	04					-28.03498	153.42502	Australia/Brisbane	7833
+bruchmuhlbach-miesau		Bruchmühlbach-Miesau		DE	08					49.38333	7.43333	Europe/Berlin	7800
+		Britwell		GB	ENG					51.53577	-0.62774	Europe/London	7800
+		Brunete		ES	29					40.40532	-3.9985	Europe/Madrid	7799
+		Breuillet		FR	11					48.57064	2.17424	Europe/Paris	7755
+		Brevard		US	NC					35.23345	-82.73429	America/New_York	7735
+		Brejinho		BR	30					-7.34944	-37.28611	America/Recife	7720
+		Bridge City		US	LA					29.93326	-90.17007	America/Chicago	7706
+brisee verdiere		Brisée Verdière		MU	13					-20.16389	57.64667	Indian/Mauritius	7696
+brahasestii de sus		Brăhăşeştii de Sus		RO	18					46.05	27.35	Europe/Bucharest	7692
+		Brembate di Sopra		IT	09					45.71668	9.57945	Europe/Rome	7627
+		Brighton		US	MI					42.52948	-83.78022	America/Detroit	7609
+		Brisighella		IT	05					44.22228	11.77358	Europe/Rome	7598
+		Brno-jih		CZ	78					49.1745	16.6228	Europe/Prague	7594
+		Brunehault		BE	WAL					50.50524	4.43209	Europe/Brussels	7592
+		Brentwood Bay		CA	02					48.58294	-123.45262	America/Vancouver	7581
+		Brioude		FR	84					45.29419	3.38423	Europe/Paris	7451
+bretowo		Brętowo		PL	82					54.37009	18.57105	Europe/Warsaw	7446
+		Brozan		CI	95					6.39873	-5.50306	Africa/Abidjan	7427
+		Broekhoven		NL	06					51.54801	5.09175	Europe/Amsterdam	7420
+		Brattleboro		US	VT					42.85092	-72.55787	America/New_York	7414
+		Brentwood		CA	01					51.09813	-114.13319	America/Edmonton	7410
+		Bruce		AU	01					-35.24405	149.09083	Australia/Sydney	7349
+		Brande		DK	18					55.94316	9.12798	Europe/Copenhagen	7289
+		Bryans Road		US	MD					38.62706	-77.07303	America/New_York	7244
+		Brechin		GB	SCT					56.72993	-2.65729	Europe/London	7230
+		Broadview Park		US	FL					26.09953	-80.20866	America/New_York	7125
+		Bramming		DK	21					55.46946	8.70007	Europe/Copenhagen	7111
+brena alta		Breña Alta		ES	53					28.65	-17.78333	Atlantic/Canary	7092
+		Briddhanagar		IN	26					23.84452	91.35144	Asia/Kolkata	7041
+		Brombach		DE	01					47.63307	7.69511	Europe/Berlin	7033
+		Broumov		CZ	82					50.58566	16.33181	Europe/Prague	6998
+		Bridgeport		US	MI					43.35947	-83.88164	America/Detroit	6950
+		Bricolo		CI	76					5.78502	-6.45205	Africa/Abidjan	6891
+		Bruck an der Leitha		AT	03					48.0242	16.7757	Europe/Vienna	6882
+		Briviesca		ES	55					42.54993	-3.32315	Europe/Madrid	6880
+		Breidenbach		DE	05					50.88734	8.45748	Europe/Berlin	6866
+brezice		Brežice		SI	08					45.90726	15.59319	Europe/Ljubljana	6843
+		Brigg		GB	ENG					53.55201	-0.49214	Europe/London	6787
+		Brejo Grande do Araguaia		BR	16					-5.69889	-48.41306	America/Belem	6783
+		Breezy Castle		KY	00					19.29613	-81.36068	America/Cayman	6763
+		Brook Highland		US	AL					33.43566	-86.67388	America/Chicago	6746
+		Brandywine		US	MD					38.69678	-76.84775	America/New_York	6719
+		Brynna		GB	WLS					51.53845	-3.46378	Europe/London	6686
+		Brezoi		RO	39					45.33797	24.24863	Europe/Bucharest	6668
+		Brownsburg-Chatham		CA	10					45.68342	-74.4159	America/Toronto	6664
+		Brier		US	WA					47.78454	-122.27429	America/Los_Angeles	6656
+		Braunsbedra		DE	14					51.28602	11.88987	Europe/Berlin	6599
+brosteni		Broşteni		RO	34					47.23333	25.7	Europe/Bucharest	6578
+brebu manastirei		Brebu Mânăstirei		RO	30					45.18333	25.76667	Europe/Bucharest	6576
+		Bridesburg		US	PA					40.00039	-75.06962	America/New_York	6573
+		Bronte		AU	02					-33.90198	151.26556	Australia/Sydney	6553
+		Brook Farm		US	MA					42.28859	-71.16303	America/New_York	6551
+		Bremgarten		CH	AG					47.35109	8.34214	Europe/Zurich	6543
+		Brakel		BE	VLG					50.80101	3.76264	Europe/Brussels	6513
+		Brembate		IT	09					45.60468	9.5548	Europe/Rome	6499
+		Brookings		US	OR					42.05261	-124.28398	America/Los_Angeles	6476
+		Briare		FR	24					47.63343	2.7438	Europe/Paris	6455
+		Bryukhovychi		UA	15					49.90467	23.95969	Europe/Kyiv	6440
+		Bronxville		US	NY					40.93815	-73.83208	America/New_York	6438
+		Bridgeport		US	TX					33.21012	-97.75476	America/Chicago	6381
+		Bremen		US	GA					33.72122	-85.1455	America/New_York	6355
+		Braddon		AU	01					-35.27078	149.13569	Australia/Sydney	6238
+		Bruchhausen-Vilsen		DE	06					52.82931	8.99066	Europe/Berlin	6205
+		Braidwood		US	IL					41.26503	-88.21228	America/Chicago	6172
+		Broek op Langedijk		NL	07					52.67417	4.80556	Europe/Amsterdam	6165
+braunlingen		Bräunlingen		DE	01					47.92957	8.44806	Europe/Berlin	6141
+		Brunswick		US	MD					39.31427	-77.62777	America/New_York	6116
+		Broughton		GB	WLS					53.16303	-2.99309	Europe/London	5974
+		Brundall		GB	ENG					52.62426	1.43509	Europe/London	5927
+		Brignano Gera d'Adda		IT	09					45.54324	9.64424	Europe/Rome	5920
+		Bridgeport		CA	08					43.4834	-80.48299	America/Toronto	5902
+		Brookville		US	OH					39.83672	-84.41134	America/New_York	5900
+		Bridgewater		US	VA					38.38207	-78.9767	America/New_York	5889
+		Brenna		PL	83					49.72576	18.90249	Europe/Warsaw	5859
+		Breitenfurt bei Wien		AT	03					48.13333	16.15	Europe/Vienna	5853
+		Broitzem		DE	06					52.23463	10.47718	Europe/Berlin	5853
+		Branford Center		US	CT					41.27738	-72.81511	America/New_York	5819
+		Brunstatt		FR	44					47.72131	7.32009	Europe/Paris	5816
+		Brejo dos Santos		BR	17					-6.37667	-37.82472	America/Fortaleza	5742
+		Braeside		CA	01					50.95421	-114.10538	America/Edmonton	5700
+britania		Britânia		BR	29					-15.24111	-51.16056	America/Sao_Paulo	5695
+		Brynamman		GB	WLS					51.8	-3.86667	Europe/London	5693
+		Bright		US	IN					39.21839	-84.85606	America/New_York	5693
+		Braives		BE	WAL					50.62848	5.14798	Europe/Brussels	5672
+		Briar		US	TX					32.99512	-97.5428	America/Chicago	5665
+		Bracebridge Heath		GB	ENG					53.19647	-0.53421	Europe/London	5656
+		Brannenburg		DE	02					47.73996	12.09166	Europe/Berlin	5646
+		Broseley		GB	ENG					52.61321	-2.48269	Europe/London	5644
+		Braunshardt		DE	05					49.91419	8.56722	Europe/Berlin	5640
+		Branca		PT	02					40.76653	-8.48262	Europe/Lisbon	5632
+		Breckenridge		US	TX					32.75568	-98.90229	America/Chicago	5590
+		Brugnera		IT	06					45.89947	12.54178	Europe/Rome	5585
+		Brusturi		RO	28					47.28333	26.38333	Europe/Bucharest	5554
+		Brady		US	TX					31.13517	-99.33506	America/Chicago	5549
+		Brouagui		CI	76					5.65075	-6.82418	Africa/Abidjan	5530
+		Bratislava - Vajnory		SK	02					48.20563	17.20759	Europe/Bratislava	5484
+		Broshniv-Osada		UA	06					48.99759	24.19417	Europe/Kyiv	5482
+		Brinsmead		AU	04					-16.89921	145.71554	Australia/Brisbane	5480
+		Broubrou		CI	82					5.72477	-4.8237	Africa/Abidjan	5471
+		Breganze		IT	20					45.70489	11.56074	Europe/Rome	5470
+		Bratca		RO	05					46.93333	22.61667	Europe/Bucharest	5462
+		Brush		US	CO					40.25887	-103.62384	America/Denver	5459
+		Brouta		CI	96					7.24953	-6.18451	Africa/Abidjan	5438
+		Brensbach		DE	05					49.77389	8.88444	Europe/Berlin	5438
+		Brewton		US	AL					31.10518	-87.07219	America/Chicago	5434
+		Brownsfield		US	LA					30.54658	-91.12066	America/Chicago	5401
+		Brotton		GB	ENG					54.56661	-0.93929	Europe/London	5394
+		Bracigliano		IT	04					40.8188	14.70772	Europe/Rome	5375
+		Brumov-Bylnice		CZ	90					49.09177	18.02238	Europe/Prague	5372
+brauna		Braúna		BR	27					-21.49917	-50.31556	America/Sao_Paulo	5356
+breguiagui		Bréguiagui		CI	76					5.24854	-6.37914	Africa/Abidjan	5349
+		Bridge of Allan		GB	SCT					56.15402	-3.94631	Europe/London	5320
+		Briarwood		CA	11					52.1111	-106.55907	America/Regina	5297
+		Bridgwater Forest		CA	03					49.80481	-97.18287	America/Winnipeg	5295
+		Brixworth		GB	ENG					52.32912	-0.9035	Europe/London	5228
+		Briey		FR	44					49.2492	5.93975	Europe/Paris	5200
+		Brusaporto		IT	09					45.6714	9.76041	Europe/Rome	5182
+		Brintnell		CA	01					53.62077	-113.40757	America/Edmonton	5178
+		Bran		RO	09					45.51667	25.35	Europe/Bucharest	5177
+		Brookhaven		US	WV					39.61175	-79.90451	America/New_York	5171
+		Bratske		UA	16					47.86664	31.57525	Europe/Kyiv	5164
+		Braunlage		DE	06					51.72651	10.6109	Europe/Berlin	5159
+		Breitenbrunn		DE	13					50.47553	12.76649	Europe/Berlin	5157
+		Bret Harte		US	CA					37.60207	-121.00519	America/Los_Angeles	5152
+		Bredstedt		DE	10					54.61868	8.96441	Europe/Berlin	5146
+		Brookshire		US	TX					29.78606	-95.95107	America/Chicago	5120
+		Bregnano		IT	09					45.69778	9.05934	Europe/Rome	5113
+		Briar Chapel		US	NC					35.82417	-79.11694	America/New_York	5108
+		Bridgeville		US	PA					40.35618	-80.11006	America/New_York	5092
+		Bradu		RO	03					44.78333	24.9	Europe/Bucharest	5091
+		Brikama Ba		GM	03					13.53333	-14.93333	Africa/Banjul	5086
+		Bridgeview		CA	02					49.2081	-122.86028	America/Vancouver	5082
+		Bruckberg		DE	02					48.52244	11.99448	Europe/Berlin	5071
+		Brech		FR	53					47.72075	-2.99708	Europe/Paris	5071
+		Breslau		CA	08					43.4668	-80.41638	America/Toronto	5053
+		Brito		PT	04					41.45821	-8.36103	Europe/Lisbon	5051
+bronnoysund		Brønnøysund		NO	09					65.47487	12.21285	Europe/Oslo	5045
+		Bryn Mawr		US	PA					40.30396	-80.08672	America/New_York	5009
+		Brig		CH	VS					46.31667	7.98333	Europe/Zurich	5000
+		Breitscheid		DE	05					50.68507	8.1912	Europe/Berlin	5000
+		Breakeyville		CA	10					46.68037	-71.22327	America/Toronto	5000
+		Brochier		BR	23					-29.54528	-51.58611	America/Sao_Paulo	4966
+		Brukske		NL	05					51.52101	5.9927	Europe/Amsterdam	4955
+		Bratske		UA	16					46.35641	32.1673	Europe/Kyiv	4953
+		Bristol		US	WI					42.55891	-88.04925	America/Chicago	4951
+		Brolo		IT	15					38.15623	14.82799	Europe/Rome	4949
+brzeziny slaskie		Brzeziny Śląskie		PL	83					50.35439	18.98129	Europe/Warsaw	4901
+		Brent		US	AL					32.93735	-87.16472	America/Chicago	4898
+		Breckenridge		US	CO					39.48165	-106.03835	America/Denver	4896
+		Briec		FR	53					48.10184	-3.99915	Europe/Paris	4880
+		Brookdale		US	SC					33.50682	-80.82342	America/New_York	4873
+		Bratslav		UA	23					48.82317	28.93827	Europe/Kyiv	4872
+		Brampton		GB	ENG					52.32039	-0.22007	Europe/London	4862
+		Bridge of Weir		GB	SCT					55.85582	-4.57894	Europe/London	4860
+		Brindas		FR	84					45.72111	4.69349	Europe/Paris	4859
+		Braganey		BR	18					-24.81639	-53.12167	America/Sao_Paulo	4854
+brejinho de nazare		Brejinho de Nazaré		BR	31					-11.0	-48.56556	America/Araguaina	4796
+		Brownsweg		SR	10					5.00435	-55.15333	America/Paramaribo	4793
+		Brooklyn Park		AU	05					-34.92847	138.53631	Australia/Adelaide	4766
+		Brielle		US	NJ					40.10789	-74.05653	America/New_York	4757
+		Brusy		PL	82					53.88446	17.71786	Europe/Warsaw	4728
+		Britannia Youngstown		CA	01					53.54722	-113.6	America/Edmonton	4723
+		Brives-Charensac		FR	84					45.0478	3.92878	Europe/Paris	4721
+		Bratunac		BA	02					44.18455	19.33085	Europe/Sarajevo	4717
+		Brisbane		US	CA					37.68077	-122.39997	America/Los_Angeles	4717
+		Breckenridge Hills		US	MO					38.7145	-90.36734	America/Chicago	4715
+		Brusyliv		UA	27					50.28226	29.52008	Europe/Kyiv	4707
+		Brightons		GB	SCT					55.98028	-3.71613	Europe/London	4700
+		Brievengat		CW	00					12.15	-68.9	America/Curacao	4695
+		Brou-sur-Chantereine		FR	11					48.88333	2.63333	Europe/Paris	4682
+		Bray-Dunes		FR	32					51.07786	2.51673	Europe/Paris	4681
+		Broughton		GB	ENG					53.56667	-0.55	Europe/London	4677
+		Bromham		GB	ENG					52.14508	-0.52906	Europe/London	4670
+		Brookline		US	NH					42.73481	-71.65813	America/New_York	4650
+braffedon		Braffédon		CI	82					5.13839	-4.98963	Africa/Abidjan	4649
+breitengussbach		Breitengüßbach		DE	02					49.97209	10.88591	Europe/Berlin	4643
+brezova pod bradlom		Brezová pod Bradlom		SK	06					48.66349	17.53905	Europe/Bratislava	4632
+		Brivio		IT	09					45.73725	9.44249	Europe/Rome	4631
+		Brunnthal		DE	02					48.00652	11.68405	Europe/Berlin	4628
+		Brampton		GB	ENG					54.95	-2.73333	Europe/London	4627
+bradesti		Brădeşti		RO	17					44.48333	23.63333	Europe/Bucharest	4625
+bradut		Brăduţ		RO	15					46.13333	25.61667	Europe/Bucharest	4616
+		Bricket Wood		GB	ENG					51.70734	-0.36712	Europe/London	4600
+brorup		Brørup		DK	21					55.48194	9.01756	Europe/Copenhagen	4596
+		Bragin		BY	02					51.79067	30.26709	Europe/Minsk	4579
+		Bratsigovo		BG	48					42.02391	24.37557	Europe/Sofia	4577
+		Bremen		US	IN					41.44644	-86.14806	America/Indiana/Indianapolis	4565
+		Bridgeport		US	PA					40.10511	-75.34518	America/New_York	4564
+		Brayiliv		UA	23					49.10671	28.16472	Europe/Kyiv	4559
+brebieres		Brebières		FR	32					50.33333	3.01667	Europe/Paris	4522
+brzesc kujawski		Brześć Kujawski		PL	73					52.60532	18.90173	Europe/Warsaw	4522
+		Bruck		DE	02					49.24927	12.3071	Europe/Berlin	4510
+		Breese		US	IL					38.6106	-89.52703	America/Chicago	4506
+		Bragadiru		RO	35					43.76667	25.51667	Europe/Bucharest	4498
+		Bronschhofen		CH	SG					47.47835	9.03454	Europe/Zurich	4489
+		Bricquebec		FR	28					49.47008	-1.63254	Europe/Paris	4475
+		Brou-Attakro		CI	94					6.6774	-3.80374	Africa/Abidjan	4473
+braunas		Braúnas		BR	15					-19.05583	-42.71556	America/Sao_Paulo	4441
+		Breteuil		FR	32					49.63357	2.29509	Europe/Paris	4436
+branistea		Braniştea		RO	16					44.68333	25.58333	Europe/Bucharest	4430
+		Brookridge		US	FL					28.5511	-82.49204	America/New_York	4420
+		Broadwater		AU	08					-33.66304	115.2842	Australia/Perth	4418
+		Breitungen		DE	15					50.76355	10.32724	Europe/Berlin	4394
+		Brookfield		US	MO					39.78447	-93.07353	America/Chicago	4358
+bruguieres		Bruguières		FR	76					43.7272	1.40762	Europe/Paris	4340
+		Breskens		NL	10					51.39583	3.55556	Europe/Amsterdam	4335
+		Bretteville-sur-Odon		FR	28					49.16627	-0.41662	Europe/Paris	4320
+		Brownsville		US	LA					32.48709	-92.1543	America/Chicago	4317
+		Brusturi		RO	05					47.15	22.25	Europe/Bucharest	4295
+		Brionne		FR	28					49.19553	0.7151	Europe/Paris	4288
+		Brouafla		CI	96					7.24429	-6.68344	Africa/Abidjan	4270
+		Bradley Beach		US	NJ					40.20234	-74.01208	America/New_York	4268
+bras pires		Brás Pires		BR	15					-20.92056	-43.24222	America/Sao_Paulo	4260
+		Brylivka		UA	08					46.42025	33.14108	Europe/Kyiv	4252
+		Bristow		US	OK					35.83063	-96.39112	America/Chicago	4248
+brena baja		Breña Baja		ES	53					28.63011	-17.78953	Atlantic/Canary	4245
+		Broadford		AU	07					-37.20276	145.04837	Australia/Melbourne	4234
+		Bramley		GB	ENG					51.32677	-1.05938	Europe/London	4233
+britel		Brîtel		LB	11					33.93417	36.14944	Asia/Beirut	4224
+		Braunau am Inn		AT	04					48.25628	13.04343	Europe/Vienna	4194
+brisenas de matamoros		Briseñas de Matamoros		MX	16					20.26878	-102.56182	America/Mexico_City	4193
+		Broadmoor		US	CA					37.6866	-122.48275	America/Los_Angeles	4176
+breal-sous-montfort		Bréal-sous-Montfort		FR	53					48.04798	-1.86716	Europe/Paris	4168
+		Brevoort Park		CA	11					52.11004	-106.61033	America/Regina	4163
+brastavatu		Brastavățu		RO	29					43.90634	24.40784	Europe/Bucharest	4156
+		Bridgeport		CA	02					49.19887	-123.11357	America/Vancouver	4140
+		Breinigsville		US	PA					40.53676	-75.6313	America/New_York	4138
+		Broken Bow		US	OK					34.02928	-94.7391	America/Chicago	4131
+		Bromyard		GB	ENG					52.19019	-2.50875	Europe/London	4117
+		Bramley		GB	ENG					51.19451	-0.55927	Europe/London	4107
+		Breakfast Point		AU	02					-33.84286	151.11072	Australia/Sydney	4099
+		Broechem		BE	VLG					51.18133	4.60181	Europe/Brussels	4090
+		Broadview Court		HK	HSO					22.24269	114.16566	Asia/Hong_Kong	4087
+bruenninghausen		Brünninghausen		DE	07					51.476	7.45807	Europe/Berlin	4075
+		Bridgwater Trails		CA	03					49.78762	-97.20384	America/Winnipeg	4075
+		Broadview		AU	05					-34.87589	138.61498	Australia/Adelaide	4066
+		Bridgewater		AU	06					-42.73719	147.22784	Australia/Hobart	4065
+branistea		Braniştea		RO	18					45.45	27.85	Europe/Bucharest	4052
+		Brewerton		US	NY					43.23812	-76.14076	America/New_York	4029
+braco do trombudo		Braço do Trombudo		BR	26					-27.35778	-49.88556	America/Sao_Paulo	4026
+		Breznik		BG	49					42.74085	22.90723	Europe/Sofia	4020
+brueck		Brück		DE	11					52.19766	12.76868	Europe/Berlin	4018
+		Brighton		AU	06					-42.69814	147.24489	Australia/Hobart	4008
+breznita ocol		Brezniţa Ocol		RO	26					44.66667	22.61833	Europe/Bucharest	4002
+		Brookmans Park		GB	ENG					51.71977	-0.20153	Europe/London	4000
+		Brazabrantes		BR	29					-16.43056	-49.38917	America/Sao_Paulo	3992
+		Branyan		AU	04					-24.91347	152.27251	Australia/Brisbane	3985
+		Brunna		SE	26					59.51667	17.75	Europe/Stockholm	3948
+		Bronzani Majdan		BA	02					44.79237	16.94039	Europe/Sarajevo	3945
+		Breezand		NL	07					52.89	4.80417	Europe/Amsterdam	3940
+		Bresles		FR	32					49.41044	2.25024	Europe/Paris	3934
+braedstrup		Brædstrup		DK	18					55.97153	9.61129	Europe/Copenhagen	3917
+		Brunflo		SE	07					63.07586	14.83203	Europe/Stockholm	3916
+brejo do piaui		Brejo do Piauí		BR	20					-8.20673	-42.83468	America/Fortaleza	3904
+		Bromont		CA	10					45.31678	-72.64912	America/Toronto	3895
+		Brancaleone		IT	03					37.96582	16.10296	Europe/Rome	3882
+		Brtnice		CZ	80					49.30695	15.67642	Europe/Prague	3870
+brugg		Brügg		CH	BE					47.1237	7.27887	Europe/Zurich	3868
+		Brookville		US	PA					41.16117	-79.08309	America/New_York	3868
+		Breasta		RO	17					44.33333	23.68333	Europe/Bucharest	3867
+bretcu		Breţcu		RO	15					46.05	26.3	Europe/Bucharest	3866
+		Breuna		DE	05					51.41575	9.185	Europe/Berlin	3866
+		Brunna		SE	10					60.26255	16.01034	Europe/Stockholm	3861
+		Brooklyn		NZ	G2					-41.30586	174.76257	Pacific/Auckland	3855
+		Branston		GB	ENG					53.19544	-0.47482	Europe/London	3852
+		Brou		FR	24					48.21719	1.16539	Europe/Paris	3848
+bralostita		Braloştiţa		RO	17					44.5	23.51667	Europe/Bucharest	3840
+bransk		Brańsk		PL	81					52.7444	22.83774	Europe/Warsaw	3822
+		Broadway		US	VA					38.61317	-78.79891	America/New_York	3807
+		British Properties		CA	02					49.35	-123.13333	America/Vancouver	3800
+		Bridgwater Lakes		CA	03					49.79695	-97.20802	America/Winnipeg	3795
+		Brunnepe		NL	15					52.56185	5.90343	Europe/Amsterdam	3780
+		Bryn Mawr		US	PA					40.01983	-75.30463	America/New_York	3779
+		Broward Estates		US	FL					26.12564	-80.19338	America/New_York	3777
+		Brown Owl		NZ	G2					-41.09827	175.0902	Pacific/Auckland	3770
+		Brighton		CA	11					52.12736	-106.5605	America/Regina	3759
+		Brakkenstein		NL	03					51.81324	5.86539	Europe/Amsterdam	3755
+		Brittnau		CH	AG					47.25954	7.94689	Europe/Zurich	3735
+		Bridgewater		AU	05					-35.01397	138.76648	Australia/Adelaide	3719
+		Bransgore		GB	ENG					50.78153	-1.73771	Europe/London	3719
+		Brahima		CI	97					8.15157	-6.15965	Africa/Abidjan	3715
+		Breteuil		FR	28					48.83333	0.91667	Europe/Paris	3714
+brasilandia do sul		Brasilândia do Sul		BR	18					-24.19694	-53.52472	America/Sao_Paulo	3708
+		Broska		UA	17					45.36943	28.78805	Europe/Kyiv	3704
+bruttisellen		Brüttisellen		CH	ZH					47.42173	8.63263	Europe/Zurich	3697
+		Brittany Farms-Highlands		US	PA					40.26901	-75.21401	America/New_York	3695
+		Brendola		IT	20					45.47849	11.43947	Europe/Rome	3688
+		Brokohio		CI	95					5.87281	-6.10725	Africa/Abidjan	3678
+		Brazzaville		CI	76					5.06762	-6.55879	Africa/Abidjan	3669
+breznice		Březnice		CZ	88					49.55763	13.95063	Europe/Prague	3662
+		Brodina		RO	34					47.88333	25.41667	Europe/Bucharest	3654
+		Breytovo		RU	88					58.29925	37.86172	Europe/Moscow	3632
+brusperk		Brušperk		CZ	85					49.7001	18.2221	Europe/Prague	3620
+bruyeres-sur-oise		Bruyères-sur-Oise		FR	11					49.15756	2.32577	Europe/Paris	3619
+		Breno		IT	09					45.95889	10.30648	Europe/Rome	3617
+		Breda		ES	56					41.74833	2.55964	Europe/Madrid	3599
+		Brassac-les-Mines		FR	84					45.41407	3.329	Europe/Paris	3570
+		Brookville		US	NY					40.81316	-73.56735	America/New_York	3566
+brevet		Brévet		CI	95					5.74021	-5.12815	Africa/Abidjan	3562
+		Brockenhurst		GB	ENG					50.81936	-1.57303	Europe/London	3552
+		Broken Bow		US	NE					41.40195	-99.63928	America/Chicago	3551
+bruqin		Brūqīn		PS	WE					32.07216	35.09943	Asia/Hebron	3538
+bradesti		Brădeşti		RO	20					46.35	25.35	Europe/Bucharest	3510
+		Breitenbrunn		DE	02					49.36388	12.02013	Europe/Berlin	3506
+		Brie		FR	75					45.73812	0.24077	Europe/Paris	3490
+		Brusturoasa		RO	04					46.51667	26.2	Europe/Bucharest	3479
+brienne-le-chateau		Brienne-le-Château		FR	44					48.39319	4.52637	Europe/Paris	3473
+		Brookmont		US	MD					38.94206	-77.12026	America/New_York	3468
+		Brodokalmak		RU	13					55.5748	62.082	Asia/Yekaterinburg	3466
+		Brighton		AU	05					-35.0182	138.52351	Australia/Adelaide	3465
+		Brgy. Bulwang, Numancia		PH	06					11.72194	122.36111	Asia/Manila	3462
+		Bridel		LU	CA					49.65579	6.07999	Europe/Luxembourg	3456
+		Brummelhof		NL	03					52.20503	5.96789	Europe/Amsterdam	3455
+		Brookhaven		US	NY					40.77927	-72.91538	America/New_York	3451
+		Brighton		CA	09					46.23544	-63.14399	America/Halifax	3450
+		Brookfield		AU	04					-27.5	152.9	Australia/Brisbane	3446
+braheri		Brahéri		CI	95					5.46838	-5.27029	Africa/Abidjan	3437
+		Brompton		AU	05					-34.89445	138.5782	Australia/Adelaide	3434
+broscauti		Broscăuţi		RO	07					47.95	26.45	Europe/Bucharest	3430
+		Brome		DE	06					52.5999	10.93586	Europe/Berlin	3428
+bruyeres		Bruyères		FR	44					48.20709	6.71845	Europe/Paris	3423
+		Brentwood		US	NH					42.9787	-71.07284	America/New_York	3405
+brzoza krolewska		Brzóza Królewska		PL	80					50.23908	22.32559	Europe/Warsaw	3400
+		Brimfield		US	MA					42.12287	-72.20091	America/New_York	3397
+		Briis-sous-Forges		FR	11					48.62399	2.12112	Europe/Paris	3391
+brofodoume		Brofodoumé		CI	93					5.51358	-3.93072	Africa/Abidjan	3387
+		Bramhope		GB	ENG					53.88489	-1.61641	Europe/London	3382
+		Broadway East		US	MD					39.30846	-76.58882	America/New_York	3376
+		Brindoukro		CI	94					6.8575	-3.28438	Africa/Abidjan	3367
+brienon-sur-armancon		Brienon-sur-Armançon		FR	27					47.99009	3.61628	Europe/Paris	3366
+		Brugelette		BE	WAL					50.59577	3.85363	Europe/Brussels	3358
+branistea		Braniştea		RO	06					47.16667	24.06667	Europe/Bucharest	3347
+		Brimfield		US	OH					41.10006	-81.3465	America/New_York	3343
+brancoveni		Brâncoveni		RO	29					44.31667	24.3	Europe/Bucharest	3321
+		Brigadoon		CA	08					43.3915	-80.46289	America/Toronto	3315
+		Bretignolles-sur-Mer		FR	52					46.62774	-1.85675	Europe/Paris	3293
+		Brodhead		US	WI					42.61834	-89.37623	America/Chicago	3291
+		Breckenridge		US	MN					46.26357	-96.58813	America/Chicago	3290
+braesti		Brăeşti		RO	23					47.15	27.1	Europe/Bucharest	3289
+		Brahma Lodge		AU	05					-34.77604	138.65306	Australia/Adelaide	3288
+		Brusyanka		RU	76					53.98492	38.03593	Europe/Moscow	3277
+		Braga		BR	23					-27.61389	-53.73944	America/Sao_Paulo	3268
+		Bram		FR	76					43.24376	2.11341	Europe/Paris	3255
+		Breteil		FR	53					48.1452	-1.89864	Europe/Paris	3242
+		Breitenbach		CH	SO					47.40668	7.54554	Europe/Zurich	3241
+		Brabham		AU	08					-31.82728	115.97417	Australia/Perth	3239
+		Brooktrails		US	CA					39.44377	-123.38529	America/Los_Angeles	3235
+		Brezovica pri Ljubljani		SI	09					46.0233	14.41499	Europe/Ljubljana	3221
+		Briar Hill		AU	07					-37.70631	145.121	Australia/Melbourne	3220
+		Bradner		CA	02					49.1	-122.41667	America/Vancouver	3213
+		Brackenridge		US	PA					40.60812	-79.74116	America/New_York	3211
+		Broager		DK	21					54.8894	9.67465	Europe/Copenhagen	3202
+		Braubach		DE	08					50.2736	7.64508	Europe/Berlin	3192
+		Brentwood		US	MD					38.94317	-76.95664	America/New_York	3191
+bruyeres-le-chatel		Bruyères-le-Châtel		FR	11					48.58868	2.18991	Europe/Paris	3184
+		Broek in Waterland		NL	07					52.43417	4.99583	Europe/Amsterdam	3150
+		Brietlingen		DE	06					53.33288	10.44334	Europe/Berlin	3150
+		Brillion		US	WI					44.17721	-88.06427	America/Chicago	3142
+brueel		Brüel		DE	12					53.73705	11.71542	Europe/Berlin	3140
+		Breaza		RO	11					45.1	26.53333	Europe/Bucharest	3127
+		Brookvale		AU	02					-33.76108	151.27446	Australia/Sydney	3127
+		Brateiu		RO	33					46.16667	24.41667	Europe/Bucharest	3126
+		Brnaze		HR	15					43.68	16.64972	Europe/Zagreb	3124
+		Broby		SE	27					56.25521	14.07797	Europe/Stockholm	3104
+		Bruinisse		NL	10					51.66167	4.09444	Europe/Amsterdam	3100
+		Brienz		CH	BE					46.7545	8.03847	Europe/Zurich	3090
+		Brightwaters		US	NY					40.72093	-73.26734	America/New_York	3088
+		Brown Hill		AU	07					-37.54654	143.91553	Australia/Melbourne	3078
+		Breuil-le-Vert		FR	32					49.36176	2.43633	Europe/Paris	3074
+		Brices Creek		US	NC					35.05599	-77.08773	America/New_York	3073
+brieoa		Briéoa		CI	95					6.11436	-6.22574	Africa/Abidjan	3072
+		Brazoria		US	TX					29.04441	-95.56911	America/Chicago	3071
+		Brinkhorst		NL	03					52.21302	5.95167	Europe/Amsterdam	3070
+		Brebbia		IT	09					45.82983	8.65042	Europe/Rome	3063
+branceni		Brânceni		RO	35					43.88333	25.4	Europe/Bucharest	3057
+		Briston		GB	ENG					52.85369	1.05899	Europe/London	3057
+		Brancaleone-Marina		IT	03					37.96667	16.1	Europe/Rome	3053
+		Brotterode		DE	15					50.82412	10.44446	Europe/Berlin	3052
+		Bream		GB	ENG					51.74822	-2.57747	Europe/London	3047
+		Braemar Hill Mansions		HK	HEA					22.28543	114.20114	Asia/Hong_Kong	3045
+		Braitling		AU	03					-23.68005	133.86877	Australia/Darwin	3023
+brosteni		Broşteni		RO	26					44.76083	22.97944	Europe/Bucharest	3017
+		Bray		BE	WAL					50.43242	4.10588	Europe/Brussels	3015
+		Brehna		DE	14					51.5579	12.21276	Europe/Berlin	3014
+		Briga Novarese		IT	12					45.72931	8.45586	Europe/Rome	3009
+		Brgy. New Buswang, Kalibo		PH	06					11.71222	122.38472	Asia/Manila	3000
+		Brighton		US	TN					35.48397	-89.72508	America/Chicago	2996
+		Bruton		GB	ENG					51.1125	-2.45278	Europe/London	2984
+		Brookland		US	AR					35.90007	-90.58205	America/Chicago	2977
+		Brandln		AT	04					48.1451	13.99504	Europe/Vienna	2964
+		Brownstown		US	IN					38.87894	-86.04192	America/Indiana/Indianapolis	2952
+		Broderstorf		DE	12					54.08114	12.2635	Europe/Berlin	2948
+		Brookdale		AU	08					-32.16696	116.00193	Australia/Perth	2937
+		Brayton		GB	ENG					53.7651	-1.08921	Europe/London	2913
+		Breendonk		BE	VLG					51.04301	4.32364	Europe/Brussels	2912
+		Briosco		IT	09					45.71008	9.24064	Europe/Rome	2906
+		Brebeni		RO	29					44.36667	24.45	Europe/Bucharest	2904
+		Brinckerhoff		US	NY					41.54398	-73.86819	America/New_York	2900
+		Bregovo		BG	63					44.15191	22.63877	Europe/Sofia	2892
+		Brinkley		US	AR					34.88787	-91.19457	America/Chicago	2890
+brebu megiesesc		Brebu Megieșesc		RO	30					45.16774	25.77474	Europe/Bucharest	2877
+bradeanu		Brădeanu		RO	11					44.93333	26.85	Europe/Bucharest	2864
+		Bressols		FR	76					43.96807	1.33753	Europe/Paris	2862
+		Brighton		US	AL					33.43428	-86.94721	America/Chicago	2862
+		Brandvlei		ZA	08					-30.46532	20.48659	Africa/Johannesburg	2859
+		Brandenburg		US	KY					37.99896	-86.16941	America/New_York	2852
+		Brataj		AL	51					40.26778	19.66917	Europe/Tirane	2849
+		Brdovec		HR	20					45.86666	15.77102	Europe/Zagreb	2848
+bridlicna		Břidličná		CZ	85					49.91167	17.37107	Europe/Prague	2843
+		Brescello		IT	05					44.89531	10.51269	Europe/Rome	2839
+broceni		Brocēni		LV	27					56.6789	22.56945	Europe/Riga	2834
+brezova		Březová		CZ	81					50.14557	12.64996	Europe/Prague	2826
+		Brytivka		UA	17					46.17409	30.28009	Europe/Kyiv	2818
+		Brownstown		US	PA					40.12371	-76.21384	America/New_York	2816
+brzeznica		Brzeźnica		PL	80					50.10065	21.48025	Europe/Warsaw	2800
+		Brka		BA	BRC					44.82837	18.7242	Europe/Sarajevo	2800
+		Bridge of Earn		GB	SCT					56.34842	-3.4065	Europe/London	2790
+		Brusly		US	LA					30.39436	-91.25372	America/Chicago	2785
+		Brognoligo-Costalunga		IT	20					45.44869	11.29379	Europe/Rome	2777
+		Brihuega		ES	54					40.76049	-2.86966	Europe/Madrid	2776
+		Brielle		NL	11					51.90167	4.1625	Europe/Amsterdam	2765
+		Bridgetown		AU	08					-33.96242	116.13598	Australia/Perth	2751
+		Bristol		US	ME					43.95758	-69.50921	America/New_York	2749
+		Brendale		AU	04					-27.32114	152.98393	Australia/Brisbane	2743
+		Brienza		IT	02					40.47751	15.62927	Europe/Rome	2731
+		Bruckneudorf		AT	01					48.0197	16.778	Europe/Vienna	2721
+		Bressana		IT	09					45.07807	9.13119	Europe/Rome	2716
+		Branch		US	MN					45.48524	-92.96188	America/Chicago	2696
+		Bricherasio		IT	12					44.82328	7.303	Europe/Rome	2694
+		Brustem		BE	VLG					50.80485	5.22263	Europe/Brussels	2693
+		Brussegem		BE	VLG					50.9256	4.26682	Europe/Brussels	2685
+brehal		Bréhal		FR	28					48.89915	-1.51225	Europe/Paris	2669
+		Brovst		DK	19					57.0975	9.52264	Europe/Copenhagen	2665
+bregbo		Brégbo		CI	93					5.30406	-3.82188	Africa/Abidjan	2657
+brohl-lutzing		Brohl-Lützing		DE	08					50.48296	7.32908	Europe/Berlin	2654
+		Brush Prairie		US	WA					45.73289	-122.54649	America/Los_Angeles	2652
+		Brixen im Thale		AT	07					47.45	12.25	Europe/Vienna	2639
+brahasesti		Brăhășești		RO	18					46.03333	27.36667	Europe/Bucharest	2637
+		Brogden		US	NC					35.29266	-78.03443	America/New_York	2633
+		Bright		AU	07					-36.72998	146.95978	Australia/Melbourne	2620
+		Brewood		GB	ENG					52.67712	-2.17414	Europe/London	2614
+		Brodarica		HR	13					43.68	15.91972	Europe/Zagreb	2611
+		Braddock Heights		US	MD					39.41871	-77.5036	America/New_York	2608
+		Brzostek		PL	80					49.87954	21.41102	Europe/Warsaw	2599
+broudoume		Broudoumé		CI	95					6.36303	-5.87113	Africa/Abidjan	2599
+		Bridgeport North		CA	08					43.49403	-80.47564	America/Toronto	2591
+		Broughshane		GB	NIR					54.8926	-6.20899	Europe/London	2581
+		Brody		PL	77					49.86742	19.69746	Europe/Warsaw	2577
+		Bradash		XK	10097360					42.94028	21.13806	Europe/Belgrade	2567
+		Brookville		US	IN					39.42311	-85.01274	America/Indiana/Indianapolis	2566
+		Brejo Alegre		BR	27					-21.16639	-50.18528	America/Sao_Paulo	2565
+		Brogliano		IT	20					45.58919	11.36549	Europe/Rome	2562
+		Brakel		NL	03					51.8175	5.09028	Europe/Amsterdam	2555
+		Brazey-en-Plaine		FR	27					47.13784	5.21538	Europe/Paris	2555
+		Broons		FR	53					48.31721	-2.26054	Europe/Paris	2542
+		Broadway		GB	ENG					52.03825	-1.86079	Europe/London	2540
+brissac-quince		Brissac-Quincé		FR	52					47.35575	-0.44924	Europe/Paris	2531
+		Brockville		NZ	F7					-45.85838	170.4501	Pacific/Auckland	2520
+		Brieskow-Finkenheerd		DE	11					52.25387	14.57285	Europe/Berlin	2518
+branesti		Brăneşti		RO	19					44.65	23.46667	Europe/Bucharest	2516
+braesti		Brăeşti		RO	11					45.43333	26.5	Europe/Bucharest	2502
+		Bredeweg		NL	03					51.76019	5.94189	Europe/Amsterdam	2500
+		Bralin		PL	86					51.28581	17.90325	Europe/Warsaw	2500
+		Breaza		RO	27					46.76667	24.63333	Europe/Bucharest	2492
+brunopolis		Brunópolis		BR	26					-27.31086	-50.83865	America/Sao_Paulo	2489
+		Breda		IT	20					45.7225	12.33083	Europe/Rome	2472
+		Bringelly		AU	02					-33.93333	150.73333	Australia/Sydney	2470
+bruesewitz		Brüsewitz		DE	12					53.67588	11.24379	Europe/Berlin	2466
+		Brachbach		DE	08					50.81667	7.93333	Europe/Berlin	2458
+		Bridgeport		US	WA					48.0082	-119.67116	America/Los_Angeles	2457
+		Brezoaia		RO	16					44.55683	25.78527	Europe/Bucharest	2455
+		Bretzenheim		DE	08					49.87796	7.89653	Europe/Berlin	2455
+		Bronzolo		IT	17					46.40346	11.32078	Europe/Rome	2448
+		Broad Channel		US	NY					40.60316	-73.82041	America/New_York	2443
+		Brgy. Mabilo, New Washington		PH	06					11.67778	122.4075	Asia/Manila	2440
+brabodougou douzarekro		Brabodougou Douzarékro		CI	95					5.79833	-5.29786	Africa/Abidjan	2439
+		Brander Gardens		CA	01					53.49583	-113.57778	America/Edmonton	2435
+bruecken		Brücken		DE	08					49.43174	7.35998	Europe/Berlin	2422
+		Briollay		FR	52					47.56446	-0.50805	Europe/Paris	2416
+		Broma		CI	96					6.48505	-6.3844	Africa/Abidjan	2402
+		Brooks		US	KY					38.06118	-85.70968	America/New_York	2401
+		Brightwater		NZ	TAS					-41.38333	173.11667	Pacific/Auckland	2390
+		Bronda		CI	95					6.22892	-5.66807	Africa/Abidjan	2385
+		Brid		UA	25					48.34812	23.00487	Europe/Kyiv	2384
+		Brownville		US	NJ					40.40066	-74.29515	America/New_York	2383
+		Braunsbach		DE	01					49.19917	9.79056	Europe/Berlin	2382
+		Briesen		DE	11					52.34383	14.27804	Europe/Berlin	2374
+		Brembio		IT	09					45.21234	9.57244	Europe/Rome	2367
+		Breklum		DE	10					54.6	8.98333	Europe/Berlin	2365
+		Brenzone		IT	20					45.69989	10.76058	Europe/Rome	2358
+		Bridgeport		US	AL					34.94758	-85.71442	America/Chicago	2355
+		Brewster		US	WA					48.09598	-119.78062	America/Los_Angeles	2354
+		Breezy Point		US	MN					46.59001	-94.21982	America/Chicago	2350
+		Breuillet		FR	75					45.69155	-1.0548	Europe/Paris	2349
+bruessow		Brüssow		DE	11					53.39971	14.12533	Europe/Berlin	2338
+brecey		Brécey		FR	28					48.72413	-1.16647	Europe/Paris	2336
+		Bronson		US	MI					41.87227	-85.1947	America/Detroit	2335
+		Broad Creek		US	NC					34.72072	-76.93633	America/New_York	2334
+		Brewster		US	NY					41.39732	-73.61707	America/New_York	2332
+		Brighton		US	TN					35.08009	-86.43916	America/Chicago	2328
+		Britz		DE	11					52.88726	13.81119	Europe/Berlin	2327
+		Brains		FR	52					47.16915	-1.72283	Europe/Paris	2325
+		Brenouille		FR	32					49.30551	2.54437	Europe/Paris	2316
+		Brax		FR	76					43.61793	1.23957	Europe/Paris	2314
+brasy		Břasy		CZ	87					49.837	13.57833	Europe/Prague	2314
+		Breitenbrunn		DE	02					48.13333	10.4	Europe/Berlin	2300
+brandysek		Brandýsek		CZ	88					50.18923	14.16199	Europe/Prague	2300
+		Branice		PL	79					50.05108	17.79399	Europe/Warsaw	2300
+		Bretteville-l'Orgueilleuse		FR	28					49.21189	-0.51428	Europe/Paris	2298
+		Breaza de Jos		RO	30					45.17125	25.67571	Europe/Bucharest	2297
+		Breitenworbis		DE	15					51.41267	10.4282	Europe/Berlin	2296
+		Brownsville		US	PA					40.02369	-79.88394	America/New_York	2292
+		Brastad		SE	28					58.38333	11.48333	Europe/Stockholm	2289
+		Brinscall		GB	ENG					53.689	-2.57208	Europe/London	2286
+		Bridgman		US	MI					41.9431	-86.55697	America/Detroit	2258
+		Bridgeville		US	DE					38.74261	-75.60437	America/New_York	2256
+		Brugine		IT	20					45.29696	11.992	Europe/Rome	2249
+brodske		Brodské		SK	07					48.69089	17.01448	Europe/Bratislava	2244
+		Brembilla		IT	09					45.82154	9.59679	Europe/Rome	2228
+		Brokstedt		DE	10					53.99077	9.82129	Europe/Berlin	2224
+braesti		Brăeşti		RO	07					47.86667	26.45	Europe/Bucharest	2222
+		Brejning		DK	21					55.66594	9.67217	Europe/Copenhagen	2220
+briceno		Briceño		CO	02					7.11096	-75.55152	America/Bogota	2214
+		Bridgeview		CA	07					44.67125	-63.65586	America/Halifax	2206
+branc		Branč		SK	04					48.21869	18.14423	Europe/Bratislava	2204
+		Bridgeport East		CA	08					43.47817	-80.46715	America/Toronto	2199
+		Bregana		HR	20					45.84013	15.68792	Europe/Zagreb	2198
+		Brighton		US	IL					39.03977	-90.14066	America/Chicago	2198
+		Brusno		SK	01					48.79237	19.38219	Europe/Bratislava	2188
+		Breuil-le-Sec		FR	32					49.37135	2.45084	Europe/Paris	2178
+		Bringakro		CI	81					6.41369	-5.09042	Africa/Abidjan	2172
+		Brewster		US	OH					40.707	-81.59818	America/New_York	2169
+		Breitenberg		DE	02					48.70439	13.79333	Europe/Berlin	2163
+		Briscous		FR	75					43.46028	-1.33394	Europe/Paris	2160
+brosteni		Broşteni		RO	40					45.75	27.03333	Europe/Bucharest	2152
+brantome		Brantôme		FR	75					45.36409	0.64927	Europe/Paris	2150
+		Broc		CH	FR					46.60513	7.09891	Europe/Zurich	2148
+		Brodetske		UA	23					49.75994	28.61807	Europe/Kyiv	2147
+brafoueby		Brafouéby		CI	82					5.65002	-4.56434	Africa/Abidjan	2147
+brattvag		Brattvåg		NO	08					62.59991	6.44426	Europe/Oslo	2146
+		Breitenbach am Inn		AT	07					47.47829	11.97372	Europe/Vienna	2143
+		Breil-sur-Roya		FR	93					43.93755	7.51472	Europe/Paris	2138
+		Bray-sur-Seine		FR	11					48.41371	3.23852	Europe/Paris	2135
+bradulet		Brăduleţ		RO	03					45.28333	24.76667	Europe/Bucharest	2130
+		Braddock		US	PA					40.4034	-79.86838	America/New_York	2128
+		Brookwater		AU	04					-27.66128	152.89669	Australia/Brisbane	2119
+		Brownlee Park		US	MI					42.31893	-85.14249	America/Detroit	2108
+		Brusno		SK	06					48.77214	18.72464	Europe/Bratislava	2105
+		Bruce Park		CA	03					49.87686	-97.21667	America/Winnipeg	2105
+		Brenas		PR	143					18.46717	-66.341	America/Puerto_Rico	2104
+		Brzezinka		PL	77					50.04237	19.1902	Europe/Warsaw	2100
+		Branges		FR	27					46.64441	5.18465	Europe/Paris	2098
+		Bramberg am Wildkogel		AT	05					47.26979	12.3385	Europe/Vienna	2096
+		Braine		FR	32					49.34261	3.53262	Europe/Paris	2094
+		Broughton		GB	ENG					52.37331	-0.77493	Europe/London	2093
+breviandes		Bréviandes		FR	44					48.25693	4.09531	Europe/Paris	2093
+bratila		Brătila		RO	04					46.32348	26.77442	Europe/Bucharest	2092
+		Brewster Hill		US	NY					41.42398	-73.60429	America/New_York	2089
+		Brusnytsia		UA	03					48.35601	25.61302	Europe/Kyiv	2088
+		Brennero		IT	17					47.00571	11.50633	Europe/Rome	2085
+		Brisas del Carrizal		MX	27					18.01556	-92.97083	America/Mexico_City	2085
+		Breckinridge Center		US	KY					37.68282	-87.86308	America/Chicago	2080
+		Bridgton		US	ME					44.05479	-70.71284	America/New_York	2071
+		Brabori		CI	95					5.91321	-5.3794	Africa/Abidjan	2066
+		Brennero - Brenner		IT	17					46.93813	11.44247	Europe/Rome	2066
+		Bradley		US	WV					37.86539	-81.19399	America/New_York	2040
+		Brockway		US	PA					41.24923	-78.79947	America/New_York	2040
+		Browns Lake		US	WI					42.69252	-88.2312	America/Chicago	2039
+		Brunswick Heads		AU	02					-28.54003	153.54573	Australia/Sydney	2032
+		Bristol		US	VT					44.13339	-73.07901	America/New_York	2030
+		Brentwood		AU	08					-32.04347	115.85246	Australia/Perth	2024
+		Brison-Saint-Innocent		FR	84					45.7244	5.88895	Europe/Paris	2023
+brea de aragon		Brea de Aragón		ES	52					41.52387	-1.60261	Europe/Madrid	2022
+brasilandia do tocantins		Brasilândia do Tocantins		BR	31					-8.3875	-48.48111	America/Araguaina	2016
+		Brzeziny		PL	84					50.77273	20.57319	Europe/Warsaw	2015
+branistea		Braniștea		RO	42					43.96315	26.03812	Europe/Bucharest	2014
+		Brgy. Tinigao, Kalibo		PH	06					11.7	122.36667	Asia/Manila	2000
+		Brgy. Nalook, kalibo		PH	06					11.68586	122.36916	Asia/Manila	2000
+		Brewster		US	MA					41.76011	-70.0828	America/New_York	2000
+		Broekhorn		NL	07					52.6725	4.82083	Europe/Amsterdam	1995
+		Brookdale		US	CA					37.10634	-122.10608	America/Los_Angeles	1991
+		Brundidge		US	AL					31.72016	-85.81606	America/Chicago	1989
+		Brix		FR	28					49.54512	-1.58012	Europe/Paris	1984
+		Britt		US	IA					43.09774	-93.80189	America/Chicago	1973
+brodek u prerova		Brodek u Přerova		CZ	84					49.48419	17.33825	Europe/Prague	1972
+		Brusnengo		IT	12					45.59011	8.25219	Europe/Rome	1971
+		Broening Manor		US	MD					39.27424	-76.53783	America/New_York	1971
+brie-et-angonnes		Brié-et-Angonnes		FR	84					45.12418	5.78374	Europe/Paris	1965
+		Broekhem		NL	05					50.87119	5.82069	Europe/Amsterdam	1960
+		Branxton		AU	02					-32.65547	151.35113	Australia/Sydney	1957
+		Breitenbach		DE	05					50.95655	9.78285	Europe/Berlin	1955
+		Brezovo		BG	51					42.34666	25.07618	Europe/Sofia	1947
+		Breitenbrunn		AT	01					47.94452	16.73149	Europe/Vienna	1938
+		Bredon		GB	ENG					52.03008	-2.11671	Europe/London	1936
+		Brooklawn		US	NJ					39.87817	-75.12073	America/New_York	1933
+		Brookside		CA	01					53.4905	-113.56684	America/Edmonton	1919
+		Bromskirchen		DE	05					51.09363	8.6264	Europe/Berlin	1917
+		Breckenridge Greens		CA	01					53.51606	-113.68408	America/Edmonton	1916
+		Britof		SI	52					46.26024	14.39037	Europe/Ljubljana	1908
+		Bruce		US	MS					33.99206	-89.34896	America/Chicago	1906
+		Breitnau		DE	01					47.93333	8.08333	Europe/Berlin	1903
+		Brzyska		PL	80					49.82226	21.39004	Europe/Warsaw	1900
+		Bramford		GB	ENG					52.07631	1.09687	Europe/London	1899
+		Brok		PL	78					52.69948	21.85704	Europe/Warsaw	1896
+		Brixlegg		AT	07					47.42942	11.87794	Europe/Vienna	1892
+		Bras		FR	93					43.47163	5.95486	Europe/Paris	1888
+		Brice Prairie		US	WI					43.93857	-91.29986	America/Chicago	1887
+		Bredsten		DK	21					55.70129	9.385	Europe/Copenhagen	1881
+		Bradninch		GB	ENG					50.82491	-3.42465	Europe/London	1881
+		Briatico		IT	03					38.72254	16.02737	Europe/Rome	1878
+		Bryant		US	WA					48.23899	-122.15792	America/Los_Angeles	1870
+		Brozas		ES	57					39.61278	-6.7777	Europe/Madrid	1867
+		Braddock Hills		US	PA					40.41729	-79.86505	America/New_York	1861
+bratesti		Brătești		RO	23					47.19135	26.6858	Europe/Bucharest	1859
+		Bramstedt		DE	06					53.36603	8.69005	Europe/Berlin	1857
+		Brompton		GB	ENG					54.36015	-1.42422	Europe/London	1848
+		Bradford		US	OH					40.13227	-84.43078	America/New_York	1847
+		Brodoc		RO	38					46.6509	27.67669	Europe/Bucharest	1844
+		Brentonico		IT	17					45.8191	10.95508	Europe/Rome	1836
+		Brekstad		NO	21					63.68697	9.66541	Europe/Oslo	1835
+		Brennberg		DE	02					49.06667	12.4	Europe/Berlin	1834
+		Brissago		CH	TI					46.12013	8.71181	Europe/Zurich	1831
+		Brooklyn		AU	07					-37.81609	144.8415	Australia/Melbourne	1830
+brodski varos		Brodski Varoš		HR	02					45.18111	17.97861	Europe/Zagreb	1829
+		Brain-sur-Allonnes		FR	52					47.30263	0.06574	Europe/Paris	1826
+		Braunau Neustadt		AT	04					48.24606	13.03583	Europe/Vienna	1823
+		Brookwood		US	AL					33.25567	-87.32083	America/Chicago	1822
+		Brevik		SE	26					59.21667	18.38333	Europe/Stockholm	1817
+		Bronka		UA	25					48.40861	23.26984	Europe/Kyiv	1812
+branisca		Brănişca		RO	21					45.91667	22.78333	Europe/Bucharest	1808
+		Brenno Useria		IT	09					45.86148	8.87801	Europe/Rome	1808
+		Broad Blunsdon		GB	ENG					51.61339	-1.7787	Europe/London	1803
+		Brading		GB	ENG					50.6799	-1.14571	Europe/London	1800
+		Brodheadsville		US	PA					40.92454	-75.39379	America/New_York	1800
+		Brenta		IT	09					45.89418	8.68373	Europe/Rome	1798
+		Bridgeport		US	OH					40.06979	-80.74008	America/New_York	1794
+		Breitenfelde		DE	10					53.60592	10.63339	Europe/Berlin	1792
+		Bridgeport		US	IL					38.70588	-87.76003	America/Chicago	1792
+		Brabova		RO	17					44.36667	23.43333	Europe/Bucharest	1791
+		Brens		FR	76					43.88725	1.90716	Europe/Paris	1786
+		Braham		US	MN					45.72274	-93.17078	America/Chicago	1770
+bruchweiler-barenbach		Bruchweiler-Bärenbach		DE	08					49.11667	7.8	Europe/Berlin	1767
+		Brezolles		FR	24					48.69033	1.07404	Europe/Paris	1762
+		Brandwag		ZA	11					-34.06501	22.06257	Africa/Johannesburg	1761
+		Briatexte		FR	76					43.75237	1.90879	Europe/Paris	1761
+breznita-motru		Brezniţa-Motru		RO	26					44.56667	23.21667	Europe/Bucharest	1760
+		Bridgehampton		US	NY					40.93788	-72.30092	America/New_York	1756
+		Brownsville		US	OR					44.39346	-122.98481	America/Los_Angeles	1738
+		Brody		PL	84					51.02466	21.22147	Europe/Warsaw	1737
+breval		Bréval		FR	11					48.94545	1.53309	Europe/Paris	1735
+		Brusartsi		BG	47					43.66325	23.06692	Europe/Sofia	1734
+		Briennon		FR	84					46.15127	4.0769	Europe/Paris	1711
+braekne-hoby		Bräkne-Hoby		SE	02					56.23333	15.11667	Europe/Stockholm	1708
+		Breese		DE	11					53.0	11.8	Europe/Berlin	1703
+branistea		Braniștea		RO	26					44.24201	22.97354	Europe/Bucharest	1702
+		Brax		FR	75					44.20282	0.5513	Europe/Paris	1694
+braas		Braås		SE	12					57.06667	15.05	Europe/Stockholm	1692
+		Brdarica		RS	SE					44.55376	19.7715	Europe/Belgrade	1690
+		Bristol		US	NH					43.59119	-71.73675	America/New_York	1688
+		Breaza		RO	34					47.61502	25.31816	Europe/Bucharest	1686
+		Brando		FR	94					42.76667	9.45	Europe/Paris	1682
+		Brabander		NL	05					51.53583	5.96806	Europe/Amsterdam	1680
+		Brunate		IT	09					45.82096	9.09869	Europe/Rome	1679
+		Bridgeview/Greenlawn		US	MD					39.30151	-76.65466	America/New_York	1679
+		Bristol		US	IN					41.72144	-85.81749	America/Indiana/Indianapolis	1667
+branet		Braneț		RO	29					44.32576	24.17792	Europe/Bucharest	1658
+		Brackettville		US	TX					29.31051	-100.41786	America/Chicago	1655
+brekoua		Brékoua		CI	95					6.16828	-5.81299	Africa/Abidjan	1654
+		Brackel		DE	06					53.29974	10.0486	Europe/Berlin	1653
+		Bramham		GB	ENG					53.88118	-1.35452	Europe/London	1650
+		Brandon		US	VT					43.79812	-73.08761	America/New_York	1648
+		Broulee		AU	02					-35.85469	150.17392	Australia/Sydney	1639
+		Bray		ZA	10					-25.46145	23.69713	Africa/Johannesburg	1625
+		Brudzew		PL	86					52.09949	18.60432	Europe/Warsaw	1620
+		Brette-les-Pins		FR	52					47.91158	0.33637	Europe/Paris	1618
+		Breza		SK	08					49.38761	19.38435	Europe/Bratislava	1617
+		Broukro		CI	82					5.9886	-4.91325	Africa/Abidjan	1617
+		Brunnen		DE	02					48.22956	10.97332	Europe/Berlin	1609
+brande-hornerkirchen		Brande-Hörnerkirchen		DE	10					53.85	9.71667	Europe/Berlin	1606
+		Braidwood		AU	02					-35.44148	149.7998	Australia/Sydney	1605
+		Brooklyn		US	IN					39.53921	-86.36916	America/Indiana/Indianapolis	1601
+		Brody-Parcele		PL	78					52.47797	20.74974	Europe/Warsaw	1600
+		Briouze		FR	28					48.69848	-0.36806	Europe/Paris	1597
+		Brey		DE	08					50.27253	7.62645	Europe/Berlin	1596
+		Brezoaele		RO	16					44.58333	25.73333	Europe/Bucharest	1587
+		Brighton		NZ	F7					-45.95	170.33333	Pacific/Auckland	1580
+		Brzozie		PL	73					53.32554	19.60485	Europe/Warsaw	1578
+		Bridge		GB	ENG					51.24513	1.1264	Europe/London	1576
+		Breitenau		AT	03					47.73355	16.14338	Europe/Vienna	1576
+		Brodoufla		CI	96					7.5178	-5.81534	Africa/Abidjan	1573
+		Bretteville-sur-Laize		FR	28					49.04466	-0.32639	Europe/Paris	1572
+brece		Brécé		FR	53					48.10904	-1.48308	Europe/Paris	1572
+		Brookside Village		US	TX					29.5869	-95.32522	America/Chicago	1570
+		Broadmeadow		AU	02					-32.92371	151.72849	Australia/Sydney	1563
+braecke		Bräcke		SE	07					62.75067	15.42193	Europe/Stockholm	1559
+brezolupy		Březolupy		CZ	90					49.12138	17.58034	Europe/Prague	1559
+bruyeres-et-montberault		Bruyères-et-Montbérault		FR	32					49.52535	3.66369	Europe/Paris	1558
+brutten		Brütten		CH	ZH					47.47318	8.67569	Europe/Zurich	1556
+		Brass Castle		US	NJ					40.76482	-75.01101	America/New_York	1555
+		Brimscombe		GB	ENG					51.71973	-2.18553	Europe/London	1554
+		Bracey		US	VA					36.59959	-78.14305	America/New_York	1554
+		Broeksittard		NL	05					51.0029	5.89511	Europe/Amsterdam	1550
+		Bredaryd		SE	08					57.17343	13.73789	Europe/Stockholm	1549
+		Brooklyn Heights		US	OH					41.42533	-81.68818	America/New_York	1543
+brezi		Březí		CZ	78					48.81928	16.56748	Europe/Prague	1539
+		Brewers Hill		US	MD					39.28417	-76.56462	America/New_York	1539
+		Breiholz		DE	10					54.20554	9.52371	Europe/Berlin	1535
+		Brookston		US	IN					40.60281	-86.86723	America/Indiana/Indianapolis	1534
+brehuiesti		Brehuiești		RO	07					47.70194	26.54472	Europe/Bucharest	1532
+brates		Brateş		RO	15					45.83333	26.06667	Europe/Bucharest	1525
+		Brockville		CA	03					49.84622	-97.1903	America/Winnipeg	1525
+bralanda		Brålanda		SE	28					58.56344	12.34923	Europe/Stockholm	1521
+		Bridgeport		US	NE					41.66525	-103.0991	America/Denver	1521
+brueckl		Brückl		AT	02					46.75167	14.53667	Europe/Vienna	1519
+brezova nad svitavou		Březová nad Svitavou		CZ	86					49.64418	16.51799	Europe/Prague	1518
+		Braunston		GB	ENG					52.28979	-1.20266	Europe/London	1513
+		Briarcliff		US	TX					30.40742	-98.04446	America/Chicago	1510
+		Broccostella		IT	07					41.69972	13.63531	Europe/Rome	1507
+		Brgy. Bachaw Norte, Kalibo		PH	06					11.71806	122.37806	Asia/Manila	1500
+		Bruille-Saint-Amand		FR	32					50.46605	3.50013	Europe/Paris	1499
+		Bruceville-Eddy		US	TX					31.30517	-97.25167	America/Chicago	1497
+		Brislach		CH	BL					47.41763	7.5434	Europe/Zurich	1493
+		Bridgeport		US	NY					43.15535	-75.96936	America/New_York	1490
+		Brioux-sur-Boutonne		FR	75					46.14206	-0.22259	Europe/Paris	1487
+		Bruzolo		IT	12					45.14093	7.19463	Europe/Rome	1483
+		Brilliant		US	OH					40.26479	-80.62619	America/New_York	1482
+		Bribir		HR	12					45.16111	14.76472	Europe/Zagreb	1480
+		Brasina		RS	SE					44.4652	19.15673	Europe/Belgrade	1479
+		Bridgeport		US	NY					42.9159	-76.75245	America/New_York	1479
+brodek u prostejova		Brodek u Prostějova		CZ	84					49.36977	17.08931	Europe/Prague	1477
+		Brandico		IT	09					45.45418	10.05267	Europe/Rome	1476
+		Brela		HR	15					43.36889	16.93417	Europe/Zagreb	1472
+bradeni		Brădeni		RO	33					46.08333	24.83333	Europe/Bucharest	1470
+		Brezje		HR	20					45.79182	15.78565	Europe/Zagreb	1468
+		Brumovice		CZ	85					50.0153	17.74958	Europe/Prague	1464
+		Bryson City		US	NC					35.43127	-83.44944	America/New_York	1458
+		Brooklet		US	GA					32.37963	-81.66317	America/New_York	1457
+brezova-olesko		Březová-Oleško		CZ	88					49.91293	14.41412	Europe/Prague	1457
+		Brooklyn		US	WI					42.85361	-89.3704	America/Chicago	1449
+brezins		Brézins		FR	84					45.35213	5.30539	Europe/Paris	1441
+		Brookside		CA	07					44.554	-63.72388	America/Halifax	1439
+		Bridport		AU	06					-41.00046	147.39175	Australia/Hobart	1438
+		Bremen		US	OH					39.70173	-82.42682	America/New_York	1437
+		Bressler		US	PA					40.22953	-76.81997	America/New_York	1437
+brandys nad orlici		Brandýs nad Orlicí		CZ	86					50.00194	16.28528	Europe/Prague	1435
+		Bruceton		US	TN					36.03812	-88.24449	America/Chicago	1434
+		Brassac		FR	76					43.63	2.4984	Europe/Paris	1431
+		Brocton		US	NY					42.38867	-79.44116	America/New_York	1429
+		Bredebro		DK	21					55.05483	8.82932	Europe/Copenhagen	1428
+brulon		Brûlon		FR	52					47.9686	-0.23484	Europe/Paris	1427
+		Brookside West		CA	04					45.99957	-66.65096	America/Moncton	1425
+		Braud-et-Saint-Louis		FR	75					45.24781	-0.62576	Europe/Paris	1424
+		Breitenwang		AT	07					47.48713	10.7342	Europe/Vienna	1423
+		Breitbrunn		DE	02					48.0432	12.15431	Europe/Berlin	1423
+		Brenna		IT	09					45.74338	9.18657	Europe/Rome	1422
+		Brooklyn		US	IA					41.73361	-92.44546	America/Chicago	1420
+		Browntown		US	PA					41.3098	-75.78742	America/New_York	1418
+		Bravo		MX	22					20.39972	-100.42397	America/Mexico_City	1407
+brosteni		Broșteni		RO	22					44.67192	26.74787	Europe/Bucharest	1406
+		Bradford		US	RI					41.39899	-71.73701	America/New_York	1406
+		Bredevoort		NL	03					51.94167	6.62083	Europe/Amsterdam	1405
+brnenec		Brněnec		CZ	86					49.62735	16.52202	Europe/Prague	1405
+		Britten		DE	09					49.52061	6.67651	Europe/Berlin	1400
+		Brentino Belluno		IT	20					45.65689	10.89368	Europe/Rome	1400
+		Brazii		RO	02					46.23333	22.33333	Europe/Bucharest	1397
+		Bratovshchina		RU	47					56.05	37.88333	Europe/Moscow	1394
+		Bruckberg		DE	02					49.35991	10.69924	Europe/Berlin	1394
+		Brockel		DE	06					53.09572	9.52151	Europe/Berlin	1394
+		Branoux-les-Taillades		FR	76					44.22056	3.99019	Europe/Paris	1392
+		Bryn Athyn		US	PA					40.1315	-75.06739	America/New_York	1392
+brancoveanca		Brâncoveanca		RO	35					43.94075	24.69336	Europe/Bucharest	1390
+brabeti		Brabeți		RO	17					43.96098	24.01339	Europe/Bucharest	1389
+breze		Brézé		FR	52					47.17266	-0.06132	Europe/Paris	1382
+		Bresternica		SI	J2					46.56972	15.575	Europe/Ljubljana	1377
+		Branchport		US	NY					42.59868	-77.15386	America/New_York	1376
+		Bruchem		NL	03					51.78667	5.23611	Europe/Amsterdam	1370
+		Brckovljani		HR	20					45.83333	16.3	Europe/Zagreb	1368
+		Bretoncelles		FR	28					48.43122	0.88775	Europe/Paris	1367
+		Brenderup		DK	21					55.48407	9.97908	Europe/Copenhagen	1366
+		Brohouan		CI	96					6.767	-6.51275	Africa/Abidjan	1365
+		Bray-sur-Somme		FR	32					49.94085	2.71847	Europe/Paris	1360
+brniste		Brniště		CZ	83					50.72919	14.70338	Europe/Prague	1358
+		Brigstock		GB	ENG					52.45775	-0.60834	Europe/London	1357
+bremes		Brêmes		FR	32					50.85483	1.97687	Europe/Paris	1356
+		Brnakot		AM	08					39.49742	45.97241	Asia/Yerevan	1350
+		Bretenoux		FR	76					44.91513	1.83814	Europe/Paris	1346
+breil		Breíl		CH	GR					46.76986	9.06036	Europe/Zurich	1344
+bratovoesti		Bratovoești		RO	17					44.13333	23.9	Europe/Bucharest	1340
+		Brookside		US	AL					33.63788	-86.91666	America/Chicago	1329
+brozany nad ohri		Brozany nad Ohří		CZ	89					50.45423	14.14525	Europe/Prague	1326
+		Brunn an der Schneebergbahn		AT	03					47.82376	16.15934	Europe/Vienna	1324
+breuil-magne		Breuil-Magné		FR	75					45.98387	-0.95885	Europe/Paris	1324
+		Brekov		SK	05					48.90641	21.83606	Europe/Bratislava	1323
+brehand		Bréhand		FR	53					48.40257	-2.57375	Europe/Paris	1321
+		Brothertown		US	WI					43.96805	-88.30899	America/Chicago	1321
+		Bredenbek		DE	10					54.32247	9.87293	Europe/Berlin	1319
+		Brandshagen		DE	12					54.23945	13.16917	Europe/Berlin	1315
+		Brunn		DE	02					49.23632	12.19156	Europe/Berlin	1311
+		Bronytsia		UA	24					51.65279	25.15686	Europe/Kyiv	1310
+		Brownville		US	ME					45.307	-69.03337	America/New_York	1309
+		Brickerville		US	PA					40.22593	-76.30246	America/New_York	1309
+		Breb		RO	25					47.74854	23.90494	Europe/Bucharest	1307
+brezova		Březová		CZ	85					49.79158	17.86556	Europe/Prague	1307
+		Breckenridge		US	MI					43.40808	-84.475	America/Detroit	1305
+		Broadalbin		US	NY					43.05868	-74.19652	America/New_York	1303
+		Brownfield		US	ME					43.93813	-70.90868	America/New_York	1301
+		Breitenthal		DE	02					48.23782	10.29951	Europe/Berlin	1293
+		Brebu		RO	12					45.42028	21.9925	Europe/Bucharest	1292
+		Brifu		GM	04					13.5	-13.93333	Africa/Banjul	1292
+		Brandesburton		GB	ENG					53.9111	-0.30122	Europe/London	1291
+		Bradley		US	ME					44.9209	-68.62809	America/New_York	1291
+		Brora		GB	SCT					58.00989	-3.85182	Europe/London	1290
+		Brodski Stupnik		HR	02					45.16778	17.80361	Europe/Zagreb	1285
+brucken		Brücken		DE	08					49.63333	7.11667	Europe/Berlin	1283
+brzeznica		Brzeźnica		PL	77					49.96497	19.61952	Europe/Warsaw	1281
+		Brazi		RO	21					45.48716	22.8404	Europe/Bucharest	1277
+		Brouwershaven		NL	10					51.72667	3.9125	Europe/Amsterdam	1275
+		Brikcha		MA	01					34.96732	-5.57295	Africa/Casablanca	1274
+		Brown City		US	MI					43.21225	-82.98966	America/Detroit	1274
+		Brinkin		AU	03					-12.37057	130.86799	Australia/Darwin	1273
+		Brent Knoll		GB	ENG					51.25219	-2.95744	Europe/London	1271
+		Brugheas		FR	84					46.07676	3.3678	Europe/Paris	1271
+		Bretteville-du-Grand-Caux		FR	28					49.66667	0.4	Europe/Paris	1271
+		Brand		NL	06					51.45839	5.62427	Europe/Amsterdam	1270
+		Bronnytsia		UA	23					48.40185	27.8912	Europe/Kyiv	1268
+		Bruna		IT	18					42.82071	12.68851	Europe/Rome	1265
+		Broadway		US	NC					35.45793	-79.05308	America/New_York	1264
+		Brunn		DE	12					53.67076	13.37032	Europe/Berlin	1261
+braiesti		Brăiești		RO	34					47.49673	26.07182	Europe/Bucharest	1259
+		Brasles		FR	32					49.0481	3.43	Europe/Paris	1255
+brosteni		Broșteni		RO	16					44.72053	25.50935	Europe/Bucharest	1252
+		Brixton		GB	ENG					50.35	-4.03333	Europe/London	1252
+		Braschwitz		DE	14					51.52284	12.05867	Europe/Berlin	1251
+		Brinje		HR	08					45.0025	15.13389	Europe/Zagreb	1250
+bratesti		Brătești		RO	04					46.3254	26.64333	Europe/Bucharest	1249
+		Bratton		GB	ENG					51.27056	-2.12444	Europe/London	1248
+		Brojce		PL	87					53.95705	15.35975	Europe/Warsaw	1248
+branistari		Brăniștari		RO	42					44.17626	26.05953	Europe/Bucharest	1243
+		Britton		US	SD					45.79162	-97.75094	America/Chicago	1242
+		Bressa		IT	06					46.03446	13.14724	Europe/Rome	1239
+		Breddorf		DE	06					53.29262	9.08089	Europe/Berlin	1235
+		Bruille-lez-Marchiennes		FR	32					50.36068	3.24424	Europe/Paris	1233
+		Bradford		US	ME					45.06673	-68.93781	America/New_York	1233
+brzaczowice		Brzączowice		PL	77					49.87478	20.03709	Europe/Warsaw	1230
+		Brou Totokro		CI	81					7.16416	-4.86326	Africa/Abidjan	1226
+broeksterwald		Broeksterwâld		NL	02					53.27466	5.99648	Europe/Amsterdam	1225
+		Brachterbeek		NL	05					51.14694	5.90446	Europe/Amsterdam	1220
+brezno		Březno		CZ	89					50.40185	13.42118	Europe/Prague	1220
+		Brooke		GB	ENG					52.54175	1.37076	Europe/London	1215
+		Brantice		CZ	85					50.06351	17.62911	Europe/Prague	1215
+		Bridport		US	VT					43.98506	-73.31262	America/New_York	1215
+		Bruck		DE	02					48.02116	11.90781	Europe/Berlin	1213
+		Brouckerque		FR	32					50.95476	2.29378	Europe/Paris	1208
+		Bruttig-Fankel		DE	08					50.13333	7.23333	Europe/Berlin	1208
+		Brookfield Center		US	OH					41.24061	-80.55785	America/New_York	1207
+		Brand		DE	02					49.95972	11.91072	Europe/Berlin	1206
+		Brodhead		US	KY					37.40425	-84.41383	America/New_York	1205
+		Bracieux		FR	24					47.54895	1.5412	Europe/Paris	1203
+		Bras		BE	WAL					49.97089	5.39485	Europe/Brussels	1202
+brosteni		Broșteni		RO	34					47.30459	26.55625	Europe/Bucharest	1201
+		Bressanvido		IT	20					45.64651	11.63437	Europe/Rome	1201
+brzoza stadnicka		Brzóza Stadnicka		PL	80					50.19965	22.28233	Europe/Warsaw	1200
+		Bredbyn		SE	24					63.44655	18.11019	Europe/Stockholm	1200
+		Brenno		PL	86					51.92257	16.21488	Europe/Warsaw	1200
+		Brooklyn		US	MI					42.10587	-84.24828	America/Detroit	1198
+		Browns Point		US	WA					47.30038	-122.44124	America/Los_Angeles	1198
+		Brush Fork		US	WV					37.28095	-81.25593	America/New_York	1197
+		Bray		US	OK					34.63786	-97.81753	America/Chicago	1193
+		Broglie		FR	28					49.00911	0.52915	Europe/Paris	1190
+		Broxton		US	GA					31.62519	-82.88681	America/New_York	1190
+		Brunn		SE	26					59.28	18.43	Europe/Stockholm	1180
+		Brehme		DE	15					51.49421	10.35908	Europe/Berlin	1174
+		Brauneberg		DE	08					49.90583	6.98127	Europe/Berlin	1173
+		Breuilpont		FR	28					48.96398	1.42919	Europe/Paris	1173
+		Brooksville		US	MS					33.23457	-88.58227	America/Chicago	1173
+branany		Braňany		CZ	89					50.54295	13.70017	Europe/Prague	1172
+		Brugnato		IT	08					44.23671	9.72496	Europe/Rome	1172
+brzeznica		Brzeźnica		PL	77					49.95763	20.49139	Europe/Warsaw	1171
+		Brenchley		GB	ENG					51.15141	0.39825	Europe/London	1171
+		Brandvlei		ZA	11					-33.73333	19.4	Africa/Johannesburg	1171
+		Bradenton Beach		US	FL					27.46761	-82.6983	America/New_York	1171
+		Bratenahl		US	OH					41.54255	-81.62624	America/New_York	1171
+		Bradford Woods		US	PA					40.63757	-80.08172	America/New_York	1171
+		Brongio		IT	09					45.76535	9.31251	Europe/Rome	1167
+		Bridgwater Centre		CA	03					49.7945	-97.19784	America/Winnipeg	1165
+bradicesti		Brădicești		RO	23					46.8481	27.9027	Europe/Bucharest	1161
+		Bradfield		GB	ENG					51.44914	-1.13082	Europe/London	1161
+		Brusasco		IT	12					45.15499	8.06107	Europe/Rome	1161
+		Brandenberg		AT	07					47.49053	11.89459	Europe/Vienna	1158
+		Brussels		CA	08					43.74316	-81.24998	America/Toronto	1158
+		Brighstone		GB	ENG					50.64263	-1.39479	Europe/London	1157
+		Brownville		US	NY					44.007	-75.98409	America/New_York	1156
+		Breuschwickersheim		FR	44					48.58007	7.60159	Europe/Paris	1155
+brijesce		Briješće		HR	10					45.52417	18.62722	Europe/Zagreb	1153
+		Brinchang		MY	06					4.4911	101.38843	Asia/Kuala_Lumpur	1153
+		Brewarrina		AU	02					-29.96067	146.85986	Australia/Sydney	1152
+		Brusio		CH	GR					46.25953	10.12385	Europe/Zurich	1152
+brzeznio		Brzeźnio		PL	74					51.494	18.62234	Europe/Warsaw	1150
+brezina		Březina		CZ	78					49.2816	16.74952	Europe/Prague	1144
+		Brill		GB	ENG					51.81667	-1.05	Europe/London	1141
+		Brouzra		CI	96					7.65656	-5.94004	Africa/Abidjan	1139
+breznice		Březnice		CZ	90					49.18643	17.66277	Europe/Prague	1136
+		Breaza		RO	06					47.35108	24.0622	Europe/Bucharest	1131
+		Brunswick		US	NC					34.28684	-78.70113	America/New_York	1131
+broukro ahoue		Broukro Ahoué		CI	90					7.37093	-5.21902	Africa/Abidjan	1129
+breaute		Bréauté		FR	28					49.62805	0.40005	Europe/Paris	1125
+brout-vernet		Broût-Vernet		FR	84					46.18756	3.27324	Europe/Paris	1124
+		Bristol		CA	10					45.53221	-76.45712	America/Toronto	1120
+		Brookneal		US	VA					37.05014	-78.94418	America/New_York	1119
+brakaguhe		Brakaguhé		CI	96					6.80111	-6.54797	Africa/Abidjan	1118
+		Brazatortas		ES	54					38.65869	-4.29368	Europe/Madrid	1115
+		Bridgeport West		CA	08					43.47843	-80.48432	America/Toronto	1112
+		Brusenky		UA	03					48.26416	25.53425	Europe/Kyiv	1110
+		Bronson		US	FL					29.44774	-82.64233	America/New_York	1110
+		Brussels		US	WI					44.73611	-87.62093	America/Chicago	1110
+branszczyk		Brańszczyk		PL	78					52.62931	21.58745	Europe/Warsaw	1109
+		Brockum		DE	06					52.46759	8.41906	Europe/Berlin	1109
+brezova		Březová		CZ	90					48.92543	17.73986	Europe/Prague	1109
+		Bradu		RO	33					45.72221	24.33234	Europe/Bucharest	1108
+		Breitbrunn		DE	02					50.01667	10.7	Europe/Berlin	1108
+		Bray-en-Val		FR	24					47.82856	2.36644	Europe/Paris	1102
+		Broniszewice		PL	86					51.96696	17.81648	Europe/Warsaw	1102
+		Brinklow		GB	ENG					52.41091	-1.364	Europe/London	1101
+braszewice		Brąszewice		PL	74					51.49902	18.44982	Europe/Warsaw	1100
+		Brucoli		IT	15					37.28191	15.18836	Europe/Rome	1098
+		Brinon-sur-Sauldre		FR	24					47.566	2.25647	Europe/Paris	1094
+		Bruchin		PS	WE					32.08191	35.08994	Asia/Jerusalem	1093
+		Brikama Nding		GM	03					13.53333	-14.93333	Africa/Banjul	1092
+		Breitenborn		DE	05					50.26282	9.18703	Europe/Berlin	1089
+		Bradbury		US	CA					34.14695	-117.9709	America/Los_Angeles	1089
+		Broubrou-Sokoura		CI	90					8.52397	-4.31125	Africa/Abidjan	1088
+		Brunswick		AU	08					-33.2324	115.86282	Australia/Perth	1086
+		Brion		FR	52					47.44121	-0.15616	Europe/Paris	1085
+		Breazu		RO	23					47.21343	27.51815	Europe/Bucharest	1082
+		Brokdorf		DE	10					53.8638	9.32314	Europe/Berlin	1082
+		Bricy		FR	24					47.99847	1.77937	Europe/Paris	1082
+		Bravantice		CZ	85					49.75712	18.08276	Europe/Prague	1082
+		Brovarky		UA	18					49.36929	32.97124	Europe/Kyiv	1079
+		Branka u Opavy		CZ	85					49.88797	17.88289	Europe/Prague	1077
+		Brownsboro		US	TX					32.30237	-95.61357	America/Chicago	1073
+		Brandon		AU	04					-19.55389	147.35304	Australia/Brisbane	1072
+		Brasparts		FR	53					48.30129	-3.95546	Europe/Paris	1071
+		Brahmenau		DE	15					50.92359	12.15886	Europe/Berlin	1070
+		Brody		PL	76					51.79046	14.77335	Europe/Warsaw	1070
+		Brekendorf		DE	10					54.4212	9.6335	Europe/Berlin	1067
+		Brooks		US	ME					44.55035	-69.12087	America/New_York	1063
+		Briagolong		AU	07					-37.84356	147.07268	Australia/Melbourne	1058
+		Briedel		DE	08					50.01667	7.15	Europe/Berlin	1058
+		Brunn		AT	06					46.72944	15.3	Europe/Vienna	1056
+		Breugel		NL	06					51.5175	5.51111	Europe/Amsterdam	1055
+		Branne		FR	75					44.83053	-0.18663	Europe/Paris	1052
+brojce		Brójce		PL	76					52.31745	15.67414	Europe/Warsaw	1050
+brdow		Brdów		PL	86					52.3539	18.7298	Europe/Warsaw	1050
+		Breitenburg		DE	10					53.90572	9.57041	Europe/Berlin	1049
+		Brumby		DE	14					51.89635	11.71751	Europe/Berlin	1046
+		Breddin		DE	11					52.8856	12.22366	Europe/Berlin	1046
+		Brigueuil		FR	75					45.95342	0.86032	Europe/Paris	1044
+		Breitscheidt		DE	08					50.75	7.65	Europe/Berlin	1041
+		Breitenbach		DE	15					50.68895	10.49148	Europe/Berlin	1041
+		Brozzo		IT	09					45.72019	10.23092	Europe/Rome	1041
+		Brezza		IT	04					41.11073	14.11201	Europe/Rome	1041
+		Brloh		CZ	79					48.92987	14.21857	Europe/Prague	1039
+		Brockman		AU	08					-24.88126	113.65365	Australia/Perth	1039
+		Bridgewater		US	NH					43.63841	-71.73647	America/New_York	1037
+		Bretteville		FR	28					49.6544	-1.52884	Europe/Paris	1036
+		Braccagni		IT	16					42.87285	11.07266	Europe/Rome	1036
+		Brouch		LU	ME					49.73611	6.02306	Europe/Luxembourg	1033
+branderion		Brandérion		FR	53					47.79384	-3.19449	Europe/Paris	1030
+		Browning		US	MT					48.55692	-113.01342	America/Denver	1027
+		Brownville		US	NY					41.79982	-74.38071	America/New_York	1023
+bruegge		Brügge		DE	10					54.17578	10.06913	Europe/Berlin	1019
+		Bradner		US	OH					41.32422	-83.43854	America/New_York	1019
+		Briona		IT	12					45.54247	8.47973	Europe/Rome	1018
+bronow		Bronów		PL	83					49.87782	18.92103	Europe/Warsaw	1012
+		Bradford		US	TN					36.07645	-88.81006	America/Chicago	1011
+brebeuf		Brébeuf		CA	10					46.07607	-74.67803	America/Toronto	1009
+brueggen		Brüggen		DE	06					52.0425	9.7745	Europe/Berlin	1007
+		Brumovice		CZ	78					48.9608	16.89615	Europe/Prague	1005
+brodla		Brodła		PL	77					50.04331	19.58879	Europe/Warsaw	1005
+		Brijest		HR	10					45.52056	18.67194	Europe/Zagreb	1005
+		Bratskoye		UA	11					45.8317	33.92151	Europe/Simferopol	1005
+		Brightwood		US	VA					38.42152	-78.19361	America/New_York	1001
+		Braman Corners		US	NY					42.80869	-74.21874	America/New_York	1001
+		Brades		MS	03					16.79183	-62.21058	America/Montserrat	1000
+		Bristol		US	FL					30.43247	-84.97702	America/New_York	976
+		Brusimpiano		IT	09					45.94468	8.88953	Europe/Rome	956
+		Brezzo di Bedero		IT	09					45.97838	8.71743	Europe/Rome	950
+		Brossasco		IT	12					44.56778	7.36454	Europe/Rome	943
+brudzen duzy		Brudzeń Duży		PL	78					52.66884	19.50399	Europe/Warsaw	939
+		Bryn		GB	WLS					51.61639	-3.71167	Europe/London	923
+		Braglia		IT	20					44.98446	12.03377	Europe/Rome	902
+		Bruzzano Zeffirio		IT	03					38.01327	16.0826	Europe/Rome	894
+		Brinzio		IT	09					45.88914	8.78683	Europe/Rome	870
+		Brunello		IT	09					45.76497	8.79533	Europe/Rome	862
+		Briones		ES	27					42.54397	-2.78572	Europe/Madrid	848
+		Bregano		IT	09					45.82578	8.68773	Europe/Rome	836
+		Brownsville		US	KY					37.19255	-86.26775	America/Chicago	826
+		Breme		IT	09					45.12756	8.62564	Europe/Rome	811
+		Bruiu		RO	33					45.86667	24.7	Europe/Bucharest	782
+		Breznica		HR	16					46.07111	16.27111	Europe/Zagreb	749
+bruck an der grossglocknerstrasse		Bruck an der Großglocknerstraße		AT	05					47.28494	12.8231	Europe/Vienna	739
+		Brodnica		PL	86					52.14123	16.89096	Europe/Warsaw	722
+		Brand		AT	08					47.10083	9.73722	Europe/Vienna	719
+		Brtonigla		HR	04					45.38139	13.62944	Europe/Zagreb	705
+		Brindisi Montagna		IT	02					40.60952	15.93977	Europe/Rome	668
+		Brognaturo		IT	03					38.60128	16.3414	Europe/Rome	659
+		Brooksville		US	KY					38.68257	-84.06576	America/New_York	638
+		Braies		IT	17					46.72023	12.13339	Europe/Rome	633
+briceno		Briceño		CO	36					5.68822	-73.91784	America/Bogota	632
+		Brestovac		HR	11					45.33056	17.59694	Europe/Zagreb	597
+		Branzi		IT	09					46.00249	9.75935	Europe/Rome	597
+		Bruck am Ziller		AT	07					47.38998	11.85124	Europe/Vienna	590
+		Bridgeport		US	CA					38.25575	-119.23127	America/Los_Angeles	575
+		Brione		IT	09					45.64228	10.14846	Europe/Rome	546
+		Brovello-Carpugnino		IT	12					45.84247	8.53173	Europe/Rome	546
+		Breguzzo		IT	17					46.00679	10.69761	Europe/Rome	545
+braendoe		Brändö		AX	213					60.41165	21.04534	Europe/Mariehamn	515
+		Broto		ES	52					42.60434	-0.12351	Europe/Madrid	509
+		Broadus		US	MT					45.44387	-105.41133	America/Denver	488
+		Brea de Tajo		ES	29					40.23333	-3.1	Europe/Madrid	481
+		Brez		IT	17					46.4322	11.10578	Europe/Rome	473
+		Breznica		SI	N7					46.39385	14.15409	Europe/Ljubljana	470
+		Brockley		GB	ENG					51.4	-2.76667	Europe/London	458
+		Bronchales		ES	52					40.51171	-1.58821	Europe/Madrid	452
+		Brzuze		PL	73					53.05458	19.26195	Europe/Warsaw	449
+		Braone		IT	09					45.99011	10.34178	Europe/Rome	436
+		Brozolo		IT	12					45.11695	8.07193	Europe/Rome	435
+		Brusson		IT	19					45.75926	7.72899	Europe/Rome	418
+		Brosso		IT	12					45.4918	7.80225	Europe/Rome	410
+breznicki hum		Breznički Hum		HR	16					46.10722	16.27667	Europe/Zagreb	410
+		Brienno		IT	09					45.91175	9.13142	Europe/Rome	402
+brochow		Brochów		PL	78					52.3195	20.26257	Europe/Warsaw	400
+brojce		Brójce		PL	74					51.66436	19.64802	Europe/Warsaw	385
+braslovce		Braslovče		SI	F7					46.28805	15.03983	Europe/Ljubljana	383
+		Breitenfeld an der Rittschein		AT	06					47.03035	15.95753	Europe/Vienna	380
+		Brissago-Valtravaglia		IT	09					45.94921	8.7459	Europe/Rome	346
+		Brazuelo		ES	55					42.49702	-6.15734	Europe/Madrid	328
+brestovat		Brestovăț		RO	36					45.87342	21.68201	Europe/Bucharest	310
+		Brunn an der Wild		AT	03					48.69425	15.52008	Europe/Vienna	302
+bretea romana		Bretea Română		RO	21					45.66085	23.01739	Europe/Bucharest	301
+		Bromberg		AT	03					47.66539	16.2099	Europe/Vienna	301
+		Bretstein		AT	06					47.33333	14.41667	Europe/Vienna	298
+		Bruno		IT	12					44.79262	8.43973	Europe/Rome	296
+		Bresimo		IT	17					46.41181	10.96817	Europe/Rome	292
+		Briaglia		IT	12					44.39583	7.87574	Europe/Rome	288
+		Bretocino		ES	55					41.8843	-5.75473	Europe/Madrid	284
+		Brod Moravice		HR	12					45.46335	14.97126	Europe/Zagreb	270
+branosera		Brañosera		ES	55					42.9362	-4.30833	Europe/Madrid	269
+		Brujas		PA	08					8.5861	-78.53145	America/Panama	239
+breto		Bretó		ES	55					41.87917	-5.73902	Europe/Madrid	236
+		Bruflat		NO	34					60.88781	9.64143	Europe/Oslo	235
+brinas		Briñas		ES	27					42.60106	-2.83192	Europe/Madrid	231
+brenon		Breñón		PA	02					8.62626	-82.81349	America/Panama	230
+		Brignano		IT	12					44.81457	9.04005	Europe/Rome	220
+		Brime de Sog		ES	55					42.06162	-6.04791	Europe/Madrid	203
+		Brovello		IT	12					45.84246	8.53189	Europe/Rome	202
+		Braojos		ES	29					41.0404	-3.64329	Europe/Madrid	193
+		Breitenfeld am Tannenriegel		AT	06					46.85	15.63333	Europe/Vienna	183
+		Brime de Urz		ES	55					42.03794	-5.87326	Europe/Madrid	147
+		Brione		IT	17					45.89488	10.58975	Europe/Rome	142
+		Bracca		IT	09					45.82267	9.70784	Europe/Rome	136
+		Brittoli		IT	01					42.31518	13.86026	Europe/Rome	109
+		Brondello		IT	12					44.60073	7.40592	Europe/Rome	95
+		Brincones		ES	55					41.11339	-6.34865	Europe/Madrid	87
+		Brazacorta		ES	55					41.71737	-3.36711	Europe/Madrid	87
+		Brebu Nou		RO	12					45.23333	22.13333	Europe/Bucharest	86
+		Breia		IT	12					45.76497	8.30552	Europe/Rome	76
+		Brieva de Cameros		ES	27					42.16462	-2.7945	Europe/Madrid	72
+		Brabos		ES	55					40.77846	-4.93934	Europe/Madrid	72
+		Brumano		IT	09					45.85463	9.50064	Europe/Rome	71
+		Brieva		ES	55					41.03483	-4.05364	Europe/Madrid	66
+brodic		Brodić		HR	06					46.02145	17.25121	Europe/Zagreb	63
+		Briga Alta		IT	12					44.08273	7.74944	Europe/Rome	62
+		Bricco di Neive		IT	12					44.71159	8.13409	Europe/Rome	57
+		Brewster		US	NE					41.93889	-99.86485	America/Chicago	18
+brummanat al mashayikh		Brummānat al Mashāyikh		SY	14					35.01883	36.17083	Asia/Damascus	0
+		Broby		FI	08					60.5	26.71667	Europe/Helsinki	0
+brancovenesti		Brâncoveneşti		RO	27					46.85632	24.75941	Europe/Bucharest	0
+		Bradashesh		AL	43					41.105	20.0225	Europe/Tirane	0
+bramhapuri		Bramhapuri̇̄		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.71897	86.28597	Asia/Kathmandu	0
+		Bramhadev		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06326	80.13278	Asia/Kolkata	0
+		Brondong		ID	08					-6.877	112.2915	Asia/Jakarta	0
+		Brebes		ID	07					-6.8691	109.0378	Asia/Jakarta	0
+		Brakas		ID	08					-7.1521	114.6143	Asia/Jakarta	0
+		Briyel		NG	27					10.34764	11.6099	Africa/Lagos	0
+		Bryneglwys		GB	WLS					53.01667	-3.28333	Europe/London	0
+		Broughton		GB	ENG					52.05038	-0.69351	Europe/London	0
+		Broomfleet		GB	ENG					53.73333	-0.66667	Europe/London	0
+		Brooke		GB	ENG					52.64317	-0.74638	Europe/London	0
+		Bromley		GB	ENG					51.40606	0.01519	Europe/London	0
+		Bromfield		GB	ENG					52.38333	-2.76667	Europe/London	0
+		Brockhampton		GB	ENG					51.98333	-2.58333	Europe/London	0
+		Brignall		GB	ENG					54.50534	-1.88896	Europe/London	0
+		Bremhill		GB	ENG					51.45667	-2.03028	Europe/London	0
+		Bray		GB	ENG					51.5034	-0.68768	Europe/London	0
+		Brantingham		GB	ENG					53.75181	-0.57704	Europe/London	0
+		Bramley		GB	ENG					53.41667	-1.26667	Europe/London	0
+		Bradwell		GB	ENG					52.04857	-0.78771	Europe/London	0
+		Bradley		GB	ENG					53.55	-0.13333	Europe/London	0
+		Bradfield		GB	ENG					53.41667	-1.6	Europe/London	0
+		Bride		IM	9782168					54.38256	-4.38921	Europe/Isle_of_Man	0
+		Brunyola		ES	56					41.9	2.68333	Europe/Madrid	0
+		Breza		BA	01					44.01862	18.26063	Europe/Sarajevo	0
+		Brasileira		BR	20					-4.13044	-41.78228	America/Fortaleza	0
+		Bruzual		VE	03					8.05052	-69.33257	America/Caracas	0
+		Breu		PE	25					-9.48333	-72.71667	America/Lima	0
+bretana		Bretaña		PE	16					-5.26667	-74.28333	America/Lima	0
+		Brea Pozo		AR	22					-28.24385	-63.95334	America/Argentina/Cordoba	0
+		Braga		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.65873	84.03683	Asia/Kathmandu	0
+		Bruhagen		NO	08					63.05259	7.63416	Europe/Oslo	0
+brostadbotn		Brøstadbotn		NO	18					69.08873	17.69489	Europe/Oslo	0
+		Breivikbotn		NO	05					70.58877	22.28712	Europe/Oslo	0
+		Brahmapuri		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.44336	84.32633	Asia/Kathmandu	0
+		Brahmatol		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.7052	84.45273	Asia/Kathmandu	0
+		Bramhanagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.62433	84.59588	Asia/Kathmandu	0
+		Bramhanagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.63287	84.60789	Asia/Kathmandu	0
+		Bramhapuri		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.59129	84.3753	Asia/Kathmandu	0
+		Brahmapuri		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.59548	84.37113	Asia/Kathmandu	0
+		Bremrang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.04294	85.02216	Asia/Kathmandu	0
+		Bramajhiya		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.85714	86.12183	Asia/Kathmandu	0
+		Bramhadev		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06499	80.13578	Asia/Kathmandu	0
+		Bradi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.24449	83.89771	Asia/Kathmandu	0
+		Bramhakhel		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.73168	85.42766	Asia/Kathmandu	0
+		Brahmapuritol		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.91311	85.79595	Asia/Kathmandu	0
+		Bramhapura		NP	1	Morang	मोरङ	Koshi	कोशी	26.45877	87.26277	Asia/Kathmandu	0
+		Bramhasthangaun		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.56812	84.07277	Asia/Kathmandu	0
+		Bramhapur		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.49706	83.66209	Asia/Kathmandu	0
+		Bradi		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.95393	85.30409	Asia/Kathmandu	0
+		Brana		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.24146	86.53862	Asia/Kathmandu	0
+		Brujagaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.07782	87.77895	Asia/Kathmandu	0
+		Bramhadhuni		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.23034	87.8389	Asia/Kathmandu	0
+		Brawachhotaili		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.15111	84.89926	Asia/Kathmandu	0
+		Bramhanagar		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.30705	84.65256	Asia/Kathmandu	0
+		Bribagar		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.9126	82.79007	Asia/Kathmandu	0
+		Bridhim		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	27.97776	85.22581	Asia/Kathmandu	0
+		Briddhim		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.20118	85.37104	Asia/Kathmandu	0
+		Brapche		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.20837	85.28919	Asia/Kathmandu	0
+		Brimdang		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.20728	85.31992	Asia/Kathmandu	0
+		Brajam		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.18846	85.32062	Asia/Kathmandu	0
+		Branggechenkharka		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.19338	85.57215	Asia/Kathmandu	0
+		Brabal		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.14599	85.341	Asia/Kathmandu	0
+		Bramang		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.03481	85.26109	Asia/Kathmandu	0
+		Brindavankhor		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.05025	85.38988	Asia/Kathmandu	0
+		Bramhapuri		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.75756	85.32251	Asia/Kathmandu	0
+		Bramhapuritola		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.75952	85.31534	Asia/Kathmandu	0
+		Bramhatol		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.08613	85.29177	Asia/Kathmandu	0
+		Brindaban		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.54975	83.58472	Asia/Kathmandu	0
+		Brindaban		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.54434	83.43979	Asia/Kathmandu	0
+		Bramhapur		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.53509	86.65094	Asia/Kathmandu	0
+		Bramhatol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.61924	86.56201	Asia/Kathmandu	0
+		Bramhapuri		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.88753	85.59451	Asia/Kathmandu	0
+		Brahmantol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.00721	85.44093	Asia/Kathmandu	0
+		Bramhapuri		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.09753	85.54721	Asia/Kathmandu	0
+		Bramhathan		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.14639	85.71591	Asia/Kathmandu	0
+		Bramhapuri		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.72301	86.2899	Asia/Kathmandu	0
+		Bramhan		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.70084	86.47418	Asia/Kathmandu	0
+		Bramhapuri		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.65582	86.38843	Asia/Kathmandu	0
+		Brispu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.42189	86.64359	Asia/Kathmandu	0
+		Bramhapur		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.71309	87.2667	Asia/Kathmandu	0
+		Bramhapur		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.6826	87.2627	Asia/Kathmandu	0
+		Bramhatola		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.39426	81.37344	Asia/Kathmandu	0
+		Bramswanra		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.09893	84.41214	Asia/Kathmandu	0
+		Brimdi Pul		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92681	84.29041	Asia/Kathmandu	0
+		Brahamapuri		NP	2	Bara	बारा	Madhesh	मधेश	27.0515	84.9952	Asia/Kathmandu	0
+		Brahmapuritola		NP	2	Bara	बारा	Madhesh	मधेश	27.05868	85.00442	Asia/Kathmandu	0
+		Brahmapuri		NP	2	Bara	बारा	Madhesh	मधेश	27.05327	85.00074	Asia/Kathmandu	0
+		Brahmapuri		NP	2	Bara	बारा	Madhesh	मधेश	26.95649	85.08359	Asia/Kathmandu	0
+		Braggio		CH	GR					46.30277	9.1238	Europe/Zurich	0
+		Bridge Sollers		GB	ENG					52.0766	-2.86099	Europe/London	0
+braman		Brāmāṅ		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.03252	85.25987	Asia/Kathmandu	0
+brimdan		Brimdān		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.20627	85.31602	Asia/Kathmandu	0
+brajnam		Brājnam		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.18764	85.31606	Asia/Kathmandu	0
+bremran		Bremrāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.04115	85.01942	Asia/Kathmandu	0
+brgdwa		Brgdwā		NP	5			Lumbini Province	लुम्बिनी	27.42429	83.74837	Asia/Kathmandu	0
+bradabas		Bradabās		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.06933	83.21606	Asia/Kathmandu	0
+		Breu Branco		BR	16					-3.77517	-49.56913	America/Belem	0

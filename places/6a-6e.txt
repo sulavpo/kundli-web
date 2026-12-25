@@ -1,0 +1,4 @@
+		Jnanichok		NP	1	Jhapa	झापा	Koshi	कोशी	26.5058	88.07472	Asia/Kathmandu	0
+		Jnadi		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.21077	83.68441	Asia/Kathmandu	0
+		Jnaarju		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.69707	82.86182	Asia/Kathmandu	0
+		Jnawali Khoriya		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.42647	81.64896	Asia/Kathmandu	0

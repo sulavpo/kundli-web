@@ -1,0 +1,1858 @@
+		Mexico City		MX	09					19.42847	-99.12766	America/Mexico_City	12294193
+		Melbourne		AU	07					-37.814	144.96332	Australia/Melbourne	5435590
+		Medan		ID	26					3.58333	98.66667	Asia/Jakarta	2486283
+medellin		Medellín		CO	02					6.245	-75.57151	America/Bogota	1999979
+		Meerut		IN	36					28.98002	77.70636	Asia/Kolkata	1223184
+merida		Mérida		MX	31					20.967	-89.62318	America/Merida	1201000
+		Meishan		CN	32					30.04392	103.83696	Asia/Shanghai	1107742
+		Mexicali		MX	02					32.62781	-115.45446	America/Tijuana	1032686
+		Meizhou		CN	30					24.28859	116.11768	Asia/Shanghai	992351
+		Memphis		US	TN					35.14953	-90.04898	America/Chicago	633104
+		Mengzi		CN	29					23.36779	103.38212	Asia/Shanghai	595100
+		Meknes		MA	03					33.89352	-5.54727	Africa/Casablanca	568295
+		Mersin		TR	32					36.81196	34.63886	Europe/Istanbul	537842
+		Mesa		US	AZ					33.42227	-111.82264	America/Phoenix	471825
+		Mek'ele		ET	53					13.49667	39.47528	Africa/Addis_Ababa	457900
+merida		Mérida		VE	14					8.57899	-71.16922	America/Caracas	300000
+		Meads		US	KY					38.41258	-82.70905	America/New_York	288649
+		Meguro		JP	40					35.6322	139.70174	Asia/Tokyo	288088
+		Merkezefendi		TR	20					37.80544	29.04236	Europe/Istanbul	280341
+		Merlo		AR	01					-34.66536	-58.72744	America/Argentina/Buenos_Aires	268961
+		Menongue		AO	CBG					-14.6585	17.69099	Africa/Luanda	251178
+		Meycauayan		PH	03					14.73694	120.96083	Asia/Manila	228023
+		Messina		IT	15					38.19394	15.55256	Europe/Rome	219948
+		Mentougou		CN	22					39.93819	116.09307	Asia/Shanghai	197772
+		Metro		ID	15					-5.11306	105.30667	Asia/Jakarta	182293
+		Meiktila		MM	08					20.87776	95.85844	Asia/Yangon	177442
+		Mejicanos		SV	10					13.72397	-89.188	America/El_Salvador	160317
+medinipur		Medinīpur		IN	28					22.42114	87.32257	Asia/Kolkata	153349
+		Melitopol		UA	26					46.84735	35.38196	Europe/Kyiv	148851
+		Mestre		IT	20					45.49167	12.24538	Europe/Rome	147662
+medea		Médéa		DZ	06					36.26417	2.75393	Africa/Algiers	145441
+		Mesquite		US	TX					32.7668	-96.59916	America/Chicago	144788
+mercier-hochelaga-maisonneuve		Mercier–Hochelaga-Maisonneuve		CA	10					45.57194	-73.54626	America/Toronto	142753
+		Metairie Terrace		US	LA					29.97854	-90.16396	America/Chicago	142489
+		Metairie		US	LA					29.98409	-90.15285	America/Chicago	138481
+		Metz		FR	44					49.11911	6.17269	Europe/Paris	123914
+		Merauke		ID	PS					-8.49958	140.40613	Asia/Jayapura	116864
+		Mendoza		AR	13					-32.88946	-68.84582	America/Argentina/Mendoza	114893
+		Mengmao		CN	29					24.00139	97.86499	Asia/Shanghai	112578
+		Mendip		GB	ENG					51.2372	-2.6266	Europe/London	110000
+		Medina Estates		GH	01					5.6658	-0.16307	Africa/Accra	101207
+		Mezhdurechensk		RU	29					53.68993	88.06221	Asia/Novokuznetsk	101026
+		Menghuan		CN	29					24.43532	98.58375	Asia/Shanghai	99970
+		Meihekou		CN	05					42.52869	125.67876	Asia/Shanghai	99419
+		Meidling		AT	09					48.16667	16.33333	Europe/Vienna	97624
+		Messaad		DZ	22					34.15429	3.50309	Africa/Algiers	97091
+meshgin shahr		Meshgīn Shahr		IR	32					38.399	47.682	Asia/Tehran	90987
+		Meridian		US	ID					43.61211	-116.39151	America/Boise	90739
+		Menifee		US	CA					33.72835	-117.14642	America/Los_Angeles	87174
+		Menglang		CN	29					22.56214	99.91029	Asia/Shanghai	86877
+		Melilla		ES	ML					35.29369	-2.93833	Africa/Ceuta	85985
+		Mehestan		IR	44					35.98907	50.74512	Asia/Tehran	85200
+		Melbourne		US	FL					28.08363	-80.60811	America/New_York	84678
+		Merced		US	CA					37.30216	-120.48297	America/Los_Angeles	82436
+		Meru		KE	35					0.04626	37.65587	Africa/Nairobi	80191
+		Medford		US	OR					42.32652	-122.87559	America/Los_Angeles	79805
+		Medininagar		IN	38					24.03971	84.0658	Asia/Kolkata	78396
+		Mechelen		BE	VLG					51.02574	4.47762	Europe/Brussels	77530
+		Melong		CM	05					5.12181	9.96143	Africa/Douala	76716
+mek'i		Mek’ī		ET	51					8.15	38.81667	Africa/Addis_Ababa	75200
+meagui		Méagui		CI	76					5.4119	-6.5603	Africa/Abidjan	74365
+		Medenine		TN	28					33.35495	10.50548	Africa/Tunis	71406
+		Mengcheng Chengguanzhen		CN	01					33.26611	116.56605	Asia/Shanghai	69916
+		Mertoyudan		ID	07					-7.52	110.22639	Asia/Jakarta	69871
+merignac		Mérignac		FR	75					44.84247	-0.64512	Europe/Paris	69791
+		Mettupalayam		IN	25					11.29971	76.93485	Asia/Kolkata	69213
+		Melati		ID	10					-7.73333	110.36667	Asia/Jakarta	67090
+		Mengyin		CN	25					35.70694	117.92639	Asia/Shanghai	65889
+		Meleuz		RU	08					52.96467	55.93277	Asia/Yekaterinburg	65362
+		Mecheria		DZ	49					33.54453	-0.28117	Africa/Algiers	65043
+		Meulaboh		ID	01					4.14402	96.12664	Asia/Jakarta	64646
+		Mercedes		AR	01					-34.65072	-59.43143	America/Argentina/Buenos_Aires	63284
+		Medicine Hat		CA	01					50.03928	-110.67661	America/Edmonton	63138
+		Melipilla		CL	12					-33.68909	-71.21528	America/Santiago	63100
+meshkin dasht		Meshkīn Dasht		IR	26					35.74988	50.94376	Asia/Tehran	62005
+		Mene Grande		VE	23					9.84639	-70.92655	America/Caracas	60580
+		Melbourne City Centre		AU	07					-37.81501	144.96657	Australia/Melbourne	60057
+		Meriden		US	CT					41.53815	-72.80704	America/New_York	59988
+merida		Mérida		ES	57					38.91802	-6.34292	Europe/Madrid	59857
+		Metu		ET	51					8.3	35.58333	Africa/Addis_Ababa	59700
+meiganga		Meïganga		CM	10					6.51667	14.3	Africa/Douala	59426
+		Menzel Bourguiba		TN	18					37.15368	9.78594	Africa/Tunis	58800
+		Medford		US	MA					42.41843	-71.10616	America/New_York	57403
+		Mettur		IN	25					11.78796	77.8008	Asia/Kolkata	56743
+		Mendaha		ID	05					-1.0163	103.59331	Asia/Jakarta	56268
+		Melo		UY	03					-32.3682	-54.16409	America/Montevideo	56013
+		Meerbusch		DE	07					51.25268	6.68807	Europe/Berlin	54826
+		Meikle Earnock		GB	SCT					55.75	-4.03333	Europe/London	54480
+		Meaux		FR	11					48.96014	2.87885	Europe/Paris	53811
+		Mercedes		PH	05					14.1093	123.0109	Asia/Manila	53702
+		Menemen		TR	35					38.60754	27.06938	Europe/Istanbul	53489
+medias		Mediaş		RO	33					46.16667	24.35	Europe/Bucharest	53040
+		Menden		DE	07					51.44337	7.77825	Europe/Berlin	52452
+		Metrotown		CA	02					49.225	-123.0	America/Vancouver	52355
+		Methuen		US	MA					42.7262	-71.19089	America/New_York	52044
+		Meybod		IR	40					32.25014	54.01658	Asia/Tehran	51874
+		Metpalle		IN	40					18.84724	78.62563	Asia/Kolkata	50902
+		Merzifon		TR	05					40.87333	35.46306	Europe/Istanbul	50658
+		Mellit		SD	55					14.13333	25.55	Africa/Khartoum	50165
+		Merter Keresteciler		TR	34					41.01295	28.88593	Europe/Istanbul	50000
+		Metrogorodok		RU	48					55.80961	37.78739	Europe/Moscow	50000
+		Merelani		TZ	26					-3.56182	36.97895	Africa/Dar_es_Salaam	50000
+		Megion		RU	32					61.03429	76.10683	Asia/Yekaterinburg	48691
+		Merouana		DZ	03					35.63106	5.91186	Africa/Algiers	47646
+		Mentor		US	OH					41.66616	-81.33955	America/New_York	46901
+		Medak		IN	40					18.04531	78.26078	Asia/Kolkata	46880
+		Medianeira		BR	18					-25.29528	-54.09389	America/Sao_Paulo	46574
+		Melle		DE	06					52.20197	8.33826	Europe/Berlin	46436
+		Merta		IN	24					26.64859	74.03414	Asia/Kolkata	46070
+		Mei Foo		HK	KSS					22.33719	114.13856	Asia/Hong_Kong	45990
+		Meddappakkam		IN	25					12.91661	80.19385	Asia/Kolkata	45356
+		Meiderich		DE	07					51.46667	6.76667	Europe/Berlin	45297
+		Mehkar		IN	16					20.1505	76.56841	Asia/Kolkata	45248
+		Meudon		FR	11					48.81381	2.235	Europe/Paris	44652
+memari		Memāri		IN	28					23.17647	88.09749	Asia/Kolkata	44448
+		Merksem		BE	VLG					51.24623	4.44903	Europe/Brussels	44435
+		Memmingen		DE	02					47.98372	10.18527	Europe/Berlin	44192
+		Merthyr Tydfil		GB	WLS					51.74794	-3.37779	Europe/London	43820
+		Melmadai		IN	25					9.92638	78.15028	Asia/Kolkata	43797
+		Mexico		PH	03					15.0646	120.7198	Asia/Manila	43694
+		Mercedes		UY	17					-33.2524	-58.03047	America/Montevideo	43543
+		Medgidia		RO	14					44.25	28.28333	Europe/Bucharest	43315
+mer'awi		Mer’āwī		ET	46					11.41667	37.16667	Africa/Addis_Ababa	42200
+		Mentakab		MY	06					3.4854	102.3484	Asia/Kuala_Lumpur	42171
+		Merano		IT	17					46.66817	11.15953	Europe/Rome	41051
+		Meftah		DZ	20					36.6204	3.22248	Africa/Algiers	40878
+mehana		Méhana		NE	09					14.39389	1.13384	Africa/Niamey	40593
+		Melur		IN	25					10.03241	78.3393	Asia/Kolkata	40017
+		Meridian		US	MS					32.36431	-88.70366	America/Chicago	39661
+		Metlili Chaamba		DZ	45					32.26667	3.63333	Africa/Algiers	39588
+		Mettmann		DE	07					51.2504	6.97536	Europe/Berlin	39550
+		Mehendiganj		BD	85					22.82257	90.52859	Asia/Dhaka	39424
+		Mentiri		BN	02					4.97058	115.02078	Asia/Brunei	39324
+		Metlaoui		TN	30					34.32081	8.40157	Africa/Tunis	39021
+		Melun		FR	11					48.5457	2.65356	Europe/Paris	38953
+		Menzel Temime		TN	19					36.78222	10.9875	Africa/Tunis	38908
+		Melchor Ocampo		MX	15					19.71013	-99.14253	America/Mexico_City	38599
+		Mei Foo Sun Chuen		HK	KSS					22.33636	114.14018	Asia/Hong_Kong	37299
+		Melito di Napoli		IT	04					40.91948	14.23104	Europe/Rome	36933
+medina gounas		Médina Gounas		SN	11					13.13607	-13.75566	Africa/Dakar	36588
+mendez-nunez		Mendez-Nuñez		PH	40					14.12861	120.90583	Asia/Manila	36518
+mellunkylae		Mellunkylä		FI	01					60.23355	25.09947	Europe/Helsinki	36360
+		Mechanicsville		US	VA					37.60876	-77.37331	America/New_York	36348
+		Mersa		ET	46					11.66667	39.65	Africa/Addis_Ababa	36300
+		Menomonee Falls		US	WI					43.1789	-88.11731	America/Chicago	36119
+		Medchal		IN	40					17.62972	78.48139	Asia/Kolkata	35611
+		Merrillville		US	IN					41.48281	-87.33281	America/Chicago	35224
+		Merseburg		DE	14					51.35478	11.98923	Europe/Berlin	34780
+		Merritt Island		US	FL					28.359	-80.69	America/New_York	34743
+		Mechraa Bel Ksiri		MA	04					34.57373	-5.95585	Africa/Casablanca	34393
+		Mehidpur		IN	35					23.48879	75.658	Asia/Kolkata	34362
+		Meppen		DE	06					52.69064	7.29097	Europe/Berlin	34198
+		Menlo Park		US	CA					37.45383	-122.18219	America/Los_Angeles	33449
+		Meschede		DE	07					51.3502	8.28332	Europe/Berlin	32224
+		Meerpet		IN	40					17.32098	78.53046	Asia/Kolkata	32013
+medicilandia		Medicilândia		BR	16					-3.44611	-52.88889	America/Santarem	31975
+		Menen		BE	VLG					50.79722	3.12245	Europe/Brussels	31916
+		Megarine		DZ	TG					33.19195	6.08695	Africa/Algiers	31711
+		Mehdia daira de meghila		DZ	13					35.43058	1.75714	Africa/Algiers	31396
+		Mehdya		MA	04					34.25596	-6.67345	Africa/Casablanca	31269
+		Merzig		DE	09					49.44331	6.63874	Europe/Berlin	31118
+		Meppel		NL	01					52.69583	6.19444	Europe/Amsterdam	30697
+		Mednogorsk		RU	55					51.40571	57.58751	Asia/Yekaterinburg	30676
+		Mercedes		AR	06					-29.18416	-58.07519	America/Argentina/Cordoba	30649
+		Mehar		PK	05					27.18027	67.82051	Asia/Karachi	30429
+		Mengla		CN	29					21.46234	101.5637	Asia/Shanghai	30296
+		Meskiana		DZ	29					35.63058	7.66606	Africa/Algiers	30071
+metamorfosi		Metamórfosi		GR	ESYE31					38.06576	23.76356	Europe/Athens	29891
+		Meijiang		CN	33					28.26356	109.02685	Asia/Shanghai	29667
+		Menton		FR	93					43.77649	7.50435	Europe/Paris	29649
+		Mekla		DZ	14					36.68178	4.26378	Africa/Algiers	29560
+		Merrylands		AU	02					-33.83333	150.98333	Australia/Sydney	29508
+		Mehoni		ET	45					12.79881	39.64448	Africa/Addis_Ababa	29200
+mendi		Mendī		ET	51					9.8	35.1	Africa/Addis_Ababa	29100
+		Meyzieu		FR	84					45.76637	5.00277	Europe/Paris	28929
+		Meissen		DE	13					51.16158	13.4737	Europe/Berlin	28492
+		Mehlville		US	MO					38.50839	-90.32289	America/Chicago	28380
+		Metepec		MX	15					19.25195	-99.60473	America/Mexico_City	28205
+		Melrose		US	MA					42.45843	-71.06616	America/New_York	27997
+melgaco		Melgaço		BR	16					-1.80444	-50.71222	America/Belem	27881
+		Melton Mowbray		GB	ENG					52.76588	-0.88693	Europe/London	27737
+		Menuma		JP	34					36.22245	139.38205	Asia/Tokyo	27684
+		Mertule Maryam		ET	46					10.83333	38.26667	Africa/Addis_Ababa	27600
+mekhe		Mékhé		SN	07					15.1097	-16.6218	Africa/Dakar	27566
+		Mechernich		DE	07					50.59304	6.65224	Europe/Berlin	27537
+		Merrimack		US	NH					42.86509	-71.4934	America/New_York	26726
+		Mevasseret Tsiyyon		IL	06					31.80186	35.15072	Asia/Jerusalem	26534
+		Mesagne		IT	13					40.55851	17.80774	Europe/Rome	26497
+		Mercerville-Hamilton Square		US	NJ					40.23126	-74.67223	America/New_York	26419
+		Metallostroy		RU	66					59.80083	30.54778	Europe/Moscow	26361
+		Medina		US	OH					41.13839	-81.86375	America/New_York	26339
+		Mendi		PG	05					-6.14755	143.65633	Pacific/Port_Moresby	26252
+		Mercedes Norte		CR	04					10.00611	-84.13018	America/Costa_Rica	26007
+		Mehsi		IN	34					26.35574	85.09251	Asia/Kolkata	25995
+		Melgar		CO	28					4.20475	-74.64075	America/Bogota	25980
+megrine		Mégrine		TN	36					36.76917	10.23639	Africa/Tunis	25863
+		Melouza		DZ	27					35.97999	4.18665	Africa/Algiers	25701
+		Mechcheri		IN	25					11.83412	77.94387	Asia/Kolkata	25676
+		Metemma		ET	46					12.95479	36.15549	Africa/Addis_Ababa	25600
+		Meadow Woods		US	FL					28.38556	-81.36646	America/New_York	25558
+		Meckenheim		DE	07					50.62388	7.02942	Europe/Berlin	25515
+mehndawal		Mehndāwal		IN	36					26.97579	83.10995	Asia/Kolkata	25495
+		Melrose Park		US	IL					41.90059	-87.85673	America/Chicago	25379
+		Mercer Island		US	WA					47.57065	-122.22207	America/Los_Angeles	25042
+mehal meda		Mehal Mēda		ET	46					10.3121	39.65888	Africa/Addis_Ababa	24900
+		Mediouna		MA	06					33.45161	-7.51995	Africa/Casablanca	24506
+		Meenambakkam		IN	25					12.98456	80.1747	Asia/Kolkata	24334
+		Medford		US	NY					40.8176	-73.00011	America/New_York	24142
+		Medjez el Bab		TN	17					36.64964	9.61231	Africa/Tunis	24100
+megara		Mégara		GR	ESYE31					37.99471	23.34324	Europe/Athens	23456
+metahara		Metahāra		ET	51					8.9	39.91667	Africa/Addis_Ababa	23403
+		Mernda		AU	07					-37.60075	145.09555	Australia/Melbourne	23369
+		Mequon		US	WI					43.21555	-88.03001	America/Chicago	23132
+		Mendeleyevsk		RU	73					55.89692	52.31119	Europe/Moscow	22969
+melissia		Melíssia		GR	ESYE31					38.05	23.83333	Europe/Athens	22741
+		Medeiros Neto		BR	05					-17.37389	-40.22056	America/Bahia	22716
+		Meda		IT	09					45.66121	9.15337	Europe/Rome	22665
+		Medvedevo		RU	45					56.63402	47.8035	Europe/Moscow	22555
+meng'a		Meng’a		CN	29					22.19939	100.41695	Asia/Shanghai	22540
+		Mejorada del Campo		ES	29					40.39283	-3.48194	Europe/Madrid	22488
+		Melrose		US	NY					40.82455	-73.91041	America/New_York	22470
+		Menzel Jemil		TN	18					37.23618	9.91448	Africa/Tunis	22231
+		Metzingen		DE	01					48.53695	9.2833	Europe/Berlin	22112
+		Mena		ET	51					6.41667	39.85	Africa/Addis_Ababa	22100
+		Merrick		US	NY					40.66288	-73.55152	America/New_York	22097
+		Mersing		MY	01					2.4312	103.8405	Asia/Kuala_Lumpur	22007
+		Meinerzhagen		DE	07					51.1074	7.64838	Europe/Berlin	21982
+		Menderes		TR	35					38.24963	27.13429	Europe/Istanbul	21965
+		Meiningen		DE	15					50.56787	10.41521	Europe/Berlin	21580
+		Medina del Campo		ES	55					41.31239	-4.91413	Europe/Madrid	21540
+		Merefa		UA	07					49.82107	36.0567	Europe/Kyiv	21202
+metouia		Métouia		TN	29					33.95918	9.99619	Africa/Tunis	20648
+		Mehdiabad		AZ	01					40.49691	49.8517	Asia/Baku	20500
+melnik		Mělník		CZ	88					50.3505	14.47411	Europe/Prague	20301
+		Meylan		FR	84					45.20978	5.77762	Europe/Paris	20267
+		Mers el Kebir		DZ	09					35.7279	-0.7081	Africa/Algiers	20178
+		Medina		BR	15					-16.2225	-41.47694	America/Sao_Paulo	20156
+		Mezcales		MX	18					20.73039	-105.283	America/Bahia_Banderas	20092
+		Meyrin		CH	GE					46.23424	6.08025	Europe/Zurich	19772
+		Methukummal		IN	25					8.30746	77.15205	Asia/Kolkata	19417
+		Melksham		GB	ENG					51.37281	-2.14002	Europe/London	19357
+		Mene de Mauroa		VE	11					10.68091	-71.03609	America/Caracas	19174
+mezotur		Mezőtúr		HU	20					47.0	20.63333	Europe/Budapest	19168
+metapan		Metapán		SV	11					14.33333	-89.45	America/El_Salvador	19143
+		Menzel Abderhaman		TN	18					37.23737	9.86313	Africa/Tunis	19078
+		Melville		US	NY					40.79343	-73.41512	America/New_York	18985
+		Mengman		CN	29					22.32157	100.88785	Asia/Shanghai	18962
+		Merlimau		MY	04					2.1449	102.4251	Asia/Kuala_Lumpur	18632
+		Mennzel Bou Zelfa		TN	19					36.68312	10.58431	Africa/Tunis	18551
+		Mead Valley		US	CA					33.83335	-117.29615	America/Los_Angeles	18510
+		Meise		BE	VLG					50.93934	4.32655	Europe/Brussels	18497
+mechouar-kasba		Méchouar-Kasba		MA	07					31.6008	-7.98653	Africa/Casablanca	18410
+		Meadowbrook		US	VA					37.44882	-77.47353	America/New_York	18312
+		Mendes		BR	21					-22.52667	-43.73278	America/Sao_Paulo	18049
+		Memuro-minami		JP	12					42.90717	143.0365	Asia/Tokyo	18048
+		Melzo		IT	09					45.4981	9.42043	Europe/Rome	18031
+		Mendefera		ER	02					14.88722	38.81528	Africa/Asmara	17781
+mezokovesd		Mezőkövesd		HU	04					47.81667	20.58333	Europe/Budapest	17701
+		Menasha		US	WI					44.20221	-88.4465	America/Chicago	17572
+		Mesquite		US	NV					36.80553	-114.06719	America/Los_Angeles	17496
+		Mers El Kheir		MA	04					33.86262	-6.92964	Africa/Casablanca	17352
+mehtar lam		Mehtar Lām		AF	35					34.67139	70.20944	Asia/Kabul	17345
+		Meerane		DE	13					50.84688	12.46473	Europe/Berlin	17325
+		Media Legua		ES	29					40.41189	-3.65682	Europe/Madrid	17323
+		Mendarda		IN	09					21.32112	70.44078	Asia/Kolkata	17166
+meppadam		Mēppādam		IN	13					9.32416	76.4934	Asia/Kolkata	17067
+memot		Mémót		KH	31					11.82883	106.18206	Asia/Phnom_Penh	17061
+		Mentana		IT	07					42.03539	12.64413	Europe/Rome	17047
+		Medvedovskaya		RU	38					45.45151	39.02485	Europe/Moscow	16941
+		Merta Road		IN	24					26.72269	73.91762	Asia/Kolkata	16905
+		Menzelinsk		RU	73					55.72792	53.1022	Europe/Moscow	16858
+		Media Luna		CU	09					20.14211	-77.43594	America/Havana	16713
+		Melegnano		IT	09					45.35781	9.3236	Europe/Rome	16707
+		Merelbeke		BE	VLG					50.99447	3.74621	Europe/Brussels	16684
+		Mercedes		US	TX					26.1498	-97.91361	America/Chicago	16657
+medvezh'yegorsk		Medvezh’yegorsk		RU	28					62.91447	34.45856	Europe/Moscow	16551
+		Merenwijk		NL	11					52.17655	4.50885	Europe/Amsterdam	16500
+		Menomonie		US	WI					44.87552	-91.91934	America/Chicago	16305
+		Medina		MX	11					21.14972	-101.6225	America/Mexico_City	16166
+		Merke		KZ	17					42.87183	73.19648	Asia/Almaty	15934
+		Messica		MZ	10					-18.99161	33.08226	Africa/Maputo	15907
+		Melenki		RU	83					55.33579	41.62747	Europe/Moscow	15902
+		Mezgor'e		RU	08					54.04976	57.81713	Asia/Yekaterinburg	15861
+mennanyam		Mennānyam		IN	13					11.5579	75.75964	Asia/Kolkata	15768
+		Messias		BR	02					-9.38333	-35.84167	America/Maceio	15405
+		Mechelen-aan-de-Maas		BE	VLG					50.96589	5.69144	Europe/Brussels	15374
+		Merrifield		US	VA					38.87428	-77.22693	America/New_York	15212
+		Meruoca		BR	06					-3.54167	-40.455	America/Fortaleza	15157
+		Mexborough		GB	ENG					53.49389	-1.29243	Europe/London	15079
+		Mermoz Boabab		SN	01					14.70649	-17.47581	Africa/Dakar	15000
+		Mendrisio		CH	TI					45.87019	8.9816	Europe/Zurich	14942
+		Mehnagar		IN	36					25.87889	83.11611	Asia/Kolkata	14897
+		Meadow Heights		AU	07					-37.65117	144.91855	Australia/Melbourne	14890
+		Mende		FR	76					44.52161	3.49978	Europe/Paris	14837
+		Metangula		MZ	07					-12.695	34.81583	Africa/Maputo	14835
+		Mercaderes		CO	09					1.80175	-77.17032	America/Bogota	14824
+		Meethari Marwar		IN	24					27.57615	74.68661	Asia/Kolkata	14760
+		Mendahigashi		JP	21					32.2417	130.89665	Asia/Tokyo	14676
+		Merchtem		BE	VLG					50.95129	4.23197	Europe/Brussels	14660
+		Mennecy		FR	11					48.56903	2.44384	Europe/Paris	14646
+mezciems		Mežciems		LV	25					56.96906	24.23427	Europe/Riga	14409
+menemeni		Meneméni		GR	ESYE12					40.65829	22.89712	Europe/Athens	14297
+		Meilen		CH	ZH					47.27232	8.64617	Europe/Zurich	14207
+		Mejiro		JP	40					35.7242	139.70358	Asia/Tokyo	14182
+		Mengka		CN	29					22.75	99.48333	Asia/Shanghai	14096
+menaka		Ménaka		ML	12070577					15.91985	2.39609	Africa/Bamako	14085
+		Mejillones		CL	03					-23.10003	-70.44703	America/Santiago	14084
+		Melsungen		DE	05					51.13029	9.55236	Europe/Berlin	14004
+metkovic		Metković		HR	03					43.05417	17.64833	Europe/Zagreb	13971
+meppayyur		Meppāyyūr		IN	13					11.53885	75.7351	Asia/Kolkata	13922
+		Metuchen		US	NJ					40.54316	-74.3632	America/New_York	13886
+		Messadine		TN	23					35.76444	10.59694	Africa/Tunis	13766
+		Mebane		US	NC					36.09597	-79.26696	America/New_York	13698
+		Melkbosstrand		ZA	11					-33.72614	18.44286	Africa/Johannesburg	13542
+meru		Méru		FR	32					49.23333	2.13333	Europe/Paris	13528
+		Mecapaca		BO	04					-16.66829	-68.01808	America/La_Paz	13289
+		Mengwang		CN	29					22.45	101.38333	Asia/Shanghai	13255
+		Mercerville		US	NJ					40.23705	-74.68655	America/New_York	13230
+		Mentone		AU	07					-37.98333	145.06667	Australia/Melbourne	13197
+		Meckenbeuren		DE	01					47.7	9.56667	Europe/Berlin	13183
+		Melfi		IT	02					40.99571	15.65578	Europe/Rome	13079
+		Meadville		US	PA					41.64144	-80.15145	America/New_York	13061
+		Medway		US	MA					42.14176	-71.39673	America/New_York	13042
+		Merate		IT	09					45.68858	9.4208	Europe/Rome	13024
+		Menzel Hayet		TN	16					35.54206	10.57436	Africa/Tunis	12952
+mehraban		Mehrabān		IR	33					38.0813	47.13169	Asia/Tehran	12937
+		Meghnagar		IN	35					22.90657	74.54158	Asia/Kolkata	12929
+		Melfi		TD	05					11.0598	17.9355	Africa/Ndjamena	12924
+		Mering		DE	02					48.2656	10.98461	Europe/Berlin	12820
+mesolongi		Mesolóngi		GR	ESYE23					38.37138	21.43151	Europe/Athens	12785
+		Medankarwadi		IN	16					18.74775	73.8691	Asia/Kolkata	12576
+		Mettingen		DE	07					52.31703	7.78228	Europe/Berlin	12532
+meambar		Meámbar		HN	04					14.78333	-87.76667	America/Tegucigalpa	12522
+		Mengede		DE	07					51.57246	7.38392	Europe/Berlin	12470
+		Meco		ES	29					40.55274	-3.32894	Europe/Madrid	12419
+		Meerzorg		SR	11					5.80789	-55.1408	America/Paramaribo	12405
+mehrestan		Mehrestān		IR	04					27.131	61.67445	Asia/Tehran	12245
+		Me Taw		MM	12					11.71716	98.6303	Asia/Yangon	12050
+		Mettet		BE	WAL					50.32119	4.66232	Europe/Brussels	12014
+		Meharrize		EH						26.14763	-11.0693	Africa/El_Aaiun	12000
+		Mermaid Waters		AU	04					-28.04912	153.43081	Australia/Brisbane	11998
+		Mezdra		BG	64					43.1448	23.71415	Europe/Sofia	11975
+		Menfi		IT	15					37.60409	12.96889	Europe/Rome	11874
+mehran		Mehrān		IR	10					33.1222	46.1646	Asia/Tehran	11831
+		Menzel Ennour		TN	16					35.66872	10.78085	Africa/Tunis	11772
+		Medellin		PH	07					11.1286	123.9622	Asia/Manila	11741
+		Mexico		US	MO					39.16976	-91.88295	America/Chicago	11660
+		Medina Sidonia		ES	51					36.45695	-5.92717	Europe/Madrid	11658
+		Metsemotlhaba		BW	06					-24.55139	25.80306	Africa/Gaborone	11617
+mehsari		Mehsāri		IN	34					25.73335	85.84961	Asia/Kolkata	11588
+mericourt		Méricourt		FR	32					50.40116	2.86246	Europe/Paris	11580
+		Mercato San Severino		IT	04					40.78468	14.75369	Europe/Rome	11473
+		Melchor de Mencos		GT	12					17.06606	-89.15229	America/Guatemala	11457
+		Mejaniga		IT	20					45.45768	11.90644	Europe/Rome	11434
+		Mendota		US	CA					36.75356	-120.38156	America/Los_Angeles	11430
+mellieha		Mellieħa		MT	34					35.95663	14.36259	Europe/Malta	11389
+		Meghraj		IN	09					23.49805	73.51352	Asia/Kolkata	11363
+		Melton South		AU	07					-37.70773	144.57493	Australia/Melbourne	11362
+mezobereny		Mezőberény		HU	03					46.81667	21.03333	Europe/Budapest	11306
+		Merriam		US	KS					39.02362	-94.69357	America/Chicago	11288
+		Mendota Heights		US	MN					44.88358	-93.13827	America/Chicago	11223
+		Meitingen		DE	02					48.54586	10.85179	Europe/Berlin	11201
+		Merlo		AR	19					-32.34288	-65.01396	America/Argentina/San_Luis	11159
+		Mesker-Yurt		RU	12					43.25147	45.90716	Europe/Moscow	11147
+messstetten		Meßstetten		DE	01					48.18317	8.96565	Europe/Berlin	11132
+		Mezhdurechenskiy		RU	32					59.6	65.93333	Asia/Yekaterinburg	11121
+		Merti		KE	18					1.06725	38.6662	Africa/Nairobi	10990
+		Meulebeke		BE	VLG					50.95136	3.28804	Europe/Brussels	10948
+		Melsele		BE	VLG					51.22285	4.28201	Europe/Brussels	10941
+		Mena		UA	02					51.52205	32.21364	Europe/Kyiv	10935
+		Mehmood Pora		IN	12					33.68736	74.99523	Asia/Kolkata	10910
+		Meconta		MZ	06					-14.9925	39.84667	Africa/Maputo	10891
+		Methil		GB	SCT					56.18543	-3.02157	Europe/London	10890
+		Merchweiler		DE	09					49.35	7.05	Europe/Berlin	10863
+		Medpalli		IN	40					17.40611	78.60444	Asia/Kolkata	10787
+		Melle		BE	VLG					51.00232	3.80526	Europe/Brussels	10687
+		Melchendorf		DE	15					50.95204	11.07335	Europe/Berlin	10602
+		Mengyan		CN	18					26.31667	108.88333	Asia/Shanghai	10572
+		Merewether		AU	02					-32.94801	151.74325	Australia/Sydney	10557
+		Melvindale		US	MI					42.28254	-83.1752	America/Detroit	10404
+		Meliana		ES	60					39.53333	-0.33333	Europe/Madrid	10395
+merces		Mercês		BR	15					-21.19417	-43.34139	America/Sao_Paulo	10373
+		Mengenich		DE	07					50.9785	6.86737	Europe/Berlin	10350
+		Melres		PT	17					41.06989	-8.40091	Europe/Lisbon	10328
+		Merowe		SD	43					18.47036	31.81126	Africa/Khartoum	10234
+		Mengen		DE	01					48.04951	9.33005	Europe/Berlin	10205
+		Menai		AU	02					-34.01667	151.01667	Australia/Sydney	10199
+mel'nikovo		Mel’nikovo		RU	75					56.55687	84.0814	Asia/Tomsk	10157
+		Meuselwitz		DE	15					51.04315	12.29935	Europe/Berlin	10148
+		Mercier		CA	10					45.3105	-73.73976	America/Toronto	10121
+		Meymand		IR	07					28.86907	52.75023	Asia/Tehran	10120
+		Meadela		PT	20					41.70654	-8.79628	Europe/Lisbon	9981
+		Mengibar		ES	51					37.96978	-3.80884	Europe/Madrid	9927
+		Mesyagutovo		RU	08					55.53227	58.24616	Asia/Yekaterinburg	9780
+		Merrydale		US	LA					30.5013	-91.10844	America/Chicago	9772
+		Mesetas		CO	19					3.38463	-74.04424	America/Bogota	9751
+		Melito di Porto Salvo		IT	03					37.92629	15.7499	Europe/Rome	9663
+		Meiziya		CN	33					29.16076	108.5186	Asia/Shanghai	9643
+mettuppalaiyam		Mettuppālaiyam		IN	25					11.16806	78.44944	Asia/Kolkata	9587
+mery-sur-oise		Méry-sur-Oise		FR	11					49.05876	2.19113	Europe/Paris	9490
+		Metsamor		AM	03					40.14459	44.11484	Asia/Yerevan	9450
+mehrian		Mehrīān		IR	05					30.6991	51.56398	Asia/Tehran	9421
+		Melmoth		ZA	02					-28.58664	31.39783	Africa/Johannesburg	9362
+		Mercato		IT	04					40.84512	14.27241	Europe/Rome	9352
+		Mendeleyevskiy		RU	76					54.13745	37.58742	Europe/Moscow	9350
+		Meerhout		BE	VLG					51.1321	5.07842	Europe/Brussels	9346
+		Medowie		AU	02					-32.7415	151.8676	Australia/Sydney	9301
+mellunmaeki		Mellunmäki		FI	01					60.23751	25.11552	Europe/Helsinki	9297
+		Merrill		US	WI					45.18052	-89.68346	America/Chicago	9233
+		Mehatpur Basdehra		IN	11					31.40712	76.34231	Asia/Kolkata	9218
+		Medina		PH	10					8.91222	125.02444	Asia/Manila	9201
+mettuppalaiyam		Mettuppālaiyam		IN	25					11.45034	77.56823	Asia/Kolkata	9109
+		Merville		FR	32					50.64329	2.64125	Europe/Paris	9104
+		Memmelsdorf		DE	02					49.93012	10.95921	Europe/Berlin	9001
+		Mem Martins		PT	14					38.79443	-9.34284	Europe/Lisbon	9000
+		Meltham Mills		GB	ENG					53.59388	-1.83989	Europe/London	9000
+		Mechanicsburg		US	PA					40.21426	-77.00859	America/New_York	8999
+		Medulla		US	FL					27.9678	-81.97342	America/New_York	8892
+		Meulan-en-Yvelines		FR	11					49.00768	1.90602	Europe/Paris	8829
+		Mendig		DE	08					50.36667	7.28333	Europe/Berlin	8813
+		Medicina-Buda		IT	05					44.47867	11.63812	Europe/Rome	8791
+		Melton West		AU	07					-37.67852	144.56883	Australia/Melbourne	8784
+		Meadowbrook		US	AL					33.40205	-86.69665	America/Chicago	8769
+		Medziphema		IN	20					25.75759	93.86545	Asia/Kolkata	8738
+messkirch		Meßkirch		DE	01					47.99457	9.11479	Europe/Berlin	8736
+		Mercedes		PH	09					6.95861	122.14833	Asia/Manila	8729
+		Mentone		US	CA					34.07001	-117.13448	America/Los_Angeles	8720
+		Medemblik		NL	07					52.77167	5.10556	Europe/Amsterdam	8655
+		Mecca		US	CA					33.57219	-116.0782	America/Los_Angeles	8577
+meze		Mèze		FR	76					43.42747	3.60505	Europe/Paris	8557
+		Memel		ZA	03					-27.68159	29.56686	Africa/Johannesburg	8556
+		Meythet		FR	84					45.91836	6.09422	Europe/Paris	8538
+		Mercato		IT	04					40.71612	14.9401	Europe/Rome	8473
+		Meitar		IL	01					31.32726	34.93855	Asia/Jerusalem	8438
+		Mel Seval		IN	25					8.67223	77.61467	Asia/Kolkata	8435
+		Menzel Kamel		TN	16					35.62477	10.66727	Africa/Tunis	8432
+		Menominee		US	MI					45.10776	-87.61427	America/Menominee	8382
+		Meget		RU	20					52.415	104.04944	Asia/Irkutsk	8370
+		Meinersen		DE	06					52.47436	10.35247	Europe/Berlin	8322
+		Medebach		DE	07					51.19713	8.70635	Europe/Berlin	8276
+		Mehmand		IN	37					22.03715	82.19613	Asia/Kolkata	8231
+		Merstham		GB	ENG					51.25969	-0.15728	Europe/London	8123
+mekambo		Mékambo		GA	06					1.00652	13.95938	Africa/Libreville	8105
+		Meriden		GB	ENG					51.68311	-0.38085	Europe/London	8100
+		Merrow		GB	ENG					51.24552	-0.53136	Europe/London	8036
+		Melqa el Ouidane		MA	02					34.55964	-3.02321	Africa/Casablanca	8009
+		Merikanjaka		MG	11					-19.13333	47.85	Indian/Antananarivo	8000
+		Melton		AU	07					-37.68339	144.58543	Australia/Melbourne	7999
+		Mendeleyevo		RU	47					56.03333	37.21667	Europe/Moscow	7964
+		Merksplas		BE	VLG					51.35851	4.86513	Europe/Brussels	7963
+		Memni		CI	82					5.51121	-3.73995	Africa/Abidjan	7924
+		Metro Harbour		HK	KYT					22.32447	114.16028	Asia/Hong_Kong	7887
+		Meadow Springs		AU	08					-32.49718	115.75334	Australia/Perth	7873
+		Membertou		CA	07					46.11518	-60.18932	America/Glace_Bay	7859
+		Memphis		US	FL					27.53587	-82.56121	America/New_York	7848
+		Meltham		GB	ENG					53.59305	-1.84861	Europe/London	7836
+medellin y madero segunda seccion		Medellín y Madero Segunda Sección		MX	27					18.11351	-92.854	America/Mexico_City	7825
+		Medyn		RU	25					54.96917	35.85861	Europe/Moscow	7791
+		Meru		IN	38					24.00967	85.46731	Asia/Kolkata	7780
+		Meldorf		DE	10					54.09182	9.0687	Europe/Berlin	7719
+		Melenci		RS	VO					45.5168	20.31961	Europe/Belgrade	7685
+		Mehmet Akif Ersoy		TR	04					39.7136	43.07253	Europe/Istanbul	7637
+		Meta		IT	04					40.64081	14.41582	Europe/Rome	7598
+		Mestrino		IT	20					45.44139	11.75931	Europe/Rome	7593
+		Meadow Lakes		US	AK					61.62472	-149.60111	America/Anchorage	7570
+		Melrose Park		US	FL					26.11342	-80.19338	America/New_York	7492
+		Meximieux		FR	84					45.90823	5.1992	Europe/Paris	7467
+		Mentor-on-the-Lake		US	OH					41.70504	-81.36039	America/New_York	7443
+		Melissa		US	TX					33.28595	-96.57277	America/Chicago	7436
+		Mermaid Beach		AU	04					-28.04411	153.43472	Australia/Brisbane	7410
+		Mexia		US	TX					31.67989	-96.4822	America/Chicago	7406
+		Meru		MY	12					3.13622	101.4394	Asia/Kuala_Lumpur	7404
+		Mercogliano		IT	04					40.92157	14.74491	Europe/Rome	7392
+		Mezzouna		TN	33					34.57758	9.84193	Africa/Tunis	7390
+		Medina		CO	33					4.51005	-73.34982	America/Bogota	7281
+		Mead		US	WA					47.76739	-117.35494	America/Los_Angeles	7275
+mertola		Mértola		PT	03					37.64304	-7.6611	Europe/Lisbon	7274
+mehun-sur-yevre		Mehun-sur-Yèvre		FR	24					47.13782	2.21105	Europe/Paris	7257
+		Mendota		US	IL					41.54725	-89.11759	America/Chicago	7204
+		Meerhoven		NL	06					51.44267	5.41102	Europe/Amsterdam	7175
+		Melissano		IT	13					39.97315	18.12113	Europe/Rome	7169
+		Messancy		BE	WAL					49.59201	5.81879	Europe/Brussels	7144
+		Merritt		CA	02					50.11225	-120.7942	America/Vancouver	7139
+		Merei		RO	11					45.13333	26.68333	Europe/Bucharest	7137
+mediesu aurit		Medieşu Aurit		RO	32					47.78333	23.15	Europe/Bucharest	7122
+		Menzel Bouzaiane		TN	33					34.5732	9.42567	Africa/Tunis	7113
+		Mera		IN	38					23.7556	86.79438	Asia/Kolkata	7051
+		Mezhova		UA	04					48.25418	36.73178	Europe/Kyiv	7022
+		Meldola		IT	05					44.12775	12.0626	Europe/Rome	7011
+		Meleiro		BR	26					-28.82861	-49.63583	America/Sao_Paulo	7006
+		Merrimac		AU	04					-28.05085	153.37307	Australia/Brisbane	7005
+mellouleche		Melloulèche		TN	15					35.16617	11.03504	Africa/Tunis	6948
+		Melekhovo		RU	83					56.2773	41.29346	Europe/Moscow	6922
+		Merry Pebble Stream		ZA	09					-24.76647	31.21869	Africa/Johannesburg	6905
+mel pattambakkam		Mel Pattāmbākkam		IN	25					11.78816	79.6284	Asia/Kolkata	6887
+mega		Mēga		ET	51					4.05	38.3	Africa/Addis_Ababa	6884
+mezokovacshaza		Mezőkovácsháza		HU	03					46.4	20.91667	Europe/Budapest	6877
+		Mederdra		MR	06					16.92256	-15.65646	Africa/Nouakchott	6858
+		Mechanicstown		US	NY					41.44287	-74.38849	America/New_York	6858
+messini		Messíni		GR	ESYE25					37.05111	22.00778	Europe/Athens	6773
+		Mezzolombardo		IT	17					46.20774	11.09636	Europe/Rome	6754
+		Mede		IT	09					45.09678	8.73679	Europe/Rome	6665
+		Meung-sur-Loire		FR	24					47.83124	1.69582	Europe/Paris	6659
+		Melilli		IT	15					37.17821	15.1302	Europe/Rome	6593
+		Mesudiye		TR	52					40.45446	37.77353	Europe/Istanbul	6581
+		Merl		LU	LU					49.60333	6.09556	Europe/Luxembourg	6552
+		Merrylands West		AU	02					-33.83269	150.96906	Australia/Sydney	6536
+		Meggen		CH	LU					47.04691	8.37467	Europe/Zurich	6533
+mezocsat		Mezőcsát		HU	04					47.81667	20.91667	Europe/Budapest	6519
+mezhozernyy		Mezhozërnyy		RU	13					54.14639	59.37361	Asia/Yekaterinburg	6517
+		Mechetinskaya		RU	61					46.7713	40.45597	Europe/Moscow	6517
+		Metelen		DE	07					52.14434	7.2127	Europe/Berlin	6490
+		Medfield		US	MA					42.1876	-71.30645	America/New_York	6483
+		Membrilla		ES	54					38.97198	-3.3433	Europe/Madrid	6466
+		Melendugno		IT	13					40.27252	18.33798	Europe/Rome	6415
+		Melhus		NO	21					63.28555	10.27806	Europe/Oslo	6393
+meliki		Melíki		GR	ESYE12					40.51685	22.39599	Europe/Athens	6350
+		Metropolis		US	IL					37.15117	-88.732	America/Chicago	6334
+		Mezapa		HN	01					15.58333	-87.65	America/Tegucigalpa	6324
+		Mellrichstadt		DE	02					50.42849	10.30334	Europe/Berlin	6254
+		Merrimac		US	MA					42.83065	-71.00228	America/New_York	6245
+mezohegyes		Mezőhegyes		HU	03					46.31667	20.81667	Europe/Budapest	6220
+mendonca		Mendonça		BR	27					-21.18465	-49.57954	America/Sao_Paulo	6159
+		Mesoraca		IT	03					39.07948	16.78808	Europe/Rome	6158
+		Metsola		FI	01					60.34848	25.09003	Europe/Helsinki	6144
+menges		Mengeš		SI	72					46.16859	14.57442	Europe/Ljubljana	6112
+		Mecayapan		MX	30					18.22001	-94.83794	America/Mexico_City	6068
+		Meridianville		US	AL					34.85148	-86.57222	America/Chicago	6021
+		Metsavan		AM	06					41.20156	44.22877	Asia/Yerevan	6020
+medanos		Médanos		AR	01					-38.82923	-62.69348	America/Argentina/Buenos_Aires	5998
+		Meghahatuburu		IN	38					22.07238	85.26918	Asia/Kolkata	5992
+		Medina		US	MN					45.03524	-93.58246	America/Chicago	5973
+		Mercedes		BR	18					-24.45389	-54.16167	America/Sao_Paulo	5931
+		Meerbeke		BE	VLG					50.82444	4.03674	Europe/Brussels	5866
+		Mer		FR	24					47.70555	1.50621	Europe/Paris	5830
+		Medina		US	NY					43.22006	-78.38697	America/New_York	5827
+meymanatabad		Meymanatābād		IR	26					35.499	51.162	Asia/Tehran	5821
+		Meraux		US	LA					29.93017	-89.91623	America/Chicago	5816
+		Mehatpur		IN	23					31.0494	75.47589	Asia/Kolkata	5804
+		Mexicanos		MX	11					20.52966	-101.0715	America/Mexico_City	5782
+		Melfort		CA	11					52.86673	-104.61768	America/Regina	5778
+		Melor		MY	03					5.96561	102.29422	Asia/Kuala_Lumpur	5777
+		Medzilaborce		SK	05					49.27195	21.90073	Europe/Bratislava	5776
+melykut		Mélykút		HU	01					46.21509	19.38102	Europe/Budapest	5766
+		Melpedu		IN	25					13.15639	80.04139	Asia/Kolkata	5743
+		Mee Pya		MM	17					16.54489	96.32128	Asia/Yangon	5740
+		Mengkofen		DE	02					48.71894	12.44047	Europe/Berlin	5695
+		Melesse		FR	53					48.21762	-1.69721	Europe/Paris	5675
+		Meeuwen		BE	VLG					51.0991	5.52106	Europe/Brussels	5668
+		Mena		US	AR					34.58622	-94.23966	America/Chicago	5653
+		Meerssen		NL	05					50.8875	5.75	Europe/Amsterdam	5650
+		Mengerskirchen		DE	05					50.56392	8.15555	Europe/Berlin	5633
+		Mendes Pimentel		BR	15					-18.66111	-41.40472	America/Sao_Paulo	5606
+		Melville		AU	08					-32.04039	115.80116	Australia/Perth	5583
+		Meadowbank		NZ	E7					-36.8682	174.82019	Pacific/Auckland	5570
+		Meersburg		DE	01					47.69419	9.27113	Europe/Berlin	5528
+		Medina de Pomar		ES	55					42.92938	-3.48804	Europe/Madrid	5524
+		Mekenziyevi Hory		UA	20					44.65279	33.59137	Europe/Kyiv	5510
+mecitoezue		Mecitözü		TR	19					40.52	35.29528	Europe/Istanbul	5506
+meano		Meaño		ES	58					42.44661	-8.78122	Europe/Madrid	5505
+		Menzel Heurr		TN	19					36.72818	10.95757	Africa/Tunis	5473
+		Mercedes		CR	08					9.27447	-83.57968	America/Costa_Rica	5467
+		Menziken		CH	AG					47.23965	8.18996	Europe/Zurich	5415
+		Meckesheim		DE	01					49.32167	8.81944	Europe/Berlin	5409
+mejdan - obilicevo		Mejdan - Obilićevo		BA	02					44.76324	17.19012	Europe/Sarajevo	5400
+		Menucourt		FR	11					49.02841	1.98046	Europe/Paris	5382
+		Mehrhoog		DE	07					51.73826	6.51164	Europe/Berlin	5380
+		Medvode		SI	71					46.1422	14.41114	Europe/Ljubljana	5380
+		Mendon		US	MA					42.10565	-71.55229	America/New_York	5378
+		Merelim		PT	04					41.58568	-8.46555	Europe/Lisbon	5363
+		Media		US	PA					39.91678	-75.38769	America/New_York	5363
+		Merivale		NZ	E9					-43.50833	172.61013	Pacific/Auckland	5360
+		Mere		BE	VLG					50.92306	3.97134	Europe/Brussels	5335
+		Meri-Rastila		FI	01					60.19972	25.11857	Europe/Helsinki	5327
+		Merriwa		AU	08					-31.66494	115.71273	Australia/Perth	5317
+megalopoli		Megalópoli		GR	ESYE25					37.40111	22.14222	Europe/Athens	5283
+mehrabad		Mehrābād		IR	26					35.7054	51.9134	Asia/Tehran	5278
+		Meadow Lake		CA	11					54.13348	-108.43471	America/Regina	5266
+		Meilahti		FI	01					60.18982	24.89717	Europe/Helsinki	5223
+		Measham		GB	ENG					52.70644	-1.50637	Europe/London	5209
+meda		Mêda		PT	11					40.96635	-7.26163	Europe/Lisbon	5202
+medlanky		Medlánky		CZ	78					49.24002	16.57082	Europe/Prague	5195
+mecatlan		Mecatlán		MX	30					20.21053	-97.68204	America/Mexico_City	5181
+		Meijel		NL	05					51.34417	5.88472	Europe/Amsterdam	5180
+		Mettamalai		IN	25					9.39554	77.89459	Asia/Kolkata	5175
+		Mechanicville		US	NY					42.90285	-73.68734	America/New_York	5169
+megeve		Megève		FR	84					45.85687	6.61775	Europe/Paris	5129
+		Mehinli		TM	01					37.46612	59.41618	Asia/Ashgabat	5089
+		Metchosin		CA	02					48.38293	-123.53591	America/Vancouver	5067
+medina de rioseco		Medina de Ríoseco		ES	55					41.88327	-5.04405	Europe/Madrid	5059
+		Mezhevoy		RU	13					55.17111	58.78139	Asia/Yekaterinburg	5053
+		Mesquita		BR	15					-19.2225	-42.60722	America/Sao_Paulo	5040
+		Memramcook		CA	04					46.00435	-64.55156	America/Moncton	5029
+		Mezcala		MX	14					20.33572	-103.01795	America/Mexico_City	5005
+		Mendham		US	NJ					40.77593	-74.60071	America/New_York	5001
+		Mehmand Chak		PK	04					32.78518	73.82306	Asia/Karachi	5000
+		Merbein		AU	07					-34.16802	142.06599	Australia/Melbourne	4976
+		Meis		ES	58					42.5	-8.75	Europe/Madrid	4976
+		Mezzocorona		IT	17					46.21159	11.12253	Europe/Rome	4975
+		Mercurim		IN	33					15.42698	73.89963	Asia/Kolkata	4970
+		Memaliaj		AL	45					40.35167	19.98028	Europe/Tirane	4951
+		Medical Lake		US	WA					47.57294	-117.68216	America/Los_Angeles	4942
+mezofalva		Mezőfalva		HU	08					46.93184	18.77177	Europe/Budapest	4910
+		Meaford		CA	08					44.60725	-80.61081	America/Toronto	4910
+		Mermaid		US	PA					40.079	-75.17823	America/New_York	4854
+		Medolla		IT	05					44.84667	11.0676	Europe/Rome	4850
+		Merine		IT	13					40.33418	18.22383	Europe/Rome	4785
+		Meadowgreen		CA	11					52.11893	-106.71145	America/Regina	4771
+		Menston		GB	ENG					53.89041	-1.74395	Europe/London	4764
+		Meadows Place		US	TX					29.65134	-95.588	America/Chicago	4759
+		Meadow Lake		US	NM					34.80144	-106.54363	America/Denver	4708
+		Megyer		HU	05					47.58452	19.09191	Europe/Budapest	4702
+		Metford		AU	02					-32.76497	151.6094	Australia/Sydney	4693
+		Melbourn		GB	ENG					52.08128	0.01514	Europe/London	4689
+		Melchor Ocampo		MX	13					19.94399	-99.28509	America/Mexico_City	4679
+		Medha		IN	16					17.79414	73.82867	Asia/Kolkata	4678
+		Merzhausen		DE	01					47.96667	7.83333	Europe/Berlin	4663
+		Meiringen		CH	BE					46.72709	8.1872	Europe/Zurich	4652
+		Meyreuil		FR	93					43.4878	5.49574	Europe/Paris	4611
+		Melicucco		IT	03					38.43298	16.05748	Europe/Rome	4599
+mezibori		Meziboři		CZ	89					50.62115	13.5987	Europe/Prague	4597
+		Meridiano		BR	27					-20.35917	-50.17333	America/Sao_Paulo	4572
+medon		Médon		CI	76					5.20687	-6.21691	Africa/Abidjan	4495
+		Mead		US	CO					40.23332	-104.99859	America/Denver	4476
+mezaparks		Mežaparks		LV	25					57.00008	24.15997	Europe/Riga	4457
+		Mealhada		PT	02					40.37806	-8.44991	Europe/Lisbon	4443
+mesao frio		Mesão Frio		PT	21					41.1598	-7.88954	Europe/Lisbon	4433
+melinesti		Melineşti		RO	17					44.56667	23.71667	Europe/Bucharest	4429
+		Meinedo		PT	17					41.24827	-8.25807	Europe/Lisbon	4416
+		Mei Tung Estate		HK	KWT					22.33314	114.18986	Asia/Hong_Kong	4411
+		Melbourne		GB	ENG					52.8219	-1.42522	Europe/London	4404
+merisani		Merişani		RO	03					44.9682	24.74327	Europe/Bucharest	4390
+		Meshchovsk		RU	25					54.32148	35.28453	Europe/Moscow	4386
+		Meadowbank		AU	02					-33.81668	151.08861	Australia/Sydney	4374
+		Meopham		GB	ENG					51.36844	0.36007	Europe/London	4361
+mebifon		Mèbifon		CI	82					5.95251	-3.57884	Africa/Abidjan	4345
+		Melle		FR	75					46.22395	-0.14348	Europe/Paris	4342
+		Mebusevleri		TR	68					39.93333	32.83333	Europe/Istanbul	4338
+		Medford		US	WI					45.13858	-90.34014	America/Chicago	4338
+		Mehadia		RO	12					44.90083	22.36694	Europe/Bucharest	4336
+		Metten		DE	02					48.85512	12.91554	Europe/Berlin	4335
+		Mednogorskiy		RU	27					43.9178	41.18255	Europe/Moscow	4328
+meriel		Mériel		FR	11					49.07614	2.21054	Europe/Paris	4319
+		Messias Targino		BR	22					-6.07889	-37.51389	America/Fortaleza	4274
+		Mendeleyevo		RU	78					58.16667	68.3	Asia/Yekaterinburg	4270
+		Mende		HU	16					47.43133	19.45628	Europe/Budapest	4250
+		Melle		NL	06					51.66244	5.63367	Europe/Amsterdam	4225
+		Mellingen		CH	AG					47.41903	8.27331	Europe/Zurich	4224
+		Meshcherino		RU	47					55.19567	38.36002	Europe/Moscow	4207
+		Mendiolaza		AR	05					-31.26406	-64.30913	America/Argentina/Cordoba	4204
+		Mezhyrich		UA	04					48.5622	35.76978	Europe/Kyiv	4174
+		Mereni		RO	14					44.031	28.381	Europe/Bucharest	4155
+		Medford Lakes		US	NJ					39.85845	-74.80294	America/New_York	4146
+		Menpenti		FR	93					43.28198	5.39607	Europe/Paris	4130
+		Melville		CA	11					50.91671	-102.80099	America/Regina	4127
+		Medina		US	TN					35.80285	-88.77478	America/Chicago	4124
+		Melioratyvne		UA	04					48.62047	35.40248	Europe/Kyiv	4116
+mezokeresztes		Mezőkeresztes		HU	04					47.83333	20.7	Europe/Budapest	4116
+		Merone		IT	09					45.78718	9.24404	Europe/Rome	4113
+		Medzev		SK	03					48.70041	20.89367	Europe/Bratislava	4111
+		Metter		US	GA					32.39712	-82.06012	America/New_York	4111
+		Meeder		DE	02					50.32118	10.90697	Europe/Berlin	4107
+		Mezzago		IT	09					45.62898	9.44485	Europe/Rome	4106
+		Metabetchouan-Lac-a-la-Croix		CA	10					48.41	-71.78	America/Toronto	4084
+		Mellons Bay		NZ	E7					-36.88295	174.9299	Pacific/Auckland	4080
+		Merzen		DE	06					52.4773	7.83284	Europe/Berlin	4078
+		Mercadal		ES	07					39.99014	4.09387	Europe/Madrid	4063
+medgyesegyhaza		Medgyesegyháza		HU	03					46.5	21.03333	Europe/Budapest	4037
+		Mexilhoeira Grande		PT	09					37.15858	-8.61487	Europe/Lisbon	4029
+		Melukote		IN	19					12.66258	76.64861	Asia/Kolkata	4011
+		Meichang		CN	28					39.36611	117.18056	Asia/Shanghai	4009
+medne		Medné		SK	06					49.08558	18.28899	Europe/Bratislava	4007
+medeho		Médého		DJ	04					11.97306	43.02611	Africa/Djibouti	4000
+		Metinaro		TL	DI					-8.53007	125.74163	Asia/Dili	4000
+merbes-le-chateau		Merbes-le-Château		BE	WAL					50.32449	4.16489	Europe/Brussels	3999
+		Menands		US	NY					42.69202	-73.72456	America/New_York	3998
+		Merdzavan		AM	03					40.1814	44.40033	Asia/Yerevan	3981
+		Meolo		IT	20					45.6197	12.45236	Europe/Rome	3978
+		Merimbula		AU	02					-36.88901	149.90961	Australia/Sydney	3973
+		Mera		RO	40					45.76667	26.95	Europe/Bucharest	3938
+		Medina		US	TX					26.92115	-99.25948	America/Chicago	3935
+		Metlaltoyuca		MX	21					20.73556	-97.85194	America/Mexico_City	3934
+		Messel		DE	05					49.93833	8.74056	Europe/Berlin	3916
+		Mercatale-San Quirico		IT	16					44.04426	11.15163	Europe/Rome	3910
+		Medeiros		BR	15					-19.99556	-46.22611	America/Sao_Paulo	3900
+		Mehlingen		DE	08					49.49136	7.85467	Europe/Berlin	3882
+		Meridian		US	PA					40.8484	-79.962	America/New_York	3881
+		Menzingen		CH	ZG					47.17764	8.59215	Europe/Zurich	3878
+menzel m'heri		Menzel M’heri		TN	03					35.42031	9.84899	Africa/Tunis	3870
+mesopotamia		Mesopotamía		GR	ESYE13					40.50252	21.1611	Europe/Athens	3855
+		Meteren		NL	03					51.865	5.28333	Europe/Amsterdam	3855
+		Melikhovo		RU	47					55.1144	37.64827	Europe/Moscow	3821
+		Merchantville		US	NJ					39.94734	-75.06656	America/New_York	3821
+		Melchor Ocampo		MX	27					18.03694	-93.3625	America/Mexico_City	3821
+		Mezraa		TR	80					37.65408	43.18821	Europe/Istanbul	3812
+mevalurkuppam		Mevalūrkuppam		IN	25					13.03198	79.99954	Asia/Kolkata	3805
+		Mellerud		SE	28					58.69979	12.45312	Europe/Stockholm	3797
+		Mesero		IT	09					45.50227	8.85544	Europe/Rome	3792
+		Melk		AT	03					48.22737	15.33186	Europe/Vienna	3788
+		Meghri		AM	08					38.90123	46.24308	Asia/Yerevan	3770
+		Metzger		US	OR					45.44651	-122.75899	America/Los_Angeles	3765
+		Mezcala		MX	12					17.9324	-99.60257	America/Mexico_City	3763
+		Mertingen		DE	02					48.65695	10.80557	Europe/Berlin	3748
+		Melverode		DE	06					52.22969	10.52542	Europe/Berlin	3748
+		Metamora		US	IL					40.79059	-89.36064	America/Chicago	3734
+		Mendavia		ES	32					42.44335	-2.20087	Europe/Madrid	3725
+		Melnytsya-Podilska		UA	22					48.60816	26.16657	Europe/Kyiv	3716
+		Mertzwiller		FR	44					48.86558	7.68136	Europe/Paris	3716
+meantouo		Méantouo		CI	78					6.8862	-8.14283	Africa/Abidjan	3691
+		Meridan Plains		AU	04					-26.77351	153.06187	Australia/Brisbane	3688
+mezen'		Mezen’		RU	06					65.84364	44.24643	Europe/Moscow	3672
+		Melick		NL	05					51.15917	6.01667	Europe/Amsterdam	3650
+		Meurchin		FR	32					50.49831	2.89318	Europe/Paris	3639
+mesto albrechtice		Město Albrechtice		CZ	85					50.16294	17.57481	Europe/Prague	3638
+meissenheim		Meißenheim		DE	01					48.41035	7.77266	Europe/Berlin	3636
+		Melody Hill		US	IN					38.02615	-87.51585	America/Chicago	3628
+		Meerle		BE	VLG					51.47235	4.80316	Europe/Brussels	3627
+		Melrose		US	MN					45.67469	-94.80752	America/Chicago	3616
+		Metheringham		GB	ENG					53.14015	-0.40368	Europe/London	3605
+		Menzel Fersi		TN	16					35.5515	10.86952	Africa/Tunis	3603
+metlatonoc		Metlatónoc		MX	12					17.19467	-98.40703	America/Mexico_City	3586
+		Merton		US	WI					43.14667	-88.30676	America/Chicago	3575
+		Meiners Oaks		US	CA					34.44694	-119.27928	America/Los_Angeles	3571
+		Merida		PH	08					10.9098	124.5376	Asia/Manila	3570
+mezieres-sur-seine		Mézières-sur-Seine		FR	11					48.96128	1.79245	Europe/Paris	3543
+meudon-la-foret		Meudon-la-Forêt		FR	11					48.78404	2.22507	Europe/Paris	3533
+		Medole		IT	09					45.32588	10.51357	Europe/Rome	3522
+mexticacan		Mexticacán		MX	14					21.26538	-102.77985	America/Mexico_City	3520
+		Meer		BE	VLG					51.44641	4.73906	Europe/Brussels	3512
+		Messingham		GB	ENG					53.52828	-0.65385	Europe/London	3496
+		Mers-les-Bains		FR	32					50.06538	1.3881	Europe/Paris	3487
+		Mersch		LU	ME					49.75055	6.10627	Europe/Luxembourg	3464
+		Medesano		IT	05					44.75824	10.13794	Europe/Rome	3456
+		Mezhdurechensk		RU	65					53.2665	49.1116	Europe/Samara	3454
+		Melekli		TR	88					39.94486	44.09283	Europe/Istanbul	3452
+melissochori		Melissochóri		GR	ESYE12					40.76796	22.92858	Europe/Athens	3437
+meo		Méo		CI	78					6.52016	-8.29522	Africa/Abidjan	3437
+mesanger		Mésanger		FR	52					47.43281	-1.23122	Europe/Paris	3435
+		Meyrargues		FR	93					43.63677	5.52679	Europe/Paris	3426
+		Mextepec		MX	15					19.46048	-99.89135	America/Mexico_City	3424
+		Mei King Mansion		HK	KKC					22.31606	114.19047	Asia/Hong_Kong	3421
+		Mellbystrand		SE	06					56.48561	12.93958	Europe/Stockholm	3412
+		Menai Bridge		GB	WLS					53.22775	-4.16926	Europe/London	3376
+		Meckenheim		DE	08					49.40444	8.23917	Europe/Berlin	3376
+		Melbeck		DE	06					53.17712	10.40934	Europe/Berlin	3358
+		Melikhovskaya		RU	61					47.48106	40.48669	Europe/Moscow	3346
+		Mettenheim		DE	02					48.26667	12.46667	Europe/Berlin	3307
+		Medenychi		UA	15					49.42692	23.74962	Europe/Kyiv	3292
+		Mettlach		DE	09					49.49489	6.58562	Europe/Berlin	3279
+mezica		Mežica		SI	74					46.5203	14.85307	Europe/Ljubljana	3254
+mereville		Méréville		FR	11					48.31476	2.08609	Europe/Paris	3250
+		Medina		US	TX					29.79661	-99.24643	America/Chicago	3247
+		Mendeleyevo		RU	90					58.16976	54.99634	Asia/Yekaterinburg	3245
+		Medina		US	WA					47.62093	-122.22762	America/Los_Angeles	3226
+		Melbourne Beach		US	FL					28.06835	-80.56033	America/New_York	3219
+		Meadow Vista		US	CA					39.00101	-121.02189	America/Los_Angeles	3217
+		Metlika		SI	73					45.64983	15.31333	Europe/Ljubljana	3206
+		Meadowbrook		AU	04					-27.66401	153.14465	Australia/Brisbane	3199
+		Merenberg		DE	05					50.50707	8.19194	Europe/Berlin	3198
+		Mesia		ES	58					43.1	-8.26667	Europe/Madrid	3189
+		Meadowbrook		US	CA					33.72578	-117.28509	America/Los_Angeles	3185
+		Menaggio		IT	09					46.02075	9.23907	Europe/Rome	3178
+		Melen		BE	WAL					50.6462	5.73589	Europe/Brussels	3174
+		Men		IN	34					25.02951	84.89186	Asia/Kolkata	3174
+		Merdrignac		FR	53					48.19356	-2.41501	Europe/Paris	3159
+		Merville		FR	76					43.72354	1.29656	Europe/Paris	3152
+mentrida		Méntrida		ES	54					40.23899	-4.19337	Europe/Madrid	3143
+		Merching		DE	02					48.24594	10.9853	Europe/Berlin	3133
+megali panagia		Megáli Panagía		GR	ESYE12					40.44505	23.67999	Europe/Athens	3126
+metztitlan		Metztitlán		MX	13					20.59482	-98.76419	America/Mexico_City	3125
+		Melgven		FR	53					47.90648	-3.83501	Europe/Paris	3115
+		Mesa de Guadalupe		MX	30					19.56342	-96.69999	America/Mexico_City	3115
+metes		Meteş		RO	01					46.1	23.41667	Europe/Bucharest	3114
+		Merrilands		NZ	F9					-39.06801	174.09772	Pacific/Auckland	3110
+		Mecapalapa		MX	21					20.52684	-97.85643	America/Mexico_City	3104
+		Mechanicsville		US	PA					40.96648	-76.58662	America/New_York	3099
+megyaszo		Megyaszó		HU	04					48.18333	21.05	Europe/Budapest	3072
+		Melba		AU	01					-35.21016	149.05405	Australia/Sydney	3063
+		Messimy		FR	84					45.69816	4.67429	Europe/Paris	3060
+		Metz-Tessy		FR	84					45.93343	6.10973	Europe/Paris	3051
+		Mellwood		US	MD					38.81039	-76.82414	America/New_York	3051
+		Meymac		FR	75					45.53583	2.14699	Europe/Paris	3048
+		Mezzate		IT	09					45.44385	9.29452	Europe/Rome	3035
+		Melkhoutfontein		ZA	11					-34.32673	21.42093	Africa/Johannesburg	3034
+		Menglinghausen		DE	07					51.47317	7.42529	Europe/Berlin	3030
+mesesenii de jos		Meseşenii de Jos		RO	31					47.15	22.98333	Europe/Bucharest	3017
+medouneu		Médouneu		GA	09					1.01619	10.79598	Africa/Libreville	3001
+medina-yorofoula		Médina-Yorofoula		SN	11					13.3	-14.71667	Africa/Dakar	3000
+		Metropole Building		HK	HEA					22.29056	114.19942	Asia/Hong_Kong	2980
+		Meldert		BE	VLG					50.93449	4.13504	Europe/Brussels	2972
+mengersgereuth-haemmern		Mengersgereuth-Hämmern		DE	15					50.3973	11.11649	Europe/Berlin	2972
+		Meridian		US	CO					39.53957	-104.84528	America/Denver	2970
+		Merlimont		FR	32					50.4559	1.61315	Europe/Paris	2960
+		Meyonohk		CA	01					53.45551	-113.4577	America/Edmonton	2923
+meric		Meriç		TR	22					41.19183	26.42097	Europe/Istanbul	2921
+mestec kralove		Městec Králové		CZ	88					50.20718	15.29758	Europe/Prague	2913
+		Meezenbroek		NL	05					50.8968	5.99051	Europe/Amsterdam	2910
+		Merkendorf		DE	02					49.20361	10.70416	Europe/Berlin	2898
+		Meyokumin		CA	01					53.45	-113.42639	America/Edmonton	2891
+mechouar de casablanca		Méchouar de Casablanca		MA	06					33.57918	-7.60615	Africa/Casablanca	2888
+		Meisenheim		DE	08					49.70721	7.66765	Europe/Berlin	2887
+		Merikarvia		FI	04					61.85839	21.50035	Europe/Helsinki	2882
+		Menstrie		GB	SCT					56.15138	-3.85466	Europe/London	2870
+		Menzel Salem		TN	14					35.85673	8.47654	Africa/Tunis	2856
+		Mebisa		BT	06					27.0627	89.56053	Asia/Thimphu	2855
+		Merredin		AU	08					-31.48094	118.27448	Australia/Perth	2851
+		Menaam		NL	02					53.21797	5.66124	Europe/Amsterdam	2840
+		Medulin		HR	04					44.8225	13.935	Europe/Zagreb	2830
+		Meadowdale		US	WA					47.858	-122.313	America/Los_Angeles	2826
+		Mezzano		IT	05					44.46625	12.08632	Europe/Rome	2805
+		Medyka		PL	80					49.80526	22.92229	Europe/Warsaw	2800
+		Mettmenstetten		CH	ZH					47.24529	8.46347	Europe/Zurich	2798
+		Medfield		US	MD					39.34026	-76.64326	America/New_York	2791
+mesopotamos		Mesopótamos		GR	ESYE25					36.97704	21.82744	Europe/Athens	2786
+		Mesopotam		AL	51					39.91028	20.09222	Europe/Tirane	2786
+mezimesti		Meziměstí		CZ	82					50.62461	16.24207	Europe/Prague	2784
+		Melipeuco		CL	04					-38.85243	-71.69334	America/Santiago	2733
+medellin de bravo		Medellín de Bravo		MX	30					19.05869	-96.15781	America/Mexico_City	2725
+		Menasalbas		ES	54					39.63954	-4.28418	Europe/Madrid	2702
+		Meadowood		US	PA					40.84201	-79.89394	America/New_York	2693
+		Medkovets		BG	47					43.62403	23.16876	Europe/Sofia	2690
+		Mere		GB	ENG					51.08889	-2.26694	Europe/London	2686
+		Meslay-du-Maine		FR	52					47.9514	-0.55583	Europe/Paris	2685
+mevo horon		Mevo H̱oron		PS	WE					31.84923	35.0359	Asia/Jerusalem	2669
+mecatan		Mecatán		MX	18					21.53611	-105.11946	America/Mazatlan	2657
+		Merdingen		DE	01					48.01667	7.68333	Europe/Berlin	2648
+		Melsbroek		BE	VLG					50.91559	4.47985	Europe/Brussels	2637
+		Meix-devant-Virton		BE	WAL					49.60581	5.48045	Europe/Brussels	2637
+		Mellet		BE	WAL					50.50573	4.47856	Europe/Brussels	2631
+		Medvyn		UA	13					49.38608	30.78029	Europe/Kyiv	2628
+		Menznau		CH	LU					47.08364	8.03971	Europe/Zurich	2628
+meribel		Méribel		FR	84					45.41497	6.565	Europe/Paris	2626
+meson de los sauces		Mesón de los Sauces		MX	14					21.57425	-102.13827	America/Mexico_City	2625
+		Mezzojuso		IT	15					37.86509	13.46509	Europe/Rome	2624
+		Melocheville		CA	10					45.31726	-73.9371	America/Toronto	2621
+		Mekan		TM	04					38.27337	64.57907	Asia/Ashgabat	2618
+		Merkel		US	TX					32.47068	-100.01287	America/Chicago	2615
+metapa de dominguez		Metapa de Domínguez		MX	05					14.83638	-92.1914	America/Mexico_City	2610
+		Menslage		DE	06					52.67758	7.81643	Europe/Berlin	2608
+		Meadowlark Park		CA	01					53.52592	-113.59674	America/Edmonton	2602
+		Menglembu		MY	07					4.5594	101.0484	Asia/Kuala_Lumpur	2600
+		Mechoacanejo		MX	14					21.54068	-102.59701	America/Mexico_City	2600
+		Mets Masrik		AM	04					40.21948	45.76391	Asia/Yerevan	2589
+		Mekkelholt		NL	15					52.23645	6.89058	Europe/Amsterdam	2585
+		Metepec		MX	17					18.87889	-98.74667	America/Mexico_City	2581
+		Memmingerberg		DE	02					47.98803	10.22295	Europe/Berlin	2579
+		Mercury		FR	84					45.67452	6.33688	Europe/Paris	2562
+		Meldert		BE	VLG					51.00007	5.14215	Europe/Brussels	2557
+medis		Médis		FR	75					45.64299	-0.96522	Europe/Paris	2550
+mezozombor		Mezőzombor		HU	04					48.15	21.26667	Europe/Budapest	2549
+		Menisa		CA	01					53.44028	-113.45	America/Edmonton	2545
+		Meadow Glade		US	WA					45.75845	-122.56038	America/Los_Angeles	2541
+		Menora		AU	08					-31.91889	115.86208	Australia/Perth	2534
+		Messac		FR	53					47.8245	-1.80892	Europe/Paris	2530
+		Meyenburg		DE	11					53.04524	14.23691	Europe/Berlin	2511
+		Metsovo		GR	ESYE21					39.76944	21.18222	Europe/Athens	2503
+		Melrose		GB	SCT					55.59969	-2.7277	Europe/London	2500
+mesto touskov		Město Touškov		CZ	87					49.77587	13.25108	Europe/Prague	2495
+		Menteroda		DE	15					51.30763	10.56323	Europe/Berlin	2494
+		Mendenhall		US	MS					31.96182	-89.87008	America/Chicago	2488
+		Meledo		IT	20					45.43821	11.4156	Europe/Rome	2484
+		Merenschwand		CH	AG					47.25944	8.37633	Europe/Zurich	2479
+		Mequinensa / Mequinenza		ES	52					41.37211	0.30169	Europe/Madrid	2479
+		Mercedes		PH	07					10.6686	124.4021	Asia/Manila	2463
+		Meerbeek		BE	VLG					50.88213	4.58972	Europe/Brussels	2463
+		Meisterschwanden		CH	AG					47.29489	8.22867	Europe/Zurich	2459
+		Merlevenez		FR	53					47.73673	-3.23358	Europe/Paris	2457
+meseista		Mešeišta		MK	F5					41.23814	20.77414	Europe/Skopje	2452
+		Meadow Oaks		US	FL					28.34619	-82.60284	America/New_York	2442
+		Mellac		FR	53					47.90392	-3.57764	Europe/Paris	2432
+		Meschers-sur-Gironde		FR	75					45.55927	-0.95668	Europe/Paris	2404
+		Meghradzor		AM	05					40.6068	44.64158	Asia/Yerevan	2393
+		Mehrnbach		AT	04					48.20809	13.43525	Europe/Vienna	2363
+		Merkez		TR	93					40.77353	31.31945	Europe/Istanbul	2363
+		Meeker		US	CO					40.03747	-107.91313	America/Denver	2362
+		Meerveldhoven		NL	06					51.41705	5.41618	Europe/Amsterdam	2360
+medellin		Medellín		ES	57					38.96265	-5.95785	Europe/Madrid	2357
+megala kalyvia		Megála Kalývia		GR	ESYE14					39.49693	21.78802	Europe/Athens	2345
+merk		Mérk		HU	18					47.78824	22.38038	Europe/Budapest	2335
+		Medina		AU	08					-32.23406	115.79901	Australia/Perth	2333
+		Menzil		TR	02					37.78022	38.77718	Europe/Istanbul	2318
+mezoszilas		Mezőszilas		HU	08					46.81109	18.47789	Europe/Budapest	2309
+		Mespelbrunn		DE	02					49.91444	9.29194	Europe/Berlin	2307
+meteti		Metetí		PA	05					8.49909	-77.97897	America/Panama	2298
+		Mezquitic		MX	14					22.38932	-103.728	America/Mexico_City	2298
+		Medolago		IT	09					45.67129	9.49807	Europe/Rome	2295
+		Melrose Park		US	NY					42.90868	-76.54022	America/New_York	2294
+		Medalaii Hamlet		PW	06					7.34391	134.46588	Pacific/Palau	2284
+mecoacan		Mecoacán		MX	27					18.23749	-93.08229	America/Merida	2281
+medvezh'i ozera		Medvezh’i Ozëra		RU	47					55.86935	37.98613	Europe/Moscow	2278
+		Menzel Chaker		TN	32					34.96472	10.36944	Africa/Tunis	2278
+mehkerek		Méhkerék		HU	03					46.78333	21.45	Europe/Budapest	2274
+merignies		Mérignies		FR	32					50.50609	3.11043	Europe/Paris	2270
+megugorje		Međugorje		BA	01					43.19576	17.67554	Europe/Sarajevo	2265
+		Melbu		NO	09					68.50246	14.79962	Europe/Oslo	2257
+		Metula		IL	03					33.27929	35.5787	Asia/Jerusalem	2248
+		Meiningen		AT	08					47.29891	9.57862	Europe/Vienna	2245
+		Mehring		DE	02					48.18333	12.78333	Europe/Berlin	2242
+		Mechanic Falls		US	ME					44.11174	-70.39172	America/New_York	2237
+		Merkem		BE	VLG					50.95284	2.85225	Europe/Brussels	2236
+		Meduna di Livenza		IT	20					45.8172	12.62828	Europe/Rome	2226
+		Meux		BE	WAL					50.55222	4.80103	Europe/Brussels	2217
+		Merkaz Shapira		IL	01					31.69874	34.70895	Asia/Jerusalem	2210
+		Merkez		TR	84					40.61001	43.10071	Europe/Istanbul	2210
+		Metalist		UA	14					48.62218	39.28231	Europe/Kyiv	2197
+		Mecatepec		MX	27					17.8893	-93.52421	America/Merida	2195
+		Merced del Potrero		MX	20					16.04679	-96.07048	America/Mexico_City	2175
+		Meringandan West		AU	04					-27.41612	151.88727	Australia/Brisbane	2173
+		Mehring		DE	08					49.8	6.83333	Europe/Berlin	2171
+		Melrose Park		AU	05					-34.98328	138.57541	Australia/Adelaide	2169
+		Mercatale		IT	16					43.63677	11.2279	Europe/Rome	2167
+		Mesen		IR	11					26.74278	56.00583	Asia/Tehran	2162
+		Meerdonk		BE	VLG					51.26667	4.15	Europe/Brussels	2159
+methoni		Methóni		GR	ESYE25					36.81973	21.70486	Europe/Athens	2157
+		Merizo Village		GU	ME					13.26584	144.66908	Pacific/Guam	2152
+mereau		Méreau		FR	24					47.16295	2.05086	Europe/Paris	2148
+		Mets Mantash		AM	07					40.64376	44.05653	Asia/Yerevan	2147
+		Merum		NL	05					51.17333	5.95972	Europe/Amsterdam	2145
+		Melsbach		DE	08					50.48333	7.48333	Europe/Berlin	2139
+		Memphis		US	TX					34.72478	-100.53401	America/Chicago	2138
+menou		Ménou		CI	94					6.45645	-4.65576	Africa/Abidjan	2137
+		Merrimac		US	VA					37.18957	-80.42561	America/New_York	2133
+		Methven		NZ	E9					-43.63333	171.65	Pacific/Auckland	2130
+		Meerbeck		DE	06					52.34174	9.15067	Europe/Berlin	2130
+		Meynes		FR	76					43.88274	4.56133	Europe/Paris	2130
+metabetchouan		Métabetchouan		CA	10					48.36679	-72.01583	America/Toronto	2123
+		Mevagissey		GB	ENG					50.27324	-4.79166	Europe/London	2117
+		Mezinovskiy		RU	83					55.5042	40.35932	Europe/Moscow	2116
+meteren		Méteren		FR	32					50.73333	2.7	Europe/Paris	2116
+mesrutiyet		Meşrutiyet		TR	34					41.1588	29.56215	Europe/Istanbul	2109
+mezeriat		Mézériat		FR	84					46.23701	5.04615	Europe/Paris	2108
+		Met		IN	16					19.61469	77.84908	Asia/Kolkata	2107
+		Mercato Saraceno		IT	05					43.96274	12.19638	Europe/Rome	2098
+		Medinah		US	IL					41.98142	-88.05118	America/Chicago	2097
+		Meano		IT	17					46.12457	11.11761	Europe/Rome	2096
+		Metepec		MX	13					20.23769	-98.31949	America/Mexico_City	2090
+meydan jiq		Meydān Jīq		IR	33					37.15015	46.12502	Asia/Tehran	2087
+		Mezhvodnoye		UA	11					45.58751	32.84501	Europe/Simferopol	2087
+		Mezcala		MX	14					20.95278	-102.84611	America/Mexico_City	2085
+		Meyersdale		US	PA					39.81369	-79.02475	America/New_York	2082
+meneni		Ménéni		CI	97					8.36245	-6.18136	Africa/Abidjan	2080
+		Me Pa Li		MM	17					17.21117	95.82272	Asia/Yangon	2069
+		Melsomvik		NO	20					59.22394	10.33616	Europe/Oslo	2067
+		Merendree		BE	VLG					51.0766	3.576	Europe/Brussels	2057
+		Mexy		FR	44					49.50072	5.78078	Europe/Paris	2056
+		Medvedok		RU	33					57.38913	50.0351	Europe/Kirov	2041
+		Mella		DO	09					18.35871	-71.41716	America/Santo_Domingo	2024
+		Mets Parni		AM	06					40.83472	44.11108	Asia/Yerevan	2015
+		Melpignano		IT	13					40.15624	18.29194	Europe/Rome	2012
+		Melrose		MU	15					-20.26972	57.63194	Indian/Mauritius	2002
+meri		Merì		IT	15					38.1663	15.2497	Europe/Rome	1988
+		Medicine Lodge		US	KS					37.28113	-98.58036	America/Chicago	1988
+menole		Ménolé		CI	76					4.68047	-6.83073	Africa/Abidjan	1984
+		Merriott		GB	ENG					50.91275	-2.79538	Europe/London	1979
+		Meadowbrook		CA	02					49.26667	-122.78333	America/Vancouver	1969
+medibli		Médibli		CI	78					6.52173	-8.05466	Africa/Abidjan	1962
+		Meszna		PL	83					49.74567	19.05561	Europe/Warsaw	1955
+mehdi rajeh		Mehdī Rajeh		IR	35					36.69572	53.66065	Asia/Tehran	1954
+		Meisir		IL	04					32.44487	35.04158	Asia/Jerusalem	1952
+mesopolis		Mesópolis		BR	27					-19.96639	-50.63806	America/Sao_Paulo	1952
+		Messelbroek		BE	VLG					50.9955	4.93664	Europe/Brussels	1945
+		Merenii de Jos		RO	35					44.23214	25.64346	Europe/Bucharest	1939
+		Mercer		US	PA					41.227	-80.23979	America/New_York	1936
+		Melchor Ocampo		MX	25					25.04686	-107.89414	America/Mazatlan	1933
+		Melgar de Fernamental		ES	55					42.40445	-4.24484	Europe/Madrid	1932
+		Meipucun		CN	07					26.21247	118.9	Asia/Shanghai	1930
+merindol		Mérindol		FR	93					43.75516	5.20357	Europe/Paris	1925
+meneke		Ménéké		CI	76					4.51975	-7.27343	Africa/Abidjan	1919
+		Mettray		FR	24					47.45251	0.64939	Europe/Paris	1914
+		Metato		IT	16					43.77352	10.37106	Europe/Rome	1911
+		Mendicino		IT	03					39.26282	16.19452	Europe/Rome	1910
+		Messei		FR	28					48.71157	-0.53739	Europe/Paris	1910
+merin		Měřín		CZ	80					49.39321	15.88381	Europe/Prague	1910
+		Merweville		ZA	11					-32.66756	21.51554	Africa/Johannesburg	1907
+mezy-sur-seine		Mézy-sur-Seine		FR	11					49.0	1.88333	Europe/Paris	1892
+		Medar		TR	45					38.96256	27.82203	Europe/Istanbul	1889
+		Merrionette Park		US	IL					41.6842	-87.70033	America/Chicago	1886
+		Mesilla		US	NM					32.27009	-106.80084	America/Denver	1874
+		Meadowlakes		US	TX					30.56245	-98.29867	America/Chicago	1872
+		Merklingen		DE	01					48.51135	9.75496	Europe/Berlin	1871
+		Mediona		ES	56					41.47798	1.61222	Europe/Madrid	1870
+		Menthon-Saint-Bernard		FR	84					45.85995	6.19552	Europe/Paris	1864
+		Mexcalcuautla		MX	21					19.86657	-97.39154	America/Mexico_City	1861
+mersrags		Mērsrags		LV	28					57.33535	23.12455	Europe/Riga	1860
+menidi		Menídi		GR	ESYE23					39.04213	21.11875	Europe/Athens	1858
+melisey		Mélisey		FR	27					47.75229	6.58014	Europe/Paris	1857
+		Mezhdurechensk		RU	34					63.24556	48.55333	Europe/Moscow	1855
+		Merlara		IT	20					45.167	11.44504	Europe/Rome	1842
+		Megliadino San Fidenzio		IT	20					45.21739	11.516	Europe/Rome	1834
+		Mediglia		IT	09					45.39537	9.33165	Europe/Rome	1832
+		Memphis		US	MO					40.45781	-92.17129	America/Chicago	1829
+		Meana Sardo		IT	14					39.94467	9.07355	Europe/Rome	1813
+		Mescal		US	AZ					31.99008	-110.43535	America/Phoenix	1812
+		Meinier		CH	GE					46.24706	6.23423	Europe/Zurich	1811
+		Meetse		ZA	09					-24.85346	31.3416	Africa/Johannesburg	1809
+		Mercurol-Veaunes		FR	84					45.07437	4.89279	Europe/Paris	1809
+meneac		Ménéac		FR	53					48.13967	-2.46132	Europe/Paris	1808
+mecoacan 2da. seccion (san lorenzo)		Mecoacán 2da. Sección (San Lorenzo)		MX	27					18.2779	-93.09095	America/Mexico_City	1807
+mecatlan		Mecatlán		MX	13					20.93601	-98.40296	America/Mexico_City	1803
+		Mezhyrich		UA	21					50.69972	34.48694	Europe/Kyiv	1794
+		Metylovice		CZ	85					49.60666	18.33911	Europe/Prague	1790
+mere		Méré		FR	11					48.78445	1.81247	Europe/Paris	1789
+		Merrimac		US	VA					38.45263	-78.07861	America/New_York	1785
+		Mercallo		IT	09					45.74791	8.66998	Europe/Rome	1784
+		Meldreth		GB	ENG					52.09396	0.00807	Europe/London	1783
+		Meudt		DE	08					50.49889	7.895	Europe/Berlin	1783
+mehleban		Mehlebān		IR	35					36.64289	52.52327	Asia/Tehran	1780
+		Melbourne		US	AR					36.05951	-91.90848	America/Chicago	1779
+		Metcalfe		CA	08					45.2334	-75.46603	America/Toronto	1776
+		Melsdorf		DE	10					54.31649	10.02964	Europe/Berlin	1775
+		Meira		ES	58					43.21337	-7.29372	Europe/Madrid	1775
+		Merriam Woods		US	MO					36.71395	-93.16185	America/Chicago	1763
+mezapa la fabrica		Mezapa la Fábrica		MX	15					19.17556	-99.44528	America/Mexico_City	1762
+		Merriwa		AU	02					-32.13922	150.35562	Australia/Sydney	1759
+menetrol		Ménétrol		FR	84					45.87155	3.12422	Europe/Paris	1758
+		Meriden		GB	ENG					52.4377	-1.64366	Europe/London	1753
+		Meppershall		GB	ENG					52.01713	-0.33991	Europe/London	1745
+		Mel		IT	20					46.06379	12.09	Europe/Rome	1744
+		Mexico		US	ME					44.5609	-70.54534	America/New_York	1743
+melcice-lieskove		Melčice-Lieskové		SK	06					48.84078	17.91078	Europe/Bratislava	1730
+		Mesa del Nayar		MX	18					22.21412	-104.65224	America/Mazatlan	1729
+		Meedhoo		MV	01					-0.58333	73.23333	Indian/Maldives	1726
+		Mezquite Gordo		MX	11					20.81588	-101.49174	America/Mexico_City	1723
+		Merkelbeek		NL	05					50.95389	5.94069	Europe/Amsterdam	1720
+		Meca		PT	14					39.08178	-9.03459	Europe/Lisbon	1719
+		Meredith		US	NH					43.65757	-71.50035	America/New_York	1718
+		Medlov		CZ	84					49.78754	17.06261	Europe/Prague	1711
+		Medvedevo		UA	11					45.38597	33.004	Europe/Simferopol	1707
+mebo		Mébo		CI	90					7.61178	-4.90444	Africa/Abidjan	1707
+		Menetou-Salon		FR	24					47.23172	2.48715	Europe/Paris	1706
+		Memorial University of Newfoundland		CA	05					47.5735	-52.73355	America/St_Johns	1700
+mesogi		Mesógi		CY	06					34.81529	32.45627	Asia/Nicosia	1689
+		Mestia		GE	71					43.0438	42.72368	Asia/Tbilisi	1689
+		Meridian Hills		US	IN					39.89004	-86.15721	America/Indiana/Indianapolis	1682
+		Mesillas		MX	25					23.24642	-106.04821	America/Mazatlan	1676
+mezquititlan		Mezquititlán		MX	13					20.53278	-98.6382	America/Mexico_City	1673
+		Meia Via		PT	18					39.47465	-8.49887	Europe/Lisbon	1667
+mecseknadasd		Mecseknádasd		HU	02					46.22468	18.47076	Europe/Budapest	1660
+		Mertesdorf		DE	08					49.77212	6.7329	Europe/Berlin	1658
+menin		Měnín		CZ	78					49.0824	16.69424	Europe/Prague	1657
+		Meursault		FR	27					46.97822	4.76952	Europe/Paris	1655
+		Merten		FR	44					49.24903	6.66465	Europe/Paris	1653
+		Mendaro		ES	59					43.25326	-2.38568	Europe/Madrid	1650
+mega		Međa		RS	VO					45.53815	20.80677	Europe/Belgrade	1636
+meydankapi		Meydankapı		TR	63					36.78278	39.15833	Europe/Istanbul	1635
+medreac		Médréac		FR	53					48.26769	-2.06667	Europe/Paris	1634
+		Melrand		FR	53					47.97966	-3.11102	Europe/Paris	1631
+		Mele		IT	08					44.44573	8.74889	Europe/Rome	1628
+		Meade		US	KS					37.28558	-100.34015	America/Chicago	1624
+		Mezzolara		IT	05					44.58917	11.56492	Europe/Rome	1619
+		Mese		IT	09					46.3036	9.37769	Europe/Rome	1619
+		Merlin		US	OR					42.51734	-123.41979	America/Los_Angeles	1615
+		Meerlo		NL	05					51.51333	6.08472	Europe/Amsterdam	1605
+		Meina		IT	12					45.79123	8.53761	Europe/Rome	1604
+		Merkenbach		DE	05					50.65626	8.29513	Europe/Berlin	1600
+		Mechanicsburg		US	OH					40.072	-83.55631	America/New_York	1599
+		Messery		FR	84					46.35036	6.29099	Europe/Paris	1593
+		Merville-Franceville-Plage		FR	28					49.27218	-0.19616	Europe/Paris	1592
+meliton albanez dominguez		Melitón Albáñez Domínguez		MX	03					23.66139	-110.42083	America/Mazatlan	1588
+		Mehltheuer		DE	13					50.5453	12.037	Europe/Berlin	1587
+meslin-l'eveque		Meslin-l'Évêque		BE	WAL					50.64859	3.84736	Europe/Brussels	1586
+		Mesquer		FR	52					47.39951	-2.46035	Europe/Paris	1585
+		Mekinje		SI	H6					46.23333	14.61667	Europe/Ljubljana	1582
+		Metlapa		MX	12					18.3097	-99.60807	America/Mexico_City	1578
+		Melide		CH	TI					45.95455	8.94725	Europe/Zurich	1577
+		Mezquitic de la Magdalena		MX	14					21.22111	-102.30444	America/Mexico_City	1576
+		Mediapolis		US	IA					41.00809	-91.16404	America/Chicago	1574
+		Mexico		US	NY					43.45951	-76.22882	America/New_York	1574
+menekie		Ménékié		CI	95					6.18409	-6.07073	Africa/Abidjan	1572
+melon		Melón		ES	58					42.26016	-8.214	Europe/Madrid	1569
+merisani		Merișani		RO	35					44.2519	24.8755	Europe/Bucharest	1567
+megalochori		Megalochóri		GR	ESYE14					39.55982	21.84195	Europe/Athens	1564
+		Meore Bighazhiashta		GE	02					42.91444	41.13167	Asia/Tbilisi	1564
+		Mezel		FR	84					45.75508	3.24225	Europe/Paris	1560
+		Mercersburg		US	PA					39.82787	-77.90333	America/New_York	1558
+		Melrose Park		AU	02					-33.81491	151.07208	Australia/Sydney	1558
+mezeray		Mézeray		FR	52					47.82583	-0.01827	Europe/Paris	1554
+		Mettenheim		DE	08					49.74	8.32583	Europe/Berlin	1551
+		Medway		US	ME					45.60894	-68.53086	America/New_York	1548
+		Mesoukro		CI	90					8.03454	-5.39953	Africa/Abidjan	1547
+		Merimasku		FI	02					60.48333	21.86667	Europe/Helsinki	1538
+		Meeme		US	WI					43.92055	-87.83148	America/Chicago	1538
+		Mechelen-Bovelingen		BE	VLG					50.74081	5.26278	Europe/Brussels	1537
+melagouin		Mélagouin		CI	78					7.3648	-7.80452	Africa/Abidjan	1534
+		Mertloch		DE	08					50.26948	7.30814	Europe/Berlin	1534
+mesimeri		Mesiméri		GR	ESYE12					40.41344	23.0075	Europe/Athens	1533
+		Mengquan		CN	28					39.82528	117.47667	Asia/Shanghai	1533
+		Messein		FR	44					48.6118	6.13959	Europe/Paris	1532
+		Menchykury		UA	26					47.07313	34.80342	Europe/Kyiv	1527
+		Megen		NL	06					51.82167	5.5625	Europe/Amsterdam	1520
+mezin		Mézin		FR	75					44.05703	0.25861	Europe/Paris	1519
+		Melay		FR	52					47.18333	-0.69429	Europe/Paris	1517
+		Melnyky		UA	01					49.5475	32.24311	Europe/Kyiv	1515
+		Merenii Noi		MD	59					46.92594	29.0624	Europe/Chisinau	1514
+		Merxheim		DE	08					49.79297	7.5601	Europe/Berlin	1514
+		Mergozzo		IT	12					45.96229	8.45403	Europe/Rome	1511
+		Mechanicsville		US	MD					38.4429	-76.74385	America/New_York	1508
+		Mequetla		MX	30					20.79604	-97.68873	America/Mexico_City	1507
+		Merenii de Sus		RO	35					44.22839	25.62103	Europe/Bucharest	1505
+messeied		Messeïed		MA	10					28.01506	-10.81399	Africa/Casablanca	1501
+		Metro City New Township		MY	11					1.56798	110.30588	Asia/Kuching	1500
+		Meillac		FR	53					48.41179	-1.81272	Europe/Paris	1497
+mees		Mées		FR	75					43.70388	-1.10987	Europe/Paris	1496
+mehdiabad		Mehdīābād		IR	38					36.17143	49.88012	Asia/Tehran	1494
+		Meridian		US	OK					34.42731	-97.97809	America/Chicago	1493
+		Mezhyrich		UA	19					50.3059	26.48456	Europe/Kyiv	1490
+		Medio Sitio		MX	11					20.8693	-101.35635	America/Mexico_City	1490
+		Megliadino San Vitale		IT	20					45.19577	11.52402	Europe/Rome	1488
+		Mezzogoro		IT	05					44.90256	12.09925	Europe/Rome	1487
+		Mexcala		MX	30					18.69556	-97.16472	America/Mexico_City	1487
+		Mertzig		LU	DI					49.83389	6.0075	Europe/Luxembourg	1482
+		Mezzano		IT	17					46.15393	11.80876	Europe/Rome	1478
+		Medveditskiy		RU	84					50.78521	44.71287	Europe/Volgograd	1475
+		Melchnau		CH	BE					47.18213	7.85128	Europe/Zurich	1467
+menestreau-en-villette		Ménestreau-en-Villette		FR	24					47.69962	2.02333	Europe/Paris	1466
+medan		Médan		FR	11					48.95539	1.99494	Europe/Paris	1463
+		Mechita		AR	01					-35.07004	-60.40748	America/Argentina/Buenos_Aires	1461
+menilles		Ménilles		FR	28					49.03333	1.36667	Europe/Paris	1457
+		Mehrstetten		DE	01					48.37609	9.566	Europe/Berlin	1454
+		Meilhan-sur-Garonne		FR	75					44.52145	0.03328	Europe/Paris	1451
+		Medranos		MX	11					20.88294	-101.43735	America/Mexico_City	1449
+		Metsamor		AM	03					40.07246	44.2905	Asia/Yerevan	1443
+		Mesenzana		IT	09					45.95158	8.76453	Europe/Rome	1441
+		Meeden		NL	04					53.14	6.92639	Europe/Amsterdam	1440
+merekrou		Mérékrou		CI	92					7.73863	-3.05461	Africa/Abidjan	1435
+		Menneval		FR	28					49.1	0.61667	Europe/Paris	1432
+meligalas		Meligalás		GR	ESYE25					37.21667	21.96667	Europe/Athens	1431
+		Mexquitic de Carmona		MX	24					22.26644	-101.11274	America/Mexico_City	1428
+		Meridian		US	TX					31.92321	-97.65669	America/Chicago	1427
+mestecko trnavka		Městečko Trnávka		CZ	86					49.70926	16.72744	Europe/Prague	1425
+mereville		Méréville		FR	44					48.59113	6.15106	Europe/Paris	1421
+		Menard		US	TX					30.91767	-99.78646	America/Chicago	1420
+metkovic		Metković		RS	SE					44.85617	19.54654	Europe/Belgrade	1419
+		Melsen		BE	VLG					50.95622	3.69567	Europe/Brussels	1416
+merida		Mérida		MX	05					16.5675	-93.81722	America/Mexico_City	1412
+		Mehlmeisel		DE	02					49.97421	11.862	Europe/Berlin	1409
+metkow		Mętków		PL	77					50.05251	19.37525	Europe/Warsaw	1409
+megali khora		Megáli Khóra		GR	ESYE23					38.64629	21.37309	Europe/Athens	1408
+		Metzervisse		FR	44					49.31476	6.28277	Europe/Paris	1407
+		Metlakatla		US	AK					55.12905	-131.57698	America/Metlakatla	1405
+		Melrose		NZ	G2					-41.32339	174.78819	Pacific/Auckland	1400
+		Menen		NR	11					-0.54539	166.94871	Pacific/Nauru	1400
+		Medina de las Torres		ES	57					38.33333	-6.4	Europe/Madrid	1398
+meresti		Mereşti		RO	20					46.23333	25.45	Europe/Bucharest	1395
+melapleu		Mélapleu		CI	78					7.54785	-7.65204	Africa/Abidjan	1388
+		Medzibrod		SK	01					48.7943	19.35372	Europe/Bratislava	1388
+		Mehren		DE	08					50.18333	6.88333	Europe/Berlin	1385
+		Metung		AU	07					-37.89154	147.853	Australia/Melbourne	1382
+mery-sur-seine		Méry-sur-Seine		FR	44					48.50937	3.89129	Europe/Paris	1380
+		Merewether Heights		AU	02					-32.94733	151.73565	Australia/Sydney	1377
+		Meistratzheim		FR	44					48.44853	7.5435	Europe/Paris	1376
+		Mechelen		NL	05					50.79583	5.92639	Europe/Amsterdam	1375
+		Meuselbach		DE	15					50.57152	11.09143	Europe/Berlin	1373
+		Mera		RO	13					46.81525	23.45405	Europe/Bucharest	1368
+		Meddersheim		DE	08					49.77636	7.61708	Europe/Berlin	1368
+menesplet		Ménesplet		FR	75					45.01677	0.10733	Europe/Paris	1363
+messarandougou		Méssarandougou		CI	90					8.01863	-4.40221	Africa/Abidjan	1361
+		Meucon		FR	53					47.71785	-2.76619	Europe/Paris	1361
+melin		Mélin		BE	WAL					50.74004	4.82883	Europe/Brussels	1360
+		Melekyne		UA	05					46.95648	37.3933	Europe/Kyiv	1356
+meounes-les-montrieux		Méounes-lès-Montrieux		FR	93					43.28102	5.96986	Europe/Paris	1353
+		Mercy-le-Bas		FR	44					49.38935	5.75599	Europe/Paris	1351
+		Mendon		US	UT					41.70993	-111.97773	America/Denver	1348
+		Meziad		RO	05					46.7409	22.42846	Europe/Bucharest	1342
+		Meadows		AU	05					-35.18021	138.7625	Australia/Adelaide	1342
+		Medraz		AT	07					47.14256	11.34287	Europe/Vienna	1340
+		Medzhybizh		UA	09					49.43658	27.40907	Europe/Kyiv	1339
+		Menahga		US	MN					46.75385	-95.09808	America/Chicago	1339
+		Mescalero		US	NM					33.15759	-105.77415	America/Denver	1338
+merimeri		Mériméri		CI	87					9.30278	-6.37583	Africa/Abidjan	1335
+		Melissa		IT	03					39.30953	17.02968	Europe/Rome	1334
+		Mervans		FR	27					46.79923	5.1843	Europe/Paris	1326
+		Mens		FR	84					44.81557	5.75146	Europe/Paris	1325
+meson nuevo (canada de la magdalena)		Mesón Nuevo (Cañada de la Magdalena)		MX	16					19.81474	-101.16597	America/Mexico_City	1324
+		Melville		US	RI					41.58705	-71.28338	America/New_York	1320
+		Meggett		US	SC					32.71796	-80.23899	America/New_York	1315
+		Mercurey		FR	27					46.84035	4.71743	Europe/Paris	1310
+		Meillonnas		FR	84					46.24367	5.35019	Europe/Paris	1305
+		Mezzanego		IT	08					44.38275	9.37667	Europe/Rome	1303
+		Mellau		AT	08					47.35034	9.88149	Europe/Vienna	1301
+medrzechow		Mędrzechów		PL	77					50.28221	20.94749	Europe/Warsaw	1300
+		Metalist		UA	05					47.82464	38.29201	Europe/Kyiv	1298
+		Messigny-et-Vantoux		FR	27					47.40666	5.01715	Europe/Paris	1298
+mezire		Méziré		FR	27					47.53336	6.92072	Europe/Paris	1296
+		Mezquite de Sotelo		MX	11					21.00824	-101.50309	America/Mexico_City	1295
+		Melara		IT	20					45.06421	11.20117	Europe/Rome	1294
+		Mehmet Akif Ersoy Mahallesi		TR	88					39.94726	44.09309	Europe/Istanbul	1288
+meaulte		Méaulte		FR	32					49.98167	2.66121	Europe/Paris	1287
+		Mezzano Inferiore		IT	05					44.91291	10.45838	Europe/Rome	1285
+		Medford		US	MD					39.27872	-76.54733	America/New_York	1284
+		Mexpan		MX	18					21.03526	-104.4117	America/Mazatlan	1282
+		Meslan		FR	53					47.99452	-3.43234	Europe/Paris	1278
+mery		Méry		FR	84					45.64139	5.9355	Europe/Paris	1276
+		Mezenivka		UA	21					50.63486	35.3134	Europe/Kyiv	1273
+		Mensignac		FR	75					45.22515	0.56054	Europe/Paris	1273
+		Merzalben		DE	08					49.24467	7.73077	Europe/Berlin	1272
+		Mejorada		ES	54					40.00991	-4.88506	Europe/Madrid	1272
+		Medvedevka		UA	11					45.88389	34.55562	Europe/Simferopol	1270
+		Metepec Primero		MX	13					20.14167	-98.43222	America/Mexico_City	1270
+		Metarfa		DZ	TM					28.58437	-0.15039	Africa/Algiers	1262
+		Mesocco		CH	GR					46.3939	9.23333	Europe/Zurich	1262
+		Melcher-Dallas		US	IA					41.225	-93.24132	America/Chicago	1259
+		Merghindeal		RO	33					45.96667	24.73333	Europe/Bucharest	1256
+		Merritt Park		US	NY					41.53848	-73.87238	America/New_York	1256
+		Melbach		DE	05					50.37908	8.80926	Europe/Berlin	1250
+		Medford		US	MN					44.17413	-93.24632	America/Chicago	1249
+		Meneou		CY	03					34.86075	33.59314	Asia/Nicosia	1248
+merisani		Merișani		RO	35					44.11669	25.3998	Europe/Bucharest	1248
+		Mesola		IT	05					44.91831	12.23121	Europe/Rome	1248
+		Mellingen		DE	15					50.94123	11.3964	Europe/Berlin	1234
+mesaria		Mesariá		GR	ESYE42					36.39893	25.44807	Europe/Athens	1233
+		Meliskerke		NL	10					51.51417	3.50972	Europe/Amsterdam	1225
+		Meadview		US	AZ					36.00221	-114.06829	America/Phoenix	1224
+		Meghrashen		AM	07					40.67017	43.95652	Asia/Yerevan	1223
+mesnieres-en-bray		Mesnières-en-Bray		FR	28					49.76172	1.38187	Europe/Paris	1220
+		Meclov		CZ	87					49.50556	12.88082	Europe/Prague	1220
+		Merlischachen		CH	SZ					47.0662	8.4054	Europe/Zurich	1219
+		Menores		MX	11					20.92028	-101.395	America/Mexico_City	1217
+		Megadim		IL	04					32.7265	34.96151	Asia/Jerusalem	1215
+mesto libava		Město Libavá		CZ	84					49.72162	17.52013	Europe/Prague	1213
+meliti		Melíti		GR	ESYE13					40.83434	21.58426	Europe/Athens	1212
+		Merlino		IT	09					45.43337	9.42985	Europe/Rome	1205
+meme		Même		CI	92					7.45094	-3.20794	Africa/Abidjan	1202
+menahemya		Menaẖemya		IL	03					32.66325	35.55512	Asia/Jerusalem	1201
+		Methven		GB	SCT					56.41737	-3.57832	Europe/London	1200
+meaudre		Méaudre		FR	84					45.1302	5.52853	Europe/Paris	1200
+		Meinisberg		CH	BE					47.15965	7.34801	Europe/Zurich	1198
+		Mercatello sul Metauro		IT	10					43.64677	12.33619	Europe/Rome	1198
+		Mellecey		FR	27					46.81084	4.72822	Europe/Paris	1197
+melekoukro		Mélékoukro		CI	94					5.20073	-3.31854	Africa/Abidjan	1195
+		Merxheim		FR	44					47.91128	7.29492	Europe/Paris	1195
+		Mehringen		DE	14					51.72663	11.51264	Europe/Berlin	1194
+		Meyssac		FR	75					45.05547	1.67412	Europe/Paris	1194
+		Mehlbach		DE	08					49.51667	7.71667	Europe/Berlin	1193
+		Mezquite de Luna		MX	11					20.29789	-101.89293	America/Mexico_City	1191
+		Mervychi		UA	15					50.00016	24.02015	Europe/Kyiv	1187
+		Medindie		AU	05					-34.896	138.605	Australia/Adelaide	1187
+		Meensel-Kiezegem		BE	VLG					50.89621	4.92496	Europe/Brussels	1186
+		Methley		GB	ENG					53.72887	-1.40318	Europe/London	1184
+		Messignadi		IT	03					38.29964	15.99642	Europe/Rome	1183
+		Memphis		US	MI					42.89642	-82.76881	America/Detroit	1182
+		Melderslo		NL	05					51.46167	6.08611	Europe/Amsterdam	1175
+		Meeker		US	OK					35.5034	-96.9028	America/Chicago	1172
+		Merii Petchii		RO	43					44.73532	26.30054	Europe/Bucharest	1171
+		Mexico Beach		US	FL					29.94809	-85.41995	America/Chicago	1167
+		Meyerode		BE	WAL					50.32818	6.18776	Europe/Brussels	1164
+		Mertert		LU	GR					49.70261	6.47966	Europe/Luxembourg	1163
+		Meduno		IT	06					46.21518	12.79932	Europe/Rome	1162
+		Mellenbach-Glasbach		DE	15					50.61667	11.1	Europe/Berlin	1159
+mezieres-en-brenne		Mézières-en-Brenne		FR	24					46.81979	1.21123	Europe/Paris	1158
+mechterstaedt		Mechterstädt		DE	15					50.94201	10.5238	Europe/Berlin	1154
+		Mevo Betar		IL	06					31.72177	35.10669	Asia/Jerusalem	1153
+		Meysse		FR	84					44.61028	4.72306	Europe/Paris	1153
+		Mercatale		IT	10					43.78276	12.48478	Europe/Rome	1152
+		Messeix		FR	84					45.61702	2.54157	Europe/Paris	1150
+		Mesa Grande		MX	01					21.80299	-102.72067	America/Mexico_City	1149
+		Mezquital del Oro		MX	32					21.21667	-103.36278	America/Mexico_City	1147
+		Menangle		AU	02					-34.12675	150.73868	Australia/Sydney	1144
+mellilae		Mellilä		FI	02					60.76667	22.95	Europe/Helsinki	1141
+		Meerdorf		DE	06					52.34583	10.31745	Europe/Berlin	1140
+		Meyenheim		FR	44					47.91364	7.3556	Europe/Paris	1136
+		Melano		CH	TI					45.92202	8.98435	Europe/Zurich	1133
+		Messingen		DE	06					52.46618	7.45916	Europe/Berlin	1132
+		Mervent		FR	52					46.52265	-0.75634	Europe/Paris	1131
+		Membach		BE	WAL					50.61908	5.99506	Europe/Brussels	1129
+		Mezzomerico		IT	12					45.61991	8.60616	Europe/Rome	1129
+		Meierskappel		CH	LU					47.1247	8.44274	Europe/Zurich	1128
+		Melchor Ocampo		MX	30					20.34349	-97.53468	America/Mexico_City	1126
+		Medias Aguas		MX	30					17.66767	-95.0284	America/Mexico_City	1123
+		Merselo		NL	05					51.53	5.92778	Europe/Amsterdam	1120
+mecin		Měčín		CZ	87					49.48009	13.40289	Europe/Prague	1120
+		Mesillas		MX	22					20.12914	-100.00715	America/Mexico_City	1120
+		Mettendorf		DE	08					49.94784	6.33003	Europe/Berlin	1119
+merklin		Merklín		CZ	81					50.32808	12.8635	Europe/Prague	1117
+		Merryville		US	LA					30.75437	-93.54045	America/Chicago	1115
+		Meldert		BE	VLG					50.78814	4.83776	Europe/Brussels	1113
+		Meitzendorf		DE	14					52.21308	11.56174	Europe/Berlin	1113
+		Mesquite		US	NM					32.16454	-106.69666	America/Denver	1112
+		Mercedes de Oriente		HN	12					13.91028	-87.77583	America/Tegucigalpa	1111
+		Metzeral		FR	44					48.01217	7.07091	Europe/Paris	1109
+		Mechanicsville		US	IA					41.90446	-91.25461	America/Chicago	1108
+		Menou		CI	98					7.01694	-5.21639	Africa/Abidjan	1104
+metro		Métro		CI	97					8.9338	-7.16382	Africa/Abidjan	1103
+mesa del huracan		Mesa del Huracán		MX	06					29.66762	-108.25098	America/Chihuahua	1102
+mezieres-en-drouais		Mézières-en-Drouais		FR	24					48.72413	1.4244	Europe/Paris	1096
+		Mellinghausen		DE	06					52.70697	8.89704	Europe/Berlin	1090
+		Meridian Station		US	MS					32.55049	-88.61849	America/Chicago	1090
+		Melikgyugh		AM	01					40.66545	44.35358	Asia/Yerevan	1089
+		Meyrueis		FR	76					44.17865	3.42916	Europe/Paris	1084
+		Meningie		AU	05					-35.68637	139.34007	Australia/Adelaide	1083
+mesice		Měšice		CZ	88					50.19799	14.51992	Europe/Prague	1083
+		Menzies		AU	04					-20.71809	139.49717	Australia/Brisbane	1082
+metlac hernandez (metlac primero)		Metlac Hernández (Metlac Primero)		MX	30					18.9775	-97.14306	America/Mexico_City	1082
+		Meilhan		FR	75					43.86436	-0.70587	Europe/Paris	1080
+		Melchor Ocampo		MX	30					19.83972	-97.30667	America/Mexico_City	1079
+		Meursac		FR	75					45.64978	-0.80953	Europe/Paris	1076
+metsaelae		Metsälä		FI	01					60.22298	24.94034	Europe/Helsinki	1075
+		Melville Cove		CA	07					44.6338	-63.61421	America/Halifax	1071
+		Melchow		DE	11					52.77613	13.70647	Europe/Berlin	1069
+menerbes		Ménerbes		FR	93					43.83242	5.20597	Europe/Paris	1062
+mezieres		Mézières		CH	FR					46.67958	6.9263	Europe/Zurich	1060
+		Mehr		IR	10					33.4294	46.4654	Asia/Tehran	1060
+		Mercus-Garrabet		FR	76					42.8779	1.629	Europe/Paris	1056
+		Merkez		TR	93					40.83882	30.94618	Europe/Istanbul	1055
+		Melville		US	LA					30.69297	-91.744	America/Chicago	1050
+mendigorria		Mendigorría		ES	32					42.62822	-1.8345	Europe/Madrid	1044
+		Merino		MX	11					20.4935	-100.88343	America/Mexico_City	1044
+		Meri		RO	30					44.83366	26.30863	Europe/Bucharest	1043
+		Mesekenhagen		DE	12					54.14846	13.31843	Europe/Berlin	1043
+		Melita		CA	03					49.26811	-100.99669	America/Winnipeg	1042
+mecleuves		Mécleuves		FR	44					49.04429	6.27051	Europe/Paris	1040
+merklin		Merklín		CZ	87					49.56043	13.1979	Europe/Prague	1034
+		Mendon		US	VT					43.65198	-72.9278	America/New_York	1033
+merijaervi		Merijärvi		FI	17					64.3	24.45	Europe/Helsinki	1032
+		Meigs		US	GA					31.07241	-84.08907	America/New_York	1030
+mehdiabad		Mehdīābād		IR	28					32.8095	50.99308	Asia/Tehran	1028
+mecholupy		Měcholupy		CZ	89					50.26666	13.53737	Europe/Prague	1026
+		Mefallesim		IL	01					31.50125	34.5637	Asia/Jerusalem	1024
+melissi		Melíssi		GR	ESYE12					40.77406	22.35304	Europe/Athens	1024
+meniko		Méniko		CY	04					35.10945	33.14474	Asia/Nicosia	1023
+		Mesa Verde		US	CA					33.60586	-114.73107	America/Los_Angeles	1023
+		Medanitos		AR	02					-27.52515	-67.5894	America/Argentina/Catamarca	1019
+		Messen		CH	SO					47.09155	7.44528	Europe/Zurich	1018
+		Meredosia		US	IL					39.83116	-90.55957	America/Chicago	1018
+		Metcalfe		US	MS					33.454	-91.00733	America/Chicago	1014
+mehmandar-e sofla		Mehmāndār-e Soflá		IR	33					37.058	46.1231	Asia/Tehran	1008
+		Melchor Ocampo		MX	12					17.35895	-98.44754	America/Mexico_City	1008
+		Medlingen		DE	02					48.57027	10.31608	Europe/Berlin	1007
+melgiew		Mełgiew		PL	75					51.22519	22.78414	Europe/Warsaw	990
+		Medford		US	OK					36.80697	-97.73366	America/Chicago	987
+		Mezzanino		IT	09					45.12489	9.20497	Europe/Rome	985
+		Mezzane di Sotto		IT	20					45.48199	11.12729	Europe/Rome	973
+		Mereni		RO	15					46.07924	26.23597	Europe/Bucharest	970
+meraker		Meråker		NO	21					63.41406	11.74298	Europe/Oslo	961
+melicucca		Melicuccà		IT	03					38.30311	15.88153	Europe/Rome	953
+		Mezzegra		IT	09					45.98168	9.20514	Europe/Rome	952
+		Medea		IT	06					45.91751	13.42444	Europe/Rome	921
+		Melito Irpino		IT	04					41.10312	15.05235	Europe/Rome	915
+		Medernach		LU	DI					49.80955	6.21521	Europe/Luxembourg	907
+		Mercatino Conca		IT	10					43.87016	12.49115	Europe/Rome	902
+		Mehadica		RO	12					45.03333	22.26667	Europe/Bucharest	891
+mendez		Méndez		MX	28					25.11819	-98.58741	America/Monterrey	864
+		Mercenasco		IT	12					45.36002	7.88013	Europe/Rome	862
+		Melizzano		IT	04					41.16181	14.50554	Europe/Rome	843
+		Mello		IT	09					46.1549	9.54734	Europe/Rome	834
+		Mestanza		ES	54					38.57616	-4.07096	Europe/Madrid	801
+		Melbourne		GB	ENG					53.88755	-0.85925	Europe/London	793
+		Mehamn		NO	05					71.04137	27.85133	Europe/Oslo	779
+melida		Mélida		ES	32					42.35869	-1.54888	Europe/Madrid	766
+		Mertzon		US	TX					31.26183	-100.81733	America/Chicago	758
+mel'nichnoye		Mel’nichnoye		UA	11					45.19885	34.42012	Europe/Simferopol	746
+		Mendoza		PA	13					9.01589	-79.84856	America/Panama	729
+		Mezzana		IT	17					46.31671	10.80007	Europe/Rome	723
+mejia		Mejía		PE	04					-17.10176	-71.9057	America/Lima	683
+		Medinaceli		ES	55					41.17224	-2.43476	Europe/Madrid	674
+		Meana di Susa		IT	12					45.12204	7.06471	Europe/Rome	666
+		Mezzana Mortigliengo		IT	12					45.62657	8.18952	Europe/Rome	647
+		Mereto di Tomba		IT	06					46.05128	13.04432	Europe/Rome	642
+		Mezzenile		IT	12					45.29485	7.39561	Europe/Rome	610
+		Mezzana Bigli		IT	09					45.05988	8.84728	Europe/Rome	590
+		Mellach		AT	06					46.93333	15.51667	Europe/Vienna	589
+megalochori		Megalochóri		GR	ESYE31					37.71051	23.34659	Europe/Athens	566
+		Melchor Ocampo		MX	06					28.19351	-108.36759	America/Chihuahua	527
+		Metnitz		AT	02					46.98056	14.21667	Europe/Vienna	515
+		Melgar de Tera		ES	55					41.96618	-6.0139	Europe/Madrid	514
+		Mengellang		PW	09					7.6957	134.63054	Pacific/Palau	488
+mettersdorf am sassbach		Mettersdorf am Saßbach		AT	06					46.80583	15.71111	Europe/Vienna	487
+		Mengabril		ES	57					38.93554	-5.93335	Europe/Madrid	457
+		Megeces		ES	55					41.40828	-4.56166	Europe/Madrid	435
+		Meadville		US	MS					31.47239	-90.89677	America/Chicago	431
+		Mezraa		TR	55					41.19764	35.11684	Europe/Istanbul	428
+		Merkendorf		AT	06					46.85722	15.90389	Europe/Vienna	393
+		Mergo		IT	10					43.4735	13.03509	Europe/Rome	389
+meydancik		Meydancık		TR	08					41.40964	42.2364	Europe/Istanbul	382
+		Meleti		IT	09					45.11967	9.83568	Europe/Rome	380
+		Merso di Sopra		IT	06					46.12389	13.52806	Europe/Rome	380
+		Melia		IT	15					37.90384	15.27499	Europe/Rome	374
+		Meltina		IT	17					46.58744	11.25487	Europe/Rome	365
+		Melgar de Yuso		ES	55					42.25381	-4.25394	Europe/Madrid	345
+		Mesones de Isuela		ES	52					41.55119	-1.53858	Europe/Madrid	334
+		Meggenhofen		AT	04					48.18017	13.79582	Europe/Vienna	313
+		Mejit		MH	310					10.27531	170.86461	Pacific/Majuro	300
+		Metauten		ES	32					42.67714	-2.13015	Europe/Madrid	297
+		Mezalocha		ES	52					41.42581	-1.08276	Europe/Madrid	287
+		Mercato Vecchio		IT	10					43.80421	12.37653	Europe/Rome	285
+		Mecerreyes		ES	55					42.09536	-3.57393	Europe/Madrid	278
+		Melazzo		IT	12					44.64394	8.42495	Europe/Rome	276
+		Melekeok Village		PW	07					7.49567	134.63671	Pacific/Palau	271
+		Melgar de Arriba		ES	55					42.26806	-5.09712	Europe/Madrid	259
+		Mezzana Rabattone		IT	09					45.09488	9.03247	Europe/Rome	255
+		Meiern		IT	17					46.56503	10.7827	Europe/Rome	247
+		Mendatica		IT	08					44.07713	7.80564	Europe/Rome	222
+		Mesas de Ibor		ES	57					39.75587	-5.54637	Europe/Madrid	206
+		Melle		IT	12					44.56197	7.31948	Europe/Rome	203
+		Medrano		ES	27					42.38361	-2.55394	Europe/Madrid	201
+		Metsadzor		AM	01					40.38036	44.04591	Asia/Yerevan	172
+megalo chorio		Megálo Chorió		GR	ESYE42					37.4582	26.97272	Europe/Athens	168
+		Melgar de Abajo		ES	55					42.24344	-5.14216	Europe/Madrid	166
+		Mezzoldo		IT	09					46.01259	9.66555	Europe/Rome	166
+		Medinilla		ES	55					40.43967	-5.61772	Europe/Madrid	161
+		Meneses de Campos		ES	55					41.94142	-4.91927	Europe/Madrid	143
+		Mediis		IT	06					46.40336	12.82341	Europe/Rome	139
+		Meggiano		IT	18					42.75474	12.86379	Europe/Rome	135
+		Medora		US	ND					46.9139	-103.52435	America/Denver	133
+		Mezquita de Jarque		ES	52					40.721	-0.867	Europe/Madrid	118
+		Membrillera		ES	54					40.94807	-2.97969	Europe/Madrid	111
+		Membribe de la Sierra		ES	55					40.69123	-5.80568	Europe/Madrid	109
+		Mediana de Voltoya		ES	55					40.70104	-4.56341	Europe/Madrid	108
+		Medranda		ES	54					40.98333	-2.93719	Europe/Madrid	105
+		Mesegar de Corneja		ES	55					40.50209	-5.30131	Europe/Madrid	95
+		Merana		IT	12					44.51884	8.29824	Europe/Rome	73
+mengamunoz		Mengamuñoz		ES	55					40.50006	-4.99983	Europe/Madrid	67
+		Meugliano		IT	12					45.49026	7.77942	Europe/Rome	61
+		Menconico		IT	09					44.79656	9.27946	Europe/Rome	58
+		Membibre de la Hoz		ES	55					41.44958	-4.09571	Europe/Madrid	57
+		Megina		ES	54					40.63911	-1.87041	Europe/Madrid	54
+		Menarola		IT	09					46.29929	9.36124	Europe/Rome	43
+meladeia		Meládeia		CY	06					34.98816	32.50665	Asia/Nicosia	20
+		Mentone		US	TX					31.70513	-103.59935	America/Chicago	19
+mergasur		Mêrgasur		IQ	11					36.84069	44.30229	Asia/Baghdad	0
+		Mexmur		IQ	11					35.77622	43.57974	Asia/Baghdad	0
+megisti		Megísti		GR	ESYE42					36.14889	29.59361	Europe/Athens	0
+megalo chorio		Megálo Chorió		GR	ESYE42					36.45505	27.34563	Europe/Athens	0
+		Mezitli		TR	32					36.74541	34.52256	Europe/Istanbul	0
+		Meydan		TR	13					38.35585	41.76941	Europe/Istanbul	0
+		Mermer		TR	21					38.11828	40.44874	Europe/Istanbul	0
+		Mercimekkale		TR	49					38.92945	41.50325	Europe/Istanbul	0
+		Meram		TR	71					37.82985	32.46777	Europe/Istanbul	0
+		Melikgazi		TR	38					38.71928	35.45305	Europe/Istanbul	0
+mentese		Menteşe		TR	48					37.11667	28.26667	Europe/Istanbul	0
+mekhel'ta		Mekhel’ta		RU	17					42.79093	46.49418	Europe/Moscow	0
+medvenka		Medvënka		RU	41					51.41698	36.1107	Europe/Moscow	0
+		Medvedivka		UA	01					49.1729	32.3759	Europe/Kyiv	0
+		Medovene		BG	52					43.76667	26.51667	Europe/Sofia	0
+		Mengen		TR	14					40.93877	32.07642	Europe/Istanbul	0
+		Mecidiye		TR	22					40.63889	26.53917	Europe/Istanbul	0
+		Melan		AL	41					41.65417	20.46528	Europe/Tirane	0
+merosina		Merošina		RS	SE					43.28358	21.7204	Europe/Belgrade	0
+medvega		Medveđa		RS	SE					42.84306	21.58333	Europe/Belgrade	0
+mezhgor'ye		Mezhgor’ye		RU	08					54.23968	57.96403	Asia/Yekaterinburg	0
+		Meyerton		ZA	06					-26.55987	28.0195	Africa/Johannesburg	0
+		Meureubo		ID	01					4.14	96.1623	Asia/Jakarta	0
+		Mengsuo		CN	29					22.60199	99.55137	Asia/Shanghai	0
+		Mengmeng		CN	29					23.46502	99.80206	Asia/Shanghai	0
+		Mengdong		CN	29					23.16152	99.20226	Asia/Shanghai	0
+		Mekit		CN	13					38.89697	77.63911	Asia/Shanghai	0
+melun		Meluṅ		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.51402	86.05961	Asia/Kathmandu	0
+	मेघौली	Meghauli	मेघौली	NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.58029	84.2268	Asia/Kathmandu	0
+melamchigau		Melamchi̇̄gāū		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	28.03428	85.53579	Asia/Kathmandu	0
+		Mersam		ID	05					-1.69823	102.9976	Asia/Jakarta	0
+		Merakurak		ID	08					-6.8783	111.9863	Asia/Jakarta	0
+		Mensalong		ID	42					3.75883	116.74532	Asia/Makassar	0
+		Menjalin		ID	11					0.46935	109.33828	Asia/Pontianak	0
+		Mengkalip		ID	13					-2.1488	114.8819	Asia/Pontianak	0
+		Menggala		ID	15					-4.47131	105.25214	Asia/Jakarta	0
+		Menes		ID	33					-6.37553	105.91872	Asia/Jakarta	0
+		Mempawah		ID	11					0.37102	108.97013	Asia/Pontianak	0
+		Meliau		ID	11					-0.12533	110.28962	Asia/Pontianak	0
+		Mega		ID	PD					-0.66392	131.90487	Asia/Jayapura	0
+		Mentarang		ID	42					3.60626	116.16786	Asia/Makassar	0
+		Mengjin		CN	09					34.82646	112.43643	Asia/Shanghai	0
+		Menghai		CN	29					21.95266	100.4353	Asia/Shanghai	0
+		Mengzhou		CN	09					34.90726	112.78488	Asia/Shanghai	0
+		Mengshan		CN	16					24.19558	110.5209	Asia/Shanghai	0
+		Menglie		CN	29					22.55967	101.8679	Asia/Shanghai	0
+		Meixing		CN	32					30.99907	102.36019	Asia/Shanghai	0
+		Meishan		CN	01					31.72913	115.91241	Asia/Shanghai	0
+		Meilin		CN	03					25.87308	115.0108	Asia/Shanghai	0
+		Meijiang		CN	03					26.47583	116.015	Asia/Shanghai	0
+		Meicheng		CN	01					30.63449	116.5798	Asia/Shanghai	0
+		Meral		ID	40					0.99487	103.39365	Asia/Jakarta	0
+		Meixi		CN	08					47.6317	129.13064	Asia/Shanghai	0
+		Meilisi		CN	08					47.30835	123.7447	Asia/Shanghai	0
+		Mellila		MA	06					33.38	-7.14	Africa/Casablanca	0
+		Mere		GB	ENG					53.3321	-2.40935	Europe/London	0
+		Melling		GB	ENG					53.48333	-2.91667	Europe/London	0
+		Meldon		GB	ENG					55.13333	-1.8	Europe/London	0
+		Melque de Cercos		ES	55					41.05166	-4.46944	Europe/Madrid	0
+		Melide		ES	58					42.91382	-8.01496	Europe/Madrid	0
+		Meranges		ES	56					42.44518	1.78777	Europe/Madrid	0
+		Merthyr Mawr		GB	WLS					51.48611	-3.60861	Europe/London	0
+		Melena del Sur		CU	MA					22.78813	-82.15138	America/Havana	0
+		Mera		EC	17					-1.46053	-78.11348	America/Guayaquil	0
+		Membrillal		EC	14					-1.23781	-80.66546	America/Guayaquil	0
+		Mendoza		PE	01					-6.39444	-77.48167	America/Lima	0
+melincue		Melincué		AR	21					-33.66087	-61.45654	America/Argentina/Cordoba	0
+		Menden		ID	07					-7.2467	111.4548	Asia/Jakarta	0
+		Mendexa		ES	59					43.3459	-2.4842	Europe/Madrid	0
+		Meieribyen		NO	13					59.47453	11.16083	Europe/Oslo	0
+		Mebonden		NO	21					63.23034	11.03099	Europe/Oslo	0
+		Merung		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.25304	86.90616	Asia/Kathmandu	0
+		Mempan		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.41053	87.05802	Asia/Kathmandu	0
+		Mehanpur		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.23823	87.19444	Asia/Kathmandu	0
+		Metrang		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.78023	84.65871	Asia/Kathmandu	0
+		Melrukh		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1727	81.3917	Asia/Kathmandu	0
+		Metangkalau		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.69584	84.73171	Asia/Kathmandu	0
+		Meghauli		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.58632	84.22094	Asia/Kathmandu	0
+		Meghauli Airport		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.57823	84.2246	Asia/Kathmandu	0
+		Melgaja		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08715	80.4975	Asia/Kathmandu	0
+		Melganja		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08801	80.50157	Asia/Kathmandu	0
+		Melkhali		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0689	80.5194	Asia/Kathmandu	0
+		Melta		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31056	80.43001	Asia/Kathmandu	0
+		Melkanya		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2863	80.44883	Asia/Kathmandu	0
+		Melkatte		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37292	80.73049	Asia/Kathmandu	0
+		Melkatte		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37772	80.73308	Asia/Kathmandu	0
+		Meltada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.386	80.73735	Asia/Kathmandu	0
+		Melmudagaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3021	80.67128	Asia/Kathmandu	0
+		Melkharka		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18813	80.59506	Asia/Kathmandu	0
+		Melkatne		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21244	81.37183	Asia/Kathmandu	0
+		Meddi		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27384	80.71755	Asia/Kathmandu	0
+		Mel		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22386	80.39248	Asia/Kathmandu	0
+		Melikot		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.91606	81.68463	Asia/Kathmandu	0
+		Melpani		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.83815	81.7984	Asia/Kathmandu	0
+		Mehelpani		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.87026	81.62153	Asia/Kathmandu	0
+		Melikholagaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.69519	81.64538	Asia/Kathmandu	0
+		Meli Goth		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.7717	81.79223	Asia/Kathmandu	0
+		Meltada		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.75953	81.85738	Asia/Kathmandu	0
+		Metalpata		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.82629	81.85406	Asia/Kathmandu	0
+		Metalpata		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.81973	81.85528	Asia/Kathmandu	0
+		Mehaltoli		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.80253	81.85795	Asia/Kathmandu	0
+		Mel pokhari		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.66722	81.73042	Asia/Kathmandu	0
+		Mela		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.82158	81.62207	Asia/Kathmandu	0
+		Meltagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08858	81.47544	Asia/Kathmandu	0
+		Mehal Takura		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.87863	81.65403	Asia/Kathmandu	0
+		Meheli		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.82731	81.83385	Asia/Kathmandu	0
+		Meltola		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.86844	81.84113	Asia/Kathmandu	0
+		Melkhet		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.75173	80.44005	Asia/Kathmandu	0
+		Mellau		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66895	80.4911	Asia/Kathmandu	0
+		Melibisan		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.71829	80.68147	Asia/Kathmandu	0
+		Melpata		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.95289	80.64104	Asia/Kathmandu	0
+		Mele		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.73465	85.21505	Asia/Kathmandu	0
+		Mergang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.15049	85.16176	Asia/Kathmandu	0
+		Melangchung		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.13946	87.30208	Asia/Kathmandu	0
+		Megutar		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.92447	87.31642	Asia/Kathmandu	0
+		Mejung		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.03735	87.38674	Asia/Kathmandu	0
+		Melungthali		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.8433	86.10767	Asia/Kathmandu	0
+		Mekpa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.60607	86.23593	Asia/Kathmandu	0
+		Meldanda		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.68639	86.14378	Asia/Kathmandu	0
+		Methamba		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.77943	86.26439	Asia/Kathmandu	0
+		Meghechaur		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64441	86.11893	Asia/Kathmandu	0
+		Medange		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.6766	86.33372	Asia/Kathmandu	0
+		Mehaisera		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.94427	82.89222	Asia/Kathmandu	0
+		Meltali		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.04943	82.73842	Asia/Kathmandu	0
+		Mengala  Bhanjyang		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.56873	83.26634	Asia/Kathmandu	0
+		Melgada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31506	80.94938	Asia/Kathmandu	0
+		Melgaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08019	81.04998	Asia/Kathmandu	0
+		Melkholagaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06288	80.57912	Asia/Kathmandu	0
+		Mellekh		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34909	80.95024	Asia/Kathmandu	0
+		Meltola		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2729	80.9982	Asia/Kathmandu	0
+		Mellek		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11441	80.76245	Asia/Kathmandu	0
+		Melkhet		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12568	80.60263	Asia/Kathmandu	0
+		Melta		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00036	81.08417	Asia/Kathmandu	0
+		Melta		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00281	81.08694	Asia/Kathmandu	0
+		Meltoli		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.24722	81.03812	Asia/Kathmandu	0
+		Meltoli		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2532	81.03846	Asia/Kathmandu	0
+		Melghatideu		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02801	80.94066	Asia/Kathmandu	0
+		Melkhali		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0591	80.98848	Asia/Kathmandu	0
+		Melchhim		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04721	80.87731	Asia/Kathmandu	0
+		Meddi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21903	80.89282	Asia/Kathmandu	0
+		Meltolo		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23065	81.03992	Asia/Kathmandu	0
+		Melgaira		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25834	81.09405	Asia/Kathmandu	0
+		Mel Lek		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25553	81.28937	Asia/Kathmandu	0
+		Melkhali		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02393	81.02054	Asia/Kathmandu	0
+		Meltoli		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26912	81.29622	Asia/Kathmandu	0
+		Melbisauna		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.0227	84.65658	Asia/Kathmandu	0
+		Meksichet		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.25408	84.92109	Asia/Kathmandu	0
+		Mehele		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.28735	83.46164	Asia/Kathmandu	0
+		Mehel Danda		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.02167	83.289	Asia/Kathmandu	0
+		Mehal Danda		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.99303	83.27104	Asia/Kathmandu	0
+		Mehelgaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.25184	83.11526	Asia/Kathmandu	0
+		Mehelgaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.24819	83.12659	Asia/Kathmandu	0
+		Mehelko pairo		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.24654	83.12208	Asia/Kathmandu	0
+		Mehelgaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.24426	83.12195	Asia/Kathmandu	0
+		Methini Kharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.45295	83.10236	Asia/Kathmandu	0
+		Melchham		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.76967	82.04176	Asia/Kathmandu	0
+		Mekhala Goth		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.75959	82.10673	Asia/Kathmandu	0
+		Melbote		NP	1	Ilam	इलाम	Koshi	कोशी	26.93695	87.92313	Asia/Kathmandu	0
+		Metalung		NP	1	Ilam	इलाम	Koshi	कोशी	26.98271	87.81071	Asia/Kathmandu	0
+		Megbarne		NP	1	Ilam	इलाम	Koshi	कोशी	27.0131	87.99716	Asia/Kathmandu	0
+		Megma		NP	1	Ilam	इलाम	Koshi	कोशी	27.0259	88.08349	Asia/Kathmandu	0
+		Mechigaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.91163	88.13528	Asia/Kathmandu	0
+		Melne		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.76462	82.00146	Asia/Kathmandu	0
+		Melkhali		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.7305	82.08924	Asia/Kathmandu	0
+		Mesu		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.85158	81.9642	Asia/Kathmandu	0
+		Meshu		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.8423	81.9524	Asia/Kathmandu	0
+		Mehalpani		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.97827	82.23966	Asia/Kathmandu	0
+		Melne		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.76494	81.99841	Asia/Kathmandu	0
+		Merka		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.7787	81.98869	Asia/Kathmandu	0
+		Mechidangi		NP	1	Jhapa	झापा	Koshi	कोशी	26.75719	88.1697	Asia/Kathmandu	0
+		Methibari		NP	1	Jhapa	झापा	Koshi	कोशी	26.59225	88.08632	Asia/Kathmandu	0
+		Methibadi		NP	1	Jhapa	झापा	Koshi	कोशी	26.57021	87.921	Asia/Kathmandu	0
+		Melpani		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19001	81.23447	Asia/Kathmandu	0
+		Mejarnichok		NP	1	Jhapa	झापा	Koshi	कोशी	26.52941	88.0484	Asia/Kathmandu	0
+		Mechetol		NP	1	Jhapa	झापा	Koshi	कोशी	26.51797	87.98988	Asia/Kathmandu	0
+		Mechi Bajar		NP	1	Jhapa	झापा	Koshi	कोशी	26.65021	88.15519	Asia/Kathmandu	0
+		Mechegaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.66916	88.12188	Asia/Kathmandu	0
+		Mewakhola Lain		NP	1	Jhapa	झापा	Koshi	कोशी	26.63777	87.85478	Asia/Kathmandu	0
+		Mel Bisauna		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.42056	82.05907	Asia/Kathmandu	0
+		Mere		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.44347	82.03821	Asia/Kathmandu	0
+		Melpani		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.89892	80.85764	Asia/Kathmandu	0
+		Melbas		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94369	80.7058	Asia/Kathmandu	0
+		Mesindanda		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98425	80.60521	Asia/Kathmandu	0
+		meldanda		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.65737	81.24808	Asia/Kathmandu	0
+		Meldanda		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.66199	81.25259	Asia/Kathmandu	0
+		Mehelchini		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.11323	81.82329	Asia/Kathmandu	0
+		Mehelne		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.36108	81.82105	Asia/Kathmandu	0
+		Mehalmudi		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.24856	81.6102	Asia/Kathmandu	0
+		Mehelshera		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.19086	81.90563	Asia/Kathmandu	0
+		Mehaniya		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.53832	83.20589	Asia/Kathmandu	0
+		Metkudi		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.59489	83.19552	Asia/Kathmandu	0
+		Melache		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.40036	83.79237	Asia/Kathmandu	0
+		Methlang		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.23039	83.96389	Asia/Kathmandu	0
+		Medical Collage		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.23824	83.99659	Asia/Kathmandu	0
+		Meprang		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.35343	83.99372	Asia/Kathmandu	0
+		Meprang		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.35551	84.00067	Asia/Kathmandu	0
+		Melsain		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03335	81.25765	Asia/Kathmandu	0
+		Menduba		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.43269	85.7293	Asia/Kathmandu	0
+		Mehele		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.61622	85.79647	Asia/Kathmandu	0
+		Mechchhe		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.46293	85.78662	Asia/Kathmandu	0
+		Medangsu		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.51778	85.57849	Asia/Kathmandu	0
+		Methinkot		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.56872	85.66177	Asia/Kathmandu	0
+		Methinkotbesi		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.56394	85.65358	Asia/Kathmandu	0
+		Mendung		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.61652	85.86276	Asia/Kathmandu	0
+		Mehelbote		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.99925	86.87541	Asia/Kathmandu	0
+		Merla		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.04372	86.82926	Asia/Kathmandu	0
+		Merungkharka		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.39999	86.83958	Asia/Kathmandu	0
+		Methum		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.51279	85.31744	Asia/Kathmandu	0
+		Melacho		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.28054	84.47959	Asia/Kathmandu	0
+		Mejargaun		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.09941	84.48866	Asia/Kathmandu	0
+		Mesrung		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.23569	84.61648	Asia/Kathmandu	0
+		Megharaul		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.87433	85.83493	Asia/Kathmandu	0
+		Megharaul		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.87334	85.84526	Asia/Kathmandu	0
+		Melghat		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36062	80.39881	Asia/Kathmandu	0
+		Meli		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49052	80.78497	Asia/Kathmandu	0
+		Medansi		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.65293	84.88218	Asia/Kathmandu	0
+		Meltar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.53281	85.18551	Asia/Kathmandu	0
+		Melkholagaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.67714	85.08131	Asia/Kathmandu	0
+		Metrang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.68915	85.08954	Asia/Kathmandu	0
+		Megurjung		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.65945	83.96224	Asia/Kathmandu	0
+		Meta		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.65731	84.23647	Asia/Kathmandu	0
+		Melchakhal		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.012	81.31234	Asia/Kathmandu	0
+		Melaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53698	80.48013	Asia/Kathmandu	0
+		Melechok		NP	1	Morang	मोरङ	Koshi	कोशी	26.60904	87.41588	Asia/Kathmandu	0
+		Mechedagi		NP	1	Morang	मोरङ	Koshi	कोशी	26.70241	87.63116	Asia/Kathmandu	0
+		MeharitolNalbari		NP	1	Morang	मोरङ	Koshi	कोशी	26.62375	87.65453	Asia/Kathmandu	0
+		Meharitol		NP	1	Morang	मोरङ	Koshi	कोशी	26.62494	87.63729	Asia/Kathmandu	0
+		Mesokanto Bhanjyang		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.71647	83.82276	Asia/Kathmandu	0
+		Melakharka		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.52581	83.489	Asia/Kathmandu	0
+		Meji		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.69802	84.25789	Asia/Kathmandu	0
+		Mehidanda		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.71861	83.89062	Asia/Kathmandu	0
+		Megode		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93988	85.47231	Asia/Kathmandu	0
+		Mengang		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.01583	85.03966	Asia/Kathmandu	0
+		Melgada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.68173	80.76643	Asia/Kathmandu	0
+		Mehele		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.42873	86.34965	Asia/Kathmandu	0
+		Meldhap		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.86229	83.33237	Asia/Kathmandu	0
+		Meldhara		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85841	83.33857	Asia/Kathmandu	0
+		Melauli		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43143	80.42929	Asia/Kathmandu	0
+		Melen Danda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83193	83.73203	Asia/Kathmandu	0
+		Meldhara		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.86781	83.55102	Asia/Kathmandu	0
+		Megu Chhap		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.9232	83.5885	Asia/Kathmandu	0
+		Mehelbote		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.05532	87.6836	Asia/Kathmandu	0
+		Mewa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.99189	87.53454	Asia/Kathmandu	0
+		Mewa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.97479	87.52397	Asia/Kathmandu	0
+		Mechhebung		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.18891	87.9004	Asia/Kathmandu	0
+		Memeng		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.19341	87.94334	Asia/Kathmandu	0
+		Medibung		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.10665	87.65266	Asia/Kathmandu	0
+		Meksidumba		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.21371	87.77316	Asia/Kathmandu	0
+		Melsipu		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44999	80.28683	Asia/Kathmandu	0
+		Meltada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45532	80.53674	Asia/Kathmandu	0
+		Mel Pokhari		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.1752	83.72178	Asia/Kathmandu	0
+		Meldugra		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53531	80.57314	Asia/Kathmandu	0
+		Melchaura		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43782	80.52871	Asia/Kathmandu	0
+		Menrabang		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.28517	83.00938	Asia/Kathmandu	0
+		Meghre Chhapali		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.49861	86.03086	Asia/Kathmandu	0
+		Megharba		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.45292	85.9907	Asia/Kathmandu	0
+		Mendo		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.19188	85.34183	Asia/Kathmandu	0
+		Mere		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.05558	85.3226	Asia/Kathmandu	0
+		Melta		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45345	80.84315	Asia/Kathmandu	0
+		Mewa		NP	2	Bara	बारा	Madhesh	मधेश	26.96154	85.17333	Asia/Kathmandu	0
+		Meghbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.38547	82.64033	Asia/Kathmandu	0
+		Menekor		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.32418	82.88213	Asia/Kathmandu	0
+		Melsain		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03222	81.24552	Asia/Kathmandu	0
+		Meldhara		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33221	82.76643	Asia/Kathmandu	0
+		Melchaur		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.246	82.56758	Asia/Kathmandu	0
+		Mel Takura		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.20353	82.43231	Asia/Kathmandu	0
+		Mebang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.29492	82.64285	Asia/Kathmandu	0
+		Menekor		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.31669	82.87835	Asia/Kathmandu	0
+		Meltada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41796	80.74833	Asia/Kathmandu	0
+		Meltado		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41758	80.75191	Asia/Kathmandu	0
+		Meldandagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.41374	82.45118	Asia/Kathmandu	0
+		Mebang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.4241	82.44078	Asia/Kathmandu	0
+		Melchaur		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.70374	82.4081	Asia/Kathmandu	0
+		Megha		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.70628	82.31468	Asia/Kathmandu	0
+		Mel		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.94959	82.51636	Asia/Kathmandu	0
+		Melainauli		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.6437	82.22623	Asia/Kathmandu	0
+		Megairi		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.66939	82.54064	Asia/Kathmandu	0
+		Mel Pokhara		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.64935	82.55601	Asia/Kathmandu	0
+		Melchaur		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62604	82.48459	Asia/Kathmandu	0
+		Melchaur		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.63233	82.48977	Asia/Kathmandu	0
+		Mela		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.61579	82.59888	Asia/Kathmandu	0
+		Meghatoli		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.70262	83.31703	Asia/Kathmandu	0
+		Medarwa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.55307	83.34403	Asia/Kathmandu	0
+		Mehathawal		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.53131	83.39435	Asia/Kathmandu	0
+		Mehanawal		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.60696	83.36404	Asia/Kathmandu	0
+		Mehanawal		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.60636	83.36885	Asia/Kathmandu	0
+		Menihawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.47785	83.50568	Asia/Kathmandu	0
+		Meodihawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.48609	83.43981	Asia/Kathmandu	0
+		Melbote		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.43643	82.23579	Asia/Kathmandu	0
+		Melchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.45385	82.22466	Asia/Kathmandu	0
+		Melchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.47333	82.14137	Asia/Kathmandu	0
+		Melta		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.625	80.91264	Asia/Kathmandu	0
+		Melghari		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.38701	82.17295	Asia/Kathmandu	0
+		Melta		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.48737	82.37221	Asia/Kathmandu	0
+		Mel Takura		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.37459	82.10235	Asia/Kathmandu	0
+		Meltakura		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.3803	82.10248	Asia/Kathmandu	0
+		Meli Goth		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.60816	81.36852	Asia/Kathmandu	0
+		Melchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.47907	82.19345	Asia/Kathmandu	0
+		Merekden		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.80506	87.5913	Asia/Kathmandu	0
+		Mehele		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.24039	87.42139	Asia/Kathmandu	0
+		Menchhyayam		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.29526	87.5065	Asia/Kathmandu	0
+		Metkuwa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.47392	87.10586	Asia/Kathmandu	0
+		Meghbari		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.6625	86.61	Asia/Kathmandu	0
+		Mehaditol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.08561	85.54885	Asia/Kathmandu	0
+		Mejarganj		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.04359	85.62225	Asia/Kathmandu	0
+		Mejarganj		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.05034	85.63116	Asia/Kathmandu	0
+		Mechchherang		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.15328	85.66164	Asia/Kathmandu	0
+		Meli		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.65549	80.7837	Asia/Kathmandu	0
+		Meltadi		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43238	81.15001	Asia/Kathmandu	0
+		Melamcheegaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	28.01983	85.52488	Asia/Kathmandu	0
+		Melchaur		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.75668	85.73127	Asia/Kathmandu	0
+		Melkhet		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54549	81.27532	Asia/Kathmandu	0
+		Meldanda		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.68952	85.77029	Asia/Kathmandu	0
+		Melamchi		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.83028	85.57878	Asia/Kathmandu	0
+		Mehele		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.84435	85.5455	Asia/Kathmandu	0
+		Melchaur		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.70444	85.82491	Asia/Kathmandu	0
+		Mel Bisana		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59469	81.30465	Asia/Kathmandu	0
+		Mesida		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.70883	85.86965	Asia/Kathmandu	0
+		Medinipur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.73179	86.43279	Asia/Kathmandu	0
+		Menha		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.58779	86.43088	Asia/Kathmandu	0
+		Meragangdok		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.59142	86.60195	Asia/Kathmandu	0
+		Meski		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.52299	86.37741	Asia/Kathmandu	0
+		Mera		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.52818	86.64685	Asia/Kathmandu	0
+		Merangding		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.45461	86.55359	Asia/Kathmandu	0
+		Mengkhu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.53547	86.77769	Asia/Kathmandu	0
+		Mende		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.82562	86.6874	Asia/Kathmandu	0
+		Mehatatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.58334	87.15261	Asia/Kathmandu	0
+		Mehatatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.56145	87.12923	Asia/Kathmandu	0
+		Melmuda		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56541	81.17112	Asia/Kathmandu	0
+		Mehatatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.46102	87.14743	Asia/Kathmandu	0
+		Merigoldlain		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.81503	87.28952	Asia/Kathmandu	0
+		Melmuda		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52615	81.14248	Asia/Kathmandu	0
+		Mehatatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.61173	87.13377	Asia/Kathmandu	0
+		Mejartol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.63402	87.05133	Asia/Kathmandu	0
+		Melata		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5191	80.84608	Asia/Kathmandu	0
+		Melpani		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.64689	81.61109	Asia/Kathmandu	0
+		Meheli		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.63921	81.72712	Asia/Kathmandu	0
+		Meheli		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.643	81.72726	Asia/Kathmandu	0
+		Meheli		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.64232	81.7177	Asia/Kathmandu	0
+		Meheli		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.63716	81.72648	Asia/Kathmandu	0
+		Meheli		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.6365	81.75079	Asia/Kathmandu	0
+		Meheli		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.62741	81.75424	Asia/Kathmandu	0
+		Mehelkuna Bajar		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.43995	81.861	Asia/Kathmandu	0
+		Melne		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.61072	81.78451	Asia/Kathmandu	0
+		Mehaltar(Chuniyapani)		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.60429	81.6778	Asia/Kathmandu	0
+		Melkandh		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49644	81.40886	Asia/Kathmandu	0
+		Methabhurung		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.01269	83.86689	Asia/Kathmandu	0
+		Melbot		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.11236	83.8148	Asia/Kathmandu	0
+		Medasi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.93626	83.87055	Asia/Kathmandu	0
+		Meldanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.02043	84.36111	Asia/Kathmandu	0
+		Merukholagaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88623	84.45439	Asia/Kathmandu	0
+		Meltola		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3697	81.22769	Asia/Kathmandu	0
+		Melduska Goth		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50674	81.62215	Asia/Kathmandu	0
+		Meldanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03105	84.09057	Asia/Kathmandu	0
+		Meghethumki		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91098	84.30323	Asia/Kathmandu	0
+		Mewaraja		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.32609	87.68287	Asia/Kathmandu	0
+		Meldanda		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.34776	87.68562	Asia/Kathmandu	0
+		Mehele		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.31425	87.61105	Asia/Kathmandu	0
+		Mehele		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.34806	87.87352	Asia/Kathmandu	0
+		Mekha		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.29674	87.71214	Asia/Kathmandu	0
+		Medibung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.35234	87.65289	Asia/Kathmandu	0
+		Melung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37017	87.65616	Asia/Kathmandu	0
+		Medibung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.29751	87.85087	Asia/Kathmandu	0
+		Melbote		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.18641	87.59747	Asia/Kathmandu	0
+		Merbung		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.15537	87.57822	Asia/Kathmandu	0
+		Mekchana		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.15918	87.51374	Asia/Kathmandu	0
+		Mehelbote		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.23145	87.61759	Asia/Kathmandu	0
+		Mehele		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.20126	87.54891	Asia/Kathmandu	0
+		Melbote		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.04948	87.479	Asia/Kathmandu	0
+		Meghadanda		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.11495	87.5024	Asia/Kathmandu	0
+		Meghadanda		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.11655	87.49948	Asia/Kathmandu	0
+		Menduk		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.13331	87.45345	Asia/Kathmandu	0
+		Mekhbari		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.84567	87.14572	Asia/Kathmandu	0
+		Medilwa		NP	2	Bara	बारा	Madhesh	मधेश	27.07961	85.05025	Asia/Kathmandu	0
+		Meraiya		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.27979	81.39066	Asia/Kathmandu	0
+		Mespang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.21346	86.98692	Asia/Kathmandu	0
+		Mehron		TJ	03					39.41691	69.28677	Asia/Dushanbe	0
+		Meiyuan Xincun		CN	04					32.05421	118.79275	Asia/Shanghai	0
+		Menanga		ID	18					-8.436	123.0868	Asia/Makassar	0
+		Methali		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.58145	84.21597	Asia/Kathmandu	0
+		Merdey		ID	39					-1.59033	133.2946	Asia/Jayapura	0
+		Meixian		CN	30					24.28382	116.06953	Asia/Shanghai	0
+		Me		VN	37					20.34697	105.83615	Asia/Bangkok	0
+		Meilu		CN	30					21.43412	110.77555	Asia/Urumqi	0
+		Meukek		ID	01					3.47608	97.06235	Asia/Jakarta	0
+		Mersak		ID	01					3.51416	97.38209	Asia/Jakarta	0
+me linh		Mê Linh		VN	01					21.158	105.739	Asia/Bangkok	0
+		Mechinagar		NP	1	Jhapa	झापा	Koshi	कोशी	26.6492	88.1438	Asia/Kathmandu	0
+metran		Metrāṅ		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.68583	85.08707	Asia/Kathmandu	0
+mengan		Meṅgāṅ		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.01425	85.03432	Asia/Kathmandu	0
+mergan		Mergāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.14877	85.15971	Asia/Kathmandu	0
+medansu		Medaṅsu		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.51584	85.57511	Asia/Kathmandu	0
+merpa		Merpā		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.42835	85.7179	Asia/Kathmandu	0
+		Merkez		TR	17					40.12954	26.42075	Europe/Istanbul	0
+merandin		Merāṅdiṅ		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.45318	86.55093	Asia/Kathmandu	0
+merun		Meruṅ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.25263	86.90286	Asia/Kathmandu	0
+		Mean Chey		KH	22					11.53264	104.93662	Asia/Phnom_Penh	0
+		Me Sang		KH	14					11.32761	105.54605	Asia/Phnom_Penh	0
+mechidagi		Mechi̇̄ḍā̃gi̇̄		NP	1	Jhapa	झापा	Koshi	कोशी	26.75532	88.16518	Asia/Kathmandu	0
+metalun		Metāluṅ		NP	1	Ilam	इलाम	Koshi	कोशी	26.98216	87.8072	Asia/Kathmandu	0
+metran		Metrāṅ		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.77923	84.65545	Asia/Kathmandu	0
+mespan		Mespāṅ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.21305	86.98465	Asia/Kathmandu	0
+metankalau		Metāṅkalau		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.69322	84.72842	Asia/Kathmandu	0
+mejun		Mejuṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.033	87.38444	Asia/Kathmandu	0
+meghadada		Meghāḍā̃ḍā		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.11379	87.4977	Asia/Kathmandu	0
+merbun		Merbuṅ		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.15645	87.57875	Asia/Kathmandu	0
+medibun		Medi̇̄buṅ		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.10426	87.65151	Asia/Kathmandu	0
+mechhebun		Mechhebuṅ		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.18656	87.89532	Asia/Kathmandu	0
+memen		Memeṅ		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.19062	87.93521	Asia/Kathmandu	0
+melanchun		Melāṅchuṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.13742	87.2972	Asia/Kathmandu	0
+mesindada		Mesinḍā̃ḍā		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98304	80.60325	Asia/Kathmandu	0
+meldada		Melḍā̃ḍā		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.65755	81.24939	Asia/Kathmandu	0
+mehaltar		Mehalṭār		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.60307	81.67498	Asia/Kathmandu	0
+melgairi		Melgairi̇̄		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.6681	82.53912	Asia/Kathmandu	0
+meban		Mebāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.42244	82.43948	Asia/Kathmandu	0
+meldadagau		Melḍā̃ḍāgāũ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.41341	82.4528	Asia/Kathmandu	0
+meghban		Meghbāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.38218	82.63783	Asia/Kathmandu	0
+		Meyado		ID	39					-1.90655	133.15245	Asia/Jayapura	0
+mepran		Meprāṅ		NP	4			Gandaki Pradesh	गण्डकी	28.35192	83.99673	Asia/Kathmandu	0
+medibun		Medībuṅ		NP	1			Koshi	कोशी	27.29903	87.84726	Asia/Kathmandu	0
+menkhu		Meṅkhu		NP	1			Koshi	कोशी	27.53466	86.77559	Asia/Kathmandu	0
+meragandok		Merāgāṅdok		NP	1			Koshi	कोशी	27.59394	86.59923	Asia/Kathmandu	0
+		Mendo		NP	6			Karnali Pradesh	कर्णाली	29.43014	83.21641	Asia/Kathmandu	0
+melun		Meluṅ		NP	1			Koshi	कोशी	27.3698	87.65281	Asia/Kathmandu	0
+medibun		Medibuṅ		NP	1			Koshi	कोशी	27.35044	87.64933	Asia/Kathmandu	0
+meldada		Melḍā̃ḍā		NP	1			Koshi	कोशी	27.34621	87.68317	Asia/Kathmandu	0
+meljur goth		Meljur Goṭh		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.56092	81.71477	Asia/Kathmandu	0
+melgau		Melgāũ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.07919	81.0483	Asia/Kathmandu	0
+mehidada		Mehi̇̄ḍā̃ḍā		NP	4			Gandaki Pradesh	गण्डकी	27.71799	83.88893	Asia/Kathmandu	0
+meghai		Meghāi̇̄		NP	5			Lumbini Province	लुम्बिनी	27.43588	83.79132	Asia/Kathmandu	0
+medehar		Meḍehar		NP	5			Lumbini Province	लुम्बिनी	27.51222	83.07792	Asia/Kathmandu	0
+mehalsera		Mehalserā		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.94461	82.89875	Asia/Kathmandu	0
+meban		Mebāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.29481	82.64026	Asia/Kathmandu	0
+melau		Melaũ		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5349	80.47921	Asia/Kathmandu	0
+melkadh		Melkā̃dh		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49449	81.4079	Asia/Kathmandu	0
+mela kharka		Melā Kharka		NP	5			Lumbini Province	लुम्बिनी	28.47009	83.21254	Asia/Kathmandu	0
+meldada		Melḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.02954	84.08771	Asia/Kathmandu	0
+meldada		Melḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01836	84.35966	Asia/Kathmandu	0
+meheli		Meheli̇̄		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01637	80.94177	Asia/Kathmandu	0

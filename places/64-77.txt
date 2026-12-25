@@ -1,0 +1,48 @@
+dwarka		Dwārka		IN	09					22.23944	68.96778	Asia/Kolkata	38873
+		Dwarsloop		ZA	09					-24.79456	31.10277	Africa/Johannesburg	35397
+dwaraka tirumala		Dwāraka Tirumala		IN	02					16.95427	81.25585	Asia/Kolkata	5543
+		Dworp		BE	VLG					50.72983	4.30106	Europe/Brussels	5470
+		Dwight		US	IL					41.09448	-88.42506	America/Chicago	4063
+dwarahat		Dwārāhāt		IN	39					29.77785	79.42731	Asia/Kolkata	2443
+		Dwingeloo		NL	01					52.83417	6.36944	Europe/Amsterdam	2430
+		Dwikozy		PL	84					50.73613	21.78864	Europe/Warsaw	1723
+dwah manday		Dwah Manḏay		AF	37					33.28159	69.58531	Asia/Kabul	0
+		Dwari		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.4196	87.0255	Asia/Kathmandu	0
+		Dwaregaun		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.29987	87.10667	Asia/Kathmandu	0
+		Dwari		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.93952	81.82402	Asia/Kathmandu	0
+		Dwarichakha		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.87706	81.61797	Asia/Kathmandu	0
+		Dwarthok		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.83239	84.79981	Asia/Kathmandu	0
+		Dwarephat		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.78174	84.83005	Asia/Kathmandu	0
+		Dwaga		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.99099	83.47391	Asia/Kathmandu	0
+		Dwari		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.79859	82.23356	Asia/Kathmandu	0
+		Dware		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.98423	82.21651	Asia/Kathmandu	0
+		Dwaredihi		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.65643	85.60283	Asia/Kathmandu	0
+		Dwarima		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.94158	86.8843	Asia/Kathmandu	0
+		Dwan		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4753	80.49804	Asia/Kathmandu	0
+		Dwaredaha		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.67548	83.9513	Asia/Kathmandu	0
+		Dwari		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.70677	83.92307	Asia/Kathmandu	0
+		Dwari		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42733	80.30966	Asia/Kathmandu	0
+		Dware		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.39139	80.32039	Asia/Kathmandu	0
+		Dwari		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.65395	80.63924	Asia/Kathmandu	0
+		Dwarsini		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43098	80.4404	Asia/Kathmandu	0
+		Dwarkholagaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.174	82.8834	Asia/Kathmandu	0
+		Dwar kharka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37574	82.9057	Asia/Kathmandu	0
+		Dwargaunda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.18522	82.48614	Asia/Kathmandu	0
+		Dwarpani		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.24556	82.44428	Asia/Kathmandu	0
+		Dwada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49636	80.90631	Asia/Kathmandu	0
+		Dware		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.59379	82.58684	Asia/Kathmandu	0
+		Dwari		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.36742	82.1555	Asia/Kathmandu	0
+		Dwarikanagar		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.74365	86.40271	Asia/Kathmandu	0
+		Dwari		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5898	81.26848	Asia/Kathmandu	0
+		Dwang Dwange		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.46945	81.85064	Asia/Kathmandu	0
+		Dwari		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54422	80.84686	Asia/Kathmandu	0
+		Dwarkuna		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.13272	83.71916	Asia/Kathmandu	0
+		Dwar Bhanjyang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97922	83.82184	Asia/Kathmandu	0
+		Dwangdwange		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.0856	87.41706	Asia/Kathmandu	0
+		Dware Bhanjyan		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.98859	86.60882	Asia/Kathmandu	0
+		Dware		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14965	81.19988	Asia/Kathmandu	0
+dwandwange		Ḍwāṅḍwāṅge		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.08365	87.41313	Asia/Kathmandu	0
+dwali		Dwāli̇̄		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.68959	80.40505	Asia/Kathmandu	0
+dwari gau		Dwāri̇̄ Gāū̃		NP	5			Lumbini Province	लुम्बिनी	27.78463	83.90711	Asia/Kathmandu	0
+dwalikhet		Dwāli̇̄khet		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12844	80.47461	Asia/Kathmandu	0
+dwa		Dwā̃		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47443	80.49637	Asia/Kathmandu	0

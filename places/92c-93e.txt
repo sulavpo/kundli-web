@@ -1,0 +1,6 @@
+	बाजुरा	Bajura	बाजुरा	NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4576	81.48032	Asia/Kathmandu	0
+	बागलुङ	Baglung	बागलुङ	NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.26728	83.59956	Asia/Kathmandu	0
+	बारा	Bara	बारा	NP	2	Bara	बारा	Madhesh	मधेश	27.03226	85.00264	Asia/Kathmandu	0
+	बाँके	Banke	बाँके	NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.05	81.61667	Asia/Kathmandu	0
+	बागमती	Bagmati Province	बागमती	NP	3			Bagmati Province	बागमती	27.67298	85.43005	Asia/Kathmandu	0
+	बाहुनटार	Bahuntar	बाहुनटार	NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.80872	84.78275	Asia/Kathmandu	0

@@ -1,0 +1,6 @@
+		Gstaad		CH	BE					46.47215	7.28685	Europe/Zurich	9200
+		Gschwend		DE	01					48.93333	9.74436	Europe/Berlin	5092
+		GSFC Complex INA		IN	09					22.37262	73.15473	Asia/Kolkata	2242
+		Gschwandt		AT	04					47.93515	13.84569	Europe/Vienna	1782
+		Gstadt am Chiemsee		DE	02					47.88453	12.41813	Europe/Berlin	1355
+		Gschnitz		AT	07					47.04469	11.35089	Europe/Vienna	434

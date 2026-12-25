@@ -1,0 +1,100 @@
+		Gwangju		KR	18					35.15472	126.91556	Asia/Seoul	1401235
+		Gwalior		IN	35					26.22983	78.17337	Asia/Kolkata	1054420
+		Gwangmyeong		KR	13					37.47722	126.86639	Asia/Seoul	357545
+		Gweru		ZW	02					-19.45	29.81667	Africa/Harare	158200
+		Gwangyang		KR	16					34.9414	127.69569	Asia/Seoul	154266
+		Gwangju		KR	13					37.41	127.25722	Asia/Seoul	81780
+		Gwadar		PK	02					25.12163	62.32541	Asia/Karachi	70852
+		Gwa		MM	01					17.59369	94.57996	Asia/Yangon	66015
+		Gwynn Oak		US	MD					39.33261	-76.69275	America/New_York	47092
+		Gwanda		ZW	07					-20.93622	29.00698	Africa/Harare	26700
+		Gwadabawa		NG	51					13.35819	5.23812	Africa/Lagos	17486
+		Gwarzo		NG	29					11.91597	7.9337	Africa/Lagos	16303
+		Gwaram		NG	39					11.27727	9.88385	Africa/Lagos	15806
+		Gwoza		NG	27					11.08313	13.69595	Africa/Lagos	15176
+		Gwandu		NG	40					12.50204	4.64295	Africa/Lagos	10018
+		Gwasoro		NG	30					9.48733	3.50771	Africa/Lagos	7263
+		Gwio Kura		NG	44					12.67479	11.0669	Africa/Lagos	7091
+		Gwaram		NG	46					10.23295	10.28572	Africa/Lagos	6700
+		Gweta		BW	01					-20.18333	25.23333	Africa/Gaborone	5548
+		Gway Tauk Aing		MM	17					17.2942	96.19146	Asia/Yangon	4814
+		Gwelup		AU	08					-31.87163	115.79484	Australia/Perth	4554
+		Gweedore		IE	U					55.05028	-8.23194	Europe/Dublin	4200
+		Gwandalan		AU	02					-33.13538	151.58285	Australia/Sydney	3192
+		Gwynneville		AU	02					-34.41667	150.8875	Australia/Sydney	3073
+		Gwembe		ZM	07					-16.49755	27.60691	Africa/Lusaka	2052
+		Gwinn		US	MI					46.28106	-87.44097	America/Detroit	1917
+gwekoro		Gwékoro		CI	97					8.25376	-8.02479	Africa/Abidjan	1661
+		Gwana		CI	97					8.21687	-7.25035	Africa/Abidjan	1634
+gwoznica gorna		Gwoźnica Górna		PL	80					49.82791	21.99772	Europe/Warsaw	1480
+		Gwanchon		KR	03					35.67463	127.27065	Asia/Seoul	0
+		Gwiwa		NG	39					12.78169	8.33722	Africa/Lagos	0
+		Gwantu		NG	23					9.22899	8.45807	Africa/Lagos	0
+		Gwagwalada		NG	11					8.94342	7.08165	Africa/Lagos	0
+		Gwalekhet		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.97852	81.4036	Asia/Kathmandu	0
+		Gwanni		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11887	80.53522	Asia/Kathmandu	0
+		Gwanni		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11257	80.53741	Asia/Kathmandu	0
+		Gwadi		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29894	80.46529	Asia/Kathmandu	0
+		Gwanni		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37373	80.50168	Asia/Kathmandu	0
+		Gwanni		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18176	80.49633	Asia/Kathmandu	0
+		Gwanni Jhala		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09891	80.36064	Asia/Kathmandu	0
+		Gwanni		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29778	80.70926	Asia/Kathmandu	0
+		Gwanni		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30281	80.74008	Asia/Kathmandu	0
+		Gwanni		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21627	80.40918	Asia/Kathmandu	0
+		Gwati		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.91888	81.74416	Asia/Kathmandu	0
+		Gwati		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.91625	81.75166	Asia/Kathmandu	0
+		Gwalsim		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.89158	81.50229	Asia/Kathmandu	0
+		Gwalsim		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.97387	81.51823	Asia/Kathmandu	0
+		Gwani		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.71967	80.52249	Asia/Kathmandu	0
+		Gwandi		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.7784	80.7222	Asia/Kathmandu	0
+		Gwan		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07599	80.8003	Asia/Kathmandu	0
+		Gwanni		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14404	80.80977	Asia/Kathmandu	0
+		Gwani		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06226	80.72653	Asia/Kathmandu	0
+		Gwani		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37766	80.98793	Asia/Kathmandu	0
+		Gwani		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38532	81.02351	Asia/Kathmandu	0
+		Gwalichaur		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.98277	83.28994	Asia/Kathmandu	0
+		Gwadi Phant		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.13926	83.30173	Asia/Kathmandu	0
+		Gwaghagaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.00951	83.37558	Asia/Kathmandu	0
+		Gwadi		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.96793	83.43736	Asia/Kathmandu	0
+		Gwalekhor		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.98111	81.79775	Asia/Kathmandu	0
+		Gwaldev		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.98111	81.82001	Asia/Kathmandu	0
+		Gwaladubba		NP	1	Jhapa	झापा	Koshi	कोशी	26.51627	87.72438	Asia/Kathmandu	0
+		Gwaladubba		NP	1	Jhapa	झापा	Koshi	कोशी	26.52281	87.71834	Asia/Kathmandu	0
+		Gwanigadna		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93485	80.87903	Asia/Kathmandu	0
+		Gwasi		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.89128	80.88727	Asia/Kathmandu	0
+		Gwasera		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98389	80.74788	Asia/Kathmandu	0
+		Gwasera		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98435	80.75141	Asia/Kathmandu	0
+		Gwanni		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.99875	80.71312	Asia/Kathmandu	0
+		Gwani		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00272	80.71373	Asia/Kathmandu	0
+		Gwaldaha		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.63349	85.29138	Asia/Kathmandu	0
+		Gwalichaur		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22866	83.24406	Asia/Kathmandu	0
+		Gwarko		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.6666	85.33504	Asia/Kathmandu	0
+		Gwani		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51689	80.52923	Asia/Kathmandu	0
+		Gwani		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58029	80.59109	Asia/Kathmandu	0
+		Gwailigaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.60835	80.5057	Asia/Kathmandu	0
+		Gwarsik		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.53119	83.34014	Asia/Kathmandu	0
+		Gwangling		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.74617	83.70448	Asia/Kathmandu	0
+		Gwani		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47103	80.46705	Asia/Kathmandu	0
+		Gwale		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.27471	86.18494	Asia/Kathmandu	0
+		Gwanpani		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.38171	82.4814	Asia/Kathmandu	0
+		Gwani		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58333	80.44307	Asia/Kathmandu	0
+		Gwalekot		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.438	81.17931	Asia/Kathmandu	0
+		Gwani		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.72431	81.34098	Asia/Kathmandu	0
+		Gwangse		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28892	85.92177	Asia/Kathmandu	0
+		Gwaltar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28111	86.06709	Asia/Kathmandu	0
+		Gwano		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4407	81.01313	Asia/Kathmandu	0
+		Gwani		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55608	81.15746	Asia/Kathmandu	0
+		Gwani		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25079	81.31473	Asia/Kathmandu	0
+		Gwalekada		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.70439	81.54545	Asia/Kathmandu	0
+		Gwaslung		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.89428	84.27777	Asia/Kathmandu	0
+		Gwadi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91612	84.14408	Asia/Kathmandu	0
+		Gwalekot		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22284	81.28286	Asia/Kathmandu	0
+		Gwangtan		KR	13					37.78055	126.85004	Asia/Seoul	0
+		Gwangjeok		KR	13					37.82566	126.98349	Asia/Seoul	0
+		Gwanin		KR	13					38.15921	127.24935	Asia/Seoul	0
+gwaldah		Gwāldah		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.63248	85.2879	Asia/Kathmandu	0
+gwaldubba		Gwālḍubbā		NP	1	Jhapa	झापा	Koshi	कोशी	26.51286	87.72169	Asia/Kathmandu	0
+gwaslun		Gwāsluṅ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.89332	84.27422	Asia/Kathmandu	0
+gwadi		Gwā̃ḍī		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.7764	80.71932	Asia/Kathmandu	0
+gwanlin		Gwaṅliṅ		NP	5			Lumbini Province	लुम्बिनी	27.74619	83.70211	Asia/Kathmandu	0
+gwanikharka		Gwāni̇̄kharka		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48361	81.35799	Asia/Kathmandu	0

@@ -1,0 +1,214 @@
+		Odesa		UA	17					46.48572	30.74383	Europe/Kyiv	907000
+		Odawara		JP	19					35.25556	139.15972	Asia/Tokyo	188856
+		Odense		DK	21					55.39594	10.38831	Europe/Copenhagen	180863
+		Odintsovo		RU	47					55.66977	37.27716	Europe/Moscow	137041
+		Odessa		US	TX					31.84568	-102.36764	America/Chicago	114428
+		Odendaalsrus		ZA	03					-27.87394	26.69072	Africa/Johannesburg	76371
+		Ode		NG	48					7.7899	5.7117	Africa/Lagos	75463
+odate		Ōdate		JP	02					40.27178	140.55756	Asia/Tokyo	69237
+odienne		Odienné		CI	77					9.50511	-7.56433	Africa/Abidjan	54669
+		Odivelas		PT	14					38.79269	-9.1838	Europe/Lisbon	54624
+		Odenton		US	MD					39.084	-76.70025	America/New_York	37132
+		Odorheiu Secuiesc		RO	20					46.3	25.3	Europe/Bucharest	36532
+odacho-oda		Ōdachō-ōda		JP	36					35.19025	132.50846	Asia/Tokyo	34354
+		Oddanchathiram		IN	25					10.48013	77.74977	Asia/Kolkata	30064
+		Od		IN	09					22.62104	73.11725	Asia/Kolkata	23250
+		Oderzo		IT	20					45.78114	12.49442	Europe/Rome	15764
+		Odenthal		DE	07					51.03333	7.11667	Europe/Berlin	15619
+		Odaipatti		IN	25					9.83231	77.44329	Asia/Kolkata	13892
+		Odaiyakulam		IN	25					10.56789	76.91047	Asia/Kolkata	13370
+		Odder		DK	18					55.97313	10.153	Europe/Copenhagen	12454
+odlabari		Odlābāri		IN	28					26.83644	88.62943	Asia/Kolkata	12311
+odzak		Odžak		BA	01					45.02461	18.32107	Europe/Sarajevo	11621
+odugattur		Odugattūr		IN	25					12.76793	78.88304	Asia/Kolkata	8998
+odai		Ōdai		JP	23					34.39579	136.40723	Asia/Tokyo	8847
+odobesti		Odobeşti		RO	40					45.76667	27.05	Europe/Bucharest	8026
+odongk		Ŏdŏngk		KH	05					11.82252	104.74359	Asia/Phnom_Penh	8000
+		Odry		CZ	85					49.66255	17.83084	Europe/Prague	7395
+		Odessa		US	FL					28.1939	-82.59176	America/New_York	7267
+		Odolena Voda		CZ	88					50.23341	14.41078	Europe/Prague	6639
+		Odoyev		RU	76					53.93567	36.68821	Europe/Moscow	6386
+		Odiongan		PH	41					12.40167	121.99194	Asia/Manila	6077
+odobere		Odobéré		SN	15					15.56142	-13.09862	Africa/Dakar	6029
+		Odesskoye		RU	54					54.215	72.9651	Asia/Omsk	6025
+		Odemira		PT	03					37.59798	-8.63972	Europe/Lisbon	5830
+		Odia		CI	87					9.37361	-6.16889	Africa/Abidjan	5614
+		Odijk		NL	09					52.0525	5.23611	Europe/Amsterdam	5480
+		Odagaon		IN	21					20.01625	84.98719	Asia/Kolkata	5401
+odobesti		Odobeşti		RO	16					44.61667	25.56667	Europe/Bucharest	5211
+		Odessa		US	MO					38.99917	-93.95356	America/Chicago	5178
+odai		Odăi		RO	10					44.39272	26.03537	Europe/Bucharest	5001
+odolanow		Odolanów		PL	86					51.57419	17.67434	Europe/Warsaw	4960
+		Odda		NO	46					60.06912	6.54565	Europe/Oslo	4876
+		Odoreu		RO	32					47.8	23.0	Europe/Bucharest	4765
+		Odiong		PH	06					10.2858	123.0526	Asia/Manila	4668
+		Odelzhausen		DE	02					48.30889	11.19889	Europe/Berlin	4275
+		Odzun		AM	06					41.05321	44.61341	Asia/Yerevan	4196
+		Odiongan		PH	10					8.84583	125.16639	Asia/Manila	4151
+		Odenville		US	AL					33.67732	-86.39665	America/Chicago	3695
+		Odos		FR	76					43.19575	0.0574	Europe/Paris	3451
+		Odzi		ZW	01					-18.96167	32.40557	Africa/Harare	3438
+		Odiong		PH	41					12.5931	121.5032	Asia/Manila	3346
+		Odiham		GB	ENG					51.25407	-0.93933	Europe/London	3165
+		Odala		PH	41					13.4776	120.8223	Asia/Manila	3047
+odrzykon		Odrzykoń		PL	80					49.74057	21.74074	Europe/Warsaw	2950
+odena		Òdena		ES	56					41.6	1.65	Europe/Madrid	2910
+		Odiong		PH	06					11.5356	122.4666	Asia/Manila	2873
+odensjoe		Odensjö		SE	08					57.71667	14.16667	Europe/Stockholm	2646
+		Odra		HR	21					45.72979	15.9924	Europe/Zagreb	2630
+		Oderberg		DE	11					52.86571	14.04508	Europe/Berlin	2546
+		Odem		US	TX					27.95057	-97.58222	America/Chicago	2482
+		Odicon		PH	05					13.53	123.0588	Asia/Manila	2439
+		Odradokamyanka		UA	08					46.7857	33.30217	Europe/Kyiv	2285
+		Odell		US	OR					45.62706	-121.54313	America/Los_Angeles	2255
+		Odogui		CI	82					5.62682	-4.20298	Africa/Abidjan	2190
+		Odolo		IT	09					45.6455	10.38309	Europe/Rome	2026
+odrzywol		Odrzywół		PL	78					51.51953	20.55559	Europe/Warsaw	2000
+		Odoorn		NL	01					52.84917	6.85139	Europe/Amsterdam	1835
+		Odernheim		DE	08					49.76511	7.70427	Europe/Berlin	1776
+		Odranci		SI	86					46.58637	16.27966	Europe/Ljubljana	1641
+		Odaia Manolache		RO	18					45.54897	27.99057	Europe/Bucharest	1526
+odranski obrez		Odranski Obrež		HR	21					45.71667	15.93333	Europe/Zagreb	1503
+		Odon		US	IN					38.84283	-86.9914	America/Indiana/Vincennes	1401
+		Odrzechowa		PL	80					49.54459	21.97609	Europe/Warsaw	1400
+odogue		Odogué		CI	82					5.64906	-4.25904	Africa/Abidjan	1394
+		Odiliapeel		NL	06					51.64333	5.70556	Europe/Amsterdam	1390
+		Odensbacken		SE	15					59.16667	15.53333	Europe/Stockholm	1378
+		Oderen		FR	44					47.91036	6.97463	Europe/Paris	1378
+		Odaia Turcului		RO	16					44.69777	25.45082	Europe/Bucharest	1270
+		Odradivka		UA	08					46.37758	34.44588	Europe/Kyiv	1267
+odabasi		Odabaşı		TR	07					37.02634	30.68075	Europe/Istanbul	1080
+odaile		Odăile		RO	11					45.38333	26.55	Europe/Bucharest	1080
+		Odin		US	IL					38.61727	-89.05229	America/Chicago	1040
+		Odeur		BE	WAL					50.70642	5.41578	Europe/Brussels	1039
+odobesti		Odobești		RO	04					46.67608	27.14983	Europe/Bucharest	459
+		Odalengo Piccolo		IT	12					45.07165	8.20603	Europe/Rome	274
+odon		Odón		ES	52					40.88417	-1.56792	Europe/Madrid	257
+		Odalengo Grande		IT	12					45.10922	8.16748	Europe/Rome	45
+		Odrie		AL	45					40.13333	20.16667	Europe/Tirane	0
+		Odongk		KH	04					11.68267	104.69945	Asia/Phnom_Penh	0
+		Odukpani		NG	22					5.13375	8.33814	Africa/Lagos	0
+		Odot		NG	21					4.83095	8.03839	Africa/Lagos	0
+		Odoro Ikpe		NG	21					5.35835	7.75184	Africa/Lagos	0
+		Odogbolu		NG	16					6.84035	3.76285	Africa/Lagos	0
+		Odo-Ere		NG	41					8.25091	5.55122	Africa/Lagos	0
+		Odeda		NG	16					7.2313	3.5246	Africa/Lagos	0
+		Ode-Ekiti		NG	54					7.64813	5.54948	Africa/Lagos	0
+		Ode-Irele		NG	48					6.49418	4.87036	Africa/Lagos	0
+		Odell		GB	ENG					52.20937	-0.5888	Europe/London	0
+odzaci		Odžaci		RS	VO					45.50667	19.26111	Europe/Belgrade	0
+		Oda		JP	36					35.20103	132.49967	Asia/Tokyo	0
+		Odane		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.17319	87.20754	Asia/Kathmandu	0
+		Odane		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.93413	87.02565	Asia/Kathmandu	0
+		Odare		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.41267	87.11479	Asia/Kathmandu	0
+		Odare		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.93512	87.00479	Asia/Kathmandu	0
+		Odare		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.19428	87.00742	Asia/Kathmandu	0
+		Odra		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.58276	84.49725	Asia/Kathmandu	0
+		Odigaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34113	80.4604	Asia/Kathmandu	0
+		Odbada		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.90977	81.51602	Asia/Kathmandu	0
+		Odale		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.14668	82.11257	Asia/Kathmandu	0
+		Odrawatol		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.99836	82.39336	Asia/Kathmandu	0
+		Odigaun		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.69326	80.44947	Asia/Kathmandu	0
+		Odkhet		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.72428	80.79667	Asia/Kathmandu	0
+		Odkhet		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.72965	80.79469	Asia/Kathmandu	0
+		Odare		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77253	84.94194	Asia/Kathmandu	0
+		Odare		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.10092	84.84406	Asia/Kathmandu	0
+		Odare		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75675	85.23166	Asia/Kathmandu	0
+		Odaregaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.03908	84.88538	Asia/Kathmandu	0
+		Odang		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.97924	87.19811	Asia/Kathmandu	0
+		Odarpata		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.05539	82.5106	Asia/Kathmandu	0
+		Odetolo		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20298	81.05948	Asia/Kathmandu	0
+		Odarkhet		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09942	81.30374	Asia/Kathmandu	0
+		Odare		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.15654	84.68844	Asia/Kathmandu	0
+		Odare Kuna		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.63087	81.77864	Asia/Kathmandu	0
+		Odale		NP	1	Ilam	इलाम	Koshi	कोशी	26.83064	87.93662	Asia/Kathmandu	0
+		Odare		NP	1	Ilam	इलाम	Koshi	कोशी	26.9717	88.00316	Asia/Kathmandu	0
+		Odare		NP	1	Ilam	इलाम	Koshi	कोशी	26.97013	87.99458	Asia/Kathmandu	0
+		Odalpata Tusare		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.70644	81.96064	Asia/Kathmandu	0
+		Odarchaur		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.28323	83.59984	Asia/Kathmandu	0
+		Odarechok		NP	1	Jhapa	झापा	Koshi	कोशी	26.53618	87.79766	Asia/Kathmandu	0
+		Odigaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.31117	81.93938	Asia/Kathmandu	0
+		Odam Goth		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.38758	82.00288	Asia/Kathmandu	0
+		Oda		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.08995	81.75667	Asia/Kathmandu	0
+		Odar		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.20748	83.6034	Asia/Kathmandu	0
+		Odali		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.95215	80.12594	Asia/Kathmandu	0
+		Odali Siddhanath		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.95062	80.12149	Asia/Kathmandu	0
+		Odaregate		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.24148	83.93441	Asia/Kathmandu	0
+		Odar		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.29537	83.81135	Asia/Kathmandu	0
+		Odare		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18719	83.93663	Asia/Kathmandu	0
+		Odare		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.70744	85.24064	Asia/Kathmandu	0
+		Odare		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.59876	85.47511	Asia/Kathmandu	0
+		Odale		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.97242	86.86786	Asia/Kathmandu	0
+		Odare		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.17461	86.56172	Asia/Kathmandu	0
+		Odare		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.29128	86.80184	Asia/Kathmandu	0
+		Odare		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.24091	84.3823	Asia/Kathmandu	0
+		Odare		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.17919	84.44272	Asia/Kathmandu	0
+		Odare		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.1836	84.44094	Asia/Kathmandu	0
+		Odali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45859	80.50668	Asia/Kathmandu	0
+		Odare		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.2159	84.45028	Asia/Kathmandu	0
+		Odare		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.52858	84.92344	Asia/Kathmandu	0
+		Odare		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.29566	85.13693	Asia/Kathmandu	0
+		Odare		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.42893	85.2673	Asia/Kathmandu	0
+		Odar		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.53011	84.3497	Asia/Kathmandu	0
+		Odare		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.86269	87.39132	Asia/Kathmandu	0
+		Odare		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.41342	83.51656	Asia/Kathmandu	0
+		Odare Bhanjyang		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93292	85.41458	Asia/Kathmandu	0
+		Odare		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93806	85.41294	Asia/Kathmandu	0
+		Odare		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.82031	85.22168	Asia/Kathmandu	0
+		Odare		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.32938	86.66518	Asia/Kathmandu	0
+		Odare		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.07523	87.7569	Asia/Kathmandu	0
+		Odin		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.13629	87.76403	Asia/Kathmandu	0
+		Odare		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.09683	87.74956	Asia/Kathmandu	0
+		Odare		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.2596	83.79332	Asia/Kathmandu	0
+		Odar		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.32278	84.65485	Asia/Kathmandu	0
+		Odale		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.96196	82.87956	Asia/Kathmandu	0
+		Odrahalnegaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.17232	82.82896	Asia/Kathmandu	0
+		Odarni		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.16684	82.83598	Asia/Kathmandu	0
+		Odare		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.39398	86.05462	Asia/Kathmandu	0
+		Odarne		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37761	82.6217	Asia/Kathmandu	0
+		Odigaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58093	80.45931	Asia/Kathmandu	0
+		Odawaliya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.41486	83.23151	Asia/Kathmandu	0
+		Odale		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.24798	81.97977	Asia/Kathmandu	0
+		Odraha		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.70627	86.95426	Asia/Kathmandu	0
+		Odraha		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.70029	86.95552	Asia/Kathmandu	0
+		Odaltadagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09319	81.49373	Asia/Kathmandu	0
+		Odare		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.11997	86.26887	Asia/Kathmandu	0
+		Odare		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.72932	85.82175	Asia/Kathmandu	0
+		Odarpato		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44697	81.00808	Asia/Kathmandu	0
+		Odale		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.8548	86.50195	Asia/Kathmandu	0
+		Odare		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.43773	86.59383	Asia/Kathmandu	0
+		Odar Chhap		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.9555	83.51059	Asia/Kathmandu	0
+		Odare		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.00671	83.7827	Asia/Kathmandu	0
+		Odare		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.06715	83.79403	Asia/Kathmandu	0
+		Odare		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.1096	83.83947	Asia/Kathmandu	0
+		Odale		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1056	81.36679	Asia/Kathmandu	0
+		Odal		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42872	81.42773	Asia/Kathmandu	0
+		Odar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.19945	83.80059	Asia/Kathmandu	0
+		Odarswanra		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.83587	84.36116	Asia/Kathmandu	0
+		Odare		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.0597	83.94717	Asia/Kathmandu	0
+		Odurma		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.42106	87.62362	Asia/Kathmandu	0
+		Odare		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.35388	87.88173	Asia/Kathmandu	0
+		Odak		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.36639	87.51178	Asia/Kathmandu	0
+		Odare		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.30401	87.6743	Asia/Kathmandu	0
+		Odare		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.28941	87.95276	Asia/Kathmandu	0
+		Odakhop		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.43364	87.61449	Asia/Kathmandu	0
+		Odile		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.3426	87.77138	Asia/Kathmandu	0
+		Odare		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.35378	87.74642	Asia/Kathmandu	0
+		Odare		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.25776	87.64933	Asia/Kathmandu	0
+		Odaregaun		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.12243	86.3972	Asia/Kathmandu	0
+		Odare		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.04414	86.62904	Asia/Kathmandu	0
+		Odale		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.86315	86.49778	Asia/Kathmandu	0
+		Odgaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29786	81.28776	Asia/Kathmandu	0
+		Odreni		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.43886	81.19163	Asia/Kathmandu	0
+		Odari		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22496	81.31725	Asia/Kathmandu	0
+odane		Odāne		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.39264	86.05301	Asia/Kathmandu	0
+odunpazari		Odunpazarı		TR	26					39.76821	30.53538	Europe/Istanbul	0
+		Odumase Krobo		GH	05					6.53333	-0.81667	Africa/Accra	0
+odan		Odāṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.9783	87.19494	Asia/Kathmandu	0
+odigau		Odi̇̄gāũ		NP	6			Karnali Pradesh	कर्णाली	29.30791	81.942	Asia/Kathmandu	0
+odigau		Oḍi̇̄gāū		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.69138	80.44824	Asia/Kathmandu	0
+odkhet		Oḍkhet		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.51376	81.49566	Asia/Kathmandu	0
+odigau		Oḍi̇̄gāũ		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.57973	80.46033	Asia/Kathmandu	0
+odar khaddo		Oḍār Khāḍḍo		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40105	81.4653	Asia/Kathmandu	0
+odgau		Oḍgāũ		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29482	81.28626	Asia/Kathmandu	0
+odigau		Oḍi̇̄gāũ		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33892	80.45968	Asia/Kathmandu	0

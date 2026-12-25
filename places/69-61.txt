@@ -1,0 +1,37 @@
+iasi		Iaşi		RO	23					47.16667	27.6	Europe/Bucharest	378954
+iacu		Iaçu		BR	05					-12.76722	-40.21167	America/Bahia	24607
+		Iapala		MZ	06					-15.025	38.0425	Africa/Maputo	20146
+		Iati		BR	30					-9.04583	-36.84611	America/Recife	17605
+		Ialoveni		MD	78					46.94357	28.78153	Europe/Chisinau	14915
+		Iaciara		BR	29					-14.09583	-46.63167	America/Sao_Paulo	14082
+ialysos		Ialysós		GR	ESYE42					36.41352	28.15516	Europe/Athens	12717
+		Iapu		BR	15					-19.43667	-42.21778	America/Sao_Paulo	12030
+		Ianca		RO	08					45.13333	27.45	Europe/Bucharest	11209
+		Iacanga		BR	27					-21.89	-49.02472	America/Sao_Paulo	10437
+iawar		Iāwar		IN	35					23.00943	76.5007	Asia/Kolkata	8206
+		Iaras		BR	27					-22.87083	-49.16278	America/Sao_Paulo	8010
+		Ialibu		PG	05					-6.28208	143.99354	Pacific/Port_Moresby	6915
+		Iacri		BR	27					-21.85833	-50.68944	America/Sao_Paulo	6131
+		Iargara		MD	65					46.4252	28.42676	Europe/Chisinau	5600
+		Iara		RO	13					46.55	23.51667	Europe/Bucharest	4660
+		Iancu Jianu		RO	29					44.5	24.03333	Europe/Bucharest	4375
+		Ianca		RO	29					43.78333	24.18333	Europe/Bucharest	4347
+		Iana		RO	38					46.38333	27.55	Europe/Bucharest	3936
+		Iacobeni		RO	34					47.43333	25.31667	Europe/Bucharest	3836
+iaslovat		Iaslovăț		RO	34					47.75862	25.97742	Europe/Bucharest	3299
+		Iacobeni		RO	33					46.05	24.71667	Europe/Bucharest	2637
+iasmos		Íasmos		GR	ESYE11					41.12747	25.18573	Europe/Athens	2586
+iablanita		Iablaniţa		RO	12					44.95028	22.31417	Europe/Bucharest	2566
+		Iazu		RO	16					44.71764	25.83119	Europe/Bucharest	2201
+		Iapa		RO	25					47.92513	23.82539	Europe/Bucharest	1600
+		Iazu		RO	22					44.7312	27.42074	Europe/Bucharest	1315
+		Ialmicco		IT	06					45.91333	13.34611	Europe/Rome	1194
+		Iazu Nou		RO	23					47.48272	27.20913	Europe/Bucharest	1190
+		Iazurile		RO	37					45.02162	28.94281	Europe/Bucharest	1125
+ianosda		Ianoșda		RO	05					46.83791	21.80778	Europe/Bucharest	1081
+		Iacobeni		RO	07					47.86115	26.91304	Europe/Bucharest	1073
+iadara		Iadăra		RO	25					47.47927	23.39893	Europe/Bucharest	1058
+		Iahwarpur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.00931	85.62835	Asia/Kathmandu	0
+		Ia Pa		VN	52					13.53361	108.45529	Asia/Ho_Chi_Minh	0
+		Ia Kha		VN	52					13.96242	107.84484	Asia/Ho_Chi_Minh	0
+		Iambala		AO	01					-13.36569	14.503	Africa/Luanda	0

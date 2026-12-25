@@ -1,0 +1,497 @@
+		Wong Tai Sin		HK	KWT					22.35	114.18333	Asia/Hong_Kong	425235
+wonju		Wŏnju		KR	06					37.35139	127.94528	Asia/Seoul	332849
+wonsan		Wŏnsan		KP	09					39.15278	127.44361	Asia/Pyongyang	329207
+		Wollongong		AU	02					-34.424	150.89345	Australia/Sydney	280153
+		Wolverhampton		GB	ENG					52.58547	-2.12296	Europe/London	263700
+		Woodlands		SG	03					1.43801	103.78877	Asia/Singapore	254440
+		Worcester		US	MA					42.26259	-71.80229	America/New_York	206518
+		Wola		PL	78					52.23477	20.96004	Europe/Warsaw	140958
+		Worcester		ZA	11					-33.64651	19.44852	Africa/Johannesburg	127597
+		Wolfsburg		DE	06					52.4236	10.77597	Europe/Berlin	123064
+		Worthing		GB	ENG					50.81795	-0.37538	Europe/London	113866
+		Woking		GB	ENG					51.31903	-0.55893	Europe/London	103900
+		Worcester		GB	ENG					52.18935	-2.22001	Europe/London	101659
+		Wonosobo		ID	07					-7.35889	109.90306	Asia/Jakarta	92990
+		Wonosari		ID	10					-7.96556	110.60361	Asia/Jakarta	87454
+		Worms		DE	08					49.63278	8.35916	Europe/Berlin	81099
+		Woodland Hills		US	CA					34.16834	-118.60592	America/Los_Angeles	70000
+		Woodbury		US	MN					44.92386	-92.95938	America/Chicago	67855
+		Woodland		US	CA					38.67852	-121.7733	America/Los_Angeles	58567
+		Woluwe-Saint-Lambert		BE	BRU					50.84389	4.42912	Europe/Brussels	56584
+wolfenbuettel		Wolfenbüttel		DE	06					52.16442	10.54095	Europe/Berlin	54740
+		Wokha		IN	20					26.09717	94.25817	Asia/Kolkata	54010
+		Woburn		CA	08					43.76657	-79.22773	America/Toronto	53485
+wodzislaw slaski		Wodzisław Śląski		PL	83					50.00377	18.47205	Europe/Warsaw	49521
+		Wolmaransstad		ZA	10					-27.1974	25.98311	Africa/Johannesburg	49366
+		Woerden		NL	09					52.085	4.88333	Europe/Amsterdam	48431
+		Worksop		GB	ENG					53.30182	-1.12404	Europe/London	44733
+		Wong Sawang		TH	40					13.81671	100.51587	Asia/Bangkok	43005
+		Woodside		US	NY					40.74538	-73.90541	America/New_York	41981
+		Woonsocket		US	RI					42.00288	-71.51478	America/New_York	41475
+		Wokingham		GB	ENG					51.4112	-0.83565	Europe/London	41143
+		Woodstock		CA	08					43.13339	-80.7497	America/Toronto	40404
+		Woburn		US	MA					42.47926	-71.15228	America/New_York	39555
+		Wodonga		AU	07					-36.12179	146.88809	Australia/Melbourne	38949
+		Wonopringgo		ID	07					-6.98333	109.61667	Asia/Jakarta	38429
+		Woodlawn		US	MD					39.32288	-76.72803	America/New_York	37879
+wolomin		Wołomin		PL	78					52.34006	21.24207	Europe/Warsaw	36592
+		Woodhaven		US	NY					40.68927	-73.85791	America/New_York	36555
+		Woodridge		US	IL					41.74697	-88.05034	America/Chicago	33370
+		Wobulenzi		UG	C					0.72833	32.51222	Africa/Kampala	31000
+		Woodstock		US	GA					34.10149	-84.51938	America/New_York	29898
+		Wonji		ET	51					8.4541	39.21752	Africa/Addis_Ababa	29200
+		Wongsorejo		ID	08					-7.9908	114.4009	Asia/Jakarta	29193
+		Wood Green		GB	ENG					51.6	-0.11667	Europe/London	28453
+		Wooster		US	OH					40.80517	-81.93646	America/New_York	26749
+		Worabe		ET	55					7.85257	38.18529	Africa/Addis_Ababa	25400
+		Wolfen		DE	14					51.66122	12.26873	Europe/Berlin	25251
+		Woodstock		US	IL					42.31474	-88.4487	America/Chicago	25189
+		Woodburn		US	OR					45.14373	-122.85537	America/Los_Angeles	25173
+		Wolfsberg		AT	02					46.84056	14.84417	Europe/Vienna	25035
+		Woodbridge		US	CA					33.67724	-117.79442	America/Los_Angeles	24966
+		Wollert		AU	07					-37.58333	145.03333	Australia/Melbourne	24407
+		Wofo		CN	33					29.90825	105.78706	Asia/Shanghai	24209
+		Woodlawn		US	IL					41.77948	-87.59949	America/Chicago	24150
+		Wondelgem		BE	VLG					51.08705	3.70909	Europe/Brussels	23546
+		Woodford Green		GB	ENG					51.60938	0.02329	Europe/London	22803
+		Workington		GB	ENG					54.6425	-3.54413	Europe/London	21275
+		Woodrow		US	NY					40.5415	-74.19106	America/New_York	21005
+		Woodlawn		US	VA					38.71678	-77.13276	America/New_York	20804
+		Woodlawn		CA	07					44.67747	-63.52733	America/Halifax	20000
+		Wote		KE	32					-1.78079	37.62882	Africa/Nairobi	19725
+		Woodbridge		US	NJ					40.5576	-74.28459	America/New_York	19265
+		Wollongong city centre		AU	02					-34.4279	150.89268	Australia/Sydney	19108
+		Wo Che		HK	NST					22.39016	114.19217	Asia/Hong_Kong	17572
+woerth am rhein		Wörth am Rhein		DE	08					49.04888	8.25959	Europe/Berlin	17272
+		Wolfratshausen		DE	02					47.91289	11.42166	Europe/Berlin	17191
+		Woodmere		US	NY					40.63205	-73.71263	America/New_York	17121
+		Wolcott		US	CT					41.60232	-72.98677	America/New_York	16639
+		Wong Chuk Hang		HK	HSO					22.23981	114.17001	Asia/Hong_Kong	16316
+		Wolf Trap		US	VA					38.93983	-77.28609	America/New_York	16131
+		Worcester Park		GB	ENG					51.37992	-0.24445	Europe/London	16031
+		Wombwell		GB	ENG					53.52189	-1.39698	Europe/London	15518
+		Wolseley		ZA	11					-33.41403	19.20052	Africa/Johannesburg	14533
+		Worthington		US	OH					40.09312	-83.01796	America/New_York	14498
+		Woodcrest		US	CA					33.88224	-117.35727	America/Los_Angeles	14347
+		Wood Dale		US	IL					41.96336	-87.97896	America/Chicago	13917
+		Wohlen		CH	AG					47.35066	8.27517	Europe/Zurich	13875
+		Woolston		GB	ENG					50.89305	-1.37801	Europe/London	13852
+woergl		Wörgl		AT	07					47.48906	12.06174	Europe/Vienna	13811
+		Woippy		FR	44					49.15111	6.15132	Europe/Paris	13721
+		World's End		GB	ENG					51.65746	-0.10955	Europe/London	13700
+		Wolsztyn		PL	86					52.11552	16.11712	Europe/Warsaw	13689
+		Wombourne		GB	ENG					52.53333	-2.18333	Europe/London	13511
+		Wolfhagen		DE	05					51.32611	9.17015	Europe/Berlin	13266
+		Wormer		NL	07					52.495	4.80556	Europe/Amsterdam	13175
+		Wolvega		NL	02					52.87545	5.99691	Europe/Amsterdam	13090
+		Worthington		US	MN					43.61996	-95.5964	America/Chicago	13090
+		Worthi		IN	16					21.24013	79.64424	Asia/Kolkata	13058
+		Woodward		US	OK					36.43365	-99.39039	America/Chicago	12993
+		Woolton		GB	ENG					53.37401	-2.87	Europe/London	12921
+		Wolgast		DE	12					54.052	13.77105	Europe/Berlin	12664
+		Woodridge		AU	04					-27.63333	153.1	Australia/Brisbane	12579
+		Woodbine Corridor		CA	08					43.67836	-79.31571	America/Toronto	12541
+		Woodhaven		US	MI					42.13893	-83.2416	America/Detroit	12539
+		Woodland Park		US	NJ					40.88982	-74.19487	America/New_York	12518
+		Wolin		PL	87					53.84214	14.61465	Europe/Warsaw	12438
+wolow		Wołów		PL	72					51.33656	16.64429	Europe/Warsaw	12276
+		Woodmere		US	LA					29.85798	-90.08035	America/Chicago	12080
+		Woonona		AU	02					-34.34932	150.91443	Australia/Sydney	11980
+		Wommelgem		BE	VLG					51.20452	4.5225	Europe/Brussels	11917
+		Woodinville		US	WA					47.75427	-122.16346	America/Los_Angeles	11782
+		Woodlands North Coast		SG						1.45102	103.78373	Asia/Singapore	11430
+		Woodcroft		AU	05					-35.10236	138.56292	Australia/Adelaide	11326
+		Woudenberg		NL	09					52.08083	5.41667	Europe/Amsterdam	11305
+		Woods Cross		US	UT					40.87161	-111.89216	America/Denver	11284
+		Woodbridge		GB	ENG					52.09332	1.32042	Europe/London	11200
+		Worb		CH	BE					46.92984	7.56306	Europe/Zurich	11053
+		Wolnzach		DE	02					48.6038	11.62568	Europe/Berlin	10973
+		Woodbury		US	NY					41.36454	-74.10598	America/New_York	10879
+		Wolmirstedt		DE	14					52.24856	11.62945	Europe/Berlin	10860
+		Worth		US	IL					41.68975	-87.79728	America/Chicago	10784
+		Woy Woy		AU	02					-33.48433	151.32471	Australia/Sydney	10668
+		Wood River		US	IL					38.86116	-90.09761	America/Chicago	10294
+		Worringen		DE	07					51.065	6.85936	Europe/Berlin	10193
+		Woodbury		US	NJ					39.83817	-75.15268	America/New_York	10020
+		Woodley Park		US	DC					38.92872	-77.05581	America/New_York	9856
+		Woodbury		US	CT					41.54454	-73.209	America/New_York	9755
+wolfersheim		Wölfersheim		DE	05					50.4	8.81667	Europe/Berlin	9610
+		Woodlyn		US	PA					39.87233	-75.33713	America/New_York	9485
+		Worpswede		DE	06					53.22107	8.92587	Europe/Berlin	9417
+		Woodbridge		US	CT					41.3526	-73.00844	America/New_York	9355
+		Woodfield		US	SC					34.05932	-80.93092	America/New_York	9303
+		Wohlen		CH	BE					46.97118	7.35685	Europe/Zurich	9159
+		Wolbrom		PL	77					50.37957	19.75831	Europe/Warsaw	9146
+		Woodvale		AU	08					-31.78928	115.79676	Australia/Perth	9116
+		Wojkowice		PL	83					50.36509	19.03652	Europe/Warsaw	8927
+		Woodbury		US	NY					40.82565	-73.46762	America/New_York	8907
+		Woodway		US	TX					31.506	-97.20501	America/Chicago	8777
+		Woodbine		CA	01					50.9375	-114.12917	America/Edmonton	8745
+		Woodmoor		US	CO					39.10138	-104.84748	America/Denver	8741
+		Wola		PL	83					50.01745	19.12333	Europe/Warsaw	8508
+		Woodburn		US	VA					38.84745	-77.23605	America/New_York	8480
+		Wolfurt		AT	08					47.46667	9.75	Europe/Vienna	8446
+wonsealy		Wonséaly		CI	76					6.17149	-7.03729	Africa/Abidjan	8381
+		Woodside		CA	07					44.65015	-63.54869	America/Halifax	8348
+		Wollstonecraft		AU	02					-33.8328	151.18981	Australia/Sydney	8329
+		Wood-Ridge		US	NJ					40.84566	-74.08792	America/New_York	8249
+		Woodwards		CA	02					49.14675	-123.15489	America/Vancouver	8055
+		Wolvertem		BE	VLG					50.95172	4.30964	Europe/Brussels	8045
+		Woodside		GB	ENG					51.69443	-0.40171	Europe/London	8000
+		Woodbine-Lumsden		CA	08					43.69214	-79.3097	America/Toronto	7865
+worrstadt		Wörrstadt		DE	08					49.84861	8.12417	Europe/Berlin	7668
+		Woodlake		US	CA					36.41356	-119.09872	America/Los_Angeles	7654
+		Woltersdorf		DE	11					52.45554	13.74986	Europe/Berlin	7581
+		Woodlake		US	VA					37.42106	-77.67931	America/New_York	7319
+		Woodlawn		US	NY					40.89816	-73.86736	America/New_York	7317
+		Wojszyce		PL	72					51.05837	17.04513	Europe/Warsaw	7285
+		Woollahra		AU	02					-33.8878	151.23681	Australia/Sydney	7278
+		Woodland Park		US	CO					38.99388	-105.05693	America/Denver	7222
+		Wora		CI	87					10.08407	-6.32683	Africa/Abidjan	7217
+		Wollerau		CH	SZ					47.19478	8.71903	Europe/Zurich	6883
+		Wollmatingen		DE	01					47.69226	9.14595	Europe/Berlin	6775
+		Woodridge		US	DC					38.93122	-76.97109	America/New_York	6671
+		Wollochet		US	WA					47.26871	-122.58402	America/Los_Angeles	6651
+		Wolli Creek		AU	02					-33.93133	151.15222	Australia/Sydney	6614
+		Woodcroft		AU	02					-33.75637	150.88071	Australia/Sydney	6423
+		Woudhuis		NL	03					52.21323	6.01124	Europe/Amsterdam	6375
+wonge		Wongé		CI	97					8.32675	-6.57449	Africa/Abidjan	6354
+		Woodfin		US	NC					35.63344	-82.58207	America/New_York	6349
+		Woodlawn		US	MD					38.94956	-76.89136	America/New_York	6334
+		Woolloongabba		AU	04					-27.48855	153.03655	Australia/Brisbane	6321
+		Wognum		NL	07					52.68333	5.02222	Europe/Amsterdam	6315
+wolczyn		Wołczyn		PL	79					51.01845	18.04994	Europe/Warsaw	6221
+		Wolfschlugen		DE	01					48.65	9.28333	Europe/Berlin	6108
+		Wolfach		DE	01					48.29319	8.2158	Europe/Berlin	5998
+		Woodcliff Lake		US	NJ					41.02343	-74.06653	America/New_York	5917
+		Woodland		US	WA					45.90456	-122.74399	America/Los_Angeles	5842
+		Woodlands		CA	01					50.94167	-114.10833	America/Edmonton	5830
+		Woodend		AU	07					-37.35469	144.52902	Australia/Melbourne	5709
+		Wotton-under-Edge		GB	ENG					51.63242	-2.34512	Europe/London	5627
+		Worongary		AU	04					-28.05	153.35	Australia/Brisbane	5598
+		Woods Creek		US	WA					47.87871	-121.89846	America/Los_Angeles	5589
+		Woodside		US	CA					37.42994	-122.25386	America/Los_Angeles	5561
+		Woodstock		CA	04					46.15796	-67.58377	America/Moncton	5553
+		Woolgoolga		AU	02					-30.11058	153.20067	Australia/Sydney	5495
+		Woodend		NZ	E9					-43.31667	172.66667	Pacific/Auckland	5430
+		Worland		US	WY					44.0169	-107.95537	America/Denver	5372
+		Worbis		DE	15					51.41997	10.3633	Europe/Berlin	5371
+		Woree		AU	04					-16.95	145.75	Australia/Brisbane	5351
+woelfnitz		Wölfnitz		AT	02					46.66639	14.25806	Europe/Vienna	5316
+		Woodstock		US	VA					38.88178	-78.50584	America/New_York	5248
+		Wormhout		FR	32					50.88129	2.46901	Europe/Paris	5216
+		Woenselse Heide		NL	06					51.48333	5.46667	Europe/Amsterdam	5205
+		Woongarrah		AU	02					-33.24134	151.47563	Australia/Sydney	5147
+		Woburn Sands		GB	ENG					52.01579	-0.64982	Europe/London	5074
+woes		WÖS		AT	04					48.16553	14.03651	Europe/Vienna	5000
+worth am main		Wörth am Main		DE	02					49.7972	9.15389	Europe/Berlin	4983
+		Worrigee		AU	02					-34.9	150.63333	Australia/Sydney	4953
+		Wonthaggi		AU	07					-38.60586	145.59355	Australia/Melbourne	4784
+		Workum		NL	02					52.97969	5.4471	Europe/Amsterdam	4680
+		Woudrichem		NL	06					51.815	5.00139	Europe/Amsterdam	4674
+		Wouw		NL	06					51.52167	4.39028	Europe/Amsterdam	4600
+woerthsee		Wörthsee		DE	02					48.0725	11.20175	Europe/Berlin	4589
+worth		Wörth		DE	02					48.24531	11.90214	Europe/Berlin	4559
+worth an der donau		Wörth an der Donau		DE	02					49.00093	12.40539	Europe/Berlin	4524
+wollstein		Wöllstein		DE	08					49.81667	7.96667	Europe/Berlin	4516
+wozniki		Wożniki		PL	83					50.58934	19.05991	Europe/Warsaw	4488
+		Wootton		GB	ENG					51.1738	1.1794	Europe/London	4467
+		Wohldorf-Ohlstedt		DE	04					53.69282	10.13117	Europe/Berlin	4450
+		Wooburn Green		GB	ENG					51.58776	-0.67935	Europe/London	4400
+		Woody Point		AU	04					-27.25608	153.10427	Australia/Brisbane	4363
+		Wolkenstein		DE	13					50.65552	13.07132	Europe/Berlin	4359
+		Wootton		GB	ENG					52.09525	-0.53494	Europe/London	4344
+		Woodhall Spa		GB	ENG					53.15215	-0.21453	Europe/London	4331
+		Wolverine Lake		US	MI					42.5567	-83.47383	America/Detroit	4312
+		Wolfforth		US	TX					33.50592	-102.00906	America/Chicago	4249
+		Wootton		GB	ENG					50.72847	-1.23536	Europe/London	4231
+		Wolfsbos		NL	01					52.71734	6.49881	Europe/Amsterdam	4215
+		Wojska Polskiego		PL	83					49.81411	19.00671	Europe/Warsaw	4207
+		Wolfville		CA	07					45.08345	-64.36546	America/Halifax	4195
+		Woolloomooloo		AU	02					-33.87042	151.21968	Australia/Sydney	4174
+		Woldegk		DE	12					53.45944	13.58286	Europe/Berlin	4144
+		Woodruff		US	SC					34.73957	-82.03705	America/New_York	4129
+		Wolpertswende		DE	01					47.89471	9.61202	Europe/Berlin	4128
+		Wolkersdorf im Weinviertel		AT	03					48.38333	16.51667	Europe/Vienna	4115
+		Wolf Lake		US	MI					43.25474	-86.10978	America/Detroit	4104
+		Wooburn		GB	ENG					51.57888	-0.693	Europe/London	4100
+		Woodson Terrace		US	MO					38.72505	-90.35845	America/Chicago	4072
+		Woodbridge		US	VA					38.65817	-77.2497	America/New_York	4055
+		Wolhusen		CH	LU					47.05983	8.07389	Europe/Zurich	4050
+		Wolfisheim		FR	44					48.58723	7.66708	Europe/Paris	4035
+		Wonder Lake		US	IL					42.3853	-88.34731	America/Chicago	4026
+		Wood Village		US	OR					45.53429	-122.4187	America/Los_Angeles	4017
+		Woodbridge		US	CA					38.15408	-121.30134	America/Los_Angeles	3984
+		Woodmore		US	MD					38.92122	-76.80303	America/New_York	3936
+wojcieszow		Wojcieszów		PL	72					50.95194	15.92185	Europe/Warsaw	3933
+		Woolooware		AU	02					-34.04583	151.14312	Australia/Sydney	3890
+		Wooloowin		AU	04					-27.42244	153.04204	Australia/Brisbane	3857
+		Woodbourne		US	PA					40.19233	-74.88878	America/New_York	3851
+		Wolfskehlen		DE	05					49.85306	8.49972	Europe/Berlin	3850
+wola zarczycka		Wola Żarczycka		PL	80					50.2912	22.25023	Europe/Warsaw	3793
+woessingen		Wössingen		DE	01					49.01205	8.60754	Europe/Berlin	3781
+		Woumpou		MR	10					15.1308	-12.7253	Africa/Nouakchott	3746
+		Wonga Park		AU	07					-37.73333	145.26667	Australia/Melbourne	3695
+		Wolfenkop		ZA	07					-25.52121	28.99197	Africa/Johannesburg	3660
+		Woodstown		US	NJ					39.6515	-75.32825	America/New_York	3524
+		Woodstock		GB	ENG					51.8485	-1.35132	Europe/London	3521
+		Wojnicz		PL	77					49.958	20.83785	Europe/Warsaw	3509
+woerdern		Wördern		AT	03					48.334	16.21016	Europe/Vienna	3509
+		Wollaston		GB	ENG					52.25794	-0.67038	Europe/London	3491
+		Woodford		AU	04					-26.95291	152.77747	Australia/Brisbane	3477
+		Woustviller		FR	44					49.07636	7.00487	Europe/Paris	3442
+		Wolfegg		DE	01					47.8203	9.79491	Europe/Berlin	3440
+		Woodville South		AU	05					-34.88186	138.53477	Australia/Adelaide	3333
+		Woodlawn		US	OH					39.252	-84.47022	America/New_York	3292
+		Woombye		AU	04					-26.66054	152.96947	Australia/Brisbane	3224
+		Woodroffe		AU	03					-12.50173	130.98016	Australia/Darwin	3214
+		Wormleysburg		US	PA					40.26287	-76.91386	America/New_York	3079
+		Woodville West		AU	05					-34.8864	138.53095	Australia/Adelaide	3071
+		Womon		CI	87					10.13068	-6.37496	Africa/Abidjan	3032
+		Woodbury Heights		US	NJ					39.81706	-75.15518	America/New_York	3010
+		Woodville		US	FL					30.31409	-84.2474	America/New_York	2978
+		Wood-Lynne		US	NJ					39.91734	-75.09629	America/New_York	2978
+		Woodberry		AU	02					-32.79311	151.67687	Australia/Sydney	2964
+		Woolwich		US	ME					43.91869	-69.80116	America/New_York	2922
+		Woodville		AU	05					-34.877	138.54291	Australia/Adelaide	2915
+		Wolframs-Eschenbach		DE	02					49.22675	10.72769	Europe/Berlin	2911
+		Woori Yallock		AU	07					-37.78062	145.53819	Australia/Melbourne	2910
+		Wolfdale		US	PA					40.19285	-80.28784	America/New_York	2888
+		Womelsdorf		US	PA					40.36176	-76.18411	America/New_York	2859
+		Wolf Point		US	MT					48.09057	-105.64056	America/Denver	2850
+		Wolfeboro		US	NH					43.58397	-71.20729	America/New_York	2838
+		Woronora Heights		AU	02					-34.03562	151.02734	Australia/Sydney	2830
+		Woodcote		GB	ENG					52.73333	-2.33333	Europe/London	2775
+		Wollongbar		AU	02					-28.8182	153.39686	Australia/Sydney	2770
+		Woodbury		US	TN					35.82757	-86.07166	America/Chicago	2762
+		Wola Filipowska		PL	77					50.13433	19.58013	Europe/Warsaw	2751
+		Woodbine		AU	02					-34.04589	150.82146	Australia/Sydney	2727
+		Wool		GB	ENG					50.67966	-2.2189	Europe/London	2724
+		Wooroloo		AU	08					-31.8038	116.31311	Australia/Perth	2618
+		Woodhaven Court		CA	04					46.11667	-64.86667	America/Moncton	2608
+		Wondunna		AU	04					-25.31758	152.85912	Australia/Brisbane	2605
+		Woodcroft		CA	01					53.56634	-113.55748	America/Edmonton	2598
+wolborz		Wolbórz		PL	74					51.50196	19.83049	Europe/Warsaw	2594
+woellersdorf		Wöllersdorf		AT	03					47.865	16.17119	Europe/Vienna	2567
+		Wolston		GB	ENG					52.37717	-1.39544	Europe/London	2564
+		Wola Batorska		PL	77					50.05262	20.26617	Europe/Warsaw	2520
+		Woodside		AU	05					-34.95433	138.87901	Australia/Adelaide	2508
+		Wolsingham		GB	ENG					54.73085	-1.88319	Europe/London	2503
+		Woodbine		US	NJ					39.24178	-74.81517	America/New_York	2482
+		Woodville		US	TX					30.7752	-94.41548	America/Chicago	2478
+		Woodside		US	PA					40.232	-74.86	America/New_York	2425
+		Woodville North		AU	05					-34.872	138.54309	Australia/Adelaide	2422
+		Wolfhausen		CH	ZH					47.25619	8.7991	Europe/Zurich	2402
+worth an der isar		Wörth an der Isar		DE	02					48.623	12.33944	Europe/Berlin	2400
+		Woodville Gardens		AU	05					-34.86788	138.54798	Australia/Adelaide	2399
+		Wommels		NL	02					53.10883	5.58749	Europe/Amsterdam	2395
+		Wolfern		AT	04					48.08278	14.37201	Europe/Vienna	2374
+		Woodsfield		US	OH					39.76257	-81.11538	America/New_York	2348
+		Woodlawn		US	VA					36.72235	-80.82285	America/New_York	2343
+		Wolfersdorf		DE	02					48.47937	11.70949	Europe/Berlin	2327
+		Worofla		CI	97					8.27335	-6.90555	Africa/Abidjan	2321
+		Woodside East		US	DE					39.06756	-75.53748	America/New_York	2316
+		Wola Radziszowska		PL	77					49.90558	19.78827	Europe/Warsaw	2300
+		Woodlands		ZA	05					-34.00208	24.17132	Africa/Johannesburg	2254
+		Wohltorf		DE	10					53.51739	10.29108	Europe/Berlin	2249
+		Wofford Heights		US	CA					35.7069	-118.4562	America/Los_Angeles	2200
+		Woronora		AU	02					-34.02436	151.03862	Australia/Sydney	2139
+		Woolavington		GB	ENG					51.16493	-2.93814	Europe/London	2115
+		Wola Krzysztoporska		PL	74					51.34418	19.5809	Europe/Warsaw	2100
+		Woodstock		US	NY					42.04092	-74.1182	America/New_York	2088
+		Woodville		US	OH					41.45144	-83.36576	America/New_York	2083
+		Wolfenschiessen		CH	NW					46.90322	8.39423	Europe/Zurich	2080
+		Wolfwil		CH	SO					47.26871	7.79652	Europe/Zurich	2079
+		Wortegem		BE	VLG					50.85357	3.51	Europe/Brussels	2070
+		Wolfstein		DE	08					49.58411	7.60496	Europe/Berlin	2060
+		Woodland Beach		US	MI					41.94005	-83.31326	America/Detroit	2049
+		Worben		CH	BE					47.10279	7.29518	Europe/Zurich	2042
+		Wolpertshausen		DE	01					49.1675	9.84472	Europe/Berlin	2037
+		Wolfsbach		AT	03					48.07893	14.67029	Europe/Vienna	2011
+wohyn		Wohyń		PL	75					51.75642	22.78582	Europe/Warsaw	2000
+		Wooler		GB	ENG					55.54755	-2.01186	Europe/London	1983
+		Woodridge		NZ	G2					-41.21692	174.83072	Pacific/Auckland	1980
+		Wondai		AU	04					-26.3177	151.87242	Australia/Brisbane	1963
+		Wonfurt		DE	02					50.01667	10.46667	Europe/Berlin	1955
+		Woorim		AU	04					-27.06931	153.20427	Australia/Brisbane	1937
+		Woodford		AU	02					-33.73333	150.48333	Australia/Sydney	1884
+		Wolfertschwenden		DE	02					47.8935	10.26715	Europe/Berlin	1852
+		Woburn		NZ	G2					-41.21827	174.90019	Pacific/Auckland	1850
+		Woerth		FR	44					48.93953	7.74279	Europe/Paris	1833
+		Wortel		BE	VLG					51.39827	4.7946	Europe/Brussels	1832
+		Woringen		DE	02					47.91667	10.2	Europe/Berlin	1812
+wolka niedzwiedzka		Wólka Niedźwiedzka		PL	80					50.24226	22.18826	Europe/Warsaw	1800
+		Wommersom		BE	VLG					50.81266	5.01771	Europe/Brussels	1791
+		Woodlawn Beach		US	FL					30.38825	-86.9908	America/Chicago	1785
+		Wormley		GB	ENG					51.13622	-0.64673	Europe/London	1770
+wolpinghausen		Wölpinghausen		DE	06					52.41995	9.23089	Europe/Berlin	1754
+		Woolpit		GB	ENG					52.22454	0.88826	Europe/London	1753
+		Woodsetts		GB	ENG					53.34804	-1.17204	Europe/London	1746
+		Woodville		US	CA					36.09356	-119.199	America/Los_Angeles	1740
+		Woodville Park		AU	05					-34.88696	138.54648	Australia/Adelaide	1728
+		Wolfsgraben		AT	03					48.1587	16.12098	Europe/Vienna	1700
+		Wongaling Beach		AU	04					-17.91327	146.09611	Australia/Brisbane	1691
+woerlitz		Wörlitz		DE	14					51.84172	12.42116	Europe/Berlin	1681
+		Woodville		NZ	F3					-40.33719	175.86678	Pacific/Auckland	1680
+		Woolde		NL	15					52.2721	6.75891	Europe/Amsterdam	1670
+woelfis		Wölfis		DE	15					50.80825	10.77905	Europe/Berlin	1662
+		Wolcott		US	NY					43.22062	-76.81496	America/New_York	1645
+		Worthington		US	KY					38.31562	-85.56163	America/Kentucky/Louisville	1643
+		Wola Uhruska		PL	75					51.32139	23.62627	Europe/Warsaw	1639
+		Wood Street Village		GB	ENG					51.25098	-0.63695	Europe/London	1619
+		Woodburn		US	IN					41.12533	-84.8533	America/Indiana/Indianapolis	1611
+		Woodbury		GB	ENG					50.67664	-3.4016	Europe/London	1605
+wola debinska		Wola Dębińska		PL	77					49.98214	20.68777	Europe/Warsaw	1602
+wojslawice		Wojsławice		PL	75					50.91916	23.54602	Europe/Warsaw	1600
+		Wolphaartsdijk		NL	10					51.53167	3.81944	Europe/Amsterdam	1595
+		Worthington		US	KY					38.54841	-82.72433	America/New_York	1577
+		Woincourt		FR	32					50.0663	1.53676	Europe/Paris	1565
+		Wonthella		AU	08					-28.76689	114.63338	Australia/Perth	1561
+		Woodstock		US	AL					33.20678	-87.15	America/Chicago	1547
+		Wolmirsleben		DE	14					51.95	11.48333	Europe/Berlin	1544
+		Woodcreek		US	TX					30.02827	-98.11112	America/Chicago	1528
+		Woodpark		AU	02					-33.84137	150.96055	Australia/Sydney	1515
+		Wolfsegg		DE	02					49.10731	11.9781	Europe/Berlin	1506
+		Wolfheze		NL	03					52.00333	5.79028	Europe/Amsterdam	1505
+		Woodmont		US	CT					41.22815	-72.99149	America/New_York	1505
+		Woodward		US	IA					41.85693	-93.9219	America/Chicago	1503
+		Woldingham		GB	ENG					51.28527	-0.03372	Europe/London	1502
+wolka podlesna		Wólka Podleśna		PL	80					50.11785	22.11213	Europe/Warsaw	1500
+wolka pelkinska		Wólka Pełkińska		PL	80					50.09553	22.62342	Europe/Warsaw	1500
+		Worthington Hills		US	KY					38.30896	-85.5269	America/Kentucky/Louisville	1496
+		Woodsboro		US	TX					28.23834	-97.31999	America/Chicago	1483
+		Woodland Hills		US	UT					40.01532	-111.64868	America/Denver	1482
+		Wonck		BE	WAL					50.76687	5.6362	Europe/Brussels	1468
+		Woodford		GB	ENG					52.38231	-0.58099	Europe/London	1461
+		Woodgate		AU	04					-25.1083	152.56254	Australia/Brisbane	1454
+wolka tanewska		Wólka Tanewska		PL	80					50.50005	22.26113	Europe/Warsaw	1453
+wort		Wört		DE	01					49.03047	10.27239	Europe/Berlin	1444
+		Wolfau		AT	01					47.25	16.1	Europe/Vienna	1436
+		Worthington		US	IN					39.12504	-86.97945	America/Indiana/Indianapolis	1428
+		Wolder		NL	05					50.834	5.653	Europe/Amsterdam	1425
+		Woodbine		US	IA					41.73832	-95.70278	America/Chicago	1422
+		Wolfe City		US	TX					33.37067	-96.06886	America/Chicago	1416
+		Woudsend		NL	02					52.94357	5.62843	Europe/Amsterdam	1414
+wola rebkowska		Wola Rębkowska		PL	78					51.90181	21.55818	Europe/Warsaw	1400
+		Wodoro		CI	87					9.63079	-5.75742	Africa/Abidjan	1394
+		Woodbranch		US	TX					30.18105	-95.18882	America/Chicago	1377
+		Wodecq		BE	WAL					50.71805	3.74649	Europe/Brussels	1376
+		Wood River		US	NE					40.82057	-98.60007	America/Chicago	1367
+		Woodway		US	WA					47.79621	-122.38291	America/Los_Angeles	1364
+		Woodstock		US	ME					44.37494	-70.60849	America/New_York	1352
+		Woodacre		US	CA					38.0127	-122.64526	America/Los_Angeles	1348
+		Woensdrecht		NL	06					51.42897	4.30355	Europe/Amsterdam	1340
+		Woodville		US	WI					44.95302	-92.2913	America/Chicago	1339
+		Wolf Creek		US	UT					41.33327	-111.82716	America/Denver	1336
+wohrden		Wöhrden		DE	10					54.16643	8.99466	Europe/Berlin	1335
+wolowice		Wołowice		PL	77					49.98876	19.7263	Europe/Warsaw	1334
+		Woxall		US	PA					40.31066	-75.44879	America/New_York	1318
+		Woesten		BE	VLG					50.89971	2.78959	Europe/Brussels	1303
+		Wola Jachowa		PL	84					50.84524	20.85814	Europe/Warsaw	1300
+		Woodbury Center		US	CT					41.54453	-73.20476	America/New_York	1294
+		Wolferode		DE	14					51.5065	11.51299	Europe/Berlin	1292
+		Woodbine		US	GA					30.96396	-81.72416	America/New_York	1285
+		Woumen		BE	VLG					51.00145	2.86965	Europe/Brussels	1284
+		Woorree		AU	08					-28.76677	114.65806	Australia/Perth	1282
+		Woodend		AU	04					-27.60554	152.75307	Australia/Brisbane	1279
+		Woodland Heights		US	PA					41.40978	-79.71172	America/New_York	1261
+		Wouldham		GB	ENG					51.34986	0.45816	Europe/London	1253
+		Wongawallan		AU	04					-27.87553	153.22865	Australia/Brisbane	1250
+		Wollbach		DE	02					50.36667	10.23333	Europe/Berlin	1242
+		Worosantyakaha		CI	87					9.70657	-5.08761	Africa/Abidjan	1239
+		Wolfhurst		US	OH					40.06924	-80.7837	America/New_York	1239
+		Wooldrik		NL	15					52.21667	6.91667	Europe/Amsterdam	1225
+		Wonsees		DE	02					49.97614	11.30047	Europe/Berlin	1219
+wozniki		Woźniki		PL	77					49.93774	19.49078	Europe/Warsaw	1213
+		Woodstock		US	NH					43.97757	-71.68508	America/New_York	1213
+		Woodsboro		US	MD					39.53316	-77.31471	America/New_York	1196
+		Wolkramshausen		DE	15					51.42185	10.73815	Europe/Berlin	1180
+		Wola Zabierzowska		PL	77					50.07257	20.33217	Europe/Warsaw	1177
+		Wogninkro		CI	94					5.35553	-3.45451	Africa/Abidjan	1175
+		Wolvercote		GB	ENG					51.78406	-1.29338	Europe/London	1154
+		Woodbridge		AU	08					-31.88695	115.99196	Australia/Perth	1153
+		Woodrising		AU	02					-32.98595	151.60657	Australia/Sydney	1135
+		Woodsville		US	NH					44.15229	-72.03731	America/New_York	1126
+		Wola Sernicka		PL	75					51.44978	22.68351	Europe/Warsaw	1118
+		Wolferstadt		DE	02					48.90352	10.78129	Europe/Berlin	1113
+		Worcester		US	NY					42.59146	-74.75043	America/New_York	1113
+		Wolsdorf		DE	06					52.19098	10.93878	Europe/Berlin	1108
+wojcieszkow		Wojcieszków		PL	75					51.76922	22.31589	Europe/Warsaw	1100
+wodzislaw		Wodzisław		PL	84					50.52047	20.1915	Europe/Warsaw	1100
+		Wolken		DE	08					50.33333	7.46667	Europe/Berlin	1093
+		Woodworth		US	LA					31.14658	-92.49736	America/Chicago	1084
+		Woodchurch		GB	ENG					51.07605	0.77346	Europe/London	1074
+		Wombolo		CI	87					9.37156	-5.96758	Africa/Abidjan	1069
+		Woodford Hill		DM	02					15.58093	-61.33149	America/Dominica	1063
+		Woubrugge		NL	11					52.17	4.63611	Europe/Amsterdam	1060
+		Wolkrange		BE	WAL					49.62882	5.79877	Europe/Brussels	1060
+		Woodlands Park		NZ	E7					-36.9482	174.62019	Pacific/Auckland	1056
+		Wohnbach		DE	05					50.42864	8.82923	Europe/Berlin	1050
+		Woodhaven		CA	03					49.87444	-97.27241	America/Winnipeg	1035
+		Woltersdorf		DE	06					52.95448	11.21908	Europe/Berlin	1033
+		Wolfsthal		AT	03					48.13333	17.0	Europe/Vienna	1032
+		Worden		US	IL					38.93144	-89.83899	America/Chicago	1028
+		Wortham		US	TX					31.78794	-96.46248	America/Chicago	1028
+		Wolcottville		US	IN					41.52588	-85.36665	America/Indiana/Indianapolis	1015
+		Wolfgantzen		FR	44					48.02805	7.5004	Europe/Paris	1012
+		Wolfsegg am Hausruck		AT	04					48.10669	13.67274	Europe/Vienna	995
+		Woodville		US	MS					31.10462	-91.29956	America/Chicago	995
+		Woburn		GB	ENG					51.98865	-0.61903	Europe/London	933
+wojciechow		Wojciechów		PL	75					51.23543	22.24551	Europe/Warsaw	920
+woelflinswil		Wölflinswil		CH	AG					47.4607	7.99835	Europe/Zurich	910
+		Wotje		MH	430					9.45429	170.23674	Pacific/Majuro	880
+		Woodstock		US	VT					43.62424	-72.51843	America/New_York	871
+		Wormeldange		LU	GR					49.61114	6.40546	Europe/Luxembourg	786
+woerschach		Wörschach		AT	06					47.55	14.15	Europe/Vienna	717
+wolanow		Wolanów		PL	78					51.3803	20.97702	Europe/Warsaw	701
+wojaszowka		Wojaszówka		PL	80					49.77777	21.67079	Europe/Warsaw	700
+		Woonsocket		US	SD					44.0536	-98.27564	America/Chicago	659
+		Wodynie		PL	78					52.0404	21.95575	Europe/Warsaw	630
+		Worton		GB	ENG					51.31611	-2.04111	Europe/London	624
+		Wolfsberg im Schwarzautal		AT	06					46.84389	15.65889	Europe/Vienna	551
+		Worlaby		GB	ENG					53.6113	-0.46685	Europe/London	547
+		Wolfpassing		AT	03					48.07785	15.06453	Europe/Vienna	493
+woerterberg		Wörterberg		AT	01					47.21667	16.1	Europe/Vienna	488
+		Wootton		GB	ENG					53.63021	-0.35328	Europe/London	475
+woerth an der lafnitz		Wörth an der Lafnitz		AT	06					47.21368	16.08081	Europe/Vienna	381
+		Woolley		GB	ENG					53.61339	-1.51457	Europe/London	365
+		Wold Newton		GB	ENG					54.1428	-0.39993	Europe/London	337
+		Wojciechowice		PL	84					50.84226	21.58942	Europe/Warsaw	324
+		Woodborough		GB	ENG					51.33852	-1.83976	Europe/London	292
+		Wodzierady		PL	74					51.71826	19.15123	Europe/Warsaw	239
+		Wotho		MH	420					10.16575	166.01022	Pacific/Majuro	160
+		Wotu		ID	38					-2.5906	120.804	Asia/Makassar	0
+		Wori		ID	31					1.59714	124.85246	Asia/Makassar	0
+		Wonorejo		ID	38					-2.4937	120.8126	Asia/Makassar	0
+		Wonogiri		ID	07					-7.81444	110.92056	Asia/Jakarta	0
+		Wolowaru		ID	18					-8.7835	121.886	Asia/Makassar	0
+		Wortley		GB	ENG					53.48333	-1.53333	Europe/London	0
+		Woolwich		GB	ENG					51.491	0.0648	Europe/London	0
+		Woodley		GB	ENG					51.45	-0.88333	Europe/London	0
+		Woodford		GB	ENG					51.11667	-1.83333	Europe/London	0
+		Wold Newton		GB	ENG					53.45	-0.13333	Europe/London	0
+		Wonotirto		ID	08					-8.2245	112.154	Asia/Jakarta	0
+		Wolowona		ID	18					-8.8322	121.6765	Asia/Makassar	0
+		wokhate		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.81021	81.51638	Asia/Kathmandu	0
+		Wodaretol		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.0684	87.36306	Asia/Kathmandu	0
+		Wosimpa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.72325	86.05319	Asia/Kathmandu	0
+		Wollakanda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26521	80.84367	Asia/Kathmandu	0
+		Wodare		NP	1	Ilam	इलाम	Koshi	कोशी	26.7773	88.02596	Asia/Kathmandu	0
+		Wolampa		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.97815	86.77859	Asia/Kathmandu	0
+		Woklung		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.97446	86.93606	Asia/Kathmandu	0
+		Woksitar		NP	1	Morang	मोरङ	Koshi	कोशी	26.79101	87.3604	Asia/Kathmandu	0
+		Woksitar		NP	1	Morang	मोरङ	Koshi	कोशी	26.77241	87.3312	Asia/Kathmandu	0
+		Wonthak		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.1314	87.68766	Asia/Kathmandu	0
+		Worghat		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.44494	82.05826	Asia/Kathmandu	0
+		Worgaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.38552	82.11077	Asia/Kathmandu	0
+		Wodare		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.27151	87.41502	Asia/Kathmandu	0
+		Woringa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.36241	87.40159	Asia/Kathmandu	0
+		Woima		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.81686	87.34396	Asia/Kathmandu	0
+		Wodaltalgaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.66785	81.51813	Asia/Kathmandu	0
+		Woiya		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.15238	83.80978	Asia/Kathmandu	0
+		Woja		ID	17					-8.6366	118.3542	Asia/Makassar	0
+		Wolgot		KR	13					37.71646	126.55429	Asia/Seoul	0
+		Woha		ID	17					-8.61802	118.64788	Asia/Makassar	0
+woklun		Wokluṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.97397	86.93396	Asia/Kathmandu	0
+worgau		Worgāũ		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.38376	82.11194	Asia/Kathmandu	0
+		Wolong		CN	09					33.0098	112.5148	Asia/Shanghai	0

@@ -1,0 +1,21 @@
+		Nha Trang		VN	56					12.24507	109.19432	Asia/Ho_Chi_Minh	579000
+		Nhamatanda		MZ	05					-19.26917	34.21278	Africa/Maputo	30087
+		Nhlazatje		ZA	07					-26.04027	30.79268	Africa/Johannesburg	28224
+nha bich		Nha Bích		VN	75					11.49117	106.69074	Asia/Ho_Chi_Minh	23938
+nhamunda		Nhamundá		BR	04					-2.18611	-56.71306	America/Santarem	21443
+nharea		Nharêa		AO	02					-11.47512	16.96496	Africa/Luanda	18000
+nha be		Nhà Bè		VN	79					10.69672	106.74032	Asia/Ho_Chi_Minh	17264
+nha bang		Nhà Bàng		VN	91					10.61772	105.00343	Asia/Ho_Chi_Minh	12343
+nhamayabue		Nhamayabué		MZ	08					-17.42056	35.06583	Africa/Maputo	10088
+		Nhandeara		BR	27					-20.6897	-50.0407	America/Sao_Paulo	9852
+		Nhlangano		SZ	04					-27.11222	31.19833	Africa/Mbabane	9016
+nha nam		Nhã Nam		VN	24					21.45	106.1	Asia/Ho_Chi_Minh	8461
+		Nhulunbuy		AU	03					-12.18165	136.77841	Australia/Darwin	3350
+		Nhill		AU	07					-36.33333	141.65006	Australia/Melbourne	2156
+		Nhacra		GW	04					11.96667	-15.55	Africa/Bissau	1966
+		Nhagar		CV						15.10465	-23.67258	Atlantic/Cape_Verde	1381
+nhu quynh		Như Quỳnh		VN	33					20.98167	105.98486	Asia/Bangkok	0
+		Nho Quan		VN	37					20.32279	105.75189	Asia/Bangkok	0
+nhon trach		Nhơn Trạch		VN	75					10.72294	106.88341	Asia/Ho_Chi_Minh	0
+		Nhichung		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.24087	83.96356	Asia/Kathmandu	0
+		Nha		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.9187	86.71859	Asia/Kathmandu	0

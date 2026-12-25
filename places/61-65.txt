@@ -1,0 +1,36 @@
+aenew		Änew		TM	01					37.88754	58.51596	Asia/Ashgabat	28653
+aengelholm		Ängelholm		SE	27					56.2428	12.86219	Europe/Stockholm	23240
+aeussere neustadt		Äußere Neustadt		DE	13					51.06859	13.75591	Europe/Berlin	18098
+aeaenekoski		Äänekoski		FI	13					62.6	25.73333	Europe/Helsinki	17614
+		Aerzen		DE	06					52.04953	9.25856	Europe/Berlin	10755
+aelajaervi		Älajärvi		FI	14					63.00027	23.81586	Europe/Helsinki	10308
+		Aesch		CH	BL					47.47104	7.5973	Europe/Zurich	10138
+aelmhult		Älmhult		SE	12					56.55146	14.13827	Europe/Stockholm	9495
+		Aerodrom		UA	05					47.13218	37.55873	Europe/Kyiv	9085
+		Aegina		GR	ESYE31					37.74667	23.4275	Europe/Athens	6867
+aehtaeri		Ähtäri		FI	14					62.55403	24.06186	Europe/Helsinki	5180
+aelvsbyn		Älvsbyn		SE	14					65.67624	21.00162	Europe/Stockholm	4976
+aeetsae		Äetsä		FI	06					61.29494	22.70459	Europe/Helsinki	4929
+		Aerdenhout		NL	07					52.36167	4.59722	Europe/Amsterdam	4815
+aelvaengen		Älvängen		SE	28					57.95872	12.1235	Europe/Stockholm	4759
+aerodrome		Aérodrome		NC	02					-22.25496	166.47022	Pacific/Noumea	3951
+		Aekakpheap		KH	27					14.28975	104.11973	Asia/Phnom_Penh	3162
+		Aeschi b. Spiez		CH	BE					46.65848	7.6965	Europe/Zurich	2000
+		Aeropuerto		ES	29					40.47612	-3.55856	Europe/Madrid	1902
+aelvdalen		Älvdalen		SE	10					61.22774	14.03935	Europe/Stockholm	1863
+		Aeroflotskyi		UA	11					45.01951	34.00174	Europe/Simferopol	1768
+		Aekapheap		KH	23					13.74807	107.09608	Asia/Phnom_Penh	1752
+		Aesch		CH	ZH					47.3297	8.6541	Europe/Zurich	1717
+aetos		Aetós		GR	ESYE25					37.24536	21.83264	Europe/Athens	1540
+aelvkarleby		Älvkarleby		SE	21					60.57081	17.44895	Europe/Stockholm	1517
+aelmsta		Älmsta		SE	26					59.96667	18.8	Europe/Stockholm	1376
+aerla		Ärla		SE	18					59.27983	16.67896	Europe/Stockholm	1272
+aeroskobing		Ærøskøbing		DK	21					54.88803	10.41117	Europe/Copenhagen	935
+		Aenganyar		ID	08					-7.1905	113.8969	Asia/Jakarta	0
+		Aek Kanopan		ID	26					2.5704	99.6534	Asia/Jakarta	0
+		Aelande		ID	18					-8.59565	121.7252	Asia/Makassar	0
+		Aerpata		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.9319	81.59059	Asia/Kathmandu	0
+		Aehakli		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54641	81.13451	Asia/Kathmandu	0
+		Aerpani		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.15352	83.92145	Asia/Kathmandu	0
+		Aek Phnum		KH	29					13.15993	103.23134	Asia/Phnom_Penh	0
+		Aeugst am Albis		CH	ZH					47.26703	8.48539	Europe/Zurich	0

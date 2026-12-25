@@ -1,0 +1,407 @@
+		East London		ZA	05					-33.01529	27.91162	Africa/Johannesburg	478676
+		East Jerusalem		PS	WE					31.78336	35.23388	Asia/Hebron	428304
+		East Flatbush		US	NY					40.65371	-73.93042	America/New_York	178464
+		East New York		US	NY					40.66677	-73.88236	America/New_York	173198
+		East Helsinki		FI	01					60.21043	25.08289	Europe/Helsinki	170557
+		East Chattanooga		US	TN					35.06535	-85.24912	America/New_York	154024
+		East Hampton		US	VA					37.03737	-76.33161	America/New_York	147993
+		East Los Angeles		US	CA					34.0239	-118.17202	America/Los_Angeles	126496
+		East Harlem		US	NY					40.79472	-73.9425	America/New_York	115921
+		East Independence		US	MO					39.09556	-94.35523	America/Chicago	110675
+		Eastbourne		GB	ENG					50.76871	0.28453	Europe/London	101689
+		East Norwalk		US	CT					41.10565	-73.39845	America/New_York	84530
+		East Hastings		CA	02					49.27169	-123.06186	America/Vancouver	80740
+		East Kilbride		GB	SCT					55.76412	-4.17669	Europe/London	75310
+		Eau Claire		US	WI					44.81135	-91.49849	America/Chicago	67778
+		Eagan		US	MN					44.80413	-93.16689	America/Chicago	66286
+		East Orange		US	NJ					40.76732	-74.20487	America/New_York	64949
+		East Village		US	NY					40.72927	-73.98736	America/New_York	62832
+		Eastvale		US	CA					33.96358	-117.56418	America/Los_Angeles	59039
+		Eastleigh		GB	ENG					50.96667	-1.35	Europe/London	54225
+		East Pensacola Heights		US	FL					30.42881	-87.17997	America/Chicago	54104
+		East Hartford		US	CT					41.78232	-72.61203	America/New_York	51252
+		East Honolulu		US	HI					21.28906	-157.71734	Pacific/Honolulu	49914
+		East Brunswick		US	NJ					40.42788	-74.41598	America/New_York	48495
+		East Lansing		US	MI					42.73698	-84.48387	America/Detroit	48471
+		East Providence		US	RI					41.81371	-71.37005	America/New_York	47408
+		East Boston		US	MA					42.3751	-71.03922	America/New_York	43066
+		East Concord		US	NH					43.24202	-71.53813	America/New_York	42605
+		East Meadow		US	NY					40.71399	-73.55902	America/New_York	38132
+		East Florence		US	AL					34.80953	-87.64947	America/Chicago	35733
+		East Point		US	GA					33.67955	-84.43937	America/New_York	35467
+		Eastpointe		US	MI					42.46837	-82.95547	America/Detroit	32657
+		East Lake		US	FL					28.11085	-82.69482	America/New_York	30962
+		Eagle Foothills		US	ID					43.74006	-116.38791	America/Boise	30000
+		East Hill-Meridian		US	WA					47.41052	-122.17369	America/Los_Angeles	29878
+		East Palo Alto		US	CA					37.46883	-122.14108	America/Los_Angeles	29662
+		East Haven		US	CT					41.27621	-72.86843	America/New_York	29257
+		Eagle Pass		US	TX					28.70914	-100.49952	America/Chicago	28765
+		East Chicago		US	IN					41.6392	-87.45476	America/Chicago	28699
+		Eagle Mountain		US	UT					40.31412	-112.00688	America/Denver	27332
+		East Saint Louis		US	IL					38.6245	-90.15094	America/Chicago	27006
+		Easton		US	PA					40.68843	-75.22073	America/New_York	26915
+		East Grinstead		GB	ENG					51.12382	-0.0061	Europe/London	26523
+		East End		CA	05					47.59214	-52.68922	America/St_Johns	26448
+		East Amherst		US	NY					43.01839	-78.6967	America/New_York	24914
+		Eagle River		US	AK					61.32139	-149.56778	America/Anchorage	24793
+		Eaubonne		FR	11					48.99712	2.28249	Europe/Paris	24096
+		East Gwillimbury		CA	08					44.10087	-79.43785	America/Toronto	23991
+		Eagle		US	ID					43.69544	-116.35401	America/Boise	23612
+		Easton		US	MA					42.02454	-71.12866	America/New_York	23459
+		East Elmhurst		US	NY					40.76121	-73.86514	America/New_York	23150
+		East Peoria		US	IL					40.66615	-89.5801	America/Chicago	23080
+		East Naples		US	FL					26.13842	-81.76648	America/New_York	22951
+		East Tremont		US	NY					40.84538	-73.89097	America/New_York	22886
+		East Lake-Orient Park		US	FL					27.98269	-82.37878	America/New_York	22753
+		East Patchogue		US	NY					40.76704	-72.99622	America/New_York	22469
+		East End-Danforth		CA	08					43.68417	-79.29936	America/Toronto	21381
+		East Moline		US	IL					41.50087	-90.4443	America/Chicago	21350
+		East Ridge		US	TN					35.01424	-85.2519	America/New_York	20979
+		East Millcreek		US	UT					40.69995	-111.81049	America/Denver	20816
+		Easley		US	SC					34.82984	-82.60152	America/New_York	20765
+		East Garfield Park		US	IL					41.88087	-87.70283	America/Chicago	20656
+ea drang		Ea Drăng		VN	66					13.2045	108.21029	Asia/Ho_Chi_Minh	20600
+		East Northport		US	NY					40.87676	-73.32456	America/New_York	20217
+		Eastmont		US	WA					47.8974	-122.18154	America/Los_Angeles	20101
+		Earl Shilton		GB	ENG					52.57682	-1.31536	Europe/London	19578
+		Eastchester		US	NY					40.95833	-73.80861	America/New_York	19554
+		East Dereham		GB	ENG					52.68333	0.93333	Europe/London	19256
+		East Massapequa		US	NY					40.67343	-73.43651	America/New_York	19069
+		Eastwood		GB	ENG					53.0	-1.3	Europe/London	18612
+		East Molesey		GB	ENG					51.39872	-0.34916	Europe/London	18565
+		East Mount Airy		US	PA					40.0645	-75.1875	America/New_York	18516
+		Eastlake		US	OH					41.65394	-81.45039	America/New_York	18232
+		East Barnet		GB	ENG					51.64674	-0.16103	Europe/London	18100
+		Eastwood		AU	02					-33.79176	151.08057	Australia/Sydney	17792
+		Earlwood		AU	02					-33.9209	151.12506	Australia/Sydney	17592
+		East Hemet		US	CA					33.74002	-116.93891	America/Los_Angeles	17418
+		East Cleveland		US	OH					41.53311	-81.57901	America/New_York	17344
+		East Setauket		US	NY					40.94149	-73.10594	America/New_York	17006
+		Easton		US	MD					38.77428	-76.07633	America/New_York	16617
+		Easthampton		US	MA					42.26676	-72.66898	America/New_York	16611
+ea poc		Ea Pốc		VN	66					12.77795	108.07114	Asia/Ho_Chi_Minh	16033
+		Ealing Common		GB	ENG					51.50686	-0.29546	Europe/London	15945
+		Earlsfield		GB	ENG					51.4439	-0.1854	Europe/London	15562
+		East Riverdale		US	MD					38.958	-76.911	America/New_York	15509
+ea t'ling		Ea T’ling		VN	68					12.58904	107.89578	Asia/Ho_Chi_Minh	15342
+		East Rancho Dominguez		US	CA					33.89807	-118.19535	America/Los_Angeles	15135
+		East Brainerd		US	TN					34.99591	-85.15023	America/New_York	15114
+		East Longmeadow		US	MA					42.06454	-72.51259	America/New_York	15102
+		East Clayton		CA	02					49.12487	-122.70172	America/Vancouver	15000
+		East San Gabriel		US	CA					34.113	-118.085	America/Los_Angeles	14874
+		East Highland Park		US	VA					37.58098	-77.40693	America/New_York	14796
+		East Islip		US	NY					40.73204	-73.18567	America/New_York	14475
+		East Bridgewater		US	MA					42.03343	-70.95921	America/New_York	14021
+		East Greenwich		US	RI					41.66038	-71.45589	America/New_York	13682
+		East Wenatchee		US	WA					47.41568	-120.29313	America/Los_Angeles	13659
+		East Norriton		US	PA					40.15043	-75.33637	America/New_York	13590
+		Eagleby		AU	04					-27.68333	153.21667	Australia/Brisbane	13198
+		East Cambridge		US	MA					42.36676	-71.08005	America/New_York	13122
+		Ea Na		VN	66					12.54289	107.98978	Asia/Ho_Chi_Minh	12780
+		Ea Kar		VN	66					12.80816	108.44901	Asia/Ho_Chi_Minh	12446
+		East Dulwich		GB	ENG					51.45353	-0.07203	Europe/London	12321
+		Eatontown		US	NJ					40.29622	-74.05097	America/New_York	12301
+		Ea Hiao		VN	66					13.2073	108.31644	Asia/Ho_Chi_Minh	12259
+		East Hanover		US	NJ					40.8201	-74.36487	America/New_York	12194
+		Eastern Passage		CA	07					44.61685	-63.48199	America/Halifax	11738
+		East Bethel		US	MN					45.31941	-93.20245	America/Chicago	11692
+		East Perth		AU	08					-31.95872	115.87109	Australia/Perth	11681
+ea po		Ea Pô		VN	68					12.7	107.88333	Asia/Ho_Chi_Minh	11575
+		East Maitland		AU	02					-32.75	151.58333	Australia/Sydney	11562
+		East Grand Rapids		US	MI					42.94114	-85.61003	America/Detroit	11311
+		East Renton Highlands		US	WA					47.48482	-122.11234	America/Los_Angeles	11140
+		East Milton		US	FL					30.61519	-87.02163	America/Chicago	11074
+		Eagle Ridge		CA	02					49.28778	-122.82167	America/Vancouver	11004
+		Ea H'Leo		VN	66					13.19925	108.19387	Asia/Ho_Chi_Minh	10942
+		East Liverpool		US	OH					40.61868	-80.57729	America/New_York	10846
+		East Cambie		CA	02					49.18434	-123.09267	America/Vancouver	10780
+		East Sheen		GB	ENG					51.46291	-0.26844	Europe/London	10348
+		East Stroudsburg		US	PA					40.99954	-75.18129	America/New_York	10140
+		East Oak Lane		US	PA					40.05011	-75.13295	America/New_York	9941
+		East Rockaway		US	NY					40.64205	-73.66957	America/New_York	9894
+		East Victoria Park		AU	08					-31.98894	115.90388	Australia/Perth	9854
+		East La Mirada		US	CA					33.92446	-117.98895	America/Los_Angeles	9757
+		East Falls		US	PA					40.01456	-75.19157	America/New_York	9631
+		East Rutherford		US	NJ					40.83399	-74.09709	America/New_York	9164
+		Earls Court		GB	ENG					51.49159	-0.19801	Europe/London	9104
+		East Haddam		US	CT					41.45315	-72.4612	America/New_York	9042
+		Eagle Point		US	OR					42.47263	-122.80282	America/Los_Angeles	8902
+		East Wenatchee Bench		US	WA					47.42568	-120.28118	America/Los_Angeles	8856
+		East York		US	PA					39.97371	-76.68636	America/New_York	8777
+		East Franklin		US	NJ					40.4933	-74.4711	America/New_York	8669
+		East Grand Forks		US	MN					47.92998	-97.02452	America/Chicago	8643
+		Earlimart		US	CA					35.88412	-119.27233	America/Los_Angeles	8537
+		East Cowes		GB	ENG					50.75774	-1.28815	Europe/London	8428
+		East Gore		NZ	F8					-46.0884	168.95009	Pacific/Auckland	8340
+		East Foothills		US	CA					37.38105	-121.81745	America/Los_Angeles	8269
+		Eaton		US	OH					39.74394	-84.63662	America/New_York	8217
+		East Somerville		US	MA					42.38673	-71.0839	America/New_York	8170
+		Eaton		AU	08					-33.31664	115.70503	Australia/Perth	8166
+		Eaglescliffe		GB	ENG					54.52521	-1.35043	Europe/London	7900
+		East Newton South		CA	02					49.12938	-122.80904	America/Vancouver	7881
+		Eatons Hill		AU	04					-27.3392	152.9599	Australia/Brisbane	7805
+		Easton		GB	ENG					50.53333	-2.45	Europe/London	7800
+		Easton		US	CT					41.25287	-73.29734	America/New_York	7625
+ea sup		Ea Súp		VN	66					13.06616	107.88546	Asia/Ho_Chi_Minh	7484
+		East Newton North		CA	02					49.14347	-122.81388	America/Vancouver	7336
+		Eastern Charlotte		CA	04					45.10301	-66.79484	America/Moncton	7325
+		East Hespeler		CA	08					43.43458	-80.29559	America/Toronto	7321
+		East Fremantle		AU	08					-32.03823	115.7676	Australia/Perth	7209
+		Easington		GB	ENG					54.78528	-1.35917	Europe/London	7193
+		East Perrine		US	FL					25.60872	-80.33894	America/New_York	7156
+		East Hills		US	NY					40.79371	-73.62707	America/New_York	7155
+		Eagle Mountain		US	TX					32.89346	-97.44446	America/Chicago	7003
+		East End		US	AR					34.55065	-92.34099	America/Chicago	6998
+		Eastleigh		ZA	06					-26.12965	28.15541	Africa/Johannesburg	6988
+		Eastlakes		AU	02					-33.93196	151.21214	Australia/Sydney	6884
+		Eastbridge		CA	08					43.51273	-80.50816	America/Toronto	6840
+		East Porterville		US	CA					36.05745	-118.97566	America/Los_Angeles	6767
+		Eagle		US	CO					39.65526	-106.82865	America/Denver	6678
+		East Rochester		US	NY					43.10867	-77.4875	America/New_York	6666
+		East Shoreham		US	NY					40.94482	-72.87955	America/New_York	6666
+		East Glenville		US	NY					42.89452	-73.9279	America/New_York	6616
+		Eatonton		US	GA					33.3268	-83.3885	America/New_York	6520
+		East Farmingdale		US	NY					40.72927	-73.41679	America/New_York	6484
+		Eastwood		US	MI					42.3031	-85.55028	America/Detroit	6340
+		East Leake		GB	ENG					52.83015	-1.18103	Europe/London	6337
+		East Aurora		US	NY					42.76784	-78.61336	America/New_York	6236
+		East Garden City		US	NY					40.73083	-73.59806	America/New_York	6208
+		East Melbourne		AU	07					-37.81667	144.9879	Australia/Melbourne	6196
+		East Alton		US	IL					38.88033	-90.11122	America/Chicago	6176
+		East Pasadena		US	CA					34.13814	-118.07384	America/Los_Angeles	6144
+		East Falmouth		US	MA					41.57844	-70.55864	America/New_York	6038
+		East Toowoomba		AU	04					-27.57086	151.97422	Australia/Brisbane	5965
+		East Albury		AU	02					-36.08144	146.92991	Australia/Sydney	5942
+		East Port Orchard		US	WA					47.52343	-122.6243	America/Los_Angeles	5919
+		East Horsley		GB	ENG					51.27358	-0.43207	Europe/London	5866
+		Eagle Vale		AU	02					-34.03747	150.8136	Australia/Sydney	5779
+		East Brisbane		AU	04					-27.48099	153.04401	Australia/Brisbane	5735
+		Eaton Socon		GB	ENG					52.21752	-0.28925	Europe/London	5704
+		East Wittering		GB	ENG					50.76969	-0.87444	Europe/London	5647
+		East Ballina		AU	02					-28.85709	153.58736	Australia/Sydney	5587
+		Eastham		US	MA					41.83011	-69.97391	America/New_York	5548
+		Eaglehawk		AU	07					-36.71611	144.25049	Australia/Melbourne	5513
+		East Tilbury		GB	ENG					51.48053	0.41714	Europe/London	5471
+		Eastwick		US	PA					39.89039	-75.2424	America/New_York	5398
+		Earls Barton		GB	ENG					52.26627	-0.75248	Europe/London	5387
+		Eadestown		IE	L					53.20274	-6.57768	Europe/Dublin	5346
+		East Cannington		AU	08					-32.0098	115.95503	Australia/Perth	5334
+		East Kapolei		US	HI					21.3586	-158.05126	Pacific/Honolulu	5299
+		Eastman		US	GA					32.19767	-83.17765	America/New_York	5285
+		East Tamworth		AU	02					-31.08548	150.93721	Australia/Sydney	5273
+		East Moriches		US	NY					40.8051	-72.76093	America/New_York	5249
+		Eaton Rapids		US	MI					42.5092	-84.65581	America/Detroit	5225
+		Eagleton Village		US	TN					35.79508	-83.93185	America/New_York	5052
+		Earlswood		GB	ENG					51.22901	-0.17582	Europe/London	5049
+		East Lismore		AU	02					-28.82591	153.2888	Australia/Sydney	5029
+		East Boldon		GB	ENG					54.94452	-1.42815	Europe/London	5001
+		Eastchester		US	NY					40.88601	-73.82804	America/New_York	5000
+		East Flat Rock		US	NC					35.28012	-82.42206	America/New_York	4995
+		Eastgate		US	WA					47.57266	-122.14578	America/Los_Angeles	4958
+		Eaton		US	CO					40.53026	-104.71135	America/Denver	4928
+		East Freehold		US	NJ					40.28094	-74.25126	America/New_York	4894
+		East Harwich		US	MA					41.70011	-70.02724	America/New_York	4872
+		Eagar		US	AZ					34.11124	-109.29238	America/Phoenix	4869
+		Easton-in-Gordano		GB	ENG					51.47592	-2.69987	Europe/London	4824
+		Eagleville		US	PA					40.15955	-75.40824	America/New_York	4800
+		East Quogue		US	NY					40.84066	-72.58148	America/New_York	4757
+		East Calder		GB	SCT					55.89186	-3.46372	Europe/London	4710
+		East Richmond-Fraser Lands		CA	02					49.15971	-123.02973	America/Vancouver	4595
+		East Palestine		US	OH					40.83395	-80.54035	America/New_York	4576
+		Earby		GB	ENG					53.91546	-2.14285	Europe/London	4538
+		East Petersburg		US	PA					40.1001	-76.35413	America/New_York	4525
+		East Greenbush		US	NY					42.59091	-73.70179	America/New_York	4487
+		Easingwold		GB	ENG					54.1201	-1.1939	Europe/London	4358
+		East Troy		US	WI					42.78529	-88.4051	America/Chicago	4295
+		East Merrimack		US	NH					42.86814	-71.4834	America/New_York	4197
+		East Gosford		AU	02					-33.43874	151.35338	Australia/Sydney	4196
+		Earlville		AU	04					-16.95078	145.73308	Australia/Brisbane	4171
+		East Hampton North		US	NY					40.97276	-72.18911	America/New_York	4142
+		Eastwood		US	LA					32.55626	-93.56712	America/Chicago	4093
+		Eauze		FR	76					43.86071	0.10061	Europe/Paris	4069
+		East Windsor		US	CT					41.91232	-72.54509	America/New_York	4069
+		East Devonport		AU	06					-41.18792	146.3866	Australia/Hobart	4016
+		Eastwood		CA	01					53.57493	-113.47152	America/Edmonton	3985
+		Eastview		CA	11					52.09449	-106.6145	America/Regina	3971
+		East Sandwich		US	MA					41.74177	-70.45169	America/New_York	3940
+		Eaton Bray		GB	ENG					51.87697	-0.59167	Europe/London	3912
+		Earls Colne		GB	ENG					51.92744	0.70107	Europe/London	3862
+		Eaunes		FR	76					43.42548	1.35349	Europe/Paris	3831
+		Eastland		US	TX					32.40152	-98.81756	America/Chicago	3825
+ear		Eār		IN	34					25.42658	84.33712	Asia/Kolkata	3821
+		Eaglemont		AU	07					-37.76379	145.0638	Australia/Melbourne	3811
+		East Geelong		AU	07					-38.15568	144.37202	Australia/Melbourne	3759
+		East Bunbury		AU	08					-33.33619	115.66041	Australia/Perth	3737
+		East Rockingham		US	NC					34.91821	-79.76256	America/New_York	3736
+		East Galt		CA	08					43.35739	-80.30456	America/Toronto	3717
+		Eastover		US	NC					35.1	-78.8	America/New_York	3677
+		Eastern Heights		AU	04					-27.62849	152.77828	Australia/Brisbane	3662
+		Eagle Lake		US	TX					29.58968	-96.33358	America/Chicago	3650
+		East Angus		CA	10					45.48338	-71.66577	America/Toronto	3634
+		East Lindfield		AU	02					-33.76664	151.18685	Australia/Sydney	3626
+		East Mackay		AU	04					-21.14979	149.1964	Australia/Brisbane	3523
+		Eastern Hillsides		CA	02					49.14269	-121.82859	America/Vancouver	3450
+		Eagle Grove		US	IA					42.66414	-93.90439	America/Chicago	3419
+		East Corrimal		AU	02					-34.37606	150.91078	Australia/Sydney	3324
+		Eastlawn Gardens		US	PA					40.75065	-75.29573	America/New_York	3307
+		East Richmond Heights		US	CA					37.94492	-122.31358	America/Los_Angeles	3280
+		East Dundee		US	IL					42.09891	-88.27147	America/Chicago	3200
+		East Prairie		US	MO					36.77978	-89.38563	America/Chicago	3155
+		Eaglesham		GB	SCT					55.74119	-4.27459	Europe/London	3150
+		East Hills		AU	02					-33.96099	150.98822	Australia/Sydney	3146
+		East Gaffney		US	SC					35.08013	-81.63287	America/New_York	3085
+		Eaux Claires		CA	01					53.62107	-113.4874	America/Edmonton	3060
+		East Syracuse		US	NY					43.06534	-76.07853	America/New_York	3010
+		East Greenville		US	PA					40.40649	-75.50185	America/New_York	2985
+		East Side		AU	03					-23.69195	133.8932	Australia/Darwin	2947
+		East Killara		AU	02					-33.75535	151.18154	Australia/Sydney	2925
+		Eatonville		US	WA					46.86733	-122.2665	America/Los_Angeles	2900
+		Eagle Lake		US	MN					44.16497	-93.88134	America/Chicago	2841
+		Early		US	TX					31.7421	-98.94561	America/Chicago	2833
+		East Oakdale		US	CA					37.78798	-120.80382	America/Los_Angeles	2762
+		Eastbourne		NZ	G2					-41.3	174.9	Pacific/Auckland	2760
+		East Dennis		US	MA					41.74261	-70.16196	America/New_York	2753
+		East Tawas		US	MI					44.27946	-83.49025	America/Detroit	2747
+		East Norwich		US	NY					40.84677	-73.53512	America/New_York	2709
+		East Hampton		US	CT					41.57593	-72.50259	America/New_York	2691
+		East Migpulao		PH	09					7.6325	123.35917	Asia/Manila	2689
+		East Lansdowne		US	PA					39.94567	-75.26129	America/New_York	2665
+		Easington		JM	14					17.92397	-76.58824	America/Jamaica	2634
+		East Williston		US	NY					40.75843	-73.63485	America/New_York	2578
+		East Taieri		NZ	F7					-45.9	170.33333	Pacific/Auckland	2570
+		East Ayton		GB	ENG					54.2548	-0.47483	Europe/London	2559
+		East Douglas		US	MA					42.07232	-71.7134	America/New_York	2557
+		East Royalty		CA	09					46.27792	-63.10228	America/Halifax	2529
+		Eastry		GB	ENG					51.24639	1.30776	Europe/London	2492
+		East Quincy		US	CA					39.93406	-120.89801	America/Los_Angeles	2489
+		East Peckham		GB	ENG					51.21234	0.38624	Europe/London	2485
+		Eagle Lake		US	FL					27.97836	-81.75647	America/New_York	2474
+		East Valencia		PH	06					10.668	122.71	Asia/Manila	2444
+		East Ryde		AU	02					-33.81031	151.13153	Australia/Sydney	2424
+		East Brewton		US	AL					31.09323	-87.06275	America/Chicago	2419
+		East Uniontown		US	PA					39.8998	-79.69782	America/New_York	2419
+		East Newark		US	NJ					40.74843	-74.16181	America/New_York	2406
+		East Dublin		US	GA					32.54822	-82.87181	America/New_York	2392
+		East Ipswich		AU	04					-27.60637	152.77232	Australia/Brisbane	2372
+		East Jordan		US	MI					45.15806	-85.12423	America/Detroit	2371
+		Eastpoint		US	FL					29.7366	-84.87852	America/New_York	2337
+		East Baltimore Midway		US	MD					39.31485	-76.60323	America/New_York	2318
+		East Bernard		US	TX					29.53107	-96.07107	America/Chicago	2304
+		Earle		US	AR					35.27509	-90.46677	America/Chicago	2282
+		Eatonville		US	FL					28.61472	-81.38062	America/New_York	2271
+		East Sonora		US	CA					37.9777	-120.3613	America/Los_Angeles	2266
+		East Bergholt		GB	ENG					51.97785	1.01761	Europe/London	2252
+		East Manoa		US	HI					21.30544	-157.81145	Pacific/Honolulu	2251
+		East Ithaca		US	NY					42.427	-76.464	America/New_York	2231
+		Eastern Beach		NZ	E7					-36.8682	174.90019	Pacific/Auckland	2190
+		East Kurrajong		AU	02					-33.5055	150.79427	Australia/Sydney	2190
+		East Arlington		US	MD					39.33147	-76.66848	America/New_York	2187
+		East Missoula		US	MT					46.87076	-113.94455	America/Denver	2157
+		East Harling		GB	ENG					52.43843	0.93353	Europe/London	2142
+		East McKeesport		US	PA					40.38312	-79.80644	America/New_York	2108
+		Easton		US	CA					36.65023	-119.7907	America/Los_Angeles	2083
+		East Launceston		AU	06					-41.43843	147.15101	Australia/Hobart	2083
+		East Pepperell		US	MA					42.66537	-71.57312	America/New_York	2059
+		East Helena		US	MT					46.58966	-111.91555	America/Denver	2057
+		East Atlantic Beach		US	NY					40.78982	-73.74708	America/New_York	2049
+		East Bendigo		AU	07					-36.74157	144.31894	Australia/Melbourne	2023
+		East Berwick		US	PA					41.06203	-76.22243	America/New_York	2007
+		Eagle		US	WI					42.87946	-88.47427	America/Chicago	1974
+		East Wemyss		GB	SCT					56.16018	-3.06422	Europe/London	1970
+		East Washington		US	PA					40.17368	-80.23756	America/New_York	1966
+		East Bronson		US	FL					29.45928	-82.5904	America/New_York	1945
+		Eastview		CA	11					50.46393	-104.58944	America/Regina	1930
+		East Kingston		US	NH					42.92564	-71.01672	America/New_York	1900
+		Eau Claire		CA	01					51.05062	-114.08006	America/Edmonton	1875
+		Eastriggs		GB	SCT					54.98597	-3.18051	Europe/London	1850
+		East End		KY	10375971					19.3	-81.11667	America/Cayman	1846
+		East Innisfail		AU	04					-17.53324	146.03487	Australia/Brisbane	1846
+		East Broughton		CA	10					46.21358	-71.07674	America/Toronto	1832
+		Eastport		US	NY					40.82593	-72.73177	America/New_York	1831
+		East Bridgford		GB	ENG					52.97954	-0.96563	Europe/London	1814
+		East Branxton		AU	02					-32.65372	151.36559	Australia/Sydney	1806
+		East Pittsburgh		US	PA					40.39562	-79.83866	America/New_York	1794
+		Earlston		GB	SCT					55.63856	-2.67495	Europe/London	1780
+		Eastwood		CA	08					43.44239	-80.46227	America/Toronto	1768
+		Ea		ES	59					43.37985	-2.58556	Europe/Madrid	1756
+		East Chevington		GB	ENG					55.28333	-1.58333	Europe/London	1751
+		Eaton		US	IN					40.34032	-85.3508	America/Indiana/Indianapolis	1748
+		Ealing		NZ	E9					-44.05	171.41667	Pacific/Auckland	1740
+		East Linton		GB	SCT					55.98737	-2.65682	Europe/London	1700
+		Eastmount		CA	04					45.30803	-66.03071	America/Moncton	1697
+		East Dubuque		US	IL					42.49223	-90.64291	America/Chicago	1658
+		East Palatka		US	FL					29.6583	-81.59841	America/New_York	1654
+		Eagleview		US	PA					40.05938	-75.68076	America/New_York	1644
+		East Brooklyn		US	CT					41.79677	-71.89729	America/New_York	1638
+		Earlville		US	IL					41.58948	-88.92203	America/Chicago	1632
+		East Sahuarita		US	AZ					31.94286	-110.92842	America/Phoenix	1622
+		East Dean		GB	ENG					51.03979	-1.60941	Europe/London	1613
+		East Cleveland		US	TN					35.16091	-84.85772	America/New_York	1608
+		Earith		GB	ENG					52.35422	0.03056	Europe/London	1606
+		East Canton		US	OH					40.78728	-81.28261	America/New_York	1600
+		Eastermar		NL	02					53.17466	6.05999	Europe/Amsterdam	1580
+		East Meadows		CA	05					47.59989	-52.69804	America/St_Johns	1580
+		East Millinocket		US	ME					45.62755	-68.57448	America/New_York	1567
+		East Bangor		US	PA					40.87954	-75.18379	America/New_York	1566
+		East Spencer		US	NC					35.68181	-80.43228	America/New_York	1549
+		East Hazel Crest		US	IL					41.57365	-87.64643	America/Chicago	1545
+		East Berlin		US	PA					39.9376	-76.97859	America/New_York	1534
+		East Sooke		CA	02					48.36639	-123.68361	America/Vancouver	1500
+		East Valley		US	NV					38.9434	-119.69923	America/Los_Angeles	1474
+		East Lexington		US	VA					37.79291	-79.42532	America/New_York	1463
+		East Griffin		US	GA					33.24373	-84.22881	America/New_York	1451
+		East End		CA	08					48.3956	-89.22692	America/Toronto	1446
+		East Wellington		CA	02					49.17385	-124.01745	America/Vancouver	1444
+		Eatons Neck		US	NY					40.93065	-73.40151	America/New_York	1406
+		Earlham		US	IA					41.49193	-94.12412	America/Chicago	1405
+		Earlington		US	KY					37.27421	-87.51194	America/Chicago	1395
+		Eagle River		US	WI					45.91718	-89.2443	America/Chicago	1363
+		East Machias		US	ME					44.73924	-67.38999	America/New_York	1350
+		East Sumter		US	SC					33.92544	-80.29619	America/New_York	1343
+		East Brookfield		US	MA					42.22787	-72.04674	America/New_York	1323
+		East Newnan		US	GA					33.35067	-84.7766	America/New_York	1321
+		East Kempsey		AU	02					-31.08242	152.85253	Australia/Sydney	1321
+		Eagle Butte		US	SD					45.00248	-101.23349	America/Denver	1318
+		Easton		US	ME					46.64115	-67.90947	America/New_York	1299
+		East Carbon City		US	UT					39.54774	-110.41488	America/Denver	1270
+		Eastport		US	ME					44.90449	-66.98438	America/New_York	1266
+		East Whitburn		GB	SCT					55.86855	-3.66295	Europe/London	1240
+		East Hanney		GB	ENG					51.63443	-1.39518	Europe/London	1238
+		East Bairnsdale		AU	07					-37.83426	147.65548	Australia/Melbourne	1229
+		East Keswick		GB	ENG					53.8943	-1.45221	Europe/London	1224
+		Eaton Estates		US	OH					41.30894	-82.0057	America/New_York	1222
+		East Rainton		GB	ENG					54.82513	-1.48036	Europe/London	1213
+		Eagle Lake		US	WI					42.70696	-88.12814	America/Chicago	1192
+		Easterwood		US	MD					39.30744	-76.65029	America/New_York	1178
+		East Markham		GB	ENG					53.25221	-0.89385	Europe/London	1160
+		East Conemaugh		US	PA					40.34868	-78.88364	America/New_York	1159
+		Eastrington		GB	ENG					53.76038	-0.79325	Europe/London	1147
+		East Earl		US	PA					40.1101	-76.03272	America/New_York	1144
+		East Carnarvon		AU	08					-24.86397	113.67768	Australia/Perth	1140
+		Eastchurch		GB	ENG					51.40673	0.85766	Europe/London	1135
+		East Hampton		US	NY					40.96343	-72.1848	America/New_York	1122
+		Earlston		US	PA					40.00619	-78.37001	America/New_York	1122
+		Eastington		GB	ENG					51.74722	-2.32639	Europe/London	1108
+		Easton		US	WI					43.83803	-89.80679	America/Chicago	1085
+		Eanjum		NL	02					53.37475	6.12698	Europe/Amsterdam	1065
+		Eagle		US	NE					40.81667	-96.43029	America/Chicago	1047
+		Eagle Point		AU	07					-37.9	147.68333	Australia/Melbourne	1034
+		Easton on the Hill		GB	ENG					52.62733	-0.50571	Europe/London	1015
+		Earth		US	TX					34.23314	-102.41075	America/Chicago	1012
+		East Gull Lake		US	MN					46.40802	-94.35584	America/Chicago	1011
+		East Jindabyne		AU	02					-36.39579	148.65137	Australia/Sydney	1001
+		Easington		GB	ENG					53.65359	0.11501	Europe/London	691
+		East End Village		AI	11205433					18.23333	-63.0	America/Anguilla	671
+		East Harptree		GB	ENG					51.30111	-2.62167	Europe/London	644
+		Eads		US	CO					38.48056	-102.78186	America/Denver	608
+		Eastoft		GB	ENG					53.63624	-0.78492	Europe/London	431
+		Eastville		US	VA					37.35264	-75.94576	America/New_York	167
+		Eauripik Village		FM	04					6.68355	143.07761	Pacific/Chuuk	92
+		Eagle River		US	MI					47.41381	-88.29566	America/Detroit	71
+		Eahun		ID	18					-10.6146	123.3852	Asia/Makassar	0
+		Eaton		GB	ENG					53.18333	-2.2	Europe/London	0
+		East Ham		GB	ENG					51.53333	0.05	Europe/London	0
+		Earley		GB	ENG					51.44085	-0.92384	Europe/London	0
+		Ealing		GB	ENG					51.51216	-0.30204	Europe/London	0
+		Easington Colliery		GB	ENG					54.78792	-1.32819	Europe/London	0
+		Eauripik		FM	04					6.687	143.0375	Pacific/Chuuk	0

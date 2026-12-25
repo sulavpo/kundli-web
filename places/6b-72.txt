@@ -1,0 +1,678 @@
+		Krasnoyarsk		RU	91					56.03742	92.93136	Asia/Krasnoyarsk	1090811
+		Krasnodar		RU	38					45.04534	38.98178	Europe/Moscow	899541
+krakow		Kraków		PL	77					50.06143	19.93658	Europe/Warsaw	816614
+		Kryvyy Rih		UA	04					47.90572	33.39404	Europe/Kyiv	603904
+		Krugersdorp		ZA	06					-26.08577	27.77515	Africa/Johannesburg	378821
+		Krasnogvargeisky		RU	66					59.97305	30.47607	Europe/Moscow	337091
+		Krefeld		DE	07					51.33645	6.55381	Europe/Berlin	237984
+		Kremenchuk		UA	18					49.06253	33.40484	Europe/Kyiv	224997
+		Kropyvnytskyi		UA	10					48.50834	32.26618	Europe/Kyiv	219676
+		Kreuzberg		DE	16					52.49973	13.40338	Europe/Berlin	153135
+		Kragujevac		RS	SE					44.01667	20.91667	Europe/Belgrade	147473
+		Krishnanagar		IN	28					23.40576	88.49073	Asia/Kolkata	145926
+		Kristiansand		NO	42					58.14671	7.9956	Europe/Oslo	117237
+		Kroonstad		ZA	03					-27.65036	27.23488	Africa/Johannesburg	117152
+		Kresek		ID	30					-6.13139	106.37972	Asia/Jakarta	110182
+		Kribi		CM	14					2.93725	9.90765	Africa/Douala	93482
+		Krasnogorsk		RU	47					55.81904	37.32984	Europe/Moscow	92932
+		Krasnaya Glinka		RU	55					53.7383	52.9392	Asia/Yekaterinburg	85566
+		Kraljevo		RS	SE					43.72583	20.68944	Europe/Belgrade	82846
+		Kropotkin		RU	38					45.43722	40.5704	Europe/Moscow	79599
+krusevac		Kruševac		RS	SE					43.58	21.33389	Europe/Belgrade	75256
+		Krathum Baen		TH	55					13.6533	100.25972	Asia/Bangkok	72819
+		Krishnagiri		IN	25					12.51921	78.21382	Asia/Kolkata	71323
+		Krasnoturinsk		RU	71					59.7666	60.2086	Asia/Yekaterinburg	62600
+		Kraaifontein		ZA	11					-33.84808	18.71723	Africa/Johannesburg	57911
+		Krymsk		RU	38					44.92625	37.99025	Europe/Moscow	57555
+		Krasnokamensk		RU	93					50.09284	118.03224	Asia/Chita	54316
+		Krasnokamsk		RU	90					58.0787	55.75622	Asia/Yekaterinburg	52689
+kruje		Krujë		AL	42					41.50917	19.79278	Europe/Tirane	51191
+kralovske vinohrady		Královské Vinohrady		CZ	52					50.07438	14.44367	Europe/Prague	48805
+		Krosno		PL	80					49.68866	21.77058	Europe/Warsaw	47784
+		Krasnoye Selo		RU	66					59.73833	30.08944	Europe/Moscow	44323
+		Krasnyy Sulin		RU	61					47.89246	40.07185	Europe/Moscow	44133
+		Krasnoufimsk		RU	71					56.61399	57.76897	Asia/Yekaterinburg	43121
+		Kronstadt		RU	66					59.992	29.77616	Europe/Moscow	43005
+		Kristianstad		SE	27					56.03129	14.15242	Europe/Stockholm	39762
+		Krian		ID	08					-7.4104	112.5792	Asia/Jakarta	38603
+		Kranj		SI	52					46.23887	14.35561	Europe/Ljubljana	37966
+krasnik		Kraśnik		PL	75					50.9236	22.22706	Europe/Warsaw	35834
+krishnarajasagara		Krishnarājāsāgara		IN	19					12.43976	76.38276	Asia/Kolkata	35805
+		Kryukiv		UA	18					49.02894	33.43847	Europe/Kyiv	34419
+		Kristiine		EE	01					59.415	24.70915	Europe/Tallinn	34306
+		Kramatorsk		UA	05					48.73106	37.56779	Europe/Kyiv	34000
+		Krasnoznamensk		RU	47					55.59525	37.05235	Europe/Moscow	33700
+		Kreuztal		DE	07					50.96775	7.98848	Europe/Berlin	31772
+		Krabi		TH	63					8.07257	98.91052	Asia/Bangkok	31219
+		Krotoszyn		PL	86					51.69868	17.43738	Europe/Warsaw	29231
+		Krimpen aan den IJssel		NL	11					51.91667	4.60278	Europe/Amsterdam	29017
+		Krasnoarmeyskaya		RU	38					45.36551	38.21194	Europe/Moscow	29009
+		Kraksaan		ID	08					-7.75845	113.39624	Asia/Jakarta	28248
+kromeriz		Kroměříž		CZ	90					49.29785	17.39312	Europe/Prague	27917
+krc		Krč		CZ	52					50.0416	14.44573	Europe/Prague	27344
+krasnoural'sk		Krasnoural’sk		RU	71					58.3638	60.0407	Asia/Yekaterinburg	27257
+krishnapuram		Krishnāpuram		IN	13					9.15212	76.52338	Asia/Kolkata	26705
+krishnarajpet		Krishnarājpet		IN	19					12.66621	76.4877	Asia/Kolkata	25946
+		Krasnoarmeysk		RU	67					51.02349	45.69665	Europe/Saratov	25841
+		Krasnoarmeysk		RU	47					56.1	38.13333	Europe/Moscow	25688
+		Kriens		CH	LU					47.0311	8.28547	Europe/Zurich	25010
+kralovo pole		Královo Pole		CZ	78					49.22522	16.58987	Europe/Prague	24212
+		Krolevets		UA	21					51.55181	33.38044	Europe/Kyiv	24115
+		Kristiansund		NO	08					63.11045	7.72795	Europe/Oslo	24013
+		Kroya		ID	07					-7.63306	109.24611	Asia/Jakarta	23255
+		Krychaw		BY	06					53.71924	31.71356	Europe/Minsk	22973
+		Krnov		CZ	85					50.08967	17.70385	Europe/Prague	22303
+		Kreuzlingen		CH	TG					47.65051	9.17504	Europe/Zurich	21997
+		Krzyki-Partynice		PL	72					51.06413	17.00186	Europe/Warsaw	21233
+		Kremenets		UA	22					50.09864	25.72787	Europe/Kyiv	21063
+		Kriva Palanka		MK	52					42.20197	22.33385	Europe/Skopje	20820
+		Krestovskiy ostrov		RU	42					59.97091	30.25789	Europe/Moscow	20000
+kratie		Kratié		KH	09					12.48811	106.01879	Asia/Phnom_Penh	19975
+kroepeliner-tor-vorstadt		Kröpeliner-Tor-Vorstadt		DE	12					54.08849	12.11539	Europe/Berlin	19542
+		Krasnystaw		PL	75					50.98464	23.1742	Europe/Warsaw	19532
+		Kruisfontein		ZA	05					-34.00333	24.73142	Africa/Johannesburg	18991
+		Krasyliv		UA	09					49.65376	26.97211	Europe/Kyiv	18868
+		Kristinehamn		SE	22					59.30978	14.10808	Europe/Stockholm	18557
+		Krapkowice		PL	79					50.47515	17.96539	Europe/Warsaw	18275
+		Kriel		ZA	07					-26.25	29.26	Africa/Johannesburg	18255
+		Kronach		DE	02					50.23963	11.33308	Europe/Berlin	18248
+		Krasnovishersk		RU	90					60.40728	57.08286	Asia/Yekaterinburg	18185
+		Kreminna		UA	14					49.04811	38.21552	Europe/Kyiv	18116
+kraempfervorstadt		Krämpfervorstadt		DE	15					50.98465	11.05768	Europe/Berlin	17791
+		Kronberg		DE	05					50.181	8.513	Europe/Berlin	17730
+		Kronberg Tal		DE	05					50.17929	8.5037	Europe/Berlin	17550
+		Kralupy nad Vltavou		CZ	88					50.24107	14.31149	Europe/Prague	17373
+		Kretinga		LT	58					55.8888	21.24448	Europe/Vilnius	17249
+		Krommenie		NL	07					52.49917	4.7625	Europe/Amsterdam	17240
+		Krasnoobsk		RU	53					54.9198	82.9909	Asia/Novosibirsk	16894
+		Kranzadougou		CI	78					6.48496	-7.20101	Africa/Abidjan	16614
+		Krasnogvardeyskoye		RU	70					45.84493	41.51745	Europe/Moscow	16169
+		Krasnyy Kut		RU	67					50.95015	46.96851	Europe/Saratov	14956
+		Kruibeke		BE	VLG					51.17048	4.31444	Europe/Brussels	14815
+		Krasnohorivka		UA	05					48.00462	37.50692	Europe/Kyiv	14666
+		Krylovskaya		RU	38					46.32109	39.97011	Europe/Moscow	14605
+		Krems an der Donau		AT	03					48.40921	15.61415	Europe/Vienna	14473
+		Kraichtal		DE	01					49.14623	8.73276	Europe/Berlin	14416
+		Krasnoslobodsk		RU	84					48.70708	44.57702	Europe/Volgograd	14334
+kralapur		Krālapur		IN	12					33.99951	74.81331	Asia/Kolkata	13889
+		Krupka		CZ	89					50.68449	13.85815	Europe/Prague	13687
+		Krasnokumskoye		RU	70					44.17806	43.50194	Europe/Moscow	13630
+		Krasnogorskiy		RU	13					54.6025	61.231	Asia/Yekaterinburg	13603
+		Kranuan		TH	22					16.70672	103.07878	Asia/Bangkok	13475
+		Krishnasamudram		IN	25					10.78636	78.80024	Asia/Kolkata	13146
+		Krzyki		PL	72					51.07085	16.99475	Europe/Warsaw	12993
+		Krymskyi		UA	11					45.05418	35.37374	Europe/Simferopol	12850
+		Kraainem		BE	VLG					50.86155	4.46946	Europe/Brussels	12815
+		Krumbach		DE	02					48.24182	10.3632	Europe/Berlin	12805
+krynica-zdroj		Krynica-Zdrój		PL	77					49.42225	20.95942	Europe/Warsaw	12270
+krosno odrzanskie		Krosno Odrzańskie		PL	76					52.05492	15.09882	Europe/Warsaw	12178
+		Kranichstein		DE	05					49.90474	8.68084	Europe/Berlin	12043
+		Kremenki		RU	25					54.88626	37.11955	Europe/Moscow	11994
+		Kronshagen		DE	10					54.33734	10.08214	Europe/Berlin	11856
+		Kraskovo		RU	47					55.658	37.98	Europe/Moscow	11832
+		Krasnozavodsk		RU	47					56.44814	38.21511	Europe/Moscow	11694
+		Krasnobrodskiy		RU	29					54.1581	86.4486	Asia/Novokuznetsk	11565
+		Krim Krim		TD	08					8.97225	15.80359	Africa/Ndjamena	11294
+		Krasnyy Yar		RU	07					46.53241	48.34476	Europe/Astrakhan	10876
+		Krishnarayapuram		IN	25					10.95628	78.28308	Asia/Kolkata	10792
+		Krasnoslobodsk		RU	46					54.42548	43.78561	Europe/Moscow	10748
+kraluv dvur		Králův Dvůr		CZ	88					49.94981	14.03445	Europe/Prague	10677
+		Kriftel		DE	05					50.08408	8.46977	Europe/Berlin	10633
+		Kralendijk		BQ	BO					12.15	-68.26667	America/Kralendijk	10620
+krizevci		Križevci		HR	06					46.02194	16.5425	Europe/Zagreb	10522
+		Krasnoyilsk		UA	03					48.01865	25.56004	Europe/Kyiv	10428
+krasnozerskoye		Krasnozërskoye		RU	53					53.986	79.23999	Asia/Novosibirsk	10339
+		Kratovo		MK	51					42.07906	22.18167	Europe/Skopje	10288
+		Krivyanskaya		RU	61					47.39689	40.1668	Europe/Moscow	10203
+krasnyy oktyabr'		Krasnyy Oktyabr’		RU	83					56.11667	38.88333	Europe/Moscow	9999
+		Krzeszowice		PL	77					50.14248	19.63223	Europe/Warsaw	9978
+		Kresttsy		RU	52					58.24782	32.51796	Europe/Moscow	9737
+		Kruszwica		PL	73					52.67562	18.33131	Europe/Warsaw	9494
+		Krasnaya Gorbatka		RU	83					55.87701	41.75508	Europe/Moscow	9225
+		Krasnogvardeyskoye		RU	01					45.13235	39.57438	Europe/Moscow	9071
+		Krivodanovka		RU	53					55.0881	82.6551	Asia/Novosibirsk	9006
+		Krushnanandapur		IN	21					20.35868	86.26064	Asia/Kolkata	8974
+		Kryzhopil		UA	23					48.3821	28.86766	Europe/Kyiv	8754
+		Krompachy		SK	03					48.91447	20.87514	Europe/Bratislava	8615
+		Krichim		BG	51					42.05	24.46667	Europe/Sofia	8580
+		Krupki		BY	05					54.3178	29.1374	Europe/Minsk	8276
+		Kruishoutem		BE	VLG					50.90168	3.52588	Europe/Brussels	8179
+kregbe		Kregbé		CI	94					6.97249	-3.98416	Africa/Abidjan	8138
+		Krasnokholmskiy		RU	08					55.98729	55.04659	Asia/Yekaterinburg	8117
+		Krasnokutsk		UA	07					50.06602	35.16275	Europe/Kyiv	8008
+		Krasnoye-na-Volge		RU	37					57.51483	41.239	Europe/Moscow	7953
+		Krasnaya Yaruga		RU	09					50.80198	35.65774	Europe/Moscow	7924
+		Krasavino		RU	85					60.96225	46.48321	Europe/Moscow	7912
+		Krapivinskiy		RU	29					55.00323	86.80029	Asia/Novokuznetsk	7909
+		Krasnopillya		UA	21					50.77389	35.25633	Europe/Kyiv	7849
+		Kressbronn am Bodensee		DE	01					47.5976	9.59707	Europe/Berlin	7834
+		Krasnaya Polyana		RU	33					56.24204	51.14425	Europe/Kirov	7828
+		Krinjabo		CI	94					5.39733	-3.21357	Africa/Abidjan	7780
+		Krutinka		RU	54					56.00552	71.50839	Asia/Omsk	7752
+		Krasnyy Yar		RU	84					50.69652	44.72792	Europe/Volgograd	7727
+		Krasnyy Yar		RU	65					53.4978	50.39209	Europe/Samara	7664
+		Kronenwetter		US	WI					44.82219	-89.5904	America/Chicago	7630
+		Kryve Ozero		UA	16					47.94763	30.34701	Europe/Kyiv	7583
+		Kremmen		DE	11					52.76216	13.02515	Europe/Berlin	7567
+		Krailling		DE	02					48.1	11.4	Europe/Berlin	7528
+		Krupina		SK	01					48.3554	19.06474	Europe/Bratislava	7520
+		Krasnopavlivka		UA	07					49.13699	36.3201	Europe/Kyiv	7495
+		Kripenskyi		UA	14					48.07709	39.058	Europe/Kyiv	7487
+krasnosel'skiy		Krasnosel’skiy		RU	38					45.39194	40.6075	Europe/Moscow	7403
+kralovsky chlmec		Kráľovský Chlmec		SK	03					48.42336	21.97944	Europe/Bratislava	7391
+		Kreiensen		DE	06					51.85363	9.96481	Europe/Berlin	7359
+		Krishnapur		IN	28					22.67028	88.26944	Asia/Kolkata	7325
+		Krasnye Baki		RU	51					57.131	45.15992	Europe/Moscow	7312
+		Krasnozatonskiy		RU	34					61.67578	50.97939	Europe/Moscow	7305
+		Krugloye		BY	06					54.2531	29.79567	Europe/Minsk	7300
+krasnosel'skiy		Krasnosel’skiy		BY	03					53.26494	24.42398	Europe/Minsk	7300
+krya vrysi		Krýa Vrýsi		GR	ESYE12					40.68738	22.30516	Europe/Athens	7255
+		Kruununhaka		FI	01					60.17174	24.9566	Europe/Helsinki	7222
+		Kromy		RU	56					52.68762	35.76665	Europe/Moscow	7098
+		Krasnogorskiy		RU	45					56.1525	48.32583	Europe/Moscow	7065
+krsko		Krško		SI	54					45.95915	15.49167	Europe/Ljubljana	6852
+		Krylovskaya		RU	38					46.1097	39.3035	Europe/Moscow	6831
+		Krasnyy Chikoy		RU	93					50.36392	108.75586	Asia/Chita	6824
+		Kratovo		RU	47					55.59728	38.17743	Europe/Moscow	6799
+kraslava		Krāslava		LV	14					55.89514	27.16799	Europe/Riga	6797
+kravare		Kravaře		CZ	85					49.93203	18.00472	Europe/Prague	6787
+		Krutaya Gorka		RU	54					55.36493	73.2231	Asia/Omsk	6779
+		Kranshoek		ZA	11					-34.0878	23.28333	Africa/Johannesburg	6705
+		Krasnogorskoye		RU	04					52.29767	86.19816	Asia/Barnaul	6703
+		Krustpils		LV	10					56.51068	25.86117	Europe/Riga	6680
+kremsmuenster		Kremsmünster		AT	04					48.0529	14.12919	Europe/Vienna	6585
+		Kramfors		SE	24					62.93161	17.77646	Europe/Stockholm	6582
+krasno nad kysucou		Krásno nad Kysucou		SK	08					49.39572	18.83431	Europe/Bratislava	6563
+		Krasnaya Gora		RU	10					52.9995	31.6023	Europe/Moscow	6468
+		Kraslice		CZ	81					50.32372	12.51747	Europe/Prague	6369
+		Kropp		DE	10					54.41215	9.50848	Europe/Berlin	6320
+		Kronoby		FI	15					63.72859	23.03387	Europe/Helsinki	6318
+krzyz wielkopolski		Krzyż Wielkopolski		PL	86					52.88097	16.01116	Europe/Warsaw	6300
+		Krasnyye Barrikady		RU	07					46.2045	47.8535	Europe/Astrakhan	6275
+		Krasnohirka		UA	05					48.70505	37.56188	Europe/Kyiv	6260
+		Krasne		UA	15					49.91401	24.61487	Europe/Kyiv	6250
+		Kristinestad		FI	15					62.27429	21.37596	Europe/Helsinki	6131
+		Krasnyy Kholm		RU	77					58.06166	37.11975	Europe/Moscow	6120
+		Krasnapollye		BY	06					53.33578	31.40065	Europe/Minsk	6100
+		Krasnokholm		RU	55					51.59787	54.1567	Asia/Yekaterinburg	6041
+		Krivosheino		RU	75					57.3432	83.92405	Asia/Tomsk	6010
+		Krivogashtani		MK	53					41.33611	21.33306	Europe/Skopje	5899
+		Krasnoturansk		RU	91					54.31645	91.56761	Asia/Krasnoyarsk	5845
+kreuzokoue		Kreuzokoué		CI	95					6.07216	-5.44359	Africa/Abidjan	5654
+		Krasnomayskiy		RU	77					57.61941	34.40987	Europe/Moscow	5611
+		Kronau		DE	01					49.2225	8.63111	Europe/Berlin	5585
+		Krasnoshchekovo		RU	04					51.67083	82.72889	Asia/Barnaul	5463
+		Krokroum		CI	82					5.2111	-5.40944	Africa/Abidjan	5410
+		Krasnoarmeyskoye		RU	65					52.71994	50.03122	Europe/Samara	5403
+		Krotovka		RU	65					53.2858	51.1686	Europe/Samara	5398
+		Krasnorichenske		UA	14					49.21909	38.20965	Europe/Kyiv	5381
+		Krasnyy Yar		RU	54					55.24242	72.92635	Asia/Omsk	5322
+kryoneri		Kryonéri		GR	ESYE31					38.13712	23.83055	Europe/Athens	5318
+		Kreuzau		DE	07					50.74699	6.49069	Europe/Berlin	5310
+		Krasnolesnyy		RU	86					51.8829	39.5771	Europe/Moscow	5305
+		Krumovgrad		BG	44					41.47127	25.65485	Europe/Sofia	5271
+kropachevo		Kropachëvo		RU	13					55.0112	57.9896	Asia/Yekaterinburg	5252
+		Krusevo		MK	54					41.36889	21.24889	Europe/Skopje	5211
+		Krasnoyarskaya		RU	61					47.6501	42.0443	Europe/Moscow	5198
+		Krasnosilka		UA	17					46.62292	30.76974	Europe/Kyiv	5187
+kragero		Kragerø		NO	17					58.8693	9.41494	Europe/Oslo	5158
+		Krakeel		NL	01					52.72339	6.51146	Europe/Amsterdam	5105
+		Kranenburg		DE	07					51.78333	6.01667	Europe/Berlin	5090
+		Krokek		SE	16					58.67231	16.36741	Europe/Stockholm	5053
+		Krauchenwies		DE	01					48.01651	9.24757	Europe/Berlin	5020
+		Krzemieniewo		PL	86					51.85905	16.83354	Europe/Warsaw	5000
+		Krum		US	TX					33.26151	-97.23807	America/Chicago	4990
+		Krautheim		DE	01					49.38789	9.63553	Europe/Berlin	4884
+		Krasnyy Bor		RU	42					59.68194	30.66806	Europe/Moscow	4852
+		Krasnoborsk		RU	06					61.55802	45.934	Europe/Moscow	4838
+krume		Krumë		AL	47					42.19694	20.41333	Europe/Tirane	4814
+		Kremnica		SK	01					48.70519	18.91834	Europe/Bratislava	4783
+		Krasnokamensk		RU	91					54.33389	93.25944	Asia/Krasnoyarsk	4773
+		Krasnogvardeyskiy		RU	71					57.37928	62.31952	Asia/Yekaterinburg	4746
+krong klang		Krông Klang		VN	44					16.68906	106.8874	Asia/Bangkok	4732
+kremasti		Kremastí		GR	ESYE42					36.40981	28.1192	Europe/Athens	4700
+krosniewice		Krośniewice		PL	74					52.25592	19.17037	Europe/Warsaw	4610
+		Krasnogorodsk		RU	60					56.83388	28.29873	Europe/Moscow	4563
+		Kreischa		DE	13					50.94534	13.75514	Europe/Berlin	4537
+		Krynychna		UA	05					48.12821	38.02593	Europe/Kyiv	4530
+		Krasnogorskoye		RU	80					57.7047	52.4999	Europe/Samara	4508
+		Krzepice		PL	83					50.97059	18.72886	Europe/Warsaw	4479
+		Krym		RU	61					47.30409	39.51592	Europe/Moscow	4475
+		Kraftsdorf		DE	15					50.87574	11.92944	Europe/Berlin	4403
+		Krynychne		UA	17					45.53755	28.66618	Europe/Kyiv	4348
+		Krang Pongro		KH	22					11.44657	104.80311	Asia/Phnom_Penh	4333
+		Krasyukovskaya		RU	61					47.55222	40.10885	Europe/Moscow	4316
+		Krasnoarmeyskoye		RU	16					55.76813	47.17244	Europe/Moscow	4296
+		Krutikha		RU	04					53.95997	81.20991	Asia/Barnaul	4294
+		Krapina		HR	07					46.16076	15.8737	Europe/Zagreb	4201
+		Krasnyy Kommunar		RU	55					51.96436	55.3668	Asia/Yekaterinburg	4167
+		Krooswijk		NL	06					51.64665	4.59203	Europe/Amsterdam	4130
+		Kraiburg am Inn		DE	02					48.18191	12.43073	Europe/Berlin	4127
+		Kresna		BG	38					41.73333	23.15	Europe/Sofia	4117
+kraliky		Králíky		CZ	86					50.08384	16.76054	Europe/Prague	4097
+krasnyy oktyabr'		Krasnyy Oktyabr’		RU	40					55.65667	64.81333	Asia/Yekaterinburg	4084
+		Krasnaya Gorka		RU	08					55.19348	56.67443	Asia/Yekaterinburg	4079
+		Krylbo		SE	10					60.13333	16.21667	Europe/Stockholm	4072
+		Krobia		PL	86					51.77405	16.98237	Europe/Warsaw	4060
+		Krasnyye Tkachi		RU	88					57.49259	39.75629	Europe/Moscow	4054
+kroepelin		Kröpelin		DE	12					54.07123	11.79501	Europe/Berlin	4044
+		Krostitz		DE	13					51.46208	12.4536	Europe/Berlin	4033
+		Krasnoye		RU	43					52.86331	38.78455	Europe/Moscow	4021
+		Krasnaya Polyana		RU	38					43.67952	40.20403	Europe/Moscow	4020
+kranidi		Kranídi		GR	ESYE25					37.37974	23.15969	Europe/Athens	4006
+		Krasnoyarka		RU	54					55.33333	73.11667	Asia/Omsk	4006
+		Krauschwitz		DE	13					51.52153	14.71211	Europe/Berlin	3998
+		Krynychky		UA	04					48.37438	34.46202	Europe/Kyiv	3970
+		Krasnovka		RU	61					48.81769	40.09226	Europe/Moscow	3966
+		Krynychne		UA	14					47.95631	39.73843	Europe/Kyiv	3951
+		Krk		HR	12					45.02744	14.57542	Europe/Zagreb	3935
+		Kroukroubo		CI	81					6.61521	-5.29033	Africa/Abidjan	3892
+		Krasnoyarskaya		RU	61					47.4955	42.1856	Europe/Moscow	3889
+		Kreuzwertheim		DE	02					49.76818	9.51819	Europe/Berlin	3862
+		Kruft		DE	08					50.38333	7.33333	Europe/Berlin	3854
+		Krasnogvardeyets		RU	55					52.6804	52.3635	Asia/Yekaterinburg	3836
+		Krasnorechenskiy		RU	59					44.62681	135.35266	Asia/Vladivostok	3833
+		Kranichfeld		DE	15					50.85446	11.20057	Europe/Berlin	3779
+		Krupanj		RS	SE					44.36556	19.36194	Europe/Belgrade	3779
+		Krasnaya Polyana		RU	61					46.11293	41.50157	Europe/Moscow	3728
+		Krasnoznamensk		RU	23					54.94222	22.48972	Europe/Kaliningrad	3724
+		Krasnoarmeyskiy		RU	61					47.0114	42.2072	Europe/Moscow	3716
+		Kreuth		DE	02					47.64085	11.74485	Europe/Berlin	3715
+kroscienko wyzne		Krościenko Wyżne		PL	80					49.67946	21.82898	Europe/Warsaw	3700
+krasna lipa		Krásná Lípa		CZ	89					50.91303	14.50999	Europe/Prague	3666
+		Krivodol		BG	64					43.37444	23.48444	Europe/Sofia	3651
+		Krasnogorskiy		KZ	03					52.2456	66.52081	Asia/Almaty	3646
+		Krajenka		PL	86					53.29759	16.99079	Europe/Warsaw	3609
+		Kralenriede		DE	06					52.30701	10.52834	Europe/Berlin	3600
+		Kryva		UA	25					48.02657	23.71223	Europe/Kyiv	3524
+		Kryukivschina		UA	13					50.37153	30.36861	Europe/Kyiv	3509
+		Krasnoye		RU	38					46.73563	39.56618	Europe/Moscow	3504
+		Krasne		PL	80					50.05626	22.08638	Europe/Warsaw	3500
+kroscienko nad dunajcem		Krościenko nad Dunajcem		PL	77					49.44081	20.42624	Europe/Warsaw	3500
+		Krumpendorf		AT	02					46.62526	14.21664	Europe/Vienna	3497
+		Krakow am See		DE	12					53.65142	12.26748	Europe/Berlin	3450
+		Kralovice		CZ	87					49.98192	13.48747	Europe/Prague	3450
+		Krohon		CI	76					5.39141	-6.46335	Africa/Abidjan	3427
+		Krasnoye		RU	29					54.6068	85.3899	Asia/Novokuznetsk	3426
+		Krasnogorsk		RU	64					48.41212	142.09286	Asia/Sakhalin	3304
+krasnyy oktyabr'		Krasnyy Oktyabr’		RU	67					51.54018	45.70382	Europe/Saratov	3303
+		Krasnyi Yar		UA	14					48.65481	39.40435	Europe/Kyiv	3300
+		Krechevitsy		RU	52					58.61703	31.40101	Europe/Moscow	3287
+		Kruglolesskoye		RU	70					44.65889	42.81417	Europe/Moscow	3249
+kribleguhe		Kribléguhé		CI	96					6.79354	-6.2409	Africa/Abidjan	3245
+		Krasnyy Kurgan		RU	27					43.94222	42.61083	Europe/Moscow	3243
+		Krasnoyarskiy		RU	55					51.965	59.89667	Asia/Yekaterinburg	3218
+		Kremikovtsi		BG	42					42.78333	23.5	Europe/Sofia	3208
+		Kraczkowa		PL	80					50.03796	22.16801	Europe/Warsaw	3200
+		Kryzhanivka		UA	17					46.56277	30.79496	Europe/Kyiv	3195
+krolpa		Krölpa		DE	15					50.67743	11.53848	Europe/Berlin	3174
+		Krasnyy Tkach		RU	47					55.4721	39.08017	Europe/Moscow	3166
+		Krishnapur		BD	H					24.69149	91.22335	Asia/Dhaka	3155
+		Kritzmow		DE	12					54.05237	12.05311	Europe/Berlin	3132
+		Krasnyy Yar		RU	75					57.1275	84.53028	Asia/Tomsk	3128
+		Krasnaya Poyma		RU	47					55.00138	39.07997	Europe/Moscow	3113
+		Kreva		BY	03					54.3118	26.2916	Europe/Minsk	3100
+		Krasna		UA	06					48.57459	24.69601	Europe/Kyiv	3096
+		Krasnyy Yar		RU	67					51.62917	46.42167	Europe/Saratov	3095
+		Krasnaya Polyana		RU	38					45.0548	41.1031	Europe/Moscow	3090
+		Krasnyy Gulyay		RU	81					54.02821	48.33327	Europe/Ulyanovsk	3080
+krasnobrod		Krasnobród		PL	75					50.54551	23.21308	Europe/Warsaw	3075
+krepuska geza-telep		Krepuska Géza-telep		HU	05					47.41208	19.20027	Europe/Budapest	3071
+		Krieglach		AT	06					47.54728	15.56248	Europe/Vienna	3062
+		Krasnotorka		UA	05					48.68542	37.5303	Europe/Kyiv	3061
+		Krasnogorskiy		RU	29					54.5471	86.281	Asia/Novokuznetsk	2994
+kremze		Křemže		CZ	79					48.90497	14.30568	Europe/Prague	2989
+		Krasnyi Kut		UA	14					48.20138	38.79765	Europe/Kyiv	2983
+krugloozernoye		Krugloozërnoye		KZ	07					51.08167	51.29052	Asia/Oral	2977
+		Krasna		UA	25					48.22983	23.9444	Europe/Kyiv	2960
+		Krasnyye Chetai		RU	16					55.68871	46.13865	Europe/Moscow	2954
+krinides		Krinídes		GR	ESYE11					41.01396	24.29647	Europe/Athens	2925
+		Kryva		UA	25					48.17234	23.23647	Europe/Kyiv	2911
+		Krasnaye		BY	05					54.2438	27.0758	Europe/Minsk	2900
+		Krasne		UA	08					46.13153	32.7715	Europe/Kyiv	2898
+		Kruunuvuorenranta		FI	01					60.16721	25.01891	Europe/Helsinki	2894
+krcedin		Krčedin		RS	VO					45.13871	20.13308	Europe/Belgrade	2877
+		Kran		BG	59					42.66667	25.38333	Europe/Sofia	2826
+krasnohorske podhradie		Krásnohorské Podhradie		SK	03					48.65292	20.59866	Europe/Bratislava	2785
+		Krasna Zor'ka		UA	11					45.13432	34.04015	Europe/Simferopol	2777
+krikorea i		Krikoréa I		CI	96					6.72381	-6.63063	Africa/Abidjan	2770
+		Kryve Ozero Druhe		UA	16					47.93038	30.34883	Europe/Kyiv	2766
+krozalie		Krozalié		CI	78					6.85345	-8.14513	Africa/Abidjan	2754
+		Krychovo		UA	25					48.19097	23.571	Europe/Kyiv	2723
+		Kriebstein		DE	13					51.044	13.015	Europe/Berlin	2710
+		Krynki		PL	81					53.26444	23.77304	Europe/Warsaw	2700
+krokos		Krókos		GR	ESYE13					40.26349	21.8176	Europe/Athens	2687
+		Krzemienica		PL	80					50.0621	22.18054	Europe/Warsaw	2664
+		Krofensou		CI	90					7.94269	-5.24307	Africa/Abidjan	2632
+kritsa		Kritsá		GR	ESYE43					35.15821	25.64459	Europe/Athens	2630
+		Kremperheide		DE	10					53.88721	9.47809	Europe/Berlin	2625
+krupski mlyn		Krupski Młyn		PL	83					50.57337	18.62251	Europe/Warsaw	2598
+krouson		Krousón		GR	ESYE43					35.23062	24.98291	Europe/Athens	2564
+		Kremidivka		UA	17					46.73351	30.78472	Europe/Kyiv	2533
+		Krasnaya Gorka		RU	51					55.38666	46.10925	Europe/Moscow	2500
+krajisnik		Krajišnik		RS	VO					45.45283	20.72976	Europe/Belgrade	2495
+krizova ves		Krížová Ves		SK	05					49.18983	20.48649	Europe/Bratislava	2468
+		Kritzendorf		AT	03					48.32932	16.30011	Europe/Vienna	2457
+		Krempe		DE	10					53.8373	9.49025	Europe/Berlin	2441
+		Krasnaya Pahra		RU	48					55.43223	37.26966	Europe/Moscow	2434
+		Kryry		CZ	89					50.17437	13.4266	Europe/Prague	2431
+		Kraljevica		HR	12					45.27395	14.5683	Europe/Zagreb	2415
+		Krestovo-Gorodishche		RU	81					54.18447	48.6225	Europe/Ulyanovsk	2401
+krmelin		Krmelín		CZ	85					49.72914	18.23541	Europe/Prague	2381
+		Krasnyy Bereg		BY	06					53.3291	30.1929	Europe/Minsk	2359
+		Krasnoye		RU	09					50.93291	38.68125	Europe/Moscow	2352
+		Krasnyy Klyuch		RU	08					55.38625	56.65287	Asia/Yekaterinburg	2348
+		Krauchthal		CH	BE					47.00964	7.5664	Europe/Zurich	2339
+		Kraskino		RU	59					42.71086	130.78012	Asia/Vladivostok	2327
+krov		Kröv		DE	08					49.98333	7.08333	Europe/Berlin	2318
+		Krumbach Markt		AT	03					47.52183	16.19419	Europe/Vienna	2316
+		Krakeelrivier		ZA	05					-33.81706	23.73596	Africa/Johannesburg	2313
+kralova pri senci		Kráľová pri Senci		SK	02					48.19621	17.45019	Europe/Bratislava	2279
+		Kravassou		CI	81					6.26072	-4.71457	Africa/Abidjan	2220
+		Krombach		DE	02					50.08319	9.20609	Europe/Berlin	2172
+krhova		Krhová		CZ	90					49.48762	18.00321	Europe/Prague	2161
+		Krzanowice		PL	83					50.01822	18.12251	Europe/Warsaw	2149
+krokees		Krokeés		GR	ESYE25					36.88297	22.54683	Europe/Athens	2138
+		Kromberk		SI	84					45.96083	13.66556	Europe/Ljubljana	2081
+		Krivtsovo		RU	47					56.15	36.88333	Europe/Moscow	2063
+kremouye		Krémouyé		CI	76					4.87593	-6.72105	Africa/Abidjan	2057
+kruen		Krün		DE	02					47.50515	11.27924	Europe/Berlin	2032
+		Krobopa		CI	95					6.33305	-5.96148	Africa/Abidjan	2027
+kraljevec kupinecki		Kraljevec Kupinečki		HR	21					45.68333	15.85	Europe/Zagreb	2015
+		Krizabayo		CI	96					6.40504	-6.37179	Africa/Abidjan	2011
+krelov-bruchotin		Křelov-Břuchotín		CZ	84					49.61313	17.19132	Europe/Prague	2009
+krzyzanowice		Krzyżanowice		PL	83					49.98247	18.26846	Europe/Warsaw	2005
+krabalilie		Krabalilié		CI	95					5.91465	-5.86753	Africa/Abidjan	2001
+		Krebs		US	OK					34.92787	-95.71582	America/Chicago	1973
+		Krokom		SE	07					63.32589	14.44883	Europe/Stockholm	1953
+		Kriel Power Station		ZA	07					-26.27466	29.1715	Africa/Johannesburg	1939
+		Krutoiarivka		UA	17					46.35744	29.82075	Europe/Kyiv	1933
+		Kripayo		CI	95					6.10971	-6.10649	Africa/Abidjan	1913
+		Krzyszkowice		PL	77					49.88346	19.92285	Europe/Warsaw	1900
+krzczonow		Krzczonów		PL	77					49.73813	19.91821	Europe/Warsaw	1900
+		Kruhlyk		UA	03					48.3707	26.44878	Europe/Kyiv	1879
+kroeslin		Kröslin		DE	12					54.11662	13.75067	Europe/Berlin	1873
+krestena		Kréstena		GR	ESYE23					37.59193	21.62034	Europe/Athens	1864
+krizanov		Křižanov		CZ	80					49.38858	16.1096	Europe/Prague	1832
+kralova nad vahom		Kráľová nad Váhom		SK	04					48.16923	17.84221	Europe/Bratislava	1824
+		Krymskoye		UA	11					45.18836	33.80106	Europe/Simferopol	1822
+		Krymne		UA	24					51.51051	24.27514	Europe/Kyiv	1815
+		Kranskop		ZA	02					-28.96667	30.86667	Africa/Johannesburg	1813
+		Krasnaya Zarya		RU	56					52.78471	37.68702	Europe/Moscow	1802
+krosnice		Krośnice		PL	72					51.47641	17.35917	Europe/Warsaw	1800
+krizovany nad dudvahom		Krížovany nad Dudváhom		SK	07					48.33333	17.66667	Europe/Bratislava	1797
+		Kruisland		NL	06					51.56917	4.40972	Europe/Amsterdam	1785
+		Kropotkin		RU	20					58.50944	115.32167	Asia/Irkutsk	1765
+		Krymskaya Roza		UA	11					45.05776	34.35631	Europe/Simferopol	1755
+		Kramerhof		DE	12					54.35366	13.05412	Europe/Berlin	1747
+krenovice		Křenovice		CZ	78					49.14216	16.82932	Europe/Prague	1738
+		Kronburg		DE	02					47.90432	10.1572	Europe/Berlin	1736
+		Krosno		PL	86					52.22357	16.83251	Europe/Warsaw	1724
+		Krushari		BG	40					43.81675	27.75552	Europe/Sofia	1722
+kralice na hane		Kralice na Hané		CZ	84					49.46296	17.18048	Europe/Prague	1707
+		Kramsk		PL	86					52.26469	18.42407	Europe/Warsaw	1700
+		Kroczyce		PL	83					50.56176	19.57	Europe/Warsaw	1699
+		Kroppenstedt		DE	14					51.94211	11.30841	Europe/Berlin	1681
+		Krummennaab		DE	02					49.83333	12.1	Europe/Berlin	1675
+		Krugerville		US	TX					33.28151	-96.99056	America/Chicago	1669
+		Krauthausen		DE	15					51.01667	10.26667	Europe/Berlin	1667
+		Krasnyi Mak		UA	11					44.64218	33.7813	Europe/Simferopol	1663
+		Krymske		UA	14					48.7519	38.79153	Europe/Kyiv	1662
+krakowiec-gorki zachodnie		Krakowiec-Górki Zachodnie		PL	82					54.3615	18.75058	Europe/Warsaw	1661
+		Kridakozahio		CI	96					6.35405	-6.21608	Africa/Abidjan	1650
+		Krucemburk		CZ	80					49.68841	15.85207	Europe/Prague	1630
+krzywin		Krzywiń		PL	86					51.96296	16.81985	Europe/Warsaw	1630
+krzeszow		Krzeszów		PL	77					49.75915	19.48915	Europe/Warsaw	1618
+		Kronstorf		AT	04					48.14324	14.46307	Europe/Vienna	1617
+		Krasnofarfornyy		RU	52					59.1364	31.85023	Europe/Moscow	1613
+kriz		Križ		HR	20					45.665	16.52333	Europe/Zagreb	1604
+		Kremenchug-Konstantinovskoye		RU	22					43.79361	43.6475	Europe/Moscow	1603
+		Kraszewice		PL	86					51.51868	18.21997	Europe/Warsaw	1600
+		Krautergersheim		FR	44					48.47634	7.56718	Europe/Paris	1586
+		Kromsdorf		DE	15					51.0	11.36667	Europe/Berlin	1577
+		Kryva Balka		UA	17					46.19085	29.89426	Europe/Kyiv	1574
+		Krainykovo		UA	25					48.11924	23.44503	Europe/Kyiv	1565
+		Krikouma		CI	78					7.4074	-7.49732	Africa/Abidjan	1562
+		Krigambo		CI	96					7.13475	-5.80586	Africa/Abidjan	1547
+kraste		Krastë		AL	41					41.42278	20.205	Europe/Tirane	1540
+		Krummesse		DE	10					53.78052	10.64198	Europe/Berlin	1532
+		Kroufian		CI	82					5.51812	-4.52824	Africa/Abidjan	1529
+krusa		Kruså		DK	21					54.85097	9.40129	Europe/Copenhagen	1528
+krzeszow		Krzeszów		PL	72					50.73434	16.06991	Europe/Warsaw	1527
+		Krymka		UA	11					45.70453	34.18782	Europe/Simferopol	1510
+		Krutyi Bereh		UA	18					49.61959	34.59695	Europe/Kyiv	1510
+kramarzowka		Kramarzówka		PL	80					49.86034	22.50137	Europe/Warsaw	1500
+		Krzywaczka		PL	77					49.89353	19.83221	Europe/Warsaw	1500
+		Krupske		UA	15					49.4631	24.0314	Europe/Kyiv	1494
+		Kryva Balka		UA	16					46.9582	31.8103	Europe/Kyiv	1489
+		Krasnyy Profintern		RU	88					57.74459	40.43501	Europe/Moscow	1468
+krzczonow		Krzczonów		PL	75					51.00727	22.71097	Europe/Warsaw	1462
+		Kremmling		US	CO					40.05887	-106.38892	America/Denver	1457
+krzeczow		Krzeczów		PL	77					49.98876	20.48779	Europe/Warsaw	1454
+		Krakovany		SK	07					48.61198	17.7523	Europe/Bratislava	1454
+		Krummenau		CH	SG					47.24755	9.17064	Europe/Zurich	1453
+		Krasnyy Luch		RU	60					57.06676	30.09032	Europe/Moscow	1452
+krest'yanovka		Krest’yanovka		UA	11					45.72268	33.93938	Europe/Simferopol	1450
+		Kraggenburg		NL	16					52.6625	5.9	Europe/Amsterdam	1445
+		Krasnogvardeyskoye		UA	11					45.18348	34.95066	Europe/Simferopol	1441
+		Kranjska Gora		SI	53					46.45689	13.77824	Europe/Ljubljana	1439
+		Krzywda		PL	75					51.79519	22.19994	Europe/Warsaw	1400
+krosnica		Krośnica		PL	77					49.44787	20.33956	Europe/Warsaw	1400
+krzyzowa		Krzyżowa		PL	83					49.59235	19.34469	Europe/Warsaw	1400
+		Krzeszyce		PL	76					52.58329	15.00707	Europe/Warsaw	1400
+krzecin		Krzęcin		PL	77					49.94316	19.74157	Europe/Warsaw	1400
+		Krouna		CZ	86					49.7724	16.02674	Europe/Prague	1395
+		Krasne		UA	17					46.11809	29.24581	Europe/Kyiv	1376
+kresice		Křešice		CZ	89					50.52259	14.2145	Europe/Prague	1371
+		Kruhloozerka		UA	08					46.13117	32.39269	Europe/Kyiv	1368
+		Krapivna		RU	76					53.94235	37.15744	Europe/Moscow	1367
+		Kremsdorf		AT	04					48.20031	14.26249	Europe/Vienna	1364
+kropstaedt		Kropstädt		DE	14					51.96307	12.7455	Europe/Berlin	1364
+kryspinow		Kryspinów		PL	77					50.0438	19.79822	Europe/Warsaw	1360
+krinec		Křinec		CZ	88					50.26449	15.13782	Europe/Prague	1351
+		Kryry		PL	83					50.01667	18.80568	Europe/Warsaw	1349
+krania elassonas		Kraniá Elassónas		GR	ESYE14					39.95094	21.97078	Europe/Athens	1346
+		Kryva Ruda		UA	18					49.51294	32.98388	Europe/Kyiv	1345
+		Krivaya Ruda		UA	18					49.2	33.71667	Europe/Kyiv	1345
+		Krynica Morska		PL	82					54.38051	19.44413	Europe/Warsaw	1339
+		Kretzschau		DE	14					51.05	12.06667	Europe/Berlin	1335
+		Kruty		UA	02					51.05974	32.10634	Europe/Kyiv	1330
+		Krynychanske		UA	14					48.59103	38.75251	Europe/Kyiv	1328
+		Krasica		HR	12					45.30972	14.55556	Europe/Zagreb	1325
+krikellos		Kríkellos		GR	ESYE23					38.94532	21.1791	Europe/Athens	1312
+		Krinjabo		CI	81					7.25055	-3.97467	Africa/Abidjan	1310
+krepice		Křepice		CZ	78					48.99986	16.71989	Europe/Prague	1305
+		Krasnosielc		PL	78					53.03378	21.15735	Europe/Warsaw	1300
+		Krasnopol		PL	81					54.11613	23.20476	Europe/Warsaw	1300
+		Kryvichy		BY	05					54.7132	27.2886	Europe/Minsk	1298
+		Krivaja		RS	SE					44.55021	19.59153	Europe/Belgrade	1296
+krumvir		Krumvíř		CZ	78					48.98901	16.91027	Europe/Prague	1279
+krusopek		Krušopek		MK	F6					41.99651	21.34355	Europe/Skopje	1277
+		Kragbron		ZA	03					-26.90782	27.88731	Africa/Johannesburg	1268
+		Kropyvna		UA	01					49.63637	32.16477	Europe/Kyiv	1261
+		Krupa na Vrbasu		BA	02					44.61875	17.14351	Europe/Sarajevo	1257
+		Krapinske Toplice		HR	07					46.09333	15.84333	Europe/Zagreb	1257
+krithia		Krithiá		GR	ESYE12					40.84184	22.98292	Europe/Athens	1253
+		Krutky		UA	01					49.56484	32.22018	Europe/Kyiv	1237
+		Kremenchuky		UA	09					49.80725	26.9766	Europe/Kyiv	1233
+krasnany		Krasňany		SK	08					49.21491	18.88718	Europe/Bratislava	1231
+		Krasnyy Yar		RU	04					52.3575	85.33806	Asia/Barnaul	1227
+		Krotoshyn		UA	15					49.75	24.08333	Europe/Kyiv	1220
+		Krottendorf bei Ligist		AT	06					47.01667	15.21667	Europe/Vienna	1211
+		Krymka		UA	16					47.93785	30.76483	Europe/Kyiv	1204
+		Krotz Springs		US	LA					30.53686	-91.75289	America/Chicago	1203
+		Krasnoznamenka		UA	11					45.28676	34.00036	Europe/Simferopol	1201
+		Kriebitzsch		DE	15					51.02347	12.33318	Europe/Berlin	1199
+		Krasne		UA	16					46.82297	31.39593	Europe/Kyiv	1198
+krasnyy oktyabr'		Krasnyy Oktyabr’		RU	83					56.10347	41.38395	Europe/Moscow	1189
+		Krickenbach		DE	08					49.36667	7.66667	Europe/Berlin	1188
+krisserahio		Krissérahio		CI	95					6.22714	-6.15447	Africa/Abidjan	1178
+krrabe		Krrabë		AL	50					41.21556	19.97139	Europe/Tirane	1177
+		Kruhliakivka		UA	07					49.5294	37.71496	Europe/Kyiv	1173
+		Krumegg		AT	06					47.02111	15.63139	Europe/Vienna	1156
+		Krakovets		UA	15					49.95876	23.15911	Europe/Kyiv	1154
+		Kruisberg		NL	05					50.94234	5.96519	Europe/Amsterdam	1150
+		Krasnokamyanka		UA	11					44.92446	35.0754	Europe/Simferopol	1150
+		Krasna Luka		UA	18					50.43995	33.97581	Europe/Kyiv	1147
+		Krasnoflotskoye		UA	11					45.31572	34.94756	Europe/Simferopol	1143
+		Krumpa		DE	14					51.29724	11.84412	Europe/Berlin	1139
+		Krumnussbaum		AT	03					48.20877	15.16212	Europe/Vienna	1135
+		Krebeck		DE	06					51.58333	10.11667	Europe/Berlin	1135
+		Krog		SI	80					46.63806	16.14139	Europe/Ljubljana	1132
+kroeppelshagen-fahrendorf		Kröppelshagen-Fahrendorf		DE	10					53.48979	10.31697	Europe/Berlin	1128
+		Krasocin		PL	84					50.88874	20.11863	Europe/Warsaw	1123
+		Krakro		CI	92					7.53064	-3.14795	Africa/Abidjan	1120
+		Kriegstetten		CH	SO					47.17449	7.59799	Europe/Zurich	1116
+		Kriegsfeld		DE	08					49.70992	7.91687	Europe/Berlin	1111
+kralovicove kracany		Kráľovičove Kračany		SK	07					47.98532	17.55063	Europe/Bratislava	1107
+		Kryvushi		UA	18					49.09306	33.34824	Europe/Kyiv	1100
+		Kruklanki		PL	85					54.08855	21.92227	Europe/Warsaw	1100
+		Kremenivka		UA	05					47.33387	37.4786	Europe/Kyiv	1092
+krasna hora nad vltavou		Krásná Hora nad Vltavou		CZ	88					49.60461	14.27742	Europe/Prague	1091
+		Krani		MK	86					40.93934	21.10911	Europe/Skopje	1087
+		Krasnopillya		UA	16					46.86308	31.24903	Europe/Kyiv	1083
+		Krasna Talivka		UA	14					48.86259	39.84726	Europe/Kyiv	1081
+		Krou Okoukro		CI	81					7.3578	-5.02521	Africa/Abidjan	1078
+		Krutenky		UA	03					48.37264	26.5479	Europe/Kyiv	1070
+krenice		Křenice		CZ	88					50.031	14.66851	Europe/Prague	1062
+		Krasnolissya		UA	11					44.83259	34.23086	Europe/Simferopol	1061
+		Krasenivka		UA	01					49.82227	32.39527	Europe/Kyiv	1055
+		Kruth		FR	44					47.93101	6.96467	Europe/Paris	1055
+		Krasnokamyanka		UA	11					44.56383	34.28877	Europe/Simferopol	1051
+		Krasnaya Polyana		UA	11					45.48241	32.9379	Europe/Simferopol	1048
+		Krynychky		UA	16					47.07241	31.73318	Europe/Kyiv	1045
+		Krumbach		AT	08					47.48306	9.93583	Europe/Vienna	1042
+krzyzowice		Krzyżowice		PL	83					49.98528	18.67281	Europe/Warsaw	1035
+		Krasne		UA	11					45.13999	34.09452	Europe/Simferopol	1034
+		Krupoderyntsi		UA	18					49.91907	32.5031	Europe/Kyiv	1028
+		Krzeczowice		PL	80					49.9892	22.46378	Europe/Warsaw	1023
+krasnyy bogatyr'		Krasnyy Bogatyr’		RU	83					56.01453	41.12958	Europe/Moscow	1019
+		Kryvorizhzhya		UA	05					48.44235	36.91363	Europe/Kyiv	1018
+		Kristdala		SE	09					57.4007	16.20496	Europe/Stockholm	1016
+		Krasna Kosa		UA	17					46.3329	30.10016	Europe/Kyiv	1013
+		Kralice nad Oslavou		CZ	80					49.19895	16.20224	Europe/Prague	1010
+kruzlov		Kružlov		SK	05					49.30854	21.13376	Europe/Bratislava	1008
+krebio-adoumkrom		Krébio-Adoumkrom		CI	92					7.80336	-2.86386	Africa/Abidjan	1008
+krasnen'koye		Krasnen’koye		UA	16					48.13384	30.32703	Europe/Kyiv	1002
+		Krasne		PL	78					52.92401	20.96732	Europe/Warsaw	1000
+		Kraubath an der Mur		AT	06					47.3	14.93333	Europe/Vienna	995
+		Krinichnoye		UA	11					45.02428	34.61202	Europe/Simferopol	898
+		Krimml		AT	05					47.21799	12.17487	Europe/Vienna	876
+		Krayneye		UA	11					45.22993	33.83239	Europe/Simferopol	875
+		Krottendorf		AT	06					47.2	15.63333	Europe/Vienna	871
+		Krasnogorka		UA	11					45.24513	35.80739	Europe/Simferopol	827
+		Krzykosy		PL	86					52.11041	17.37411	Europe/Warsaw	808
+		Krokowa		PL	82					54.77921	18.1616	Europe/Warsaw	782
+		Krasnoarmeyskoye		UA	11					45.99103	34.03037	Europe/Simferopol	765
+krzecin		Krzęcin		PL	87					53.0816	15.49008	Europe/Warsaw	747
+krzeszow		Krzeszów		PL	80					50.40381	22.34241	Europe/Warsaw	734
+		Krasiatychi		UA	13					51.07822	29.6374	Europe/Kyiv	648
+		Krensdorf		AT	01					47.78552	16.41495	Europe/Vienna	642
+		Krasnoyarskoye		UA	11					45.50661	33.26641	Europe/Simferopol	626
+		Krakaudorf		AT	06					47.18131	14.02061	Europe/Vienna	609
+		Krzywcza		PL	80					49.79894	22.54549	Europe/Warsaw	600
+		Krynice		PL	75					50.5876	23.38157	Europe/Warsaw	567
+krasic		Krašić		HR	20					45.65583	15.51778	Europe/Zagreb	542
+krzynowloga mala		Krzynowłoga Mała		PL	78					53.15773	20.78579	Europe/Warsaw	520
+krakauhintermuehlen		Krakauhintermühlen		AT	06					47.18333	13.98333	Europe/Vienna	517
+		Kravarsko		HR	20					45.58333	16.05	Europe/Zagreb	510
+		Krempna		PL	80					49.51128	21.50042	Europe/Warsaw	500
+krizevci pri ljutomeru		Križevci pri Ljutomeru		SI	I1					46.56833	16.13861	Europe/Ljubljana	490
+krasniczyn		Kraśniczyn		PL	75					50.93171	23.34929	Europe/Warsaw	447
+		Krasiczyn		PL	80					49.77644	22.65252	Europe/Warsaw	440
+		Kraljevec na Sutli		HR	07					45.99106	15.7247	Europe/Zagreb	318
+krzyzanow		Krzyżanów		PL	74					52.18409	19.45619	Europe/Warsaw	298
+		Krakauschatten		AT	06					47.18333	13.96667	Europe/Vienna	293
+		Krnjak		HR	05					45.33333	15.6	Europe/Zagreb	258
+		Krusdorf		AT	06					46.83944	15.86083	Europe/Vienna	256
+		Krumau am Kamp		AT	03					48.58879	15.44914	Europe/Vienna	256
+krsan		Kršan		HR	04					45.17333	14.13861	Europe/Zagreb	227
+		Krispl		AT	05					47.71667	13.18333	Europe/Vienna	110
+krc bosiljevski		Krč Bosiljevski		HR	05					45.40583	15.2756	Europe/Zagreb	22
+		Kresty		RU	60					56.77595	28.09083	Europe/Moscow	0
+		Krasnyy		RU	69					54.56632	31.43158	Europe/Moscow	0
+krasnousol'skiy		Krasnousol’skiy		RU	08					53.88755	56.47205	Asia/Yekaterinburg	0
+		Krupets		UA	09					50.33949	26.81127	Europe/Kyiv	0
+		Krupets		UA	19					50.15804	25.30853	Europe/Kyiv	0
+		Krasnopilka		UA	23					48.7962	29.72194	Europe/Kyiv	0
+		Krasnopil		UA	27					49.83437	28.05323	Europe/Kyiv	0
+		Kra Buri		TH	59					10.40429	98.77266	Asia/Bangkok	0
+		Kruengraya		ID	01					5.5895	95.5145	Asia/Jakarta	0
+		Krueng Luak		ID	01					2.8583	97.7578	Asia/Jakarta	0
+		Krok Phra		TH	16					15.55589	100.07153	Asia/Bangkok	0
+		Krasang		TH	28					14.92375	103.30369	Asia/Bangkok	0
+		Krasae Sin		TH	68					7.61548	100.32842	Asia/Bangkok	0
+		Krong Pi Nang		TH	70					6.4112	101.27394	Asia/Bangkok	0
+		Krui		ID	15					-5.19131	103.932	Asia/Jakarta	0
+		Kragan		ID	07					-6.6897	111.6125	Asia/Jakarta	0
+		Kramsach		AT	07					47.44312	11.87545	Europe/Vienna	0
+krzymow		Krzymów		PL	86					52.1896	18.4311	Europe/Warsaw	0
+krokstadora		Krokstadøra		NO	21					63.40099	9.50062	Europe/Oslo	0
+		Kryevidh		AL	50					41.10056	19.5275	Europe/Tirane	0
+		Krutja e Poshtme		AL	44					40.87194	19.68083	Europe/Tirane	0
+krahes		Krahës		AL	45					40.43861	19.84444	Europe/Tirane	0
+kresevo		Kreševo		BA	01					43.86556	18.04333	Europe/Sarajevo	0
+		Kromengan		ID	08					-8.1296	112.4911	Asia/Jakarta	0
+		Krisnanagar		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18175	81.16919	Asia/Kathmandu	0
+		Krishnanagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.4334	84.42578	Asia/Kathmandu	0
+		Krisnapur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67137	84.42554	Asia/Kathmandu	0
+		Krisnapur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.65534	84.41778	Asia/Kathmandu	0
+		Krisnapur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.66078	84.42475	Asia/Kathmandu	0
+		Kritikhamba		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.86337	81.60647	Asia/Kathmandu	0
+		Krisnakot		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.8628	81.56923	Asia/Kathmandu	0
+		Krinebhir		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.79913	84.74136	Asia/Kathmandu	0
+		Krayak		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.52114	84.86668	Asia/Kathmandu	0
+		Krisna Mandirchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.66329	87.6592	Asia/Kathmandu	0
+		Kriyam		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.85953	81.07492	Asia/Kathmandu	0
+		Krisna Nagar		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.47223	81.00534	Asia/Kathmandu	0
+		Krisnanagar		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.90935	80.08671	Asia/Kathmandu	0
+		Krishnanagar		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.50245	82.78986	Asia/Kathmandu	0
+		Kreto		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.30101	84.02611	Asia/Kathmandu	0
+		Krisiche		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.32832	83.78607	Asia/Kathmandu	0
+		Kristi Nachane Chaur		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.15965	83.95418	Asia/Kathmandu	0
+		Kriyapani		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.1438	84.01241	Asia/Kathmandu	0
+		Krisna Mandir Chok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20358	83.99202	Asia/Kathmandu	0
+		Krungi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.27714	84.09301	Asia/Kathmandu	0
+		Kradibesi		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.2495	84.49611	Asia/Kathmandu	0
+		Kradi		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.24674	84.50325	Asia/Kathmandu	0
+		Kramchha		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.20558	84.21888	Asia/Kathmandu	0
+		Krishnapur		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.94472	85.88663	Asia/Kathmandu	0
+		Krishnapur		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.95543	85.89498	Asia/Kathmandu	0
+		Krishnanagar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.40387	85.08451	Asia/Kathmandu	0
+		Kresang		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.6457	84.05256	Asia/Kathmandu	0
+		Kromche		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.50582	84.37851	Asia/Kathmandu	0
+		Kramdanda		NP	1	Morang	मोरङ	Koshi	कोशी	26.65329	87.41356	Asia/Kathmandu	0
+		Krisnachok		NP	1	Morang	मोरङ	Koshi	कोशी	26.6198	87.44639	Asia/Kathmandu	0
+		Kritiman		NP	1	Morang	मोरङ	Koshi	कोशी	26.70802	87.48796	Asia/Kathmandu	0
+		Krik Bhanjyang		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.87372	83.73084	Asia/Kathmandu	0
+		Krayu		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.33485	83.72147	Asia/Kathmandu	0
+		Krisnanagar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.55431	83.45338	Asia/Kathmandu	0
+		Krishnanagar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.55092	83.33553	Asia/Kathmandu	0
+		krishnanagar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.67165	83.4305	Asia/Kathmandu	0
+		Krimuli Sain		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.77588	81.27001	Asia/Kathmandu	0
+		Krisnapur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.65809	86.27771	Asia/Kathmandu	0
+		Krisnapur Birta		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.65808	86.26933	Asia/Kathmandu	0
+		Krisnapur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.66502	86.43402	Asia/Kathmandu	0
+		Krisnamuktitol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.61618	87.18376	Asia/Kathmandu	0
+		Krisnanagar		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.46334	81.82563	Asia/Kathmandu	0
+		Krisnaganj		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.56186	81.59767	Asia/Kathmandu	0
+		Krisnapur		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.89038	83.83145	Asia/Kathmandu	0
+		Kriyadanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01608	84.11472	Asia/Kathmandu	0
+		Kraswanra		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.8445	84.36372	Asia/Kathmandu	0
+		Kriyapani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.0696	84.19165	Asia/Kathmandu	0
+		Krantipur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.16499	81.59482	Asia/Kathmandu	0
+		Krisna Nagar		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.42377	81.16251	Asia/Kathmandu	0
+		Krisna Nagar		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.31478	81.26183	Asia/Kathmandu	0
+		Krajan A Wonorejo		ID	08					-8.2864	113.3819	Asia/Jakarta	0
+krong nang		Krông Năng		VN	66					12.9517	108.34425	Asia/Ho_Chi_Minh	0
+krong kmar		Krông Kmar		VN	66					12.5045	108.33288	Asia/Ho_Chi_Minh	0
+		Kralanh		KH	24					13.60535	103.41903	Asia/Phnom_Penh	0
+kramdada		Kramḍā̃ḍā		NP	1	Morang	मोरङ	Koshi	कोशी	26.65127	87.41184	Asia/Kathmandu	0
+krisnapur		Kriṣṇapur		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.94929	85.88929	Asia/Kathmandu	0
+		Kreuzstetten		AT	03					48.48046	16.47323	Europe/Vienna	0
+kraswara		Kraswā̃rā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.84427	84.36056	Asia/Kathmandu	0
+krisnebhir		Kriṣṇebhir		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.79841	84.73808	Asia/Kathmandu	0
+krisna hat bajar		Kriṣṇa Hāṭ Bajār		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.90678	80.09264	Asia/Kathmandu	0
+		Kramongmongga		ID	39					-2.75985	132.38052	Asia/Jayapura	0
+		Krucil Timur		ID	08					-7.94315	113.47494	Asia/Jakarta	0
+krugi		Krũgi̇̄		NP	4			Gandaki Pradesh	गण्डकी	28.27678	84.09074	Asia/Kathmandu	0

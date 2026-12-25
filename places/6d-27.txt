@@ -1,0 +1,13 @@
+		M'Sila		DZ	27					35.70889	4.53722	Africa/Algiers	132975
+m'daourouch		M’Daourouch		DZ	52					36.07821	7.8196	Africa/Algiers	36351
+m'bengue		M’Bengué		CI	87					10.00244	-5.90037	Africa/Abidjan	28832
+m'batto		M’Batto		CI	94					6.47197	-4.35781	Africa/Abidjan	23722
+m'bahiakro		M’Bahiakro		CI	81					7.45728	-4.33993	Africa/Abidjan	19307
+m'dhilla		M’dhilla		TN	30					34.25101	8.74704	Africa/Tunis	12814
+		M'Tsangamouji		YT	97613					-12.75944	45.08361	Indian/Mayotte	5028
+m'berie		M’bérié		CI	82					6.02699	-4.13174	Africa/Abidjan	4378
+m'basso agni		M’basso agni		CI	94					6.30105	-3.4711	Africa/Abidjan	2831
+m'brago i		M’Brago I		CI	93					5.53338	-4.21935	Africa/Abidjan	2540
+		M'Gbasso		CI	94					5.44573	-2.88713	Africa/Abidjan	2167
+		M'Nabha		MA	07					31.86662	-8.18195	Africa/Casablanca	1276
+m'gjrak		M’Đrăk		VN	66					12.74624	108.74281	Asia/Ho_Chi_Minh	0

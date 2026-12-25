@@ -1,0 +1,9 @@
+		Uwajima		JP	05					33.22375	132.56001	Asia/Tokyo	70809
+		Uwa		JP	05					33.36451	132.51267	Asia/Tokyo	35388
+		Uwelini		TZ	20					-5.4	39.68333	Africa/Dar_es_Salaam	2472
+uwa		Uwā		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43254	82.80445	Asia/Kathmandu	0
+		Uwa Odar		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.42155	81.99071	Asia/Kathmandu	0
+		Uwa Odar		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.4236	82.0065	Asia/Kathmandu	0
+		Uwa		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43378	82.80732	Asia/Kathmandu	0
+		Uwa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.60813	87.34474	Asia/Kathmandu	0
+		Uwa		ID	18					-8.297	121.7258	Asia/Makassar	0

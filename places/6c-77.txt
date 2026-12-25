@@ -1,0 +1,21 @@
+		Lwakyomba		UG	W					1.11667	31.4	Africa/Kampala	20500
+		Lwengo		UG	C					-0.41611	31.40806	Africa/Kampala	15100
+lwowek slaski		Lwówek Śląski		PL	72					51.11074	15.58582	Europe/Warsaw	9657
+lwowek		Lwówek		PL	86					52.44798	16.18106	Europe/Warsaw	2939
+		Lwamondo		ZA	09					-23.03847	30.40458	Africa/Johannesburg	1557
+		Lwathi		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.86433	80.89854	Asia/Kathmandu	0
+		Lwansa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.68322	86.33802	Asia/Kathmandu	0
+		Lwang		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.33245	83.87594	Asia/Kathmandu	0
+		Lwangkha		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.34244	86.81572	Asia/Kathmandu	0
+		Lwanga		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.61053	84.92714	Asia/Kathmandu	0
+		Lwanga		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.60627	84.92209	Asia/Kathmandu	0
+		Lwosin		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.0012	85.13711	Asia/Kathmandu	0
+		Lwapani		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66334	80.76641	Asia/Kathmandu	0
+		Lwate		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.53706	82.69347	Asia/Kathmandu	0
+		Lwapani		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58223	80.81153	Asia/Kathmandu	0
+		Lwada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55695	81.02617	Asia/Kathmandu	0
+		Lwarbada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54426	81.18073	Asia/Kathmandu	0
+		Lwarkhet		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52312	80.98277	Asia/Kathmandu	0
+lwankha		Lwāṅkhā		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.34036	86.81859	Asia/Kathmandu	0
+lwan		Lwāṅ		NP	4			Gandaki Pradesh	गण्डकी	28.32952	83.87306	Asia/Kathmandu	0
+lwagha		Lwāghā		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.92923	82.31906	Asia/Kathmandu	0

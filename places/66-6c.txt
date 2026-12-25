@@ -1,0 +1,284 @@
+florianopolis		Florianópolis		BR	26					-27.59667	-48.54917	America/Sao_Paulo	508826
+		Florence		IT	16					43.77925	11.24626	Europe/Rome	367150
+		Floridablanca		CO	26					7.06222	-73.08644	America/Bogota	267591
+		Florencia		CO	08					1.61549	-75.60412	America/Bogota	168346
+		Floridsdorf		AT	09					48.25	16.4	Europe/Vienna	162779
+		Flint		US	MI					43.01253	-83.68746	America/Detroit	98310
+		Flatbush		US	NY					40.65205	-73.95903	America/New_York	93361
+		Flensburg		DE	10					54.78805	9.43722	Europe/Berlin	85838
+		Flower Mound		US	TX					33.01457	-97.09696	America/Chicago	71253
+		Flagstaff		US	AZ					35.19807	-111.65127	America/Phoenix	70320
+		Fleetwood		CA	02					49.16667	-122.8	America/Vancouver	65565
+		Flatlands		US	NY					40.62122	-73.93486	America/New_York	63601
+		Florence-Graham		US	CA					33.96772	-118.24438	America/Los_Angeles	63387
+		Florida		CU	05					21.5264	-78.22553	America/Havana	63007
+		Floriano		BR	20					-6.76694	-43.0225	America/Fortaleza	62036
+		Florissant		US	MO					38.78922	-90.32261	America/Chicago	52268
+		Flagami		US	FL					25.76232	-80.31616	America/New_York	50834
+		Florin		US	CA					38.49602	-121.40884	America/Los_Angeles	47513
+		Florida		CO	29					3.32401	-76.23436	America/Bogota	47173
+		Florence		US	AL					34.79981	-87.67725	America/Chicago	40026
+		Fleet		GB	ENG					51.28333	-0.83333	Europe/London	38726
+		Florence		US	SC					34.19543	-79.76256	America/New_York	38228
+		Florida		UY	07					-34.10032	-56.21477	America/Montevideo	36471
+		Florence		US	KY					38.99895	-84.62661	America/New_York	32227
+		Floresta		BR	30					-8.60111	-38.56861	America/Recife	31627
+		Florence		US	AZ					33.03145	-111.38734	America/Phoenix	31110
+		Flores da Cunha		BR	23					-29.02889	-51.18167	America/Sao_Paulo	31063
+		Flandes		CO	28					4.29005	-74.81612	America/Bogota	29296
+		Fleming Island		US	FL					30.0933	-81.71898	America/New_York	27126
+		Flint		GB	WLS					53.24488	-3.13231	Europe/London	26442
+		Fleetwood		GB	ENG					53.92527	-3.01085	Europe/London	26232
+flemalle-haute		Flémalle-Haute		BE	WAL					50.59994	5.44471	Europe/Brussels	25144
+		Floridia		IT	15					37.08343	15.15332	Europe/Rome	22089
+		Fleurus		BE	WAL					50.48351	4.55006	Europe/Brussels	22080
+		Flemingdon Park		CA	08					43.71806	-79.33222	America/Toronto	21933
+		Fleury-les-Aubrais		FR	24					47.93328	1.91811	Europe/Paris	21085
+		Flores		BR	30					-7.86806	-37.97472	America/Recife	20835
+		Floresta do Araguaia		BR	16					-7.55361	-49.7125	America/Belem	20525
+		Flores		GT	12					16.92258	-89.89941	America/Guatemala	20464
+floersheim		Flörsheim		DE	05					50.01311	8.42779	Europe/Berlin	20023
+		Florencia		CU	07					22.14594	-78.97221	America/Havana	19811
+		Flora		SR	16					5.8	-55.2	America/Paramaribo	19538
+		Florida Ridge		US	FL					27.58031	-80.38672	America/New_York	18164
+florina		Flórina		GR	ESYE13					40.78197	21.40981	Europe/Athens	17686
+		Flers		FR	28					48.73722	-0.57466	Europe/Paris	17430
+floresti		Floreşti		MD	75					47.89168	28.29339	Europe/Chisinau	16759
+		Floirac		FR	75					44.83061	-0.52675	Europe/Paris	16497
+		Flowing Wells		US	AZ					32.29396	-111.00982	America/Phoenix	16419
+fleron		Fléron		BE	WAL					50.61516	5.68062	Europe/Brussels	15994
+		Floral Park		US	NY					40.72371	-73.70485	America/New_York	15969
+flakiedougou		Flakièdougou		CI	92					8.48273	-3.1273	Africa/Abidjan	15815
+flores de goias		Flores de Goiás		BR	29					-14.45687	-47.03977	America/Sao_Paulo	13744
+flemalle-grande		Flémalle-Grande		BE	WAL					50.60906	5.47668	Europe/Brussels	13738
+		Florida City		US	FL					25.44789	-80.47922	America/New_York	13085
+		Flitwick		GB	ENG					52.00338	-0.49472	Europe/London	12983
+florida paulista		Flórida Paulista		BR	27					-21.61452	-51.17235	America/Sao_Paulo	12958
+		Flagstaff		ZA	05					-31.08042	29.49522	Africa/Johannesburg	12280
+		Flores Costa Cuca		GT	13					14.63238	-91.86341	America/Guatemala	11984
+		Florham Park		US	NJ					40.78788	-74.38821	America/New_York	11835
+floeha		Flöha		DE	13					50.85613	13.07407	Europe/Berlin	11143
+		Flaxmere		NZ	F2					-39.61824	176.78021	Pacific/Auckland	11142
+flong		Fløng		DK	17					55.66212	12.18698	Europe/Copenhagen	11108
+		Florange		FR	44					49.32373	6.1212	Europe/Paris	10758
+		Florennes		BE	WAL					50.25127	4.60636	Europe/Brussels	10723
+		Floresta Azul		BR	05					-14.86	-39.65972	America/Bahia	10575
+florania		Florânia		BR	22					-6.12722	-36.81806	America/Fortaleza	10528
+florestopolis		Florestópolis		BR	18					-22.86333	-51.38722	America/Sao_Paulo	10453
+		Floleu		CI	78					6.84397	-8.12554	Africa/Abidjan	9962
+		Flat Rock		US	MI					42.09643	-83.29187	America/Detroit	9914
+		Flexeiras		BR	02					-10.33231	-36.31384	America/Maceio	9767
+		Flawil		CH	SG					47.41301	9.18324	Europe/Zurich	9739
+		Flagstaff Hill		AU	05					-35.04861	138.58285	Australia/Adelaide	9624
+		Flossmoor		US	IL					41.54281	-87.68477	America/Chicago	9478
+fleury-merogis		Fleury-Mérogis		FR	11					48.6373	2.36378	Europe/Paris	9241
+		Florentino Ameghino		AR	01					-34.84405	-62.46701	America/Argentina/Buenos_Aires	9099
+		Flekkefjord		NO	42					58.29705	6.66069	Europe/Oslo	9048
+floro		Florø		NO	46					61.59957	5.0328	Europe/Oslo	9024
+		Florida		CL	06					-36.82399	-72.66097	America/Santiago	8916
+		Florstadt		DE	05					50.31667	8.86667	Europe/Berlin	8905
+		Flieden		DE	05					50.42389	9.5666	Europe/Berlin	8843
+		Flowood		US	MS					32.30959	-90.13898	America/Chicago	8705
+		Florence		US	OR					43.98262	-124.09984	America/Los_Angeles	8649
+		Floris		US	VA					38.93706	-77.41277	America/New_York	8375
+		Fleetville		GB	ENG					51.75213	-0.31223	Europe/London	8200
+		Flushing		US	MI					43.06308	-83.85107	America/Detroit	8086
+		Florestal		BR	15					-19.88944	-44.4325	America/Sao_Paulo	8045
+		Flexeiras		BR	02					-9.1975	-35.78083	America/Maceio	7782
+		Flemington		AU	07					-37.78825	144.93001	Australia/Melbourne	7737
+		Floreat		AU	08					-31.93862	115.79211	Australia/Perth	7695
+		Fletcher		US	NC					35.43067	-82.50123	America/New_York	7582
+floresti		Floreşti		RO	30					45.05	25.78333	Europe/Bucharest	7507
+		Floreffe		BE	WAL					50.43452	4.7596	Europe/Brussels	7480
+floresti		Floreşti		RO	13					46.74574	23.49375	Europe/Bucharest	7397
+		Flero		IT	09					45.48254	10.17694	Europe/Rome	7389
+		Flatwoods		US	KY					38.52258	-82.71711	America/New_York	7335
+		Floresville		US	TX					29.13358	-98.15612	America/Chicago	7321
+		Flintbek		DE	10					54.25	10.06667	Europe/Berlin	7276
+		Flogsta		SE	21					59.84884	17.59677	Europe/Stockholm	7095
+		Floresta		BR	18					-23.61097	-52.08174	America/Sao_Paulo	6851
+		Flowery Branch		US	GA					34.1851	-83.92518	America/New_York	6683
+		Flen		SE	18					59.05834	16.58781	Europe/Stockholm	6594
+		Fleurance		FR	76					43.8494	0.66298	Europe/Paris	6564
+		Flein		DE	01					49.10306	9.21083	Europe/Berlin	6558
+		Flinders		AU	02					-34.58333	150.85516	Australia/Sydney	6558
+		Flackwell Heath		GB	ENG					51.59757	-0.70601	Europe/London	5900
+		Flin Flon		CA	03					54.76703	-101.87433	America/Winnipeg	5865
+		Flinders View		AU	04					-27.65046	152.77451	Australia/Brisbane	5719
+flenu		Flénu		BE	WAL					50.43673	3.88573	Europe/Brussels	5704
+		Flers-en-Escrebieux		FR	32					50.3979	3.06038	Europe/Paris	5669
+		Florida		PR	054					18.36245	-66.56128	America/Puerto_Rico	5652
+		Flines-lez-Raches		FR	32					50.41667	3.18333	Europe/Paris	5567
+		Florenville		BE	WAL					49.69983	5.3074	Europe/Brussels	5464
+		Flaktveit		NO	46					60.46531	5.35989	Europe/Oslo	5439
+		Florida		HN	05					15.02692	-88.83567	America/Tegucigalpa	5340
+		Floral City		US	FL					28.74999	-82.29676	America/New_York	5217
+		Flat River		US	MO					37.85005	-90.51679	America/Chicago	5157
+		Fletcher		AU	02					-32.87232	151.64008	Australia/Sydney	5050
+		Flora		US	IL					38.66894	-88.4856	America/Chicago	4944
+		Flamatt		CH	FR					46.88994	7.32204	Europe/Zurich	4922
+		Fleckney		GB	ENG					52.53497	-1.04598	Europe/London	4894
+		Flagler Beach		US	FL					29.47498	-81.127	America/New_York	4869
+		Flums		CH	SG					47.09058	9.34301	Europe/Zurich	4848
+		Flower Hill		US	NY					40.80732	-73.68124	America/New_York	4838
+florai		Floraí		BR	18					-23.31694	-52.30361	America/Sao_Paulo	4792
+		Flinders Park		AU	05					-34.91026	138.54322	Australia/Adelaide	4769
+		Florey		AU	01					-35.22588	149.05	Australia/Sydney	4690
+		Flemington		US	NJ					40.51233	-74.85933	America/New_York	4641
+		Flawinne		BE	WAL					50.45794	4.81047	Europe/Brussels	4541
+		Flourtown		US	PA					40.10344	-75.2124	America/New_York	4538
+		Flanders		US	NY					40.90343	-72.61759	America/New_York	4472
+		Fleury-sur-Orne		FR	28					49.14851	-0.37508	Europe/Paris	4457
+		Florensac		FR	76					43.38417	3.46712	Europe/Paris	4428
+		Florence		US	NJ					39.73428	-74.91822	America/New_York	4426
+		Florence		US	NJ					40.11955	-74.80544	America/New_York	4426
+flores do piaui		Flores do Piauí		BR	20					-7.79111	-42.92722	America/Fortaleza	4414
+		Flor da Serra do Sul		BR	18					-26.26028	-53.30361	America/Sao_Paulo	4364
+		Florence		US	MS					32.15348	-90.1312	America/Chicago	4363
+floresti		Florești		RO	42					44.51313	25.69658	Europe/Bucharest	4332
+		Flayosc		FR	93					43.53396	6.3966	Europe/Paris	4290
+		Flora		PH	15					18.2163	121.4185	Asia/Manila	4213
+		Flora Hill		AU	07					-36.78123	144.29562	Australia/Melbourne	4116
+		Fleetwood		US	PA					40.45398	-75.81798	America/New_York	4085
+		Flix		ES	56					41.23074	0.55008	Europe/Madrid	3975
+		Florence		US	CO					38.39028	-105.1186	America/Denver	3865
+florinea		Florínea		BR	27					-22.90333	-50.73778	America/Sao_Paulo	3851
+florencio sanchez		Florencio Sánchez		UY	04					-33.87785	-57.37166	America/Montevideo	3716
+		Fleurier		CH	NE					46.90224	6.58253	Europe/Zurich	3681
+		Flevowijk		NL	15					52.54583	5.91338	Europe/Amsterdam	3675
+		Florida ( Pomacochas)		PE	01					-5.82582	-77.96961	America/Lima	3570
+floss		Floß		DE	02					49.72395	12.27593	Europe/Berlin	3534
+		Flat Rock		US	NC					35.27123	-82.44151	America/New_York	3313
+		Flateby		NO	01					59.82951	11.15345	Europe/Oslo	3298
+		Flynn		AU	01					-35.20593	149.04389	Australia/Sydney	3256
+		Flagler Estates		US	FL					29.64553	-81.457	America/New_York	3215
+		Flobecq		BE	WAL					50.73733	3.73876	Europe/Brussels	3142
+		Flixecourt		FR	32					50.01465	2.08095	Europe/Paris	3104
+fleac		Fléac		FR	75					45.66514	0.09346	Europe/Paris	3079
+		Fliess		AT	07					47.11667	10.61667	Europe/Vienna	3019
+		Flores		HN	04					14.29442	-87.57142	America/Tegucigalpa	3018
+floresti		Florești		RO	19					44.61918	23.52838	Europe/Bucharest	2917
+		Florida		US	NY					41.33176	-74.35682	America/New_York	2899
+		Flemingsburg		US	KY					38.4223	-83.73381	America/New_York	2894
+		Flintsbach		DE	02					47.72576	12.12419	Europe/Berlin	2870
+floresti		Floreşti		RO	26					44.76306	22.94778	Europe/Bucharest	2832
+		Fluminimaggiore		IT	14					39.43878	8.49758	Europe/Rome	2812
+		Floydada		US	TX					33.98452	-101.33766	America/Chicago	2775
+		Florencia		MX	32					21.50448	-103.55457	America/Mexico_City	2768
+		Floreal		BR	27					-20.67667	-50.14528	America/Sao_Paulo	2733
+		Fleury		FR	76					43.23095	3.13745	Europe/Paris	2713
+		Flassans-sur-Issole		FR	93					43.36856	6.22154	Europe/Paris	2681
+fleville-devant-nancy		Fléville-devant-Nancy		FR	44					48.62495	6.20325	Europe/Paris	2680
+florida		Flórida		BR	18					-23.08722	-51.95361	America/Sao_Paulo	2652
+		Flonheim		DE	08					49.785	8.04	Europe/Berlin	2618
+		Flying Hills		US	PA					40.27676	-75.9141	America/New_York	2568
+		Flachslanden		DE	02					49.39845	10.51323	Europe/Berlin	2559
+		Fleurbaix		FR	32					50.65061	2.83305	Europe/Paris	2556
+		Flims		CH	GR					46.83705	9.28458	Europe/Zurich	2536
+		Floing		FR	44					49.72216	4.92947	Europe/Paris	2462
+		Fladungen		DE	02					50.52054	10.14581	Europe/Berlin	2337
+floresta do piaui		Floresta do Piauí		BR	20					-7.46722	-41.79977	America/Fortaleza	2333
+		Flins-sur-Seine		FR	11					48.96523	1.87314	Europe/Paris	2328
+		Flandreau		US	SD					44.04942	-96.59532	America/Chicago	2303
+		Flexbury		GB	ENG					50.83509	-4.54499	Europe/London	2211
+		Flora Vista		US	NM					36.79445	-108.08035	America/Denver	2191
+		Flesselles		FR	32					50.00202	2.26119	Europe/Paris	2174
+		Fleet		GB	ENG					52.79321	0.05854	Europe/London	2136
+		Floriana		MT	09					35.89583	14.50833	Europe/Malta	2032
+		Flavin		FR	76					44.2889	2.60513	Europe/Paris	2019
+		Flic en Flac		MU	12					-20.278	57.372	Indian/Mauritius	2010
+flueelen		Flüelen		CH	UR					46.90478	8.62396	Europe/Zurich	2000
+		Fleury-sur-Andelle		FR	28					49.36176	1.35599	Europe/Paris	1995
+		Flora		US	IN					40.54726	-86.52444	America/Indiana/Indianapolis	1985
+		Florentino Ameghino		AR	14					-27.63335	-55.08372	America/Argentina/Cordoba	1979
+		Florala		US	AL					31.00518	-86.328	America/Chicago	1973
+fluehli		Flühli		CH	LU					46.88391	8.01558	Europe/Zurich	1937
+		Flavigny-sur-Moselle		FR	44					48.56567	6.18878	Europe/Paris	1932
+		Florac		FR	76					44.32626	3.59276	Europe/Paris	1921
+		Flamborough		GB	ENG					54.11696	-0.12364	Europe/London	1914
+		Fleurines		FR	32					49.25901	2.58385	Europe/Paris	1901
+		Flora		US	MS					32.5432	-90.30926	America/Chicago	1886
+		Floraville		AU	02					-33.01116	151.6648	Australia/Sydney	1836
+		Flandapleu		CI	78					7.11219	-8.03611	Africa/Abidjan	1810
+flor do sertao		Flor do Sertão		BR	26					-26.7775	-53.3475	America/Sao_Paulo	1783
+		Flechtingen		DE	14					52.33083	11.24176	Europe/Berlin	1766
+		Florica		RO	11					44.90802	26.76627	Europe/Bucharest	1759
+		Fleckeby		DE	10					54.48061	9.69659	Europe/Berlin	1751
+flossenburg		Flossenbürg		DE	02					49.73333	12.35	Europe/Berlin	1747
+		Flamanville		FR	28					49.53274	-1.8656	Europe/Paris	1722
+		Flatrock		CA	05					47.69989	-52.71475	America/St_Johns	1722
+		Flimby		GB	ENG					54.68956	-3.52092	Europe/London	1707
+		Flourens		FR	76					43.59273	1.56259	Europe/Paris	1703
+		Florence		CA	07					46.25985	-60.26586	America/Glace_Bay	1684
+		Floriano Peixoto		BR	23					-27.86056	-52.08444	America/Sao_Paulo	1668
+		Flor de Cacao		MX	05					16.12889	-90.45111	America/Mexico_City	1655
+		Florenceville-Bristol		CA	04					46.44353	-67.61536	America/Moncton	1639
+		Floby		SE	28					58.13333	13.33333	Europe/Stockholm	1562
+flines-les-mortagne		Flines-lès-Mortagne		FR	32					50.50281	3.46495	Europe/Paris	1559
+		Flat Rock		US	NC					36.51236	-80.56978	America/New_York	1556
+		Flavy-le-Martel		FR	32					49.71299	3.1915	Europe/Paris	1529
+		Florinas		IT	14					40.649	8.66548	Europe/Rome	1514
+		Flora Rica		BR	27					-21.67583	-51.38417	America/Sao_Paulo	1487
+		Florencia		CO	09					1.68318	-77.07331	America/Bogota	1467
+		Flor Azul		MX	25					25.86949	-109.00886	America/Mazatlan	1446
+		Flomaton		US	AL					31.00018	-87.26081	America/Chicago	1411
+		Flatonia		US	TX					29.68773	-97.1086	America/Chicago	1401
+		Flockton		GB	ENG					53.63034	-1.63945	Europe/London	1368
+		Flor Batavia		MX	20					17.98475	-96.5188	America/Mexico_City	1368
+fleurieu-sur-saone		Fleurieu-sur-Saône		FR	84					45.86095	4.84633	Europe/Paris	1361
+		Flying Fish Cove		CX	00					-10.42172	105.67912	Indian/Christmas	1355
+		Flumeri		IT	04					41.07623	15.15072	Europe/Rome	1354
+		Flemington		US	PA					41.12646	-77.47165	America/New_York	1339
+		Flippin		US	AR					36.27896	-92.59711	America/Chicago	1335
+		Flaxlanden		FR	44					47.69547	7.31484	Europe/Paris	1312
+		Flookburgh		GB	ENG					54.17415	-2.97214	Europe/London	1305
+		Fleurey-sur-Ouche		FR	27					47.31182	4.85911	Europe/Paris	1297
+		Flaurling		AT	07					47.29143	11.12319	Europe/Vienna	1285
+		Flize		FR	44					49.69875	4.77171	Europe/Paris	1272
+		Fleurie		FR	84					46.19219	4.69747	Europe/Paris	1266
+		Floriffoux		BE	WAL					50.45242	4.77004	Europe/Brussels	1236
+flothe		Flöthe		DE	06					52.08333	10.48333	Europe/Berlin	1236
+		Florence		US	TX					30.8413	-97.79363	America/Chicago	1231
+florian		Florián		CO	26					5.80487	-73.97029	America/Bogota	1227
+		Flurlingen		CH	ZH					47.6839	8.62995	Europe/Zurich	1221
+		Flamierge		BE	WAL					50.03324	5.60294	Europe/Brussels	1202
+		Flore		GB	ENG					52.23647	-1.05726	Europe/London	1194
+		Flacht		DE	08					50.34528	8.05028	Europe/Berlin	1189
+		Fletcher		US	OK					34.82312	-98.24422	America/Chicago	1169
+		Fleury		FR	44					49.04181	6.19329	Europe/Paris	1164
+		Flogny-la-Chapelle		FR	27					47.95	3.86667	Europe/Paris	1158
+		Flaviac		FR	84					44.74777	4.67434	Europe/Paris	1149
+		Floroaia		RO	15					45.69497	26.01563	Europe/Bucharest	1148
+		Floresta		CO	36					5.85903	-72.91882	America/Bogota	1127
+		Flimwell		GB	ENG					51.05502	0.44531	Europe/London	1100
+		Flanagan		US	IL					40.87809	-88.86118	America/Chicago	1082
+		Flammersfeld		DE	08					50.64711	7.52713	Europe/Berlin	1068
+fleury-la-vallee		Fleury-la-Vallée		FR	27					47.86672	3.44908	Europe/Paris	1053
+		Flessau		DE	14					52.75983	11.67168	Europe/Berlin	1048
+		Flomborn		DE	08					49.69056	8.14917	Europe/Berlin	1045
+		Flint City		US	AL					34.52315	-86.97029	America/Chicago	1033
+		Flabougou		CI	87					10.49723	-6.46663	Africa/Abidjan	1003
+		Flirsch		AT	07					47.15	10.4	Europe/Vienna	990
+		Flaibano		IT	06					46.05837	12.98424	Europe/Rome	906
+		Flachau		AT	05					47.34406	13.39148	Europe/Vienna	827
+		Fladnitz im Raabtal		AT	06					46.99167	15.78528	Europe/Vienna	765
+		Florence		US	WI					45.92218	-88.2518	America/Chicago	592
+		Floresta		IT	15					37.98779	14.91096	Europe/Rome	505
+		Flavon		IT	17					46.29809	11.02993	Europe/Rome	483
+		Floing		AT	06					47.26356	15.7465	Europe/Vienna	463
+		Flussio		IT	14					40.26545	8.5381	Europe/Rome	454
+		Flores		PA	07					7.48657	-80.40594	America/Panama	440
+		Floyd		US	VA					36.91124	-80.32005	America/New_York	439
+flores de avila		Flores de Ávila		ES	55					40.93358	-5.07914	Europe/Madrid	398
+		Flattach		AT	02					46.93861	13.13444	Europe/Vienna	396
+		Flaxweiler		LU	GR					49.66602	6.34321	Europe/Luxembourg	358
+		Fleccia-Chianavasso		IT	12					44.9467	7.21474	Europe/Rome	339
+florida de liebana		Florida de Liébana		ES	55					41.02361	-5.76252	Europe/Madrid	289
+		Flatschach		AT	06					47.21667	14.75	Europe/Vienna	180
+flamanzi		Flămânzi		RO	07					47.55	26.86667	Europe/Bucharest	0
+		Floridablanca		PH	03					14.9775	120.5285	Asia/Manila	0
+flaca		Flaçà		ES	56					42.06667	2.96667	Europe/Madrid	0
+fla		Flå		NO	04					60.43021	9.46197	Europe/Oslo	0
+		Flavio Alfaro		EC	14					-0.40501	-79.90468	America/Guayaquil	0
+		Fluminata		IT	10					42.94383	13.1348	Europe/Rome	0
+		Flisa		NO	34					60.61318	12.01088	Europe/Oslo	0

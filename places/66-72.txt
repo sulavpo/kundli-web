@@ -1,0 +1,755 @@
+		Freetown		SL	04					8.48714	-13.2356	Africa/Freetown	802639
+		Frankfurt am Main		DE	05					50.11552	8.68417	Europe/Berlin	650000
+		Fresno		US	CA					36.74773	-119.77237	America/Los_Angeles	542107
+		Franca		BR	27					-20.53861	-47.40083	America/Sao_Paulo	365494
+		Freiburg		DE	01					47.9959	7.85222	Europe/Berlin	237460
+		Fremont		US	CA					37.54827	-121.98857	America/Los_Angeles	232206
+		Francisco Morato		BR	27					-23.28167	-46.74528	America/Sao_Paulo	165139
+		Frisco		US	TX					33.15067	-96.82361	America/Chicago	154407
+		Franco da Rocha		BR	27					-23.32167	-46.72694	America/Sao_Paulo	144849
+		Fresnillo		MX	32					23.1749	-102.86785	America/Mexico_City	143281
+freguesia do o		Freguesia do Ó		BR	27					-23.49877	-46.69983	America/Sao_Paulo	137240
+		Franceville		GA	02					-1.63333	13.58357	Africa/Libreville	132895
+friedrichshain bezirk		Friedrichshain		DE	16					52.51559	13.45482	Europe/Berlin	117829
+		Francistown		BW	13					-21.17	27.50778	Africa/Gaborone	103417
+francisco beltrao		Francisco Beltrão		BR	18					-26.08111	-53.055	America/Sao_Paulo	102312
+		Frederiksberg		DK	17					55.67938	12.53463	Europe/Copenhagen	95029
+		Fredrikstad		NO	13					59.2181	10.9298	Europe/Oslo	83761
+		Franklin		US	TN					35.92506	-86.86889	America/Chicago	72639
+		Frederick		US	MD					39.41427	-77.41054	America/New_York	69479
+		Frontera		MX	07					26.92814	-101.45212	America/Monterrey	69462
+		Framingham		US	MA					42.27926	-71.41617	America/New_York	68318
+		Framingham Center		US	MA					42.29732	-71.43701	America/New_York	65413
+		Fria		GN	B					10.36676	-13.58253	Africa/Conakry	64169
+		Fredericton		CA	04					45.94541	-66.66558	America/Moncton	63116
+		Fraijanes		GT	07					14.46528	-90.44083	America/Guatemala	58922
+		Frutal		BR	15					-20.02472	-48.94056	America/Sao_Paulo	58588
+		Friedrichshafen		DE	01					47.65689	9.47554	Europe/Berlin	58403
+		Frankfurt (Oder)		DE	11					52.34714	14.55062	Europe/Berlin	57107
+		Friedrichsfelde		DE	16					52.50575	13.50812	Europe/Berlin	55423
+frydek-mistek		Frýdek-Místek		CZ	85					49.68333	18.35	Europe/Prague	53590
+		Fryazevo		RU	47					55.73321	38.46458	Europe/Moscow	53212
+frejus		Fréjus		FR	93					43.43325	6.73555	Europe/Paris	53098
+		Frechen		DE	07					50.91485	6.8118	Europe/Berlin	52309
+		Fryazino		RU	47					55.96131	38.04643	Europe/Moscow	52255
+		Frenda		DZ	13					35.06544	1.04945	Africa/Algiers	49376
+		Frankenthal		DE	08					49.53414	8.35357	Europe/Berlin	47438
+		Frosinone		IT	07					41.63976	13.34109	Europe/Rome	44505
+		Freiberg		DE	13					50.91089	13.33881	Europe/Berlin	43670
+		Freeport		US	NY					40.6576	-73.58318	America/New_York	43334
+		Freising		DE	02					48.40351	11.74876	Europe/Berlin	42570
+		Fredericia		DK	21					55.56568	9.75257	Europe/Copenhagen	40886
+		Frolovo		RU	84					49.7688	43.65417	Europe/Volgograd	40882
+		Freital		DE	13					51.00166	13.6488	Europe/Berlin	39281
+		Friendswood		US	TX					29.5294	-95.20104	America/Chicago	38800
+		Fribourg		CH	FR					46.80237	7.15128	Europe/Zurich	38365
+		Frankston		AU	07					-38.14458	145.12291	Australia/Melbourne	37331
+		Fraiburgo		BR	26					-27.02611	-50.92139	America/Sao_Paulo	36584
+		Franklin		US	WI					42.88863	-88.03842	America/Chicago	36222
+		Fraccionamiento Real Palmas		MX	19					25.90417	-100.15972	America/Monterrey	34636
+		Frankston East		AU	07					-38.13333	145.13333	Australia/Melbourne	34457
+		Franconville		FR	11					48.98333	2.23333	Europe/Paris	34284
+		Francavilla Fontana		IT	13					40.53123	17.58522	Europe/Rome	33415
+		Frederico Westphalen		BR	23					-27.35917	-53.39444	America/Sao_Paulo	31498
+		Frankfort		ZA	03					-27.27888	28.49696	Africa/Johannesburg	31323
+		Freha		DZ	14					36.75234	4.3155	Africa/Algiers	31068
+		Franklin		US	MA					42.08343	-71.39673	America/New_York	30636
+		Friedberg		DE	02					48.35693	10.98461	Europe/Berlin	29953
+		Frattamaggiore		IT	04					40.9414	14.27588	Europe/Rome	29822
+		Fruit Cove		US	FL					30.11107	-81.64176	America/New_York	29362
+		Franklin Square		US	NY					40.70732	-73.67596	America/New_York	29320
+fray bernardino de sahagun		Fray Bernardino de Sahagún		MX	13					19.77268	-98.58227	America/Mexico_City	28609
+		Fresh Meadows		US	NY					40.73482	-73.79347	America/New_York	28397
+		Frankfort		US	KY					38.20091	-84.87328	America/New_York	28391
+		Fredericton Northside		CA	04					45.97594	-66.64117	America/Moncton	28167
+		Fredericksburg		US	VA					38.30318	-77.46054	America/New_York	28118
+		Friedenau		DE	16					52.47133	13.32813	Europe/Berlin	27998
+		Fridley		US	MN					45.08608	-93.26328	America/Chicago	27713
+		Friedberg		DE	05					50.33739	8.75591	Europe/Berlin	27484
+		Freeport		BS	25					26.53333	-78.7	America/Nassau	26910
+		Francisco I. Madero		MX	07					25.773	-103.27127	America/Monterrey	26632
+		Fremont		US	NE					41.43333	-96.49808	America/Chicago	26474
+		Fray Bentos		UY	12					-33.11651	-58.31067	America/Montevideo	26297
+		Frome		GB	ENG					51.22834	-2.32211	Europe/London	26203
+		Frauenfeld		CH	TG					47.55776	8.89893	Europe/Zurich	25607
+		Fraser Heights		CA	02					49.2	-122.78333	America/Vancouver	25000
+		Fresnes		FR	11					48.75568	2.32241	Europe/Paris	24803
+		Franklin		US	IN					39.48061	-86.05499	America/Indiana/Indianapolis	24598
+		Freeport		US	IL					42.29669	-89.62123	America/Chicago	24476
+		Friedrichsdorf		DE	05					50.24962	8.64281	Europe/Berlin	24435
+		Freudenstadt		DE	01					48.46695	8.41371	Europe/Berlin	23868
+		Frankford		US	PA					40.01384	-75.07859	America/New_York	23503
+francisco sa		Francisco Sá		BR	15					-16.47583	-43.48833	America/Sao_Paulo	23476
+		Frontera		MX	27					18.54326	-92.6453	America/Mexico_City	22795
+		Frederikshavn		DK	19					57.44073	10.53661	Europe/Copenhagen	22672
+		Freire		CL	04					-38.95252	-72.62653	America/Santiago	22390
+		Frontignan		FR	76					43.44775	3.75524	Europe/Paris	22251
+		Fronan		CI	90					8.21494	-5.12549	Africa/Abidjan	21579
+franzoesisch buchholz		Französisch Buchholz		DE	16					52.60242	13.43019	Europe/Berlin	21449
+		Francavilla al Mare		IT	01					42.42158	14.28217	Europe/Rome	21095
+		Freguesia do Ribeirao da Ilha		BR	26					-27.71773	-48.56266	America/Sao_Paulo	21000
+		Frameries		BE	WAL					50.40578	3.89603	Europe/Brussels	20598
+froendenberg		Fröndenberg		DE	07					51.47563	7.76946	Europe/Berlin	20504
+		French Rocks		IN	19					12.50094	76.67416	Asia/Kolkata	20399
+		Friesoythe		DE	06					53.02048	7.85879	Europe/Berlin	20311
+		Frontino		CO	02					6.77133	-76.13324	America/Bogota	20156
+		Frascati		IT	07					41.8091	12.67942	Europe/Rome	20036
+		Franschhoek		ZA	11					-33.91075	19.1198	Africa/Johannesburg	20000
+		Freguesia		BR	21					-22.78955	-43.17206	America/Sao_Paulo	19437
+		Fresno		US	TX					29.53885	-95.44744	America/Chicago	19069
+		Friedrichshagen		DE	16					52.45052	13.62463	Europe/Berlin	19009
+		Frankston South		AU	07					-38.16604	145.13643	Australia/Melbourne	18801
+		Fredonia		CO	02					5.92583	-75.67056	America/Bogota	18790
+		Frederickson		US	WA					47.09621	-122.35873	America/Los_Angeles	18719
+		Frontera Comalapa		MX	05					15.65977	-92.14161	America/Merida	18704
+		Frankfort		US	IL					41.49587	-87.84866	America/Chicago	18653
+		Freudenberg		DE	07					50.89741	7.87415	Europe/Berlin	18601
+		Franklin Park		US	IL					41.93531	-87.86562	America/Chicago	18312
+		Franconia		US	VA					38.78206	-77.14637	America/New_York	18245
+		Fresno		CO	28					5.15264	-75.03624	America/Bogota	17668
+		Frankenberg		DE	05					51.0589	8.80077	Europe/Berlin	17635
+		Friern Barnet		GB	ENG					51.61328	-0.15853	Europe/London	17250
+		Frankford		US	MD					39.32928	-76.54463	America/New_York	17135
+		Frinton-on-Sea		GB	ENG					51.83061	1.24424	Europe/London	16941
+		Frederikssund		DK	17					55.83956	12.06896	Europe/Copenhagen	16850
+		Frohnau		DE	16					52.63336	13.29024	Europe/Berlin	16689
+		Fremont		US	OH					41.35033	-83.12186	America/New_York	16297
+		Frischgewaagd		ZA	02					-27.38985	30.95469	Africa/Johannesburg	16192
+		Fraccionamiento Ciudad Olmeca		MX	30					18.15056	-94.5525	America/Mexico_City	16074
+		Frankfort		US	IN					40.27948	-86.51084	America/Indiana/Indianapolis	16060
+		Freilassing		DE	02					47.84085	12.98114	Europe/Berlin	15909
+		Frattaminore		IT	04					40.9558	14.27201	Europe/Rome	15487
+		Freiberg am Neckar		DE	01					48.93196	9.2024	Europe/Berlin	15235
+		Front Royal		US	VA					38.91817	-78.19444	America/New_York	15070
+		Frutillar		CL	14					-41.12162	-73.0581	America/Santiago	15034
+		Fritzlar		DE	05					51.13181	9.27557	Europe/Berlin	14814
+		Fraser		US	MI					42.5392	-82.94937	America/Detroit	14636
+		Fronteira		BR	15					-20.26778	-49.19944	America/Sao_Paulo	14540
+		Frei Paulo		BR	28					-10.54944	-37.53444	America/Maceio	14530
+		Freyming-Merlebach		FR	44					49.15	6.78333	Europe/Paris	14507
+		Franklin Park		US	PA					40.5834	-80.08784	America/New_York	14415
+fray luis a. beltran		Fray Luis A. Beltrán		AR	21					-32.79122	-60.72819	America/Argentina/Cordoba	14390
+		Freienbach		CH	SZ					47.20534	8.75842	Europe/Zurich	14302
+		Fraga		ES	52					41.52294	0.34894	Europe/Madrid	14302
+		Frecheirinha		BR	06					-3.76	-40.81639	America/Fortaleza	14134
+		Frei Miguelinho		BR	30					-7.93972	-35.91222	America/Recife	14055
+		Fraile Pintado		AR	10					-23.94148	-64.8009	America/Argentina/Jujuy	13682
+		Frankenberg		DE	13					50.91297	13.04011	Europe/Berlin	13659
+		Franklin Park		US	NJ					40.43899	-74.53515	America/New_York	13295
+		Frenchs Forest		AU	02					-33.74821	151.22322	Australia/Sydney	13278
+		Fruitville		US	FL					27.32977	-82.4576	America/New_York	13224
+		Franeker		NL	02					53.18546	5.54123	Europe/Amsterdam	12996
+		Fraccionamiento Geovillas los Pinos		MX	30					19.21722	-96.22639	America/Mexico_City	12840
+		Fruita		US	CO					39.15887	-108.72899	America/Denver	12795
+		Frimley		GB	ENG					51.31667	-0.74544	Europe/London	12739
+frederiksvaerk		Frederiksværk		DK	17					55.97073	12.0225	Europe/Copenhagen	12718
+		Francofonte		IT	15					37.22477	14.87488	Europe/Rome	12635
+		Friedland		DE	06					51.41917	9.91762	Europe/Berlin	12607
+		Fraserburgh		GB	SCT					57.68744	-2.01844	Europe/London	12570
+		Freeport		US	TX					28.95414	-95.35966	America/Chicago	12154
+		Francheville		FR	84					45.73637	4.76358	Europe/Paris	12053
+		Freehold		US	NJ					40.26011	-74.27376	America/New_York	11959
+		Franklin		US	OH					39.55895	-84.30411	America/New_York	11783
+		Fronteiras		BR	20					-7.08806	-40.61639	America/Fortaleza	11659
+		Freelandgunj		IN	09					22.8384	74.2363	Asia/Kolkata	11657
+		Friedrichsthal		DE	09					49.32786	7.09622	Europe/Berlin	11440
+		Frederick		US	CO					40.09915	-104.9372	America/Denver	11413
+		Fresia		CL	14					-41.15364	-73.42102	America/Santiago	11366
+		Fredericksburg		US	TX					30.2752	-98.87198	America/Chicago	11094
+		Fryanovo		RU	47					56.13333	38.45	Europe/Moscow	11088
+		Frank Sound		KY	00					19.30239	-81.18194	America/Cayman	11007
+		Frasnes-lez-Buissenal		BE	WAL					50.66783	3.62047	Europe/Brussels	10936
+		Franklin Lakes		US	NJ					41.01676	-74.2057	America/New_York	10899
+		Fredonia		US	NY					42.44006	-79.33171	America/New_York	10705
+		Friedeburg		DE	06					53.45362	7.83146	Europe/Berlin	10607
+frenstat pod radhostem		Frenštát pod Radhoštěm		CZ	85					49.54835	18.21078	Europe/Prague	10495
+		Fraccionamiento la Trinidad		MX	15					19.82917	-99.08278	America/Mexico_City	10230
+		Friedrichstadt		DE	13					51.06047	13.70787	Europe/Berlin	9887
+frydlant nad ostravici		Frýdlant nad Ostravicí		CZ	85					49.5928	18.35967	Europe/Prague	9839
+		Francos		PT	17					41.1676	-8.63767	Europe/Lisbon	9689
+		Frankfort Square		US	IL					41.51892	-87.8031	America/Chicago	9276
+		Friendly		US	MD					38.75178	-76.97859	America/New_York	9250
+		Frodsham		GB	ENG					53.29485	-2.72745	Europe/London	9032
+fraccionamiento lomas de ahuatlan		Fraccionamiento Lomas de Ahuatlán		MX	17					18.95444	-99.25722	America/Mexico_City	8990
+		Fredensborg		DK	17					55.97558	12.40314	Europe/Copenhagen	8941
+		Frickenhausen		DE	01					48.59353	9.36005	Europe/Berlin	8841
+		Franklin		US	KY					36.72226	-86.57722	America/Chicago	8787
+		Freisen		DE	09					49.55	7.25	Europe/Berlin	8778
+		Frankton Junction		NZ	G1					-37.8	175.26667	Pacific/Auckland	8710
+		Frostburg		US	MD					39.65814	-78.92836	America/New_York	8667
+fraccionamiento mision del valle		Fraccionamiento Misión del Valle		MX	16					19.76556	-101.12167	America/Mexico_City	8663
+		Frenchville		AU	04					-23.34761	150.5445	Australia/Brisbane	8640
+		Fremantle		AU	08					-32.05632	115.74557	Australia/Perth	8616
+		Freshwater		AU	02					-33.77867	151.28569	Australia/Sydney	8584
+		Freystadt		DE	02					49.20007	11.33032	Europe/Berlin	8555
+		Franklin		US	VA					36.67765	-76.92246	America/New_York	8490
+		Frignano		IT	04					40.99811	14.17913	Europe/Rome	8487
+		Freetown		US	MA					41.76677	-71.03282	America/New_York	8472
+		Franklin		US	NH					43.44424	-71.6473	America/New_York	8450
+		Friesdorf		DE	07					50.69608	7.12874	Europe/Berlin	8373
+		Frielendorf		DE	05					50.97073	9.32269	Europe/Berlin	8239
+		Francisco Santos		BR	20					-6.99278	-41.13778	America/Fortaleza	8237
+frei inocencio		Frei Inocêncio		BR	15					-18.56472	-41.91444	America/Sao_Paulo	8226
+		Francisco Alves		BR	18					-24.06583	-53.84778	America/Sao_Paulo	8116
+		Freckleton		GB	ENG					53.75433	-2.86489	Europe/London	8049
+		Freamunde		PT	17					41.28835	-8.33533	Europe/Lisbon	7983
+		Frohburg		DE	13					51.05719	12.55746	Europe/Berlin	7983
+		Francisville		US	KY					39.10506	-84.72439	America/New_York	7944
+		Freistadt		AT	04					48.51103	14.50453	Europe/Vienna	7909
+		Freshwater		GB	ENG					50.68365	-1.52616	Europe/London	7829
+fray luis beltran		Fray Luis Beltrán		AR	13					-33.0069	-68.65715	America/Argentina/Mendoza	7813
+		Friedrichstadt		DE	14					51.88751	12.66947	Europe/Berlin	7717
+		Fruitvale		US	CO					39.08165	-108.49676	America/Denver	7675
+		Freyre		AR	05					-31.16459	-62.09632	America/Argentina/Cordoba	7630
+		Fresnes-sur-Escaut		FR	32					50.43382	3.57752	Europe/Paris	7573
+francisco badaro		Francisco Badaró		BR	15					-16.9925	-42.35194	America/Sao_Paulo	7366
+		Friedrichroda		DE	15					50.85754	10.56507	Europe/Berlin	7352
+frydlant		Frýdlant		CZ	83					50.92139	15.07974	Europe/Prague	7332
+		Franklin		US	LA					29.79604	-91.5015	America/Chicago	7302
+		Frouard		FR	44					48.75994	6.13036	Europe/Paris	7119
+		Francisco I. Madero		MX	18					21.58232	-104.82401	America/Mazatlan	7091
+		Freyung		DE	02					48.80952	13.54768	Europe/Berlin	6987
+		Freeland		US	MI					43.52503	-84.12276	America/Detroit	6969
+		Friedland		DE	12					53.672	13.5506	Europe/Berlin	6966
+		Fregene		IT	07					41.85051	12.19671	Europe/Rome	6727
+		Frutigen		CH	BE					46.58723	7.64945	Europe/Zurich	6671
+		Fraccionamiento Colinas del Sol		MX	15					19.37222	-99.74028	America/Mexico_City	6640
+		Frasin		RO	34					47.53333	25.8	Europe/Bucharest	6519
+		Frastanz		AT	08					47.21735	9.62995	Europe/Vienna	6434
+		Frouzins		FR	76					43.51482	1.32523	Europe/Paris	6418
+		Franklin		AU	01					-35.19946	149.14329	Australia/Sydney	6324
+fray luis beltran		Fray Luis Beltrán		AR	16					-39.31369	-65.76002	America/Argentina/Salta	6313
+		Franklin		US	PA					41.39784	-79.83144	America/New_York	6302
+		Franck		AR	21					-31.58747	-60.93897	America/Argentina/Cordoba	6292
+fraccionamiento los angeles		Fraccionamiento los Ángeles		MX	25					23.18833	-106.33	America/Mazatlan	6282
+		Francisco Javier Mina		MX	26					27.46136	-110.1085	America/Hermosillo	6242
+		Frenkendorf		CH	BL					47.50686	7.71648	Europe/Zurich	6180
+		Frankhuis		NL	15					52.525	6.06806	Europe/Amsterdam	6145
+		Fruit Heights		US	UT					41.03217	-111.90216	America/Denver	6072
+frumusica		Frumuşica		RO	07					47.53333	26.9	Europe/Bucharest	6069
+fraccionamiento arboledas san ramon		Fraccionamiento Arboledas San Ramón		MX	30					19.09417	-96.15667	America/Mexico_City	6050
+		Freirina		CL	05					-28.50917	-71.08124	America/Santiago	6038
+fraccionamiento galaxia tarimbaro		Fraccionamiento Galaxia Tarímbaro		MX	16					19.76167	-101.19444	America/Mexico_City	5989
+fraccionamiento metropolis ii		Fraccionamiento Metrópolis II		MX	16					19.75639	-101.20444	America/Mexico_City	5973
+		Fraureuth		DE	13					50.7	12.35	Europe/Berlin	5841
+		Fruitridge Pocket		US	CA					38.53265	-121.45581	America/Los_Angeles	5800
+		Frescada		IT	20					45.62878	12.23671	Europe/Rome	5800
+		Frankston North		AU	07					-38.12352	145.14836	Australia/Melbourne	5756
+		Frimley Green		GB	ENG					51.30599	-0.73308	Europe/London	5717
+		Frei Gaspar		BR	15					-18.06611	-41.42944	America/Sao_Paulo	5640
+frantiskovy lazne		Františkovy Lázně		CZ	81					50.12033	12.35174	Europe/Prague	5607
+		Friedrichsdorf		DE	07					51.938	8.487	Europe/Berlin	5580
+fratesti		Frăteşti		RO	42					43.96667	25.96667	Europe/Bucharest	5527
+fratautii noi		Frătăuţii Noi		RO	34					47.94257	25.84465	Europe/Bucharest	5512
+		Fristad		SE	28					57.82483	13.01064	Europe/Stockholm	5409
+		Fruitland		US	MD					38.32206	-75.6202	America/New_York	5215
+frumusita		Frumuşiţa		RO	18					45.66667	28.06667	Europe/Bucharest	5206
+		Frontera Corozal		MX	05					16.81473	-90.88351	America/Mexico_City	5184
+		Freren		DE	06					52.48679	7.54417	Europe/Berlin	5150
+frumusani		Frumuşani		RO	41					44.29611	26.32556	Europe/Bucharest	5111
+		Fragagnano		IT	13					40.4302	17.47553	Europe/Rome	5098
+		Fruitland		US	ID					44.00766	-116.91655	America/Boise	5087
+franciscopolis		Franciscópolis		BR	15					-17.95972	-42.00861	America/Sao_Paulo	5034
+		Frankenmuth		US	MI					43.33169	-83.73802	America/Detroit	5025
+		Freinsheim		DE	08					49.50649	8.21186	Europe/Berlin	4989
+		Fregenal de la Sierra		ES	57					38.16922	-6.6537	Europe/Madrid	4918
+		Franklin		US	NJ					41.12204	-74.58044	America/New_York	4855
+		Friville-Escarbotin		FR	32					50.08602	1.5456	Europe/Paris	4852
+		Frensdorf		DE	02					49.81667	10.86667	Europe/Berlin	4827
+		Friendship Village		US	MD					38.96289	-77.08887	America/New_York	4791
+		Frammersbach		DE	02					50.06468	9.46888	Europe/Berlin	4737
+fraccionamiento ocuiltzapotlan dos		Fraccionamiento Ocuiltzapotlán Dos		MX	27					18.10889	-92.86778	America/Mexico_City	4675
+		Frohnen		DE	08					50.63134	7.34417	Europe/Berlin	4656
+		Fruta de Leite		BR	15					-16.11695	-42.52811	America/Sao_Paulo	4647
+fratautii vechi		Frătăuţii Vechi		RO	34					47.9	25.88333	Europe/Bucharest	4635
+		Frick		CH	AG					47.51169	8.02471	Europe/Zurich	4583
+		Francisco I. Madero		MX	10					24.40214	-104.31856	America/Monterrey	4550
+		Friol		ES	58					43.03213	-7.79514	Europe/Madrid	4522
+francinopolis		Francinópolis		BR	20					-6.39583	-42.26194	America/Fortaleza	4505
+		Francisco Dumont		BR	15					-17.315	-44.23417	America/Sao_Paulo	4503
+		Fruitland Park		US	FL					28.86138	-81.90647	America/New_York	4483
+		Fronreute		DE	01					47.87053	9.56944	Europe/Berlin	4478
+		Franklin Center		US	NJ					40.53153	-74.54141	America/New_York	4460
+		Freyburg		DE	14					51.21362	11.76804	Europe/Berlin	4451
+		Frontenhausen		DE	02					48.54628	12.53118	Europe/Berlin	4430
+		Francisco Ayres		BR	20					-6.62306	-42.69278	America/Fortaleza	4412
+		Fronton		FR	76					43.84033	1.38852	Europe/Paris	4397
+		Freemans Bay		NZ	E7					-36.8482	174.74019	Pacific/Auckland	4360
+		Franco		MX	11					20.94407	-101.45275	America/Mexico_City	4349
+		Fronteira dos Vales		BR	15					-16.88975	-40.92532	America/Sao_Paulo	4345
+		Frata		RO	13					46.7	24.05	Europe/Bucharest	4323
+frazao		Frazão		PT	17					41.25866	-8.40014	Europe/Lisbon	4314
+		Fremington		GB	ENG					51.06955	-4.1366	Europe/London	4310
+		Freudenberg		DE	02					49.48333	11.98333	Europe/Berlin	4268
+		Freeburg		US	IL					38.42755	-89.91371	America/Chicago	4241
+		French Island		US	WI					43.8583	-91.26042	America/Chicago	4207
+		Fransobli		CI	78					7.52986	-7.24973	Africa/Abidjan	4170
+		Fridolfing		DE	02					47.99773	12.82628	Europe/Berlin	4133
+		Frutuoso Gomes		BR	22					-6.15964	-37.84218	America/Fortaleza	4122
+		Fronhausen		DE	05					50.7	8.7	Europe/Berlin	4116
+		Freudenberg		DE	01					49.75349	9.32748	Europe/Berlin	4089
+frevent		Frévent		FR	32					50.27608	2.28725	Europe/Paris	4077
+		Fredericktown		US	MO					37.55978	-90.29401	America/Chicago	4076
+		Fremont		US	MI					43.46752	-85.942	America/Detroit	4036
+		Frontera		ES	53					27.75404	-18.00367	Atlantic/Canary	4010
+		Fraisses		FR	84					45.38838	4.26373	Europe/Paris	3982
+		Franklin		US	NC					35.18232	-83.38154	America/New_York	3940
+		Fram		PY	11					-26.98333	-55.88333	America/Asuncion	3916
+		Friona		US	TX					34.64173	-102.7241	America/Chicago	3894
+		Francavilla di Sicilia		IT	15					37.90197	15.13821	Europe/Rome	3866
+frystak		Fryšták		CZ	90					49.2852	17.68346	Europe/Prague	3834
+frecatei		Frecăţei		RO	37					45.1	28.66667	Europe/Bucharest	3797
+		Franklinton		US	LA					30.84731	-90.15527	America/Chicago	3782
+		Frankton		NZ	F7					-45.02125	168.73361	Pacific/Auckland	3780
+freixo de espada a cinta		Freixo de Espada à Cinta		PT	05					41.09033	-6.80648	Europe/Lisbon	3780
+		Fruit Hill		US	OH					39.07562	-84.36438	America/New_York	3755
+		Fremont		US	NH					42.99092	-71.14256	America/New_York	3738
+		Frackville		US	PA					40.78398	-76.23022	America/New_York	3729
+		Frossos		PT	04					41.5659	-8.45134	Europe/Lisbon	3726
+		Frederick		US	OK					34.39203	-99.01841	America/Chicago	3692
+		Fraccionamiento Costa Dorada		MX	30					19.20833	-96.21639	America/Mexico_City	3660
+		Freneuse		FR	11					49.04832	1.60168	Europe/Paris	3634
+		Franklin		US	NC					35.72125	-80.49895	America/New_York	3619
+		Frumoasa		RO	20					46.45	25.85	Europe/Bucharest	3599
+		Friedland		DE	11					52.10493	14.26399	Europe/Berlin	3597
+		Froidchapelle		BE	WAL					50.15106	4.32742	Europe/Brussels	3579
+		Friolzheim		DE	01					48.83333	8.83333	Europe/Berlin	3575
+		Frontenac		US	MO					38.63561	-90.41512	America/Chicago	3574
+		Frankenau		DE	05					51.09269	8.93447	Europe/Berlin	3572
+		Frumosu		RO	34					47.61667	25.65	Europe/Bucharest	3571
+		Frankleigh Park		NZ	F9					-39.07824	174.0602	Pacific/Auckland	3570
+		Frumoasa		RO	04					46.66298	26.54196	Europe/Bucharest	3550
+		Froges		FR	84					45.27377	5.92098	Europe/Paris	3522
+		Frontera Hidalgo		MX	05					14.77775	-92.17713	America/Mexico_City	3519
+		Fruitvale		CA	02					49.11654	-117.55222	America/Vancouver	3491
+		Freeland		US	PA					41.01675	-75.89714	America/New_York	3460
+frenaros		Frénaros		CY	01					35.04121	33.92242	Asia/Famagusta	3450
+		Freden		DE	06					51.92771	9.8935	Europe/Berlin	3428
+		Frontenac		US	KS					37.4556	-94.68913	America/Chicago	3422
+		Freiensteinau		DE	05					50.42509	9.40267	Europe/Berlin	3416
+		Fronteira		PT	16					39.05629	-7.64868	Europe/Lisbon	3410
+		Frei Lagonegro		BR	15					-18.16778	-42.76611	America/Sao_Paulo	3391
+		French Camp		US	CA					37.88409	-121.27106	America/Los_Angeles	3376
+		Frauenstein		DE	13					50.80279	13.5379	Europe/Berlin	3364
+		Frasnes-lez-Gosselies		BE	WAL					50.53838	4.45232	Europe/Brussels	3356
+frankisch-crumbach		Fränkisch-Crumbach		DE	05					49.74611	8.85861	Europe/Berlin	3353
+		Fronobo		CI	94					6.70865	-4.37941	Africa/Abidjan	3332
+		Francisco Sarabia		MX	05					16.94583	-93.01306	America/Mexico_City	3318
+		Frambo		CI	94					5.12696	-2.96074	Africa/Abidjan	3283
+		Fridingen an der Donau		DE	01					48.01955	8.92322	Europe/Berlin	3276
+		Fraser		CA	01					53.61038	-113.37255	America/Edmonton	3276
+		Fraccionamiento Valle Dorado		MX	30					18.86889	-97.12222	America/Mexico_City	3245
+		Franklin		US	MI					42.52226	-83.30604	America/Detroit	3237
+		Fraunberg		DE	02					48.36667	12.0	Europe/Berlin	3236
+		Fratte		IT	20					45.58333	11.9	Europe/Rome	3221
+		Fraile Muerto		UY	03					-32.51667	-54.53333	America/Montevideo	3168
+		Frederiksberg		DK	20					55.41618	11.56934	Europe/Copenhagen	3142
+		Freetown		BS	52					24.77894	-76.27705	America/Nassau	3137
+		Frostproof		US	FL					27.74586	-81.53063	America/New_York	3134
+		Frohnleiten		AT	06					47.26667	15.31667	Europe/Vienna	3106
+		Framlingham		GB	ENG					52.22117	1.34205	Europe/London	3086
+		Francisco Villa		MX	29					19.5863	-98.46225	America/Mexico_City	3078
+		Freedom		US	CA					36.93523	-121.77301	America/Los_Angeles	3070
+		Framlev		DK	18					56.15664	10.01318	Europe/Copenhagen	3067
+		Frejlev		DK	19					57.00623	9.81711	Europe/Copenhagen	3056
+		Frunze		UA	11					45.02688	33.62956	Europe/Simferopol	3051
+		Fretin		FR	32					50.55745	3.13668	Europe/Paris	3048
+		Froly		RU	90					57.9214	56.2728	Asia/Yekaterinburg	3047
+		Fraccionamiento las Fuentes		MX	30					19.49611	-96.88639	America/Mexico_City	3039
+		Frisco		US	CO					39.57443	-106.09752	America/Denver	3035
+		Fraserburg		ZA	08					-31.91566	21.51335	Africa/Johannesburg	3029
+		Fraize		FR	44					48.1866	6.99787	Europe/Paris	3029
+		Francisco I. Madero		MX	21					19.24985	-97.22648	America/Mexico_City	3028
+		Fresnoy-le-Grand		FR	32					49.94757	3.41841	Europe/Paris	3013
+		Frasdorf		DE	02					47.80376	12.28512	Europe/Berlin	3005
+fraccionamiento cosmopolis octavo sector		Fraccionamiento Cosmópolis Octavo Sector		MX	19					25.82528	-100.24611	America/Monterrey	2996
+		Fraccionamiento Real de San Pablo		MX	15					19.38944	-99.64861	America/Mexico_City	2967
+		Frauenau		DE	02					48.98895	13.30067	Europe/Berlin	2966
+		Francisco Macedo		BR	20					-7.33056	-40.78833	America/Fortaleza	2929
+		Frauenkirchen		AT	01					47.83678	16.92581	Europe/Vienna	2862
+		Fruges		FR	32					50.51501	2.13292	Europe/Paris	2862
+		Frei Martinho		BR	17					-6.40306	-36.45556	America/Fortaleza	2846
+frillesas		Frillesås		SE	06					57.31667	12.16667	Europe/Stockholm	2832
+		Friesack		DE	11					52.73764	12.57969	Europe/Berlin	2814
+		Frydrychowice		PL	77					49.90481	19.41936	Europe/Warsaw	2799
+		Frontenay-Rohan-Rohan		FR	75					46.25276	-0.53833	Europe/Paris	2753
+		Freer		US	TX					27.8828	-98.61779	America/Chicago	2732
+		Francisco I. Madero		MX	27					18.33402	-93.20463	America/Merida	2722
+		Fray Marcos		UY	07					-34.19388	-55.7345	America/Montevideo	2701
+		Francisco Dantas		BR	22					-6.08884	-38.12346	America/Fortaleza	2700
+		French Harbor		HN	11					16.35	-86.43333	America/Tegucigalpa	2698
+		Fraccionamiento San Miguel		MX	16					20.07111	-102.68667	America/Mexico_City	2692
+		Frazier Park		US	CA					34.82276	-118.94482	America/Los_Angeles	2691
+		Francavilla in Sinni		IT	02					40.08142	16.20417	Europe/Rome	2690
+		Francisco Zarco		MX	02					32.09498	-116.57192	America/Tijuana	2664
+		Frickingen		DE	01					47.81438	9.27349	Europe/Berlin	2660
+fraccionamiento mision de san javier		Fraccionamiento Misión de San Javier		MX	19					25.74556	-100.15194	America/Monterrey	2655
+		Fraccionamiento los Prados		MX	30					17.97778	-94.63917	America/Mexico_City	2652
+		Fraccionamiento Ex-Hacienda el Refugio		MX	16					19.95083	-102.25639	America/Mexico_City	2620
+		Freemansburg		US	PA					40.62649	-75.34574	America/New_York	2616
+		Freihung		DE	02					49.62134	11.90817	Europe/Berlin	2610
+		Fraccionamiento Rinconada del Valle		MX	15					19.41111	-99.57417	America/Mexico_City	2604
+		Frumoasa		RO	35					43.8	25.46667	Europe/Bucharest	2587
+		Frigiliana		ES	51					36.78747	-3.89441	Europe/Madrid	2560
+		Friedrichstadt		DE	10					54.37566	9.08672	Europe/Berlin	2548
+		Frombork		PL	85					54.35766	19.68029	Europe/Warsaw	2529
+		Frankfort		US	NY					43.03896	-75.07044	America/New_York	2507
+		Frosta		NO	21					63.5891	10.7423	Europe/Oslo	2495
+		Fredericktown		US	OH					40.48117	-82.54072	America/New_York	2488
+froevi		Frövi		SE	15					59.46667	15.36667	Europe/Stockholm	2480
+		Frossasco		IT	12					44.92176	7.37125	Europe/Rome	2464
+		Frossay		FR	52					47.24451	-1.93557	Europe/Paris	2463
+		Frankfort		ZA	05					-32.72985	27.46644	Africa/Johannesburg	2447
+		Fresnay-sur-Sarthe		FR	52					48.28171	0.02148	Europe/Paris	2443
+		Friedrichskoog		DE	10					54.00854	8.88467	Europe/Berlin	2437
+		Friedewald		DE	05					50.88333	9.86667	Europe/Berlin	2435
+		Fresno Nichi		MX	15					19.56694	-99.94889	America/Mexico_City	2434
+		Francavilla Marittima		IT	03					39.8161	16.39499	Europe/Rome	2433
+frycovice		Fryčovice		CZ	85					49.66677	18.22321	Europe/Prague	2431
+		Franklin		ZA	02					-30.31655	29.45216	Africa/Johannesburg	2417
+frasinet		Frăsinet		RO	35					44.18038	25.38238	Europe/Bucharest	2411
+frei rogerio		Frei Rogério		BR	26					-27.17472	-50.80472	America/Sao_Paulo	2411
+		Fraccionamiento Ciudad Yagul		MX	20					16.9775	-96.46194	America/Mexico_City	2408
+		Fraccionamiento Ex-Hacienda Catano		MX	20					17.2275	-96.81556	America/Mexico_City	2403
+		Fressenneville		FR	32					50.06838	1.57816	Europe/Paris	2400
+frepillon		Frépillon		FR	11					49.05216	2.20528	Europe/Paris	2399
+		Francisco Serrato (San Bartolo)		MX	16					19.5068	-100.26	America/Mexico_City	2396
+		Frauenstein		DE	05					50.06419	8.15312	Europe/Berlin	2382
+fratostita		Fratoștița		RO	17					44.58671	23.57044	Europe/Bucharest	2381
+		Franklin Square		US	MD					39.2904	-76.64277	America/New_York	2379
+		Frelinghien		FR	32					50.71667	2.93333	Europe/Paris	2361
+		Friday Harbor		US	WA					48.53427	-123.01712	America/Los_Angeles	2340
+		Freudental		DE	01					49.00972	9.05917	Europe/Berlin	2333
+		Fredonia		US	KS					37.53394	-95.82665	America/Chicago	2326
+		Freindorf		AT	04					48.2257	14.2951	Europe/Vienna	2320
+		Fritsla		SE	28					57.55655	12.78457	Europe/Stockholm	2307
+froesakull		Frösakull		SE	06					56.68333	12.73333	Europe/Stockholm	2296
+		Friedenweiler		DE	01					47.91778	8.25627	Europe/Berlin	2247
+		Francisco I. Madero		MX	30					19.52693	-97.27116	America/Mexico_City	2237
+		Frascineto		IT	03					39.83382	16.26378	Europe/Rome	2227
+		Fredonia		US	WI					43.47056	-87.95065	America/Chicago	2222
+		Fresse-sur-Moselle		FR	44					47.87589	6.78589	Europe/Paris	2219
+		Freeling		AU	05					-34.45407	138.80868	Australia/Adelaide	2204
+		Frasso Telesino		IT	04					41.15682	14.52783	Europe/Rome	2199
+		Fremdingen		DE	02					48.97241	10.45754	Europe/Berlin	2192
+		Frankenmarkt		AT	04					47.98333	13.41667	Europe/Vienna	2185
+		Frototou		CI	97					8.59644	-6.61095	Africa/Abidjan	2173
+		Fredepo		MX	30					18.88056	-96.97694	America/Mexico_City	2159
+		Fremont		US	IN					41.73088	-84.93274	America/Indiana/Indianapolis	2153
+		Fritzens		AT	07					47.30535	11.5895	Europe/Vienna	2148
+		Franklinton		US	NC					36.10182	-78.45805	America/New_York	2135
+		Frankenburg		AT	04					48.06844	13.49065	Europe/Vienna	2122
+		Frittlingen		DE	01					48.12709	8.70774	Europe/Berlin	2108
+		Friedrichsort		DE	10					54.394	10.176	Europe/Berlin	2100
+		Froyennes		BE	WAL					50.62185	3.35456	Europe/Brussels	2075
+		Fritch		US	TX					35.63977	-101.60323	America/Chicago	2066
+fraensta		Fränsta		SE	24					62.49855	16.17016	Europe/Stockholm	2062
+francisco sarabia (cerrito pelon)		Francisco Sarabia (Cerrito Pelón)		MX	16					20.03086	-102.70158	America/Mexico_City	2056
+		Freeport		US	FL					30.49825	-86.13605	America/Chicago	2052
+frenouville		Frénouville		FR	28					49.13747	-0.24462	Europe/Paris	2050
+		Fraipont		BE	WAL					50.56519	5.72225	Europe/Brussels	2046
+		Freeland		US	WA					48.00954	-122.52598	America/Los_Angeles	2045
+		Fruitland		US	NC					35.39651	-82.39317	America/New_York	2031
+		Friedersdorf		DE	14					51.64809	12.36555	Europe/Berlin	2028
+frasinet		Frăsinet		RO	41					44.31667	26.8	Europe/Bucharest	2023
+		Francorchamps		BE	WAL					50.45353	5.95276	Europe/Brussels	2023
+		Frans		FR	84					45.99291	4.7782	Europe/Paris	2023
+		Franquez		PR	101					18.34023	-66.42767	America/Puerto_Rico	2021
+		Freshwater		AU	04					-16.88333	145.71667	Australia/Brisbane	2020
+		Francisco I. Madero		MX	05					16.87427	-93.21678	America/Mexico_City	1993
+		Fraccionamiento Hacienda del Bosque		MX	15					19.72667	-98.96861	America/Mexico_City	1983
+		Francolino		IT	05					44.89662	11.65701	Europe/Rome	1961
+		Froideconche		FR	27					47.82121	6.41523	Europe/Paris	1959
+		Fraser		AU	01					-35.1917	149.04534	Australia/Sydney	1959
+		Freemans Reach		AU	02					-33.55794	150.79553	Australia/Sydney	1958
+		Friesach		AT	02					46.95528	14.40583	Europe/Vienna	1950
+		Fraccionamiento Monte Olivo		MX	16					19.98472	-102.25111	America/Mexico_City	1942
+		Fratta Polesine		IT	20					45.02819	11.64265	Europe/Rome	1932
+		Fritz Creek		US	AK					59.73611	-151.29528	America/Anchorage	1932
+		Francisco Ignacio Madero		MX	21					18.49306	-97.46384	America/Mexico_City	1925
+		Frewsburg		US	NY					42.0545	-79.1581	America/New_York	1906
+		Fraccionamiento Paseo de las Torres		MX	11					21.16833	-101.75806	America/Mexico_City	1901
+franiere		Franière		BE	WAL					50.43657	4.73219	Europe/Brussels	1900
+		Freiburg (Elbe) Flecken		DE	06					53.82491	9.28798	Europe/Berlin	1890
+		Fraccionamiento San Miguel		MX	20					17.21278	-96.78694	America/Mexico_City	1884
+		Francisco I. Madero		MX	30					18.32667	-95.3625	America/Mexico_City	1863
+		Fraccionamiento Universo		MX	17					18.96167	-99.18639	America/Mexico_City	1862
+		Frontonas		FR	84					45.64487	5.19701	Europe/Paris	1852
+		Franksville		US	WI					42.76002	-87.91341	America/Chicago	1846
+		Franois		FR	27					47.23055	5.92869	Europe/Paris	1844
+		Frenchtown		US	MT					47.01492	-114.22984	America/Denver	1825
+		Frankton		US	IN					40.22282	-85.77887	America/Indiana/Indianapolis	1824
+francisco garcia salinas		Francisco García Salinas		MX	32					23.81224	-103.18215	America/Mexico_City	1821
+		Fraccionamiento Real del Valle		MX	20					16.93278	-96.76778	America/Mexico_City	1821
+		Francisco I. Madero		MX	05					15.82759	-92.68642	America/Merida	1819
+		Francisco I. Madero		MX	05					15.0702	-92.54431	America/Mexico_City	1804
+		French Lick		US	IN					38.54894	-86.61999	America/Indiana/Indianapolis	1794
+		Frailes		ES	51					37.48617	-3.83743	Europe/Madrid	1790
+		Frangy		FR	84					46.02	5.9322	Europe/Paris	1779
+		Frignicourt		FR	44					48.69966	4.59153	Europe/Paris	1778
+		Fraccionamiento y Club de Golf los Encinos		MX	15					19.28917	-99.48	America/Mexico_City	1769
+		Fraccionamiento la Florida		MX	30					20.58667	-97.42833	America/Mexico_City	1757
+		Franzburg		DE	12					54.18559	12.88235	Europe/Berlin	1754
+		Fregona		IT	20					46.00795	12.33864	Europe/Rome	1751
+		Freeport		US	PA					40.67395	-79.68477	America/New_York	1743
+		Frizington		GB	ENG					54.54185	-3.4946	Europe/London	1737
+		Frontenex		FR	84					45.63335	6.31168	Europe/Paris	1732
+		Fresno de Torote		ES	29					40.5904	-3.41003	Europe/Madrid	1723
+		Frasne		FR	27					46.85641	6.1594	Europe/Paris	1696
+		Friesenhagen		DE	08					50.90377	7.80961	Europe/Berlin	1692
+		Franklin		CA	10					45.03338	-73.91591	America/Toronto	1688
+		Framersheim		DE	08					49.75806	8.17417	Europe/Berlin	1682
+		Franklinville		US	NY					42.33701	-78.45808	America/New_York	1681
+		Francisco Sarabia		MX	05					16.15879	-92.10465	America/Mexico_City	1673
+		Froncles		FR	44					48.29756	5.14586	Europe/Paris	1667
+		Francica		IT	03					38.61697	16.10007	Europe/Rome	1663
+		Franklin Furnace		US	OH					38.626	-82.847	America/New_York	1660
+		Frugarolo		IT	12					44.83924	8.68165	Europe/Rome	1658
+		Frankleben		DE	14					51.31144	11.92932	Europe/Berlin	1650
+		Fraccionamiento Santa Cruz		MX	30					17.97194	-94.895	America/Mexico_City	1636
+		Fryeburg		US	ME					44.01646	-70.98062	America/New_York	1631
+		Francisco I. Madero		MX	05					16.29447	-91.90828	America/Mexico_City	1626
+		Frydman		PL	77					49.44927	20.22961	Europe/Warsaw	1622
+		Franco Tavera		MX	11					20.60546	-100.92681	America/Mexico_City	1622
+		Friston		GB	ENG					50.76402	0.1993	Europe/London	1620
+		Freienstein		CH	ZH					47.53307	8.58455	Europe/Zurich	1617
+		Fraubrunnen		CH	BE					47.0862	7.52727	Europe/Zurich	1616
+		Frunzi		RO	06					46.9	24.33333	Europe/Bucharest	1614
+		Frekhaug		NO	46					60.51321	5.24252	Europe/Oslo	1610
+		Franklin		US	TX					31.02602	-96.48524	America/Chicago	1610
+		Freckenfeld		DE	08					49.065	8.11389	Europe/Berlin	1597
+		Fradelos		PT	04					41.36846	-8.59887	Europe/Lisbon	1580
+		Francestown		US	NH					42.98758	-71.81258	America/New_York	1571
+frumuseni		Frumușeni		RO	02					46.10252	21.46167	Europe/Bucharest	1570
+		Fraviano		IT	17					46.29691	10.69197	Europe/Rome	1564
+frumuselu		Frumușelu		RO	04					46.27796	27.35203	Europe/Bucharest	1551
+		Frose		DE	14					51.79581	11.37914	Europe/Berlin	1549
+fraccion milpillas		Fracción Milpillas		MX	24					22.22778	-100.96417	America/Mexico_City	1546
+frehel		Fréhel		FR	53					48.63333	-2.36667	Europe/Paris	1532
+		Freedom		US	PA					40.68562	-80.25173	America/New_York	1529
+		Francenigo		IT	20					45.90799	12.50347	Europe/Rome	1526
+		Friesenried		DE	02					47.87477	10.53464	Europe/Berlin	1523
+		Friedens		US	PA					40.05008	-78.99836	America/New_York	1523
+		Froideville		CH	VD					46.60123	6.68085	Europe/Zurich	1518
+		Fraccionamiento la Virgen		MX	29					19.32306	-98.27389	America/Mexico_City	1518
+		Fraccionamiento las Liebres		MX	11					20.6475	-101.39556	America/Mexico_City	1513
+		Friedersdorf		DE	13					51.02416	14.56246	Europe/Berlin	1512
+		Freudenburg		DE	08					49.54348	6.53292	Europe/Berlin	1512
+		Frydenberg		NO	12					59.92879	10.78875	Europe/Oslo	1500
+		Friedelsheim		DE	08					49.44694	8.22306	Europe/Berlin	1499
+		Francisco Sarabia		MX	05					16.2475	-91.96278	America/Mexico_City	1499
+		Francisco Rueda		MX	27					17.82917	-93.93389	America/Mexico_City	1499
+frecatei		Frecăţei		RO	08					44.9	28.11667	Europe/Bucharest	1494
+		Fraire		BE	WAL					50.26127	4.5076	Europe/Brussels	1492
+		Fratta Terme		IT	05					44.14157	12.10213	Europe/Rome	1487
+		Freienwill		DE	10					54.72752	9.49414	Europe/Berlin	1486
+		Freeport		US	ME					43.85702	-70.10311	America/New_York	1485
+		Friemersheim		ZA	11					-33.95528	22.1425	Africa/Johannesburg	1479
+		Francova Lhota		CZ	90					49.20174	18.11175	Europe/Prague	1463
+		Frosolone		IT	11					41.60006	14.44578	Europe/Rome	1451
+		Francisco I. Madero		MX	05					16.80364	-93.75822	America/Mexico_City	1444
+		Frampton on Severn		GB	ENG					51.77054	-2.36382	Europe/London	1432
+		Franklin		US	ME					44.58702	-68.23224	America/New_York	1424
+		Frisa		IT	01					42.26572	14.37625	Europe/Rome	1423
+		Frolishchi		RU	51					56.42177	42.65187	Europe/Moscow	1422
+		Fraccionamiento Praderas de la Venta		MX	11					20.53611	-101.0	America/Mexico_City	1420
+		Frauenneuharting		DE	02					48.03873	12.0478	Europe/Berlin	1416
+		Frampol		PL	75					50.67159	22.67061	Europe/Warsaw	1411
+		Francisco I. Madero		MX	05					17.21287	-93.38998	America/Mexico_City	1398
+		Frederickton		AU	02					-31.03749	152.8753	Australia/Sydney	1395
+		Freedom		US	NH					43.8123	-71.03562	America/New_York	1388
+		Frenchtown		US	NJ					40.52621	-75.06156	America/New_York	1386
+freland		Fréland		FR	44					48.17215	7.19167	Europe/Paris	1371
+		Frazee		US	MN					46.72801	-95.70088	America/Chicago	1371
+		Francisco Villa		MX	05					16.21426	-93.33697	America/Mexico_City	1360
+		Frassineto Po		IT	12					45.13271	8.53525	Europe/Rome	1357
+		Fredericksburg		US	PA					40.4437	-76.42829	America/New_York	1357
+		Frisange		LU	ES					49.51616	6.18858	Europe/Luxembourg	1355
+		Frymburk		CZ	79					48.66094	14.16564	Europe/Prague	1355
+		Friedenfels		DE	02					49.8826	12.10124	Europe/Berlin	1352
+		Franklintown Road		US	MD					39.29738	-76.66758	America/New_York	1338
+		Frienstedt		DE	15					50.95275	10.90625	Europe/Berlin	1335
+		Fraccionamiento Villas de la Llave		MX	30					18.91583	-96.99111	America/Mexico_City	1334
+		Francia		HN	03					15.85	-85.58333	America/Tegucigalpa	1331
+fraccionamiento villa jardin		Fraccionamiento Villa Jardín		MX	11					20.99167	-101.85194	America/Mexico_City	1330
+		Fretter		DE	07					51.19406	8.0483	Europe/Berlin	1329
+		Frazeysburg		US	OH					40.11729	-82.11931	America/New_York	1322
+		Fredonia		US	AZ					36.94554	-112.52659	America/Phoenix	1322
+		Franche		IT	04					40.67175	14.52139	Europe/Rome	1317
+		Fraccionamiento del Magisterio Tulancinguense		MX	13					20.07639	-98.39972	America/Mexico_City	1316
+		Fraccionamiento la Noria		MX	07					25.55722	-103.34361	America/Monterrey	1313
+		Franklintown		US	MD					39.30584	-76.70145	America/New_York	1305
+		Francisco Sarabia		MX	21					18.96417	-98.31389	America/Mexico_City	1294
+fraccionamiento laureles erendira		Fraccionamiento Laureles Eréndira		MX	16					19.77222	-101.13056	America/Mexico_City	1290
+		Frickenhausen		DE	02					49.67089	10.09268	Europe/Berlin	1289
+		Frankenheim		DE	15					50.54452	10.06828	Europe/Berlin	1287
+		Freeman		US	SD					43.35249	-97.43729	America/Chicago	1287
+		Frankfort		US	MI					44.63361	-86.23454	America/Detroit	1283
+		Frauenkappelen		CH	BE					46.95425	7.33835	Europe/Zurich	1281
+		Fremont		US	NC					35.54544	-77.97471	America/New_York	1280
+		Fraisans		FR	27					47.14857	5.76051	Europe/Paris	1274
+		Francisco I. Madero		MX	29					19.52096	-98.49052	America/Mexico_City	1265
+frotey-les-vesoul		Frotey-lès-Vesoul		FR	27					47.62078	6.18831	Europe/Paris	1260
+		Francis		US	UT					40.61051	-111.28074	America/Denver	1258
+		Friendship		US	ME					43.98369	-69.33394	America/New_York	1252
+francisco primo de verdad (cienega de mata)		Francisco Primo de Verdad (Ciénega de Mata)		MX	14					21.74472	-101.82611	America/Mexico_City	1251
+		Frasnes		BE	WAL					50.08022	4.51384	Europe/Brussels	1244
+		Freuchie		GB	SCT					56.24688	-3.15861	Europe/London	1240
+		Francheville		FR	28					48.78647	0.84962	Europe/Paris	1240
+frethun		Fréthun		FR	32					50.91729	1.82505	Europe/Paris	1229
+		Frankenstein		DE	13					50.90064	13.20933	Europe/Berlin	1226
+		Frisco City		US	AL					31.4335	-87.40138	America/Chicago	1223
+fraccion san roque (el prieto)		Fracción San Roque (El Prieto)		MX	15					19.68722	-99.17222	America/Mexico_City	1219
+		Friendship		US	NY					42.20646	-78.13751	America/New_York	1218
+frias		Frías		CO	28					5.02973	-75.0086	America/Bogota	1215
+		Friemar		DE	15					50.97702	10.78851	Europe/Berlin	1213
+		Fraser		US	CO					39.94499	-105.81723	America/Denver	1213
+		Frogmore		GB	ENG					51.71802	-0.33485	Europe/London	1200
+		Friedewald		DE	08					50.71106	7.9604	Europe/Berlin	1198
+fraccionamiento riberas de san jeronimo		Fraccionamiento Riberas de San Jerónimo		MX	20					17.1125	-96.77722	America/Mexico_City	1191
+frias		Frías		MX	11					20.79872	-101.99748	America/Mexico_City	1184
+		Fruitdale		US	OR					42.42206	-123.30811	America/Los_Angeles	1177
+		Frogner		NO	01					60.02463	11.10284	Europe/Oslo	1174
+		Frankston		US	TX					32.05266	-95.50635	America/Chicago	1174
+		Fresno El Viejo		ES	55					41.19752	-5.14413	Europe/Madrid	1168
+frauenpriessnitz		Frauenprießnitz		DE	15					51.01667	11.73333	Europe/Berlin	1166
+		Frohsdorf		AT	03					47.75076	16.26383	Europe/Vienna	1163
+		Franklinville		US	NC					35.74375	-79.69225	America/New_York	1157
+fraccionamiento paraiso real		Fraccionamiento Paraíso Real		MX	11					21.1125	-101.58083	America/Mexico_City	1157
+		Franklin Springs		US	GA					34.28483	-83.14432	America/New_York	1154
+		Fraccionamiento Colinas Universidad		MX	16					20.01833	-102.73694	America/Mexico_City	1152
+fraccionamiento los alamos		Fraccionamiento los Álamos		MX	30					18.92389	-96.97528	America/Mexico_City	1150
+frejairolles		Fréjairolles		FR	76					43.88094	2.23151	Europe/Paris	1143
+		Fromelennes		FR	44					50.12333	4.85952	Europe/Paris	1137
+		Francisco Ibarra Ramos		MX	20					17.97781	-97.91748	America/Mexico_City	1132
+		Frauenwald		DE	15					50.5843	10.85841	Europe/Berlin	1131
+		Fresnedillas		ES	29					40.48704	-4.17146	Europe/Madrid	1131
+		French Settlement		US	LA					30.29599	-90.7963	America/Chicago	1130
+		Friars Point		US	MS					34.37088	-90.63834	America/Chicago	1120
+fricovce		Fričovce		SK	05					49.0167	20.96302	Europe/Bratislava	1117
+		Fraccionamiento Villas de Guanajuato		MX	11					20.96028	-101.29806	America/Mexico_City	1114
+		Frascarolo		IT	09					45.04666	8.68204	Europe/Rome	1112
+		Fruitport		US	MI					43.13196	-86.15478	America/Detroit	1111
+		Frankenstein		DE	08					49.44015	7.97744	Europe/Berlin	1108
+		Frederic		US	WI					45.65912	-92.46714	America/Chicago	1105
+		Fraccionamiento Privadas del Sol		MX	16					19.75222	-101.19139	America/Mexico_City	1105
+		Francisco Villa		MX	16					19.875	-100.93583	America/Mexico_City	1094
+		Francheleins		FR	84					46.0744	4.8092	Europe/Paris	1090
+freidorf an der lassnitz		Freidorf an der Laßnitz		AT	06					46.81667	15.25	Europe/Vienna	1087
+		Friedrichsbrunn		DE	14					51.69028	11.03737	Europe/Berlin	1083
+		Fragneto Monforte		IT	04					41.24634	14.76342	Europe/Rome	1083
+		Frankfort		US	ME					44.6098	-68.8767	America/New_York	1082
+		Friendly Village		VC	01					13.22821	-61.12819	America/St_Vincent	1074
+		Frankenthal		DE	13					51.13129	14.10893	Europe/Berlin	1071
+		Frahier-et-Chatebier		FR	27					47.66667	6.75	Europe/Paris	1070
+		Frankfort		US	OH					39.40145	-83.18074	America/New_York	1065
+		Franklin		AU	06					-43.08884	147.00906	Australia/Hobart	1061
+		Fruktove		UA	26					46.73174	35.20123	Europe/Kyiv	1057
+		Fraccionamiento del Valle		MX	02					31.91139	-116.26056	America/Tijuana	1052
+		Freila		ES	51					37.5299	-2.90828	Europe/Madrid	1051
+		Freienbessingen		DE	15					51.23333	10.76667	Europe/Berlin	1050
+freigne		Freigné		FR	52					47.54858	-1.12274	Europe/Paris	1045
+		Freisbach		DE	08					49.27167	8.27194	Europe/Berlin	1040
+		Frei-Laubersheim		DE	08					49.8	7.9	Europe/Berlin	1039
+		Frenchville		US	ME					47.28087	-68.37976	America/New_York	1037
+		Fraccionamiento la Mezquitera		MX	11					21.00972	-101.83472	America/Mexico_City	1034
+		Francisco Villa		MX	21					18.84446	-97.76336	America/Mexico_City	1033
+		Fronsac		FR	75					44.92402	-0.27226	Europe/Paris	1027
+		Fram		SI	98					46.456	15.63007	Europe/Ljubljana	1024
+		French Creek		CA	02					49.34123	-124.35541	America/Vancouver	1024
+		Frydek		PL	83					49.99626	19.07278	Europe/Warsaw	1019
+		Francisco I. Madero		MX	13					20.72965	-99.3156	America/Mexico_City	1017
+		Fraccionamiento Carlos Salinas de Gortari		MX	13					20.11028	-98.43028	America/Mexico_City	1016
+		Frieschepalen		NL	02					53.10938	6.20642	Europe/Amsterdam	1015
+		Friend		US	NE					40.65362	-97.28616	America/Chicago	1013
+		Friockheim		GB	SCT					56.63688	-2.66806	Europe/London	1010
+		Frontovoye		UA	20					44.66737	33.73841	Europe/Simferopol	1006
+		Froidfond		FR	52					46.86921	-1.75908	Europe/Paris	1001
+		Franklin		US	GA					33.27762	-85.098	America/New_York	969
+		Frysztak		PL	80					49.84164	21.60942	Europe/Warsaw	950
+fromista		Frómista		ES	55					42.26667	-4.40546	Europe/Madrid	920
+		Franklin		US	NE					40.09612	-98.95258	America/Chicago	920
+fruntiseni		Fruntișeni		RO	38					46.20634	27.76904	Europe/Bucharest	918
+		Fronteras		MX	26					30.89732	-109.5597	America/Hermosillo	834
+		Fragneto L'Abate		IT	04					41.2558	14.78382	Europe/Rome	769
+		Fresagrandinaria		IT	01					41.979	14.66211	Europe/Rome	763
+		Framura		IT	08					44.20946	9.55399	Europe/Rome	744
+frazzano		Frazzanò		IT	15					38.07202	14.74407	Europe/Rome	732
+		Front		IT	12					45.27941	7.66425	Europe/Rome	709
+		Fraxern		AT	08					47.31498	9.67391	Europe/Vienna	701
+		Francavilla d'Ete		IT	10					43.18837	13.54033	Europe/Rome	700
+		Francavilla Angitola		IT	03					38.78016	16.27228	Europe/Rome	696
+		Fratta Todina		IT	18					42.85684	12.36366	Europe/Rome	686
+		Frigento		IT	04					41.01103	15.10026	Europe/Rome	684
+		Franklin		US	WV					38.64289	-79.33115	America/New_York	677
+		Friendship		US	WI					43.97053	-89.81679	America/Chicago	670
+		Fresno de la Vega		ES	55					42.34545	-5.53587	Europe/Madrid	637
+		Frontone		IT	10					43.51478	12.73791	Europe/Rome	630
+		Freetown		AG	08					17.04791	-61.70332	America/Antigua	623
+		Fredropol		PL	80					49.69578	22.74625	Europe/Warsaw	600
+		Frassinoro		IT	05					44.29451	10.57117	Europe/Rome	598
+		Fresach		AT	02					46.71556	13.69083	Europe/Vienna	560
+		Frenchburg		US	KY					37.95092	-83.62575	America/New_York	531
+		Fratte Rosa		IT	10					43.63346	12.90236	Europe/Rome	525
+		Francolise		IT	04					41.18501	14.05672	Europe/Rome	507
+		Francavilla Bisio		IT	12					44.73465	8.73125	Europe/Rome	466
+		Frassinello Monferrato		IT	12					45.03322	8.38666	Europe/Rome	445
+		Frankenfels		AT	03					47.98234	15.32593	Europe/Vienna	439
+		Frassinelle Polesine		IT	20					44.99518	11.69881	Europe/Rome	431
+		Fresno de la Ribera		ES	55					41.52926	-5.56658	Europe/Madrid	416
+		Frabosa Soprana		IT	12					44.29094	7.80353	Europe/Rome	397
+		Fraine		IT	01					41.90624	14.48788	Europe/Rome	396
+fresnillo de las duenas		Fresnillo de las Dueñas		ES	55					41.647	-3.64558	Europe/Madrid	375
+		Frascaro		IT	12					44.82575	8.53127	Europe/Rome	365
+		Fry		GR	ESYE42					35.41623	26.92328	Europe/Athens	357
+frias		Frías		ES	55					42.76225	-3.29394	Europe/Madrid	354
+		Fresnedoso de Ibor		ES	57					39.68418	-5.50899	Europe/Madrid	349
+		Fresonara		IT	12					44.78295	8.68615	Europe/Rome	325
+		Friedberg		AT	06					47.43333	16.05	Europe/Vienna	308
+		Fresno de Cantespino		ES	55					41.3682	-3.4995	Europe/Madrid	285
+		Frabosa Sottana		IT	12					44.30233	7.79754	Europe/Rome	262
+		Frades de la Sierra		ES	55					40.65687	-5.78223	Europe/Madrid	256
+		Frechilla		ES	55					42.13768	-4.84112	Europe/Madrid	250
+		Friera de Valverde		ES	55					41.91214	-5.84153	Europe/Madrid	240
+frescano		Fréscano		ES	52					41.88333	-1.45	Europe/Madrid	235
+		Fresno de Sayago		ES	55					41.31848	-5.97129	Europe/Madrid	232
+		Frasso Sabino		IT	07					42.22927	12.80658	Europe/Rome	223
+		Frisanco		IT	06					46.21246	12.72626	Europe/Rome	222
+fresneda de cuellar		Fresneda de Cuéllar		ES	55					41.31905	-4.44938	Europe/Madrid	216
+		Frannach		AT	06					46.91306	15.63361	Europe/Vienna	209
+		Fresno de la Polvorosa		ES	55					42.0831	-5.76969	Europe/Madrid	198
+		Frinco		IT	12					45.00405	8.17193	Europe/Rome	183
+		Frumales		ES	55					41.38333	-4.18631	Europe/Madrid	172
+		Frassino		IT	12					44.57211	7.27536	Europe/Rome	172
+frias de albarracin		Frías de Albarracín		ES	52					40.33754	-1.6147	Europe/Madrid	170
+		Freiland bei Deutschlandsberg		AT	06					46.83333	15.13333	Europe/Vienna	150
+		Frassinetto		IT	12					45.43834	7.60886	Europe/Rome	141
+		Fresnedoso		ES	55					40.43619	-5.70969	Europe/Madrid	129
+fresneda de la sierra tiron		Fresneda de la Sierra Tirón		ES	55					42.31535	-3.13596	Europe/Madrid	113
+fresnena		Fresneña		ES	55					42.41366	-3.13453	Europe/Madrid	106
+		Fresnedilla		ES	55					40.23233	-4.62201	Europe/Madrid	99
+frandovinez		Frandovínez		ES	55					42.31032	-3.83783	Europe/Madrid	95
+		Frontino		IT	10					43.76456	12.37675	Europe/Rome	93
+		Fresneda de Altarejos		ES	54					39.92577	-2.31498	Europe/Madrid	85
+		Fresno de la Fuente		ES	55					41.39243	-3.64491	Europe/Madrid	83
+		Fresneda de la Sierra		ES	54					40.39101	-2.14233	Europe/Madrid	73
+		Frauenberg		AT	06					47.42855	15.34206	Europe/Vienna	69
+		Fresno de Rodilla		ES	55					42.42054	-3.48507	Europe/Madrid	44
+		Frazione Chiesa		IT	12					45.69405	8.21228	Europe/Rome	43
+		Fresno de Caracena		ES	55					41.45247	-3.09123	Europe/Madrid	38
+frechilla de almazan		Frechilla de Almazán		ES	55					41.42656	-2.51444	Europe/Madrid	34
+		Frassilongo		IT	17					46.08991	11.29718	Europe/Rome	32
+		Fraconalto		IT	12					44.59105	8.87846	Europe/Rome	10
+		Frauenstein		AT	02					46.81417	14.29417	Europe/Vienna	7
+		Fresen		AT	02					46.70516	14.04513	Europe/Vienna	7
+frasher		Frashër		AL	45					40.36889	20.42444	Europe/Tirane	0
+		Fresco		CI	76					5.08226	-5.56938	Africa/Abidjan	0
+		Freystrop		GB	WLS					51.76333	-4.96028	Europe/London	0
+		Freshford		GB	ENG					51.33917	-2.30306	Europe/London	0
+fresno del rio		Fresno del Río		ES	55					42.68176	-4.81734	Europe/Madrid	0
+		Frades		ES	58					43.05011	-8.29391	Europe/Madrid	0
+		Fratar		AL	44					40.5	19.81667	Europe/Tirane	0
+		Frakulla e Madhe		AL	44					40.65583	19.5025	Europe/Tirane	0
+		Frias		PE	20					-4.92958	-79.94796	America/Lima	0
+frias		Frías		AR	22					-28.63754	-65.12873	America/Argentina/Cordoba	0
+fray bartolome de las casas		Fray Bartolomé de Las Casas		GT	01					15.8051	-89.8605	America/Guatemala	0

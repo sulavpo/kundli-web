@@ -1,0 +1,197 @@
+		Whitby		CA	08					43.88342	-78.93287	America/Toronto	138501
+		Whalley		CA	02					49.17917	-122.86667	America/Vancouver	102555
+		Whittier		US	CA					33.97918	-118.03284	America/Los_Angeles	87438
+		White Plains		US	NY					41.03399	-73.76291	America/New_York	58459
+		Wheaton		US	IL					41.86614	-88.10701	America/Chicago	53715
+		Whangarei		NZ	F6					-35.73167	174.32391	Pacific/Auckland	50900
+		Whitchurch-Stouffville		CA	08					44.00012	-79.3163	America/Toronto	49864
+		Wharton		US	PA					39.92678	-75.15712	America/New_York	49732
+		Whitman		US	PA					39.91678	-75.15546	America/New_York	49732
+		Whanganui		NZ	F3					-39.93333	175.05	Pacific/Auckland	49200
+		Wheaton		US	MD					39.03983	-77.05526	America/New_York	48284
+		Whampoa		HK	KKC					22.30504	114.19021	Asia/Hong_Kong	39134
+		Whitney		US	NV					36.09831	-115.0363	America/Los_Angeles	38585
+		Wheeling		US	IL					42.13919	-87.92896	America/Chicago	38079
+		Whitley Bay		GB	ENG					55.03973	-1.44713	Europe/London	38055
+		Whitestone		US	NY					40.79455	-73.81847	America/New_York	36984
+		Whittlesea		ZA	05					-32.17588	26.82437	Africa/Johannesburg	33844
+		Whitstable		GB	ENG					51.3607	1.0257	Europe/London	32196
+		Wheat Ridge		US	CO					39.7661	-105.07721	America/Denver	31192
+		Whampoa Garden		HK	KKC					22.30534	114.18936	Asia/Hong_Kong	30038
+		Whitehorse		CA	12					60.71611	-135.05375	America/Whitehorse	28201
+		Wheeling		US	WV					40.06396	-80.72091	America/New_York	27648
+		White River		ZA	07					-25.33177	31.01166	Africa/Johannesburg	25607
+		White Bear Lake		US	MN					45.08469	-93.00994	America/Chicago	25205
+		Whitehall Township		US	PA					40.66676	-75.49991	America/New_York	24896
+		White Rock		CA	02					49.02049	-122.79507	America/Vancouver	23670
+		Whitefield		GB	ENG					53.55	-2.3	Europe/London	23545
+		Whitehaven		GB	ENG					54.54897	-3.58412	Europe/London	22945
+		Whyalla		AU	05					-33.03268	137.56483	Australia/Adelaide	20880
+		Wheelers Hill		AU	07					-37.9	145.18333	Australia/Melbourne	20652
+		White Oak		US	OH					39.21311	-84.59939	America/New_York	19167
+		Whitehall		US	OH					39.96673	-82.88546	America/New_York	18694
+		Whakatane		NZ	E8					-37.95855	176.98545	Pacific/Auckland	18602
+		White Oak		US	MD					39.03983	-76.99303	America/New_York	17403
+		White Settlement		US	TX					32.75957	-97.45835	America/Chicago	17077
+		Whickham		GB	ENG					54.94561	-1.67635	Europe/London	16625
+		Whitechapel		GB	ENG					51.51382	-0.06583	Europe/London	14862
+		Whitewater		US	WI					42.83362	-88.73233	America/Chicago	14692
+		Whitman		US	MA					42.08066	-70.9356	America/New_York	14495
+		Whitefish Bay		US	WI					43.11334	-87.90009	America/Chicago	14110
+		Whitchurch		GB	WLS					51.51167	-3.22083	Europe/London	13974
+		Whitehall		US	PA					40.36118	-79.99089	America/New_York	13834
+		Whiston		GB	ENG					53.41997	-2.78907	Europe/London	13629
+		White Center		US	WA					47.51732	-122.35485	America/Los_Angeles	13495
+		Whitby		GB	ENG					54.48774	-0.61498	Europe/London	13213
+		Whittlesey		GB	ENG					52.55804	-0.13016	Europe/London	12745
+		Whitby		NZ	G2					-41.10827	174.8902	Pacific/Auckland	12230
+		Whitburn		GB	SCT					55.86667	-3.68333	Europe/London	11490
+		White House		US	TN					36.47032	-86.65138	America/Chicago	11226
+		Whitehorn		CA	01					51.08333	-113.96667	America/Edmonton	11085
+		Whitehall Estates		KY	00					19.31313	-81.38208	America/Cayman	10768
+		Whatcom		CA	02					49.04144	-122.23988	America/Vancouver	10270
+		Whitchurch		GB	ENG					52.96667	-2.68333	Europe/London	10142
+		White Marsh		US	MD					39.38372	-76.43218	America/New_York	9513
+		White Horse		US	NJ					40.19067	-74.70238	America/New_York	9494
+		White Meadow Lake		US	NJ					40.92371	-74.51071	America/New_York	8836
+		Whippany		US	NJ					40.82454	-74.4171	America/New_York	8822
+		Whitecourt		CA	01					54.15015	-115.68548	America/Edmonton	8763
+		Wharton		US	TX					29.31164	-96.10274	America/Chicago	8726
+		Whistler		CA	02					50.11817	-122.95396	America/Vancouver	8713
+		Whitehouse		US	TX					32.22682	-95.2255	America/Chicago	8189
+		White City		US	OR					42.43735	-122.832	America/Los_Angeles	7975
+		White Oak		US	PA					40.33757	-79.80921	America/New_York	7775
+		Whyte Ridge		CA	03					49.81121	-97.20756	America/Winnipeg	7295
+		Whitefish		US	MT					48.41108	-114.33763	America/Denver	7073
+		White Hills		CA	05					47.59176	-52.69306	America/St_Johns	6848
+		Whitemarsh Island		US	GA					32.02882	-81.01678	America/New_York	6792
+		Whyalla Norrie		AU	05					-33.02903	137.53922	Australia/Adelaide	6760
+		Whitinsville		US	MA					42.11121	-71.66618	America/New_York	6704
+		Whampoa Estate		HK	KKC					22.30624	114.18819	Asia/Hong_Kong	6647
+		Wharton		US	NJ					40.89315	-74.58183	America/New_York	6613
+		Whyalla Stuart		AU	05					-33.02493	137.52471	Australia/Adelaide	6605
+		Whitmore Park		CA	11					50.40421	-104.60666	America/Regina	6600
+		Whetstone		GB	ENG					52.56667	-1.18333	Europe/London	6556
+		Wheelersburg		US	OH					38.73035	-82.85545	America/New_York	6437
+		Whitmore Lake		US	MI					42.4397	-83.7453	America/Detroit	6423
+		White Oak		US	TX					32.52792	-94.86133	America/Chicago	6345
+		Whitianga		NZ	G1					-36.83333	175.7	Pacific/Auckland	6230
+		Whittlesea		AU	07					-37.51152	145.11836	Australia/Melbourne	6117
+		Whitestown		US	IN					39.99726	-86.34583	America/Indiana/Indianapolis	6013
+		Whalan		AU	02					-33.75697	150.80402	Australia/Sydney	5913
+		Whitworth		GB	ENG					53.65601	-2.1771	Europe/London	5798
+		White Rock		US	NM					35.82753	-106.20391	America/Denver	5725
+		Whiteville		US	NC					34.33878	-78.70307	America/New_York	5589
+		Wheatley		GB	ENG					51.74731	-1.13936	Europe/London	5574
+		White City		US	UT					40.56578	-111.86438	America/Denver	5407
+		Whitburn		GB	ENG					54.95333	-1.36861	Europe/London	5352
+		White Hall		US	AR					34.27399	-92.09098	America/Chicago	5180
+		Whaley Bridge		GB	ENG					53.33031	-1.9826	Europe/London	5140
+		White Hill		BB	02					13.21373	-59.58111	America/Barbados	5139
+		Wheatley Heights		US	NY					40.76371	-73.36984	America/New_York	5130
+		Whiting		US	IN					41.67976	-87.49449	America/Chicago	4872
+		White Rock		AU	04					-16.97438	145.7633	Australia/Brisbane	4771
+		Whalley		GB	ENG					53.82209	-2.40712	Europe/London	4754
+		Whitfield		US	PA					40.33593	-76.00605	America/New_York	4733
+		Whiskey Creek		US	FL					26.57258	-81.89009	America/New_York	4655
+		Whitney Pier		CA	07					46.15931	-60.18662	America/Glace_Bay	4612
+		Whiteville		US	TN					35.32647	-89.14951	America/Chicago	4523
+		Whitmore Village		US	HI					21.51429	-158.02464	Pacific/Honolulu	4499
+		Whitsundays		AU	04					-20.11943	148.91325	Australia/Brisbane	4481
+		Whitehouse		US	OH					41.51894	-83.80383	America/New_York	4462
+		Wheathampstead		GB	ENG					51.81148	-0.29371	Europe/London	4326
+		Whiteland		US	IN					39.55005	-86.07971	America/Indiana/Indianapolis	4320
+		Whataupoko		NZ	F1					-38.64824	178.02021	Pacific/Auckland	4310
+		Whithorn		JM	16					18.26379	-78.03328	America/Jamaica	4284
+		Whangamata		NZ	G1					-37.2	175.86667	Pacific/Auckland	4270
+		Whitfield		AU	04					-16.89508	145.73335	Australia/Brisbane	4186
+		Whiteriver		US	AZ					33.83699	-109.96427	America/Phoenix	4104
+		Whitesboro		US	TX					33.65622	-96.90695	America/Chicago	3909
+		Whitwell		GB	ENG					53.28333	-1.21667	Europe/London	3846
+		Whittington		AU	07					-38.1808	144.39322	Australia/Melbourne	3842
+		Whangaparaoa		NZ	E7					-36.63333	174.76667	Pacific/Auckland	3786
+		Wheatland		US	CA					39.00989	-121.42301	America/Los_Angeles	3725
+		White City		US	FL					27.37393	-80.33394	America/New_York	3719
+		Whitehead		GB	NIR					54.75371	-5.70933	Europe/London	3697
+		Whitesboro		US	NY					43.12201	-75.29156	America/New_York	3694
+		Wheatland		US	WY					42.05407	-104.95295	America/Denver	3659
+		Whonnock		CA	02					49.18333	-122.46667	America/Vancouver	3444
+		White Bluff		US	TN					36.10756	-87.22084	America/Chicago	3402
+		Whyteleafe		GB	ENG					51.30808	-0.08429	Europe/London	3315
+		Whitehouse		JM	16					18.09342	-77.96711	America/Jamaica	3233
+		Wheeland		TC	00					21.814	-72.28213	America/Grand_Turk	3210
+		White Hills		AU	07					-36.72875	144.30525	Australia/Melbourne	3157
+		Whispering Pines		US	NC					35.25571	-79.37225	America/New_York	3148
+		White City		CA	11					50.43338	-104.36778	America/Regina	3099
+		Whitford		NZ	E7					-36.93333	174.96667	Pacific/Auckland	3015
+		Wheeler Heights		AU	02					-33.73119	151.28049	Australia/Sydney	2964
+		White Gum Valley		AU	08					-32.06031	115.77058	Australia/Perth	2888
+		Whitfield		US	FL					27.41171	-82.56593	America/New_York	2882
+		Whitehall		US	MI					43.41001	-86.34868	America/Detroit	2711
+		Whetstone		US	AZ					31.69251	-110.35013	America/Phoenix	2617
+		Whitehall		US	NY					43.55562	-73.40372	America/New_York	2582
+		Whiteman Air Force Base		US	MO					38.73018	-93.55895	America/Chicago	2556
+		Whitebridge		AU	02					-32.97436	151.71614	Australia/Sydney	2555
+		Whyalla Playford		AU	05					-33.02788	137.56196	Australia/Adelaide	2516
+		Whittingham		US	NJ					40.32982	-74.44511	America/New_York	2476
+		White Sulphur Springs		US	WV					37.79651	-80.29757	America/New_York	2438
+		Whitley		GB	ENG					51.39528	-2.16444	Europe/London	2436
+		Wheeler Army Airfield		US	HI					21.47515	-158.03395	Pacific/Honolulu	2412
+		White Hall		US	IL					39.43699	-90.40318	America/Chicago	2410
+		Whitefield		US	ME					44.17007	-69.62532	America/New_York	2363
+		White Salmon		US	WA					45.72762	-121.48646	America/Los_Angeles	2343
+		White River Junction		US	VT					43.64896	-72.31926	America/New_York	2286
+		White River Junction VA Medical Center		US	VT					42.83049	-72.56786	America/New_York	2286
+		White Pine		US	TN					36.10759	-83.28683	America/New_York	2244
+		Whitesboro		US	NJ					39.039	-74.85684	America/New_York	2205
+		White Mountain Lake		US	AZ					34.34865	-109.99789	America/Phoenix	2205
+		Whitesboro-Burleigh		US	NJ					39.04305	-74.86538	America/New_York	2205
+		Whitesboro		US	AL					34.16343	-86.06942	America/Chicago	2138
+		White Island Shores		US	MA					41.8001	-70.63475	America/New_York	2106
+		Whitney		US	TX					31.95182	-97.3214	America/Chicago	2101
+		Whitehouse Station		US	NJ					40.61538	-74.77044	America/New_York	2089
+		Whittington		GB	ENG					52.67372	-1.76091	Europe/London	2085
+		Whitesburg		US	KY					37.11843	-82.82683	America/New_York	2006
+		Wheldrake		GB	ENG					53.89624	-0.96303	Europe/London	1984
+		Wheaton Aston		GB	ENG					52.71145	-2.22064	Europe/London	1965
+		Whyalla Jenkins		AU	05					-33.02205	137.51269	Australia/Adelaide	1850
+		White Castle		US	LA					30.16992	-91.14705	America/Chicago	1825
+		Whakarongo		NZ	F3					-40.33333	175.66667	Pacific/Auckland	1810
+		Whiting		US	WI					44.49358	-89.55873	America/Chicago	1727
+		Whitwell		US	TN					35.20146	-85.51913	America/Chicago	1725
+		Whaplode		GB	ENG					52.79934	-0.03639	Europe/London	1666
+		Wheeler		US	TX					35.44533	-100.27096	America/Chicago	1656
+		White Sands		US	NM					32.38093	-106.47944	America/Denver	1651
+		Whitewright		US	TX					33.51289	-96.39248	America/Chicago	1633
+		Whately		US	MA					42.43981	-72.63481	America/New_York	1600
+		Whitehall		US	WI					44.36746	-91.31655	America/Chicago	1568
+		Whittlesford		GB	ENG					52.11345	0.14969	Europe/London	1536
+		Whitland		GB	WLS					51.81889	-4.61528	Europe/London	1514
+		White Pigeon		US	MI					41.79811	-85.64332	America/Detroit	1514
+		Whittington		GB	ENG					52.8732	-3.00304	Europe/London	1481
+		Whitmire		US	SC					34.50291	-81.61149	America/New_York	1462
+		White Cloud		US	MI					43.5503	-85.772	America/Detroit	1383
+		Wheaton		US	MN					45.80441	-96.49923	America/Chicago	1362
+		Whitaker		US	PA					40.3984	-79.88977	America/New_York	1254
+		Whitecraig		GB	SCT					55.91937	-3.04231	Europe/London	1200
+		Whimple		GB	ENG					50.76649	-3.35655	Europe/London	1173
+		Whitley City		US	KY					36.72341	-84.47049	America/New_York	1170
+		Whitegate		IE	M					51.83056	-8.22972	Europe/Dublin	1154
+		Whitefield		US	NH					44.37312	-71.61008	America/New_York	1142
+		Whitehills		GB	SCT					57.6773	-2.57863	Europe/London	1140
+		Whiteparish		GB	ENG					51.01041	-1.64855	Europe/London	1130
+		White Haven		US	PA					41.06064	-75.77408	America/New_York	1097
+		Whitehall		US	MT					45.87076	-112.09749	America/Denver	1094
+		White Plains		US	NC					36.44569	-80.6334	America/New_York	1074
+		Whitbourne		CA	05					47.4166	-53.5314	America/St_Johns	1066
+		White Plains		US	NC					35.23402	-81.39814	America/New_York	1041
+		White Sulphur Springs		US	MT					46.54828	-110.90216	America/Denver	910
+		White River		US	SD					43.56805	-100.74542	America/Chicago	575
+		White Waltham		GB	ENG					51.49225	-0.77239	Europe/London	349
+		Whittingham		GB	ENG					55.40115	-1.8934	Europe/London	280
+		Whitton		GB	ENG					53.7	-0.63333	Europe/London	0
+		Whitton		GB	WLS					52.3	-3.06667	Europe/London	0
+		Whitford		GB	WLS					53.28333	-3.28333	Europe/London	0
+		Whitchurch		GB	ENG					51.85	-2.65	Europe/London	0
+		Whitchurch		GB	ENG					51.40606	-2.56265	Europe/London	0
+		Whiston		GB	ENG					53.40851	-1.3151	Europe/London	0

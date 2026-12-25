@@ -1,0 +1,10 @@
+		Bwizibwera		UG	W					-0.59167	30.62861	Africa/Kampala	79157
+		Bweyogerere		UG	C					0.35773	32.66332	Africa/Kampala	11473
+		Bwambarangwe		BI	16					-2.58314	30.33284	Africa/Bujumbura	6257
+		Bwiam		GM	05					13.23528	-16.08639	Africa/Banjul	3834
+bwange		Bwangé		CI	77					9.28102	-7.04538	Africa/Abidjan	1139
+		Bwari		NG	11					9.27995	7.38045	Africa/Lagos	0
+		Bwansa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.5983	86.24477	Asia/Kathmandu	0
+		Bwanse		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.97736	82.88328	Asia/Kathmandu	0
+bwanse		Bwānse		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.59749	86.24129	Asia/Kathmandu	0
+bwase		Bwā̃se		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.97649	82.88268	Asia/Kathmandu	0

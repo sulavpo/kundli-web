@@ -1,0 +1,1775 @@
+		Delhi		IN	07					28.65195	77.23149	Asia/Kolkata	11034555
+		Depok		ID	30					-6.4	106.81861	Asia/Jakarta	2163635
+		Dera Ismail Khan		PK	03					31.83129	70.9017	Asia/Karachi	763195
+		Deyang		CN	32					31.13019	104.38198	Asia/Shanghai	735070
+		Denver		US	CO					39.73915	-104.9847	America/Denver	729019
+		Dezhou		CN	25					37.44661	116.36706	Asia/Shanghai	679535
+		Denpasar		ID	02					-8.65	115.21667	Asia/Makassar	670210
+		Detroit		US	MI					42.33143	-83.04575	America/Detroit	645705
+		Dehradun		IN	39					30.32443	78.03392	Asia/Kolkata	522081
+		Dera Ghazi Khan		PK	04					30.04587	70.64029	Asia/Karachi	494464
+		Delmas		HT	11					18.54478	-72.30036	America/Port-au-Prince	395260
+		Desna		UA	12					50.52207	30.68228	Europe/Kyiv	368500
+		Denizli		TR	20					37.77417	29.0875	Europe/Istanbul	313238
+		Dewas		IN	35					22.96585	76.05526	Asia/Kolkata	289550
+		Dengzhou		CN	09					32.68273	112.08873	Asia/Shanghai	285032
+		Demra		BD	81					23.71	90.482	Asia/Dhaka	278000
+		Deir ez-Zor		SY	07					35.33588	40.14084	Asia/Damascus	271800
+		Derby		GB	ENG					52.92277	-1.47663	Europe/London	270468
+		Dessie		ET	46					11.13333	39.63333	Africa/Addis_Ababa	270400
+		Dezful		IR	15					32.38114	48.40581	Asia/Tehran	264709
+		Dehiwala-Mount Lavinia		LK	36					6.84019	79.87116	Asia/Colombo	219827
+		Des Moines		US	IA					41.60054	-93.60911	America/Chicago	214133
+		Deoghar		IN	38					24.48983	86.69902	Asia/Kolkata	203123
+		Debrecen		HU	10					47.53167	21.62444	Europe/Budapest	202402
+		Dessalines		HT	06					19.26177	-72.51611	America/Port-au-Prince	181903
+		Desnyanskyi		UA	02					51.50631	31.3168	Europe/Kyiv	179600
+		Deoli		IN	07					28.50254	77.23117	Asia/Kolkata	169122
+		Deer Valley		US	AZ					33.68393	-112.13488	America/Phoenix	165656
+delegacion cuajimalpa de morelos		Delegación Cuajimalpa de Morelos		MX	09					19.3692	-99.29089	America/Mexico_City	160491
+		Debre Birhan		ET	46					9.67954	39.53262	Africa/Addis_Ababa	146900
+debre mark'os		Debre Mark’os		ET	46					10.35	37.73333	Africa/Addis_Ababa	140700
+		Denton		US	TX					33.21484	-97.13307	America/Chicago	131044
+		Deoria		IN	36					26.50167	83.77936	Asia/Kolkata	129570
+		Derince		TR	41					40.75694	29.81472	Europe/Istanbul	125485
+		Debre Tabor		ET	46					11.85	38.01667	Africa/Addis_Ababa	125300
+		Deesa		IN	09					24.25612	72.17928	Asia/Kolkata	111160
+		Delicias		ES	52					41.64928	-0.90757	Europe/Madrid	110520
+		Delhi Cantonment		IN	07					28.6	77.13333	Asia/Kolkata	110351
+		Dehui		CN	05					44.53674	125.69427	Asia/Shanghai	108818
+		Dera Murad Jamali		PK	02					28.54657	68.22308	Asia/Karachi	106952
+		Derbent		RU	17					42.06622	48.28759	Europe/Moscow	105965
+		Depok		ID	10					-7.7625	110.43167	Asia/Jakarta	104527
+		Delta		CA	02					49.08917	-123.05322	America/Vancouver	101668
+		Deventer		NL	15					52.255	6.16389	Europe/Amsterdam	97331
+		Dearborn		US	MI					42.32226	-83.17631	America/Detroit	95171
+		Delft		NL	11					52.00667	4.35556	Europe/Amsterdam	95060
+		Delmas		ZA	07					-26.1466	28.68322	Africa/Johannesburg	92046
+		Deltona		US	FL					28.90054	-81.26367	America/New_York	88474
+		Deoband		IN	36					29.69505	77.67964	Asia/Kolkata	88171
+		Deqing		CN	02					30.54485	119.9599	Asia/Shanghai	87576
+		Dengzhou		CN	25					37.80822	120.75908	Asia/Shanghai	85279
+		Degan		CN	33					29.27846	106.23157	Asia/Shanghai	83950
+		Derry		GB	NIR					54.9981	-7.30934	Europe/London	83652
+		Deerfield Beach		US	FL					26.31841	-80.09977	America/New_York	79768
+		Deurne		BE	VLG					51.22134	4.46595	Europe/Brussels	78747
+		Denov		UZ	12					38.26746	67.89886	Asia/Samarkand	78300
+		Delmenhorst		DE	06					53.0511	8.63091	Europe/Berlin	75893
+		Detmold		DE	07					51.93855	8.87318	Europe/Berlin	73680
+		Decatur		US	IL					39.84031	-88.9548	America/Chicago	73254
+		Delgado		SV	10					13.72171	-89.16874	America/El_Salvador	71594
+		Deva		RO	21					45.88333	22.9	Europe/Bucharest	67802
+		Dessau		DE	14					51.83864	12.24555	Europe/Berlin	67747
+		Delray Beach		US	FL					26.46146	-80.07282	America/New_York	66255
+		Dengbu		CN	03					28.2084	116.81717	Asia/Shanghai	63814
+dedougou		Dédougou		BF	01					12.4636	-3.46075	Africa/Ouagadougou	63617
+deqen		Dêqên		CN	14					29.96178	90.71875	Asia/Shanghai	62400
+dembi dolo		Dembī Dolo		ET	51					8.53333	34.8	Africa/Addis_Ababa	61100
+		Dewsbury		GB	ENG					53.69076	-1.62907	Europe/London	61035
+		Den Helder		NL	07					52.95988	4.75933	Europe/Amsterdam	59569
+		Des Plaines		US	IL					42.03336	-87.8834	America/Chicago	58677
+		Dehdasht		IR	05					30.79337	50.56508	Asia/Tehran	57036
+		Dearborn Heights		US	MI					42.33698	-83.27326	America/Detroit	56145
+		Decatur		US	AL					34.60593	-86.98334	America/Chicago	55437
+derbendixan		Derbendîxan		IQ	05					35.11207	45.68663	Asia/Baghdad	54896
+		Deglur		IN	16					18.54829	77.57695	Asia/Kolkata	54493
+deolali		Deolāli		IN	16					19.94404	73.83441	Asia/Kolkata	54027
+		Delmiro Gouveia		BR	02					-9.38861	-37.99917	America/Maceio	52809
+		Delano		US	CA					35.76884	-119.24705	America/Los_Angeles	52733
+		DeSoto		US	TX					32.58986	-96.85695	America/Chicago	52486
+		Devakottai		IN	25					9.94704	78.8233	Asia/Kolkata	51865
+decan		Deçan		XK	10096859					42.54018	20.28793	Europe/Belgrade	50500
+deressia		Déressia		TD	14					9.7602	16.2698	Africa/Ndjamena	50113
+		Dehu Road		IN	16					18.68211	73.73161	Asia/Kolkata	48961
+debica		Dębica		PL	80					50.05146	21.41141	Europe/Warsaw	47366
+		Degeh Bur		ET	52					8.22056	43.55722	Africa/Addis_Ababa	47200
+debark'		Debark’		ET	46					13.15611	37.89806	Africa/Addis_Ababa	46800
+decin		Děčín		CZ	89					50.78215	14.21478	Europe/Prague	46376
+dehloran		Dehlorān		IR	10					32.6941	47.2679	Asia/Tehran	46002
+		Dendermonde		BE	VLG					51.02869	4.10106	Europe/Brussels	45673
+		Devinuwara		LK	34					5.92825	80.5888	Asia/Colombo	45000
+		Dededo Village		GU	DD					13.51777	144.8391	Pacific/Guam	44943
+dereluk devera niheliya		Dêrelûk Devera Nihêliya		IQ	08					37.05598	43.65188	Asia/Baghdad	44448
+		DeKalb		US	IL					41.92947	-88.75036	America/Chicago	43211
+		Desio		IT	09					45.61831	9.20249	Europe/Rome	41960
+		Denia		ES	60					38.84078	0.10574	Europe/Madrid	41733
+		Despatch		ZA	05					-33.80172	25.46284	Africa/Johannesburg	39619
+		Dej		RO	13					47.15	23.86667	Europe/Bucharest	38033
+		Delaware		US	OH					40.29867	-83.06797	America/New_York	37995
+		Del Pilar		PH	03					15.03601	120.69935	Asia/Manila	37329
+		Debila		DZ	43					33.51667	6.95	Africa/Algiers	36834
+		Del Rio		US	TX					29.36273	-100.89676	America/Chicago	36153
+		Develi		TR	38					38.39056	35.49222	Europe/Istanbul	35868
+		Det Udom		TH	75					14.90598	105.07836	Asia/Bangkok	35669
+		Denai Alam		MY	12					3.16027	101.51501	Asia/Kuala_Lumpur	35000
+		Dedza		MW	C					-14.3779	34.33322	Africa/Blantyre	34882
+		Derry Village		US	NH					42.89175	-71.31201	America/New_York	34539
+		Deer Park		US	TX					29.70523	-95.12382	America/Chicago	33806
+delijan		Delījān		IR	34					33.9905	50.6838	Asia/Tehran	33508
+		Desnogorsk		RU	69					54.15077	33.28151	Europe/Moscow	32451
+		De Aar		ZA	08					-30.64966	24.0123	Africa/Johannesburg	32318
+		Demnate		MA	05					31.73443	-7.00505	Africa/Casablanca	32217
+		Deeside		GB	WLS					53.20053	-3.03841	Europe/London	32000
+		Descalvado		BR	27					-21.90389	-47.61944	America/Sao_Paulo	31756
+		Des Moines		US	WA					47.40177	-122.32429	America/Los_Angeles	31221
+		Deggendorf		DE	02					48.84085	12.96068	Europe/Berlin	31081
+		Deolali		IN	16					19.47393	74.62063	Asia/Kolkata	30997
+		Deal		GB	ENG					51.22316	1.4028	Europe/London	30917
+deulgaon raja		Deūlgaon Rāja		IN	16					20.01757	76.03755	Asia/Kolkata	30827
+dera		Dēra		ET	51					8.4	38.85	Africa/Addis_Ababa	30700
+		DeLand		US	FL					29.02832	-81.30312	America/New_York	30195
+delbrueck		Delbrück		DE	07					51.76503	8.56223	Europe/Berlin	29884
+		Deinze		BE	VLG					50.98175	3.53096	Europe/Brussels	29815
+dembech'a		Dembech’a		ET	46					10.55	37.48333	Africa/Addis_Ababa	29800
+		Devarkonda		IN	40					16.69186	78.92073	Asia/Kolkata	29731
+		Desmarchais-Crawford		CA	10					45.44554	-73.58163	America/Toronto	29688
+		Demiyivka		UA	12					50.40206	30.51564	Europe/Kyiv	29200
+		Devadurga		IN	19					16.42314	76.93577	Asia/Kolkata	28929
+desaiganj		Desāīganj		IN	16					20.62354	79.96454	Asia/Kolkata	28781
+		Delfzijl		NL	04					53.33	6.91806	Europe/Amsterdam	28649
+		Delicias		ES	29					40.39673	-3.68996	Europe/Madrid	28575
+		Desert Hot Springs		US	CA					33.96173	-116.50353	America/Los_Angeles	28335
+		Devanahalli		IN	19					13.24655	77.71183	Asia/Kolkata	28051
+		Deli Tua		ID	26					3.5078	98.6839	Asia/Jakarta	27940
+		Deer Park		US	NY					40.76177	-73.32929	America/New_York	27745
+		Denton		GB	ENG					53.45678	-2.11822	Europe/London	27464
+		Demak		ID	07					-6.8909	110.6396	Asia/Jakarta	27251
+		Dedovsk		RU	47					55.86861	37.12222	Europe/Moscow	27001
+		Deder		ET	51					9.31168	41.44301	Africa/Addis_Ababa	26900
+		Den Den		TN	39					36.80753	10.11061	Africa/Tunis	26787
+		Dellys		DZ	40					36.91716	3.91311	Africa/Algiers	26384
+		Devonport		AU	06					-41.17695	146.35152	Australia/Hobart	26150
+		Delitzsch		DE	13					51.52546	12.34284	Europe/Berlin	25895
+deori khas		Deori Khās		IN	35					23.39017	79.0163	Asia/Kolkata	25632
+		Devarshola		IN	25					11.54366	76.44037	Asia/Kolkata	24954
+		Dedham		US	MA					42.24177	-71.16616	America/New_York	24729
+		De Pere		US	WI					44.44888	-88.06038	America/Chicago	24724
+decines-charpieu		Décines-Charpieu		FR	84					45.76873	4.95883	Europe/Paris	24674
+		Devrek		TR	85					41.21917	31.95583	Europe/Istanbul	24559
+		Delanggu		ID	07					-7.61667	110.68333	Asia/Jakarta	24440
+		Denkanikota		IN	25					12.5301	77.78887	Asia/Kolkata	24252
+		Debaltseve		UA	05					48.33592	38.40261	Europe/Kyiv	24209
+		Dergano		IT	09					45.50139	9.1783	Europe/Rome	23546
+		Derby		US	KS					37.54557	-97.26893	America/Chicago	23509
+		Dejvice		CZ	52					50.10079	14.39071	Europe/Prague	23401
+		Deneysville		ZA	03					-26.8908	28.09707	Africa/Johannesburg	23337
+		Denison		US	TX					33.75566	-96.53666	America/Chicago	23150
+		Desenzano del Garda		IT	09					45.47127	10.53559	Europe/Rome	22665
+		Deogarh		IN	21					21.53827	84.73337	Asia/Kolkata	22390
+		Demba		CD	23					-5.49573	22.26962	Africa/Lubumbashi	22263
+		De Meern		NL	09					52.08167	5.03611	Europe/Amsterdam	22116
+		Deoli		IN	24					25.75728	75.37991	Asia/Kolkata	22065
+		Del City		US	OK					35.44201	-97.44087	America/Chicago	22022
+		Derry		US	NH					42.88064	-71.32729	America/New_York	22015
+		Decatur		US	GA					33.77483	-84.29631	America/New_York	21957
+		Deuil-la-Barre		FR	11					48.97674	2.32722	Europe/Paris	21560
+		Denain		FR	32					50.3293	3.3943	Europe/Paris	21412
+		De Angeli - Monte Rosa		IT	09					45.47421	9.14876	Europe/Rome	21394
+		Demirci		TR	45					39.04607	28.65889	Europe/Istanbul	21378
+		Dee Why		AU	02					-33.7511	151.28886	Australia/Sydney	21145
+devgadh bariya		Devgadh Bāriya		IN	09					22.70517	73.90882	Asia/Kolkata	21030
+dean funes		Deán Funes		AR	05					-30.42498	-64.35274	America/Argentina/Cordoba	20164
+		Dergaon		IN	03					26.7	93.96667	Asia/Kolkata	20059
+		Desa Petaling		MY	14					3.08385	101.70895	Asia/Kuala_Lumpur	20000
+		DeBary		US	FL					28.88305	-81.30868	America/New_York	19998
+deoranian		Deoraniān		IN	36					28.62989	79.47648	Asia/Kolkata	19788
+		Dekoa		CF	06					6.32229	19.07922	Africa/Bangui	19639
+		Deception Bay		AU	04					-27.19354	153.02631	Australia/Brisbane	19539
+		Deoli		IN	16					20.6492	78.48023	Asia/Kolkata	19288
+		Devadanapatti		IN	25					10.14673	77.6439	Asia/Kolkata	19285
+		Degema Hulk		NG	50					4.76145	6.74957	Africa/Lagos	19223
+		Deerfield		US	IL					42.17114	-87.84451	America/Chicago	19019
+den'enchofu		Den’enchōfu		JP	40					35.59548	139.66535	Asia/Tokyo	18952
+		Dewdney East		CA	11					50.45428	-104.54671	America/Regina	18715
+		Deshnoke		IN	24					27.79836	73.34297	Asia/Kolkata	18470
+		Deer Park		AU	07					-37.76722	144.76657	Australia/Melbourne	18145
+		Dera Bugti		PK	02					29.03619	69.15849	Asia/Karachi	18120
+		Debar		MK	D2					41.52286	20.52198	Europe/Skopje	18074
+		Delta del Tigre		UY	16					-34.76488	-56.3645	America/Montevideo	17973
+dehaqan		Dehāqān		IR	28					31.93986	51.64731	Asia/Tehran	17945
+		Del Remedio		PH	40					14.0866	121.3118	Asia/Manila	17871
+deblin		Dęblin		PL	75					51.55912	21.84829	Europe/Warsaw	17775
+		Deba		NG	55					10.21187	11.3871	Africa/Lagos	17671
+		Devgarh		IN	24					25.52533	73.90812	Asia/Kolkata	17604
+		Denizciler		TR	31					36.6411	36.21418	Europe/Istanbul	17495
+depalpur		Depālpur		IN	35					22.85095	75.54224	Asia/Kolkata	17474
+		Delcevo		MK	22					41.96722	22.76944	Europe/Skopje	17415
+		Deux-Montagnes		CA	10					45.53455	-73.90168	America/Toronto	17402
+		Detroit-Shoreway		US	OH					41.47772	-81.72991	America/New_York	17382
+		Deori		IN	37					22.09901	82.2664	Asia/Kolkata	17265
+devinska nova ves		Devínska Nová Ves		SK	02					48.20711	16.9786	Europe/Bratislava	17153
+		Derhachi		UA	07					50.10789	36.1209	Europe/Kyiv	17139
+		Den Chai		TH	07					17.98372	100.05217	Asia/Bangkok	17019
+		Denderleeuw		BE	VLG					50.88506	4.07601	Europe/Brussels	16969
+		Destelbergen		BE	VLG					51.05952	3.79899	Europe/Brussels	16853
+		Devizes		GB	ENG					51.35084	-1.99421	Europe/London	16834
+		Defiance		US	OH					41.28449	-84.35578	America/New_York	16776
+dera mandi		Dera Māndi		IN	07					28.43597	77.17601	Asia/Kolkata	16725
+		Denville		US	NJ					40.89232	-74.47738	America/New_York	16669
+		Desa Parkcity		MY	14					3.18611	101.62875	Asia/Kuala_Lumpur	16500
+demerval lobao		Demerval Lobão		BR	20					-5.35833	-42.67639	America/Fortaleza	16352
+		Dera Colliery Township		IN	21					20.95283	85.17174	Asia/Kolkata	15787
+desarmes		Désarmes		HT	06					18.99345	-72.39058	America/Port-au-Prince	15594
+		Degtyarsk		RU	71					56.704	60.0879	Asia/Yekaterinburg	15294
+		Deutz		DE	07					50.93463	6.97495	Europe/Berlin	15238
+		Depew		US	NY					42.90395	-78.69225	America/New_York	15146
+		Demirci		TR	16					39.8	29.01667	Europe/Istanbul	14824
+deori		Deorī		IN	16					21.06765	80.36746	Asia/Kolkata	14579
+		Deolimet		IN	16					21.15799	78.9679	Asia/Kolkata	14545
+		Deming		US	NM					32.2687	-107.75864	America/Denver	14522
+		Desamparados		CR	01					9.94727	-84.50626	America/Costa_Rica	14448
+		Demre		TR	07					36.24444	29.985	Europe/Istanbul	14420
+dewa		Dewā		IN	36					27.03621	81.16692	Asia/Kolkata	14375
+		Dentsville		US	SC					34.06404	-80.95815	America/New_York	14062
+		Derzhavinsk		KZ	03					51.09718	66.31875	Asia/Almaty	13856
+debno		Dębno		PL	87					52.73901	14.698	Europe/Warsaw	13804
+		Detva		SK	01					48.56082	19.41954	Europe/Bratislava	13666
+deodapolis		Deodápolis		BR	11					-22.27556	-54.165	America/Campo_Grande	13663
+		Destin		US	FL					30.39353	-86.49578	America/Chicago	13523
+		Denzlingen		DE	01					48.06667	7.88333	Europe/Berlin	13511
+		Dedemsvaart		NL	15					52.6	6.45833	Europe/Amsterdam	13090
+		Devendranagar		IN	35					24.61688	80.37889	Asia/Kolkata	12785
+		Delareyville		ZA	10					-26.68638	25.45907	Africa/Johannesburg	12736
+		Derby		US	CT					41.32065	-73.089	America/New_York	12700
+		Devrukh		IN	16					17.06715	73.61518	Asia/Kolkata	12689
+delemont		Delémont		CH	JU					47.36493	7.34453	Europe/Zurich	12682
+		De Doorns		ZA	11					-33.47709	19.66625	Africa/Johannesburg	12679
+		Deir el Asad		IL	03					32.9362	35.26383	Asia/Jerusalem	12619
+		Dennery		LC	05					13.91409	-60.89132	America/St_Lucia	12589
+		Demmin		DE	12					53.90762	13.03142	Europe/Berlin	12495
+		Derinkuyu		TR	50					38.3751	34.73419	Europe/Istanbul	12408
+		Delice		TR	79					39.95371	34.02587	Europe/Istanbul	12286
+		Deori		IN	37					21.45	82.61667	Asia/Kolkata	12286
+delvada		Delvāda		IN	09					20.77544	71.04646	Asia/Kolkata	11912
+dehrud		Dehrūd		IR	42					36.35028	59.65657	Asia/Tehran	11869
+		De Lier		NL	11					51.975	4.24861	Europe/Amsterdam	11823
+		De Haan		BE	VLG					51.27261	3.03446	Europe/Brussels	11766
+		Deltebre		ES	56					40.71944	0.70835	Europe/Madrid	11751
+		Dejen		ET	46					10.16667	38.13333	Africa/Addis_Ababa	11739
+		Devipattinam		IN	25					9.47763	78.89558	Asia/Kolkata	11599
+		Destrehan		US	LA					29.94322	-90.35345	America/Chicago	11535
+		Devon		ZA	06					-26.35576	28.77837	Africa/Johannesburg	11476
+		Dewetsdorp		ZA	03					-29.58274	26.66511	Africa/Johannesburg	11379
+		Deerlijk		BE	VLG					50.85337	3.35416	Europe/Brussels	11292
+		Deshun		CN	18					26.18222	109.32028	Asia/Shanghai	11166
+		Dekina		NG	41					7.68967	7.0438	Africa/Lagos	11067
+		Del Monte		PH	40					14.6418	121.0177	Asia/Manila	11035
+dek'emhare		Dek’emhāre		ER	02					15.07	39.0475	Africa/Asmara	10959
+		DeRidder		US	LA					30.84631	-93.28905	America/Chicago	10890
+		Dever Inder Bug		IN	12					34.45581	74.45072	Asia/Kolkata	10863
+deir hanna		Deir Ḥannā		IL	03					32.86196	35.36365	Asia/Jerusalem	10762
+		Delhi		US	CA					37.43216	-120.77854	America/Los_Angeles	10755
+		Degollado		MX	14					20.46702	-102.14976	America/Mexico_City	10753
+		Desborough		GB	ENG					52.44183	-0.82126	Europe/London	10697
+debre werk'		Debre Werk’		ET	46					10.66667	38.16667	Africa/Addis_Ababa	10579
+deville-les-rouen		Déville-lès-Rouen		FR	28					49.46942	1.05214	Europe/Paris	10548
+		Debschwitz		DE	15					50.85622	12.07228	Europe/Berlin	10540
+		Dent		US	OH					39.18589	-84.65134	America/New_York	10497
+		Delta		BR	15					-19.97667	-47.77111	America/Sao_Paulo	10494
+		Deleni		RO	23					47.46667	26.88333	Europe/Bucharest	10484
+		Denkendorf		DE	01					48.69555	9.31675	Europe/Berlin	10357
+		Devsar		IN	09					20.78507	72.98398	Asia/Kolkata	10346
+		Dembeni		YT	97607					-12.8436	45.18436	Indian/Mayotte	10141
+		Denham Springs		US	LA					30.4874	-90.95753	America/Chicago	10125
+		De Pinte		BE	VLG					50.99339	3.64747	Europe/Brussels	10020
+		Deodora		IN	35					22.61487	80.36165	Asia/Kolkata	10008
+		Del Aire		US	CA					33.91613	-118.36952	America/Los_Angeles	10001
+		Deanwood		US	DC					38.89845	-76.92942	America/New_York	9895
+devikapuram		Devikāpuram		IN	25					12.49807	79.25308	Asia/Kolkata	9800
+		De Panne		BE	VLG					51.09793	2.59368	Europe/Brussels	9799
+		Derventa		BA	02					44.97839	17.90779	Europe/Sarajevo	9773
+		Derazhnya		UA	09					49.26915	27.42909	Europe/Kyiv	9772
+		Deohra		IN	35					23.14272	81.59611	Asia/Kolkata	9686
+devapur		Devāpur		IN	40					19.04426	79.34989	Asia/Kolkata	9683
+debipur		Debīpur		IN	28					24.25029	88.61824	Asia/Kolkata	9613
+		Dedovichi		RU	60					57.5516	29.94684	Europe/Moscow	9606
+		Dergachi		RU	67					51.23497	48.76598	Europe/Saratov	9570
+		Decatur		US	IN					40.8306	-84.92913	America/Indiana/Indianapolis	9465
+		Deganwy		GB	WLS					53.30446	-3.82735	Europe/London	9429
+debre sina		Debre Sīna		ET	46					9.84752	39.76027	Africa/Addis_Ababa	9409
+		Dettingen an der Erms		DE	01					48.53077	9.34458	Europe/Berlin	9271
+		Derecske		HU	10					47.35	21.56667	Europe/Budapest	9207
+		Denekamp		NL	15					52.3775	7.00694	Europe/Amsterdam	9125
+dediapada		Dediāpāda		IN	09					21.62769	73.59026	Asia/Kolkata	9026
+		Detroit Lakes		US	MN					46.81718	-95.84533	America/Chicago	9002
+		Delligsen		DE	06					51.9412	9.80272	Europe/Berlin	8986
+		De Bilt		NL	09					52.11	5.18056	Europe/Amsterdam	8945
+		DeForest		US	WI					43.24777	-89.34373	America/Chicago	8936
+		Deputado Irapuan Pinheiro		BR	06					-5.91694	-39.26778	America/Fortaleza	8932
+devavanya		Dévaványa		HU	03					47.03333	20.96667	Europe/Budapest	8796
+		Delta		US	CO					38.74221	-108.06896	America/Denver	8791
+deols		Déols		FR	24					46.82934	1.70428	Europe/Paris	8635
+		Desaguadero		BO	04					-16.56834	-69.03415	America/La_Paz	8635
+		Dehri		IN	35					22.66764	75.51958	Asia/Kolkata	8606
+		Des Peres		US	MO					38.60089	-90.4329	America/Chicago	8572
+		Descanso		BR	26					-26.82611	-53.50167	America/Sao_Paulo	8530
+		Demidov		RU	69					55.27022	31.51632	Europe/Moscow	8516
+		Denbigh		GB	WLS					53.18333	-3.41667	Europe/London	8514
+		Dereli		TR	28					40.7389	38.44337	Europe/Istanbul	8473
+		Deutschlandsberg		AT	06					46.816	15.215	Europe/Vienna	8429
+delogozda		Delogožda		MK	E6					41.25728	20.7218	Europe/Skopje	8413
+delfinopolis		Delfinópolis		BR	15					-20.34389	-46.85389	America/Sao_Paulo	8393
+		Delavan		US	WI					42.63307	-88.64371	America/Chicago	8389
+desamangalam		Dēsamangalam		IN	13					10.7549	76.23211	Asia/Kolkata	8355
+		Denison		US	IA					42.01777	-95.35528	America/Chicago	8334
+		Deogiri		IN	16					20.31875	77.79602	Asia/Kolkata	8303
+		Delahey		AU	07					-37.7198	144.77732	Australia/Melbourne	8287
+		Delyatyn		UA	06					48.5248	24.62566	Europe/Kyiv	8276
+		Dehaq		IR	28					33.10391	50.95855	Asia/Tehran	8272
+		Derrimut		AU	07					-37.79238	144.76994	Australia/Melbourne	8200
+		Delmar		US	NY					42.62202	-73.83262	America/New_York	8195
+		Devnya		BG	61					43.22222	27.56944	Europe/Sofia	8171
+		Degache		TN	35					33.97606	8.2081	Africa/Tunis	8134
+		Desterro		BR	17					-7.29056	-37.09389	America/Fortaleza	8067
+		De Kruiskamp		NL	06					51.69978	5.26032	Europe/Amsterdam	8025
+		Dexter		US	MO					36.79589	-89.95787	America/Chicago	7992
+		Delfim Moreira		BR	15					-22.50917	-45.28	America/Sao_Paulo	7952
+		Dekan		IN	35					24.70638	75.1044	Asia/Kolkata	7951
+dema		Déma		CI	96					7.30833	-6.48194	Africa/Abidjan	7920
+		Derbent		TR	71					38.01422	32.01639	Europe/Istanbul	7919
+		Debak		MY	11					1.56667	111.41667	Asia/Kuching	7907
+		Decorah		US	IA					43.30331	-91.78571	America/Chicago	7907
+		Dehari		IN	09					20.15329	72.7414	Asia/Kolkata	7892
+dedifla		Dédifla		CI	96					7.2851	-6.58711	Africa/Abidjan	7881
+		Denny		GB	SCT					56.0235	-3.90812	Europe/London	7860
+		Deniliquin		AU	02					-35.53245	144.95364	Australia/Sydney	7793
+		Derby		US	CO					39.83943	-104.91859	America/Denver	7685
+		Dengkil		MY	12					2.86	101.6806	Asia/Kuala_Lumpur	7672
+		Desterro de Entre Rios		BR	15					-20.66	-44.3325	America/Sao_Paulo	7653
+		Detmerode		DE	06					52.39016	10.7448	Europe/Berlin	7640
+deh qa'ed		Deh Qā’ed		IR	22					29.29843	51.19416	Asia/Tehran	7509
+dera nanak		Derā Nānak		IN	23					32.03733	75.02787	Asia/Kolkata	7491
+		De Greiden		NL	02					52.9496	5.91366	Europe/Amsterdam	7470
+		Devin		BG	57					41.74327	24.40003	Europe/Sofia	7393
+		Devils Lake		US	ND					48.11278	-98.86512	America/Chicago	7351
+		Devonshire Parish		BM	01					32.30582	-64.7575	Atlantic/Bermuda	7330
+		Delson		CA	10					45.36678	-73.54917	America/Toronto	7322
+desula		Desūla		IN	24					27.53197	76.67934	Asia/Kolkata	7306
+		Decazeville		FR	76					44.56045	2.25091	Europe/Paris	7268
+		Delfshaven		NL	11					51.90488	4.45315	Europe/Amsterdam	7215
+		Degerfors		SE	15					59.23797	14.43077	Europe/Stockholm	7190
+		Delafield		US	WI					43.06084	-88.40371	America/Chicago	7180
+		Decimomannu		IT	14					39.31033	8.96964	Europe/Rome	7168
+		Demopolis		US	AL					32.51764	-87.8364	America/Chicago	7148
+		Delphos		US	OH					40.84338	-84.34162	America/New_York	7023
+		Derne		DE	07					51.57081	7.52013	Europe/Berlin	6950
+		Delden		NL	15					52.26	6.71111	Europe/Amsterdam	6920
+		Desna		UA	02					50.92744	30.76678	Europe/Kyiv	6906
+		Dettelbach		DE	02					49.80295	10.16519	Europe/Berlin	6888
+demirkoeprue		Demirköprü		TR	35					38.46804	27.09867	Europe/Istanbul	6885
+dernekpazari		Dernekpazarı		TR	61					40.79658	40.2446	Europe/Istanbul	6880
+		Dehua		CN	18					26.47	108.74	Asia/Shanghai	6834
+		Denise		BR	14					-14.74	-57.05389	America/Cuiaba	6815
+delbaran		Delbarān		IR	16					35.2461	47.9859	Asia/Tehran	6713
+		De Queen		US	AR					34.03789	-94.34132	America/Chicago	6707
+demirtas		Demirtaş		TR	16					40.27194	29.09833	Europe/Istanbul	6702
+		Deomali		IN	30					27.1931	95.46719	Asia/Kolkata	6648
+		Devrekani		TR	37					41.60303	33.83922	Europe/Istanbul	6640
+		Deizisau		DE	01					48.7122	9.3861	Europe/Berlin	6608
+		Decize		FR	27					46.82852	3.46192	Europe/Paris	6605
+		Deh Pahn		IR	13					34.34563	47.13817	Asia/Tehran	6548
+		Devon		CA	01					53.36683	-113.73533	America/Edmonton	6545
+		Departure Bay		CA	02					49.20207	-123.97618	America/Vancouver	6540
+		Dealesville		ZA	03					-28.67486	25.76681	Africa/Johannesburg	6524
+		Decatur		US	TX					33.23428	-97.58614	America/Chicago	6521
+		Denton Holme		GB	ENG					54.885	-2.941	Europe/London	6500
+		De Soto		US	MO					38.1395	-90.55513	America/Chicago	6495
+		Den Burg		NL	07					53.05417	4.79722	Europe/Amsterdam	6485
+dedenevo		Dedenëvo		RU	47					56.24283	37.51769	Europe/Moscow	6455
+debeljaca		Debeljača		RS	VO					45.0707	20.60153	Europe/Belgrade	6413
+		Dedebit		ET	53					14.06997	37.76265	Africa/Addis_Ababa	6376
+		Deokar		IN	37					21.56667	81.31667	Asia/Kolkata	6358
+		De Doornakkers		NL	06					51.43844	5.50887	Europe/Amsterdam	6345
+		De Drait		NL	02					53.09743	6.06791	Europe/Amsterdam	6310
+		Dengi		NG	49					9.36872	9.96223	Africa/Lagos	6276
+		De Heeg		NL	05					50.82454	5.72309	Europe/Amsterdam	6255
+		Deta		RO	36					45.38889	21.22444	Europe/Bucharest	6252
+deryneia		Derýneia		CY	01					35.06484	33.96083	Asia/Famagusta	6229
+		Delacombe		AU	07					-37.58911	143.81472	Australia/Melbourne	6191
+		Delle		FR	27					47.50797	6.99975	Europe/Paris	6186
+delvine		Delvinë		AL	51					39.95111	20.09778	Europe/Tirane	6166
+dem'yanovo		Dem’yanovo		RU	33					60.35111	47.08417	Europe/Kirov	6148
+		Dehu		IN	16					18.71851	73.76635	Asia/Kolkata	6133
+deisslingen		Deißlingen		DE	01					48.1123	8.60736	Europe/Berlin	6129
+		Denmead		GB	ENG					50.90395	-1.06744	Europe/London	6107
+		De Reit		NL	06					51.56038	5.04932	Europe/Amsterdam	6105
+		Derendingen		CH	SO					47.1985	7.58844	Europe/Zurich	6093
+		De Soto		US	KS					38.97917	-94.96858	America/Chicago	6074
+		De Blaak		NL	06					51.54626	5.04465	Europe/Amsterdam	6005
+		Denderhoutem		BE	VLG					50.87234	4.01821	Europe/Brussels	6000
+deir el ahmar		Deïr el Ahmar		LB	11					34.12528	36.13111	Asia/Beirut	5947
+		Delano		US	MN					45.04191	-93.78913	America/Chicago	5875
+debesy		Debësy		RU	80					57.6515	53.8089	Europe/Samara	5800
+		DeFuniak Springs		US	FL					30.72102	-86.11522	America/Chicago	5795
+		Demyansk		RU	52					57.64456	32.46568	Europe/Moscow	5693
+		Deer Park		US	OH					39.20534	-84.39466	America/New_York	5682
+despenaderos		Despeñaderos		AR	05					-31.81431	-64.29491	America/Argentina/Cordoba	5645
+		Deggingen		DE	01					48.5971	9.71891	Europe/Berlin	5623
+		Devoto		AR	05					-31.40167	-62.30622	America/Argentina/Cordoba	5597
+		Dettingen unter Teck		DE	01					48.61667	9.45	Europe/Berlin	5567
+		Deuchendorf		AT	06					47.46593	15.32172	Europe/Vienna	5507
+		Dehdez		IR	15					31.7096	50.28827	Asia/Tehran	5490
+		Demikhovo		RU	47					55.79685	38.88404	Europe/Moscow	5474
+		Dedoplistsqaro		GE	67					41.46566	46.10385	Asia/Tbilisi	5460
+		Dechy		FR	32					50.35	3.11667	Europe/Paris	5439
+		Debdou		MA	02					33.98228	-3.04263	Africa/Casablanca	5416
+		Dettenhausen		DE	01					48.60758	9.10041	Europe/Berlin	5390
+		Delhi		CA	08					42.8501	-80.49968	America/Toronto	5344
+		Desaguadero		PE	21					-16.56609	-69.042	America/Lima	5329
+		Deer Lake		CA	05					49.16671	-57.43163	America/St_Johns	5319
+desur		Desūr		IN	25					12.43727	79.48145	Asia/Kolkata	5312
+dembankane		Dembankané		SN	15					15.08893	-12.6998	Africa/Dakar	5293
+		Delong		CN	33					28.91167	107.26137	Asia/Shanghai	5279
+		Delhi Hills		US	OH					39.09284	-84.61272	America/New_York	5259
+		Deba		ES	59					43.29571	-2.35213	Europe/Madrid	5253
+		Debrzno		PL	82					53.53817	17.23643	Europe/Warsaw	5251
+		De Witt		US	IA					41.82336	-90.53819	America/Chicago	5242
+		Desselgem		BE	VLG					50.88611	3.35958	Europe/Brussels	5234
+		De Westereen		NL	02					53.25731	6.0363	Europe/Amsterdam	5220
+deh-e mohsen		Deh-e Moḩsen		IR	23					33.4299	48.3298	Asia/Tehran	5216
+		Decima		IT	05					44.71045	11.22978	Europe/Rome	5181
+		Delta		MX	02					32.3545	-115.19639	America/Tijuana	5180
+		Devecser		HU	23					47.10316	17.43802	Europe/Budapest	5140
+delesti		Deleşti		RO	38					46.7	27.55	Europe/Bucharest	5122
+		Desvres		FR	32					50.66884	1.83478	Europe/Paris	5109
+		Dersca		RO	07					47.98333	26.2	Europe/Bucharest	5105
+		Deschutes River Woods		US	OR					43.99151	-121.35836	America/Los_Angeles	5077
+		Demarest		US	NJ					40.95732	-73.96347	America/New_York	5050
+		Derebucak		TR	71					37.39179	31.50918	Europe/Istanbul	5035
+		Dellwood		US	MO					38.7495	-90.28567	America/Chicago	5011
+		Desa		RO	17					43.86667	23.03333	Europe/Bucharest	4981
+		Devasthanam		IN	25					12.66833	78.5822	Asia/Kolkata	4963
+		Deale		US	MD					38.77651	-76.55524	America/New_York	4945
+		Desloge		US	MO					37.87088	-90.52735	America/Chicago	4939
+		Descoberto		BR	15					-21.45972	-42.9675	America/Sao_Paulo	4928
+		Denisovka		KZ	13					52.44772	61.74942	Asia/Qostanay	4919
+		Deer Run		CA	01					50.91754	-114.00976	America/Edmonton	4910
+		Derio		ES	59					43.30544	-2.88116	Europe/Madrid	4905
+		Denver City		US	TX					32.96455	-102.8291	America/Chicago	4864
+		Dendron		ZA	09					-23.36669	29.32371	Africa/Johannesburg	4846
+		Detchino		RU	25					54.80923	36.3075	Europe/Moscow	4838
+		Demba Kunda		GM	04					13.25	-14.26667	Africa/Banjul	4817
+		Dera Gopipur		IN	11					31.87919	76.21871	Asia/Kolkata	4816
+		De Wijert		NL	04					53.1945	6.57117	Europe/Amsterdam	4765
+desertines		Désertines		FR	84					46.35456	2.61924	Europe/Paris	4760
+		Deyskoye		RU	22					43.47546	44.16182	Europe/Moscow	4736
+		Devine		US	TX					29.13996	-98.90531	America/Chicago	4705
+denizhan		Deňizhan		TM	05					37.23554	61.24546	Asia/Ashgabat	4686
+		Deauville		FR	28					49.357	0.06995	Europe/Paris	4677
+deraouan		Déraouan		CI	96					6.89087	-6.4232	Africa/Abidjan	4670
+		DeWitt		US	MI					42.84226	-84.56915	America/Detroit	4655
+		Dersingham		GB	ENG					52.84549	0.50339	Europe/London	4640
+		Deutsch-Wagram		AT	03					48.29972	16.56667	Europe/Vienna	4632
+dehkuyeh		Dehkūyeh		IR	07					27.8537	54.4237	Asia/Tehran	4523
+		Del Monte Forest		US	CA					36.58635	-121.94746	America/Los_Angeles	4514
+detmarovice		Dětmarovice		CZ	85					49.89412	18.46079	Europe/Prague	4512
+		Deh Cheshmeh		IR	03					32.22709	50.55414	Asia/Tehran	4510
+		Deysbrook		GB	ENG					53.43333	-2.88333	Europe/London	4475
+		Demir Kapija		MK	25					41.40633	22.24305	Europe/Skopje	4451
+		Derga		MY	02					6.12092	100.3893	Asia/Kuala_Lumpur	4449
+delvar		Delvār		IR	22					28.7626	51.0697	Asia/Tehran	4442
+delwara		Delwāra		IN	24					24.77567	73.74633	Asia/Kolkata	4429
+		Den Dolder		NL	09					52.13917	5.23889	Europe/Amsterdam	4420
+		Debelets		BG	62					43.03333	25.61667	Europe/Sofia	4418
+		Denair		US	CA					37.52632	-120.79687	America/Los_Angeles	4404
+		Devitsa		RU	86					51.63505	38.95607	Europe/Moscow	4389
+		Del Mar		US	CA					32.95949	-117.26531	America/Los_Angeles	4351
+		Denton		US	MD					38.88456	-75.82716	America/New_York	4349
+		Deerfield		US	NH					44.23062	-71.61703	America/New_York	4315
+		Deep River		CA	08					46.10012	-77.49949	America/Toronto	4296
+		Dehiba		TN	34					32.00799	10.70135	Africa/Tunis	4295
+		Deining		DE	02					49.22556	11.53968	Europe/Berlin	4289
+		Deste		AZ	35					38.88375	45.90963	Asia/Baku	4282
+		Deh Now		IR	42					35.25046	58.30357	Asia/Tehran	4279
+		Del Carmen, Surigao del Norte		PH	13					9.86944	125.96972	Asia/Manila	4276
+		De Rust		ZA	11					-33.49035	22.53523	Africa/Johannesburg	4272
+		Deda		RO	27					46.93333	24.9	Europe/Bucharest	4263
+		De Rijp		NL	07					52.55667	4.84583	Europe/Amsterdam	4245
+		Deeragun		AU	04					-19.24741	146.6757	Australia/Brisbane	4227
+		Decs		HU	21					46.28428	18.76	Europe/Budapest	4210
+		Demecser		HU	18					48.11648	21.92624	Europe/Budapest	4205
+		Delia		IT	15					37.35796	13.92867	Europe/Rome	4191
+debele		Débélé		CI	87					10.61306	-6.59528	Africa/Abidjan	4162
+		Deruta		IT	18					42.98465	12.4176	Europe/Rome	4162
+		Derby		ZA	10					-25.90913	27.04157	Africa/Johannesburg	4157
+deh-e nowmilas-e sofla		Deh-e Nowmīlās-e Soflá		IR	03					31.47743	50.79899	Asia/Tehran	4131
+		Derby		AU	08					-17.30295	123.62864	Australia/Perth	4110
+		Defengwei		CN	30					22.74436	113.7741	Asia/Shanghai	4074
+		Delzhyler		UA	17					45.83973	29.48718	Europe/Kyiv	4071
+		Del Gallego		PH	05					13.9223	122.5954	Asia/Manila	4070
+		Dexter		US	MI					42.33834	-83.88954	America/Detroit	4067
+		Del Pilar		PH	11					7.56306	125.82667	Asia/Manila	4062
+		Del Carmen		PH	03					15.00544	120.53412	Asia/Manila	4053
+		Deszk		HU	06					46.21802	20.24322	Europe/Budapest	4048
+debo i		Débo I		CI	96					6.67498	-6.77728	Africa/Abidjan	4017
+		Deer Park		US	WA					47.95434	-117.47689	America/Los_Angeles	3941
+		Dezhkord		IR	07					30.72077	51.95906	Asia/Tehran	3924
+		Deux-Acren		BE	WAL					50.73026	3.85315	Europe/Brussels	3896
+		Delfino Victoria (Santa Fe)		MX	30					19.2075	-96.27333	America/Mexico_City	3896
+		Dewey-Humboldt		US	AZ					34.53	-112.24222	America/Phoenix	3894
+		Denver		US	PA					40.23315	-76.13717	America/New_York	3875
+		Descartes		FR	24					46.96667	0.7	Europe/Paris	3872
+		De Goorn		NL	07					52.62583	4.94722	Europe/Amsterdam	3870
+		Deer Lodge		CA	03					49.88175	-97.23048	America/Winnipeg	3865
+		Denderwindeke		BE	VLG					50.79731	4.02512	Europe/Brussels	3861
+		Delnice		HR	12					45.40083	14.79972	Europe/Zagreb	3861
+deskati		Deskáti		GR	ESYE13					39.92422	21.81031	Europe/Athens	3856
+		Dealu		RO	20					46.4	25.3	Europe/Bucharest	3850
+		Deephaven		US	MN					44.92969	-93.52246	America/Chicago	3843
+		Decimoputzu		IT	14					39.33522	8.9144	Europe/Rome	3840
+		Desert Edge		US	CA					33.92417	-116.44139	America/Los_Angeles	3822
+		Deanshanger		GB	ENG					52.04996	-0.88663	Europe/London	3817
+		DeMotte		US	IN					41.19504	-87.19864	America/Chicago	3814
+		Denistone		AU	02					-33.79835	151.09051	Australia/Sydney	3806
+		Degersheim		CH	SG					47.37429	9.20019	Europe/Zurich	3802
+		De Klinge		BE	VLG					51.25627	4.09041	Europe/Brussels	3796
+		Deer Ridge		CA	01					50.92641	-114.01423	America/Edmonton	3795
+		Deshaies		GP	GP					16.30672	-61.79435	America/Guadeloupe	3792
+		Dernancourt		AU	05					-34.86199	138.67658	Australia/Adelaide	3792
+		Deidesheim		DE	08					49.40782	8.18445	Europe/Berlin	3779
+		De Kwakel		NL	07					52.23917	4.79306	Europe/Amsterdam	3770
+		Deer Park		US	IL					42.16086	-88.08147	America/Chicago	3759
+		Deutsch Evern		DE	06					53.20057	10.4333	Europe/Berlin	3727
+		Deh-e Sorkh		IR	28					32.40984	51.66466	Asia/Tehran	3713
+		Dell Rapids		US	SD					43.82608	-96.70616	America/Chicago	3706
+		De Noord		NL	07					52.7075	4.85139	Europe/Amsterdam	3695
+		Deliceto		IT	13					41.22289	15.38447	Europe/Rome	3660
+deh shadabad-e bala		Deh Shādābād-e Bālā		IR	26					35.61008	51.13409	Asia/Tehran	3651
+		Desoto Lakes		US	FL					27.37143	-82.48982	America/New_York	3646
+		Dengjia		CN	33					30.84215	110.05314	Asia/Shanghai	3625
+		De-Kastri		RU	30					51.47498	140.77022	Asia/Vladivostok	3615
+		Deagon		AU	04					-27.32788	153.06126	Australia/Brisbane	3538
+		Dehesa		MX	30					17.94167	-94.99806	America/Mexico_City	3534
+		Del Pilar		PH	03					15.6956	121.0863	Asia/Manila	3533
+		Devesel		RO	26					44.46889	22.66722	Europe/Bucharest	3529
+		Dewey		US	OK					36.79592	-95.93554	America/Chicago	3499
+		Deputatsky		RU	63					69.30958	139.97571	Asia/Vladivostok	3484
+		Delta		US	UT					39.35218	-112.57717	America/Denver	3482
+desna		Desná		CZ	83					50.75987	15.30284	Europe/Prague	3481
+		Dehram		IR	07					28.49105	52.30339	Asia/Tehran	3468
+		Den Dungen		NL	06					51.665	5.37222	Europe/Amsterdam	3450
+demirtas		Demirtaş		TR	07					36.42611	32.1925	Europe/Istanbul	3449
+		Delianuova		IT	03					38.23587	15.91714	Europe/Rome	3436
+		Delwood		CA	01					53.5949	-113.45615	America/Edmonton	3379
+dewele		Dewelē		ET	52					11.03472	42.63139	Africa/Addis_Ababa	3357
+		Denmark		US	SC					33.32265	-81.14232	America/New_York	3315
+dezra		Dézra		CI	96					7.54449	-6.36244	Africa/Abidjan	3310
+		Dedinka pri Dunaji		SK	02					48.18215	17.35207	Europe/Bratislava	3309
+		Deveselu		RO	29					44.06667	24.38333	Europe/Bucharest	3302
+		De Witt		US	AR					34.29288	-91.3379	America/Chicago	3292
+		Dello		IT	09					45.41916	10.07621	Europe/Rome	3259
+		Dermbach		DE	15					50.71383	10.11839	Europe/Berlin	3254
+		Delebio		IT	09					46.13648	9.46157	Europe/Rome	3252
+demouville		Démouville		FR	28					49.18001	-0.26947	Europe/Paris	3238
+debnica kaszubska		Dębnica Kaszubska		PL	82					54.37831	17.16116	Europe/Warsaw	3220
+		Dean Park		AU	02					-33.73539	150.85958	Australia/Sydney	3212
+		Delanco		US	NJ					40.05067	-74.9535	America/New_York	3211
+		Deer Park		US	IL					41.29503	-89.03619	America/Chicago	3192
+		De Mheen		NL	03					52.21954	5.99141	Europe/Amsterdam	3190
+		Desford		GB	ENG					52.62598	-1.29395	Europe/London	3179
+		Dennis Port		US	MA					41.65845	-70.12863	America/New_York	3162
+		DeQuincy		US	LA					30.45048	-93.43322	America/Chicago	3161
+		Delhi		US	NY					42.27814	-74.91599	America/New_York	3157
+		Del Campillo		AR	05					-34.37591	-64.49649	America/Argentina/Cordoba	3155
+		Denta		RO	36					45.35389	21.24917	Europe/Bucharest	3152
+		De la Paz		PH	07					9.70004	123.86433	Asia/Manila	3144
+		Demitz-Thumitz		DE	13					51.14149	14.24719	Europe/Berlin	3128
+		Derval		FR	52					47.66772	-1.67176	Europe/Paris	3127
+		Debe		TT	PED					10.20846	-61.45273	America/Port_of_Spain	3127
+		Delta		US	OH					41.57366	-84.00522	America/New_York	3121
+		Denby Dale		GB	ENG					53.57228	-1.65895	Europe/London	3043
+demet		Démèt		SN	14					16.56442	-14.28065	Africa/Dakar	3042
+		Demette		SN	14					16.56759	-14.2796	Africa/Dakar	3042
+debrimou		Débrimou		CI	82					5.36716	-4.39018	Africa/Abidjan	3030
+dedegbeu		Dédégbeu		CI	96					6.70786	-6.76684	Africa/Abidjan	3023
+		Desterro do Melo		BR	15					-21.14722	-43.51778	America/Sao_Paulo	2994
+		Dete		ZW	06					-18.61667	26.86667	Africa/Harare	2993
+degirmenduezue		Değirmendüzü		TR	04					39.21025	42.96462	Europe/Istanbul	2986
+		Dealu Morii		RO	04					46.31667	27.23333	Europe/Bucharest	2970
+		Deer Lodge		US	MT					46.39576	-112.73004	America/Denver	2965
+		Derna		RO	05					47.2	22.3	Europe/Bucharest	2963
+deyhuk		Deyhūk		IR	41					33.29399	57.51859	Asia/Tehran	2959
+		Dehkadeh		IR	15					31.46445	48.46234	Asia/Tehran	2951
+		Dezak		IR	03					32.08056	50.9636	Asia/Tehran	2942
+		Deakin		AU	01					-35.31927	149.10308	Australia/Sydney	2940
+delobly		Délobly		CI	78					6.8805	-7.41623	Africa/Abidjan	2923
+		Delhi		US	LA					32.45764	-91.49317	America/Chicago	2900
+degelis		Dégelis		CA	10					47.54734	-68.64309	America/Toronto	2884
+detroya		Détroya		CI	96					6.68297	-6.82599	Africa/Abidjan	2883
+		Deckenpfronn		DE	01					48.65128	8.82417	Europe/Berlin	2874
+derayo		Dérayo		CI	96					6.45132	-6.3887	Africa/Abidjan	2866
+		Delphi		US	IN					40.58754	-86.67501	America/Indiana/Indianapolis	2858
+		DeCordova		US	TX					32.42986	-97.69503	America/Chicago	2855
+deh mir		Deh Mīr		IR	04					27.19417	60.42389	Asia/Tehran	2803
+		Deloraine		AU	06					-41.52477	146.65701	Australia/Hobart	2801
+		Dertsen		UA	25					48.33647	22.68258	Europe/Kyiv	2793
+		Deutschkreutz		AT	01					47.6	16.63333	Europe/Vienna	2791
+		De Uithof		NL	09					52.08526	5.17456	Europe/Amsterdam	2790
+		Derrubadas		BR	23					-27.26472	-53.86083	America/Sao_Paulo	2751
+debe wielkie		Dębe Wielkie		PL	78					52.19961	21.44334	Europe/Warsaw	2750
+		Dengjiapu		CN	11					26.90444	110.92	Asia/Shanghai	2750
+		Dettwiller		FR	44					48.75415	7.46633	Europe/Paris	2743
+		Dermott		US	AR					33.52539	-91.43595	America/Chicago	2720
+		Derenburg		DE	14					51.87086	10.91029	Europe/Berlin	2716
+		Denholme		GB	ENG					53.80189	-1.89503	Europe/London	2715
+deinneu		Déinneu		CI	78					6.97556	-8.28128	Africa/Abidjan	2713
+dealu alunis		Dealu Aluniș		RO	39					44.98252	23.86749	Europe/Bucharest	2704
+		Deje		SE	22					59.603	13.472	Europe/Stockholm	2702
+		De Peulen		NL	11					51.82362	4.82165	Europe/Amsterdam	2700
+deh sahra		Deh Şaḩrā		IR	03					31.51021	51.11052	Asia/Tehran	2697
+		Detern		DE	06					53.21144	7.66269	Europe/Berlin	2687
+		Dervio		IT	09					46.07696	9.30659	Europe/Rome	2681
+dembeni		Dembéni		KM	02					-11.87361	43.39778	Indian/Comoro	2657
+		Devola		US	OH					39.47369	-81.47901	America/New_York	2652
+		Delavan Lake		US	WI					42.58418	-88.6326	America/Chicago	2649
+		Dennison		US	OH					40.3934	-81.33372	America/New_York	2640
+		Delmont		US	PA					40.41312	-79.57032	America/New_York	2640
+		Deleni		RO	38					46.55	27.75	Europe/Bucharest	2627
+		De Leon Springs		US	FL					29.11989	-81.35286	America/New_York	2614
+		Denmark		AU	08					-34.96067	117.35321	Australia/Perth	2613
+		Dentergem		BE	VLG					50.96429	3.41617	Europe/Brussels	2600
+		Derry		US	PA					40.33396	-79.29976	America/New_York	2594
+		Del Rosario		PH	05					13.3057	123.3133	Asia/Manila	2589
+desesti		Deseşti		RO	25					47.76667	23.85	Europe/Bucharest	2580
+demba		Dèmba		CI	92					7.20322	-3.10616	Africa/Abidjan	2580
+		Dehang		CN	11					28.3071	109.79668	Asia/Shanghai	2567
+		Dessel		BE	VLG					51.23855	5.11448	Europe/Brussels	2553
+		Dernbach		DE	08					50.45551	7.79003	Europe/Berlin	2537
+debango		Débango		CI	92					8.30668	-2.60344	Africa/Abidjan	2532
+		Denkingen		DE	01					48.1111	8.7382	Europe/Berlin	2530
+		Delaware		CA	08					42.91679	-81.41646	America/Toronto	2521
+		Dentlein am Forst		DE	02					49.14772	10.42309	Europe/Berlin	2520
+		Del Pilar		PH	13					9.15194	125.58472	Asia/Manila	2511
+		De Heeze		NL	03					52.20061	5.95365	Europe/Amsterdam	2510
+		Dezesseis de Novembro		BR	23					-28.22528	-55.04583	America/Sao_Paulo	2507
+delegyhaza		Délegyháza		HU	16					47.24135	19.09019	Europe/Budapest	2506
+		Des Allemands		US	LA					29.82382	-90.47508	America/Chicago	2505
+dehalak' kebir		Dehalak’ Kebīr		ER	06					15.68333	40.01667	Africa/Asmara	2500
+		Deerfield		US	WI					43.05194	-89.07567	America/Chicago	2499
+		Delbrook		CA	02					49.34554	-123.08327	America/Vancouver	2497
+		De Wijk		NL	01					52.67333	6.29028	Europe/Amsterdam	2495
+		Deleni		RO	14					44.1	28.01667	Europe/Bucharest	2492
+		Denan		CI	78					6.53798	-8.2772	Africa/Abidjan	2488
+		Deep River Center		US	CT					41.38221	-72.43862	America/New_York	2484
+		Deepcut		GB	ENG					51.30513	-0.71016	Europe/London	2477
+		Demydivka		UA	19					50.42785	25.33565	Europe/Kyiv	2474
+		Denklingen		DE	02					47.91667	10.85	Europe/Berlin	2461
+		Desulo		IT	14					40.01462	9.23061	Europe/Rome	2460
+dealu danicei		Dealu Dănicei		RO	39					44.9	24.43333	Europe/Bucharest	2459
+		Deurle		BE	VLG					51.00411	3.61475	Europe/Brussels	2454
+detina (san antonio detina)		Detiña (San Antonio Detiña)		MX	15					19.97028	-99.88389	America/Mexico_City	2453
+		Decollatura		IT	03					39.04645	16.35753	Europe/Rome	2452
+dedjan		Dédjan		CI	78					6.3838	-8.21473	Africa/Abidjan	2447
+		Debant		AT	07					46.83333	12.81667	Europe/Vienna	2441
+		De Rompert		NL	06					51.71667	5.31667	Europe/Amsterdam	2440
+		De Hagen		NL	09					51.99381	5.10263	Europe/Amsterdam	2435
+		Deifontes		ES	51					37.3262	-3.59568	Europe/Madrid	2424
+		Decherd		US	TN					35.2098	-86.07943	America/Chicago	2424
+		Dennis		US	MA					41.73539	-70.19391	America/New_York	2407
+		Derwood		US	MD					39.11733	-77.16109	America/New_York	2381
+		De Bouwhof		NL	03					52.18546	5.94704	Europe/Amsterdam	2380
+		Delphi		GR	ESYE24					38.47942	22.49357	Europe/Athens	2373
+		De Hoven		NL	15					52.24901	6.14367	Europe/Amsterdam	2365
+		Desert View Highlands		US	CA					34.59082	-118.15257	America/Los_Angeles	2360
+deg		Dég		HU	08					46.86807	18.45042	Europe/Budapest	2354
+		Decindeni		RO	16					44.91234	25.32607	Europe/Bucharest	2342
+		Denver		US	NC					35.53125	-81.0298	America/New_York	2309
+		Dehrn		DE	05					50.42049	8.09846	Europe/Berlin	2307
+		Deutschfeistritz		AT	06					47.19852	15.33623	Europe/Vienna	2297
+		Demir Hisar		MK	D3					41.22029	21.20405	Europe/Skopje	2283
+		Deinste		DE	06					53.52903	9.44376	Europe/Berlin	2258
+		Deep Cove		CA	02					49.33333	-122.95	America/Vancouver	2251
+		Deltana		US	AK					63.87217	-145.21773	America/Anchorage	2251
+		Deh Kheyr		IR	26					35.53223	51.466	Asia/Tehran	2249
+		Desert Hills		US	AZ					34.5539	-114.37246	America/Phoenix	2245
+		Dettingen		DE	01					48.26246	9.72161	Europe/Berlin	2240
+		Deschambault-Grondines		CA	10					46.64802	-71.9268	America/Toronto	2235
+		Del Monte		PH	09					7.72583	123.00806	Asia/Manila	2213
+		Debenham		GB	ENG					52.22422	1.18172	Europe/London	2210
+deba		Déba		CI	92					8.34504	-3.16039	Africa/Abidjan	2199
+		Denistone East		AU	02					-33.796	151.0974	Australia/Sydney	2199
+		Denmark		US	WI					44.34777	-87.82732	America/Chicago	2193
+		Dengyuantai		CN	11					26.68806	110.54222	Asia/Shanghai	2190
+		Delsbo		SE	03					61.80104	16.55571	Europe/Stockholm	2185
+		Deurne		BE	VLG					51.03907	5.09654	Europe/Brussels	2182
+		Deutzen		DE	13					51.11217	12.42541	Europe/Berlin	2176
+		Devetak		BA	01					44.55058	18.4568	Europe/Sarajevo	2169
+		Dexter		US	ME					45.02395	-69.28977	America/New_York	2158
+deragon		Déragon		CI	96					7.54179	-6.51454	Africa/Abidjan	2153
+		De Leon		US	TX					32.11097	-98.53588	America/Chicago	2150
+		Deenwood		US	GA					31.235	-82.375	America/New_York	2146
+		Den Oever		NL	07					52.93353	5.03079	Europe/Amsterdam	2145
+		Denderbelle		BE	VLG					51.00139	4.09069	Europe/Brussels	2142
+		Deitingen		CH	SO					47.21515	7.6188	Europe/Zurich	2135
+devaprayag		Devaprayāg		IN	39					30.14603	78.60272	Asia/Kolkata	2130
+		Deuerling		DE	02					49.0372	11.91045	Europe/Berlin	2124
+devin		Devín		SK	02					48.17444	16.98418	Europe/Bratislava	2124
+		De la Paz		PH	06					11.06444	122.77917	Asia/Manila	2117
+		Dettingen		DE	01					47.73367	9.11647	Europe/Berlin	2098
+		Detroit Beach		US	MI					41.93116	-83.32688	America/Detroit	2087
+		Despotovo		RS	VO					45.45983	19.52653	Europe/Belgrade	2077
+		Deiningen		DE	02					48.86667	10.56667	Europe/Berlin	2070
+		Delen		UA	17					45.91525	29.19656	Europe/Kyiv	2056
+		Demorest		US	GA					34.5651	-83.54517	America/New_York	2050
+		Delgado de Arriba		MX	11					20.72282	-100.90304	America/Mexico_City	2038
+		Delton		CA	01					53.57814	-113.48173	America/Edmonton	2009
+		Delingsdorf		DE	10					53.70615	10.25196	Europe/Berlin	2002
+debowiec		Dębowiec		PL	80					49.68374	21.46068	Europe/Warsaw	2000
+		Dellok		MM	05					16.04072	97.91773	Asia/Yangon	2000
+		Deering		US	NH					43.07314	-71.84452	America/New_York	1997
+deki-kouadiokro		Déki-Kouadiokro		CI	81					7.17284	-4.13461	Africa/Abidjan	1995
+		Denham Court		AU	02					-33.98307	150.84606	Australia/Sydney	1980
+		Deebing Heights		AU	04					-27.66719	152.74867	Australia/Brisbane	1977
+		Deer Isle		US	ME					44.22397	-68.67753	America/New_York	1950
+		Desert Springs		AU	03					-23.71554	133.88768	Australia/Darwin	1950
+		Dehnow		IR	22					27.4519	52.7364	Asia/Tehran	1930
+		De Domp		NL	02					53.03113	5.67716	Europe/Amsterdam	1925
+deahouepleu		Déahouépleu		CI	78					7.21723	-8.21557	Africa/Abidjan	1914
+dersida		Derșida		RO	31					47.3881	22.8017	Europe/Bucharest	1910
+		Dernau		DE	08					50.53333	7.05	Europe/Berlin	1907
+		Delph		GB	ENG					53.56667	-2.01667	Europe/London	1899
+derviziana		Dervíziana		GR	ESYE21					39.39906	20.78228	Europe/Athens	1897
+		Deseronto		CA	08					44.20012	-77.04944	America/Toronto	1897
+		Deleni		RO	04					46.3536	26.77628	Europe/Bucharest	1890
+		Deil		NL	03					51.88417	5.24306	Europe/Amsterdam	1880
+demiroezue		Demirözü		TR	77					40.16023	39.89239	Europe/Istanbul	1875
+detikaha		Détikaha		CI	87					9.92581	-5.16847	Africa/Abidjan	1875
+		Delcambre		US	LA					29.94826	-91.98873	America/Chicago	1866
+derac		Dérac		HT	10					19.65476	-71.81451	America/Port-au-Prince	1855
+		Deh-e Namak		IR	34					34.24157	49.8704	Asia/Tehran	1846
+		Dennington		AU	07					-38.35519	142.43361	Australia/Melbourne	1842
+		Devens		US	MA					42.5447	-71.61318	America/New_York	1840
+		Depue		US	IL					41.3242	-89.30675	America/Chicago	1838
+		Denver		US	IA					42.67137	-92.3374	America/Chicago	1835
+		Den Ham		NL	15					52.46583	6.49583	Europe/Amsterdam	1830
+delgosha		Delgoshā		IR	10					33.4057	46.5948	Asia/Tehran	1819
+degbezere		Degbézéré		CI	96					6.98867	-5.65635	Africa/Abidjan	1817
+		Desantne		UA	17					45.57422	29.53961	Europe/Kyiv	1816
+		Denman		AU	02					-32.38788	150.68935	Australia/Sydney	1815
+dewake		Déwaké		CI	76					4.8002	-7.45821	Africa/Abidjan	1808
+		Denigomodu		NR	08					-0.52574	166.91259	Pacific/Nauru	1804
+		Decatur		US	WI					42.63433	-89.41155	America/Chicago	1803
+		Dearham		GB	ENG					54.71175	-3.44364	Europe/London	1799
+		Decatur		US	MS					32.43903	-89.10839	America/Chicago	1797
+debowiec		Dębowiec		PL	83					49.81406	18.72062	Europe/Warsaw	1786
+		Deshler		US	OH					41.20755	-83.89911	America/New_York	1781
+		Deftinge		BE	VLG					50.78656	3.83978	Europe/Brussels	1775
+		Decatur		US	AR					36.33591	-94.46077	America/Chicago	1773
+		Decatur		US	MI					42.1081	-85.97446	America/Detroit	1767
+		Deville		US	LA					31.3574	-92.16541	America/Chicago	1764
+densus		Densuş		RO	21					45.58333	22.8	Europe/Bucharest	1756
+desfina		Desfína		GR	ESYE24					38.41685	22.52928	Europe/Athens	1748
+		Deldoul		DZ	TM					28.76802	0.0534	Africa/Algiers	1748
+		Delaware City		US	DE					39.57775	-75.58945	America/New_York	1741
+		Deusen		DE	07					51.54413	7.42907	Europe/Berlin	1735
+		Delmar		US	DE					38.45651	-75.57715	America/New_York	1730
+deylaman		Deylamān		IR	08					36.88887	49.90568	Asia/Tehran	1729
+dedebagi		Dedebağı		TR	20					37.29513	29.4452	Europe/Istanbul	1729
+		Dechene		CA	01					53.49112	-113.63657	America/Edmonton	1728
+deoule		Déoulé		CI	78					7.50267	-7.50796	Africa/Abidjan	1726
+		Dengantzha		MX	13					20.27257	-99.12235	America/Mexico_City	1721
+deh pish-e sofla		Deh Pīsh-e Soflá		IR	29					28.5583	57.7637	Asia/Tehran	1719
+		Denton		GM	03					13.5	-14.93333	Africa/Banjul	1712
+		Dechtice		SK	07					48.54687	17.59666	Europe/Bratislava	1707
+		Del Rey Oaks		US	CA					36.59329	-121.83495	America/Los_Angeles	1688
+		Deilingen		DE	01					48.1741	8.78533	Europe/Berlin	1676
+		Denton		US	NC					35.63347	-80.11588	America/New_York	1657
+		De Kalb		US	TX					33.50873	-94.61632	America/Chicago	1657
+		Deest		NL	03					51.89	5.66667	Europe/Amsterdam	1655
+		Delabole		GB	ENG					50.62347	-4.7319	Europe/London	1647
+		Dereseki		TR	34					41.15195	29.12898	Europe/Istanbul	1646
+		Des Arc		US	AR					34.97704	-91.49513	America/Chicago	1639
+		Del Rey		US	CA					36.65912	-119.59374	America/Los_Angeles	1639
+dekokaha		Dékokaha		CI	87					9.65468	-5.17971	Africa/Abidjan	1637
+		Delavan		US	IL					40.37254	-89.54732	America/Chicago	1633
+		Desert Aire		US	WA					46.6793	-119.91727	America/Los_Angeles	1626
+delvinaki		Delvináki		GR	ESYE21					39.93408	20.46461	Europe/Athens	1609
+		Dearborn		CA	08					43.48744	-80.51821	America/Toronto	1605
+		Del Norte		US	CO					37.67889	-106.35337	America/Denver	1604
+		Demnya		UA	15					49.56738	23.94607	Europe/Kyiv	1602
+		Derrinturn		IE	L					53.34167	-6.94111	Europe/Dublin	1602
+debno		Dębno		PL	77					49.96701	20.71979	Europe/Warsaw	1601
+		Deposit		US	NY					42.06008	-75.42	America/New_York	1598
+		Deheshk		IR	41					33.91322	58.83986	Asia/Tehran	1597
+dehouepleu		Déhouépleu		CI	78					7.0993	-8.1135	Africa/Abidjan	1594
+		Deddington		GB	ENG					51.9806	-1.32055	Europe/London	1594
+		Dehlaq		IR	09					34.299	48.43514	Asia/Tehran	1586
+		Dekani		SI	50					45.54972	13.81361	Europe/Ljubljana	1586
+		Denguin		FR	75					43.36261	-0.50834	Europe/Paris	1576
+		De Soto		US	IL					37.81755	-89.22786	America/Chicago	1575
+		Decatur		US	TN					35.51479	-84.79022	America/New_York	1575
+		Dealu Mare		RO	16					45.16072	25.44871	Europe/Bucharest	1570
+		Deensen		DE	06					51.86053	9.59322	Europe/Berlin	1570
+		Devon Meadows		AU	07					-38.16667	145.3	Australia/Melbourne	1567
+		De Haven		NL	03					52.21045	5.97407	Europe/Amsterdam	1565
+		Derrybeg		IE	U					55.08333	-8.28944	Europe/Dublin	1553
+		Demigny		FR	27					46.93048	4.83381	Europe/Paris	1552
+		Dexheim		DE	08					49.84722	8.31667	Europe/Berlin	1547
+		Deuteren		NL	06					51.68667	5.26667	Europe/Amsterdam	1540
+		Deisenhausen		DE	02					48.25554	10.32698	Europe/Berlin	1533
+		Dennyloanhead		GB	SCT					55.99886	-3.91306	Europe/London	1530
+		Dedelstorf		DE	06					52.70131	10.50441	Europe/Berlin	1515
+		Devon		US	PA					40.04928	-75.42908	America/New_York	1515
+		Depressa		IT	13					39.95908	18.36174	Europe/Rome	1503
+debno		Dębno		PL	80					50.19811	22.51837	Europe/Warsaw	1500
+		Deansboro		US	NY					42.99507	-75.42851	America/New_York	1500
+		Dekhtyari		UA	12					50.46341	30.41667	Europe/Kyiv	1500
+deulemont		Deûlémont		FR	32					50.73333	2.95	Europe/Paris	1494
+		Dersum		DE	06					52.96112	7.27394	Europe/Berlin	1490
+deliktas		Deliktaş		TR	35					38.98897	26.92737	Europe/Istanbul	1488
+		Devecey		FR	27					47.32169	6.019	Europe/Paris	1488
+		Dezna		RO	02					46.4	22.25	Europe/Bucharest	1485
+		Destedt		DE	06					52.23801	10.71063	Europe/Berlin	1482
+		Deyvillers		FR	44					48.20013	6.51533	Europe/Paris	1480
+		Dedham		US	ME					44.69174	-68.66198	America/New_York	1478
+		Devon		CA	04					45.96378	-66.61696	America/Moncton	1477
+dedekoey		Dedeköy		TR	05					40.74752	35.04249	Europe/Istanbul	1476
+		Dellfeld		DE	08					49.23397	7.47399	Europe/Berlin	1472
+		Dewart		US	PA					41.10925	-76.87663	America/New_York	1471
+denee		Denée		FR	52					47.37869	-0.60758	Europe/Paris	1467
+deparati		Deparați		RO	35					44.28116	25.22151	Europe/Bucharest	1464
+		Dennheritz		DE	13					50.81412	12.46519	Europe/Berlin	1460
+		Denham		GB	ENG					51.56667	-0.5	Europe/London	1432
+dextho de victoria		Déxtho de Victoria		MX	13					20.32528	-99.02389	America/Mexico_City	1429
+		Dedrad		RO	27					46.82632	24.65799	Europe/Bucharest	1424
+		Derramaderos		MX	24					22.57025	-100.93226	America/Mexico_City	1424
+		Descanso		US	CA					32.85283	-116.61585	America/Los_Angeles	1423
+		Depoe Bay		US	OR					44.80845	-124.06317	America/Los_Angeles	1422
+		Debert		CA	07					45.43345	-63.46539	America/Halifax	1422
+		Derinsu		TR	72					37.45645	40.08279	Europe/Istanbul	1418
+deamangbeupleu		Déamangbeupleu		CI	78					7.27799	-8.14963	Africa/Abidjan	1414
+dehouninke		Déhouninké		CI	76					4.7517	-7.39323	Africa/Abidjan	1410
+deblable		Déblablé		CI	76					4.85229	-7.4808	Africa/Abidjan	1400
+		Demiryol		TR	76					37.91751	41.14984	Europe/Istanbul	1388
+		Deer Park		US	CA					38.68185	-120.82327	America/Los_Angeles	1384
+		Deiniolen		GB	WLS					53.14819	-4.13185	Europe/London	1379
+degirmendere		Değirmendere		TR	07					36.57583	32.0713	Europe/Istanbul	1370
+dengbe		Dengbé		CI	82					5.70761	-4.28986	Africa/Abidjan	1367
+		Deaj		RO	27					46.34711	24.40206	Europe/Bucharest	1359
+		Dettum		DE	06					52.17246	10.66807	Europe/Berlin	1359
+		De Glip		NL	07					52.33083	4.61111	Europe/Amsterdam	1355
+denice		Denicé		FR	84					46.00158	4.64555	Europe/Paris	1355
+		De Knipe		NL	02					52.96829	5.97116	Europe/Amsterdam	1355
+		Demirciler		TR	07					36.7918	31.50941	Europe/Istanbul	1337
+		Degeberga		SE	27					55.83333	14.08333	Europe/Stockholm	1328
+		Denhy		UA	01					49.60416	32.16077	Europe/Kyiv	1326
+dehshir		Dehshīr		IR	40					31.45623	53.75106	Asia/Tehran	1320
+		Desovo		MK	28					41.46278	21.49111	Europe/Skopje	1317
+deh hasan		Deh Ḩasan		IR	26					35.51512	51.10874	Asia/Tehran	1312
+		Dese		IT	20					45.52962	12.30363	Europe/Rome	1302
+		Demen		DE	12					53.62967	11.76639	Europe/Berlin	1301
+		Desna		UA	23					49.28166	28.54034	Europe/Kyiv	1300
+		De Kieviet		NL	11					52.12333	4.35839	Europe/Amsterdam	1300
+		Deskle		SI	44					46.05307	13.61382	Europe/Ljubljana	1279
+		De Loo		NL	01					52.67167	6.73967	Europe/Amsterdam	1275
+		Dexter		US	NM					33.19733	-104.37302	America/Denver	1272
+		Deh Now		IR	07					27.5958	53.0508	Asia/Tehran	1271
+degana		Degaña		ES	34					42.93969	-6.56935	Europe/Madrid	1270
+		Del Rio		US	CA					37.74354	-121.01188	America/Los_Angeles	1270
+		Deer Park		US	CA					38.53269	-122.4697	America/Los_Angeles	1267
+		De Graff		US	OH					40.312	-83.91577	America/New_York	1263
+		Deadwood		US	SD					44.37665	-103.72964	America/Denver	1258
+		Deja		RO	31					47.35537	23.183	Europe/Bucharest	1252
+derigoue		Dérigoué		CI	95					5.92439	-5.89992	Africa/Abidjan	1250
+debow		Dębów		PL	80					50.0449	22.43614	Europe/Warsaw	1244
+		Denjhi		MX	15					19.92442	-99.53516	America/Mexico_City	1238
+		Deuben		DE	14					51.10968	12.07259	Europe/Berlin	1236
+dedestapolcsany		Dédestapolcsány		HU	04					48.18333	20.48333	Europe/Budapest	1235
+		De Maer		NL	07					52.51901	4.68171	Europe/Amsterdam	1235
+		Deheshk		IR	42					36.50141	59.47551	Asia/Tehran	1223
+		Deutsch Kaltenbrunn		AT	01					47.0888	16.1069	Europe/Vienna	1203
+		Desna Quarter		UA	13					51.525	30.76108	Europe/Kyiv	1200
+dey-oboguie		Dey-Oboguié		CI	82					6.0044	-4.25499	Africa/Abidjan	1192
+		Denno		IT	17					46.27424	11.04913	Europe/Rome	1186
+		Demonte		IT	12					44.31646	7.29808	Europe/Rome	1184
+deagbangompleu		Déagbangompleu		CI	78					6.99812	-8.12953	Africa/Abidjan	1179
+		Deep Cove		CA	02					48.68333	-123.46667	America/Vancouver	1177
+		Dealu		RO	42					44.39938	25.64857	Europe/Bucharest	1172
+		Delgado de Abajo		MX	11					20.71759	-100.89317	America/Mexico_City	1172
+		Deville		FR	44					49.87893	4.7061	Europe/Paris	1171
+		Denman Island Trust Area		CA	02					49.55189	-124.79881	America/Vancouver	1165
+		Denyshi		UA	27					50.21415	28.40395	Europe/Kyiv	1164
+		Deatsville		US	AL					32.60819	-86.39581	America/Chicago	1157
+		De Lisle		US	MS					30.37936	-89.26449	America/Chicago	1147
+		Demirli		TR	72					37.40458	39.9708	Europe/Istanbul	1147
+		Dezmir		RO	13					46.76475	23.72451	Europe/Bucharest	1140
+desaignes		Désaignes		FR	84					44.99466	4.51695	Europe/Paris	1139
+degirmenalti		Değirmenaltı		TR	13					38.42969	42.17528	Europe/Istanbul	1137
+		Dersekow		DE	12					54.04583	13.29243	Europe/Berlin	1132
+		Dego		IT	08					44.44455	8.30761	Europe/Rome	1131
+		Deh-e Torkaman		IR	26					35.676	51.6075	Asia/Tehran	1127
+deutsch schuetzen-eisenberg		Deutsch Schützen-Eisenberg		AT	01					47.16667	16.45	Europe/Vienna	1126
+		Death Valley		US	CA					36.23962	-116.81133	America/Los_Angeles	1124
+		Deleni		RO	27					46.2634	24.34119	Europe/Bucharest	1122
+		Deltaville		US	VA					37.55486	-76.33689	America/New_York	1119
+		Deuna		DE	15					51.3545	10.47439	Europe/Berlin	1114
+		De Parral		MX	11					20.45611	-101.00778	America/Mexico_City	1114
+dereyani		Dereyanı		TR	72					37.4248	40.86233	Europe/Istanbul	1111
+		Desert Shores		US	CA					33.4042	-116.03972	America/Los_Angeles	1104
+		Deszczno		PL	76					52.66988	15.31975	Europe/Warsaw	1100
+		Dellwood		US	MN					45.08997	-92.97244	America/Chicago	1094
+		Decebal		RO	32					47.7663	22.75603	Europe/Bucharest	1092
+dehmolla		Dehmollā		IR	25					36.2749	54.76209	Asia/Tehran	1090
+		Dessenheim		FR	44					47.97767	7.48891	Europe/Paris	1090
+		Den Texbuurt		NL	07					52.35965	4.89102	Europe/Amsterdam	1090
+		De Soto		US	IA					41.53166	-94.00967	America/Chicago	1089
+		Derschen		DE	08					50.71667	7.98333	Europe/Berlin	1086
+		Dexter		US	NY					44.00784	-76.04437	America/New_York	1086
+dedulesti		Dedulești		RO	11					45.47003	26.96737	Europe/Bucharest	1076
+		De Smet		US	SD					44.38747	-97.55035	America/Chicago	1072
+		Deloraine		CA	03					49.19082	-100.49477	America/Winnipeg	1068
+dedulesti		Dedulești		RO	08					45.14679	27.38907	Europe/Bucharest	1065
+dezidougou		Dézidougou		CI	81					7.73139	-4.26861	Africa/Abidjan	1062
+dekreta		Dékréta		CI	90					7.5258	-5.56895	Africa/Abidjan	1061
+		Delevan		US	NY					42.48923	-78.48085	America/New_York	1058
+		De Kalb		US	MS					32.76763	-88.65088	America/Chicago	1057
+		De Land Southwest		US	FL					29.0077	-81.31129	America/New_York	1052
+		Delaneys Creek		AU	04					-27.00021	152.79553	Australia/Brisbane	1052
+depa		Dépa		CI	96					6.44583	-6.54944	Africa/Abidjan	1051
+depingo		Dépingo		CI	92					8.55144	-3.56969	Africa/Abidjan	1047
+		Desteldonk		BE	VLG					51.12193	3.78705	Europe/Brussels	1046
+demirdoeven		Demirdöven		TR	25					40.03661	41.7364	Europe/Istanbul	1045
+		Dettighofen		DE	01					47.62333	8.48512	Europe/Berlin	1044
+		Denmark		US	ME					43.97035	-70.8034	America/New_York	1044
+		Dekar		BW	03					-21.53333	21.93333	Africa/Gaborone	1043
+		Deshovki		RU	25					54.00192	35.78812	Europe/Moscow	1042
+		Dealu Frumos		RO	16					45.18575	25.41329	Europe/Bucharest	1041
+		De Koog		NL	07					53.0975	4.76111	Europe/Amsterdam	1040
+		Desbiens		CA	10					48.41792	-71.9477	America/Toronto	1034
+dejesti		Dejești		RO	29					44.83093	24.35648	Europe/Bucharest	1033
+		Dergneau		BE	WAL					50.71399	3.58004	Europe/Brussels	1031
+		Demydove		UA	17					47.26454	30.67488	Europe/Kyiv	1029
+		Delisle		CA	11					51.9236	-107.13518	America/Regina	1024
+		Depot Hill		AU	04					-23.39024	150.52102	Australia/Brisbane	1024
+		Dehlor		IR	13					34.40897	47.88548	Asia/Tehran	1023
+		Deweyville		US	TX					30.29771	-93.7435	America/Chicago	1023
+		Derramadero Segundo (Infiernillo)		MX	11					21.0975	-100.51417	America/Mexico_City	1023
+		Deinum		NL	02					53.19182	5.72431	Europe/Amsterdam	1020
+		Denman Island		CA	02					49.53294	-124.8195	America/Vancouver	1020
+		Desana		IT	12					45.26915	8.35777	Europe/Rome	1019
+		Dedham		GB	ENG					51.95892	0.99336	Europe/London	1014
+demirkoeprue		Demirköprü		TR	31					36.24951	36.35267	Europe/Istanbul	1011
+		Dernbach		DE	08					50.55	7.6	Europe/Berlin	1011
+		Deri		GB	WLS					51.70812	-3.26312	Europe/London	1006
+		Derma		US	MS					33.85567	-89.28452	America/Chicago	1006
+demacusa		Demacușa		RO	34					47.69717	25.50499	Europe/Bucharest	1004
+		Despard		US	WV					39.2887	-80.30592	America/New_York	1004
+delekovec		Ðelekovec		HR	06					46.24861	16.86667	Europe/Zagreb	990
+		Decaturville		US	TN					35.58424	-88.11948	America/Chicago	869
+		Deleitosa		ES	57					39.64359	-5.64576	Europe/Madrid	836
+densbueren		Densbüren		CH	AG					47.4526	8.0533	Europe/Zurich	758
+debowa laka		Dębowa Łąka		PL	73					53.25541	19.09595	Europe/Warsaw	750
+		Dekanovec		HR	09					46.44861	16.58472	Europe/Zagreb	739
+		Destriana		ES	55					42.32729	-6.09573	Europe/Madrid	712
+		Deiva Marina		IT	08					44.21931	9.52064	Europe/Rome	700
+		Dellach im Drautal		AT	02					46.7375	13.07833	Europe/Vienna	677
+deia		Deià		ES	07					39.74806	2.64823	Europe/Madrid	656
+		Dechantskirchen		AT	06					47.41667	16.01667	Europe/Vienna	647
+		Dellach		AT	02					46.66175	13.07965	Europe/Vienna	619
+		Deutsch Jahrndorf		AT	01					48.0112	17.1062	Europe/Vienna	611
+dezanovac		Dežanovac		HR	01					45.57056	17.08667	Europe/Zagreb	608
+		Dehesas de Guadix		ES	51					37.58876	-3.10317	Europe/Madrid	562
+debowa kloda		Dębowa Kłoda		PL	75					51.59446	23.0064	Europe/Warsaw	474
+		Desselbrunn		AT	04					48.02145	13.77027	Europe/Vienna	384
+		Deutsch Goritz		AT	06					46.75083	15.82944	Europe/Vienna	382
+		Deutsch Griffen		AT	02					46.85606	14.07501	Europe/Vienna	364
+		Deza		ES	55					41.46373	-2.02046	Europe/Madrid	343
+desinic		Desinić		HR	07					46.14861	15.66861	Europe/Zagreb	330
+descargamaria		Descargamaría		ES	57					40.30446	-6.48666	Europe/Madrid	285
+		Demirkent		TR	08					40.88598	41.73835	Europe/Istanbul	277
+		Dehesa de Montejo		ES	55					42.81939	-4.51019	Europe/Madrid	188
+		Destrnik		SI	G1					46.49254	15.87893	Europe/Ljubljana	172
+		Desojo		ES	32					42.5879	-2.27438	Europe/Madrid	123
+		Derovere		IT	09					45.10997	10.24798	Europe/Rome	109
+		Dernice		IT	12					44.7666	9.05001	Europe/Rome	66
+		Dehesa de Romanos		ES	55					42.63876	-4.43518	Europe/Madrid	42
+		Denice		IT	12					44.59884	8.33315	Europe/Rome	42
+		Derkar		IQ	08					37.19989	42.82361	Asia/Baghdad	0
+dehgolan		Dehgolān		IR	16					35.278	47.4184	Asia/Tehran	0
+		Demirci		TR	63					37.41269	39.76838	Europe/Istanbul	0
+devecikonagi		Devecikonağı		TR	16					39.91486	28.56176	Europe/Istanbul	0
+		Derik		TR	72					37.36336	40.26473	Europe/Istanbul	0
+		Dere		TR	62					38.98295	39.30017	Europe/Istanbul	0
+deliktas		Deliktaş		TR	58					39.34157	37.20378	Europe/Istanbul	0
+delicay		Deliçay		TR	65					39.08163	43.48552	Europe/Istanbul	0
+degirmendere		Değirmendere		TR	35					38.11361	27.14139	Europe/Istanbul	0
+		Devladove		UA	04					48.10316	33.75469	Europe/Kyiv	0
+		Derazhne		UA	19					50.86242	26.04676	Europe/Kyiv	0
+		Destek		TR	05					40.84667	36.18306	Europe/Istanbul	0
+derepazari		Derepazarı		TR	53					41.02398	40.42332	Europe/Istanbul	0
+derekoey		Dereköy		TR	39					41.93008	27.37052	Europe/Istanbul	0
+		Derecik		TR	61					40.9459	39.59401	Europe/Istanbul	0
+degirmendere		Değirmendere		TR	41					40.72	29.78083	Europe/Istanbul	0
+		Derjan		AL	41					41.67361	20.05833	Europe/Tirane	0
+		Despotovac		RS	SE					44.0925	21.44694	Europe/Belgrade	0
+deh khwahan		Deh Khwāhān		AF	01					37.88965	70.21875	Asia/Kabul	0
+de narkhel kelay		Dê Nārkhēl Kêlay		AF	23					32.43205	65.63484	Asia/Kabul	0
+dehi		Dehī		AF	32					35.95806	67.27998	Asia/Kabul	0
+deh-e salah		Deh-e Şalāḩ		AF	03					35.69031	69.31511	Asia/Kabul	0
+		Deh-e Now		AF	13					34.74767	69.04784	Asia/Kabul	0
+dehdadi		Dehdādī		AF	30					36.66319	66.99339	Asia/Kabul	0
+		Dera Allahyar		PK	02					28.37353	68.35078	Asia/Karachi	0
+		Delingha		CN	06					37.376	97.37457	Asia/Shanghai	0
+		Dedang		CN	29					24.0118	99.23964	Asia/Shanghai	0
+deurali bajar		Deurāli̇̄ Bajār		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.12322	84.14713	Asia/Kathmandu	0
+		Deoraha		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.23333	81.45	Asia/Kathmandu	0
+		Deomoro		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35684	80.6331	Asia/Kathmandu	0
+dekhatbhuli		Dekhatbhuli̇̄		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.82169	80.39171	Asia/Kathmandu	0
+devikot		Devi̇̄koṭ		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.8923	82.69733	Asia/Kathmandu	0
+delgermoron		Delgermörön		MN	02					46.40946	98.28712	Asia/Ulaanbaatar	0
+		Dexing		CN	03					28.95364	117.57281	Asia/Shanghai	0
+de'an		De’an		CN	03					29.32997	115.75574	Asia/Shanghai	0
+		Dezhou		CN	32					27.40809	102.18001	Asia/Shanghai	0
+		Decheng		CN	30					23.14315	111.77995	Asia/Shanghai	0
+		Debao		CN	16					23.3228	106.61125	Asia/Shanghai	0
+		Delgerhaan		MN	16					50.08578	106.18578	Asia/Ulaanbaatar	0
+		Depapre		ID	36					-2.4869	140.3711	Asia/Jayapura	0
+		Demta		ID	36					-2.3589	140.1473	Asia/Jayapura	0
+		Demba Chio		AO	19					-9.85234	14.03739	Africa/Luanda	0
+		Demsa		NG	35					9.45566	12.15249	Africa/Lagos	0
+		Degema		NG	50					4.74807	6.76618	Africa/Lagos	0
+deou		Déou		BF	12					14.60084	-0.71901	Africa/Ouagadougou	0
+		Dehesas Viejas		ES	51					37.47414	-3.55225	Europe/Madrid	0
+		Derdara		MA	01					35.11041	-5.29015	Africa/Casablanca	0
+		Derwen		GB	WLS					53.03333	-3.4	Europe/London	0
+		Denton		GB	ENG					54.56667	-1.66667	Europe/London	0
+		Deighton		GB	ENG					53.9	-1.05	Europe/London	0
+dermenas		Dërmënas		AL	44					40.74556	19.49389	Europe/Tirane	0
+deleg		Déleg		EC	04					-2.7725	-78.91913	America/Guayaquil	0
+		Delicias		VE	20					7.56552	-72.4479	America/Caracas	0
+		Deustua		PE	21					-15.64134	-70.34838	America/Lima	0
+		Detung		ID	18					-8.664	122.2157	Asia/Makassar	0
+		Detusoko		ID	18					-8.7166	121.7609	Asia/Makassar	0
+		Deurali		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.17787	87.04356	Asia/Kathmandu	0
+		Delikharka		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.19428	87.05933	Asia/Kathmandu	0
+		Deuralidanda		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.192	87.05234	Asia/Kathmandu	0
+		Deule		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.10345	87.02585	Asia/Kathmandu	0
+		Deurali		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.28146	87.06224	Asia/Kathmandu	0
+		Devithan		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.21994	86.97681	Asia/Kathmandu	0
+		Devithandanda		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.30032	87.15615	Asia/Kathmandu	0
+		Dewantar		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.99347	87.06318	Asia/Kathmandu	0
+		Deusain		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18376	81.17463	Asia/Kathmandu	0
+		Devitar		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.3727	87.1511	Asia/Kathmandu	0
+		Deurali		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.23259	87.15082	Asia/Kathmandu	0
+		Devendrapur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.43096	84.36833	Asia/Kathmandu	0
+		Devghat		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.73861	84.42815	Asia/Kathmandu	0
+		Denseforest		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.7339	84.4691	Asia/Kathmandu	0
+		Devnagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.61083	84.4063	Asia/Kathmandu	0
+		Devithan		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.57087	84.26346	Asia/Kathmandu	0
+		Devitar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.771	84.47074	Asia/Kathmandu	0
+		Devitar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.7195	84.69847	Asia/Kathmandu	0
+		Devichok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.65762	84.36492	Asia/Kathmandu	0
+		Debauli		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.61122	84.51639	Asia/Kathmandu	0
+		Deurali		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.74249	84.58977	Asia/Kathmandu	0
+		Devitar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.70848	84.58644	Asia/Kathmandu	0
+		Deujargaun		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.71941	84.65501	Asia/Kathmandu	0
+		Deujargaun		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.7126	84.65201	Asia/Kathmandu	0
+		Deugada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36387	80.59668	Asia/Kathmandu	0
+		Deugada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30194	80.66485	Asia/Kathmandu	0
+		Devmandu		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33905	80.60677	Asia/Kathmandu	0
+		Deval		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35356	80.4635	Asia/Kathmandu	0
+		Deubata		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26463	80.66379	Asia/Kathmandu	0
+		Deutudi		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21337	80.51251	Asia/Kathmandu	0
+		Debari		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09072	80.30374	Asia/Kathmandu	0
+		Deupur		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33027	80.63872	Asia/Kathmandu	0
+		Deumada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3262	80.63846	Asia/Kathmandu	0
+		Devigaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28776	80.71563	Asia/Kathmandu	0
+		Deuli		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34921	80.54049	Asia/Kathmandu	0
+		Deugada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19835	80.39563	Asia/Kathmandu	0
+		Dewali		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.17481	81.2578	Asia/Kathmandu	0
+		Debanbada		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.91587	81.66615	Asia/Kathmandu	0
+		Deurali		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.95741	81.57525	Asia/Kathmandu	0
+		Deul		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.9655	81.66819	Asia/Kathmandu	0
+		Deuleri Lek		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.98623	81.69888	Asia/Kathmandu	0
+		Debal		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.8926	81.71593	Asia/Kathmandu	0
+		Debalkanda		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.89809	81.72095	Asia/Kathmandu	0
+		Deuli		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.77791	81.71704	Asia/Kathmandu	0
+		Deutada		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.84677	81.68411	Asia/Kathmandu	0
+		Debala Abat		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.87718	81.64805	Asia/Kathmandu	0
+		Deuli		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.85384	81.84149	Asia/Kathmandu	0
+		Deukotabad		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.99772	81.45023	Asia/Kathmandu	0
+		Deulesim		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.97498	81.50701	Asia/Kathmandu	0
+		Dewal Pokhari		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.94412	83.1949	Asia/Kathmandu	0
+		Devidanda		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.21096	82.17826	Asia/Kathmandu	0
+		Deupur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.86873	82.51175	Asia/Kathmandu	0
+		Deupur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.87945	82.5071	Asia/Kathmandu	0
+		Devipur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.12513	82.1393	Asia/Kathmandu	0
+		Devipur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.12683	82.13302	Asia/Kathmandu	0
+		Deupuje		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.03372	83.1885	Asia/Kathmandu	0
+		Devikot		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.89291	82.70098	Asia/Kathmandu	0
+		Deurali		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.07081	83.01028	Asia/Kathmandu	0
+		Dewal		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66732	80.5372	Asia/Kathmandu	0
+		Deugaun		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.7013	80.40173	Asia/Kathmandu	0
+		Dethala		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.69279	80.60842	Asia/Kathmandu	0
+		Dema		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.76478	80.54945	Asia/Kathmandu	0
+		Deujhadi		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66773	80.54855	Asia/Kathmandu	0
+		Deurukh		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.79977	80.87804	Asia/Kathmandu	0
+		Deu		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.70069	80.44931	Asia/Kathmandu	0
+		Debha		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.93641	83.07881	Asia/Kathmandu	0
+		Debha		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.93134	83.08791	Asia/Kathmandu	0
+		Devikhanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.92302	83.0934	Asia/Kathmandu	0
+		Devikhand		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.91841	83.08589	Asia/Kathmandu	0
+		Devthali		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.71353	80.47647	Asia/Kathmandu	0
+		Deuli		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.81523	80.78435	Asia/Kathmandu	0
+		Dedpani		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.76693	80.77261	Asia/Kathmandu	0
+		Deuralidanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.07362	83.02017	Asia/Kathmandu	0
+		Deuraligaun		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.0698	83.03032	Asia/Kathmandu	0
+		Devithan		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75434	85.02488	Asia/Kathmandu	0
+		Deurali Maidan		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75669	85.21336	Asia/Kathmandu	0
+		Deurali		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76311	84.843	Asia/Kathmandu	0
+		Deurani		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.78482	84.68052	Asia/Kathmandu	0
+		Devithan		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.86284	84.9847	Asia/Kathmandu	0
+		Deurali		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.87475	84.98876	Asia/Kathmandu	0
+		Deuralidanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.90873	82.99485	Asia/Kathmandu	0
+		Deuralidada		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.90707	83.00023	Asia/Kathmandu	0
+		Devisthan		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7169	85.14046	Asia/Kathmandu	0
+		Deurali		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.06906	84.93338	Asia/Kathmandu	0
+		Deuralichhap		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.01955	84.87752	Asia/Kathmandu	0
+		Deurali		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.0494	83.12146	Asia/Kathmandu	0
+		Deuralichhap		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.86134	84.93812	Asia/Kathmandu	0
+		Deuralidanda		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.89147	84.89736	Asia/Kathmandu	0
+		Deurali		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.86952	87.4613	Asia/Kathmandu	0
+		Dewalchaur		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.91982	83.30456	Asia/Kathmandu	0
+		Deurali		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.92318	87.17469	Asia/Kathmandu	0
+		Debrebas		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.99211	87.3429	Asia/Kathmandu	0
+		Deurali		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.07285	87.24592	Asia/Kathmandu	0
+		Deurali		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.04914	83.21008	Asia/Kathmandu	0
+		Deuraligaun		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.0621	87.25618	Asia/Kathmandu	0
+		Deurali		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.10354	87.36457	Asia/Kathmandu	0
+		Devdiha		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.6569	85.94525	Asia/Kathmandu	0
+		Deuri		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.70258	85.99397	Asia/Kathmandu	0
+		Devpura		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.68234	85.92941	Asia/Kathmandu	0
+		Devkotatol		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.86872	86.00817	Asia/Kathmandu	0
+		Devithan		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.84319	86.09936	Asia/Kathmandu	0
+		Deuralidanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.97053	83.15965	Asia/Kathmandu	0
+		Deurali		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.54002	86.13167	Asia/Kathmandu	0
+		Deulitar		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.61294	86.11434	Asia/Kathmandu	0
+		Devthan		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.56181	86.04719	Asia/Kathmandu	0
+		Deuralithum		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.81078	82.89698	Asia/Kathmandu	0
+		Deurali		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.56602	86.17596	Asia/Kathmandu	0
+		Depung		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.71979	86.21137	Asia/Kathmandu	0
+		Deurali		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64529	86.16042	Asia/Kathmandu	0
+		Deukire		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.62947	86.13086	Asia/Kathmandu	0
+		Deurali Baghkhor		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.63739	85.97412	Asia/Kathmandu	0
+		Devithan		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.63685	86.01612	Asia/Kathmandu	0
+		Deurali		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64795	85.96538	Asia/Kathmandu	0
+		Deurali		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.61914	86.16717	Asia/Kathmandu	0
+		Deulang		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.81498	86.20809	Asia/Kathmandu	0
+		Deuralikhet		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.57829	86.07879	Asia/Kathmandu	0
+		Deurali		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.58051	86.0731	Asia/Kathmandu	0
+		Devitar		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.49251	86.10596	Asia/Kathmandu	0
+		Deurali Gaun		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.83401	83.05234	Asia/Kathmandu	0
+		Deurali Chuli		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.85992	82.70418	Asia/Kathmandu	0
+		Devkota Bada		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.05708	82.73065	Asia/Kathmandu	0
+		Dewali		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02311	80.80841	Asia/Kathmandu	0
+		Deukanda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.188	80.99691	Asia/Kathmandu	0
+		Deukanda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18573	81.00292	Asia/Kathmandu	0
+		Deughatte		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35177	81.00357	Asia/Kathmandu	0
+		Dewal		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.95504	80.89302	Asia/Kathmandu	0
+		Dewal		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.95274	80.90215	Asia/Kathmandu	0
+		Deuthan		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.946	80.9243	Asia/Kathmandu	0
+		Deusine		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2834	80.93355	Asia/Kathmandu	0
+		Deuthala		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11009	80.79922	Asia/Kathmandu	0
+		Deulada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27368	80.95776	Asia/Kathmandu	0
+		Dehimandau		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34363	80.86124	Asia/Kathmandu	0
+		Deukar		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26545	80.79693	Asia/Kathmandu	0
+		Detado		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27743	80.85121	Asia/Kathmandu	0
+		Dewal		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.20509	83.66973	Asia/Kathmandu	0
+		Deuthali		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0637	80.69492	Asia/Kathmandu	0
+		Dehimandau		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3402	80.88318	Asia/Kathmandu	0
+		Dehi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34228	80.86668	Asia/Kathmandu	0
+		Deuthalo		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0855	80.85926	Asia/Kathmandu	0
+		Deuthalo		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23353	80.90891	Asia/Kathmandu	0
+		Deukurali		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23442	80.83244	Asia/Kathmandu	0
+		Dewali		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.24177	80.85209	Asia/Kathmandu	0
+		Deuramahal		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21985	81.05417	Asia/Kathmandu	0
+		Deukhet		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05266	81.0326	Asia/Kathmandu	0
+		Deugada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30461	80.78069	Asia/Kathmandu	0
+		Deurali		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.05201	84.76222	Asia/Kathmandu	0
+		Devithandanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.83206	84.67787	Asia/Kathmandu	0
+		Deurali		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.47651	83.04264	Asia/Kathmandu	0
+		Devighat		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.94278	84.47344	Asia/Kathmandu	0
+		Deurali		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.95697	84.49197	Asia/Kathmandu	0
+		Deragaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.02113	84.66347	Asia/Kathmandu	0
+		Deurali		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.89705	84.72059	Asia/Kathmandu	0
+		Dewalswanra		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.20755	84.71182	Asia/Kathmandu	0
+		Devkota Tol		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.17776	84.65228	Asia/Kathmandu	0
+		Devithan		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.13749	84.59917	Asia/Kathmandu	0
+		Deurali		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.21071	84.66409	Asia/Kathmandu	0
+		Devisthan		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.88192	84.66828	Asia/Kathmandu	0
+		Devkotagaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.05191	84.68728	Asia/Kathmandu	0
+		Devithan		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.04808	84.70224	Asia/Kathmandu	0
+		Devkot Bhanjyang		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.01345	84.50871	Asia/Kathmandu	0
+		Deurali		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.07116	84.73751	Asia/Kathmandu	0
+		Deurali		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.96365	84.55379	Asia/Kathmandu	0
+		Deurali Chhapgaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.90352	84.62892	Asia/Kathmandu	0
+		Deviswanra		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.09988	84.57671	Asia/Kathmandu	0
+		Deurali		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.13982	84.83615	Asia/Kathmandu	0
+		Deurali		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.99929	83.59438	Asia/Kathmandu	0
+		Deurali		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.0731	83.47831	Asia/Kathmandu	0
+		Dewaldhara		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12815	83.38656	Asia/Kathmandu	0
+		Deurali		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.03142	83.28971	Asia/Kathmandu	0
+		Debisthan		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.00312	83.28398	Asia/Kathmandu	0
+		Deurali		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.08871	83.19254	Asia/Kathmandu	0
+		Deuralidanda		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.38767	83.21675	Asia/Kathmandu	0
+		Deurali		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.34464	83.1373	Asia/Kathmandu	0
+		Deurali		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.35593	83.12214	Asia/Kathmandu	0
+		Deurali		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.17944	83.26671	Asia/Kathmandu	0
+		Debisthan		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.10408	83.31638	Asia/Kathmandu	0
+		Derali Gaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.07389	83.37053	Asia/Kathmandu	0
+		Deurali		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.06248	83.2534	Asia/Kathmandu	0
+		Deurali		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.00834	83.51599	Asia/Kathmandu	0
+		Deurali		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.17383	83.31786	Asia/Kathmandu	0
+		Deukhuri		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.85591	81.89261	Asia/Kathmandu	0
+		Deurati		NP	1	Ilam	इलाम	Koshi	कोशी	27.01794	87.78916	Asia/Kathmandu	0
+		Deusedanda		NP	1	Ilam	इलाम	Koshi	कोशी	27.0031	87.83617	Asia/Kathmandu	0
+		Deurali		NP	1	Ilam	इलाम	Koshi	कोशी	27.02957	87.83023	Asia/Kathmandu	0
+		Deumaikhop		NP	1	Ilam	इलाम	Koshi	कोशी	27.02631	87.83682	Asia/Kathmandu	0
+		Dewanchhap		NP	1	Ilam	इलाम	Koshi	कोशी	26.77501	88.10002	Asia/Kathmandu	0
+		Deurali		NP	1	Ilam	इलाम	Koshi	कोशी	26.88383	87.83071	Asia/Kathmandu	0
+		Deurali		NP	1	Ilam	इलाम	Koshi	कोशी	26.83841	87.86215	Asia/Kathmandu	0
+		Deurali		NP	1	Ilam	इलाम	Koshi	कोशी	26.83477	87.86683	Asia/Kathmandu	0
+		Dechha		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.13298	83.62653	Asia/Kathmandu	0
+		Deurali		NP	1	Ilam	इलाम	Koshi	कोशी	27.01372	87.93404	Asia/Kathmandu	0
+		Deutada		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.85597	81.95085	Asia/Kathmandu	0
+		Deusuli		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.88248	81.94381	Asia/Kathmandu	0
+		Deuli		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.76533	81.95739	Asia/Kathmandu	0
+		Deurali		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.24361	83.60439	Asia/Kathmandu	0
+		Deurali		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23734	83.60663	Asia/Kathmandu	0
+		Deshibata		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.81909	81.93286	Asia/Kathmandu	0
+		Deshibat		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.81646	81.91147	Asia/Kathmandu	0
+		Deuladanda		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.69319	82.08963	Asia/Kathmandu	0
+		Derigaun		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.94423	82.21355	Asia/Kathmandu	0
+		Dedkula		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.76765	81.90426	Asia/Kathmandu	0
+		Deuli		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.78431	81.94251	Asia/Kathmandu	0
+		Debra		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.8161	82.12028	Asia/Kathmandu	0
+		Deuralikhani		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.20108	83.5422	Asia/Kathmandu	0
+		Deviganj		NP	1	Jhapa	झापा	Koshi	कोशी	26.76179	88.1762	Asia/Kathmandu	0
+		Devibasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.54922	88.09965	Asia/Kathmandu	0
+		Devaniya		NP	1	Jhapa	झापा	Koshi	कोशी	26.58759	88.05021	Asia/Kathmandu	0
+		Devkotachok		NP	1	Jhapa	झापा	Koshi	कोशी	26.58754	88.07661	Asia/Kathmandu	0
+		Devisthan		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.33234	83.12619	Asia/Kathmandu	0
+		Devibasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.53723	88.04669	Asia/Kathmandu	0
+		Devdanda		NP	1	Jhapa	झापा	Koshi	कोशी	26.52822	88.04187	Asia/Kathmandu	0
+		Deviganj		NP	1	Jhapa	झापा	Koshi	कोशी	26.44428	87.71317	Asia/Kathmandu	0
+		Devidanda		NP	1	Jhapa	झापा	Koshi	कोशी	26.50608	87.80871	Asia/Kathmandu	0
+		Devigadha		NP	1	Jhapa	झापा	Koshi	कोशी	26.49926	87.80663	Asia/Kathmandu	0
+		Delegaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.39571	88.04208	Asia/Kathmandu	0
+		Devichaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.60076	87.73134	Asia/Kathmandu	0
+		Devichaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.59521	87.72798	Asia/Kathmandu	0
+		Deargaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.30089	81.97554	Asia/Kathmandu	0
+		Deargaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.30864	81.97144	Asia/Kathmandu	0
+		Devkota Bada		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.27428	82.20275	Asia/Kathmandu	0
+		Depalgaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.26307	82.22589	Asia/Kathmandu	0
+		Devkotibada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1536	81.38199	Asia/Kathmandu	0
+		Deunari		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.29131	82.27149	Asia/Kathmandu	0
+		Deuchaur		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.30945	82.31943	Asia/Kathmandu	0
+		Deuli Patan		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.16753	82.41851	Asia/Kathmandu	0
+		Dehar Patha		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.40001	81.97562	Asia/Kathmandu	0
+		Deurali		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.25884	83.50748	Asia/Kathmandu	0
+		Devipur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.75176	80.62117	Asia/Kathmandu	0
+		Devipur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.74717	80.62023	Asia/Kathmandu	0
+		Deukharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.21347	83.43536	Asia/Kathmandu	0
+		Devariya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.69599	80.62676	Asia/Kathmandu	0
+		Devhariya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.70431	80.61573	Asia/Kathmandu	0
+		Devhariya Chok		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.69826	80.61498	Asia/Kathmandu	0
+		Deupuje		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.20513	83.44656	Asia/Kathmandu	0
+		Deviganj		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.69166	80.75937	Asia/Kathmandu	0
+		Deshana		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.96391	80.77919	Asia/Kathmandu	0
+		Deukaliya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.68073	80.90815	Asia/Kathmandu	0
+		Deurali		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.95407	80.61047	Asia/Kathmandu	0
+		Deurali		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.18658	83.38682	Asia/Kathmandu	0
+		Deharkandhi		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.36686	81.86328	Asia/Kathmandu	0
+		Devisthan		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.33707	83.11477	Asia/Kathmandu	0
+		Devpur		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.21798	81.62309	Asia/Kathmandu	0
+		Deurali		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.69712	80.52524	Asia/Kathmandu	0
+		Devisthan		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.90123	80.07139	Asia/Kathmandu	0
+		Deurali		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.19331	83.62197	Asia/Kathmandu	0
+		Dekhatbhuli Katan		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.84897	80.40594	Asia/Kathmandu	0
+		Deuralighat		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.85353	80.07181	Asia/Kathmandu	0
+		Deharadun		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.63579	80.39134	Asia/Kathmandu	0
+		Deulikhand		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29107	81.20622	Asia/Kathmandu	0
+		Dewangadhiya		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.53972	82.85206	Asia/Kathmandu	0
+		Dewari		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.64269	83.01019	Asia/Kathmandu	0
+		Deupara		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.59481	83.02865	Asia/Kathmandu	0
+		Deuwapar		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.63563	83.15558	Asia/Kathmandu	0
+		Dewapur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.48428	83.18676	Asia/Kathmandu	0
+		Derwa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.5696	83.05068	Asia/Kathmandu	0
+		Derba		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.56457	83.04837	Asia/Kathmandu	0
+		Derwa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.56664	82.95097	Asia/Kathmandu	0
+		Deukharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22616	83.37667	Asia/Kathmandu	0
+		Derwa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.60571	82.94986	Asia/Kathmandu	0
+		Derwa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.52276	82.85536	Asia/Kathmandu	0
+		Dewpura		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.63658	82.8118	Asia/Kathmandu	0
+		Deurali		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.26525	83.82374	Asia/Kathmandu	0
+		Deuraliphedi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.11679	84.13165	Asia/Kathmandu	0
+		Deurali Bajar		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.12336	84.14456	Asia/Kathmandu	0
+		Deurali		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.30328	83.849	Asia/Kathmandu	0
+		Deurali		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.27025	83.85012	Asia/Kathmandu	0
+		Deurali		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.27556	83.90117	Asia/Kathmandu	0
+		Deumadi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.21594	84.08844	Asia/Kathmandu	0
+		Deurali		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.15911	83.57267	Asia/Kathmandu	0
+		Deurali Phedi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.10977	84.11998	Asia/Kathmandu	0
+		Deutikhet Thumka		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18637	84.05808	Asia/Kathmandu	0
+		Deurali		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18194	84.02824	Asia/Kathmandu	0
+		Deurali Chok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18314	84.01684	Asia/Kathmandu	0
+		Deuraliswara		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.19909	83.91189	Asia/Kathmandu	0
+		Deuraliswara		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.21203	83.89956	Asia/Kathmandu	0
+		Deurali		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.22494	84.10365	Asia/Kathmandu	0
+		Deupur		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.13832	84.20525	Asia/Kathmandu	0
+		Devaldhara		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.15329	83.55511	Asia/Kathmandu	0
+		Deupurbesi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.13106	84.20753	Asia/Kathmandu	0
+		Devichaur		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.58913	85.26811	Asia/Kathmandu	0
+		Devisthan		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.77861	85.26428	Asia/Kathmandu	0
+		Devisthan		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.80315	85.30945	Asia/Kathmandu	0
+		Deurali		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.65942	85.21989	Asia/Kathmandu	0
+		Devkotatol		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.80053	85.31604	Asia/Kathmandu	0
+		Devisthan		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.67155	85.61311	Asia/Kathmandu	0
+		Devitar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.37011	85.63058	Asia/Kathmandu	0
+		Deurali		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.57003	85.74857	Asia/Kathmandu	0
+		Devisthan		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.7018	85.66606	Asia/Kathmandu	0
+		Deuralidanda		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.46728	85.44689	Asia/Kathmandu	0
+		Devbhumi		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.61681	85.64867	Asia/Kathmandu	0
+		Devitar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.6653	85.56091	Asia/Kathmandu	0
+		Deurali		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.4007	85.64798	Asia/Kathmandu	0
+		Devisthan		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.73923	85.58842	Asia/Kathmandu	0
+		Deupur Manepipal		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.734	85.57529	Asia/Kathmandu	0
+		Deurali Bhanjyang		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.67488	85.67049	Asia/Kathmandu	0
+		Dedithumka		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.72369	85.62146	Asia/Kathmandu	0
+		Deupal		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.42023	85.41483	Asia/Kathmandu	0
+		Devisthan		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.61413	85.87057	Asia/Kathmandu	0
+		Devithan		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.58844	85.54351	Asia/Kathmandu	0
+		Deurali		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.55914	85.81377	Asia/Kathmandu	0
+		Deuchuligaun		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.6034	85.45057	Asia/Kathmandu	0
+		Deurali		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.42976	85.47141	Asia/Kathmandu	0
+		Deurali		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.24496	83.52373	Asia/Kathmandu	0
+		Deurali		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.38666	83.22447	Asia/Kathmandu	0
+		Deurali		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.01036	86.78819	Asia/Kathmandu	0
+		Desare		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.3534	86.73265	Asia/Kathmandu	0
+		Devitar		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.21212	86.5813	Asia/Kathmandu	0
+		Deuralidanda		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.16483	86.84014	Asia/Kathmandu	0
+		Devithan		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.91543	86.89261	Asia/Kathmandu	0
+		Devithan		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.36828	86.83728	Asia/Kathmandu	0
+		Demlitar		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.38833	86.68973	Asia/Kathmandu	0
+		Deurali		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.05962	86.88989	Asia/Kathmandu	0
+		Deuralikharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.39339	83.06554	Asia/Kathmandu	0
+		Deuralikharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.39131	83.06817	Asia/Kathmandu	0
+		Devichaur		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.57218	85.28518	Asia/Kathmandu	0
+		Deurali		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.55804	85.28398	Asia/Kathmandu	0
+		Deurali		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.45949	85.26986	Asia/Kathmandu	0
+		Devidanda		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.4122	85.41233	Asia/Kathmandu	0
+		Deujanthok		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.25906	84.38763	Asia/Kathmandu	0
+		Derurali		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.26441	84.40197	Asia/Kathmandu	0
+		Deurali		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.14953	84.45578	Asia/Kathmandu	0
+		Devatapani		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.15825	84.3496	Asia/Kathmandu	0
+		Dewalgada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46921	80.5007	Asia/Kathmandu	0
+		Debal		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48264	80.49029	Asia/Kathmandu	0
+		Deurali		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.12852	84.3173	Asia/Kathmandu	0
+		Deurali		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.13191	84.55767	Asia/Kathmandu	0
+		Deurali		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.12261	84.32599	Asia/Kathmandu	0
+		Deurali		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.13142	84.35257	Asia/Kathmandu	0
+		Deurali		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.14213	84.38712	Asia/Kathmandu	0
+		Deurali		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.1255	84.26146	Asia/Kathmandu	0
+		Deurali		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.12874	84.26498	Asia/Kathmandu	0
+		Demanama		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.76346	85.79559	Asia/Kathmandu	0
+		Deulad		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56542	80.61003	Asia/Kathmandu	0
+		Devithan		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.67765	84.98693	Asia/Kathmandu	0
+		Deukhel		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.68305	85.02784	Asia/Kathmandu	0
+		Dekhari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.58596	84.90597	Asia/Kathmandu	0
+		Dekhari Danda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.58462	84.9066	Asia/Kathmandu	0
+		Debina		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.60809	84.9385	Asia/Kathmandu	0
+		Deuri		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50381	80.73462	Asia/Kathmandu	0
+		Debatigaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.38673	85.16881	Asia/Kathmandu	0
+		Deurali		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.53041	85.23516	Asia/Kathmandu	0
+		Devidanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.60018	84.93881	Asia/Kathmandu	0
+		Dewal		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01836	81.31807	Asia/Kathmandu	0
+		Deutis		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.56458	84.91345	Asia/Kathmandu	0
+		Deurali		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.55795	84.89717	Asia/Kathmandu	0
+		Devitar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.57403	84.8207	Asia/Kathmandu	0
+		Deurali		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.57086	85.14969	Asia/Kathmandu	0
+		Debaltar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.57942	85.17946	Asia/Kathmandu	0
+		Devidanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.42014	85.09728	Asia/Kathmandu	0
+		Devkot		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.54198	84.82514	Asia/Kathmandu	0
+		Deubuje		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.42663	85.33075	Asia/Kathmandu	0
+		Deurali		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.64231	85.0473	Asia/Kathmandu	0
+		Devitar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.58591	84.87672	Asia/Kathmandu	0
+		Devitar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.58663	84.87218	Asia/Kathmandu	0
+		Deutakhola Thali		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.35706	85.22001	Asia/Kathmandu	0
+		Deudhi		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.32723	85.15346	Asia/Kathmandu	0
+		Deurali		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.31303	85.18871	Asia/Kathmandu	0
+		Devkot		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01606	81.32059	Asia/Kathmandu	0
+		Deuralidanda		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.63558	84.1243	Asia/Kathmandu	0
+		Dehimandau		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52454	80.47052	Asia/Kathmandu	0
+		Deuralidanda		NP	1	Morang	मोरङ	Koshi	कोशी	26.6224	87.51672	Asia/Kathmandu	0
+		Devkotachok		NP	1	Morang	मोरङ	Koshi	कोशी	26.45867	87.29172	Asia/Kathmandu	0
+		Deviganj		NP	1	Morang	मोरङ	Koshi	कोशी	26.64167	87.44217	Asia/Kathmandu	0
+		Devithantol		NP	1	Morang	मोरङ	Koshi	कोशी	26.54582	87.46975	Asia/Kathmandu	0
+		Devisthan		NP	1	Morang	मोरङ	Koshi	कोशी	26.58154	87.6165	Asia/Kathmandu	0
+		Devijhoda		NP	1	Morang	मोरङ	Koshi	कोशी	26.71746	87.433	Asia/Kathmandu	0
+		Deulinge Dobhan		NP	1	Morang	मोरङ	Koshi	कोशी	26.7747	87.50706	Asia/Kathmandu	0
+		Deviganjtol		NP	1	Morang	मोरङ	Koshi	कोशी	26.65157	87.57827	Asia/Kathmandu	0
+		Deurali		NP	1	Morang	मोरङ	Koshi	कोशी	26.84807	87.53557	Asia/Kathmandu	0
+		Dewansi		NP	1	Morang	मोरङ	Koshi	कोशी	26.8271	87.52402	Asia/Kathmandu	0
+		Deurali		NP	1	Morang	मोरङ	Koshi	कोशी	26.84446	87.52594	Asia/Kathmandu	0
+		Deurali (Jhipra)		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.63003	83.63821	Asia/Kathmandu	0
+		Deurali		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.36946	83.41267	Asia/Kathmandu	0
+		Deurali		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.42634	83.55451	Asia/Kathmandu	0
+		Devisthan		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.46042	83.33363	Asia/Kathmandu	0
+		Deurali		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.50225	83.36968	Asia/Kathmandu	0
+		Deuali		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.58898	83.24343	Asia/Kathmandu	0
+		Deurali		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.44079	83.31665	Asia/Kathmandu	0
+		Deupurna		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.41454	83.58155	Asia/Kathmandu	0
+		Deurali		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.40393	83.69829	Asia/Kathmandu	0
+		Devindanda		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.36087	83.49715	Asia/Kathmandu	0
+		Devpur		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.83843	84.12935	Asia/Kathmandu	0
+		Deurali		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.82843	84.11909	Asia/Kathmandu	0
+		Dedgaun		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.85919	84.08624	Asia/Kathmandu	0
+		Dewagaun		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.5072	83.70697	Asia/Kathmandu	0
+		Dewagiri Gaun		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.70045	83.79219	Asia/Kathmandu	0
+		Deurali		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.68126	83.77991	Asia/Kathmandu	0
+		Devigaira		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.66143	84.21163	Asia/Kathmandu	0
+		Deshada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.64134	80.53829	Asia/Kathmandu	0
+		Deudha		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.81764	84.29522	Asia/Kathmandu	0
+		Deshali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66107	80.57657	Asia/Kathmandu	0
+		Derkhet		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.67142	80.55693	Asia/Kathmandu	0
+		Deurali		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.82969	84.1056	Asia/Kathmandu	0
+		Devgaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66186	80.5587	Asia/Kathmandu	0
+		Deurali		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.84821	84.02667	Asia/Kathmandu	0
+		Deurwa		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.50579	83.6866	Asia/Kathmandu	0
+		Dewipur		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.50535	83.77818	Asia/Kathmandu	0
+		Devkotatol		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.61123	84.01183	Asia/Kathmandu	0
+		Deurali		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.78473	84.145	Asia/Kathmandu	0
+		Deurali		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.91162	85.4206	Asia/Kathmandu	0
+		Devighat		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.86254	85.11405	Asia/Kathmandu	0
+		Devighat Koloni		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.89778	85.13919	Asia/Kathmandu	0
+		Deuralidanda		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.92426	85.02502	Asia/Kathmandu	0
+		Deurali		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.97676	85.0882	Asia/Kathmandu	0
+		Deuralidanda		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.8289	85.07995	Asia/Kathmandu	0
+		Deurali		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.94788	85.16793	Asia/Kathmandu	0
+		Devithan		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.84755	85.13407	Asia/Kathmandu	0
+		Dewalgada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56434	80.50095	Asia/Kathmandu	0
+		Deudi		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93955	85.11314	Asia/Kathmandu	0
+		Dewalgada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56385	80.49719	Asia/Kathmandu	0
+		Deumada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56733	80.49	Asia/Kathmandu	0
+		Deurali		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.86244	85.18414	Asia/Kathmandu	0
+		Debuwaghat		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.20493	86.35107	Asia/Kathmandu	0
+		Deurali		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.27854	86.32646	Asia/Kathmandu	0
+		Deurali		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.3485	86.53823	Asia/Kathmandu	0
+		Devitar		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.31734	86.29941	Asia/Kathmandu	0
+		Devithan		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.24366	86.47676	Asia/Kathmandu	0
+		Deurali		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.30379	86.57043	Asia/Kathmandu	0
+		Deurali		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.36131	86.43008	Asia/Kathmandu	0
+		Devitar		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.24882	86.37027	Asia/Kathmandu	0
+		Devitar		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.2603	86.37233	Asia/Kathmandu	0
+		Deurali		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.90405	83.57058	Asia/Kathmandu	0
+		Deurali		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89126	83.45194	Asia/Kathmandu	0
+		Ded Gaun		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.74113	83.40339	Asia/Kathmandu	0
+		Debariya		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.72565	83.53742	Asia/Kathmandu	0
+		Deurali Bhanjyang		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81568	83.419	Asia/Kathmandu	0
+		Deulidanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.84819	83.35748	Asia/Kathmandu	0
+		Dehi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42139	80.41818	Asia/Kathmandu	0
+		Dewagiri Gaun		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.79938	83.65707	Asia/Kathmandu	0
+		Dewaglri Chull		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.79581	83.65015	Asia/Kathmandu	0
+		Deurali		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.78938	83.62336	Asia/Kathmandu	0
+		Deurali Gaun		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83414	83.82059	Asia/Kathmandu	0
+		Deudi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.86305	83.41785	Asia/Kathmandu	0
+		Deurali		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.8345	83.4157	Asia/Kathmandu	0
+		Deurali		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81712	83.42774	Asia/Kathmandu	0
+		Deurali		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81544	83.7837	Asia/Kathmandu	0
+		Denpauwa		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.8156	83.65116	Asia/Kathmandu	0
+		Deurali Chhap		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83672	83.71982	Asia/Kathmandu	0
+		Deurali		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.02113	87.68967	Asia/Kathmandu	0
+		Devithangaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.23569	87.75238	Asia/Kathmandu	0
+		Deurali		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.14429	87.9664	Asia/Kathmandu	0
+		Deurali		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.91684	87.69687	Asia/Kathmandu	0
+		Devithan		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.11854	87.7977	Asia/Kathmandu	0
+		Deulek		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5945	80.46716	Asia/Kathmandu	0
+		Devithan		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.25846	87.84082	Asia/Kathmandu	0
+		Delidanda		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.09572	83.67739	Asia/Kathmandu	0
+		Deurali		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.28514	83.63728	Asia/Kathmandu	0
+		Deukot		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44602	80.28953	Asia/Kathmandu	0
+		Deurali		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.12918	83.71039	Asia/Kathmandu	0
+		Deurali		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.08964	83.63238	Asia/Kathmandu	0
+		Deurali		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.09237	83.63283	Asia/Kathmandu	0
+		Deupure		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.20835	83.71838	Asia/Kathmandu	0
+		Deurali		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.28341	83.73905	Asia/Kathmandu	0
+		Deurali		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.24515	83.6908	Asia/Kathmandu	0
+		Deupuja		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.20138	83.68796	Asia/Kathmandu	0
+		Devisthan		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.35336	83.58994	Asia/Kathmandu	0
+		Deurali		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.3453	83.61542	Asia/Kathmandu	0
+		Deurali		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.02933	83.60299	Asia/Kathmandu	0
+		Deurali		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.34589	83.62268	Asia/Kathmandu	0
+		Deupuja		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.18199	83.70571	Asia/Kathmandu	0
+		Deurbana		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.1539	84.79611	Asia/Kathmandu	0
+		Deulad Dhura		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54844	80.60039	Asia/Kathmandu	0
+		Dewariya		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.16468	84.76417	Asia/Kathmandu	0
+		Dekuli		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.1883	84.78777	Asia/Kathmandu	0
+		Deurali		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15472	83.03739	Asia/Kathmandu	0
+		Deurali		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.17395	82.79141	Asia/Kathmandu	0
+		Deurali		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.96909	82.97438	Asia/Kathmandu	0
+		Deurali		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.17959	83.02504	Asia/Kathmandu	0
+		Dehalna		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.1907	82.94448	Asia/Kathmandu	0
+		Deurali Bhitta		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15139	82.83208	Asia/Kathmandu	0
+		Devisthan		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.04002	82.78729	Asia/Kathmandu	0
+		Deurali		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.52584	86.18515	Asia/Kathmandu	0
+		Devithan		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.41489	86.03872	Asia/Kathmandu	0
+		Deughunsa		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.67156	86.33696	Asia/Kathmandu	0
+		Deurali		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.52677	85.95839	Asia/Kathmandu	0
+		Deurali		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.35899	86.1744	Asia/Kathmandu	0
+		Deurali		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.37837	86.15994	Asia/Kathmandu	0
+		Desargaun		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.45844	85.88881	Asia/Kathmandu	0
+		Deurali		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.57864	86.32949	Asia/Kathmandu	0
+		Deurali		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.36569	86.02212	Asia/Kathmandu	0
+		Devithan		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.33488	86.12313	Asia/Kathmandu	0
+		Deulad		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50744	80.67687	Asia/Kathmandu	0
+		Deuralidanda		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	27.99135	85.2774	Asia/Kathmandu	0
+		Deurali		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.10574	85.32666	Asia/Kathmandu	0
+		Dewahi Imaliyatol		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.92947	85.25528	Asia/Kathmandu	0
+		Dewahi Pokhariyatol		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.9267	85.25521	Asia/Kathmandu	0
+		Dewahi		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.91863	85.25775	Asia/Kathmandu	0
+		Dewahi Tharutol		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.92804	85.26469	Asia/Kathmandu	0
+		Dewani		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.9183	85.2517	Asia/Kathmandu	0
+		Dewahi		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.91881	85.24655	Asia/Kathmandu	0
+		Deviparsa		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.83345	85.32566	Asia/Kathmandu	0
+		Devipur		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.02385	85.31439	Asia/Kathmandu	0
+		Devsthan		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.1939	82.76429	Asia/Kathmandu	0
+		Deurali Lekh		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.15816	82.46101	Asia/Kathmandu	0
+		Deurali Lekh		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.15302	82.46883	Asia/Kathmandu	0
+		Deuneta		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04331	81.26056	Asia/Kathmandu	0
+		Deurali		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.30186	82.58771	Asia/Kathmandu	0
+		Deupuje		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.26697	82.86257	Asia/Kathmandu	0
+		Deul Takura		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.48384	82.44975	Asia/Kathmandu	0
+		Deurali		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.21958	82.8156	Asia/Kathmandu	0
+		Deuna		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59453	80.45894	Asia/Kathmandu	0
+		Deukholagaun		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.64464	82.64286	Asia/Kathmandu	0
+		Deshali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59579	80.62325	Asia/Kathmandu	0
+		Deurali Takura		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.60896	82.30452	Asia/Kathmandu	0
+		Debas tal		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.56744	82.52651	Asia/Kathmandu	0
+		Demarbang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.55105	82.90805	Asia/Kathmandu	0
+		Deulek		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49669	80.99755	Asia/Kathmandu	0
+		Dewadaha		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.64201	83.58376	Asia/Kathmandu	0
+		Deulek		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51153	80.98722	Asia/Kathmandu	0
+		Deuwapara		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.6813	83.30584	Asia/Kathmandu	0
+		Dewidamar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.63055	83.57381	Asia/Kathmandu	0
+		Desain		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53734	80.94266	Asia/Kathmandu	0
+		Dewandih		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.39882	83.29227	Asia/Kathmandu	0
+		Dewangadhiya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.36533	83.35884	Asia/Kathmandu	0
+		Devinagar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.58655	83.42709	Asia/Kathmandu	0
+		Deurali		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.56616	82.07698	Asia/Kathmandu	0
+		Devsthal		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.51795	82.03162	Asia/Kathmandu	0
+		Deurali		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.33005	81.85866	Asia/Kathmandu	0
+		Deutaneta		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.43507	82.15453	Asia/Kathmandu	0
+		Dewaldanda		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.29618	82.06011	Asia/Kathmandu	0
+		Devi Takura		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.34162	82.32622	Asia/Kathmandu	0
+		Deuli		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.34438	82.33851	Asia/Kathmandu	0
+		Deupur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.26985	82.13404	Asia/Kathmandu	0
+		Deuli		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.56442	82.1123	Asia/Kathmandu	0
+		Deuligoth		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.56274	82.12044	Asia/Kathmandu	0
+		Dewandhungga		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.19775	87.32387	Asia/Kathmandu	0
+		Devitar		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.31597	87.28824	Asia/Kathmandu	0
+		Deulikot		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59526	80.81503	Asia/Kathmandu	0
+		Devitar		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.4699	87.28397	Asia/Kathmandu	0
+		Deurali		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.40523	87.34057	Asia/Kathmandu	0
+		Deurali		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.39789	87.3454	Asia/Kathmandu	0
+		Deusine Goth		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.6194	81.29334	Asia/Kathmandu	0
+		Deurali		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.36809	87.35293	Asia/Kathmandu	0
+		Deurali		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.23183	87.37655	Asia/Kathmandu	0
+		Devithan		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.51263	87.11166	Asia/Kathmandu	0
+		Devithan		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.55094	87.04865	Asia/Kathmandu	0
+		Devdhar Bajar		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.6366	86.65371	Asia/Kathmandu	0
+		Deuri		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.53792	86.56848	Asia/Kathmandu	0
+		Deuri		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.53053	86.57136	Asia/Kathmandu	0
+		Deuri		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.52403	86.57066	Asia/Kathmandu	0
+		Debahari		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.60459	86.56671	Asia/Kathmandu	0
+		Deuri Bharuwa		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.52336	86.77337	Asia/Kathmandu	0
+		Deuri Bharuwa		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.52999	86.78904	Asia/Kathmandu	0
+		Deuralipeti		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.06506	85.74252	Asia/Kathmandu	0
+		Deurali		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.082	85.75759	Asia/Kathmandu	0
+		Deupur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.04571	85.47815	Asia/Kathmandu	0
+		Dekithumka		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.07804	86.28131	Asia/Kathmandu	0
+		Deuralitar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28675	86.06286	Asia/Kathmandu	0
+		Devkotagaun		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.30636	85.98835	Asia/Kathmandu	0
+		Devithan		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.21099	86.14059	Asia/Kathmandu	0
+		Devasthalil		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46269	81.04797	Asia/Kathmandu	0
+		Deurali		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24257	85.91917	Asia/Kathmandu	0
+		Deurali		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27879	85.70822	Asia/Kathmandu	0
+		Deutakholagaun		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2068	85.62104	Asia/Kathmandu	0
+		Devdah		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	26.97198	86.29611	Asia/Kathmandu	0
+		Dehaligaun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46533	81.13357	Asia/Kathmandu	0
+		Deujor		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.26409	85.79675	Asia/Kathmandu	0
+		Deukidanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16852	86.37024	Asia/Kathmandu	0
+		Devitar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.19133	86.30046	Asia/Kathmandu	0
+		Deurali		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.10244	86.21936	Asia/Kathmandu	0
+		Deurali		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.83457	85.83714	Asia/Kathmandu	0
+		Deurali		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.95685	85.53744	Asia/Kathmandu	0
+		Deurali		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.78003	85.74342	Asia/Kathmandu	0
+		Deurali		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.85376	85.76344	Asia/Kathmandu	0
+		Deurali		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.824	85.5161	Asia/Kathmandu	0
+		Devithan		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.81802	85.67592	Asia/Kathmandu	0
+		Deujatar		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.8646	85.54419	Asia/Kathmandu	0
+		Deurali		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.69042	85.86189	Asia/Kathmandu	0
+		Deusegaun		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.82888	86.45955	Asia/Kathmandu	0
+		Dewalbanjh		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44916	81.00209	Asia/Kathmandu	0
+		Devipur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.74998	86.28963	Asia/Kathmandu	0
+		Deurali		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.83394	86.51406	Asia/Kathmandu	0
+		Devnagar		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.59143	86.42376	Asia/Kathmandu	0
+		Deuripatti		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.65536	86.34466	Asia/Kathmandu	0
+		Deusa		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.45634	86.70103	Asia/Kathmandu	0
+		Deurali		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.3989	86.76048	Asia/Kathmandu	0
+		Debku		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.4949	86.65706	Asia/Kathmandu	0
+		Devithan		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.41994	86.64538	Asia/Kathmandu	0
+		Deuche		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.84343	86.77631	Asia/Kathmandu	0
+		Denasa		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.52901	86.54026	Asia/Kathmandu	0
+		Deura		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45334	80.91242	Asia/Kathmandu	0
+		Deurali		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.43979	86.76999	Asia/Kathmandu	0
+		Deupuji		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.39083	86.61979	Asia/Kathmandu	0
+		Deku		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.59954	86.64044	Asia/Kathmandu	0
+		Deurali		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.41637	86.61747	Asia/Kathmandu	0
+		Dewanganj		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.45141	87.14513	Asia/Kathmandu	0
+		Devithantol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.81875	87.27078	Asia/Kathmandu	0
+		Devithan Mandirchok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.70868	87.2907	Asia/Kathmandu	0
+		Deupata		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53753	81.15398	Asia/Kathmandu	0
+		Dewal		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54382	81.16812	Asia/Kathmandu	0
+		Devighat		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.77162	87.14541	Asia/Kathmandu	0
+		Deugadi		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.90814	81.40025	Asia/Kathmandu	0
+		Deuli		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61837	81.08697	Asia/Kathmandu	0
+		Deulek		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52992	80.82064	Asia/Kathmandu	0
+		Deurali		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.53846	81.50144	Asia/Kathmandu	0
+		Deuli		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.59076	81.95004	Asia/Kathmandu	0
+		Dewathala		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.96978	81.07206	Asia/Kathmandu	0
+		Dewal		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.94362	81.02488	Asia/Kathmandu	0
+		Devasthal		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.48681	81.65424	Asia/Kathmandu	0
+		Deutikholagaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.43712	81.82025	Asia/Kathmandu	0
+		Deumadu		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33491	81.28453	Asia/Kathmandu	0
+		Deula		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.67108	81.8346	Asia/Kathmandu	0
+		Dewalsain		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33848	81.30297	Asia/Kathmandu	0
+		Deulisain		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.6546	81.67989	Asia/Kathmandu	0
+		Deumara		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.53153	81.99058	Asia/Kathmandu	0
+		Devkotathar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09608	83.78053	Asia/Kathmandu	0
+		Deurali		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.18365	83.8566	Asia/Kathmandu	0
+		Deuraliswara		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.17976	83.83499	Asia/Kathmandu	0
+		Dendi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.0855	83.90291	Asia/Kathmandu	0
+		Deaurali		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.03142	83.84068	Asia/Kathmandu	0
+		Devipuje Dhunga		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02219	83.82316	Asia/Kathmandu	0
+		Devisthan		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99379	83.77609	Asia/Kathmandu	0
+		Deurali		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99222	83.94052	Asia/Kathmandu	0
+		Dewaldanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02832	84.00516	Asia/Kathmandu	0
+		Deurali		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.13394	83.84147	Asia/Kathmandu	0
+		Deurali		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.14497	83.89819	Asia/Kathmandu	0
+		Deldanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97449	83.82551	Asia/Kathmandu	0
+		Devisthan		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.01843	83.90962	Asia/Kathmandu	0
+		Deurali		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94185	83.92932	Asia/Kathmandu	0
+		Deuralidanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94725	83.73154	Asia/Kathmandu	0
+		Devisthan		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.1291	83.92075	Asia/Kathmandu	0
+		Devithan		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95087	83.66988	Asia/Kathmandu	0
+		Dendi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.08167	83.89458	Asia/Kathmandu	0
+		Deurali		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.0776	83.81218	Asia/Kathmandu	0
+		Devkotathar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.15973	83.82506	Asia/Kathmandu	0
+		Deuledi		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36776	81.26936	Asia/Kathmandu	0
+		Devipuje		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.00805	83.77227	Asia/Kathmandu	0
+		Deurali		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99811	83.74163	Asia/Kathmandu	0
+		Deudarkholagaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98073	83.79703	Asia/Kathmandu	0
+		Deurali		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.9106	84.54045	Asia/Kathmandu	0
+		Devkotagaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.06088	84.42753	Asia/Kathmandu	0
+		Devdanda		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08189	81.39441	Asia/Kathmandu	0
+		Devpani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.85074	84.36956	Asia/Kathmandu	0
+		Devpur		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.75317	84.42725	Asia/Kathmandu	0
+		Devghat		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.75247	84.4301	Asia/Kathmandu	0
+		Devghat		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.74563	84.42647	Asia/Kathmandu	0
+		Deurali Gaira		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.06784	84.04661	Asia/Kathmandu	0
+		Deurali		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98981	84.34397	Asia/Kathmandu	0
+		Deurali		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.9687	84.24156	Asia/Kathmandu	0
+		Deurali		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90336	84.23181	Asia/Kathmandu	0
+		Delta		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37579	81.33043	Asia/Kathmandu	0
+		Densail		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3842	81.34002	Asia/Kathmandu	0
+		Deudanda		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4862	81.37851	Asia/Kathmandu	0
+		Deuralitar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05037	84.45906	Asia/Kathmandu	0
+		Deurali		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91845	84.14808	Asia/Kathmandu	0
+		Deuralidanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.89926	84.116	Asia/Kathmandu	0
+		Deurali		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.89884	84.01132	Asia/Kathmandu	0
+		Deuraligaira		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.0751	84.1869	Asia/Kathmandu	0
+		Deurali Bhanjyan		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.28694	87.58653	Asia/Kathmandu	0
+		Deuchumare		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3361	81.34738	Asia/Kathmandu	0
+		Deulinge		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37028	87.64492	Asia/Kathmandu	0
+		Deurali		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.36444	87.736	Asia/Kathmandu	0
+		Deurali		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.16256	87.41249	Asia/Kathmandu	0
+		Devisthan		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.11193	87.46765	Asia/Kathmandu	0
+		Deurali		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.07955	86.67365	Asia/Kathmandu	0
+		Devpurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.01744	81.89179	Asia/Kathmandu	0
+		Devpuri		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.0167	81.8996	Asia/Kathmandu	0
+		Devjor		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.80053	86.81978	Asia/Kathmandu	0
+		Devnagar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.78694	86.82157	Asia/Kathmandu	0
+		Devichhap		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.95764	86.35011	Asia/Kathmandu	0
+		Deuraje		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.86598	86.99412	Asia/Kathmandu	0
+		Deurali		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.85761	87.06942	Asia/Kathmandu	0
+		Deurali		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.89443	87.05311	Asia/Kathmandu	0
+		Delukha		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.88949	87.12996	Asia/Kathmandu	0
+		Debre		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.06905	86.48809	Asia/Kathmandu	0
+		Deulikuna		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.97433	86.44628	Asia/Kathmandu	0
+		Deuri		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.79862	86.65189	Asia/Kathmandu	0
+		Deuri		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.80986	86.65929	Asia/Kathmandu	0
+		Deupura		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.97646	81.76437	Asia/Kathmandu	0
+		Dewapur Chaurahiya		NP	2	Bara	बारा	Madhesh	मधेश	26.92567	85.00244	Asia/Kathmandu	0
+		Deupunne Lek		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12074	81.26751	Asia/Kathmandu	0
+		Dewalgada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1397	81.26679	Asia/Kathmandu	0
+		Deviganj		NP	2	Bara	बारा	Madhesh	मधेश	27.01444	84.99605	Asia/Kathmandu	0
+		Deurali Bhanjyang		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.33768	81.67765	Asia/Kathmandu	0
+		Deurali Bhanjyang		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.3184	81.72663	Asia/Kathmandu	0
+		Devipur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.38313	81.17846	Asia/Kathmandu	0
+		Deubudhi		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18126	81.4215	Asia/Kathmandu	0
+		Devdol		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.66828	85.38633	Asia/Kathmandu	0
+		Deumandu		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23459	81.26057	Asia/Kathmandu	0
+		Deujagaun		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.6589	85.46559	Asia/Kathmandu	0
+		Deuralibhanjyang		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.71337	85.48042	Asia/Kathmandu	0
+		Deupur		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.73407	85.57897	Asia/Kathmandu	0
+		Decheng		CN	25					37.45812	116.30419	Asia/Shanghai	0
+		Devasthal		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.52696	82.03526	Asia/Kathmandu	0
+		Defence Colony		IN	07					28.57144	77.23272	Asia/Kolkata	0
+deulan		Deulāṅ		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.81334	86.2065	Asia/Kathmandu	0
+depun		Depuṅ		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.71814	86.20915	Asia/Kathmandu	0
+deurali bhanjyan		Deurāli̇̄ Bhañjyāṅ		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.68636	86.0245	Asia/Kathmandu	0
+deurati		Deurāti̇̄		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27731	85.70422	Asia/Kathmandu	0
+		Deupuje		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.38952	86.6171	Asia/Kathmandu	0
+devdada		Devḍā̃ḍā		NP	1	Jhapa	झापा	Koshi	कोशी	26.52794	88.03701	Asia/Kathmandu	0
+devigani		Devi̇̄gañi		NP	1	Jhapa	झापा	Koshi	कोशी	26.4439	87.70984	Asia/Kathmandu	0
+derali		Derāli̇̄		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.92218	87.17225	Asia/Kathmandu	0
+dewari		Dewāri̇̄		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.65761	86.42185	Asia/Kathmandu	0
+		Deokjin		KR	16					34.81951	126.69688	Asia/Seoul	0
+delegau		Delegāũ		NP	1	Jhapa	झापा	Koshi	कोशी	26.39482	88.03986	Asia/Kathmandu	0
+		Deule		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.94782	83.37687	Asia/Kathmandu	0
+deldada		Ḍelḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97322	83.82214	Asia/Kathmandu	0
+dedgau		Ḍeḍgāũ		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.85814	84.08347	Asia/Kathmandu	0
+deuralidada		Deurāli̇̄ḍā̃ḍā		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.8908	84.89075	Asia/Kathmandu	0
+deusedada		Deuseḍā̃ḍā		NP	1	Ilam	इलाम	Koshi	कोशी	27.00207	87.83167	Asia/Kathmandu	0
+deuraligjat		Deurāli̇̄gjāṭ		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.84928	80.07024	Asia/Kathmandu	0
+devidada		Devi̇̄ḍā̃ḍā		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.20972	82.17618	Asia/Kathmandu	0
+deudhar		Deudhār		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.31927	82.2529	Asia/Kathmandu	0
+devidada		Devi̇̄ḍā̃ḍā		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.59762	84.93613	Asia/Kathmandu	0
+		Deep Engineering Consultacny		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.22269	83.67859	Asia/Kathmandu	0
+devgau		Devgāũ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.66016	80.55635	Asia/Kathmandu	0
+deharkadhi		Dehārkā̃dhi̇̄		NP	6			Karnali Pradesh	कर्णाली	29.36569	81.86889	Asia/Kathmandu	0
+deugau		Deugāū		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.69992	80.39893	Asia/Kathmandu	0
+dechen lapran gumba		Dechen Lāprāṅ Gumbā		NP	6			Karnali Pradesh	कर्णाली	29.39826	83.09593	Asia/Kathmandu	0
+		Deurukh		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.55842	81.70836	Asia/Kathmandu	0
+deukada		Deukā̃ḍā		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.18399	80.99877	Asia/Kathmandu	0
+deurali		Deurāli̇̄		NP	4			Gandaki Pradesh	गण्डकी	28.26275	84.39886	Asia/Kathmandu	0
+deumadu		Deumāḍu		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.23459	81.25796	Asia/Kathmandu	0
+deuli		Deuli̇̄		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.04682	81.30259	Asia/Kathmandu	0
+devdada		Devḍā̃ḍā		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.07978	81.39438	Asia/Kathmandu	0
+dewagiri chuli		Dewagiri̇̄ Chuli̇̄		NP	5			Lumbini Province	लुम्बिनी	27.79406	83.64895	Asia/Kathmandu	0
+ded gau		Ded Gāū̃		NP	5			Lumbini Province	लुम्बिनी	27.74244	83.40058	Asia/Kathmandu	0
+dewagau		Dewagāũ		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.50477	83.70195	Asia/Kathmandu	0
+		Deboche		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.83943	86.77014	Asia/Kathmandu	0
+deurali		Deurāli̇̄		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.62834	83.63544	Asia/Kathmandu	0
+deudada		Deuḍā̃ḍā		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48503	81.3747	Asia/Kathmandu	0
+denbada		Denbāḍā		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38681	81.35796	Asia/Kathmandu	0
+debregau		Ḍebregāũ		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34723	81.37178	Asia/Kathmandu	0
+		Dewel		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54317	81.18074	Asia/Kathmandu	0
+delidada		Deli̇̄ḍā̃ḍā		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.09497	83.67532	Asia/Kathmandu	0
+deurali		Deurāli̇̄		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.03178	83.84	Asia/Kathmandu	0
+deukhuri	देउखुरी	Deukhurī	देउखुरी	NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.83043	82.72858	Asia/Kathmandu	0
+		Developmental of grazing control and management plan, Mahendrajhyadi SDFO		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23126	85.50089	Asia/Kathmandu	0
+		Development of grazing control and management plan, Kalpabrikshya SDFO		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2546	85.70369	Asia/Kathmandu	0
+		Development of grazing control and management plan, Kapilakot SDFO		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.26462	85.7296	Asia/Kathmandu	0
+		Developmental of grazing control and management plan, Mahadevsthan SDFO		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25944	85.86675	Asia/Kathmandu	0
+		Development of CFOP, Dhara Bhanjhyang CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24354	85.90894	Asia/Kathmandu	0

@@ -1,0 +1,109 @@
+'ajlun		‘Ajlūn		JO	20					32.33326	35.75279	Asia/Amman	125557
+'akra		'Ākra		IQ	15					36.73359	43.88038	Asia/Baghdad	105370
+'amran		‘Amrān		YE	19					15.6594	43.94385	Asia/Aden	90792
+'alemaya		‘Alemaya		ET	51					9.39334	42.00967	Africa/Addis_Ababa	63700
+'ardamata		'Ārdamatā		SD	47					13.47546	22.48531	Africa/Khartoum	55637
+'ali abad-e katul		'Alī Ābād-e Katūl		IR	37					36.91011	54.86737	Asia/Tehran	52838
+'ayn al 'arab		‘Ayn al ‘Arab		SY	09					36.89095	38.35347	Asia/Damascus	50000
+'ain azel		’Aïn Azel		DZ	12					35.81846	5.51115	Africa/Algiers	37970
+'ain el turk		’Aïn el Turk		DZ	09					35.74381	-0.7693	Africa/Algiers	36326
+'ain deheb		’Aïn Deheb		DZ	13					34.84218	1.54697	Africa/Algiers	36146
+'afak		‘Afak		IQ	04					32.0643	45.24743	Asia/Baghdad	35536
+'ain merane		’Aïn Merane		DZ	41					36.16277	0.97037	Africa/Algiers	34413
+'ain el melh		’Aïn el Melh		DZ	27					34.84146	4.16383	Africa/Algiers	32880
+'ain el bell		’Aïn el Bell		DZ	22					34.34381	3.22475	Africa/Algiers	31916
+'ain benian		’Aïn Benian		DZ	01					36.80277	2.92185	Africa/Algiers	31102
+'ain abid		’Aïn Abid		DZ	04					36.23194	6.94333	Africa/Algiers	29486
+'ain el hammam		’Aïn el Hammam		DZ	14					36.56471	4.30619	Africa/Algiers	28029
+'anah		‘Anah		IQ	01					34.36857	41.98194	Asia/Baghdad	27000
+'amuda		‘Āmūdā		SY	01					37.10417	40.93	Asia/Damascus	26821
+'atarut		‘Aţārūt		PS	WE					31.86667	35.21667	Asia/Hebron	25595
+'alem t'ena		‘Alem T’ēna		ET	51					8.3	38.95	Africa/Addis_Ababa	23700
+'alem ketema		‘Alem Ketema		ET	46					10.08333	39.03333	Africa/Addis_Ababa	23500
+'ali shahr		‘Ālī Shahr		IR	22					28.93125	51.06571	Asia/Tehran	23178
+'aqrah		‘Aqrah		IQ	15					36.76038	43.89428	Asia/Baghdad	23000
+'ayn al kurum		‘Ayn al Kurūm		SY	10					35.35283	36.26429	Asia/Damascus	22000
+'ar'ara banegev		‘Ar‘ara BaNegev		IL	01					31.16046	35.02274	Asia/Jerusalem	21259
+'anat al qadimah		‘Anat al Qadīmah		IQ	01					34.46934	41.94223	Asia/Baghdad	19719
+'ali al gharbi		‘Alī al Gharbī		IQ	14					32.46186	46.68794	Asia/Baghdad	19711
+'anbarabad		‘Anbarābād		IR	29					28.4759	57.848	Asia/Tehran	18185
+'abasan al kabirah		‘Abasān al Kabīrah		PS	GZ					31.31913	34.34005	Asia/Gaza	18163
+'ain el berd		’Aïn el Berd		DZ	30					35.36395	-0.51279	Africa/Algiers	16548
+'abas abad		'Abās Ābād		IR	35					36.72769	51.10574	Asia/Tehran	13482
+'ain el hadjar		’Aïn el Hadjar		DZ	10					34.75846	0.14528	Africa/Algiers	12996
+'ain boucif		’Aïn Boucif		DZ	06					35.89123	3.1585	Africa/Algiers	11989
+'anata		‘Anātā		PS	WE					31.80924	35.25902	Asia/Hebron	11946
+'attil		‘Attīl		PS	WE					32.36935	35.07189	Asia/Hebron	10100
+'arrabah		‘Arrābah		PS	WE					32.40517	35.20189	Asia/Hebron	9703
+'aiea		‘Aiea		US	HI					21.38222	-157.93361	Pacific/Honolulu	9338
+'alaqahdari dishu		‘Alāqahdārī Dīshū		AF	10					30.43206	63.29802	Asia/Kabul	9196
+'ahuimanu		‘Āhuimanu		US	HI					21.44472	-157.83778	Pacific/Honolulu	8810
+'aynab		‘Aynab		SY	10					35.42843	36.24023	Asia/Damascus	8000
+'azzun		‘Azzūn		PS	WE					32.17496	35.05752	Asia/Hebron	7727
+'aqraba		‘Aqrabā		PS	WE					32.12495	35.34547	Asia/Hebron	7707
+'asirah ash shamaliyah		‘Aşīrah ash Shamālīyah		PS	WE					32.25124	35.26716	Asia/Hebron	7475
+'anabta		‘Anabtā		PS	WE					32.30792	35.11693	Asia/Hebron	7106
+'abasan al jadidah		‘Abasān al Jadīdah		PS	GZ					31.34158	34.34592	Asia/Gaza	5984
+'anbaran		‘Anbarān		IR	32					38.4875	48.43194	Asia/Tehran	5757
+'abdolabad		‘Abdolābād		IR	42					35.06807	58.79614	Asia/Tehran	5618
+'awarta		‘Awartā		PS	WE					32.16108	35.28388	Asia/Hebron	5563
+'aiea heights		‘Aiea Heights		US	HI					21.39083	-157.92053	Pacific/Honolulu	5487
+'ataabad		‘Aţāābād		IR	37					36.98069	54.62096	Asia/Tehran	5333
+'as 'ela		‘As ‘Êla		DJ	06					11.00361	42.1025	Africa/Djibouti	5173
+'abbasabad-e sardar		‘Abbāsābād-e Sardār		IR	29					28.68295	59.07866	Asia/Tehran	5125
+'ajjah		‘Ajjah		PS	WE					32.36074	35.1959	Asia/Hebron	4995
+'asgaran		‘Asgarān		IR	28					32.86513	50.85293	Asia/Tehran	4858
+'aqraba		‘Aqrabā		SY	06					33.10925	36.00722	Asia/Damascus	4413
+		'A'ala		US	HI					21.31544	-157.86283	Pacific/Honolulu	4302
+'alamardasht		‘Alāmardasht		IR	07					27.62469	52.99789	Asia/Tehran	4068
+'ali 'adde		‘Ali ‘Addé		DJ	01					11.13333	42.88583	Africa/Djibouti	3700
+'anin		‘Anīn		PS	WE					32.50259	35.16668	Asia/Hebron	3647
+'aliabad		‘Alīābād		IR	42					36.367	59.66782	Asia/Tehran	3404
+'aliabad guneh		‘Alīābād Gūneh		IR	44					35.757	50.8788	Asia/Tehran	3256
+'abdol khan-e pa'in		‘Abdol Khān-e Pā'īn		IR	15					31.87431	48.34156	Asia/Tehran	3061
+'abbasabad-e faramushan		‘Abbāsābād-e Farāmūshān		IR	42					35.05644	59.47025	Asia/Tehran	2965
+'ayn yabrud		‘Ayn Yabrūd		PS	WE					31.94918	35.25122	Asia/Hebron	2959
+'abr bayt sayf		‘Abr Bayt Sayf		SY	10					35.37826	36.31691	Asia/Damascus	2819
+'abbasa		‘Abbāsā		IR	35					36.54596	51.99222	Asia/Tehran	2685
+'azmut		‘Azmūţ		PS	WE					32.22297	35.30989	Asia/Hebron	2622
+'aliabad		‘Alīābād		IR	04					27.19954	60.72232	Asia/Tehran	2616
+'ameri		‘Āmerī		IR	22					28.5084	51.1002	Asia/Tehran	2581
+'asirah al qibliyah		‘Aşīrah al Qiblīyah		PS	WE					32.17842	35.21569	Asia/Hebron	2341
+'aynabus		‘Aynabūs		PS	WE					32.14706	35.24513	Asia/Hebron	2315
+'alewa heights		‘Ālewa Heights		US	HI					21.34051	-157.84817	Pacific/Honolulu	2305
+'atarah		‘Aţārah		PS	WE					32.00058	35.20466	Asia/Hebron	2240
+'alaviyeh		‘Alavīyeh		IR	07					28.58053	53.76692	Asia/Tehran	2208
+'abud		‘Ābūd		PS	WE					32.01637	35.06833	Asia/Hebron	2056
+'arranah		‘Arrānah		PS	WE					32.4972	35.32271	Asia/Hebron	1972
+'adi		‘Adi		IL	03					32.78486	35.17282	Asia/Jerusalem	1910
+'abbasabad-e 'arab		‘Abbāsābād-e ‘Arab		IR	42					36.67282	57.48572	Asia/Tehran	1876
+'anzah		‘Anzah		PS	WE					32.35916	35.22011	Asia/Hebron	1851
+'ali beyglu		‘Alī Beyglū		IR	33					38.176	45.5143	Asia/Tehran	1828
+'abbasabad		‘Abbāsābād		IR	10					33.1152	47.35916	Asia/Tehran	1695
+'aramsha		‘Aramsha		IL	03					33.08693	35.22739	Asia/Jerusalem	1682
+'azriqam		‘Azriqam		IL	01					31.751	34.695	Asia/Jerusalem	1671
+'azab		‘Az̄āb		IR	01					38.463	44.9613	Asia/Tehran	1575
+'ayn 'arik		‘Ayn ‘Arīk		PS	WE					31.90613	35.14254	Asia/Hebron	1546
+'arab ar rashaydah		‘Arab ar Rashāydah		PS	WE					31.57112	35.23227	Asia/Hebron	1435
+'almon		‘Almon		PS	WE					31.83193	35.29687	Asia/Jerusalem	1378
+'aliabad		‘Alīābād		IR	28					34.0991	51.3853	Asia/Tehran	1375
+'abdollahabad		‘Abdollāhābād		IR	35					36.502	52.12746	Asia/Tehran	1365
+'atsmon segev		‘Atsmon Segev		IL	03					32.86594	35.25227	Asia/Jerusalem	1259
+'ali 'arab		‘Alī ‘Arab		IR	28					32.85875	50.65583	Asia/Tehran	1248
+'arugot		‘Arugot		IL	01					31.73503	34.77016	Asia/Jerusalem	1243
+'ajjul		‘Ajjūl		PS	WE					32.02232	35.17969	Asia/Hebron	1220
+'aliabad-e kenar shahr		‘Alīābād-e Kenār Shahr		IR	37					36.89826	54.52133	Asia/Tehran	1163
+'ammurin		‘Ammūrīn		SY	10					35.32174	36.38164	Asia/Damascus	1145
+'ayn al bayda		‘Ayn al Bayḑā		PS	WE					32.38051	35.50838	Asia/Hebron	1145
+'aliabad-e qeshlaq		‘Alīābād-e Qeshlāq		IR	33					37.23208	46.06946	Asia/Tehran	1118
+'abd ol mow'men		‘Abd ol Mow’men		IR	09					35.4318	48.34939	Asia/Tehran	1008
+'ayn tamr		‘Ayn Tamr		IQ	12					32.56687	43.48815	Asia/Baghdad	0
+'aynkawah		‘Aynkāwah		IQ	11					36.2306	43.99442	Asia/Baghdad	0
+'alaqahdari shah joy		‘Alāqahdārī Shāh Jōy		AF	28					32.52154	67.41315	Asia/Kabul	0
+'alaqahdari gelan		‘Alāqahdārī Gēlān		AF	08					32.72692	67.63696	Asia/Kabul	0
+'alaqahdari atghar		‘Alāqahdārī Aṯghar		AF	28					31.73506	67.3574	Asia/Kabul	0
+'alaqahdari-ye almar		‘Alāqahdārī-ye Almār		AF	07					35.84616	64.53074	Asia/Kabul	0
+'ali sher 'alaqahdari		‘Alī Shēr ‘Alāqahdārī		AF	37					33.4362	70.06711	Asia/Kabul	0
+'ali khel		‘Alī Khēl		AF	36					33.94253	69.71908	Asia/Kabul	0
+'alaqahdari yosuf khel		‘Alāqahdārī Yōsuf Khēl		AF	29					33.05195	68.65	Asia/Kabul	0
+'alaqahdari sarobi		‘Alāqahdārī Saṟōbī		AF	29					32.79331	69.0866	Asia/Kabul	0

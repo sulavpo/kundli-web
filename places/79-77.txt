@@ -1,0 +1,6 @@
+		Ywar Ma West		MM	17					16.89672	96.09173	Asia/Yangon	30704
+		Ywar Ma East		MM	17					16.8993	96.10319	Asia/Yangon	16376
+		Ywar Ma Middle		MM	17					16.8951	96.09702	Asia/Yangon	10904
+		Ywar Thit Ka Lay		MM	17					16.59728	96.40877	Asia/Yangon	2599
+		Ywar Thit Gyi		MM	17					16.62182	96.4206	Asia/Yangon	1619
+		Ywar Tan Shey		MM	17					16.64297	96.08063	Asia/Yangon	1547

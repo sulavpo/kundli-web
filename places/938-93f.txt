@@ -1,0 +1,4 @@
+simikot	सिमीकोट	Simikoṭ	सिमीकोट	NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.97142	81.81968	Asia/Kathmandu	568
+	सिराहा	Siraha	सिराहा	NP	2	Siraha	सिराहा	Madhesh	मधेश	26.65422	86.20795	Asia/Kathmandu	0
+	सिन्धुपाल्चोक	Sindhupalchowk	सिन्धुपाल्चोक	NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.7763	85.7127	Asia/Kathmandu	0
+	सिन्धुली	Sindhuli	सिन्धुली	NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.21166	85.90837	Asia/Kathmandu	0

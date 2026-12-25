@@ -1,0 +1,866 @@
+		Hiroshima		JP	11					34.4	132.45	Asia/Tokyo	1200754
+		Himeji		JP	13					34.81667	134.7	Asia/Tokyo	530495
+		Higashiosaka		JP	32					34.66667	135.58333	Asia/Tokyo	493940
+		Hirakata		JP	32					34.81352	135.64914	Asia/Tokyo	406331
+		Hisar		IN	10					29.15394	75.72294	Asia/Kolkata	307024
+		Hiratsuka		JP	19					35.32785	139.33735	Asia/Tokyo	258422
+		Hialeah		US	FL					25.8576	-80.27811	America/New_York	237069
+		Higashihiroshima		JP	11					34.40861	132.73682	Asia/Tokyo	196608
+		Hino		JP	40					35.67306	139.40028	Asia/Tokyo	190435
+		Hitachi		JP	14					36.6	140.65	Asia/Tokyo	174508
+		Hirosaki		JP	03					40.59306	140.4725	Asia/Tokyo	168739
+		Hitachi-Naka		JP	14					36.39659	140.53479	Asia/Tokyo	156581
+		Higashimurayama		JP	40					35.75459	139.46852	Asia/Tokyo	151815
+		Hindupur		IN	02					13.82807	77.49143	Asia/Kolkata	151677
+		Hinthada		MM	03					17.64944	95.45705	Asia/Yangon	134947
+		High Wycombe		GB	ENG					51.62907	-0.74934	Europe/London	133204
+		Himamaylan		PH	06					10.09889	122.87056	Asia/Manila	117286
+		Higashikurume		JP	40					35.75202	139.51169	Asia/Tokyo	117020
+		Hikone		JP	35					35.25	136.25	Asia/Tokyo	113647
+		High Point		US	NC					35.95569	-80.00532	America/New_York	110268
+		Hirnytskyi		UA	05					48.0211	37.96914	Europe/Kyiv	107216
+		Hindaun		IN	24					26.73411	77.03519	Asia/Kolkata	105452
+		Hidalgo del Parral		MX	06					26.92987	-105.66618	America/Chihuahua	104836
+		Hildesheim		DE	06					52.15077	9.95112	Europe/Berlin	103052
+		Hillsboro		US	OR					45.52289	-122.98983	America/Los_Angeles	102347
+hinganghat		Hinganghāt		IN	16					20.54875	78.83978	Asia/Kolkata	101805
+		Highlands Ranch		US	CO					39.55388	-104.96943	America/Denver	96713
+		High Peak		GB	ENG					53.36797	-1.84536	Europe/London	92666
+		Higashi-Matsuyama		JP	34					36.03333	139.41667	Asia/Tokyo	91791
+		Hingoli		IN	16					19.71464	77.14238	Asia/Kolkata	85103
+		Higashiyamato		JP	40					35.76298	139.44575	Asia/Tokyo	83901
+		Hilversum		NL	07					52.22333	5.17639	Europe/Amsterdam	83640
+		Himatnagar		IN	09					23.59893	72.96602	Asia/Kolkata	81137
+hihya		Hihyā		EG	14					30.6713	31.58801	Africa/Cairo	74823
+		Hita		JP	30					33.3213	130.94098	Asia/Tokyo	64874
+		Hilden		DE	07					51.16818	6.93093	Europe/Berlin	56565
+hiriyur		Hiriyūr		IN	19					13.94455	76.61723	Asia/Kolkata	56416
+		Hidaka		JP	34					35.91664	139.36233	Asia/Tokyo	55294
+		Highland		US	CA					34.12834	-117.20865	America/Los_Angeles	54854
+		Himimachi		JP	42					36.85609	136.9885	Asia/Tokyo	54510
+		Hietzing		AT	09					48.18623	16.2965	Europe/Vienna	54265
+		Hilsa		IN	34					25.31642	85.28234	Asia/Kolkata	51052
+		Hikari		JP	45					33.955	131.95	Asia/Tokyo	51040
+		Hinckley		GB	ENG					52.5389	-1.37613	Europe/London	50712
+		Hitachi-ota		JP	14					36.5513	140.52821	Asia/Tokyo	48602
+		Higashine		JP	44					38.43889	140.40056	Asia/Tokyo	47682
+		Himora		ER	04					14.30427	36.60601	Africa/Asmara	46100
+		Hinatuan		PH	13					8.37222	126.33417	Asia/Manila	44475
+		Himi		JP	42					36.84666	136.98355	Asia/Tokyo	43995
+		Hilo		US	HI					19.72991	-155.09073	Pacific/Honolulu	43263
+		Hisai-motomachi		JP	23					34.66667	136.46667	Asia/Tokyo	41642
+		Hicksville		US	NY					40.76843	-73.52513	America/New_York	41547
+hire		Hiré		CI	95					6.18878	-5.29463	Africa/Abidjan	41430
+		Higuerote		VE	15					10.48287	-66.10096	America/Caracas	41364
+		Hilton Head Island		US	SC					32.19382	-80.73816	America/New_York	40512
+		Hickory		US	NC					35.73319	-81.3412	America/New_York	40374
+		Hirai		JP	40					35.70768	139.8425	Asia/Tokyo	40373
+		Hinigaran		PH	06					10.2706	122.8507	Asia/Manila	39636
+		Hitachiomiya		JP	14					36.56447	140.40269	Asia/Tokyo	39267
+		Higashimatsushima		JP	24					38.40886	141.17901	Asia/Tokyo	39098
+		Hillsborough		US	NJ					40.506	-74.674	America/New_York	38303
+		Hitoyoshi		JP	21					32.21667	130.75	Asia/Tokyo	38006
+		Hilton Head		US	SC					32.21632	-80.75261	America/New_York	37099
+hinis		Hınıs		TR	25					39.35766	41.69253	Europe/Istanbul	35472
+hillerod		Hillerød		DK	17					55.92791	12.30081	Europe/Copenhagen	35357
+		Hitchin		GB	ENG					51.94924	-0.28496	Europe/London	35220
+		Hirara		JP	47					24.80379	125.30222	Asia/Tokyo	34354
+		Hikiso		JP	28					34.54416	135.7382	Asia/Tokyo	33810
+		Hilliard		US	OH					40.0334	-83.15825	America/New_York	33649
+		Higashinozoe		JP	13					34.7175	134.88162	Asia/Tokyo	33604
+		Hinesville		US	GA					31.84688	-81.59595	America/New_York	33398
+		Hisua		IN	34					24.8336	85.41729	Asia/Kolkata	32585
+		Hizume		JP	16					39.55	141.16667	Asia/Tokyo	32147
+hit		Hīt		IQ	01					33.63664	42.82768	Asia/Baghdad	31901
+hispanoamerica		Hispanoamérica		ES	29					40.45537	-3.67711	Europe/Madrid	31470
+		Hirado		JP	27					33.36853	129.55247	Asia/Tokyo	31192
+		Hirakawa		JP	03					40.58728	140.57107	Asia/Tokyo	30938
+hirakud		Hīrākud		IN	21					21.52502	83.87275	Asia/Kolkata	30207
+		Highland Park		US	IL					42.18169	-87.80034	America/Chicago	29743
+		Hiji		JP	30					33.37081	131.53025	Asia/Tokyo	28524
+		Higashikagawa		JP	17					34.21024	134.33653	Asia/Tokyo	28305
+hiratacho		Hiratachō		JP	36					35.43333	132.81667	Asia/Tokyo	28154
+hidirbey		Hıdırbey		TR	31					36.20802	36.12787	Europe/Istanbul	27057
+		Hiragi		JP	17					34.2706	134.13074	Asia/Tokyo	26878
+		Highbury		GB	ENG					51.55	-0.1	Europe/London	26664
+		Hikarigaoka		JP	40					35.75739	139.62727	Asia/Tokyo	26127
+		Hindley		GB	ENG					53.53333	-2.58333	Europe/London	25001
+		Hillside		US	NY					40.70788	-73.7868	America/New_York	24808
+		Hinjilicut		IN	21					19.48166	84.74489	Asia/Kolkata	24671
+		Hitokawame		JP	03					40.63593	141.4448	Asia/Tokyo	24273
+hirna		Hīrna		ET	51					9.21667	41.1	Africa/Addis_Ababa	24200
+		Hisor		TJ	RR					38.52504	68.55124	Asia/Dushanbe	23978
+		Hialeah Gardens		US	FL					25.8651	-80.3245	America/New_York	23926
+		High Park-Swansea		CA	08					43.64506	-79.46787	America/Toronto	23925
+		Hinakallu		IN	19					12.33042	76.60213	Asia/Kolkata	23162
+		Highland		US	IN					41.55365	-87.45198	America/Chicago	22936
+		Hida		JP	09					36.24483	137.17323	Asia/Tokyo	22538
+		Hingorja		PK	05					27.21088	68.41598	Asia/Karachi	22263
+		High Park North		CA	08					43.65626	-79.47454	America/Toronto	22162
+		Hillside		US	NJ					40.70121	-74.23015	America/New_York	22155
+hidrolandia		Hidrolândia		BR	29					-16.96222	-49.22806	America/Sao_Paulo	22124
+higashigo		Higashigō		JP	33					33.19081	130.13804	Asia/Tokyo	22051
+		Hino		JP	35					35.0	136.25	Asia/Tokyo	21149
+		Hiddenhausen		DE	07					52.16667	8.61667	Europe/Berlin	20771
+hidrolandia		Hidrolândia		BR	06					-4.408	-40.40414	America/Fortaleza	20053
+		Hirokawa		JP	07					33.24293	130.55212	Asia/Tokyo	19969
+hirekerur		Hirekerūr		IN	19					14.45506	75.3952	Asia/Kolkata	19191
+		Hinche		HT	07					19.1409	-72.01194	America/Port-au-Prince	18590
+		Hillegom		NL	11					52.29083	4.58333	Europe/Amsterdam	18419
+		Highton		AU	07					-38.17058	144.3114	Australia/Melbourne	18388
+		Highland		US	UT					40.42548	-111.79447	America/Denver	17989
+		Hinsdale		US	IL					41.80086	-87.93701	America/Chicago	17628
+		Hillside		AU	07					-37.69047	144.74172	Australia/Melbourne	17331
+		Hilvan		TR	63					37.58687	38.95505	Europe/Istanbul	16990
+		Hillcrest Village		CA	08					43.80486	-79.35442	America/Toronto	16934
+hincesti		Hînceşti		MD	77					46.83089	28.58999	Europe/Chisinau	16900
+		High Blantyre		GB	SCT					55.78438	-4.10007	Europe/London	16739
+		Hille		DE	07					52.33333	8.75	Europe/Berlin	16567
+		Hitoto		JP	15					36.98583	136.9033	Asia/Tokyo	16540
+		Hidalgo		MX	19					25.9724	-100.45221	America/Monterrey	16524
+		Hillcrest Heights		US	MD					38.83289	-76.95942	America/New_York	16469
+		Hilchenbach		DE	07					50.99687	8.11062	Europe/Berlin	16467
+		Hibbing		US	MN					47.42715	-92.93769	America/Chicago	16204
+		Highland Village		US	TX					33.09179	-97.04668	America/Chicago	16149
+		Hindoria		IN	35					23.90345	79.56861	Asia/Kolkata	16001
+		Highland Springs		US	VA					37.54598	-77.32776	America/New_York	15711
+		Higashigotanda		JP	40					35.62506	139.72841	Asia/Tokyo	15550
+		Hizan		TR	13					38.22498	42.4183	Europe/Istanbul	15302
+		Highview		US	KY					38.14285	-85.62413	America/Kentucky/Louisville	15167
+hiep gjuc		Hiệp Đức		VN	48					15.58224	108.11422	Asia/Ho_Chi_Minh	14931
+		Hima		UG	W					0.34889	30.16222	Africa/Kampala	14700
+		Highland Park		US	NJ					40.49594	-74.42432	America/New_York	14347
+		Hing Wah Estate (I & II)		HK	HEA					22.26309	114.23506	Asia/Hong_Kong	14339
+higashimoricho		Higashimorichō		JP	12					42.10961	140.59923	Asia/Tokyo	14338
+		High River		CA	01					50.58341	-113.86867	America/Edmonton	14324
+		Hirobaba		JP	10					36.42308	138.96974	Asia/Tokyo	14216
+		Hickory Hills		US	IL					41.72559	-87.82506	America/Chicago	14122
+hidaj		Hīdaj		IR	36					36.2563	49.13261	Asia/Tehran	13840
+		Hindalgi		IN	19					15.87495	74.47205	Asia/Kolkata	13741
+		Hidalgo		US	TX					26.10035	-98.26307	America/Chicago	13709
+		Hikawadai		JP	40					35.75512	139.66758	Asia/Tokyo	13410
+		Higashiagatsuma		JP	10					36.57273	138.82639	Asia/Tokyo	13349
+		Hillsborough		NZ	E7					-36.9182	174.75019	Pacific/Auckland	13260
+		Hilpoltstein		DE	02					49.19047	11.1906	Europe/Berlin	13069
+		Highland West		CA	08					43.43152	-80.54429	America/Toronto	13066
+		Highland Creek		CA	08					43.79068	-79.17555	America/Toronto	12494
+		Hillingdon		GB	ENG					51.53291	-0.45293	Europe/London	12403
+hipolito yrigoyen		Hipólito Yrigoyen		AR	17					-23.24628	-64.2763	America/Argentina/Salta	12134
+		Highett		AU	07					-37.95	145.05	Australia/Melbourne	12016
+		High Wycombe		AU	08					-31.94444	116.0034	Australia/Perth	11990
+		Hirao		JP	45					33.93833	132.07167	Asia/Tokyo	11914
+		Hildburghausen		DE	15					50.42553	10.73184	Europe/Berlin	11632
+		Hidden Valley		CA	01					51.14856	-114.1143	America/Edmonton	11540
+		Hirschaid		DE	02					49.81789	10.98918	Europe/Berlin	11508
+		Hillcrest		NZ	E7					-36.7882	174.73019	Pacific/Auckland	11490
+		Hinjawadi		IN	16					18.59342	73.72985	Asia/Kolkata	11459
+		Hillsborough		US	CA					37.5741	-122.37942	America/Los_Angeles	11451
+		Highams Park		GB	ENG					51.60768	-0.00579	Europe/London	11355
+		Hirao		JP	26					36.74655	138.41858	Asia/Tokyo	11352
+		Hinchinbrook		AU	02					-33.91878	150.86314	Australia/Sydney	11220
+		Hillarys		AU	08					-31.80698	115.74045	Australia/Perth	11200
+		Hinwil		CH	ZH					47.29426	8.84393	Europe/Zurich	11135
+		Hirson		FR	32					49.92262	4.08259	Europe/Paris	11133
+		Highgate		GB	ENG					51.56565	-0.15904	Europe/London	10955
+		Highland Park		US	MI					42.40559	-83.09687	America/Detroit	10949
+		Highland City		US	FL					27.9653	-81.87786	America/New_York	10834
+		Hiranai		JP	03					40.92028	140.95556	Asia/Tokyo	10800
+		Hillsdale		US	NJ					41.0026	-74.04042	America/New_York	10559
+		Hirnyk		UA	05					48.05728	37.3716	Europe/Kyiv	10357
+		Hillcrest		US	DC					38.86206	-76.95803	America/New_York	10205
+		Hilter		DE	06					52.13573	8.14715	Europe/Berlin	10173
+		Higashikagura		JP	12					43.69663	142.45143	Asia/Tokyo	10127
+		Hijuelas		CL	01					-32.79828	-71.14635	America/Santiago	10005
+		Hithadhoo		MV	01					-0.6	73.08333	Indian/Maldives	9927
+		Historic Downtown		CA	02					49.05141	-122.29335	America/Vancouver	9910
+		Hinton		CA	01					53.40009	-117.58567	America/Edmonton	9889
+		Highland		US	IL					38.73949	-89.6712	America/Chicago	9848
+		Hindarkh		AZ	02					40.06753	47.20582	Asia/Baku	9800
+		Higuera de Zaragoza		MX	25					25.96861	-109.30219	America/Mazatlan	9555
+		Hillcrest Park		SG	00					1.33472	103.80917	Asia/Singapore	9470
+hiranagar		Hirānagar		IN	12					32.45493	75.27187	Asia/Kolkata	9446
+hirschberg an der bergstrasse		Hirschberg an der Bergstraße		DE	01					49.5071	8.65693	Europe/Berlin	9294
+		Hirske		UA	14					48.74046	38.49596	Europe/Kyiv	9274
+		Highland Park		US	TX					32.83346	-96.79195	America/Chicago	9189
+		Hibarigaoka		JP	40					35.74524	139.53611	Asia/Tokyo	8956
+hiv		Hīv		IR	44					36.0315	50.64704	Asia/Tehran	8697
+		Hinnerup		DK	18					56.7347	9.05874	Europe/Copenhagen	8628
+		Hikiji		JP	30					33.22912	131.17965	Asia/Tokyo	8541
+		Highland Heights		US	OH					41.552	-81.47845	America/New_York	8396
+		Hillsboro		US	TX					32.01099	-97.13001	America/Chicago	8321
+		Higashikawa		JP	12					43.69898	142.51031	Asia/Tokyo	8314
+		Hilzingen		DE	01					47.76667	8.78333	Europe/Berlin	8258
+		Hinnerup		DK	18					56.26608	10.06299	Europe/Copenhagen	8164
+		Hillsdale		US	MI					41.92005	-84.63051	America/Detroit	8163
+		Hillside		US	IL					41.87781	-87.90284	America/Chicago	8155
+		Hirdepur		IN	35					23.82716	79.42353	Asia/Kolkata	8100
+		Hillview		US	KY					38.06979	-85.68551	America/New_York	8080
+		Highfields		AU	04					-27.46343	151.95386	Australia/Brisbane	7922
+		Hisarya		BG	51					42.5	24.7	Europe/Sofia	7903
+		Highworth		GB	ENG					51.63051	-1.711	Europe/London	7886
+		Hillside-Quadra		CA	02					48.44473	-123.35598	America/Vancouver	7860
+		Hilvarenbeek		NL	06					51.48583	5.1375	Europe/Amsterdam	7855
+		Hintonburg		CA	08					45.40379	-75.7283	America/Toronto	7844
+		Hinna		NG	55					10.30426	11.49905	Africa/Lagos	7826
+		Hitchcock		US	TX					29.34829	-95.01604	America/Chicago	7621
+		Histon		GB	ENG					52.25166	0.10643	Europe/London	7592
+		Hillcrest		US	NY					41.12787	-74.04097	America/New_York	7558
+		Hinojosa del Duque		ES	51					38.50057	-5.14651	Europe/Madrid	7555
+		Highlands		US	TX					29.81884	-95.05604	America/Chicago	7522
+		Hilongos		PH	08					10.37444	124.74972	Asia/Manila	7329
+		Hillsborough		US	NE					41.30037	-96.12876	America/Chicago	7290
+		Hinte		DE	06					53.40652	7.19929	Europe/Berlin	7264
+		Hirwaun		GB	WLS					51.73917	-3.51028	Europe/London	7247
+		Higashiando		JP	28					34.60945	135.7571	Asia/Tokyo	7225
+		Hiawatha		US	IA					42.03583	-91.68212	America/Chicago	7199
+		Highland Heights		US	KY					39.03312	-84.45189	America/New_York	7183
+		Hiroo		JP	12					42.28234	143.29765	Asia/Tokyo	7182
+		High Barnet		GB	ENG					51.65621	-0.20768	Europe/London	7062
+		Hickam Field		US	HI					21.33967	-157.96018	Pacific/Honolulu	6920
+		Higashiemi		JP	04					35.06438	140.06167	Asia/Tokyo	6841
+		Higashinaka		JP	43					34.01942	135.18453	Asia/Tokyo	6781
+		Hillsdale		CA	11					50.42004	-104.60888	America/Regina	6745
+		Hiramandalam		IN	02					18.67085	83.95054	Asia/Kolkata	6603
+		Hillsboro		US	OH					39.20229	-83.61159	America/New_York	6557
+		Highland Park		AU	04					-28.01392	153.33312	Australia/Brisbane	6436
+		Highbury		AU	05					-34.85287	138.6975	Australia/Adelaide	6432
+		Hillsborough		US	NC					36.07542	-79.09973	America/New_York	6415
+hirapur		Hirāpur		IN	35					21.84192	80.23997	Asia/Kolkata	6315
+		Hirschau		DE	02					49.54396	11.94617	Europe/Berlin	6258
+		Hiwasaura		JP	39					33.73255	134.53743	Asia/Tokyo	6222
+		Higham Ferrers		GB	ENG					52.30596	-0.59342	Europe/London	6222
+		Hillvue		AU	02					-31.12756	150.90711	Australia/Sydney	6191
+		Hindhead		GB	ENG					51.11381	-0.73351	Europe/London	6187
+		Highgate Hill		AU	04					-27.48912	153.01878	Australia/Brisbane	6083
+		Hing Tung Estate		HK	HEA					22.28151	114.21943	Asia/Hong_Kong	6076
+hirapur hamesha		Hīrāpur Hamesha		IN	16					21.55546	79.78581	Asia/Kolkata	6069
+		Hillandale		US	MD					39.0265	-76.97414	America/New_York	6043
+		Hing Man Estate		HK	HEA					22.26682	114.2327	Asia/Hong_Kong	5990
+		Hilton		US	NY					43.28812	-77.79334	America/New_York	5921
+hizma		Ḩizmā		PS	WE					31.83337	35.26315	Asia/Hebron	5916
+		High Springs		US	FL					29.82691	-82.59678	America/New_York	5831
+		Hillsboro		US	IL					39.16128	-89.4954	America/Chicago	5726
+		Hingham		US	MA					42.24177	-70.88977	America/New_York	5650
+		Highland		US	NY					41.72093	-73.96014	America/New_York	5647
+		Higashi-nihombashi		JP	40					35.69322	139.78628	Asia/Tokyo	5628
+		Hillcrest		AU	04					-27.66857	153.02614	Australia/Brisbane	5603
+		Hidden Valley Lake		US	CA					38.80796	-122.55832	America/Los_Angeles	5579
+		Hightstown		US	NJ					40.26955	-74.52321	America/New_York	5517
+		High Rock Estates		KY	00					19.29875	-81.14654	America/Cayman	5500
+		High Rock		KY	00					19.29467	-81.13195	America/Cayman	5500
+		Highway 11		CA	02					49.03576	-122.28365	America/Vancouver	5500
+		Hillhurst		CA	01					51.05434	-114.09431	America/Edmonton	5475
+		Hillsdale		AU	02					-33.95151	151.22784	Australia/Sydney	5412
+		Higashidate		JP	08					36.86667	140.43333	Asia/Tokyo	5392
+		Hidden Valley		US	IN					39.16228	-84.84301	America/New_York	5387
+		Highwood		US	IL					42.19975	-87.80923	America/Chicago	5352
+		Hiekkaharju		FI	01					60.30357	25.04411	Europe/Helsinki	5333
+		Himberg		AT	03					48.08333	16.43333	Europe/Vienna	5331
+		Hildegarde		CA	04					46.12296	-64.85392	America/Moncton	5327
+		Hirtshals		DK	19					57.58812	9.95922	Europe/Copenhagen	5265
+		Hibaiyo		PH	07					10.2726	123.321	Asia/Manila	5209
+		Hilmar-Irwin		US	CA					37.40454	-120.85042	America/Los_Angeles	5197
+		HIgashifushimi		JP	40					35.72525	139.56031	Asia/Tokyo	5187
+		Hitzacker		DE	06					53.15254	11.04418	Europe/Berlin	5173
+		Hirmi		IN	37					21.53864	81.94025	Asia/Kolkata	5139
+		Hippolytushoef		NL	07					52.9075	4.9625	Europe/Amsterdam	5135
+		Hingene		BE	VLG					51.10345	4.26904	Europe/Brussels	5047
+hilgen - duenweg		Hilgen - Dünweg		DE	07					51.10246	7.15167	Europe/Berlin	5040
+		Highland		US	MA					42.28538	-71.15672	America/New_York	5016
+		Hiseti		BA	02					44.76111	17.17944	Europe/Sarajevo	5000
+		Hilders		DE	05					50.5719	10.00297	Europe/Berlin	4973
+		Highland Lake		US	NJ					41.17676	-74.45655	America/New_York	4933
+		Highways		IN	25					9.64748	77.36003	Asia/Kolkata	4882
+		Highlands		US	NJ					40.40372	-73.99153	America/New_York	4867
+		Himmelpforten		DE	06					53.61413	9.30516	Europe/Berlin	4820
+		Hidaka		JP	20					33.53489	133.37336	Asia/Tokyo	4812
+		Hidalgo		MX	28					26.05	-98.2	America/Matamoros	4810
+		Hikawa		JP	40					35.8	139.1	Asia/Tokyo	4750
+hidirli		Hıdırlı		TR	81					36.93188	35.31772	Europe/Istanbul	4718
+		Hietalahti		FI	15					63.0848	21.61716	Europe/Helsinki	4700
+		Higginsville		US	MO					39.07251	-93.71716	America/Chicago	4662
+		Highbridge		GB	ENG					51.21667	-2.98333	Europe/London	4606
+himare		Himarë		AL	51					40.10167	19.74472	Europe/Tirane	4596
+higueron		Higuerón		MX	17					18.5775	-99.18056	America/Mexico_City	4568
+		Hillbank		AU	05					-34.73588	138.68723	Australia/Adelaide	4565
+		Hidalgo		MX	28					24.24815	-99.43776	America/Monterrey	4558
+		Hittarp		SE	27					56.1	12.63333	Europe/Stockholm	4545
+		Highland		US	IN					38.048	-87.562	America/Chicago	4489
+		Hinesburg		US	VT					44.32922	-73.11068	America/New_York	4441
+		Hiromi		JP	20					32.83333	132.71667	Asia/Tokyo	4434
+		High Ridge		US	MO					38.45894	-90.53651	America/Chicago	4305
+		Hilario Ascasubi		AR	01					-39.37565	-62.64737	America/Argentina/Buenos_Aires	4204
+		Hidalgo		MX	07					25.49028	-103.14015	America/Monterrey	4143
+		Hickory Creek		US	TX					33.12234	-97.04306	America/Chicago	4139
+		Hindang		PH	08					10.43417	124.72917	Asia/Manila	4106
+		Highland Park		CA	01					51.08333	-114.06667	America/Edmonton	4105
+		Hilversumse Meent		NL	07					52.27115	5.13729	Europe/Amsterdam	4065
+		Highland Park		NZ	E7					-36.8982	174.90019	Pacific/Auckland	4050
+		Highlands-Baywood Park		US	CA					37.52272	-122.34506	America/Los_Angeles	4027
+		Hirschfelde		DE	13					50.94437	14.8851	Europe/Berlin	3994
+		Highgrove		US	CA					34.01585	-117.33338	America/Los_Angeles	3988
+hidalgotitlan		Hidalgotitlán		MX	30					17.77051	-94.64703	America/Mexico_City	3980
+		Highland Mills		US	NY					41.34704	-74.12626	America/New_York	3957
+		Hillion		FR	53					48.51405	-2.66825	Europe/Paris	3943
+		Highland Lakes		US	AL					33.39838	-86.6513	America/Chicago	3926
+		Hinojos		ES	51					37.29173	-6.37872	Europe/Madrid	3909
+		Hillsborough		GB	NIR					54.46345	-6.07664	Europe/London	3872
+		Himaao		PH	05					13.5448	123.3005	Asia/Manila	3865
+		Hilton		AU	08					-32.06208	115.78049	Australia/Perth	3861
+		Hilterfingen		CH	BE					46.73521	7.66185	Europe/Zurich	3841
+		Highland Falls		US	NY					41.36926	-73.96625	America/New_York	3841
+		Hittarp		SE	27					56.28333	14.11667	Europe/Stockholm	3837
+		Hipadpad		PH	08					12.2855	125.2361	Asia/Manila	3797
+		Hiram		US	GA					33.87566	-84.76216	America/New_York	3792
+		Hinda		CG	04					-4.61333	12.04361	Africa/Brazzaville	3788
+		High Rock		BS	41					26.62651	-78.28209	America/Nassau	3744
+		Highland Beach		US	FL					26.39952	-80.0656	America/New_York	3729
+		Hirschhorn		DE	05					49.44566	8.89594	Europe/Berlin	3691
+		High Point		US	FL					28.54687	-82.52468	America/New_York	3686
+hiliseu-horia		Hilişeu-Horia		RO	07					48.03333	26.25	Europe/Bucharest	3684
+		Hinchley Wood		GB	ENG					51.37461	-0.33838	Europe/London	3674
+		Hinokage		JP	25					32.65	131.4	Asia/Tokyo	3656
+		Hinvi		BJ	09					6.76667	2.16667	Africa/Porto-Novo	3604
+		High Bridge		US	NJ					40.66705	-74.89572	America/New_York	3556
+		Hidrolina		BR	29					-14.72444	-49.465	America/Sao_Paulo	3545
+		Hinton		GB	ENG					51.48972	-2.38472	Europe/London	3533
+		Himmelkron		DE	02					50.06667	11.6	Europe/Berlin	3531
+		Hiezu		JP	41					35.44021	133.38079	Asia/Tokyo	3501
+		Hinton		GB	ENG					52.16798	-1.21837	Europe/London	3493
+		Hidden Meadows		US	CA					33.22531	-117.11253	America/Los_Angeles	3485
+		Hildrizhausen		DE	01					48.62423	8.96605	Europe/Berlin	3474
+hinterbruehl		Hinterbrühl		AT	03					48.08611	16.24809	Europe/Vienna	3466
+		Hill Air Force Base		US	UT					41.11118	-111.97712	America/Denver	3462
+		Highland Acres		US	DE					39.12095	-75.52187	America/New_York	3459
+		Hicksville		US	OH					41.29311	-84.7619	America/New_York	3457
+		Hillview		CA	01					53.46944	-113.42639	America/Edmonton	3444
+		Higashikanagawa		JP	19					35.47886	139.63747	Asia/Tokyo	3434
+		Hilantagaan		PH	07					11.1943	123.8131	Asia/Manila	3396
+		Hillcrest		AU	05					-34.86252	138.64306	Australia/Adelaide	3335
+		Himaya		PH	06					10.4516	122.8325	Asia/Manila	3296
+hidiselu de sus		Hidişelu de Sus		RO	05					46.95	22.05	Europe/Bucharest	3262
+		Hillegem		BE	VLG					50.89567	3.8531	Europe/Brussels	3258
+		Hilgertshausen-Tandern		DE	02					48.4296	11.35428	Europe/Berlin	3258
+		Hinton		US	OK					35.47144	-98.35562	America/Chicago	3244
+		Hierden		NL	03					52.35833	5.67778	Europe/Amsterdam	3240
+		Hillesheim		DE	08					50.29177	6.66963	Europe/Berlin	3210
+		Highland		US	WA					46.13152	-119.11418	America/Los_Angeles	3197
+		High Level		CA	01					58.51688	-117.13605	America/Edmonton	3159
+		Hilliard		US	FL					30.69107	-81.91733	America/New_York	3154
+		Himanka		FI	17					64.06218	23.65447	Europe/Helsinki	3136
+		Highley		GB	ENG					52.44866	-2.38251	Europe/London	3133
+		Hickory Hills		US	MS					30.45687	-88.63919	America/Chicago	3107
+		Hiukkavaara		FI	17					65.012	25.595	Europe/Helsinki	3097
+		Hiawatha		US	KS					39.8525	-95.53582	America/Chicago	3095
+		Hideaway		US	TX					32.49042	-95.45746	America/Chicago	3090
+		Hida		RO	31					47.06667	23.28333	Europe/Bucharest	3083
+		Hillsboro		US	MO					38.23228	-90.5629	America/Chicago	3076
+		Hillshaven		ZA	06					-26.36447	27.65808	Africa/Johannesburg	3068
+		Hickory Creek		US	TX					31.37879	-95.32133	America/Chicago	3066
+		Hirka Polonka		UA	24					50.68333	25.26667	Europe/Kyiv	3044
+		Hirzenhain		DE	05					50.4	9.13333	Europe/Berlin	3026
+		Hiju, Maco		PH	11					7.38541	125.82822	Asia/Manila	3014
+		Hickory Withe		US	TN					35.24398	-89.58869	America/Chicago	2973
+		Hirrlingen		DE	01					48.41245	8.88742	Europe/Berlin	2963
+		Higgins		AU	01					-35.23242	149.0272	Australia/Sydney	2963
+		Hildale		US	UT					37.0036	-112.96688	America/Denver	2927
+		Hilotongan		PH	07					11.144	123.6426	Asia/Manila	2919
+		Highlandtown		US	MD					39.2865	-76.56885	America/New_York	2915
+hichan		Hīchān		IR	04					26.3512	60.0746	Asia/Tehran	2905
+hindas		Hindås		SE	28					57.70338	12.44657	Europe/Stockholm	2901
+		Highlands		CA	02					49.34266	-123.09517	America/Vancouver	2885
+		High Prairie		CA	01					55.4334	-116.4858	America/Edmonton	2878
+		Hillsmere Shores		US	MD					38.94011	-76.49496	America/New_York	2872
+		Hillsboro		US	KS					38.35196	-97.20447	America/Chicago	2869
+		Hirnyk		UA	15					50.33148	24.19538	Europe/Kyiv	2820
+		Hinova		RO	26					44.54056	22.77694	Europe/Bucharest	2808
+		Hinlayagan Ilaud		PH	07					10.03061	124.33457	Asia/Manila	2788
+		Hindustan Paper Corporation Ltd. Township		IN	03					24.86054	92.60081	Asia/Kolkata	2732
+		Higashichichibu		JP	34					36.05815	139.19461	Asia/Tokyo	2709
+		Hinapalanan		PH	10					8.64028	124.87306	Asia/Manila	2695
+		Hinundayan		PH	08					10.3523	125.2506	Asia/Manila	2693
+		Hillscheid		DE	08					50.40639	7.69861	Europe/Berlin	2691
+		Highfield Park		CA	07					44.68639	-63.58893	America/Halifax	2678
+		Hillsville		US	VA					36.76263	-80.73479	America/New_York	2677
+hienghene		Hienghène		NC	01					-20.68333	164.93333	Pacific/Noumea	2668
+		Hillerse		DE	06					51.68558	9.94973	Europe/Berlin	2663
+		Hidalgo		MX	07					25.81667	-103.28386	America/Monterrey	2655
+		Hill Top		AU	02					-34.34792	150.4955	Australia/Sydney	2635
+		Hinterzarten		DE	01					47.90276	8.10701	Europe/Berlin	2631
+		Hilal		TR	80					37.47337	42.78923	Europe/Istanbul	2606
+		Highlands		CA	01					53.56667	-113.42917	America/Edmonton	2604
+		Hirtenberg		AT	03					47.93095	16.17908	Europe/Vienna	2586
+		Hinterschmiding		DE	02					48.82337	13.60369	Europe/Berlin	2578
+		Hillsborough		NZ	E9					-43.56257	172.67371	Pacific/Auckland	2570
+		Hinton		US	WV					37.67401	-80.88925	America/New_York	2528
+		Higuera la Real		ES	57					38.14088	-6.68922	Europe/Madrid	2496
+		Hidalgo Joshil		MX	05					17.22743	-92.34719	America/Mexico_City	2496
+		Hispania		CO	02					5.79925	-75.90718	America/Bogota	2468
+		Highcoems		GB	ENG					51.3386	-1.37569	Europe/London	2463
+		Hipona		PH	06					11.4174	122.8825	Asia/Manila	2380
+		Highspire		US	PA					40.21092	-76.79108	America/New_York	2378
+		Hidalgo		MX	32					23.97758	-103.6604	America/Mexico_City	2373
+		Himensulan		PH	07					10.5967	124.2821	Asia/Manila	2343
+		Hipasngo		PH	08					10.6624	124.8085	Asia/Manila	2314
+		Hill Town		IN	17					24.3402	93.69141	Asia/Kolkata	2293
+		Hibberdene		ZA	02					-30.57201	30.57361	Africa/Johannesburg	2280
+		High Valleyfield		GB	SCT					56.06357	-3.59913	Europe/London	2280
+		Hidden Spring		US	ID					43.72216	-116.25093	America/Boise	2280
+		Hidas		HU	02					46.2568	18.4954	Europe/Budapest	2274
+		Hilsenheim		FR	44					48.28761	7.56348	Europe/Paris	2244
+		Highlands		CA	02					48.51633	-123.50264	America/Vancouver	2225
+		Hinges		FR	32					50.56674	2.6216	Europe/Paris	2209
+		Hilgermissen		DE	06					52.84461	9.15319	Europe/Berlin	2208
+		Highwood		CA	01					51.0908	-114.08134	America/Edmonton	2205
+		Hickman		US	KY					36.57117	-89.18618	America/Chicago	2202
+		Highgate		AU	08					-31.93971	115.87015	Australia/Perth	2198
+		Hisar		TR	76					37.60108	41.22819	Europe/Istanbul	2194
+		Higuera de Vargas		ES	57					38.447	-6.97517	Europe/Madrid	2168
+		Hitzkirch		CH	LU					47.22403	8.26425	Europe/Zurich	2165
+		Hirsingue		FR	44					47.58768	7.25299	Europe/Paris	2156
+		Hingham		GB	ENG					52.57969	0.98422	Europe/London	2151
+		High Etherley		GB	ENG					54.65391	-1.74363	Europe/London	2119
+		Hillen		US	MD					39.34187	-76.59019	America/New_York	2114
+		Hirschberg		DE	15					50.40538	11.81829	Europe/Berlin	2105
+		Hickman		US	NE					40.62	-96.62918	America/Chicago	2079
+		Hightown		GB	ENG					53.52452	-3.06192	Europe/London	2063
+		Hinckley		US	IL					41.76892	-88.64091	America/Chicago	2058
+		Hiironen		FI	17					64.98416	25.52246	Europe/Helsinki	2056
+hispin		H̱ispin		IL	03					32.84517	35.79261	Asia/Jerusalem	2055
+		Hirvensalmi		FI	10					61.63333	26.8	Europe/Helsinki	2046
+		Himeville		ZA	02					-29.74675	29.51361	Africa/Johannesburg	2033
+		Hittisau		AT	08					47.45781	9.95962	Europe/Vienna	2032
+		Hingatungan		PH	08					10.584	125.1852	Asia/Manila	2019
+		Hillsboro Beach		US	FL					26.29397	-80.07893	America/New_York	2004
+		Hildebran		US	NC					35.71402	-81.42203	America/New_York	2000
+		Hindelbank		CH	BE					47.0427	7.54143	Europe/Zurich	1994
+		Hillsborough		US	NH					43.1141	-71.8992	America/New_York	1976
+		Hibaldstow		GB	ENG					53.51133	-0.52082	Europe/London	1974
+		Hill 'n Dale		US	FL					28.51972	-82.29926	America/New_York	1934
+		Hidden Hills		US	CA					34.16028	-118.65231	America/Los_Angeles	1924
+hijar		Híjar		ES	52					41.17429	-0.45112	Europe/Madrid	1919
+		Hinsdale		US	MA					42.4387	-73.12538	America/New_York	1905
+		Higuera de Arjona		ES	51					37.97064	-3.99061	Europe/Madrid	1889
+		Hildisrieden		CH	LU					47.15068	8.22582	Europe/Zurich	1882
+		Hide-A-Way Lake		US	MS					30.56492	-89.6402	America/Chicago	1859
+		Himbergen		DE	06					53.09418	10.72909	Europe/Berlin	1856
+		Hitiaa		PF	00					-17.6	-149.3	Pacific/Tahiti	1826
+		Hinckley		US	MN					46.01134	-92.94437	America/Chicago	1806
+		Hikurangi		NZ	F6					-35.6	174.3	Pacific/Auckland	1800
+		Himmelstadt		DE	02					49.92389	9.80167	Europe/Berlin	1798
+		Hillman		AU	08					-32.28327	115.76364	Australia/Perth	1795
+		Hilton		ZA	02					-29.55453	30.301	Africa/Johannesburg	1787
+hipolito bouchard		Hipólito Bouchard		AR	05					-34.72387	-63.50733	America/Argentina/Cordoba	1756
+		Hillerstorp		SE	08					57.31293	13.88437	Europe/Stockholm	1746
+		Hinterweidenthal		DE	08					49.2	7.75	Europe/Berlin	1727
+		Highvale		AU	04					-27.37227	152.80195	Australia/Brisbane	1726
+hidirbeyli		Hıdırbeyli		TR	09					37.89238	27.58831	Europe/Istanbul	1723
+		Higganum		US	CT					41.49704	-72.55703	America/New_York	1698
+		High Bentham		GB	ENG					54.11823	-2.51199	Europe/London	1680
+hiduj		Hīdūj		IR	04					27.00048	62.11779	Asia/Tehran	1674
+		High Halstow		GB	ENG					51.44775	0.55558	Europe/London	1662
+		Higueras de Abuya		MX	25					24.26028	-107.07105	America/Mazatlan	1648
+		Hidalgo		MX	05					15.16298	-92.62975	America/Mexico_City	1640
+hipolito yrigoyen		Hipólito Yrigoyen		AR	14					-27.092	-55.286	America/Argentina/Cordoba	1638
+		Hidalgo		MX	07					27.78994	-99.87699	America/Monterrey	1638
+		Highgate		AU	05					-34.96177	138.6218	Australia/Adelaide	1604
+		Hiltpoltstein		DE	02					49.66075	11.32272	Europe/Berlin	1601
+		Hillsboro		US	ND					47.40387	-97.06203	America/Chicago	1580
+		Hinsdale		US	NH					42.78619	-72.48648	America/New_York	1548
+		Hiltenfingen		DE	02					48.16085	10.7175	Europe/Berlin	1541
+		Higuerillas		MX	22					20.91686	-99.76689	America/Mexico_City	1539
+		Hines		US	OR					43.56404	-119.08105	America/Los_Angeles	1525
+hilf		Ḩilf		OM	04					20.66178	58.87408	Asia/Muscat	1521
+		Hilbert		AU	08					-32.17818	115.9849	Australia/Perth	1516
+		Hillsdale		US	MO					38.68338	-90.284	America/Chicago	1513
+		Highpoint		US	OH					39.28839	-84.35022	America/New_York	1503
+		Hittnau / Hittnau (Dorf)		CH	ZH					47.36334	8.82418	Europe/Zurich	1502
+		Hilbersdorf		DE	13					50.854	12.94776	Europe/Berlin	1500
+		Hiram		US	ME					43.87868	-70.8034	America/New_York	1479
+		Hill City		US	KS					39.36473	-99.84206	America/Chicago	1467
+		Higueras		MX	19					25.96082	-100.01679	America/Monterrey	1462
+		Hillston		AU	02					-33.48266	145.53525	Australia/Sydney	1448
+		Hilgert		DE	08					50.45634	7.68735	Europe/Berlin	1448
+		Hindisheim		FR	44					48.46837	7.63859	Europe/Paris	1441
+		Hirschfeld		DE	11					51.38333	13.61667	Europe/Berlin	1436
+		Hillsboro		US	WI					43.6522	-90.34402	America/Chicago	1420
+		Hirne		UA	05					48.06011	38.19871	Europe/Kyiv	1409
+		Hicks Bay		NZ	F1					-37.6	178.3	Pacific/Auckland	1389
+		Highland Park		US	PA					40.62091	-77.56805	America/New_York	1380
+		Hippach		AT	07					47.20435	11.86523	Europe/Vienna	1371
+		High Park		CA	01					53.55445	-113.58451	America/Edmonton	1370
+		Higuera Blanca		MX	18					20.79748	-105.46897	America/Bahia_Banderas	1360
+		Hirschegg		AT	08					47.34813	10.17137	Europe/Vienna	1354
+		Higueruela		ES	54					38.96371	-1.4437	Europe/Madrid	1351
+		Hillsborough		CA	04					45.91985	-64.65516	America/Moncton	1348
+		Hindmarsh Island		AU	05					-35.51014	138.86762	Australia/Adelaide	1341
+		Hico		US	TX					31.98293	-98.03365	America/Chicago	1326
+hinnanit		H̱innanit		PS	WE					32.47999	35.17357	Asia/Jerusalem	1323
+		Hinterleiten		AT	03					48.16513	15.96654	Europe/Vienna	1323
+		Hirsivka		UA	26					46.64036	35.39459	Europe/Kyiv	1313
+		Hikkaduwa		LK	34					6.1407	80.1012	Asia/Colombo	1300
+		Hirschbach		DE	02					49.55	11.53333	Europe/Berlin	1299
+		Hipstedt		DE	06					53.4811	8.97005	Europe/Berlin	1296
+		Hirnytske		UA	05					48.00603	38.8314	Europe/Kyiv	1290
+		Hirel		FR	53					48.60578	-1.80184	Europe/Paris	1288
+		Hirschfeld		DE	13					50.62453	12.45722	Europe/Berlin	1287
+		Hillcrest		US	IL					41.95114	-89.06454	America/Chicago	1280
+		Hiram		US	OH					41.31256	-81.14371	America/New_York	1263
+		Higuera de los Vega		MX	25					25.655	-107.95778	America/Mazatlan	1256
+		Hilldale		US	PA					41.28925	-75.83631	America/New_York	1246
+		Hidalgo Amajac		MX	30					20.905	-97.62944	America/Mexico_City	1241
+		Hirtzbach		FR	44					47.59839	7.22222	Europe/Paris	1239
+hirkatolu		Hırkatolu		TR	75					38.4062	33.93081	Europe/Istanbul	1231
+		Hitzhusen		DE	10					53.92397	9.85262	Europe/Berlin	1225
+		Hidalgo		MX	05					15.34939	-92.74237	America/Mexico_City	1209
+		Hinx		FR	75					43.70184	-0.92679	Europe/Paris	1204
+		Higinio Olivo		MX	24					21.98012	-99.57935	America/Mexico_City	1203
+hiq		Ḩīq		IR	32					38.3828	47.581	Asia/Tehran	1188
+		Himmelreich		AT	05					47.79	12.987	Europe/Vienna	1186
+		Hillsborough Park		CA	09					46.26695	-63.10648	America/Halifax	1180
+		High Ongar		GB	ENG					51.70953	0.26221	Europe/London	1171
+		Hillside		GB	SCT					56.74483	-2.474	Europe/London	1170
+		High Halden		GB	ENG					51.10331	0.71394	Europe/London	1159
+		Hiller		US	PA					40.01035	-79.90088	America/New_York	1155
+		High Legh		GB	ENG					53.35139	-2.4538	Europe/London	1145
+		Hillsboro		US	MS					32.45931	-89.51146	America/Chicago	1130
+		Hitzendorf		AT	06					47.03333	15.3	Europe/Vienna	1129
+		Higuera de la Serena		ES	57					38.64616	-5.74129	Europe/Madrid	1112
+		Highfield-Cascade		US	MD					39.71616	-77.48282	America/New_York	1112
+		Hickmann		AR	17					-23.21169	-63.56717	America/Argentina/Salta	1110
+		Hinteregg		CH	ZH					47.30736	8.68339	Europe/Zurich	1107
+		Hilbert		US	WI					44.14027	-88.16399	America/Chicago	1106
+		Hiland Park		US	FL					30.20103	-85.62687	America/Chicago	1105
+		Hinterglemm		AT	05					47.37685	12.59583	Europe/Vienna	1104
+		Hilltop Lakes		US	TX					31.07935	-96.20385	America/Chicago	1101
+		Hiddensee		DE	12					54.56689	13.10411	Europe/Berlin	1094
+		Hillside Lake		US	NY					41.61482	-73.79819	America/New_York	1084
+hieres-sur-amby		Hières-sur-Amby		FR	84					45.79654	5.29333	Europe/Paris	1082
+		Hill Country Village		US	TX					29.58245	-98.49085	America/Chicago	1067
+		Hill		US	NH					43.52424	-71.70091	America/New_York	1057
+		Highland		US	AR					36.2759	-91.52403	America/Chicago	1054
+		Hilton		GB	ENG					52.27908	-0.11222	Europe/London	1052
+		Hinterberg		AT	06					47.36066	15.06951	Europe/Vienna	1050
+		Hiersac		FR	75					45.66852	0.00415	Europe/Paris	1037
+		Highland		US	MD					39.179	-76.95748	America/New_York	1034
+		Hirtzfelden		FR	44					47.91131	7.4461	Europe/Paris	1030
+		Highland		US	KS					39.85972	-95.2697	America/Chicago	1010
+		Hirm		AT	01					47.78652	16.4546	Europe/Vienna	1009
+		Himmetli		TR	81					37.86706	36.0643	Europe/Istanbul	1003
+		Himmelried		CH	SO					47.42136	7.59985	Europe/Zurich	1002
+		Hillcrest		AU	06					-41.06324	145.89437	Australia/Hobart	1001
+		Hillsborough		GD	10					12.48292	-61.45597	America/Grenada	1000
+		Hiawassee		US	GA					34.94926	-83.75739	America/New_York	906
+		Hinojosa de Duero		ES	55					40.98674	-6.79529	Europe/Madrid	779
+		Highmore		US	SD					44.52137	-99.4415	America/Chicago	779
+		Hindman		US	KY					37.33593	-82.98044	America/New_York	741
+		Hinojosas de Calatrava		ES	54					38.61446	-4.13979	Europe/Madrid	712
+		Higuera de Calatrava		ES	51					37.79848	-4.15737	Europe/Madrid	709
+		Hirnsdorf		AT	06					47.19167	15.82868	Europe/Vienna	667
+		Hieflau		AT	06					47.60639	14.74503	Europe/Vienna	580
+		Himmelberg		AT	02					46.75667	14.03056	Europe/Vienna	563
+		Hinojosa del Valle		ES	57					38.48333	-6.18333	Europe/Madrid	561
+		Hindon		GB	ENG					51.09222	-2.12583	Europe/London	560
+		Higueruelas		ES	60					39.78333	-0.85	Europe/Madrid	519
+		Hirschbach		AT	03					48.74329	15.12521	Europe/Vienna	514
+		Hinojares		ES	51					37.71586	-2.99769	Europe/Madrid	497
+		Hinojosa de San Vicente		ES	54					40.10463	-4.72269	Europe/Madrid	487
+		Hinojal		ES	57					39.709	-6.35567	Europe/Madrid	458
+		Hihifo		TO	NI					-15.9544	-173.79616	Pacific/Tongatapu	301
+		Hita		ES	54					40.82149	-3.0454	Europe/Madrid	300
+higuera de las duenas		Higuera de las Dueñas		ES	55					40.23903	-4.60361	Europe/Madrid	300
+		Hintersee		AT	05					47.7	13.28333	Europe/Vienna	252
+		Hinojosa de Jarque		ES	52					40.69049	-0.78541	Europe/Madrid	152
+		Hiendelaencina		ES	54					41.08373	-3.00337	Europe/Madrid	143
+		Hile		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.34553	83.74377	Asia/Kathmandu	100
+		Higuera		ES	57					39.72551	-5.66692	Europe/Madrid	97
+		Higueras		ES	60					39.98333	-0.5	Europe/Madrid	91
+		Hinterrhein		CH	GR					46.53333	9.2	Europe/Zurich	61
+		Hinojosa del Campo		ES	55					41.73844	-2.09946	Europe/Madrid	40
+		Hijes		ES	54					41.25139	-2.99989	Europe/Madrid	20
+hiran		Hīrān		IQ	11					36.27634	44.4943	Asia/Baghdad	0
+hisya'		Ḩisyā’		SY	11					34.41197	36.75867	Asia/Damascus	0
+hish		Ḩīsh		SY	12					35.54793	36.64356	Asia/Damascus	0
+himmin		Ḩimmīn		SY	14					34.90035	36.0401	Asia/Damascus	0
+hisban		Ḩisbān		JO	16					31.79819	35.80986	Asia/Amman	0
+hisarcik		Hisarcık		TR	43					39.25057	29.23116	Europe/Istanbul	0
+		Himmetdede		TR	38					38.91028	35.09607	Europe/Istanbul	0
+hidirbaba		Hıdırbaba		TR	23					38.76706	38.97698	Europe/Istanbul	0
+hisn bani sa`d		Ḩişn Banī Sa‘d		YE	21					16.27293	44.47728	Asia/Aden	0
+hilajun		Hilājuṅ		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.84391	86.6467	Asia/Kathmandu	0
+hidluwa		Hiḍluwā		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.69818	87.10826	Asia/Kathmandu	0
+		Hila		ID	28					-3.58689	128.08798	Asia/Jayapura	0
+		Hinunangan		PH	08					10.39408	125.19768	Asia/Manila	0
+		Hioki		JP	18					31.58333	130.35	Asia/Tokyo	0
+		Hinojales		ES	51					38.0	-6.58333	Europe/Madrid	0
+		Higuera de la Sierra		ES	51					37.83333	-6.45	Europe/Madrid	0
+		Hinton Charterhouse		GB	ENG					51.32377	-2.32841	Europe/London	0
+		Hill		GB	ENG					51.65139	-2.51556	Europe/London	0
+		High Coniscliffe		GB	ENG					54.53333	-1.65	Europe/London	0
+		Hitridanda		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.21224	87.05507	Asia/Kathmandu	0
+		Hile		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.14802	86.9499	Asia/Kathmandu	0
+		Himang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.07349	87.0884	Asia/Kathmandu	0
+		Hile		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.198	87.12328	Asia/Kathmandu	0
+		Hirapur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.62759	84.24685	Asia/Kathmandu	0
+		Hirapur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.63171	84.25138	Asia/Kathmandu	0
+		Hityari		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1928	80.63826	Asia/Kathmandu	0
+		Hiukepani		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.89415	81.53418	Asia/Kathmandu	0
+		Hilekhali		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.94857	81.71313	Asia/Kathmandu	0
+		Hira Takura		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.87655	81.66221	Asia/Kathmandu	0
+		Hilekharka		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.09422	82.42369	Asia/Kathmandu	0
+		Hile		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.01393	82.61712	Asia/Kathmandu	0
+		Hirapur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13919	82.22189	Asia/Kathmandu	0
+		Hirapur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.19001	82.23852	Asia/Kathmandu	0
+		Hile		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.02974	83.0686	Asia/Kathmandu	0
+		Hikila		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.90725	80.61245	Asia/Kathmandu	0
+		Hilkharka		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75306	85.12468	Asia/Kathmandu	0
+		Hilekharka		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.89136	84.93773	Asia/Kathmandu	0
+		Hindung		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.21635	85.08347	Asia/Kathmandu	0
+		Hikichung		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.12367	87.34138	Asia/Kathmandu	0
+		Hile		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.03296	87.31979	Asia/Kathmandu	0
+		Himalapani		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.53841	86.12788	Asia/Kathmandu	0
+		Hile		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.51835	86.05651	Asia/Kathmandu	0
+		Hile		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.61411	85.9977	Asia/Kathmandu	0
+		Hile		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.61631	86.00287	Asia/Kathmandu	0
+		Hile		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.59054	86.10986	Asia/Kathmandu	0
+		Hilegaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.62178	86.18832	Asia/Kathmandu	0
+		Hiti		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64107	86.1552	Asia/Kathmandu	0
+		Hilepani		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.73016	86.13712	Asia/Kathmandu	0
+		Hile		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.65473	85.98175	Asia/Kathmandu	0
+		Hingchi		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.06965	82.45596	Asia/Kathmandu	0
+		Hile		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.40777	83.26096	Asia/Kathmandu	0
+		Hile		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.40439	83.2635	Asia/Kathmandu	0
+		Hilekharka		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.17195	80.85799	Asia/Kathmandu	0
+		Hile		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.29779	83.40713	Asia/Kathmandu	0
+		Hislang		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.2558	83.42701	Asia/Kathmandu	0
+		Hinnekanda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33539	80.88081	Asia/Kathmandu	0
+		Hiuche		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14902	80.98431	Asia/Kathmandu	0
+		Hikalung		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.82053	84.68132	Asia/Kathmandu	0
+		Hising		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.55669	84.90647	Asia/Kathmandu	0
+		Hilekharka		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.01292	84.65992	Asia/Kathmandu	0
+		Hitiko Dhara		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.03018	84.5708	Asia/Kathmandu	0
+		Hinanggaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.55548	84.71975	Asia/Kathmandu	0
+		Hile		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.14438	83.44408	Asia/Kathmandu	0
+		Hile Pokhari		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.00338	84.60969	Asia/Kathmandu	0
+		Hile Pokhari		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.00009	84.60599	Asia/Kathmandu	0
+		Hile		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.11433	83.50618	Asia/Kathmandu	0
+		Hiledanda		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.10928	83.50389	Asia/Kathmandu	0
+		Hiledandagaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.00217	83.56824	Asia/Kathmandu	0
+		Hile Dandagaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.00046	83.56295	Asia/Kathmandu	0
+		HileDanda		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.00512	83.56627	Asia/Kathmandu	0
+		Hilsa		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.15305	81.33596	Asia/Kathmandu	0
+		Hilsa Tuppa		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.1185	81.32377	Asia/Kathmandu	0
+		Hildum		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.97315	81.83803	Asia/Kathmandu	0
+		Hichan		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.44818	82.96557	Asia/Kathmandu	0
+		Hiledanda		NP	1	Ilam	इलाम	Koshi	कोशी	26.79325	87.86908	Asia/Kathmandu	0
+		Hiunde		NP	1	Ilam	इलाम	Koshi	कोशी	26.99272	88.04637	Asia/Kathmandu	0
+		Hile		NP	1	Ilam	इलाम	Koshi	कोशी	27.04752	87.97944	Asia/Kathmandu	0
+		Hile		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.34292	83.40925	Asia/Kathmandu	0
+		Hile		NP	1	Ilam	इलाम	Koshi	कोशी	27.05112	87.91812	Asia/Kathmandu	0
+		Hile		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.34074	83.36429	Asia/Kathmandu	0
+		Hilepakha		NP	1	Ilam	इलाम	Koshi	कोशी	26.84455	88.02112	Asia/Kathmandu	0
+		Himdalgaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.9532	87.9635	Asia/Kathmandu	0
+		Hile		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.85916	81.93447	Asia/Kathmandu	0
+		Hiudalekharka		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.74935	82.19682	Asia/Kathmandu	0
+		Hitaala		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.69383	82.10976	Asia/Kathmandu	0
+		Him Chuli		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.93446	82.36569	Asia/Kathmandu	0
+		Hindugadh		NP	1	Jhapa	झापा	Koshi	कोशी	26.72868	88.13302	Asia/Kathmandu	0
+		Himalitol		NP	1	Jhapa	झापा	Koshi	कोशी	26.59098	87.81333	Asia/Kathmandu	0
+		Himalitol		NP	1	Jhapa	झापा	Koshi	कोशी	26.45725	88.07022	Asia/Kathmandu	0
+		Himalichok		NP	1	Jhapa	झापा	Koshi	कोशी	26.44858	88.07514	Asia/Kathmandu	0
+		Himdhuski		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.39402	82.15743	Asia/Kathmandu	0
+		Himri Patan		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.16719	82.28568	Asia/Kathmandu	0
+		Hiyankholagaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.24709	82.10682	Asia/Kathmandu	0
+		Hiyakholagaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.25353	82.09101	Asia/Kathmandu	0
+		Hilekhali		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.90436	80.63943	Asia/Kathmandu	0
+		Himmatpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.58423	80.91563	Asia/Kathmandu	0
+		Hinjire		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93094	80.84269	Asia/Kathmandu	0
+		Himmatpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.49341	80.91451	Asia/Kathmandu	0
+		Himmatpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.54433	81.09202	Asia/Kathmandu	0
+		Hipkot		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.26036	81.6079	Asia/Kathmandu	0
+		Hindulne		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.3093	81.78731	Asia/Kathmandu	0
+		Hirapur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9543	80.33907	Asia/Kathmandu	0
+		Himde		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.21278	83.85344	Asia/Kathmandu	0
+		Himalkyu		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.39805	83.81874	Asia/Kathmandu	0
+		Himalaya		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.48874	83.88457	Asia/Kathmandu	0
+		Hiun Chuli		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.51306	83.85314	Asia/Kathmandu	0
+		Himalpani		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.3752	83.82597	Asia/Kathmandu	0
+		Himder		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.32283	83.45317	Asia/Kathmandu	0
+		Himalaya Tol		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20386	83.9817	Asia/Kathmandu	0
+		HImalaya		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.19148	83.97822	Asia/Kathmandu	0
+		Hile		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.29763	83.50789	Asia/Kathmandu	0
+		Hilledol		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.74536	85.31269	Asia/Kathmandu	0
+		Hile		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.6642	85.79731	Asia/Kathmandu	0
+		Hiplu		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.63013	85.75743	Asia/Kathmandu	0
+		Hile		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.61551	85.79204	Asia/Kathmandu	0
+		Hiunwapati		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.7217	85.61339	Asia/Kathmandu	0
+		Hija		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.40909	83.19508	Asia/Kathmandu	0
+		Hidapa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.31591	86.70272	Asia/Kathmandu	0
+		Hilekharka		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.05641	86.81401	Asia/Kathmandu	0
+		Hile Bhanjyang		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.39423	86.85131	Asia/Kathmandu	0
+		Hiuran		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.93589	86.91249	Asia/Kathmandu	0
+		Himal Chuli(West)		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.43744	84.60472	Asia/Kathmandu	0
+		Himal Chuli(North)		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.44911	84.59927	Asia/Kathmandu	0
+		Himalchuli		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.43751	84.63341	Asia/Kathmandu	0
+		Hile		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.22151	84.40832	Asia/Kathmandu	0
+		Hile		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.1917	84.32781	Asia/Kathmandu	0
+		Hirduwa		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.73618	85.80342	Asia/Kathmandu	0
+		Hilbhanjyang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.67333	84.98833	Asia/Kathmandu	0
+		Hilekholagaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.31653	85.31496	Asia/Kathmandu	0
+		Hiramani		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.3169	85.24774	Asia/Kathmandu	0
+		Hiramuni		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.32089	85.25119	Asia/Kathmandu	0
+		Himlung		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.771	84.42333	Asia/Kathmandu	0
+		Hiledol		NP	1	Morang	मोरङ	Koshi	कोशी	26.5907	87.56947	Asia/Kathmandu	0
+		Hiledagi		NP	1	Morang	मोरङ	Koshi	कोशी	26.70902	87.63696	Asia/Kathmandu	0
+		Hitbado		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28368	81.23551	Asia/Kathmandu	0
+		Hitbado		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.60418	81.85954	Asia/Kathmandu	0
+		Hilekharka		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.61291	82.2884	Asia/Kathmandu	0
+		Higoti		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.53208	81.87604	Asia/Kathmandu	0
+		Hilabang		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.38947	83.4212	Asia/Kathmandu	0
+		Hidi Chhapali		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.42533	83.44344	Asia/Kathmandu	0
+		Histang		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.43083	83.62241	Asia/Kathmandu	0
+		Hija		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.40963	83.52275	Asia/Kathmandu	0
+		Hidi Upallo		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.42022	83.45048	Asia/Kathmandu	0
+		Hile		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.4813	83.56772	Asia/Kathmandu	0
+		Himalja		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.57774	83.30967	Asia/Kathmandu	0
+		Hile		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.46093	83.68037	Asia/Kathmandu	0
+		Hila Pokhari		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.48382	83.35186	Asia/Kathmandu	0
+		Hiraganga		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.5929	83.70409	Asia/Kathmandu	0
+		Hiraganj		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.59241	83.6925	Asia/Kathmandu	0
+		Hille		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.94596	85.21721	Asia/Kathmandu	0
+		Hile		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.90867	85.46243	Asia/Kathmandu	0
+		Hile		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.90111	85.03519	Asia/Kathmandu	0
+		Hiramunitar		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93036	85.25646	Asia/Kathmandu	0
+		Hile		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.86025	85.41278	Asia/Kathmandu	0
+		Hilekharka		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.81972	85.19919	Asia/Kathmandu	0
+		Hile		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.97039	85.39241	Asia/Kathmandu	0
+		Hile		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.35217	86.54218	Asia/Kathmandu	0
+		Hile		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.49202	86.37233	Asia/Kathmandu	0
+		Hilechhap		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.31132	86.66987	Asia/Kathmandu	0
+		Hilepani		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.17399	86.43468	Asia/Kathmandu	0
+		Hirapokhara		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.86347	83.45652	Asia/Kathmandu	0
+		Himbuwa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.92048	87.5542	Asia/Kathmandu	0
+		Hiukholagaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.87198	87.65237	Asia/Kathmandu	0
+		Hiukholagaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.87746	87.65443	Asia/Kathmandu	0
+		Hikunamba		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.91516	87.68518	Asia/Kathmandu	0
+		Hirukharka		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.08581	83.68548	Asia/Kathmandu	0
+		Hirapur		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45384	80.57331	Asia/Kathmandu	0
+		Hile		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.18672	83.74824	Asia/Kathmandu	0
+		Hile		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.18541	83.75083	Asia/Kathmandu	0
+		Hiddanda		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.16	82.93754	Asia/Kathmandu	0
+		Hirapur		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4225	80.38229	Asia/Kathmandu	0
+		Hilechaur		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.46149	85.93547	Asia/Kathmandu	0
+		Hile		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.56472	86.30446	Asia/Kathmandu	0
+		Hilepani		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.32086	86.12111	Asia/Kathmandu	0
+		Hijminiya		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.79103	85.30274	Asia/Kathmandu	0
+		Himalibas		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.06436	85.20373	Asia/Kathmandu	0
+		Hiunaya		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44259	80.86096	Asia/Kathmandu	0
+		Hichma		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01643	81.23284	Asia/Kathmandu	0
+		Hilanga		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43294	82.43152	Asia/Kathmandu	0
+		Hile		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.24629	82.6902	Asia/Kathmandu	0
+		Hiribang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43955	82.57725	Asia/Kathmandu	0
+		Hile		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.47543	82.44105	Asia/Kathmandu	0
+		Hile		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.45629	82.4683	Asia/Kathmandu	0
+		Higadandagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.41098	82.48361	Asia/Kathmandu	0
+		Him		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.68038	82.94227	Asia/Kathmandu	0
+		Hil		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.57803	82.49365	Asia/Kathmandu	0
+		Hilekharka		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.51625	82.87305	Asia/Kathmandu	0
+		Hitaitola		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.52836	83.56586	Asia/Kathmandu	0
+		Hirapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.71411	83.29787	Asia/Kathmandu	0
+		Hirapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.65587	83.40285	Asia/Kathmandu	0
+		Hiwalcha		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.34478	82.14213	Asia/Kathmandu	0
+		Hile		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.489	82.22527	Asia/Kathmandu	0
+		Hile		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.32668	81.90916	Asia/Kathmandu	0
+		Himchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.49696	82.33841	Asia/Kathmandu	0
+		Hile		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.20548	82.3596	Asia/Kathmandu	0
+		Hiletar		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.19293	87.26682	Asia/Kathmandu	0
+		Higuwa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.39716	87.22984	Asia/Kathmandu	0
+		Hinguwa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.47938	87.13088	Asia/Kathmandu	0
+		Hitbada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44692	81.24078	Asia/Kathmandu	0
+		Himalayatol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.54828	86.74459	Asia/Kathmandu	0
+		Hiriridanda		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.1284	85.52281	Asia/Kathmandu	0
+		Hirapur Ramnagar		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.95594	85.44525	Asia/Kathmandu	0
+		Hirapur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.07977	85.64514	Asia/Kathmandu	0
+		Hirapur Tharutol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.95207	85.44486	Asia/Kathmandu	0
+		Hirapur Tanditol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.94866	85.44195	Asia/Kathmandu	0
+		Hirdin		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.31285	85.81513	Asia/Kathmandu	0
+		Hilekharka		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.37591	85.85265	Asia/Kathmandu	0
+		Hiledanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.08279	86.24614	Asia/Kathmandu	0
+		Hiledanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.19342	85.6476	Asia/Kathmandu	0
+		Hirapani		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23844	85.92492	Asia/Kathmandu	0
+		Hirding		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25411	85.99646	Asia/Kathmandu	0
+		Hirding		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25089	86.00364	Asia/Kathmandu	0
+		Hindi		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.89795	85.90936	Asia/Kathmandu	0
+		Hil		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.56468	86.72008	Asia/Kathmandu	0
+		Hilajung		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.84424	86.64861	Asia/Kathmandu	0
+		Himali Gumbalain		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.79945	87.28119	Asia/Kathmandu	0
+		Hidluwa		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.70061	87.1109	Asia/Kathmandu	0
+		Hilekhali		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.60221	81.5997	Asia/Kathmandu	0
+		Hille		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.41579	81.95181	Asia/Kathmandu	0
+		Hille		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.41378	81.94648	Asia/Kathmandu	0
+		Hile		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.40886	81.94827	Asia/Kathmandu	0
+		Hilesota		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.53211	81.72738	Asia/Kathmandu	0
+		Hirandanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96485	83.55294	Asia/Kathmandu	0
+		Hile		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.13243	83.79806	Asia/Kathmandu	0
+		Hile		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.12811	83.80394	Asia/Kathmandu	0
+		Hirapata		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.07553	83.81052	Asia/Kathmandu	0
+		Hilmarang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.90247	83.87591	Asia/Kathmandu	0
+		Hilamaryan		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.90246	83.87002	Asia/Kathmandu	0
+		Hilekharka		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88674	84.46935	Asia/Kathmandu	0
+		Hilepani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05582	84.05728	Asia/Kathmandu	0
+		Hiskithar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96241	83.97828	Asia/Kathmandu	0
+		Hirebu		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.40167	87.66571	Asia/Kathmandu	0
+		Hiunde		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.3173	87.71658	Asia/Kathmandu	0
+		Hireba		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37272	87.67757	Asia/Kathmandu	0
+		Hinchhebung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37212	87.79528	Asia/Kathmandu	0
+		Himadin		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.36467	87.80541	Asia/Kathmandu	0
+		Hiringtar		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.38126	87.91853	Asia/Kathmandu	0
+		Hiruwadin		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.2913	87.83225	Asia/Kathmandu	0
+		Hile		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.20311	87.69458	Asia/Kathmandu	0
+		Hiundiya		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.24424	87.68786	Asia/Kathmandu	0
+		Hiundiyabesi		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.25844	87.69193	Asia/Kathmandu	0
+		Himangdin		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.00579	87.49915	Asia/Kathmandu	0
+		Himagdin		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	26.99491	87.48518	Asia/Kathmandu	0
+		Himma		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.03582	86.68395	Asia/Kathmandu	0
+		Hindula		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.90367	87.16705	Asia/Kathmandu	0
+		Hiraminiya		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.01201	81.64689	Asia/Kathmandu	0
+		Hirapurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.1249	81.6099	Asia/Kathmandu	0
+		Himadpani		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13643	81.35153	Asia/Kathmandu	0
+		Himalipur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.4839	81.15126	Asia/Kathmandu	0
+		Hiralalpurwa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.15062	81.35816	Asia/Kathmandu	0
+		Hinchok		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.66396	85.393	Asia/Kathmandu	0
+hiledol		Hileḍol		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.74313	85.3105	Asia/Kathmandu	0
+		Hile		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.94602	85.36977	Asia/Kathmandu	0
+hindun		Hinduṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.21478	85.0803	Asia/Kathmandu	0
+hiuwapati		Hiuwāpāṭi̇̄		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.72299	85.61559	Asia/Kathmandu	0
+hisin		Hisiṅ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.55575	84.90347	Asia/Kathmandu	0
+hirdin		Hirdiṅ		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25337	85.99592	Asia/Kathmandu	0
+hiude		Hiũde		NP	1	Ilam	इलाम	Koshi	कोशी	26.99451	88.0424	Asia/Kathmandu	0
+hiledada		Hileḍā̃ḍā		NP	1	Ilam	इलाम	Koshi	कोशी	26.79318	87.86819	Asia/Kathmandu	0
+higashiomi		Higashiōmi		JP	35					35.1039	136.26274	Asia/Tokyo	0
+		Higashiyamato		JP	40					35.75052	139.42959	Asia/Tokyo	0
+hirandada		Hiranḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96327	83.55455	Asia/Kathmandu	0
+hilepani		Hilepāni̇̄		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94261	83.79671	Asia/Kathmandu	0
+hikalun		Hikaluṅ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.81974	84.67826	Asia/Kathmandu	0
+hikichun		Hikichuṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.11894	87.33678	Asia/Kathmandu	0
+himandin		Himāṅdin		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.00366	87.49372	Asia/Kathmandu	0
+hitridada		Hitri̇̄ḍā̃ḍā		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.21004	87.05288	Asia/Kathmandu	0
+himan		Himāṅ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.0738	87.0873	Asia/Kathmandu	0
+hiudiya		Hiũdiyā		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.2417	87.68909	Asia/Kathmandu	0
+		Himire		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.51029	82.36679	Asia/Kathmandu	0
+higadadagau		Higāḍā̃ḍāgāũ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.40836	82.48127	Asia/Kathmandu	0
+hiriban		Hiribāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43767	82.57456	Asia/Kathmandu	0
+hidulne		Hi̇̃ḍulne		NP	6			Karnali Pradesh	कर्णाली	29.30786	81.78579	Asia/Kathmandu	0
+hirintar		Hiriṅṭār		NP	1			Koshi	कोशी	27.38003	87.91441	Asia/Kathmandu	0
+hinangau		Hināṅgāũ		NP	4			Gandaki Pradesh	गण्डकी	28.55252	84.71628	Asia/Kathmandu	0
+		Hilekharka		NP	1			Koshi	कोशी	27.75165	85.12068	Asia/Kathmandu	0
+hiyakholagau		Hiyā̃kholāgāũ		NP	6			Karnali Pradesh	कर्णाली	29.2496	82.09921	Asia/Kathmandu	0
+hiude		Hiũde		NP	1			Koshi	कोशी	27.31487	87.70711	Asia/Kathmandu	0
+hiudiyabesi		Hiũdiyābesi̇̄		NP	1			Koshi	कोशी	27.25643	87.68745	Asia/Kathmandu	0
+hiddada		Hiḍḍā̃ḍā		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.1568	82.93797	Asia/Kathmandu	0
+hila		Hilā		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.40969	83.51984	Asia/Kathmandu	0
+histan		Histān		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.42889	83.62093	Asia/Kathmandu	0
+hiude kharka		Hiũde Kharka		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.37577	83.29904	Asia/Kathmandu	0
+hislan		Hislāṅ		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.25407	83.42448	Asia/Kathmandu	0
+hiledadagau		Hileḍā̃ḍāgāũ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.99983	83.56512	Asia/Kathmandu	0
+hile bhanjyan		Hile Bhañjyāṅ		NP	1	Ilam	इलाम	Koshi	कोशी	26.93819	88.13064	Asia/Kathmandu	0

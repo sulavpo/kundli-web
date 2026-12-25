@@ -1,0 +1,43 @@
+		Snizhne		UA	05					48.02328	38.76205	Europe/Kyiv	55587
+		Snezhinsk		RU	13					56.07834	60.74785	Asia/Yekaterinburg	50086
+		Sneek		NL	02					53.03297	5.6589	Europe/Amsterdam	32811
+		Snowdon		CA	10					45.4859	-73.63103	America/Toronto	32160
+		Snina		SK	05					48.98857	22.15099	Europe/Bratislava	22221
+		Snellville		US	GA					33.85733	-84.01991	America/New_York	19733
+		Snuol		KH	09					12.07244	106.42078	Asia/Phnom_Penh	16473
+		Snoqualmie		US	WA					47.52871	-121.82539	America/Los_Angeles	13169
+		Snihurivka		UA	16					47.07651	32.8197	Europe/Kyiv	12045
+		Snezhnogorsk		RU	49					69.19333	33.25314	Europe/Moscow	12014
+		Snaresbrook		GB	ENG					51.58432	0.01923	Europe/London	11868
+		Snyder		US	TX					32.71789	-100.91762	America/Chicago	11768
+		Snovsk		UA	02					51.81674	31.94245	Europe/Kyiv	10620
+		Snodland		GB	ENG					51.32971	0.44305	Europe/London	10211
+		Sniatyn		UA	06					48.44883	25.55994	Europe/Kyiv	9942
+		Snohomish		US	WA					47.91288	-122.09818	America/Los_Angeles	9670
+		Snagov		RO	43					44.7	26.18333	Europe/Bucharest	6126
+		Snowflake		US	AZ					34.51337	-110.07845	America/Phoenix	5666
+		Snyderville		US	UT					40.69439	-111.54381	America/Denver	5612
+		Snells Beach		NZ	E7					-36.40819	174.72019	Pacific/Auckland	3760
+		Snejbjerg		DK	18					56.13291	8.90353	Europe/Copenhagen	3513
+		Snegiri		RU	47					55.88867	37.02421	Europe/Moscow	3465
+		Snaith		GB	ENG					53.69112	-1.02859	Europe/London	3305
+snoghoj		Snoghøj		DK	21					55.52253	9.72125	Europe/Copenhagen	3000
+		Snowmass Village		US	CO					39.21304	-106.93782	America/Denver	2916
+		Sneads Ferry		US	NC					34.55267	-77.39718	America/New_York	2646
+		Snow		BY	05					53.22076	26.40095	Europe/Minsk	2600
+		Snettisham		GB	ENG					52.87882	0.50099	Europe/London	2570
+		Snow Hill		US	MD					38.17706	-75.3927	America/New_York	2086
+		Snyachiv		UA	03					48.19071	25.84471	Europe/Kyiv	1932
+		Sneads		US	FL					30.70801	-84.92552	America/Chicago	1776
+		Snellegem		BE	VLG					51.16776	3.11921	Europe/Brussels	1661
+		Snow Hill		US	NC					35.45155	-77.68109	America/New_York	1574
+sniadowo		Śniadowo		PL	81					53.03874	21.99077	Europe/Warsaw	1500
+		Sneedville		US	TN					36.52981	-83.2174	America/New_York	1346
+		Snyder		US	OK					34.65896	-98.95174	America/Chicago	1345
+		Snaaskerke		BE	VLG					51.17737	2.93901	Europe/Brussels	1311
+		Snezhnogorsk		RU	91					68.091	87.795	Asia/Krasnoyarsk	1286
+		Snug		AU	06					-43.06669	147.25468	Australia/Hobart	1203
+		Snow Lake		CA	03					54.87903	-100.0374	America/Winnipeg	1088
+sneznica		Snežnica		SK	08					49.26535	18.7872	Europe/Bratislava	1079
+snaase		Snåase		NO	21					64.2457	12.37779	Europe/Oslo	659
+		Snan		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.19366	84.73891	Asia/Kathmandu	0

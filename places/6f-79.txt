@@ -1,0 +1,62 @@
+		Oyo		NG	32					7.85367	3.93235	Africa/Lagos	736072
+		Oyama		JP	38					36.3	139.8	Asia/Tokyo	167647
+		Oyan		NG	42					8.05	4.76667	Africa/Lagos	73622
+		Oyem		GA	09					1.5995	11.57933	Africa/Libreville	72939
+		Oyim		UZ	01					40.81955	72.74234	Asia/Tashkent	32750
+		Oyam		GA	03					-0.2	10.68333	Africa/Libreville	30100
+		Oyabe		JP	42					36.66667	136.85	Asia/Tokyo	28983
+		Oyonnax		FR	84					46.25917	5.65727	Europe/Paris	25697
+oyanomachi-noboritate		Ōyanomachi-noboritate		JP	21					32.59647	130.43411	Asia/Tokyo	24563
+oyama		Ōyama		JP	37					34.60359	138.21719	Asia/Tokyo	21744
+oyrat		Oýrat		TM	03					41.9458	59.90885	Asia/Ashgabat	21160
+		Oyo		CG	13					-1.165	15.97	Africa/Brazzaville	20630
+		Oyugis		KE	17					-0.50974	34.73067	Africa/Nairobi	19947
+		Oyama		JP	37					35.35693	138.99759	Asia/Tokyo	18568
+		Oytograk		CN	13					36.83333	81.93333	Asia/Urumqi	18271
+		Oyamazaki		JP	22					34.89396	135.68463	Asia/Tokyo	15953
+		Oyten		DE	06					53.05498	9.01995	Europe/Berlin	15286
+		Oymak		CN	13					47.87809	86.98955	Asia/Urumqi	15187
+		Oyskhara		RU	12					43.26402	46.24803	Europe/Moscow	12795
+		Oytal		KZ	17					42.90573	73.26972	Asia/Almaty	9821
+		Oyambarillo		EC	18					-0.19516	-78.33173	America/Guayaquil	8000
+		Oyster Bay		US	NY					40.86565	-73.53207	America/New_York	6707
+		Oyyl		KZ	04					49.0725	54.66304	Asia/Aqtobe	6472
+oyotun		Oyotún		PE	14					-6.84438	-79.30093	America/Lima	6330
+oyon		Oyón		PE	15					-10.66846	-76.77165	America/Lima	6276
+		Oya		MY	11					2.86667	111.88333	Asia/Kuching	6027
+oyama-higashicho		Ōyama-higashichō		JP	40					35.74968	139.70607	Asia/Tokyo	5832
+		Oye-Plage		FR	32					50.97713	2.04276	Europe/Paris	5683
+oyama-kanaicho		Ōyama-kanaichō		JP	40					35.74686	139.70406	Asia/Tokyo	5659
+oyauchi		Ōyauchi		JP	08					37.2	140.98333	Asia/Tokyo	5412
+		Oyster Bay		AU	02					-34.00407	151.07588	Australia/Sydney	5379
+oyama-nishicho		Ōyama-nishichō		JP	40					35.74683	139.6948	Asia/Tokyo	4992
+		Oy-Mittelberg		DE	02					47.63333	10.43333	Europe/Berlin	4544
+oyek		Oyëk		RU	20					52.58611	104.45556	Asia/Irkutsk	3380
+		Oyameles de Hidalgo		MX	21					19.69736	-97.53376	America/Mexico_City	2854
+		Oy		RU	63					61.54136	129.17516	Asia/Yakutsk	2302
+oyali		Oyalı		TR	72					37.22126	41.73862	Europe/Istanbul	2267
+		Oyster Bay Cove		US	NY					40.87093	-73.51096	America/New_York	2251
+oymatas		Oymataş		TR	76					37.79856	41.02083	Europe/Istanbul	1907
+		Oyster Pond		MF						18.05947	-63.01626	America/Marigot	1830
+oymaagac		Oymaağaç		TR	55					41.2051	35.4394	Europe/Istanbul	1649
+oyumsoeguet		Oyumsöğüt		TR	83					37.11708	37.27935	Europe/Istanbul	1641
+oystese		Øystese		NO	46					60.38825	6.19251	Europe/Oslo	1634
+		Oyster River		CA	02					49.86667	-125.13333	America/Vancouver	1500
+oymapinar		Oymapınar		TR	07					36.87286	31.52435	Europe/Istanbul	1492
+		Oytier-Saint-Oblas		FR	84					45.55757	5.03083	Europe/Paris	1453
+oyratli		Oyratlı		TR	02					37.6326	37.84125	Europe/Istanbul	1399
+		Oyster Creek		US	TX					29.00302	-95.33188	America/Chicago	1132
+		Oyuklu		TR	21					38.31667	40.78333	Europe/Istanbul	1025
+		Oyolo		PE	05					-15.17914	-73.18506	America/Lima	622
+		Oyace		IT	19					45.85116	7.383	Europe/Rome	81
+		Oygon		MN	09					48.98562	96.54339	Asia/Hovd	0
+		Oye-Ekiti		NG	54					7.79976	5.33242	Africa/Lagos	0
+		Oyacachi		EC	23					-0.21311	-78.08836	America/Guayaquil	0
+		Oyam		UG	N					2.235	32.38495	Africa/Kampala	0
+		Oyam		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.89321	87.3554	Asia/Kathmandu	0
+		Oyak		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.0983	84.82199	Asia/Kathmandu	0
+		Oyam Bhanjyang		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.26022	87.88616	Asia/Kathmandu	0
+		Oyam		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.26872	87.87729	Asia/Kathmandu	0
+		Oyakmatar		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.98427	87.65204	Asia/Kathmandu	0
+		Oyakjung		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.18418	87.56887	Asia/Kathmandu	0
+oyakjun		Oyākjuṅ		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.184	87.56633	Asia/Kathmandu	0

@@ -1,0 +1,170 @@
+usak		Uşak		TR	64					38.67351	29.4058	Europe/Istanbul	369433
+		Ust-Kamenogorsk		KZ	15					49.97143	82.60586	Asia/Almaty	319067
+		Ussuriysk		RU	59					43.80467	131.95734	Asia/Vladivostok	157068
+		Usera		ES	29					40.38866	-3.70035	Europe/Madrid	141189
+ust'-ilimsk		Ust’-Ilimsk		RU	20					58.00056	102.66194	Asia/Irkutsk	100271
+		Ushirombo		TZ	28					-3.49194	31.96389	Africa/Dar_es_Salaam	95052
+usti nad labem		Ústí nad Labem		CZ	89					50.6607	14.03227	Europe/Prague	90378
+usol'ye-sibirskoye		Usol’ye-Sibirskoye		RU	20					52.75194	103.64528	Asia/Irkutsk	85900
+		Ushiku		JP	14					35.96667	140.13333	Asia/Tokyo	84651
+		Usta Muhammad		PK	02					28.17723	68.04367	Asia/Karachi	64632
+		Ushuaia		AR	23					-54.81084	-68.31591	America/Argentina/Ushuaia	56825
+usulutan		Usulután		SV	14					13.34467	-88.43994	America/El_Salvador	51910
+ust'-kut		Ust’-Kut		RU	20					56.7979	105.78657	Asia/Irkutsk	48202
+ust'-labinsk		Ust’-Labinsk		RU	38					45.21439	39.6884	Europe/Moscow	44088
+		Usinsk		RU	34					66.00866	57.53054	Europe/Moscow	44078
+		Usuki		JP	30					33.12342	131.80401	Asia/Tokyo	36158
+		Usilampatti		IN	25					9.96936	77.78621	Asia/Kolkata	35219
+		Uster		CH	ZH					47.34713	8.72091	Europe/Zurich	34715
+ust'-dzheguta		Ust’-Dzheguta		RU	27					44.0834	41.9763	Europe/Moscow	34001
+ust'-katav		Ust’-Katav		RU	13					54.9366	58.1757	Asia/Yekaterinburg	25046
+		Usangi		TZ	06					-3.7	37.66667	Africa/Dar_es_Salaam	21000
+		Usa River		TZ	26					-3.36667	36.85	Africa/Dar_es_Salaam	21000
+		Ushtobe		KZ	12510144					45.25258	77.98284	Asia/Almaty	20492
+usman'		Usman’		RU	43					52.04479	39.72569	Europe/Moscow	19910
+		Usevia		TZ	29					-7.1	31.23333	Africa/Dar_es_Salaam	17742
+		Ushibukamachi		JP	21					32.20142	130.02171	Asia/Tokyo	16667
+		Ustka		PL	82					54.58048	16.86194	Europe/Warsaw	16250
+		Uslar		DE	06					51.6569	9.63501	Europe/Berlin	15951
+		Ushitsu		JP	15					37.30791	137.15219	Asia/Tokyo	15687
+ustron		Ustroń		PL	83					49.72153	18.80198	Europe/Warsaw	15637
+		Usagara		TZ	12					-2.68333	33.0	Africa/Dar_es_Salaam	15514
+		Usehat		IN	36					27.79796	79.23763	Asia/Kolkata	15068
+ust'-abakan		Ust’-Abakan		RU	31					53.83573	91.39047	Asia/Krasnoyarsk	14696
+ust'-ordynskiy		Ust’-Ordynskiy		RU	20					52.80878	104.74705	Asia/Irkutsk	14538
+usti nad orlici		Ústí nad Orlicí		CZ	86					49.97387	16.39361	Europe/Prague	13988
+		Usingen		DE	05					50.33554	8.53688	Europe/Berlin	13511
+		Usgao		IN	33					15.43333	74.06667	Asia/Kolkata	12436
+		Uspenskoye		RU	38					44.83182	41.38647	Europe/Moscow	11843
+		Ussel		FR	75					45.54804	2.30917	Europe/Paris	11384
+ust'-donetskiy		Ust’-Donetskiy		RU	61					47.64377	40.8718	Europe/Moscow	11357
+ust'-kinel'skiy		Ust’-Kinel’skiy		RU	65					53.2682	50.57815	Europe/Samara	10634
+		Ustyuzhna		RU	85					58.8394	36.4321	Europe/Moscow	10566
+		Uster / Kirch-Uster		CH	ZH					47.34579	8.71839	Europe/Zurich	10428
+		Ushigome		JP	04					35.46437	140.39178	Asia/Tokyo	10305
+uskumrukoey		Uskumruköy		TR	34					41.22034	29.02326	Europe/Istanbul	9864
+		Ustrzyki Dolne		PL	80					49.4304	22.59381	Europe/Warsaw	9610
+usiacuri		Usiacurí		CO	04					10.74313	-74.97604	America/Bogota	9543
+		Ust-Nera		RU	63					64.56968	143.237	Asia/Magadan	9148
+		Usakos		NA	29					-22.00219	15.58601	Africa/Windhoek	9147
+		Usmate-Velate		IT	09					45.64798	9.36245	Europe/Rome	9059
+		Uspenka		UA	14					48.39077	39.16284	Europe/Kyiv	8550
+		Usatove		UA	17					46.52893	30.64951	Europe/Kyiv	8483
+usuppur		Usuppūr		IN	25					11.38155	79.69702	Asia/Kolkata	8221
+		Usenge		KE	46					-0.06731	34.0566	Africa/Nairobi	7976
+		Usui		JP	04					35.73333	140.18333	Asia/Tokyo	7385
+		Ushaw Moor		GB	ENG					54.77803	-1.6472	Europe/London	7368
+		Usoke		TZ	17					-5.16667	32.35	Africa/Dar_es_Salaam	7295
+		Usmajac		MX	14					19.87468	-103.54131	America/Mexico_City	7269
+ust'-barguzin		Ust’-Barguzin		RU	11					53.41116	109.03103	Asia/Irkutsk	7195
+uspantan		Uspantán		GT	14					15.34672	-90.8705	America/Guatemala	6664
+ust'-kalmanka		Ust’-Kalmanka		RU	04					52.12283	83.30798	Asia/Barnaul	6659
+ust'-talovka		Ūst’-Talovka		KZ	15					50.55058	81.84847	Asia/Almaty	6122
+		Ushachi		BY	07					55.17611	28.61949	Europe/Minsk	5773
+		Ustaritz		FR	75					43.39991	-1.45696	Europe/Paris	5662
+ust'-charyshskaya pristan'		Ust’-Charyshskaya Pristan’		RU	04					52.39466	83.66346	Asia/Barnaul	5647
+		Usurbil		ES	59					43.27164	-2.04912	Europe/Madrid	5559
+usol'ye		Usol’ye		RU	90					59.42209	56.68413	Asia/Yekaterinburg	5400
+		Usogorsk		RU	34					63.41064	48.68722	Europe/Moscow	5308
+ust'-kulom		Ust’-Kulom		RU	34					61.68754	53.68938	Europe/Moscow	5205
+ust'-uda		Ust’-Uda		RU	20					54.17387	103.02865	Asia/Irkutsk	5169
+		Ust-Tsilma		RU	34					65.44104	52.14978	Europe/Moscow	5100
+		Uster / Ober-Uster		CH	ZH					47.34874	8.73319	Europe/Zurich	5100
+ust'-ishim		Ust’-Ishim		RU	54					57.69335	71.16648	Asia/Omsk	4999
+usumatlan		Usumatlán		GT	22					14.94779	-89.77712	America/Guatemala	4987
+ust'-kamchatsk staryy		Ust’-Kamchatsk Staryy		RU	92					56.22778	162.47778	Asia/Kamchatka	4939
+		Uspenskaya		RU	38					45.76448	41.06696	Europe/Moscow	4682
+ust'-omchug		Ust’-Omchug		RU	44					61.13672	149.63259	Asia/Magadan	4515
+		Ustikolina		BA	01					43.58338	18.79106	Europe/Sarajevo	4446
+		Usisha		RU	17					42.25111	47.39278	Europe/Moscow	4442
+ust'-kishert'		Ust’-Kishert’		RU	90					57.36635	57.24837	Asia/Yekaterinburg	4413
+		Uson		PH	05					12.2253	123.7834	Asia/Manila	4395
+ust'-tarka		Ust’-Tarka		RU	53					55.56704	75.70557	Asia/Novosibirsk	4325
+		Ussana		IT	14					39.39374	9.07496	Europe/Rome	4216
+ust'-kachka		Ust’-Kachka		RU	90					58.0038	55.6721	Asia/Yekaterinburg	4190
+		Usini		IT	14					40.66416	8.53919	Europe/Rome	4186
+ust'ye		Ust’ye		RU	85					59.63043	39.73596	Europe/Moscow	4151
+		Uster / Nieder-Uster		CH	ZH					47.34743	8.70088	Europe/Zurich	4128
+ust'-koksa		Ust’-Koksa		RU	03					50.27246	85.62613	Asia/Barnaul	4008
+ust'-kan		Ust’-Kan		RU	03					50.93254	84.76608	Asia/Barnaul	3547
+		Ustynivka		UA	10					47.95619	32.53938	Europe/Kyiv	3424
+ust'-bagaryak		Ust’-Bagaryak		RU	13					56.13278	61.84722	Asia/Yekaterinburg	3400
+		Ussac		FR	75					45.19389	1.51337	Europe/Paris	3365
+		Ustia		MD	72					47.25524	29.12406	Europe/Chisinau	3295
+		Uspenka		RU	78					56.80158	69.22702	Asia/Yekaterinburg	3217
+		Ust-Maya		RU	63					60.41553	134.54405	Asia/Vladivostok	3062
+		Usvyaty		RU	60					55.74283	30.75194	Europe/Moscow	3060
+		Usk		GB	WLS					51.70347	-2.90332	Europe/London	2834
+		Ushumun		RU	05					52.7862	126.54205	Asia/Yakutsk	2808
+ustek		Úštěk		CZ	89					50.58474	14.34332	Europe/Prague	2664
+		Ustupo		PA	09					9.13112	-77.9262	America/Panama	2514
+		Usab		PH	05					12.32974	123.58091	Asia/Manila	2404
+ust'-shonosha		Ust’-Shonosha		RU	06					61.1531	41.343	Europe/Moscow	2252
+		Uspenivka		UA	17					46.185	29.86392	Europe/Kyiv	2203
+		Uscio		IT	08					44.41233	9.16227	Europe/Rome	2163
+		Ustyvytsia		UA	18					49.86121	33.80328	Europe/Kyiv	2150
+		Usher		AU	08					-33.37982	115.6292	Australia/Perth	2118
+		Ustronie Morskie		PL	87					54.21517	15.75568	Europe/Warsaw	2081
+		Ustyluh		UA	24					50.86118	24.15305	Europe/Kyiv	2060
+ust'-luga		Ust’-Luga		RU	42					59.66755	28.28713	Europe/Moscow	2000
+		Usagre		ES	57					38.35	-6.16667	Europe/Madrid	1992
+		Usukhchay		RU	17					41.42245	47.91318	Europe/Moscow	1966
+ust'-karsk		Ust’-Karsk		RU	93					52.70002	118.79969	Asia/Chita	1947
+		Usedom		DE	12					53.87537	13.92394	Europe/Berlin	1929
+		Ushi		AM	01					40.34729	44.37512	Asia/Yerevan	1767
+		Uster / Gschwader		CH	ZH					47.36016	8.7139	Europe/Zurich	1763
+usarin		Ūşarīn		PS	WE					32.12499	35.30999	Asia/Hebron	1595
+		Ust-Chorna		UA	25					48.32472	23.93439	Europe/Kyiv	1547
+		Ust-Kuyga		RU	63					70.00208	135.54876	Asia/Vladivostok	1517
+		Usiazh		BY	05					54.07598	28.00698	Europe/Minsk	1500
+		Uspenka		UA	05					47.72855	38.70695	Europe/Kyiv	1478
+		Usson-du-Poitou		FR	75					46.27803	0.52773	Europe/Paris	1456
+		Usipa		MX	05					17.50028	-92.43806	America/Mexico_City	1450
+		Uster / Nossikon		CH	ZH					47.34088	8.72555	Europe/Zurich	1433
+		Uspenivka		UA	26					47.77803	36.40512	Europe/Kyiv	1422
+		Usyatskoye		RU	04					52.56806	85.76085	Asia/Barnaul	1400
+ust'-isha		Ust’-Isha		RU	04					52.18201	85.96757	Asia/Barnaul	1362
+ust'-izhora		Ust’-Izhora		RU	66					59.81194	30.58139	Europe/Moscow	1354
+		Ushomyr		UA	27					50.86187	28.46918	Europe/Kyiv	1323
+		Usquert		NL	04					53.4025	6.61111	Europe/Amsterdam	1275
+		Usson-en-Forez		FR	84					45.39174	3.94142	Europe/Paris	1262
+		Us		FR	11					49.1	1.96667	Europe/Paris	1248
+		Usovo-Tupik		RU	47					55.72968	37.22014	Europe/Moscow	1223
+		Uspenivka		UA	26					47.06079	36.60589	Europe/Kyiv	1218
+		Ustersbach		DE	02					48.31667	10.65	Europe/Berlin	1214
+		Usatove		UA	17					46.51553	30.60905	Europe/Kyiv	1210
+usov		Úsov		CZ	84					49.79831	17.01055	Europe/Prague	1186
+uscie gorlickie		Uście Gorlickie		PL	77					49.52192	21.13821	Europe/Warsaw	1172
+ust'yanka		Ust’yanka		RU	04					53.4527	78.7425	Asia/Barnaul	1086
+		Uspero		MX	16					19.01428	-102.26703	America/Mexico_City	1077
+		Usje		MK	F6					41.95871	21.45835	Europe/Skopje	1054
+uszod		Uszód		HU	01					46.57008	18.9012	Europe/Budapest	1001
+		Usquil		PE	13					-7.81583	-78.41921	America/Lima	961
+		Ustica		IT	15					38.70985	13.19293	Europe/Rome	819
+		Useldange		LU	RD					49.76972	5.98222	Europe/Luxembourg	657
+		Usellus		IT	14					39.80833	8.85167	Europe/Rome	623
+		Ussassai		IT	14					39.80998	9.39508	Europe/Rome	599
+		Ussaramanna		IT	14					39.6925	8.9085	Europe/Rome	553
+ususau		Ususău		RO	02					46.07063	21.81371	Europe/Bucharest	533
+		Used		ES	52					41.05554	-1.55954	Europe/Madrid	355
+uscimow stary		Uścimów Stary		PL	75					51.46962	22.95516	Europe/Warsaw	346
+		Usseglio		IT	12					45.23274	7.21993	Europe/Rome	142
+		Usseaux		IT	12					45.04894	7.02851	Europe/Rome	56
+		Usmat Shaharchasi		UZ	15					39.73982	67.6479	Asia/Samarkand	0
+		Uspenka		KZ	11					52.90727	77.41813	Asia/Almaty	0
+		Usharal		KZ	12510144					46.16926	80.94331	Asia/Almaty	0
+ust'-ilimsk		Ust’-Ilimsk		RU	20					57.98925	102.70641	Asia/Irkutsk	0
+ust'-kamchatsk		Ust’-Kamchatsk		RU	92					56.236	162.533	Asia/Kamchatka	0
+ust'-bol'sheretsk		Ust’-Bol’sheretsk		RU	92					52.82582	156.2829	Asia/Kamchatka	0
+		Uselu		NG	37					6.38429	5.60984	Africa/Lagos	0
+		Ussoque		AO	08					-12.35362	15.10222	Africa/Luanda	0
+		Usicayos		PE	21					-14.12472	-69.96611	America/Lima	0
+		Ustang		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.09605	81.40661	Asia/Kathmandu	0
+		Ustabeshi		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.31222	84.40319	Asia/Kathmandu	0
+		Usta		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.32103	84.41964	Asia/Kathmandu	0
+		Uskala		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43226	80.73555	Asia/Kathmandu	0
+		Usappa		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.63325	85.87665	Asia/Kathmandu	0
+		Usidum		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.66459	85.84685	Asia/Kathmandu	0
+		Uskala		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50879	80.87645	Asia/Kathmandu	0
+		Usa		JP	30					33.43946	131.33675	Asia/Tokyo	0
+ustan		Uṣṭāṅ		NP	6			Karnali Pradesh	कर्णाली	30.0946	81.40376	Asia/Kathmandu	0

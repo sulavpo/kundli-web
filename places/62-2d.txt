@@ -1,0 +1,5 @@
+		B-Gaun		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.66116	80.63573	Asia/Kathmandu	0
+		B--Gaun		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.62486	80.70607	Asia/Kathmandu	0
+		B-Gaun		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.63284	80.69703	Asia/Kathmandu	0
+b-gau		B-Gāũ		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.66027	80.63372	Asia/Kathmandu	0
+b-gau		B-Gāũ		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.62339	80.7078	Asia/Kathmandu	0

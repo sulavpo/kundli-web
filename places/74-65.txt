@@ -1,0 +1,1418 @@
+		Tehran		IR	26					35.69439	51.42151	Asia/Tehran	7153309
+		Teni		IN	25					10.01115	77.47772	Asia/Kolkata	1034724
+		Teresina		BR	20					-5.08917	-42.80194	America/Fortaleza	871126
+		Tegucigalpa		HN	08					14.0818	-87.20681	America/Tegucigalpa	850848
+		Tel Aviv		IL	05					32.08088	34.78057	Asia/Jerusalem	432892
+tetouan		Tétouan		MA	01					35.57845	-5.36837	Africa/Casablanca	415810
+		Tete		MZ	08					-16.15639	33.58667	Africa/Maputo	357000
+		Temara		MA	04					33.92866	-6.90656	Africa/Casablanca	342345
+		Tepic		MX	18					21.50733	-104.89332	America/Mazatlan	332863
+		Tegal		ID	07					-6.8694	109.1402	Asia/Jakarta	297173
+tehuacan		Tehuacán		MX	21					18.46422	-97.39735	America/Mexico_City	248716
+		Temuco		CL	04					-38.73628	-72.59738	America/Santiago	238129
+		Teluk Intan		MY	07					4.02219	101.02083	Asia/Kuala_Lumpur	232800
+		Ternopil		UA	22					49.55404	25.59067	Europe/Kyiv	225238
+		Terrassa		ES	56					41.56667	2.01667	Europe/Madrid	218535
+		Ternate		ID	29					0.79065	127.38424	Asia/Jayapura	210836
+tebessa		Tébessa		DZ	33					35.40417	8.12417	Africa/Algiers	194461
+teresopolis		Teresópolis		BR	21					-22.4167	-42.97822	America/Sao_Paulo	176735
+		Tempe		US	AZ					33.41477	-111.90931	America/Phoenix	175826
+		Teluknaga		ID	30					-6.09889	106.63806	Asia/Jakarta	175155
+		Temirtau		KZ	12					50.05197	72.95497	Asia/Almaty	170600
+		Tempe Junction		US	AZ					33.41421	-111.94348	America/Phoenix	158368
+		Tema		GH	01					5.6698	-0.01657	Africa/Accra	155782
+		Telford		GB	ENG					52.67659	-2.44926	Europe/London	155570
+tetuan de las victorias		Tetuán de las Victorias		ES	29					40.45975	-3.6975	Europe/Madrid	155000
+		Teixeira de Freitas		BR	05					-17.535	-39.74194	America/Bahia	145216
+		Teshi Old Town		GH	01					5.58365	-0.10722	Africa/Accra	144013
+teofilo otoni		Teófilo Otoni		BR	15					-17.8575	-41.50528	America/Sao_Paulo	142851
+		Tengyue		CN	29					24.99492	98.51276	Asia/Shanghai	127133
+		Telde		ES	53					27.99243	-15.41915	Atlantic/Canary	123265
+tekirdag		Tekirdağ		TR	59					40.9781	27.51101	Europe/Istanbul	122287
+		Tebingtinggi		ID	26					3.3285	99.1625	Asia/Jakarta	117530
+		Terrebonne		CA	10					45.70004	-73.64732	America/Toronto	111575
+		Terni		IT	18					42.56335	12.64329	Europe/Rome	111189
+		Temecula		US	CA					33.49364	-117.14836	America/Los_Angeles	110003
+		Texcoco de Mora		MX	15					19.51362	-98.8815	America/Mexico_City	105165
+		Teziutlan		MX	21					19.8173	-97.35992	America/Mexico_City	103583
+		Tepexpan		MX	15					19.61372	-98.93654	America/Mexico_City	102667
+tekstil'shchiki		Tekstil’shchiki		RU	48					55.70033	37.74271	Europe/Moscow	100000
+		Temixco		MX	17					18.84578	-99.22367	America/Mexico_City	97788
+		Tellicherry		IN	13					11.74811	75.4929	Asia/Kolkata	97201
+		Tema New Town		GH	01					5.65396	0.0264	Africa/Accra	95837
+tepatitlan de morelos		Tepatitlán de Morelos		MX	14					20.81692	-102.76347	America/Mexico_City	91959
+tecoman		Tecomán		MX	08					18.91614	-103.87713	America/Mexico_City	85689
+		Techiman		GH	14					7.59054	-1.93947	Africa/Accra	84074
+tepeji del rio de ocampo		Tepeji del Río de Ocampo		MX	13					19.90546	-99.34229	America/Mexico_City	80612
+telemaco borba		Telêmaco Borba		BR	18					-24.32389	-50.61556	America/Sao_Paulo	79792
+tefe		Tefé		BR	04					-3.36841	-64.72054	America/Manaus	79278
+		Tezpur		IN	03					26.63333	92.8	Asia/Kolkata	75540
+		Tekstylnyk		UA	05					47.94594	37.69848	Europe/Kyiv	75000
+		Temple		US	TX					31.09823	-97.34278	America/Chicago	72277
+		Tenri		JP	28					34.58333	135.83333	Asia/Tokyo	71052
+		Tejen		TM	01					37.38338	60.50545	Asia/Ashgabat	67488
+tepi		Tēpī		ET	SW					7.2	35.45	Africa/Addis_Ababa	66700
+tendo		Tendō		JP	44					38.35361	140.36972	Asia/Tokyo	65393
+		Tecate		MX	02					32.566	-116.63187	America/Tijuana	64764
+		Tetovo		MK	E8					42.00989	20.97138	Europe/Skopje	63176
+		Tenkodogo		BF	04					11.78442	-0.37184	Africa/Ouagadougou	61936
+		Tempelhof		DE	16					52.46667	13.4	Europe/Berlin	61769
+		Terre Haute		US	IN					39.4667	-87.41391	America/Indiana/Indianapolis	60825
+		Temerluh		MY	06					3.4506	102.4176	Asia/Kuala_Lumpur	59916
+		Tessaoua		NE	04					13.75737	7.9874	Africa/Niamey	58750
+		Tennala		IN	13					10.99342	75.93504	Asia/Kolkata	56546
+		Teghra		IN	34					25.49043	85.94001	Asia/Kolkata	56234
+		Teramo		IT	01					42.66123	13.69901	Europe/Rome	54338
+		Terbanggi Besar		ID	15					-4.87898	105.21818	Asia/Jakarta	52566
+tengrela		Tengréla		CI	87					10.48115	-6.40694	Africa/Abidjan	52271
+		Teoloyucan		MX	15					19.74539	-99.18298	America/Mexico_City	51255
+		Teplice		CZ	89					50.6404	13.82451	Europe/Prague	50856
+		Teluk Panglima Garang		MY	12					2.90796	101.46877	Asia/Kuala_Lumpur	49155
+		Tevragh Zeina		MR	13					18.09894	-15.98848	Africa/Nouakchott	48093
+		Texas City		US	TX					29.38385	-94.9027	America/Chicago	47618
+		Teupasenti		HN	07					14.21667	-86.7	America/Tegucigalpa	43477
+		Teboulba		TN	16					35.64018	10.96731	Africa/Tunis	41731
+		Tecuci		RO	18					45.84973	27.43441	Europe/Bucharest	41154
+		Tebesbest		DZ	TG					33.11667	6.08333	Africa/Algiers	41091
+		Teaneck		US	NJ					40.8976	-74.01597	America/New_York	40078
+		Telychka		UA	12					50.4	30.56667	Europe/Kyiv	40000
+tera		Téra		NE	09					14.00776	0.75306	Africa/Niamey	39410
+		Tetu		KE	44					-0.43419	36.91681	Africa/Nairobi	39293
+teotonio vilela		Teotônio Vilela		BR	02					-9.90971	-36.35611	America/Maceio	39161
+tepotzotlan		Tepotzotlán		MX	15					19.7137	-99.22333	America/Mexico_City	38119
+		Texarkana		US	TX					33.42513	-94.04769	America/Chicago	37280
+		Tegel		DE	16					52.57601	13.29389	Europe/Berlin	36764
+		Temryuk		RU	38					45.26885	37.39752	Europe/Moscow	36546
+		Temblador		VE	16					9.00525	-62.64493	America/Caracas	36447
+		Temple City		US	CA					34.10723	-118.05785	America/Los_Angeles	36365
+		Teruel		ES	52					40.3456	-1.10646	Europe/Madrid	36240
+		Teykovo		RU	21					56.85853	40.54028	Europe/Moscow	36015
+		Teresa		PH	40					14.5612	121.2195	Asia/Manila	34716
+tecpan guatemala		Tecpán Guatemala		GT	03					14.76181	-90.99247	America/Guatemala	34519
+		Teremky		UA	12					50.37053	30.45881	Europe/Kyiv	34500
+teutonia		Teutônia		BR	23					-29.44806	-51.80639	America/Sao_Paulo	32797
+		Tenosique		MX	27					17.4729	-91.4236	America/Mexico_City	32579
+		Tewulike		CN	13					42.25857	86.8573	Asia/Shanghai	32541
+		Termoli		IT	11					41.99994	14.99389	Europe/Rome	31044
+		Terracina		IT	07					41.29174	13.24359	Europe/Rome	30980
+		Texarkana		US	AR					33.44179	-94.03769	America/Chicago	30353
+telimele		Télimélé		GN	D					10.9	-13.03333	Africa/Conakry	30311
+teknaf		Teknāf		BD	84					20.85829	92.29773	Asia/Dhaka	30140
+		Tebourba		TN	39					36.82933	9.83935	Africa/Tunis	29948
+		Tequisquiapan		MX	22					20.5225	-99.89167	America/Mexico_City	29799
+		Tewksbury		US	MA					42.61065	-71.23422	America/New_York	29326
+		Tela		HN	01					15.77425	-87.46731	America/Tegucigalpa	29325
+tenes		Ténès		DZ	41					36.51076	1.30809	Africa/Algiers	29220
+		Tequila		MX	14					20.88205	-103.83599	America/Mexico_City	29203
+		Tecamachalco		MX	21					18.88352	-97.73344	America/Mexico_City	28679
+		Tekkali		IN	02					18.6057	84.23546	Asia/Kolkata	28631
+		Terme		TR	55					41.20917	36.97389	Europe/Istanbul	28397
+		Terny		UA	04					48.14512	33.55832	Europe/Kyiv	28000
+		Terneuzen		NL	10					51.33583	3.82778	Europe/Amsterdam	27930
+termas de rio hondo		Termas de Río Hondo		AR	22					-27.49362	-64.85972	America/Argentina/Cordoba	27838
+		Tehri		IN	39					30.39086	78.4803	Asia/Kolkata	27611
+		Tepeaca		MX	21					18.96688	-97.8998	America/Mexico_City	27449
+		Teyateyaneng		LS	10					-29.14719	27.74895	Africa/Maseru	27272
+		Ternivka		UA	04					48.52656	36.07051	Europe/Kyiv	26961
+		Tekeli		KZ	12510144					44.8678	78.72807	Asia/Almaty	26678
+		Teapa		MX	27					17.55602	-92.94788	America/Merida	26548
+terdal		Terdāl		IN	19					16.49379	75.04667	Asia/Kolkata	26411
+		Telerghma		DZ	48					36.11653	6.35434	Africa/Algiers	26248
+		Tekkalakote		IN	19					15.53444	76.87703	Asia/Kolkata	26224
+		Temse		BE	VLG					51.12794	4.21372	Europe/Brussels	26054
+		Telabastagan		PH	03					15.11854	120.60773	Asia/Manila	25935
+		Terlizzi		IT	13					41.12905	16.54536	Europe/Rome	25811
+		Teluk Dalam		ID	26					0.5729	97.8034	Asia/Jakarta	25780
+		Tecax		MX	31					20.2052	-89.28522	America/Merida	25751
+		Temple Terrace		US	FL					28.0353	-82.38926	America/New_York	25731
+		Tejupilco de Hidalgo		MX	15					18.90577	-100.15266	America/Mexico_City	25631
+		Tebedu		MY	11					1.02656	110.36331	Asia/Kuching	25232
+		Teluk Nibung		ID	26					3.001	99.8164	Asia/Jakarta	25146
+tel sheva'		Tel Sheva‘		IL	01					31.24864	34.86007	Asia/Jerusalem	24782
+		Teck Whye		SG						1.3803	103.75197	Asia/Singapore	24560
+		Tegina		NG	31					10.0706	6.1906	Africa/Lagos	24037
+		Teremky-II		UA	12					50.38067	30.45249	Europe/Kyiv	23800
+		Teocaltiche		MX	14					21.43434	-102.57427	America/Mexico_City	23726
+		Teloloapan		MX	12					18.36926	-99.87041	America/Mexico_City	23549
+teotihuacan de arista		Teotihuacán de Arista		MX	15					19.68972	-98.86083	America/Mexico_City	23325
+		Terrytown		US	LA					29.91021	-90.03257	America/Chicago	23319
+		Tecumseh		CA	08					42.316	-82.884	America/Toronto	23229
+		Tearce		MK	A5					42.07593	21.05179	Europe/Skopje	23096
+		Termini Imerese		IT	15					37.98225	13.69729	Europe/Rome	22957
+tenno		Tennō		JP	02					39.9	139.96667	Asia/Tokyo	22740
+		Tequixquiac		MX	15					19.90944	-99.14472	America/Mexico_City	22676
+		Tejar		CR	08					9.74301	-84.23219	America/Costa_Rica	22433
+		Teodoro Sampaio		BR	27					-22.5325	-52.1675	America/Sao_Paulo	22173
+tekane		Tékane		MR	06					16.60175	-15.34866	Africa/Nouakchott	22041
+		Tenango de Arista		MX	15					19.10375	-99.59126	America/Mexico_City	21765
+		Tepecik		TR	34					41.02931	28.54978	Europe/Istanbul	21699
+		Terrier Rouge		HT	10					19.63634	-71.95483	America/Port-au-Prince	21328
+tekari		Tekāri		IN	34					24.94253	84.84265	Asia/Kolkata	21324
+		Telsiai		LT	63					55.98139	22.24722	Europe/Vilnius	21294
+		Terek		RU	22					43.48329	44.13781	Europe/Moscow	21180
+teofilandia		Teofilândia		BR	05					-11.4835	-38.99681	America/Bahia	21176
+telhara		Telhāra		IN	16					21.02694	76.83889	Asia/Kolkata	21146
+		Teliamura		IN	26					23.84174	91.6303	Asia/Kolkata	21032
+		Tervuren		BE	VLG					50.82372	4.51418	Europe/Brussels	20623
+		Terrazas del Valle		MX	02					32.4875	-116.82667	America/Tijuana	20421
+		Tewkesbury		GB	ENG					51.99244	-2.1601	Europe/London	20360
+		Tegelen		NL	05					51.34417	6.13611	Europe/Amsterdam	20190
+		Ternate		PH	40					14.2897	120.7168	Asia/Manila	20049
+		Templeton-Est		CA	10					45.49389	-75.58833	America/Toronto	20000
+		Telavi		GE	67					41.91957	45.47002	Asia/Tbilisi	19875
+		Teltow		DE	11					52.39719	13.2762	Europe/Berlin	19530
+		Teminabuan		ID	PD					-1.4416	132.01428	Asia/Jayapura	19491
+		Terrace		CA	02					54.51634	-128.60345	America/Vancouver	19443
+		Teguise		ES	53					29.06049	-13.56397	Atlantic/Canary	19418
+		Telgte		DE	07					51.97995	7.78293	Europe/Berlin	19389
+		Telok Blangah		SG	00					1.27472	103.81167	Asia/Singapore	19320
+		Terra Santa		BR	16					-2.10417	-56.48694	America/Santarem	18917
+		Tezu		IN	30					27.91256	96.12882	Asia/Kolkata	18184
+		Tettnang		DE	01					47.66857	9.59132	Europe/Berlin	18135
+		Terra Roxa		BR	18					-24.15667	-54.09694	America/Sao_Paulo	18119
+		Templeogue		IE	L					53.29528	-6.30889	Europe/Dublin	18076
+		Tepa		GH	02					7.00595	-2.16586	Africa/Accra	18046
+		Teloi Kanan		MY	02					5.71681	100.65819	Asia/Kuala_Lumpur	17972
+		Tekwane		ZA	07					-25.47776	31.14559	Africa/Johannesburg	17846
+		Teo		ES	58					42.795	-8.548	Europe/Madrid	17807
+		Terenos		BR	11					-20.44222	-54.86028	America/Campo_Grande	17652
+		Templin		DE	11					53.11865	13.5022	Europe/Berlin	17634
+		Tebela		ET	56					6.70608	37.76966	Africa/Addis_Ababa	17538
+		Tembedgha		MR	01					16.24137	-8.17321	Africa/Nouakchott	17465
+		Te Atatu South		NZ	E7					-36.86472	174.64768	Pacific/Auckland	17240
+tekkekoey		Tekkeköy		TR	55					41.21167	36.46	Europe/Istanbul	17226
+		Terra Boa		BR	18					-23.76806	-52.44417	America/Sao_Paulo	17200
+		Tena		EC	23					-0.9961	-77.81315	America/Guayaquil	17172
+tejucuoca		Tejuçuoca		BR	06					-3.98889	-39.58056	America/Fortaleza	17154
+		Terzigno		IT	04					40.804	14.49309	Europe/Rome	17138
+		Tensta		SE	26					59.3939	17.90111	Europe/Stockholm	17083
+		Teonthar		IN	35					24.98207	81.64194	Asia/Kolkata	17039
+		Terrell		US	TX					32.73596	-96.27526	America/Chicago	16981
+		Templestowe		AU	07					-37.75405	145.14864	Australia/Melbourne	16966
+		Tezoyuca		MX	15					19.59038	-98.90825	America/Mexico_City	16933
+		Teboulbou		TN	29					33.8455	10.11423	Africa/Tunis	16931
+		Terra Rica		BR	18					-22.72643	-52.6202	America/Sao_Paulo	16924
+		Tessenderlo		BE	VLG					51.06513	5.08856	Europe/Brussels	16574
+		Teopisca		MX	05					16.54144	-92.47288	America/Merida	16240
+		Teolocholco		MX	29					19.24333	-98.19083	America/Mexico_City	16240
+		Tepatlaxco de Hidalgo		MX	21					19.08067	-97.97338	America/Mexico_City	16085
+tevaram		Tevāram		IN	25					9.89666	77.28092	Asia/Kolkata	16079
+tecamac de felipe villanueva		Tecámac de Felipe Villanueva		MX	15					19.71306	-98.96833	America/Mexico_City	15911
+		Terra Preta		BR	27					-22.63333	-47.05	America/Sao_Paulo	15605
+		Teodoro Schmidt		CL	04					-38.99442	-73.08927	America/Santiago	15504
+		Tergnier		FR	32					49.65607	3.30107	Europe/Paris	15475
+		Terrace Heights		US	NY					40.72149	-73.7693	America/New_York	15421
+teolandia		Teolândia		BR	05					-13.60234	-39.49241	America/Bahia	15332
+		Tepeapulco		MX	13					19.78608	-98.55309	America/Mexico_City	15244
+		Telfs		AT	07					47.30707	11.06817	Europe/Vienna	15229
+		Tepalcatepec		MX	16					19.18725	-102.84704	America/Mexico_City	15221
+		Te Atatu Peninsula		NZ	E7					-36.84103	174.65223	Pacific/Auckland	15200
+		Tetla		MX	29					19.44204	-98.10325	America/Mexico_City	15161
+tecpan de galeana		Técpan de Galeana		MX	12					17.22298	-100.63013	America/Mexico_City	15119
+		Teignmouth		GB	ENG					50.54581	-3.49671	Europe/London	14932
+		Tenafly		US	NJ					40.92538	-73.96292	America/New_York	14880
+		Tel Mond		IL	02					32.25318	34.91817	Asia/Jerusalem	14771
+		Teixeira		BR	17					-7.22278	-37.25417	America/Fortaleza	14631
+		Teulada		ES	60					38.7294	0.10383	Europe/Madrid	14620
+		Te Aro		NZ	G2					-41.294	174.77727	Pacific/Auckland	14600
+		Ternat		BE	VLG					50.86654	4.16682	Europe/Brussels	14569
+tengampudur		Tengampudūr		IN	25					8.11581	77.45789	Asia/Kolkata	14538
+		Tecuala		MX	18					22.39801	-105.45716	America/Mazatlan	14511
+		Tenente Portela		BR	23					-27.37111	-53.75833	America/Sao_Paulo	14497
+tendukheda		Tendūkheda		IN	35					23.3962	79.53947	Asia/Kolkata	14399
+		Tetiiv		UA	13					49.37019	29.66933	Europe/Kyiv	14388
+		Telo		IN	38					23.81793	86.12093	Asia/Kolkata	14274
+		Tenancingo de Degollado		MX	15					18.96146	-99.59379	America/Mexico_City	14174
+tepoztlan		Tepoztlán		MX	17					18.98564	-99.1016	America/Mexico_City	14130
+		Templestowe Lower		AU	07					-37.76667	145.11667	Australia/Melbourne	14098
+		Te Awamutu		NZ	G1					-38.00822	175.3302	Pacific/Auckland	14000
+tenambakkam		Tenambākkam		IN	25					12.81022	79.7341	Asia/Kolkata	13994
+		Tekanpur		IN	35					25.99401	78.28322	Asia/Kolkata	13681
+		Tessit		ML	09					15.21667	-0.3	Africa/Bamako	13588
+		Tedim		MM	02					23.37583	93.65389	Asia/Yangon	13452
+		Terebovlia		UA	22					49.29967	25.68886	Europe/Kyiv	13425
+		Testour		TN	17					36.5513	9.44307	Africa/Tunis	13397
+		Telisai		BN	04					4.73558	114.56324	Asia/Brunei	13253
+		Telamba		BN	04					4.72964	114.56675	Asia/Brunei	13253
+		Tepetlixpa		MX	15					19.02891	-98.8205	America/Mexico_City	13239
+		Teays Valley		US	WV					38.45009	-81.9293	America/New_York	13175
+		Tehachapi		US	CA					35.13219	-118.44897	America/Los_Angeles	13021
+		Teremky-I		UA	12					50.3666	30.45858	Europe/Kyiv	13000
+temanur		Temanūr		IN	25					8.33263	77.25235	Asia/Kolkata	12715
+		Tempio Pausania		IT	14					40.90068	9.10456	Europe/Rome	12706
+temascalcingo de jose maria velasco		Temascalcingo de José María Velasco		MX	15					19.91617	-100.00389	America/Mexico_City	12698
+		Teegalpahad		IN	40					18.85897	79.48922	Asia/Kolkata	12656
+tempoal de sanchez		Tempoal de Sánchez		MX	30					21.51998	-98.38829	America/Mexico_City	12526
+		Teror		ES	53					28.06062	-15.54909	Atlantic/Canary	12449
+tecalitlan		Tecalitlán		MX	14					19.47156	-103.30708	America/Mexico_City	12411
+		Teixeiras		BR	15					-20.65111	-42.85667	America/Sao_Paulo	12255
+		Temirlanovka		KZ	10					42.59998	69.25836	Asia/Almaty	12245
+		Tercan		TR	24					39.77709	40.37783	Europe/Istanbul	12235
+		Teverola		IT	04					40.99561	14.20763	Europe/Rome	12175
+teiri		Téiri		CI	95					6.3981	-5.9846	Africa/Abidjan	12086
+		Tepalcingo		MX	17					18.59506	-98.8444	America/Mexico_City	12053
+tepelene		Tepelenë		AL	45					40.29583	20.01917	Europe/Tirane	11955
+		Teningen		DE	01					48.12952	7.81205	Europe/Berlin	11887
+		Terryville		US	NY					40.90899	-73.06511	America/New_York	11849
+		Tetyushi		RU	73					54.93768	48.83267	Europe/Moscow	11826
+		Tenancingo		MX	29					19.14725	-98.20132	America/Mexico_City	11636
+		Terra de Areia		BR	23					-29.58528	-50.07083	America/Sao_Paulo	11315
+		Terrigal		AU	02					-33.44815	151.44665	Australia/Sydney	11309
+		Terre Rouge		MU	16					-20.1283	57.53116	Indian/Mauritius	11210
+		Terra Nova		BR	05					-12.36667	-40.66667	America/Bahia	11169
+		Tewantin		AU	04					-26.39104	153.03432	Australia/Brisbane	11157
+		Tepatepec		MX	13					20.24504	-99.09112	America/Mexico_City	11084
+		Terra Roxa		BR	18					-23.85571	-50.0314	America/Sao_Paulo	10911
+		Tenente Ananias		BR	22					-6.46765	-38.1794	America/Fortaleza	10855
+		Terra Nova		BR	05					-12.39167	-38.625	America/Bahia	10798
+tekkumbagam		Tekkumbāgam		IN	13					10.12344	76.41655	Asia/Kolkata	10798
+		Teteven		BG	46					42.91667	24.26667	Europe/Sofia	10790
+		Tegueste		ES	53					28.52236	-16.34074	Atlantic/Canary	10666
+		Terra Nova do Norte		BR	14					-10.51694	-55.23083	America/Cuiaba	10641
+		Tecolutilla		MX	27					18.28251	-93.33352	America/Merida	10637
+		Temple		CA	01					51.08811	-113.94711	America/Edmonton	10525
+		Te Puke		NZ	E8					-37.77822	176.33021	Pacific/Auckland	10500
+		Temiskaming Shores		CA	08					47.49376	-79.71529	America/Toronto	10442
+		Terra Alta		BR	16					-1.04111	-47.9075	America/Belem	10400
+		Tenman		JP	41					35.37599	133.36492	Asia/Tokyo	10323
+		Tello		CO	16					3.06694	-75.13778	America/Bogota	10273
+		Telwa		IN	34					26.0877	86.51703	Asia/Kolkata	10269
+tetela del volcan		Tetela del Volcán		MX	17					18.89306	-98.72972	America/Mexico_City	10199
+		Teluk Mas		MY	04					2.1654	102.322	Asia/Kuala_Lumpur	10028
+		Telaga Batu		MY	09					5.46667	100.23333	Asia/Kuala_Lumpur	10000
+		Terrasini		IT	15					38.14621	13.08319	Europe/Rome	9973
+		Teocelo		MX	30					19.3856	-96.97371	America/Mexico_City	9967
+		Teplodar		UA	17					46.50196	30.32256	Europe/Kyiv	9958
+		Tekit		MX	31					20.53601	-89.33404	America/Merida	9834
+tetlanohcan		Tetlanohcán		MX	29					19.2603	-98.16433	America/Mexico_City	9832
+		Terenozek		KZ	14					45.05048	64.98258	Asia/Qyzylorda	9661
+		Texistepec		MX	30					17.89476	-94.81711	America/Mexico_City	9655
+		Ter Aar		NL	11					52.16583	4.70694	Europe/Amsterdam	9630
+		Teddington		GB	ENG					51.42233	-0.33053	Europe/London	9615
+		Tega Cay		US	SC					35.02431	-81.02785	America/New_York	9608
+		Terralba		IT	14					39.72056	8.63504	Europe/Rome	9583
+		Tecklenburg		DE	07					52.21913	7.81463	Europe/Berlin	9552
+		Teixeira Soares		BR	18					-25.36833	-50.46056	America/Sao_Paulo	9547
+		Teterow		DE	12					53.77356	12.57551	Europe/Berlin	9544
+		Tendrara		MA	02					33.04964	-2.00018	Africa/Casablanca	9289
+tecolotlan		Tecolotlán		MX	14					20.20144	-104.04834	America/Mexico_City	9189
+		Tekoh		MX	31					20.74361	-89.47406	America/Merida	9134
+		Teisendorf		DE	02					47.84921	12.81919	Europe/Berlin	9019
+terengkol		Terengköl		KZ	11					53.06649	76.10489	Asia/Almaty	8931
+		Terra Nova		BR	30					-8.22972	-39.37556	America/Recife	8920
+		Teok		IN	03					26.83197	94.41651	Asia/Kolkata	8795
+		Telica		NI	08					12.522	-86.85938	America/Managua	8776
+		Tetepango		MX	13					20.10327	-99.15602	America/Mexico_City	8705
+		Te Hapara		NZ	F1					-38.64824	177.99021	Pacific/Auckland	8670
+		Temirgoyevskaya		RU	38					45.11414	40.28027	Europe/Moscow	8588
+		Temperance		US	MI					41.77921	-83.56882	America/Detroit	8517
+		Tecumseh		US	MI					42.00393	-83.94494	America/Detroit	8372
+		Tepetitla		MX	29					19.26531	-98.37645	America/Mexico_City	8316
+		Tekman		TR	25					39.64111	41.50542	Europe/Istanbul	8270
+		Temnikov		RU	46					54.63059	43.21918	Europe/Moscow	8252
+		Tenextepango		MX	17					18.72889	-98.95778	America/Mexico_City	8083
+terezopolis de goias		Terezópolis de Goias		BR	29					-16.48115	-49.09206	America/Sao_Paulo	7944
+		Terra Roxa		BR	27					-20.78889	-48.32972	America/Sao_Paulo	7904
+		Temple Hills		US	MD					38.814	-76.94553	America/New_York	7852
+tezie		Tézié		CI	96					6.3875	-6.3025	Africa/Abidjan	7849
+		Terekli-Mekteb		RU	17					44.16606	45.8719	Europe/Moscow	7799
+		Terenure		IE	L					53.30972	-6.28528	Europe/Dublin	7674
+		Templeton		US	CA					35.54969	-120.706	America/Los_Angeles	7674
+		Teshikaga		JP	12					43.48044	144.49637	Asia/Tokyo	7631
+terur		Terūr		IN	25					8.17331	77.46505	Asia/Kolkata	7615
+teotitlan de flores magon		Teotitlán de Flores Magón		MX	20					18.13066	-97.06947	America/Mexico_City	7598
+		Terno d'Isola		IT	09					45.68548	9.53095	Europe/Rome	7596
+		Testaccio		IT	07					41.86812	12.48163	Europe/Rome	7563
+tesanj		Tešanj		BA	01					44.61191	17.98552	Europe/Sarajevo	7550
+		Teresva		UA	25					47.99769	23.69904	Europe/Kyiv	7547
+		Tenabo		MX	04					20.03981	-90.22573	America/Merida	7543
+tenenkou		Ténenkou		ML	04					14.45722	-4.9169	Africa/Bamako	7471
+teteghem		Téteghem		FR	32					51.01859	2.44454	Europe/Paris	7465
+		Teublitz		DE	02					49.22289	12.08727	Europe/Berlin	7405
+		Tenares		DO	19					19.37439	-70.35087	America/Santo_Domingo	7390
+		Tennodai		JP	04					35.87204	140.03988	Asia/Tokyo	7385
+		Ternitz		AT	03					47.71565	16.03575	Europe/Vienna	7378
+		Tenango de las Flores		MX	21					20.20583	-97.98806	America/Mexico_City	7334
+		Tevriz		RU	54					57.51162	72.39793	Asia/Omsk	7270
+		Tell City		US	IN					37.95144	-86.76777	America/Indiana/Tell_City	7255
+		Teteringen		NL	06					51.60917	4.82083	Europe/Amsterdam	7230
+		Tenterden		GB	ENG					51.06845	0.68776	Europe/London	7118
+teius		Teiuş		RO	01					46.2	23.68333	Europe/Bucharest	7112
+		Teodoro Sampaio		BR	05					-12.30353	-38.64069	America/Bahia	7110
+		Techirghiol		RO	14					44.05	28.6	Europe/Bucharest	7083
+		Ten Hills		US	MA					42.39676	-71.087	America/New_York	7062
+		Teutschenthal		DE	14					51.45	11.8	Europe/Berlin	6996
+		Terra Branca		CV	14					14.92069	-23.52258	Atlantic/Cape_Verde	6970
+		Terrace Heights		US	WA					46.60624	-120.43979	America/Los_Angeles	6937
+		Terbuny		RU	43					52.14526	38.28114	Europe/Moscow	6936
+		Templeton		US	MA					42.55564	-72.06758	America/New_York	6918
+		Teno		CL	11					-34.87055	-71.16219	America/Santiago	6858
+		Tervel		BG	40					43.74789	27.40911	Europe/Sofia	6808
+		Tesechoacan		MX	30					18.13749	-95.65835	America/Mexico_City	6783
+		Tecamachalco		MX	15					19.35969	-98.95787	America/Mexico_City	6780
+		Terrace End		NZ	F3					-40.34825	175.63021	Pacific/Auckland	6740
+		Terville		FR	44					49.34668	6.13346	Europe/Paris	6667
+		Teya		RU	91					60.37202	92.62956	Asia/Krasnoyarsk	6649
+		Ternevskaya		RU	38					45.8513	40.4125	Europe/Moscow	6643
+telenesti		Teleneşti		MD	91					47.50179	28.36478	Europe/Chisinau	6633
+		Tecumseh		US	OK					35.25785	-96.93669	America/Chicago	6630
+		Terwillegar Towne		CA	01					53.44984	-113.57843	America/Edmonton	6627
+		Temascal		MX	20					18.24186	-96.40312	America/Mexico_City	6566
+		Temozon		MX	31					20.80393	-88.20155	America/Merida	6553
+tequisistlan		Tequisistlán		MX	15					19.59601	-98.93937	America/Mexico_City	6532
+		Terezinha		BR	30					-9.05611	-36.62278	America/Recife	6513
+		Teofipol		UA	09					49.83892	26.4204	Europe/Kyiv	6509
+teculutan		Teculután		GT	22					14.98901	-89.71936	America/Guatemala	6407
+teslic		Teslić		BA	02					44.60639	17.85972	Europe/Sarajevo	6405
+		Terrasson-Lavilledieu		FR	75					45.13011	1.30136	Europe/Paris	6371
+		Telega		RO	30					45.13333	25.78333	Europe/Bucharest	6358
+		Tereze		RU	27					43.93608	42.4434	Europe/Moscow	6335
+		Temascalapa		MX	15					19.82794	-98.90112	America/Mexico_City	6314
+		Tehuixtla		MX	17					18.5601	-99.27019	America/Mexico_City	6311
+		Tencarola		IT	20					45.3949	11.80919	Europe/Rome	6308
+		Templer Bestari		MY	12					3.29111	101.63802	Asia/Kuala_Lumpur	6300
+		Tepecoacuilco de Trujano		MX	12					18.2866	-99.46527	America/Mexico_City	6298
+teglas		Téglás		HU	10					47.71667	21.68333	Europe/Budapest	6285
+		Texcalac		MX	29					19.42333	-98.08663	America/Mexico_City	6279
+		Teras		MY	06					3.742	101.8112	Asia/Kuala_Lumpur	6266
+		Tenja		HR	10					45.49806	18.74722	Europe/Zagreb	6260
+		Teplyk		UA	23					48.66538	29.74482	Europe/Kyiv	6250
+		Temax		MX	31					21.15056	-88.93941	America/Merida	6239
+tenkanidiyur		Tenkanidiyūr		IN	19					13.36907	74.70973	Asia/Kolkata	6188
+		Teotlaltzingo		MX	21					19.23088	-98.50077	America/Mexico_City	6166
+		Tepetlaoxtoc de Hidalgo		MX	15					19.57315	-98.81944	America/Mexico_City	6123
+		Teabo		MX	31					20.39951	-89.28299	America/Merida	6115
+		Temizhbekskaya		RU	38					45.44556	40.845	Europe/Moscow	6111
+		Terespol		PL	75					52.0755	23.61614	Europe/Warsaw	6000
+		Terranuova Bracciolini		IT	16					43.55081	11.58075	Europe/Rome	5983
+		Terku Kallikulam		IN	25					8.35282	77.6637	Asia/Kolkata	5980
+		Teaca		RO	06					46.91667	24.51667	Europe/Bucharest	5954
+		Tenango del Aire		MX	15					19.15774	-98.85687	America/Mexico_City	5915
+		Terheijden		NL	06					51.64333	4.75417	Europe/Amsterdam	5910
+templeuve-en-pevele		Templeuve-en-Pévèle		FR	32					50.52336	3.17809	Europe/Paris	5901
+		Tenente Laurentino Cruz		BR	22					-6.14806	-36.71917	America/Fortaleza	5891
+		Tecozautla		MX	13					20.5344	-99.63488	America/Mexico_City	5844
+teia		Teià		ES	56					41.49804	2.32206	Europe/Madrid	5805
+		Temoac		MX	17					18.77222	-98.7775	America/Mexico_City	5799
+		Tellico Village		US	TN					35.68321	-84.25518	America/New_York	5791
+		Tenleytown		US	DC					38.947	-77.08	America/New_York	5684
+		Teufen		CH	AR					47.3908	9.38644	Europe/Zurich	5683
+tesanjka		Tešanjka		BA	01					44.67228	18.01109	Europe/Sarajevo	5666
+		Temamatla		MX	15					19.20325	-98.86989	America/Mexico_City	5633
+		Tequesta		US	FL					26.959	-80.088	America/New_York	5629
+		Teontepec		MX	21					18.49217	-97.52962	America/Mexico_City	5593
+		Tegheria		IN	03					26.12863	92.21943	Asia/Kolkata	5567
+		Tetbury		GB	ENG					51.63944	-2.16222	Europe/London	5472
+		Tehuitzingo		MX	21					18.33186	-98.27587	America/Mexico_City	5456
+		Terra Nova		CA	02					49.16972	-123.18905	America/Vancouver	5447
+		Tebengau		MY	02					6.04603	100.33137	Asia/Kuala_Lumpur	5415
+		Telopea		AU	02					-33.79279	151.03858	Australia/Sydney	5413
+		Teple		UA	14					48.31245	39.56284	Europe/Kyiv	5398
+		Terryville		US	CT					41.67815	-73.01094	America/New_York	5387
+		Tezonapa		MX	30					18.60706	-96.68417	America/Mexico_City	5376
+		Terekti		KZ	07					51.2221	51.95731	Asia/Oral	5338
+		Tefenni		TR	15					37.30968	29.77538	Europe/Istanbul	5317
+		Telciu		RO	06					47.43333	24.4	Europe/Bucharest	5314
+		Terrell Hills		US	TX					29.47495	-98.45085	America/Chicago	5287
+tequexquinahuac		Tequexquináhuac		MX	15					19.47767	-98.8238	America/Mexico_City	5279
+		Tecolotes		MX	02					32.56667	-114.98333	America/Tijuana	5259
+		Tezontepec		MX	13					19.88134	-98.81938	America/Mexico_City	5214
+		Tepetzintla		MX	30					21.1641	-97.85236	America/Mexico_City	5166
+		Tecali		MX	21					18.9006	-97.97064	America/Mexico_City	5156
+		Teano		IT	04					41.25132	14.06652	Europe/Rome	5154
+teploye		Tëploye		RU	76					53.61691	37.5887	Europe/Moscow	5149
+		Tenom		MY	16					5.11922	115.93719	Asia/Kuching	5148
+teren'ga		Teren’ga		RU	81					53.71614	48.36916	Europe/Ulyanovsk	5144
+		Telese Terme		IT	04					41.21752	14.52681	Europe/Rome	5120
+		Termi		IN	38					23.76998	86.06233	Asia/Kolkata	5111
+telc		Telč		CZ	80					49.18418	15.45275	Europe/Prague	5105
+		Teneriffe		AU	04					-27.45587	153.04696	Australia/Brisbane	5067
+temiscouata-sur-le-lac		Témiscouata-sur-le-Lac		CA	10					47.67754	-68.87724	America/Toronto	5054
+		Tecchiena		IT	07					41.68822	13.34538	Europe/Rome	5044
+		Tetritsqaro		GE	68					41.54379	44.46181	Asia/Tbilisi	5041
+		Terme		IT	15					38.13586	15.15658	Europe/Rome	5002
+		Tebnine		LB	07					33.19399	35.40967	Asia/Beirut	5000
+		Temin		CI	94					5.53224	-3.27209	Africa/Abidjan	4990
+		Terrenate		MX	29					19.47666	-97.9202	America/Mexico_City	4967
+		Tentirupperai		IN	25					8.60411	77.98836	Asia/Kolkata	4934
+		Tepexi		MX	21					18.58108	-97.92606	America/Mexico_City	4933
+		Tetecala		MX	17					18.72966	-99.39812	America/Mexico_City	4893
+		Te Kuiti		NZ	G1					-38.33627	175.17014	Pacific/Auckland	4890
+		Terjola		GE	66					42.18058	42.9776	Asia/Tbilisi	4888
+		Terranova da Sibari		IT	03					39.65548	16.33979	Europe/Rome	4887
+terlicko		Těrlicko		CZ	85					49.75282	18.48901	Europe/Prague	4877
+		Ternay		FR	84					45.60234	4.81064	Europe/Paris	4868
+		Telford		US	PA					40.32205	-75.32795	America/New_York	4861
+		Temuka		NZ	E9					-44.22834	171.2801	Pacific/Auckland	4840
+		Tea		US	SD					43.44637	-96.83588	America/Chicago	4839
+		Tepepa		MX	13					20.12566	-98.17879	America/Mexico_City	4830
+tegul'det		Tegul’det		RU	75					57.30584	88.164	Asia/Tomsk	4800
+		Tertre		BE	WAL					50.4692	3.81243	Europe/Brussels	4792
+		Tepeojuma		MX	21					18.72468	-98.44633	America/Mexico_City	4788
+		Teyran		FR	76					43.68528	3.92889	Europe/Paris	4773
+		Tervakoski		FI	05					60.81412	24.62594	Europe/Helsinki	4753
+		Tezontepec de Aldama		MX	13					20.193	-99.27257	America/Mexico_City	4731
+		Temirtau		RU	29					53.1377	87.4538	Asia/Novokuznetsk	4723
+teneria del santuario		Tenería del Santuario		MX	11					20.59909	-100.79851	America/Mexico_City	4722
+		Telgate		IT	09					45.62792	9.84912	Europe/Rome	4720
+		Techuchulco de Allende		MX	15					19.1125	-99.52472	America/Mexico_City	4713
+tenamaxtlan		Tenamaxtlán		MX	14					20.21742	-104.16362	America/Mexico_City	4711
+		Ternovka		RU	86					51.678	41.60047	Europe/Moscow	4703
+		Teixoso		PT	06					40.31448	-7.45759	Europe/Lisbon	4703
+		Te Aroha		NZ	G1					-37.52821	175.71021	Pacific/Auckland	4700
+		Tenby		GB	WLS					51.67279	-4.70447	Europe/London	4696
+		Terrugem		PT	14					38.70647	-9.28693	Europe/Lisbon	4693
+teloes		Telões		PT	17					41.31054	-8.11101	Europe/Lisbon	4675
+		Tengen		DE	01					47.82128	8.66117	Europe/Berlin	4670
+		Terpinnia		UA	26					46.97634	35.42213	Europe/Kyiv	4656
+		Tenango		MX	05					16.96667	-92.41667	America/Mexico_City	4633
+		Teuva		FI	14					62.4819	21.74156	Europe/Helsinki	4628
+		Temora		AU	02					-34.44834	147.53558	Australia/Sydney	4622
+		Teteltzingo		MX	30					19.05141	-97.14465	America/Mexico_City	4605
+		Temeke		CN	13					47.22244	89.74276	Asia/Urumqi	4600
+tel'ma		Tel’ma		RU	20					52.6981	103.71383	Asia/Irkutsk	4600
+tepechitlan		Tepechitlán		MX	32					21.67109	-103.32672	America/Mexico_City	4600
+		Tecolutla		MX	30					20.48049	-97.01309	America/Mexico_City	4591
+		Tezoyuca		MX	17					18.80465	-99.20245	America/Mexico_City	4555
+		Telixtac		MX	17					18.55976	-98.77617	America/Mexico_City	4554
+		Tenu		IN	38					23.72573	85.84614	Asia/Kolkata	4533
+tecpatan		Tecpatán		MX	05					17.1354	-93.31039	America/Merida	4530
+		Teralfene		BE	VLG					50.89195	4.09895	Europe/Brussels	4525
+tepezala		Tepezalá		MX	01					22.22301	-102.16775	America/Mexico_City	4511
+		Telkap		IN	34					24.70477	84.00931	Asia/Kolkata	4504
+		Teteles de Avila Castillo		MX	21					19.85748	-97.45703	America/Mexico_City	4471
+		Tensa		IN	21					21.87279	85.17127	Asia/Kolkata	4469
+		Tegernheim		DE	02					49.02394	12.17303	Europe/Berlin	4439
+		Tenango		MX	05					16.90472	-92.26139	America/Mexico_City	4436
+		Terborg		NL	03					51.92	6.35417	Europe/Amsterdam	4425
+teplaya gora		Tëplaya Gora		RU	90					58.52444	59.07278	Asia/Yekaterinburg	4400
+		Tera Kora		CW						12.22365	-69.02867	America/Curacao	4388
+teotitlan del valle		Teotitlán del Valle		MX	20					17.02963	-96.51956	America/Mexico_City	4357
+tesila		Teșila		RO	30					45.30352	25.72324	Europe/Bucharest	4356
+		Ten Boer		NL	04					53.27583	6.69444	Europe/Amsterdam	4355
+		Temple		US	GA					33.73705	-85.03244	America/New_York	4313
+		Teba		ES	51					36.98358	-4.91913	Europe/Madrid	4304
+		Ternovo		UA	25					48.07559	23.73859	Europe/Kyiv	4302
+teplicka nad vahom		Teplička nad Váhom		SK	08					49.22435	18.79995	Europe/Bratislava	4296
+		Teustepe		NI	01					12.4203	-85.79798	America/Managua	4287
+		Terrasse-des-Pins		CA	10					45.86449	-74.06627	America/Toronto	4268
+		Tecoanapa		MX	12					16.98771	-99.26002	America/Mexico_City	4268
+teixeiropolis		Teixeirópolis		BR	24					-10.9175	-62.24944	America/Porto_Velho	4256
+teacapan		Teacapán		MX	25					22.53973	-105.73794	America/Mazatlan	4252
+		Tetelco		MX	09					19.21673	-98.97295	America/Mexico_City	4246
+		Tetela de Ocampo		MX	21					19.8177	-97.80691	America/Mexico_City	4234
+ten'gushevo		Ten’gushevo		RU	46					54.76878	42.72005	Europe/Moscow	4231
+		Tetlatlahuca		MX	29					19.23232	-98.29561	America/Mexico_City	4218
+		Tessin		DE	12					54.02764	12.46519	Europe/Berlin	4212
+		Teregova		RO	12					45.15	22.28333	Europe/Bucharest	4207
+teltipan de juarez		Teltipán de Juárez		MX	13					20.11544	-99.20204	America/Mexico_City	4207
+		Tepetarla		TR	34					41.14401	29.1466	Europe/Istanbul	4148
+tejupa		Tejupá		BR	27					-23.34278	-49.37639	America/Sao_Paulo	4127
+		Tepojaco		MX	13					19.84069	-98.94818	America/Mexico_City	4119
+		Teremia Mare		RO	36					45.93528	20.525	Europe/Bucharest	4108
+		Tenterfield		AU	02					-29.04946	152.01952	Australia/Sydney	4107
+tet		Tét		HU	09					47.51922	17.50802	Europe/Budapest	4104
+terchova		Terchová		SK	08					49.25895	19.02935	Europe/Bratislava	4073
+		Tezze		IT	20					45.69011	11.70672	Europe/Rome	4037
+tetange		Tétange		LU	ES					49.47583	6.04222	Europe/Luxembourg	4033
+		Tespe		DE	06					53.3964	10.41084	Europe/Berlin	3987
+		Tesalia		CO	16					2.48587	-75.72921	America/Bogota	3981
+teisani		Teişani		RO	30					45.23333	25.98333	Europe/Bucharest	3968
+		Teaoraereke Village		KI	01					1.33309	173.01162	Pacific/Tarawa	3939
+		Tetiz		MX	31					20.96338	-89.93392	America/Merida	3939
+teocuitatlan de corona		Teocuitatlán de Corona		MX	14					20.09236	-103.37814	America/Mexico_City	3938
+		Teruel		CO	16					2.74193	-75.56738	America/Bogota	3921
+		Tequila		MX	30					18.72998	-97.06991	America/Mexico_City	3897
+		Ter Apel		NL	04					52.87667	7.05972	Europe/Amsterdam	3880
+		Terney		RU	59					45.04952	136.61238	Asia/Vladivostok	3876
+		Tenjo		CO	33					4.8727	-74.14435	America/Bogota	3858
+tetkino		Tëtkino		RU	41					51.28128	34.29382	Europe/Moscow	3852
+		Tenbury Wells		GB	ENG					52.31077	-2.59621	Europe/London	3849
+		Terwinselen		NL	05					50.86659	6.02471	Europe/Amsterdam	3820
+		Temizhbekskaya		RU	70					45.45078	41.03866	Europe/Moscow	3811
+		Tepecik		TR	09					37.82358	27.87496	Europe/Istanbul	3801
+teuchitlan		Teuchitlán		MX	14					20.68476	-103.8492	America/Mexico_City	3774
+		Tegernsee		DE	02					47.7123	11.7582	Europe/Berlin	3770
+		Teseney		ER	04					15.11	36.6575	Africa/Asmara	3753
+		Te Kauwhata		NZ	G1					-37.4	175.15	Pacific/Auckland	3740
+		Teeli		RU	79					51.01395	90.20092	Asia/Krasnoyarsk	3732
+		Tennenbronn		DE	01					48.19041	8.35176	Europe/Berlin	3717
+tejepe		Téjépé		CI	97					8.46194	-5.93561	Africa/Abidjan	3699
+		Tereblia		UA	25					48.11284	23.59538	Europe/Kyiv	3685
+		Terny		UA	21					50.98916	33.9707	Europe/Kyiv	3661
+tesedikovo		Tešedíkovo		SK	04					48.10609	17.8519	Europe/Bratislava	3656
+		Tepetixtla		MX	12					17.2155	-100.1172	America/Mexico_City	3636
+		Templeuve		BE	WAL					50.6441	3.28013	Europe/Brussels	3627
+		Teague		US	TX					31.62711	-96.28386	America/Chicago	3572
+teraesrautela		Teräsrautela		FI	02					60.47664	22.23717	Europe/Helsinki	3554
+		Tequesquitengo		MX	17					18.611	-99.26	America/Mexico_City	3548
+		Tefeya		SL	01					8.70395	-11.2126	Africa/Freetown	3544
+		Terbregge		NL	11					51.95328	4.51537	Europe/Amsterdam	3525
+		Temyasovo		RU	08					52.99333	58.10139	Asia/Yekaterinburg	3524
+		Telchac Pueblo		MX	31					21.20312	-89.26945	America/Merida	3517
+		Templemars		FR	32					50.57387	3.05437	Europe/Paris	3513
+		Tepetzitzintla		MX	21					18.47159	-97.11931	America/Mexico_City	3512
+		Te Papapa		NZ	E7					-36.9182	174.80019	Pacific/Auckland	3510
+		Tempe		AU	02					-33.92335	151.1602	Australia/Sydney	3500
+		Teliu		RO	09					45.69856	25.8559	Europe/Bucharest	3485
+tehini		Téhini		CI	92					9.60542	-3.65804	Africa/Abidjan	3461
+		Tepango		MX	21					20.00314	-97.79651	America/Mexico_City	3461
+		Tenczynek		PL	77					50.11986	19.61308	Europe/Warsaw	3436
+		Tertnes		NO	46					60.45775	5.28837	Europe/Oslo	3376
+teul de gonzalez ortega		Teúl de González Ortega		MX	32					21.46381	-103.46098	America/Mexico_City	3374
+		Telaga Mas		MY	02					6.16667	100.46667	Asia/Kuala_Lumpur	3367
+		Ternberg		AT	04					47.94518	14.3587	Europe/Vienna	3367
+		Temiraul		RU	17					43.25322	46.8254	Europe/Moscow	3331
+		Terra Bella		US	CA					35.96245	-119.04427	America/Los_Angeles	3310
+		Terrington St Clement		GB	ENG					52.75813	0.29732	Europe/London	3301
+		Temoaya		MX	15					19.4699	-99.59441	America/Mexico_City	3301
+		Teulada		IT	14					38.96658	8.77149	Europe/Rome	3288
+		Telha		BR	28					-10.20833	-36.88389	America/Maceio	3274
+tervete		Tērvete		LV	08					56.47989	23.38895	Europe/Riga	3273
+		Texan de Palomeque		MX	31					20.9375	-89.83333	America/Merida	3264
+		Teshio		JP	12					44.87912	141.74162	Asia/Tokyo	3241
+		Terradillos		ES	55					40.83836	-5.5416	Europe/Madrid	3232
+		Tepeyanco		MX	29					19.24558	-98.23409	America/Mexico_City	3223
+		Tetela		MX	20					18.50846	-96.45789	America/Mexico_City	3214
+		Teuchern		DE	14					51.12094	12.0241	Europe/Berlin	3197
+		Tea Tree Gully		AU	05					-34.81667	138.73333	Australia/Adelaide	3188
+		Tetelilla		MX	17					18.61329	-98.77055	America/Mexico_City	3182
+		Tecaxic		MX	15					19.32275	-99.71512	America/Mexico_City	3177
+tecoac (santa maria nativitas)		Tecoac (Santa María Nativitas)		MX	15					19.78917	-99.85306	America/Mexico_City	3175
+		Tepecik		TR	35					38.13347	26.83594	Europe/Istanbul	3158
+		Testelt		BE	VLG					51.01084	4.95312	Europe/Brussels	3131
+		Tenhult		SE	08					57.70761	14.32205	Europe/Stockholm	3112
+		Tekanto		MX	31					21.00968	-89.10723	America/Merida	3105
+		Tezoquipa		MX	13					20.05639	-99.20472	America/Mexico_City	3098
+		Ternova		UA	07					50.19226	36.67477	Europe/Kyiv	3091
+		Terry Hills		AU	02					-33.68333	151.23333	Australia/Sydney	3087
+		Tennant Creek		AU	03					-19.6497	134.19147	Australia/Darwin	3080
+		Terskaya		RU	68					43.72376	44.72442	Europe/Moscow	3069
+		Tetecalita		MX	17					18.76893	-99.17874	America/Mexico_City	3055
+		Tence		FR	84					45.11423	4.29097	Europe/Paris	3048
+		Tertenia		IT	14					39.69518	9.57878	Europe/Rome	3045
+		Tekirova		TR	07					36.5017	30.52723	Europe/Istanbul	3044
+		Tecuexcomac		MX	29					19.29385	-98.34717	America/Mexico_City	3041
+tehuetlan		Tehuetlán		MX	13					21.05337	-98.50853	America/Mexico_City	3024
+tepla		Teplá		CZ	81					49.97997	12.86432	Europe/Prague	3013
+telkheh char		Telkheh Chār		IR	29					29.28351	56.64366	Asia/Tehran	3000
+		Tetoiu		RO	39					44.75	23.91667	Europe/Bucharest	2995
+		Tesouro		BR	14					-16.07917	-53.5525	America/Cuiaba	2977
+tenorio		Tenório		BR	17					-6.94194	-36.62944	America/Fortaleza	2966
+teopantlan		Teopantlán		MX	21					18.71219	-98.26341	America/Mexico_City	2963
+		Teisnach		DE	02					49.04114	12.98784	Europe/Berlin	2962
+tenefero		Ténéfero		CI	96					7.76032	-6.59461	Africa/Abidjan	2941
+		Tezapotla		MX	24					21.17381	-98.81242	America/Mexico_City	2912
+		Te Anau		NZ	F8					-45.41667	167.71667	Pacific/Auckland	2910
+		Terra Mar		US	FL					26.21619	-80.09532	America/New_York	2909
+		Tel Qatsir		IL	03					32.70549	35.61793	Asia/Jerusalem	2878
+		Terranora		AU	02					-28.23832	153.50078	Australia/Sydney	2876
+		Termeno		IT	17					46.34151	11.24228	Europe/Rome	2853
+		Ternavka		UA	03					48.1211	26.22481	Europe/Kyiv	2852
+terezin		Terezín		CZ	89					50.511	14.15055	Europe/Prague	2852
+		Tenambit		AU	02					-32.73967	151.61293	Australia/Sydney	2847
+		Teslui		RO	29					44.51667	24.36667	Europe/Bucharest	2822
+		Tervola		FI	19					66.08333	24.8	Europe/Helsinki	2820
+tekovske luzany		Tekovské Lužany		SK	04					48.09865	18.53787	Europe/Bratislava	2810
+		Telbang		PH	01					16.17241	120.06074	Asia/Manila	2795
+		Tea Gardens		AU	02					-32.66351	152.15404	Australia/Sydney	2786
+teloche		Teloché		FR	52					47.888	0.27112	Europe/Paris	2786
+		Tecoluca		SV	04					13.78917	-89.00528	America/El_Salvador	2781
+telesti		Teleşti		RO	19					45.0	23.08333	Europe/Bucharest	2779
+		Tebag East		PH	01					15.98123	120.4674	Asia/Manila	2779
+		Tetla		MX	30					18.98736	-97.06055	America/Mexico_City	2761
+		Tepich		MX	23					20.24212	-88.25694	America/Cancun	2753
+		Tepanco		MX	21					18.55686	-97.5613	America/Mexico_City	2747
+		Terhagen		BE	VLG					51.07966	4.39907	Europe/Brussels	2736
+		Tejalpa		MX	15					19.24957	-99.76351	America/Mexico_City	2729
+teresina de goias		Teresina de Goiás		BR	29					-13.77727	-47.26319	America/Sao_Paulo	2701
+temkino		Tëmkino		RU	69					55.10917	35.01389	Europe/Moscow	2692
+		Teynham		GB	ENG					51.33045	0.80526	Europe/London	2687
+		Teichwolframsdorf		DE	15					50.72093	12.24689	Europe/Berlin	2686
+		Terzo d'Aquileia		IT	06					45.79994	13.34177	Europe/Rome	2679
+		Tejutla		GT	17					15.12254	-91.80635	America/Guatemala	2653
+texcaltitlan		Texcaltitlán		MX	15					18.93032	-99.93878	America/Mexico_City	2648
+tecomatlan		Tecomatlán		MX	21					18.10958	-98.31342	America/Mexico_City	2624
+		Teresita		PH	12					6.41434	124.70778	Asia/Manila	2609
+		Tellingstedt		DE	10					54.2201	9.28291	Europe/Berlin	2581
+		Teistungen		DE	15					51.46667	10.26667	Europe/Berlin	2566
+		Tekal de Venegas		MX	31					21.01599	-88.94693	America/Merida	2562
+		Temir		KZ	04					49.14284	57.12736	Asia/Aqtobe	2560
+		Tepenixtlahuaca		MX	20					16.29236	-97.49184	America/Mexico_City	2551
+		Tecario		MX	16					19.23252	-101.5449	America/Mexico_City	2549
+		Tejupa		MX	21					18.85519	-98.54124	America/Mexico_City	2543
+		Tekom		MX	31					20.60232	-88.26483	America/Merida	2540
+tepu		Ţepu		RO	18					45.96667	27.36667	Europe/Bucharest	2538
+temascaltepec de gonzalez		Temascaltepec de González		MX	15					19.04331	-100.04134	America/Mexico_City	2533
+telpatlan		Telpatlán		MX	21					18.48417	-97.15222	America/Mexico_City	2532
+		Teluk Bahang		MY	09					5.45834	100.21541	Asia/Kuala_Lumpur	2531
+		Teliucu Inferior		RO	21					45.71667	22.88333	Europe/Bucharest	2527
+		Tettau		DE	02					50.46979	11.25888	Europe/Berlin	2516
+		Tenneville		BE	WAL					50.09501	5.52895	Europe/Brussels	2510
+		Tepetzingo		MX	15					18.93806	-99.6125	America/Mexico_City	2503
+		Teresin		PL	78					52.19887	20.41672	Europe/Warsaw	2500
+		Teterivka		UA	27					50.23568	28.5672	Europe/Kyiv	2498
+		Tepehan		TR	31					36.15853	36.2286	Europe/Istanbul	2483
+		Techaluta de Montenegro		MX	14					20.07247	-103.5514	America/Mexico_City	2476
+tecominoacan		Tecominoacán		MX	27					17.91952	-93.56299	America/Merida	2467
+		Tereshky		UA	18					49.55408	34.61334	Europe/Kyiv	2450
+		Tengelic		HU	21					46.52878	18.71117	Europe/Budapest	2445
+		Tenango de Doria		MX	13					20.33871	-98.22737	America/Mexico_City	2433
+		Testerazo		MX	18					21.4018	-104.89355	America/Mazatlan	2410
+		Tecomaxtlahuaca		MX	20					17.34721	-98.03167	America/Mexico_City	2402
+		Texistepeque		SV	11					14.13333	-89.5	America/El_Salvador	2401
+		Telluride		US	CO					37.93749	-107.81229	America/Denver	2399
+teis		Teiș		RO	16					44.96285	25.4028	Europe/Bucharest	2396
+tepetitlan		Tepetitlán		MX	15					19.57678	-98.87014	America/Mexico_City	2377
+		Tehuilotepec		MX	12					18.55167	-99.58111	America/Mexico_City	2377
+		Tegallinggah		ID	02					-8.6555	115.2081	Asia/Makassar	2361
+		Tellin		BE	WAL					50.08038	5.21638	Europe/Brussels	2353
+		Terkoest		BE	VLG					50.89832	5.27623	Europe/Brussels	2350
+		Tejeda		ES	53					27.99508	-15.61543	Atlantic/Canary	2338
+		Terrace Heights		CA	01					53.54028	-113.43472	America/Edmonton	2332
+		Tegh		AM	08					39.55826	46.48054	Asia/Yerevan	2330
+		Terre du Lac		US	MO					37.91172	-90.62541	America/Chicago	2320
+		Terre Haute		US	MO					40.43946	-93.2341	America/Chicago	2320
+		Telafas		PH	12					6.6298	124.97294	Asia/Manila	2306
+		Teka Mahala		ZA	07					-24.96277	31.21438	Africa/Johannesburg	2301
+		Tedder		US	FL					26.28425	-80.12227	America/New_York	2299
+		Ternate		IT	09					45.78673	8.69931	Europe/Rome	2295
+		Tezonteopan de Bonilla		MX	21					18.74803	-98.49134	America/Mexico_City	2290
+		Teavaro		PF	01					-17.5	-149.76667	Pacific/Tahiti	2289
+		Tecolapan		MX	30					18.57062	-95.33909	America/Mexico_City	2284
+		Tesero		IT	17					46.29184	11.50946	Europe/Rome	2281
+		Temalacayuca		MX	21					18.60439	-97.55735	America/Mexico_City	2279
+		Telarah		AU	02					-32.72876	151.53453	Australia/Sydney	2277
+		Tecamalucan		MX	30					18.7607	-97.22565	America/Mexico_City	2277
+		Texanna		US	OK					35.34732	-95.43692	America/Chicago	2261
+		Teuschnitz		DE	02					50.39839	11.38235	Europe/Berlin	2247
+		Terrace Park		US	OH					39.15923	-84.30716	America/New_York	2245
+		Temextla		MX	21					19.6091	-97.66714	America/Mexico_City	2239
+		Tembleque		ES	54					39.69541	-3.50429	Europe/Madrid	2202
+		Terang		AU	07					-38.24084	142.92123	Australia/Melbourne	2188
+		Terra Losa		CA	01					53.53375	-113.62286	America/Edmonton	2188
+		Telihati		IN	28					22.6969	88.11438	Asia/Kolkata	2186
+		Tecuanipan		MX	21					19.01316	-98.39843	America/Mexico_City	2179
+		Tecpantzacoalco		MX	21					18.47694	-97.03944	America/Mexico_City	2175
+texcaltitan xoteapan (texcaltitan)		Texcaltitán Xoteapan (Texcaltitán)		MX	30					18.44667	-95.25333	America/Mexico_City	2167
+		Tenixtepec		MX	30					19.01926	-97.14765	America/Mexico_City	2155
+		Tetra		IN	38					22.87145	84.75888	Asia/Kolkata	2154
+		Texalpan de Arriba		MX	30					18.42944	-95.24417	America/Mexico_City	2142
+		Telec		RO	28					46.87979	25.87775	Europe/Bucharest	2123
+		Tenenexpan		MX	30					19.14127	-96.39453	America/Mexico_City	2121
+		Texca		MX	12					17.01158	-99.8247	America/Mexico_City	2107
+		Tepetzingo		MX	17					18.78413	-99.17846	America/Mexico_City	2104
+		Teggiano-Macchiaroli		IT	04					40.37921	15.54046	Europe/Rome	2103
+tepetlan		Tepetlán		MX	30					19.67318	-96.79734	America/Mexico_City	2086
+		Temploux		BE	WAL					50.48558	4.75468	Europe/Brussels	2080
+		Telki		HU	16					47.54791	18.82816	Europe/Budapest	2071
+tepebag		Tepebağ		TR	72					37.33876	40.27018	Europe/Istanbul	2069
+		Tepakan		MX	31					21.04882	-89.03873	America/Merida	2064
+		Telina		AU	04					-23.88834	151.25379	Australia/Brisbane	2058
+temoris		Témoris		MX	06					27.27734	-108.27918	America/Chihuahua	2053
+teguela		Téguéla		CI	97					7.8465	-6.62558	Africa/Abidjan	2046
+		Tetipac		MX	12					18.64778	-99.64778	America/Mexico_City	2042
+		Tecoma		AU	07					-37.90303	145.34468	Australia/Melbourne	2040
+		Telpaneca		NI	09					13.53151	-86.2871	America/Managua	2037
+		Teunz		DE	02					49.48333	12.38333	Europe/Berlin	2035
+		Temaiku Village		KI	01					1.36292	173.16226	Pacific/Tarawa	2011
+		Tersa		RU	67					52.08671	47.53936	Europe/Saratov	2000
+		Teremky-III		UA	12					50.37356	30.44136	Europe/Kyiv	2000
+		Teakettle Village		BZ	02					17.2295	-88.85499	America/Belize	1999
+		Tenejapa		MX	05					16.81891	-92.50681	America/Mexico_City	1998
+		Techachaltitla		MX	15					19.365	-98.94056	America/Mexico_City	1994
+terpsithea		Terpsithéa		GR	ESYE14					39.61898	22.35087	Europe/Athens	1992
+texhuacan		Texhuacán		MX	30					18.62233	-97.04025	America/Mexico_City	1986
+		Terrasse-Vaudreuil		CA	10					45.40008	-73.9825	America/Toronto	1986
+tequesquitlan		Tequesquitlán		MX	14					19.38712	-104.51949	America/Mexico_City	1979
+		Teya		MX	31					21.05124	-89.07341	America/Merida	1975
+		Teising		DE	02					48.22721	12.61137	Europe/Berlin	1971
+		Tepetzingo		MX	21					18.42185	-97.33785	America/Mexico_City	1970
+		Teasc		RO	17					44.16454	23.86461	Europe/Bucharest	1968
+		Ten Mile Run		US	NJ					40.41301	-74.60223	America/New_York	1959
+		Tende		FR	93					44.08752	7.59366	Europe/Paris	1953
+terpezita		Terpeziţa		RO	17					44.29191	23.50559	Europe/Bucharest	1952
+		Texalpan de Abajo		MX	30					18.42382	-95.25723	America/Mexico_City	1950
+		Tenampa		MX	30					19.24877	-96.8839	America/Mexico_City	1949
+		Telgruc-sur-Mer		FR	53					48.23139	-4.35683	Europe/Paris	1944
+		Templemore		IE	M					52.79472	-7.83389	Europe/Dublin	1939
+		Tekik de Regil		MX	31					20.8175	-89.56082	America/Merida	1938
+tenemasa		Ténémasa		CI	97					8.34392	-7.90986	Africa/Abidjan	1928
+		Texcapa		MX	13					21.0927	-98.85388	America/Mexico_City	1926
+tenochtitlan		Tenochtitlán		MX	30					19.80917	-96.91611	America/Mexico_City	1911
+		Templeton		NZ	E9					-43.55	172.46667	Pacific/Auckland	1910
+		Teko Springs		ZA	05					-32.37664	28.30316	Africa/Johannesburg	1905
+		Terrabona		NI	12					12.73028	-85.96474	America/Managua	1902
+		Tenayuca		MX	14					21.50318	-102.65799	America/Mexico_City	1901
+		Tepec		MX	14					19.99012	-103.64167	America/Mexico_City	1900
+		Tekeler		TR	09					37.54025	27.78648	Europe/Istanbul	1899
+tepakan		Tepakán		MX	04					20.39692	-90.04116	America/Merida	1895
+		Tehuipango		MX	30					18.51964	-97.05438	America/Mexico_City	1884
+		Teupitz		DE	11					52.12967	13.6196	Europe/Berlin	1881
+		Temple		US	PA					40.4087	-75.9216	America/New_York	1877
+		Temriuk		UA	05					47.26507	36.98016	Europe/Kyiv	1876
+		Tenango		MX	17					18.61915	-98.75211	America/Mexico_City	1856
+temiscaming		Témiscaming		CA	10					46.72122	-79.09712	America/Toronto	1854
+		Teiu		RO	03					44.66667	25.1	Europe/Bucharest	1853
+		Tevaitoa		PF	02					-16.79139	-151.48893	Pacific/Tahiti	1851
+		Ternivka		UA	20					44.57922	33.75105	Europe/Simferopol	1843
+		Texcaltepec		MX	13					20.03028	-98.32417	America/Mexico_City	1843
+temosachic		Temósachic		MX	06					28.95376	-107.83018	America/Chihuahua	1841
+		Terskol		RU	22					43.2568	42.51481	Europe/Moscow	1835
+		Tenexpa		MX	12					17.18377	-100.67108	America/Mexico_City	1834
+		Tezhuatepec		MX	21					19.81167	-97.4625	America/Mexico_City	1829
+		Terlano		IT	17					46.53216	11.24689	Europe/Rome	1823
+		Teesdorf		AT	03					47.95	16.28333	Europe/Vienna	1822
+		Tecomatepec		MX	15					18.83907	-99.7034	America/Mexico_City	1813
+teplice nad metuji		Teplice nad Metují		CZ	82					50.59332	16.17026	Europe/Prague	1805
+		Tetillas		MX	32					23.71782	-102.90945	America/Mexico_City	1799
+		Tegizchil		KG	07					42.56513	78.42132	Asia/Bishkek	1791
+		Tepalcatepec		MX	15					18.93556	-99.59917	America/Mexico_City	1790
+		Tepe		TR	84					40.3352	42.59219	Europe/Istanbul	1781
+		Tennille		US	GA					32.93599	-82.81153	America/New_York	1773
+tesarske mlynany		Tesárske Mlyňany		SK	04					48.33405	18.35358	Europe/Bratislava	1766
+texcalapa de juarez		Texcalapa de Juárez		MX	21					18.0649	-97.98876	America/Mexico_City	1762
+		Teplovka		UA	11					45.03239	33.69588	Europe/Simferopol	1755
+		Temapache		MX	30					21.06541	-97.64162	America/Mexico_City	1751
+		Tenino		US	WA					46.85677	-122.85291	America/Los_Angeles	1749
+		Texcaltic		MX	05					14.78957	-92.18843	America/Merida	1743
+		Tekamah		US	NE					41.77832	-96.22113	America/Chicago	1743
+		Terrington Saint John		GB	ENG					52.70546	0.27389	Europe/London	1740
+		Teposcolula		MX	20					17.51125	-97.48791	America/Mexico_City	1737
+tennozu		Tennōzu		JP	40					35.62271	139.75118	Asia/Tokyo	1736
+		Telchac Puerto		MX	31					21.34087	-89.26452	America/Merida	1722
+		Tezze		IT	20					45.53402	11.36997	Europe/Rome	1716
+		Texcatepec		MX	13					20.27486	-99.25536	America/Mexico_City	1711
+		Teckomatorp		SE	27					55.86667	13.08333	Europe/Stockholm	1703
+		Tettenweis		DE	02					48.44281	13.26955	Europe/Berlin	1702
+		Teesdale		AU	07					-38.03333	144.05	Australia/Melbourne	1695
+		Teaticket		US	MA					41.56455	-70.59586	America/New_York	1692
+		Telve		IT	17					46.07011	11.48022	Europe/Rome	1689
+tecoluta 2da. seccion		Tecoluta 2da. Sección		MX	27					18.24408	-93.01956	America/Mexico_City	1689
+		Teseyeh		IR	08					37.37056	49.6875	Asia/Tehran	1688
+		Tecomates		MX	14					19.55012	-104.48506	America/Mexico_City	1685
+		Tepetates		MX	01					21.95667	-102.32167	America/Mexico_City	1683
+		Teglio Veneto		IT	20					45.81637	12.88414	Europe/Rome	1678
+		Teplytsia		UA	17					45.98642	29.33812	Europe/Kyiv	1672
+		Telnice		CZ	78					49.10187	16.71774	Europe/Prague	1670
+		Teufenthal		CH	AG					47.32896	8.11777	Europe/Zurich	1665
+		Tecajec		MX	17					18.79806	-98.815	America/Mexico_City	1665
+		Tepusteca		HN	18					15.41667	-86.31667	America/Tegucigalpa	1638
+teglagyardulo		Téglagyárdűlő		HU	05					47.48171	19.1682	Europe/Budapest	1630
+telebopri		Télébopri		CI	90					7.7717	-5.15681	Africa/Abidjan	1629
+		Templepatrick		GB	NIR					54.68333	-6.08333	Europe/London	1627
+		Tecumseh		US	NE					40.36667	-96.19612	America/Chicago	1626
+		Tecomavaca		MX	20					17.95577	-97.02263	America/Mexico_City	1620
+		Temalacaco		MX	24					21.41389	-98.84694	America/Mexico_City	1613
+		Terontola		IT	16					43.21009	12.01113	Europe/Rome	1608
+		Tepetongo		MX	32					22.45781	-103.15233	America/Mexico_City	1604
+terpni		Terpní		GR	ESYE12					40.91643	23.48137	Europe/Athens	1593
+		Tepazolco		MX	21					18.69967	-97.69637	America/Mexico_City	1593
+		Tepexco		MX	21					18.6415	-98.69064	America/Mexico_City	1589
+		Teutopolis		US	IL					39.1331	-88.47199	America/Chicago	1586
+		Teralba		AU	02					-32.96667	151.6	Australia/Sydney	1581
+		Texmola		MX	30					18.93972	-97.24389	America/Mexico_City	1581
+		Termonfeckin		IE	L					53.76333	-6.26778	Europe/Dublin	1579
+		Teplychne		UA	14					48.58381	39.22767	Europe/Kyiv	1574
+		Templecombe		GB	ENG					50.99908	-2.41578	Europe/London	1560
+		Tepeitic		MX	13					20.24109	-99.29308	America/Mexico_City	1560
+		Temimilcingo		MX	17					18.72948	-99.16022	America/Mexico_City	1560
+tetitlan		Tetitlán		MX	12					17.15884	-100.64006	America/Mexico_City	1554
+terebesti		Terebeşti		RO	32					47.68333	22.71667	Europe/Bucharest	1551
+tehui		Téhui		CI	92					7.77378	-3.23867	Africa/Abidjan	1551
+telen		Telén		AR	11					-36.26396	-65.51035	America/Argentina/Salta	1549
+		Telti		IT	14					40.87575	9.35328	Europe/Rome	1544
+		Tetlaxco		MX	30					19.04	-97.06324	America/Mexico_City	1543
+		Tepoxtepec		MX	15					18.96278	-99.55639	America/Mexico_City	1539
+teshniz		Teshnīz		IR	03					32.07363	50.80007	Asia/Tehran	1538
+		Tesserete		CH	TI					46.06813	8.96501	Europe/Zurich	1533
+		Terrace Bay		CA	08					48.78341	-87.09996	America/Toronto	1528
+		Tetney		GB	ENG					53.49239	-0.02106	Europe/London	1526
+teacalco de dorantes (san jose teacalco)		Teacalco de Dorantes (San José Teacalco)		MX	21					18.80444	-98.50722	America/Mexico_City	1520
+		Tercera Manzana de Zaragoza		MX	15					19.89556	-99.75278	America/Mexico_City	1519
+		Tejocote de Calera		MX	11					20.17966	-101.39654	America/Mexico_City	1510
+		Teugn		DE	02					48.89299	12.01175	Europe/Berlin	1508
+telgart		Telgárt		SK	01					48.85156	20.18849	Europe/Bratislava	1506
+		Teotlalco		MX	21					18.4691	-98.77822	America/Mexico_City	1502
+		Tekovo		UA	25					48.12456	23.09722	Europe/Kyiv	1500
+		Tesselaarsdal		ZA	11					-34.33333	19.53333	Africa/Johannesburg	1500
+		Teeriniemi		FI	15					63.09705	21.6959	Europe/Helsinki	1500
+		Temaxcaltepec		MX	20					16.16552	-97.1971	America/Mexico_City	1498
+		Texcapilla		MX	15					18.94532	-99.89455	America/Mexico_City	1497
+		Terra Alta		US	WV					39.44565	-79.54644	America/New_York	1493
+		Teghut		AM	09					40.77851	44.93838	Asia/Yerevan	1484
+		Terschuur		NL	03					52.165	5.51667	Europe/Amsterdam	1480
+tepechicotlan		Tepechicotlán		MX	12					17.48317	-99.41549	America/Mexico_City	1480
+		Teicha		DE	14					51.55887	11.95482	Europe/Berlin	1479
+		Terung		MY	07					4.71667	100.73333	Asia/Kuala_Lumpur	1476
+		Telkwa		CA	02					54.69696	-127.05346	America/Vancouver	1474
+termens		Térmens		ES	56					41.71667	0.76667	Europe/Madrid	1467
+		Tessy-sur-Vire		FR	28					48.97381	-1.06087	Europe/Paris	1465
+		Tepetzitzintla		MX	21					18.68715	-98.07305	America/Mexico_City	1453
+		Tetecolala		MX	17					18.9225	-99.16278	America/Mexico_City	1449
+tesomajaervi		Tesomajärvi		FI	06					61.50664	23.61792	Europe/Helsinki	1448
+		Terebleche		UA	03					48.01615	26.05299	Europe/Kyiv	1446
+		Texcala		MX	17					18.93444	-98.79472	America/Mexico_City	1444
+tepeuestue		Tepeüstü		TR	72					37.11121	41.38274	Europe/Istanbul	1441
+		Temelec		US	CA					38.26658	-122.49276	America/Los_Angeles	1441
+		Temple View		NZ	G1					-37.82077	175.2255	Pacific/Auckland	1440
+tepetitan		Tepetitán		MX	27					17.81998	-92.37254	America/Mexico_City	1431
+		Tepetongo		MX	16					19.90883	-100.13273	America/Mexico_City	1426
+		Teahupoo		PF	01					-17.84645	-149.26682	Pacific/Tahiti	1422
+temastian (la cantera)		Temastián (La Cantera)		MX	14					21.97722	-103.525	America/Mexico_City	1421
+		Tece		TR	32					36.70257	34.44897	Europe/Istanbul	1407
+teille		Teillé		FR	52					47.4617	-1.2781	Europe/Paris	1407
+		Tequisquiapan		MX	11					21.08078	-100.82278	America/Mexico_City	1407
+		Tepeyehualco de Hidalgo		MX	21					19.48867	-97.49254	America/Mexico_City	1406
+tepo		Tépo		CI	76					4.64003	-7.4509	Africa/Abidjan	1405
+		Tervo		FI	11					62.95	26.75	Europe/Helsinki	1398
+		Tecalpulco		MX	12					18.48839	-99.6022	America/Mexico_City	1386
+		Telchaquillo		MX	31					20.64642	-89.46372	America/Merida	1385
+tenikro		Ténikro		CI	98					6.94919	-5.37503	Africa/Abidjan	1384
+		Terre Hill		US	PA					40.15732	-76.0505	America/New_York	1382
+		Tepusco		MX	14					21.61291	-102.60211	America/Mexico_City	1381
+		Temple		US	NH					42.81814	-71.85147	America/New_York	1381
+		Tecuanipa		MX	21					18.88117	-98.61895	America/Mexico_City	1378
+		Tepeteno de Iturbide		MX	21					19.79583	-97.49722	America/Mexico_City	1377
+teneria		Tenería		MX	15					18.97291	-100.09253	America/Mexico_City	1376
+		Tegoleto		IT	16					43.39458	11.7853	Europe/Rome	1373
+		Tecacahuaco		MX	13					20.94161	-98.33885	America/Mexico_City	1371
+tetessi		Tétessi		CI	81					7.58219	-3.70582	Africa/Abidjan	1370
+		Teremendo de los Reyes		MX	16					19.78544	-101.4799	America/Mexico_City	1366
+		Tesoco		MX	31					20.72238	-88.15499	America/Merida	1362
+		Tetti Neirotti		IT	12					45.05338	7.54077	Europe/Rome	1359
+		Teryayevo		RU	47					56.16974	36.12545	Europe/Moscow	1351
+tesetice		Těšetice		CZ	84					49.59317	17.12607	Europe/Prague	1350
+		Teayo		MX	30					20.74426	-97.68004	America/Mexico_City	1349
+telebokan		Télébokan		CI	90					7.77871	-5.15332	Africa/Abidjan	1345
+		Tenango		MX	13					20.2262	-99.29157	America/Mexico_City	1342
+tel 'adashim		Tel ‘Adashim		IL	03					32.65655	35.30228	Asia/Jerusalem	1335
+		Ternaard		NL	02					53.38203	5.96523	Europe/Amsterdam	1335
+		Tepapayeca		MX	21					18.67036	-98.52944	America/Mexico_City	1335
+		Terrarossa		IT	16					44.23362	9.9611	Europe/Rome	1334
+tepealti		Tepealtı		TR	72					37.09586	41.37029	Europe/Istanbul	1333
+		Tennessee Ridge		US	TN					36.312	-87.77336	America/Chicago	1329
+		Texcala		MX	21					18.39716	-97.44519	America/Mexico_City	1328
+telceker		Telçeker		TR	04					39.46631	44.2458	Europe/Istanbul	1326
+		Terrassa Padovana		IT	20					45.24409	11.90271	Europe/Rome	1326
+		Teor		IT	06					45.85416	13.05608	Europe/Rome	1314
+		Tepatlaxco		MX	30					19.06927	-96.84481	America/Mexico_City	1314
+		Tenza		CO	36					5.07664	-73.42077	America/Bogota	1312
+tepetitan reyeshogpan de hidalgo		Tepetitán Reyeshogpan de Hidalgo		MX	21					20.08361	-97.49361	America/Mexico_City	1309
+		Teloxtoc		MX	21					18.37919	-97.58021	America/Mexico_City	1307
+		Ternuvate		UA	26					47.82995	36.12973	Europe/Kyiv	1306
+		Tepache		MX	26					29.53231	-109.53088	America/Hermosillo	1305
+tesse-la-madeleine		Tessé-la-Madeleine		FR	28					48.54963	-0.42521	Europe/Paris	1302
+teriberka		Teribërka		RU	49					69.16088	35.14527	Europe/Moscow	1300
+telcisor		Telcișor		RO	06					47.46	24.45158	Europe/Bucharest	1295
+		Tecoltepec		MX	21					18.32515	-97.07868	America/Mexico_City	1292
+		Ten Hills		US	MD					39.28427	-76.70108	America/New_York	1280
+		Tessodouo		CI	92					9.03136	-3.11614	Africa/Abidjan	1274
+		Tenantitla		MX	30					20.77045	-98.14453	America/Mexico_City	1273
+tecovice		Tečovice		CZ	90					49.22107	17.58733	Europe/Prague	1272
+tecualtitan		Tecualtitán		MX	14					20.42545	-103.02801	America/Mexico_City	1267
+		Terrebonne		US	OR					44.3529	-121.17781	America/Los_Angeles	1257
+		Tepozcuautla		MX	12					17.62222	-99.22778	America/Mexico_City	1254
+tecuexcontitlan (tecoescontitlan)		Tecuexcontitlán (Tecoescontitlán)		MX	12					18.14254	-99.57787	America/Mexico_City	1252
+		Tecualilla		MX	25					22.76667	-105.67167	America/Mazatlan	1252
+		Telcruz		MX	14					19.47584	-104.12536	America/Mexico_City	1252
+		Tehuixtla		MX	12					18.31701	-99.93291	America/Mexico_City	1251
+		Tessera		IT	20					45.50241	12.32632	Europe/Rome	1239
+		Teleormanu		RO	35					43.96271	25.45876	Europe/Bucharest	1225
+telna		Țelna		RO	01					46.15902	23.50099	Europe/Bucharest	1222
+		Teting-sur-Nied		FR	44					49.05704	6.66294	Europe/Paris	1220
+teson		Téson		CI	78					7.39788	-7.42169	Africa/Abidjan	1217
+		Techachalco		MX	21					18.95369	-97.47041	America/Mexico_City	1215
+		Teviston		US	CA					35.92894	-119.27831	America/Los_Angeles	1214
+temeni		Témeni		GR	ESYE23					38.23707	22.12533	Europe/Athens	1213
+		Tepexco		MX	21					20.02906	-97.95808	America/Mexico_City	1212
+tebikoua		Tébikoua		CI	82					5.86948	-3.74095	Africa/Abidjan	1212
+		Tenistoye		UA	11					44.74303	33.66812	Europe/Simferopol	1211
+tequila 1ra. seccion (la aurora)		Tequila 1ra. Sección (La Aurora)		MX	27					17.88	-92.72306	America/Mexico_City	1211
+		Terminal de Providencia		MX	32					24.69137	-101.46422	America/Mexico_City	1210
+tepekoey		Tepeköy		TR	35					39.08794	27.10713	Europe/Istanbul	1210
+		Tennyson Point		AU	02					-33.83172	151.11682	Australia/Sydney	1195
+		Texcaco		MX	13					20.83966	-98.6149	America/Mexico_City	1192
+		Tecuci		RO	35					44.34179	24.85966	Europe/Bucharest	1189
+		Tepetlacolco		MX	21					18.64104	-97.69284	America/Mexico_City	1184
+		Tenay		FR	84					45.91884	5.50797	Europe/Paris	1182
+		Terrossa		IT	20					45.4634	11.3186	Europe/Rome	1179
+		Terrazzo		IT	20					45.1726	11.39485	Europe/Rome	1176
+		Tepetitla		MX	13					20.96137	-98.3841	America/Mexico_City	1176
+		Tenexio		MX	24					21.37667	-98.87944	America/Mexico_City	1174
+		Tequesquite		MX	14					20.0658	-105.30037	America/Mexico_City	1172
+		Terrytown		US	NE					41.84747	-103.66161	America/Denver	1172
+		Tepetzintla		MX	21					19.9672	-97.84143	America/Mexico_City	1170
+		Tencin		FR	84					45.31105	5.95752	Europe/Paris	1165
+		Tetima		BA	02					44.94776	17.91604	Europe/Sarajevo	1164
+		Teofani		MX	13					20.32056	-99.04256	America/Mexico_City	1162
+		Teglio		IT	09					46.17235	10.06399	Europe/Rome	1158
+		Tereszpol		PL	75					50.58373	22.8798	Europe/Warsaw	1157
+		Tepexititla		MX	13					21.13263	-98.44843	America/Mexico_City	1157
+tesany		Těšany		CZ	78					49.03956	16.77003	Europe/Prague	1155
+		Tercis-les-Bains		FR	75					43.67129	-1.11054	Europe/Paris	1152
+		Tenaha		US	TX					31.94378	-94.24409	America/Chicago	1152
+		Tenjay		MX	15					19.80686	-99.55341	America/Mexico_City	1131
+		Tebosa		PT	04					41.48253	-8.48399	Europe/Lisbon	1129
+		Temango		MX	13					21.13183	-98.6909	America/Mexico_City	1125
+		Teocalco		MX	13					20.08943	-99.28514	America/Mexico_City	1123
+		Tennyson		AU	05					-34.88601	138.48588	Australia/Adelaide	1122
+		Terento		IT	17					46.82992	11.78288	Europe/Rome	1121
+		Tentic		MX	05					16.86333	-92.68222	America/Mexico_City	1121
+		Terradura		IT	20					45.3229	11.82425	Europe/Rome	1121
+		Terwolde		NL	03					52.28333	6.1	Europe/Amsterdam	1120
+		Texico		US	NM					34.38869	-103.05134	America/Denver	1119
+		Teguajinal		HN	18					15.36667	-86.6	America/Tegucigalpa	1117
+		Texcatepec		MX	30					20.58505	-98.36538	America/Mexico_City	1114
+		Tenampulco		MX	21					20.17042	-97.40496	America/Mexico_City	1109
+tepecikoeren		Tepecikören		TR	81					37.36135	35.62627	Europe/Istanbul	1105
+		Terry		US	MS					32.09626	-90.29426	America/Chicago	1103
+tecomatan		Tecomatán		MX	16					20.11426	-102.49646	America/Mexico_City	1096
+tekovske nemce		Tekovské Nemce		SK	04					48.3561	18.53014	Europe/Bratislava	1093
+		Techichili		MX	15					19.17139	-99.42222	America/Mexico_City	1091
+teapleu-cavally		Téapleu-Cavally		CI	78					7.25978	-8.07124	Africa/Abidjan	1090
+		Terranova di Pollino		IT	02					39.97765	16.29583	Europe/Rome	1089
+		Tecama		MX	30					19.0039	-96.98521	America/Mexico_City	1086
+		Tecolcuautla		MX	12					17.78688	-98.94891	America/Mexico_City	1085
+		Tequepexpan		MX	18					21.21485	-104.56968	America/Mazatlan	1082
+terce		Tercé		FR	75					46.5168	0.56361	Europe/Paris	1078
+		Teplivka		UA	18					50.25728	32.14922	Europe/Kyiv	1071
+		Teora		IT	04					40.85282	15.25335	Europe/Rome	1067
+tepehuacan de guerrero		Tepehuacán de Guerrero		MX	13					21.0138	-98.84143	America/Mexico_City	1061
+tel yitshaq		Tel Yitsẖaq		IL	02					32.25316	34.86891	Asia/Jerusalem	1055
+		Tetzacual		MX	30					20.77292	-98.26777	America/Mexico_City	1044
+tekkekoey		Tekkeköy		TR	07					36.61722	29.87	Europe/Istanbul	1041
+		Texin		MX	30					19.36598	-97.00487	America/Mexico_City	1041
+		Tegerfelden		CH	AG					47.55809	8.28914	Europe/Zurich	1040
+		Tepanguare		HN	12					14.33333	-87.75	America/Tegucigalpa	1040
+		Texocoyohuac		MX	21					19.77778	-97.59028	America/Mexico_City	1040
+		Tetirlik		TR	46					37.5362	37.27477	Europe/Istanbul	1037
+		Terricciola		IT	16					43.52505	10.67961	Europe/Rome	1035
+		Tenteling		FR	44					49.12544	6.93751	Europe/Paris	1033
+		Terrinches		ES	54					38.61057	-2.84215	Europe/Madrid	1031
+		Teutila		MX	20					17.97773	-96.70599	America/Mexico_City	1030
+		Tejaluca		MX	21					18.63677	-98.25046	America/Mexico_City	1030
+		Tetelcingo		MX	21					18.23917	-98.02667	America/Mexico_City	1029
+tengueecho		Tengüecho		MX	16					19.83796	-102.34338	America/Mexico_City	1028
+		Terramuggus		US	CT					41.6351	-72.47036	America/New_York	1025
+		Tequicuilco		MX	12					18.10389	-99.19779	America/Mexico_City	1023
+		Terravecchia		IT	03					39.46594	16.94623	Europe/Rome	1019
+tersefanou		Tersefánou		CY	03					34.85408	33.54739	Asia/Nicosia	1018
+		Tennie		FR	52					48.10765	-0.07668	Europe/Paris	1018
+teko		Téko		CI	92					8.0964	-3.75876	Africa/Abidjan	1017
+teococuilco de marcos perez		Teococuilco de Marcos Pérez		MX	20					17.35214	-96.61497	America/Mexico_City	1013
+tetcoiu		Tețcoiu		RO	16					44.68188	25.43846	Europe/Bucharest	1012
+teninderi		Ténindéri		CI	90					8.76757	-5.59092	Africa/Abidjan	1012
+texiguat		Texíguat		HN	07					13.64972	-87.0225	America/Tegucigalpa	1012
+		Tetlatzinga		MX	30					18.69472	-97.18444	America/Mexico_City	1012
+		Tenancingo		SV	04					13.83333	-88.98333	America/El_Salvador	1011
+		Teuchel		DE	14					51.88842	12.64587	Europe/Berlin	1009
+tetitlan		Tetitlán		MX	18					21.12784	-104.61613	America/Mazatlan	1003
+tejeda de tietar		Tejeda de Tiétar		ES	57					40.0179	-5.86953	Europe/Madrid	979
+		Tettorosso		IT	12					44.47284	7.34291	Europe/Rome	945
+		Telfes im Stubai		AT	07					47.16667	11.36667	Europe/Vienna	891
+		Tenna		IT	17					46.0157	11.26428	Europe/Rome	845
+		Terlago		IT	17					46.09737	11.04505	Europe/Rome	838
+tepetitlan		Tepetitlán		MX	13					20.1869	-99.38066	America/Mexico_City	836
+		Teufenbach		AT	06					47.1287	14.35913	Europe/Vienna	786
+		Terny		UA	05					49.09226	37.96081	Europe/Kyiv	764
+		Terragnolo		IT	17					45.8783	11.15468	Europe/Rome	749
+tectitan		Tectitán		GT	08					15.3063	-92.06051	America/Guatemala	743
+		Terraverde-Corte Palasio		IT	09					45.31552	9.56162	Europe/Rome	724
+		Terranova dei Passerini		IT	09					45.21527	9.66186	Europe/Rome	713
+		Tena		CO	33					4.66001	-74.39258	America/Bogota	696
+		Teti		IT	14					40.09737	9.11923	Europe/Rome	684
+		Terruggia		IT	12					45.08199	8.44428	Europe/Rome	679
+		Tesimo		IT	17					46.56542	11.16937	Europe/Rome	628
+		Templeton		GB	WLS					51.77194	-4.73778	Europe/London	627
+		Telatyn		PL	75					50.52712	23.83956	Europe/Warsaw	603
+		Terry		US	MT					46.79306	-105.31221	America/Denver	597
+		Terzolas		IT	17					46.36111	10.92587	Europe/Rome	591
+		Tempsford		GB	ENG					52.17051	-0.29586	Europe/London	590
+		Teana		IT	02					40.12586	16.15281	Europe/Rome	573
+		Telve di Sopra		IT	17					46.07131	11.47179	Europe/Rome	564
+temu		Temù		IT	09					46.25022	10.46592	Europe/Rome	542
+terrak		Terråk		NO	09					65.087	12.37148	Europe/Oslo	540
+		Terrer		ES	52					41.32811	-1.71329	Europe/Madrid	515
+		Tenno		IT	17					45.91937	10.8316	Europe/Rome	515
+		Terdobbiate		IT	12					45.37588	8.69458	Europe/Rome	480
+		Terque		ES	51					36.98393	-2.59679	Europe/Madrid	447
+		Terranova Sappo Minulio		IT	03					38.32175	16.00747	Europe/Rome	433
+		Terzo		IT	12					44.67045	8.42164	Europe/Rome	428
+		Terfens		AT	07					47.32355	11.64388	Europe/Vienna	417
+tebar		Tébar		ES	54					39.5	-2.16667	Europe/Madrid	406
+		Terrateig		ES	60					38.89453	-0.31993	Europe/Madrid	393
+tepebasi		Tepebaşı		TR	78					36.66628	32.72214	Europe/Istanbul	374
+		Tergu		IT	14					40.86652	8.71467	Europe/Rome	362
+		Tendilla		ES	54					40.54379	-2.95782	Europe/Madrid	345
+		Tessennano		IT	07					42.47803	11.79101	Europe/Rome	335
+		Terres		IT	17					46.30991	11.02307	Europe/Rome	307
+		Terelle		IT	07					41.55212	13.77841	Europe/Rome	266
+		Ternengo		IT	12					45.58896	8.11372	Europe/Rome	251
+tenebron		Tenebrón		ES	55					40.62449	-6.3545	Europe/Madrid	207
+		Terzorio		IT	08					43.85232	7.89835	Europe/Rome	198
+		Terriente		ES	52					40.29741	-1.50399	Europe/Madrid	190
+		Tebario		PA	10					7.7192	-80.97464	America/Panama	190
+		Tejado		ES	55					41.58887	-2.26721	Europe/Madrid	184
+		Tejadillos		ES	54					40.13333	-1.63333	Europe/Madrid	176
+		Terradillos de Esgueva		ES	55					41.81885	-3.84318	Europe/Madrid	129
+		Tejeda y Segoyuela		ES	55					40.63155	-6.02311	Europe/Madrid	113
+		Testico		IT	08					44.00553	8.02639	Europe/Rome	102
+		Terenzo		IT	05					44.61048	10.08956	Europe/Rome	74
+		Tejada		ES	55					41.95249	-3.53514	Europe/Madrid	41
+		Terroba		ES	27					42.25809	-2.44375	Europe/Madrid	29
+		Terzaga		ES	54					40.69508	-1.90386	Europe/Madrid	27
+	तेह्रथुम	Terathum	तेह्रथुम	NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.11571	87.54184	Asia/Kathmandu	0
+		Tepehan		TR	44					38.11788	38.72622	Europe/Istanbul	0
+		Tepe		TR	21					37.78943	40.77161	Europe/Istanbul	0
+		Temelli		TR	68					39.7275	32.35528	Europe/Istanbul	0
+		Tecirli		TR	91					37.16183	36.10978	Europe/Istanbul	0
+temkino		Tëmkino		RU	69					55.08251	35.00877	Europe/Moscow	0
+		Tehumardi		EE	14					58.18027	22.24646	Europe/Tallinn	0
+		Teslui		RO	17					44.20559	24.15482	Europe/Bucharest	0
+		Ternivka		UA	01					49.13139	31.84244	Europe/Kyiv	0
+		Tekkiraz		TR	52					40.98588	37.16028	Europe/Istanbul	0
+		Tekke		TR	05					40.71556	36.19247	Europe/Istanbul	0
+		Teke		TR	34					41.0605	29.65381	Europe/Istanbul	0
+teghari		Teghari̇̄		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.84131	80.55546	Asia/Kathmandu	0
+tetanchet		Ṭetāṅchet		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.21491	85.28193	Asia/Kathmandu	0
+tembathan		Tembāthāṅ		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	28.02098	85.78361	Asia/Kathmandu	0
+telpani		Telpāni̇̄		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.56531	81.43878	Asia/Kathmandu	0
+		Tellok		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.36279	87.84872	Asia/Kathmandu	0
+		Terhathum		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.1268	87.5368	Asia/Kathmandu	0
+terangau		Terāṅgāũ		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.87202	83.35295	Asia/Kathmandu	0
+		Terangun		ID	01					4.0772	97.0666	Asia/Jakarta	0
+		Tegsh		MN	09					48.75132	95.99974	Asia/Hovd	0
+		Tekes		CN	13					43.21669	81.83973	Asia/Shanghai	0
+		Terawas		ID	32					-3.0526	102.8149	Asia/Jakarta	0
+		Tembuni		ID	39					-1.952	133.419	Asia/Jayapura	0
+		Tepas		ID	17					-8.71667	116.91667	Asia/Makassar	0
+		Tentena		ID	21					-1.7562	120.648	Asia/Makassar	0
+		Tenga		ID	31					1.16146	124.43929	Asia/Makassar	0
+		Tembuku		ID	02					-8.4521	115.3846	Asia/Makassar	0
+		Tembilahan		ID	37					-0.3227	103.1603	Asia/Jakarta	0
+		Temanggung		ID	07					-7.31917	110.19278	Asia/Jakarta	0
+		Telukpakedai		ID	11					-0.26493	109.12069	Asia/Pontianak	0
+		Teluk Dalam		ID	37					0.53275	103.26645	Asia/Jakarta	0
+		Tekung		ID	08					-8.1736	113.2796	Asia/Jakarta	0
+		Tehoru		ID	28					-3.4432	129.5434	Asia/Jayapura	0
+		Tegalalang		ID	02					-8.4366	115.2792	Asia/Makassar	0
+		Tebing Tinggi		ID	32					-3.5842	103.0772	Asia/Jakarta	0
+		Teluk Kuantan		ID	37					-0.5283	101.581	Asia/Jakarta	0
+		Tengzhou		CN	16					23.37974	110.93435	Asia/Shanghai	0
+		Temuli		CN	32					27.70795	102.80768	Asia/Shanghai	0
+		Teppo		ID	38					-3.7065	119.67	Asia/Makassar	0
+		Teshig		MN	21					49.94669	102.66123	Asia/Ulaanbaatar	0
+		Teel		MN	01					48.04639	100.50917	Asia/Ulaanbaatar	0
+		Terreiro		AO	05					-8.43239	15.10648	Africa/Luanda	0
+		Tede		NG	32					8.55336	3.44654	Africa/Lagos	0
+		Tessalit		ML	10					20.20126	1.01186	Africa/Bamako	0
+		Telouet		MA	08					31.28925	-7.23789	Africa/Casablanca	0
+		Teroual		MA	04					34.67452	-5.27331	Africa/Casablanca	0
+		Terras de Bouro		PT	04					41.71769	-8.30888	Europe/Lisbon	0
+		Terrades		ES	56					42.31032	2.83855	Europe/Madrid	0
+terbuf		Tërbuf		AL	44					41.04	19.61417	Europe/Tirane	0
+		Temerin		RS	VO					45.40861	19.88917	Europe/Belgrade	0
+teocak		Teočak		BA	01					44.60321	18.97967	Europe/Sarajevo	0
+tezoatlan de segura y luna		Tezoatlán de Segura y Luna		MX	20					17.65388	-97.81068	America/Mexico_City	0
+		Tepeyahualco		MX	21					18.81428	-97.87702	America/Mexico_City	0
+		Tenguel		EC	10					-2.99542	-79.79154	America/Guayaquil	0
+		Tendales		EC	08					-3.12201	-79.84602	America/Guayaquil	0
+telembi		Telembí		EC	09					0.80802	-78.92845	America/Guayaquil	0
+		Teorama		CO	21					8.43685	-73.28691	America/Bogota	0
+		Tenerife		CO	38					9.90093	-74.85985	America/Bogota	0
+		Tembladera		PE	06					-7.25319	-79.1308	America/Lima	0
+		Telsen		AR	04					-42.43553	-66.94321	America/Argentina/Catamarca	0
+		Tecka		AR	04					-43.49287	-70.81078	America/Argentina/Catamarca	0
+		Tempurejo		ID	08					-8.2994	113.6793	Asia/Jakarta	0
+		Terara		ID	17					-8.6409	116.411	Asia/Makassar	0
+		Teigebyen		NO	01					60.22069	11.0176	Europe/Oslo	0
+		Tennevoll		NO	18					68.7471	17.80621	Europe/Oslo	0
+		Tendo		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.39968	86.98728	Asia/Kathmandu	0
+		Terhamure		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.22445	87.09744	Asia/Kathmandu	0
+		Terse		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.26559	87.0446	Asia/Kathmandu	0
+		Terse		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.79241	84.58775	Asia/Kathmandu	0
+		Tetauli		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.58268	84.23508	Asia/Kathmandu	0
+		Temple Tiger		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.53751	84.0817	Asia/Kathmandu	0
+		Tegundanda		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0909	80.47981	Asia/Kathmandu	0
+		Teligaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19572	80.53511	Asia/Kathmandu	0
+		Telagadakharka		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26654	81.35914	Asia/Kathmandu	0
+		Tegra		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05175	82.34616	Asia/Kathmandu	0
+		Tengni Gadar		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.06934	82.29192	Asia/Kathmandu	0
+		Terchhe		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.01087	82.57528	Asia/Kathmandu	0
+		Teliya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.918	82.3071	Asia/Kathmandu	0
+		Teliya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.91453	82.31503	Asia/Kathmandu	0
+		Teraute		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.04431	82.46225	Asia/Kathmandu	0
+		Teligaun		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66983	80.51066	Asia/Kathmandu	0
+		Tekhang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77949	84.68993	Asia/Kathmandu	0
+		Tenchet		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.13507	85.02484	Asia/Kathmandu	0
+		Tenchet		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.13004	85.01474	Asia/Kathmandu	0
+		Tembang		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.9113	87.32465	Asia/Kathmandu	0
+		Tekunalagaun		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.95234	87.34103	Asia/Kathmandu	0
+		Teterang		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.94516	87.35409	Asia/Kathmandu	0
+		Tenupa		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.94395	87.48971	Asia/Kathmandu	0
+		Tenupa		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.93957	87.49433	Asia/Kathmandu	0
+		Tenupa		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.93444	87.47914	Asia/Kathmandu	0
+		Tenupa		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.92739	87.4865	Asia/Kathmandu	0
+		Tenkha		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.8875	87.27586	Asia/Kathmandu	0
+		Telung		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.13802	87.36015	Asia/Kathmandu	0
+		Teliya		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.00812	87.41874	Asia/Kathmandu	0
+		Teliya		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.99692	87.41222	Asia/Kathmandu	0
+		Tena		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.77825	86.13821	Asia/Kathmandu	0
+		Tejnagar		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.83737	86.07116	Asia/Kathmandu	0
+		Terha		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.73633	86.13824	Asia/Kathmandu	0
+		Tenatol		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.69362	86.1902	Asia/Kathmandu	0
+		Tetariya		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.73803	85.97698	Asia/Kathmandu	0
+		Teliyaha		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.6667	86.131	Asia/Kathmandu	0
+		Teliyaha Nayatol		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.66489	86.1358	Asia/Kathmandu	0
+		Tesi Lapcha La		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.84427	86.549	Asia/Kathmandu	0
+		Terse		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.69879	86.31456	Asia/Kathmandu	0
+		Teranggaun		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.87566	83.34945	Asia/Kathmandu	0
+		Tegadi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19008	80.94536	Asia/Kathmandu	0
+		Tersesaj		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01792	80.93143	Asia/Kathmandu	0
+		Telpara		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37444	80.91238	Asia/Kathmandu	0
+		Techhada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21519	80.90396	Asia/Kathmandu	0
+		Telpara		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01347	80.71204	Asia/Kathmandu	0
+		Tetando		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23487	81.09337	Asia/Kathmandu	0
+		Teute		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32816	81.04707	Asia/Kathmandu	0
+		Tersegaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.8298	84.73965	Asia/Kathmandu	0
+		Tersegaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.94795	84.68987	Asia/Kathmandu	0
+		Terhakilo		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.98383	84.57628	Asia/Kathmandu	0
+		Tea Garden		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.17902	84.67356	Asia/Kathmandu	0
+		Terse		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.89364	84.61458	Asia/Kathmandu	0
+		Telgaun		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.64835	81.78179	Asia/Kathmandu	0
+		Telitar		NP	1	Ilam	इलाम	Koshi	कोशी	26.89664	87.70869	Asia/Kathmandu	0
+		Terse		NP	1	Ilam	इलाम	Koshi	कोशी	27.03703	87.8841	Asia/Kathmandu	0
+		Tegya		NP	1	Ilam	इलाम	Koshi	कोशी	26.86501	87.85164	Asia/Kathmandu	0
+		Telpara		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.62394	82.15934	Asia/Kathmandu	0
+		Temka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.18489	83.5216	Asia/Kathmandu	0
+		Telpani		NP	1	Jhapa	झापा	Koshi	कोशी	26.75991	88.13077	Asia/Kathmandu	0
+		Telkani		NP	1	Jhapa	झापा	Koshi	कोशी	26.61283	87.97563	Asia/Kathmandu	0
+		Telibari		NP	1	Jhapa	झापा	Koshi	कोशी	26.65381	88.06316	Asia/Kathmandu	0
+		Teknarayangaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.61936	87.94154	Asia/Kathmandu	0
+		Teliyadangi		NP	1	Jhapa	झापा	Koshi	कोशी	26.48772	87.65893	Asia/Kathmandu	0
+		Telibhita		NP	1	Jhapa	झापा	Koshi	कोशी	26.55515	88.07882	Asia/Kathmandu	0
+		Teresin		NP	1	Jhapa	झापा	Koshi	कोशी	26.52315	87.94997	Asia/Kathmandu	0
+		Tekra		NP	1	Jhapa	झापा	Koshi	कोशी	26.61699	87.88167	Asia/Kathmandu	0
+		Tekra		NP	1	Jhapa	झापा	Koshi	कोशी	26.61954	87.87102	Asia/Kathmandu	0
+		Tekra		NP	1	Jhapa	झापा	Koshi	कोशी	26.60675	87.87067	Asia/Kathmandu	0
+		Tekra		NP	1	Jhapa	झापा	Koshi	कोशी	26.62998	87.87671	Asia/Kathmandu	0
+		Tekra		NP	1	Jhapa	झापा	Koshi	कोशी	26.63307	87.87243	Asia/Kathmandu	0
+		Tekra		NP	1	Jhapa	झापा	Koshi	कोशी	26.62993	87.86828	Asia/Kathmandu	0
+		Teghari (Katan)		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.83043	80.55044	Asia/Kathmandu	0
+		Teghari (Mahara Katan)		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.85051	80.55924	Asia/Kathmandu	0
+		Teghari		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.84246	80.55614	Asia/Kathmandu	0
+		Terso Tol		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.1627	83.49281	Asia/Kathmandu	0
+		Teuwa		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23379	83.41049	Asia/Kathmandu	0
+		Tedi		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.65024	80.8098	Asia/Kathmandu	0
+		Teduwa		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64997	80.37678	Asia/Kathmandu	0
+		Tedhuwa		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64929	80.3734	Asia/Kathmandu	0
+		Tenuwa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.61745	83.11708	Asia/Kathmandu	0
+		Tenui		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.51327	82.94435	Asia/Kathmandu	0
+		Tenui		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.51437	82.93564	Asia/Kathmandu	0
+		Teje		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.40651	84.1242	Asia/Kathmandu	0
+		Tersapatti		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.22847	83.99259	Asia/Kathmandu	0
+		Temple		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20827	83.95422	Asia/Kathmandu	0
+		Terso Mungare		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23424	83.34006	Asia/Kathmandu	0
+		Teku		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.69755	85.30443	Asia/Kathmandu	0
+		Tengal		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.70928	85.31084	Asia/Kathmandu	0
+		Teaching Hospital		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.73791	85.33188	Asia/Kathmandu	0
+		Tekanpur		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.69346	85.22026	Asia/Kathmandu	0
+		Tekanpur		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.45502	85.79871	Asia/Kathmandu	0
+		Temtu		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.16889	86.49873	Asia/Kathmandu	0
+		Temtuku		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.16724	86.50315	Asia/Kathmandu	0
+		Tenuwa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.06147	86.92216	Asia/Kathmandu	0
+		Terakhola		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.33131	86.93844	Asia/Kathmandu	0
+		Temma		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.12428	86.81783	Asia/Kathmandu	0
+		Temma		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.132	86.81697	Asia/Kathmandu	0
+		Teku Dobhan		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.69273	85.3081	Asia/Kathmandu	0
+		Tensophant		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.22458	84.31715	Asia/Kathmandu	0
+		Tengar		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.81168	85.7549	Asia/Kathmandu	0
+		Tengar		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.80893	85.75581	Asia/Kathmandu	0
+		Tekanswanra		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.53677	85.21918	Asia/Kathmandu	0
+		Tekudanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.60808	84.87782	Asia/Kathmandu	0
+		Tekarsisneri		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.57135	85.21586	Asia/Kathmandu	0
+		Teri Bhanjyang		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.83011	84.04953	Asia/Kathmandu	0
+		Terhabighe		NP	1	Morang	मोरङ	Koshi	कोशी	26.60676	87.41511	Asia/Kathmandu	0
+		Telenpur		NP	1	Morang	मोरङ	Koshi	कोशी	26.78616	87.47511	Asia/Kathmandu	0
+		Terchhe		NP	1	Morang	मोरङ	Koshi	कोशी	26.83309	87.57365	Asia/Kathmandu	0
+		Terhathumetol		NP	1	Morang	मोरङ	Koshi	कोशी	26.68525	87.33011	Asia/Kathmandu	0
+		Tejutol		NP	1	Morang	मोरङ	Koshi	कोशी	26.66365	87.31667	Asia/Kathmandu	0
+		Tetari		NP	1	Morang	मोरङ	Koshi	कोशी	26.51875	87.25813	Asia/Kathmandu	0
+		Tetariya		NP	1	Morang	मोरङ	Koshi	कोशी	26.55983	87.35577	Asia/Kathmandu	0
+		Tetariyachok		NP	1	Morang	मोरङ	Koshi	कोशी	26.56572	87.35663	Asia/Kathmandu	0
+		Teligaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.65227	80.58744	Asia/Kathmandu	0
+		Tetang		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.90886	83.83617	Asia/Kathmandu	0
+		Teri Himal		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.84722	84.04838	Asia/Kathmandu	0
+		Tersa		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.52022	83.51442	Asia/Kathmandu	0
+		Tengri		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.62446	84.14898	Asia/Kathmandu	0
+		Tersapani		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87805	85.01051	Asia/Kathmandu	0
+		Tekanpur		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.33858	86.49319	Asia/Kathmandu	0
+		Tekanpur		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.33548	86.50047	Asia/Kathmandu	0
+		Telgha		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82463	83.49736	Asia/Kathmandu	0
+		Telikhet		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62219	80.64117	Asia/Kathmandu	0
+		Temane		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.84774	83.72692	Asia/Kathmandu	0
+		Telgha		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82518	83.52125	Asia/Kathmandu	0
+		Tekare		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.91354	83.59669	Asia/Kathmandu	0
+		Tenupa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.1913	87.82256	Asia/Kathmandu	0
+		Temana		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.25042	87.88298	Asia/Kathmandu	0
+		Tembung		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.24602	87.87314	Asia/Kathmandu	0
+		Temana		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.25309	87.87998	Asia/Kathmandu	0
+		Tengabung		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.17961	87.90035	Asia/Kathmandu	0
+		Tedagaun		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.14169	84.945	Asia/Kathmandu	0
+		Teliya		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.16406	84.85324	Asia/Kathmandu	0
+		Tekuwa		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.24099	83.03927	Asia/Kathmandu	0
+		Terchhabata		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37034	80.29948	Asia/Kathmandu	0
+		Teksim		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.61777	86.41711	Asia/Kathmandu	0
+		Tekam		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.6074	86.41819	Asia/Kathmandu	0
+		Tekanpur		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.40023	86.08599	Asia/Kathmandu	0
+		Teksing		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.58646	85.86644	Asia/Kathmandu	0
+		Tekanpur		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.39753	86.07806	Asia/Kathmandu	0
+		Tekanpur		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.40447	86.08101	Asia/Kathmandu	0
+		Tersobato		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.5006	86.31471	Asia/Kathmandu	0
+		Tersobato		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.5042	86.30371	Asia/Kathmandu	0
+		Tetangchet		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.21595	85.28299	Asia/Kathmandu	0
+		Temrang		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.02806	85.2218	Asia/Kathmandu	0
+		Tekantol		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.13082	85.36131	Asia/Kathmandu	0
+		Tejapakad		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.87843	85.24695	Asia/Kathmandu	0
+		Tejapakad		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.87378	85.25165	Asia/Kathmandu	0
+		Tejapakad		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.87254	85.24785	Asia/Kathmandu	0
+		Tengraha		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.98355	85.18435	Asia/Kathmandu	0
+		Telbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.22978	82.58293	Asia/Kathmandu	0
+		Tebang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.23399	82.75213	Asia/Kathmandu	0
+		Telkholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.46338	82.80135	Asia/Kathmandu	0
+		Telikhet		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.60549	80.6192	Asia/Kathmandu	0
+		Telkhet		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.60425	80.62978	Asia/Kathmandu	0
+		Terchha		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.60362	82.61865	Asia/Kathmandu	0
+		Tereni		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.3815	83.27403	Asia/Kathmandu	0
+		Tesinge		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10281	81.27001	Asia/Kathmandu	0
+		Telinadihitola		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.54601	83.29182	Asia/Kathmandu	0
+		Telahihawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.43426	83.3304	Asia/Kathmandu	0
+		Teldihawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.46201	83.38313	Asia/Kathmandu	0
+		Tenuhawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.48958	83.26315	Asia/Kathmandu	0
+		Tekandanda		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.22244	82.36347	Asia/Kathmandu	0
+		Tedimadu		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43345	80.9482	Asia/Kathmandu	0
+		Teyungbesi		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.48372	87.07286	Asia/Kathmandu	0
+		Terse		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.37045	87.35788	Asia/Kathmandu	0
+		Tenchhung		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.48462	87.03536	Asia/Kathmandu	0
+		Tenchhung		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.47704	87.02586	Asia/Kathmandu	0
+		Terse		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.39502	87.35893	Asia/Kathmandu	0
+		Tellok		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.21469	87.41077	Asia/Kathmandu	0
+		Teliyari		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.47986	86.8214	Asia/Kathmandu	0
+		Tedahar		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.74959	86.55284	Asia/Kathmandu	0
+		Tengri		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.595	86.8116	Asia/Kathmandu	0
+		Terahauta		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.60695	86.75299	Asia/Kathmandu	0
+		Terahauta		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.60689	86.74395	Asia/Kathmandu	0
+		Tekani		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.06786	85.46051	Asia/Kathmandu	0
+		Tejpur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.01914	85.47979	Asia/Kathmandu	0
+		Terengkharka		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.02086	86.31426	Asia/Kathmandu	0
+		Tersegaun		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.30187	85.6717	Asia/Kathmandu	0
+		Telani		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28833	85.71129	Asia/Kathmandu	0
+		Telanidobhan		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27438	85.69181	Asia/Kathmandu	0
+		Tekanpur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.36162	85.77119	Asia/Kathmandu	0
+		Tengsingchet		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.92428	85.61965	Asia/Kathmandu	0
+		Tembathang		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	28.02238	85.78752	Asia/Kathmandu	0
+		Telchaur		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.77035	85.75939	Asia/Kathmandu	0
+		Terse Deujagaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.86437	85.53847	Asia/Kathmandu	0
+		Tettisbigha		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.73765	86.37555	Asia/Kathmandu	0
+		Tettisbigha		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.73872	86.36929	Asia/Kathmandu	0
+		Telyani		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.81791	86.35519	Asia/Kathmandu	0
+		Tenuwapatti		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.65722	86.35777	Asia/Kathmandu	0
+		Temuche		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.57217	86.60155	Asia/Kathmandu	0
+		Tesing		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.83248	86.74318	Asia/Kathmandu	0
+		Tenkharka		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.5151	86.54536	Asia/Kathmandu	0
+		Teningbot		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.89319	86.67422	Asia/Kathmandu	0
+		Tengdingbo Goth		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.86451	86.65909	Asia/Kathmandu	0
+		Telitol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.58295	87.1455	Asia/Kathmandu	0
+		Tedi		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.72555	87.21361	Asia/Kathmandu	0
+		Tedi		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.72443	87.20552	Asia/Kathmandu	0
+		Tedi		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.72851	87.21108	Asia/Kathmandu	0
+		Teliyari		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.5121	87.11817	Asia/Kathmandu	0
+		Tenggatoli		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.65808	87.26119	Asia/Kathmandu	0
+		Teliyari		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.57812	87.11197	Asia/Kathmandu	0
+		Telenpur		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.83878	87.34579	Asia/Kathmandu	0
+		Teliyaritol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.40812	87.18084	Asia/Kathmandu	0
+		Teunas		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.9095	83.77593	Asia/Kathmandu	0
+		Tersebahu		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.03515	83.91983	Asia/Kathmandu	0
+		Terseban		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96912	83.68598	Asia/Kathmandu	0
+		Temtana		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38939	81.30999	Asia/Kathmandu	0
+		Tekre		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96811	84.0107	Asia/Kathmandu	0
+		Terter		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.07394	84.44428	Asia/Kathmandu	0
+		Tendi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.89232	84.14585	Asia/Kathmandu	0
+		Terso Bato		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.95216	84.13637	Asia/Kathmandu	0
+		Tellabung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.35482	87.60116	Asia/Kathmandu	0
+		Telebung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.36293	87.59794	Asia/Kathmandu	0
+		Tembe		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.36833	87.56304	Asia/Kathmandu	0
+		Tembok		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.30312	87.96748	Asia/Kathmandu	0
+		Tenebung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.30277	87.71024	Asia/Kathmandu	0
+		Tesangma		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.81126	87.86948	Asia/Kathmandu	0
+		Tembewa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.36725	87.76931	Asia/Kathmandu	0
+		Terse		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.41581	87.73581	Asia/Kathmandu	0
+		Telokpa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.38679	87.60823	Asia/Kathmandu	0
+		Temba		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.49821	87.63082	Asia/Kathmandu	0
+		Temreng		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.4404	87.69287	Asia/Kathmandu	0
+		Tellok		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.36587	87.84923	Asia/Kathmandu	0
+		Tenthap		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37582	87.56545	Asia/Kathmandu	0
+		Tewaripurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.04794	81.69213	Asia/Kathmandu	0
+		Terahathum		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.12554	87.54349	Asia/Kathmandu	0
+		Terhathum (Myanglung Bajar)		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.12829	87.5418	Asia/Kathmandu	0
+		Teltele		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.91505	86.52892	Asia/Kathmandu	0
+		Teltele		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.92158	86.65978	Asia/Kathmandu	0
+		Tekanpur		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.11535	86.64081	Asia/Kathmandu	0
+		Tejpur		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.99465	86.48746	Asia/Kathmandu	0
+		Tepari		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.97881	81.72278	Asia/Kathmandu	0
+		Teliyanpurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.02488	81.67679	Asia/Kathmandu	0
+		Teta		NP	2	Bara	बारा	Madhesh	मधेश	26.91885	85.12811	Asia/Kathmandu	0
+		Tersolain		NP	2	Bara	बारा	Madhesh	मधेश	27.1709	85.18898	Asia/Kathmandu	0
+		Tedakatti		NP	2	Bara	बारा	Madhesh	मधेश	26.97936	85.16226	Asia/Kathmandu	0
+		Teda		NP	2	Bara	बारा	Madhesh	मधेश	26.97812	85.16853	Asia/Kathmandu	0
+		Telkuwa		NP	2	Bara	बारा	Madhesh	मधेश	26.9591	85.043	Asia/Kathmandu	0
+		Telgai		NP	2	Bara	बारा	Madhesh	मधेश	26.94625	85.03414	Asia/Kathmandu	0
+		Tetariya		NP	2	Bara	बारा	Madhesh	मधेश	27.04398	85.10517	Asia/Kathmandu	0
+		Terha Nambar Basti		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.23486	81.29309	Asia/Kathmandu	0
+		Tejipur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.2316	81.31866	Asia/Kathmandu	0
+		Tediya		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.4399	81.10427	Asia/Kathmandu	0
+		Tempursari		ID	08					-8.2864	112.9791	Asia/Jakarta	0
+		Tebing		ID	40					1.03211	103.42071	Asia/Jakarta	0
+		Termal		TR	92					40.60739	29.17306	Europe/Istanbul	0
+		Temba		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.13385	86.81554	Asia/Kathmandu	0
+		Tempa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.13385	86.81554	Asia/Kathmandu	0
+		Teluk Pinang		ID	37					-0.18198	103.35893	Asia/Jakarta	0
+		Terbangan		ID	01					3.21546	97.27163	Asia/Jakarta	0
+		Tenggulun		ID	01					3.99131	98.00705	Asia/Jakarta	0
+		Telagaselaba		ID	12					-2.3829	115.3144	Asia/Makassar	0
+		Telagalangsat		ID	12					-2.7908	115.5643	Asia/Makassar	0
+		Tenniken		CH	BL					47.43712	7.81149	Europe/Zurich	0
+		Teritip		ID	35					-1.83347	105.36985	Asia/Jakarta	0
+		Terentang		ID	11					-0.38233	109.62098	Asia/Pontianak	0
+tetanchet		Ṭetāṅchet		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.21416	85.2819	Asia/Kathmandu	0
+temran		Temrāṅ		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.02639	85.2188	Asia/Kathmandu	0
+tensinchet		Teṅsiṅchet		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.92282	85.61688	Asia/Kathmandu	0
+tersehaun		Ṭersehāun		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.29944	85.66773	Asia/Kathmandu	0
+tepebasi		Tepebaşı		TR	26					39.81091	30.52551	Europe/Istanbul	0
+temban		Tembāṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.90868	87.32089	Asia/Kathmandu	0
+teteran		Teteraṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.94404	87.34986	Asia/Kathmandu	0
+teknarayangau		Ṭeknārāyaṇgāũ		NP	1	Jhapa	झापा	Koshi	कोशी	26.61652	87.93291	Asia/Kathmandu	0
+tekhan		Tekhāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77678	84.68621	Asia/Kathmandu	0
+tekudada		Ṭekuḍā̃ḍā		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.60789	84.87452	Asia/Kathmandu	0
+teyunbesi		Teyuṅbesi̇̄		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.48299	87.0697	Asia/Kathmandu	0
+tembun		Tembuṅ		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.24554	87.87171	Asia/Kathmandu	0
+telun		Teluṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.13643	87.35842	Asia/Kathmandu	0
+		Tengnoupal		IN	17					24.3855	94.1472	Asia/Kolkata	0
+tepri		Ṭepri̇̄		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.16551	81.31497	Asia/Kathmandu	0
+teban		Tebāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.23128	82.75225	Asia/Kathmandu	0
+teligau		Teli̇̄gāū		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.66811	80.50843	Asia/Kathmandu	0
+teligau		Teli̇̄gāũ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.65031	80.58592	Asia/Kathmandu	0
+		Tekeli		KZ	12510144					44.86136	78.77287	Asia/Almaty	0
+tesin		Tesiṅ		NP	1			Koshi	कोशी	27.83014	86.73825	Asia/Kathmandu	0
+telgau		Telgāũ		NP	6			Karnali Pradesh	कर्णाली	29.6465	81.77853	Asia/Kathmandu	0
+telebun		Telebuṅ		NP	1			Koshi	कोशी	27.36027	87.59985	Asia/Kathmandu	0
+temren		Temreṅ		NP	1			Koshi	कोशी	27.43866	87.68884	Asia/Kathmandu	0
+		Temboyok		NP	1			Koshi	कोशी	27.49244	87.6287	Asia/Kathmandu	0
+tenebun		Tenebuṅ		NP	1			Koshi	कोशी	27.29957	87.70628	Asia/Kathmandu	0
+tetado		Ṭeṭā̃ḍo		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.23243	81.09222	Asia/Kathmandu	0
+tetan		Tetāṅ		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.90878	83.83401	Asia/Kathmandu	0
+		Terra Nova do Norte		BR	14					-10.59733	-55.11675	America/Cuiaba	0
+teletalokharka		Teleṭālokharka		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32055	81.3935	Asia/Kathmandu	0
+telban		Telbāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.22747	82.58017	Asia/Kathmandu	0
+tesophat		Tēsophā̃ṭ		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.22388	84.31588	Asia/Kathmandu	0

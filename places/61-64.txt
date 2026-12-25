@@ -1,0 +1,544 @@
+		Addis Ababa		ET	44					9.02497	38.74689	Africa/Addis_Ababa	3860000
+		Adana		TR	81					36.98615	35.32531	Europe/Istanbul	1816750
+		Adelaide		AU	05					-34.92866	138.59863	Australia/Adelaide	1469163
+		Aden		YE	02					12.77957	45.03852	Asia/Aden	1079670
+		Adachi		JP	40					35.76318	139.80761	Asia/Tokyo	695043
+		Ado-Ekiti		NG	54					7.62329	5.22087	Africa/Lagos	435000
+adiyaman		Adıyaman		TR	02					37.76441	38.27629	Europe/Istanbul	290883
+adapazari		Adapazarı		TR	54					40.78056	30.40333	Europe/Istanbul	286787
+		Ad-Damazin		SD	42					11.7891	34.3592	Africa/Khartoum	186051
+		Adoni		IN	02					15.62788	77.27495	Asia/Kolkata	184625
+		Admiralteisky		RU	66					59.923	30.3	Europe/Moscow	157897
+ad-dawahy		Aḍ-Ḍawāḥy		EG	19					31.24408	32.27731	Africa/Cairo	148624
+		Adiwerna		ID	07					-6.9375	109.1325	Asia/Jakarta	134188
+adigrat		Ādīgrat		ET	53					14.277	39.462	Africa/Addis_Ababa	121800
+adilabad		Ādilābād		IN	40					19.67203	78.5359	Asia/Kolkata	118526
+		Ad-Damir		SD	53					17.59898	33.97205	Africa/Khartoum	103941
+		Ad Douiem		SD	41					14.0012	32.3116	Africa/Khartoum	87068
+ad dawadimi		Ad Dawādimī		SA	10					24.50772	44.39237	Asia/Riyadh	86861
+		Adwa		ET	53					14.16347	38.89924	Africa/Addis_Ababa	85600
+adzope		Adzopé		CI	82					6.10694	-3.86194	Africa/Abidjan	76122
+		Adelaide Hills		AU	05					-34.91119	138.70735	Australia/Adelaide	72260
+		Adler		RU	38					43.42896	39.92391	Europe/Moscow	70200
+ad dilinjat		Ad Dilinjāt		EG	03					30.82796	30.53552	Africa/Cairo	68901
+		Adrar		DZ	34					27.87429	-0.29388	Africa/Algiers	68276
+ad dir'iyah		Ad Dir‘īyah		SA	10					24.75187	46.53874	Asia/Riyadh	61609
+		Adilcevaz		TR	13					38.79911	42.73159	Europe/Istanbul	52781
+		Ad Darwa		MA	06					33.37487	-7.5356	Africa/Casablanca	52108
+		Adenta		GH	01					5.71417	-0.15418	Africa/Accra	50652
+		Adeje		ES	53					28.12271	-16.726	Atlantic/Canary	43204
+adet		Ādēt		ET	46					11.26667	37.48333	Africa/Addis_Ababa	43200
+		Addison		US	IL					41.9317	-87.98896	America/Chicago	37208
+		Adjumani		UG	N					3.37786	31.7909	Africa/Kampala	37100
+adis zemen		Ādīs Zemen		ET	46					12.11667	37.78333	Africa/Addis_Ababa	36300
+		Adamantina		BR	27					-21.68528	-51.0725	America/Sao_Paulo	35642
+		Ad Dilam		SA	10					23.99104	47.16181	Asia/Riyadh	35371
+		Adrano		IT	15					37.66358	14.83283	Europe/Rome	34446
+		Adelanto		US	CA					34.58277	-117.40922	America/Los_Angeles	33166
+		Adirampattinam		IN	25					10.34059	79.37905	Asia/Kolkata	31066
+adur		Adūr		IN	13					9.15595	76.73192	Asia/Kolkata	29652
+		Addanki		IN	02					15.81061	79.97338	Asia/Kolkata	28547
+adrogue		Adrogué		AR	01					-34.80041	-58.38384	America/Argentina/Buenos_Aires	28265
+adichanallur		Adichānallūr		IN	13					8.88049	76.71558	Asia/Kolkata	27240
+		Ad Dujayl		IQ	18					33.84667	44.23444	Asia/Baghdad	26362
+		Ad-Dindar		SD	58					13.334	34.09268	Africa/Khartoum	25567
+		Adampur		IN	10					29.28026	75.46818	Asia/Kolkata	25531
+adiake		Adiaké		CI	94					5.28634	-3.30403	Africa/Abidjan	24701
+		Adra		ES	51					36.74831	-3.02076	Europe/Madrid	24373
+		Adjarra		BJ	16					6.53445	2.66833	Africa/Porto-Novo	24132
+adanattutekkumuri kizhakku		Ādanāttutekkumuri Kizhakku		IN	13					9.07909	76.51367	Asia/Kolkata	22250
+		Adra		IN	28					23.49668	86.68363	Asia/Kolkata	22159
+ad dana		Ad Dānā		SY	12					36.21254	36.76998	Asia/Damascus	21987
+adjaouere		Adjaouèrè		BJ	17					7.00228	2.60591	Africa/Porto-Novo	21968
+adre		Adré		TD	12					13.46648	22.19875	Africa/Ndjamena	21950
+		Adebaye		ET	53					14.20226	36.75955	Africa/Addis_Ababa	21800
+ad darbasiyah		Ad Darbāsīyah		SY	01					37.07279	40.65199	Asia/Damascus	21481
+		Adampur		IN	23					31.43224	75.71484	Asia/Kolkata	20922
+adis 'alem		Ādīs ‘Alem		ET	51					9.03333	38.4	Africa/Addis_Ababa	20900
+		Adrian		US	MI					41.89755	-84.03717	America/Detroit	20691
+		Adlershof		DE	16					52.43548	13.54825	Europe/Berlin	20210
+		Adh Dhayd		AE	06					25.28812	55.88157	Asia/Dubai	20165
+adis k'idame		Ādīs K’idamē		ET	46					11.08333	36.88333	Africa/Addis_Ababa	20100
+		Adelaide city centre		AU	05					-34.92873	138.60334	Australia/Adelaide	19820
+		Adwick le Street		GB	ENG					53.57077	-1.18454	Europe/London	19481
+		Adelfas		ES	29					40.40112	-3.67097	Europe/Madrid	18832
+		Adiyanuthu		IN	25					10.33075	77.98118	Asia/Kolkata	17851
+		Ad Dasmah		KW	02					29.365	48.00139	Asia/Kuwait	17585
+		Adriano		IT	09					45.51342	9.24871	Europe/Rome	17508
+		Ada		US	OK					34.77453	-96.67834	America/Chicago	17303
+		Adam		OM	01					22.37934	57.52718	Asia/Muscat	17283
+		Adustina		BR	05					-10.53333	-38.1	America/Bahia	17126
+		Adelfia		IT	13					41.0033	16.87208	Europe/Rome	16756
+		Adams Morgan		US	DC					38.9215	-77.0422	America/New_York	15830
+		Addison		US	TX					32.96179	-96.82917	America/Chicago	15518
+		Ado-Odo		NG	16					6.59546	2.94176	Africa/Lagos	15442
+		Adliswil		CH	ZH					47.30997	8.52462	Europe/Zurich	15230
+		Adjud		RO	40					46.09911	27.18143	Europe/Bucharest	15178
+		Ad Dindar		SD	58					13.2	34.16667	Africa/Khartoum	15144
+		Adelphi		US	MD					39.00317	-76.97192	America/New_York	15086
+ad dawhah al jadidah		Ad Dawḩah al Jadīdah		QA	01					25.27707	51.53286	Asia/Qatar	15000
+		Addlestone		GB	ENG					51.37135	-0.49353	Europe/London	14978
+ad dali`		Aḑ Ḑāli‘		YE	18					13.69572	44.73137	Asia/Aden	14760
+		Adelaide		ZA	05					-32.70747	26.29564	Africa/Johannesburg	14606
+		Adigaratti		IN	25					11.33442	76.69705	Asia/Kolkata	14178
+		Admiralty		SG						1.44069	103.80093	Asia/Singapore	13920
+adjamene		Adjaméné		CI	76					4.76645	-6.84326	Africa/Abidjan	13638
+		Adrasmon		TJ	03					40.64928	69.98472	Asia/Dushanbe	13372
+		Adi Keyh		ER	02					14.84444	39.37722	Africa/Asmara	13061
+		Adria		IT	20					45.05445	12.05599	Europe/Rome	12986
+		Adolfo Ruiz Cortines		MX	25					25.70387	-108.71894	America/Mazatlan	12978
+adolfo ruiz cortines		Adolfo Ruíz Cortínes		MX	25					25.75	-108.75	America/Mazatlan	12947
+		Adygeysk		RU	01					44.88524	39.19059	Europe/Moscow	12208
+		Adalaj		IN	09					23.16453	72.58107	Asia/Kolkata	11957
+ad duraykish		Ad Duraykīsh		SY	14					34.89514	36.14303	Asia/Damascus	11918
+		Adahidoukou		CI	95					5.31083	-5.2246	Africa/Abidjan	11823
+		Aduthurai		IN	25					11.01542	79.48093	Asia/Kolkata	11705
+		Ad Dabbah		SD	43					18.05	30.95	Africa/Khartoum	11626
+adda-doueni		Adda-Douéni		KM	01					-12.2925	44.49722	Indian/Comoro	10858
+		Adendorf		DE	06					53.28189	10.43787	Europe/Berlin	9865
+ad dawhah		Ad Dawḩah		PS	WE					31.69948	35.18047	Asia/Hebron	9631
+		Adaikkakuzhi		IN	25					8.30779	77.1411	Asia/Kolkata	8888
+adolfo lopez mateos		Adolfo López Mateos		MX	06					28.46667	-107.3	America/Chihuahua	8770
+adeta		Adéta		TG	25					7.13333	0.73333	Africa/Lome	8499
+		Adilpur		PK	05					27.93677	69.31941	Asia/Karachi	8247
+		Adoru		NG	41					6.97694	7.16262	Africa/Lagos	8203
+		Adamovka		RU	55					51.51992	59.93738	Asia/Yekaterinburg	7994
+		Adlington		GB	ENG					53.61323	-2.60676	Europe/London	7965
+		Adaou		CI	94					5.42783	-3.26443	Africa/Abidjan	7898
+adancata		Adâncata		RO	34					47.73333	26.3	Europe/Bucharest	7779
+		Addo		ZA	05					-33.54833	25.6899	Africa/Johannesburg	7475
+		Adalar		TR	34					40.86778	29.13306	Europe/Istanbul	7335
+adbhar		Adbhār		IN	37					21.95345	83.02475	Asia/Kolkata	7272
+		Adelsdorf		DE	02					49.47022	10.68522	Europe/Berlin	7245
+adyar		Adyār		IN	19					12.87033	74.92257	Asia/Kolkata	7034
+adri		Ādri		IN	09					20.96591	70.28857	Asia/Kolkata	6952
+adazi		Ādaži		LV	34					57.0708	24.33678	Europe/Riga	6734
+adebem		Adébem		CI	76					5.47349	-5.83667	Africa/Abidjan	6682
+		Adelebsen		DE	06					51.58272	9.75461	Europe/Berlin	6541
+		Adegem		BE	VLG					51.20509	3.4954	Europe/Brussels	6473
+adelia maria		Adelia María		AR	05					-33.63217	-64.02103	America/Argentina/Cordoba	6434
+aderbissinat		Adérbissinat		NE	01					15.6275	7.8945	Africa/Niamey	6323
+adrianopolis		Adrianópolis		BR	18					-24.65722	-48.99111	America/Sao_Paulo	6256
+		Adani		NG	47					6.73971	7.01117	Africa/Lagos	6161
+adamus		Adămuş		RO	27					46.3	24.23333	Europe/Bucharest	5905
+		Adamstown		AU	02					-32.93824	151.72541	Australia/Sydney	5904
+		Adikokoi		CI	94					6.63331	-3.71193	Africa/Abidjan	5852
+		Ada		US	OH					40.7695	-83.82271	America/New_York	5811
+		Adorf		DE	13					50.32011	12.25986	Europe/Berlin	5806
+adatt		Adātt		IN	13					10.54404	76.1423	Asia/Kolkata	5721
+		Adligenswil		CH	LU					47.06521	8.36124	Europe/Zurich	5576
+adolfo lopez mateos (el tamarindo)		Adolfo López Mateos (El Tamarindo)		MX	25					24.89639	-107.63278	America/Mazatlan	5546
+		Adelsheim		DE	01					49.4015	9.3925	Europe/Berlin	5536
+		Adro		IT	09					45.62059	9.96159	Europe/Rome	5535
+		Adams		US	MA					42.62425	-73.1176	America/New_York	5515
+adiekro		Adiékro		CI	81					7.06743	-3.69271	Africa/Abidjan	5441
+adduru		Addūru		IN	19					12.92049	74.95656	Asia/Kolkata	5426
+		Ad Darb		SA	17					17.72285	42.25261	Asia/Riyadh	5378
+		Addington		NZ	E9					-43.55	172.61667	Pacific/Auckland	5346
+		Adel		US	GA					31.13727	-83.42408	America/New_York	5316
+		Adamstown Heights		AU	02					-32.94906	151.71009	Australia/Sydney	5215
+		Adjuntas		PR	001					18.16274	-66.72212	America/Puerto_Rico	5080
+		Adh Dhibiyah		SA	08					26.027	43.157	Asia/Riyadh	5068
+		Admiralty		HK	HCW					22.28025	114.16337	Asia/Hong_Kong	5031
+		Adairsville		US	GA					34.3687	-84.93411	America/New_York	4778
+		Addis		US	LA					30.3538	-91.26539	America/Chicago	4589
+		Adamov		CZ	78					49.30162	16.65253	Europe/Prague	4564
+		Adolfo		BR	27					-21.235	-49.64361	America/Sao_Paulo	4478
+		Adjudeni		RO	28					47.01408	26.94903	Europe/Bucharest	4456
+		Adir		JO	09					31.20217	35.76155	Asia/Amman	4441
+		Adamsville		US	AL					33.60094	-86.95611	America/Chicago	4400
+		Adamuz		ES	51					38.02674	-4.52231	Europe/Madrid	4383
+		Adjouan		CI	94					5.30995	-3.15232	Africa/Abidjan	4273
+		Adel		US	IA					41.61443	-94.01745	America/Chicago	4245
+		Adamagui		CI	76					5.85839	-6.82237	Africa/Abidjan	4122
+adil'-yangiyurt		Adil’-Yangiyurt		RU	17					43.56328	46.58462	Europe/Moscow	4017
+		Adamakro		CI	94					6.30059	-3.25696	Africa/Abidjan	4003
+		Adlkofen		DE	02					48.55	12.26667	Europe/Berlin	3934
+		Adela		PH	41					12.44164	120.97291	Asia/Manila	3926
+adiapote te		Adiapoté Té		CI	93					5.30889	-4.17585	Africa/Abidjan	3891
+		Adzhamka		UA	10					48.54229	32.53737	Europe/Kyiv	3859
+adaufe		Adaúfe		PT	04					41.58732	-8.39817	Europe/Lisbon	3850
+		Adony		HU	08					47.1194	18.86493	Europe/Budapest	3812
+		Addingham		GB	ENG					53.94452	-1.88424	Europe/London	3730
+		Adelaide/Churchill		CA	11					52.10004	-106.64506	America/Regina	3706
+		Adaou		CI	81					6.27638	-4.88275	Africa/Abidjan	3684
+		Adyge-Khabl		RU	27					44.33434	41.93922	Europe/Moscow	3666
+		Adlaon		PH	07					10.3	123.9	Asia/Manila	3647
+		Adacao		GU	MA					13.49242	144.8447	Pacific/Guam	3638
+		ADK (Complexe		CI	76					6.19492	-7.09572	Africa/Abidjan	3592
+		Adelboden		CH	BE					46.49142	7.56031	Europe/Zurich	3541
+		Adiapoto-I		CI	93					5.31431	-4.19496	Africa/Abidjan	3510
+		Addison		US	WI					43.42278	-88.37454	America/Chicago	3439
+adunatii-copaceni		Adunații-Copăceni		RO	42					44.25413	26.04929	Europe/Bucharest	3424
+		Adtugan		PH	10					7.81194	124.85444	Asia/Manila	3380
+adh		Ādh		IN	36					28.86723	77.7924	Asia/Kolkata	3215
+		Adinkerke		BE	VLG					51.07409	2.59914	Europe/Brussels	3142
+adancata		Adâncata		RO	22					44.76667	26.43333	Europe/Bucharest	3083
+adjelilie		Adjélilié		CI	95					6.06699	-5.48622	Africa/Abidjan	3068
+		Adenau		DE	08					50.38238	6.93291	Europe/Berlin	2995
+		Adiadon		CI	82					5.13	-5.17729	Africa/Abidjan	2937
+		Adouakouakro		CI	94					6.60644	-4.42868	Africa/Abidjan	2921
+adacs		Adács		HU	11					47.6921	19.97696	Europe/Budapest	2890
+		Admannshagen-Bargeshagen		DE	12					54.13038	11.99915	Europe/Berlin	2855
+		Adagum		RU	38					45.09991	37.7253	Europe/Moscow	2827
+		Adderbury		GB	ENG					52.0169	-1.31192	Europe/London	2819
+adarome		Adaromé		CI	93					5.58043	-4.19049	Africa/Abidjan	2713
+		Adstock		CA	10					46.05007	-71.08235	America/Toronto	2643
+		Adityapatna		IN	19					13.26891	76.7149	Asia/Kolkata	2623
+		Adegeest		NL	11					52.13621	4.45249	Europe/Amsterdam	2610
+		Addah		CI	82					5.17483	-4.6507	Africa/Abidjan	2557
+		Adlay		PH	13					9.40972	125.8975	Asia/Manila	2548
+		Adliswil / Adliswil (Stadtkern)		CH	ZH					47.31128	8.52675	Europe/Zurich	2538
+		Adelheidsdorf		DE	06					52.56404	10.06039	Europe/Berlin	2489
+adjame		Adjamé		CI	82					6.27517	-3.51713	Africa/Abidjan	2402
+		Adomokro		CI	82					6.07446	-4.38731	Africa/Abidjan	2398
+		Adamstown		US	MD					39.31094	-77.47471	America/New_York	2372
+adarman		Adarmān		IN	23					31.02143	75.46455	Asia/Kolkata	2331
+adand		Ádánd		HU	17					46.85931	18.16442	Europe/Budapest	2306
+adelandia		Adelândia		BR	29					-16.415	-50.16556	America/Sao_Paulo	2297
+		Adamclisi		RO	14					44.08333	27.95	Europe/Bucharest	2247
+		Adelsried		DE	02					48.42465	10.71828	Europe/Berlin	2240
+adunati		Adunaţi		RO	30					45.13333	25.61667	Europe/Bucharest	2239
+		Adamsville		US	TN					35.23591	-88.3906	America/Chicago	2239
+adendia		Adèndia		CI	92					7.75953	-3.01043	Africa/Abidjan	2210
+		Adams		PH	01					18.46667	120.9	Asia/Manila	2189
+adakie		Adakié		CI	93					5.54557	-4.16695	Africa/Abidjan	2171
+		Adaou		CI	98					6.80119	-5.04924	Africa/Abidjan	2157
+		Admont		AT	06					47.57537	14.46075	Europe/Vienna	2136
+adjekonankro		Adjékonankro		CI	82					5.704	-4.86796	Africa/Abidjan	2132
+adeane		Adéane		SN	12					12.63	-16.01694	Africa/Dakar	2115
+adanca		Adânca		RO	16					44.9225	25.61005	Europe/Bucharest	2101
+adamow		Adamów		PL	75					51.74335	22.26414	Europe/Warsaw	2100
+adiekro		Adiékro		CI	90					7.79953	-5.19611	Africa/Abidjan	2090
+		Adelberg		DE	01					48.76227	9.59991	Europe/Berlin	2065
+		Aduard		NL	04					53.25667	6.45972	Europe/Amsterdam	2030
+		Adokoi		CI	82					6.00999	-3.78154	Africa/Abidjan	1995
+		Adohosou		CI	90					8.02007	-5.38971	Africa/Abidjan	1910
+		Adams		US	WI					43.95608	-89.81818	America/Chicago	1893
+adendro		Ádendro		GR	ESYE12					40.67131	22.60466	Europe/Athens	1889
+		Adelmannsfelden		DE	01					48.95476	10.00466	Europe/Berlin	1871
+		Adamstown		US	PA					40.2412	-76.05633	America/New_York	1840
+		Adams		US	NY					43.80923	-76.02409	America/New_York	1829
+adolfo ruiz cortines		Adolfo Ruíz Cortines		MX	30					20.59585	-97.30585	America/Mexico_City	1828
+		Adlwang		AT	04					47.99245	14.21742	Europe/Vienna	1806
+adenbuettel		Adenbüttel		DE	06					52.37984	10.45079	Europe/Berlin	1762
+		Adde Vishwanathapura		IN	19					13.20584	77.54725	Asia/Kolkata	1762
+		Adoukro		CI	92					7.43868	-3.41997	Africa/Abidjan	1761
+		Adomkro		CI	82					6.04889	-4.67447	Africa/Abidjan	1757
+		Adi-Yaprikro		CI	81					7.55852	-4.30958	Africa/Abidjan	1755
+		Addison		US	NY					42.10285	-77.23359	America/New_York	1716
+		Ada		US	MN					47.29969	-96.51535	America/Chicago	1656
+		Adnan Menderes		TR	04					39.63095	43.37797	Europe/Istanbul	1642
+		Adrara San Martino		IT	09					45.70228	9.94896	Europe/Rome	1636
+		Adrian		US	MO					38.39752	-94.35162	America/Chicago	1622
+		Adihao		CI	94					5.28641	-3.61522	Africa/Abidjan	1613
+		Adelshofen		DE	02					48.18333	11.11667	Europe/Berlin	1568
+		Adams Center		US	NY					43.86006	-76.00548	America/New_York	1568
+adliswil / huendli-zopf		Adliswil / Hündli-Zopf		CH	ZH					47.31637	8.51888	Europe/Zurich	1553
+		Adikouassikro		CI	82					6.11845	-4.7749	Africa/Abidjan	1537
+		Adwolf		US	VA					36.78928	-81.58206	America/New_York	1530
+		Adjudu Vechi		RO	40					46.13485	27.18891	Europe/Bucharest	1508
+		Adelzhausen		DE	02					48.35671	11.13851	Europe/Berlin	1498
+		Adliswil / Sood		CH	ZH					47.3187	8.52425	Europe/Zurich	1494
+		Adha Chat		IN	36					27.90655	80.76322	Asia/Kolkata	1480
+		Addi		IN	23					31.23699	75.39091	Asia/Kolkata	1474
+		Addiebrownhill		GB	SCT					55.84289	-3.61667	Europe/London	1470
+		Adnet		AT	05					47.69746	13.13115	Europe/Vienna	1464
+		Adzaneta		ES	60					40.21616	-0.17028	Europe/Madrid	1462
+		Adosso		CI	94					5.35495	-3.52474	Africa/Abidjan	1440
+		Adolfo Moreno		MX	30					19.72472	-97.23806	America/Mexico_City	1413
+		Adliswil / Oberleimbach		CH	ZH					47.3202	8.51508	Europe/Zurich	1411
+		Adamivka		UA	04					48.324	34.21088	Europe/Kyiv	1406
+		Adamowizna		PL	78					52.07624	20.62254	Europe/Warsaw	1400
+		Advance		US	MO					37.10455	-89.90953	America/Chicago	1366
+		Adahama		CI	94					7.27133	-3.54335	Africa/Abidjan	1366
+		Addison		US	VT					44.08867	-73.30262	America/New_York	1361
+		Ador		ES	60					38.91823	-0.22247	Europe/Madrid	1346
+adolfo lopez mateos		Adolfo López Mateos		MX	05					17.216	-93.47895	America/Mexico_City	1342
+adolfo lopez mateos		Adolfo López Mateos		MX	15					19.80178	-100.00009	America/Mexico_City	1316
+		Adjoumani-Kouassikro		CI	94					6.65212	-3.32857	Africa/Abidjan	1284
+		Adliswil / Sonnenberg		CH	ZH					47.30958	8.52055	Europe/Zurich	1283
+adamas		Adámas		GR	ESYE42					36.72506	24.44685	Europe/Athens	1268
+		Addison		US	ME					44.61841	-67.74416	America/New_York	1257
+		Adonkoua		CI	93					5.41379	-4.21007	Africa/Abidjan	1235
+		Adrian		US	MN					43.63497	-95.9328	America/Chicago	1220
+adibrebo		Adibrébo		CI	94					6.5128	-4.60865	Africa/Abidjan	1215
+adamowka		Adamówka		PL	80					50.25857	22.69595	Europe/Warsaw	1205
+		Adorjan		RS	VO					46.00333	20.04007	Europe/Belgrade	1203
+		Adatepe		TR	55					41.17862	35.45489	Europe/Istanbul	1190
+adaseni		Adășeni		RO	07					48.0692	26.93789	Europe/Bucharest	1167
+adesse		Adessé		CI	82					5.16817	-4.69887	Africa/Abidjan	1157
+		Ademuz		ES	60					40.06139	-1.28677	Europe/Madrid	1140
+		Advance		US	NC					35.94125	-80.40922	America/New_York	1138
+		Adare		IE	M					52.56194	-8.79556	Europe/Dublin	1129
+		Adliswil / Tal		CH	ZH					47.31142	8.53446	Europe/Zurich	1125
+		Adoumangan		CI	82					5.20504	-4.38902	Africa/Abidjan	1114
+		Adikankourou		CI	81					7.52461	-3.91323	Africa/Abidjan	1095
+		Adlington		GB	ENG					53.32042	-2.13658	Europe/London	1081
+		Adzyubzha		GE	02					42.84129	41.1787	Asia/Tbilisi	1072
+		Adigeni		GE	72					41.67555	42.70291	Asia/Tbilisi	1068
+adjuntas del rio		Adjuntas del Río		MX	11					21.11667	-100.86806	America/Mexico_City	1068
+		Adounikro		CI	94					6.72245	-3.56404	Africa/Abidjan	1030
+		Adea		RO	02					46.55511	21.58433	Europe/Bucharest	1025
+		Adenstedt		DE	06					51.99852	9.93516	Europe/Berlin	1020
+		Adroukro		CI	81					7.52348	-3.93789	Africa/Abidjan	1007
+		Adrara San Rocco		IT	09					45.71578	9.95906	Europe/Rome	799
+		Adsubia		ES	60					38.84819	-0.15324	Europe/Madrid	678
+		Adanero		ES	55					40.94487	-4.60561	Europe/Madrid	321
+		Adrada de Haza		ES	55					41.59454	-3.82327	Europe/Madrid	255
+		Aderklaa		AT	03					48.28333	16.53333	Europe/Vienna	207
+		Adrados		ES	55					41.36816	-4.11186	Europe/Madrid	176
+		Adahuesca		ES	52					42.1461	-0.00804	Europe/Madrid	169
+adios		Adiós		ES	32					42.68635	-1.73532	Europe/Madrid	161
+		Adradas		ES	55					41.35098	-2.47373	Europe/Madrid	84
+		Adobes		ES	54					40.67584	-1.67916	Europe/Madrid	73
+		Adalia		ES	55					41.64894	-5.12107	Europe/Madrid	65
+		Adamstown		PN						-25.06597	-130.10147	Pacific/Pitcairn	46
+adrada de piron		Adrada de Pirón		ES	55					41.05257	-4.05107	Europe/Madrid	43
+ad dil`		Aḑ Ḑil‘		YE	27					14.67199	43.81827	Asia/Aden	0
+		Adado		SO	05					6.13603	46.62761	Africa/Mogadishu	0
+ad durayhimi		Ad Durayhimī		YE	08					14.63702	43.05505	Asia/Aden	0
+ad dis ash sharqiyah		Ad Dīs ash Sharqīyah		YE	04					14.9084	49.94847	Asia/Aden	0
+		Ad Dimnah		YE	25					13.45398	44.18168	Asia/Aden	0
+		Ad Dann		YE	11					14.3518	43.85275	Asia/Aden	0
+ad dahi		Aḑ Ḑaḩī		YE	08					15.21518	43.0702	Asia/Aden	0
+		Ad Dawr		IQ	18					34.45597	43.79341	Asia/Baghdad	0
+ad dumayr		Aḑ Ḑumayr		SY	08					33.64389	36.69376	Asia/Damascus	0
+ad dimas		Ad Dīmās		SY	08					33.58739	36.09262	Asia/Damascus	0
+ad daliyah		Ad Dālīyah		SY	02					35.23605	36.14371	Asia/Damascus	0
+adhruh		Adhruḩ		JO	19					30.3307	35.59659	Asia/Amman	0
+		Adala		TR	45					38.57757	28.26847	Europe/Istanbul	0
+adakli		Adaklı		TR	12					39.2262	40.48283	Europe/Istanbul	0
+		Ada		RS	VO					45.8025	20.12583	Europe/Belgrade	0
+		Adraskan		AF	11					33.64573	62.26959	Asia/Kabul	0
+adimi		Adīmī		IR	04					31.11144	61.41189	Asia/Tehran	0
+		Adipala		ID	07					-7.65972	109.15	Asia/Jakarta	0
+		Adogo		NG	41					7.51004	6.4798	Africa/Lagos	0
+		Adikpo		NG	26					6.89002	9.23351	Africa/Lagos	0
+		Adjohon		BJ	16					6.71853	2.47759	Africa/Porto-Novo	0
+		Adassil		MA	07					31.10783	-8.49083	Africa/Casablanca	0
+		Adar		MA	09					30.14111	-8.37221	Africa/Casablanca	0
+		Aduna		ES	59					43.20375	-2.05033	Europe/Madrid	0
+adolfo gonzales chaves		Adolfo Gonzáles Chaves		AR	01					-38.03241	-60.09941	America/Argentina/Buenos_Aires	0
+ad disah		Ad Dīsah		JO	21					29.65284	35.51123	Asia/Amman	0
+		Adekhan		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23028	81.43051	Asia/Kathmandu	0
+		Adwaitachok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67637	84.40855	Asia/Kathmandu	0
+		Adarshachok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67251	84.37967	Asia/Kathmandu	0
+		Adhamara		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.82441	84.56777	Asia/Kathmandu	0
+		Adarsha Bajar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.66899	84.33262	Asia/Kathmandu	0
+		Adad		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21926	80.47454	Asia/Kathmandu	0
+		Adhikharka		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.97763	81.21184	Asia/Kathmandu	0
+		Aduwabari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.20764	82.19412	Asia/Kathmandu	0
+		Adguri		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.93505	83.18824	Asia/Kathmandu	0
+		Adarbedda		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.79396	82.54143	Asia/Kathmandu	0
+		Adhere		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.1742	82.22651	Asia/Kathmandu	0
+		Adhikari Tol		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.20785	82.24329	Asia/Kathmandu	0
+		Aduwabari		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.78782	84.96262	Asia/Kathmandu	0
+		Admara		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.79095	84.73392	Asia/Kathmandu	0
+		Admaragaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.80523	85.03568	Asia/Kathmandu	0
+		Adheri		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.8403	84.98219	Asia/Kathmandu	0
+		Adamtar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.80943	84.93751	Asia/Kathmandu	0
+		Adhamara		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.72663	84.78761	Asia/Kathmandu	0
+		Adhamar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.91256	84.97455	Asia/Kathmandu	0
+		Adamghat		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.80784	84.94384	Asia/Kathmandu	0
+		Adamara		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.82285	84.82632	Asia/Kathmandu	0
+		Adhikarigaun		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.9495	87.26667	Asia/Kathmandu	0
+		Adam		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19196	81.40058	Asia/Kathmandu	0
+		Adhikarigaun		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.09152	87.32711	Asia/Kathmandu	0
+		Adhmara		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.99963	87.23014	Asia/Kathmandu	0
+		Adheri		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.93574	87.50875	Asia/Kathmandu	0
+		Aderwa		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.77491	85.92166	Asia/Kathmandu	0
+		Aduradi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12469	81.02869	Asia/Kathmandu	0
+		Adhikarigaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.07031	84.51323	Asia/Kathmandu	0
+		Adhmare Pallo		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.02044	84.69616	Asia/Kathmandu	0
+		Adhikaridada		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.98807	84.51243	Asia/Kathmandu	0
+		Aduwabari		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.99442	84.54137	Asia/Kathmandu	0
+		Adbise		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.99233	84.55893	Asia/Kathmandu	0
+		Adherigaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.983	84.66169	Asia/Kathmandu	0
+		Aduwabari		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.04328	84.58486	Asia/Kathmandu	0
+		Adhikarigaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.88087	84.73556	Asia/Kathmandu	0
+		Adhikarigaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.95783	84.47238	Asia/Kathmandu	0
+		Adhikari Tar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.05022	84.6281	Asia/Kathmandu	0
+		Adheri		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.94121	84.65488	Asia/Kathmandu	0
+		Adamara		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.80201	84.77742	Asia/Kathmandu	0
+		Aduwabari		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.94398	84.58816	Asia/Kathmandu	0
+		Adhaigaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.96125	84.55407	Asia/Kathmandu	0
+		Adhmare Manpur		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.02112	84.68549	Asia/Kathmandu	0
+		Addanda		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.24945	83.57911	Asia/Kathmandu	0
+		Adherigaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12531	83.50954	Asia/Kathmandu	0
+		Adipur Loktapa		NP	1	Ilam	इलाम	Koshi	कोशी	26.84167	87.71495	Asia/Kathmandu	0
+		Adipur Khalange		NP	1	Ilam	इलाम	Koshi	कोशी	26.83319	87.72109	Asia/Kathmandu	0
+		Adhikarigaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.9627	87.91019	Asia/Kathmandu	0
+		Adheibesi		NP	1	Ilam	इलाम	Koshi	कोशी	26.87527	87.98742	Asia/Kathmandu	0
+		Adheribesi		NP	1	Ilam	इलाम	Koshi	कोशी	26.87734	87.98823	Asia/Kathmandu	0
+		Adhikarigaun		NP	1	Ilam	इलाम	Koshi	कोशी	27.06889	87.88847	Asia/Kathmandu	0
+		Adanda		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.71563	81.91074	Asia/Kathmandu	0
+		Adherimela		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.67147	81.87564	Asia/Kathmandu	0
+		Adherimela		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.67076	81.87247	Asia/Kathmandu	0
+		Adarshachok		NP	1	Jhapa	झापा	Koshi	कोशी	26.61695	87.99835	Asia/Kathmandu	0
+		Adiyamahal		NP	1	Jhapa	झापा	Koshi	कोशी	26.67087	87.67748	Asia/Kathmandu	0
+		Adhikarichok		NP	1	Jhapa	झापा	Koshi	कोशी	26.50779	87.99272	Asia/Kathmandu	0
+		Adam		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.26416	83.26005	Asia/Kathmandu	0
+		Adhyauli		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.30629	82.38391	Asia/Kathmandu	0
+		Adhiyakhet		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.13559	83.49149	Asia/Kathmandu	0
+		Admoya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.76568	80.67417	Asia/Kathmandu	0
+		Adhara		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.41123	81.82831	Asia/Kathmandu	0
+		Adela		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.21483	81.54768	Asia/Kathmandu	0
+		Adhikari Bada		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.10604	81.63213	Asia/Kathmandu	0
+		Adherikholagaun		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.21628	83.64472	Asia/Kathmandu	0
+		Adhikaridanda		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.26955	83.88196	Asia/Kathmandu	0
+		Aduwabari		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18614	84.11448	Asia/Kathmandu	0
+		Adi Purung		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.37339	83.90368	Asia/Kathmandu	0
+		Adhikarigaun		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.75384	85.45738	Asia/Kathmandu	0
+		Adheshwar		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.72539	85.27157	Asia/Kathmandu	0
+		Adhikarigaun		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.74683	85.36185	Asia/Kathmandu	0
+		Adhikarigaun		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.71295	85.38945	Asia/Kathmandu	0
+		Adhamara		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.34317	85.6693	Asia/Kathmandu	0
+		Adhikarithok		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.54748	85.62398	Asia/Kathmandu	0
+		Adheri		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.60006	85.7712	Asia/Kathmandu	0
+		Adhabhat		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.57594	85.69699	Asia/Kathmandu	0
+		Aduwabari		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.09306	83.59113	Asia/Kathmandu	0
+		Adheri		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.39515	86.83659	Asia/Kathmandu	0
+		Aduwabari		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.94651	86.82998	Asia/Kathmandu	0
+		Admara		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.94918	86.83729	Asia/Kathmandu	0
+		Aduwabari		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.05807	86.79915	Asia/Kathmandu	0
+		Aduwabari		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.05616	86.79482	Asia/Kathmandu	0
+		Adhikarigaun		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.59726	85.30158	Asia/Kathmandu	0
+		Aduwabari		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.24928	83.2349	Asia/Kathmandu	0
+		Adswanra		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.12844	84.51619	Asia/Kathmandu	0
+		Adtola		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44907	80.50183	Asia/Kathmandu	0
+		Adhikarigaun		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.14066	84.3451	Asia/Kathmandu	0
+		Aduwabari		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.14981	84.3538	Asia/Kathmandu	0
+		Adhyanpur		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.8044	85.82949	Asia/Kathmandu	0
+		Adhyanpur		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.79761	85.82625	Asia/Kathmandu	0
+		Adalas		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.42178	85.13015	Asia/Kathmandu	0
+		Adheri		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.41254	85.38457	Asia/Kathmandu	0
+		Adhiyari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.40378	85.37855	Asia/Kathmandu	0
+		Admara		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.52499	85.03527	Asia/Kathmandu	0
+		Adamar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.47745	85.05486	Asia/Kathmandu	0
+		Adheri		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.41932	85.16381	Asia/Kathmandu	0
+		Adamar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.41254	84.97851	Asia/Kathmandu	0
+		Adarshatol		NP	1	Morang	मोरङ	Koshi	कोशी	26.62573	87.51078	Asia/Kathmandu	0
+		Adarsha Nayantol		NP	1	Morang	मोरङ	Koshi	कोशी	26.50603	87.28419	Asia/Kathmandu	0
+		Adheri		NP	1	Morang	मोरङ	Koshi	कोशी	26.76726	87.53043	Asia/Kathmandu	0
+		Adhikaritol		NP	1	Morang	मोरङ	Koshi	कोशी	26.6142	87.48346	Asia/Kathmandu	0
+		Adgada		NP	1	Morang	मोरङ	Koshi	कोशी	26.56606	87.38933	Asia/Kathmandu	0
+		Adarshatol		NP	1	Morang	मोरङ	Koshi	कोशी	26.46937	87.49739	Asia/Kathmandu	0
+		Adarshatol		NP	1	Morang	मोरङ	Koshi	कोशी	26.63288	87.56273	Asia/Kathmandu	0
+		Adabari		NP	1	Morang	मोरङ	Koshi	कोशी	26.44382	87.35409	Asia/Kathmandu	0
+		Adawari Jahada		NP	1	Morang	मोरङ	Koshi	कोशी	26.43503	87.35464	Asia/Kathmandu	0
+		Adin Goth		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.62001	81.91813	Asia/Kathmandu	0
+		Adherikholagaun		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.40137	83.5848	Asia/Kathmandu	0
+		Adhmara		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.83486	84.2464	Asia/Kathmandu	0
+		Adhmara		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.72714	84.07936	Asia/Kathmandu	0
+		Admara		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.67898	83.79056	Asia/Kathmandu	0
+		Aduwabari		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.90226	85.41881	Asia/Kathmandu	0
+		Aduwabari		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.79997	85.21053	Asia/Kathmandu	0
+		Aduwabari		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.84038	85.11621	Asia/Kathmandu	0
+		Adhikaritol		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.84619	85.27654	Asia/Kathmandu	0
+		Adhikarigaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.8779	85.23228	Asia/Kathmandu	0
+		Adhikaritol		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.91869	85.32754	Asia/Kathmandu	0
+		Aduwabari		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.98118	85.16902	Asia/Kathmandu	0
+		Adheri		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.2813	86.53754	Asia/Kathmandu	0
+		Adhmara		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76735	83.84516	Asia/Kathmandu	0
+		Adhmara		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.79727	83.94641	Asia/Kathmandu	0
+		Admara		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.78268	83.97426	Asia/Kathmandu	0
+		Adherikholagaun		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.88868	83.41399	Asia/Kathmandu	0
+		Adhmara		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82608	84.0167	Asia/Kathmandu	0
+		Adheri		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.01313	87.76694	Asia/Kathmandu	0
+		Adkatya		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.39962	80.27159	Asia/Kathmandu	0
+		Adherineta		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.20612	83.76607	Asia/Kathmandu	0
+		Adhikaridanda		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.03469	83.67758	Asia/Kathmandu	0
+		Adarsha Nagar		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.01295	84.86994	Asia/Kathmandu	0
+		Adherigaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.25834	83.04408	Asia/Kathmandu	0
+		Aduwabari		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.91776	82.78491	Asia/Kathmandu	0
+		Adherigaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.01125	82.91686	Asia/Kathmandu	0
+		Adebas		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15584	82.62774	Asia/Kathmandu	0
+		Adbari		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.45425	86.01034	Asia/Kathmandu	0
+		Adhikaripakha		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.65542	82.27098	Asia/Kathmandu	0
+		Aduwari		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.58699	82.4924	Asia/Kathmandu	0
+		Adhibhari		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.51561	83.27172	Asia/Kathmandu	0
+		Adheri		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.43212	82.06898	Asia/Kathmandu	0
+		Adherikholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.31601	82.14267	Asia/Kathmandu	0
+		Adarshatol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.65203	86.92483	Asia/Kathmandu	0
+		Adarshachok		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.10649	85.51941	Asia/Kathmandu	0
+		Adi		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.10415	85.77466	Asia/Kathmandu	0
+		Adamar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27276	86.03638	Asia/Kathmandu	0
+		Adhamara		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27823	85.81645	Asia/Kathmandu	0
+		Adhamari		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09203	86.14593	Asia/Kathmandu	0
+		Adhamara		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.10511	86.11462	Asia/Kathmandu	0
+		Adukali		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4636	81.07385	Asia/Kathmandu	0
+		Adhmara		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23379	86.27625	Asia/Kathmandu	0
+		Adhamara		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.36607	85.77117	Asia/Kathmandu	0
+		Adhamara		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.15342	85.99468	Asia/Kathmandu	0
+		Adhamara		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.84995	85.77709	Asia/Kathmandu	0
+		Adhamara		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.75933	85.78698	Asia/Kathmandu	0
+		Adheri		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.75276	85.82355	Asia/Kathmandu	0
+		Adhikarigaun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55773	81.27712	Asia/Kathmandu	0
+		Aduwabari		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.74875	85.76661	Asia/Kathmandu	0
+		Aduwabari		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.67774	85.76533	Asia/Kathmandu	0
+		Adhikaritol		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.68766	86.2327	Asia/Kathmandu	0
+		Adhalne		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41832	81.22253	Asia/Kathmandu	0
+		Adekuna		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46399	81.12936	Asia/Kathmandu	0
+		Adheri		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.56235	86.68434	Asia/Kathmandu	0
+		Adesain		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61468	80.8603	Asia/Kathmandu	0
+		Adarshachok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.81688	87.29265	Asia/Kathmandu	0
+		Adarshatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.81494	87.2637	Asia/Kathmandu	0
+		Aduwabari		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.68096	81.58879	Asia/Kathmandu	0
+		Adhmara		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.91302	83.97589	Asia/Kathmandu	0
+		Adhikaridanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96079	83.63897	Asia/Kathmandu	0
+		Admara		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94897	83.76731	Asia/Kathmandu	0
+		Adhi Mahan		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97746	83.58738	Asia/Kathmandu	0
+		Adekhalta		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.18884	83.75979	Asia/Kathmandu	0
+		Aduwakharka		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.89486	84.52564	Asia/Kathmandu	0
+		Adhikarigaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03477	84.38088	Asia/Kathmandu	0
+		Adhikarithok		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.99132	84.17567	Asia/Kathmandu	0
+		Adheri Bhanjyang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.02785	84.27681	Asia/Kathmandu	0
+		Adhamera		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.011	86.56881	Asia/Kathmandu	0
+		Addakuna		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.98432	86.39669	Asia/Kathmandu	0
+		Adhamara		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.11553	86.52796	Asia/Kathmandu	0
+		Adheri		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.88042	86.58073	Asia/Kathmandu	0
+		Adarsha Nagar		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.04884	81.61079	Asia/Kathmandu	0
+		Adhabar		NP	2	Bara	बारा	Madhesh	मधेश	27.23038	84.98587	Asia/Kathmandu	0
+		Adarshnagar		NP	2	Bara	बारा	Madhesh	मधेश	26.96922	84.94209	Asia/Kathmandu	0
+		Adhanawa		NP	2	Bara	बारा	Madhesh	मधेश	27.0624	85.13942	Asia/Kathmandu	0
+		Adembabirta		NP	2	Bara	बारा	Madhesh	मधेश	27.04868	85.1976	Asia/Kathmandu	0
+		Ademba		NP	2	Bara	बारा	Madhesh	मधेश	27.04628	85.19442	Asia/Kathmandu	0
+		Adikarigaun		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.68579	85.50175	Asia/Kathmandu	0
+		Adhikarigaun		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.6874	85.49926	Asia/Kathmandu	0
+		Adil Makmur		ID	01					5.19843	96.87015	Asia/Jakarta	0
+adeshwar		Ādeshwar		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.72461	85.26808	Asia/Kathmandu	0
+adheri		Ādheri̇̄		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.72035	85.74541	Asia/Kathmandu	0
+adheri		Ādheri̇̄		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.37215	85.79758	Asia/Kathmandu	0
+adheri		Ādheri̇̄		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.25376	86.28651	Asia/Kathmandu	0
+adheri		Ãdheri̇̄		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.15259	86.34254	Asia/Kathmandu	0
+adheri		Ãdheri̇̄		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.28987	85.19396	Asia/Kathmandu	0
+adheri		Ãdheri̇̄		NP	1	Ilam	इलाम	Koshi	कोशी	26.9951	88.05339	Asia/Kathmandu	0
+adheri		Ãdheri		NP	1	Morang	मोरङ	Koshi	कोशी	26.77961	87.4806	Asia/Kathmandu	0
+adheri		Ãdheri̇̄		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.84253	87.22262	Asia/Kathmandu	0
+adheri		Ãdheri̇̄		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.85445	87.05977	Asia/Kathmandu	0
+adheri		Ãdheri̇̄		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.77714	86.81265	Asia/Kathmandu	0
+adheri		Ãdheri̇̄		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.91837	86.91776	Asia/Kathmandu	0
+adigau		Ā̃di̇̄gāũ		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.90886	83.77995	Asia/Kathmandu	0
+adhighat		Ā̃dhighāṭ		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.89198	83.79205	Asia/Kathmandu	0
+adhamara		Ādhāmārā		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.0096	86.56686	Asia/Kathmandu	0
+adheri		Ãdheri̇̄		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.17183	86.96364	Asia/Kathmandu	0
+adheri		Ãdheri̇̄		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.06444	86.95482	Asia/Kathmandu	0
+adheri		Ãdheri̇̄		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.02217	87.53503	Asia/Kathmandu	0
+adikharka		Aḍikharka		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.97592	81.21074	Asia/Kathmandu	0
+adi		Ā̃di̇̄		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.516	81.57735	Asia/Kathmandu	0
+adada		Adāḍā		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.71409	81.90855	Asia/Kathmandu	0
+adherikholagau		Ādheri̇̄kholāgāũ		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.56445	82.36239	Asia/Kathmandu	0
+adherikholagau		Ãdheri̇̄kholāgāũ		NP	6			Karnali Pradesh	कर्णाली	28.50727	82.14059	Asia/Kathmandu	0
+adherikholagau		Ādheri̇̄kholāgāũ		NP	1			Koshi	कोशी	27.82747	85.04096	Asia/Kathmandu	0
+adhikarigau		Adhikāri̇̄gāũ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.55675	81.26646	Asia/Kathmandu	0
+adbise		Aḍbise		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.06412	83.21261	Asia/Kathmandu	0
+adheri		Ãdheri̇̄		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.17706	82.88283	Asia/Kathmandu	0
+ada		Ādā		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.12316	81.57484	Asia/Kathmandu	0
+ad		Āḍ		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22982	80.43003	Asia/Kathmandu	0
+adheri		Ãdheri̇̄		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.03578	83.09184	Asia/Kathmandu	0
+adherikholagau		Ādheri̇̄kholāgāũ		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.29172	83.24187	Asia/Kathmandu	0
+addada		Aḍḍā̃ḍā		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.24778	83.57747	Asia/Kathmandu	0
+adswara		Āḍswā̃rā		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.12668	84.51335	Asia/Kathmandu	0
+adhmare		Adhmāre		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.02066	84.68533	Asia/Kathmandu	0
+adheri		Ãdheri̇̄		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.91874	87.49437	Asia/Kathmandu	0

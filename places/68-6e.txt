@@ -1,0 +1,15 @@
+		Hnivan		UA	23					49.0939	28.33785	Europe/Kyiv	12191
+		Hnahthial		IN	31					22.96611	92.92966	Asia/Kolkata	7187
+hnusta		Hnúšťa		SK	01					48.57257	19.95395	Europe/Bratislava	6616
+		Hnidyn		UA	13					50.32571	30.71474	Europe/Kyiv	5400
+		Hnizdychiv		UA	15					49.33806	24.10664	Europe/Kyiv	3983
+		Hnaberd		AM	01					40.63721	44.14058	Asia/Yerevan	2120
+hnevotin		Hněvotín		CZ	84					49.57205	17.17954	Europe/Prague	1903
+		Hnget Pyaw San		MM	17					16.64832	95.94578	Asia/Yangon	1791
+		Hnget Yawng		MM	11					21.99761	98.78175	Asia/Yangon	1748
+		Hnget Aw San		MM	17					16.56136	95.96894	Asia/Yangon	1550
+hnojnik		Hnojník		CZ	85					49.6825	18.54143	Europe/Prague	1492
+		Hnget Gyi Daung		MM	17					16.39862	96.19162	Asia/Yangon	1181
+		Hnizdychne		UA	22					49.80708	25.64503	Europe/Kyiv	1146
+hnevosice		Hněvošice		CZ	85					50.00299	18.00829	Europe/Prague	1028
+		Hnahthial		IN	31					22.91	92.76	Asia/Kolkata	0

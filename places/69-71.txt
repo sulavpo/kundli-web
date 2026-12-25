@@ -1,0 +1,6 @@
+		Iquitos		PE	16					-3.74814	-73.2529	America/Lima	377609
+		Iquique		CL	15					-20.21326	-70.15027	America/Santiago	199587
+iquira		Íquira		CO	16					2.64867	-75.63457	America/Bogota	9064
+		Iqaluit		CA	14					63.74697	-68.51727	America/Iqaluit	7429
+		Iquinuapa		MX	27					18.19583	-93.12056	America/Mexico_City	2915
+		Iquipi		PE	04					-15.94009	-73.13086	America/Lima	362

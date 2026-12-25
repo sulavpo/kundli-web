@@ -1,0 +1,416 @@
+		Okayama		JP	31					34.65	133.93333	Asia/Tokyo	724691
+		Oklahoma City		US	OK					35.46756	-97.51643	America/Chicago	681054
+		Okara		PK	04					30.81029	73.45155	Asia/Karachi	533693
+		Okene		NG	41					7.55122	6.23589	Africa/Lagos	479178
+		Okazaki		JP	01					34.95	137.16667	Asia/Tokyo	384654
+		Okinawa		JP	47					26.33583	127.80139	Asia/Tokyo	142752
+		Okrika		NG	50					4.74215	7.08368	Africa/Lagos	133271
+		Okigwe		NG	28					5.82917	7.35056	Africa/Lagos	115499
+		Oktyabrsky		RU	08					54.48147	53.47103	Asia/Yekaterinburg	108200
+		Oke Mesi		NG	42					7.81667	4.91667	Africa/Lagos	79563
+		Okegawa		JP	34					36.0	139.55722	Asia/Tokyo	75062
+		Okha		IN	09					22.46756	69.07002	Asia/Kolkata	62052
+		Okcheon		KR	05					36.3012	127.568	Asia/Seoul	56634
+		Okaya		JP	26					36.05659	138.0451	Asia/Tokyo	54286
+		Okhtyrka		UA	21					50.30852	34.89468	Europe/Kyiv	47216
+		Oku		CM	07					6.25	10.43333	Africa/Douala	44443
+okubo-naka		Ōkubo-naka		JP	32					34.4045	135.34087	Asia/Tokyo	43763
+		Okino		JP	21					32.87009	130.7917	Asia/Tokyo	43337
+		Oke Kan		MM	17					16.85299	96.06562	Asia/Yangon	42201
+okawa		Ōkawa		JP	07					33.20566	130.37527	Asia/Tokyo	39223
+		Okanagan Mission		CA	02					49.81667	-119.48333	America/Vancouver	38374
+		Oke Ila		NG	54					7.95	4.98333	Africa/Lagos	35000
+		Okunoya		JP	14					36.28333	140.41667	Asia/Tokyo	34627
+		Okotoks		CA	01					50.72885	-113.98281	America/Edmonton	30214
+		Okahandja		NA	39					-21.98141	16.9029	Africa/Windhoek	26832
+		Okuta		NG	30					9.21866	3.20117	Africa/Lagos	26589
+		Okha		RU	64					53.59485	142.9528	Asia/Sakhalin	26560
+oktyabr'sk		Oktyabr’sk		RU	65					53.16675	48.69723	Europe/Samara	26306
+		Okoa		CM	11					3.98333	11.6	Africa/Douala	24110
+okawara		Ōkawara		JP	24					38.05	140.73361	Asia/Tokyo	23618
+okuchi-shinohara		Ōkuchi-shinohara		JP	18					32.06779	130.62439	Asia/Tokyo	22425
+		Okemos		US	MI					42.72226	-84.42747	America/Detroit	21369
+		Okpo		MM	17					16.97266	96.0882	Asia/Yangon	17812
+		Okolona		US	KY					38.14118	-85.68774	America/Kentucky/Louisville	17134
+		Okromodou		CI	76					5.35123	-5.67593	Africa/Abidjan	16922
+okubo		Ōkubo		JP	40					35.70307	139.70436	Asia/Tokyo	16302
+		Okrouyo		CI	76					5.76443	-6.40785	Africa/Abidjan	15852
+oka		Ōka		JP	23					34.5	136.55	Asia/Tokyo	14021
+		Okulovka		RU	52					58.40801	33.28852	Europe/Moscow	13852
+		Okuno		JP	39					34.12245	134.4927	Asia/Tokyo	13042
+		Okeho		NG	32					8.03453	3.34759	Africa/Lagos	12964
+		Okondja		GA	02					-0.65487	13.67533	Africa/Libreville	12962
+		Okinawa Uno		BO	08					-17.21889	-62.89528	America/La_Paz	12482
+		Okmulgee		US	OK					35.62344	-95.96055	America/Chicago	12244
+		Okni		IN	38					24.00011	85.35477	Asia/Kolkata	11106
+oktyabr'skiy		Oktyabr’skiy		RU	47					55.60806	37.97738	Europe/Moscow	11000
+oktyabr'skiy		Oktyabr’skiy		RU	06					61.08934	43.17177	Europe/Moscow	9008
+oktyabr'skiy		Oktyabr’skiy		RU	90					56.51713	57.20489	Asia/Yekaterinburg	8990
+oktyabr'skiy		Oktyabr’skiy		RU	09					50.44521	36.36066	Europe/Moscow	8471
+		Okhansk		RU	90					57.71491	55.3906	Asia/Yekaterinburg	7920
+		Okehampton		GB	ENG					50.73841	-4.0016	Europe/London	7647
+		Okahao		NA	36					-17.88758	15.06677	Africa/Windhoek	7000
+		Okugano		JP	36					34.41667	131.83333	Asia/Tokyo	6077
+oktyabr'skiy		Oktyabr’skiy		RU	62					54.22675	38.89402	Europe/Moscow	6067
+oktyabr'skiy		Oktyabr’skiy		RU	30					49.05666	140.25473	Asia/Vladivostok	6037
+		Okeechobee		US	FL					27.24393	-80.82978	America/New_York	5608
+		Okakarara		NA	39					-20.58755	17.45942	Africa/Windhoek	5581
+		Okhotsk		RU	30					59.362	143.21468	Asia/Vladivostok	5570
+		Okoneshnikovo		RU	54					54.84011	75.07729	Asia/Omsk	5501
+		Okola		CM	11					4.01667	11.38333	Africa/Douala	5390
+		Okny		UA	17					47.54293	29.45586	Europe/Kyiv	5290
+okinawa numero uno		Okinawa Número Uno		BO	08					-17.23333	-62.81667	America/La_Paz	4944
+		Okauchee Lake		US	WI					43.12334	-88.44065	America/Chicago	4422
+		Okurcalar		TR	07					36.64876	31.70387	Europe/Istanbul	4312
+		Okoppe		JP	12					44.46944	143.12	Asia/Tokyo	3963
+		Okonek		PL	86					53.53618	16.85158	Europe/Warsaw	3833
+okoc		Okoč		SK	07					47.88757	17.80867	Europe/Bratislava	3710
+oktyabr'skiy		Oktyabr’skiy		RU	84					48.655	43.804	Europe/Volgograd	3489
+		Okiot		PH	07					9.56667	123.16667	Asia/Manila	3370
+		Okemah		US	OK					35.43259	-96.30501	America/Chicago	3247
+		Oketo		JP	12					43.67993	143.58993	Asia/Tokyo	3042
+okany		Okány		HU	03					46.9	21.35	Europe/Budapest	2930
+		Okoudougou		CI	97					8.32852	-5.71506	Africa/Abidjan	2863
+oksbol		Oksbøl		DK	21					55.6268	8.28757	Europe/Copenhagen	2815
+		Okrug Gornji		HR	15					43.49473	16.26531	Europe/Zagreb	2760
+		Oktisi		MK	E6					41.2325	20.60722	Europe/Skopje	2692
+		Okolona		US	MS					34.00178	-88.75533	America/Chicago	2638
+		Okanogan		US	WA					48.36126	-119.58339	America/Los_Angeles	2569
+		Okushiri		JP	12					42.17213	139.51228	Asia/Tokyo	2410
+oktjabr'skij		Октябрьский		BY	05					54.04059	28.19813	Europe/Minsk	2300
+		Okanagan Falls		CA	02					49.35	-119.56667	America/Vancouver	2266
+okroq'ana		Okroq’ana		GE	51					41.68738	44.77355	Asia/Tbilisi	2253
+		Oksovskiy		RU	06					62.60623	39.89845	Europe/Moscow	2123
+		Okegem		BE	VLG					50.85559	4.05516	Europe/Brussels	2119
+		Okhrimivka		UA	26					46.50723	35.28781	Europe/Kyiv	2094
+okoritofulpos		Ököritófülpös		HU	18					47.91862	22.5081	Europe/Budapest	2034
+oktyabr'skiy		Oktyabr’skiy		RU	83					56.21887	42.04069	Europe/Moscow	2017
+okrisky		Okříšky		CZ	80					49.24539	15.76959	Europe/Prague	2007
+		Okocim		PL	77					49.9489	20.6016	Europe/Warsaw	1900
+		Okhotnikovo		UA	11					45.23985	33.59405	Europe/Simferopol	1550
+okolicna na ostrove		Okoličná na Ostrove		SK	04					47.80382	17.92093	Europe/Bratislava	1462
+oklali		Oklalı		TR	34					41.22472	28.47833	Europe/Istanbul	1429
+		Oktyabr'skoye		UA	11					45.36215	36.36803	Europe/Simferopol	1415
+		Okawville		US	IL					38.43422	-89.55037	America/Chicago	1399
+		Okondjatu		NA	39					-20.98168	18.22422	Africa/Windhoek	1386
+		Okrouhlice		CZ	80					49.62991	15.49083	Europe/Prague	1374
+		Okhotskoye		UA	11					45.48612	34.86401	Europe/Simferopol	1328
+		Okalongo		NA	36					-17.44006	15.33234	Africa/Windhoek	1320
+		Okarche		US	OK					35.72588	-97.97644	America/Chicago	1307
+		Oko		CI	90					7.54771	-4.95532	Africa/Abidjan	1301
+		Okombahe		NA	29					-21.358	15.37748	Africa/Windhoek	1295
+		Okaba		ID	PS					-8.05419	139.65681	Asia/Jayapura	1270
+		Oka		CA	10					45.46489	-74.08892	America/Toronto	1254
+		Okeene		US	OK					36.11615	-98.31702	America/Chicago	1213
+oktyabr'skoye		Oktyabr’skoye		UA	11					45.65531	33.94918	Europe/Simferopol	1192
+okucani		Okučani		HR	02					45.26034	17.19925	Europe/Zagreb	1143
+		Okonsk		UA	24					51.2521	25.55016	Europe/Kyiv	1113
+		Okino-Klyuchi		RU	11					50.59783	107.10662	Asia/Irkutsk	1100
+okcular		Okçular		TR	74					37.73879	42.43844	Europe/Istanbul	1002
+		Oksa		PL	84					50.72874	20.10086	Europe/Warsaw	890
+		Okunevka		UA	11					45.36855	32.76357	Europe/Simferopol	522
+oksfjord		Øksfjord		NO	05					70.23936	22.3507	Europe/Oslo	515
+		Oklaj		HR	13					43.96315	16.07655	Europe/Zagreb	410
+	ओखलढुङ्गा	Okhaldhunga	ओखलढुङ्गा	NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.31134	86.50471	Asia/Kathmandu	0
+oktyabr'skoye		Oktyabr’skoye		RU	55					52.34774	55.5022	Asia/Yekaterinburg	0
+oktyabr'skiy		Oktyabr’skiy		RU	84					47.96973	43.64663	Europe/Volgograd	0
+okak		Ōkak		AF	08					33.89793	67.95652	Asia/Kabul	0
+okta		Okṭa		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.07989	82.47675	Asia/Kathmandu	0
+okhaldhunga		Okhalḍhuṅgā		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.31134	86.50471	Asia/Kathmandu	0
+oktyabr'skoye		Oktyabr’skoye		RU	32					62.45833	66.03417	Asia/Yekaterinburg	0
+oktyabr'skoye		Oktyabr’skoye		RU	13					54.41171	62.73159	Asia/Yekaterinburg	0
+oktyabr'skoye		Oktyabr’skoye		KZ	13					52.11106	65.67578	Asia/Qostanay	0
+		Okpoga		NG	26					7.03911	7.81225	Africa/Lagos	0
+		Okwe		NG	28					5.77743	7.21794	Africa/Lagos	0
+		Okpoma		NG	22					6.59679	8.63728	Africa/Lagos	0
+		Okpo		NG	41					7.21626	7.56022	Africa/Lagos	0
+		Okoroete		NG	21					4.54077	7.74858	Africa/Lagos	0
+		Okopedi		NG	21					4.84918	8.12564	Africa/Lagos	0
+		Oko Ita		NG	21					5.192	7.89531	Africa/Lagos	0
+		Oke-Oyi		NG	30					8.58263	4.71622	Africa/Lagos	0
+		Okehi		NG	50					5.13895	7.13915	Africa/Lagos	0
+		Oke-Agbe		NG	48					7.64314	5.75943	Africa/Lagos	0
+		Okada		NG	37					6.73488	5.39447	Africa/Lagos	0
+		Oka		NG	48					7.46012	5.80174	Africa/Lagos	0
+		Okhre		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.11327	87.00314	Asia/Kathmandu	0
+		Okhre		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.43959	87.07319	Asia/Kathmandu	0
+		Okharbote		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.36287	86.96912	Asia/Kathmandu	0
+		Okharbote		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.14192	86.96101	Asia/Kathmandu	0
+		Okhre		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.10943	86.98136	Asia/Kathmandu	0
+		Okhre		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.10143	86.97674	Asia/Kathmandu	0
+		Okhre		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.05614	87.12959	Asia/Kathmandu	0
+		Okhre		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.17061	87.18709	Asia/Kathmandu	0
+		Okhaldhunga		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11498	80.54288	Asia/Kathmandu	0
+		Okhaldhungagaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06111	80.36449	Asia/Kathmandu	0
+		Okhalbata		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26358	80.71704	Asia/Kathmandu	0
+		Okhreni		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.98241	81.6199	Asia/Kathmandu	0
+		Okharpata		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.74182	81.7052	Asia/Kathmandu	0
+		Okhaldhunga		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.69457	81.70045	Asia/Kathmandu	0
+		Okhaila		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.82396	81.67736	Asia/Kathmandu	0
+		Okhaldhunga		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.92149	81.70348	Asia/Kathmandu	0
+		Okhreni		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.70701	81.79878	Asia/Kathmandu	0
+		Okhati		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.85028	81.85818	Asia/Kathmandu	0
+		Okhategada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13721	81.47091	Asia/Kathmandu	0
+		Okhle		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1457	81.4784	Asia/Kathmandu	0
+		Okhale		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.89963	82.72003	Asia/Kathmandu	0
+		Okharbas		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.99306	82.71576	Asia/Kathmandu	0
+		Okhate		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.046	82.9823	Asia/Kathmandu	0
+		Okhara		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.00028	82.48776	Asia/Kathmandu	0
+		Okhara		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.99665	82.4855	Asia/Kathmandu	0
+		Okhal		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.70785	80.48531	Asia/Kathmandu	0
+		Okhal		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.85279	80.58813	Asia/Kathmandu	0
+		Okharthum		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.01528	83.02893	Asia/Kathmandu	0
+		Okhalgada		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.79127	80.50351	Asia/Kathmandu	0
+		Okhadani		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.73195	80.54587	Asia/Kathmandu	0
+		Okhal		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.78786	80.82032	Asia/Kathmandu	0
+		Okhre		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.00049	83.13759	Asia/Kathmandu	0
+		Okhalepani		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.9575	84.83766	Asia/Kathmandu	0
+		Okhre		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.85192	87.37791	Asia/Kathmandu	0
+		Okhre		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.85437	87.37193	Asia/Kathmandu	0
+		Okmalung		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.02953	87.33068	Asia/Kathmandu	0
+		Okhrabarigaun		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.06499	87.35417	Asia/Kathmandu	0
+		Okhre		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.06567	87.31734	Asia/Kathmandu	0
+		Okhre		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.02296	87.4156	Asia/Kathmandu	0
+		Okhreni		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.53937	86.13638	Asia/Kathmandu	0
+		Okharbot		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.55282	86.11734	Asia/Kathmandu	0
+		Okharbote		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.72751	86.21025	Asia/Kathmandu	0
+		Okhre		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.6267	85.97754	Asia/Kathmandu	0
+		Okhre		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.68601	85.9707	Asia/Kathmandu	0
+		Okhreni		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64394	85.97121	Asia/Kathmandu	0
+		Okhreni		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.72168	86.07467	Asia/Kathmandu	0
+		Okhreni		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.7273	86.23271	Asia/Kathmandu	0
+		Okta		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.08039	82.48029	Asia/Kathmandu	0
+		Okharena		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.06658	82.44001	Asia/Kathmandu	0
+		Okta Lek		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.10681	82.46626	Asia/Kathmandu	0
+		Okhaldhunga		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01365	80.86669	Asia/Kathmandu	0
+		Okhaldhunga		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9456	80.97515	Asia/Kathmandu	0
+		Okhaldhunga		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13156	80.62883	Asia/Kathmandu	0
+		Okhadani		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16017	80.65361	Asia/Kathmandu	0
+		Okhare		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04205	80.90083	Asia/Kathmandu	0
+		Okhatte		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38628	80.98495	Asia/Kathmandu	0
+		Okhalepani		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.00626	84.73265	Asia/Kathmandu	0
+		Okhaldhunga		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.04803	84.52085	Asia/Kathmandu	0
+		Okhale		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.98542	84.5752	Asia/Kathmandu	0
+		Okhale		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.10122	84.6443	Asia/Kathmandu	0
+		Okhale		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.03862	84.74276	Asia/Kathmandu	0
+		Okhle		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.04153	84.75123	Asia/Kathmandu	0
+		Okseri		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.12271	84.56789	Asia/Kathmandu	0
+		Okhale		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.22143	83.04633	Asia/Kathmandu	0
+		Okhale		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.21502	83.04812	Asia/Kathmandu	0
+		Okharbot		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23477	83.56813	Asia/Kathmandu	0
+		Okserga Gaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.03964	83.34927	Asia/Kathmandu	0
+		Okhaldhunga		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.9657	83.42569	Asia/Kathmandu	0
+		Okhreni		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.40311	83.11606	Asia/Kathmandu	0
+		Okhadi		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.716	81.84329	Asia/Kathmandu	0
+		Okharthala		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.04862	81.68087	Asia/Kathmandu	0
+		Okhre		NP	1	Ilam	इलाम	Koshi	कोशी	26.95464	87.93051	Asia/Kathmandu	0
+		Okhatta		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.84634	81.91116	Asia/Kathmandu	0
+		Okhreni		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.25364	83.59869	Asia/Kathmandu	0
+		Okhreni		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.2459	83.59599	Asia/Kathmandu	0
+		Okhaldhungan Jungan		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.70511	81.93198	Asia/Kathmandu	0
+		Okharen		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.74184	82.16699	Asia/Kathmandu	0
+		Okhara		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.87476	81.96417	Asia/Kathmandu	0
+		Okhara		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.87817	81.96577	Asia/Kathmandu	0
+		Okhalpani		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.7369	82.14989	Asia/Kathmandu	0
+		Okhaldhunga		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.26139	83.56396	Asia/Kathmandu	0
+		Okhreni		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.12471	83.53216	Asia/Kathmandu	0
+		Okhreni		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.12734	83.53206	Asia/Kathmandu	0
+		Okharpata		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.43502	82.01636	Asia/Kathmandu	0
+		Okharpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.61287	81.033	Asia/Kathmandu	0
+		Okhare		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.92047	80.70319	Asia/Kathmandu	0
+		Okhaldhunga		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.90277	80.68845	Asia/Kathmandu	0
+		Okhaldhunga		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.84408	80.86199	Asia/Kathmandu	0
+		Okharpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.53943	81.09104	Asia/Kathmandu	0
+		Okharpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.48829	81.06855	Asia/Kathmandu	0
+		Okhaldhunga		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01559	80.67512	Asia/Kathmandu	0
+		Okhaldhunga		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.92355	80.97051	Asia/Kathmandu	0
+		Okhaldhunga		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04533	80.62711	Asia/Kathmandu	0
+		Okhaldhunga		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04017	80.59262	Asia/Kathmandu	0
+		Okhaldhunga		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05375	80.61815	Asia/Kathmandu	0
+		Okhrekot		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.75368	81.23921	Asia/Kathmandu	0
+		Okhrekot		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.75002	81.23694	Asia/Kathmandu	0
+		Okharbhita		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.14476	81.76491	Asia/Kathmandu	0
+		Okhar Bada		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.35797	81.78838	Asia/Kathmandu	0
+		Okhalphanta		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.87289	80.39921	Asia/Kathmandu	0
+		Okharbot		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.21919	83.63374	Asia/Kathmandu	0
+		Okhaldhunga		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.23368	83.88265	Asia/Kathmandu	0
+		Okhari		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.30839	83.87041	Asia/Kathmandu	0
+		Okhari		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.31587	83.87313	Asia/Kathmandu	0
+		Okhale		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.15906	84.06272	Asia/Kathmandu	0
+		Okhle		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.21311	84.09488	Asia/Kathmandu	0
+		Okhle		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.3158	83.49638	Asia/Kathmandu	0
+		Okhale		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.3169	83.5029	Asia/Kathmandu	0
+		Okhaledanda		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20781	83.89429	Asia/Kathmandu	0
+		Okharbot		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.2962	83.78632	Asia/Kathmandu	0
+		Okseri		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.24939	83.34866	Asia/Kathmandu	0
+		Okhaltar		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.76389	85.34513	Asia/Kathmandu	0
+		Okhle		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.2109	83.57027	Asia/Kathmandu	0
+		Okhreni		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.79882	85.41693	Asia/Kathmandu	0
+		Okhre		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.63949	85.78339	Asia/Kathmandu	0
+		Okhre Pokhari		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.64644	85.78033	Asia/Kathmandu	0
+		Okharbot		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.59334	85.56618	Asia/Kathmandu	0
+		Okhre		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.1148	86.79253	Asia/Kathmandu	0
+		Okharbote		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.24705	86.79419	Asia/Kathmandu	0
+		Okhlang		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.14513	86.52671	Asia/Kathmandu	0
+		Okharbote		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.20452	86.83946	Asia/Kathmandu	0
+		Okhreni		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.38479	83.03422	Asia/Kathmandu	0
+		Okharbot		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.54621	85.34291	Asia/Kathmandu	0
+		Okhthali		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.64171	85.31012	Asia/Kathmandu	0
+		Okhle		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.13533	84.24722	Asia/Kathmandu	0
+		Okhlepani		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.16078	84.3372	Asia/Kathmandu	0
+		Okharbot		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.19487	84.62549	Asia/Kathmandu	0
+		Okharbot		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.19378	84.62112	Asia/Kathmandu	0
+		Okhari		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.18441	84.4867	Asia/Kathmandu	0
+		Okhargaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.6664	85.11977	Asia/Kathmandu	0
+		Okhale		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.41579	85.38011	Asia/Kathmandu	0
+		Okhle		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.42073	85.37086	Asia/Kathmandu	0
+		Okhledanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.41346	85.37201	Asia/Kathmandu	0
+		Okalche		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.61454	84.89858	Asia/Kathmandu	0
+		Okhardanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.49615	85.1042	Asia/Kathmandu	0
+		Okali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56054	80.74371	Asia/Kathmandu	0
+		Okhargaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.63764	85.0996	Asia/Kathmandu	0
+		Okhaldhunga		NP	1	Morang	मोरङ	Koshi	कोशी	26.80535	87.61982	Asia/Kathmandu	0
+		Okhaldhunga		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.43287	83.37779	Asia/Kathmandu	0
+		Okharban		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.43981	83.34952	Asia/Kathmandu	0
+		Okhadhunga		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.42982	83.37053	Asia/Kathmandu	0
+		Okharbot		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.39093	83.38838	Asia/Kathmandu	0
+		Okharbot		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.41776	83.32425	Asia/Kathmandu	0
+		Okhle		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.39934	83.5272	Asia/Kathmandu	0
+		Okhregauda Danda		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.65139	83.73564	Asia/Kathmandu	0
+		Okhale		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.82574	84.27998	Asia/Kathmandu	0
+		Okhalbata		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66202	80.54844	Asia/Kathmandu	0
+		Okhareni		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.98855	85.0585	Asia/Kathmandu	0
+		Okhle		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.8344	85.18728	Asia/Kathmandu	0
+		Okharpauwa		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.80221	85.24424	Asia/Kathmandu	0
+		Okhareni		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.83635	85.31668	Asia/Kathmandu	0
+		Okhare		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.97373	85.32552	Asia/Kathmandu	0
+		Okharbot		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.29887	86.51829	Asia/Kathmandu	0
+		Okhreni		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.34338	86.32626	Asia/Kathmandu	0
+		Okharbot		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.29359	86.40821	Asia/Kathmandu	0
+		Okharbot		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.40664	86.39529	Asia/Kathmandu	0
+		Okhreni		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.33584	86.55713	Asia/Kathmandu	0
+		Okharbot		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.22216	86.4464	Asia/Kathmandu	0
+		Okhare		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.29881	86.38962	Asia/Kathmandu	0
+		Okhalhunga		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.32214	86.50361	Asia/Kathmandu	0
+		Okhale		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.38236	86.22566	Asia/Kathmandu	0
+		Okhaldhunga		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.79016	83.41286	Asia/Kathmandu	0
+		Okhari Gauda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.71731	83.73819	Asia/Kathmandu	0
+		Okharathok		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82204	83.6929	Asia/Kathmandu	0
+		Okhramba		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.00704	87.61845	Asia/Kathmandu	0
+		Okharamba		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.99978	87.61772	Asia/Kathmandu	0
+		Okhendin		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.09855	87.76252	Asia/Kathmandu	0
+		Okadi		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.20124	83.75855	Asia/Kathmandu	0
+		Okhale		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.30161	83.6305	Asia/Kathmandu	0
+		Okhreni		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.35143	83.62617	Asia/Kathmandu	0
+		Okhreni		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.34992	83.62152	Asia/Kathmandu	0
+		Okhaldhunga		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.65662	80.67901	Asia/Kathmandu	0
+		Okhaldhunga		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.03626	82.96095	Asia/Kathmandu	0
+		Okhardanda		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.95912	82.84571	Asia/Kathmandu	0
+		Okharbot		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.14538	82.80836	Asia/Kathmandu	0
+		Okhaldhunga		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.25837	82.94913	Asia/Kathmandu	0
+		Okhaldhunga		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.25033	82.94814	Asia/Kathmandu	0
+		Okharkot		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13769	82.99008	Asia/Kathmandu	0
+		Okhari		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.97441	82.89536	Asia/Kathmandu	0
+		Okhari		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.96753	82.8984	Asia/Kathmandu	0
+		Okhreni		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.24771	83.00301	Asia/Kathmandu	0
+		Okharbote		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.53217	86.17565	Asia/Kathmandu	0
+		Okhreni		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.49507	86.02414	Asia/Kathmandu	0
+		Okhreni		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.48767	86.01511	Asia/Kathmandu	0
+		Okhreni		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.5391	85.94525	Asia/Kathmandu	0
+		Okhadagair		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49399	80.6737	Asia/Kathmandu	0
+		Okhreni		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.32971	86.15889	Asia/Kathmandu	0
+		Okhre		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.57974	86.22138	Asia/Kathmandu	0
+		Okhreni		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.44267	86.23542	Asia/Kathmandu	0
+		Okhreni		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.44756	86.20178	Asia/Kathmandu	0
+		Okhledanda		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	27.97874	85.23932	Asia/Kathmandu	0
+		Okharpata		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.17691	82.47244	Asia/Kathmandu	0
+		Okhreni		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.5007	82.41721	Asia/Kathmandu	0
+		Okhalsaini		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43049	80.7941	Asia/Kathmandu	0
+		Okhala		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.2361	82.75539	Asia/Kathmandu	0
+		Okhaldhunga		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43132	82.82096	Asia/Kathmandu	0
+		Okhardhara		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.73916	82.37752	Asia/Kathmandu	0
+		Okharepani		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40381	80.60913	Asia/Kathmandu	0
+		Okharpata		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.72847	82.29735	Asia/Kathmandu	0
+		Okhma		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.62955	82.79497	Asia/Kathmandu	0
+		Okharbot		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.59642	82.70546	Asia/Kathmandu	0
+		Okhreni		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.56842	82.52114	Asia/Kathmandu	0
+		Okharena		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.7668	82.65429	Asia/Kathmandu	0
+		Okhreni		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.53072	82.41388	Asia/Kathmandu	0
+		Okhalchaur		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.60154	81.16707	Asia/Kathmandu	0
+		Okharipakha		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.52173	82.05293	Asia/Kathmandu	0
+		Okhaldhunga		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.33603	81.85386	Asia/Kathmandu	0
+		Okhreni		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.44022	82.13679	Asia/Kathmandu	0
+		Okharpata		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.26781	82.36114	Asia/Kathmandu	0
+		Okharbote		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.20997	87.29548	Asia/Kathmandu	0
+		Okhre		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.47345	87.21048	Asia/Kathmandu	0
+		Okharbote		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.258	87.35404	Asia/Kathmandu	0
+		Okten		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.40224	87.30064	Asia/Kathmandu	0
+		Okhre		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.16951	87.39448	Asia/Kathmandu	0
+		Okhale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.05262	86.30719	Asia/Kathmandu	0
+		Okhale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.1742	86.08024	Asia/Kathmandu	0
+		Okhale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24842	86.07237	Asia/Kathmandu	0
+		Okhale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.3017	85.80955	Asia/Kathmandu	0
+		Okhalgaira		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11423	81.52858	Asia/Kathmandu	0
+		Okhareni		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.21515	86.24878	Asia/Kathmandu	0
+		Okhreni		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2162	86.25151	Asia/Kathmandu	0
+		Okhreni		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.403	85.78992	Asia/Kathmandu	0
+		Okhreni		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.12888	86.31938	Asia/Kathmandu	0
+		Okhale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.33323	85.56127	Asia/Kathmandu	0
+		Okhreni		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.79577	85.92036	Asia/Kathmandu	0
+		Okhreni		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.80595	85.8297	Asia/Kathmandu	0
+		Okhreni		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.86819	85.66227	Asia/Kathmandu	0
+		Okhreni		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.85904	85.66747	Asia/Kathmandu	0
+		Okhargaun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4858	80.91085	Asia/Kathmandu	0
+		Okhara		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.54808	81.88312	Asia/Kathmandu	0
+		Okhle		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.53585	81.563	Asia/Kathmandu	0
+		Okhale		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.44243	81.63359	Asia/Kathmandu	0
+		Okhaldhunga		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.48294	81.7382	Asia/Kathmandu	0
+		Okhateni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.63935	81.37219	Asia/Kathmandu	0
+		Okhartolakharka		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29594	81.37505	Asia/Kathmandu	0
+		Okadi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.03314	83.73159	Asia/Kathmandu	0
+		Okhle		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.1144	83.7404	Asia/Kathmandu	0
+		Okhartola		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47687	81.70548	Asia/Kathmandu	0
+		Oklang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01132	84.3767	Asia/Kathmandu	0
+		Oklang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01212	84.37284	Asia/Kathmandu	0
+		Okhodakholagaun		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35442	81.37219	Asia/Kathmandu	0
+		Okhale		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.89512	84.4096	Asia/Kathmandu	0
+		Okhaldi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.07956	84.18618	Asia/Kathmandu	0
+		Okhar Kharo		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5831	81.74432	Asia/Kathmandu	0
+		Okhale		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.09972	84.37767	Asia/Kathmandu	0
+		Okharbote		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.33278	87.8474	Asia/Kathmandu	0
+		Okhre		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.32173	87.58596	Asia/Kathmandu	0
+		Oklabung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.39466	87.58148	Asia/Kathmandu	0
+		Okhre		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.31669	87.75788	Asia/Kathmandu	0
+		Okhrabu		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.38581	87.57178	Asia/Kathmandu	0
+		Okharbote		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.21021	87.68616	Asia/Kathmandu	0
+		Okharbote		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.15911	87.50599	Asia/Kathmandu	0
+		Okhre		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.07003	87.50344	Asia/Kathmandu	0
+		Okhre		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.07393	87.49842	Asia/Kathmandu	0
+		Okhre		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.1606	87.59453	Asia/Kathmandu	0
+		Okhre		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.15901	87.60188	Asia/Kathmandu	0
+		Okhre		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.11899	87.55316	Asia/Kathmandu	0
+		Okhreni		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.9886	86.62724	Asia/Kathmandu	0
+		Okhreni		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.98772	86.62191	Asia/Kathmandu	0
+		Okhaledanda		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.99601	86.39814	Asia/Kathmandu	0
+		Okhale		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.04741	86.50425	Asia/Kathmandu	0
+		Okhale		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.04912	86.49373	Asia/Kathmandu	0
+		Okhali		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23129	81.12094	Asia/Kathmandu	0
+		Okharang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.04455	87.03285	Asia/Kathmandu	0
+		Okuku		NG	42					8.01807	4.67253	Africa/Lagos	0
+		Oke-Ikpe		NG	45					4.91301	7.31936	Africa/Lagos	0
+		Okpuala-Ngwa		NG	45					5.3571	7.38765	Africa/Lagos	0
+okharbhot		Okharbhoṭ		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.59025	85.56461	Asia/Kathmandu	0
+		Oksibil		ID	PE					-4.90417	140.62972	Asia/Jayapura	0
+okhlan		Okhlāṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.14396	86.5221	Asia/Kathmandu	0
+		Okhre		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.15841	86.8476	Asia/Kathmandu	0
+okmalun		Okmāluṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.02915	87.32798	Asia/Kathmandu	0
+		Okgok		KR	16					34.9903	127.69875	Asia/Seoul	0
+okharan		Okharāṅ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.04308	87.02908	Asia/Kathmandu	0
+okhaldhunga		Okhalḍhuṅgā		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.04209	87.57416	Asia/Kathmandu	0
+okharbas		Okharbās		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.93163	81.74394	Asia/Kathmandu	0
+okhrena		Okhrenā		NP	6			Karnali Pradesh	कर्णाली	28.76586	82.65098	Asia/Kathmandu	0
+okhathala		Okhathalā		NP	6			Karnali Pradesh	कर्णाली	30.04634	81.67949	Asia/Kathmandu	0
+okhaldunga		Okhalduṅgā		NP	5			Lumbini Province	लुम्बिनी	27.79126	83.40937	Asia/Kathmandu	0
+okhadekholagau		Okhaḍekholāgāũ		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35183	81.37145	Asia/Kathmandu	0
+		Okhrenu		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40927	81.014	Asia/Kathmandu	0
+oklan		Oklāṅ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01024	84.37646	Asia/Kathmandu	0

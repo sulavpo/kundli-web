@@ -1,0 +1,20 @@
+qeladize		Qeładizê		IQ	05					36.18254	45.13017	Asia/Baghdad	140688
+		Qeshm		IR	11					26.9492	56.2691	Asia/Tehran	25000
+qeshlaq-e jitu		Qeshlāq-e Jītū		IR	26					35.4476	51.60674	Asia/Tehran	7909
+qeshlaq-e pa'in		Qeshlāq-e Pā’īn		IR	26					35.3968	51.5787	Asia/Tehran	6177
+qeshlaq-e malard		Qeshlāq-e Malārd		IR	26					35.6425	50.9777	Asia/Tehran	5110
+qeshlaq akhund		Qeshlāq Ākhūnd		IR	33					37.35866	46.0196	Asia/Tehran	4611
+		Qedumim		PS	WE					32.21207	35.1575	Asia/Jerusalem	4596
+qeshlaq-e chelqa'i		Qeshlāq-e Chelqā’ī		IR	33					37.32024	46.10127	Asia/Tehran	3412
+qender skrapar		Qendër Skrapar		AL	40					40.5082	20.23419	Europe/Tirane	2545
+qey'araq		Qey‘araq		IR	33					38.0644	47.2294	Asia/Tehran	2155
+qebchaq		Qebchāq		IR	26					35.6584	50.9161	Asia/Tehran	2117
+		Qedar		PS	WE					31.75406	35.31058	Asia/Jerusalem	1565
+qeshlaq-e charkhlu		Qeshlāq-e Charkhlū		IR	38					35.80054	49.80102	Asia/Tehran	1360
+		Qereshnik		AL	40					40.76333	20.00972	Europe/Tirane	1105
+qeshlaq		Qeshlāq		IR	07					30.563	53.0235	Asia/Tehran	1072
+		Qeredagh		IQ	05					35.3071	45.3906	Asia/Baghdad	0
+		Qestorat		AL	45					40.1175	20.19972	Europe/Tirane	0
+		Qerret		AL	49					42.05306	19.83722	Europe/Tirane	0
+qelez		Qelëz		AL	49					42.08972	19.895	Europe/Tirane	0
+qentere		Qenterê		SY	09					36.5635	36.72841	Asia/Damascus	0

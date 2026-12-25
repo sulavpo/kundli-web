@@ -1,0 +1,1125 @@
+		Huai'an		CN	04					33.58861	119.01917	Asia/Shanghai	4556230
+		Huainan		CN	01					32.62639	116.99694	Asia/Shanghai	3033528
+		Huizhou		CN	30					23.11147	114.41523	Asia/Shanghai	2900113
+hue		Huế		VN	46					16.4619	107.59546	Asia/Bangkok	1380000
+		Huaibei		CN	01					33.97444	116.79167	Asia/Shanghai	1113321
+		Huzhou		CN	02					30.8703	120.0933	Asia/Shanghai	1015937
+		Huludao		CN	19					40.75243	120.83552	Asia/Shanghai	944495
+		Hubballi		IN	19					15.34776	75.13378	Asia/Kolkata	943788
+		Huangshi		CN	12					30.24706	115.04814	Asia/Shanghai	688090
+		Huangpu		CN	23					31.2378	121.4781	Asia/Shanghai	656200
+		Huambo		AO	08					-12.77611	15.73917	Africa/Luanda	595304
+		Huaihua		CN	11					27.56337	110.00404	Asia/Shanghai	552622
+		Huangshan		CN	01					29.71139	118.3125	Asia/Shanghai	460786
+		Huancayo		PE	12					-12.06866	-75.21027	America/Lima	456250
+		Huanggang		CN	12					30.45143	114.87035	Asia/Shanghai	366769
+		Huocheng		CN	13					44.05305	80.87173	Asia/Shanghai	360000
+		Hulunbuir		CN	20					49.21141	119.75582	Asia/Shanghai	349400
+hungnam		Hŭngnam		KP	03					39.84198	127.63206	Asia/Pyongyang	346082
+		Hulan Ergi		CN	08					47.20417	123.63333	Asia/Shanghai	265344
+		Huayin		CN	26					34.56528	110.06639	Asia/Shanghai	263352
+		Huanren		CN	19					41.26472	125.36667	Asia/Shanghai	229953
+		Huanggang		CN	30					23.67704	116.99961	Asia/Shanghai	225956
+		Huntsville		US	AL					34.7304	-86.58594	America/Chicago	215006
+		Hurghada		EG	02					27.25738	33.81291	Africa/Cairo	207132
+		Huntington Beach		US	CA					33.6603	-117.99923	America/Los_Angeles	201899
+huanuco		Huánuco		PE	10					-9.92882	-76.23989	America/Lima	196627
+		Hub		PK	02					25.02555	66.88534	Asia/Karachi	195661
+		Humen		CN	30					22.81899	113.67306	Asia/Shanghai	191891
+		Huixing		CN	33					29.68403	106.61486	Asia/Shanghai	186972
+		Hugli		IN	28					22.90877	88.39674	Asia/Kolkata	177005
+		Huddersfield		GB	ENG					53.64904	-1.78416	Europe/London	149017
+huyen lam ha		Huyện Lâm Hà		VN	68					11.81554	108.21444	Asia/Ho_Chi_Minh	144707
+		Huelva		ES	51					37.26638	-6.94004	Europe/Madrid	144258
+		Huadian		CN	05					42.97213	126.74107	Asia/Shanghai	139047
+		Huinong		CN	21					39.23333	106.76944	Asia/Shanghai	136570
+		Hua Hin		TH	57					12.57065	99.95876	Asia/Bangkok	126355
+		Huicheng		CN	30					23.03845	116.28988	Asia/Shanghai	125919
+		Huixquilucan		MX	15					19.35985	-99.35016	America/Mexico_City	124846
+		Huangzhou		CN	12					30.45	114.8	Asia/Shanghai	122563
+		Huaraz		PE	02					-9.52614	-77.52869	America/Lima	118836
+hung yen		Hưng Yên		VN	33					20.64637	106.05112	Asia/Bangkok	118646
+		Hulan		CN	08					45.89326	126.57836	Asia/Shanghai	109104
+		Huacheng		CN	30					24.06703	115.61309	Asia/Shanghai	101165
+		Hualien City		TW	04					23.97694	121.60444	Asia/Taipei	99458
+huong thuy		Hương Thủy		VN	46					16.42184	107.63999	Asia/Ho_Chi_Minh	95299
+		Huazhou		CN	30					21.63333	110.58333	Asia/Shanghai	91701
+		Huddinge		SE	26					59.23705	17.98192	Europe/Stockholm	90182
+		Huaidian		CN	09					33.43333	115.03333	Asia/Shanghai	89978
+		Huaicheng		CN	30					23.91952	112.17629	Asia/Shanghai	89294
+hualpen		Hualpén		CL	06					-36.78908	-73.10165	America/Santiago	86639
+		Huaiyang		CN	10					37.76145	114.51703	Asia/Shanghai	81861
+		Huanglou		CN	25					36.64709	118.60554	Asia/Shanghai	80055
+		Huehuetenango		GT	08					15.32097	-91.47001	America/Guatemala	79426
+		Huai Khwang		TH	40					13.7768	100.57895	Asia/Bangkok	78175
+		Huankou		CN	04					34.87	116.66972	Asia/Shanghai	77758
+		Huangmei		CN	12					30.19235	116.02496	Asia/Shanghai	77633
+		Hunchun		CN	05					42.86736	130.35689	Asia/Shanghai	77028
+		Hujra Shah Muqim		PK	04					30.74168	73.82327	Asia/Karachi	76462
+		Huilong		CN	04					31.81111	121.655	Asia/Shanghai	74818
+		Huicheng		CN	01					29.86925	118.43364	Asia/Shanghai	74349
+		Huayuan		CN	03					28.28635	117.20656	Asia/Shanghai	73732
+huong tra		Hương Trà		VN	46					16.52539	107.4755	Asia/Bangkok	72677
+		Huangchuan		CN	09					32.13902	115.04286	Asia/Shanghai	72663
+		Huashan		CN	04					34.63	116.73583	Asia/Shanghai	71281
+		Hunedoara		RO	21					45.75	22.9	Europe/Bucharest	69136
+		Huamak		TH	40					13.7578	100.64737	Asia/Bangkok	67798
+		Huajing		CN	23					31.122	121.44925	Asia/Shanghai	67415
+		Huinan		CN	05					42.6225	126.26139	Asia/Shanghai	66315
+		Huanan		CN	08					46.23624	130.54642	Asia/Shanghai	66087
+		Huanghua		CN	25					35.88917	119.45778	Asia/Shanghai	65646
+		Huaiyuan Chengguanzhen		CN	01					32.95893	117.16566	Asia/Shanghai	65530
+		Hull		CA	10					45.42761	-75.71056	America/Toronto	63702
+		Huaral		PE	15					-11.495	-77.20778	America/Lima	62174
+		Hushitai		CN	19					41.94175	123.50266	Asia/Shanghai	61979
+		Huoqiu Chengguanzhen		CN	01					32.35473	116.2939	Asia/Shanghai	61904
+		Hurlingham		AR	01					-34.5904	-58.62904	America/Argentina/Buenos_Aires	60000
+		Huntington Park		US	CA					33.98168	-118.22507	America/Los_Angeles	59430
+		Huiqu		CN	25					36.27136	119.04903	Asia/Shanghai	59323
+		Huangpi		CN	12					30.88453	114.37789	Asia/Shanghai	57554
+		Hutang		CN	04					31.53429	119.49	Asia/Shanghai	56370
+		Huauchinango		MX	21					20.17376	-98.05491	America/Mexico_City	56206
+humaita		Humaitá		BR	04					-7.51651	-63.03105	America/Manaus	56144
+		Hulu Langat		MY	12					3.1137	101.8142	Asia/Kuala_Lumpur	55251
+		Huangnihe		CN	05					43.55833	128.02389	Asia/Shanghai	54959
+		Huguo		CN	32					28.58626	105.36663	Asia/Shanghai	54795
+		Huyton		GB	ENG					53.4115	-2.83935	Europe/London	54738
+huerth		Hürth		DE	07					50.87079	6.86761	Europe/Berlin	54678
+		Huacho		PE	15					-11.11718	-77.60584	America/Lima	54545
+		Huesca		ES	52					42.13615	-0.4087	Europe/Madrid	53956
+		Huntersville		US	NC					35.41069	-80.84285	America/New_York	52704
+		Hualong		CN	25					36.94589	118.58864	Asia/Shanghai	52660
+		Huamantla		MX	29					19.31451	-97.9252	America/Mexico_City	51996
+hunsur		Hunsūr		IN	19					12.30359	76.29275	Asia/Kolkata	50865
+		Huancavelica		PE	09					-12.78691	-74.97298	America/Lima	49570
+		Huntington		US	WV					38.41925	-82.44515	America/New_York	48638
+		Huangji		CN	04					34.43333	116.98333	Asia/Shanghai	43038
+		Hutchinson		US	KS					38.06084	-97.92977	America/Chicago	41569
+		Huizen		NL	07					52.29917	5.24167	Europe/Amsterdam	41273
+		Huntsville		US	TX					30.72353	-95.55078	America/Chicago	40938
+		Huejutla de Reyes		MX	13					21.14	-98.41944	America/Mexico_City	40015
+hueckelhoven		Hückelhoven		DE	07					51.0555	6.22658	Europe/Berlin	39828
+		Huaquillas		EC	08					-3.47523	-80.23084	America/Guayaquil	39757
+		Huixian Chengguanzhen		CN	15					33.76833	106.08083	Asia/Shanghai	39643
+		Hurst		US	TX					32.82346	-97.17057	America/Chicago	39016
+hung my		Hưng Mỹ		VN	96					8.9	104.98333	Asia/Ho_Chi_Minh	38687
+		Huber Heights		US	OH					39.84395	-84.12466	America/New_York	38176
+		Humbe		AO	07					-16.6864	14.90317	Africa/Luanda	35985
+		Humansdorp		ZA	05					-34.02903	24.76912	Africa/Johannesburg	34733
+		Huangdi		CN	13					38.80898	77.44861	Asia/Shanghai	34658
+		Huntington Station		US	NY					40.85343	-73.41151	America/New_York	33029
+		Huzhai		CN	04					34.66944	117.00833	Asia/Shanghai	32231
+		Huilong		CN	33					30.52956	107.48102	Asia/Shanghai	32070
+		Huixtla		MX	05					15.13783	-92.46574	America/Merida	32033
+		Huatusco		MX	30					19.14876	-96.9676	America/Mexico_City	31305
+		Huatabampo		MX	26					26.82649	-109.64206	America/Hermosillo	30475
+humenne		Humenné		SK	05					48.93707	21.91625	Europe/Bratislava	30450
+		Hufeng		CN	33					29.7155	106.11089	Asia/Shanghai	30248
+		Huyanghe		CN	13					44.6984	84.83362	Asia/Shanghai	29891
+		Hurstville		AU	02					-33.9677	151.10149	Australia/Sydney	29744
+		Hucknall		GB	ENG					53.03333	-1.2	Europe/London	29728
+husainabad		Husainābād		IN	38					24.52849	84.0	Asia/Kolkata	29241
+husi		Huşi		RO	38					46.67361	28.05944	Europe/Bucharest	29129
+		Hupari		IN	16					16.61667	74.40442	Asia/Kolkata	28953
+		Humberto de Campos		BR	13					-2.59833	-43.46111	America/Fortaleza	28932
+		Hutan Melintang		MY	07					3.8766	100.9328	Asia/Kuala_Lumpur	28357
+		Huruta		ET	51					8.15	39.35	Africa/Addis_Ababa	27500
+		Huimanguillo		MX	27					17.83498	-93.38902	America/Merida	27344
+		Hunts Point		US	NY					40.8126	-73.88402	America/New_York	27204
+		Huatugou		CN	06					38.25544	90.86792	Asia/Shanghai	27000
+		Hualmay		PE	15					-11.09639	-77.61389	America/Lima	26658
+		Huntley		US	IL					42.16808	-88.42814	America/Chicago	26005
+		Huolu		CN	33					29.39422	107.87254	Asia/Shanghai	25818
+		Huejotzingo		MX	21					19.15892	-98.40824	America/Mexico_City	25684
+hukkyo-ri		Hŭkkyo-ri		KP	07					38.79861	125.79194	Asia/Pyongyang	25437
+hunucma		Hunucmá		MX	31					21.0164	-89.87716	America/Merida	24910
+		Hudkeshwar Buzurg		IN	16					21.08235	79.12736	Asia/Kolkata	24499
+		Hucheng		CN	33					30.81479	107.5418	Asia/Shanghai	24453
+hun		Hūn		LY	64					29.12684	15.94772	Africa/Tripoli	24431
+		Hualqui		CL	06					-36.97266	-72.93559	America/Santiago	24333
+		Huntingdon		GB	ENG					52.33049	-0.18651	Europe/London	23937
+		Hunt Valley		US	MD					39.49983	-76.64108	America/New_York	23915
+hura		H̱ura		IL	01					31.30084	34.93606	Asia/Jerusalem	23034
+		Huimin		CN	33					29.46194	106.70472	Asia/Shanghai	23017
+		Hukeri		IN	19					16.23082	74.60244	Asia/Kolkata	22988
+		Hutto		US	TX					30.5427	-97.54667	America/Chicago	22722
+		Hudson		US	OH					41.24006	-81.44067	America/New_York	22437
+huetamo de nunez		Huetamo de Núñez		MX	16					18.62602	-100.90004	America/Mexico_City	21864
+		Huamachuco		PE	13					-7.8	-78.06667	America/Lima	21768
+		Hulbuk		TJ	02					37.80542	69.64516	Asia/Dushanbe	21736
+		Huskvarna		SE	08					57.78596	14.30214	Europe/Stockholm	21500
+		Hungund		IN	19					16.06213	76.0586	Asia/Kolkata	20877
+		Husum		DE	10					54.4858	9.05239	Europe/Berlin	20841
+		Huaura		PE	15					-11.07	-77.59944	America/Lima	20723
+		Humacao		PR	069					18.14968	-65.82738	America/Puerto_Rico	20387
+		Hulu Yam Lama		MY	12					3.4537	101.6413	Asia/Kuala_Lumpur	20334
+		Huangshan		CN	29					26.82634	100.21906	Asia/Shanghai	20136
+		Huy		BE	WAL					50.51894	5.23284	Europe/Brussels	19973
+		Huntsville		CA	08					45.33341	-79.21632	America/Toronto	19816
+		Huissen		NL	03					51.93833	5.93333	Europe/Amsterdam	19725
+		Humberstone		GB	ENG					52.64738	-1.08647	Europe/London	18854
+		Huby		PL	72					51.08928	17.04113	Europe/Warsaw	18727
+		Huanta		PE	05					-12.93333	-74.25	America/Lima	18627
+		Hudiyuzi		CN	13					43.92551	81.41212	Asia/Shanghai	18537
+		Hutagalli		IN	19					12.34172	76.58629	Asia/Kolkata	18308
+		Humanes de Madrid		ES	29					40.25038	-3.83062	Europe/Madrid	18098
+		Huntington		US	NY					40.86815	-73.42568	America/New_York	18046
+		Hunting Park		US	PA					40.0165	-75.14379	America/New_York	17682
+		Huercal-Overa		ES	51					37.38918	-1.943	Europe/Madrid	17645
+		Huilango		MX	15					19.68056	-99.25639	America/Mexico_City	17399
+hummelsbuettel		Hummelsbüttel		DE	04					53.64773	10.04149	Europe/Berlin	17365
+		Huoshilafu		CN	13					37.86642	76.69579	Asia/Urumqi	17351
+		Huimin		CN	29					22.26138	100.0829	Asia/Shanghai	17303
+		Huntington		US	IN					40.8831	-85.49748	America/Indiana/Indianapolis	17095
+		Hukumpeta		IN	02					16.98874	81.8017	Asia/Kolkata	16985
+		Huwei		CN	33					29.90565	107.63853	Asia/Shanghai	16951
+		Huckarde		DE	07					51.53213	7.41508	Europe/Berlin	16825
+		Huai Yot		TH	65					7.78937	99.63469	Asia/Bangkok	16586
+hueckeswagen		Hückeswagen		DE	07					51.14979	7.34471	Europe/Berlin	16369
+huenfeld		Hünfeld		DE	05					50.67966	9.76727	Europe/Berlin	16323
+		Huarmey		PE	02					-10.06806	-78.15222	America/Lima	16172
+		Hualin		CN	15					34.82559	104.75198	Asia/Shanghai	16103
+		Hudiksvall		SE	03					61.72744	17.10558	Europe/Stockholm	16081
+		Hunts Cross		GB	ENG					53.35578	-2.86572	Europe/London	15740
+		Hueytown		US	AL					33.45122	-86.99666	America/Chicago	15710
+		Humble		US	TX					29.99883	-95.26216	America/Chicago	15665
+		Husainpur		IN	23					31.31185	75.32172	Asia/Kolkata	15575
+		Hude		DE	06					53.10662	8.46784	Europe/Berlin	15567
+		Humbermede		CA	08					43.7525	-79.54417	America/Toronto	15545
+		Hurricane		US	UT					37.17526	-113.28995	America/Denver	15501
+		Huanuni		BO	05					-18.289	-66.83583	America/La_Paz	15492
+		Humboldtkolonie		DE	07					50.93182	6.99469	Europe/Berlin	15108
+		Huchuan		CN	15					34.92597	106.14722	Asia/Shanghai	14993
+huercal de almeria		Huércal de Almería		ES	51					36.88507	-2.4376	Europe/Madrid	14937
+		Hudson		US	MA					42.39176	-71.56618	America/New_York	14907
+		Hugo		US	MN					45.15997	-92.99327	America/Chicago	14388
+		Humewood-Cedarvale		CA	08					43.69137	-79.42768	America/Toronto	14365
+		Hunters Creek		US	FL					28.36056	-81.42229	America/New_York	14321
+huliyar		Huliyār		IN	19					13.5836	76.5423	Asia/Kolkata	14304
+		Huangsha		CN	33					30.26364	107.37625	Asia/Shanghai	14091
+		Hutchinson		US	MN					44.88774	-94.36971	America/Chicago	13913
+huellhorst		Hüllhorst		DE	07					52.275	8.669	Europe/Berlin	13776
+		Hung Hom		HK	KKC					22.30715	114.18532	Asia/Hong_Kong	13762
+huenxe		Hünxe		DE	07					51.63405	6.69741	Europe/Berlin	13732
+		Hudson		US	WI					44.97469	-92.75687	America/Chicago	13566
+		Huangshui		CN	33					30.24487	108.38954	Asia/Shanghai	13563
+		Hulyaypole		UA	26					47.66685	36.25576	Europe/Kyiv	13446
+		Hunasamaranahalli		IN	19					13.14384	77.61695	Asia/Kolkata	13389
+		Huron		US	SD					44.36332	-98.21426	America/Chicago	13313
+		Huntington Hills		CA	01					51.11667	-114.06667	America/Edmonton	13120
+		Huilong		CN	33					29.72859	105.86289	Asia/Shanghai	12974
+		Hulikal		IN	25					11.32078	76.77334	Asia/Kolkata	12960
+		Hurstpierpoint		GB	ENG					50.93388	-0.18007	Europe/London	12730
+hukumati azrah		Ḩukūmatī Azrah		AF	17					34.17355	69.64573	Asia/Kabul	12526
+		Humber Summit		CA	08					43.7579	-79.57501	America/Toronto	12416
+		Huai Mek		TH	23					16.58975	103.23547	Asia/Bangkok	12352
+		Huangmen		CN	15					34.8448	106.17696	Asia/Shanghai	12194
+		Hudson		US	FL					28.36445	-82.69343	America/New_York	12158
+		Huixcolotla		MX	21					18.92073	-97.77166	America/Mexico_City	12148
+		Huehuetoca		MX	15					19.82819	-99.2037	America/Mexico_City	11948
+		Huangjia		CN	33					29.12396	108.05694	Asia/Shanghai	11900
+		Hung Shui Kiu		HK	NYL					22.43163	113.98815	Asia/Hong_Kong	11851
+hueyuek		Hüyük		TR	71					37.95388	31.59639	Europe/Istanbul	11502
+		Humpolec		CZ	80					49.54152	15.35932	Europe/Prague	11487
+		Humahuaca		AR	10					-23.20612	-65.34742	America/Argentina/Jujuy	11369
+huetor vega		Huétor Vega		ES	51					37.14529	-3.56963	Europe/Madrid	11324
+		Huntington		US	VA					38.79234	-77.07081	America/New_York	11267
+		Hua Sai		TH	64					8.04408	100.30586	Asia/Bangkok	11236
+		Huangbai		CN	33					30.91302	108.58249	Asia/Shanghai	10949
+		Humber Heights-Westmount		CA	08					43.69223	-79.52242	America/Toronto	10948
+huong khe		Hương Khê		VN	42					18.17669	105.70019	Asia/Bangkok	10768
+		Huangchen		CN	15					33.58312	105.60159	Asia/Shanghai	10635
+huautla de jimenez		Huautla de Jiménez		MX	21					18.1315	-96.84088	America/Mexico_City	10528
+		Hull		US	MA					42.30204	-70.90782	America/New_York	10293
+		Huguenot		US	NY					40.53733	-74.19459	America/New_York	9995
+		Hutland		KY	00					19.34922	-81.21346	America/Cayman	9959
+huitan		Huitán		GT	13					15.0492	-91.63944	America/Guatemala	9958
+		Huangxi		CN	33					29.7678	108.59974	Asia/Shanghai	9862
+		Huittinen		FI	04					61.18333	22.7	Europe/Helsinki	9618
+		Huixquilucan de Degollado		MX	15					19.36004	-99.35163	America/Mexico_City	9554
+		Huedin		RO	13					46.86667	23.05	Europe/Bucharest	9395
+		Hunters Hill		AU	02					-33.83432	151.1459	Australia/Sydney	9357
+		Hunstanton		GB	ENG					52.95	0.5	Europe/London	9332
+		Huaxing		CN	33					29.59977	106.06963	Asia/Shanghai	9316
+hurmantgoekje		Hurmantgökje		TM	01					38.07254	58.01733	Asia/Ashgabat	9302
+		Huron East		CA	08					43.61679	-81.29975	America/Toronto	9264
+		Huangzhu		CN	15					33.96755	105.68266	Asia/Shanghai	9186
+		Huldenberg		BE	VLG					50.78939	4.5831	Europe/Brussels	9137
+huetor-tajar		Huétor-Tájar		ES	51					37.19834	-4.04692	Europe/Madrid	9105
+		Huepil		CL	06					-37.23943	-71.94161	America/Santiago	9092
+		Huichapan		MX	13					20.3763	-99.64911	America/Mexico_City	9051
+hunenberg		Hünenberg		CH	ZG					47.17536	8.42497	Europe/Zurich	9032
+		Huizum		NL	02					53.1917	5.81119	Europe/Amsterdam	9000
+		Huasco		CL	05					-28.46599	-71.22276	America/Santiago	8977
+humlebaek		Humlebæk		DK	17					55.9618	12.5341	Europe/Copenhagen	8965
+		Hurzuf		UA	11					44.55082	34.29091	Europe/Simferopol	8933
+		Hulme		GB	ENG					53.46572	-2.24885	Europe/London	8932
+		Huangping		CN	15					33.32155	105.3322	Asia/Shanghai	8930
+		Hungduan		PH	15					16.83566	121.00524	Asia/Manila	8866
+		Huntly		NZ	G1					-37.55821	175.1602	Pacific/Auckland	8850
+huinca renanco		Huinca Renancó		AR	05					-34.84131	-64.3746	America/Argentina/Cordoba	8637
+		Hundested		DK	17					55.96397	11.85044	Europe/Copenhagen	8609
+		Huancabamba		PE	20					-5.23861	-79.45056	America/Lima	8553
+		Huntingdale		AU	08					-32.08318	115.96614	Australia/Perth	8525
+		Hunkuyi		NG	23					11.2668	7.64916	Africa/Lagos	8465
+		Huotong		CN	07					26.84972	119.41806	Asia/Shanghai	8450
+		Humboldt		US	TN					35.81979	-88.9159	America/Chicago	8313
+		Humberston		GB	ENG					53.53036	-0.02465	Europe/London	8216
+		Humphrey		CA	04					46.11987	-64.77797	America/Moncton	8195
+		Huangying		CN	33					29.2139	107.68533	Asia/Shanghai	7955
+		Huangtian		CN	30					22.62889	113.83889	Asia/Shanghai	7841
+huehuetan		Huehuetán		MX	05					15.01976	-92.38266	America/Mexico_City	7755
+hufingen		Hüfingen		DE	01					47.92543	8.48831	Europe/Berlin	7747
+		Hubbard		US	OH					41.15645	-80.56924	America/New_York	7650
+		Hughesdale		AU	07					-37.9	145.08333	Australia/Melbourne	7563
+huancane		Huancané		PE	21					-15.20054	-69.76314	America/Lima	7544
+		Hurbanovo		SK	04					47.86984	18.19233	Europe/Bratislava	7472
+		Hughson		US	CA					37.59688	-120.86604	America/Los_Angeles	7384
+huescar		Huéscar		ES	51					37.81104	-2.54116	Europe/Madrid	7367
+		Hudson		US	NH					42.76481	-71.43979	America/New_York	7336
+		Hudsonville		US	MI					42.87086	-85.86504	America/Detroit	7324
+		Huanchaquito Alto		PE	13					-8.08791	-79.09746	America/Lima	7282
+		Hudson Falls		US	NY					43.30063	-73.58595	America/New_York	7191
+		Husiatyn		UA	22					49.07123	26.20464	Europe/Kyiv	7083
+		Huntingdon		US	PA					40.4848	-78.01028	America/New_York	7029
+		Huron		US	OH					41.39505	-82.55517	America/New_York	7022
+hurfeish		Ḥurfeish		IL	03					33.01762	35.34786	Asia/Jerusalem	6877
+		Huron		US	CA					36.20273	-120.10292	America/Los_Angeles	6836
+		Huafla		CI	96					6.56368	-5.79967	Africa/Abidjan	6782
+		Huicungo		PE	22					-7.3186	-76.77556	America/Lima	6757
+		Hung Hom Estate		HK	KKC					22.308	114.18929	Asia/Hong_Kong	6744
+		Huandacareo		MX	16					19.98864	-101.27607	America/Mexico_City	6736
+		Huron Park		CA	08					43.40231	-80.47927	America/Toronto	6579
+		Huantuo		CN	28					39.22634	117.3239	Asia/Shanghai	6561
+		Hurricane		US	WV					38.43259	-82.02014	America/New_York	6493
+		Hudson		US	NY					42.25286	-73.79096	America/New_York	6436
+hulin		Hulín		CZ	90					49.31689	17.46374	Europe/Prague	6414
+hustopece		Hustopeče		CZ	78					48.94085	16.73762	Europe/Prague	6391
+		Huatian		CN	33					28.95383	108.70457	Asia/Shanghai	6378
+		Huningue		FR	44					47.60477	7.57782	Europe/Paris	6375
+hudesti		Hudeşti		RO	07					48.15	26.5	Europe/Bucharest	6360
+		Huntington Woods		US	MI					42.48059	-83.16687	America/Detroit	6340
+huehuetan estacion ffcc		Huehuetán Estación FFCC		MX	05					15.01108	-92.407	America/Mexico_City	6314
+hueyapan		Hueyapán		MX	21					19.88276	-97.44537	America/Mexico_City	6227
+		Huelma		ES	51					37.64784	-3.45985	Europe/Madrid	6159
+huamuxtitlan		Huamuxtitlán		MX	12					17.8024	-98.56387	America/Mexico_City	6063
+		Huayan		CN	33					30.25681	105.64234	Asia/Shanghai	6050
+		Huntingburg		US	IN					38.29894	-86.955	America/Indiana/Vincennes	6035
+		Hulha Negra		BR	23					-31.40417	-53.86944	America/Sao_Paulo	5976
+		Hutthurm		DE	02					48.67276	13.47146	Europe/Berlin	5950
+		Huai Khot		TH	15					15.29095	99.61661	Asia/Bangkok	5940
+		Huayucachi		PE	12					-12.13822	-75.22317	America/Lima	5827
+		Huapinol		MX	27					17.92285	-92.9109	America/Mexico_City	5768
+		Hutchins		US	TX					32.6493	-96.71305	America/Chicago	5727
+		Hualahuises		MX	19					24.88505	-99.67407	America/Monterrey	5687
+huttlingen		Hüttlingen		DE	01					48.89266	10.10064	Europe/Berlin	5678
+huwwarah		Ḩuwwārah		PS	WE					32.15224	35.25673	Asia/Hebron	5633
+		Huerta Grande		AR	05					-31.0752	-64.49063	America/Argentina/Cordoba	5630
+hualane		Hualañe		CL	11					-34.9754	-71.80252	America/Santiago	5594
+		Huwara		PS	WE					32.15242	35.25659	Asia/Hebron	5570
+husan		Ḩūsān		PS	WE					31.70931	35.13475	Asia/Hebron	5535
+		Hultsfred		SE	09					57.48815	15.84357	Europe/Stockholm	5510
+huanimaro		Huanímaro		MX	11					20.36794	-101.49877	America/Mexico_City	5505
+		Hubynykha		UA	04					48.808	35.25829	Europe/Kyiv	5471
+		Huitel		MX	13					20.1648	-99.27357	America/Mexico_City	5390
+		Huntertown		US	IN					41.22838	-85.17247	America/Indiana/Indianapolis	5387
+		Hueytamalco		MX	21					19.94029	-97.28848	America/Mexico_City	5335
+		Hukuntsi		BW	04					-23.9988	21.77962	Africa/Gaborone	5224
+		Hugo		US	OK					34.01066	-95.50968	America/Chicago	5224
+		Huayacocotla		MX	30					20.53671	-98.4808	America/Mexico_City	5211
+		Hutchinson Island South		US	FL					27.29949	-80.22045	America/New_York	5201
+		Hurdegaryp		NL	02					53.21333	5.94137	Europe/Amsterdam	5200
+		Hueyotlipan		MX	21					18.89148	-97.86575	America/Mexico_City	5176
+		Huitzila		MX	13					19.81201	-98.95584	America/Mexico_City	5151
+		Huasahuasi		PE	12					-11.26527	-75.64722	America/Lima	5146
+		Hungerford		GB	ENG					51.41513	-1.51556	Europe/London	5100
+		Hudson		CA	10					45.45008	-74.14922	America/Toronto	5088
+huerriyet		Hürriyet		TR	04					39.55663	44.07095	Europe/Istanbul	5042
+		Huatai		CN	33					31.30537	109.65152	Asia/Shanghai	5028
+		Huanggang		CN	30					22.51798	114.05815	Asia/Shanghai	5003
+		Hulhumale		MV	38					4.21169	73.54008	Indian/Maldives	5000
+		Huangpu		CN	30					22.7152	113.83889	Asia/Shanghai	5000
+		Huayu Estate		CN	30					22.71919	113.82619	Asia/Shanghai	5000
+		Hueyotlipan		MX	29					19.47088	-98.34778	America/Mexico_City	4911
+huyen tung		Huyền Tụng		VN	31					20.95	106.55	Asia/Bangkok	4876
+		Humboldt		CA	11					52.20005	-105.1255	America/Regina	4822
+		Hudson		US	TX					31.32268	-94.77826	America/Chicago	4821
+		Huejuquilla el Alto		MX	14					22.62815	-103.89334	America/Mexico_City	4811
+		Hunters Creek Village		US	TX					29.77051	-95.4955	America/Chicago	4756
+		Humphreys Mills		CA	04					46.11237	-64.7589	America/Moncton	4754
+		Huhi		MX	31					20.72603	-89.16072	America/Merida	4745
+		Huehuetlan el Chico		MX	21					18.37347	-98.69002	America/Mexico_City	4742
+hugelsheim		Hügelsheim		DE	01					48.8	8.11667	Europe/Berlin	4688
+humaita		Humaitá		BR	23					-27.56306	-53.97417	America/Sao_Paulo	4681
+		Hurlstone Park		AU	02					-33.90988	151.12867	Australia/Sydney	4648
+		Huttwil		CH	BE					47.11502	7.86209	Europe/Zurich	4643
+		Huarancante		PE	04					-15.76803	-71.45952	America/Lima	4638
+		Huber Ridge		US	OH					40.08867	-82.91657	America/New_York	4604
+		Humboldt		US	IA					42.7208	-94.21524	America/Chicago	4596
+		Hutag		MN	21					49.395	102.69333	Asia/Ulaanbaatar	4591
+		Hungen		DE	05					50.47368	8.89326	Europe/Berlin	4588
+		Huitzilac		MX	17					19.02887	-99.26775	America/Mexico_City	4568
+		Hummelstown		US	PA					40.26537	-76.7083	America/New_York	4561
+		Huntly		GB	SCT					57.44741	-2.78608	Europe/London	4550
+		Huitziltepec		MX	12					17.75587	-99.47902	America/Mexico_City	4513
+		Humbeek		BE	VLG					50.96799	4.3796	Europe/Brussels	4464
+		Huarichancara		PE	04					-15.63972	-71.06111	America/Lima	4445
+		Humpty Doo		AU	03					-12.575	131.103	Australia/Darwin	4442
+		Huari		PE	02					-9.34718	-77.17072	America/Lima	4406
+		Hurstbourne		US	KY					38.23813	-85.58829	America/Kentucky/Louisville	4359
+		Humniska		PL	80					49.67507	22.05368	Europe/Warsaw	4300
+		Huayna Alcalde		PE	08					-14.26989	-71.09599	America/Lima	4298
+huerriyet		Hürriyet		TR	04					39.72363	43.05733	Europe/Istanbul	4262
+huiloapan de cuauhtemoc		Huiloapan de Cuauhtémoc		MX	30					18.81722	-97.15444	America/Mexico_City	4125
+		Hudson		US	TX					29.90245	-95.50244	America/Chicago	4058
+		Huepetuhe		PE	17					-12.99475	-70.52508	America/Lima	4056
+hutschenhausen		Hütschenhausen		DE	08					49.41667	7.48333	Europe/Berlin	4039
+		Huamancaca Chico		PE	12					-12.07993	-75.24523	America/Lima	4019
+		Huntfield Heights		AU	05					-35.15452	138.51417	Australia/Adelaide	3999
+		Hueypoxtla		MX	15					19.91089	-99.07584	America/Mexico_City	3989
+		Huangyangtan		CN	21					38.25	105.98333	Asia/Shanghai	3984
+		Hubbardston		US	MA					42.4737	-72.00619	America/New_York	3977
+		Hugoton		US	KS					37.1753	-101.3496	America/Chicago	3964
+		Huntingdon		US	TN					36.00062	-88.42811	America/Chicago	3926
+		Huitzitzilingo		MX	13					21.17291	-98.65645	America/Mexico_City	3898
+		Huarte		ES	32					42.83035	-1.59087	Europe/Madrid	3879
+		Huazulco		MX	17					18.75288	-98.77535	America/Mexico_City	3847
+		Hunnerberg		NL	03					51.84209	5.87876	Europe/Amsterdam	3800
+		Huautla		MX	13					21.0314	-98.28725	America/Mexico_City	3755
+		Huanghe		CN	33					29.84003	108.36452	Asia/Shanghai	3740
+		Huangala		PE	20					-4.84147	-80.59948	America/Lima	3739
+huancito		Huáncito		MX	16					19.84904	-102.06794	America/Mexico_City	3722
+		Hudson		US	NC					35.84846	-81.49593	America/New_York	3721
+		Huatajata		BO	04					-16.20886	-68.70041	America/La_Paz	3700
+huejucar		Huejúcar		MX	14					22.35888	-103.21083	America/Mexico_City	3647
+		Hueyapan de Ocampo		MX	30					18.14479	-95.14873	America/Mexico_City	3608
+hushak		Hūshak		IR	04					27.40304	62.30112	Asia/Tehran	3578
+		Huitzilan		MX	21					19.9675	-97.69441	America/Mexico_City	3567
+		Huxley		US	IA					41.89527	-93.60077	America/Chicago	3536
+hugo napoleao		Hugo Napoleão		BR	20					-5.98861	-42.55611	America/Fortaleza	3518
+		Hurley		US	NY					41.92454	-74.06125	America/New_York	3458
+		Hulshout		BE	VLG					51.07451	4.79081	Europe/Brussels	3447
+humulesti		Humulești		RO	28					47.19846	26.35273	Europe/Bucharest	3446
+hulubesti		Hulubeşti		RO	16					44.83333	25.23333	Europe/Bucharest	3428
+hutak		Hūtak		IR	29					30.57815	56.92988	Asia/Tehran	3415
+		Humboldt Hill		US	CA					40.72596	-124.18978	America/Los_Angeles	3414
+huevar del aljarafe		Huévar del Aljarafe		ES	51					37.35517	-6.27735	Europe/Madrid	3406
+		Huhlyne		UA	05					47.15687	37.57772	Europe/Kyiv	3396
+		Huixtepec		MX	12					16.65514	-98.30455	America/Mexico_City	3370
+		Hurstbridge		AU	07					-37.64157	145.19408	Australia/Melbourne	3363
+		Hunderdorf		DE	02					48.89162	12.67382	Europe/Berlin	3352
+		Hulste		BE	VLG					50.88217	3.29497	Europe/Brussels	3338
+		Huatecalco		MX	17					18.67939	-99.14431	America/Mexico_City	3332
+		Huntingtown Town Center		US	MD					38.62095	-76.61607	America/New_York	3311
+hukumati dahanah-ye ghori		Ḩukūmatī Dahanah-ye Ghōrī		AF	03					35.90617	68.48869	Asia/Kabul	3307
+		Hubbard		US	OR					45.18234	-122.80787	America/Los_Angeles	3299
+		Huncovce		SK	05					49.11501	20.37672	Europe/Bratislava	3277
+hur		Ḩūr		IR	32					38.2023	48.6528	Asia/Tehran	3248
+		Hulsberg		NL	05					50.88917	5.85556	Europe/Amsterdam	3215
+		Huizingen		BE	VLG					50.7465	4.27377	Europe/Brussels	3172
+		Huangcaotuo		CN	28					39.1794	117.32156	Asia/Shanghai	3170
+		Hussigny-Godbrange		FR	44					49.49437	5.86677	Europe/Paris	3160
+huazuntlan		Huazuntlán		MX	30					18.15667	-94.79306	America/Mexico_City	3160
+		Hunmanby		GB	ENG					54.17957	-0.32007	Europe/London	3132
+		Huangzhuang		CN	28					39.48167	117.51361	Asia/Shanghai	3076
+		Huaqingbei		CN	30					22.54706	114.08734	Asia/Shanghai	3021
+		Hulluch		FR	32					50.48961	2.81232	Europe/Paris	3019
+		Huiramba		MX	16					19.54606	-101.43651	America/Mexico_City	3007
+		Huaquechula		MX	21					18.77116	-98.5446	America/Mexico_City	3005
+		Huajicori		MX	18					22.63667	-105.31972	America/Mazatlan	3004
+		Hudson Bend		US	TX					30.41714	-97.92918	America/Chicago	2981
+		Hunuku		MX	31					20.8523	-88.08946	America/Merida	2971
+		Hundzukani		ZA	09					-24.91919	31.41489	Africa/Johannesburg	2947
+		Hunterview		AU	02					-32.54343	151.17717	Australia/Sydney	2947
+		Huangzhuang		CN	28					39.34284	117.05515	Asia/Shanghai	2908
+		Huangzhuang		CN	28					39.31472	117.05333	Asia/Shanghai	2908
+		Hughes		AU	01					-35.33269	149.09491	Australia/Sydney	2900
+		Huiloapan		MX	29					19.38679	-98.26992	America/Mexico_City	2877
+		Huntingdon		CA	10					45.08339	-74.16593	America/Toronto	2865
+		Huara		CL	15					-19.99631	-69.77205	America/Santiago	2858
+huitiupan		Huitiupán		MX	05					17.17166	-92.68526	America/Merida	2857
+hulben		Hülben		DE	01					48.51982	9.4079	Europe/Berlin	2854
+		Humilladero		ES	51					37.1139	-4.70298	Europe/Madrid	2843
+		Huamuchapa		MX	12					16.94475	-99.31718	America/Mexico_City	2841
+		Huillapima		AR	02					-28.72602	-65.97879	America/Argentina/Catamarca	2829
+		Huehuetla		MX	13					20.46073	-98.07657	America/Mexico_City	2821
+		Huangtian		CN	07					26.43851	118.62398	Asia/Shanghai	2820
+		Hurup		DK	19					56.74944	8.41953	Europe/Copenhagen	2769
+huite		Huité		GT	22					14.92786	-89.71627	America/Guatemala	2712
+huyeh		Hūyeh		IR	28					32.58417	51.52345	Asia/Tehran	2698
+		Humulani		ZA	07					-24.70959	31.34667	Africa/Johannesburg	2694
+		Huonville		AU	06					-43.03124	147.04813	Australia/Hobart	2666
+		Hurstville Grove		AU	02					-33.97993	151.09029	Australia/Sydney	2660
+		Huangqiao		CN	11					27.02194	110.84056	Asia/Shanghai	2600
+		Hualcaltzinco		MX	29					19.40056	-98.16	America/Mexico_City	2599
+		Hurdon		NZ	F9					-39.07824	174.0402	Pacific/Auckland	2590
+		Huntingtown		US	MD					38.61595	-76.61302	America/New_York	2587
+		Huajintepec		MX	20					16.61003	-98.23028	America/Mexico_City	2567
+		Huaniqueo de Morales		MX	16					19.89868	-101.50458	America/Mexico_City	2566
+hureh		Hūreh		IR	03					32.56055	50.85347	Asia/Tehran	2548
+		Huguley		US	AL					32.83457	-85.22966	America/Chicago	2540
+		Huitzililla		MX	17					18.69452	-98.89724	America/Mexico_City	2535
+		Huntsbury		NZ	E9					-43.5678	172.65156	Pacific/Auckland	2530
+		Huesa		ES	51					37.76434	-3.07639	Europe/Madrid	2527
+		Huglfing		DE	02					47.76667	11.16667	Europe/Berlin	2476
+		Huahuaxtla		MX	21					19.91627	-97.63717	America/Mexico_City	2471
+		Huancullani		PE	21					-16.62976	-69.32181	America/Lima	2469
+		Huriel		FR	84					46.37299	2.47679	Europe/Paris	2445
+		Huozhuangzi		CN	28					39.29148	117.31358	Asia/Shanghai	2413
+		Hueytepec		MX	30					20.32661	-97.02658	America/Mexico_City	2395
+		Hudson		US	IA					42.40665	-92.45547	America/Chicago	2381
+		Huntsville		US	AR					36.08619	-93.7413	America/Chicago	2378
+		Huelo		US	HI					20.90484	-156.22516	Pacific/Honolulu	2340
+		Husum		DE	06					52.56667	9.25	Europe/Berlin	2336
+husasau de tinca		Husasău de Tinca		RO	05					46.81667	21.91667	Europe/Bucharest	2324
+		Huntly		AU	07					-36.66451	144.33382	Australia/Melbourne	2321
+		Huttenheim		FR	44					48.35864	7.57833	Europe/Paris	2250
+		Hudson Bay Park		CA	11					52.14532	-106.6895	America/Regina	2245
+		Hull		US	IA					43.18859	-96.13363	America/Chicago	2244
+		Hudson		US	MI					41.85505	-84.35384	America/Detroit	2241
+		Huaqiao		CN	11					27.70806	110.14194	Asia/Shanghai	2240
+		Hukay		PH	40					13.84519	120.70287	Asia/Manila	2230
+		Hughesville		US	MD					38.53262	-76.78386	America/New_York	2197
+		Hudson Oaks		US	TX					32.75707	-97.7067	America/Chicago	2160
+		Huslenky		CZ	90					49.30315	18.09067	Europe/Prague	2159
+		Huacapa y Amestoy		MX	27					18.05321	-93.19818	America/Merida	2146
+		Huntington		US	TX					31.27769	-94.57659	America/Chicago	2140
+		Huklyvyi		UA	25					48.70925	23.24589	Europe/Kyiv	2109
+		Hundsangen		DE	08					50.45	7.98333	Europe/Berlin	2103
+		Huafu		CN	30					22.55457	114.06491	Asia/Shanghai	2102
+		Hunter		US	OH					39.49284	-84.28966	America/New_York	2100
+		Hughesville		US	PA					41.24119	-76.72385	America/New_York	2099
+		Hurlock		US	MD					38.62428	-75.85438	America/New_York	2092
+		Humppila		FI	05					60.93333	23.36667	Europe/Helsinki	2084
+		Huaxcaleca		MX	21					19.23401	-97.07696	America/Mexico_City	2081
+huffenhardt		Hüffenhardt		DE	01					49.29194	9.08167	Europe/Berlin	2080
+		Huete		ES	54					40.14526	-2.69026	Europe/Madrid	2075
+		Huangmapu		CN	30					22.66965	113.85993	Asia/Shanghai	2075
+		Huichihuayan		MX	24					21.48369	-98.9684	America/Mexico_City	2073
+		Hunnebostrand		SE	28					58.44127	11.3032	Europe/Stockholm	2053
+		Huziyivka		UA	14					49.12788	38.60517	Europe/Kyiv	2052
+		Huaxtla		MX	14					20.73231	-103.66203	America/Mexico_City	2039
+huajumbaro		Huajúmbaro		MX	16					19.68148	-100.74113	America/Mexico_City	2037
+		Hueytlalpan		MX	21					20.02707	-97.69694	America/Mexico_City	2023
+		Hudson		CA	01					53.60595	-113.55065	America/Edmonton	2012
+		Huntington		US	UT					39.32664	-110.96461	America/Denver	2004
+husow		Husów		PL	80					49.97971	22.28645	Europe/Warsaw	2000
+		Huerta Nueva		ES	51					36.75301	-4.41846	Europe/Madrid	2000
+		Huyuklu		TR	33					38.23778	31.12472	Europe/Istanbul	1991
+		Huangtukuang		CN	11					26.91528	110.40778	Asia/Shanghai	1990
+		Huisseau-sur-Cosson		FR	24					47.59335	1.45333	Europe/Paris	1990
+		Huty		UA	07					50.13333	35.34263	Europe/Kyiv	1978
+		Hutisko-Solanec		CZ	90					49.42906	18.21767	Europe/Prague	1974
+		Huta Stara B		PL	83					50.73792	19.13295	Europe/Warsaw	1939
+		Huitzatarito		MX	11					20.4982	-101.56716	America/Mexico_City	1936
+		Huitchila		MX	17					18.63913	-98.92495	America/Mexico_City	1935
+		Hudi		CN						22.48184	113.90991	Asia/Shanghai	1932
+		Huomachong		CN	11					27.88333	110.23	Asia/Shanghai	1930
+		Hukvaldy		CZ	85					49.62381	18.22189	Europe/Prague	1924
+		Huajoyuca		MX	21					18.5124	-97.93737	America/Mexico_City	1922
+		Huanglong		CN	11					26.54139	110.93444	Asia/Shanghai	1920
+		Huangmaoyuan		CN	11					27.40417	110.47472	Asia/Shanghai	1910
+huehuetan		Huehuetán		MX	12					16.63583	-98.55889	America/Mexico_City	1910
+		Hunia		RO	17					44.05532	23.09893	Europe/Bucharest	1899
+		Hurstbourne Acres		US	KY					38.22118	-85.58913	America/Kentucky/Louisville	1874
+		Humboldt		US	KS					37.8106	-95.43693	America/Chicago	1856
+		Hunter		US	TN					36.37178	-82.15874	America/New_York	1854
+		Hudson		US	IL					40.60587	-88.9873	America/Chicago	1846
+huamuchil		Huamúchil		MX	20					16.36937	-94.66863	America/Mexico_City	1828
+		Hurezani		RO	19					44.8	23.65	Europe/Bucharest	1826
+		Huntingdale		AU	07					-37.90766	145.10847	Australia/Melbourne	1826
+		Huez		FR	84					45.0824	6.05878	Europe/Paris	1795
+huajintlan		Huajintlán		MX	17					18.60966	-99.42439	America/Mexico_City	1792
+		Huecahuasco		MX	17					18.93694	-98.7825	America/Mexico_City	1785
+		Hughes Springs		US	TX					32.99846	-94.63076	America/Chicago	1776
+		Hueycantenango		MX	12					17.44886	-99.02447	America/Mexico_City	1774
+		Huise		BE	VLG					50.90059	3.59096	Europe/Brussels	1772
+		Huangxikou		CN	11					27.71889	110.385	Asia/Shanghai	1770
+		Huehuetla		MX	21					20.10578	-97.62517	America/Mexico_City	1764
+		Huelgoat		FR	53					48.36439	-3.74614	Europe/Paris	1759
+		Huncote		GB	ENG					52.57306	-1.23639	Europe/London	1756
+		Huachuca City		US	AZ					31.62787	-110.33397	America/Phoenix	1755
+		Huejonapan		MX	21					18.46971	-97.92149	America/Mexico_City	1753
+hulubesti		Hulubești		RO	42					44.16748	25.94146	Europe/Bucharest	1751
+huapacal 2da. seccion (punta brava)		Huapacal 2da. Sección (Punta Brava)		MX	27					18.19722	-93.17194	America/Mexico_City	1750
+hustopece nad becvou		Hustopeče Nad Bečvou		CZ	84					49.53053	17.86994	Europe/Prague	1748
+		Huisseau-sur-Mauves		FR	24					47.89319	1.70274	Europe/Paris	1744
+huerriyet		Hürriyet		TR	04					39.63743	43.37003	Europe/Istanbul	1742
+		Huta		UA	24					51.62912	24.12636	Europe/Kyiv	1732
+huerta de valdecarabanos		Huerta de Valdecarábanos		ES	54					39.86319	-3.61275	Europe/Madrid	1728
+huixtan		Huixtán		MX	05					16.71069	-92.45399	America/Mexico_City	1716
+		Huangjinjing		CN	11					27.58563	110.89133	Asia/Shanghai	1710
+huetor santillan		Huétor Santillán		ES	51					37.22091	-3.51634	Europe/Madrid	1701
+		Husnicioara		RO	26					44.67806	22.8425	Europe/Bucharest	1699
+		Hunter		US	TN					36.3623	-84.14048	America/New_York	1697
+		Huanusco		MX	32					21.77229	-102.97223	America/Mexico_City	1695
+		Huisheim		DE	02					48.8251	10.70331	Europe/Berlin	1663
+		Huijbergen		NL	06					51.4325	4.37639	Europe/Amsterdam	1655
+		Huay-Pix		MX	23					18.51664	-88.42614	America/Cancun	1649
+		Huautepec		MX	20					18.1018	-96.79725	America/Mexico_City	1620
+		Hueyitlalpan		MX	12					17.67528	-99.29556	America/Mexico_City	1619
+		Huarina		BO	04					-16.19066	-68.6009	America/La_Paz	1616
+		Huachichil		MX	07					25.21136	-100.82591	America/Monterrey	1616
+		Hurlach		DE	02					48.11838	10.81115	Europe/Berlin	1582
+		Huilacapixtla		MX	21					20.21232	-98.08185	America/Mexico_City	1580
+		Husinec		CZ	88					50.17374	14.37508	Europe/Prague	1573
+		Hudson		US	CO					40.07359	-104.64302	America/Denver	1571
+		Hui		IN	10					28.53956	75.98054	Asia/Kolkata	1566
+		Husum		SE	24					63.33333	19.16667	Europe/Stockholm	1563
+huascato		Huáscato		MX	14					20.47973	-102.24713	America/Mexico_City	1561
+		Hurley		US	MS					30.66103	-88.49418	America/Chicago	1551
+		Huimilpan		MX	22					20.37199	-100.27737	America/Mexico_City	1542
+		Huayuan		CN	11					26.91361	110.53583	Asia/Shanghai	1540
+		Humber Arm South		CA	05					49.00912	-58.1348	America/St_Johns	1537
+		Hurigny		FR	27					46.34722	4.79676	Europe/Paris	1533
+huerriyet		Hürriyet		TR	04					39.80372	42.67832	Europe/Istanbul	1530
+		Huntsville		US	MO					39.44059	-92.54518	America/Chicago	1524
+huazantlan del rio		Huazantlán del Río		MX	20					16.21841	-95.12924	America/Mexico_City	1514
+huitron		Huitrón		MX	10					25.85727	-103.34784	America/Monterrey	1511
+		Hudson Bay		CA	11					52.85003	-102.38425	America/Regina	1504
+		Hurley		US	WI					46.44967	-90.18656	America/Chicago	1493
+		Hueyapa		MX	13					21.08525	-98.68904	America/Mexico_City	1478
+		Huogezhuang		CN	28					39.74389	117.3675	Asia/Shanghai	1474
+		Huachinantla		MX	21					18.28175	-98.96796	America/Mexico_City	1465
+		Huismes		FR	24					47.23319	0.25116	Europe/Paris	1456
+		Hudson		US	ME					45.00118	-68.88059	America/New_York	1448
+		Hudson		US	PA					41.2748	-75.83603	America/New_York	1443
+		Hundling		FR	44					49.1086	6.97989	Europe/Paris	1431
+		Huntington Bay		US	NY					40.89982	-73.41484	America/New_York	1430
+		Hutten		AT	03					48.17856	15.98579	Europe/Vienna	1428
+		Huizachal		MX	05					16.05133	-93.79963	America/Mexico_City	1421
+		Huatasani		PE	21					-15.05958	-69.80152	America/Lima	1412
+		Hulst		NL	10					51.28	4.05278	Europe/Amsterdam	1405
+huttisheim		Hüttisheim		DE	01					48.27965	9.94246	Europe/Berlin	1400
+		Huitepec		MX	13					21.0546	-98.72331	America/Mexico_City	1400
+		Huay Max		MX	23					20.04173	-88.52588	America/Cancun	1399
+		Hughestown		US	PA					41.32702	-75.77325	America/New_York	1397
+huttwilen		Hüttwilen		CH	TG					47.60674	8.87343	Europe/Zurich	1381
+		Husken		NL	05					50.89567	5.95648	Europe/Amsterdam	1380
+		Huitzmaloc		MX	21					18.45639	-96.94056	America/Mexico_City	1376
+		Huepaco		MX	25					25.98417	-108.86056	America/Mazatlan	1374
+		Hubbard		US	TX					31.84849	-96.79721	America/Chicago	1370
+		Hut		UA	25					48.31077	22.58541	Europe/Kyiv	1353
+		Hummels Wharf		US	PA					40.83175	-76.8358	America/New_York	1353
+		Husarivka		UA	07					49.35964	36.8193	Europe/Kyiv	1352
+		Hurst		GB	ENG					51.45791	-0.85196	Europe/London	1351
+huai'an shequ		Huai’an Shequ		CN	07					26.08241	119.24467	Asia/Shanghai	1350
+		Huryivka		UA	16					47.12475	31.8629	Europe/Kyiv	1349
+		Hupalivka		UA	04					49.10532	34.7373	Europe/Kyiv	1347
+		Husinec		CZ	79					49.05496	13.98697	Europe/Prague	1339
+		Hunting Ridge		US	MD					39.29261	-76.70192	America/New_York	1326
+		Hughes		US	AR					34.94926	-90.47149	America/Chicago	1323
+		Humuya		HN	04					14.25	-87.66667	America/Tegucigalpa	1319
+		Hundeshagen		DE	15					51.43333	10.28333	Europe/Berlin	1317
+		Husiatyn		UA	22					49.07015	26.22299	Europe/Kyiv	1311
+hulda		H̱ulda		IL	02					31.83176	34.88231	Asia/Jerusalem	1305
+hueffelsheim		Hüffelsheim		DE	08					49.81667	7.8	Europe/Berlin	1305
+		Humanes		ES	54					40.82598	-3.15257	Europe/Madrid	1305
+		Hudson Lake		US	IN					41.71032	-86.53419	America/Chicago	1297
+		Huissignies		BE	WAL					50.56579	3.75561	Europe/Brussels	1290
+huentelauquen		Huentelauquén		CL	07					-31.58442	-71.53425	America/Santiago	1290
+		Huis ter Heide		NL	09					52.1125	5.25556	Europe/Amsterdam	1285
+huajumbaro		Huajúmbaro		MX	16					19.86991	-100.60496	America/Mexico_City	1281
+		Huayacanes		MX	30					17.91584	-95.27945	America/Mexico_City	1279
+		Hugenote		ZA	11					-33.90673	19.11792	Africa/Johannesburg	1277
+		Hurt		US	VA					37.09264	-79.29641	America/New_York	1274
+		Huixcolotla		MX	30					18.66556	-96.4975	America/Mexico_City	1265
+		Hurley		US	NM					32.69924	-108.13199	America/Denver	1256
+		Hughenden		AU	04					-20.84399	144.20035	Australia/Brisbane	1253
+		Hunwick		GB	ENG					54.68791	-1.70539	Europe/London	1248
+		Hunding		DE	02					48.84227	13.17681	Europe/Berlin	1238
+hueneja		Huéneja		ES	51					37.1766	-2.95024	Europe/Madrid	1235
+		Huntsville		US	TN					36.4098	-84.49049	America/New_York	1233
+		Huntingdon		CA	02					49.00753	-122.26487	America/Vancouver	1224
+		Huerta del Rey		ES	55					41.8391	-3.34755	Europe/Madrid	1222
+		Hudlice		CZ	88					49.96096	13.97063	Europe/Prague	1220
+		Huaqiu		CN	18					28.11665	106.60225	Asia/Shanghai	1212
+		Huta		UA	06					48.6531	24.21534	Europe/Kyiv	1210
+		Husarka		UA	26					47.35982	36.52307	Europe/Kyiv	1207
+		Huemetla		MX	15					19.715	-99.73583	America/Mexico_City	1205
+huettenrode		Hüttenrode		DE	14					51.7688	10.90384	Europe/Berlin	1204
+		Huta Certeze		RO	32					47.92583	23.48715	Europe/Bucharest	1203
+		Huitzilac		MX	21					20.60669	-97.74207	America/Mexico_City	1188
+		Huitzila		MX	30					18.71898	-97.17033	America/Mexico_City	1186
+hurup		Hürup		DE	10					54.75	9.53333	Europe/Berlin	1180
+		Hulyaypole		UA	04					48.11852	34.14854	Europe/Kyiv	1177
+huapacal 1ra. seccion		Huapacal 1ra. Sección		MX	27					17.92667	-93.76639	America/Mexico_City	1164
+		Huikas		FI	06					61.4979	23.83835	Europe/Helsinki	1162
+		Huntspill		GB	ENG					51.20562	-2.98735	Europe/London	1133
+huejotitan		Huejotitán		MX	14					20.35356	-103.48855	America/Mexico_City	1129
+		Huntley		GB	ENG					51.87172	-2.40137	Europe/London	1105
+		Hustisford		US	WI					43.34611	-88.60066	America/Chicago	1100
+		Huppaye		BE	WAL					50.69363	4.89415	Europe/Brussels	1097
+hualfin		Hualfín		AR	02					-27.22534	-66.83322	America/Argentina/Catamarca	1095
+		Huepalcalco (San Miguel)		MX	17					18.90889	-98.75	America/Mexico_City	1094
+hulsede		Hülsede		DE	06					52.24951	9.36147	Europe/Berlin	1087
+		Humele		RO	03					44.52612	24.97714	Europe/Bucharest	1077
+huanguitio		Huanguitío		MX	16					19.39705	-100.48713	America/Mexico_City	1075
+		Huexotitla		MX	30					20.76887	-98.08853	America/Mexico_City	1072
+hude		Hüde		DE	06					52.49545	8.35982	Europe/Berlin	1070
+		Hugh Town		GB	ENG					49.91447	-6.31145	Europe/London	1068
+		Humansville		US	MO					37.79448	-93.57798	America/Chicago	1038
+		Hurjuieni		RO	34					47.91667	25.81667	Europe/Bucharest	1034
+		Hushakert		AM	03					40.08331	43.93048	Asia/Yerevan	1032
+		Hualula		MX	13					20.70869	-98.83622	America/Mexico_City	1031
+		Hubley		CA	07					44.67343	-63.82215	America/Halifax	1029
+		Huajimic		MX	18					21.68325	-104.31624	America/Mazatlan	1028
+		Husbands Bosworth		GB	ENG					52.45232	-1.05557	Europe/London	1027
+		Humoreni		RO	34					47.65161	25.99192	Europe/Bucharest	1026
+		Huanchillas		AR	05					-33.66661	-63.63646	America/Argentina/Cordoba	1020
+		Husseren-Wesserling		FR	44					47.88351	6.98994	Europe/Paris	1017
+		Hummelo		NL	03					52.00417	6.23333	Europe/Amsterdam	1010
+		Huitzoltepec		MX	15					18.76773	-99.80082	America/Mexico_City	1010
+		Hubbard Lake		US	MI					44.75973	-83.54442	America/Detroit	1002
+		Huaquirca		PE	03					-14.33987	-72.89456	America/Lima	962
+		Hum na Sutli		HR	07					46.21139	15.69083	Europe/Zagreb	957
+		Huachinera		MX	26					30.21019	-108.95856	America/Hermosillo	938
+huasabas		Huásabas		MX	26					29.90835	-109.30099	America/Hermosillo	935
+		Huanca		PE	04					-16.03287	-71.87794	America/Lima	929
+		Huanipaca		PE	03					-13.49181	-72.93356	America/Lima	910
+		Huachocolpa		PE	09					-13.03179	-74.9471	America/Lima	892
+huercanos		Huércanos		ES	27					42.428	-2.69589	Europe/Madrid	891
+		Huacapampa		PE	06					-6.9253	-78.13298	America/Lima	891
+		Huaccana		PE	03					-13.38791	-73.69005	America/Lima	887
+huantar		Huántar		PE	02					-9.45191	-77.17523	America/Lima	859
+		Huatlatlauca		MX	21					18.68147	-98.05042	America/Mexico_City	854
+		Huacachi		PE	02					-9.31641	-76.93577	America/Lima	829
+		Huata		PE	21					-15.61514	-69.97149	America/Lima	823
+		Huancas		PE	01					-6.17372	-77.8647	America/Lima	803
+huruiesti		Huruiești		RO	04					46.26667	27.25	Europe/Bucharest	801
+		Huaribamba		PE	09					-12.2795	-74.93822	America/Lima	787
+		Huachos		PE	09					-13.21995	-75.53364	America/Lima	754
+		Huanuara		PE	23					-17.31362	-70.32221	America/Lima	750
+		Hugo		US	CO					39.1361	-103.46994	America/Denver	736
+		Huachis		PE	02					-9.40989	-77.10042	America/Lima	734
+		Huabal		PE	06					-5.61284	-78.89958	America/Lima	732
+huepac		Huépac		MX	26					29.91292	-110.21185	America/Hermosillo	725
+		Huandoval		PE	02					-8.33094	-77.97493	America/Lima	709
+		Hurdugi		RO	38					46.50778	28.05472	Europe/Bucharest	699
+		Huasicancha		PE	12					-12.33186	-75.28217	America/Lima	691
+		Huasta		PE	02					-10.12361	-77.14642	America/Lima	681
+		Huertas		PE	12					-11.7602	-75.4694	America/Lima	681
+		Huambo		PE	01					-6.42896	-77.53789	America/Lima	680
+		Huayllapampa		PE	02					-10.05525	-77.53523	America/Lima	679
+huerm		Hürm		AT	03					48.15601	15.41262	Europe/Vienna	664
+		Humay		PE	11					-13.72253	-75.8866	America/Lima	662
+		Huancaya		PE	15					-12.20335	-75.79928	America/Lima	629
+		Hundorp		NO	34					61.55523	9.94069	Europe/Oslo	615
+huettschlag		Hüttschlag		AT	05					47.17635	13.23239	Europe/Vienna	605
+		Huaylillas		PE	13					-8.18679	-77.34485	America/Lima	598
+		Huamantanga		PE	15					-11.49984	-76.749	America/Lima	595
+		Hundsheim		AT	03					48.11749	16.93581	Europe/Vienna	590
+		Huayllahuara		PE	09					-12.40947	-75.17827	America/Lima	581
+		Huaylas		PE	02					-8.87226	-77.89297	America/Lima	576
+		Huancaraylla		PE	05					-13.71865	-74.10207	America/Lima	573
+huehuetlan		Huehuetlán		MX	24					21.54649	-98.96768	America/Mexico_City	562
+huecija		Huécija		ES	51					36.96804	-2.60941	Europe/Madrid	550
+huantan		Huantán		PE	15					-12.45669	-75.81208	America/Lima	549
+		Huayana		PE	03					-14.05071	-73.60933	America/Lima	539
+		Huasca de Ocampo		MX	13					20.20389	-98.57601	America/Mexico_City	538
+		Huambo		PE	04					-15.73045	-72.1081	America/Lima	530
+		Huecas		ES	54					40.0123	-4.19541	Europe/Madrid	526
+		Huamanquiquia		PE	05					-13.72849	-74.27313	America/Lima	518
+		Huayllati		PE	03					-13.92862	-72.48496	America/Lima	515
+		Huacchis		PE	02					-9.20033	-76.7878	America/Lima	485
+huelago		Huélago		ES	51					37.41972	-3.26226	Europe/Madrid	459
+		Hundleton		GB	WLS					51.66694	-4.94917	Europe/London	435
+		Huambalpa		PE	05					-13.74972	-73.93111	America/Lima	433
+huayan		Huayán		PE	02					-9.87507	-77.70815	America/Lima	428
+huettau		Hüttau		AT	05					47.4161	13.30775	Europe/Vienna	410
+		Huancaray		PE	03					-13.75861	-73.5275	America/Lima	409
+		Huallanca		PE	02					-8.81832	-77.86188	America/Lima	400
+		Huanchay		PE	02					-9.73333	-77.83333	America/Lima	398
+huacana		Huacaña		PE	05					-14.17361	-73.88639	America/Lima	395
+		Huancano		PE	11					-13.6	-75.61667	America/Lima	355
+		Huaros		PE	15					-11.40661	-76.57546	America/Lima	341
+huettenberg		Hüttenberg		AT	02					46.94139	14.55	Europe/Vienna	338
+huacllan		Huacllán		PE	02					-9.79788	-77.67547	America/Lima	332
+		Huaripampa		PE	02					-8.9517	-77.81485	America/Lima	331
+		Huangascar		PE	15					-12.8996	-75.83113	America/Lima	309
+		Huaso		PE	13					-8.22451	-78.41377	America/Lima	301
+huayllacayan		Huayllacayán		PE	02					-10.24496	-77.43501	America/Lima	258
+		Huerto		ES	52					41.93128	-0.16684	Europe/Madrid	257
+		Huayacundo Arma		PE	09					-13.53404	-75.31467	America/Lima	250
+huejotitan		Huejotitán		MX	06					27.05613	-106.17815	America/Chihuahua	243
+		Huacaschuque		PE	02					-8.30654	-78.0047	America/Lima	242
+		Huampara		PE	15					-12.35	-76.18333	America/Lima	241
+		Huerta del Marquesado		ES	54					40.15	-1.68333	Europe/Madrid	237
+		Huata		PE	02					-9.01611	-77.86083	America/Lima	228
+huasmin		Huasmín		PE	06					-6.83762	-78.24501	America/Lima	216
+		Husillos		ES	55					42.09054	-4.52709	Europe/Madrid	200
+huelaga		Huélaga		ES	57					40.05582	-6.61568	Europe/Madrid	192
+		Husborne Crawley		GB	ENG					52.01637	-0.61056	Europe/London	190
+		Huayllo		PE	03					-14.1325	-73.26861	America/Lima	178
+		Huamatambo		PE	09					-13.09465	-75.67737	America/Lima	174
+		Humada		ES	55					42.66667	-4.08333	Europe/Madrid	173
+		Huerta de Arriba		ES	55					42.11672	-3.08211	Europe/Madrid	171
+huerta de la obispalia		Huerta de la Obispalía		ES	54					39.98901	-2.47875	Europe/Madrid	160
+		Hueva		ES	54					40.46221	-2.96039	Europe/Madrid	146
+huermeces		Huérmeces		ES	55					42.5225	-3.77072	Europe/Madrid	127
+huelamo		Huélamo		ES	54					40.27658	-1.80957	Europe/Madrid	125
+huesa del comun		Huesa del Común		ES	52					41.01053	-0.91882	Europe/Madrid	107
+		Hullo		EE	07					58.99004	23.24441	Europe/Tallinn	104
+		Hurtumpascual		ES	55					40.692	-5.11379	Europe/Madrid	102
+huerguina		Huérguina		ES	54					40.03333	-1.6	Europe/Madrid	94
+		Hurones		ES	55					42.40571	-3.61588	Europe/Madrid	71
+		Huertahernando		ES	54					40.82348	-2.28697	Europe/Madrid	66
+		Huanchay		PE	02					-10.53127	-77.42211	America/Lima	64
+		Huelves		ES	54					40.04282	-2.88444	Europe/Madrid	57
+huermeces del cerro		Huérmeces del Cerro		ES	54					41.05332	-2.79711	Europe/Madrid	52
+	हुम्ला	Humla	हुम्ला	NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.97142	81.81968	Asia/Kathmandu	0
+huth		Ḩūth		YE	19					16.23114	43.96854	Asia/Aden	0
+huraydah		Ḩurayḑah		YE	04					15.59861	48.18278	Asia/Aden	0
+huraytan		Ḩuraytān		SY	09					36.28861	37.08527	Asia/Damascus	0
+		Hurivka		UA	10					48.09865	33.09911	Europe/Kyiv	0
+		Humentsi		UA	09					48.76406	26.63049	Europe/Kyiv	0
+		Hukiv		UA	09					48.8457	26.23701	Europe/Kyiv	0
+hukumat-e nad 'ali		Ḩukūmat-e Nād ‘Alī		AF	10					31.64286	64.23982	Asia/Kabul	0
+hukumat-e shinkai		Ḩukūmat-e Shīnkaī		AF	28					31.98303	67.33558	Asia/Kabul	0
+		Huai Krachao		TH	50					14.3275	99.66767	Asia/Bangkok	0
+		Hunt		MN	01					47.86667	99.46667	Asia/Ulaanbaatar	0
+		Hungiy		MN	09					48.51672	94.29428	Asia/Hovd	0
+		Hutubi		CN	13					44.19015	86.89982	Asia/Shanghai	0
+huu lung		Hữu Lũng		VN	20					21.5056	106.34459	Asia/Bangkok	0
+huong canh		Hương Canh		VN	25					21.27882	105.64697	Asia/Bangkok	0
+		Huai Rat		TH	28					14.96039	103.18911	Asia/Bangkok	0
+		Hua Taphan		TH	77					15.6971	104.4916	Asia/Bangkok	0
+		Huai Thap Than		TH	30					15.05333	104.02754	Asia/Bangkok	0
+		Huai Thalaeng		TH	27					14.99701	102.64746	Asia/Bangkok	0
+		Huai Phueng		TH	23					16.65038	103.91005	Asia/Bangkok	0
+		Huize		CN	29					26.41571	103.2931	Asia/Shanghai	0
+		Huamachi		CN	21					37.7852	107.40322	Asia/Shanghai	0
+		Huaibin		CN	09					32.46706	115.41175	Asia/Shanghai	0
+		Hukou		CN	03					29.74296	116.22426	Asia/Shanghai	0
+		Huolu		CN	10					38.0833	114.32284	Asia/Shanghai	0
+		Huojia		CN	09					35.26487	113.65064	Asia/Shanghai	0
+		Huliao		CN	30					24.35764	116.68663	Asia/Shanghai	0
+		Huixian		CN	09					35.45827	113.79651	Asia/Shanghai	0
+		Huishi		CN	15					35.69196	105.04858	Asia/Shanghai	0
+		Huili Chengguanzhen		CN	32					26.66256	102.24392	Asia/Shanghai	0
+		Huidong		CN	32					26.63745	102.57568	Asia/Shanghai	0
+		Huazangsi		CN	15					36.97653	103.13522	Asia/Shanghai	0
+		Huayuan		CN	12					31.31422	114.01775	Asia/Shanghai	0
+		Huayuan		CN	11					28.58815	109.47578	Asia/Shanghai	0
+		Huayang		CN	01					30.07087	118.59032	Asia/Shanghai	0
+		Huazhou		CN	26					34.51523	109.75759	Asia/Shanghai	0
+		Huarong		CN	12					30.53333	114.73333	Asia/Shanghai	0
+		Huangzhai		CN	24					38.07514	112.65946	Asia/Shanghai	0
+		Huangyuan Chengguanzhen		CN	06					36.68749	101.27084	Asia/Shanghai	0
+		Huanfeng		CN	01					31.71667	118.1	Asia/Shanghai	0
+		Huaiyang		CN	09					33.74952	114.87863	Asia/Shanghai	0
+		Huagai		CN	32					31.54633	104.55532	Asia/Shanghai	0
+		Huafeng		CN	07					25.00167	117.5275	Asia/Shanghai	0
+		Huquan		CN	24					39.79538	114.18303	Asia/Shanghai	0
+		Huaihelu		CN	09					34.71117	113.63022	Asia/Shanghai	0
+		Huangpu		CN	30					23.10855	113.45654	Asia/Shanghai	0
+		Huurch		MN	16					50.10361	105.42	Asia/Ulaanbaatar	0
+huremt		Hüremt		MN	21					48.66306	102.62278	Asia/Ulaanbaatar	0
+huremt		Hüremt		MN	15					46.30241	102.44554	Asia/Ulaanbaatar	0
+		Hulstay		MN	06					48.43333	114.86667	Asia/Ulaanbaatar	0
+		Hujirt		MN	01					48.88199	101.23953	Asia/Ulaanbaatar	0
+		Hujirt		MN	18					46.6	104.58333	Asia/Ulaanbaatar	0
+		Hushaat		MN	16					49.5	105.61667	Asia/Ulaanbaatar	0
+		Huachuan		CN	08					47.02185	130.71127	Asia/Shanghai	0
+		Huailai		CN	10					40.40435	115.5195	Asia/Shanghai	0
+		Huma		CN	08					51.72711	126.65114	Asia/Shanghai	0
+huai'an		Huai’an		CN	10					40.67978	114.37705	Asia/Shanghai	0
+hungju-dong		Hŭngju-dong		KP	01					40.99629	126.54756	Asia/Pyongyang	0
+		Hutton Magna		GB	ENG					54.50992	-1.80622	Europe/London	0
+		Hutton		GB	ENG					51.32417	-2.93028	Europe/London	0
+		Hurworth		GB	ENG					54.49008	-1.53294	Europe/London	0
+		Hurley		GB	ENG					51.54644	-0.80921	Europe/London	0
+		Huntington		GB	ENG					54.0	-1.05	Europe/London	0
+		Humbleton		GB	ENG					53.78333	-0.15	Europe/London	0
+		Humber		GB	ENG					52.2	-2.66667	Europe/London	0
+		Huish		GB	ENG					51.37114	-1.79266	Europe/London	0
+		Huerta		ES	55					40.96843	-5.46769	Europe/Madrid	0
+		Humpata		AO	09					-15.01036	13.37661	Africa/Luanda	0
+		Huila		AO	09					-15.05041	13.54438	Africa/Luanda	0
+		Huertas		EC	08					-3.60704	-79.63216	America/Guayaquil	0
+		Huambi		EC	15					-2.53653	-78.16324	America/Guayaquil	0
+		Huarmaca		PE	20					-5.56583	-79.52194	America/Lima	0
+		Huaranchal		PE	13					-7.68333	-78.45	America/Lima	0
+		Huanchaco		PE	13					-8.08144	-79.11907	America/Lima	0
+		Huambos		PE	06					-6.4527	-78.96093	America/Lima	0
+		Huayllabamba		PE	02					-8.53596	-77.56768	America/Lima	0
+		Huallanca		PE	02					-9.89796	-76.94089	America/Lima	0
+		Hualgayoc		PE	06					-6.7643	-78.60691	America/Lima	0
+		Huacrachuco		PE	10					-8.65	-77.08333	America/Lima	0
+		Huacaybamba		PE	10					-9.03819	-76.95293	America/Lima	0
+		Huachacalla		BO	05					-18.79298	-68.26157	America/La_Paz	0
+		Huayrapata		PE	21					-15.32144	-69.34136	America/Lima	0
+		Huyro		PE	08					-13.00686	-72.55408	America/Lima	0
+		Huayllay		PE	19					-11.00367	-76.36452	America/Lima	0
+		Huayllabamba		PE	08					-13.33806	-72.06528	America/Lima	0
+		Huayhuay		PE	12					-11.72347	-75.90513	America/Lima	0
+		Huarocondo		PE	08					-13.41333	-72.20639	America/Lima	0
+		Huaro		PE	08					-13.68833	-71.63583	America/Lima	0
+		Huaripampa		PE	12					-11.80816	-75.47143	America/Lima	0
+		Huariaca		PE	19					-10.44167	-76.19028	America/Lima	0
+		Huanza		PE	15					-11.65667	-76.50333	America/Lima	0
+		Huanoquite		PE	08					-13.68278	-72.01667	America/Lima	0
+		Huando		PE	09					-12.56434	-74.94728	America/Lima	0
+		Huancarqui		PE	04					-16.09583	-72.47278	America/Lima	0
+		Huancarane		PE	08					-13.50497	-71.65397	America/Lima	0
+		Huancarama		PE	03					-13.64528	-73.08639	America/Lima	0
+		Huancapi		PE	05					-13.75667	-74.06667	America/Lima	0
+huancani		Huancaní		PE	12					-11.86424	-75.41359	America/Lima	0
+huancan		Huancán		PE	12					-12.10634	-75.21703	America/Lima	0
+		Huancabamba		PE	03					-13.73379	-73.35022	America/Lima	0
+		Huancabamba		PE	19					-10.35	-75.53333	America/Lima	0
+		Huamanguilla		PE	05					-13.01121	-74.17332	America/Lima	0
+		Huamali		PE	12					-11.80722	-75.42439	America/Lima	0
+		Huayllay Grande		PE	09					-12.94239	-74.70182	America/Lima	0
+		Huacrapuquio		PE	12					-12.17361	-75.21898	America/Lima	0
+		Huac Huas		PE	05					-14.13139	-74.94222	America/Lima	0
+huachon		Huachón		PE	19					-10.63643	-75.94902	America/Lima	0
+		Huachac		PE	12					-12.02012	-75.34141	America/Lima	0
+		Huacar		PE	10					-10.16028	-76.23694	America/Lima	0
+		Huancaspata		PE	13					-8.45667	-77.29833	America/Lima	0
+		Huancapallac		PE	10					-9.89412	-76.41455	America/Lima	0
+		Huaricolca		PE	12					-11.51168	-75.65222	America/Lima	0
+		Hualhuas		PE	12					-11.97147	-75.25065	America/Lima	0
+		Huohua		CN	32					30.759	106.05936	Asia/Shanghai	0
+		Hurdal		NO	01					60.43518	11.06707	Europe/Oslo	0
+husoya		Husøya		NO	09					66.50159	12.09645	Europe/Oslo	0
+		Huameung		LA	03					20.14895	103.85895	Asia/Vientiane	0
+		Hunge		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.19082	86.94349	Asia/Kathmandu	0
+		Hurdi		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.81686	84.5917	Asia/Kathmandu	0
+		Hurdimathillo		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.81936	84.59945	Asia/Kathmandu	0
+		Humpun		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.6818	84.74522	Asia/Kathmandu	0
+		Humku		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05301	81.27215	Asia/Kathmandu	0
+		Hudke		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38604	80.73089	Asia/Kathmandu	0
+		Hura		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35485	80.48868	Asia/Kathmandu	0
+		Huita		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.99351	81.55203	Asia/Kathmandu	0
+		Hudke		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.92749	81.52731	Asia/Kathmandu	0
+		Humegaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.88716	81.65264	Asia/Kathmandu	0
+		Hulakdanda		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.99336	81.45251	Asia/Kathmandu	0
+		Huita		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.0045	81.52428	Asia/Kathmandu	0
+		Huke		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.08789	82.51135	Asia/Kathmandu	0
+		Huti		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.91872	80.5916	Asia/Kathmandu	0
+		Hunainath		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.65578	80.48898	Asia/Kathmandu	0
+		Hulak Bhanjyang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.93603	84.85059	Asia/Kathmandu	0
+		Hugdi		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.80726	84.69527	Asia/Kathmandu	0
+		Hulakigaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.97527	84.93738	Asia/Kathmandu	0
+		Hugdi		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76412	85.09574	Asia/Kathmandu	0
+		Hugdi		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75718	85.09964	Asia/Kathmandu	0
+		Hugdi		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.74679	85.0957	Asia/Kathmandu	0
+		Huse Jaubari		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.94516	84.82031	Asia/Kathmandu	0
+		Huli		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.83842	84.89354	Asia/Kathmandu	0
+		Hulakipakha		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.90005	87.32343	Asia/Kathmandu	0
+		Hukabastar		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.92374	87.29907	Asia/Kathmandu	0
+		Hutten		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.91397	87.30138	Asia/Kathmandu	0
+		Hulakgaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.74087	86.27302	Asia/Kathmandu	0
+		Huppa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.68126	86.18474	Asia/Kathmandu	0
+		Hupchi		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.77175	86.2729	Asia/Kathmandu	0
+		Hurikot		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.12197	82.60357	Asia/Kathmandu	0
+		Hum		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.05703	82.71605	Asia/Kathmandu	0
+		Hungdang		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.88447	83.31895	Asia/Kathmandu	0
+		Humbok		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.8309	83.4008	Asia/Kathmandu	0
+		Humkot		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40902	80.90981	Asia/Kathmandu	0
+		Huwan		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31462	80.8345	Asia/Kathmandu	0
+		Huilingtar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.83147	84.66883	Asia/Kathmandu	0
+		Hukkaban		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.93501	84.67812	Asia/Kathmandu	0
+		Hulchuk		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.29277	84.92019	Asia/Kathmandu	0
+		Hungbugaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.5734	84.72931	Asia/Kathmandu	0
+		Huripari Ban		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.11595	84.68431	Asia/Kathmandu	0
+		Hundra		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.35657	83.20113	Asia/Kathmandu	0
+		Hundraphedi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.35534	83.18927	Asia/Kathmandu	0
+		Hulharegaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.20229	83.2326	Asia/Kathmandu	0
+		Hungdigaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.11637	83.44735	Asia/Kathmandu	0
+		Hunga		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.02927	83.38764	Asia/Kathmandu	0
+		Hulake		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12369	83.19461	Asia/Kathmandu	0
+		Hulgaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.20038	83.13983	Asia/Kathmandu	0
+		Hutik		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.97037	81.86356	Asia/Kathmandu	0
+		Hungaun		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.63541	81.77303	Asia/Kathmandu	0
+		Hungaun		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.6326	81.76729	Asia/Kathmandu	0
+		Hulakidanda		NP	1	Ilam	इलाम	Koshi	कोशी	26.87518	87.86049	Asia/Kathmandu	0
+		Hutulung		NP	1	Ilam	इलाम	Koshi	कोशी	27.02201	87.94541	Asia/Kathmandu	0
+		Huchimela		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.87208	81.94357	Asia/Kathmandu	0
+		Humnegaun		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.84882	81.94358	Asia/Kathmandu	0
+		Huchimela		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.87909	81.94529	Asia/Kathmandu	0
+		Hullugaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.68697	88.05384	Asia/Kathmandu	0
+		Hukkagachhi		NP	1	Jhapa	झापा	Koshi	कोशी	26.46028	87.72094	Asia/Kathmandu	0
+		Hukulbari		NP	1	Jhapa	झापा	Koshi	कोशी	26.48052	87.81002	Asia/Kathmandu	0
+		Hukulbari Raitol		NP	1	Jhapa	झापा	Koshi	कोशी	26.47396	87.81289	Asia/Kathmandu	0
+		Huriban		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.31492	82.35643	Asia/Kathmandu	0
+		Hurigaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.32386	82.35779	Asia/Kathmandu	0
+		Humto		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.27083	82.01812	Asia/Kathmandu	0
+		Hurhure		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.7327	80.9285	Asia/Kathmandu	0
+		Huske		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.12899	81.81834	Asia/Kathmandu	0
+		Hupi Jyula		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.13537	81.6941	Asia/Kathmandu	0
+		Humrali		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.14351	81.71297	Asia/Kathmandu	0
+		Hulma		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.13356	81.57915	Asia/Kathmandu	0
+		Hurdaiya		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.85702	80.08637	Asia/Kathmandu	0
+		Huluwa		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22415	83.39933	Asia/Kathmandu	0
+		Hudikot		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.12521	84.03813	Asia/Kathmandu	0
+		Hurkane		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.21613	83.84913	Asia/Kathmandu	0
+		Hungi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.39312	83.80825	Asia/Kathmandu	0
+		Hunwari		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.33137	83.80665	Asia/Kathmandu	0
+		Humdi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.32923	83.89878	Asia/Kathmandu	0
+		Humane		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.60268	85.24886	Asia/Kathmandu	0
+		Humane		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.60936	85.25297	Asia/Kathmandu	0
+		Hundu		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.62702	85.25482	Asia/Kathmandu	0
+		Humagaithok		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.55181	85.62827	Asia/Kathmandu	0
+		Hume		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.38318	86.79559	Asia/Kathmandu	0
+		Hudabu		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.15878	86.90049	Asia/Kathmandu	0
+		Hupapu		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.15345	86.85402	Asia/Kathmandu	0
+		Hurlun		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.26263	86.76308	Asia/Kathmandu	0
+		Hubring		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.29881	86.8449	Asia/Kathmandu	0
+		Humde		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.63968	84.0897	Asia/Kathmandu	0
+		Hurhuriyatol		NP	1	Morang	मोरङ	Koshi	कोशी	26.51959	87.38729	Asia/Kathmandu	0
+		Hurhuriya		NP	1	Morang	मोरङ	Koshi	कोशी	26.50519	87.3837	Asia/Kathmandu	0
+		Hurhuriya		NP	1	Morang	मोरङ	Koshi	कोशी	26.49852	87.38293	Asia/Kathmandu	0
+		Humla Patan		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.94493	82.50098	Asia/Kathmandu	0
+		Hutne		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.389	83.33653	Asia/Kathmandu	0
+		Hupsekot		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.73631	83.98712	Asia/Kathmandu	0
+		Hupsekot		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.75842	84.00291	Asia/Kathmandu	0
+		Hulasi		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.51604	83.74544	Asia/Kathmandu	0
+		Hurjil		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.72887	84.26059	Asia/Kathmandu	0
+		Hupkel		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.99516	85.43588	Asia/Kathmandu	0
+		Hulakichhahare		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.83439	85.23404	Asia/Kathmandu	0
+		Hung		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93508	85.4	Asia/Kathmandu	0
+		Humlugaun		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.25056	86.50646	Asia/Kathmandu	0
+		Humlugaun		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.25333	86.50175	Asia/Kathmandu	0
+		Hulakechaur		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.3382	86.24369	Asia/Kathmandu	0
+		Huku		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.2185	86.48511	Asia/Kathmandu	0
+		Huwa		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.91728	83.31939	Asia/Kathmandu	0
+		Hutunga		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.88293	83.32593	Asia/Kathmandu	0
+		Huktumba		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89771	83.32413	Asia/Kathmandu	0
+		Hungiphant		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.90953	83.7143	Asia/Kathmandu	0
+		Hubas		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.774	83.82803	Asia/Kathmandu	0
+		Huksepakha		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.72965	83.78047	Asia/Kathmandu	0
+		Huksekot		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.72664	83.79517	Asia/Kathmandu	0
+		Humin		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81965	83.67436	Asia/Kathmandu	0
+		Humindham		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83937	83.66306	Asia/Kathmandu	0
+		Humln		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83007	83.70163	Asia/Kathmandu	0
+		Huwas		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.05294	83.67492	Asia/Kathmandu	0
+		Hupna		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.46982	86.25206	Asia/Kathmandu	0
+		Hunda		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.65009	86.45166	Asia/Kathmandu	0
+		Hudil		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.31307	86.13261	Asia/Kathmandu	0
+		Huga		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.52301	86.2873	Asia/Kathmandu	0
+		Huching		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37152	82.8849	Asia/Kathmandu	0
+		Hunung		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.27053	82.57076	Asia/Kathmandu	0
+		Hunung		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.26747	82.56541	Asia/Kathmandu	0
+		Hukkedanda		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45547	80.61566	Asia/Kathmandu	0
+		Hulakidanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.21756	82.4925	Asia/Kathmandu	0
+		Hudum Chhahara		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62307	82.43221	Asia/Kathmandu	0
+		Hukam		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.67153	82.86283	Asia/Kathmandu	0
+		Hulbang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.52533	82.66405	Asia/Kathmandu	0
+		Hurum		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.1601	82.08008	Asia/Kathmandu	0
+		Hurdudanda		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.43005	82.06315	Asia/Kathmandu	0
+		Huturungbesi		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.23725	87.2713	Asia/Kathmandu	0
+		Humling		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.31352	87.22396	Asia/Kathmandu	0
+		Hutikhim		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.41847	87.28635	Asia/Kathmandu	0
+		Hupikhop		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.25392	87.38323	Asia/Kathmandu	0
+		Humling		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.24431	87.33025	Asia/Kathmandu	0
+		Humling		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.25812	87.32893	Asia/Kathmandu	0
+		Hururu		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.49964	87.26015	Asia/Kathmandu	0
+		Hururu		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.51124	87.25321	Asia/Kathmandu	0
+		Hukse		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22068	85.92542	Asia/Kathmandu	0
+		Husu		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.1126	86.17224	Asia/Kathmandu	0
+		Hundrung		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.78941	85.72811	Asia/Kathmandu	0
+		Hundung		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.86977	85.87942	Asia/Kathmandu	0
+		Hutungrang Bhaunjyang		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	28.00288	85.65381	Asia/Kathmandu	0
+		Hulakgaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.74965	85.63897	Asia/Kathmandu	0
+		Huwam		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.47268	86.81227	Asia/Kathmandu	0
+		Hungchhi		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	28.03607	86.75589	Asia/Kathmandu	0
+		Hulu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.46788	86.74079	Asia/Kathmandu	0
+		Hulu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.47147	86.75346	Asia/Kathmandu	0
+		Hungmo		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.84849	86.6443	Asia/Kathmandu	0
+		Hungoko Thak		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.84603	86.61622	Asia/Kathmandu	0
+		Hubu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.43524	86.60171	Asia/Kathmandu	0
+		Hurkitol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.55894	87.03138	Asia/Kathmandu	0
+		Humkholagaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.58074	81.97864	Asia/Kathmandu	0
+		Huni Goth		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52186	81.69299	Asia/Kathmandu	0
+		Hurkedhunga		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.64169	81.51947	Asia/Kathmandu	0
+		Hulak		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02454	83.78862	Asia/Kathmandu	0
+		Hugdi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.01891	83.71306	Asia/Kathmandu	0
+		Hulkang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.01575	83.70238	Asia/Kathmandu	0
+		Hukas Ban		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.93238	83.80408	Asia/Kathmandu	0
+		Hukadanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95277	83.83295	Asia/Kathmandu	0
+		Huktung		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.974	83.60806	Asia/Kathmandu	0
+		Huni		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44307	81.69719	Asia/Kathmandu	0
+		Hudi Bhanjyang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.1087	83.94411	Asia/Kathmandu	0
+		Hulakdanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94686	83.68906	Asia/Kathmandu	0
+		Hulungdanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.8177	84.32537	Asia/Kathmandu	0
+		Huslang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88749	84.37885	Asia/Kathmandu	0
+		Huslan		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88659	84.37172	Asia/Kathmandu	0
+		Huslankot		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88616	84.36639	Asia/Kathmandu	0
+		Hulake Nahala		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.97061	84.39138	Asia/Kathmandu	0
+		Husedanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88157	84.2449	Asia/Kathmandu	0
+		Hukka		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.93558	83.98431	Asia/Kathmandu	0
+		Hukadi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.95219	84.19043	Asia/Kathmandu	0
+		Hurkekholagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12582	81.17112	Asia/Kathmandu	0
+		Hutudi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.97435	84.25959	Asia/Kathmandu	0
+		Huksetar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96649	84.26044	Asia/Kathmandu	0
+		Hukuma		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.39628	87.87154	Asia/Kathmandu	0
+		Huputar		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.44174	87.90958	Asia/Kathmandu	0
+		Hurdunge		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.85983	86.97501	Asia/Kathmandu	0
+		Huksa		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.86626	87.09453	Asia/Kathmandu	0
+		Hupabas		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.90926	86.71861	Asia/Kathmandu	0
+		Huptar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.07364	86.41269	Asia/Kathmandu	0
+		Husenapur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.11041	81.67764	Asia/Kathmandu	0
+		Hulaspurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.90593	81.8085	Asia/Kathmandu	0
+		Husenpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.18999	81.43358	Asia/Kathmandu	0
+		Hudetola		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18482	81.42093	Asia/Kathmandu	0
+hung hoa		Hưng Hóa		VN	25					21.25487	105.2953	Asia/Bangkok	0
+		Huayang		CN	04					31.95165	119.16284	Asia/Shanghai	0
+		Hutang		CN	04					31.71581	119.94458	Asia/Shanghai	0
+		Huancuilou		CN	25					37.50041	122.11398	Asia/Shanghai	0
+		Huichang		CN	03					25.60074	115.77796	Asia/Shanghai	0
+hung ha		Hưng Hà		VN	33					20.5904	106.22445	Asia/Bangkok	0
+huong son		Hương Sơn		VN	19					21.46014	105.97814	Asia/Bangkok	0
+hung nguyen		Hưng Nguyên		VN	40					18.67165	105.62882	Asia/Bangkok	0
+		Huoche Xizhan		CN	13					43.87141	87.42018	Asia/Shanghai	0
+huynh huu nghia		Huỳnh Hữu Nghĩa		VN	92					9.63537	105.81165	Asia/Ho_Chi_Minh	0
+hudu		Huḍu		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.62289	85.25465	Asia/Kathmandu	0
+hunumat		Hunumāṭ		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.57954	85.30978	Asia/Kathmandu	0
+hun		Huṅ		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93179	85.40076	Asia/Kathmandu	0
+hutunran bhanjyan		Hutuṅrāṅ Bhañjyāṅ		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	28.00162	85.65195	Asia/Kathmandu	0
+hundrun		Hundruṅ		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.78806	85.72271	Asia/Kathmandu	0
+hundun		Huṇḍuṅ		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.87144	85.87661	Asia/Kathmandu	0
+hunga		Hungā		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.52439	86.28301	Asia/Kathmandu	0
+hubrin		Hubriṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.29764	86.84225	Asia/Kathmandu	0
+humwam		Humwām		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.47175	86.80925	Asia/Kathmandu	0
+huktun		Hukṭuṅ		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97238	83.60552	Asia/Kathmandu	0
+hulakdada		Hulākḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94545	83.68576	Asia/Kathmandu	0
+hukadada		Hukāḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95258	83.8319	Asia/Kathmandu	0
+huslag		Hũslā̃g		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88558	84.37697	Asia/Kathmandu	0
+hulundada		Huluṅḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.81596	84.32281	Asia/Kathmandu	0
+huilintar		Huiliṅṭār		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.83056	84.66623	Asia/Kathmandu	0
+humlin		Humliṅ		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.31252	87.21972	Asia/Kathmandu	0
+hutulun		Hutuluṅ		NP	1	Ilam	इलाम	Koshi	कोशी	27.01937	87.94156	Asia/Kathmandu	0
+humlin		Humliṅ		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.24467	87.32785	Asia/Kathmandu	0
+hulakdada		Hulākḍā̃ḍā		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.99077	81.45266	Asia/Kathmandu	0
+humegau		Humegāũ		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.88528	81.64922	Asia/Kathmandu	0
+hurdudada		Hurduḍā̃ḍā		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.42869	82.06098	Asia/Kathmandu	0
+hunun		Hunuṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.26773	82.56754	Asia/Kathmandu	0
+hurigau		Huri̇̄gāũ		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.3204	82.35993	Asia/Kathmandu	0
+huyen bao lam		Huyện Bảo Lâm		VN	68					11.69958	107.76252	Asia/Ho_Chi_Minh	0
+hugi		Hũgi̇̄		NP	4			Gandaki Pradesh	गण्डकी	28.39322	83.80407	Asia/Kathmandu	0
+huwari		Hũwāri̇̄		NP	4			Gandaki Pradesh	गण्डकी	28.32939	83.80429	Asia/Kathmandu	0
+hunbugau		Huṅbugāũ		NP	4			Gandaki Pradesh	गण्डकी	28.5716	84.72674	Asia/Kathmandu	0
+hundan		Huṅdāṅ		NP	6			Karnali Pradesh	कर्णाली	28.88159	83.31791	Asia/Kathmandu	0
+		Huanghua		CN	10					38.37209	117.348	Asia/Shanghai	0
+hungau		Hungāũ		NP	6			Karnali Pradesh	कर्णाली	29.63894	81.76926	Asia/Kathmandu	0
+		Hunkhet		NP	6			Karnali Pradesh	कर्णाली	29.63247	81.76559	Asia/Kathmandu	0
+hure goth		Hure Goṭh		NP	6			Karnali Pradesh	कर्णाली	29.12392	82.61787	Asia/Kathmandu	0
+hungiphat		Huṅgi̇̄phā̃ṭ		NP	5			Lumbini Province	लुम्बिनी	27.90906	83.71179	Asia/Kathmandu	0
+hulban		Hulbāṅ		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.52394	82.66177	Asia/Kathmandu	0
+huchin		Huchiṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3687	82.88303	Asia/Kathmandu	0
+		Huipoca		PE	25					-8.97784	-75.44748	America/Lima	0
+huga		Hũgā		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.02914	83.38552	Asia/Kathmandu	0
+hundigau		Huṅdi̇̄gāũ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.11568	83.44703	Asia/Kathmandu	0
+hulgau		Hulgāũ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.19861	83.13708	Asia/Kathmandu	0
+		Huamboya		EC	15					-1.94564	-77.991	America/Guayaquil	0
+huayllan		Huayllán		PE	02					-8.85812	-77.43569	America/Lima	0
+		Huarango		PE	06					-5.27279	-78.77583	America/Lima	0
+		Huallhua		PE	05					-12.42044	-74.48909	America/Lima	0
+		Huachocolpa		PE	09					-12.04823	-74.59456	America/Lima	0
+hulkan		Hulkāṅ		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.01487	83.69975	Asia/Kathmandu	0
+		Hubin		CN	09					34.78253	111.19425	Asia/Shanghai	0
+		Hulin		CN	08					45.76474	132.95999	Asia/Shanghai	0
+		Humin		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82832	83.69823	Asia/Kathmandu	0
+		Huiji		CN	09					34.86847	113.63268	Asia/Shanghai	0

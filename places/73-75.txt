@@ -1,0 +1,2212 @@
+		Suzhou		CN	04					31.30408	120.59538	Asia/Shanghai	6715559
+		Surat		IN	09					21.19594	72.83023	Asia/Kolkata	4591246
+		Surabaya		ID	08					-7.24917	112.75083	Asia/Jakarta	3018022
+		Suzhou		CN	01					33.63611	116.97889	Asia/Shanghai	1647642
+		Suqian		CN	04					33.94917	118.29583	Asia/Shanghai	1437685
+		Suwon		KR	13					37.27818	127.03164	Asia/Seoul	1234582
+sultanah		Sulţānah		SA	05					24.49258	39.58572	Asia/Riyadh	946697
+		Sulaymaniyah		IQ	05					35.56496	45.4329	Asia/Baghdad	878146
+		Subang Jaya		MY	12					3.04384	101.58062	Asia/Kuala_Lumpur	708296
+		Suez		EG	15					29.97371	32.52627	Africa/Cairo	699541
+		Suining		CN	32					30.50802	105.57332	Asia/Shanghai	656760
+		Suizhou		CN	12					31.71111	113.36306	Asia/Shanghai	618582
+		Suginami		JP	14					36.2013	140.28406	Asia/Tokyo	588354
+		Surrey		CA	02					49.10635	-122.82509	America/Vancouver	568322
+		Sukkur		PK	05					27.70323	68.85889	Asia/Karachi	563851
+		Sungai Petani		MY	02					5.647	100.48772	Asia/Kuala_Lumpur	544851
+		Surakarta		ID	07					-7.55611	110.83167	Asia/Jakarta	526870
+sunch'on		Sunch’ŏn		KP	15					39.43167	125.93278	Asia/Pyongyang	437000
+		Sultangazi		TR	34					41.10652	28.86847	Europe/Istanbul	436935
+		Sumgayit		AZ	54					40.58972	49.66861	Asia/Baku	427000
+		Sunshine Coast		AU	04					-26.65682	153.07955	Australia/Brisbane	398840
+		Suita		JP	32					34.76143	135.51567	Asia/Tokyo	385567
+		Sukabumi		ID	30					-6.91806	106.92667	Asia/Jakarta	365735
+		Sultanbeyli		TR	34					40.96072	29.27067	Europe/Istanbul	358201
+		Suzano		BR	27					-23.5425	-46.31083	America/Sao_Paulo	320261
+		Sumbawanga		TZ	24					-7.96667	31.61667	Africa/Dar_es_Salaam	303986
+		Surgut		RU	32					61.25757	73.41775	Asia/Yekaterinburg	300367
+		Sumida		JP	40					35.73289	139.82085	Asia/Tokyo	287766
+sumare		Sumaré		BR	27					-22.82194	-47.26694	America/Sao_Paulo	279545
+		Suncheon		KR	16					34.9505	127.48784	Asia/Seoul	276375
+		Suicheng		CN	04					33.8963	117.93307	Asia/Shanghai	256665
+		Sumy		UA	21					50.91741	34.79906	Europe/Kyiv	256474
+		Suihua		CN	08					46.64814	126.96656	Asia/Shanghai	252245
+		Sucre		BO	01					-19.03332	-65.26274	America/La_Paz	224838
+		Sungai Buloh		MY	12					3.21	101.561	Asia/Kuala_Lumpur	222858
+		Sumbe		AO	06					-11.20605	13.84371	Africa/Luanda	205832
+		Sumedang		ID	30					-6.85861	107.91639	Asia/Jakarta	200000
+		Suzuka		JP	23					34.88333	136.58333	Asia/Tokyo	195670
+		Surulere		NG	05					6.50153	3.35808	Africa/Lagos	191920
+		Sunrise Manor		US	NV					36.21108	-115.07306	America/Los_Angeles	189372
+		Sutton		GB	ENG					51.35	-0.2	Europe/London	187600
+sujangarh		Sūjāngarh		IN	24					27.7	74.46667	Asia/Kolkata	183808
+		Sultan Pur Majra		IN	07					28.68966	77.07648	Asia/Kolkata	181554
+		Surendranagar		IN	09					22.72706	71.64856	Asia/Kolkata	179628
+		Sunderland		GB	ENG					54.90465	-1.38222	Europe/London	170134
+		Suleja		NG	31					9.18059	7.17939	Africa/Lagos	162135
+		Sullana		PE	20					-4.90389	-80.68528	America/Lima	160789
+		Sukrah		TN	38					36.87744	10.2468	Africa/Tunis	159862
+		Sunggal		ID	26					3.5765	98.6151	Asia/Jakarta	157914
+		Sunnyvale		US	CA					37.36883	-122.03635	America/Los_Angeles	155805
+		Sumayl		IQ	08					36.85823	42.8482	Asia/Baghdad	152512
+suwaylih		Ṣuwayliḥ		JO	02					32.0221	35.84394	Asia/Amman	151016
+		Sujiatun		CN	19					41.65917	123.33917	Asia/Shanghai	148113
+		Surprise		US	AZ					33.63059	-112.33322	America/Phoenix	143148
+		Subang		ID	30					-6.57	107.75667	Asia/Jakarta	137234
+		Surat Thani		TH	60					9.14011	99.33311	Asia/Bangkok	132040
+		Sunset Park		US	NY					40.64548	-74.01241	America/New_York	126000
+		Sukawati		ID	02					-8.4913	115.0459	Asia/Makassar	125470
+		Sultan Kudarat		PH	14					7.22889	124.25778	Asia/Manila	124965
+		Suan Luang		TH	40					13.73028	100.65138	Asia/Bangkok	115658
+suriapet		Suriāpet		IN	40					17.14054	79.62045	Asia/Kolkata	111729
+sultanpur		Sultānpur		IN	36					26.25788	82.07269	Asia/Kolkata	110368
+		Sutton Coldfield		GB	ENG					52.56667	-1.81667	Europe/London	109899
+		Subulussalam		ID	01					2.662	97.8827	Asia/Jakarta	105553
+		Sungai Penuh		ID	05					-2.0561	101.3913	Asia/Jakarta	102224
+suruc		Suruç		TR	63					36.97612	38.42533	Europe/Istanbul	101178
+		Sungailiat		ID	35					-1.85442	106.12215	Asia/Jakarta	100750
+		Sumedang Utara		ID	30					-6.85	107.91667	Asia/Jakarta	100000
+		Suifenhe		CN	08					44.39982	131.14775	Asia/Shanghai	100000
+		Subotica		RS	VO					46.1	19.66667	Europe/Belgrade	100000
+		Sumber		ID	30					-6.76028	108.48306	Asia/Jakarta	96725
+		Sunyani		GH	13					7.33991	-2.32676	Africa/Accra	92825
+		Surallah		PH	12					6.37527	124.74521	Asia/Manila	91412
+		Suffolk		US	VA					36.72836	-76.58496	America/New_York	88161
+		Sugar Land		US	TX					29.61968	-95.63495	America/Chicago	88156
+		Surigao		PH	13					9.789	125.495	Asia/Manila	87832
+		Sumenep		ID	08					-7.01152	113.86042	Asia/Jakarta	84656
+		Sunrise		US	FL					26.13397	-80.1131	America/New_York	84439
+		Suceava		RO	34					47.63333	26.25	Europe/Bucharest	84308
+		Suva		FJ	01					-18.13683	178.42531	Pacific/Fiji	77366
+surman		Şurmān		LY	68					32.75668	12.57159	Africa/Tripoli	77114
+		Sukagawa		JP	08					37.28333	140.38333	Asia/Tokyo	74992
+sunamganj		Sunāmganj		BD	86					25.06889	91.40243	Asia/Dhaka	74570
+		Suixi		CN	01					33.89067	116.77473	Asia/Shanghai	74172
+		Suva Reka		XK	10097361					42.35861	20.825	Europe/Belgrade	72229
+		Sunzha		RU	19					43.32059	45.04903	Europe/Moscow	71841
+		Sur		OM	04					22.56667	59.52889	Asia/Muscat	71152
+		Suratgarh		IN	24					29.3215	73.89979	Asia/Kolkata	70536
+suwalki		Suwałki		PL	81					54.11175	22.93087	Europe/Warsaw	69222
+sunam		Sunām		IN	23					30.12883	75.79943	Asia/Kolkata	69069
+		Subic		PH	03					14.8787	120.23194	Asia/Manila	67664
+		Supaul		IN	34					26.11527	86.59509	Asia/Kolkata	65437
+		Suyangshan		CN	04					34.39278	117.75556	Asia/Shanghai	65333
+sumusta al waqf		Sumusţā al Waqf		EG	18					28.92095	30.85367	Africa/Cairo	64965
+		Surubim		BR	30					-7.83306	-35.75472	America/Recife	64120
+		Sumbawa Besar		ID	17					-8.49317	117.42024	Asia/Makassar	62753
+		Suozhen		CN	25					36.95389	118.10472	Asia/Shanghai	58766
+		Sundsvall		SE	24					62.39129	17.3063	Europe/Stockholm	57606
+		Suiling		CN	08					47.23489	127.10769	Asia/Shanghai	57124
+		Sukuta		GM	05					13.41033	-16.70815	Africa/Banjul	56472
+		Suzaka		JP	26					36.65	138.31667	Asia/Tokyo	54022
+		Suphan Buri		TH	51					14.47418	100.12218	Asia/Bangkok	53399
+sultanganj		Sultānganj		IN	34					25.23831	86.73559	Asia/Kolkata	52892
+susangerd		Sūsangerd		IR	15					31.5635	48.18958	Asia/Tehran	51431
+		Susono		JP	37					35.17388	138.90691	Asia/Tokyo	51216
+		Suhum		GH	05					6.04089	-0.45004	Africa/Accra	50610
+		Sunabeda		IN	21					18.7284	82.82932	Asia/Kolkata	50394
+		Sunnyside		US	NY					40.73982	-73.93542	America/New_York	49833
+		Sungai Siput		MY	07					4.3945	101.1947	Asia/Kuala_Lumpur	49000
+		Suwa		JP	26					36.03799	138.11308	Asia/Tokyo	48972
+		Summerville		US	SC					33.0185	-80.17565	America/New_York	48848
+		Sungai Raya		ID	11					0.7	108.9	Asia/Pontianak	47735
+sufalat sama'il		Sufālat Samā’il		OM	01					23.31667	58.01667	Asia/Muscat	47718
+		Suluova		TR	05					40.83129	35.64788	Europe/Istanbul	47572
+		Sunlou		CN	04					34.66667	116.58333	Asia/Shanghai	46941
+		Surin		TH	29					14.88181	103.49364	Asia/Bangkok	46673
+		Sundergarh		IN	21					22.11667	84.03333	Asia/Kolkata	45036
+		Suresnes		FR	11					48.87143	2.22929	Europe/Paris	44697
+		Sugito		JP	34					36.03107	139.72636	Asia/Tokyo	44402
+		Sudoeste/Octagonal		BR	07					-15.80152	-47.92706	America/Sao_Paulo	44354
+		Suhl		DE	15					50.60911	10.69401	Europe/Berlin	43509
+		Su-ngai Kolok		TH	31					6.02977	101.96586	Asia/Bangkok	42776
+		Sukheke Mandi		PK	04					31.86541	73.50875	Asia/Karachi	42626
+		Suakin		SD	36					19.1059	37.3321	Africa/Khartoum	42456
+		Sumoto		JP	13					34.34322	134.88911	Asia/Tokyo	42094
+surampatti		Sūrampatti		IN	25					11.32726	77.71122	Asia/Kolkata	41782
+		Sumter		US	SC					33.92044	-80.34147	America/New_York	40816
+suedstadt		Südstadt		DE	06					52.35967	9.7508	Europe/Berlin	40557
+sungho 1-tong		Sŭngho 1-tong		KP	12					38.99139	125.97778	Asia/Pyongyang	39841
+		Sultan sa Barongis		PH	14					6.8	124.63667	Asia/Manila	39182
+		Sumerpur		IN	24					25.1543	73.08157	Asia/Kolkata	39132
+		Sunbury		AU	07					-37.57742	144.72607	Australia/Melbourne	38851
+		Surbiton		GB	ENG					51.39148	-0.29825	Europe/London	38158
+suluru		Sūlūru		IN	02					13.7	80.01667	Asia/Kolkata	38065
+		Sungurlu		TR	19					40.1675	34.37389	Europe/Istanbul	37526
+		Sun City		US	AZ					33.59754	-112.27182	America/Phoenix	37499
+sumusta as sultani		Sumusţā as Sulţānī		EG	18					28.91667	30.85	Africa/Cairo	37260
+		Sukhothai		TH	09					17.00778	99.823	Asia/Bangkok	37000
+		Sunan		KP	12					39.20323	125.69312	Asia/Pyongyang	36671
+		Sunset		CA	02					49.22104	-123.09546	America/Vancouver	36500
+		Sutton in Ashfield		GB	ENG					53.12542	-1.26135	Europe/London	36404
+		Sukhoy Log		RU	71					56.90832	62.03433	Asia/Yekaterinburg	36329
+		Sugai		JP	22					34.75484	135.79684	Asia/Tokyo	36198
+		Sumberpucung		ID	08					-8.15856	112.48292	Asia/Jakarta	35285
+surandai		Sūrandai		IN	25					8.97574	77.41923	Asia/Kolkata	35272
+		Sungai Lalang		MY	02					5.6998	100.51449	Asia/Kuala_Lumpur	34947
+		Sundbyberg		SE	26					59.36128	17.97114	Europe/Stockholm	34529
+		Surrey City Centre		CA	02					49.18542	-122.84659	America/Vancouver	33520
+		Suitland-Silver Hill		US	MD					38.84685	-76.92591	America/New_York	33515
+		Sungkai		MY	07					4.0	101.31667	Asia/Kuala_Lumpur	32700
+		Sun Prairie		US	WI					43.1836	-89.21373	America/Chicago	32365
+		Surfers Paradise		AU	04					-28.00274	153.42999	Australia/Brisbane	31073
+suran		Şūrān		SY	10					35.29193	36.74848	Asia/Damascus	30716
+		Suzak		KG	03					40.8982	72.90481	Asia/Bishkek	30534
+		Suong		KH	31					11.91178	105.65821	Asia/Phnom_Penh	30000
+suar		Suār		IN	36					29.02841	79.05654	Asia/Kolkata	28941
+		Sumiyoshi		JP	37					34.75	138.25	Asia/Tokyo	28919
+		Sueca		ES	60					39.2026	-0.31114	Europe/Madrid	28908
+		Sue		JP	07					33.59149	130.50423	Asia/Tokyo	28628
+suryampalaiyam		Sūryampālaiyam		IN	25					11.40445	77.71227	Asia/Kolkata	28585
+		Sumpango		GT	16					14.64623	-90.73427	America/Guatemala	28488
+sujanpur		Sujānpur		IN	23					32.31625	75.60741	Asia/Kolkata	28270
+		Sursuru		TR	23					38.66175	39.19621	Europe/Istanbul	28211
+		Suisun		US	CA					38.23825	-122.04024	America/Los_Angeles	28111
+		Sungai Dua		MY	09					5.44266	100.42972	Asia/Kuala_Lumpur	28100
+		Sulur		IN	25					11.02427	77.12565	Asia/Kolkata	27909
+		Sunbury-on-Thames		GB	ENG					51.40424	-0.41817	Europe/London	27784
+		Sundern		DE	07					51.3281	8.00369	Europe/Berlin	27654
+		Sungai Besar		MY	12					3.6746	100.9867	Asia/Kuala_Lumpur	26939
+		Superior		US	WI					46.72077	-92.10408	America/Chicago	26579
+supia		Supía		CO	37					5.45182	-75.65107	America/Bogota	26571
+		Susaki		JP	20					33.39471	133.29128	Asia/Tokyo	26195
+sutrapara		Sutrāpāra		IN	09					20.84352	70.48318	Asia/Kolkata	26132
+		Sungai Udang		MY	04					2.269	102.1427	Asia/Kuala_Lumpur	26044
+		Suitland		US	MD					38.84872	-76.92386	America/New_York	25825
+susehri		Suşehri		TR	58					40.16005	38.08413	Europe/Istanbul	25820
+subaykhan		Subaykhān		SY	07					34.85305	40.59987	Asia/Damascus	25514
+		Sundarnagar		IN	11					31.53523	76.905	Asia/Kolkata	25338
+		Surif City		PS	WE					31.65078	35.06439	Asia/Hebron	25242
+		Sucy-en-Brie		FR	11					48.76872	2.53474	Europe/Paris	25014
+		Susurluk		TR	10					39.91361	28.15778	Europe/Istanbul	24816
+		Sun City West		US	AZ					33.66198	-112.34127	America/Phoenix	24535
+sumperk		Šumperk		CZ	84					49.96528	16.97061	Europe/Prague	24444
+		Suryaraopeta		IN	02					16.99961	82.22317	Asia/Kolkata	24112
+		Summerlin South		US	NV					36.11708	-115.33001	America/Los_Angeles	24085
+		Sudbury		GB	ENG					52.0389	0.73117	Europe/London	23912
+		Sucre		CO	27					8.81136	-74.72084	America/Bogota	23210
+suehbaatar		Sühbaatar		MN	16					50.23139	106.20778	Asia/Ulaanbaatar	22741
+		Suket		IN	24					24.64609	76.0417	Asia/Kolkata	22319
+		Sunny Isles Beach		US	FL					25.95065	-80.12282	America/New_York	22123
+		Summit		US	NJ					40.71562	-74.36468	America/New_York	22074
+		Sugar Hill		US	GA					34.10649	-84.03352	America/New_York	21747
+surajgarh		Sūrajgarh		IN	24					28.31005	75.73271	Asia/Kolkata	21666
+		Suai		TL	CO					-9.31286	125.25648	Asia/Dili	21539
+		Sugita		JP	19					35.37609	139.61713	Asia/Tokyo	21318
+		Sulmona		IT	01					42.04945	13.92578	Europe/Rome	21086
+		Suvorov		RU	76					54.1223	36.49657	Europe/Moscow	21059
+suto orizare		Šuto Orizare		MK	F6					42.04	21.425	Europe/Skopje	20800
+		Suntu		ET	51					8.1	36.95	Africa/Addis_Ababa	20700
+		Surovikino		RU	84					48.60974	42.8569	Europe/Volgograd	20677
+		Suibara		JP	29					37.84608	139.23039	Asia/Tokyo	20392
+		Sukhodilsk		UA	14					48.35083	39.72573	Europe/Kyiv	20390
+		Surajpur		IN	37					23.21347	82.86836	Asia/Kolkata	20189
+		Sulphur		US	LA					30.23659	-93.37738	America/Chicago	20189
+suleswaranpatti		Sūleswaranpatti		IN	25					10.63885	77.00843	Asia/Kolkata	20104
+		Sunagawa		JP	12					43.48639	141.90556	Asia/Tokyo	20102
+suermene		Sürmene		TR	61					40.90588	40.12792	Europe/Istanbul	20039
+		Surian		IR	07					30.4551	53.651	Asia/Tehran	20000
+		Surkhpur		PK	04					32.71816	74.44773	Asia/Karachi	20000
+		Sultonobod		UZ	01					40.76461	72.97647	Asia/Tashkent	20000
+		Sungai Simpang		SG	03					1.43806	103.82667	Asia/Singapore	20000
+sueyoshicho-ninokata		Sueyoshichō-ninokata		JP	18					31.65	131.01667	Asia/Tokyo	19986
+		Sullya		IN	19					12.561	75.38741	Asia/Kolkata	19958
+		Suutarila		FI	01					60.27996	25.01759	Europe/Helsinki	19690
+suarez		Suárez		CO	09					2.95395	-76.69644	America/Bogota	19690
+		Sungai Jawi		MY	09					5.19779	100.49244	Asia/Kuala_Lumpur	19586
+		Sun City		US	CA					33.70919	-117.19726	America/Los_Angeles	19579
+		Sulzbach-Rosenberg		DE	02					49.50126	11.74598	Europe/Berlin	19379
+		Sun Valley		US	NV					39.5963	-119.77602	America/Los_Angeles	19299
+		Sukumo		JP	20					32.93333	132.73333	Asia/Tokyo	19292
+		Sun City Center		US	FL					27.71809	-82.35176	America/New_York	19258
+surianwan		Suriānwān		IN	36					25.46387	82.41922	Asia/Kolkata	19157
+		Sung Wong Toi		HK	KKC					22.32466	114.19149	Asia/Hong_Kong	19078
+		Suhe		CN	15					34.0625	105.2221	Asia/Shanghai	18901
+		Sunchales		AR	21					-30.94478	-61.5597	America/Argentina/Cordoba	18757
+		Sumag		PH	06					10.60139	122.91924	Asia/Manila	18752
+		Suwanee		US	GA					34.05149	-84.0713	America/New_York	18694
+		Sugamo		JP	40					35.73484	139.73326	Asia/Tokyo	18637
+		Sunshine West		AU	07					-37.79117	144.81637	Australia/Melbourne	18552
+sulejowek		Sulejówek		PL	78					52.25221	21.26902	Europe/Warsaw	18414
+		Sulaco		HN	18					14.91667	-87.26667	America/Tegucigalpa	18161
+sulechow		Sulechów		PL	76					52.08362	15.62513	Europe/Warsaw	18055
+		Sunnybank Hills		AU	04					-27.61025	153.05388	Australia/Brisbane	17842
+		Sudbury		US	MA					42.38343	-71.41617	America/New_York	17343
+		Suvorovskaya		RU	70					44.1901	42.6595	Europe/Moscow	17261
+sume		Sumé		BR	17					-7.67167	-36.88	America/Fortaleza	17031
+		Sultanpur		IN	23					31.21468	75.19602	Asia/Kolkata	16877
+		Suchiapa		MX	05					16.62473	-93.09894	America/Merida	16637
+		Sun Tin Wai		HK	NST					22.37058	114.18696	Asia/Hong_Kong	16628
+		Sudak		UA	11					44.84924	34.97471	Europe/Simferopol	16597
+		Suzzara		IT	09					44.99242	10.74407	Europe/Rome	16571
+sundakkampalaiyam		Sundakkāmpālaiyam		IN	25					10.56659	77.21354	Asia/Kolkata	16459
+suurmetsae		Suurmetsä		FI	01					60.26961	25.05395	Europe/Helsinki	16452
+		Susner		IN	35					23.94667	76.08825	Asia/Kolkata	16432
+		Sunset		US	FL					25.70594	-80.35228	America/New_York	16389
+		Sulzbach		DE	09					49.29882	7.05696	Europe/Berlin	16376
+		Sunnyside		US	WA					46.32374	-120.00865	America/Los_Angeles	16325
+		Surkhakhi		RU	19					43.1875	44.90194	Europe/Moscow	16215
+		Sudley		US	VA					38.79289	-77.49749	America/New_York	16203
+		Sukhinichi		RU	25					54.09989	35.34254	Europe/Moscow	16100
+		Sulphur Springs		US	TX					33.13845	-95.60107	America/Chicago	16098
+		Sunland Park		US	NM					31.7965	-106.57999	America/Denver	15940
+		Sunel		IN	24					24.37065	75.95708	Asia/Kolkata	15840
+		Surry Hills		AU	02					-33.88374	151.21282	Australia/Sydney	15828
+		Sumidouro		BR	21					-22.04972	-42.67472	America/Sao_Paulo	15690
+		Suzun		RU	53					53.78457	82.31595	Asia/Novosibirsk	15365
+		Sunland		US	CA					34.26695	-118.3023	America/Los_Angeles	15316
+		Sucre		EC	14					-1.27987	-80.41776	America/Guayaquil	15286
+		Susanville		US	CA					40.41628	-120.65301	America/Los_Angeles	15247
+		Sultan Pur		IN	07					28.49555	77.16112	Asia/Kolkata	15160
+		Sumbal		IN	12					34.23072	74.6472	Asia/Kolkata	15041
+		Suluktu		KG	09					39.93652	69.56779	Asia/Bishkek	15019
+sur bahir		Şūr Bāhir		PS	WE					31.73678	35.23343	Asia/Hebron	15000
+		Suffolk Downs Station		US	MA					42.38982	-70.99783	America/New_York	15000
+		Sudbury		GB	ENG					51.55525	-0.32358	Europe/London	14950
+		Summerside		CA	09					46.3912	-63.78869	America/Halifax	14829
+suhagi		Suhāgi		IN	35					23.2206	79.95691	Asia/Kolkata	14787
+sudna		Sudnā		IN	38					24.05255	84.07202	Asia/Kolkata	14552
+		Sung Noen		TH	27					14.8992	101.82075	Asia/Bangkok	14365
+		Sukhodol		RU	65					53.90063	51.2117	Europe/Samara	14296
+		Sun Lakes		US	AZ					33.21116	-111.87542	America/Phoenix	13975
+		Sukma		IN	37					18.32741	81.62621	Asia/Kolkata	13926
+suhut		Şuhut		TR	03					38.53111	30.54583	Europe/Istanbul	13842
+		Sungai Pelek New Village		MY	12					2.65	101.7	Asia/Kuala_Lumpur	13829
+		Supe		PE	15					-10.7975	-77.71306	America/Lima	13719
+		Surrey Hills		AU	07					-37.81667	145.1	Australia/Melbourne	13655
+		Sukth		AL	42					41.38056	19.53778	Europe/Tirane	13395
+		Sungai Koyan		MY	06					4.21864	101.8015	Asia/Kuala_Lumpur	13356
+suwasra		Suwāsra		IN	35					24.06983	75.65232	Asia/Kolkata	13304
+		Sukhpar		IN	09					23.2163	69.60911	Asia/Kolkata	13303
+		Sudogda		RU	83					55.95171	40.87354	Europe/Moscow	13277
+		Sukayama		JP	04					35.83333	140.66667	Asia/Tokyo	13228
+		Suchindram		IN	25					8.15442	77.46704	Asia/Kolkata	13193
+		Surab		PK	02					28.49276	66.25999	Asia/Karachi	13104
+		Superior		US	CO					39.95276	-105.1686	America/Denver	12980
+suf		Sūf		JO	22					32.31372	35.83713	Asia/Amman	12942
+		Suzu		JP	15					37.43459	137.26009	Asia/Tokyo	12929
+		Sulingen		DE	06					52.68291	8.81268	Europe/Berlin	12835
+		Sulz am Neckar		DE	01					48.36241	8.63309	Europe/Berlin	12763
+surcin		Surčin		RS	SE					44.79306	20.28028	Europe/Belgrade	12575
+		Sundumbili		ZA	02					-29.13371	31.39752	Africa/Johannesburg	12455
+sureshjan		Sūreshjān		IR	03					32.3164	50.67707	Asia/Tehran	12308
+		Suwannaphum		TH	25					15.60348	103.80207	Asia/Bangkok	12221
+		Suamico		US	WI					44.63194	-88.03927	America/Chicago	12187
+suknah		Sūknah		LY	64					29.06941	15.78266	Africa/Tripoli	12077
+		Sunshine North		AU	07					-37.76987	144.82787	Australia/Melbourne	12047
+		Surazh		RU	10					53.01747	32.39178	Europe/Moscow	11962
+suoi nghe		Suối Nghệ		VN	79					10.59194	107.21619	Asia/Ho_Chi_Minh	11894
+		Sugarland Run		US	VA					39.03761	-77.37526	America/New_York	11799
+sungjibaegam		Sŭngjibaegam		KP	13					41.24278	128.79889	Asia/Pyongyang	11786
+		Summerland		CA	02					49.59977	-119.66911	America/Vancouver	11615
+		Sunninghill		GB	ENG					51.40135	-0.65557	Europe/London	11603
+		Sun Village		US	CA					34.55952	-117.95676	America/Los_Angeles	11565
+		Sunzha		RU	68					43.05862	44.82281	Europe/Moscow	11548
+		Supe Puerto		PE	15					-10.80135	-77.74333	America/Lima	11450
+sungam-nodongjagu		Sŭngam-nodongjagu		KP	17					41.66972	129.66889	Asia/Pyongyang	11406
+		Summit		US	IL					41.78809	-87.81033	America/Chicago	11389
+		Surrey Centre		CA	02					49.11667	-122.75	America/Vancouver	11370
+		Surbo		IT	13					40.39383	18.13456	Europe/Rome	11363
+suzdal'		Suzdal’		RU	83					56.42408	40.44978	Europe/Moscow	11183
+		Suffern		US	NY					41.11482	-74.14959	America/New_York	11001
+		Suyo		PH	01					16.9762	120.5254	Asia/Manila	10943
+		Summerfield		US	MD					38.90454	-76.8683	America/New_York	10898
+		Summerfield		US	NC					36.20875	-79.90476	America/New_York	10861
+		Suoyarvi		RU	28					62.08807	32.37327	Europe/Moscow	10833
+		Sungai Sumun		MY	07					3.8915	100.8532	Asia/Kuala_Lumpur	10781
+		Sussex		US	WI					43.1339	-88.22204	America/Chicago	10753
+susice		Sušice		CZ	87					49.23106	13.52018	Europe/Prague	10689
+		Sutherland		AU	02					-34.031	151.05532	Australia/Sydney	10657
+		Sucupira do Norte		BR	13					-6.47694	-44.19167	America/Fortaleza	10634
+		Surinam		MU	20					-20.50972	57.50528	Indian/Mauritius	10621
+suthalia		Suthālia		IN	35					23.99552	77.13953	Asia/Kolkata	10596
+surappattu		Sūrappattu		IN	25					13.14294	80.19175	Asia/Kolkata	10444
+		Suan		CO	04					10.33347	-74.88016	America/Bogota	10381
+		Subukia		KE	39					-0.01644	36.20927	Africa/Nairobi	10344
+		Sukhpur Solhani		IN	34					26.064	86.54362	Asia/Kolkata	10281
+sultanpur		Sultānpur		IN	35					23.13812	77.93404	Asia/Kolkata	10268
+sussen		Süßen		DE	01					48.67934	9.75534	Europe/Berlin	10167
+sulecin		Sulęcin		PL	77					52.44429	15.11676	Europe/Warsaw	10090
+sufian		Şūfīān		IR	33					38.2775	45.9806	Asia/Tehran	9963
+		Sursee		CH	LU					47.17088	8.11113	Europe/Zurich	9953
+		Success		AU	08					-32.14281	115.84999	Australia/Perth	9905
+		Sunshine Hills		CA	02					49.11667	-122.9	America/Vancouver	9900
+		Sucha Beskidzka		PL	77					49.74188	19.59429	Europe/Warsaw	9801
+		Sunjia		CN	33					30.72977	108.01374	Asia/Shanghai	9737
+		Sumner		US	WA					47.20316	-122.2404	America/Los_Angeles	9700
+		Subiaco		AU	08					-31.9485	115.8268	Australia/Perth	9690
+		Sunbury		US	PA					40.86259	-76.79441	America/New_York	9652
+		Suipacha		AR	01					-34.76881	-59.68683	America/Argentina/Buenos_Aires	9609
+		Sundance		CA	01					50.9	-114.03889	America/Edmonton	9590
+sulibele		Sūlibele		IN	19					13.1844	77.80141	Asia/Kolkata	9587
+		Suchanino		PL	82					54.35493	18.60406	Europe/Warsaw	9587
+		Sunshine		AU	07					-37.78333	144.83333	Australia/Melbourne	9558
+		Sugar Grove		US	IL					41.76142	-88.44369	America/Chicago	9512
+suelldorf		Sülldorf		DE	04					53.5786	9.79985	Europe/Berlin	9430
+		Sufipind		IN	23					31.27748	75.63883	Asia/Kolkata	9406
+suzemka		Suzëmka		RU	10					52.31834	34.07899	Europe/Moscow	9394
+		Suhr		CH	AG					47.37172	8.07967	Europe/Zurich	9374
+surany		Šurany		SK	04					48.08613	18.18447	Europe/Bratislava	9326
+		Sutton		US	MA					42.1501	-71.76285	America/New_York	9215
+surak		Sūrak		IR	35					36.59488	53.20762	Asia/Tehran	9208
+suchedniow		Suchedniów		PL	84					51.04776	20.82922	Europe/Warsaw	9184
+		Sugahama		JP	06					35.65604	135.97298	Asia/Tokyo	9179
+		Succasunna		US	NJ					40.86843	-74.64044	America/New_York	9152
+		Suochi		CN	15					33.64586	105.51363	Asia/Shanghai	9113
+		Subtanjalla		PE	11					-14.01889	-75.75806	America/Lima	9096
+sudlohn		Südlohn		DE	07					51.94465	6.86723	Europe/Berlin	9024
+		Subic		PH	40					13.94859	120.94013	Asia/Manila	8881
+		Sulzbach		DE	05					50.13396	8.52797	Europe/Berlin	8846
+		Sultan Hamud		KE	32					-2.02042	37.37212	Africa/Nairobi	8718
+		Sultanpur		IN	16					20.08695	76.5187	Asia/Kolkata	8688
+		Suntar		RU	63					62.16083	117.65547	Asia/Yakutsk	8639
+		Sunnybank		AU	04					-27.58003	153.06064	Australia/Brisbane	8622
+		Sunset Hills		US	MO					38.53894	-90.40734	America/Chicago	8539
+sultanpur		Sultānpur		IN	39					29.75534	78.11034	Asia/Kolkata	8518
+suwayr		Şuwayr		SA	20					30.11713	40.38925	Asia/Riyadh	8515
+sundarapandiyam		Sundarapāndiyam		IN	25					9.61267	77.67378	Asia/Kolkata	8513
+sulebhavi		Sulebhāvi		IN	19					15.89572	74.65494	Asia/Kolkata	8503
+		Su-ay		PH	06					10.0533	122.8423	Asia/Manila	8397
+		Sugarmill Woods		US	FL					28.73221	-82.50621	America/New_York	8287
+		Suksun		RU	90					57.14508	57.39514	Asia/Yekaterinburg	8284
+suelysap		Sülysáp		HU	16					47.45206	19.53369	Europe/Budapest	8258
+		Succivo		IT	04					40.96801	14.25563	Europe/Rome	8148
+		Suvani		IN	21					19.13336	84.71512	Asia/Kolkata	7993
+		Summit		US	WA					47.16177	-122.35707	America/Los_Angeles	7985
+		Summerside		CA	01					53.41726	-113.46108	America/Edmonton	7976
+		Suya		NG	30					9.4688	3.18333	Africa/Lagos	7936
+		Sutherlin		US	OR					43.39012	-123.31258	America/Los_Angeles	7912
+		Suponevo		RU	10					53.21014	34.30708	Europe/Moscow	7845
+		Sukasada		ID	02					-8.1395	115.1031	Asia/Makassar	7817
+		Summit Park		US	UT					40.74578	-111.61159	America/Denver	7775
+		Suraia		RO	40					45.68333	27.4	Europe/Bucharest	7770
+		Sursk		RU	57					53.07542	45.68461	Europe/Moscow	7623
+		Sukekawa		JP	44					38.75225	139.85962	Asia/Tokyo	7601
+sultandagi		Sultandağı		TR	03					38.53111	31.22806	Europe/Istanbul	7550
+sunari kalan		Sunāri Kalān		IN	10					28.86103	76.56898	Asia/Kolkata	7506
+		Surami		GE	73					42.02431	43.55556	Asia/Tbilisi	7492
+		Sunbury-York South		CA	04					45.83776	-66.60984	America/Moncton	7455
+sucua		Sucúa		EC	15					-2.45737	-78.17102	America/Guayaquil	7413
+		Sumpong		PH	10					8.16333	125.11833	Asia/Manila	7399
+		Susuman		RU	44					62.78045	148.15376	Asia/Magadan	7367
+		Sud Mennucci		BR	27					-20.69083	-50.92389	America/Sao_Paulo	7355
+		Surskoye		RU	81					54.48042	46.72114	Europe/Ulyanovsk	7324
+		Suyuan		CN	15					33.67348	105.45274	Asia/Shanghai	7295
+		Summer Hill		AU	02					-33.89146	151.13825	Australia/Sydney	7287
+susah		Sūsah		LY	63					32.89702	21.96583	Africa/Tripoli	7285
+		Sucaf Ci Village		CI	90					9.29837	-5.29325	Africa/Abidjan	7252
+		Summit View		US	WA					47.13632	-122.35202	America/Los_Angeles	7236
+		Suyan		PH	12					6.06028	125.38528	Asia/Manila	7229
+		Suardi		AR	21					-30.53448	-61.96047	America/Argentina/Cordoba	7172
+		Sullivan		US	MO					38.2081	-91.16042	America/Chicago	7135
+		Sumbuya		SL	03					7.64789	-11.9606	Africa/Freetown	7074
+		Sulzbach am Main		DE	02					49.91149	9.15315	Europe/Berlin	7057
+		Suomussalmi		FI	18					64.88685	28.90778	Europe/Helsinki	7001
+		Suances		ES	39					43.43341	-4.04338	Europe/Madrid	6984
+		Sudzha		RU	41					51.191	35.271	Europe/Moscow	6940
+		Sunderbani		IN	12					33.04841	74.48846	Asia/Kolkata	6930
+		Subusub		PH	01					16.22689	120.49513	Asia/Manila	6887
+		Suchdol		CZ	52					50.14136	14.38367	Europe/Prague	6839
+		Sundar		MY	11					4.88953	115.20752	Asia/Kuching	6806
+		Sulak		RU	17					43.27342	47.51463	Europe/Moscow	6800
+surankot		Surankōt		IN	12					33.62708	74.27468	Asia/Kolkata	6743
+sumeg		Sümeg		HU	23					46.97703	17.28209	Europe/Budapest	6726
+		Sunnyvale		NZ	E7					-36.8882	174.63019	Pacific/Auckland	6690
+		Supsekh		RU	38					44.86285	37.36629	Europe/Moscow	6669
+		Suonenjoki		FI	11					62.61667	27.13333	Europe/Helsinki	6615
+		Sulakyurt		TR	79					40.15733	33.716	Europe/Istanbul	6592
+		Sulop		PH	11					6.59861	125.34361	Asia/Manila	6582
+surgana		Surgāna		IN	16					20.55956	73.63747	Asia/Kolkata	6566
+		Sudova Vyshnia		UA	15					49.7868	23.37403	Europe/Kyiv	6470
+		Sudden Valley		US	WA					48.72289	-122.34655	America/Los_Angeles	6441
+		Supaul		IN	34					25.82532	85.85136	Asia/Kolkata	6407
+sutasi		Sutaşı		TR	31					36.08212	36.00632	Europe/Istanbul	6402
+sulkowice		Sułkowice		PL	77					49.84053	19.80097	Europe/Warsaw	6362
+suce-sur-erdre		Sucé-sur-Erdre		FR	52					47.33333	-1.53333	Europe/Paris	6335
+sulejow		Sulejów		PL	74					51.35436	19.88538	Europe/Warsaw	6332
+sunakhala		Sunākhala		IN	21					20.16677	85.33227	Asia/Kolkata	6299
+		Sully-sur-Loire		FR	24					47.76372	2.37238	Europe/Paris	6285
+		Surahammar		SE	25					59.70725	16.22188	Europe/Stockholm	6270
+		Sultanhisar		TR	09					37.88989	28.15436	Europe/Istanbul	6259
+suria		Súria		ES	56					41.83333	1.75	Europe/Madrid	6230
+		Sussuapara		BR	20					-7.01163	-41.38388	America/Fortaleza	6220
+		Sungai Hanching		BN	02					4.96806	114.97753	Asia/Brunei	6129
+		Suciu de Sus		RO	25					47.43333	24.03333	Europe/Bucharest	6125
+		Surhuisterveen		NL	02					53.18477	6.17031	Europe/Amsterdam	6100
+		Suncho Corral		AR	22					-27.93195	-63.43021	America/Argentina/Cordoba	6087
+		Sunnyvale		US	TX					32.79652	-96.56082	America/Chicago	6044
+		Sutysky		UA	23					49.03901	28.41956	Europe/Kyiv	6027
+		Subiaco		IT	07					41.92619	13.08906	Europe/Rome	6025
+		Surfside		US	FL					25.87843	-80.1256	America/New_York	6024
+		Surte		SE	28					57.82533	12.01604	Europe/Stockholm	6003
+		Sultan Naga Dimaporo		PH	10					7.7959	123.7145	Asia/Manila	6000
+		Sukhobezvodnoye		RU	51					57.04913	44.88909	Europe/Moscow	5970
+surgeres		Surgères		FR	75					46.10809	-0.7514	Europe/Paris	5888
+		Sunnyhills		NZ	E7					-36.8982	174.88019	Pacific/Auckland	5880
+		Suga-inadazutsumi		JP	19					35.63498	139.53956	Asia/Tokyo	5842
+		Sungai Kob		MY	02					5.42998	100.64484	Asia/Kuala_Lumpur	5777
+		Sutherland		CA	11					52.13899	-106.60402	America/Regina	5746
+		Suchitoto		SV	04					13.93806	-89.02778	America/El_Salvador	5735
+		Suklayin		PH	03					15.7574	121.5503	Asia/Manila	5734
+suza		Sūzā		IR	11					26.7807	56.063	Asia/Tehran	5707
+		Sulucan		PH	03					14.79448	120.92594	Asia/Manila	5703
+		Sutton		IE	L					53.38947	-6.11059	Europe/Dublin	5680
+		Subkhankulovo		RU	08					54.55741	53.81153	Asia/Yekaterinburg	5674
+		Sunnyside		CA	08					44.23263	-76.50809	America/Toronto	5665
+		Sumirago		IT	09					45.73651	8.78356	Europe/Rome	5655
+		Susa		IT	12					45.13677	7.05809	Europe/Rome	5596
+		Susz		PL	85					53.71743	19.33645	Europe/Warsaw	5593
+		Suda		RU	85					59.15254	37.5582	Europe/Moscow	5582
+sud jan		Sūd Jān		IR	03					32.52186	50.39903	Asia/Tehran	5581
+		Sulzbach an der Murr		DE	01					49.00303	9.5003	Europe/Berlin	5469
+suefla		Suéfla		CI	96					6.8521	-5.71466	Africa/Abidjan	5434
+suwayhan		Suwayḩān		AE	01					24.46235	55.33715	Asia/Dubai	5403
+		Suolahti		FI	13					62.56421	25.85363	Europe/Helsinki	5399
+		Suncook		US	NH					43.13064	-71.45312	America/New_York	5379
+		Summit		US	AZ					32.06702	-110.95148	America/Phoenix	5372
+suharau		Suharău		RO	07					48.13333	26.41667	Europe/Bucharest	5356
+		Sumilao		PH	10					8.28722	124.94556	Asia/Manila	5339
+suesel		Süsel		DE	10					54.08135	10.70172	Europe/Berlin	5338
+		Sussex		CA	04					45.72266	-65.50663	America/Moncton	5298
+		Sual		PH	01					16.06682	120.09414	Asia/Manila	5290
+sudislavl'		Sudislavl’		RU	37					57.88201	41.70745	Europe/Moscow	5236
+sunset beach-pupukea		Sunset Beach-Pūpūkea		US	HI					21.66223	-158.05406	Pacific/Honolulu	5235
+		Sunset		US	UT					41.13633	-112.03105	America/Denver	5183
+		Sumiswald		CH	BE					47.02747	7.74526	Europe/Zurich	5159
+		Sunnyslope		US	CA					34.01196	-117.43338	America/Los_Angeles	5153
+		Survepalle Bit ? II		IN	02					14.26937	79.96197	Asia/Kolkata	5129
+		Sugarcreek		US	PA					41.42145	-79.88117	America/New_York	5120
+		Sulphur		US	OK					34.50787	-96.96835	America/Chicago	5097
+		Sunbury		US	OH					40.24256	-82.85907	America/New_York	5097
+		Summerside		US	OH					39.10478	-84.28827	America/New_York	5083
+		Suseni		RO	20					46.66667	25.55	Europe/Bucharest	5079
+		Subulia		IN	21					20.89586	84.16934	Asia/Kolkata	5072
+		Sumiyoshi		JP	40					35.68868	139.81471	Asia/Tokyo	5055
+		Sury-le-Comtal		FR	84					45.53735	4.18573	Europe/Paris	5046
+		Sunne		SE	22					59.83764	13.14302	Europe/Stockholm	5026
+		Sulit		PH	12					6.23611	125.02056	Asia/Manila	5019
+suleqan		Sūleqān		IR	26					35.82209	51.26476	Asia/Tehran	5013
+		Sungai Lembing		MY	06					3.9178	103.0361	Asia/Kuala_Lumpur	5000
+sumatac		Šumatac		BA	01					45.09743	15.85818	Europe/Sarajevo	4987
+sucupira do riachao		Sucupira do Riachão		BR	13					-6.41111	-43.54611	America/Fortaleza	4985
+		Suibun		JP	32					34.46549	135.62603	Asia/Tokyo	4909
+		Suesca		CO	33					5.10289	-73.79845	America/Bogota	4877
+sulkowice		Sułkowice		PL	77					49.81932	19.35988	Europe/Warsaw	4835
+		Sumampa		AR	22					-29.38243	-63.47683	America/Argentina/Cordoba	4812
+		Sultan		US	WA					47.8626	-121.81651	America/Los_Angeles	4798
+		Suderburg		DE	06					52.89586	10.45141	Europe/Berlin	4778
+		Suhaia		RO	35					43.73333	25.25	Europe/Bucharest	4744
+sutesti		Şuţeşti		RO	08					45.21667	27.43333	Europe/Bucharest	4740
+sucany		Sučany		SK	08					49.09988	18.99073	Europe/Bratislava	4722
+		Suranga		IN	38					23.70902	86.46074	Asia/Kolkata	4708
+		Surgut		RU	65					53.92498	51.20348	Europe/Samara	4699
+		Sulat		PH	08					11.81028	125.45444	Asia/Manila	4684
+		Sulzfeld		DE	01					49.10472	8.85583	Europe/Berlin	4677
+		Surovatikha		RU	51					55.76516	43.89845	Europe/Moscow	4644
+		Sutton Mills		CA	08					44.25396	-76.57876	America/Toronto	4600
+		Supuru de Jos		RO	32					47.46667	22.8	Europe/Bucharest	4598
+		Sulzberg		DE	02					47.66033	10.34991	Europe/Berlin	4587
+		Sulangan		PH	07					11.1373	123.7228	Asia/Manila	4582
+		Suluca		TR	81					36.97812	35.57527	Europe/Istanbul	4578
+		Suvorovo		BG	61					43.33058	27.59908	Europe/Sofia	4563
+		Sukhobuzimskoye		RU	91					56.50081	93.2731	Asia/Krasnoyarsk	4550
+		Surjya Narayanpur		BD	81					24.11801	90.5208	Asia/Dhaka	4537
+suprasl		Supraśl		PL	81					53.20526	23.33934	Europe/Warsaw	4526
+		Sullivan		US	IL					39.59948	-88.60784	America/Chicago	4494
+		Supino		IT	07					41.62135	13.23452	Europe/Rome	4482
+		Summerville		US	GA					34.48064	-85.34773	America/New_York	4452
+suchitlan		Suchitlán		MX	08					19.37511	-103.7103	America/Mexico_City	4450
+		Sulina		RO	37					45.15564	29.65403	Europe/Bucharest	4443
+		Surwold		DE	06					52.978	7.51534	Europe/Berlin	4421
+		Suncoast Estates		US	FL					26.71174	-81.86897	America/New_York	4384
+		Suchy Las		PL	86					52.47308	16.87745	Europe/Warsaw	4367
+		Su Planu		IT	14					39.25487	9.1066	Europe/Rome	4318
+		Sumabnit		PH	01					16.0303	120.5832	Asia/Manila	4296
+		Surfside Beach		US	SC					33.606	-78.97309	America/New_York	4280
+		Sursko-Lytovske		UA	04					48.33778	34.93708	Europe/Kyiv	4264
+		Suippes		FR	44					49.12886	4.53446	Europe/Paris	4241
+		Sunnyside		US	CA					36.731	-119.695	America/Los_Angeles	4235
+suloszowa		Sułoszowa		PL	77					50.26789	19.73282	Europe/Warsaw	4200
+		Sullivan City		US	TX					26.27757	-98.56363	America/Chicago	4189
+		Sumkino		RU	78					58.11083	68.32444	Asia/Yekaterinburg	4186
+		Suszec		PL	83					50.02958	18.7916	Europe/Warsaw	4183
+		Sutri		IT	07					42.24596	12.21715	Europe/Rome	4162
+		Supersano		IT	13					40.01655	18.24205	Europe/Rome	4156
+		Sullivan		US	IN					39.09532	-87.40585	America/Indiana/Indianapolis	4155
+		Suquamish		US	WA					47.73121	-122.55236	America/Los_Angeles	4140
+suchil		Súchil		MX	10					23.62211	-103.92219	America/Monterrey	4107
+		Subachoque		CO	33					4.92614	-74.17299	America/Bogota	4088
+sunndalsora		Sunndalsøra		NO	08					62.67519	8.56327	Europe/Oslo	4054
+		Sulusaray		TR	60					39.99389	36.08404	Europe/Istanbul	4037
+		Sulbiate		IT	09					45.64047	9.42762	Europe/Rome	4021
+sundarapandiyanpattanam		Sundarapāndiyanpattanam		IN	25					9.84139	79.09836	Asia/Kolkata	4007
+		Sungai Bakap		MY	09					5.22231	100.49541	Asia/Kuala_Lumpur	4000
+		Sunnyside		CA	01					51.05801	-114.07705	America/Edmonton	4000
+sukosd		Sükösd		HU	01					46.28181	18.99524	Europe/Budapest	3987
+		Suprunivka		UA	18					49.57783	34.44038	Europe/Kyiv	3974
+		Susanino		RU	37					58.15017	41.59428	Europe/Moscow	3961
+		Sumidero		MX	30					18.90397	-97.02223	America/Mexico_City	3959
+		Surduc		RO	31					47.25	23.35	Europe/Bucharest	3934
+		Sutton		CA	10					45.10008	-72.61582	America/Toronto	3906
+suderbrarup		Süderbrarup		DE	10					54.63697	9.77486	Europe/Berlin	3887
+		Sutton Bridge		GB	ENG					52.76995	0.1855	Europe/London	3882
+susani		Şuşani		RO	39					44.58333	24.1	Europe/Bucharest	3875
+		Survilliers		FR	11					49.09712	2.54449	Europe/Paris	3869
+		Sunderland		US	MA					42.24454	-71.77174	America/New_York	3843
+		Sungurlare		BG	39					42.76667	26.78333	Europe/Sofia	3834
+		Suisio		IT	09					45.65708	9.50225	Europe/Rome	3831
+		Sutton		GB	ENG					52.38804	0.11866	Europe/London	3816
+		Suffolk Park		AU	02					-28.6881	153.60977	Australia/Sydney	3805
+		Sunset Beach		US	NC					33.88073	-78.51223	America/New_York	3801
+sucila		Sucilá		MX	31					21.15665	-88.31474	America/Merida	3785
+		Sumisip		PH	14					6.41972	121.97139	Asia/Manila	3735
+		Subiakro		CI	98					6.69955	-5.27208	Africa/Abidjan	3729
+sueleymanli		Süleymanlı		TR	45					38.98389	27.77556	Europe/Istanbul	3718
+		Susami		JP	43					33.55	135.5	Asia/Tokyo	3685
+sultan		Sulţān		LY	69					31.09396	20.22329	Africa/Tripoli	3672
+suchdol nad luznici		Suchdol nad Lužnicí		CZ	79					48.89	14.8772	Europe/Prague	3659
+		Sukpak		RU	79					51.646	94.267	Asia/Krasnoyarsk	3648
+		Sumerganj Mandi		IN	24					25.72985	76.23143	Asia/Kolkata	3633
+		Subbiano		IT	16					43.57815	11.8714	Europe/Rome	3620
+		Sukhovolya		UA	15					49.82426	23.8377	Europe/Kyiv	3612
+		Suslonger		RU	45					56.31556	48.25306	Europe/Moscow	3597
+		Sultepec de Pedro Ascencio de Alquisiras		MX	15					18.85852	-99.96628	America/Mexico_City	3595
+		Sukhaya Buyvola		RU	70					45.15333	42.99556	Europe/Moscow	3525
+		Sunds		DK	18					56.20743	9.01386	Europe/Copenhagen	3525
+		Sumner		NZ	E9					-43.56833	172.76013	Pacific/Auckland	3519
+		Sussex Inlet		AU	02					-35.15671	150.58533	Australia/Sydney	3509
+		Suntikoppa		IN	19					12.45594	75.8297	Asia/Kolkata	3500
+		Sumagui		PH	41					12.79532	121.47401	Asia/Manila	3495
+		Suseni		RO	03					44.71667	24.95	Europe/Bucharest	3492
+		Summersville		US	WV					38.28122	-80.8526	America/New_York	3478
+suncuius		Şuncuiuş		RO	05					46.93333	22.53333	Europe/Bucharest	3444
+		Sulina		BR	18					-25.70194	-52.72222	America/Sao_Paulo	3440
+suetcueler		Sütçüler		TR	33					37.49737	30.97727	Europe/Istanbul	3433
+		Sula		PH	03					15.45725	120.39553	Asia/Manila	3431
+		Supetar		HR	15					43.38417	16.55083	Europe/Zagreb	3415
+		Suveren		TR	88					39.80479	44.06151	Europe/Istanbul	3414
+		Susegana		IT	20					45.85604	12.25741	Europe/Rome	3414
+suzanapolis		Suzanápolis		BR	27					-20.50139	-51.02472	America/Sao_Paulo	3408
+		Sunrise Beach		AU	04					-26.41646	153.10305	Australia/Brisbane	3386
+suetlue pinar		Sütlü Pınar		TR	04					39.24265	42.86639	Europe/Istanbul	3372
+		Sulgen		CH	TG					47.53967	9.18585	Europe/Zurich	3367
+sulfeld		Sülfeld		DE	10					53.8008	10.23072	Europe/Berlin	3349
+		Sugar Creek		US	MO					39.10973	-94.44467	America/Chicago	3320
+		Sunapee		US	NH					43.38757	-72.08786	America/New_York	3254
+sura mare		Şura Mare		RO	33					45.85	24.16667	Europe/Bucharest	3253
+		Sugi		JP	20					33.75331	133.66236	Asia/Tokyo	3252
+		Sunnyslope		US	WA					47.4729	-120.33674	America/Los_Angeles	3252
+		Sundby		DK	20					54.76711	11.84979	Europe/Copenhagen	3236
+		Surrey Downs		AU	05					-34.79951	138.71154	Australia/Adelaide	3216
+		Suvorovskoye		UA	11					45.25171	33.37194	Europe/Simferopol	3200
+		Sumner		US	IL					38.71699	-87.86142	America/Chicago	3183
+		Surberg		DE	02					47.86667	12.7	Europe/Berlin	3176
+sugag		Şugag		RO	01					45.76667	23.63333	Europe/Bucharest	3175
+		Sua		BW	01					-20.05	26.2	Africa/Gaborone	3141
+		Surok		RU	45					56.44694	48.12139	Europe/Moscow	3126
+		Sumalig		PH	09					7.9986	123.6627	Asia/Manila	3118
+		Suttsu		JP	12					42.78806	140.22556	Asia/Tokyo	3113
+		Subottsi		UA	10					48.65454	32.51951	Europe/Kyiv	3095
+		Sug-Aksy		RU	79					51.40425	91.27881	Asia/Krasnoyarsk	3051
+		Summerhill		AU	06					-41.46747	147.12796	Australia/Hobart	3040
+		Sulangan		PH	08					10.936	125.8264	Asia/Manila	3034
+		Sugcad		PH	05					13.36667	123.7	Asia/Manila	3000
+sukosan		Sukošan		HR	19					44.05	15.31667	Europe/Zagreb	2980
+		Suslovo		RU	29					56.21667	88.11667	Asia/Novokuznetsk	2974
+		Sunset		US	LA					30.41131	-92.06845	America/Chicago	2967
+		Suba		PH	41					10.82512	121.0069	Asia/Manila	2966
+		Summit Hill		US	PA					40.82481	-75.87103	America/New_York	2952
+		Superior		US	AZ					33.29395	-111.09623	America/Phoenix	2943
+		Suz-on		PH	11					7.66278	125.63833	Asia/Manila	2936
+sulam		Sūlam		IL	03					32.60598	35.33435	Asia/Jerusalem	2933
+		Sutter		US	CA					39.15989	-121.75275	America/Los_Angeles	2904
+suici		Şuici		RO	03					45.25	24.53333	Europe/Bucharest	2897
+		Sublimity		US	OR					44.82957	-122.79453	America/Los_Angeles	2870
+		Subingen		CH	SO					47.19852	7.61949	Europe/Zurich	2852
+		Suchdol nad Odrou		CZ	85					49.65707	17.92703	Europe/Prague	2850
+		Sul Brasil		BR	26					-26.73611	-52.96472	America/Sao_Paulo	2832
+		Sulmierzyce		PL	86					51.60594	17.53053	Europe/Warsaw	2829
+		Suder Greens		CA	01					53.5248	-113.67907	America/Edmonton	2811
+		Subirats		ES	56					41.4	1.83333	Europe/Madrid	2801
+suplacu de barcau		Suplacu de Barcău		RO	05					47.25729	22.53195	Europe/Bucharest	2791
+suedstadt		Südstadt		DE	06					52.23348	10.55808	Europe/Berlin	2781
+		Sugal		PH	11					5.66222	125.46167	Asia/Manila	2759
+		Sunset Acres		CA	07					44.69384	-63.48712	America/Halifax	2750
+surdila-gaiseanca		Surdila-Găiseanca		RO	08					45.06667	27.33333	Europe/Bucharest	2726
+		Sulzburg		DE	01					47.84116	7.70777	Europe/Berlin	2717
+		Sulice		CZ	88					49.92562	14.55663	Europe/Prague	2716
+sultankoey		Sultanköy		TR	59					41.02139	27.98861	Europe/Istanbul	2708
+		Suurbraak		ZA	11					-34.00442	20.65432	Africa/Johannesburg	2698
+		Surenavan		AM	02					39.79449	44.77508	Asia/Yerevan	2694
+		Sutukoba		GM	04					13.5	-14.01667	Africa/Banjul	2693
+		Suaita		CO	26					6.1014	-73.44041	America/Bogota	2691
+		Subok		BN	02					4.89311	114.96588	Asia/Brunei	2681
+		Sundre		CA	01					51.8001	-114.63532	America/Edmonton	2672
+		Suhlendorf		DE	06					52.92714	10.76601	Europe/Berlin	2661
+		Surzur		FR	53					47.57867	-2.63043	Europe/Paris	2597
+sucevita		Suceviţa		RO	34					47.78333	25.71667	Europe/Bucharest	2584
+		Sunshine Beach		AU	04					-26.40579	153.10779	Australia/Brisbane	2564
+su kahriz		Sū Kahrīz		IR	36					36.20695	49.08351	Asia/Tehran	2560
+		Sursko-Mykhaylivka		UA	04					48.27437	34.72655	Europe/Kyiv	2552
+		Sucre		CO	09					2.03805	-76.92446	America/Bogota	2552
+suletea		Şuletea		RO	38					46.289	27.912	Europe/Bucharest	2535
+		Sulz		AT	08					47.28721	9.65183	Europe/Vienna	2527
+susanj		Šušanj		ME	02					42.11556	19.08833	Europe/Podgorica	2521
+		Sulzemoos		DE	02					48.29107	11.26356	Europe/Berlin	2507
+		Sula		HN	16					15.24765	-88.56047	America/Tegucigalpa	2502
+		Sugbongkogon		PH	10					8.95694	124.79111	Asia/Manila	2494
+		Sutter Creek		US	CA					38.39297	-120.80244	America/Los_Angeles	2488
+suchilapan del rio		Suchilapan del Río		MX	30					17.38611	-94.98806	America/Mexico_City	2487
+		Sutton		AU	02					-35.16667	149.25	Australia/Sydney	2482
+		Suaza		CO	16					1.97611	-75.79454	America/Bogota	2481
+		Sutton Courtenay		GB	ENG					51.6413	-1.27682	Europe/London	2467
+		Summerland Point		AU	02					-33.14091	151.56561	Australia/Sydney	2424
+		Sumiton		US	AL					33.75566	-87.05	America/Chicago	2418
+		Suna		RU	33					57.83233	50.0591	Europe/Kirov	2400
+		Sun Valley		US	PA					40.98203	-75.46602	America/New_York	2399
+		Sun Valley		US	PA					41.0112	-75.46963	America/New_York	2399
+		Sugenheim		DE	02					49.60276	10.43563	Europe/Berlin	2388
+		Sulniac		FR	53					47.67589	-2.57201	Europe/Paris	2386
+		Suhindol		BG	62					43.19167	25.18111	Europe/Sofia	2364
+sumulice		Sumulicë		RS	SE					42.38682	21.734	Europe/Belgrade	2350
+		Suplac		RO	27					46.38333	24.51667	Europe/Bucharest	2332
+sucaf cite		Sucaf Cité		CI	90					9.30349	-5.32004	Africa/Abidjan	2329
+		Sulkava		FI	10					61.78691	28.37299	Europe/Helsinki	2328
+		Suguta		KE	45					0.82495	36.68928	Africa/Nairobi	2328
+		Sussargues		FR	76					43.7125	4.0031	Europe/Paris	2326
+sucha nad parnou		Suchá nad Parnou		SK	07					48.41104	17.48696	Europe/Bratislava	2324
+sudoverf'		Sudoverf’		RU	88					58.11696	38.64175	Europe/Moscow	2321
+sura mica		Şura Mică		RO	33					45.83333	24.06667	Europe/Bucharest	2311
+		Suseni		RO	27					46.81381	24.73194	Europe/Bucharest	2282
+suditi		Sudiţi		RO	22					44.58333	27.6	Europe/Bucharest	2281
+		Suso		PH	01					17.3594	120.4611	Asia/Manila	2280
+suarez		Suárez		PR	087					18.43022	-65.8535	America/Puerto_Rico	2276
+		Sura		RU	57					53.88786	45.74192	Europe/Moscow	2275
+		Susquehanna Trails		US	PA					39.75872	-76.36802	America/New_York	2264
+		Sulangan		PH	06					10.83	122.69	Asia/Manila	2262
+		Sungai Durian		MY	07					4.31667	101.05	Asia/Kuala_Lumpur	2253
+suederluegum		Süderlügum		DE	10					54.87391	8.91111	Europe/Berlin	2242
+		Sunset Acres		CA	04					45.9785	-66.67939	America/Moncton	2240
+		Summerset		US	SD					44.18998	-103.34384	America/Denver	2239
+		Suhopolje		HR	17					45.79972	17.49917	Europe/Zagreb	2237
+		Sugarcreek		US	OH					40.50312	-81.64096	America/New_York	2234
+		Sugarcreek Police Dept		US	OH					40.50253	-81.64176	America/New_York	2220
+		Suchowola		PL	81					53.57753	23.10596	Europe/Warsaw	2211
+		Surf City		US	NC					34.42711	-77.54608	America/New_York	2193
+		Sunset		AU	04					-20.71026	139.50824	Australia/Brisbane	2164
+		Suceveni		RO	18					46.01222	28.01806	Europe/Bucharest	2160
+		Sutjeska		RS	VO					45.38312	20.6962	Europe/Belgrade	2145
+		Sungai Chenaam		MY	09					5.14609	100.4092	Asia/Kuala_Lumpur	2142
+		Sunny Brae		CA	04					46.10352	-64.7768	America/Moncton	2135
+		Surup		PH	11					6.39035	126.14558	Asia/Manila	2119
+suerekli		Sürekli		TR	72					37.19633	40.39847	Europe/Istanbul	2118
+		Suvereto		IT	16					43.07669	10.6774	Europe/Rome	2117
+		Sundsbruk		SE	24					62.45806	17.34889	Europe/Stockholm	2098
+		Sungai		PH	10					8.45139	124.40278	Asia/Manila	2094
+suephan dagi		Süphan Dağı		TR	04					39.21152	42.8443	Europe/Istanbul	2091
+		Sugod		PH	05					12.987	124.0805	Asia/Manila	2080
+		Subcetate		RO	20					46.85	25.45	Europe/Bucharest	2075
+		Summerlea		CA	01					53.525	-113.62222	America/Edmonton	2058
+		Sussex		US	NJ					41.20982	-74.60766	America/New_York	2043
+		Sundhoffen		FR	44					48.04263	7.4132	Europe/Paris	2019
+		Sulzheim		DE	02					49.95	10.33333	Europe/Berlin	2014
+sulikow		Sulików		PL	72					51.07624	15.06792	Europe/Warsaw	2014
+		Sumner		US	IA					42.84748	-92.09156	America/Chicago	2009
+		Sunset Beach		ZA	11					-33.85395	18.49231	Africa/Johannesburg	2000
+		Susuz		TR	84					40.7791	43.12769	Europe/Istanbul	1998
+sutto		Süttő		HU	12					47.75887	18.44873	Europe/Budapest	1998
+suha		Sūhā		IR	32					38.25782	48.64869	Asia/Tehran	1958
+susica		Sušica		MK	72					41.43982	22.83676	Europe/Skopje	1941
+		Subkowy		PL	82					54.00227	18.76928	Europe/Warsaw	1941
+sunching		Sünching		DE	02					48.87855	12.35129	Europe/Berlin	1934
+		Sunray		US	TX					36.0167	-101.82462	America/Chicago	1931
+		Suatu		RO	13					46.76667	23.96667	Europe/Bucharest	1923
+subteniente lopez		Subteniente López		MX	23					18.49546	-88.39126	America/Cancun	1915
+		Sunalta		CA	01					51.0415	-114.09885	America/Edmonton	1910
+supata		Supatá		CO	33					5.06097	-74.23721	America/Bogota	1907
+		Sunshine Ranches		US	FL					26.04592	-80.32894	America/New_York	1884
+		Superior		US	NE					40.02085	-98.07004	America/Chicago	1884
+		Sukhoverkhiv		UA	03					48.46199	25.75439	Europe/Kyiv	1881
+		Sukha		UA	25					48.43174	23.30131	Europe/Kyiv	1879
+		Suma de Hidalgo		MX	31					21.08643	-89.14766	America/Merida	1861
+sueleymanobasi		Süleymanobası		TR	83					37.25167	37.55121	Europe/Istanbul	1861
+supplingen		Süpplingen		DE	06					52.22811	10.90393	Europe/Berlin	1857
+		Sukkozero		RU	28					63.17018	32.34436	Europe/Moscow	1854
+		Sulligent		US	AL					33.90177	-88.13448	America/Chicago	1844
+		Surani		RO	30					45.2	26.16667	Europe/Bucharest	1838
+suvarli		Suvarlı		TR	02					37.53867	37.6321	Europe/Istanbul	1837
+		Sutomore		ME	02					42.14278	19.04667	Europe/Podgorica	1827
+		Susquehanna		US	PA					41.94341	-75.59963	America/New_York	1809
+		Sulzfeld		DE	02					50.25972	10.40525	Europe/Berlin	1808
+suelzbach		Sülzbach		DE	01					49.14704	9.34006	Europe/Berlin	1800
+		Sullivans Island		US	SC					32.76323	-79.83675	America/New_York	1791
+		Sudbrooke		GB	ENG					53.26667	-0.45	Europe/London	1788
+		Surgoinsville		US	TN					36.47093	-82.85183	America/New_York	1788
+sumice		Šumice		CZ	90					49.02858	17.72205	Europe/Prague	1764
+		Sun Valley		US	AZ					34.2542	-111.26125	America/Phoenix	1755
+		Sur Les		CI	95					5.71147	-5.28094	Africa/Abidjan	1712
+		Sumrall		US	MS					31.41739	-89.54229	America/Chicago	1711
+		Sukko		RU	38					44.79945	37.42145	Europe/Moscow	1700
+		Suno		IT	12					45.63137	8.54437	Europe/Rome	1694
+		Suncrest		CA	02					49.21667	-123.01667	America/Vancouver	1683
+		Summit		US	MS					31.28379	-90.46843	America/Chicago	1682
+		Suze-la-Rousse		FR	84					44.28761	4.84161	Europe/Paris	1678
+suchitlan		Suchitlán		MX	11					20.53263	-101.02285	America/Mexico_City	1676
+		Suello		IT	09					45.81678	9.31154	Europe/Rome	1671
+		Sucheveny		UA	03					48.05557	25.84032	Europe/Kyiv	1661
+		Surdo		IT	03					39.32752	16.20139	Europe/Rome	1659
+		Sutton		US	NH					43.33424	-71.95147	America/New_York	1644
+sumvald		Šumvald		CZ	84					49.83104	17.13275	Europe/Prague	1639
+		Surdila-Greci		RO	08					45.06667	27.26667	Europe/Bucharest	1635
+		Sun Prairie		US	MT					47.5369	-111.48136	America/Denver	1630
+		Surbourg		FR	44					48.91009	7.84716	Europe/Paris	1623
+sumene		Sumène		FR	76					43.98091	3.71563	Europe/Paris	1620
+		Sulzano		IT	09					45.68732	10.09988	Europe/Rome	1614
+		Summaga		IT	20					45.77406	12.79792	Europe/Rome	1610
+sufian		Şūfīān		IR	37					37.47217	55.50188	Asia/Tehran	1608
+		Susa		CO	33					5.4519	-73.81436	America/Bogota	1608
+		Sucupira		BR	31					-11.99333	-48.97083	America/Araguaina	1599
+sudergellersen		Südergellersen		DE	06					53.21143	10.2954	Europe/Berlin	1595
+		Sun Village		ZA	10					-25.35916	27.10296	Africa/Johannesburg	1592
+		Surano		IT	13					40.02818	18.34591	Europe/Rome	1582
+		Sunnyside-Tahoe City		US	CA					39.15023	-120.1612	America/Los_Angeles	1557
+		Sun City		ZA	10					-25.33997	27.09738	Africa/Johannesburg	1556
+		Sungai Baharu		MY	02					6.16399	100.33392	Asia/Kuala_Lumpur	1549
+sura posht		Sūrā Posht		IR	08					37.79988	48.92959	Asia/Tehran	1535
+suestedt		Süstedt		DE	06					52.86165	8.92213	Europe/Berlin	1533
+		Sussex Corner		CA	04					45.71024	-65.48334	America/Moncton	1532
+sucopo		Sucopó		MX	31					21.16152	-88.04698	America/Merida	1517
+		Sutukung		GM	02					13.46667	-15.26667	Africa/Banjul	1506
+		Sukow		DE	12					53.54428	11.56194	Europe/Berlin	1505
+		Suho Polje		BA	02					44.69104	19.10994	Europe/Sarajevo	1503
+		Sudowol		GM	04					13.36667	-13.96667	Africa/Banjul	1502
+suleczyno		Sulęczyno		PL	82					54.23302	17.7733	Europe/Warsaw	1500
+susenii bargaului		Susenii Bârgăului		RO	06					47.22311	24.7073	Europe/Bucharest	1496
+		Suhurlui		RO	18					45.72873	27.82678	Europe/Bucharest	1490
+subasi		Subaşı		TR	34					41.22692	28.45853	Europe/Istanbul	1483
+		Suspiro Picacho		MX	24					22.21103	-101.08597	America/Mexico_City	1479
+		Suciu de Jos		RO	25					47.44584	23.9825	Europe/Bucharest	1478
+suarlee		Suarlée		BE	WAL					50.48137	4.7792	Europe/Brussels	1469
+		Suskovo		UA	25					48.54205	22.91482	Europe/Kyiv	1466
+suchan		Suchań		PL	87					53.28003	15.32541	Europe/Warsaw	1465
+		Sucullu		TR	33					38.35	31.15472	Europe/Istanbul	1462
+		Sunset Beach		AU	08					-28.71907	114.62297	Australia/Perth	1462
+		Sulsted		DK	19					57.16343	9.95667	Europe/Copenhagen	1461
+suditi		Sudiți		RO	11					45.2689	26.87183	Europe/Bucharest	1458
+surdesti		Șurdești		RO	25					47.60215	23.76899	Europe/Bucharest	1451
+		Sulzberg		AT	08					47.52178	9.91353	Europe/Vienna	1450
+		Summerland		US	CA					34.42138	-119.59652	America/Los_Angeles	1448
+		Sutton-Alpine		US	AK					61.71041	-148.89407	America/Anchorage	1447
+		Sutton		US	NE					40.60557	-97.85921	America/Chicago	1440
+suevres		Suèvres		FR	24					47.66655	1.46153	Europe/Paris	1434
+		Sulak		TR	80					37.41399	41.96156	Europe/Istanbul	1433
+		Sulak		TR	80					37.29508	42.13425	Europe/Istanbul	1433
+sutamarchan		Sutamarchán		CO	36					5.61538	-73.61701	America/Bogota	1432
+		Sundown		US	TX					33.45621	-102.48936	America/Chicago	1422
+		Sun Valley		US	ID					43.69713	-114.35172	America/Boise	1422
+		Surry		US	ME					44.49591	-68.50169	America/New_York	1415
+		Sutera		IT	15					37.52493	13.73274	Europe/Rome	1411
+sulow		Sułów		PL	72					51.49966	17.16811	Europe/Warsaw	1405
+		Sulmierzyce		PL	74					51.18456	19.19595	Europe/Warsaw	1400
+		Sun Peaks		CA	02					50.8762	-119.91075	America/Vancouver	1400
+		Sultanahmet		TR	34					41.00397	28.97884	Europe/Istanbul	1400
+suhulet		Suhuleț		RO	23					46.90368	27.25849	Europe/Bucharest	1394
+		Sunriver		US	OR					43.88401	-121.43864	America/Los_Angeles	1393
+		Sunrise Lake		US	PA					41.30981	-74.96656	America/New_York	1387
+subashi		Sūbāshī		IR	09					35.16392	48.23975	Asia/Tehran	1384
+		Sublette		US	KS					37.48169	-100.84377	America/Chicago	1384
+		Sundridge		GB	ENG					51.27797	0.12231	Europe/London	1383
+		Sumar		NL	02					53.18333	6.0	Europe/Amsterdam	1375
+		Sumas		US	WA					49.00012	-122.26488	America/Los_Angeles	1373
+		Sutterton		GB	ENG					52.90269	-0.09235	Europe/London	1368
+		Sukuta		GM	03					13.61667	-14.91667	Africa/Banjul	1364
+		Subirana		HN	18					15.2	-87.45	America/Tegucigalpa	1362
+		Surrey		US	ND					48.2364	-101.13349	America/Chicago	1358
+sulita		Sulița		RO	07					47.65	26.91667	Europe/Bucharest	1357
+		Suvorove		UA	11					46.08835	33.68842	Europe/Simferopol	1357
+		Summerville		CA	05					47.56597	-52.74269	America/St_Johns	1351
+		Surfside		AU	02					-35.69531	150.19949	Australia/Sydney	1341
+		Sutherland		US	NE					41.15694	-101.12627	America/Chicago	1336
+		Surduk		RS	VO					45.07118	20.3251	Europe/Belgrade	1332
+		Sutatausa		CO	33					5.24779	-73.85238	America/Bogota	1332
+		Sugar City		US	ID					43.87297	-111.7483	America/Boise	1328
+sur		Súr		HU	12					47.36902	18.03044	Europe/Budapest	1327
+		Sukhanivka		UA	05					48.81789	37.54977	Europe/Kyiv	1325
+		Suffield Depot		US	CT					41.98121	-72.64981	America/New_York	1325
+suomusjaervi		Suomusjärvi		FI	02					60.35	23.65	Europe/Helsinki	1310
+sumacarcer		Sumacàrcer		ES	60					39.1	-0.63333	Europe/Madrid	1308
+		Sun Kunda		GM	04					13.38333	-13.85	Africa/Banjul	1306
+		Sunnyside		US	GA					31.23938	-82.34207	America/New_York	1303
+		Suseya		PS	WE					31.39116	35.11368	Asia/Jerusalem	1301
+		Susiec		PL	75					50.41973	23.19626	Europe/Warsaw	1300
+		Sussu Yakro		CI	81					7.14488	-4.52347	Africa/Abidjan	1293
+		Sulzfeld am Main		DE	02					49.70694	10.13248	Europe/Berlin	1293
+		Sulzdorf		DE	02					49.65002	9.90389	Europe/Berlin	1287
+		Sukhyi Lyman		UA	17					46.39213	30.6458	Europe/Kyiv	1277
+		Suodenniemi		FI	06					61.5581	22.78526	Europe/Helsinki	1274
+		Sundance		US	WY					44.40637	-104.37578	America/Denver	1272
+		Sudzal		MX	31					20.87184	-88.98876	America/Merida	1261
+		Susitna North		US	AK					62.16129	-149.85075	America/Anchorage	1260
+		Sustrum		DE	06					52.9115	7.28238	Europe/Berlin	1258
+		Surhuizum		NL	02					53.20475	6.17981	Europe/Amsterdam	1255
+		Sumiainen		FI	13					62.65736	26.04642	Europe/Helsinki	1251
+		Sustinente		IT	09					45.07096	11.02178	Europe/Rome	1250
+sudomerice		Sudoměřice		CZ	78					48.86723	17.25676	Europe/Prague	1247
+		Suykbulak		KZ	12510143					49.70837	81.04854	Asia/Almaty	1244
+		Sulz		CH	ZH					47.53954	8.78887	Europe/Zurich	1244
+suarez		Suárez		CO	28					4.04906	-74.83198	America/Bogota	1243
+		Sudiivka		UA	18					49.5007	34.42236	Europe/Kyiv	1240
+		Sullivan		US	ME					44.52036	-68.19668	America/New_York	1232
+		Sundhouse		FR	44					48.2511	7.60427	Europe/Paris	1230
+		Sudugunu		TR	12					39.0466	40.43235	Europe/Istanbul	1226
+		Sunshine Bay		AU	02					-35.7454	150.20792	Australia/Sydney	1226
+		Sun Valley		AU	04					-23.87516	151.25752	Australia/Brisbane	1226
+		Sutton Bonington		GB	ENG					52.82144	-1.24969	Europe/London	1218
+		Sulz		CH	AG					47.53602	8.09628	Europe/Zurich	1215
+surdulesti		Surdulești		RO	03					44.39217	24.95798	Europe/Bucharest	1208
+susacon		Susacón		CO	36					6.22978	-72.6901	America/Bogota	1207
+		Surf City		US	NJ					39.66206	-74.16514	America/New_York	1204
+		Sudkov		CZ	84					49.91903	16.94516	Europe/Prague	1185
+		Suc-Tuc		MX	04					19.7124	-90.03731	America/Merida	1179
+		Suure-Jaani		EE	20					58.53611	25.47056	Europe/Tallinn	1173
+		Sutton on Trent		GB	ENG					53.18437	-0.81091	Europe/London	1171
+		Suceagu		RO	13					46.78432	23.46511	Europe/Bucharest	1170
+		Sucha		PL	78					51.61999	20.94887	Europe/Warsaw	1170
+		Sunja		HR	14					45.3685	16.56702	Europe/Zagreb	1170
+		Sudwalde		DE	06					52.79337	8.83611	Europe/Berlin	1159
+		Sultan		TR	22					41.0254	26.45235	Europe/Istanbul	1155
+		Sumidero		PR	007					18.21857	-66.12878	America/Puerto_Rico	1145
+		Susques		AR	10					-23.39858	-66.36753	America/Argentina/Jujuy	1140
+		Sultana		RO	41					44.26062	26.85424	Europe/Bucharest	1137
+		Summerdale		US	AL					30.4877	-87.69971	America/Chicago	1128
+		Sukholuzhzhia		UA	17					46.21667	30.26402	Europe/Kyiv	1127
+		Sutrio		IT	06					46.51206	12.99325	Europe/Rome	1126
+		Suelli		IT	14					39.56257	9.13245	Europe/Rome	1125
+sulow		Sułów		PL	75					50.90661	22.36061	Europe/Warsaw	1115
+		Suni		IT	14					40.28085	8.54942	Europe/Rome	1114
+		Suseni		RO	03					44.90092	25.14423	Europe/Bucharest	1109
+suelek		Sülek		TR	07					36.81989	31.48016	Europe/Istanbul	1105
+		Sudche		UA	24					51.73549	25.58534	Europe/Kyiv	1105
+		Sulphur Springs		US	AR					34.18065	-92.12348	America/Chicago	1101
+sulkowice		Sułkowice		PL	78					51.9231	21.08929	Europe/Warsaw	1100
+		Sucre		CO	26					5.91833	-73.79109	America/Bogota	1095
+		Surtainville		FR	28					49.45977	-1.81298	Europe/Paris	1093
+		Suddendorf		DE	06					52.30096	7.22572	Europe/Berlin	1091
+sucha loz		Suchá Loz		CZ	90					48.97001	17.71379	Europe/Prague	1078
+suelekler		Sülekler		TR	07					37.13333	30.08333	Europe/Istanbul	1076
+		Suaqui Grande		MX	26					28.39382	-109.88775	America/Hermosillo	1076
+		Sunflower		US	MS					33.5429	-90.53703	America/Chicago	1075
+sueplingen		Süplingen		DE	14					52.28759	11.3245	Europe/Berlin	1065
+		Suchdol		CZ	88					49.95247	15.16651	Europe/Prague	1065
+		Suseni Socetu		RO	16					44.75618	25.79829	Europe/Bucharest	1061
+		Sulzheim		DE	08					49.84306	8.09167	Europe/Berlin	1059
+suederstapel		Süderstapel		DE	10					54.35006	9.2191	Europe/Berlin	1053
+supitca		Șupitca		RO	07					47.60941	26.78359	Europe/Bucharest	1052
+		Supreme		US	LA					29.85937	-90.98121	America/Chicago	1052
+		Sugar Factory		AG	04					17.08837	-61.81752	America/Antigua	1051
+		Sutton Benger		GB	ENG					51.50685	-2.08015	Europe/London	1045
+sunar khurd		Sunār Khurd		IN	23					31.15721	75.70271	Asia/Kolkata	1040
+		Sunman		US	IN					39.237	-85.09468	America/Indiana/Indianapolis	1039
+		Sumbatan-diza		AZ	35					38.94804	45.82572	Asia/Baku	1024
+suamekro		Suamékro		CI	81					7.02069	-4.66426	Africa/Abidjan	1018
+surda		Surdā		PS	WE					31.93709	35.20321	Asia/Hebron	1017
+		Sund		AX	212					60.25	20.11667	Europe/Mariehamn	1016
+sulbiny gorne		Sulbiny Górne		PL	78					51.87321	21.63174	Europe/Warsaw	1014
+suelstorf		Sülstorf		DE	12					53.51009	11.37584	Europe/Berlin	1011
+		Suchohrdly		CZ	78					48.86822	16.09471	Europe/Prague	1010
+		Sukhyi Yelanets		UA	16					47.36982	31.98666	Europe/Kyiv	1002
+suraz		Suraż		PL	81					52.94908	22.95653	Europe/Warsaw	993
+		Suyo		PE	20					-4.51367	-80.00173	America/Lima	985
+		Sutton		US	WV					38.66454	-80.70982	America/New_York	984
+		Surco		PE	15					-11.88401	-76.44002	America/Lima	969
+		Sutivan		HR	15					43.38583	16.47694	Europe/Zagreb	936
+susticacan		Susticacán		MX	32					22.6111	-103.09905	America/Mexico_City	932
+		Sundar Basti		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.88316	83.93274	Asia/Kathmandu	900
+		Superior		US	MT					47.19159	-114.8918	America/Denver	839
+sutesti		Sutești		RO	39					44.66851	24.21476	Europe/Bucharest	837
+suchy dab		Suchy Dąb		PL	82					54.20809	18.76731	Europe/Warsaw	832
+		Sutatenza		CO	36					5.02311	-73.4523	America/Bogota	827
+surata		Suratá		CO	26					7.36633	-72.98361	America/Bogota	806
+		Susanino		UA	11					45.49898	33.69854	Europe/Simferopol	800
+		Summonte		IT	04					40.94874	14.74458	Europe/Rome	763
+		Suardi		IT	09					45.03247	8.74127	Europe/Rome	651
+suhayl shibam		Suḩayl Shibām		YE	04					15.91448	48.63864	Asia/Aden	645
+		Sucre		PE	02					-8.96167	-77.84275	America/Lima	626
+		Sutton upon Derwent		GB	ENG					53.91314	-0.92465	Europe/London	594
+suchozebry		Suchożebry		PL	78					52.25948	22.25289	Europe/Warsaw	586
+		Suitucancha		PE	12					-11.78735	-75.93673	America/Lima	538
+sueleymanli		Süleymanlı		TR	46					37.87607	36.83276	Europe/Istanbul	518
+		Susupuato de Guerrero		MX	16					19.21524	-100.40797	America/Mexico_City	489
+sulow		Sułów		PL	75					50.77099	22.95593	Europe/Warsaw	460
+		Sumbilca		PE	15					-11.4075	-76.82	America/Lima	442
+		Susapaya		PE	23					-17.35386	-70.13285	America/Lima	420
+		Succha		PE	02					-9.82327	-77.65007	America/Lima	372
+sucuraj		Sućuraj		HR	15					43.12528	17.18611	Europe/Zagreb	293
+		Sussex		US	VA					36.91515	-77.27914	America/New_York	256
+		Surry		US	VA					37.13793	-76.83524	America/New_York	232
+sufli		Suflí		ES	51					37.33866	-2.38817	Europe/Madrid	228
+		Sueglio		IT	09					46.08579	9.33374	Europe/Rome	167
+susinos del paramo		Susinos del Páramo		ES	55					42.47108	-3.92555	Europe/Madrid	118
+		Susqueda		ES	56					41.97776	2.51652	Europe/Madrid	115
+sulztal an der weinstrasse		Sulztal an der Weinstraße		AT	06					46.676	15.549	Europe/Vienna	114
+		Suellacabras		ES	55					41.85298	-2.22398	Europe/Madrid	30
+		Susella		IT	09					44.91267	9.09651	Europe/Rome	2
+	सुर्खेत	Surkhet	सुर्खेत	NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.59669	81.61658	Asia/Kathmandu	0
+	सुनसरी	Sunsari	सुनसरी	NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.60675	87.1478	Asia/Kathmandu	0
+	सुदूरपश्चिम	Sudurpashchim Pradesh	सुदूरपश्चिम	NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	28.70159	80.58991	Asia/Kathmandu	0
+suq ar rubu`		Sūq ar Rubū‘		YE	11					14.51155	44.01511	Asia/Aden	0
+suq sirwah		Sūq Şirwāḩ		YE	14					15.44933	45.01891	Asia/Aden	0
+suwayr		Şuwayr		YE	19					16.1818	43.60986	Asia/Aden	0
+suq shamar		Sūq Shamar		YE	22					15.885	43.36806	Asia/Aden	0
+suq ash shuyukh		Sūq ash Shuyūkh		IQ	09					30.89069	46.45437	Asia/Baghdad	0
+suran		Şūrān		SY	09					36.56579	37.2127	Asia/Damascus	0
+suluk		Sulūk		SY	04					36.59596	39.1299	Asia/Damascus	0
+suetluece		Sütlüce		TR	62					39.16228	39.544	Europe/Istanbul	0
+suergue		Sürgü		TR	44					38.00548	37.9635	Europe/Istanbul	0
+suelueklue		Sülüklü		TR	71					38.88111	32.3425	Europe/Istanbul	0
+sultanhani		Sultanhanı		TR	75					38.2471	33.54961	Europe/Istanbul	0
+		Sumbas		TR	91					37.4513	36.02349	Europe/Istanbul	0
+		Sudylkiv		UA	09					50.16752	27.12864	Europe/Kyiv	0
+susuzmuesellim		Susuzmüsellim		TR	59					41.09889	27.0675	Europe/Istanbul	0
+sueloglu		Süloğlu		TR	22					41.76901	26.90999	Europe/Istanbul	0
+		Surroj		AL	47					41.99222	20.34417	Europe/Tirane	0
+		Sult		AL	43					40.88472	20.09944	Europe/Tirane	0
+suke		Sukë		AL	45					40.37528	20.15472	Europe/Tirane	0
+suc		Suç		AL	41					41.57694	20.05139	Europe/Tirane	0
+		Surdulica		RS	SE					42.69056	22.17083	Europe/Belgrade	0
+		Suan Phueng		TH	52					13.5429	99.33961	Asia/Bangkok	0
+suran		Sūrān		IR	04					27.2855	61.9965	Asia/Tehran	0
+		Susoh		ID	01					3.72394	96.82159	Asia/Jakarta	0
+		Sukma		IN	37					18.39014	81.65941	Asia/Kolkata	0
+		Surkhet		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.60332	81.60008	Asia/Kathmandu	0
+surajpura		Sūrajpurā		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.42494	83.78923	Asia/Kathmandu	0
+		Sundarpur		NP	2	Bara	बारा	Madhesh	मधेश	26.88711	85.24679	Asia/Kathmandu	0
+sundarijal		Sundari̇̄jal		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.75947	85.42085	Asia/Kathmandu	0
+sunauli		Sunauli̇̄		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.47658	83.47157	Asia/Kathmandu	0
+sukachuri		Sukāchuri̇̄		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.32024	85.84689	Asia/Kathmandu	0
+sukhkhad		Sukhkhaḍ		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.6745	80.95641	Asia/Kathmandu	0
+sukadhik		Sukāḍhik		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.52359	81.78786	Asia/Kathmandu	0
+sugarkhal		Sugarkhāl		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.74312	81.14673	Asia/Kathmandu	0
+supekuna berkot		Supekunā Berkoṭ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.52838	82.52048	Asia/Kathmandu	0
+sunkuda		Sunkuḍā		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50031	80.85325	Asia/Kathmandu	0
+		Sunwal		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.60835	83.64083	Asia/Kathmandu	0
+surkh bilandi		Surkh Bilandī		AF	13					34.68474	69.02863	Asia/Kabul	0
+sultanpur-e 'ulya		Sulţānpūr-e ‘Ulyā		AF	18					34.41204	70.29634	Asia/Kabul	0
+		Suwannakhuha		TH	79					17.56292	102.27989	Asia/Bangkok	0
+		Sung Men		TH	07					18.0494	100.11457	Asia/Bangkok	0
+		Sukhirin		TH	31					5.93889	101.77077	Asia/Bangkok	0
+		Su-ngai Padi		TH	31					6.0857	101.87959	Asia/Bangkok	0
+		Susupu		ID	29					1.15125	127.43243	Asia/Jayapura	0
+		Surulangun Rawas		ID	32					-2.6227	102.7634	Asia/Jakarta	0
+		Surian		ID	24					-1.25587	100.88129	Asia/Jakarta	0
+		Surade		ID	30					-7.342	106.5616	Asia/Jakarta	0
+		Surabaya		ID	15					-4.67122	105.72571	Asia/Jakarta	0
+		Suban Jeriji		ID	32					-3.74637	103.96405	Asia/Jakarta	0
+		Sungsang		ID	32					-2.3629	104.9038	Asia/Jakarta	0
+		Sungguminasa		ID	38					-5.1971	119.451	Asia/Makassar	0
+		Sungaikakap		ID	11					-0.05193	109.20741	Asia/Pontianak	0
+		Sungai Salak		ID	37					-0.4381	103.0075	Asia/Jakarta	0
+		Sungairotan		ID	32					-3.10245	104.27802	Asia/Jakarta	0
+		Sungairaya		ID	12					-2.8566	115.2474	Asia/Makassar	0
+		Sungai Pinyuh		ID	11					0.2832	109.07859	Asia/Pontianak	0
+		Sungailimau		ID	24					-0.51638	100.06171	Asia/Jakarta	0
+		Sungaikupang		ID	12					-3.0438	115.9918	Asia/Makassar	0
+		Sungaigerong		ID	32					-2.9817	104.8483	Asia/Jakarta	0
+		Sungaiduri		ID	11					0.5664	108.92891	Asia/Pontianak	0
+		Sungaibali		ID	12					-3.4027	116.4044	Asia/Makassar	0
+		Sumpur Kudus		ID	24					-0.4418	100.9088	Asia/Jakarta	0
+		Sumbermanjing Wetan		ID	08					-8.2807	112.6896	Asia/Jakarta	0
+		Sumberjati		ID	08					-8.1873	113.8799	Asia/Jakarta	0
+		Sumberjambe		ID	08					-8.0699	113.9002	Asia/Jakarta	0
+		Sumberbaru		ID	08					-8.1177	113.3887	Asia/Jakarta	0
+		Sumberanyar		ID	08					-7.7824	114.2997	Asia/Jakarta	0
+		Sumber		ID	07					-6.7978	111.2572	Asia/Jakarta	0
+		Sulitair		ID	24					-0.61258	100.64788	Asia/Jakarta	0
+		Sulang Tengah		ID	07					-6.8065	111.3806	Asia/Jakarta	0
+		Sukowono		ID	08					-8.0576	113.8342	Asia/Jakarta	0
+		Sukoharjo		ID	07					-7.6725	110.83806	Asia/Jakarta	0
+		Sukawening		ID	30					-7.1568	108.0065	Asia/Jakarta	0
+		Sukasari		ID	30					-7.0757	107.8947	Asia/Jakarta	0
+		Sukaraja		ID	30					-7.4519	108.1944	Asia/Jakarta	0
+		Sukanagara		ID	30					-7.098	107.1309	Asia/Jakarta	0
+		Sukadana		ID	15					-5.06446	105.54869	Asia/Jakarta	0
+		Sukadana		ID	11					-1.25	109.95	Asia/Pontianak	0
+		Subang		ID	30					-7.1277	108.5283	Asia/Jakarta	0
+		Subaim		ID	29					1.12034	128.13301	Asia/Jayapura	0
+		Sumberbaba		ID	36					-1.8188	136.7576	Asia/Jayapura	0
+		Sugpon		PH	01					16.8434	120.5157	Asia/Manila	0
+		Sudipen		PH	01					16.9056	120.4617	Asia/Manila	0
+		Suonan		CN	15					35.66653	103.39792	Asia/Shanghai	0
+		Suning		CN	10					38.4253	115.83482	Asia/Shanghai	0
+		Sui Xian Chengguanzhen		CN	09					34.44797	115.04439	Asia/Shanghai	0
+		Suicheng		CN	30					21.37951	110.25052	Asia/Shanghai	0
+		Suishan		CN	32					29.60831	103.48603	Asia/Shanghai	0
+		Suiping		CN	09					33.14731	114.00426	Asia/Shanghai	0
+sui'an		Sui’an		CN	07					24.08698	117.60912	Asia/Shanghai	0
+		Sukamaju		ID	38					-2.6098	120.4664	Asia/Makassar	0
+		Suugaant		MN	08					45.53257	107.04546	Asia/Ulaanbaatar	0
+suemiyn bulag		Sümiyn Bulag		MN	06					49.13333	114.88333	Asia/Ulaanbaatar	0
+		Sunwu		CN	08					49.42282	127.32911	Asia/Shanghai	0
+		Sunjia Buzi		CN	05					42.01707	126.58513	Asia/Shanghai	0
+		Suizhong		CN	19					40.32916	120.33653	Asia/Shanghai	0
+		Sumaila		NG	29					11.53011	8.95593	Africa/Lagos	0
+		Sule Tankarkar		NG	39					12.66686	9.22828	Africa/Lagos	0
+		Sutton		GB	ENG					52.1	-2.68333	Europe/London	0
+		Sutton		GB	ENG					52.11078	-0.2138	Europe/London	0
+		Sunningdale		GB	ENG					51.39878	-0.62944	Europe/London	0
+		Sunk Island		GB	ENG					53.65168	-0.08407	Europe/London	0
+		Sunyer		ES	56					41.52268	0.59197	Europe/Madrid	0
+		Sunbilla		ES	32					43.16667	-1.66667	Europe/Madrid	0
+		Sunuapa		MX	05					17.49151	-93.24394	America/Mexico_City	0
+		Suscal		EC	04					-2.43728	-79.05172	America/Guayaquil	0
+		Sucre		EC	19					-1.26369	-78.4947	America/Guayaquil	0
+		Sucre		PE	06					-6.94266	-78.1357	America/Lima	0
+		Surcubamba		PE	09					-12.11633	-74.63015	America/Lima	0
+		Sunampe		PE	11					-13.42704	-76.16363	America/Lima	0
+		Suijiang Xian		CN	29					28.59455	103.96639	Asia/Shanghai	0
+suember		Sümber		MN	06					47.65858	118.51014	Asia/Ulaanbaatar	0
+		Sukorambi		ID	08					-8.1571	113.6652	Asia/Jakarta	0
+		Sukamulia		ID	17					-8.6286	116.5125	Asia/Makassar	0
+		Subagan		ID	02					-8.4503	115.6065	Asia/Makassar	0
+		Sungaisarik		ID	24					-0.57358	100.22464	Asia/Jakarta	0
+		Sungayang		ID	24					-0.40756	100.59718	Asia/Jakarta	0
+suq al khamis		Sūq al Khamīs		YE	15					17.18126	43.28811	Asia/Aden	0
+		Sumberrejo		ID	08					-8.1868	113.0718	Asia/Jakarta	0
+		Sulahan		ID	02					-8.421	115.3479	Asia/Makassar	0
+		Suk Samran		TH	59					9.34458	98.42903	Asia/Bangkok	0
+		Summerhouse		GB	ENG					54.56728	-1.68923	Europe/London	0
+		Surnadal		NO	08					62.97397	8.72472	Europe/Oslo	0
+		Surkhet		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.51746	81.7787	Asia/Kathmandu	0
+		Sukacai		ID	33					-6.3487	105.8667	Asia/Jakarta	0
+		Sukamaju		ID	33					-6.7053	106.0701	Asia/Jakarta	0
+		Sumandang		ID	33					-6.5068	106.329	Asia/Jakarta	0
+		Sukarama		ID	30					-7.3738	106.9822	Asia/Jakarta	0
+		Sukoharjo Satu		ID	15					-5.30094	104.98329	Asia/Jakarta	0
+suq sibah		Sūq Sibāḩ		YE	01					13.81436	45.39229	Asia/Aden	0
+		Surke		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.12249	87.00877	Asia/Kathmandu	0
+		Supla		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.12938	87.16395	Asia/Kathmandu	0
+		Sungure		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.21338	87.20896	Asia/Kathmandu	0
+		Sunkhani		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.2928	87.16353	Asia/Kathmandu	0
+		Sungure		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.40941	87.00295	Asia/Kathmandu	0
+		Surke		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.15762	86.96341	Asia/Kathmandu	0
+		Suntale		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.23207	87.06231	Asia/Kathmandu	0
+		Sunarpani		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.01778	87.11652	Asia/Kathmandu	0
+		Surke		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.30861	87.06273	Asia/Kathmandu	0
+		Sunukhi		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.85327	81.49483	Asia/Kathmandu	0
+		Sukurang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.19056	86.97832	Asia/Kathmandu	0
+		Sunadanda		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.41323	87.11762	Asia/Kathmandu	0
+		Suntale		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.95407	87.01381	Asia/Kathmandu	0
+		Sukhimtol		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.31309	87.1295	Asia/Kathmandu	0
+		Supla		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.12566	87.16217	Asia/Kathmandu	0
+		Surke		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.23398	87.01703	Asia/Kathmandu	0
+		Sumlikha		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.27257	87.02553	Asia/Kathmandu	0
+		Sukumbasitol		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.63711	84.61812	Asia/Kathmandu	0
+		Suryapur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67591	84.51762	Asia/Kathmandu	0
+		Sundi		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.5713	84.5983	Asia/Kathmandu	0
+		Surtani		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.6065	84.58369	Asia/Kathmandu	0
+		Surtana		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.59545	84.57282	Asia/Kathmandu	0
+		Sundarbasti		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.60513	84.55254	Asia/Kathmandu	0
+		Surkandi		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.66745	84.71885	Asia/Kathmandu	0
+		Sundevi		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04509	81.26941	Asia/Kathmandu	0
+		Sugarkhal		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25313	81.21079	Asia/Kathmandu	0
+		Suryodayachok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.65041	84.53907	Asia/Kathmandu	0
+		Supar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.75277	84.60544	Asia/Kathmandu	0
+		Supar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.74607	84.60248	Asia/Kathmandu	0
+		Suryanagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.61927	84.32601	Asia/Kathmandu	0
+		Suwakhan		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09032	80.45088	Asia/Kathmandu	0
+		Sugmalya		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13028	80.54982	Asia/Kathmandu	0
+		Suneda		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3087	80.55951	Asia/Kathmandu	0
+		Suneda		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30531	80.55679	Asia/Kathmandu	0
+		Sundarpur		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35855	80.61654	Asia/Kathmandu	0
+		Sundu		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25362	80.65806	Asia/Kathmandu	0
+		Sunnagada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.207	80.68197	Asia/Kathmandu	0
+		Suinde		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22263	80.63471	Asia/Kathmandu	0
+		Sunnagaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.24639	80.65684	Asia/Kathmandu	0
+		Suktada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30965	80.47762	Asia/Kathmandu	0
+		Sutil Damak		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31693	80.43641	Asia/Kathmandu	0
+		Sutil		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31469	80.45402	Asia/Kathmandu	0
+		Suwakot		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3483	80.73349	Asia/Kathmandu	0
+		Sunku		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37234	80.72264	Asia/Kathmandu	0
+		Sugarkholagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13965	81.10519	Asia/Kathmandu	0
+		Sunku		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.377	80.71816	Asia/Kathmandu	0
+		Sutalipur		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36307	80.46359	Asia/Kathmandu	0
+		Sutarigaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28216	80.67734	Asia/Kathmandu	0
+		Suntadi		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19365	80.54395	Asia/Kathmandu	0
+		Sudum		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16048	80.4912	Asia/Kathmandu	0
+		Sutar		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18713	81.37133	Asia/Kathmandu	0
+		Sunkot		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32383	80.64882	Asia/Kathmandu	0
+		Subekharka		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35494	80.64744	Asia/Kathmandu	0
+		Sutar		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18335	81.37634	Asia/Kathmandu	0
+		Sukeguna		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21893	81.35187	Asia/Kathmandu	0
+		Sunagaira		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28348	80.38943	Asia/Kathmandu	0
+		Sunijar		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28002	80.38819	Asia/Kathmandu	0
+		Sukalikhet		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28451	80.31807	Asia/Kathmandu	0
+		Sugurkhali		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38145	80.56871	Asia/Kathmandu	0
+		Sune Ckhed		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40412	80.56739	Asia/Kathmandu	0
+		Surkhal		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22484	80.43954	Asia/Kathmandu	0
+		Surkada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.17815	80.38812	Asia/Kathmandu	0
+		Sunatada		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.85666	81.6856	Asia/Kathmandu	0
+		Suiragada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31415	81.32079	Asia/Kathmandu	0
+		Suwakot		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.93075	81.67413	Asia/Kathmandu	0
+		Sunarbada		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.91807	81.6682	Asia/Kathmandu	0
+		Sunar Tol		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.89937	81.67334	Asia/Kathmandu	0
+		Sunar Tol		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.72421	81.64319	Asia/Kathmandu	0
+		Sukibag		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19635	81.28909	Asia/Kathmandu	0
+		Surjamare		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.7714	81.86069	Asia/Kathmandu	0
+		Sulighopte		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.94246	81.88497	Asia/Kathmandu	0
+		Sugurkhal		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.94092	81.88028	Asia/Kathmandu	0
+		Subkune		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.92869	81.8977	Asia/Kathmandu	0
+		Suiya		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.99258	81.5773	Asia/Kathmandu	0
+		Suwachhed		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.82877	81.55504	Asia/Kathmandu	0
+		Sukipyuli		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.93377	81.49836	Asia/Kathmandu	0
+		Suanda		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.03245	81.51429	Asia/Kathmandu	0
+		Sungurkhali		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.96827	81.51686	Asia/Kathmandu	0
+		Sukka naka		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.75172	82.35401	Asia/Kathmandu	0
+		Sukli naka		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.69643	82.42232	Asia/Kathmandu	0
+		Sukli naka		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.69438	82.42484	Asia/Kathmandu	0
+		Sungurkholagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.16099	82.39902	Asia/Kathmandu	0
+		Sundabri		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.1352	82.13639	Asia/Kathmandu	0
+		Sutala Parsa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.82363	82.58533	Asia/Kathmandu	0
+		Supaila		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.77642	82.61364	Asia/Kathmandu	0
+		Sugar Pokhari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.95849	82.75756	Asia/Kathmandu	0
+		Sugakholagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.09866	82.43343	Asia/Kathmandu	0
+		Sundabari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.08068	82.44205	Asia/Kathmandu	0
+		Sukdewa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.08661	82.21027	Asia/Kathmandu	0
+		Sunpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.99537	82.52215	Asia/Kathmandu	0
+		Sunpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.00472	82.52862	Asia/Kathmandu	0
+		Sundabri		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.14529	82.24628	Asia/Kathmandu	0
+		Sundabari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.14477	82.25322	Asia/Kathmandu	0
+		Sunpathari naka		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.87545	82.1623	Asia/Kathmandu	0
+		Sunpathari naka		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.8676	82.16126	Asia/Kathmandu	0
+		Sunpathari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.92382	82.20882	Asia/Kathmandu	0
+		Sunpathari Naka		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.87899	82.16184	Asia/Kathmandu	0
+		Sukakholagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.89189	82.11461	Asia/Kathmandu	0
+		Surkedangi		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.9835	82.54648	Asia/Kathmandu	0
+		Suka		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.97688	82.59716	Asia/Kathmandu	0
+		Sukekot		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.21179	82.24732	Asia/Kathmandu	0
+		Sundabari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.86522	82.59351	Asia/Kathmandu	0
+		Sunchari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.04107	82.5503	Asia/Kathmandu	0
+		Suklidaha		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.03706	82.53937	Asia/Kathmandu	0
+		Sungre		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.0331	82.5262	Asia/Kathmandu	0
+		Supaul Khuti		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.07675	82.49527	Asia/Kathmandu	0
+		Sunaulipur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.15721	82.33171	Asia/Kathmandu	0
+		Sunbarsa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13752	82.2743	Asia/Kathmandu	0
+		Sukaura		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.07609	82.22352	Asia/Kathmandu	0
+		Sutane		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.77224	80.43903	Asia/Kathmandu	0
+		Supale		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.69209	80.53847	Asia/Kathmandu	0
+		Surmada		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.69659	80.42909	Asia/Kathmandu	0
+		Surkada		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.80215	80.4581	Asia/Kathmandu	0
+		Sutkholagaun		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.88518	80.62513	Asia/Kathmandu	0
+		Sundamunda		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.79737	80.64105	Asia/Kathmandu	0
+		Sursingaun		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.95454	83.0884	Asia/Kathmandu	0
+		Sugurkhal		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.93772	83.08957	Asia/Kathmandu	0
+		Sugarkhali		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.63442	80.45987	Asia/Kathmandu	0
+		Sugarkholagaun		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.73182	80.49661	Asia/Kathmandu	0
+		Sutkholagaun		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.89051	80.65217	Asia/Kathmandu	0
+		Sunsera		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.94649	80.65357	Asia/Kathmandu	0
+		Sumara		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75815	84.97237	Asia/Kathmandu	0
+		Sukaurabesi		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.07274	84.83945	Asia/Kathmandu	0
+		Sunkhani		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.94969	84.84238	Asia/Kathmandu	0
+		Suntalemathi		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75682	84.77616	Asia/Kathmandu	0
+		Suntar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.8071	84.99846	Asia/Kathmandu	0
+		Suntar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.82186	85.00526	Asia/Kathmandu	0
+		Subedithok		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77103	85.10053	Asia/Kathmandu	0
+		Sundarnangi		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.70102	84.88861	Asia/Kathmandu	0
+		Suntale		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.73164	84.79813	Asia/Kathmandu	0
+		Subbagaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.72505	84.82508	Asia/Kathmandu	0
+		Sundaripani		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.89	84.84496	Asia/Kathmandu	0
+		Subedithok		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.73146	85.16305	Asia/Kathmandu	0
+		Su Bhanjyang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.06157	84.90402	Asia/Kathmandu	0
+		Supa		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.89382	83.13946	Asia/Kathmandu	0
+		Sunaula Bajar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.86336	84.93251	Asia/Kathmandu	0
+		Sukaura		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.9982	84.88146	Asia/Kathmandu	0
+		Sukaura		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.99877	84.87237	Asia/Kathmandu	0
+		Sukeahal		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.97589	87.26962	Asia/Kathmandu	0
+		Suntalabari		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.94805	87.30691	Asia/Kathmandu	0
+		Suntale		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.01545	87.37703	Asia/Kathmandu	0
+		Suntale		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.01575	87.37236	Asia/Kathmandu	0
+		Suntalabari		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.93578	87.20739	Asia/Kathmandu	0
+		Sunartol		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.98837	87.27969	Asia/Kathmandu	0
+		Sukeko Pokhari		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.01781	87.32955	Asia/Kathmandu	0
+		Suwaribatol		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.95498	87.3651	Asia/Kathmandu	0
+		Suntale		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.07583	87.32063	Asia/Kathmandu	0
+		Sunuwargau		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.07615	87.35502	Asia/Kathmandu	0
+		Surungi		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.959	87.5006	Asia/Kathmandu	0
+		Sundar Pokhara		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.05506	83.19921	Asia/Kathmandu	0
+		Suntale		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.05984	87.29237	Asia/Kathmandu	0
+		Sunbarsa		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.87515	86.07735	Asia/Kathmandu	0
+		Sundarpur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.69039	86.16426	Asia/Kathmandu	0
+		Subhachok		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.73612	85.93456	Asia/Kathmandu	0
+		Sukhathor		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.69935	86.19118	Asia/Kathmandu	0
+		Sukhajor		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.87891	85.95487	Asia/Kathmandu	0
+		Suga Madhukarahi		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.7424	86.02394	Asia/Kathmandu	0
+		Suganikas		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.7559	86.04506	Asia/Kathmandu	0
+		Suplung		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.65688	86.07419	Asia/Kathmandu	0
+		Sunkhanidanda		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.6459	86.05197	Asia/Kathmandu	0
+		Sungure		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.59799	86.08889	Asia/Kathmandu	0
+		Sungure		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.52334	86.01632	Asia/Kathmandu	0
+		Sukathokar		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.56101	86.07687	Asia/Kathmandu	0
+		Surkegaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.62497	86.18444	Asia/Kathmandu	0
+		Surke		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.62702	86.18757	Asia/Kathmandu	0
+		Suri Dobhan		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.76119	86.20454	Asia/Kathmandu	0
+		Surke		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.67852	85.96849	Asia/Kathmandu	0
+		Sunkhani		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.69901	86.09705	Asia/Kathmandu	0
+		Subarnakhal		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.85745	83.15007	Asia/Kathmandu	0
+		Suridanda		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.73793	86.2155	Asia/Kathmandu	0
+		Surigaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.74912	86.21733	Asia/Kathmandu	0
+		Sumna		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.75588	86.21898	Asia/Kathmandu	0
+		Suri Mulabari		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.75247	86.21063	Asia/Kathmandu	0
+		Suspa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.70204	86.04214	Asia/Kathmandu	0
+		Sundargaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.69049	86.3442	Asia/Kathmandu	0
+		Sur		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.05043	82.54326	Asia/Kathmandu	0
+		Surkholi		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.057	82.54834	Asia/Kathmandu	0
+		Suktulamu		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.03666	82.90914	Asia/Kathmandu	0
+		Sungjer Gumba		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.48559	83.05475	Asia/Kathmandu	0
+		Sugugaun		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.38787	83.10581	Asia/Kathmandu	0
+		Suhungaun		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.00719	82.79051	Asia/Kathmandu	0
+		Supani		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.01624	82.79067	Asia/Kathmandu	0
+		Suligadgaun		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.97774	82.87138	Asia/Kathmandu	0
+		Sundar Pokhara		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.99918	83.20031	Asia/Kathmandu	0
+		Sugatala		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08284	81.05047	Asia/Kathmandu	0
+		Sukanti		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05706	81.04565	Asia/Kathmandu	0
+		Sunda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36002	80.98881	Asia/Kathmandu	0
+		Sunbata		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36527	80.96922	Asia/Kathmandu	0
+		Sunalek		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00814	80.91219	Asia/Kathmandu	0
+		Suntala		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11354	81.02561	Asia/Kathmandu	0
+		Sukal		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23528	81.05894	Asia/Kathmandu	0
+		Sunlek		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12492	80.64111	Asia/Kathmandu	0
+		Sungurkhal		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11832	80.5842	Asia/Kathmandu	0
+		Sunlek		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13036	80.63533	Asia/Kathmandu	0
+		Sunda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25997	80.76474	Asia/Kathmandu	0
+		Sutalaban		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02932	81.09309	Asia/Kathmandu	0
+		Surakanda Lek		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02795	81.03358	Asia/Kathmandu	0
+		Sungur Pisne		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.39455	81.12633	Asia/Kathmandu	0
+		Sunada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06155	80.94792	Asia/Kathmandu	0
+		Sulara		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03547	80.9404	Asia/Kathmandu	0
+		Sunada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05298	80.99425	Asia/Kathmandu	0
+		Sumarekhali		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14131	80.65417	Asia/Kathmandu	0
+		Sungurkudi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.27833	83.20541	Asia/Kathmandu	0
+		Sunari		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04593	80.75363	Asia/Kathmandu	0
+		Surkal		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2599	80.88351	Asia/Kathmandu	0
+		Sugal		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12202	80.68601	Asia/Kathmandu	0
+		Suni		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11613	80.67052	Asia/Kathmandu	0
+		Sumardeu		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.15187	80.72882	Asia/Kathmandu	0
+		Suyaro		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1402	80.73353	Asia/Kathmandu	0
+		Suntadipakha		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11594	80.99406	Asia/Kathmandu	0
+		Suntadi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10796	80.99775	Asia/Kathmandu	0
+		Sunatadi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10488	81.00287	Asia/Kathmandu	0
+		Surkhalpani		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23664	80.7953	Asia/Kathmandu	0
+		Sunargaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.05939	84.53049	Asia/Kathmandu	0
+		Suparegaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.01458	84.54942	Asia/Kathmandu	0
+		Sundarpur		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.97395	84.74599	Asia/Kathmandu	0
+		Surtiban Kharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.47918	83.00975	Asia/Kathmandu	0
+		Sunargaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.94183	84.52878	Asia/Kathmandu	0
+		Sundardanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.01077	84.6553	Asia/Kathmandu	0
+		Suprang		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.43716	83.05357	Asia/Kathmandu	0
+		Sukurdung		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.42732	83.06276	Asia/Kathmandu	0
+		Sukumbasitol		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.80316	84.73445	Asia/Kathmandu	0
+		Sungure		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.16601	84.6263	Asia/Kathmandu	0
+		Sugure		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.16682	84.62271	Asia/Kathmandu	0
+		Sulachet		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.30242	84.9119	Asia/Kathmandu	0
+		Suntale		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.04982	84.55581	Asia/Kathmandu	0
+		Suksam		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.53681	84.79121	Asia/Kathmandu	0
+		Sunargaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.01366	84.6429	Asia/Kathmandu	0
+		Sulikot		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.10159	84.73377	Asia/Kathmandu	0
+		Supalsain		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0973	81.34412	Asia/Kathmandu	0
+		Suyadakhad		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11918	81.35107	Asia/Kathmandu	0
+		Sukhaura		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12316	83.3346	Asia/Kathmandu	0
+		Suwar Bhumar		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.08784	83.11222	Asia/Kathmandu	0
+		Subjagaun		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.36899	83.13494	Asia/Kathmandu	0
+		Suwara		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.14941	83.33546	Asia/Kathmandu	0
+		Suryatari Phant		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.16502	83.07416	Asia/Kathmandu	0
+		Sudaregaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.21867	83.20405	Asia/Kathmandu	0
+		Suthi Phant		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.18537	83.27603	Asia/Kathmandu	0
+		Sukhataga Lagna		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.70552	81.96684	Asia/Kathmandu	0
+		Sun khanda		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.85449	81.92535	Asia/Kathmandu	0
+		Sumjomkharka		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.97266	81.5462	Asia/Kathmandu	0
+		Suka chhara		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.85518	81.9512	Asia/Kathmandu	0
+		Sulma		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.66428	81.84248	Asia/Kathmandu	0
+		Surke		NP	1	Ilam	इलाम	Koshi	कोशी	26.96662	87.72063	Asia/Kathmandu	0
+		Sunarepakha		NP	1	Ilam	इलाम	Koshi	कोशी	26.83805	87.65503	Asia/Kathmandu	0
+		Sundhuwa		NP	1	Ilam	इलाम	Koshi	कोशी	26.77369	87.75261	Asia/Kathmandu	0
+		Sukuna		NP	1	Ilam	इलाम	Koshi	कोशी	26.70826	87.74768	Asia/Kathmandu	0
+		Sukhaholi		NP	1	Ilam	इलाम	Koshi	कोशी	26.69752	87.73942	Asia/Kathmandu	0
+		Suparibote		NP	1	Ilam	इलाम	Koshi	कोशी	26.73031	87.7714	Asia/Kathmandu	0
+		Sukuna		NP	1	Ilam	इलाम	Koshi	कोशी	26.71225	87.75867	Asia/Kathmandu	0
+		Sukuna		NP	1	Ilam	इलाम	Koshi	कोशी	26.70818	87.75547	Asia/Kathmandu	0
+		Sukhanigaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.73362	87.94949	Asia/Kathmandu	0
+		Subhachen		NP	1	Ilam	इलाम	Koshi	कोशी	26.83856	87.73617	Asia/Kathmandu	0
+		Sungsajong		NP	1	Ilam	इलाम	Koshi	कोशी	26.86071	87.76755	Asia/Kathmandu	0
+		Sunpani		NP	1	Ilam	इलाम	Koshi	कोशी	26.77333	88.1254	Asia/Kathmandu	0
+		Sunpani		NP	1	Ilam	इलाम	Koshi	कोशी	26.77136	88.12351	Asia/Kathmandu	0
+		Sunargaun Deurali		NP	1	Ilam	इलाम	Koshi	कोशी	26.90865	87.69978	Asia/Kathmandu	0
+		Subedargaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.86439	87.80846	Asia/Kathmandu	0
+		Suke Pokhari		NP	1	Ilam	इलाम	Koshi	कोशी	26.84966	88.09025	Asia/Kathmandu	0
+		Surketar		NP	1	Ilam	इलाम	Koshi	कोशी	26.7838	88.06614	Asia/Kathmandu	0
+		Sukhipokhari Bhanjyang		NP	1	Ilam	इलाम	Koshi	कोशी	26.85553	87.99226	Asia/Kathmandu	0
+		Subdi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.41842	83.00107	Asia/Kathmandu	0
+		Susling		NP	1	Ilam	इलाम	Koshi	कोशी	26.79244	87.76927	Asia/Kathmandu	0
+		Sunjhoda		NP	1	Ilam	इलाम	Koshi	कोशी	26.70736	87.88177	Asia/Kathmandu	0
+		Sunjhoda Dandagaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.68524	87.85707	Asia/Kathmandu	0
+		Surke		NP	1	Ilam	इलाम	Koshi	कोशी	26.99459	87.93466	Asia/Kathmandu	0
+		Surke		NP	1	Ilam	इलाम	Koshi	कोशी	26.92001	87.8338	Asia/Kathmandu	0
+		Sunuwargaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.95477	87.8408	Asia/Kathmandu	0
+		Sukrabare		NP	1	Ilam	इलाम	Koshi	कोशी	26.92687	88.00343	Asia/Kathmandu	0
+		Suntale		NP	1	Ilam	इलाम	Koshi	कोशी	26.8913	88.02286	Asia/Kathmandu	0
+		Sundarbasti		NP	1	Ilam	इलाम	Koshi	कोशी	26.86182	88.03548	Asia/Kathmandu	0
+		Sudung		NP	1	Ilam	इलाम	Koshi	कोशी	26.91383	88.09288	Asia/Kathmandu	0
+		Sundarepani		NP	1	Ilam	इलाम	Koshi	कोशी	26.9165	88.07942	Asia/Kathmandu	0
+		Subedigaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.98223	87.88819	Asia/Kathmandu	0
+		Sungtung		NP	1	Ilam	इलाम	Koshi	कोशी	26.84119	88.16901	Asia/Kathmandu	0
+		Subedigaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.91817	87.90686	Asia/Kathmandu	0
+		Sunuwargaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.94668	87.99549	Asia/Kathmandu	0
+		Sumbek		NP	1	Ilam	इलाम	Koshi	कोशी	26.98167	87.94904	Asia/Kathmandu	0
+		Suyara		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.91382	81.98086	Asia/Kathmandu	0
+		Sugurkhala		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.77206	82.11651	Asia/Kathmandu	0
+		Sudari		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.69957	82.00542	Asia/Kathmandu	0
+		Sumainthana		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.83146	81.97812	Asia/Kathmandu	0
+		Suntalachaur		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.19618	83.57889	Asia/Kathmandu	0
+		Suwakot		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.92777	82.29086	Asia/Kathmandu	0
+		Suidanda Lek		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.76015	81.88772	Asia/Kathmandu	0
+		Suwa		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.77726	82.02569	Asia/Kathmandu	0
+		Sukhadaha		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.18173	83.54217	Asia/Kathmandu	0
+		Sugurkhal		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.71056	81.85536	Asia/Kathmandu	0
+		Subeditol		NP	1	Jhapa	झापा	Koshi	कोशी	26.60914	87.67221	Asia/Kathmandu	0
+		Subedigaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.63298	88.08346	Asia/Kathmandu	0
+		Sukumbastitol		NP	1	Jhapa	झापा	Koshi	कोशी	26.53398	87.72778	Asia/Kathmandu	0
+		Sukumbasitol		NP	1	Jhapa	झापा	Koshi	कोशी	26.62332	87.93455	Asia/Kathmandu	0
+		Sugurkatta		NP	1	Jhapa	झापा	Koshi	कोशी	26.51809	87.97043	Asia/Kathmandu	0
+		Supadi Baganbasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.51729	87.99865	Asia/Kathmandu	0
+		Sukhadi		NP	1	Jhapa	झापा	Koshi	कोशी	26.50345	87.74667	Asia/Kathmandu	0
+		Sugabathan		NP	1	Jhapa	झापा	Koshi	कोशी	26.51534	87.83634	Asia/Kathmandu	0
+		Suryanagar		NP	1	Jhapa	झापा	Koshi	कोशी	26.47572	88.08375	Asia/Kathmandu	0
+		Suryanagar		NP	1	Jhapa	झापा	Koshi	कोशी	26.47223	88.09449	Asia/Kathmandu	0
+		Surendranagar		NP	1	Jhapa	झापा	Koshi	कोशी	26.69468	88.14476	Asia/Kathmandu	0
+		Suryatol		NP	1	Jhapa	झापा	Koshi	कोशी	26.68183	88.15879	Asia/Kathmandu	0
+		Sukumbasitol		NP	1	Jhapa	झापा	Koshi	कोशी	26.42395	88.07351	Asia/Kathmandu	0
+		Sukanadigi		NP	1	Jhapa	झापा	Koshi	कोशी	26.40971	88.01527	Asia/Kathmandu	0
+		Sukanadigichok		NP	1	Jhapa	झापा	Koshi	कोशी	26.40796	88.01675	Asia/Kathmandu	0
+		Sundarpur		NP	1	Jhapa	झापा	Koshi	कोशी	26.51249	87.96828	Asia/Kathmandu	0
+		Sundarpur		NP	1	Jhapa	झापा	Koshi	कोशी	26.50765	87.95688	Asia/Kathmandu	0
+		Subbakamat		NP	1	Jhapa	झापा	Koshi	कोशी	26.69382	88.03821	Asia/Kathmandu	0
+		Sunmai		NP	1	Jhapa	झापा	Koshi	कोशी	26.77905	88.07112	Asia/Kathmandu	0
+		Sukumbasitol		NP	1	Jhapa	झापा	Koshi	कोशी	26.65256	87.9357	Asia/Kathmandu	0
+		Sukedagi		NP	1	Jhapa	झापा	Koshi	कोशी	26.67331	87.88983	Asia/Kathmandu	0
+		Surunga		NP	1	Jhapa	झापा	Koshi	कोशी	26.64916	87.8942	Asia/Kathmandu	0
+		Sukedagi		NP	1	Jhapa	झापा	Koshi	कोशी	26.67162	87.90345	Asia/Kathmandu	0
+		Sunahara		NP	1	Jhapa	झापा	Koshi	कोशी	26.5788	87.76695	Asia/Kathmandu	0
+		Sumsaphat		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.1379	83.63469	Asia/Kathmandu	0
+		Sumsagaun		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.1441	83.63164	Asia/Kathmandu	0
+		Sumsaghat		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.15043	83.63256	Asia/Kathmandu	0
+		Sudi		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.16585	81.97997	Asia/Kathmandu	0
+		Surlute		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.17602	82.40244	Asia/Kathmandu	0
+		Supakuna		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.13769	82.27455	Asia/Kathmandu	0
+		Sungur Daha		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.26578	82.35893	Asia/Kathmandu	0
+		Suldanda		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.26463	83.53549	Asia/Kathmandu	0
+		Surki		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.17655	82.06917	Asia/Kathmandu	0
+		Sundargaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.23171	82.05972	Asia/Kathmandu	0
+		Sukumbasi Tol		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.57042	81.03204	Asia/Kathmandu	0
+		Sutaiya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.6366	81.06276	Asia/Kathmandu	0
+		Suryapur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.45069	81.06632	Asia/Kathmandu	0
+		Subarnapur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.56361	81.15047	Asia/Kathmandu	0
+		Subarnapur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.56338	81.14197	Asia/Kathmandu	0
+		Subarnapur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.55704	81.14548	Asia/Kathmandu	0
+		Subarnapur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.56602	81.16297	Asia/Kathmandu	0
+		Subarnapur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.55918	81.1544	Asia/Kathmandu	0
+		Surmi		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.62575	80.78386	Asia/Kathmandu	0
+		Surmi		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.61801	80.7847	Asia/Kathmandu	0
+		Surmi		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.62845	80.78828	Asia/Kathmandu	0
+		Suwakhan		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93283	80.78446	Asia/Kathmandu	0
+		Sugarkhal		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.62941	81.00258	Asia/Kathmandu	0
+		Supaligada		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94098	80.86842	Asia/Kathmandu	0
+		Supali		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94575	80.87577	Asia/Kathmandu	0
+		Supali		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94509	80.87161	Asia/Kathmandu	0
+		Suwakhan		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.91143	80.90881	Asia/Kathmandu	0
+		Sukhkhad		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.67704	80.96027	Asia/Kathmandu	0
+		Sugursapre		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.86568	80.95918	Asia/Kathmandu	0
+		Sunari		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02421	80.63544	Asia/Kathmandu	0
+		Surja Tol		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02875	80.60461	Asia/Kathmandu	0
+		Suwakhan		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.79749	81.0673	Asia/Kathmandu	0
+		Suwabhamak		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18665	81.35985	Asia/Kathmandu	0
+		Sunphale		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.78295	81.2138	Asia/Kathmandu	0
+		Sunaphanta (Uttar Purwa)		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.47375	81.03217	Asia/Kathmandu	0
+		Sunaphanta		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.46662	81.02785	Asia/Kathmandu	0
+		Surmi Katan		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.68256	80.67152	Asia/Kathmandu	0
+		Sundugra		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.15455	81.75913	Asia/Kathmandu	0
+		Suntali		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.10697	81.84231	Asia/Kathmandu	0
+		Sukbaru		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.23585	81.54845	Asia/Kathmandu	0
+		Sundarnagar		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.83767	80.07138	Asia/Kathmandu	0
+		Suwakhan		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03508	80.45759	Asia/Kathmandu	0
+		Sukumbasi Tol		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.66393	80.42237	Asia/Kathmandu	0
+		Sudarshanpur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.84571	80.47743	Asia/Kathmandu	0
+		Sundariphata		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.91718	80.41236	Asia/Kathmandu	0
+		Sundarpur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9902	80.1831	Asia/Kathmandu	0
+		Sulindanda		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.21673	83.62892	Asia/Kathmandu	0
+		Sukumbasidanda		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.61706	80.49118	Asia/Kathmandu	0
+		Sukumbasi Tol		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.60372	80.48199	Asia/Kathmandu	0
+		Sunaphata		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94406	80.32582	Asia/Kathmandu	0
+		Suda		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9656	80.22174	Asia/Kathmandu	0
+		Sundarpur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.95244	80.22647	Asia/Kathmandu	0
+		Sundarpur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94165	80.22731	Asia/Kathmandu	0
+		Sundarpur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.92592	80.23907	Asia/Kathmandu	0
+		Sukumbasi Tol		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.63836	80.44609	Asia/Kathmandu	0
+		Sukumbasi Tol		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.6455	80.44457	Asia/Kathmandu	0
+		Sukumbasi Tol		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64391	80.4336	Asia/Kathmandu	0
+		Sukumbasidanda		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.65866	80.48276	Asia/Kathmandu	0
+		Sukumbasi Tol		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64019	80.48423	Asia/Kathmandu	0
+		Sukharampur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.54037	82.86606	Asia/Kathmandu	0
+		Sunarbarwa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.65344	82.96124	Asia/Kathmandu	0
+		Surhaniya		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.54285	82.90409	Asia/Kathmandu	0
+		Suganagar		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.63883	82.85246	Asia/Kathmandu	0
+		Sukharampur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.57389	82.82885	Asia/Kathmandu	0
+		Suryapura		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.64033	82.98216	Asia/Kathmandu	0
+		Sukhalalpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.62455	83.06257	Asia/Kathmandu	0
+		Sukharampur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.55449	83.0783	Asia/Kathmandu	0
+		Sursen		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.60925	82.76966	Asia/Kathmandu	0
+		Suwatikra		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32391	81.19214	Asia/Kathmandu	0
+		Suryawaliya		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.57539	83.15801	Asia/Kathmandu	0
+		Surahi Naka		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.7405	82.8435	Asia/Kathmandu	0
+		Sultanpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.48819	82.9867	Asia/Kathmandu	0
+		Surtane		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.12986	84.02706	Asia/Kathmandu	0
+		Sudame		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.3368	83.74532	Asia/Kathmandu	0
+		Suhure		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.2981	83.84735	Asia/Kathmandu	0
+		Suikhet		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.28916	83.90218	Asia/Kathmandu	0
+		Sunesidanda		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.2225	84.0239	Asia/Kathmandu	0
+		SurkeMaidan		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.2165	84.06646	Asia/Kathmandu	0
+		Sunpadeli		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.22417	84.06068	Asia/Kathmandu	0
+		Sundaridanda		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.16686	84.11187	Asia/Kathmandu	0
+		Sundari Bajar		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.17966	84.04154	Asia/Kathmandu	0
+		Suiredanda		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.3385	83.84011	Asia/Kathmandu	0
+		Suselbukenikharka		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.4559	83.88832	Asia/Kathmandu	0
+		Sunkaudi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.38467	83.86591	Asia/Kathmandu	0
+		Sundaribesi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.23778	84.17705	Asia/Kathmandu	0
+		Sundaribesi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.24953	84.17394	Asia/Kathmandu	0
+		Surki		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.26002	84.20981	Asia/Kathmandu	0
+		SukumbasiTol		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20806	84.02858	Asia/Kathmandu	0
+		Sundarijal Kholagaun		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.09831	84.20526	Asia/Kathmandu	0
+		Suntakhan		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.76276	85.38941	Asia/Kathmandu	0
+		Suryamandali		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.75159	85.44314	Asia/Kathmandu	0
+		Suryamandali		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.74951	85.44211	Asia/Kathmandu	0
+		Sundhara		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.70202	85.31161	Asia/Kathmandu	0
+		Subidhanagar		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.68486	85.34869	Asia/Kathmandu	0
+		Sundol		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.6326	85.25284	Asia/Kathmandu	0
+		Sukhaura		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.37155	85.65688	Asia/Kathmandu	0
+		Sunkoshi (Purano Bajar)		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.64231	85.71562	Asia/Kathmandu	0
+		Sulekot		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.69634	85.64812	Asia/Kathmandu	0
+		Sukum		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.44921	85.41529	Asia/Kathmandu	0
+		Suwaltol		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.6138	85.54546	Asia/Kathmandu	0
+		Sure		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.51275	85.49185	Asia/Kathmandu	0
+		Sulikot		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.41541	85.51016	Asia/Kathmandu	0
+		Sulikot		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.42462	85.49825	Asia/Kathmandu	0
+		Suktel		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.39896	85.54974	Asia/Kathmandu	0
+		Sungure		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.58956	85.77621	Asia/Kathmandu	0
+		Sumara		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.65696	85.53572	Asia/Kathmandu	0
+		Sunthan		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.58239	85.54326	Asia/Kathmandu	0
+		Subbagaun		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.60256	85.5286	Asia/Kathmandu	0
+		Suraja		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22754	83.53213	Asia/Kathmandu	0
+		Sulikot		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.56271	85.8193	Asia/Kathmandu	0
+		Sugurpani		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.24334	83.52157	Asia/Kathmandu	0
+		Surke		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.63168	85.81504	Asia/Kathmandu	0
+		Suguredanda		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.4725	85.66365	Asia/Kathmandu	0
+		Sukhaura		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.16182	83.41388	Asia/Kathmandu	0
+		Surugnkhele		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.99704	86.89174	Asia/Kathmandu	0
+		Susepa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.00459	86.93592	Asia/Kathmandu	0
+		Sulpakha		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.21689	86.82448	Asia/Kathmandu	0
+		Surke		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.22651	86.84882	Asia/Kathmandu	0
+		Sugurwa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.19856	86.84946	Asia/Kathmandu	0
+		Surke		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.06113	86.84724	Asia/Kathmandu	0
+		Surke		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.0575	86.85425	Asia/Kathmandu	0
+		Suwajung		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.29901	86.87548	Asia/Kathmandu	0
+		Susedanda		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.91231	86.85253	Asia/Kathmandu	0
+		Sumde		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.29273	86.91148	Asia/Kathmandu	0
+		Sungtel		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.35603	86.81167	Asia/Kathmandu	0
+		Suntaletol		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.17795	86.85163	Asia/Kathmandu	0
+		Surke		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.1665	86.86051	Asia/Kathmandu	0
+		Sungdel		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.36383	86.87111	Asia/Kathmandu	0
+		Suntale		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.93157	86.79174	Asia/Kathmandu	0
+		Sumlikha		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.07899	86.91202	Asia/Kathmandu	0
+		Sumling		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.96834	86.92722	Asia/Kathmandu	0
+		Suphoke		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.95229	86.9493	Asia/Kathmandu	0
+		Sugurkhal		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.38482	83.07982	Asia/Kathmandu	0
+		Subbagaun		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.62748	85.33887	Asia/Kathmandu	0
+		Subhane		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.44629	85.3454	Asia/Kathmandu	0
+		Sundhara		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.66973	85.33193	Asia/Kathmandu	0
+		Sunakothi Bajar		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.63442	85.32258	Asia/Kathmandu	0
+		Subedigaun		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.2751	84.35136	Asia/Kathmandu	0
+		Sudi		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.29874	84.26899	Asia/Kathmandu	0
+		Subetar		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.09236	84.48986	Asia/Kathmandu	0
+		Surkhanda		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44356	80.30531	Asia/Kathmandu	0
+		Sunibata		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52124	80.53073	Asia/Kathmandu	0
+		Sumalla		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51339	80.5314	Asia/Kathmandu	0
+		Sumle		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.21199	84.27948	Asia/Kathmandu	0
+		Suntaletar		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.13338	84.37747	Asia/Kathmandu	0
+		Suntaletar		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.13675	84.3717	Asia/Kathmandu	0
+		Surjangar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.6132	80.72665	Asia/Kathmandu	0
+		Sundar Bajar		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.12532	84.4178	Asia/Kathmandu	0
+		Sundar Bajar		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.13038	84.41289	Asia/Kathmandu	0
+		Suryapal		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.12101	84.25958	Asia/Kathmandu	0
+		Sundar Dihi		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.09873	84.27407	Asia/Kathmandu	0
+		Sundar		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.4298	84.32824	Asia/Kathmandu	0
+		Sunargaun		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.12418	84.27979	Asia/Kathmandu	0
+		Subbathok		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.11744	84.46234	Asia/Kathmandu	0
+		Sukhainiya		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.79579	85.88945	Asia/Kathmandu	0
+		Sukbaina		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49175	80.56653	Asia/Kathmandu	0
+		Sukekholagaun		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	27.12952	85.80074	Asia/Kathmandu	0
+		Sungurkhal		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01948	81.29419	Asia/Kathmandu	0
+		Suriyahi		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.64739	85.7757	Asia/Kathmandu	0
+		Suga Bhawanipatti		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.63478	85.81803	Asia/Kathmandu	0
+		Sundarpur		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.8997	85.74411	Asia/Kathmandu	0
+		Sulikot		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.6743	85.02082	Asia/Kathmandu	0
+		Sukaura		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.45825	85.08363	Asia/Kathmandu	0
+		Surkhal		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37064	80.38069	Asia/Kathmandu	0
+		Suparitar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.46072	85.04542	Asia/Kathmandu	0
+		Suwara		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.64593	84.92421	Asia/Kathmandu	0
+		Sukhagaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.25859	85.38285	Asia/Kathmandu	0
+		Sukhagaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.26085	85.3696	Asia/Kathmandu	0
+		Sukaura		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.35285	85.13268	Asia/Kathmandu	0
+		Sukaura Kholagaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.3409	85.13811	Asia/Kathmandu	0
+		Suwanragaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.4943	85.23481	Asia/Kathmandu	0
+		Sudhe		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.59538	84.96479	Asia/Kathmandu	0
+		Sutegadgaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5468	80.46228	Asia/Kathmandu	0
+		Sulikot		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.57487	85.19376	Asia/Kathmandu	0
+		Sukaura		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.60754	85.19228	Asia/Kathmandu	0
+		Sukhpur		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.41728	85.14912	Asia/Kathmandu	0
+		Sunachuri		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.5676	84.72898	Asia/Kathmandu	0
+		SukhBhanjyang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.57916	84.97277	Asia/Kathmandu	0
+		Sundani		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.21925	85.46291	Asia/Kathmandu	0
+		Sunarswanra		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.51968	84.89119	Asia/Kathmandu	0
+		Sunarwara		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.51377	84.90316	Asia/Kathmandu	0
+		Surkhari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.53378	84.84714	Asia/Kathmandu	0
+		Sundarkhali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56642	80.40897	Asia/Kathmandu	0
+		Sukaura		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.45331	85.18354	Asia/Kathmandu	0
+		Sukuti		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56891	80.43532	Asia/Kathmandu	0
+		Sugahat		NP	1	Morang	मोरङ	Koshi	कोशी	26.55217	87.57561	Asia/Kathmandu	0
+		Surat		NP	1	Morang	मोरङ	Koshi	कोशी	26.51448	87.54738	Asia/Kathmandu	0
+		Subeditol		NP	1	Morang	मोरङ	Koshi	कोशी	26.54242	87.44976	Asia/Kathmandu	0
+		Sundarkhal		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52204	80.46426	Asia/Kathmandu	0
+		Sujitpur		NP	1	Morang	मोरङ	Koshi	कोशी	26.53075	87.43203	Asia/Kathmandu	0
+		Subedartol		NP	1	Morang	मोरङ	Koshi	कोशी	26.55976	87.45865	Asia/Kathmandu	0
+		Subedartol		NP	1	Morang	मोरङ	Koshi	कोशी	26.62108	87.41727	Asia/Kathmandu	0
+		Sundar Sardartol		NP	1	Morang	मोरङ	Koshi	कोशी	26.48899	87.33107	Asia/Kathmandu	0
+		Sukhaitol		NP	1	Morang	मोरङ	Koshi	कोशी	26.4924	87.36077	Asia/Kathmandu	0
+		Sunnamani		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59133	80.50163	Asia/Kathmandu	0
+		Sunnamani		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59108	80.49322	Asia/Kathmandu	0
+		Sukchar		NP	1	Morang	मोरङ	Koshi	कोशी	26.583	87.29807	Asia/Kathmandu	0
+		Sunbarsi Bhauraha		NP	1	Morang	मोरङ	Koshi	कोशी	26.51894	87.58604	Asia/Kathmandu	0
+		Sukrabare		NP	1	Morang	मोरङ	Koshi	कोशी	26.56748	87.54328	Asia/Kathmandu	0
+		Sukchar		NP	1	Morang	मोरङ	Koshi	कोशी	26.57927	87.30511	Asia/Kathmandu	0
+		Sunjhoda		NP	1	Morang	मोरङ	Koshi	कोशी	26.68584	87.56933	Asia/Kathmandu	0
+		Sunalibata		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61948	80.54904	Asia/Kathmandu	0
+		Sundarichok		NP	1	Morang	मोरङ	Koshi	कोशी	26.60818	87.59341	Asia/Kathmandu	0
+		Surke		NP	1	Morang	मोरङ	Koshi	कोशी	26.85819	87.41201	Asia/Kathmandu	0
+		Sutunidanda		NP	1	Morang	मोरङ	Koshi	कोशी	26.60359	87.60888	Asia/Kathmandu	0
+		Sukchar		NP	1	Morang	मोरङ	Koshi	कोशी	26.58865	87.31056	Asia/Kathmandu	0
+		Sukunatol		NP	1	Morang	मोरङ	Koshi	कोशी	26.69007	87.34414	Asia/Kathmandu	0
+		Sundarpur		NP	1	Morang	मोरङ	Koshi	कोशी	26.66259	87.31164	Asia/Kathmandu	0
+		Sunpakuwa		NP	1	Morang	मोरङ	Koshi	कोशी	26.67141	87.59672	Asia/Kathmandu	0
+		Sukepokhari		NP	1	Morang	मोरङ	Koshi	कोशी	26.85346	87.53676	Asia/Kathmandu	0
+		Sukbata		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.64085	80.58699	Asia/Kathmandu	0
+		Sumli Lekgaun		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.57502	82.21765	Asia/Kathmandu	0
+		Sumli		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.59585	82.09456	Asia/Kathmandu	0
+		Suruk		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.18661	83.97266	Asia/Kathmandu	0
+		Sundala		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.14391	83.93863	Asia/Kathmandu	0
+		Sunda  Chhorten		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.13434	83.93817	Asia/Kathmandu	0
+		Surkhang		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.09766	83.97405	Asia/Kathmandu	0
+		Suwa		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.52298	83.65808	Asia/Kathmandu	0
+		Sukesalla		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4662	80.73207	Asia/Kathmandu	0
+		Surma		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.58173	83.53704	Asia/Kathmandu	0
+		Sugurkhal		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93304	81.23772	Asia/Kathmandu	0
+		Sungarkhal		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47092	80.68046	Asia/Kathmandu	0
+		Sungurkhal		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.39036	83.30822	Asia/Kathmandu	0
+		Surkimela		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.35185	83.51551	Asia/Kathmandu	0
+		Sunari		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.47694	83.6226	Asia/Kathmandu	0
+		Sunai		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.67097	83.87979	Asia/Kathmandu	0
+		Suryanagar		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.51896	83.81821	Asia/Kathmandu	0
+		Suntadi		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.59963	83.86579	Asia/Kathmandu	0
+		Suryanagar		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.70843	84.37018	Asia/Kathmandu	0
+		Sugauli		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.46092	83.70729	Asia/Kathmandu	0
+		Sukhaura		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.58428	83.81309	Asia/Kathmandu	0
+		Sunwach		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.51716	83.67373	Asia/Kathmandu	0
+		Sunari		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.44242	83.70737	Asia/Kathmandu	0
+		Sukrauli		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.53185	83.62473	Asia/Kathmandu	0
+		Sunwal		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.60603	83.64395	Asia/Kathmandu	0
+		Suntuda		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49789	80.57443	Asia/Kathmandu	0
+		Sunar Thumki		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.776	84.18135	Asia/Kathmandu	0
+		Sunarthumki		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.80301	84.17833	Asia/Kathmandu	0
+		Sujada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53369	80.4853	Asia/Kathmandu	0
+		Suntaletar		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.86634	85.30003	Asia/Kathmandu	0
+		Sukumbasitol		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.90281	85.14914	Asia/Kathmandu	0
+		Suni		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49649	80.48061	Asia/Kathmandu	0
+		Sungure		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.91878	85.25811	Asia/Kathmandu	0
+		Surke		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.94808	85.42786	Asia/Kathmandu	0
+		Sunnakhan		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50705	80.44438	Asia/Kathmandu	0
+		Suryamati		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.92965	85.39044	Asia/Kathmandu	0
+		Surke		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.35659	86.48721	Asia/Kathmandu	0
+		Surkenagi		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.31557	86.39272	Asia/Kathmandu	0
+		Sunreto		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.69576	80.75325	Asia/Kathmandu	0
+		Surke		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.42685	86.44443	Asia/Kathmandu	0
+		Sukha Dhamar		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.79533	83.29635	Asia/Kathmandu	0
+		Sunadi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.90668	83.62557	Asia/Kathmandu	0
+		Sunadi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.90822	83.62191	Asia/Kathmandu	0
+		Suketal		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.77409	83.44285	Asia/Kathmandu	0
+		Suketar		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.7738	83.45039	Asia/Kathmandu	0
+		Suketar		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76414	83.4496	Asia/Kathmandu	0
+		Sutola		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38705	80.27821	Asia/Kathmandu	0
+		Surungdanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.87248	83.72012	Asia/Kathmandu	0
+		Sukhaura		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.80053	83.77171	Asia/Kathmandu	0
+		Sukekot		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81465	83.97447	Asia/Kathmandu	0
+		Sukha Dhamar		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.80762	83.28072	Asia/Kathmandu	0
+		Sunpani		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.94069	83.3581	Asia/Kathmandu	0
+		Sundar Gaun		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.84209	83.555	Asia/Kathmandu	0
+		Surungtung		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.84069	83.52742	Asia/Kathmandu	0
+		Sundanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82419	83.5106	Asia/Kathmandu	0
+		Sundanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81654	83.5196	Asia/Kathmandu	0
+		Sukhadhap		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.2164	87.98216	Asia/Kathmandu	0
+		Sugure		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.26233	87.97081	Asia/Kathmandu	0
+		Sujgadiya		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42173	80.42903	Asia/Kathmandu	0
+		Sunargaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.06903	87.77853	Asia/Kathmandu	0
+		Sukachuli		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.33604	88.05791	Asia/Kathmandu	0
+		Sunuwargaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.87058	87.59431	Asia/Kathmandu	0
+		Suketar		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.08788	87.86324	Asia/Kathmandu	0
+		Surke		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.06809	87.74752	Asia/Kathmandu	0
+		Surke		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.24269	87.8278	Asia/Kathmandu	0
+		Surketham		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.13402	87.99453	Asia/Kathmandu	0
+		Sukhe Pokhari		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.06151	87.84063	Asia/Kathmandu	0
+		Sulambi		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.01021	87.68971	Asia/Kathmandu	0
+		Sunargaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.94752	87.65833	Asia/Kathmandu	0
+		Sunnumuda		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59734	80.48945	Asia/Kathmandu	0
+		Sumlibung		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.22136	87.81456	Asia/Kathmandu	0
+		Surkenagi		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.16259	87.84783	Asia/Kathmandu	0
+		Subjani		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.05528	87.6441	Asia/Kathmandu	0
+		Suryakhal		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44582	80.26166	Asia/Kathmandu	0
+		Sugarikhal		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44685	80.27934	Asia/Kathmandu	0
+		Sukeli		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47463	80.52199	Asia/Kathmandu	0
+		Subhadrikharka		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.07052	83.63013	Asia/Kathmandu	0
+		Suntari		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.22169	83.73715	Asia/Kathmandu	0
+		Sulikot		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.10904	83.6454	Asia/Kathmandu	0
+		Sundarkot		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45673	80.55602	Asia/Kathmandu	0
+		Sundanda		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.03825	83.6206	Asia/Kathmandu	0
+		Surke		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.18422	83.70493	Asia/Kathmandu	0
+		Sundanda		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.04123	83.6209	Asia/Kathmandu	0
+		Sukchaina		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.06167	84.90608	Asia/Kathmandu	0
+		Suhapur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.13768	84.73985	Asia/Kathmandu	0
+		Sugabhar		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.2099	84.75329	Asia/Kathmandu	0
+		Subarnapur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.22765	84.71042	Asia/Kathmandu	0
+		Sugauli		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.04636	84.85589	Asia/Kathmandu	0
+		Sugauli		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.17577	84.77206	Asia/Kathmandu	0
+		Supauli		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.1671	84.73925	Asia/Kathmandu	0
+		Surjaha		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.04032	84.75384	Asia/Kathmandu	0
+		Sungure		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.26904	83.07219	Asia/Kathmandu	0
+		Sund		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15854	82.70871	Asia/Kathmandu	0
+		Suryanagar		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13075	82.89105	Asia/Kathmandu	0
+		Sujanpur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.95329	82.88425	Asia/Kathmandu	0
+		Sugurkhal		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.14584	82.79744	Asia/Kathmandu	0
+		Sundarkot		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20727	81.25907	Asia/Kathmandu	0
+		Sutlaban		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.23142	82.94691	Asia/Kathmandu	0
+		Sulihale		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.19913	83.01202	Asia/Kathmandu	0
+		Subera		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.09774	82.94728	Asia/Kathmandu	0
+		Sujanpur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.96227	82.88534	Asia/Kathmandu	0
+		Surdip		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.21306	82.82946	Asia/Kathmandu	0
+		Sunkot		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36622	80.32233	Asia/Kathmandu	0
+		Sunarthok		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.43597	85.94156	Asia/Kathmandu	0
+		Surke		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.50566	85.98808	Asia/Kathmandu	0
+		Sursumba		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.51221	85.88749	Asia/Kathmandu	0
+		Surke		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.52439	86.24665	Asia/Kathmandu	0
+		Sukurmon		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.41355	85.98876	Asia/Kathmandu	0
+		Sutargaun		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.40658	86.00474	Asia/Kathmandu	0
+		Sukenai		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.47561	86.01938	Asia/Kathmandu	0
+		Surkegaun		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.57292	86.22586	Asia/Kathmandu	0
+		Suite		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.54539	86.22364	Asia/Kathmandu	0
+		Surkegaun		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.54454	86.19242	Asia/Kathmandu	0
+		Sukajor		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.32478	86.10942	Asia/Kathmandu	0
+		Sunarpani		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.35743	86.10819	Asia/Kathmandu	0
+		Sunarpani		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.3627	86.0962	Asia/Kathmandu	0
+		Sunpati		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.16518	85.28536	Asia/Kathmandu	0
+		Sukdevchok		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.87511	85.29984	Asia/Kathmandu	0
+		Sugurkhal		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44908	80.83385	Asia/Kathmandu	0
+		Suke		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46028	80.87764	Asia/Kathmandu	0
+		Sundarpur		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.96883	85.37041	Asia/Kathmandu	0
+		Sundarbasti		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.07019	85.32121	Asia/Kathmandu	0
+		suga Pokhara		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39054	82.61286	Asia/Kathmandu	0
+		Sunbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.35014	82.67968	Asia/Kathmandu	0
+		Sunbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.35268	82.6771	Asia/Kathmandu	0
+		Sun Odar		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3148	82.69281	Asia/Kathmandu	0
+		sulkabang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39504	82.74564	Asia/Kathmandu	0
+		Subikhani		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39844	82.77354	Asia/Kathmandu	0
+		Surpal		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.16943	82.58119	Asia/Kathmandu	0
+		Sukhaodar		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43525	82.42293	Asia/Kathmandu	0
+		Sugur Pokhari		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3489	82.40019	Asia/Kathmandu	0
+		Sugarkhal		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45871	80.6304	Asia/Kathmandu	0
+		Sukhada		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.27814	82.56374	Asia/Kathmandu	0
+		Sukha Dana		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.27831	82.60714	Asia/Kathmandu	0
+		Sulichaur		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.25	82.73107	Asia/Kathmandu	0
+		Supekena Berkot		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.53062	82.51894	Asia/Kathmandu	0
+		Supa Totke		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.51914	82.41931	Asia/Kathmandu	0
+		Supegaira		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.48366	82.43604	Asia/Kathmandu	0
+		Sugakholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.5004	82.57888	Asia/Kathmandu	0
+		Suruwadanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.51086	82.59188	Asia/Kathmandu	0
+		Suruwadanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.50589	82.58385	Asia/Kathmandu	0
+		Supegaira		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.48841	82.4681	Asia/Kathmandu	0
+		Surke		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.2345	82.78806	Asia/Kathmandu	0
+		Sunchari		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.34555	82.80475	Asia/Kathmandu	0
+		Suwasa		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.45732	82.77376	Asia/Kathmandu	0
+		Surbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.41167	82.81807	Asia/Kathmandu	0
+		Sungurkhal		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.52467	82.59104	Asia/Kathmandu	0
+		Sugadhara		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.5212	82.58502	Asia/Kathmandu	0
+		Suktane		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.54987	82.56266	Asia/Kathmandu	0
+		Surtane		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.54473	82.55909	Asia/Kathmandu	0
+		Suliban		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.56616	82.71248	Asia/Kathmandu	0
+		Sukakholagaun		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.545	82.7004	Asia/Kathmandu	0
+		Sugure		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.54531	82.79582	Asia/Kathmandu	0
+		Sukidaha Lek		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.53752	82.40382	Asia/Kathmandu	0
+		Sunkholagaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.57452	80.52595	Asia/Kathmandu	0
+		Surkemare		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.6387	82.31526	Asia/Kathmandu	0
+		Sukelankuri		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62858	82.27182	Asia/Kathmandu	0
+		Sutlabang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.51532	82.66043	Asia/Kathmandu	0
+		Sutlabang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.50977	82.66009	Asia/Kathmandu	0
+		Sugha		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.52256	82.72288	Asia/Kathmandu	0
+		Surtibang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.57088	82.67352	Asia/Kathmandu	0
+		Sudri		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.68575	82.69174	Asia/Kathmandu	0
+		Sun Makail		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37002	80.35311	Asia/Kathmandu	0
+		Suwakholagaun		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.58814	82.53672	Asia/Kathmandu	0
+		Sulihalne		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.6518	82.37692	Asia/Kathmandu	0
+		Sunkhana		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.64196	82.53091	Asia/Kathmandu	0
+		Sunkhana Lek		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.63628	82.52996	Asia/Kathmandu	0
+		Sukroli		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.40905	83.24146	Asia/Kathmandu	0
+		Sunwal		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.41588	83.26886	Asia/Kathmandu	0
+		Sudada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50744	80.90782	Asia/Kathmandu	0
+		Sukhanagar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.69276	83.48046	Asia/Kathmandu	0
+		Sungauda		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.6443	83.58584	Asia/Kathmandu	0
+		Surtibari		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.67627	83.51731	Asia/Kathmandu	0
+		Suganaulo		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51689	80.95906	Asia/Kathmandu	0
+		Suryapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.69795	83.28594	Asia/Kathmandu	0
+		Sudeshar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.40694	83.31011	Asia/Kathmandu	0
+		Sukarauli		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.53789	83.37802	Asia/Kathmandu	0
+		Surawal		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.56119	83.33233	Asia/Kathmandu	0
+		Sundi		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.49702	83.32778	Asia/Kathmandu	0
+		Suryapura		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.62292	83.49535	Asia/Kathmandu	0
+		Suryapura		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.60156	83.56384	Asia/Kathmandu	0
+		Sunre		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56565	80.95039	Asia/Kathmandu	0
+		Sumergadh		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.33921	83.34142	Asia/Kathmandu	0
+		Suparhawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.37998	83.34324	Asia/Kathmandu	0
+		Sukrauli		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.54263	83.54008	Asia/Kathmandu	0
+		Suryapura		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.58896	83.31995	Asia/Kathmandu	0
+		Suryapura		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.59641	83.42834	Asia/Kathmandu	0
+		Supauli		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.58066	83.45529	Asia/Kathmandu	0
+		Sunu Bagar		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58531	81.21809	Asia/Kathmandu	0
+		Sugakholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.57627	82.27376	Asia/Kathmandu	0
+		Sugurkhaligaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.51064	82.27297	Asia/Kathmandu	0
+		Suardota		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.49146	82.18083	Asia/Kathmandu	0
+		Surkhala		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.45702	82.1076	Asia/Kathmandu	0
+		Suilgaun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61995	81.19295	Asia/Kathmandu	0
+		Sungur Pokhari		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.50902	82.21108	Asia/Kathmandu	0
+		Sunchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.31987	81.99296	Asia/Kathmandu	0
+		Sunchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.31545	82.01513	Asia/Kathmandu	0
+		Suketal		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.28712	82.05365	Asia/Kathmandu	0
+		Sukidaha		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.30864	82.07781	Asia/Kathmandu	0
+		Sungurkhal		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.21638	82.13712	Asia/Kathmandu	0
+		Supare		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.20167	82.10578	Asia/Kathmandu	0
+		Suguretara		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.15409	82.03572	Asia/Kathmandu	0
+		Suwarkholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.34224	82.23936	Asia/Kathmandu	0
+		Supare		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.2971	82.23609	Asia/Kathmandu	0
+		Sugur Pokhari		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.35392	82.3278	Asia/Kathmandu	0
+		Sunchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.35799	82.06959	Asia/Kathmandu	0
+		Sunchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.35196	82.07542	Asia/Kathmandu	0
+		Subi Kharka		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.27416	82.22626	Asia/Kathmandu	0
+		Suntakura		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.40214	82.13607	Asia/Kathmandu	0
+		Sulilmare		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.43299	82.28121	Asia/Kathmandu	0
+		Sunkhani		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.20503	87.26752	Asia/Kathmandu	0
+		Surtibari		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.19561	87.25197	Asia/Kathmandu	0
+		Sunamla		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.44998	87.3904	Asia/Kathmandu	0
+		Sulula		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.84357	87.52235	Asia/Kathmandu	0
+		Sunkhani		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.41045	87.26553	Asia/Kathmandu	0
+		Sunkhani		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.3372	87.35704	Asia/Kathmandu	0
+		Sunkhani		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.37952	87.23516	Asia/Kathmandu	0
+		Sunarpangma		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.39745	87.2085	Asia/Kathmandu	0
+		Suntalabari		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.27897	87.25258	Asia/Kathmandu	0
+		Surke		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.23612	87.4249	Asia/Kathmandu	0
+		Subedigaun		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.60336	87.28037	Asia/Kathmandu	0
+		Sunkhani		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.43131	87.13554	Asia/Kathmandu	0
+		Subbatol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.61545	86.88595	Asia/Kathmandu	0
+		Sundarpur Musaharitol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.51994	86.62782	Asia/Kathmandu	0
+		Sundarpur		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.52	86.62085	Asia/Kathmandu	0
+		Sunyalt Goth		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51094	81.2589	Asia/Kathmandu	0
+		Subeditol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.11075	85.50649	Asia/Kathmandu	0
+		Sutarigaun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44243	81.17707	Asia/Kathmandu	0
+		Surnaha		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.94663	85.68487	Asia/Kathmandu	0
+		Sugurkhal		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41618	81.17702	Asia/Kathmandu	0
+		Sukumbasitol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.03328	85.59788	Asia/Kathmandu	0
+		Sukhepokhari		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.0963	85.53668	Asia/Kathmandu	0
+		Sukhepokhari		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.08286	85.52565	Asia/Kathmandu	0
+		Sukumbasitol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.00947	85.50905	Asia/Kathmandu	0
+		Sukhainiya		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.83777	85.54154	Asia/Kathmandu	0
+		Sukhepur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.06912	85.7556	Asia/Kathmandu	0
+		Sudama		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.81043	85.36933	Asia/Kathmandu	0
+		Sudarpur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.89064	85.50075	Asia/Kathmandu	0
+		Sundarpur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.89039	85.49466	Asia/Kathmandu	0
+		Sukhchaina		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.87971	85.49086	Asia/Kathmandu	0
+		Sukachuri		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.32101	85.85121	Asia/Kathmandu	0
+		Sungarkhali		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.68387	80.84079	Asia/Kathmandu	0
+		Sungure		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.31143	86.01492	Asia/Kathmandu	0
+		Surmanetar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28462	85.89987	Asia/Kathmandu	0
+		Sundanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.29239	85.90003	Asia/Kathmandu	0
+		Sunarpakha		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.12284	86.11538	Asia/Kathmandu	0
+		Sugure		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.07389	86.23492	Asia/Kathmandu	0
+		Sugachauki Bhanjyang		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09929	86.36443	Asia/Kathmandu	0
+		Sunargaun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45563	81.06856	Asia/Kathmandu	0
+		Sungure		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28906	85.68842	Asia/Kathmandu	0
+		Sukedamar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.26608	85.77211	Asia/Kathmandu	0
+		Sunkhani		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24344	85.78644	Asia/Kathmandu	0
+		Surke		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.36135	85.86297	Asia/Kathmandu	0
+		Sunkhani		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.07005	86.02674	Asia/Kathmandu	0
+		Sutarchhapdanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.29064	85.9865	Asia/Kathmandu	0
+		Sumare		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27443	85.99811	Asia/Kathmandu	0
+		Suwakhet		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16699	81.28633	Asia/Kathmandu	0
+		Sulthum		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.36589	85.96262	Asia/Kathmandu	0
+		Sunnam		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22723	86.21727	Asia/Kathmandu	0
+		Sunnam		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23718	86.21234	Asia/Kathmandu	0
+		Sugali		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.17477	81.29191	Asia/Kathmandu	0
+		Sutiyan		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50631	81.15146	Asia/Kathmandu	0
+		Subeda		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52486	81.16594	Asia/Kathmandu	0
+		Sunrupa		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.80991	85.54103	Asia/Kathmandu	0
+		Sunchaur		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	28.00429	85.6156	Asia/Kathmandu	0
+		Sunargaun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44875	81.15778	Asia/Kathmandu	0
+		Sunchaur		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.99248	85.62845	Asia/Kathmandu	0
+		Suelchhap		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.81051	85.50306	Asia/Kathmandu	0
+		Sunkhani		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.86731	85.5708	Asia/Kathmandu	0
+		Sungurephant		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.85841	85.55683	Asia/Kathmandu	0
+		Sunkoshi Bajar		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.77792	85.89567	Asia/Kathmandu	0
+		Sunchagaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.91949	85.76023	Asia/Kathmandu	0
+		Sugeli		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.90893	85.76785	Asia/Kathmandu	0
+		Sursing		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.93159	85.50519	Asia/Kathmandu	0
+		Sursing		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.93667	85.49971	Asia/Kathmandu	0
+		Sunkhani		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.8467	85.60297	Asia/Kathmandu	0
+		Sukute		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.70056	85.75696	Asia/Kathmandu	0
+		Sunkhani		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.86008	85.63568	Asia/Kathmandu	0
+		Sugala		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50387	81.10504	Asia/Kathmandu	0
+		Sundar Patal Goth		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.63765	81.32025	Asia/Kathmandu	0
+		Sulikot Ghyang		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.82245	85.54333	Asia/Kathmandu	0
+		Sundaripur		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.7538	85.63838	Asia/Kathmandu	0
+		Sunkhani		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.71451	85.81642	Asia/Kathmandu	0
+		Surke		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.83956	85.69673	Asia/Kathmandu	0
+		Sugartola		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61924	81.31641	Asia/Kathmandu	0
+		Sundanda		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.74	85.81582	Asia/Kathmandu	0
+		Sukhipur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.70868	86.36746	Asia/Kathmandu	0
+		Sulsulepakha		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.8414	86.41259	Asia/Kathmandu	0
+		Sungur		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44892	81.00681	Asia/Kathmandu	0
+		Sundarpur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.84222	86.3052	Asia/Kathmandu	0
+		Sundarpur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.702	86.2576	Asia/Kathmandu	0
+		Sundarpur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.63073	86.26983	Asia/Kathmandu	0
+		Sundarpur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.66466	86.41677	Asia/Kathmandu	0
+		Sunar		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.62091	86.19694	Asia/Kathmandu	0
+		Sundarpur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.61387	86.40707	Asia/Kathmandu	0
+		Sundarpur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.58666	86.40394	Asia/Kathmandu	0
+		Sukhthadih		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.67817	86.21116	Asia/Kathmandu	0
+		Sukhchaina		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.61492	86.20361	Asia/Kathmandu	0
+		Sumjingma		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.59741	86.54843	Asia/Kathmandu	0
+		Surke		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.56853	86.83083	Asia/Kathmandu	0
+		Surke		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.67317	86.7179	Asia/Kathmandu	0
+		Suke Pokhari		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.41762	86.72871	Asia/Kathmandu	0
+		Sumna		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	28.01587	86.64882	Asia/Kathmandu	0
+		Sumna		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.98288	86.62336	Asia/Kathmandu	0
+		Surke		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.45441	86.63045	Asia/Kathmandu	0
+		Surke		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.49691	86.55422	Asia/Kathmandu	0
+		Surke		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.48231	86.59739	Asia/Kathmandu	0
+		Surke		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.53066	86.59314	Asia/Kathmandu	0
+		Sunpudke		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.36435	86.58314	Asia/Kathmandu	0
+		Surke		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.37674	86.56892	Asia/Kathmandu	0
+		Susla		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.47831	86.79724	Asia/Kathmandu	0
+		Surke		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.43984	86.56801	Asia/Kathmandu	0
+		Subbatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.44812	87.20256	Asia/Kathmandu	0
+		Sundar Gundar		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.78571	87.15266	Asia/Kathmandu	0
+		Suryakunda		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.85387	87.19092	Asia/Kathmandu	0
+		Sukhsena		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.48505	87.10441	Asia/Kathmandu	0
+		Sulikot		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.86114	87.2832	Asia/Kathmandu	0
+		Surkemela		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55678	81.13218	Asia/Kathmandu	0
+		Sunaulochok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.81848	87.2602	Asia/Kathmandu	0
+		Sukumbasitol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.46735	87.09168	Asia/Kathmandu	0
+		Sundartol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.70748	87.27252	Asia/Kathmandu	0
+		Sundarpur		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.69826	87.28284	Asia/Kathmandu	0
+		Sukumbasitol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.61764	87.19068	Asia/Kathmandu	0
+		Suliyatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.6001	87.10464	Asia/Kathmandu	0
+		Subantar		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.81585	87.33524	Asia/Kathmandu	0
+		Sukumbasi Phoklandtapu		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.79431	87.30798	Asia/Kathmandu	0
+		Subhakatol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.62586	87.04523	Asia/Kathmandu	0
+		Suritol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.40816	87.18471	Asia/Kathmandu	0
+		Surai		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49071	80.87725	Asia/Kathmandu	0
+		Sulti		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48743	80.88037	Asia/Kathmandu	0
+		Sugurbadhane		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.92339	81.13707	Asia/Kathmandu	0
+		Sungurkhal		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.84713	81.40542	Asia/Kathmandu	0
+		Sundarpur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.7908	81.33465	Asia/Kathmandu	0
+		Sunkuda		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49906	80.85527	Asia/Kathmandu	0
+		Sungurkhali		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.89193	81.41852	Asia/Kathmandu	0
+		Suti		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.88433	81.42328	Asia/Kathmandu	0
+		Subbakuna		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.43778	81.71284	Asia/Kathmandu	0
+		Subbakuna		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.43426	81.71018	Asia/Kathmandu	0
+		Sunkuda		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50853	80.85389	Asia/Kathmandu	0
+		Subbaghat		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.4452	81.85991	Asia/Kathmandu	0
+		Sunkuda		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50255	80.85246	Asia/Kathmandu	0
+		Suwakot		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50481	80.83865	Asia/Kathmandu	0
+		Suke Pokhari		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.49796	81.76257	Asia/Kathmandu	0
+		Sunakhare		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.67351	81.59942	Asia/Kathmandu	0
+		Suki  Jijyando		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27115	81.31659	Asia/Kathmandu	0
+		Sunkanda		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.80375	81.31244	Asia/Kathmandu	0
+		Sugarkhal		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.63063	81.93875	Asia/Kathmandu	0
+		Surma		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.46604	81.92989	Asia/Kathmandu	0
+		Sugurkhal		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.53236	81.5122	Asia/Kathmandu	0
+		Sunaritar		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.60412	81.671	Asia/Kathmandu	0
+		Sudanda		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44505	81.39702	Asia/Kathmandu	0
+		Sundwari		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.71554	81.50695	Asia/Kathmandu	0
+		Sundarpurdhamu		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.88335	81.05395	Asia/Kathmandu	0
+		Subbakuna		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.56125	81.65238	Asia/Kathmandu	0
+		Sunari Khoriya		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.45382	81.65955	Asia/Kathmandu	0
+		Subba Tol		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.55918	81.86622	Asia/Kathmandu	0
+		Sumjomkharka		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.91583	81.58488	Asia/Kathmandu	0
+		Sukarmala		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.6198	81.37907	Asia/Kathmandu	0
+		Sukuremala		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.62933	81.39752	Asia/Kathmandu	0
+		Suple		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02428	83.838	Asia/Kathmandu	0
+		Sunargaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96319	83.57148	Asia/Kathmandu	0
+		Suntalitar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.88647	83.825	Asia/Kathmandu	0
+		Surung Kwadi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97412	83.88751	Asia/Kathmandu	0
+		Sunakharidanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.00711	83.94447	Asia/Kathmandu	0
+		Sunkarne		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.93562	83.64101	Asia/Kathmandu	0
+		Sunakhari		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99983	83.93634	Asia/Kathmandu	0
+		Surkhadanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.92	83.78935	Asia/Kathmandu	0
+		Susindanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94461	83.9294	Asia/Kathmandu	0
+		Sukhardi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.91999	83.63848	Asia/Kathmandu	0
+		Sun Pokhari		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98902	83.64283	Asia/Kathmandu	0
+		Suwari		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09774	83.84818	Asia/Kathmandu	0
+		Sumrekholagaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.08147	83.84432	Asia/Kathmandu	0
+		Sunargaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.89681	83.93114	Asia/Kathmandu	0
+		Surkaudi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99038	83.76773	Asia/Kathmandu	0
+		Suntaledanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.0165	84.10753	Asia/Kathmandu	0
+		Sundarigaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.09281	84.10778	Asia/Kathmandu	0
+		Sulikot		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88341	83.95669	Asia/Kathmandu	0
+		Sumaltari		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96428	84.33129	Asia/Kathmandu	0
+		Sundardanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91962	84.27568	Asia/Kathmandu	0
+		Sukaura		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91124	84.36136	Asia/Kathmandu	0
+		Suder		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91309	84.35217	Asia/Kathmandu	0
+		Sudepul		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91844	84.31197	Asia/Kathmandu	0
+		Suwakhan		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10462	81.22478	Asia/Kathmandu	0
+		Sundarigaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.07391	84.144	Asia/Kathmandu	0
+		Suntala Gairi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90043	84.15808	Asia/Kathmandu	0
+		Sunakot		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.93061	84.08581	Asia/Kathmandu	0
+		Surpa		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92328	84.12862	Asia/Kathmandu	0
+		Sudekholagaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05173	84.29636	Asia/Kathmandu	0
+		Surke Maidan		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.06091	84.20561	Asia/Kathmandu	0
+		Sundhara		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90739	84.02449	Asia/Kathmandu	0
+		Sunkholsigaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04181	84.29999	Asia/Kathmandu	0
+		Suketar		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.35115	87.69923	Asia/Kathmandu	0
+		Sungsabu		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.50732	87.74185	Asia/Kathmandu	0
+		Suntale		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37953	87.68278	Asia/Kathmandu	0
+		Sulumphi		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.38842	87.61106	Asia/Kathmandu	0
+		Subbagaun		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.41222	87.66798	Asia/Kathmandu	0
+		Supana		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37283	81.73622	Asia/Kathmandu	0
+		Sumlungwa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.44794	87.62799	Asia/Kathmandu	0
+		Sudap		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.41254	87.85416	Asia/Kathmandu	0
+		Subbatar		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.33396	87.7206	Asia/Kathmandu	0
+		Subewa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.307	87.72861	Asia/Kathmandu	0
+		Supekuna		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33358	81.37556	Asia/Kathmandu	0
+		Sungluppa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.39335	87.53902	Asia/Kathmandu	0
+		Supekuna		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32575	81.37643	Asia/Kathmandu	0
+		Suke		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.46715	87.64106	Asia/Kathmandu	0
+		Surumkhim		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.36896	87.91871	Asia/Kathmandu	0
+		Surbhir		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.36954	87.89674	Asia/Kathmandu	0
+		Sumsolok		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.43756	87.60263	Asia/Kathmandu	0
+		Sundubodanda		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.43732	87.59526	Asia/Kathmandu	0
+		Subedigaun		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.11432	87.43079	Asia/Kathmandu	0
+		Sungure		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.03952	87.45811	Asia/Kathmandu	0
+		Surke		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.16201	87.49513	Asia/Kathmandu	0
+		Surke		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.16252	87.50308	Asia/Kathmandu	0
+		Sulalpurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.04852	81.69651	Asia/Kathmandu	0
+		Surke		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.22398	87.51019	Asia/Kathmandu	0
+		Sundarichhap		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.05941	87.50583	Asia/Kathmandu	0
+		Sundarichhap		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.06414	87.49874	Asia/Kathmandu	0
+		Surke		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.18091	87.57682	Asia/Kathmandu	0
+		Suiya		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.07761	81.66962	Asia/Kathmandu	0
+		Surajigaun		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.07175	81.64641	Asia/Kathmandu	0
+		Sujepu		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.15518	87.47328	Asia/Kathmandu	0
+		Sudap		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.08756	87.47818	Asia/Kathmandu	0
+		Sungnam		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.12119	87.46578	Asia/Kathmandu	0
+		Surungbari		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.11115	87.57023	Asia/Kathmandu	0
+		Susling		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.12536	87.55721	Asia/Kathmandu	0
+		Susling		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.12789	87.55534	Asia/Kathmandu	0
+		Suryalalpur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.02008	81.8849	Asia/Kathmandu	0
+		Sugare		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.80683	86.9169	Asia/Kathmandu	0
+		Suntale		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.88704	86.96344	Asia/Kathmandu	0
+		Sunatar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.89015	86.94057	Asia/Kathmandu	0
+		Sunatar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.88566	86.94553	Asia/Kathmandu	0
+		Sungar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.0389	86.37608	Asia/Kathmandu	0
+		Sukaura		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.89735	86.64784	Asia/Kathmandu	0
+		Sukumala		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.8761	87.07611	Asia/Kathmandu	0
+		Sukumla		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.87798	87.07727	Asia/Kathmandu	0
+		Sungure		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.03011	86.46289	Asia/Kathmandu	0
+		Sugare		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.92401	86.45	Asia/Kathmandu	0
+		Surungtar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.10571	86.48254	Asia/Kathmandu	0
+		Sukaura		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.10991	86.41638	Asia/Kathmandu	0
+		Sukaura		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.10535	86.41614	Asia/Kathmandu	0
+		Sugachari		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.87973	86.88888	Asia/Kathmandu	0
+		Sundarpur		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.75726	86.90314	Asia/Kathmandu	0
+		Subbapurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.02022	81.64458	Asia/Kathmandu	0
+		Sukalai		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.73939	86.59339	Asia/Kathmandu	0
+		Sundarpur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.02124	81.65766	Asia/Kathmandu	0
+		Suklai		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.84133	86.63615	Asia/Kathmandu	0
+		Sukalikhuti		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.17438	81.96254	Asia/Kathmandu	0
+		Suiya		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.86595	81.92228	Asia/Kathmandu	0
+		Sunkhare		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.99329	82.13292	Asia/Kathmandu	0
+		Sukhrampurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.11372	81.67077	Asia/Kathmandu	0
+		Suhelwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.23841	81.62657	Asia/Kathmandu	0
+		Sutaiya		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.24544	81.67168	Asia/Kathmandu	0
+		Suiya		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.02092	81.62147	Asia/Kathmandu	0
+		Sukhkhagaun		NP	2	Bara	बारा	Madhesh	मधेश	27.31052	85.0527	Asia/Kathmandu	0
+		Surahilek		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10799	81.24444	Asia/Kathmandu	0
+		Sundarbasti		NP	2	Bara	बारा	Madhesh	मधेश	27.14165	85.01615	Asia/Kathmandu	0
+		Sukhalaiya		NP	2	Bara	बारा	Madhesh	मधेश	27.13863	85.03308	Asia/Kathmandu	0
+		Surahi		NP	2	Bara	बारा	Madhesh	मधेश	27.06989	85.00324	Asia/Kathmandu	0
+		Sukhi		NP	2	Bara	बारा	Madhesh	मधेश	26.96607	85.11192	Asia/Kathmandu	0
+		Sunabhar		NP	2	Bara	बारा	Madhesh	मधेश	27.08038	85.12914	Asia/Kathmandu	0
+		Suklimati		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.24188	81.11413	Asia/Kathmandu	0
+		Sukumbasitol		NP	2	Bara	बारा	Madhesh	मधेश	27.08808	85.16217	Asia/Kathmandu	0
+		Sunhagaun		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.49221	81.14705	Asia/Kathmandu	0
+		Sukumbasi Tol		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.45042	81.12549	Asia/Kathmandu	0
+		Sukumbasi Tol		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.33928	81.22666	Asia/Kathmandu	0
+		Sukhar		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.50296	81.20587	Asia/Kathmandu	0
+		Sunbarsa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.17651	81.33866	Asia/Kathmandu	0
+		Suhelwa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.23171	81.35291	Asia/Kathmandu	0
+		Suhelwa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.22038	81.35788	Asia/Kathmandu	0
+		Suryagaudi		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.20149	81.38937	Asia/Kathmandu	0
+		Sukumbasi Tol		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.42221	81.17828	Asia/Kathmandu	0
+		Sujanpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.46418	81.30469	Asia/Kathmandu	0
+		Sukumbasi Tol		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.46508	81.1817	Asia/Kathmandu	0
+		Sunahagaun		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.54702	81.19798	Asia/Kathmandu	0
+		Sukumbasi Tol		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.31302	81.23652	Asia/Kathmandu	0
+		Sukumbasi Tol		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.30437	81.24486	Asia/Kathmandu	0
+		Sundarbasti		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.48432	81.29907	Asia/Kathmandu	0
+		Sukumbasi Tol		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.37777	81.23495	Asia/Kathmandu	0
+		Sundarpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.39036	81.253	Asia/Kathmandu	0
+		Sukhad		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.4556	81.27706	Asia/Kathmandu	0
+		Sutahiya		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.44414	81.26801	Asia/Kathmandu	0
+		Suryabinayak		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.65856	85.42703	Asia/Kathmandu	0
+		Sumlingtar		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.65254	85.38803	Asia/Kathmandu	0
+		Sumelgaun		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.64633	85.39052	Asia/Kathmandu	0
+		Sudal		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.68029	85.48751	Asia/Kathmandu	0
+		Surke		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.17566	87.09067	Asia/Kathmandu	0
+		Sukamaju Kidul		ID	30					-7.2831	108.1867	Asia/Jakarta	0
+		Sukaraja		ID	30					-7.1466	108.214	Asia/Jakarta	0
+		Sukadana		ID	30					-7.2655	108.4403	Asia/Jakarta	0
+		Sukorejo		ID	08					-8.2471	111.3803	Asia/Jakarta	0
+		Sumberan		ID	08					-8.3426	113.606	Asia/Jakarta	0
+		Sumbergedong		ID	08					-8.0525	111.7078	Asia/Jakarta	0
+		Sungh		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.9645	82.73709	Asia/Kathmandu	0
+		Sunhoo		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.9645	82.73709	Asia/Kathmandu	0
+		Subic Bay Freeport Zone		PH	03					14.78899	120.27987	Asia/Manila	0
+		Sukhopolova		UA	02					50.63151	32.3797	Europe/Kyiv	0
+		Sumberan		ID	08					-8.4003	114.2681	Asia/Jakarta	0
+		Suak Bakung		ID	01					3.0056	97.36455	Asia/Jakarta	0
+		Sungai Raya		ID	01					4.76116	97.91165	Asia/Jakarta	0
+		Suka Makmue		ID	01					4.00312	96.61762	Asia/Jakarta	0
+		Suek		ID	01					3.77495	96.81779	Asia/Jakarta	0
+		Sungai Iyu		ID	01					4.40515	98.13249	Asia/Jakarta	0
+		Sungi Liput		ID	01					4.20737	98.01275	Asia/Jakarta	0
+		Sungai Nyamuk		ID	14					4.14383	117.91087	Asia/Makassar	0
+		Sungaiboh		ID	42					1.63863	115.23319	Asia/Makassar	0
+		Sukarama		ID	26					2.6465	98.3015	Asia/Jakarta	0
+		Sumbul		ID	26					2.741	98.3975	Asia/Jakarta	0
+		Sungaiturak		ID	12					-2.3535	115.3866	Asia/Makassar	0
+		Sungaitatas		ID	13					-2.8353	114.4887	Asia/Pontianak	0
+		Sungaigampa		ID	12					-3.0849	114.6996	Asia/Makassar	0
+		Sungaipuntik		ID	12					-3.169	114.683	Asia/Makassar	0
+		Sungaitabuk		ID	12					-3.2473	114.7709	Asia/Makassar	0
+		Sungairaya		ID	12					-3.2864	115.0561	Asia/Makassar	0
+		Su-dong		KR	13					37.70353	127.3258	Asia/Seoul	0
+		Sur		TR	21					37.91351	40.22859	Europe/Istanbul	0
+sumlintar		Sumliṅṭār		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.65056	85.38417	Asia/Kathmandu	0
+sursin		Sursiṅ		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.93588	85.49518	Asia/Kathmandu	0
+sumnara		Sumnārā		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.65552	85.53231	Asia/Kathmandu	0
+sunkhani		Sunkhāni̇̄		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.79836	85.88145	Asia/Kathmandu	0
+sunkoshi		Sunkoshi̇̄		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.63655	85.71307	Asia/Kathmandu	0
+suplun		Supluṅ		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.65502	86.07219	Asia/Kathmandu	0
+		Sungure		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.07161	86.23201	Asia/Kathmandu	0
+suruntar		Suruṅṭār		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.10566	86.48155	Asia/Kathmandu	0
+		Sunkani		NG	43					8.70298	11.25757	Africa/Lagos	0
+		Suwawa		ID	34					0.5325	123.14694	Asia/Makassar	0
+		Sungai Raya		ID	11					-0.12694	109.40389	Asia/Pontianak	0
+		Sugapa		ID	PT					-3.74306	137.05	Asia/Jayapura	0
+		Sumohai		ID	PE					-4.68944	139.35472	Asia/Jayapura	0
+suntel		Suṅtel		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.35344	86.81054	Asia/Kathmandu	0
+sundel		Suṅdel		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.36274	86.86719	Asia/Kathmandu	0
+suwajun		Suwājuṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.29757	86.87306	Asia/Kathmandu	0
+sukaurabeshi		Sukaurābeshi̇̄		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.86572	84.87153	Asia/Kathmandu	0
+		Sundarpur		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.8871	85.24709	Asia/Kathmandu	0
+suntun		Suṅtuṅ		NP	1	Ilam	इलाम	Koshi	कोशी	26.84049	88.16623	Asia/Kathmandu	0
+sudun		Suduṅ		NP	1	Ilam	इलाम	Koshi	कोशी	26.91263	88.09122	Asia/Kathmandu	0
+sunjhoda dadagau		Sunjhoḍā Ḍā̃ḍāgāũ		NP	1	Ilam	इलाम	Koshi	कोशी	26.68448	87.85585	Asia/Kathmandu	0
+sukuna		Sukunā		NP	1	Morang	मोरङ	Koshi	कोशी	26.64061	87.47728	Asia/Kathmandu	0
+sunsajon		Suṅsājoṅ		NP	1	Ilam	इलाम	Koshi	कोशी	26.85934	87.76477	Asia/Kathmandu	0
+suslin		Susliṅ		NP	1	Ilam	इलाम	Koshi	कोशी	26.79227	87.7686	Asia/Kathmandu	0
+sudhimtar		Sudhimṭār		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.92799	87.40683	Asia/Kathmandu	0
+surunga khora		Suruṅgā Khorā		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.63172	86.5306	Asia/Kathmandu	0
+susedada		Suseḍā̃ḍā		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.9107	86.84977	Asia/Kathmandu	0
+sumlin		Sumliṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.96663	86.92574	Asia/Kathmandu	0
+susindada		Susinḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94352	83.92639	Asia/Kathmandu	0
+sukuran		Sukurāṅ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.18809	86.97674	Asia/Kathmandu	0
+		Surpierre		CH	FR					46.74612	6.85929	Europe/Zurich	0
+sugure		Sũgure		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.0366	87.45437	Asia/Kathmandu	0
+subedigau		Subedi̇̄gāũ		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.11099	87.42378	Asia/Kathmandu	0
+sunnam		Suṅnām		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.11865	87.46373	Asia/Kathmandu	0
+sundarnagi		Sundarnā̃gi̇̄		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.70029	84.88386	Asia/Kathmandu	0
+sundarbasti		Sundarbasti̇̄		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.34707	84.60442	Asia/Kathmandu	0
+sunadada		Sunāḍā̃ḍā		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.41275	87.11453	Asia/Kathmandu	0
+sugure		Sũgure		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.20965	87.20428	Asia/Kathmandu	0
+suslin		Susliṅ		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.12567	87.55678	Asia/Kathmandu	0
+surunbari		Suruṅbāri̇̄		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.1101	87.56814	Asia/Kathmandu	0
+sumlibun		Sumlibuṅ		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.21827	87.80978	Asia/Kathmandu	0
+sunkada		Sunkā̃ḍā		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.80246	81.31073	Asia/Kathmandu	0
+sukurmala		Sukurmālā		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.62766	81.3945	Asia/Kathmandu	0
+sunaphata uttar purwa		Sunāphā̃ṭā Uttar Purwā		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.47103	81.03193	Asia/Kathmandu	0
+sunaphata		Sunāphā̃ṭā		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.46386	81.02865	Asia/Kathmandu	0
+sulimare		Sulimāre		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.43146	82.27999	Asia/Kathmandu	0
+sugurkhal		Sũgurkhāl		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.21496	82.13454	Asia/Kathmandu	0
+		Sukeko		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.21076	82.24488	Asia/Kathmandu	0
+sukh bhanjyan		Sukh Bhañjyāṅ		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.57764	84.9706	Asia/Kathmandu	0
+sunsabu		Suṅsābu		NP	1			Koshi	कोशी	27.50503	87.73847	Asia/Kathmandu	0
+subedigau		Subedi̇̄gāũ		NP	1			Koshi	कोशी	27.60028	87.27254	Asia/Kathmandu	0
+sukepani		Sukepānī		NP	1			Koshi	कोशी	27.60089	87.79614	Asia/Kathmandu	0
+		Surche		NP	4			Gandaki Pradesh	गण्डकी	29.12585	84.02955	Asia/Kathmandu	0
+sumjinma		Sumjiṅmā		NP	1			Koshi	कोशी	27.59587	86.54553	Asia/Kathmandu	0
+sugugau		Sugugāũ		NP	6			Karnali Pradesh	कर्णाली	29.38586	83.1036	Asia/Kathmandu	0
+suhugau		Suhũgāũ		NP	6			Karnali Pradesh	कर्णाली	29.00635	82.78665	Asia/Kathmandu	0
+suda		Suḍā		NP	6			Karnali Pradesh	कर्णाली	29.09267	82.11108	Asia/Kathmandu	0
+sumlunwa		Sumluṅwā		NP	1			Koshi	कोशी	27.44507	87.62536	Asia/Kathmandu	0
+sun khada		Sun Khā̃ḍā		NP	6			Karnali Pradesh	कर्णाली	29.85109	81.9169	Asia/Kathmandu	0
+subedigau		Subedi̇̄gāũ		NP	4			Gandaki Pradesh	गण्डकी	28.27423	84.35907	Asia/Kathmandu	0
+sukati		Sukā̃ṭi̇̄		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.05591	81.04206	Asia/Kathmandu	0
+sudarkot		Sũdārkoṭ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.2065	81.25681	Asia/Kathmandu	0
+suruntun		Suruṅtuṅ		NP	5			Lumbini Province	लुम्बिनी	27.8394	83.52407	Asia/Kathmandu	0
+sundada		Sunḍā̃ḍā		NP	5			Lumbini Province	लुम्बिनी	27.82361	83.50904	Asia/Kathmandu	0
+sundada		Sunḍā̃ḍā		NP	5			Lumbini Province	लुम्बिनी	27.81717	83.51546	Asia/Kathmandu	0
+susta		Sustā		NP	5			Lumbini Province	लुम्बिनी	27.36072	83.8702	Asia/Kathmandu	0
+sukhauli		Sukhauli̇̄		NP	5			Lumbini Province	लुम्बिनी	27.59817	83.70577	Asia/Kathmandu	0
+surundada		Suruṅḍā̃ḍā		NP	5			Lumbini Province	लुम्बिनी	27.86966	83.7148	Asia/Kathmandu	0
+sunban		Sunbāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.34953	82.67699	Asia/Kathmandu	0
+surban		Surbāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.40981	82.81383	Asia/Kathmandu	0
+sukaura		Sukaurā		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.43549	84.93783	Asia/Kathmandu	0
+sudada		Sudāḍā		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44199	81.39551	Asia/Kathmandu	0
+suada		Sũādā		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.03046	81.51016	Asia/Kathmandu	0
+sutiya		Sutiyā̃		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.505	81.14737	Asia/Kathmandu	0
+suldada		Sulḍā̃ḍā		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.26373	83.53477	Asia/Kathmandu	0
+surjagar		Surjā̃gar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61177	80.72488	Asia/Kathmandu	0
+sugurkholagau		Sũgurkholāgāũ		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.15945	82.3981	Asia/Kathmandu	0
+sud		Sũḍ		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15753	82.70512	Asia/Kathmandu	0
+sugure		Sũgure		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.03163	82.5236	Asia/Kathmandu	0
+supran		Suprāṅ		NP	5			Lumbini Province	लुम्बिनी	28.43534	83.0523	Asia/Kathmandu	0
+sundada		Sunḍā̃ḍā		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.03731	83.6214	Asia/Kathmandu	0
+surkal		Surkāl		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.486	80.46473	Asia/Kathmandu	0
+sune okhad		Sune Okhaḍ		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40312	80.56699	Asia/Kathmandu	0
+suide		Sui̇̃ḍe		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22065	80.63299	Asia/Kathmandu	0
+sudunna		Sudunnā		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16069	80.68152	Asia/Kathmandu	0
+sunarswara		Sunārswā̃rā		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.51382	84.89256	Asia/Kathmandu	0
+		Sub-surface water harvesting and distribution-Dhungajor Sub Watershed-Jaleba khahare kanapa 1		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24506	85.84687	Asia/Kathmandu	0
+		Sub-surface water harvesting and distribution-Dhungajor Sub Watershed-Maiti khola kamalamai 4		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25369	85.87549	Asia/Kathmandu	0
+		Sub-surface water harvesting and distribution-Jalkeni Sakhauri Sub Watershed-Hille khola , Marin 2		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28101	85.60204	Asia/Kathmandu	0
+		Sub-surface water harvesting and distribution-Phulbari Sub Watershed-Paari Jute paani , Marin 4		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24573	85.71978	Asia/Kathmandu	0

@@ -1,0 +1,40 @@
+		Owerri		NG	28					5.48363	7.03325	Africa/Lagos	545000
+		Owo		NG	48					7.1962	5.58681	Africa/Lagos	276574
+		Owendo		GA	01					0.29123	9.50465	Africa/Libreville	95313
+		Owariasahi		JP	01					35.208	137.03	Asia/Tokyo	83144
+		Owensboro		US	KY					37.77422	-87.11333	America/Chicago	59042
+		Owando		CG	13					-0.48193	15.89988	Africa/Brazzaville	35698
+		Owasso		US	OK					36.26954	-95.85471	America/Chicago	34542
+		Owings Mills		US	MD					39.41955	-76.78025	America/New_York	30622
+		Owatonna		US	MN					44.08385	-93.22604	America/Chicago	25725
+owa		Ōwa		JP	10					36.19944	139.49465	Asia/Tokyo	25522
+		Owen Sound		CA	08					44.56717	-80.94349	America/Toronto	21341
+		Owase		JP	23					34.06667	136.2	Asia/Tokyo	16910
+		Owosso		US	MI					42.9978	-84.17664	America/Detroit	14699
+owani		Ōwani		JP	03					40.5197	140.56872	Asia/Tokyo	9322
+owarino		Ōwarino		JP	29					37.01169	138.65466	Asia/Tokyo	8989
+		Owode		NG	16					6.94851	3.50561	Africa/Lagos	8513
+		Owairaka		NZ	E7					-36.8882	174.71019	Pacific/Auckland	6000
+		Owingen		DE	01					47.80967	9.17173	Europe/Berlin	4207
+		Owego		US	NY					42.10341	-76.26215	America/New_York	3736
+owltan		Owltān		IR	32					39.6066	47.7703	Asia/Tehran	3622
+		Owschlag		DE	10					54.39336	9.59243	Europe/Berlin	3603
+		Owen		DE	01					48.58742	9.44978	Europe/Berlin	3569
+		Owak		PH	07					10.55	123.7	Asia/Manila	3202
+		Owensville		US	MO					38.3456	-91.50155	America/Chicago	2627
+		Owings		US	MD					38.71762	-76.60135	America/New_York	2149
+		Owhiro Bay		NZ	G2					-41.33828	174.75019	Pacific/Auckland	2040
+		Owens Cross Roads		US	AL					34.58815	-86.45888	America/Chicago	1785
+		Owczarnia		PL	78					52.11114	20.70468	Europe/Warsaw	1700
+		Owls Head		US	ME					44.0823	-69.05726	America/New_York	1665
+		Owingsville		US	KY					38.1448	-83.76408	America/New_York	1581
+owghan		Owghān		IR	33					37.905	47.4952	Asia/Tehran	1554
+		Owenton		US	KY					38.53672	-84.84338	America/New_York	1550
+		Owensville		US	IN					38.27199	-87.6878	America/Chicago	1285
+owmal		Owmāl		IR	35					36.61936	53.28134	Asia/Tehran	1198
+		Owston Ferry		GB	ENG					53.49407	-0.78045	Europe/London	1172
+		Owu-Isin		NG	30					8.2809	5.0194	Africa/Lagos	0
+		Owa-Oyibu		NG	36					6.18267	6.19902	Africa/Lagos	0
+		Owang		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22692	83.28942	Asia/Kathmandu	0
+		Owadi		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.30913	86.07862	Asia/Kathmandu	0
+owan		Owāṅ		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22488	83.28761	Asia/Kathmandu	0

@@ -1,0 +1,1031 @@
+		Kennedy		CO	34					4.6165	-74.14597	America/Bogota	979914
+		Kermanshah		IR	13					34.31417	47.065	Asia/Tehran	621100
+		Kerman		IR	29					30.28321	57.07879	Asia/Tehran	577514
+		Kemerovo		RU	29					55.35417	86.10435	Asia/Novokuznetsk	558973
+		Kenitra		MA	04					34.26101	-6.5802	Africa/Casablanca	470949
+		Keelung		TW	04					25.13089	121.74094	Asia/Taipei	362487
+		Kendari		ID	22					-3.9778	122.51507	Asia/Makassar	351085
+		Kediri		ID	08					-7.81667	112.01667	Asia/Jakarta	301424
+		Kenema		SL	01					7.87687	-11.19025	Africa/Freetown	255110
+		Kelar		IQ	05					34.62805	45.31852	Asia/Baghdad	250000
+keng tung		Kēng Tung		MM	11					21.63093	99.92676	Asia/Yangon	171620
+		Kerch		UA	11					45.35675	36.47542	Europe/Simferopol	148932
+		Kelowna		CA	02					49.88307	-119.48568	America/Vancouver	144576
+		Kentron		AM	11					40.17806	44.51303	Asia/Yerevan	133000
+		Kembangan		SG	00					1.32228	103.91135	Asia/Singapore	130252
+		Kent		US	WA					47.38093	-122.23484	America/Los_Angeles	126952
+		Kedungwuni		ID	07					-6.97038	109.64794	Asia/Jakarta	117249
+kecskemet		Kecskemét		HU	01					46.90618	19.69128	Europe/Budapest	109847
+		Kenosha		US	WI					42.58474	-87.82119	America/Chicago	99858
+		Kepong		MY	14					3.21398	101.64018	Asia/Kuala_Lumpur	85960
+		Keffi		NG	56					8.84651	7.87354	Africa/Lagos	85911
+		Kelo		TD	14					9.30859	15.80658	Africa/Ndjamena	82677
+		Kedungwaru		ID	08					-8.06667	111.91667	Asia/Jakarta	80257
+		Kendall		US	FL					25.67927	-80.31727	America/New_York	80241
+		Kennewick		US	WA					46.21125	-119.13723	America/Los_Angeles	78896
+		Keningau		MY	16					5.3378	116.1602	Asia/Kuching	77650
+keurmedoune		Keur Médoune		SN	03					14.75835	-15.90434	Africa/Dakar	77255
+keratsini		Keratsíni		GR	ESYE31					37.9625	23.61972	Europe/Athens	77077
+		Keshod		IN	09					21.30328	70.24861	Asia/Kolkata	76193
+		Kebomas		ID	08					-7.16667	112.6333	Asia/Jakarta	75982
+		Keren		ER	01					15.77792	38.45107	Africa/Asmara	74800
+		Kesklinn		EE	01					59.4355	24.75748	Europe/Tallinn	67766
+		Kenner		US	LA					29.99409	-90.24174	America/Chicago	67091
+kedzierzyn-kozle		Kędzierzyn-Koźle		PL	79					50.34984	18.22606	Europe/Warsaw	65636
+		Kerpen		DE	07					50.86991	6.69691	Europe/Berlin	64226
+		Kenge		CD	08					-5.76521	13.65711	Africa/Kinshasa	63317
+		Kelaa Kebira		TN	23					35.87278	10.53722	Africa/Tunis	63264
+kelibia		Kélibia		TN	19					36.84757	11.09386	Africa/Tunis	62993
+		Kempas		MY	01					1.5489	103.6965	Asia/Kuala_Lumpur	62011
+kempten (allgaeu)		Kempten (Allgäu)		DE	02					47.72674	10.31389	Europe/Berlin	61399
+		Kesennuma		JP	24					38.90112	141.57746	Asia/Tokyo	61147
+		Kertosono		ID	08					-7.58333	112.1	Asia/Jakarta	60782
+		Keonjhargarh		IN	21					21.6318	85.59686	Asia/Kolkata	60590
+		Kentau		KZ	10					43.51672	68.50463	Asia/Almaty	57408
+		Kettering		GB	ENG					52.39836	-0.72571	Europe/London	56676
+		Kendale Lakes		US	FL					25.70816	-80.407	America/New_York	56148
+		Kettering		US	OH					39.6895	-84.16883	America/New_York	55525
+kerou		Kérou		BJ	08					10.82578	2.10479	Africa/Porto-Novo	54276
+		Kericho		KE	21					-0.36774	35.28314	Africa/Nairobi	53804
+kelenfoeld		Kelenföld		HU	05					47.46614	19.03102	Europe/Budapest	53332
+		Kepanjen		ID	08					-8.1303	112.5727	Asia/Jakarta	51919
+		Kentwood		US	MI					42.86947	-85.64475	America/Detroit	51357
+		Keighley		GB	ENG					53.86791	-1.90664	Europe/London	50171
+		Kerkrade		NL	05					50.86583	6.0625	Europe/Amsterdam	49777
+		Keskin		TR	79					39.67306	33.61361	Europe/Istanbul	49679
+		Kensington-Cedar Cottage		CA	02					49.25	-123.06667	America/Vancouver	49235
+		Kefamenanu		ID	18					-9.44667	124.47806	Asia/Makassar	48202
+kendraparha		Kendrāparha		IN	21					20.50166	86.42227	Asia/Kolkata	47006
+		Kebri Dahar		ET	52					6.74	44.27806	Africa/Addis_Ababa	45900
+		Keller		US	TX					32.93457	-97.25168	America/Chicago	45758
+kesan		Keşan		TR	22					40.85525	26.63266	Europe/Istanbul	44644
+		Ketanggungan		ID	07					-6.9383	108.891	Asia/Jakarta	44288
+		Kenol		KE	38					-0.9373	37.12275	Africa/Nairobi	44086
+kemise		Kemisē		ET	46					10.71668	39.86997	Africa/Addis_Ababa	43800
+		Kencong		ID	08					-8.28333	113.36667	Asia/Jakarta	43046
+		Kenscoff		HT	11					18.44773	-72.28398	America/Port-au-Prince	42175
+		Kearny		US	NJ					40.76843	-74.14542	America/New_York	42137
+		Kekri		IN	24					25.97132	75.14992	Asia/Kolkata	41890
+ketou		Kétou		BJ	17					7.36332	2.59978	Africa/Porto-Novo	39626
+		Kehl		DE	01					48.57297	7.81523	Europe/Berlin	39584
+		Keat Hong Village		SG	00					1.37778	103.74417	Asia/Singapore	39370
+		Kensington		US	NY					40.64621	-73.97069	America/New_York	39120
+		Kerava		FI	01					60.40338	25.105	Europe/Helsinki	38535
+		Keru		IN	24					26.19247	73.0443	Asia/Kolkata	38429
+		Kennedy Town		HK	HCW					22.28277	114.12953	Asia/Hong_Kong	38000
+		Keizer		US	OR					44.99012	-123.02621	America/Los_Angeles	37895
+		Kew Gardens Hills		US	NY					40.73002	-73.8234	America/New_York	37479
+		Kestel		TR	16					40.19828	29.21237	Europe/Istanbul	36185
+		Kendall West		US	FL					25.7065	-80.4388	America/New_York	36154
+		Kep		KH	26					10.48291	104.31672	Asia/Phnom_Penh	35990
+		Kearns		US	UT					40.65995	-111.99633	America/Denver	35731
+		Kempen		DE	07					51.36432	6.41858	Europe/Berlin	34105
+		Kennesaw		US	GA					34.02343	-84.61549	America/New_York	33584
+		Kerki		TM	04					37.84079	65.20639	Asia/Ashgabat	33242
+		Kearney		US	NE					40.69946	-99.08148	America/Chicago	33021
+		Ken Caryl		US	CO					39.57582	-105.11221	America/Denver	32438
+		Kesabpur		BD	82					22.90725	89.21954	Asia/Dhaka	30926
+kemalpasa		Kemalpaşa		TR	35					38.42621	27.41731	Europe/Istanbul	30411
+		Kessel-Lo		BE	VLG					50.88549	4.73717	Europe/Brussels	30215
+kedougou		Kédougou		SN	17					12.55561	-12.18076	Africa/Dakar	30051
+		Kerugoya		KE	24					-0.49887	37.28031	Africa/Nairobi	30045
+		Keysborough		AU	07					-37.99116	145.17385	Australia/Melbourne	30018
+		Kent		US	OH					41.15367	-81.35789	America/New_York	29810
+		Kendal		GB	ENG					54.32681	-2.74757	Europe/London	29147
+		Kelaniya		LK	36					6.9553	79.922	Asia/Colombo	28846
+		Kelkheim		DE	05					50.13703	8.4502	Europe/Berlin	28175
+		Kevelaer		DE	07					51.58243	6.24603	Europe/Berlin	28064
+		Kellyville		AU	02					-33.71028	150.95095	Australia/Sydney	27676
+ketrzyn		Kętrzyn		PL	85					54.07676	21.37527	Europe/Warsaw	27478
+		Kerkera		DZ	31					36.92917	6.58556	Africa/Algiers	27177
+		Kekem		CM	08					5.15689	10.01996	Africa/Douala	27038
+kerouane		Kérouané		GN	K					9.26667	-9.01667	Africa/Conakry	26990
+kemri		Kemrī		IN	36					28.80673	79.2048	Asia/Kolkata	26726
+		Kebili		TN	31					33.70439	8.96903	Africa/Tunis	26310
+		Key West		US	FL					24.55524	-81.78163	America/New_York	25755
+kelishad va sudarjan		Kelīshād va Sūdarjān		IR	28					32.55118	51.52758	Asia/Tehran	25635
+		Keirao Bitra		IN	17					24.71105	93.97461	Asia/Kolkata	24900
+keshorai patan		Keshorai Pātan		IN	24					25.29275	75.93948	Asia/Kolkata	24627
+		Kew		AU	07					-37.80639	145.03086	Australia/Melbourne	24499
+		Kertih		MY	13					4.5141	103.4483	Asia/Kuala_Lumpur	24401
+		Keystone		US	FL					28.15585	-82.62121	America/New_York	24039
+		Kelkit		TR	69					40.12682	39.43424	Europe/Istanbul	23870
+		Kernersville		US	NC					36.11986	-80.07365	America/New_York	23811
+		Keene		US	NH					42.93369	-72.27814	America/New_York	23265
+kerkandi		Kērkandi		IN	25					11.36783	76.74576	Asia/Kolkata	23229
+		Kerrville		US	TX					30.04743	-99.14032	America/Chicago	23136
+		Kele		ET	51					6.08333	38.03333	Africa/Addis_Ababa	23100
+		Keetmanshoop		NA	31					-26.57654	18.13359	Africa/Windhoek	23049
+kedainiai		Kėdainiai		LT	57					55.28782	23.97275	Europe/Vilnius	22677
+		Kenilworth		GB	ENG					52.34958	-1.58276	Europe/London	22413
+		Kenmore		US	WA					47.75732	-122.24401	America/Los_Angeles	22030
+		Kebonarun		ID	07					-7.70028	110.56306	Asia/Jakarta	21745
+		Keswick		CA	08					44.25011	-79.46632	America/Toronto	21000
+		Kercha		ET	51					5.78009	38.40887	Africa/Addis_Ababa	20500
+		Keevallur		IN	13					11.89703	75.53099	Asia/Kolkata	20440
+		Kempston Hardwick		GB	ENG					52.08956	-0.49908	Europe/London	20000
+kebemer		Kébémer		SN	13					15.365	-16.4339	Africa/Dakar	19902
+		Kempston		GB	ENG					52.11599	-0.50044	Europe/London	19873
+kerur		Kerūr		IN	19					16.01384	75.54631	Asia/Kolkata	19731
+		Keszthely		HU	24					46.76812	17.24317	Europe/Budapest	19652
+		Keynsham		GB	ENG					51.41387	-2.4978	Europe/London	19603
+		Kemi		FI	19					65.73641	24.56371	Europe/Helsinki	19332
+kety		Kęty		PL	77					49.88214	19.22333	Europe/Warsaw	19249
+		Kesinga		IN	21					20.18778	83.21949	Asia/Kolkata	19239
+kesariya		Kesariyā		IN	34					26.34992	84.87086	Asia/Kolkata	18984
+		Kew Gardens		US	NY					40.71427	-73.83097	America/New_York	18983
+		Keng Hau		HK	NST					22.36507	114.17472	Asia/Hong_Kong	18707
+		Kelaat Mgouna		MA	08					31.24573	-6.1326	Africa/Casablanca	18515
+		Keta		GH	08					5.91793	0.98789	Africa/Accra	18077
+		Kegalle		LK	33					7.2523	80.3436	Asia/Colombo	17962
+		Kensington-Chinatown		CA	08					43.65355	-79.39724	America/Toronto	17945
+		Kedrovka		RU	29					55.52138	86.09508	Asia/Novokuznetsk	17752
+		Kenwood		US	IL					41.8092	-87.59755	America/Chicago	17601
+		Keezhkulam		IN	25					8.23073	77.18626	Asia/Kolkata	17327
+		Kemer		TR	07					36.59778	30.56056	Europe/Istanbul	17300
+		Kepala Batas		MY	09					5.51707	100.4265	Asia/Kuala_Lumpur	17131
+		Kennedy Park		CA	08					43.72267	-79.26052	America/Toronto	17123
+		Kensington		GB	ENG					53.40861	-2.95283	Europe/London	16522
+		Kedia		IN	38					23.79454	85.58724	Asia/Kolkata	16054
+keflavik		Keflavík		IS	43					64.00492	-22.56242	Atlantic/Reykjavik	15930
+ke-macina		Ké-Macina		ML	05					13.9641	-5.35791	Africa/Bamako	15750
+		Kelheim		DE	02					48.91725	11.88618	Europe/Berlin	15723
+		Kellabine		TN	32					34.70882	11.2147	Africa/Tunis	15501
+		Kestel		TR	07					36.50861	32.08278	Europe/Istanbul	15445
+kezmarok		Kežmarok		SK	05					49.13571	20.43352	Europe/Bratislava	15271
+		Kennedy Street		US	DC					38.9563	-77.01799	America/New_York	15251
+		Kenmore		US	NY					42.96589	-78.87004	America/New_York	15160
+		Kenda		IN	28					23.1959	86.51499	Asia/Kolkata	15131
+		Kenora		CA	08					49.76741	-94.48985	America/Winnipeg	15096
+		Keilor East		AU	07					-37.73261	144.86504	Australia/Melbourne	15078
+		Kensington		AU	02					-33.92019	151.22241	Australia/Sydney	15021
+		Kebisoni		UG	W					-0.92111	30.03667	Africa/Kampala	15000
+kerkici		Kerkiçi		TM	04					37.85075	65.2433	Asia/Ashgabat	14996
+		Kenley		GB	ENG					51.32643	-0.10111	Europe/London	14966
+		Kensal Green		GB	ENG					51.53068	-0.2253	Europe/London	14915
+kepno		Kępno		PL	86					51.2784	17.98908	Europe/Warsaw	14813
+		Keruh		MY	07					5.71667	101.0	Asia/Kuala_Lumpur	14661
+keratea		Keratéa		GR	ESYE31					37.80585	23.9774	Europe/Athens	14483
+		Kerman		US	CA					36.72356	-120.05988	America/Los_Angeles	14475
+		Kempele		FI	17					64.91314	25.50339	Europe/Helsinki	14293
+		Kerben		KG	03					41.49399	71.75826	Asia/Bishkek	14141
+keita		Keïta		NE	06					14.7551	5.7749	Africa/Niamey	14022
+		Kesrisinghpur		IN	24					29.94752	73.62124	Asia/Kolkata	14010
+		Kerrisdale		CA	02					49.23442	-123.15511	America/Vancouver	13975
+		Kelsterbach		DE	05					50.06135	8.52916	Europe/Berlin	13836
+kem'		Kem’		RU	28					64.95695	34.59176	Europe/Moscow	13829
+		Kenton		ZA	05					-33.66667	26.65	Africa/Johannesburg	13539
+		Kelamangalam		IN	25					12.60307	77.85193	Asia/Kolkata	13321
+		Kelapa Sawit		MY	01					1.6698	103.5327	Asia/Kuala_Lumpur	13239
+		Ketsch		DE	01					49.36778	8.53111	Europe/Berlin	13124
+		Kessenich		DE	07					50.71244	7.1113	Europe/Berlin	13031
+		Key Biscayne		US	FL					25.69371	-80.16282	America/New_York	12990
+		Kettering		US	MD					38.88456	-76.81469	America/New_York	12790
+		Kentville		CA	07					45.0771	-64.49605	America/Halifax	12636
+		Kemp Mill		US	MD					39.039	-77.01914	America/New_York	12564
+		Kewanee		US	IL					41.24559	-89.92483	America/Chicago	12533
+		Kegeyli Shahar		UZ	09					42.77667	59.60778	Asia/Samarkand	12400
+		Kepala Batas		MY	02					6.20411	100.40754	Asia/Kuala_Lumpur	12397
+		Kelso		US	WA					46.14678	-122.90844	America/Los_Angeles	11901
+kep		Kép		VN	24					21.4	106.26667	Asia/Ho_Chi_Minh	11832
+		Kelwa		IN	24					25.15212	73.84332	Asia/Kolkata	11712
+		Kerr Serign		GM	05					13.43247	-16.7203	Africa/Banjul	11524
+		Kemigawa		JP	04					35.65	140.06667	Asia/Tokyo	11494
+		Kew		GB	ENG					51.48165	-0.28749	Europe/London	11436
+keskal		Keskāl		IN	37					20.0836	81.58675	Asia/Kolkata	11115
+kempanayakkanpalaiyam		Kempanāyakkanpālaiyam		IN	25					11.53102	77.3014	Asia/Kolkata	11103
+keciborlu		Keçiborlu		TR	33					37.9425	30.30222	Europe/Istanbul	11083
+		Kezilexilike		CN	13					46.17755	89.92692	Asia/Shanghai	11077
+		Kempsey		AU	02					-31.07898	152.83093	Australia/Sydney	11073
+		Keelesdale-Eglinton West		CA	08					43.68573	-79.47144	America/Toronto	11058
+		Kesgrave		GB	ENG					52.06241	1.2365	Europe/London	11020
+		Kete Krachi		GH	16					7.79391	-0.0498	Africa/Accra	11000
+		Kesabpur		IN	28					22.96833	88.26278	Asia/Kolkata	10921
+		Keroka		KE	42					-0.77612	34.94678	Africa/Nairobi	10881
+		Kez		RU	80					57.8957	53.7132	Europe/Samara	10792
+ketesso		Kétésso		CI	94					5.87796	-3.17407	Africa/Abidjan	10711
+		Kennett		US	MO					36.23618	-90.05565	America/Chicago	10662
+		Kenzhe		RU	22					43.49857	43.55413	Europe/Moscow	10636
+		Keokuk		US	IA					40.39727	-91.38487	America/Chicago	10609
+		Kelmscott		AU	08					-32.12434	116.0259	Australia/Perth	10575
+		Keur Madiabel		SN	10					13.8472	-16.05774	Africa/Dakar	10542
+		Keerikkad		IN	13					9.17722	76.48555	Asia/Kolkata	10465
+		Key Largo		US	FL					25.08652	-80.44728	America/New_York	10433
+		Kellyville Ridge		AU	02					-33.70156	150.9179	Australia/Sydney	10395
+		Kemin		KG	02					42.78611	75.69167	Asia/Bishkek	10354
+		Kelso		AU	04					-19.38932	146.71912	Australia/Brisbane	10291
+ketro		Kétro		CI	96					7.18256	-6.643	Africa/Abidjan	10290
+		Kemasik		MY	13					4.4256	103.4538	Asia/Kuala_Lumpur	10247
+		Keda		CN	33					29.02894	109.24059	Asia/Shanghai	10206
+		Kearsley		GB	ENG					53.53333	-2.38333	Europe/London	10127
+		Keila		EE	01					59.30361	24.41306	Europe/Tallinn	10068
+kesap		Keşap		TR	28					40.91032	38.5013	Europe/Istanbul	10047
+		Kegen		KZ	01					43.01451	79.22638	Asia/Almaty	9993
+		Ketengah Jaya		MY	13					4.57218	103.31879	Asia/Kuala_Lumpur	9993
+		Kerepes		HU	16					47.56008	19.28289	Europe/Budapest	9960
+		Kendallville		US	IN					41.44144	-85.26498	America/Indiana/Indianapolis	9927
+		Kestell		ZA	03					-28.31094	28.7036	Africa/Johannesburg	9907
+		Keilor Downs		AU	07					-37.72337	144.80839	Australia/Melbourne	9880
+		Keansburg		US	NJ					40.44177	-74.12986	America/New_York	9873
+		Kendall Square		US	MA					42.365	-71.08554	America/New_York	9861
+		Kensington		AU	07					-37.79188	144.93114	Australia/Melbourne	9719
+keolari		Keolāri		IN	35					22.36974	79.90603	Asia/Kolkata	9654
+		Kearney		US	MO					39.36778	-94.36217	America/Chicago	9423
+		Keeramangalam		IN	25					10.28633	79.09886	Asia/Kolkata	9357
+		Kendall Park		US	NJ					40.42094	-74.56071	America/New_York	9339
+		Kecel		HU	01					46.52528	19.25194	Europe/Budapest	9155
+		Kedron		AU	04					-27.40286	153.02969	Australia/Brisbane	9117
+		Kenzingen		DE	01					48.1963	7.76974	Europe/Berlin	9095
+kelle		Kellé		CG	14					-0.0654	14.49959	Africa/Brazzaville	9089
+		Keuruu		FI	13					62.26667	24.7	Europe/Helsinki	9088
+kenduadih		Kenduadīh		IN	38					23.73602	86.37403	Asia/Kolkata	9032
+		Kelkheim-Mitte		DE	05					50.13608	8.45107	Europe/Berlin	8897
+		Kelso		AU	02					-33.41667	149.6	Australia/Sydney	8798
+		Kelhauri		IN	35					23.18729	81.63102	Asia/Kolkata	8796
+		Kenmore		AU	04					-27.50759	152.93879	Australia/Brisbane	8764
+		Kennedy Township		US	PA					40.47763	-80.10313	America/New_York	8701
+		Keriam		BN	04					4.81603	114.6941	Asia/Brunei	8589
+		Kearneys Spring		AU	04					-27.60495	151.94098	Australia/Brisbane	8502
+		Kensington		US	CT					41.63538	-72.76871	America/New_York	8459
+		Kepi		ID	PS					-6.52461	139.32224	Asia/Jayapura	8394
+		Kerikeri		NZ	F6					-35.22676	173.94739	Pacific/Auckland	8380
+		Keppapularu		LK	38					9.2754	80.7553	Asia/Colombo	8361
+		Keji yuan		CN	30					22.54102	113.94818	Asia/Shanghai	8249
+kelme		Kelmė		LT	61					55.63009	22.9349	Europe/Vilnius	8245
+		Kenilworth		US	NJ					40.67649	-74.2907	America/New_York	8215
+		Kenton		US	OH					40.647	-83.60965	America/New_York	8211
+		Ketchikan		US	AK					55.3418	-131.64757	America/Sitka	8197
+		Kelvin Grove		NZ	F3					-40.32875	175.64512	Pacific/Auckland	8170
+		Kellinghusen		DE	10					53.95202	9.71959	Europe/Berlin	7921
+		Kerend-e Gharb		IR	13					34.2842	46.2423	Asia/Tehran	7798
+		Kelvin Grove		AU	04					-27.44819	153.01337	Australia/Brisbane	7766
+		Kennedale		US	TX					32.6468	-97.22585	America/Chicago	7715
+		Kenilworth		US	DC					38.91	-76.939	America/New_York	7679
+		Kenai		US	AK					60.55444	-151.25833	America/Anchorage	7661
+keibly		Kéibly		CI	78					5.99636	-7.4726	Africa/Abidjan	7654
+		Keminmaa		FI	19					65.80158	24.54483	Europe/Helsinki	7591
+		Kessel		BE	VLG					51.13892	4.62962	Europe/Brussels	7591
+		Kegaon		IN	16					18.89568	72.91313	Asia/Kolkata	7485
+		Kerker		TN	15					35.4816	10.64215	Africa/Tunis	7478
+		Kende		NG	40					11.51966	4.2603	Africa/Lagos	7395
+kembe		Kembé		CF	02					4.62275	21.88645	Africa/Bangui	7317
+		Kelejar		TM	01					38.09858	58.04953	Asia/Ashgabat	7260
+		Kelmentsi		UA	03					48.4664	26.83277	Europe/Kyiv	7211
+		Keyport		US	NJ					40.43316	-74.19959	America/New_York	7145
+		Kenton		US	OR					45.58178	-122.68149	America/Los_Angeles	7000
+		Kenwood		US	OH					39.21061	-84.36716	America/New_York	6981
+		Ketovo		RU	40					55.34831	65.33142	Asia/Yekaterinburg	6966
+kemijaervi		Kemijärvi		FI	19					66.71309	27.43056	Europe/Helsinki	6918
+		Kemsing		GB	ENG					51.30604	0.22917	Europe/London	6889
+		Kelso		GB	SCT					55.59814	-2.43382	Europe/London	6870
+		Kevadiya		IN	09					21.8856	73.70225	Asia/Kolkata	6788
+		Kewdale		AU	08					-31.97886	115.95159	Australia/Perth	6747
+		Keperra		AU	04					-27.41376	152.94703	Australia/Brisbane	6735
+		Keyworth		GB	ENG					52.87122	-1.08991	Europe/London	6733
+		Ketzin		DE	11					52.47778	12.84351	Europe/Berlin	6684
+		Kew East		AU	07					-37.79758	145.05378	Australia/Melbourne	6620
+		Kewas Nizamat		IN	34					25.82625	85.86098	Asia/Kolkata	6599
+		Kelty		GB	SCT					56.13362	-3.3869	Europe/London	6590
+		Kerkdriel		NL	03					51.77167	5.33472	Europe/Amsterdam	6580
+		Kentfield		US	CA					37.95215	-122.5572	America/Los_Angeles	6485
+		Kermit		US	TX					31.85763	-103.09267	America/Chicago	6434
+		Kenyam		ID	PE					-4.59972	138.38417	Asia/Jayapura	6394
+kemalpasa		Kemalpaşa		TR	08					41.48336	41.5275	Europe/Istanbul	6276
+kelarabad		Kelārābād		IR	35					36.6998	51.25597	Asia/Tehran	6267
+		Kemajuan Tanah Lok Heng Barat		MY	01					1.7225	104.0913	Asia/Kuala_Lumpur	6262
+		Keene		US	TX					32.39681	-97.3239	America/Chicago	6181
+		Kennett Square		US	PA					39.84678	-75.7116	America/New_York	6167
+		Keolu Hills		US	HI					21.3764	-157.72501	Pacific/Honolulu	6143
+		Kendu Bay		KE	17					-0.3618	34.65272	Africa/Nairobi	6064
+		Kemajuan Tanah Bukit Goh		MY	06					3.9128	103.2572	Asia/Kuala_Lumpur	6053
+		Kello		FI	17					65.1285	25.3567	Europe/Helsinki	6030
+kemeragzi		Kemerağzı		TR	07					37.10647	30.39864	Europe/Istanbul	5991
+kerekegyhaza		Kerekegyháza		HU	01					46.93722	19.47806	Europe/Budapest	5983
+		Kemayan		MY	06					3.1364	102.362	Asia/Kuala_Lumpur	5977
+		Kekaha-Waimea		US	HI					21.97184	-159.69266	Pacific/Honolulu	5971
+kerimaeki		Kerimäki		FI	10					61.91069	29.28228	Europe/Helsinki	5841
+		Keban		TR	23					38.7938	38.73517	Europe/Istanbul	5837
+		Kelston		NZ	E7					-36.8982	174.66019	Pacific/Auckland	5750
+		Kerteminde		DK	21					55.44903	10.65769	Europe/Copenhagen	5748
+		Keilor		AU	07					-37.71667	144.83333	Australia/Melbourne	5730
+		Kewarra Beach		AU	04					-16.78219	145.68455	Australia/Brisbane	5691
+		Kerkelanden		NL	07					52.21755	5.13575	Europe/Amsterdam	5655
+		Kenwick		AU	08					-32.03333	115.96667	Australia/Perth	5648
+		Kerema		PG	02					-7.96028	145.77278	Pacific/Port_Moresby	5646
+		Kehychivka		UA	07					49.28656	35.76153	Europe/Kyiv	5628
+		Keyes		US	CA					37.5566	-120.91549	America/Los_Angeles	5601
+		Kensington		US	PA					39.98595	-75.13184	America/New_York	5590
+		Kenosha Streetcar		US	WI					42.5869	-87.81021	America/Chicago	5555
+		Kennington		AU	07					-36.77128	144.30298	Australia/Melbourne	5545
+		Kensington		CA	11					52.13352	-106.75963	America/Regina	5545
+		Kepsut		TR	10					39.68889	28.15222	Europe/Istanbul	5542
+		Kerewan		GM	07					13.4898	-16.08879	Africa/Banjul	5485
+kekava		Ķekava		LV	80					56.82662	24.23	Europe/Riga	5446
+kelegbala		Kélégbala		CI	87					10.03229	-6.75961	Africa/Abidjan	5421
+ketasso		Kétasso		CI	95					5.75869	-5.03378	Africa/Abidjan	5369
+kenjaru		Kenjāru		IN	19					12.96283	74.85934	Asia/Kolkata	5338
+		Kelvedon		GB	ENG					51.84007	0.7057	Europe/London	5322
+		Kemnath		DE	02					49.87007	11.89077	Europe/Berlin	5322
+keitenably		Kéiténably		CI	78					7.26047	-7.33748	Africa/Abidjan	5314
+		Keyser		US	WV					39.44093	-78.97392	America/New_York	5248
+		Kenderes		HU	20					47.25	20.68333	Europe/Budapest	5243
+		Kerns		CH	OW					46.90121	8.27514	Europe/Zurich	5217
+		Kennebunk		US	ME					43.38397	-70.54478	America/New_York	5214
+		Kedrovyy		RU	91					56.28232	91.5376	Asia/Krasnoyarsk	5142
+		Kemajuan Tanah Rentam		MY	06					3.2679	102.6228	Asia/Kuala_Lumpur	5110
+		Kensington		US	CA					37.91048	-122.28025	America/Los_Angeles	5077
+		Kenneth City		US	FL					27.81558	-82.7201	America/New_York	5072
+		Kemecse		HU	18					48.07532	21.80625	Europe/Budapest	5029
+		Kenthurst		AU	02					-33.65527	151.00503	Australia/Sydney	4982
+kelcyre		Këlcyrë		AL	45					40.31306	20.18944	Europe/Tirane	4900
+		Kelburn		NZ	G2					-41.28333	174.76667	Pacific/Auckland	4890
+		Kenhardt		ZA	08					-29.34574	21.15786	Africa/Johannesburg	4842
+		Kells		IE	L					53.72639	-6.87917	Europe/Dublin	4820
+		Kerencun		CN	07					24.58213	118.66046	Asia/Shanghai	4810
+		Keringet		KE	39					-0.46758	35.68185	Africa/Nairobi	4774
+		Kemlya		RU	46					54.693	45.259	Europe/Moscow	4761
+		Keith		GB	SCT					57.53633	-2.94811	Europe/London	4740
+		Kebirigo		KE	42					-0.60292	34.96124	Africa/Nairobi	4711
+		Ketakipatana		IN	21					19.89271	85.81582	Asia/Kolkata	4708
+		Keswick		GB	ENG					54.59947	-3.13256	Europe/London	4658
+		Kemajuan Tanah Tembangau		MY	06					3.0321	102.5228	Asia/Kuala_Lumpur	4617
+		Kelligrews		CA	05					47.49989	-53.01476	America/St_Johns	4615
+		Kennoway		GB	SCT					56.21081	-3.04917	Europe/London	4600
+		Kermt		BE	VLG					50.94757	5.24832	Europe/Brussels	4543
+		Kemajuan Tanah Tementi		MY	06					3.2707	102.6076	Asia/Kuala_Lumpur	4524
+		Kefar Adummim		PS	WE					31.82614	35.33558	Asia/Jerusalem	4513
+		Kervignac		FR	53					47.76373	-3.23913	Europe/Paris	4477
+		Keent		NL	05					51.24218	5.70079	Europe/Amsterdam	4465
+		Kerzers		CH	FR					46.97586	7.1957	Europe/Zurich	4459
+		Kesteren		NL	03					51.935	5.56944	Europe/Amsterdam	4455
+keve		Kévé		TG	24					6.43333	0.93333	Africa/Lome	4441
+keramoti		Keramotí		GR	ESYE11					40.85591	24.70595	Europe/Athens	4381
+		Kepnock		AU	04					-24.87606	152.37518	Australia/Brisbane	4352
+kekrenou		Kékrénou		CI	90					7.52837	-5.59692	Africa/Abidjan	4336
+ketegyhaza		Kétegyháza		HU	03					46.53333	21.18333	Europe/Budapest	4331
+		Kessingland		GB	ENG					52.41987	1.70878	Europe/London	4327
+		Keretsky		UA	25					48.47928	23.22064	Europe/Kyiv	4324
+		Kellokoski		FI	01					60.53271	25.10917	Europe/Helsinki	4300
+		Kengyel		HU	20					47.08333	20.33333	Europe/Budapest	4299
+		Kennington		GB	ENG					51.1674	0.88491	Europe/London	4178
+keshavarz		Keshāvarz		IR	01					36.8362	46.3561	Asia/Tehran	4138
+		Kenmar		US	PA					41.25341	-76.95941	America/New_York	4124
+		Kettenis		BE	WAL					50.64761	6.04686	Europe/Brussels	4116
+		Kewaskum		US	WI					43.52083	-88.22899	America/Chicago	4096
+		Keshmesh Tappeh		IR	01					39.33896	44.39485	Asia/Tehran	4046
+		Kennington		GB	ENG					51.48796	-0.10566	Europe/London	4000
+		Keele		GB	ENG					53.00382	-2.28741	Europe/London	3953
+		Kesova Gora		RU	77					57.58396	37.2962	Europe/Moscow	3946
+		Kembs		FR	44					47.68948	7.50323	Europe/Paris	3909
+		Kensington Park		US	FL					27.35949	-82.49649	America/New_York	3901
+		Kerang		AU	07					-35.73489	143.92027	Australia/Melbourne	3837
+		Ketchenery		RU	24					47.30818	44.5238	Europe/Moscow	3834
+		Kemnay		GB	SCT					57.23573	-2.44395	Europe/London	3830
+		Keles		TR	16					39.91361	29.22944	Europe/Istanbul	3772
+		Keran		IN	12					34.65371	73.95308	Asia/Kolkata	3770
+kepice		Kępice		PL	82					54.24111	16.88968	Europe/Warsaw	3756
+		Kecerovce		SK	03					48.82523	21.41483	Europe/Prague	3736
+kenevist		Kenevīst		IR	42					36.2934	59.8232	Asia/Tehran	3695
+		Key Center		US	WA					47.34065	-122.74541	America/Los_Angeles	3692
+		Kehrsatz		CH	BE					46.91035	7.47096	Europe/Zurich	3636
+		Kemzeke		BE	VLG					51.20981	4.07428	Europe/Brussels	3621
+		Keiraville		AU	02					-34.41667	150.86667	Australia/Sydney	3613
+kebi		Kébi		CI	87					9.3056	-6.61848	Africa/Abidjan	3612
+		Kegworth		GB	ENG					52.83482	-1.28042	Europe/London	3601
+		Kengyuan		CN	07					26.33964	119.76476	Asia/Shanghai	3560
+		Kerschoten		NL	03					52.23333	5.96667	Europe/Amsterdam	3540
+		Kekaha		US	HI					21.96686	-159.71186	Pacific/Honolulu	3537
+		Kevsala		RU	70					45.79833	42.69028	Europe/Moscow	3532
+		Kenmount Terrace		CA	05					47.55015	-52.79075	America/St_Johns	3500
+		Kensington		CA	01					53.59612	-113.52782	America/Edmonton	3488
+kelenvoelgy		Kelenvölgy		HU	16					47.44963	19.02356	Europe/Budapest	3447
+		Kenedy		US	TX					28.81915	-97.84861	America/Chicago	3421
+kereguhe		Kéréguhé		CI	96					6.42922	-6.67223	Africa/Abidjan	3413
+		Kelseyville		US	CA					38.97795	-122.83944	America/Los_Angeles	3353
+		Kettig		DE	08					50.4	7.46667	Europe/Berlin	3325
+		Keibla		CI	96					6.84886	-6.5791	Africa/Abidjan	3315
+		Kerling		MY	12					3.5908	101.6024	Asia/Kuala_Lumpur	3309
+		Keiskammahoek		ZA	05					-32.68248	27.15027	Africa/Johannesburg	3276
+		Kennedy		US	CA					37.92992	-121.25272	America/Los_Angeles	3254
+		Kearney Lake		CA	07					44.68695	-63.68498	America/Halifax	3220
+		Kemajuan Tanah Chemplak		MY	01					2.38	102.944	Asia/Kuala_Lumpur	3208
+		Kealba		AU	07					-37.7371	144.8283	Australia/Melbourne	3174
+		Keady		GB	NIR					54.25	-6.7	Europe/London	3171
+		Kelbra		DE	14					51.43528	11.04143	Europe/Berlin	3117
+		Kelson		NZ	G2					-41.17827	174.9302	Pacific/Auckland	3110
+		Kefenrod		DE	05					50.34475	9.21141	Europe/Berlin	3101
+		Kenova		US	WV					38.39897	-82.57821	America/New_York	3083
+		Kernohan		CA	01					53.59205	-113.38088	America/Edmonton	3073
+		Kedrovyy		RU	75					57.5623	79.56865	Asia/Tomsk	3061
+		Kendall Green		US	FL					26.25397	-80.12393	America/New_York	3048
+		Keego Harbor		US	MI					42.60809	-83.34382	America/Detroit	3029
+		Kessel		NL	05					51.29167	6.05417	Europe/Amsterdam	3020
+		Kenvil		US	NJ					40.87982	-74.61849	America/New_York	3009
+		Kerchevskiy		RU	90					59.9456	56.2959	Asia/Yekaterinburg	2990
+		Kelebia		HU	01					46.1968	19.61659	Europe/Budapest	2985
+		Kemajuan Tanah Sebertak		MY	06					3.2562	102.5975	Asia/Kuala_Lumpur	2965
+		Keti Bandar		PK	05					24.14422	67.45094	Asia/Karachi	2934
+		Kewaunee		US	WI					44.45833	-87.50314	America/Chicago	2876
+		Kenhorst		US	PA					40.31065	-75.93938	America/New_York	2867
+		Keheewin		CA	01					53.44861	-113.50278	America/Edmonton	2861
+		Kent		US	CT					41.72482	-73.47707	America/New_York	2858
+		Kematen in Tirol		AT	07					47.25	11.26667	Europe/Vienna	2822
+		Kerva		RU	47					55.61167	39.57665	Europe/Moscow	2784
+		Kemajuan Tanah Ulu Tebrau		MY	01					1.6358	103.756	Asia/Kuala_Lumpur	2741
+		Kerensheide		NL	05					50.9721	5.77666	Europe/Amsterdam	2740
+		Kerksken		BE	VLG					50.89068	3.99478	Europe/Brussels	2740
+		Kemmerer		US	WY					41.79245	-110.53767	America/Denver	2739
+		Kesra		TN	22					35.81363	9.36434	Africa/Tunis	2729
+		Ketchum		US	ID					43.68074	-114.36366	America/Boise	2728
+		Kelsall		GB	ENG					53.20775	-2.71242	Europe/London	2721
+kefalos		Kéfalos		GR	ESYE42					36.74507	26.95961	Europe/Athens	2713
+		Kearns		AU	02					-34.02191	150.80082	Australia/Sydney	2710
+kelc		Kelč		CZ	90					49.47844	17.81533	Europe/Prague	2700
+		Kenyenya		KE	25					-0.88754	34.73204	Africa/Nairobi	2698
+		Kehra		EE	01					59.33611	25.32111	Europe/Tallinn	2694
+kesaelahti		Kesälahti		FI	12					61.89752	29.83494	Europe/Helsinki	2665
+		Keilor Park		AU	07					-37.72025	144.85422	Australia/Melbourne	2659
+		Kemmern		DE	02					49.95486	10.87784	Europe/Berlin	2639
+		Kellits		JM	01					18.17278	-77.23083	America/Jamaica	2631
+		Kematen an der Ybbs		AT	03					48.02541	14.76468	Europe/Vienna	2625
+		Kemberg		DE	14					51.77189	12.63227	Europe/Berlin	2616
+		Kempsey		GB	ENG					52.13936	-2.21751	Europe/London	2609
+		Keith-Lynn		CA	02					49.31667	-123.06667	America/Vancouver	2595
+kesztolc		Kesztölc		HU	12					47.71266	18.80177	Europe/Budapest	2559
+		Kerckebosch		NL	09					52.07844	5.26584	Europe/Amsterdam	2555
+		Kenilworth		US	IL					42.08586	-87.71756	America/Chicago	2555
+		Kenn		DE	08					49.8	6.71667	Europe/Berlin	2550
+		Kemah		TR	24					39.59606	39.02329	Europe/Istanbul	2549
+keurmassene		KeurMassène		MR	06					16.53848	-16.21491	Africa/Nouakchott	2532
+		Kensington Park		AU	05					-34.92022	138.6543	Australia/Adelaide	2517
+		Kenilworth		CA	01					53.52112	-113.43238	America/Edmonton	2489
+		Keerbergen		BE	VLG					51.00295	4.63434	Europe/Brussels	2440
+		Kei Mouth		ZA	05					-32.68197	28.37632	Africa/Johannesburg	2439
+		Keresley		GB	ENG					52.45156	-1.53319	Europe/London	2432
+		Keimola		FI	01					60.33833	24.8164	Europe/Helsinki	2418
+		Kestanelik		TR	34					41.23473	28.49475	Europe/Istanbul	2418
+kethely		Kéthely		HU	17					46.64605	17.39362	Europe/Budapest	2408
+		Kerlouan		FR	53					48.64541	-4.36594	Europe/Paris	2405
+		Kevermes		HU	03					46.41667	21.18333	Europe/Budapest	2401
+		Kelvedon Hatch		GB	ENG					51.66739	0.26814	Europe/London	2400
+		Kensington Gardens		AU	05					-34.92582	138.66145	Australia/Adelaide	2394
+		Kengir		KZ	12510145					47.84	67.61496	Asia/Almaty	2393
+		Kenmore Hills		AU	04					-27.5042	152.93183	Australia/Brisbane	2372
+		Kentwood		US	LA					30.93824	-90.50898	America/Chicago	2340
+		Kensington		US	MD					39.02567	-77.07637	America/New_York	2330
+		Kekirini		CI	92					7.76917	-2.96113	Africa/Abidjan	2316
+		Keyingham		GB	ENG					53.70961	-0.11325	Europe/London	2314
+		Kemajuan Tanah Bukit Aping Timur		MY	01					1.8348	104.0212	Asia/Kuala_Lumpur	2309
+		Kesses		KE	52					0.30206	35.31441	Africa/Nairobi	2293
+		Kerzenheim		DE	08					49.57639	8.05972	Europe/Berlin	2271
+kea'au		Kea‘au		US	HI					19.62265	-155.03744	Pacific/Honolulu	2253
+		Kemps Creek		AU	02					-33.88059	150.78761	Australia/Sydney	2253
+		Kent Ridge		SG	00					1.29306	103.78444	Asia/Singapore	2250
+		Kerrouchen		MA	05					32.79639	-5.3188	Africa/Casablanca	2241
+		Keadby		GB	ENG					53.59308	-0.74021	Europe/London	2238
+		Kemajuan Tanah Sungai Pancing Utara		MY	06					3.8382	103.1598	Asia/Kuala_Lumpur	2234
+		Kermen		BG	56					42.5	26.25	Europe/Sofia	2222
+		Kemer		TR	15					37.35222	30.06306	Europe/Istanbul	2217
+		Kerecsend		HU	11					47.8	20.35	Europe/Budapest	2217
+		Kenmare		IE	M					51.88333	-9.58333	Europe/Dublin	2175
+		Kebon Gunung		ID	07					-7.65083	110.04639	Asia/Jakarta	2174
+		Kedrovoye		RU	71					57.1576	60.5698	Asia/Yekaterinburg	2163
+keraoreguhe		Kéraoréguhé		CI	96					6.51892	-6.73892	Africa/Abidjan	2131
+		Kemaliye		TR	24					39.26288	38.49674	Europe/Istanbul	2113
+		Keelby		GB	ENG					53.5758	-0.24701	Europe/London	2092
+		Kew		NZ	F8					-46.42842	168.35009	Pacific/Auckland	2070
+		Kellogg		US	ID					47.53826	-116.11933	America/Los_Angeles	2069
+kegums		Ķegums		LV	21					56.7451	24.72439	Europe/Riga	2065
+		Kershaw		US	SC					34.55182	-80.58368	America/New_York	2052
+kek		Kék		HU	18					48.11667	21.88333	Europe/Budapest	2044
+		Kearny		US	AZ					33.05701	-110.91067	America/Phoenix	2038
+		Kelberg		DE	08					50.29164	6.9195	Europe/Berlin	2031
+		Kemajuan Tanah Sungai Pancing Timur		MY	06					3.8177	103.1993	Asia/Kuala_Lumpur	2030
+		Kealakekua		US	HI					19.52083	-155.9225	Pacific/Honolulu	2019
+		Kemajuan Tanah Bukit Kepayang		MY	06					3.3229	102.5794	Asia/Kuala_Lumpur	2019
+		Kensington		US	NH					42.92703	-70.94394	America/New_York	2016
+		Kemajuan Tanah Bukit Besar		MY	01					1.7698	103.7064	Asia/Kuala_Lumpur	2000
+		Kechi		US	KS					37.79585	-97.27949	America/Chicago	1996
+		Kemah		US	TX					29.54273	-95.02048	America/Chicago	1986
+		Kedgwick		CA	04					47.64457	-67.34344	America/Moncton	1986
+		Kefar Vitqin		IL	02					32.38036	34.87537	Asia/Jerusalem	1973
+		Keitele		FI	11					63.18333	26.36667	Europe/Helsinki	1964
+		Kell		DE	08					49.63425	6.8239	Europe/Berlin	1953
+		Kennelbach		AT	08					47.48306	9.76667	Europe/Vienna	1944
+		Kenmure		NZ	F7					-45.87838	170.4601	Pacific/Auckland	1944
+		Ketton		GB	ENG					52.62804	-0.55459	Europe/London	1926
+		Kessenich		BE	VLG					51.15086	5.8233	Europe/Brussels	1917
+kecsked		Kecskéd		HU	12					47.52298	18.30939	Europe/Budapest	1908
+		Ketane		LS	15					-30.07299	27.85875	Africa/Maseru	1908
+		Kenilworth		US	PA					40.23149	-75.63408	America/New_York	1907
+		Kemajuan Tanah Bukit Easter		MY	01					1.7486	104.0777	Asia/Kuala_Lumpur	1905
+		Kempenich		DE	08					50.42024	7.11698	Europe/Berlin	1903
+		Kent Acres		US	DE					39.13178	-75.52492	America/New_York	1890
+		Kelvin		CA	02					49.21667	-122.93333	America/Vancouver	1890
+kekegoza		Kékégoza		CI	96					6.76412	-6.55133	Africa/Abidjan	1882
+kerebadougou		Kérébadougou		CI	77					9.94954	-7.62055	Africa/Abidjan	1880
+		Kedington		GB	ENG					52.09282	0.48675	Europe/London	1849
+		Kerspleben		DE	15					51.00758	11.10146	Europe/Berlin	1822
+		Kenyon		US	MN					44.27219	-92.98548	America/Chicago	1814
+		Kelvin Grove		CA	01					50.98821	-114.08821	America/Edmonton	1805
+		Kent		SL	04					8.33333	-13.06667	Africa/Freetown	1804
+		Kester		BE	VLG					50.76398	4.12058	Europe/Brussels	1800
+		Kemajuan Tanah Sungai Pancing Selatan		MY	06					3.7866	103.1683	Asia/Kuala_Lumpur	1800
+		Keremeos		CA	02					49.19975	-119.8357	America/Vancouver	1791
+kereszturidulo		Keresztúridűlő		HU	05					47.47296	19.19141	Europe/Budapest	1788
+		Keneba		GM	02					13.32889	-16.015	Africa/Banjul	1775
+		Kettenkamp		DE	06					52.58528	7.82803	Europe/Berlin	1760
+		Key Vista		US	FL					28.1947	-82.77038	America/New_York	1757
+		Kenneu		CI	78					7.2012	-8.10437	Africa/Abidjan	1753
+		Kettershausen		DE	02					48.18333	10.26667	Europe/Berlin	1753
+kenbe		Kenbé		CI	97					8.03622	-7.00602	Africa/Abidjan	1750
+		Keeseville		US	NY					44.50505	-73.48013	America/New_York	1750
+		Kemerkaya		TR	03					38.88944	31.06639	Europe/Istanbul	1730
+		Keilor Lodge		AU	07					-37.69997	144.80332	Australia/Melbourne	1712
+		Kefken		TR	41					41.16966	30.22714	Europe/Istanbul	1710
+		Kensington Grove		AU	04					-27.53278	152.47205	Australia/Brisbane	1700
+		Kentland		US	IN					40.77032	-87.4453	America/Chicago	1698
+		Keifa		CI	95					6.3849	-5.44402	Africa/Abidjan	1692
+		Kerhonkson		US	NY					41.77482	-74.29821	America/New_York	1684
+kelestan		Kelestān		IR	07					29.88513	52.30656	Asia/Tehran	1673
+		Kehlen		LU	CA					49.66833	6.03583	Europe/Luxembourg	1658
+		Keswick Ridge		CA	04					46.00011	-66.88218	America/Moncton	1652
+		Kensett		US	AR					35.23175	-91.66764	America/Chicago	1651
+		Kensington		NZ	E9					-44.41202	171.24699	Pacific/Auckland	1640
+kercem		Kerċem		MT	27					36.04162	14.22694	Europe/Malta	1627
+		Kensington		CA	09					46.43343	-63.64871	America/Halifax	1619
+		Kematen an der Krems		AT	04					48.1115	14.19391	Europe/Vienna	1613
+keokea		Kēōkea		US	HI					20.70711	-156.35446	Pacific/Honolulu	1612
+		Kei Road		ZA	05					-32.70548	27.54697	Africa/Johannesburg	1605
+		Kemajuan Tanah Simpang Waha		MY	01					1.7615	104.074	Asia/Kuala_Lumpur	1600
+		Kettle Falls		US	WA					48.61074	-118.05582	America/Los_Angeles	1597
+		Kesmetepe		TR	02					37.5459	37.84215	Europe/Istanbul	1581
+		Kehtna		EE	13					58.93028	24.87806	Europe/Tallinn	1579
+		Kersey		US	CO					40.38748	-104.56163	America/Denver	1577
+kestilae		Kestilä		FI	17					64.35002	26.27921	Europe/Helsinki	1576
+		Kerens		US	TX					32.13321	-96.22775	America/Chicago	1572
+ketenpinar		Ketenpınar		TR	04					39.53785	43.68331	Europe/Istanbul	1570
+		Kemajuan Tanah Chemplak Barat		MY	01					2.388	102.934	Asia/Kuala_Lumpur	1562
+		Kenkhi		RU	12					42.64045	45.94928	Europe/Moscow	1552
+kelieguhe		Kéliéguhé		CI	96					6.56481	-6.84803	Africa/Abidjan	1549
+		Keskastel		FR	44					48.97132	7.04412	Europe/Paris	1527
+kesabli		Késabli		CI	78					7.31407	-7.30169	Africa/Abidjan	1524
+		Kelloe		GB	ENG					54.71894	-1.47495	Europe/London	1502
+		Keshupur		PK	04					32.26	72.5	Asia/Karachi	1500
+		Kemeten		AT	01					47.24859	16.15213	Europe/Vienna	1493
+		Kessin		DE	12					53.72918	13.30731	Europe/Berlin	1489
+		Kerestinec		HR	20					45.7701	15.80864	Europe/Zagreb	1489
+kemedi		Kémédi		CI	92					8.06059	-3.27861	Africa/Abidjan	1479
+		Kew		TC	00					21.9134	-71.99265	America/Grand_Turk	1477
+		Kelleci		TR	20					37.80559	28.90274	Europe/Istanbul	1473
+		Kemajuan Tanah Pasir Raja		MY	01					1.7578	103.6742	Asia/Kuala_Lumpur	1467
+		Kensworth		GB	ENG					51.85173	-0.50386	Europe/London	1455
+		Kenly		US	NC					35.59627	-78.12416	America/New_York	1450
+		Kemajuan Tanah Bukit Aping Barat		MY	01					1.8294	103.9901	Asia/Kuala_Lumpur	1441
+		Kettleman City		US	CA					36.00829	-119.9618	America/Los_Angeles	1439
+		Keystone Heights		US	FL					29.78608	-82.03149	America/New_York	1433
+		Kerimbeyli		TR	88					39.99065	44.37878	Europe/Istanbul	1421
+		Keating		CA	02					48.56667	-123.4	America/Vancouver	1403
+		Kernville		US	CA					35.75467	-118.42536	America/Los_Angeles	1395
+kellmunz		Kellmünz		DE	02					48.12159	10.12811	Europe/Berlin	1391
+		Kelasuri		GE	02					42.97877	41.07067	Asia/Tbilisi	1373
+kenar sar-e bozorg		Kenār Sar-e Bozorg		IR	08					37.30913	49.79136	Asia/Tehran	1369
+		Kerimler		TR	85					41.37834	32.16832	Europe/Istanbul	1335
+kepie zaleszanskie		Kępie Żaleszańskie		PL	80					50.63983	21.88133	Europe/Warsaw	1334
+		Keith		AU	05					-36.0991	140.35315	Australia/Adelaide	1319
+		Keiem		BE	VLG					51.08144	2.88217	Europe/Brussels	1318
+		Kent Town		AU	05					-34.92155	138.62009	Australia/Adelaide	1317
+		Keeler Farm		US	NM					32.31607	-107.76023	America/Denver	1305
+		Kersbeek-Miskom		BE	VLG					50.88544	4.99578	Europe/Brussels	1298
+keriq		Kerīq		IR	32					38.1888	48.5638	Asia/Tehran	1278
+		Kerstentsi		UA	03					48.3746	26.34696	Europe/Kyiv	1268
+		Keshena		US	WI					44.88387	-88.63372	America/Chicago	1262
+		Kemp		US	TX					32.44264	-96.22998	America/Chicago	1256
+		Kemnitz		DE	12					54.07723	13.53528	Europe/Berlin	1253
+		Keitum		DE	10					54.89333	8.37083	Europe/Berlin	1250
+		Kennebunkport		US	ME					43.36175	-70.47672	America/New_York	1238
+		Keystone Village		CA	07					44.70504	-63.53696	America/Halifax	1233
+		Kerkom		BE	VLG					50.85568	4.87422	Europe/Brussels	1230
+		Kenbridge		US	VA					36.96209	-78.125	America/New_York	1227
+		Kenwood		US	OK					36.31453	-94.98579	America/Chicago	1224
+		Kenton		US	TN					36.20229	-89.01229	America/Chicago	1224
+		Kenduskeag		US	ME					44.91951	-68.9317	America/New_York	1217
+kende-dan		Kendè-Dan		CI	90					7.88093	-5.67293	Africa/Abidjan	1205
+kenefoue		Kénéfoué		CI	90					7.46749	-5.58992	Africa/Abidjan	1201
+		Keenesburg		US	CO					40.10832	-104.51996	America/Denver	1195
+		Kensington		US	NY					40.79343	-73.72208	America/New_York	1185
+		Kertzfeld		FR	44					48.3799	7.56816	Europe/Paris	1179
+		Kentstown		IE	L					53.62754	-6.52674	Europe/Dublin	1179
+		Kernilis		FR	53					48.57128	-4.41952	Europe/Paris	1174
+		Kemajuan Tanah Inas Utara dan Selatan		MY	01					1.7734	103.6098	Asia/Kuala_Lumpur	1174
+		Kelpen-Oler		NL	05					51.21817	5.82602	Europe/Amsterdam	1170
+		Kersaint-Plabennec		FR	53					48.47265	-4.37419	Europe/Paris	1166
+		Kenilworth Park		US	MD					39.35427	-76.59802	America/New_York	1166
+		Keedysville		US	MD					39.48621	-77.69971	America/New_York	1159
+		Kemmel		BE	VLG					50.78333	2.82714	Europe/Brussels	1157
+kefar 'ezyon		Kefar ‘Eẕyon		PS	WE					31.65	35.11667	Asia/Jerusalem	1152
+		Kellyville		US	OK					35.9437	-96.21361	America/Chicago	1147
+kebouebo		Kébouébo		CI	78					6.62618	-8.19529	Africa/Abidjan	1145
+kedange-sur-canner		Kédange-sur-Canner		FR	44					49.30887	6.33805	Europe/Paris	1141
+		Kehrig		DE	08					50.28333	7.21667	Europe/Berlin	1139
+		Keuka Park		US	NY					42.61535	-77.09219	America/New_York	1137
+kerik		Kerīk		IR	43					37.57699	56.95007	Asia/Tehran	1122
+		Kersbrook		AU	05					-34.78305	138.85091	Australia/Adelaide	1116
+		Kendall		AU	02					-31.63295	152.70393	Australia/Sydney	1109
+		Kent City		US	MI					43.22002	-85.75115	America/Detroit	1102
+		Kermenchyk		UA	05					47.71005	36.94016	Europe/Kyiv	1100
+		Kennedys Bush		NZ	E9					-43.60324	172.5816	Pacific/Auckland	1090
+		Kenmare		US	ND					48.67475	-102.08266	America/Chicago	1083
+		Keystone		US	CO					39.59943	-105.98724	America/Denver	1079
+		Kempner		US	TX					31.08101	-98.00252	America/Chicago	1078
+		Kellenhusen		DE	10					54.19151	11.0602	Europe/Berlin	1074
+		Kerrobert		CA	11					51.91682	-109.13479	America/Regina	1061
+		Kemajuan Tanah Bukit Ramon		MY	01					1.7532	103.7261	Asia/Kuala_Lumpur	1060
+		Keda		GE	04					41.59948	41.93946	Asia/Tbilisi	1055
+		Kearney Park		US	MS					32.58903	-90.31537	America/Chicago	1054
+		Keijenborg		NL	03					52.02917	6.29444	Europe/Amsterdam	1050
+		Keewatin		US	MN					47.39966	-93.07242	America/Chicago	1049
+		Kerkehout		NL	11					52.11018	4.37957	Europe/Amsterdam	1045
+		Kedichem		NL	09					51.86	5.05	Europe/Amsterdam	1045
+		Kew		AU	02					-31.63602	152.72662	Australia/Sydney	1043
+		Kenwood		US	CA					38.4138	-122.54609	America/Los_Angeles	1028
+		Kerbach		FR	44					49.16682	6.96549	Europe/Paris	1024
+kentri		Kentrí		GR	ESYE43					35.03258	25.7528	Europe/Athens	1021
+		Kenton		GB	ENG					50.63978	-3.47151	Europe/London	1005
+		Kerkhove		BE	VLG					50.79851	3.50267	Europe/Brussels	1004
+kedigbo		Kédigbo		CI	76					5.29061	-5.92564	Africa/Abidjan	1002
+		Keosauqua		US	IA					40.73031	-91.96239	America/Chicago	947
+		Kenansville		US	NC					34.96239	-77.96221	America/New_York	870
+kesowo		Kęsowo		PL	73					53.55872	17.7158	Europe/Warsaw	790
+		Keytesville		US	MO					39.43447	-92.93825	America/Chicago	455
+		Keutschach am See		AT	02					46.59306	14.18889	Europe/Vienna	434
+kerasochori		Kerasochóri		GR	ESYE24					39.00556	21.63778	Europe/Athens	274
+		Kemps Bay		BS	51					24.027	-77.53343	America/Nassau	273
+		Kennebec		US	SD					43.9036	-99.86178	America/Chicago	260
+kea		Kéa		GR	ESYE42					37.63333	24.35	Europe/Athens	0
+		Kemerhisar		TR	73					37.82388	34.57145	Europe/Istanbul	0
+		Kemer		TR	48					36.6481	29.3591	Europe/Istanbul	0
+kelekci		Kelekçi		TR	20					37.24073	29.30425	Europe/Istanbul	0
+		Ketrysanivka		UA	10					47.90873	32.17307	Europe/Kyiv	0
+		Kemerburgaz		TR	34					41.15902	28.91572	Europe/Istanbul	0
+		Kequ		CN	06					33.96865	99.90097	Asia/Shanghai	0
+		Keware		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94588	83.8001	Asia/Kathmandu	0
+kerawani		Kerawāni̇̄		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.625	83.58577	Asia/Kathmandu	0
+kermi		Kermi̇̄		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.05233	81.69886	Asia/Kathmandu	0
+		Kenyaran		ID	01					4.1544	97.1951	Asia/Jakarta	0
+		Kelpin		CN	13					40.50213	79.04722	Asia/Shanghai	0
+ke sat		Kẻ Sặt		VN	31					20.91007	106.14771	Asia/Bangkok	0
+ke sach		Kế Sách		VN	92					9.76743	105.98574	Asia/Ho_Chi_Minh	0
+		Ketapang		ID	15					-4.71335	104.79954	Asia/Jakarta	0
+		Kelua		ID	12					-2.2048	115.3993	Asia/Makassar	0
+		Ketahun		ID	03					-3.3897	101.8352	Asia/Jakarta	0
+		Ketapang		ID	08					-6.8958	113.2806	Asia/Jakarta	0
+		Ketapang		ID	11					-1.83862	109.97728	Asia/Pontianak	0
+		Kesugihan		ID	07					-7.6175	109.12139	Asia/Jakarta	0
+		Kesamben		ID	08					-8.1462	112.3658	Asia/Jakarta	0
+		Kerek		ID	08					-6.8951	111.8866	Asia/Jakarta	0
+		Kerang		ID	14					-2.2333	116.0718	Asia/Makassar	0
+		Kepoh		ID	35					-2.94454	106.55743	Asia/Jakarta	0
+		Kendal		ID	07					-6.9213	110.2022	Asia/Jakarta	0
+		Kendahe		ID	31					3.68745	125.40176	Asia/Makassar	0
+		Kenali		ID	15					-4.99157	104.1929	Asia/Jakarta	0
+		Kema		ID	31					1.36574	125.07484	Asia/Makassar	0
+		Kelapa		ID	35					-1.87757	105.67661	Asia/Jakarta	0
+		Kediri		ID	17					-8.6343	116.1515	Asia/Makassar	0
+		Kedaton		ID	15					-5.38354	105.2596	Asia/Jakarta	0
+		Kebumen		ID	07					-7.66861	109.65361	Asia/Jakarta	0
+		Kepahiang		ID	03					-3.6455	102.5712	Asia/Jakarta	0
+		Kelarik		ID	40					4.00833	107.99861	Asia/Jakarta	0
+		Kempo		ID	17					-8.54286	118.24821	Asia/Makassar	0
+		Ketereh		MY	03					5.95701	102.24817	Asia/Kuala_Lumpur	0
+		Keshan		CN	08					48.03153	125.86726	Asia/Shanghai	0
+		Kelapalima		ID	18					-10.1499	123.6194	Asia/Makassar	0
+		Kebbe		NG	51					12.12861	4.73433	Africa/Lagos	0
+		Keana		NG	56					8.14724	8.79601	Africa/Lagos	0
+kenenkoun		Kènènkoun		ML	07					13.10624	-7.24337	Africa/Bamako	0
+		Kensington		GB	ENG					51.50094	-0.19175	Europe/London	0
+		Kenn		GB	ENG					51.41667	-2.85	Europe/London	0
+		Kenley		GB	ENG					52.6	-2.63333	Europe/London	0
+		Kewstoke		GB	ENG					51.3653	-2.95901	Europe/London	0
+		Kelluyo		PE	21					-16.7271	-69.24995	America/Lima	0
+		Kebayakan		ID	01					4.6408	96.8538	Asia/Jakarta	0
+		Kebonsari		ID	08					-8.21098	113.1702	Asia/Jakarta	0
+		Kebonan		ID	08					-8.2162	113.2283	Asia/Jakarta	0
+		Kedondong		ID	15					-5.46284	105.0009	Asia/Jakarta	0
+		Kertajadi		ID	30					-7.4876	107.3466	Asia/Jakarta	0
+		Kebonkai		ID	30					-7.5025	107.967	Asia/Jakarta	0
+		Kerabari		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.1114	87.0279	Asia/Kathmandu	0
+		Keurenipani		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.35096	87.1593	Asia/Kathmandu	0
+		Kerabari		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.19803	86.99797	Asia/Kathmandu	0
+		Kerabari		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.35943	87.1117	Asia/Kathmandu	0
+		Keraubote		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.38132	87.10416	Asia/Kathmandu	0
+		Kerabari		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.86238	84.61069	Asia/Kathmandu	0
+		Kesharbag		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.61808	84.41111	Asia/Kathmandu	0
+		Ketukana		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12306	81.41656	Asia/Kathmandu	0
+		Keugaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93466	81.39077	Asia/Kathmandu	0
+		Kerabari		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.70848	81.65068	Asia/Kathmandu	0
+		Keraghari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.9383	82.18176	Asia/Kathmandu	0
+		Keureni		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.11894	82.51429	Asia/Kathmandu	0
+		Keraghari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.20397	82.23695	Asia/Kathmandu	0
+		Keruniya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.84298	82.60187	Asia/Kathmandu	0
+		Kewal Tol		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05518	82.46052	Asia/Kathmandu	0
+		Keurini		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76865	84.87908	Asia/Kathmandu	0
+		Kewarenigaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75915	84.86724	Asia/Kathmandu	0
+		Kewalpur Chiuripati		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76822	85.1093	Asia/Kathmandu	0
+		Kerenga		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.97074	83.2262	Asia/Kathmandu	0
+		Kerunga		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.96284	83.2289	Asia/Kathmandu	0
+		Kerabari		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.89748	84.94004	Asia/Kathmandu	0
+		Kerauja		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.95617	84.92974	Asia/Kathmandu	0
+		Kebara		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.98629	84.96834	Asia/Kathmandu	0
+		Kengchharak		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.97065	87.26742	Asia/Kathmandu	0
+		Kerabari Sisneri		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.91482	87.30984	Asia/Kathmandu	0
+		Kerabari		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.90071	87.27011	Asia/Kathmandu	0
+		Kerabari		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.90494	87.49831	Asia/Kathmandu	0
+		Kerabari		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.90449	87.50162	Asia/Kathmandu	0
+		Kerabari		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.88254	86.08218	Asia/Kathmandu	0
+		Kemalipakha		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.94673	85.97437	Asia/Kathmandu	0
+		Kemalipur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.94606	85.9654	Asia/Kathmandu	0
+		Kemalipur (Hadeghari)		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.9365	85.97159	Asia/Kathmandu	0
+		Kewtani		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.73716	86.11273	Asia/Kathmandu	0
+		Kesharkuti		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.88427	86.06186	Asia/Kathmandu	0
+		Keraghari		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.50518	86.01706	Asia/Kathmandu	0
+		Kelpati		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.68739	86.19413	Asia/Kathmandu	0
+		Keore		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.82463	86.21446	Asia/Kathmandu	0
+		Keureni		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.53203	86.12016	Asia/Kathmandu	0
+		Kerni		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98479	80.82832	Asia/Kathmandu	0
+		Kesdanda		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.39243	83.26007	Asia/Kathmandu	0
+		Kedar		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14042	80.94631	Asia/Kathmandu	0
+		Kedarmandau		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04903	80.99244	Asia/Kathmandu	0
+		Kesarali		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03472	80.98804	Asia/Kathmandu	0
+		Kedarmanu		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06025	81.00038	Asia/Kathmandu	0
+		Kedargaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22018	80.96195	Asia/Kathmandu	0
+		Kedar		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13129	80.98374	Asia/Kathmandu	0
+		Kelagado		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.17703	81.00869	Asia/Kathmandu	0
+		Keureni		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.99053	84.47853	Asia/Kathmandu	0
+		Keureni		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.87432	84.71805	Asia/Kathmandu	0
+		Kerabari		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.8844	84.71133	Asia/Kathmandu	0
+		Kerabari		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.90674	84.72616	Asia/Kathmandu	0
+		Keurung		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.23086	84.73231	Asia/Kathmandu	0
+		Kerabari		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.13173	84.58593	Asia/Kathmandu	0
+		Keraunjabesi		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.23825	84.88739	Asia/Kathmandu	0
+		Keraunja		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.23934	84.8994	Asia/Kathmandu	0
+		Keprung		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.20192	84.64436	Asia/Kathmandu	0
+		Kewarapani		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.89399	84.58484	Asia/Kathmandu	0
+		Keureni		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.90818	84.55408	Asia/Kathmandu	0
+		Keura		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.16648	84.72614	Asia/Kathmandu	0
+		Keurepani		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.07232	84.68223	Asia/Kathmandu	0
+		Kerabari		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.10663	84.68239	Asia/Kathmandu	0
+		Keureni		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.03169	84.66997	Asia/Kathmandu	0
+		Keurenipani		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.12669	84.83532	Asia/Kathmandu	0
+		Kebung		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.23182	84.73963	Asia/Kathmandu	0
+		Keureni		NP	1	Ilam	इलाम	Koshi	कोशी	26.81298	87.91128	Asia/Kathmandu	0
+		Keureni		NP	1	Ilam	इलाम	Koshi	कोशी	26.87488	87.89981	Asia/Kathmandu	0
+		Keureni		NP	1	Ilam	इलाम	Koshi	कोशी	26.87861	87.89593	Asia/Kathmandu	0
+		Kerabari		NP	1	Ilam	इलाम	Koshi	कोशी	26.90423	88.03408	Asia/Kathmandu	0
+		Kewai		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.12758	83.569	Asia/Kathmandu	0
+		Kendramod		NP	1	Jhapa	झापा	Koshi	कोशी	26.57683	88.06354	Asia/Kathmandu	0
+		Kerabari		NP	1	Jhapa	झापा	Koshi	कोशी	26.60531	87.779	Asia/Kathmandu	0
+		Kechana Bajar		NP	1	Jhapa	झापा	Koshi	कोशी	26.38797	88.00458	Asia/Kathmandu	0
+		Kechana		NP	1	Jhapa	झापा	Koshi	कोशी	26.38878	87.99865	Asia/Kathmandu	0
+		Kemabari		NP	1	Jhapa	झापा	Koshi	कोशी	26.46503	88.08554	Asia/Kathmandu	0
+		Kechana Jhiltol		NP	1	Jhapa	झापा	Koshi	कोशी	26.43012	87.9945	Asia/Kathmandu	0
+		Keradhap		NP	1	Jhapa	झापा	Koshi	कोशी	26.62562	87.75877	Asia/Kathmandu	0
+		Kerkha Bajar		NP	1	Jhapa	झापा	Koshi	कोशी	26.64989	87.76058	Asia/Kathmandu	0
+		Keradhap		NP	1	Jhapa	झापा	Koshi	कोशी	26.6312	87.76378	Asia/Kathmandu	0
+		Kedarnath		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.35097	82.04183	Asia/Kathmandu	0
+		Ke_Gaun		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.59836	80.75538	Asia/Kathmandu	0
+		Ke_Gaun		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.59341	80.77451	Asia/Kathmandu	0
+		Kedar		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93288	80.77024	Asia/Kathmandu	0
+		Kelegada		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9866	80.76609	Asia/Kathmandu	0
+		Kewalpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.61736	83.08177	Asia/Kathmandu	0
+		Keshbang		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.36727	83.87799	Asia/Kathmandu	0
+		Kerabari		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.58124	85.26213	Asia/Kathmandu	0
+		Kewai		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.12778	83.56096	Asia/Kathmandu	0
+		Kerabari		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.41044	85.75941	Asia/Kathmandu	0
+		Keurenitar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.57077	85.7721	Asia/Kathmandu	0
+		Kerabari		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.63743	85.60357	Asia/Kathmandu	0
+		Keureni		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.58181	85.80236	Asia/Kathmandu	0
+		Kewai		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.12302	83.5681	Asia/Kathmandu	0
+		Kerabote		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.04753	86.75637	Asia/Kathmandu	0
+		Kerabari		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.99695	86.84609	Asia/Kathmandu	0
+		Kewapa		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.99296	86.91962	Asia/Kathmandu	0
+		Keshdhara		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.40491	83.17704	Asia/Kathmandu	0
+		Kewarni		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.18545	86.80616	Asia/Kathmandu	0
+		Kelakasi		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.29516	86.89332	Asia/Kathmandu	0
+		Kebaldanda		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.51414	85.36345	Asia/Kathmandu	0
+		Kerabari		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.60374	85.30183	Asia/Kathmandu	0
+		Keureni Digaun		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.1595	84.60168	Asia/Kathmandu	0
+		Kerabari		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.17488	84.46088	Asia/Kathmandu	0
+		Kebattol		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.72868	85.83301	Asia/Kathmandu	0
+		Kemuntar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.54854	85.09687	Asia/Kathmandu	0
+		Keureni		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.64948	84.93783	Asia/Kathmandu	0
+		Kempa		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.67143	84.80714	Asia/Kathmandu	0
+		Kerabari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.45059	85.28723	Asia/Kathmandu	0
+		Kerabari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.52605	84.85427	Asia/Kathmandu	0
+		Kelung		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.26133	85.17575	Asia/Kathmandu	0
+		Keraghari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.44881	85.23945	Asia/Kathmandu	0
+		Kechana		NP	1	Morang	मोरङ	Koshi	कोशी	26.5592	87.53506	Asia/Kathmandu	0
+		Kechana		NP	1	Morang	मोरङ	Koshi	कोशी	26.54855	87.53312	Asia/Kathmandu	0
+		Kechana		NP	1	Morang	मोरङ	Koshi	कोशी	26.57219	87.52929	Asia/Kathmandu	0
+		Keratol		NP	1	Morang	मोरङ	Koshi	कोशी	26.57639	87.46433	Asia/Kathmandu	0
+		Keraunja		NP	1	Morang	मोरङ	Koshi	कोशी	26.47486	87.57125	Asia/Kathmandu	0
+		Keraunja		NP	1	Morang	मोरङ	Koshi	कोशी	26.46715	87.57326	Asia/Kathmandu	0
+		Kerauja		NP	1	Morang	मोरङ	Koshi	कोशी	26.48298	87.57332	Asia/Kathmandu	0
+		Kesharbari		NP	1	Morang	मोरङ	Koshi	कोशी	26.45132	87.62782	Asia/Kathmandu	0
+		Kelari		NP	1	Morang	मोरङ	Koshi	कोशी	26.59303	87.42074	Asia/Kathmandu	0
+		Kerda		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62027	80.56713	Asia/Kathmandu	0
+		Keraun Ramnagar		NP	1	Morang	मोरङ	Koshi	कोशी	26.57101	87.49329	Asia/Kathmandu	0
+		Kesauriya		NP	1	Morang	मोरङ	Koshi	कोशी	26.49123	87.37566	Asia/Kathmandu	0
+		Keshariya Mantritol		NP	1	Morang	मोरङ	Koshi	कोशी	26.48691	87.36307	Asia/Kathmandu	0
+		Keshariya Bantartol		NP	1	Morang	मोरङ	Koshi	कोशी	26.48894	87.37134	Asia/Kathmandu	0
+		Kerabari		NP	1	Morang	मोरङ	Koshi	कोशी	26.84119	87.54959	Asia/Kathmandu	0
+		Kerabari		NP	1	Morang	मोरङ	Koshi	कोशी	26.7843	87.50981	Asia/Kathmandu	0
+		Kerai		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.51034	81.90092	Asia/Kathmandu	0
+		Kes		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.39555	83.38782	Asia/Kathmandu	0
+		Keramtar		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.85186	84.08189	Asia/Kathmandu	0
+		Keureni		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.67299	84.20873	Asia/Kathmandu	0
+		Keladi		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.74588	84.42028	Asia/Kathmandu	0
+		Keraghari		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.71142	84.38831	Asia/Kathmandu	0
+		Keuradhap		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.73392	83.95313	Asia/Kathmandu	0
+		Kerwani		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.54231	83.75738	Asia/Kathmandu	0
+		Kerwani		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.52327	83.67355	Asia/Kathmandu	0
+		Kesihopta		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.03172	85.11035	Asia/Kathmandu	0
+		Keurini		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93726	85.13831	Asia/Kathmandu	0
+		Keurini		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.98529	85.07047	Asia/Kathmandu	0
+		Keureni		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.82689	85.02257	Asia/Kathmandu	0
+		Keraghari		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.97163	85.20943	Asia/Kathmandu	0
+		Keurini		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93231	85.17092	Asia/Kathmandu	0
+		Keureni		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.83702	85.10804	Asia/Kathmandu	0
+		Keureni Phulbari		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.84555	85.20926	Asia/Kathmandu	0
+		Keureni Phulbari		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.84184	85.2066	Asia/Kathmandu	0
+		Keurepani		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.84036	85.07702	Asia/Kathmandu	0
+		Keraswanra		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.30107	86.53253	Asia/Kathmandu	0
+		Keureni		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.29833	86.40591	Asia/Kathmandu	0
+		Kerabari		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.35502	86.42301	Asia/Kathmandu	0
+		Ketuke		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.25837	86.49084	Asia/Kathmandu	0
+		Kerabar		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.32127	86.66062	Asia/Kathmandu	0
+		Kerabari		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.28589	86.26615	Asia/Kathmandu	0
+		Keurenitar		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.30599	86.67475	Asia/Kathmandu	0
+		Keureni		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.3725	86.4278	Asia/Kathmandu	0
+		Keureni		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.27026	86.55158	Asia/Kathmandu	0
+		Keurachindi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89267	83.57085	Asia/Kathmandu	0
+		Keladi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.8442	83.93127	Asia/Kathmandu	0
+		Kerauli		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.79195	83.70304	Asia/Kathmandu	0
+		Kerabari		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.78122	83.53923	Asia/Kathmandu	0
+		Kewadi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.90978	83.4953	Asia/Kathmandu	0
+		Kerbadi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89614	83.52338	Asia/Kathmandu	0
+		Kerwadi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.90846	83.50289	Asia/Kathmandu	0
+		Kerabari		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.94301	87.62589	Asia/Kathmandu	0
+		Kerabari		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.93809	87.61802	Asia/Kathmandu	0
+		Kerabari		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.21099	87.82555	Asia/Kathmandu	0
+		Kerabari		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.12533	87.73488	Asia/Kathmandu	0
+		Kerabari		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.12778	87.73996	Asia/Kathmandu	0
+		Kewandin		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.13651	87.82445	Asia/Kathmandu	0
+		Kerabari		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.06317	87.74741	Asia/Kathmandu	0
+		Kerabari		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.25835	87.87681	Asia/Kathmandu	0
+		Kesari		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.16903	87.9461	Asia/Kathmandu	0
+		Kerunga		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.27837	83.73966	Asia/Kathmandu	0
+		Keure		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.10295	83.6805	Asia/Kathmandu	0
+		Kep		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.16749	82.74116	Asia/Kathmandu	0
+		Keshpur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.18236	82.67931	Asia/Kathmandu	0
+		Kerabote		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.4813	86.22656	Asia/Kathmandu	0
+		Kereni		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.35205	85.9951	Asia/Kathmandu	0
+		Keworepani		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.35721	86.04751	Asia/Kathmandu	0
+		Keureni		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.35464	86.00699	Asia/Kathmandu	0
+		Kesarpur		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41471	80.40072	Asia/Kathmandu	0
+		Keureni		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.50674	86.31575	Asia/Kathmandu	0
+		Kewaleshwar		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.34294	86.06335	Asia/Kathmandu	0
+		Kelja Khalka		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.40021	82.89563	Asia/Kathmandu	0
+		Kengnat		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.30409	82.75475	Asia/Kathmandu	0
+		Keubang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39198	82.59471	Asia/Kathmandu	0
+		Kesekharka		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41745	80.55998	Asia/Kathmandu	0
+		Kewataliya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.43716	83.27932	Asia/Kathmandu	0
+		Kewataliya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.54323	83.45492	Asia/Kathmandu	0
+		Kerbari		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.67487	83.60644	Asia/Kathmandu	0
+		Keuli		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.67941	83.56256	Asia/Kathmandu	0
+		Keulani		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.60983	83.48981	Asia/Kathmandu	0
+		Kerawani		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.62748	83.58981	Asia/Kathmandu	0
+		Kedali		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.6637	83.40288	Asia/Kathmandu	0
+		Kewalpur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.62393	83.38546	Asia/Kathmandu	0
+		Keureni		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.58446	82.01608	Asia/Kathmandu	0
+		Keureni		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.23272	81.96099	Asia/Kathmandu	0
+		Kerathana		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.44274	82.31459	Asia/Kathmandu	0
+		Kewabesi		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.18392	87.26458	Asia/Kathmandu	0
+		Kerabari		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.27837	87.24753	Asia/Kathmandu	0
+		Kerabari		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.31488	87.34225	Asia/Kathmandu	0
+		Kerabari		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.12008	85.55141	Asia/Kathmandu	0
+		Kerabari		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.13362	85.55508	Asia/Kathmandu	0
+		Kechretar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.07467	86.27245	Asia/Kathmandu	0
+		Kerabari		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.33266	85.79536	Asia/Kathmandu	0
+		Kerabari		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.26546	86.08867	Asia/Kathmandu	0
+		Kerabari		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.13348	86.15855	Asia/Kathmandu	0
+		Kerungkholagaun		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09415	85.97924	Asia/Kathmandu	0
+		Kerabari		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25182	85.97405	Asia/Kathmandu	0
+		Kewore		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2517	85.95551	Asia/Kathmandu	0
+		Keware Bhangjyan		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24575	85.951	Asia/Kathmandu	0
+		Kerabari		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2421	85.96251	Asia/Kathmandu	0
+		Kewanchuli		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.14141	85.62996	Asia/Kathmandu	0
+		Kebalpur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22324	86.22802	Asia/Kathmandu	0
+		Kerabari		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.34437	85.76201	Asia/Kathmandu	0
+		Kerabari		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.91956	85.62717	Asia/Kathmandu	0
+		Kerabari		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.91844	85.62298	Asia/Kathmandu	0
+		Keureni		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.87336	85.58946	Asia/Kathmandu	0
+		Keureni		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.87852	85.59185	Asia/Kathmandu	0
+		Kerabari		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.77936	85.77771	Asia/Kathmandu	0
+		Keshare		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.95502	85.60911	Asia/Kathmandu	0
+		Kerabari		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.80797	85.68193	Asia/Kathmandu	0
+		Kerabari		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.68248	85.75545	Asia/Kathmandu	0
+		Kele		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.87566	86.73024	Asia/Kathmandu	0
+		Kerung		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.42996	86.52921	Asia/Kathmandu	0
+		Kesari		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.34926	86.57599	Asia/Kathmandu	0
+		Kedardada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50805	80.9299	Asia/Kathmandu	0
+		Kerabari		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.37028	86.62718	Asia/Kathmandu	0
+		Keurini		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.38526	86.64162	Asia/Kathmandu	0
+		Kelchok		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.49745	86.774	Asia/Kathmandu	0
+		Kechuwai		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.76309	87.19748	Asia/Kathmandu	0
+		Keshavtol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.55316	86.98492	Asia/Kathmandu	0
+		Kerabaritol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.5439	86.97812	Asia/Kathmandu	0
+		Keladi		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.82962	81.18242	Asia/Kathmandu	0
+		Keureni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.48863	81.9351	Asia/Kathmandu	0
+		Kewadi		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.81905	81.23917	Asia/Kathmandu	0
+		Kereni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.53122	81.50442	Asia/Kathmandu	0
+		Kewole		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.57667	81.90536	Asia/Kathmandu	0
+		Kelabot		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.94235	81.065	Asia/Kathmandu	0
+		Keureni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.38339	81.93699	Asia/Kathmandu	0
+		Kereni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.38581	81.83566	Asia/Kathmandu	0
+		Keureni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.3757	81.85302	Asia/Kathmandu	0
+		Keureni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.37842	81.85675	Asia/Kathmandu	0
+		Kereni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.59414	81.7297	Asia/Kathmandu	0
+		Keladi		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.62204	81.44311	Asia/Kathmandu	0
+		Keware		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.07982	83.75762	Asia/Kathmandu	0
+		Kewa		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.9588	83.8957	Asia/Kathmandu	0
+		Kegha		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.04244	83.81882	Asia/Kathmandu	0
+		Keware Bhanjyang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94778	83.8042	Asia/Kathmandu	0
+		Keurepani		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.06813	83.92266	Asia/Kathmandu	0
+		Keladighat		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.87487	83.93165	Asia/Kathmandu	0
+		Kerabari		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02198	83.75488	Asia/Kathmandu	0
+		Keshartar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.85326	84.40943	Asia/Kathmandu	0
+		Kerabari		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.07217	84.03379	Asia/Kathmandu	0
+		Keurepani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.06606	84.02641	Asia/Kathmandu	0
+		Kertasat		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.97735	84.32203	Asia/Kathmandu	0
+		Keuradi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91032	84.22819	Asia/Kathmandu	0
+		Kewarang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04025	84.12175	Asia/Kathmandu	0
+		Kewarepani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92805	84.18476	Asia/Kathmandu	0
+		Kewarapani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.94627	84.06737	Asia/Kathmandu	0
+		Kewarang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03282	84.12929	Asia/Kathmandu	0
+		Kerabari		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03196	84.16004	Asia/Kathmandu	0
+		Kewarepani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.12229	84.35455	Asia/Kathmandu	0
+		Kenem		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.34419	87.66198	Asia/Kathmandu	0
+		Kelok		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.50112	87.7519	Asia/Kathmandu	0
+		Kellok		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.50431	87.75339	Asia/Kathmandu	0
+		Kerabari		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.38926	87.63156	Asia/Kathmandu	0
+		Kerabari		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.33458	87.90675	Asia/Kathmandu	0
+		Kelok		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.41721	87.61677	Asia/Kathmandu	0
+		Kerabari		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37706	87.94117	Asia/Kathmandu	0
+		Kebuk		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.13912	87.43898	Asia/Kathmandu	0
+		Kerabari		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.21915	87.58381	Asia/Kathmandu	0
+		Keling		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.23233	87.66808	Asia/Kathmandu	0
+		Kerabari		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.2646	87.67432	Asia/Kathmandu	0
+		Kerabari		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.26608	87.57989	Asia/Kathmandu	0
+		Keureni		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.11462	87.5668	Asia/Kathmandu	0
+		Kerepa		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.19218	87.66162	Asia/Kathmandu	0
+		Kechuwa		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.78525	86.88568	Asia/Kathmandu	0
+		Kewareni		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.9724	86.49752	Asia/Kathmandu	0
+		Kewareni		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.97055	86.50168	Asia/Kathmandu	0
+		Kerabari		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.0982	86.56477	Asia/Kathmandu	0
+		Kerabari		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.04079	86.41539	Asia/Kathmandu	0
+		Keraghari		NP	2	Bara	बारा	Madhesh	मधेश	27.25597	85.17014	Asia/Kathmandu	0
+		Keragharitol		NP	2	Bara	बारा	Madhesh	मधेश	27.24903	85.16318	Asia/Kathmandu	0
+		Kedhipurwa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.22751	81.32154	Asia/Kathmandu	0
+		Keladi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.96054	81.33529	Asia/Kathmandu	0
+		Kebonsari		ID	08					-8.2641	113.4477	Asia/Jakarta	0
+		Kebonan		ID	08					-8.3122	113.4079	Asia/Jakarta	0
+		Kemang		ID	18					-8.1658	124.7548	Asia/Makassar	0
+		Kebar		ID	PD					-0.8474	133.1457	Asia/Jayapura	0
+		Keumala		ID	01					5.2493	95.92382	Asia/Jakarta	0
+		Kemil		ID	01					4.62079	96.75686	Asia/Jakarta	0
+		Keudee Aron		ID	01					4.2145	96.17878	Asia/Jakarta	0
+		Kerangagung		ID	42					3.00123	117.21714	Asia/Makassar	0
+		Kenyau		ID	11					-0.89477	110.50382	Asia/Pontianak	0
+kerunkholagau		Keruṅkholāgāũ		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09315	85.97452	Asia/Kathmandu	0
+kelun		Keluṅ		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.26046	85.17286	Asia/Kathmandu	0
+		Kepez		TR	07					36.91579	30.70782	Europe/Istanbul	0
+kerun		Keruṅ		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.42712	86.52756	Asia/Kathmandu	0
+keraswara		Kerāswā̃rā		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.29918	86.52916	Asia/Kathmandu	0
+kerabari		Kerābāri̇̄		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.3214	86.66301	Asia/Kathmandu	0
+kerabari		Kerābāri̇̄		NP	1	Morang	मोरङ	Koshi	कोशी	26.76628	87.41251	Asia/Kathmandu	0
+kelin		Keliṅ		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.23345	87.6651	Asia/Kathmandu	0
+kelagad goth		Kelāgāḍ Goṭh		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93555	80.47047	Asia/Kathmandu	0
+ke-gau		Ke-Gāũ		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.59102	80.76535	Asia/Kathmandu	0
+keugau		Keugāũ		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93219	81.39138	Asia/Kathmandu	0
+keuban		Keubāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39052	82.59835	Asia/Kathmandu	0
+kennat		Keṅnāṭ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.30163	82.75205	Asia/Kathmandu	0
+kepuchhimi		Kepuchhimi̇̄		NP	4			Gandaki Pradesh	गण्डकी	29.11854	84.04764	Asia/Kathmandu	0
+		Kewalpur		NP	5			Lumbini Province	लुम्बिनी	27.41594	83.80915	Asia/Kathmandu	0
+kerwani		Kerwāni̇̄		NP	5			Lumbini Province	लुम्बिनी	27.60343	83.70366	Asia/Kathmandu	0
+		Kedrovyy		RU	91					56.23573	92.32952	Asia/Krasnoyarsk	0
+kedardhunga		Kedārḍhuṅgā		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37906	81.13848	Asia/Kathmandu	0
+kewaran		Kewarāṅ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03588	84.12503	Asia/Kathmandu	0
+keprun		Kepruṅ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.20162	84.6458	Asia/Kathmandu	0
+keurun		Keuruṅ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.22948	84.7286	Asia/Kathmandu	0
+		Kebonan		ID	08					-8.209	113.1166	Asia/Jakarta	0

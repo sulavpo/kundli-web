@@ -1,0 +1,2644 @@
+bogota		Bogotá		CO	34					4.60971	-74.08175	America/Bogota	7674366
+		Bozhou		CN	01					33.87722	115.77028	Asia/Shanghai	1409436
+		Bogor		ID	30					-6.59444	106.78917	Asia/Jakarta	1078351
+		Bobo-Dioulasso		BF	09					11.18064	-4.29489	Africa/Ouagadougou	904920
+bouake		Bouaké		CI	90					7.69385	-5.03031	Africa/Abidjan	832371
+		Boston		US	MA					42.35843	-71.05977	America/New_York	653833
+		Borivli		IN	16					19.23496	72.85976	Asia/Kolkata	609617
+		Borama		SO	21					9.93611	43.18278	Africa/Mogadishu	597842
+bokaro		Bokāro		IN	38					23.66934	86.15161	Asia/Kolkata	564319
+		Bornova		TR	35					38.47921	27.2399	Europe/Istanbul	452479
+		Boksburg		ZA	06					-26.21197	28.25958	Africa/Johannesburg	445168
+		Bogura		BD	83					24.85098	89.37108	Asia/Dhaka	421858
+		Boa Vista		BR	25					2.81972	-60.67333	America/Boa_Vista	419652
+		Bologna		IT	05					44.49381	11.33875	Europe/Rome	394843
+		Bochum		DE	07					51.48165	7.21648	Europe/Berlin	385729
+		Bonn		DE	07					50.73438	7.09549	Europe/Berlin	330579
+		Botshabelo		ZA	03					-29.26737	26.72595	Africa/Johannesburg	309714
+		Boma		CD	08					-5.85098	13.05364	Africa/Kinshasa	297009
+		Bordeaux		FR	75					44.84124	-0.58046	Europe/Paris	265328
+borujerd		Borūjerd		IR	23					33.8973	48.7516	Asia/Tehran	251958
+		Boise		US	ID					43.6135	-116.20345	America/Boise	235684
+		Bole		CN	13					44.89334	82.06993	Asia/Shanghai	235585
+		Bo		SL	03					7.96472	-11.73833	Africa/Freetown	233684
+		Bobruysk		BY	06					53.14676	29.20548	Europe/Minsk	205502
+		Bontang		ID	14					0.1324	117.4854	Asia/Makassar	194606
+bojnurd		Bojnūrd		IR	43					37.47473	57.32903	Asia/Tehran	192041
+		Boyeros		CU	02					23.0072	-82.4017	America/Havana	188593
+		Bolu		TR	14					40.73583	31.60611	Europe/Istanbul	184682
+		Borshchahivka		UA	12					50.4316	30.3899	Europe/Kyiv	179900
+		Bocoio		AO	01					-12.47017	14.13688	Africa/Luanda	164685
+		Bournemouth		GB	ENG					50.72048	-1.8795	Europe/London	163600
+		Bordj Bou Arreridj		DZ	39					36.07389	4.76139	Africa/Algiers	158812
+		Boshan		CN	25					36.48333	117.83333	Asia/Shanghai	153596
+		Borough Park		US	NY					40.63399	-73.99681	America/New_York	149248
+		Bohuniya		UA	27					50.27691	28.60962	Europe/Kyiv	147324
+		Botucatu		BR	27					-22.88583	-48.445	America/Sao_Paulo	145155
+		Bondoukou		CI	92					8.0402	-2.80003	Africa/Abidjan	141568
+		Bolton		GB	ENG					53.58333	-2.43333	Europe/London	141331
+		Botad		IN	09					22.16917	71.66671	Asia/Kolkata	130327
+bosque saude		Bosque Saúde		BR	27					-23.60926	-46.62304	America/Sao_Paulo	128469
+		Bordj el Kiffan		DZ	01					36.74871	3.19249	Africa/Algiers	123246
+bo gje		Bồ Đề		VN	01					21.05618	105.86675	Asia/Bangkok	120028
+		Bonon		CI	96					6.9268	-6.0489	Africa/Abidjan	119938
+		Bottrop		DE	07					51.52392	6.9285	Europe/Berlin	119909
+		Bouskoura		MA	06					33.44976	-7.65239	Africa/Casablanca	112501
+bou saada		Bou Saâda		DZ	27					35.20855	4.17402	Africa/Algiers	111787
+		Bokhtar		TJ	02					37.83654	68.77762	Asia/Dushanbe	110800
+borazjan		Borāzjān		IR	22					29.2699	51.2188	Asia/Tehran	110567
+		Boulogne-Billancourt		FR	11					48.83545	2.24128	Europe/Paris	108782
+		Bolzano		IT	17					46.49067	11.33982	Europe/Rome	107436
+		Boulder		US	CO					40.01499	-105.27055	America/Denver	106803
+bouafle		Bouaflé		CI	96					6.99041	-5.7442	Africa/Abidjan	104209
+		Bogorodskoye		RU	48					55.81396	37.72117	Europe/Moscow	103000
+		Bocaue		PH	03					14.79833	120.92611	Asia/Manila	98649
+		Boli		CN	08					45.7529	130.58452	Asia/Shanghai	95260
+		Boryeong		KR	17					36.34931	126.59772	Asia/Seoul	94191
+		Bohicon		BJ	18					7.17826	2.0667	Africa/Porto-Novo	93744
+		Boca Raton		US	FL					26.35869	-80.0831	America/New_York	93235
+		Boyle Heights		US	CA					34.0339	-118.20535	America/Los_Angeles	92785
+		Bohodukhivskyi		UA	05					47.96688	37.86255	Europe/Kyiv	90600
+		Bougouni		ML	06					11.41769	-7.48323	Africa/Bamako	90234
+botosani		Botoşani		RO	07					47.75	26.66667	Europe/Bucharest	90010
+		Bojonegoro		ID	08					-7.1502	111.8817	Asia/Jakarta	86568
+bonab		Bonāb		IR	33					37.3404	46.0561	Asia/Tehran	85274
+		Botafogo		BR	21					-22.95092	-43.18232	America/Sao_Paulo	82890
+		Bolgatanga		GH	10					10.78556	-0.85139	Africa/Accra	81958
+		Bolenge		CD	02					0.0	18.21667	Africa/Kinshasa	79648
+		Bodhan		IN	40					18.66208	77.88581	Asia/Kolkata	77573
+		Bogenhausen		DE	02					48.15221	11.61585	Europe/Berlin	77542
+bodinayakkanur		Bodināyakkanūr		IN	25					10.01171	77.34976	Asia/Kolkata	75680
+		Bolingbrook		US	IL					41.69864	-88.0684	America/Chicago	74306
+		Bosaso		SO	03					11.28421	49.18158	Africa/Mogadishu	74287
+		Boynton Beach		US	FL					26.52535	-80.06643	America/New_York	73966
+		Bocholt		DE	07					51.83879	6.61531	Europe/Berlin	73943
+		Bonao		DO	31					18.94154	-70.41111	America/Santo_Domingo	73269
+		Bothaville		ZA	03					-27.3887	26.61701	Africa/Johannesburg	71934
+boras		Borås		SE	28					57.72101	12.9401	Europe/Stockholm	71700
+		Bouar		CF	09					5.93404	15.59599	Africa/Bangui	71680
+		Borongan		PH	08					11.60806	125.43194	Asia/Manila	71431
+		Bolpur		IN	28					23.66278	87.69695	Asia/Kolkata	70998
+		Bondowoso		ID	08					-7.91346	113.82145	Asia/Jakarta	69783
+		Bongabon		PH	03					15.6321	121.1448	Asia/Manila	69376
+bocono		Boconó		VE	21					9.25385	-70.25105	America/Caracas	68990
+		Bogale		MM	03					16.29415	95.39742	Asia/Yangon	68938
+		Borisoglebsk		RU	86					51.36892	42.09804	Europe/Moscow	68597
+bouira		Bouïra		DZ	21					36.37489	3.902	Africa/Algiers	68545
+		Bossier City		US	LA					32.51599	-93.73212	America/Chicago	68094
+		Bourges		FR	24					47.08333	2.4	Europe/Paris	67987
+		Bongaigaon		IN	03					26.47703	90.55815	Asia/Kolkata	67322
+		Bom Jesus da Lapa		BR	05					-13.255	-43.41806	America/Bahia	65550
+boditi		Bodītī		ET	56					6.96667	37.86667	Africa/Addis_Ababa	64900
+		Boryspil		UA	13					50.35051	30.95263	Europe/Kyiv	64117
+		Bognor Regis		GB	ENG					50.78206	-0.67978	Europe/London	63885
+boke		Boké		GN	B					10.93217	-14.29055	Africa/Conakry	63736
+		Bongor		TD	16					10.28088	15.37425	Africa/Ndjamena	63699
+		Bowling Green		US	KY					36.99032	-86.4436	America/Chicago	63616
+		Borsad		IN	09					22.40788	72.89817	Asia/Kolkata	63377
+		Botou		CN	10					38.07366	116.56667	Asia/Shanghai	63045
+		Boituva		BR	27					-23.28333	-47.67222	America/Sao_Paulo	62170
+		Bor		RU	51					56.35944	44.07304	Europe/Moscow	60647
+		Boyolali		ID	07					-7.53306	110.59583	Asia/Jakarta	59851
+		Bowie		US	MD					38.94278	-76.73028	America/New_York	58025
+		Bootle		GB	ENG					53.46667	-3.01667	Europe/London	57791
+		Boufarik		DZ	20					36.57413	2.91214	Africa/Algiers	57162
+borujen		Borūjen		IR	03					31.96523	51.2873	Asia/Tehran	57071
+		Bobbili		IN	02					18.57366	83.35925	Asia/Kolkata	56819
+		Borovichi		RU	52					58.39418	33.91864	Europe/Moscow	56571
+		Boudouaou		DZ	40					36.72735	3.40995	Africa/Algiers	56398
+		Bonga		ET	SW					7.28889	36.24167	Africa/Addis_Ababa	56000
+		Bolvadin		TR	03					38.71111	31.04861	Europe/Istanbul	55870
+		Bonan		CN	29					25.46335	99.52826	Asia/Shanghai	55685
+bozueyuek		Bozüyük		TR	11					39.90778	30.03667	Europe/Istanbul	55365
+		Bossangoa		CF	12					6.49263	17.45518	Africa/Bangui	55353
+		Boghni		DZ	14					36.54222	3.95306	Africa/Algiers	54666
+		Boa Viagem		BR	06					-5.1275	-39.73222	America/Fortaleza	54577
+		Bom Despacho		BR	15					-19.73639	-45.25222	America/Sao_Paulo	54377
+		Bordj el Bahri		DZ	01					36.79068	3.24952	Africa/Algiers	52816
+		Boadilla del Monte		ES	29					40.405	-3.87835	Europe/Madrid	52626
+		Boundiali		CI	87					9.52167	-6.48694	Africa/Abidjan	51803
+		Bonita Springs		US	FL					26.33981	-81.7787	America/New_York	51704
+		Bol		TD	07					13.46729	14.71352	Africa/Ndjamena	51389
+		Boende		CD	31					-0.28163	20.88053	Africa/Kinshasa	50794
+		Bosse		UA	05					47.95519	37.8003	Europe/Kyiv	50000
+		Bonoua		CI	94					5.27247	-3.59625	Africa/Abidjan	49434
+		Bornheim		DE	07					50.76313	6.99089	Europe/Berlin	48523
+		Bondy		FR	11					48.9018	2.48931	Europe/Paris	48268
+		Boedo		AR	07					-34.63333	-58.41667	America/Argentina/Buenos_Aires	48231
+bocaiuva		Bocaiúva		BR	15					-17.10778	-43.815	America/Sao_Paulo	48032
+		Bolobo		CD	24					-2.158	16.23249	Africa/Kinshasa	47032
+		Boulogne-sur-Mer		FR	32					50.72485	1.61373	Europe/Paris	47013
+		Boca Chica		DO	37					18.45	-69.6	America/Santo_Domingo	46300
+boeblingen		Böblingen		DE	01					48.68212	9.01171	Europe/Berlin	46282
+		Bom Conselho		BR	30					-9.16972	-36.67972	America/Recife	46202
+		Borgerhout		BE	VLG					51.20957	4.43539	Europe/Brussels	46087
+		Bourg-en-Bresse		FR	84					46.20574	5.2258	Europe/Paris	45340
+		Boston		GB	ENG					52.97633	-0.02664	Europe/London	45339
+		Bobigny		FR	11					48.90982	2.45012	Europe/Paris	44962
+bordj menaiel		Bordj Menaïel		DZ	40					36.74328	3.7173	Africa/Algiers	44572
+bou arfa		Boû Arfa		DZ	20					36.46298	2.81464	Africa/Algiers	44143
+		Bountiful		US	UT					40.88939	-111.88077	America/Denver	43784
+bodupal		Bodupāl		IN	40					17.41877	78.58427	Asia/Kolkata	43692
+		Bozeman		US	MT					45.67965	-111.03856	America/Denver	43405
+		Bowangshan		CN	32					28.30766	105.0522	Asia/Shanghai	43135
+		Bothell		US	WA					47.76232	-122.2054	America/Los_Angeles	42939
+		Boujdour		EH						26.13073	-14.48513	Africa/El_Aaiun	42651
+		Bourem		ML	09					16.955	-0.34861	Africa/Bamako	42371
+borlaenge		Borlänge		SE	10					60.4858	15.43714	Europe/Stockholm	41955
+		Borba		BR	04					-4.39143	-59.58864	America/Manaus	41748
+bou ismail		Bou Ismaïl		DZ	55					36.64262	2.69007	Africa/Algiers	40984
+		Borken		DE	07					51.84382	6.85774	Europe/Berlin	40876
+boleslawiec		Bolesławiec		PL	72					51.26418	15.5697	Europe/Warsaw	40682
+		Bouznika		MA	06					33.78942	-7.15968	Africa/Casablanca	40663
+		Bosconia		CO	10					9.97106	-73.88817	America/Bogota	40562
+boyampalaiyam		Boyampālaiyam		IN	25					11.14875	77.35368	Asia/Kolkata	40503
+bol'soj kamen'		Bol'šoj Kamen'		RU	59					43.1112	132.35021	Asia/Vladivostok	40387
+		Bougadoum		MR	01					15.86702	-7.36924	Africa/Nouakchott	40341
+		Boumhel El Bassatine		TN	27					36.72506	10.23499	Africa/Tunis	40101
+boa esperanca		Boa Esperança		BR	15					-21.09	-45.56583	America/Sao_Paulo	39848
+		Boldumsaz		TM	03					42.12763	59.6723	Asia/Ashgabat	39532
+		Bor		RS	SE					44.07488	22.09591	Europe/Belgrade	39387
+		Bowmanville		CA	08					43.91682	-78.68286	America/Toronto	39371
+		Bodrum		TR	48					37.03833	27.42917	Europe/Istanbul	39317
+		Bom Jardim		BR	30					-7.79583	-35.58722	America/Recife	39289
+		Bonito		BR	30					-8.47028	-35.72861	America/Recife	39212
+		Boucherville		CA	10					45.59104	-73.43605	America/Toronto	39062
+		Bodh Gaya		IN	34					24.69808	84.9869	Asia/Kolkata	38439
+		Bougara		DZ	20					36.54178	3.081	Africa/Algiers	38352
+		Bosconia		CO	33					4.85583	-73.98167	America/Bogota	37676
+		Bopal		IN	09					23.03341	72.46723	Asia/Kolkata	37635
+		Boma la Ngombe		TZ	06					-3.33333	37.15	Africa/Dar_es_Salaam	37538
+		Bom Jesus do Itabapoana		BR	21					-21.13389	-41.67972	America/Sao_Paulo	37172
+		Boseong		KR	16					34.77148	127.07996	Asia/Seoul	37164
+		Bogorodsk		RU	51					56.10149	43.5101	Europe/Moscow	36652
+		Botataung		MM	17					16.77182	96.17332	Asia/Yangon	36645
+		Bocaranga		CF	13					6.98533	15.64062	Africa/Bangui	36418
+		Bongouanou		CI	94					6.65175	-4.20406	Africa/Abidjan	36379
+		Borehamwood		GB	ENG					51.65468	-0.27762	Europe/London	36322
+		Boisar		IN	16					19.80362	72.75598	Asia/Kolkata	36151
+bodoco		Bodocó		BR	30					-7.77833	-39.94111	America/Recife	36145
+		Boardman		US	OH					41.02423	-80.66285	America/New_York	35376
+		Bollate		IT	09					45.54647	9.12054	Europe/Rome	35235
+		Bonn Hardtberg		DE	07					50.704	7.054	Europe/Berlin	35000
+bolarum		Bolārum		IN	40					17.55606	78.34824	Asia/Kolkata	34667
+		Boca do Acre		BR	04					-8.75222	-67.39778	America/Manaus	34635
+		Boyarka		UA	13					50.31911	30.29728	Europe/Kyiv	34394
+		Bordj Ghdir		DZ	39					35.90111	4.89806	Africa/Algiers	34136
+bodo		Bodø		NO	09					67.28267	14.37513	Europe/Oslo	34073
+		Bom Retiro		BR	27					-23.52508	-46.63889	America/Sao_Paulo	33520
+		Borgo San Paolo		IT	12					45.06024	7.64455	Europe/Rome	33366
+		Bom Jardim		BR	13					-3.54281	-45.60852	America/Fortaleza	33100
+		Bogo		CM	12					10.7336	14.60928	Africa/Douala	32830
+		Boryslav		UA	15					49.28998	23.42889	Europe/Kyiv	32473
+		Bor		TR	73					37.89056	34.55889	Europe/Istanbul	32435
+		Boyolangu		ID	08					-8.1181	111.8935	Asia/Jakarta	32287
+		Bogdanovich		RU	71					56.77675	62.05072	Asia/Yekaterinburg	32270
+		Bougaa		DZ	12					36.33293	5.08843	Africa/Algiers	31922
+		Borj Cedria		TN	27					36.69705	10.38654	Africa/Tunis	31858
+		Bouarfa		MA	02					32.53379	-1.96209	Africa/Casablanca	31499
+		Bowling Green		US	OH					41.37477	-83.65132	America/New_York	31246
+		Borzya		RU	93					50.39138	116.53355	Asia/Chita	30421
+		Bonoufla		CI	96					7.12906	-6.47424	Africa/Abidjan	30420
+		Bouinan		DZ	20					36.53167	2.99194	Africa/Algiers	30271
+		Bogoroditsk		RU	76					53.77174	38.12305	Europe/Moscow	30216
+bostanli		Bostanlı		TR	35					38.45921	27.09732	Europe/Istanbul	29842
+		Bom Jardim		BR	21					-22.15194	-42.41944	America/Sao_Paulo	29736
+		Boxtel		NL	06					51.59083	5.32917	Europe/Amsterdam	29511
+		Boon Lay		SG	00					1.311	103.694	Asia/Singapore	29510
+		Bochnia		PL	77					49.96905	20.43028	Europe/Warsaw	29184
+		Boaco		NI	01					12.47255	-85.65956	America/Managua	29046
+		Boumerdas		DZ	40					36.76639	3.47717	Africa/Algiers	28996
+		Boukadir		DZ	41					36.06629	1.12602	Africa/Algiers	28652
+		Bom Jesus das Selvas		BR	13					-4.4835	-46.85326	America/Fortaleza	28599
+bozyazi		Bozyazı		TR	32					36.1082	32.96113	Europe/Istanbul	28456
+		Bogd		MN	15					44.67024	102.17491	Asia/Ulaanbaatar	27924
+		Bow		GB	ENG					51.52609	-0.01665	Europe/London	27720
+		Boyabat		TR	57					41.46889	34.76667	Europe/Istanbul	27717
+		Bouknadel		MA	04					34.11849	-6.7389	Africa/Casablanca	27577
+		Bou Hanifia el Hamamat		DZ	26					35.31473	-0.05037	Africa/Algiers	27576
+		Boboniessoko		CI	96					6.96589	-6.65652	Africa/Abidjan	27529
+		Bouansa		CG	01					-4.21861	13.76167	Africa/Brazzaville	27512
+		Boane		MZ	04					-26.04236	32.33027	Africa/Maputo	27325
+		Bourzanga		BF	05					13.67806	-1.54611	Africa/Ouagadougou	27213
+		Boutilimitt		MR	06					17.54584	-14.69777	Africa/Nouakchott	27170
+borsa		Borşa		RO	25					47.65527	24.66328	Europe/Bucharest	26966
+		Boysun		UZ	12					38.20835	67.20664	Asia/Samarkand	26934
+		Boscoreale		IT	04					40.77274	14.48118	Europe/Rome	26861
+		Bolton		CA	08					43.87952	-79.73791	America/Toronto	26795
+		Bor		SS	03					6.20889	31.55861	Africa/Juba	26782
+		Bongao		PH	14					5.02917	119.77306	Asia/Manila	26518
+		Boisbriand		CA	10					45.61678	-73.83249	America/Toronto	26483
+		Bombo		UG	C					0.57387	32.51545	Africa/Kampala	26370
+		Bou Tlelis		DZ	09					35.57272	-0.8996	Africa/Algiers	26144
+		Bokoro		TD	18					12.37813	17.05876	Africa/Ndjamena	26095
+		Bom Jesus		BR	20					-9.07444	-44.35861	America/Fortaleza	25387
+		Bologoye		RU	77					57.88587	34.05324	Europe/Moscow	25142
+bousse		Boussé		BF	11					12.66121	-1.89515	Africa/Ouagadougou	25022
+		Bojia		CN	11					26.46722	111.96806	Asia/Shanghai	25000
+borawar		Borāwar		IN	24					27.02366	74.67579	Asia/Kolkata	24975
+		Boeng Kak Pir		KH	22					11.57269	104.89022	Asia/Phnom_Penh	24937
+		Boquim		BR	28					-11.14694	-37.62056	America/Maceio	24636
+		Bouna		CI	92					9.26927	-2.9951	Africa/Abidjan	24312
+		Bois-Colombes		FR	11					48.91936	2.27485	Europe/Paris	24300
+		Boca Del Mar		US	FL					26.34508	-80.14671	America/New_York	24244
+		Boulsa		BF	05					12.66664	-0.57469	Africa/Ouagadougou	24200
+		Boo		SE	26					59.33333	18.28333	Europe/Stockholm	24052
+bom jesus de goias		Bom Jesus de Goiás		BR	29					-18.22047	-49.72993	America/Sao_Paulo	23958
+		Boriziny		MG	42					-15.55	47.66667	Indian/Antananarivo	23906
+		Borne		NL	15					52.30136	6.7482	Europe/Amsterdam	23877
+		Boshkengash		TJ	04					38.46613	68.80533	Asia/Dushanbe	23696
+		Bonito		BR	11					-21.12111	-56.48194	America/Campo_Grande	23659
+		Bogotol		RU	91					56.20449	89.53317	Asia/Krasnoyarsk	23622
+		Boronia		AU	07					-37.86667	145.28333	Australia/Melbourne	23607
+		Bogo		PH	07					11.0517	124.0055	Asia/Manila	23562
+		Bontoc		PH	15					17.08731	120.97685	Asia/Manila	23466
+		Boumahra Ahmed		DZ	23					36.45833	7.51389	Africa/Algiers	23022
+		Botolan		PH	03					15.2896	120.0245	Asia/Manila	22994
+		Bomfim		PT	17					41.15417	-8.58688	Europe/Lisbon	22978
+		Bondo		KE	46					-0.0962	34.27322	Africa/Nairobi	22712
+boukoumbe		Boukoumbé		BJ	08					10.17711	1.10621	Africa/Porto-Novo	22386
+		Borssele		NL	10					51.42333	3.73472	Europe/Amsterdam	22285
+		Bohu		CN	13					41.97875	86.63179	Asia/Shanghai	22283
+bom jesus dos perdoes		Bom Jesus dos Perdões		BR	27					-23.135	-46.46528	America/Sao_Paulo	22006
+bostanabad		Bostānābād		IR	33					37.84633	46.83542	Asia/Tehran	21734
+		Bougado		PT	17					41.33979	-8.5518	Europe/Lisbon	21680
+		Boraure		VE	22					10.24752	-68.76966	America/Caracas	21588
+		Boca da Mata		BR	02					-9.64139	-36.22028	America/Maceio	21517
+		Bozova		TR	63					37.3625	38.52667	Europe/Istanbul	21502
+		Boquira		BR	05					-12.82306	-42.73056	America/Bahia	21497
+bogande		Bogandé		BF	08					12.97711	-0.14661	Africa/Ouagadougou	21443
+		Bobonong		BW	01					-21.96554	28.43625	Africa/Gaborone	21216
+		Bordon		GB	ENG					51.11357	-0.86245	Europe/London	20978
+		Botevgrad		BG	58					42.90799	23.79274	Europe/Sofia	20909
+		Bothfeld		DE	06					52.41732	9.79612	Europe/Berlin	20778
+		Bozoum		CF	13					6.31933	16.37992	Africa/Bangui	20665
+		Bockum		DE	07					51.34696	6.61589	Europe/Berlin	20617
+		Bobrov		RU	86					51.09843	40.03008	Europe/Moscow	20587
+		Boudjima		DZ	14					36.80218	4.15187	Africa/Algiers	20557
+		Borgomanero		IT	12					45.69873	8.4623	Europe/Rome	20430
+		Bombinhas		BR	26					-27.1518	-48.48941	America/Sao_Paulo	20335
+bohumin		Bohumín		CZ	85					49.90411	18.35755	Europe/Prague	20315
+		Boca Suno		EC	24					-0.69832	-77.14083	America/Guayaquil	20313
+bogue		Bogué		MR	05					16.59153	-14.26309	Africa/Nouakchott	20291
+		Boromo		BF	01					11.74542	-2.93006	Africa/Ouagadougou	20193
+		Boussu		BE	WAL					50.43417	3.7944	Europe/Brussels	20058
+bol'shaya setun'		Bol’shaya Setun’		RU	47					55.71667	37.41667	Europe/Moscow	20000
+		Bowthorpe		GB	ENG					52.63884	1.21885	Europe/London	20000
+		Bornem		BE	VLG					51.09716	4.24364	Europe/Brussels	19997
+		Bonney Lake		US	WA					47.17705	-122.18651	America/Los_Angeles	19903
+bokajan		Bokajān		IN	03					26.02131	93.77945	Asia/Kolkata	19877
+		Boriavi		IN	09					22.61124	72.93283	Asia/Kolkata	19865
+		Bordj Zemoura		DZ	39					36.27462	4.85668	Africa/Algiers	19782
+bourg-les-valence		Bourg-lès-Valence		FR	84					44.94703	4.89463	Europe/Paris	19770
+		Borgaon		IN	16					20.72272	78.60392	Asia/Kolkata	19759
+bo`ka		Bo‘ka		UZ	14					40.81108	69.19417	Asia/Tashkent	19642
+		Borodino		RU	91					55.9076	94.9118	Asia/Krasnoyarsk	19602
+		Bodegraven		NL	11					52.0825	4.75	Europe/Amsterdam	19395
+bonen		Bönen		DE	07					51.6	7.76667	Europe/Berlin	19393
+		Bouca		CF	20					6.50734	18.2767	Africa/Bangui	19320
+		Boiro		ES	58					42.64725	-8.88459	Europe/Madrid	18883
+		Bourg-la-Reine		FR	11					48.77888	2.31781	Europe/Paris	18870
+		Borna		DE	13					51.12416	12.49639	Europe/Berlin	18806
+		Bonneuil-sur-Marne		FR	11					48.7695	2.4793	Europe/Paris	18723
+		Bormujos		ES	51					37.37358	-6.07233	Europe/Madrid	18590
+		Bourbonnais		US	IL					41.15376	-87.88754	America/Chicago	18569
+		Borikhan		LA	23					18.56286	103.72671	Asia/Vientiane	18354
+		Bonnyrigg		GB	SCT					55.87329	-3.1051	Europe/London	18320
+		Boone		US	NC					36.21679	-81.67455	America/New_York	18156
+		Boali		CF	17					4.80048	18.12747	Africa/Bangui	18090
+		Boconoito		VE	18					8.84659	-69.98032	America/Caracas	18086
+		Bondo		CD	13					3.81461	23.68665	Africa/Lubumbashi	17860
+		Bohodukhiv		UA	07					50.16147	35.52367	Europe/Kyiv	17818
+		Bolotnoye		RU	53					55.67344	84.39463	Asia/Novosibirsk	17704
+boqueirao		Boqueirão		BR	17					-7.48179	-36.13222	America/Fortaleza	17598
+		Boujniba		MA	05					32.90046	-6.77464	Africa/Casablanca	17504
+bodri		Bodrī		IN	37					22.02346	82.11357	Asia/Kolkata	17481
+		Borda da Mata		BR	15					-22.27417	-46.16528	America/Sao_Paulo	17404
+		Boksitogorsk		RU	42					59.4778	33.85008	Europe/Moscow	17366
+bossembele		Bossembélé		CF	17					5.26667	17.65	Africa/Bangui	17203
+		Bom Sucesso		BR	15					-21.03306	-44.75806	America/Sao_Paulo	17151
+		Bom Jesus do Tocantins		BR	16					-5.05139	-48.60889	America/Belem	17118
+		Boumia		MA	05					32.7236	-5.1025	Africa/Casablanca	17091
+		Bodmin		GB	ENG					50.47151	-4.7243	Europe/London	16909
+		Boa Vista do Tupim		BR	05					-12.6623	-40.60652	America/Bahia	16873
+		Bonny		NG	50					4.4516	7.17074	Africa/Lagos	16868
+		Boden		SE	14					65.82518	21.68864	Europe/Stockholm	16830
+		Bouguenais		FR	52					47.17941	-1.62468	Europe/Paris	16824
+		Bo Phloi		TH	50					14.32517	99.51467	Asia/Bangkok	16786
+		Bousso		TD	15					10.48473	16.71076	Africa/Ndjamena	16732
+boguszow-gorce		Boguszów-Gorce		PL	72					50.75514	16.20494	Europe/Warsaw	16726
+		Bobingen		DE	02					48.27091	10.8339	Europe/Berlin	16682
+		Bode Saadu		NG	30					8.939	4.78227	Africa/Lagos	16619
+		Bothell West		US	WA					47.80527	-122.24064	America/Los_Angeles	16607
+		Bovisio-Masciago		IT	09					45.61019	9.15301	Europe/Rome	16542
+		Bonito		BR	16					-1.3625	-47.30583	America/Belem	16530
+		Bobangui		CF	07					4.05	18.11667	Africa/Bangui	16486
+		Bogatynia		PL	72					50.90747	14.95634	Europe/Warsaw	16460
+		Bohnice		CZ	52					50.13333	14.41667	Europe/Prague	16444
+boshruyeh		Boshrūyeh		IR	41					33.86845	57.42885	Asia/Tehran	16426
+		Bou Hadjar		DZ	44					36.50373	8.1074	Africa/Algiers	16385
+		Bon Air		US	VA					37.52487	-77.55777	America/New_York	16366
+bocsa		Bocşa		RO	12					45.37333	21.70917	Europe/Bucharest	16349
+		Boppard		DE	08					50.23085	7.58992	Europe/Berlin	16215
+		Bodaybo		RU	20					57.85345	114.20407	Asia/Irkutsk	15933
+		Boothapandi		IN	25					8.26586	77.44606	Asia/Kolkata	15931
+boissy-saint-leger		Boissy-Saint-Léger		FR	11					48.75149	2.51163	Europe/Paris	15877
+		Bonito		BR	05					-11.96944	-41.26583	America/Bahia	15844
+		Boom		BE	VLG					51.09242	4.3717	Europe/Brussels	15810
+		Bohuslav		UA	13					49.54637	30.87407	Europe/Kyiv	15789
+		Boulder City		US	NV					35.97859	-114.83249	America/Los_Angeles	15551
+		Bou Izakarn		MA	10					29.17705	-9.71181	Africa/Casablanca	15536
+		Bortnychi		UA	12					50.38489	30.69542	Europe/Kyiv	15500
+		Boroon		PH	10					8.18278	124.17701	Asia/Manila	15490
+		Bo		VN	25					20.67264	105.53625	Asia/Bangkok	15408
+		Borovskiy		RU	78					57.04096	65.72018	Asia/Yekaterinburg	15406
+		Bostonia		US	CA					32.813	-116.944	America/Los_Angeles	15379
+		Bochum-Werne		DE	07					51.48796	7.31217	Europe/Berlin	15345
+		Borotou-Koro		CI	97					8.49111	-7.17861	Africa/Abidjan	15293
+		Bognonzra		CI	96					6.94321	-5.96734	Africa/Abidjan	15282
+		Bommasandra Industrial Area		IN	19					12.81774	77.68415	Asia/Kolkata	15254
+		Boskoop		NL	11					52.075	4.65556	Europe/Amsterdam	15222
+		Bosanska Krupa		BA	01					44.8825	16.15139	Europe/Sarajevo	15193
+		Bogovinje		MK	C7					41.92235	20.91533	Europe/Skopje	15166
+		Boguchar		RU	86					49.9346	40.55447	Europe/Moscow	15048
+		Bolhrad		UA	17					45.67786	28.61811	Europe/Kyiv	15044
+		Bobrovo		RU	47					55.5275	37.615	Europe/Moscow	14991
+		Bouly		MR	10					15.31753	-11.80095	Africa/Nouakchott	14906
+		Bodden Town		KY	10375969					19.27647	-81.2542	America/Cayman	14845
+bo'ness		Bo’ness		GB	SCT					56.01667	-3.61667	Europe/London	14840
+		Botelhos		BR	15					-21.63333	-46.395	America/Sao_Paulo	14828
+		Borgo Vittoria		IT	12					45.1024	7.67867	Europe/Rome	14817
+		Bolderaja		LV	25					57.03132	24.05571	Europe/Riga	14771
+bollene		Bollène		FR	93					44.28124	4.74891	Europe/Paris	14703
+		Bogbam		CI	96					6.38085	-6.19258	Africa/Abidjan	14657
+		Bou Salem		TN	06					36.60732	8.96981	Africa/Tunis	14571
+		Bosobolo		CD	26					4.1898	19.8833	Africa/Kinshasa	14553
+		Bom Jesus do Galho		BR	15					-19.82889	-42.31611	America/Sao_Paulo	14536
+		Bodri		IN	35					23.16524	81.43262	Asia/Kolkata	14491
+		Bossley Park		AU	02					-33.86184	150.8841	Australia/Sydney	14476
+		Boninal		BR	05					-12.70167	-41.8275	America/Bahia	14446
+		Box Hill		AU	07					-37.81887	145.12545	Australia/Melbourne	14353
+		Bouizazarene Ihaddadene		MA	02					35.15779	-2.97377	Africa/Casablanca	14326
+		Bokombayevskoye		KG	07					42.11769	76.99332	Asia/Bishkek	14267
+		Borborema		BR	27					-21.61972	-49.07361	America/Sao_Paulo	14226
+bonyhad		Bonyhád		HU	21					46.29921	18.53024	Europe/Budapest	14184
+		Borisovka		RU	09					50.59942	36.01716	Europe/Moscow	14148
+		Bou Fekrane		MA	03					33.76097	-5.48748	Africa/Casablanca	14131
+		Bollullos par del Condado		ES	51					37.34127	-6.5397	Europe/Madrid	14114
+		Bougzoul		DZ	06					35.70558	2.84599	Africa/Algiers	14095
+		Bovolone		IT	20					45.26142	11.11786	Europe/Rome	14036
+		Bouza		NE	06					14.42293	6.04278	Africa/Niamey	14032
+		Bovenden		DE	06					51.58836	9.9222	Europe/Berlin	13964
+		Bourne		GB	ENG					52.76667	-0.38333	Europe/London	13961
+		Bovisa		IT	09					45.50647	9.16466	Europe/Rome	13955
+		Bonfim		BR	25					3.35972	-59.83333	America/Boa_Vista	13923
+		Boeng Kak Muoy		KH	22					11.57933	104.89817	Asia/Phnom_Penh	13861
+		Bocanda		CI	81					7.06264	-4.49948	Africa/Abidjan	13849
+		Borodianka		UA	13					50.64306	29.92329	Europe/Kyiv	13832
+bollnaes		Bollnäs		SE	03					61.34817	16.39464	Europe/Stockholm	13716
+		Bois-Guillaume		FR	28					49.4602	1.12219	Europe/Paris	13711
+		Boa Nova		BR	05					-14.3625	-40.2075	America/Bahia	13690
+		Boerne		US	TX					29.79466	-98.73197	America/Chicago	13674
+		Bohunice		CZ	78					49.16734	16.57751	Europe/Prague	13671
+		Bouandougou		CI	97					8.21598	-5.66962	Africa/Abidjan	13665
+		Bo Rai		TH	49					12.57283	102.53714	Asia/Bangkok	13620
+boa esperanca		Boa Esperança		BR	08					-18.54	-40.29583	America/Sao_Paulo	13608
+		Bois-d'Arcy		FR	11					48.79966	2.02325	Europe/Paris	13475
+		Boumalne Dades		MA	08					31.37986	-5.98819	Africa/Casablanca	13461
+		Botro		CI	90					7.85249	-5.31063	Africa/Abidjan	13375
+		Bonnevoie-Sud		LU	LU					49.59679	6.14719	Europe/Luxembourg	13372
+borkheri		Borkherī		IN	16					20.9479	79.01505	Asia/Kolkata	13294
+		Bolton upon Dearne		GB	ENG					53.51667	-1.31667	Europe/London	13236
+		Bouc-Bel-Air		FR	93					43.45217	5.413	Europe/Paris	13184
+		Bou Arada		TN	22					36.35251	9.62175	Africa/Tunis	13170
+		Bohmte		DE	06					52.36667	8.31667	Europe/Berlin	13153
+bom principio		Bom Princípio		BR	23					-29.48889	-51.35333	America/Sao_Paulo	13142
+		Bolbec		FR	28					49.57321	0.47339	Europe/Paris	13133
+bocaiuva do sul		Bocaiúva do Sul		BR	18					-25.20611	-49.115	America/Sao_Paulo	13129
+boa esperanca do sul		Boa Esperança do Sul		BR	27					-21.9925	-48.39083	America/Sao_Paulo	12978
+		Borger		US	TX					35.66782	-101.39739	America/Chicago	12964
+		Bog Walk		JM	10					18.10205	-77.00541	America/Jamaica	12873
+		Boju		NG	26					7.35572	7.89303	Africa/Lagos	12814
+		Bolla-Tau		ZA	07					-24.63276	31.13108	Africa/Johannesburg	12703
+		Boone		US	IA					42.0597	-93.88023	America/Chicago	12692
+		Bom Repouso		BR	15					-22.47111	-46.145	America/Sao_Paulo	12649
+		Bopfingen		DE	01					48.85847	10.35417	Europe/Berlin	12606
+		Bokkos		NG	49					9.29921	8.99467	Africa/Lagos	12538
+		Bonita		US	CA					32.65783	-117.03003	America/Los_Angeles	12538
+bolanos de calatrava		Bolaños de Calatrava		ES	54					38.9069	-3.66345	Europe/Madrid	12490
+		Boskovice		CZ	78					49.48751	16.65997	Europe/Prague	12457
+bomminayakkanpatti		Bommināyakkanpatti		IN	25					11.68229	78.05454	Asia/Kolkata	12448
+		Bosilovo		MK	11					41.44064	22.72786	Europe/Skopje	12447
+		Boudenib		MA	08					31.95229	-3.60604	Africa/Casablanca	12419
+		Bom Lugar		BR	13					-4.37204	-45.0337	America/Fortaleza	12414
+		Boxmeer		NL	06					51.64667	5.94722	Europe/Amsterdam	12407
+		Bochil		MX	05					16.99618	-92.8947	America/Merida	12404
+		Bocholt		BE	VLG					51.17337	5.57994	Europe/Brussels	12346
+		Bom Jardim		BR	13					-7.01667	-46.48333	America/Fortaleza	12343
+		Box Hill North		AU	07					-37.80266	145.12656	Australia/Melbourne	12337
+		Bou Arkoub		TN	19					36.53853	10.55093	Africa/Tunis	12312
+		Bom Retiro do Sul		BR	23					-29.60889	-51.94306	America/Sao_Paulo	12294
+		Borken		DE	05					51.04501	9.2844	Europe/Berlin	12268
+		Bodeli		IN	09					22.27311	73.71577	Asia/Kolkata	12184
+		Bou Chemma		TN	29					33.90248	10.05976	Africa/Tunis	12182
+		Boechout		BE	VLG					51.15959	4.49195	Europe/Brussels	12145
+bori		Borī		IN	16					20.91208	79.0045	Asia/Kolkata	12072
+bol'sherech'ye		Bol’sherech’ye		RU	54					56.09727	74.63057	Asia/Omsk	12072
+bonito de santa fe		Bonito de Santa Fé		BR	17					-7.31333	-38.515	America/Fortaleza	12022
+		Bochum		ZA	09					-23.28609	29.13964	Africa/Johannesburg	12000
+		Borgata Paradiso		IT	12					45.0764	7.60211	Europe/Rome	12000
+boldaji		Boldājī		IR	03					31.93759	51.05147	Asia/Tehran	11980
+		Bombe		ET	56					7.13799	37.58195	Africa/Addis_Ababa	11969
+bolanikhodan		Bolānīkhodān		IN	21					22.11312	85.33645	Asia/Kolkata	11942
+		Bogalusa		US	LA					30.79102	-89.84869	America/Chicago	11933
+		Bolkhov		RU	56					53.44295	36.00546	Europe/Moscow	11904
+		Borek		PL	72					51.08429	17.0095	Europe/Warsaw	11883
+		Bohnsdorf		DE	16					52.39434	13.57339	Europe/Berlin	11859
+boyalik		Boyalık		TR	34					41.26337	28.63142	Europe/Istanbul	11835
+		Bomet		KE	11					-0.78129	35.34156	Africa/Nairobi	11765
+		Bolsover		GB	ENG					53.22846	-1.29204	Europe/London	11754
+		Bondi Beach		AU	02					-33.89079	151.27852	Australia/Sydney	11733
+		Bonneville		FR	84					46.0802	6.40726	Europe/Paris	11722
+		Bolintin Vale		RO	42					44.44889	25.75778	Europe/Bucharest	11700
+		Bori		NG	50					4.67629	7.36519	Africa/Lagos	11693
+		Boda		CF	07					4.31887	17.46953	Africa/Bangui	11688
+		Borovsk		RU	25					55.20343	36.49088	Europe/Moscow	11578
+		Boortmeerbeek		BE	VLG					50.97929	4.57443	Europe/Brussels	11570
+boldesti-scaeni		Boldeşti-Scăeni		RO	30					45.03333	26.03333	Europe/Bucharest	11460
+		Bokovo-Khrustalne		UA	14					48.15124	38.78043	Europe/Kyiv	11421
+		Bowen		AU	04					-20.01367	148.24754	Australia/Brisbane	11417
+bobosso-tienigbe		Bobosso-Tiénigbé		CI	97					8.45183	-5.78737	Africa/Abidjan	11319
+		Bon-Secours		FR	93					43.31923	5.38426	Europe/Paris	11318
+		Borgaro Torinese		IT	12					45.15122	7.65543	Europe/Rome	11291
+		Bondues		FR	32					50.70196	3.09497	Europe/Paris	11285
+		Bocaina		BR	27					-22.13611	-48.51806	America/Sao_Paulo	11259
+		Borjomi		GE	72					41.84692	43.3971	Asia/Tbilisi	11248
+		Boguchany		RU	91					58.38317	97.44883	Asia/Krasnoyarsk	11209
+		Bom Jesus		BR	23					-28.66778	-50.41667	America/Sao_Paulo	11202
+		Bockenem		DE	06					52.00993	10.13197	Europe/Berlin	11177
+		Bossemtele I		CF	13					5.79695	16.51792	Africa/Bangui	11136
+		Borgo San Dalmazzo		IT	12					44.33785	7.4931	Europe/Rome	11128
+		Bonaouin		CI	82					6.56474	-3.76066	Africa/Abidjan	11114
+		Boizenburg		DE	12					53.38081	10.73758	Europe/Berlin	11048
+		Borgosesia		IT	12					45.72045	8.27466	Europe/Rome	10967
+bozkir		Bozkır		TR	71					37.18963	32.24736	Europe/Istanbul	10958
+		Boca de Uchire		VE	02					10.13191	-65.42236	America/Caracas	10904
+		Bonnievale		ZA	11					-33.93224	20.09924	Africa/Johannesburg	10893
+bohl-iggelheim		Böhl-Iggelheim		DE	08					49.38056	8.30389	Europe/Berlin	10797
+		Bowness		CA	01					51.08344	-114.16866	America/Edmonton	10770
+		Bolama		GW	05					11.57694	-15.47611	Africa/Bissau	10769
+		Bowral		AU	02					-34.4775	150.4204	Australia/Sydney	10764
+		Bobrynets		UA	10					48.05674	32.1655	Europe/Kyiv	10758
+		Botany		AU	02					-33.94599	151.19591	Australia/Sydney	10732
+		Bolivar		US	MO					37.61448	-93.41047	America/Chicago	10714
+		Bologoye-4		RU	77					57.9	33.65	Europe/Moscow	10661
+		Borshchiv		UA	22					48.80319	26.03171	Europe/Kyiv	10632
+		Bobrovytsia		UA	02					50.74559	31.38205	Europe/Kyiv	10541
+		Botuofeinuochunshuian		CN	30					22.54606	113.97385	Asia/Shanghai	10529
+		Bound Brook		US	NJ					40.56844	-74.53849	America/New_York	10497
+		Bofete		BR	27					-23.10222	-48.25778	America/Sao_Paulo	10460
+		Borculo		NL	03					52.11583	6.52222	Europe/Amsterdam	10373
+		Borsbeek		BE	VLG					51.19661	4.48543	Europe/Brussels	10334
+		Boscotrecase		IT	04					40.77296	14.46185	Europe/Rome	10331
+		Bolekhiv		UA	06					49.06479	23.85953	Europe/Kyiv	10259
+		Bogen		DE	02					48.91122	12.68955	Europe/Berlin	10259
+		Bom Jesus do Norte		BR	08					-21.13222	-41.67667	America/Sao_Paulo	10254
+		Boundji		CG	13					-1.02605	15.35914	Africa/Brazzaville	10224
+		Bonthe		SL	03					7.52639	-12.505	Africa/Freetown	10206
+		Bonito de Minas		BR	15					-15.32254	-44.75744	America/Sao_Paulo	10204
+		Boshof		ZA	03					-28.53914	25.23965	Africa/Johannesburg	10194
+		Bohemia		US	NY					40.76926	-73.11511	America/New_York	10180
+bokakhat		Bokākhāt		IN	03					26.64018	93.60052	Asia/Kolkata	10143
+		Bolshevo		RU	47					55.93486	37.83002	Europe/Moscow	10133
+botupora		Botuporã		BR	05					-13.38167	-42.5225	America/Bahia	10129
+		Bovenkarspel		NL	07					52.69667	5.24028	Europe/Amsterdam	10122
+		Boughton		GB	ENG					53.2	-0.98333	Europe/London	10120
+		Bobenheim-Roxheim		DE	08					49.5875	8.35778	Europe/Berlin	10106
+bourg-de-peage		Bourg-de-Péage		FR	84					45.03151	5.04993	Europe/Paris	10090
+		Bolokhovo		RU	76					54.08378	37.82895	Europe/Moscow	10084
+		Bonham		US	TX					33.57733	-96.17831	America/Chicago	10079
+		Bontrug		ZA	05					-33.39786	25.48283	Africa/Johannesburg	10057
+		Boca de Aroa		VE	11					10.68229	-68.29829	America/Caracas	10033
+		Boffa		GN	B					10.16667	-14.03333	Africa/Conakry	10020
+		Borgata Lesna		IT	12					45.0636	7.62102	Europe/Rome	10003
+		Bolsward		NL	02					53.06555	5.53176	Europe/Amsterdam	9960
+		Borgloon		BE	VLG					50.80505	5.34366	Europe/Brussels	9955
+		Bom Jesus		BR	22					-5.98389	-35.58139	America/Fortaleza	9952
+		Boca del Rio		MX	30					19.10464	-96.10405	America/Mexico_City	9947
+borcka		Borçka		TR	08					41.35792	41.66579	Europe/Istanbul	9942
+		Bou Ficha		TN	23					36.30031	10.4548	Africa/Tunis	9931
+bonfinopolis		Bonfinópolis		BR	29					-16.61778	-48.96333	America/Sao_Paulo	9919
+		Bondi		AU	02					-33.89429	151.26444	Australia/Sydney	9891
+		Bora		IN	35					23.65851	76.81116	Asia/Kolkata	9886
+		Botticino		IT	09					45.52972	10.31085	Europe/Rome	9837
+		Borigumma		IN	37					19.04681	82.55318	Asia/Kolkata	9785
+		Bom Jesus da Serra		BR	05					-14.37361	-40.50528	America/Bahia	9730
+		Borgo San Lorenzo		IT	16					43.95548	11.38561	Europe/Rome	9716
+		Borgentreich		DE	07					51.56917	9.24113	Europe/Berlin	9713
+		Boaz		US	AL					34.20065	-86.16637	America/Chicago	9688
+		Borovskoy		KZ	13					53.7927	64.18268	Asia/Qostanay	9659
+		Bondi Junction		AU	02					-33.89275	151.24723	Australia/Sydney	9649
+		Bondoufle		FR	11					48.61294	2.37775	Europe/Paris	9619
+		Bodo		TD	15					11.78701	15.71496	Africa/Ndjamena	9598
+		Bogandinskiy		RU	78					56.89375	65.89378	Asia/Yekaterinburg	9586
+bolivar		Bolívar		CO	26					5.9893	-73.77058	America/Bogota	9567
+		Borcea		RO	41					44.33333	27.75	Europe/Bucharest	9546
+		Borzna		UA	02					51.25343	32.4269	Europe/Kyiv	9454
+		Boli		CI	81					7.22648	-4.80666	Africa/Abidjan	9386
+		Box Elder		US	SD					44.11249	-103.06823	America/Denver	9289
+bojo		Bōjo		JP	33					33.32007	130.42222	Asia/Tokyo	9286
+		Bogorodskoye		RU	47					56.55	37.88333	Europe/Moscow	9275
+boyapalli		Boyāpalli		IN	40					16.78078	77.99097	Asia/Kolkata	9247
+		Bogorodskoye		RU	47					56.5	38.18333	Europe/Moscow	9200
+		Bonawon		PH	07					9.134	122.9193	Asia/Manila	9189
+		Boondall		AU	04					-27.35317	153.06092	Australia/Brisbane	9181
+		Bonhill		GB	SCT					55.97944	-4.5638	Europe/London	9180
+		Bozdar Wada		PK	05					27.183	68.6358	Asia/Karachi	9175
+		Bokaa		BW	05					-24.45	26.01667	Africa/Gaborone	9146
+		Borskoye		RU	65					53.02549	51.69909	Europe/Samara	9119
+		Borgata Monginevro		IT	12					45.06435	7.62778	Europe/Rome	9115
+boa saude		Boa Saúde		BR	22					-6.15833	-35.60056	America/Fortaleza	9051
+bogadi		Bogādi		IN	19					12.30301	76.59821	Asia/Kolkata	9041
+		Bogo		PH	07					9.85686	123.56417	Asia/Manila	9019
+		Bordighera		IT	08					43.78064	7.66451	Europe/Rome	9016
+borlesti		Borleşti		RO	28					46.76667	26.48333	Europe/Bucharest	8965
+		Bockhorn		DE	06					53.39514	8.02009	Europe/Berlin	8924
+		Borolong		BW	01					-21.10361	27.33611	Africa/Gaborone	8917
+bor-oendoer		Bor-Öndör		MN	11					46.26712	109.43825	Asia/Ulaanbaatar	8897
+		Bougival		FR	11					48.86223	2.14148	Europe/Paris	8895
+		Bounta		CI	78					7.64675	-7.95915	Africa/Abidjan	8890
+		Booneville		US	MS					34.65815	-88.56672	America/Chicago	8816
+boraj		Borāj		IN	24					26.45413	74.6103	Asia/Kolkata	8780
+		Borgholzhausen		DE	07					52.10343	8.30211	Europe/Berlin	8754
+		Bonnyrigg		AU	02					-33.89357	150.88908	Australia/Sydney	8697
+		Bondo		KE	46					0.23522	34.28086	Africa/Nairobi	8683
+		Bolgar		RU	73					54.97417	49.03083	Europe/Moscow	8640
+		Bogdanci		MK	08					41.20363	22.57586	Europe/Skopje	8636
+		Bouderbala		MA	03					33.81672	-5.27583	Africa/Casablanca	8634
+		Bokani		NG	31					9.43333	5.2	Africa/Lagos	8624
+		Bosque de Saloya		MX	27					18.01611	-92.95806	America/Mexico_City	8600
+		Bonadelle Ranchos-Madera Ranchos		US	CA					36.98467	-119.87463	America/Los_Angeles	8569
+		Bodoquena		BR	11					-20.53861	-56.715	America/Campo_Grande	8567
+		Borsdorf		DE	13					51.35	12.53333	Europe/Berlin	8489
+		Boh		IN	23					30.38093	76.87999	Asia/Kolkata	8482
+bostan		Bostān		IR	15					31.71945	47.99118	Asia/Tehran	8476
+		Boumagueur		DZ	03					35.5052	5.5525	Africa/Algiers	8474
+		Bolnisi		GE	68					41.45124	44.53835	Asia/Tbilisi	8461
+		Borgosatollo		IT	09					45.4769	10.2403	Europe/Rome	8455
+		Boonton		US	NJ					40.9026	-74.4071	America/New_York	8441
+		Bovalino Superiore		IT	03					38.16905	16.15849	Europe/Rome	8418
+		Bom Retiro		BR	26					-27.79934	-49.4895	America/Sao_Paulo	8418
+		Boonville		US	MO					38.97364	-92.74324	America/Chicago	8403
+		Bomadi		NG	36					5.16073	5.92375	Africa/Lagos	8402
+		Bogota		US	NJ					40.87621	-74.02986	America/New_York	8400
+		Bobadela		PT	14					38.80774	-9.09925	Europe/Lisbon	8399
+		Bois-des-Filion		CA	10					45.66678	-73.74918	America/Toronto	8383
+		Bow Bog		US	NH					43.12064	-71.51146	America/New_York	8381
+bozdogan		Bozdoğan		TR	09					37.67134	28.31395	Europe/Istanbul	8378
+		Bomdila		IN	30					27.26475	92.42472	Asia/Kolkata	8370
+		Borpukhuri		IN	03					26.01553	92.84525	Asia/Kolkata	8318
+		Bouhdida		MR	05					16.92809	-13.99918	Africa/Nouakchott	8316
+		Bolo		PH	40					13.78991	120.98173	Asia/Manila	8310
+bourg-saint-andeol		Bourg-Saint-Andéol		FR	84					44.37338	4.64413	Europe/Paris	8301
+		Box Hill South		AU	07					-37.83236	145.12098	Australia/Melbourne	8300
+		Bolluca		TR	34					41.20363	28.76638	Europe/Istanbul	8274
+		Bohari		IN	03					26.25436	91.13914	Asia/Kolkata	8264
+		Borim		IN	33					15.36667	74.0	Asia/Kolkata	8257
+		Boischatel		CA	10					46.89434	-71.1448	America/Toronto	8231
+		Bohorodchany		UA	06					48.80812	24.53728	Europe/Kyiv	8222
+		Boiling Springs		US	SC					35.04651	-81.98177	America/New_York	8219
+		Bolanon		PH	06					10.9171	123.4734	Asia/Manila	8127
+		Bourg-Saint-Maurice		FR	84					45.61463	6.76845	Europe/Paris	8114
+		Boulder Hill		US	IL					41.71253	-88.33618	America/Chicago	8108
+bonaberi		Bonabéri		CM	05					4.07142	9.68177	Africa/Douala	8091
+		Boston		US	NY					42.62895	-78.73753	America/New_York	8049
+bouoissue		Bouoissué		CI	94					6.96348	-3.2324	Africa/Abidjan	8044
+		Bothell East		US	WA					47.80631	-122.18427	America/Los_Angeles	8018
+		Bobures		VE	23					9.24173	-71.17506	America/Caracas	8012
+boudai		Boudaï		LB	11					34.06111	36.06111	Asia/Beirut	8000
+		Bovril		AR	08					-31.34358	-59.44652	America/Argentina/Cordoba	7977
+		Boron		CI	87					8.69445	-5.96906	Africa/Abidjan	7952
+		Bohinou		CI	96					7.17337	-6.83116	Africa/Abidjan	7938
+		Boa Vista da Aparecida		BR	18					-25.43556	-53.40806	America/Sao_Paulo	7924
+		Bokhtariyon		TJ	02					37.88176	68.7297	Asia/Dushanbe	7900
+		Bosa		IT	14					40.29927	8.49827	Europe/Rome	7874
+		Bocana de Paiwas		NI	18					12.78571	-85.12269	America/Managua	7872
+bom jardim de goias		Bom Jardim de Goiás		BR	29					-16.20972	-52.17222	America/Sao_Paulo	7826
+		Bosfontein		ZA	07					-25.74237	31.61798	Africa/Johannesburg	7811
+		Boronia Heights		AU	04					-27.68855	153.01959	Australia/Brisbane	7781
+		Boulemane		MA	03					33.36376	-4.72896	Africa/Casablanca	7757
+		Bornos		ES	51					36.81677	-5.74448	Europe/Madrid	7750
+borrazopolis		Borrazópolis		BR	18					-23.94111	-51.5875	America/Sao_Paulo	7735
+		Bom Jesus do Araguaia		BR	14					-12.17425	-51.50763	America/Cuiaba	7731
+		Bokurdak		TM	01					38.76307	58.49269	Asia/Ashgabat	7726
+		Bordesholm		DE	10					54.17611	10.03146	Europe/Berlin	7709
+		Boutersem		BE	VLG					50.84105	4.83367	Europe/Brussels	7702
+boudepe		Boudépé		CI	82					5.98392	-3.98698	Africa/Abidjan	7662
+		Bolnes		NL	11					51.895	4.57917	Europe/Amsterdam	7650
+		Bompas		FR	76					42.73099	2.93325	Europe/Paris	7619
+		Bonner Springs		US	KS					39.05973	-94.88358	America/Chicago	7606
+		Bous		DE	09					49.27732	6.80131	Europe/Berlin	7605
+		Boa Vista do Gurupi		BR	13					-1.7875	-46.30333	America/Fortaleza	7574
+		Boucau		FR	75					43.5277	-1.46556	Europe/Paris	7532
+		Bousteila		MR	01					15.5754	-8.08563	Africa/Nouakchott	7520
+		Bondeno		IT	05					44.88944	11.41542	Europe/Rome	7519
+		Bovalino		IT	03					38.15376	16.17232	Europe/Rome	7514
+bosel		Bösel		DE	06					53.00447	7.95422	Europe/Berlin	7511
+		Bonjoia		PT	17					41.15	-8.58333	Europe/Lisbon	7509
+		Borgaon		IN	35					21.56113	78.81314	Asia/Kolkata	7497
+boennigheim		Bönnigheim		DE	01					49.04018	9.09386	Europe/Berlin	7477
+		Bovezzo		IT	09					45.58998	10.24184	Europe/Rome	7469
+		Bonfim		BR	15					-20.32667	-44.23861	America/Sao_Paulo	7434
+		Boajibu		SL	01					8.18763	-11.34026	Africa/Freetown	7384
+		Booda		CI	95					6.36075	-5.68817	Africa/Abidjan	7351
+		Borgo a Buggiano		IT	16					43.87522	10.73482	Europe/Rome	7302
+		Bonnyrigg Heights		AU	02					-33.89117	150.86994	Australia/Sydney	7300
+		Bobi		CI	97					8.16144	-6.55006	Africa/Abidjan	7299
+		Bomlitz		DE	06					52.90297	9.6606	Europe/Berlin	7287
+		Bovisasca		IT	09					45.51676	9.15708	Europe/Rome	7273
+booue		Booué		GA	06					-0.09207	11.93846	Africa/Libreville	7259
+		Borova		UA	13					50.17625	30.10429	Europe/Kyiv	7241
+bogatic		Bogatić		RS	SE					44.8375	19.48056	Europe/Belgrade	7225
+		Bogatyye Saby		RU	73					56.00942	50.44714	Europe/Moscow	7209
+		Boxberg		DE	01					49.47965	9.64006	Europe/Berlin	7209
+		Bolona		CI	87					10.29666	-6.43756	Africa/Abidjan	7169
+		Booterstown		IE	L					53.30447	-6.19985	Europe/Dublin	7142
+		Bonne Terre		US	MO					37.92311	-90.5554	America/Chicago	7133
+		Borsigwalde		DE	16					52.58522	13.30788	Europe/Berlin	7101
+		Borgfelde		DE	04					53.55475	10.03447	Europe/Berlin	7099
+		Boves		IT	12					44.32985	7.54733	Europe/Rome	7089
+		Bonaigarh		IN	21					21.82189	84.952	Asia/Kolkata	7080
+		Bolszewo		PL	82					54.61801	18.17585	Europe/Warsaw	7064
+		Bonate Sopra		IT	09					45.68179	9.55956	Europe/Rome	7060
+		Bourbourg		FR	32					50.94783	2.19576	Europe/Paris	7059
+bol'shaya murta		Bol’shaya Murta		RU	91					56.90444	93.15172	Asia/Krasnoyarsk	7041
+		Bollington		GB	ENG					53.29446	-2.10963	Europe/London	7033
+		Bongaree		AU	04					-27.08367	153.15942	Australia/Brisbane	7010
+bol'shoye murashkino		Bol’shoye Murashkino		RU	51					55.78261	44.77541	Europe/Moscow	7000
+		Bolton le Sands		GB	ENG					54.09632	-2.80017	Europe/London	6995
+boehlen		Böhlen		DE	13					51.20061	12.38622	Europe/Berlin	6982
+		Booischot		BE	VLG					51.05219	4.7751	Europe/Brussels	6973
+boa vista do burica		Boa Vista do Buricá		BR	23					-27.66861	-54.11	America/Sao_Paulo	6966
+		Borio		IN	38					25.03443	87.59252	Asia/Kolkata	6964
+bouanze		Bouanzé		MR	10					15.81852	-12.23218	Africa/Nouakchott	6955
+		Borlai Panchaitan		IN	16					18.17005	73.00439	Asia/Kolkata	6952
+		Boyle Street		CA	01					53.55	-113.47917	America/Edmonton	6947
+		Bodenheim		DE	08					49.93528	8.32	Europe/Berlin	6907
+		Boa Hora		BR	20					-4.4052	-42.12267	America/Fortaleza	6902
+		Bonndorf		DE	01					47.81863	8.34139	Europe/Berlin	6875
+boneh-ye 'alvan		Boneh-ye ‘Alvān		IR	15					32.11171	48.45877	Asia/Tehran	6860
+		Bormes-les-Mimosas		FR	93					43.15169	6.3422	Europe/Paris	6857
+		Bonbeach		AU	07					-38.06528	145.12278	Australia/Melbourne	6855
+		Boussy-Saint-Antoine		FR	11					48.69101	2.5306	Europe/Paris	6786
+		Bom Jardim de Minas		BR	15					-21.94722	-44.19111	America/Sao_Paulo	6783
+bolondron		Bolondrón		CU	03					22.76307	-81.4478	America/Havana	6778
+		Bowleys Quarters		US	MD					39.33539	-76.39024	America/New_York	6755
+		Botanic Ridge		AU	07					-38.144	145.268	Australia/Melbourne	6739
+bol'shoye kozino		Bol’shoye Kozino		RU	51					56.40397	43.71424	Europe/Moscow	6723
+		Borovikha		RU	04					53.5072	83.8379	Asia/Barnaul	6712
+boguedia		Boguédia		CI	96					6.63434	-6.51915	Africa/Abidjan	6711
+		Bonner		AU	01					-35.16225	149.13855	Australia/Sydney	6677
+		Boyes Hot Springs		US	CA					38.3138	-122.48193	America/Los_Angeles	6656
+boecklersiedlung-bugenhagen		Böcklersiedlung-Bugenhagen		DE	10					54.07438	9.95533	Europe/Berlin	6626
+		Bontapalli		IN	40					17.66237	78.36396	Asia/Kolkata	6608
+		Botrivier		ZA	11					-34.22568	19.20313	Africa/Johannesburg	6594
+		Borgo Valsugana		IT	17					46.05119	11.45756	Europe/Rome	6587
+		Bom Sucesso		BR	18					-23.70972	-51.76444	America/Sao_Paulo	6581
+		Bone South		PH	02					16.2446	120.9958	Asia/Manila	6573
+		Bonga		PH	05					13.2799	123.7587	Asia/Manila	6566
+		Boac		PH	41					13.4463	121.84	Asia/Manila	6566
+		Borca		RO	28					47.18333	25.76667	Europe/Bucharest	6556
+		Bon Accueil		MU	13					-20.175	57.672	Indian/Mauritius	6553
+boqueirao do piaui		Boqueirão do Piauí		BR	20					-4.48731	-42.11764	America/Fortaleza	6545
+		Bouchemaine		FR	52					47.42234	-0.60888	Europe/Paris	6534
+		Borj el Amri		TN	39					36.71309	9.88246	Africa/Tunis	6519
+		Boyette		US	FL					27.81753	-82.22259	America/New_York	6518
+		Bomaderry		AU	02					-34.84967	150.61093	Australia/Sydney	6499
+bollullos de la mitacion		Bollullos de la Mitación		ES	51					37.34014	-6.13719	Europe/Madrid	6499
+		Botoroaga		RO	35					44.14833	25.54472	Europe/Bucharest	6488
+borj mejen bel abbes		Borj Mejen Bel Abbès		TN	02					34.7501	8.51976	Africa/Tunis	6471
+		Bosso		NE	02					13.69869	13.30951	Africa/Niamey	6451
+		Borodinskiy		RU	76					53.99859	37.81792	Europe/Moscow	6447
+		Borgo Maggiore		SM	06					43.94193	12.44738	Europe/San_Marino	6424
+		Bounkiling		SN	18					13.05	-15.7	Africa/Dakar	6416
+		Bothwell		GB	SCT					55.80272	-4.06835	Europe/London	6410
+bol'sheust'ikinskoye		Bol’sheust’ikinskoye		RU	08					55.94491	58.26304	Asia/Yekaterinburg	6397
+		Bogatoye		RU	65					53.06111	51.32898	Europe/Samara	6391
+boa ventura de sao roque		Boa Ventura de São Roque		BR	18					-24.88132	-51.54454	America/Sao_Paulo	6378
+		Boa Vista		BR	17					-7.25944	-36.24	America/Fortaleza	6377
+		Bonanza		NI	17					14.03	-84.597	America/Managua	6315
+		Bohain-en-Vermandois		FR	32					49.9873	3.453	Europe/Paris	6299
+		Borgetto		IT	15					38.04664	13.14071	Europe/Rome	6272
+		Bosanci		RO	34					47.58333	26.31667	Europe/Bucharest	6270
+boqueirao do leao		Boqueirão do Leão		BR	23					-29.30389	-52.42944	America/Sao_Paulo	6247
+		Bonate Sotto		IT	09					45.66818	9.55865	Europe/Rome	6236
+		Bowdon		GB	ENG					53.37644	-2.36532	Europe/London	6214
+		Bodenwerder		DE	06					51.97156	9.51931	Europe/Berlin	6187
+		Bobov Dol		BG	45					42.36378	22.99827	Europe/Sofia	6184
+		Boonville		US	IN					38.04921	-87.27417	America/Chicago	6180
+		Bolintin Deal		RO	42					44.45917	25.82111	Europe/Bucharest	6139
+		Bou Hadjar		TN	16					35.68333	10.86667	Africa/Tunis	6137
+		Boquete		PA	02					8.78024	-82.44136	America/Panama	6123
+		Bonbon		PH	07					10.2245	123.5573	Asia/Manila	6122
+		Bobonaro		TL	BO					-9.03194	125.325	Asia/Dili	6110
+		Bolligen		CH	BE					46.9751	7.49697	Europe/Zurich	6086
+		Bon-Encontre		FR	75					44.186	0.67134	Europe/Paris	6076
+		Bondo-Dioula		CI	92					8.21942	-3.2004	Africa/Abidjan	6058
+		Boston Spa		GB	ENG					53.90419	-1.34523	Europe/London	6052
+		Bozkurt		TR	37					41.95769	34.01087	Europe/Istanbul	6050
+		Borgoricco-San Michele delle Badesse-Sant'Eufemia		IT	20					45.5352	11.94111	Europe/Rome	6036
+		Boi		NG	46					9.56109	9.50154	Africa/Lagos	6033
+		Bojano		IT	11					41.4853	14.47075	Europe/Rome	6014
+		Bowen		AR	13					-35.00035	-67.51034	America/Argentina/Mendoza	6005
+		Borinskoye		RU	43					52.4569	39.3713	Europe/Moscow	5998
+		Bonnyville		CA	01					54.26684	-110.73505	America/Edmonton	5975
+		Borovoy		RU	29					55.43333	86.08333	Asia/Novokuznetsk	5942
+		Borodulikha		KZ	12510143					50.71841	80.9295	Asia/Almaty	5931
+		Bodelshausen		DE	01					48.38886	8.97703	Europe/Berlin	5929
+bonfim do piaui		Bonfim do Piauí		BR	20					-9.16935	-42.8754	America/Fortaleza	5913
+		Bottmingen		CH	BL					47.52343	7.57211	Europe/Zurich	5912
+		Boradigah		AZ	32					38.93013	48.7092	Asia/Baku	5904
+		Bois-le-Roi		FR	11					48.47348	2.70464	Europe/Paris	5903
+		Bossoroca		BR	23					-28.73	-54.90028	America/Sao_Paulo	5890
+		Bondantila		IN	19					12.90357	74.92532	Asia/Kolkata	5858
+		Bombarral		PT	13					39.26723	-9.15795	Europe/Lisbon	5852
+		Borisoglebskiy		RU	88					57.26204	39.15404	Europe/Moscow	5832
+boguchwala		Boguchwała		PL	80					49.98473	21.94528	Europe/Warsaw	5823
+		Botany Downs		NZ	E7					-36.90596	174.91788	Pacific/Auckland	5820
+		Bornu Yassu		NG	27					12.27503	12.56856	Africa/Lagos	5811
+		Borgo Po		IT	12					45.05	7.7	Europe/Rome	5796
+bol'shiye dvory		Bol’shiye Dvory		RU	47					55.82005	38.64515	Europe/Moscow	5790
+		Botumirim		BR	15					-16.86143	-43.01026	America/Sao_Paulo	5790
+		Boiling Spring Lakes		US	NC					34.03045	-78.06721	America/New_York	5789
+		Borivali Tarf Rahur		IN	16					19.37548	73.17921	Asia/Kolkata	5780
+		Borgonovo Valtidone		IT	05					45.01436	9.44346	Europe/Rome	5777
+bohmenkirch		Böhmenkirch		DE	01					48.68333	9.93333	Europe/Berlin	5774
+boa esperanca do norte		Boa Esperança do Norte		BR	14					-13.50829	-55.15235	America/Cuiaba	5772
+bol'shoye polpino		Bol’shoye Polpino		RU	10					53.24425	34.50483	Europe/Moscow	5766
+boevinghausen		Bövinghausen		DE	07					51.51667	7.31667	Europe/Berlin	5760
+		Bouafla		CI	96					7.25219	-5.84987	Africa/Abidjan	5750
+		Boticas		PT	21					41.68939	-7.66914	Europe/Lisbon	5750
+		Bola		CN	15					34.82609	102.8423	Asia/Shanghai	5746
+		Borrowash		GB	ENG					52.90673	-1.38411	Europe/London	5746
+		Bondorf		DE	01					48.52064	8.83704	Europe/Berlin	5730
+		Bouillargues		FR	76					43.80013	4.42753	Europe/Paris	5714
+		Boka		CI	82					5.94293	-4.39767	Africa/Abidjan	5711
+		Boboua		CI	96					7.01945	-6.47003	Africa/Abidjan	5708
+		Borivske		UA	14					48.86863	38.567	Europe/Kyiv	5692
+		Borla		IN	37					22.16399	81.21855	Asia/Kolkata	5689
+		Bouaye		FR	52					47.14343	-1.68902	Europe/Paris	5673
+		Booth		CA	03					49.88505	-97.26952	America/Winnipeg	5660
+bouffemont		Bouffémont		FR	11					49.04377	2.29796	Europe/Paris	5652
+		Bosansko Grahovo		BA	01					44.17944	16.36389	Europe/Sarajevo	5643
+bom principio do piaui		Bom Princípio do Piauí		BR	20					-3.1919	-41.64378	America/Fortaleza	5636
+		Bom Jesus do Amparo		BR	15					-19.70361	-43.47361	America/Sao_Paulo	5631
+bostanbuekue		Bostanbükü		TR	89					41.21494	32.68786	Europe/Istanbul	5596
+		Bongawan		MY	16					5.53333	115.85	Asia/Kuching	5594
+		Bodo		CI	82					5.90955	-4.68498	Africa/Abidjan	5579
+		Boncelles		BE	WAL					50.57108	5.53625	Europe/Brussels	5578
+		Boltiere		IT	09					45.60088	9.57845	Europe/Rome	5568
+		Borgo		FR	94					42.55488	9.42636	Europe/Paris	5538
+		Bourail		NC	02					-21.5669	165.49736	Pacific/Noumea	5531
+bonfinopolis de minas		Bonfinópolis de Minas		BR	15					-16.56632	-45.9866	America/Sao_Paulo	5528
+bokeda		Bokéda		CI	95					6.3615	-5.71192	Africa/Abidjan	5502
+		Bourbon-Lancy		FR	27					46.62214	3.76953	Europe/Paris	5484
+		Boekel		NL	06					51.60333	5.675	Europe/Amsterdam	5480
+		Borgo Val di Taro		IT	05					44.48899	9.76906	Europe/Rome	5466
+		Bomi		SL	03					7.24611	-11.52583	Africa/Freetown	5463
+		Bodenkirchen		DE	02					48.38333	12.38333	Europe/Berlin	5442
+		Bolgare		IT	09					45.63242	9.81412	Europe/Rome	5440
+boureit		Boureït		MA	01					34.99827	-4.89297	Africa/Casablanca	5434
+		Bobruwada		IN	19					14.65303	74.29357	Asia/Kolkata	5409
+		Booragoon		AU	08					-32.03945	115.83369	Australia/Perth	5404
+		Bowling Green		US	MO					39.34199	-91.19514	America/Chicago	5388
+		Bokhan		RU	20					53.15265	103.77005	Asia/Irkutsk	5387
+		Bocas del Toro		PA	01					9.34031	-82.24204	America/Panama	5380
+		Bodokro		CI	90					7.86144	-5.47745	Africa/Abidjan	5365
+botuvera		Botuverá		BR	26					-27.19944	-49.07472	America/Sao_Paulo	5363
+		Bounafla		CI	96					6.72204	-5.51812	Africa/Abidjan	5352
+		Bocaina de Minas		BR	15					-22.1675	-44.39472	America/Sao_Paulo	5348
+		Bouillon		BE	WAL					49.79324	5.06703	Europe/Brussels	5347
+boueni		Bouéni		YT	97604					-12.9025	45.07611	Indian/Mayotte	5334
+		Bokpyin		MM	12					11.26576	98.76087	Asia/Yangon	5324
+		Bourne End		GB	ENG					51.57622	-0.71291	Europe/London	5320
+bolkow		Bolków		PL	72					50.92203	16.10111	Europe/Warsaw	5304
+		Boll		DE	01					48.64357	9.61295	Europe/Berlin	5296
+		Bovingdon		GB	ENG					51.72312	-0.5367	Europe/London	5295
+		Boulevard Park		US	WA					47.513	-122.317	America/Los_Angeles	5287
+bordusani		Borduşani		RO	22					44.48333	27.9	Europe/Bucharest	5285
+		Borogontsy		RU	63					62.67007	131.17309	Asia/Yakutsk	5280
+		Bonnybridge		GB	SCT					56.00152	-3.8886	Europe/London	5280
+		Boua		CI	76					5.01997	-7.05443	Africa/Abidjan	5257
+		Bonares		ES	51					37.32423	-6.68073	Europe/Madrid	5257
+		Borgolai Grant No.11		IN	03					27.28698	95.71546	Asia/Kolkata	5241
+botzingen		Bötzingen		DE	01					48.07642	7.72485	Europe/Berlin	5239
+		Boz-Beshik		KG	07					42.43247	77.95153	Asia/Bishkek	5237
+bongabar		Bongabār		IN	38					23.70092	85.52388	Asia/Kolkata	5236
+		Bounantinfla		CI	96					6.75449	-5.91559	Africa/Abidjan	5234
+		Boa Ventura		BR	17					-7.41389	-38.21611	America/Fortaleza	5207
+		Bobrovskiy		RU	71					56.6732	60.9807	Asia/Yekaterinburg	5198
+		Bolong		PH	09					7.09833	122.23917	Asia/Manila	5188
+		Borkum		DE	06					53.58094	6.69153	Europe/Berlin	5186
+		Borova		UA	07					49.38047	37.61931	Europe/Kyiv	5174
+		Bonzi		CI	96					6.91666	-5.53405	Africa/Abidjan	5161
+		Bonneveine		FR	93					43.25	5.38333	Europe/Paris	5148
+		Boahia		CI	92					7.5717	-3.51489	Africa/Abidjan	5143
+		Bowie		US	TX					33.559	-97.84865	America/Chicago	5126
+bodesti		Bodeşti		RO	28					47.03333	26.41667	Europe/Bucharest	5122
+		Bottanuco		IT	09					45.63931	9.50903	Europe/Rome	5121
+bokaytelep		Bókaytelep		HU	05					47.43806	19.18106	Europe/Budapest	5113
+		Boretto		IT	05					44.90157	10.55147	Europe/Rome	5106
+bol'shoye boldino		Bol’shoye Boldino		RU	51					55.00562	45.31292	Europe/Moscow	5100
+bonchamp-les-laval		Bonchamp-lès-Laval		FR	52					48.07379	-0.70195	Europe/Paris	5094
+		Boalo		ES	29					40.71603	-3.91656	Europe/Madrid	5094
+		Bolivar		US	TN					35.25619	-88.98784	America/Chicago	5093
+		Boiling Springs		US	SC					33.13515	-81.43122	America/New_York	5076
+		Boambee East		AU	02					-30.34662	153.0732	Australia/Sydney	5068
+		Borup		DK	20					55.69369	11.63424	Europe/Copenhagen	5063
+		Borup		DK	20					55.49472	11.97584	Europe/Copenhagen	5063
+		Bolton Hill		US	MD					39.30782	-76.62573	America/New_York	5034
+		Bokovskaya		RU	61					49.22733	41.83035	Europe/Moscow	5032
+		Bojnice		SK	06					48.78511	18.5864	Europe/Bratislava	5024
+		Bohdanivka		UA	04					48.50188	36.12173	Europe/Kyiv	5016
+		Boipelo		ZA	10					-27.56543	24.18493	Africa/Johannesburg	5010
+		Bowluvada		IN	02					17.74546	82.98858	Asia/Kolkata	5001
+bogazkent		Boğazkent		TR	07					36.85319	31.16388	Europe/Istanbul	5000
+		Borovlyany		BY	05					54.0022	27.6754	Europe/Minsk	5000
+		Bondurant		US	IA					41.70054	-93.46216	America/Chicago	4996
+		Boxborough		US	MA					42.49084	-71.52851	America/New_York	4996
+bouape		Bouapé		CI	82					6.26239	-3.81457	Africa/Abidjan	4950
+bogati		Bogaţi		RO	03					44.86667	25.13333	Europe/Bucharest	4936
+		Bouffioulx		BE	WAL					50.39116	4.5155	Europe/Brussels	4935
+		Boothwyn		US	PA					39.83011	-75.44158	America/New_York	4933
+		Boulder Creek		US	CA					37.12606	-122.12219	America/Los_Angeles	4923
+		Boyo		CI	87					9.95478	-6.37826	Africa/Abidjan	4914
+		Bombon		PH	05					13.6887	123.2077	Asia/Manila	4913
+		Borghetto Santo Spirito		IT	08					44.11187	8.24129	Europe/Rome	4904
+		Boudry		CH	NE					46.94991	6.83757	Europe/Zurich	4886
+		Boot		PH	40					14.04556	121.07722	Asia/Manila	4884
+botosana		Botoşana		RO	34					47.68333	25.95	Europe/Bucharest	4881
+bol'shiye vyazemy		Bol'shiye Vyazëmy		RU	47					55.62058	36.9762	Europe/Moscow	4876
+		Boulder		AU	08					-30.78204	121.4912	Australia/Perth	4870
+		Borigam		IN	21					19.35851	84.80611	Asia/Kolkata	4855
+		Bouaka		CI	97					7.6707	-6.09708	Africa/Abidjan	4846
+		Botricello		IT	03					38.92997	16.85801	Europe/Rome	4846
+		Boca del Monte		MX	30					19.15394	-96.83538	America/Mexico_City	4832
+		Bor		CZ	87					49.71159	12.77516	Europe/Prague	4824
+		Botiz		RO	32					47.83333	22.95	Europe/Bucharest	4779
+		Bobon		PH	08					12.5246	124.5636	Asia/Manila	4775
+botinde		Botindé		CI	82					5.7781	-4.75524	Africa/Abidjan	4765
+		Bonnert		BE	WAL					49.71131	5.81865	Europe/Brussels	4747
+boe		Boé		FR	75					44.1602	0.6281	Europe/Paris	4746
+		Boiany		UA	03					48.265	26.12577	Europe/Kyiv	4742
+		Bojkovice		CZ	90					49.03864	17.81487	Europe/Prague	4742
+		Boroaia		RO	34					47.35	26.33333	Europe/Bucharest	4737
+		Bouko		CI	97					8.87507	-7.7902	Africa/Abidjan	4732
+		Bovey Tracey		GB	ENG					50.59259	-3.67543	Europe/London	4729
+boraceia		Boracéia		BR	27					-22.19306	-48.77889	America/Sao_Paulo	4715
+		Bobuo II		CI	76					5.59062	-6.02957	Africa/Abidjan	4713
+		Bolo		PH	06					11.54028	122.75722	Asia/Manila	4705
+		Borbon		PH	07					10.838	124.0297	Asia/Manila	4703
+		Boyne Island		AU	04					-23.94829	151.35336	Australia/Brisbane	4685
+		Boiling Springs		US	NC					35.25429	-81.66704	America/New_York	4674
+		Bom Sucesso		BR	17					-6.445	-37.92944	America/Fortaleza	4661
+bobingen an der rems		Böbingen an der Rems		DE	01					48.81955	9.9213	Europe/Berlin	4655
+		Bougou		CI	87					10.22306	-5.8657	Africa/Abidjan	4644
+		Bogoslovka		RU	57					53.20837	44.80133	Europe/Moscow	4636
+		Boostedt		DE	10					54.0112	10.02425	Europe/Berlin	4630
+		Bograd		RU	31					54.22539	90.84938	Asia/Krasnoyarsk	4623
+		Boyu		CN	15					33.43224	104.39157	Asia/Shanghai	4623
+		Borba		PT	08					38.80553	-7.45465	Europe/Lisbon	4586
+		Boulay-Moselle		FR	44					49.18333	6.5	Europe/Paris	4583
+		Bonnevoie-Nord-Verlorenkost		LU	LU					49.60431	6.14187	Europe/Luxembourg	4582
+bolotesti		Boloteşti		RO	40					45.83333	27.06667	Europe/Bucharest	4578
+		Borger		NL	01					52.92333	6.79306	Europe/Amsterdam	4570
+boa esperanca		Boa Esperança		BR	18					-24.24222	-52.78861	America/Sao_Paulo	4558
+		Bonnybrook		IE	L					53.39835	-6.20749	Europe/Dublin	4554
+		Bobon		PH	11					6.86782	126.32838	Asia/Manila	4515
+		Boven-Hardinxveld		NL	11					51.82333	4.88194	Europe/Amsterdam	4500
+		Bocairent		ES	60					38.76667	-0.61667	Europe/Madrid	4496
+		Bouge		BE	WAL					50.47193	4.89218	Europe/Brussels	4486
+		Bom Jesus da Penha		BR	15					-21.01694	-46.5225	America/Sao_Paulo	4474
+		Boliqueime		PT	09					37.13718	-8.1582	Europe/Lisbon	4470
+		Bois-d'Haine		BE	WAL					50.5018	4.21555	Europe/Brussels	4467
+		Bocana		PH	06					10.0116	122.7217	Asia/Manila	4464
+		Boduaso		CI	96					7.70644	-6.39561	Africa/Abidjan	4450
+		Bonogin		AU	04					-28.1393	153.35297	Australia/Brisbane	4445
+		Boykivske		UA	05					47.40994	38.02476	Europe/Kyiv	4423
+		Borso del Grappa		IT	20					45.81025	11.77367	Europe/Rome	4410
+		Bons-en-Chablais		FR	84					46.26486	6.37129	Europe/Paris	4408
+		Bocicoiu Mare		RO	25					47.96319	24.0109	Europe/Bucharest	4400
+bojaca		Bojacá		CO	33					4.73176	-74.34129	America/Bogota	4399
+		Bopolu		LR	21					7.06667	-10.4875	Africa/Monrovia	4396
+		Borel		FR	93					43.36486	5.36681	Europe/Paris	4385
+		Bouchain		FR	32					50.28519	3.31491	Europe/Paris	4377
+		Borja		ES	52					41.83412	-1.53271	Europe/Madrid	4375
+		Bobolice		PL	87					53.95508	16.58893	Europe/Warsaw	4365
+		Bozhurishte		BG	58					42.76305	23.19733	Europe/Sofia	4360
+		Bourgueil		FR	24					47.28333	0.16612	Europe/Paris	4359
+		Bonnie Doon		CA	01					53.52449	-113.46577	America/Edmonton	4357
+		Borne Sulinowo		PL	87					53.57661	16.53395	Europe/Warsaw	4349
+		Borgholm		SE	09					56.8793	16.65634	Europe/Stockholm	4344
+		Borough Green		GB	ENG					51.29158	0.30478	Europe/London	4342
+		Bocholtz		NL	05					50.81833	6.00556	Europe/Amsterdam	4340
+bou merdes		Bou Merdès		TN	15					35.45716	10.72809	Africa/Tunis	4327
+		Borriol		ES	60					40.04249	-0.07025	Europe/Madrid	4321
+		Bouzonville		FR	44					49.29188	6.53386	Europe/Paris	4293
+		Borgne		HT	09					19.84507	-72.52349	America/Port-au-Prince	4288
+		Boyakro		CI	97					7.64693	-5.70688	Africa/Abidjan	4283
+		Bodman-Ludwigshafen		DE	01					47.81817	9.0554	Europe/Berlin	4272
+		Bowen Island		CA	02					49.3847	-123.33622	America/Vancouver	4256
+		Borgustanskaya		RU	70					44.0547	42.5288	Europe/Moscow	4250
+		Bousbecque		FR	32					50.77123	3.08459	Europe/Paris	4245
+		Borgo Stazione		IT	10					43.28461	13.6442	Europe/Rome	4244
+		Boshchorbogh		TJ	02					37.52027	68.12825	Asia/Dushanbe	4237
+		Bolton		US	MA					42.43343	-71.60784	America/New_York	4220
+		Borzoy		RU	12					42.84147	45.62746	Europe/Moscow	4218
+		Bouboury		CI	82					5.33871	-4.4596	Africa/Abidjan	4218
+		Borgonuovo		IT	05					44.43557	11.27069	Europe/Rome	4217
+		Borborema		BR	17					-6.80333	-35.58	America/Fortaleza	4214
+		Bonneval		FR	24					48.18312	1.38524	Europe/Paris	4213
+bouxieres-aux-dames		Bouxières-aux-Dames		FR	44					48.75441	6.16294	Europe/Paris	4205
+bonnetable		Bonnétable		FR	52					48.17902	0.4258	Europe/Paris	4198
+bonnieres-sur-seine		Bonnières-sur-Seine		FR	11					49.03525	1.5783	Europe/Paris	4187
+		Bolatice		CZ	85					49.95172	18.08358	Europe/Prague	4186
+		Borovany		CZ	79					48.8986	14.64227	Europe/Prague	4184
+		Bom Jesus do Tocantins		BR	31					-8.965	-48.16639	America/Araguaina	4181
+bolivar		Bolívar		CO	29					4.33837	-76.18436	America/Bogota	4165
+		Boroughbridge		GB	ENG					54.0895	-1.4011	Europe/London	4163
+		Bobon Second		PH	03					15.65653	120.38119	Asia/Manila	4150
+		Bogolyubovo		RU	83					56.19052	40.52313	Europe/Moscow	4121
+		Borgia		IT	03					38.82627	16.5077	Europe/Rome	4118
+		Bozkurt		TR	20					37.82417	29.60972	Europe/Istanbul	4109
+		Bogorodskoye		RU	30					52.37397	140.43579	Asia/Vladivostok	4108
+		Bongandanga		CD	25					1.50695	21.0726	Africa/Kinshasa	4105
+bosany		Bošany		SK	06					48.57883	18.24864	Europe/Bratislava	4094
+		Bowga		TM	01					38.1239	57.99944	Asia/Ashgabat	4094
+		Botayurt		RU	17					43.31865	46.68371	Europe/Moscow	4093
+		Bocaina		BR	20					-6.9425	-41.3225	America/Fortaleza	4078
+		Boylston		US	MA					42.39176	-71.70368	America/New_York	4078
+		Borod		RO	05					46.98333	22.63333	Europe/Bucharest	4076
+bonguera		Bonguéra		CI	81					7.66663	-4.24335	Africa/Abidjan	4076
+		Boca Pointe		US	FL					26.33313	-80.15949	America/New_York	4073
+		Boromlia		UA	21					50.61962	34.96736	Europe/Kyiv	4070
+		Bodajk		HU	08					47.32352	18.23312	Europe/Budapest	4069
+		Bogense		DK	21					55.56691	10.08863	Europe/Copenhagen	4059
+		Bozzolo		IT	09					45.10324	10.47988	Europe/Rome	4049
+		Bowen Hills		AU	04					-27.44369	153.03728	Australia/Brisbane	4048
+		Boyertown		US	PA					40.33371	-75.63741	America/New_York	4046
+		Bom Jardim da Serra		BR	26					-28.33694	-49.62472	America/Sao_Paulo	4026
+bodenwoehr		Bodenwöhr		DE	02					49.27082	12.30146	Europe/Berlin	4025
+		Boissise-le-Roi		FR	11					48.52479	2.56971	Europe/Paris	4021
+		Bokino		RU	72					52.63744	41.45968	Europe/Moscow	4016
+		Bogtong		PH	01					15.75536	120.32899	Asia/Manila	3999
+		Borgo Ticino		IT	12					45.68931	8.60448	Europe/Rome	3997
+		Bouxwiller		FR	44					48.82495	7.48117	Europe/Paris	3994
+		Boffalora Sopra Ticino		IT	09					45.46735	8.83095	Europe/Rome	3992
+		Boljevci		RS	SE					44.72355	20.22348	Europe/Belgrade	3990
+		Bonsall		US	CA					33.28892	-117.22559	America/Los_Angeles	3982
+bogdanesti		Bogdăneşti		RO	34					47.36667	26.28333	Europe/Bucharest	3981
+		Bom Jesus do Sul		BR	18					-26.19285	-53.59953	America/Sao_Paulo	3980
+		Boroumba		CI	92					8.04653	-2.62145	Africa/Abidjan	3979
+		Botabano		KY	00					19.37709	-81.38469	America/Cayman	3975
+bolonchen de rejon		Bolonchén de Rejón		MX	04					20.0036	-89.74808	America/Merida	3975
+		Bobota		RO	31					47.38333	22.76667	Europe/Bucharest	3950
+		Bolorouko		CI	76					5.15391	-5.66014	Africa/Abidjan	3949
+borsky mikulas		Borský Mikuláš		SK	07					48.6309	17.21448	Europe/Bratislava	3942
+		Bojon-Lova		IT	20					45.33981	12.08282	Europe/Rome	3914
+		Boscawen		US	NH					43.31508	-71.62091	America/New_York	3911
+bonningstedt		Bönningstedt		DE	10					53.66271	9.90604	Europe/Berlin	3903
+		Bova Marina		IT	03					37.93503	15.91736	Europe/Rome	3901
+		Bois-Joli		CA	04					47.99101	-66.5116	America/Moncton	3900
+		Bormio		IT	09					46.46717	10.37008	Europe/Rome	3894
+bonieredougou		Boniérédougou		CI	90					8.37683	-4.72083	Africa/Abidjan	3891
+bokakokore		Bokakokoré		CI	94					6.45809	-3.38934	Africa/Abidjan	3890
+		Booneville		US	AR					35.14009	-93.92159	America/Chicago	3888
+bol'shoye selo		Bol’shoye Selo		RU	88					57.71774	38.93341	Europe/Moscow	3885
+		Bolladello-Peveranza		IT	09					45.68649	8.84517	Europe/Rome	3885
+		Bowburn		GB	ENG					54.7385	-1.52521	Europe/London	3884
+		Bordentown		US	NJ					40.14622	-74.71183	America/New_York	3882
+		Bonson		FR	84					45.52291	4.2127	Europe/Paris	3881
+		Bollebygd		SE	28					57.66866	12.57272	Europe/Stockholm	3870
+borzecin		Borzęcin		PL	77					50.0654	20.71103	Europe/Warsaw	3865
+		Bod		RO	09					45.76667	25.65	Europe/Bucharest	3839
+		Bosque Farms		US	NM					34.85478	-106.7053	America/Denver	3838
+		Bouroukponko		CI	92					8.21569	-2.63425	Africa/Abidjan	3821
+boernsen		Börnsen		DE	10					53.4762	10.2816	Europe/Berlin	3810
+		Botashyurt		RU	17					43.30801	46.50991	Europe/Moscow	3786
+		Boyne City		US	MI					45.21668	-85.01394	America/Detroit	3776
+		Bogashevo		RU	75					56.36798	85.14414	Asia/Tomsk	3773
+		Boissy-sous-Saint-Yon		FR	11					48.55379	2.21212	Europe/Paris	3762
+bonjar		Bonjār		IR	04					31.0429	61.5684	Asia/Tehran	3760
+		Bonython		AU	01					-35.43326	149.07822	Australia/Sydney	3750
+		Boavita		CO	36					6.33031	-72.58505	America/Bogota	3749
+boc bo		Bộc Bố		VN	19					22.61206	105.66707	Asia/Bangkok	3748
+		Bolzano Vicentino		IT	20					45.60221	11.62198	Europe/Rome	3742
+		Borgo San Giacomo		IT	09					45.34798	9.96817	Europe/Rome	3737
+		Bonito Oriental		HN	03					15.74765	-85.73559	America/Tegucigalpa	3732
+bondaruz		Bondārūz		IR	22					29.2257	51.2127	Asia/Tehran	3724
+		Boalsburg		US	PA					40.77562	-77.7925	America/New_York	3722
+bol'shaya izhora		Bol’shaya Izhora		RU	42					59.93819	29.56859	Europe/Moscow	3712
+		Bort-les-Orgues		FR	75					45.3998	2.49579	Europe/Paris	3703
+		Boston Seaport		US	MA					42.34669	-71.04331	America/New_York	3680
+		Bousval		BE	WAL					50.61663	4.508	Europe/Brussels	3661
+		Bogliasco		IT	08					44.3807	9.06926	Europe/Rome	3656
+boly		Bóly		HU	02					45.96722	18.51833	Europe/Budapest	3642
+borascu		Borăscu		RO	19					44.7	23.28333	Europe/Bucharest	3641
+		Bogouayo		CI	95					6.07914	-6.30617	Africa/Abidjan	3636
+bou'nane		Bou’nane		MA	02					32.03738	-3.04978	Africa/Casablanca	3635
+		Bosau		DE	10					54.09787	10.4357	Europe/Berlin	3611
+		Bonorva		IT	14					40.41839	8.76831	Europe/Rome	3610
+		Bono		IT	14					40.41387	9.03187	Europe/Rome	3604
+		Bolbasovo		BY	07					54.4168	30.28839	Europe/Minsk	3600
+		Bollwiller		FR	44					47.85832	7.26179	Europe/Paris	3592
+		Bodenfelde		DE	06					51.64044	9.55569	Europe/Berlin	3588
+		Borgele		NL	15					52.2763	6.14926	Europe/Amsterdam	3580
+		Boignikro		CI	76					5.06156	-6.46309	Africa/Abidjan	3580
+		Bobcaygeon		CA	08					44.5462	-78.54203	America/Toronto	3576
+		Boo		ES	39					43.43102	-3.94588	Europe/Madrid	3570
+		Bomintzha		MX	13					20.01167	-99.27039	America/Mexico_City	3568
+borkop		Børkop		DK	21					55.64195	9.64958	Europe/Copenhagen	3561
+		Bobrovka		RU	13					54.047	61.7455	Asia/Yekaterinburg	3560
+		Bouliac		FR	75					44.8193	-0.50265	Europe/Paris	3558
+		Borovo		HR	18					45.40528	18.97583	Europe/Zagreb	3555
+bom sucesso de itarare		Bom Sucesso de Itararé		BR	27					-24.31864	-49.14375	America/Sao_Paulo	3555
+		Boussois		FR	32					50.28907	4.04117	Europe/Paris	3553
+		Bomporto		IT	05					44.73389	11.03667	Europe/Rome	3540
+bornhoved		Bornhöved		DE	10					54.06798	10.2279	Europe/Berlin	3537
+		Bocaina do Sul		BR	26					-27.74444	-49.94444	America/Sao_Paulo	3515
+		Boroniava		UA	25					48.1575	23.39014	Europe/Kyiv	3508
+		Boparai		IN	23					31.16851	75.51461	Asia/Kolkata	3507
+bosingen		Bösingen		DE	01					48.23333	8.55	Europe/Berlin	3501
+		Bogopenfla		CI	96					7.29426	-5.99691	Africa/Abidjan	3500
+		Bocsig		RO	02					46.41667	21.95	Europe/Bucharest	3493
+		Bonnells Bay		AU	02					-33.10973	151.53226	Australia/Sydney	3473
+bobicesti		Bobiceşti		RO	29					44.38333	24.15	Europe/Bucharest	3468
+		Bolsena		IT	07					42.64326	11.98514	Europe/Rome	3468
+		Bonikro		CI	81					6.38676	-5.22592	Africa/Abidjan	3455
+		Boonsboro		US	MD					39.50621	-77.65249	America/New_York	3455
+		Bolia		CI	96					6.77074	-6.39726	Africa/Abidjan	3450
+		Bonavista		CA	05					48.64989	-53.11474	America/St_Johns	3448
+		Borkhera		IN	24					25.52115	75.64028	Asia/Kolkata	3440
+		Bornel		FR	32					49.1982	2.20912	Europe/Paris	3433
+		Borrego Springs		US	CA					33.25587	-116.37501	America/Los_Angeles	3429
+		Bockhorn		DE	02					48.31471	11.98694	Europe/Berlin	3425
+		Bormida-Genepro		IT	08					44.39051	8.19952	Europe/Rome	3407
+		Bourganeuf		FR	75					45.95369	1.75574	Europe/Paris	3406
+bocsa		Bocşa		RO	31					47.2939	22.91405	Europe/Bucharest	3394
+bogdan voda		Bogdan Vodă		RO	25					47.69197	24.26605	Europe/Bucharest	3377
+		Bodenmais		DE	02					49.06667	13.1	Europe/Berlin	3362
+		Boardman		US	OR					45.83986	-119.70058	America/Los_Angeles	3354
+		Bohars		FR	53					48.42917	-4.51424	Europe/Paris	3350
+		Bottesford		GB	ENG					52.94131	-0.8006	Europe/London	3348
+bors		Borş		RO	05					47.11667	21.81667	Europe/Bucharest	3346
+		Bovino		IT	13					41.24916	15.33948	Europe/Rome	3335
+		Bohoubli		CI	78					6.47056	-8.36632	Africa/Abidjan	3325
+		Bois-de-Villers		BE	WAL					50.39033	4.82407	Europe/Brussels	3325
+		Borghetto Lodigiano		IT	09					45.21326	9.49946	Europe/Rome	3316
+		Boljoon		PH	07					9.6281	123.4785	Asia/Manila	3314
+bokony		Bököny		HU	18					47.73333	21.75	Europe/Budapest	3310
+bonopolis		Bonópolis		BR	29					-13.63639	-49.81028	America/Sao_Paulo	3299
+		Bourton on the Water		GB	ENG					51.88584	-1.75492	Europe/London	3296
+bolbosi		Bolboşi		RO	19					44.75	23.21667	Europe/Bucharest	3286
+		Bouloc		FR	76					43.78163	1.40522	Europe/Paris	3280
+		Bourcefranc-le-Chapus		FR	75					45.85	-1.15	Europe/Paris	3275
+		Boxholm		SE	16					58.19719	15.05376	Europe/Stockholm	3269
+		Bokassi		CI	94					6.61515	-4.20065	Africa/Abidjan	3264
+		Boreham		GB	ENG					51.19944	-2.16556	Europe/London	3259
+		Boneh Gaz		IR	22					28.94646	51.11415	Asia/Tehran	3254
+		Boreham		GB	ENG					51.75955	0.54116	Europe/London	3244
+		Bourg-Blanc		FR	53					48.49875	-4.50621	Europe/Paris	3231
+		Boiling Springs		US	PA					40.14981	-77.12831	America/New_York	3225
+		Bosisio Parini		IT	09					45.80075	9.29	Europe/Rome	3223
+		Bojszowy		PL	83					50.0578	19.10145	Europe/Warsaw	3219
+		Borgo Santa Maria		IT	10					43.87582	12.80235	Europe/Rome	3216
+		Bovenkerk		NL	07					52.2925	4.83333	Europe/Amsterdam	3210
+		Bom Sucesso do Sul		BR	18					-26.07488	-52.83385	America/Sao_Paulo	3202
+		Boboloua		CI	95					6.42881	-6.00692	Africa/Abidjan	3201
+bogouine		Bogouiné		CI	78					7.2576	-7.59619	Africa/Abidjan	3200
+		Boscobel		US	WI					43.13443	-90.7054	America/Chicago	3189
+		Bozovici		RO	12					44.93889	22.00167	Europe/Bucharest	3187
+		Bol'shoe Isakovo		RU	23					54.71774	20.60284	Europe/Kaliningrad	3187
+		Borghetto		IT	10					43.598	13.29205	Europe/Rome	3181
+		Bolheim		DE	01					48.63141	10.14995	Europe/Berlin	3180
+		Bogdand		RO	32					47.41667	22.93333	Europe/Bucharest	3179
+		Boutigny-sur-Essonne		FR	11					48.43333	2.38333	Europe/Paris	3171
+		Bohle Plains		AU	04					-19.31365	146.69186	Australia/Brisbane	3168
+		Bogangar		AU	02					-28.32944	153.5686	Australia/Sydney	3165
+		Bongoville		GA	02					-1.6472	13.8633	Africa/Libreville	3164
+boen-sur-lignon		Boën-sur-Lignon		FR	84					45.75114	4.00725	Europe/Paris	3163
+		Bohdan		UA	25					48.04244	24.33978	Europe/Kyiv	3155
+		Borshchivka		UA	07					49.50286	36.9705	Europe/Kyiv	3139
+		Bodnegg		DE	01					47.71014	9.68841	Europe/Berlin	3136
+		Bonanza		US	GA					33.46567	-84.33659	America/New_York	3135
+		Boxgrove		GB	ENG					50.85884	-0.7136	Europe/London	3134
+		Bolitoc		PH	03					15.7395	119.8769	Asia/Manila	3131
+		Boldog		HU	11					47.60285	19.68839	Europe/Budapest	3131
+bokareguhe		Bokaréguhé		CI	96					6.59822	-6.85731	Africa/Abidjan	3130
+		Bogorodskoye		RU	33					57.82922	50.75157	Europe/Kirov	3123
+bosingen		Bösingen		CH	FR					46.89229	7.2277	Europe/Zurich	3118
+bordany		Bordány		HU	06					46.31843	19.92306	Europe/Budapest	3097
+		Boxberg		DE	13					51.40373	14.57598	Europe/Berlin	3093
+		Bodolz		DE	02					47.56667	9.66667	Europe/Berlin	3086
+		Borino		BG	57					41.68534	24.29023	Europe/Sofia	3084
+		Boothbay		US	ME					43.87647	-69.63366	America/New_York	3077
+		Boyuibe		BO	08					-20.43274	-63.2823	America/La_Paz	3075
+		Boutte		US	LA					29.90243	-90.38814	America/Chicago	3075
+bouenneu		Bouénneu		CI	78					6.92505	-8.22727	Africa/Abidjan	3067
+borosneu mare		Boroşneu Mare		RO	15					45.81667	26.0	Europe/Bucharest	3063
+		Bourron-Marlotte		FR	11					48.34051	2.70041	Europe/Paris	3061
+		Bozieni		RO	28					46.83333	27.15	Europe/Bucharest	3057
+		Bogoboua		CI	95					6.02672	-5.6929	Africa/Abidjan	3050
+		Bouwel		BE	VLG					51.17289	4.7418	Europe/Brussels	3047
+		Borgo Hermada		IT	07					41.30559	13.17235	Europe/Rome	3037
+		Bornato		IT	09					45.59368	10.0409	Europe/Rome	3035
+		Bobryk Pershyy		UA	17					47.91655	30.17852	Europe/Kyiv	3034
+		Bouedianfla		CI	96					7.51139	-5.845	Africa/Abidjan	3028
+		Boos		FR	28					49.38849	1.20348	Europe/Paris	3028
+		Bourounon		CI	97					7.74843	-6.09362	Africa/Abidjan	3026
+		Bongofla		CI	96					7.53854	-5.78708	Africa/Abidjan	3025
+		Bobowa		PL	77					49.70866	20.94767	Europe/Warsaw	3018
+		Bonny Hills		AU	02					-31.59061	152.83908	Australia/Sydney	3017
+		Bordei Verde		RO	08					45.08333	27.56667	Europe/Bucharest	3016
+		Boujan-sur-Libron		FR	76					43.37082	3.24749	Europe/Paris	3011
+boelme		Bölme		TR	64					38.62076	29.37373	Europe/Istanbul	3010
+		Bobrovka		RU	04					53.18361	83.87639	Asia/Barnaul	3001
+		Boa Cica		BR	22					-5.28132	-35.56673	America/Fortaleza	3000
+		Bogorodskoye		RU	21					57.04695	41.01354	Europe/Moscow	2998
+boe sowada		Boé Sowada		CI	95					6.35479	-5.67337	Africa/Abidjan	2995
+		Boyard-Ville		FR	75					45.96717	-1.24289	Europe/Paris	2991
+bontida		Bonțida		RO	13					46.9155	23.81475	Europe/Bucharest	2979
+		Boleng		IN	30					28.33412	94.96232	Asia/Kolkata	2979
+		Boe Yin Ka Lay		MM	17					17.03633	96.25929	Asia/Yangon	2977
+		Bolo Bolo		PH	10					8.55833	124.53	Asia/Manila	2976
+		Botigues		PH	07					11.0995	123.6675	Asia/Manila	2973
+		Bogdana		RO	35					43.93333	25.08333	Europe/Bucharest	2970
+		Bourgtheroulde-Infreville		FR	28					49.3	0.88333	Europe/Paris	2969
+boukebo		Boukébo		CI	90					7.75456	-5.32458	Africa/Abidjan	2964
+		Bojanowo		PL	86					51.70749	16.74827	Europe/Warsaw	2960
+		Botiza		RO	25					47.66667	24.15	Europe/Bucharest	2949
+bolcske		Bölcske		HU	21					46.74102	18.96736	Europe/Budapest	2946
+		Borensberg		SE	16					58.56667	15.28333	Europe/Stockholm	2942
+		Borovan		BG	64					43.42959	23.75331	Europe/Sofia	2941
+		Boffzen		DE	06					51.75065	9.39824	Europe/Berlin	2941
+boissy-le-chatel		Boissy-le-Châtel		FR	11					48.82073	3.13651	Europe/Paris	2926
+		Bobrowniki		PL	83					50.37985	18.98661	Europe/Warsaw	2926
+		Bolwarra Heights		AU	02					-32.701	151.58541	Australia/Sydney	2920
+		Bowling Green		US	FL					27.63837	-81.82397	America/New_York	2919
+		Borgofranco d'Ivrea		IT	12					45.51636	7.85865	Europe/Rome	2918
+		Boothill		CA	11					50.43434	-104.57163	America/Regina	2915
+		Borzhavske		UA	25					48.25556	23.03167	Europe/Kyiv	2909
+		Bolong		PH	06					10.81667	122.51667	Asia/Manila	2899
+		Bordertown		AU	05					-36.30768	140.77167	Australia/Adelaide	2893
+		Boston		PH	11					7.87111	126.36417	Asia/Manila	2891
+bosnjaci		Bošnjaci		HR	18					45.05028	18.75556	Europe/Zagreb	2868
+		Bourg-de-Thizy		FR	84					46.03371	4.29904	Europe/Paris	2863
+		Borotou		CI	97					8.7347	-7.49237	Africa/Abidjan	2855
+		Bourg-Argental		FR	84					45.29899	4.5683	Europe/Paris	2835
+		Boulcott		NZ	G2					-41.19827	174.91019	Pacific/Auckland	2830
+		Boves		FR	32					49.84645	2.39605	Europe/Paris	2826
+borger		Börger		DE	06					52.91211	7.53576	Europe/Berlin	2816
+		Borsec		RO	20					46.95	25.56667	Europe/Bucharest	2815
+		Bosques de la Magdalena		MX	15					19.35778	-98.9475	America/Mexico_City	2803
+		Bolisong		PH	07					9.69111	123.15167	Asia/Manila	2802
+		Bockelwitz		DE	13					51.19942	12.95618	Europe/Berlin	2794
+boronow		Boronów		PL	83					50.6746	18.90678	Europe/Warsaw	2793
+		Bodiba		CI	95					6.44513	-5.71371	Africa/Abidjan	2787
+		Bolo		PH	01					15.9948	120.1647	Asia/Manila	2784
+		Bosconero		IT	12					45.2663	7.76578	Europe/Rome	2784
+		Bonifacio		FR	94					41.38723	9.15667	Europe/Paris	2781
+		Boa Vista do Sul		BR	23					-29.35083	-51.67583	America/Sao_Paulo	2779
+		Botwood		CA	05					49.14994	-55.34819	America/St_Johns	2778
+		Bom Jesus		BR	26					-26.73389	-52.39417	America/Sao_Paulo	2777
+		Bolognetta		IT	15					37.9712	13.45627	Europe/Rome	2769
+borsodnadasd		Borsodnádasd		HU	04					48.11667	20.25	Europe/Budapest	2767
+		Bolotana		IT	14					40.3244	8.96109	Europe/Rome	2761
+		Bouligny		FR	44					49.29189	5.74248	Europe/Paris	2758
+		Bournezeau		FR	52					46.6356	-1.17222	Europe/Paris	2755
+		Bolognano-Vignole		IT	17					45.91196	10.90497	Europe/Rome	2752
+		Bourkelands		AU	02					-35.15593	147.34704	Australia/Sydney	2750
+		Botrugno		IT	13					40.06359	18.32254	Europe/Rome	2744
+bogdanesti		Bogdăneşti		RO	04					46.21667	26.68333	Europe/Bucharest	2740
+		Boteni		RO	03					45.18333	25.11667	Europe/Bucharest	2733
+		Bounta		CI	78					7.25312	-8.35804	Africa/Abidjan	2732
+boerezli		Börezli		TR	10					39.49804	27.0274	Europe/Istanbul	2729
+		Bonifay		US	FL					30.79186	-85.67965	America/Chicago	2726
+		Botao		PH	01					15.91667	120.41667	Asia/Manila	2719
+		Borebi		BR	27					-22.56944	-48.97111	America/Sao_Paulo	2713
+		Bordo Blanco		MX	22					20.49615	-99.92833	America/Mexico_City	2709
+		Bou Attouche		TN	29					33.89927	9.78496	Africa/Tunis	2700
+		Borgo		IT	07					41.90202	12.46176	Europe/Rome	2689
+boyuk qaramurad		Böyük Qaramurad		AZ	19					40.57626	45.63727	Asia/Baku	2684
+		Bongued		PH	14					7.11667	124.4	Asia/Manila	2684
+bol'shoye soldatskoye		Bol’shoye Soldatskoye		RU	41					51.33614	35.51002	Europe/Moscow	2681
+		Bokel		DE	06					53.39326	8.76803	Europe/Berlin	2680
+		Bonny Doon		US	CA					37.04162	-122.15052	America/Los_Angeles	2678
+bocs		Bőcs		HU	04					48.05	20.96667	Europe/Budapest	2677
+		Bonaventure		CA	10					48.04573	-65.49259	America/Toronto	2673
+		Borgo Pilonetto		IT	12					45.03997	7.68029	Europe/Rome	2665
+		Boeng Mealea		KH	24					13.47052	104.22903	Asia/Phnom_Penh	2661
+		Bonaduz		CH	GR					46.81103	9.39821	Europe/Zurich	2654
+		Bourg-Achard		FR	28					49.35322	0.81623	Europe/Paris	2652
+		Bozhedarivka		UA	04					48.35687	34.11207	Europe/Kyiv	2651
+		Bolilao		PH	06					10.88333	122.73333	Asia/Manila	2651
+boke		Boké		CI	76					4.40489	-7.37583	Africa/Abidjan	2648
+		Bozcaada		TR	17					39.835	26.06972	Europe/Istanbul	2635
+botha's hill		Botha’s Hill		ZA	02					-29.7181	30.73331	Africa/Johannesburg	2623
+		Bosham		GB	ENG					50.83088	-0.85384	Europe/London	2623
+		Bouvron		FR	52					47.41774	-1.84938	Europe/Paris	2618
+boeheimkirchen		Böheimkirchen		AT	03					48.19779	15.76178	Europe/Vienna	2617
+		Bouvigny-Boyeffles		FR	32					50.42146	2.67209	Europe/Paris	2607
+		Borovoy		RU	28					64.6121	32.24968	Europe/Moscow	2600
+bol'shaya rechka		Bol’shaya Rechka		RU	20					51.95361	104.73356	Asia/Irkutsk	2600
+		Bockau		DE	13					50.54209	12.68639	Europe/Berlin	2599
+		Borox		ES	54					40.06795	-3.73804	Europe/Madrid	2596
+		Bourgneuf-en-Retz		FR	52					47.04294	-1.95292	Europe/Paris	2591
+		Bovington Camp		GB	ENG					50.69782	-2.23506	Europe/London	2586
+		Booval		AU	04					-27.61328	152.78944	Australia/Brisbane	2586
+		Bohdanivka		UA	13					50.62719	30.91374	Europe/Kyiv	2585
+		Bourg		US	LA					29.55355	-90.60231	America/Chicago	2579
+		Boecillo		ES	55					41.5409	-4.6994	Europe/Madrid	2575
+botos		Botoš		RS	VO					45.30837	20.63514	Europe/Belgrade	2569
+		Bolingit		PH	01					15.95873	120.3496	Asia/Manila	2568
+		Boyle		IE	C					53.96667	-8.3	Europe/Dublin	2568
+		Botley		GB	ENG					50.91433	-1.26984	Europe/London	2562
+		Bourbon-l'Archambault		FR	84					46.58324	3.05652	Europe/Paris	2559
+		Boussay		FR	52					47.04389	-1.18697	Europe/Paris	2553
+		Bosdak		PH	40					13.4	122.5	Asia/Manila	2549
+		Bonners Ferry		US	ID					48.69133	-116.31631	America/Los_Angeles	2549
+		Bolo		PH	05					13.753	122.9658	Asia/Manila	2548
+bohusovice nad ohri		Bohušovice nad Ohří		CZ	89					50.49316	14.15048	Europe/Prague	2544
+		Boldur		RO	36					45.69417	21.77667	Europe/Bucharest	2542
+		Bonville		AU	02					-30.38284	153.05959	Australia/Sydney	2535
+bondie kouamanakro		Bondié Kouamanakro		CI	81					7.20439	-3.96791	Africa/Abidjan	2534
+bohunovice		Bohuňovice		CZ	84					49.66301	17.28693	Europe/Prague	2534
+		Bouko		CI	92					9.47865	-3.17299	Africa/Abidjan	2530
+		Bonga		PH	05					13.21667	123.55	Asia/Manila	2528
+		Borek Wielkopolski		PL	86					51.91674	17.24133	Europe/Warsaw	2527
+bo		Bø		NO	17					59.41299	9.0693	Europe/Oslo	2522
+		Bohodukhivka		UA	01					49.747	32.35979	Europe/Kyiv	2521
+		Boonah		AU	04					-27.99724	152.68108	Australia/Brisbane	2521
+bourgbarre		Bourgbarré		FR	53					47.99508	-1.61529	Europe/Paris	2521
+		Boldu		RO	11					45.33333	27.23333	Europe/Bucharest	2518
+		Bochalema		CO	21					7.61095	-72.64773	America/Bogota	2511
+		Bonzi		CI	98					6.82421	-5.3293	Africa/Abidjan	2504
+boleslaw		Bolesław		PL	77					50.29729	19.48073	Europe/Warsaw	2500
+boqueirao		Boqueirão		BR	22					-5.22744	-35.54096	America/Fortaleza	2500
+		Bor		RU	91					56.0532	90.3265	Asia/Krasnoyarsk	2496
+		Borgo Santa Maria Immacolata		IT	01					42.61172	14.04553	Europe/Rome	2491
+		Borgarello		IT	09					45.24066	9.14055	Europe/Rome	2485
+		Bouobly		CI	78					7.13213	-7.26981	Africa/Abidjan	2485
+		Bonne		FR	84					46.17207	6.32443	Europe/Paris	2481
+		Bodega		PH	03					14.9229	120.47982	Asia/Manila	2479
+bostanci		Bostancı		TR	80					37.17659	42.32928	Europe/Istanbul	2473
+		Boimorto		ES	58					43.0	-8.13333	Europe/Madrid	2470
+		Borno		IT	09					45.94748	10.20243	Europe/Rome	2467
+		Bodoc		RO	15					45.95	25.85	Europe/Bucharest	2466
+bode		Bodé		SN	14					16.44434	-14.35229	Africa/Dakar	2466
+boungoueni		Boungouéni		KM	01					-12.20556	44.29944	Indian/Comoro	2465
+		Boldva		HU	04					48.21667	20.8	Europe/Budapest	2456
+		Bothel		DE	06					53.07154	9.502	Europe/Berlin	2455
+boa esperanca do iguacu		Boa Esperança do Iguaçu		BR	18					-25.63583	-53.21222	America/Sao_Paulo	2455
+		Bobonan		PH	01					16.1348	120.5271	Asia/Manila	2454
+bol'shakovo		Bol’shakovo		RU	23					54.87982	21.64948	Europe/Kaliningrad	2448
+		Bohners Lake		US	WI					42.62307	-88.28037	America/Chicago	2444
+		Bommidi		IN	02					16.80114	81.47039	Asia/Kolkata	2443
+		Bolboc		PH	40					14.02074	120.75595	Asia/Manila	2437
+bohonye		Böhönye		HU	17					46.41345	17.38037	Europe/Budapest	2437
+		Born		NL	05					51.03167	5.80972	Europe/Amsterdam	2430
+		Bozouls		FR	76					44.47202	2.72534	Europe/Paris	2429
+		Bocos		PH	15					16.92646	121.05734	Asia/Manila	2428
+		Bosonohy		CZ	78					49.17531	16.52739	Europe/Prague	2422
+		Bolivar Peninsula		US	TX					29.47829	-94.57991	America/Chicago	2417
+bouan houye		Bouan Houyé		CI	78					7.54624	-8.33217	Africa/Abidjan	2416
+		Bolanden		DE	08					49.63917	8.01194	Europe/Berlin	2412
+		Bossut-Gottechain		BE	WAL					50.75823	4.69511	Europe/Brussels	2407
+boleraz		Boleráz		SK	07					48.46808	17.49478	Europe/Bratislava	2393
+		Boadikro		CI	94					6.70381	-4.34494	Africa/Abidjan	2392
+		Bolaoit		PH	01					15.93218	120.43073	Asia/Manila	2386
+		Bouin		FR	52					46.97417	-1.99846	Europe/Paris	2385
+		Borchtlombeek		BE	VLG					50.8479	4.13884	Europe/Brussels	2380
+bogdanesti		Bogdăneşti		RO	13					46.63333	23.13333	Europe/Bucharest	2379
+		Bonzo		CI	97					8.16028	-7.26472	Africa/Abidjan	2365
+		Borsbeke		BE	VLG					50.90633	3.88996	Europe/Brussels	2363
+		Bouctouche		CA	04					46.46844	-64.73905	America/Moncton	2361
+		Bouda		DZ	34					28.00329	-0.42381	Africa/Algiers	2349
+		Bourbriac		FR	53					48.47511	-3.18745	Europe/Paris	2349
+bogyiszlo		Bogyiszló		HU	21					46.38638	18.82962	Europe/Budapest	2348
+		Bottineau		US	ND					48.82723	-100.4457	America/Chicago	2343
+		Boxford		US	MA					42.6612	-70.99672	America/New_York	2339
+		Boton		PH	05					12.9287	124.0479	Asia/Manila	2336
+		Bogovarovo		RU	37					58.97578	47.02087	Europe/Moscow	2327
+		Bourg		FR	75					45.04062	-0.55893	Europe/Paris	2323
+		Bouitafla		CI	96					7.37556	-6.46221	Africa/Abidjan	2322
+		Bood		PH	07					9.74508	123.82783	Asia/Manila	2320
+		Bountou		CI	97					8.49333	-7.18278	Africa/Abidjan	2319
+		Bogojevo		RS	VO					45.53015	19.13022	Europe/Belgrade	2312
+		Bousse		FR	44					49.27786	6.19672	Europe/Paris	2306
+bodo		Bodó		BR	22					-5.98833	-36.41306	America/Fortaleza	2306
+		Bor		RU	91					61.60111	90.01806	Asia/Krasnoyarsk	2300
+		Bosmie-l'Aiguille		FR	75					45.75	1.2	Europe/Paris	2300
+bonar		Boñar		ES	55					42.8668	-5.32386	Europe/Madrid	2299
+boboras		Boborás		ES	58					42.43332	-8.14431	Europe/Madrid	2299
+		Borgo d'Ale		IT	12					45.34958	8.05198	Europe/Rome	2297
+botesti		Boţeşti		RO	38					46.8	27.88333	Europe/Bucharest	2292
+boerssum		Börßum		DE	06					52.06921	10.58431	Europe/Berlin	2291
+bozbaz		Bozbāz		IR	22					27.4673	52.7212	Asia/Tehran	2286
+		Bom Jesus		BR	17					-6.81553	-38.65436	America/Fortaleza	2286
+bohechio		Bohechío		DO	23					18.77515	-70.98889	America/Santo_Domingo	2281
+		Boa Vista do Incra		BR	23					-28.81778	-53.3875	America/Sao_Paulo	2271
+		Bonstetten		CH	ZH					47.31505	8.46836	Europe/Zurich	2260
+		Boorsem		BE	VLG					50.94206	5.71898	Europe/Brussels	2260
+		Bobbio		IT	05					44.76832	9.38415	Europe/Rome	2260
+boersch		Bœrsch		FR	44					48.47656	7.43998	Europe/Paris	2256
+		Boron		US	CA					34.99942	-117.64978	America/Los_Angeles	2253
+		Bockenheim		DE	08					49.60669	8.18486	Europe/Berlin	2251
+		Boussoukro		CI	82					5.88398	-4.69507	Africa/Abidjan	2250
+		Bollschweil		DE	01					47.92143	7.78986	Europe/Berlin	2247
+		Boka		RS	VO					45.3554	20.82987	Europe/Belgrade	2246
+		Boven-Leeuwen		NL	03					51.885	5.55278	Europe/Amsterdam	2245
+		Bourbonne-les-Bains		FR	44					47.95305	5.74801	Europe/Paris	2239
+borsice		Boršice		CZ	90					49.06254	17.35084	Europe/Prague	2239
+		Bono		US	AR					35.90868	-90.80262	America/Chicago	2236
+bonigen		Bönigen		CH	BE					46.68736	7.8935	Europe/Zurich	2233
+		Borovo		BG	53					43.49802	25.8082	Europe/Sofia	2232
+		Bonifacio Moreno (El Aguaje)		MX	16					18.99167	-102.71083	America/Mexico_City	2232
+		Bokod		HU	12					47.49186	18.24743	Europe/Budapest	2229
+		Boa Vista do Cadeado		BR	23					-28.57749	-53.81383	America/Sao_Paulo	2229
+		Bodzentyn		PL	84					50.94115	20.95719	Europe/Warsaw	2228
+		Bobovyshche		UA	25					48.52905	22.67252	Europe/Kyiv	2227
+boyalica		Boyalıca		TR	16					40.48194	29.56083	Europe/Istanbul	2227
+bony		Bőny		HU	09					47.65	17.86977	Europe/Budapest	2225
+bosorod		Boşorod		RO	21					45.68333	23.08333	Europe/Bucharest	2224
+boulieu-les-annonay		Boulieu-lès-Annonay		FR	84					45.27065	4.66645	Europe/Paris	2222
+		Bobovo		UA	25					48.07166	22.89585	Europe/Kyiv	2216
+		Bonbon		PH	10					9.10528	124.73389	Asia/Manila	2215
+bosarkany		Bősárkány		HU	09					47.68821	17.25	Europe/Budapest	2208
+		Borgo Tossignano		IT	05					44.28233	11.59659	Europe/Rome	2206
+		Boran-sur-Oise		FR	32					49.16715	2.35803	Europe/Paris	2203
+		Bottisham		GB	ENG					52.2228	0.25878	Europe/London	2199
+		Bokala		CI	90					8.40705	-4.60629	Africa/Abidjan	2188
+		Bourg-des-Comptes		FR	53					47.92955	-1.74298	Europe/Paris	2188
+		Bom Jesus do Oeste		BR	26					-26.68972	-53.09833	America/Sao_Paulo	2187
+		Boissano		IT	08					44.13583	8.22155	Europe/Rome	2184
+		Boychinovtsi		BG	47					43.47058	23.33499	Europe/Sofia	2181
+bongalon		Boñgalon		PH	01					16.00022	120.15904	Asia/Manila	2181
+		Boisset		FR	76					44.0476	4.00908	Europe/Paris	2181
+bol'shoy karay		Bol’shoy Karay		RU	67					51.60542	42.69006	Europe/Saratov	2180
+		Bouafla		CI	96					7.45098	-6.73428	Africa/Abidjan	2176
+		Bonpland		AR	14					-27.48347	-55.47784	America/Argentina/Cordoba	2173
+		Bonnet Bay		AU	02					-34.01023	151.05253	Australia/Sydney	2169
+		Bozarmut		TR	48					37.30917	28.16972	Europe/Istanbul	2168
+		Borgio		IT	08					44.15906	8.30832	Europe/Rome	2167
+		Borore		IT	14					40.21576	8.80365	Europe/Rome	2164
+		Borovnica		SI	05					45.91752	14.36444	Europe/Ljubljana	2162
+		Boisseron		FR	76					43.75795	4.0797	Europe/Paris	2153
+borohradek		Borohrádek		CZ	82					50.09777	16.09326	Europe/Prague	2152
+bonifacio garcia		Bonifacio García		MX	17					18.71799	-99.11997	America/Mexico_City	2151
+		Bozano		BR	23					-28.36639	-53.77191	America/Sao_Paulo	2151
+		Borgo San Michele		IT	07					41.43828	12.97351	Europe/Rome	2149
+		Bouloupari		NC	02					-21.86226	166.05122	Pacific/Noumea	2146
+		Boekhoute		BE	VLG					51.25859	3.71783	Europe/Brussels	2129
+		Bolila		PH	11					6.37167	125.57139	Asia/Manila	2125
+		Bonriki Village		KI	01					1.38081	173.13887	Pacific/Tarawa	2119
+		Bouafle		FR	11					48.96463	1.9012	Europe/Paris	2115
+		Borgo Vercelli		IT	12					45.3568	8.4646	Europe/Rome	2113
+bogacs		Bogács		HU	04					47.9	20.53333	Europe/Budapest	2112
+		Bosbokrand		ZA	07					-24.83599	31.06718	Africa/Johannesburg	2109
+		Boigny-sur-Bionne		FR	24					47.93333	2.01667	Europe/Paris	2107
+		Bombokro		CI	81					6.99181	-4.5144	Africa/Abidjan	2106
+		Borbon		PH	13					8.48417	125.89306	Asia/Manila	2105
+		Bourogne		FR	27					47.56307	6.91654	Europe/Paris	2105
+borsov nad vltavou		Boršov nad Vltavou		CZ	79					48.92371	14.43461	Europe/Prague	2105
+		Bording Kirkeby		DK	18					56.16871	9.24384	Europe/Copenhagen	2104
+		Bojano		PL	82					54.47123	18.38408	Europe/Warsaw	2100
+		Bom Progresso		BR	23					-27.54361	-53.86583	America/Sao_Paulo	2096
+bocar		Bočar		RS	VO					45.76994	20.2839	Europe/Belgrade	2095
+		Bordes		FR	75					43.23572	-0.28233	Europe/Paris	2093
+		Bolindale		US	OH					41.20728	-80.77758	America/New_York	2089
+		Bocaneo (San Pedro)		MX	16					19.83861	-100.81722	America/Mexico_City	2082
+		Bowmansville		US	PA					40.19676	-76.01744	America/New_York	2077
+		Borgagne		IT	13					40.24108	18.37661	Europe/Rome	2073
+		Bowdon		US	GA					33.53789	-85.25328	America/New_York	2072
+		Botifla		CI	96					7.71473	-6.47159	Africa/Abidjan	2071
+		Bodio		IT	09					45.78989	8.75146	Europe/Rome	2070
+		Boubker		MA	02					34.47369	-1.7295	Africa/Casablanca	2068
+		Boeschepe		FR	32					50.8	2.7	Europe/Paris	2067
+		Boisseuil		FR	75					45.77003	1.33124	Europe/Paris	2066
+		Borstel-Hohenraden		DE	10					53.68333	9.81667	Europe/Berlin	2064
+		Bonnelles		FR	11					48.61816	2.02922	Europe/Paris	2064
+		Bowenfels		AU	02					-33.48336	150.13444	Australia/Sydney	2062
+		Boezinge		BE	VLG					50.89672	2.85421	Europe/Brussels	2061
+		Bolton Point		AU	02					-33.00177	151.61013	Australia/Sydney	2059
+		Bottrighe		IT	20					45.02552	12.08236	Europe/Rome	2055
+		Borgo San Giovanni		IT	09					45.27787	9.43496	Europe/Rome	2055
+bokore		Bokoré		CI	92					7.80301	-3.15211	Africa/Abidjan	2054
+		Bordelum		DE	10					54.63333	8.93333	Europe/Berlin	2053
+		Bozeat		GB	ENG					52.2227	-0.67326	Europe/London	2052
+		Bokoba		MX	31					21.00755	-89.17913	America/Merida	2052
+bonebuttel		Bönebüttel		DE	10					54.07916	10.05866	Europe/Berlin	2049
+		Borgo Crimea		IT	12					45.05604	7.69383	Europe/Rome	2049
+		Borgo Sabotino-Foce Verde		IT	07					41.41667	12.83333	Europe/Rome	2045
+		Bouzke		UA	16					47.60306	31.20768	Europe/Kyiv	2043
+		Borgolavezzaro		IT	12					45.31918	8.69931	Europe/Rome	2041
+		Boonville		US	NY					43.48368	-75.33656	America/New_York	2040
+		Bohizra		CI	96					7.48771	-6.02441	Africa/Abidjan	2032
+		Bourke		AU	02					-30.09011	145.93646	Australia/Sydney	2029
+		Bouloire		FR	52					47.97375	0.5477	Europe/Paris	2029
+		Bozel		FR	84					45.44288	6.64896	Europe/Paris	2028
+		Bonny-sur-Loire		FR	24					47.56172	2.83933	Europe/Paris	2025
+		Bomanxotha		MX	13					20.51663	-99.6662	America/Mexico_City	2025
+		Bow Island		CA	01					49.86676	-111.36843	America/Edmonton	2025
+		Boykoponura		RU	38					45.34915	38.77148	Europe/Moscow	2018
+boqueron		Boquerón		PR	023					18.02691	-67.16907	America/Puerto_Rico	2017
+		Bosco Mesola		IT	05					44.87639	12.23139	Europe/Rome	2014
+		Bodio Lomnago		IT	09					45.78867	8.75083	Europe/Rome	2012
+boranesti		Borănești		RO	22					44.66069	26.60505	Europe/Bucharest	2010
+		Bozalan		TR	80					37.32814	42.26379	Europe/Istanbul	2007
+		Bochkivtsi		UA	03					48.4302	26.17259	Europe/Kyiv	2004
+		Bordeasca Veche		RO	40					45.54447	27.3173	Europe/Bucharest	1996
+		Bono		FR	53					47.6404	-2.94986	Europe/Paris	1994
+		Boca de Yuma		DO	10					18.37825	-68.609	America/Santo_Domingo	1991
+		Botindin		CI	82					5.64327	-4.90882	Africa/Abidjan	1991
+		Bois des Amourettes		MU	14					-20.36306	57.73111	Indian/Mauritius	1986
+boeluekyayla		Bölükyayla		TR	02					37.87954	38.47844	Europe/Istanbul	1985
+		Bonikro		CI	82					6.24264	-4.47948	Africa/Abidjan	1980
+		Bodi		CI	92					8.58031	-3.17058	Africa/Abidjan	1979
+boye		Boyé		MX	22					20.6818	-99.74075	America/Mexico_City	1975
+		Bombardopolis		HT	03					19.69142	-73.33769	America/Port-au-Prince	1974
+		Bodafors		SE	08					57.5	14.7	Europe/Stockholm	1957
+		Bodfish		US	CA					35.58801	-118.49203	America/Los_Angeles	1956
+boldesti		Boldeşti		RO	30					44.86597	26.54906	Europe/Bucharest	1952
+		Bouray-sur-Juine		FR	11					48.51981	2.30001	Europe/Paris	1950
+		Bouyouni		YT	97602					-12.73462	45.13914	Indian/Mayotte	1948
+		Boos		DE	02					48.07521	10.19523	Europe/Berlin	1946
+		Borello		IT	05					44.05846	12.17993	Europe/Rome	1945
+		Boko		CG	13					-0.42306	15.7475	Africa/Brazzaville	1936
+boa vista das missoes		Boa Vista das Missões		BR	23					-27.66306	-53.31417	America/Sao_Paulo	1933
+		Bonneau Beach		US	SC					33.31989	-80.00036	America/New_York	1929
+		Bonneuil-Matours		FR	75					46.6819	0.56968	Europe/Paris	1927
+		Bosschenhoofd		NL	06					51.56083	4.54028	Europe/Amsterdam	1925
+		Boyang		CN	11					26.21167	109.52056	Asia/Shanghai	1920
+		Bogata		RO	27					46.456	24.118	Europe/Bucharest	1915
+		Bozyurt		TR	09					37.93984	28.34456	Europe/Istanbul	1914
+		Bottega		IT	10					43.84523	12.74999	Europe/Rome	1902
+		Boulenouar		MR	08					21.28965	-16.52404	Africa/Nouakchott	1901
+		Bologne		FR	44					48.20005	5.14209	Europe/Paris	1897
+bouffere		Boufféré		FR	52					46.96179	-1.33965	Europe/Paris	1892
+		Bollstabruk		SE	24					62.99777	17.67348	Europe/Stockholm	1883
+		Bottighofen		CH	TG					47.63643	9.20882	Europe/Zurich	1882
+		Borgarnes		IS	45					64.53834	-21.92064	Atlantic/Reykjavik	1875
+		Borgarnes		IS	45					64.56219	-21.90082	Atlantic/Reykjavik	1875
+		Bozan		TR	26					39.78806	31.10167	Europe/Istanbul	1874
+		Bochov		CZ	81					50.14872	13.05227	Europe/Prague	1874
+		Borghetto-Melara		IT	16					44.09852	9.99073	Europe/Rome	1868
+		Bottelare		BE	VLG					50.96411	3.75487	Europe/Brussels	1866
+		Borgone Susa		IT	12					45.12334	7.23641	Europe/Rome	1857
+bole		Bolè		CI	92					9.66733	-4.24704	Africa/Abidjan	1853
+		Bobivtsi		UA	03					48.26395	25.6899	Europe/Kyiv	1852
+		Boulange		FR	44					49.38229	5.95	Europe/Paris	1844
+borsa		Borşa		RO	13					46.93333	23.66667	Europe/Bucharest	1841
+		Bonheiden		BE	VLG					51.02261	4.54714	Europe/Brussels	1840
+		Bohdanivka		UA	16					47.81731	31.13152	Europe/Kyiv	1839
+bourg de joue-sur-erdre		Bourg de Joué-sur-Erdre		FR	52					47.49596	-1.42047	Europe/Paris	1834
+boghesti		Bogheşti		RO	40					46.16667	27.4	Europe/Bucharest	1832
+		Bomizambo		CI	81					7.10248	-5.23446	Africa/Abidjan	1827
+		Bonneauville		US	PA					39.81204	-77.13721	America/New_York	1827
+		Borove		UA	19					51.11667	27.3	Europe/Kyiv	1822
+		Borovoy		RU	34					63.23005	52.89031	Europe/Moscow	1821
+		Borkheide		DE	11					52.21667	12.85	Europe/Berlin	1821
+bolecin		Bolęcin		PL	77					50.1175	19.48116	Europe/Warsaw	1819
+		Bosia		RO	23					47.21696	27.76707	Europe/Bucharest	1818
+		Boe Ba		MM	17					16.57592	96.516	Asia/Yangon	1818
+		Bosques de San Pedro		MX	19					25.60139	-100.17972	America/Monterrey	1817
+bortlingen		Börtlingen		DE	01					48.75376	9.63181	Europe/Berlin	1816
+		Bondsville		US	MA					42.21259	-72.34536	America/New_York	1812
+		Boornbergum		NL	02					53.08284	6.04578	Europe/Amsterdam	1810
+bordesti		Bordeşti		RO	40					45.55	27.05	Europe/Bucharest	1806
+		Borysivka		UA	17					45.79023	29.63849	Europe/Kyiv	1803
+		Borok		RU	88					58.06532	38.2362	Europe/Moscow	1800
+boyakli		Boyaklı		TR	72					37.22609	40.30586	Europe/Istanbul	1798
+		Borgo Melano		IT	12					45.01578	7.57656	Europe/Rome	1797
+		Bodelwyddan		GB	WLS					53.26827	-3.50078	Europe/London	1794
+bodestii de jos		Bodeștii de Jos		RO	28					47.02752	26.44483	Europe/Bucharest	1792
+		Bondoyo		CI	92					8.44322	-3.4022	Africa/Abidjan	1792
+bocsa		Bócsa		HU	01					46.60971	19.48437	Europe/Budapest	1791
+		Bougousso		CI	77					9.25696	-7.82416	Africa/Abidjan	1786
+		Bohuslavice		CZ	85					49.94232	18.12866	Europe/Prague	1786
+		Boboshevo		BG	45					42.15323	23.00037	Europe/Sofia	1784
+		Bourbon		US	IN					41.2956	-86.11639	America/Indiana/Indianapolis	1781
+		Bokeelia		US	FL					26.70563	-82.15898	America/New_York	1780
+bolatli		Bolatlı		TR	32					36.94819	34.89922	Europe/Istanbul	1780
+		Bovina		US	TX					34.51368	-102.883	America/Chicago	1769
+		Boschetto		IT	09					45.16591	10.02656	Europe/Rome	1768
+		Bohinjska Bistrica		SI	04					46.27216	13.9535	Europe/Ljubljana	1767
+bozdogan		Bozdoğan		TR	32					36.69461	33.22333	Europe/Istanbul	1761
+boubele		Boubélé		CI	76					4.48859	-7.24347	Africa/Abidjan	1756
+		Bombom		ST	01					0.31075	6.72816	Africa/Sao_Tome	1754
+bostanu		Bostānū		IR	11					27.0807	55.9996	Asia/Tehran	1753
+		Bougouloboua		CI	96					6.54731	-6.33324	Africa/Abidjan	1752
+		Boutouo II		CI	78					6.94609	-8.08604	Africa/Abidjan	1748
+boergerende-rethwisch		Börgerende-Rethwisch		DE	12					54.14177	11.92528	Europe/Berlin	1744
+		Bowman		US	ND					46.18306	-103.39491	America/Denver	1744
+		Botesdale		GB	ENG					52.34216	1.00405	Europe/London	1742
+		Borgharen		NL	05					50.8775	5.6875	Europe/Amsterdam	1735
+		Bosco		IT	20					45.44337	11.7953	Europe/Rome	1735
+		Bonyoa		CI	95					6.06554	-5.8204	Africa/Abidjan	1734
+		Bobashi de Guadalupe		MX	15					19.87583	-99.91167	America/Mexico_City	1733
+		Bowser		CA	02					49.44472	-124.6886	America/Vancouver	1729
+		Borshchi		UA	17					47.8682	29.48661	Europe/Kyiv	1724
+		Bousies		FR	32					50.15097	3.61752	Europe/Paris	1722
+boinesti		Boinești		RO	32					47.91567	23.35117	Europe/Bucharest	1713
+bozhueyuek		Bozhüyük		TR	03					38.95667	30.58028	Europe/Istanbul	1710
+		Boronda		US	CA					36.69885	-121.67495	America/Los_Angeles	1710
+		Boquilla de las Perlas		MX	07					25.32812	-103.28926	America/Monterrey	1705
+		Boquillas		MX	11					20.41697	-101.43277	America/Mexico_City	1704
+		Bobbau		DE	14					51.68747	12.27253	Europe/Berlin	1697
+boebing		Böbing		DE	02					47.75562	10.98877	Europe/Berlin	1694
+		Bojanowo Stare		PL	86					51.99302	16.58369	Europe/Warsaw	1692
+		Boguty-Pianki		PL	78					52.7168	22.41546	Europe/Warsaw	1690
+		Boffalora d'Adda		IT	09					45.35851	9.49628	Europe/Rome	1683
+		Bourgodon		CI	92					8.4001	-3.11484	Africa/Abidjan	1682
+		Bourghelles		FR	32					50.56501	3.24447	Europe/Paris	1676
+		Bosch en Duin		NL	09					52.11667	5.24167	Europe/Amsterdam	1675
+boynuyogun		Boynuyoğun		TR	81					37.06797	35.4113	Europe/Istanbul	1671
+		Bom Sossego		CV	01					16.17733	-22.91802	Atlantic/Cape_Verde	1671
+		Bottle and Glass		VC	05					13.24031	-61.2742	America/St_Vincent	1666
+		Bois-d'Amont		FR	27					46.5328	6.1375	Europe/Paris	1665
+		Bonner-West Riverside		US	MT					46.87669	-113.88678	America/Denver	1663
+		Boulogne-sur-Gesse		FR	76					43.28825	0.64797	Europe/Paris	1662
+		Boliden		SE	23					64.86667	20.38333	Europe/Stockholm	1661
+		Botanicheskoye		UA	11					45.78656	33.54856	Europe/Simferopol	1661
+boqueron		Boquerón		PA	02					8.50773	-82.5707	America/Panama	1658
+		Bolands		AG	05					17.06565	-61.87466	America/Antigua	1657
+		Bol		HR	15					43.26194	16.655	Europe/Zagreb	1656
+		Boissevain		CA	03					49.23062	-100.05586	America/Winnipeg	1656
+		Boboc		RO	11					45.1957	26.98136	Europe/Bucharest	1655
+boisoara		Boişoara		RO	39					45.43333	24.38333	Europe/Bucharest	1653
+		Borokodala		CI	97					8.40614	-5.86527	Africa/Abidjan	1651
+bogrenyoa		Bogrényoa		CI	95					6.09028	-6.01333	Africa/Abidjan	1651
+		Bois-de-Lessines		BE	WAL					50.69662	3.89613	Europe/Brussels	1645
+		Bondojito		MX	13					20.44418	-99.69768	America/Mexico_City	1643
+boita		Boița		RO	33					45.63454	24.26037	Europe/Bucharest	1642
+		Bordenii Mari		RO	30					45.08951	25.86964	Europe/Bucharest	1638
+		Boles Acres		US	NM					32.80703	-105.9861	America/Denver	1638
+		Booker		US	TX					36.45336	-100.53737	America/Chicago	1636
+		Boavista dos Pinheiros		PT	03					37.58058	-8.66441	Europe/Lisbon	1633
+		Bovec		SI	06					46.33808	13.55245	Europe/Ljubljana	1631
+		Boambee		AU	02					-30.33981	153.06783	Australia/Sydney	1629
+		Bouniakro		CI	81					7.86056	-4.01222	Africa/Abidjan	1629
+boesdorf		Bösdorf		DE	10					54.14039	10.49062	Europe/Berlin	1629
+		Boorowa		AU	02					-34.43661	148.71634	Australia/Sydney	1627
+		Borotapia		CI	96					6.49704	-6.54615	Africa/Abidjan	1624
+		Borgo Podgora		IT	07					41.51462	12.85383	Europe/Rome	1623
+		Bonarcado		IT	14					40.09836	8.65534	Europe/Rome	1623
+		Boian		RO	33					46.20159	24.22862	Europe/Bucharest	1622
+bobrach		Böbrach		DE	02					48.93322	12.88304	Europe/Berlin	1622
+boboiesti		Boboiești		RO	28					47.2537	26.03749	Europe/Bucharest	1621
+		Bourbon		US	MO					38.15477	-91.24403	America/Chicago	1621
+		Bolinas		US	CA					37.90937	-122.68637	America/Los_Angeles	1620
+bolesov		Bolešov		SK	06					48.9873	18.15509	Europe/Bratislava	1618
+		Botiieve		UA	26					46.68214	35.8379	Europe/Kyiv	1615
+		Bofia		CI	81					7.21731	-5.23673	Africa/Abidjan	1608
+		Borosoaia		RO	23					47.463	27.09862	Europe/Bucharest	1604
+		Bosco Marengo		IT	12					44.82373	8.68008	Europe/Rome	1603
+		Borivtsi		UA	03					48.58529	25.63979	Europe/Kyiv	1601
+		Bozkow		PL	72					50.51315	16.57528	Europe/Warsaw	1600
+		Bon-Secours		BE	WAL					50.49803	3.60815	Europe/Brussels	1599
+		Boua Kako		CI	95					6.14917	-5.3	Africa/Abidjan	1598
+borsky svaety jur		Borský Svätý Jur		SK	07					48.61366	17.04658	Europe/Bratislava	1598
+		Bomarzo		IT	07					42.48273	12.25037	Europe/Rome	1595
+		Boulbon		FR	93					43.86232	4.69391	Europe/Paris	1587
+		Bow Bowing		AU	02					-34.01655	150.8403	Australia/Sydney	1587
+		Boundary		CA	02					49.33334	-123.04691	America/Vancouver	1585
+		Boikivshchyna		UA	01					49.91035	32.25007	Europe/Kyiv	1580
+		Bojane		MK	F6					42.00009	21.19265	Europe/Skopje	1579
+		Bost		BE	VLG					50.78879	4.94076	Europe/Brussels	1578
+boege		Boëge		FR	84					46.20711	6.40428	Europe/Paris	1574
+bogdanita		Bogdăniţa		RO	38					46.45	27.68333	Europe/Bucharest	1573
+		Bonnes		FR	75					46.60451	0.5954	Europe/Paris	1573
+		Bow Street		GB	WLS					52.44213	-4.02783	Europe/London	1572
+		Boal		ES	34					43.432	-6.81513	Europe/Madrid	1571
+bobeadougou		Bobéadougou		CI	95					5.61896	-5.24032	Africa/Abidjan	1564
+		Bouvignies		FR	32					50.43627	3.24361	Europe/Paris	1561
+		Bowen Mountain		AU	02					-33.57192	150.62563	Australia/Sydney	1555
+		Bollendorf		DE	08					49.85268	6.35795	Europe/Berlin	1552
+		Bohibli		CI	78					6.59392	-8.24397	Africa/Abidjan	1547
+		Boiu		RO	27					46.26632	24.87285	Europe/Bucharest	1544
+bohutin		Bohutín		CZ	88					49.65551	13.94389	Europe/Prague	1544
+		Borlova		RO	12					45.36738	22.352	Europe/Bucharest	1542
+		Bohdanovce nad Trnavou		SK	07					48.42996	17.5447	Europe/Bratislava	1537
+boynuyogun		Boynuyoğun		TR	31					36.16935	36.34249	Europe/Istanbul	1536
+		Bongobo		CI	81					7.02056	-5.03862	Africa/Abidjan	1534
+boghis		Boghiș		RO	31					47.15512	22.7388	Europe/Bucharest	1533
+		Bouleu		CI	78					7.18472	-8.14444	Africa/Abidjan	1529
+		Bon Accord		CA	01					53.83345	-113.41872	America/Edmonton	1529
+		Bobia		CI	95					6.07421	-5.83563	Africa/Abidjan	1525
+bottingen		Böttingen		DE	01					48.1	8.8	Europe/Berlin	1525
+		Bognankro		CI	81					7.01048	-4.9005	Africa/Abidjan	1521
+		Bolechowice		PL	77					50.14831	19.79273	Europe/Warsaw	1515
+bouebly		Bouébly		CI	78					7.21268	-7.21138	Africa/Abidjan	1512
+		Bovolenta		IT	20					45.26892	11.93576	Europe/Rome	1510
+		Borkenes		NO	18					68.77261	16.17115	Europe/Oslo	1508
+		Borgo a Mozzano		IT	16					43.97946	10.54489	Europe/Rome	1508
+		Bogolo		CI	97					7.79383	-6.44515	Africa/Abidjan	1502
+		Borzhava		UA	25					48.15691	22.72197	Europe/Kyiv	1502
+bocki		Boćki		PL	81					52.65155	23.04485	Europe/Warsaw	1500
+		Bogahakumbura		LK	35					7.0869	81.022	Asia/Colombo	1500
+boleslawiec		Bolesławiec		PL	74					51.19866	18.19147	Europe/Warsaw	1500
+		Booral		AU	04					-25.36048	152.9081	Australia/Brisbane	1494
+		Boshnyakovo		RU	64					49.65108	142.17612	Asia/Sakhalin	1491
+		Bois-Grenier		FR	32					50.64985	2.87409	Europe/Paris	1491
+		Bouzov		CZ	84					49.70426	16.89288	Europe/Prague	1490
+bobreguhe		Bobréguhé		CI	96					6.53851	-6.56718	Africa/Abidjan	1484
+boxasni		Boxasní		MX	22					20.67083	-99.84861	America/Mexico_City	1481
+		Bobohalma		RO	27					46.35191	24.23166	Europe/Bucharest	1480
+		Bourton		GB	ENG					51.07444	-2.32778	Europe/London	1480
+		Bocchigliero		IT	03					39.4193	16.75057	Europe/Rome	1474
+bofesso douma		Bofésso Douma		CI	78					7.55542	-7.53194	Africa/Abidjan	1472
+botongouine		Botongouiné		CI	78					7.30665	-7.57056	Africa/Abidjan	1466
+boltaq		Bolţāq		IR	28					33.15501	49.99583	Asia/Tehran	1462
+bosenbrunn		Bösenbrunn		DE	13					50.39703	12.09998	Europe/Berlin	1460
+		Bounadougou		CI	90					8.38658	-4.70271	Africa/Abidjan	1458
+		Bonduel		US	WI					44.74027	-88.44482	America/Chicago	1456
+		Borowa		PL	80					50.38548	21.3515	Europe/Warsaw	1451
+		Borgstedt		DE	10					54.33268	9.70954	Europe/Berlin	1446
+		Bollingstedt		DE	10					54.59229	9.41738	Europe/Berlin	1445
+		Bosc-le-Hard		FR	28					49.62734	1.17483	Europe/Paris	1445
+		Boltigen		CH	BE					46.62847	7.39054	Europe/Zurich	1443
+		Bodilis		FR	53					48.52986	-4.11658	Europe/Paris	1439
+		Boniswil		CH	AG					47.31725	8.18963	Europe/Zurich	1436
+		Bomal		BE	WAL					50.37634	5.52382	Europe/Brussels	1436
+bozice		Božice		CZ	78					48.83687	16.28875	Europe/Prague	1436
+		Bonavicina		IT	20					45.24426	11.18419	Europe/Rome	1435
+		Bordils		ES	56					42.04336	2.91088	Europe/Madrid	1434
+		Borkwalde		DE	11					52.25	12.83333	Europe/Berlin	1432
+		Boutiers-Saint-Trojan		FR	75					45.71297	-0.29912	Europe/Paris	1430
+		Borgo San Martino		IT	12					45.09259	8.52373	Europe/Rome	1430
+		Boara Pisani		IT	20					45.10809	11.78271	Europe/Rome	1429
+		Borstel		DE	06					52.67034	8.96896	Europe/Berlin	1427
+		Boureni		RO	23					47.26497	26.97672	Europe/Bucharest	1425
+		Bohotin		RO	23					46.93914	27.97782	Europe/Bucharest	1425
+		Bouafoukro		CI	94					6.67163	-4.47453	Africa/Abidjan	1424
+		Boulleret		FR	24					47.42419	2.87343	Europe/Paris	1420
+		Bocage		LC	03					13.98892	-60.97202	America/St_Lucia	1420
+		Bourne		US	MA					41.74122	-70.59892	America/New_York	1418
+		Borne		DE	14					51.94881	11.55865	Europe/Berlin	1415
+		Bowil		CH	BE					46.89304	7.69757	Europe/Zurich	1414
+		Bonefro		IT	11					41.70507	14.93439	Europe/Rome	1404
+		Boianu Mare		RO	05					47.38333	22.53333	Europe/Bucharest	1403
+		Bouyabo		CI	81					7.44352	-4.21167	Africa/Abidjan	1403
+		Bogata		RO	34					47.40789	26.18655	Europe/Bucharest	1393
+		Boulderwood		CA	07					44.62362	-63.59524	America/Halifax	1393
+bolon		Bolón		MX	31					20.84975	-89.83227	America/Merida	1392
+		Boureni		RO	23					47.21314	26.63092	Europe/Bucharest	1390
+		Boca de Parita		PA	06					8.01114	-80.45065	America/Panama	1381
+		Boussac		FR	75					46.34836	2.22027	Europe/Paris	1380
+		Borynia		UA	15					49.06621	23.0146	Europe/Kyiv	1377
+		Bollezeele		FR	32					50.86687	2.34751	Europe/Paris	1376
+		Boswell's Corner		US	VA					38.50541	-77.37263	America/New_York	1375
+		Bouroukrou		CI	92					7.66846	-3.21398	Africa/Abidjan	1374
+		Boureni		RO	17					44.01589	23.43393	Europe/Bucharest	1372
+		Bombala		AU	02					-36.91212	149.23669	Australia/Sydney	1372
+bonnac-la-cote		Bonnac-la-Côte		FR	75					45.94146	1.28471	Europe/Paris	1372
+		Bornasco		IT	09					45.26657	9.21795	Europe/Rome	1371
+		Bompietro		IT	15					37.74394	14.0947	Europe/Rome	1370
+		Bossignamienkro		CI	92					7.28651	-3.03716	Africa/Abidjan	1370
+		Bolyarovo		BG	65					42.14868	26.81022	Europe/Sofia	1368
+		Boult-sur-Suippe		FR	44					49.37149	4.14632	Europe/Paris	1366
+bois-de-cene		Bois-de-Céné		FR	52					46.93769	-1.8861	Europe/Paris	1364
+		Borowno		PL	83					50.93247	19.2738	Europe/Warsaw	1364
+		Borstendorf		DE	13					50.77323	13.17918	Europe/Berlin	1363
+		Bodle Street		GB	ENG					50.91299	0.34332	Europe/London	1359
+		Bouleurs		FR	11					48.88181	2.90728	Europe/Paris	1358
+		Bonnieux		FR	93					43.82396	5.30759	Europe/Paris	1356
+		Bokabo		CI	98					7.03	-5.44222	Africa/Abidjan	1354
+bouzille		Bouzillé		FR	52					47.3375	-1.11143	Europe/Paris	1353
+		Borgo		IT	04					40.84022	14.78364	Europe/Rome	1353
+		Bosoord		ZA	07					-25.23237	30.33051	Africa/Johannesburg	1353
+		Bouzigues		FR	76					43.44843	3.65761	Europe/Paris	1352
+		Boisgervilly		FR	53					48.16688	-2.06436	Europe/Paris	1350
+bouzoupalegnoa		Bouzoupalégnoa		CI	95					5.9014	-5.90702	Africa/Abidjan	1348
+bockfliess		Bockfließ		AT	03					48.36	16.60389	Europe/Vienna	1348
+		Bolbaite		ES	60					39.06041	-0.67466	Europe/Madrid	1347
+bouxieres-aux-chenes		Bouxières-aux-Chênes		FR	44					48.77215	6.26152	Europe/Paris	1343
+		Bonneville		BE	WAL					50.4728	5.03869	Europe/Brussels	1341
+		Bovegno		IT	09					45.79121	10.27012	Europe/Rome	1338
+		Bokarina		AU	04					-26.73843	153.13049	Australia/Brisbane	1336
+		Bofia		CI	81					6.72004	-5.00626	Africa/Abidjan	1335
+		Boyd		US	TX					33.07873	-97.5653	America/Chicago	1335
+		Bortigali		IT	14					40.28268	8.83946	Europe/Rome	1331
+botesti		Boţeşti		RO	03					45.01667	25.13333	Europe/Bucharest	1330
+bol'shoye gryzlovo		Bol’shoye Gryzlovo		RU	47					54.80033	37.63939	Europe/Moscow	1328
+bogazoeren		Boğazören		TR	80					37.52749	43.00892	Europe/Istanbul	1323
+		Bonferraro		IT	20					45.1838	11.01201	Europe/Rome	1323
+		Boston		US	GA					30.79186	-83.78989	America/New_York	1323
+		Bohuslavka		UA	07					49.47392	37.68368	Europe/Kyiv	1321
+		Boscochiaro		IT	20					45.13658	12.12182	Europe/Rome	1321
+		Boumango		GA	02					-2.22678	13.61429	Africa/Libreville	1316
+		Boleszkowice		PL	87					52.72493	14.56901	Europe/Warsaw	1316
+bobulesti		Bobulești		RO	07					47.75135	27.22697	Europe/Bucharest	1314
+		Bosut		RS	VO					44.92977	19.36086	Europe/Belgrade	1311
+		Borota		HU	01					46.26604	19.22278	Europe/Budapest	1309
+		Booker Bay		AU	02					-33.5125	151.3459	Australia/Sydney	1307
+boneh kenar		Boneh Kenār		IR	35					36.6526	52.50511	Asia/Tehran	1305
+		Boncourt		CH	JU					47.49493	7.01297	Europe/Zurich	1304
+		Bornheim		DE	08					49.2225	8.16333	Europe/Berlin	1302
+boritov		Bořitov		CZ	78					49.42504	16.59119	Europe/Prague	1302
+		Borgo Massano		IT	10					43.82495	12.67961	Europe/Rome	1302
+bodzanow		Bodzanów		PL	78					52.49992	20.02945	Europe/Warsaw	1300
+boue		Boué		FR	32					50.01141	3.69608	Europe/Paris	1300
+		Borgo Cittadella		IT	12					44.9223	8.61069	Europe/Rome	1300
+bosaca		Bošáca		SK	06					48.82901	17.84037	Europe/Bratislava	1299
+boretice		Bořetice		CZ	78					48.91302	16.85306	Europe/Prague	1297
+		Boaz		US	WV					39.36146	-81.50207	America/New_York	1297
+		Bonnat		FR	75					46.32781	1.90417	Europe/Paris	1293
+		Boston Heights		US	OH					41.26478	-81.51317	America/New_York	1292
+		Boddam		GB	SCT					57.47076	-1.78009	Europe/London	1290
+		Bosco Chiesanuova		IT	20					45.62103	11.03224	Europe/Rome	1289
+		Borzano		IT	05					44.6036	10.63675	Europe/Rome	1289
+borzeshabad		Borzeshābād		IR	42					36.3716	59.7676	Asia/Tehran	1288
+		Bogei		RO	05					47.2655	22.36079	Europe/Bucharest	1288
+		Bonemerse		IT	09					45.11367	10.07747	Europe/Rome	1282
+		Bollengo		IT	12					45.47162	7.94133	Europe/Rome	1280
+		Bowden		CA	01					51.9288	-114.0349	America/Edmonton	1280
+		Bourlon		FR	32					50.17692	3.11425	Europe/Paris	1276
+		Bobitz		DE	12					53.8045	11.35914	Europe/Berlin	1274
+		Boulevard Gardens		US	FL					26.12326	-80.17997	America/New_York	1274
+		Bobowo		PL	82					53.88378	18.55681	Europe/Warsaw	1271
+bogouine ii		Bogouiné II		CI	78					7.35782	-7.64211	Africa/Abidjan	1270
+		Borth		GB	WLS					52.48887	-4.05039	Europe/London	1269
+borzeta		Borzęta		PL	77					49.86228	19.97924	Europe/Warsaw	1269
+		Bozioru		RO	11					45.38333	26.48333	Europe/Bucharest	1267
+		Bocabo		CI	81					6.69001	-4.5914	Africa/Abidjan	1267
+		Boggabri		AU	02					-30.70953	150.04121	Australia/Sydney	1266
+		Bor		SE	08					57.11667	14.16667	Europe/Stockholm	1263
+		Booragul		AU	02					-32.97486	151.60978	Australia/Sydney	1259
+boissy-le-cutte		Boissy-le-Cutté		FR	11					48.4702	2.28326	Europe/Paris	1258
+bohdikov		Bohdíkov		CZ	84					50.00996	16.90433	Europe/Prague	1258
+		Boiu Mare		RO	25					47.4	23.58333	Europe/Bucharest	1254
+		Bougouma		CI	97					8.38954	-6.14187	Africa/Abidjan	1253
+		Bonete		ES	54					38.87136	-1.34851	Europe/Madrid	1252
+bol'shoy kunaley		Bol’shoy Kunaley		RU	11					51.43203	107.6089	Asia/Irkutsk	1250
+		Bonnemain		FR	53					48.46675	-1.76731	Europe/Paris	1249
+		Borucin		PL	83					50.00763	18.15748	Europe/Warsaw	1247
+borca		Borča		RS	SE					44.86969	20.45413	Europe/Belgrade	1246
+		Bonito		IT	04					41.09857	15.00071	Europe/Rome	1245
+		Bosco Ex Parmigiano		IT	09					45.10697	10.0387	Europe/Rome	1241
+		Boho		CI	78					7.0859	-7.35305	Africa/Abidjan	1231
+		Borovce		SK	07					48.5725	17.74556	Europe/Bratislava	1230
+		Bon Aqua Junction		US	TN					35.92784	-87.31084	America/Chicago	1230
+		Boghicea		RO	28					47.05414	27.06935	Europe/Bucharest	1229
+		Bonstetten		DE	02					48.44002	10.70532	Europe/Berlin	1225
+		Boswell		US	PA					40.16147	-79.02892	America/New_York	1224
+		Bogomila		MK	C9					41.59306	21.47167	Europe/Skopje	1223
+		Boaventura		PT	10					32.81846	-16.97268	Atlantic/Madeira	1221
+		Bourth		FR	28					48.76846	0.80911	Europe/Paris	1219
+		Boqueron		PR	085					18.20746	-65.8485	America/Puerto_Rico	1218
+		Bozhkivske		UA	18					49.67031	34.75906	Europe/Kyiv	1214
+		Boelenslaan		NL	02					53.1617	6.14479	Europe/Amsterdam	1210
+		Bovigny		BE	WAL					50.22417	5.91694	Europe/Brussels	1210
+		Bockenau		DE	08					49.83333	7.68333	Europe/Berlin	1209
+		Bords		FR	75					45.89697	-0.7952	Europe/Paris	1209
+		Boonville		US	NC					36.23264	-80.70812	America/New_York	1207
+		Boulder		US	MT					46.23659	-112.12083	America/Denver	1207
+		Bobota		HR	18					45.42111	18.85389	Europe/Zagreb	1202
+bol'shoye skuratovo		Bol’shoye Skuratovo		RU	76					53.43852	36.84085	Europe/Moscow	1200
+		Borek		PL	77					50.01778	20.53087	Europe/Warsaw	1200
+bojanow		Bojanów		PL	80					50.42531	21.95111	Europe/Warsaw	1200
+		Bobrowniki		PL	74					52.06442	20.01949	Europe/Warsaw	1200
+bojadla		Bojadła		PL	76					51.95321	15.81036	Europe/Warsaw	1200
+		Borgo		IT	12					44.70887	7.96222	Europe/Rome	1194
+		Bojszowy Nowe		PL	83					50.05284	19.05012	Europe/Warsaw	1192
+		Bogosavac		RS	SE					44.71799	19.59533	Europe/Belgrade	1191
+bol'shoy khomutets		Bol’shoy Khomutets		RU	43					52.78285	39.87214	Europe/Moscow	1190
+bozoglak		Bozoğlak		TR	04					39.2409	42.98003	Europe/Istanbul	1188
+		Bokholt-Hanredder		DE	10					53.78808	9.73586	Europe/Berlin	1188
+		Boyunlu		TR	21					38.22779	40.98488	Europe/Istanbul	1187
+		Boquilla de Babisas (La Boquilla de Conchos)		MX	06					27.54861	-105.40361	America/Chihuahua	1185
+		Boley		US	OK					35.49341	-96.48362	America/Chicago	1183
+		Bozbulun		KG	07					42.57837	78.36999	Asia/Bishkek	1183
+		Boet Din		MM	17					16.4699	96.15	Asia/Yangon	1182
+		Borgo Fornari-Pieve		IT	08					44.58933	8.93671	Europe/Rome	1182
+		Bourget		CA	08					45.43475	-75.16028	America/Toronto	1169
+		Boa Vista		PT	13					39.78413	-8.75225	Europe/Lisbon	1168
+		Boosbeck		GB	ENG					54.54265	-0.98139	Europe/London	1168
+		Bondeno		IT	09					44.93569	10.86035	Europe/Rome	1167
+		Bopleu		CI	78					7.09835	-8.13684	Africa/Abidjan	1166
+bodesti		Bodești		RO	39					45.14167	24.11549	Europe/Bucharest	1163
+		Boyanup		AU	08					-33.48295	115.72838	Australia/Perth	1163
+		Bodossipa		CI	95					6.33652	-5.95294	Africa/Abidjan	1161
+		Bowling Green		US	VA					38.04958	-77.34665	America/New_York	1160
+		Borek		CZ	79					49.02339	14.50088	Europe/Prague	1157
+		Boquiapa		MX	27					18.16111	-93.1375	America/Mexico_City	1156
+		Bongana		CI	87					9.60498	-6.26872	Africa/Abidjan	1155
+		Boddington		AU	08					-32.80071	116.47522	Australia/Perth	1153
+boshindo		Boshindó		MX	15					19.91936	-99.84236	America/Mexico_City	1153
+		Bofferdange		LU	ME					49.69062	6.13998	Europe/Luxembourg	1152
+		Botkins		US	OH					40.46783	-84.1805	America/New_York	1152
+		Boe Hpyu Chaung		MM	17					16.62677	96.17309	Asia/Yangon	1152
+		Bozhou		CN	11					27.37889	109.27778	Asia/Shanghai	1150
+		Boskamp		NL	15					52.33083	6.12778	Europe/Amsterdam	1150
+		Bouilly		FR	44					48.19674	4.00011	Europe/Paris	1144
+botngard		Botngård		NO	21					63.76484	9.80863	Europe/Oslo	1144
+		Born		DE	12					54.38536	12.53051	Europe/Berlin	1143
+bozoen		Bozön		TR	32					36.80262	34.49641	Europe/Istanbul	1141
+		Boussoit		BE	WAL					50.45947	4.08245	Europe/Brussels	1141
+bozhueyuek		Bozhüyük		TR	74					37.981	41.41328	Europe/Istanbul	1140
+		Bogarra		ES	54					38.58139	-2.2129	Europe/Madrid	1140
+		Bout-du-Pont-de-Larn		FR	76					43.50072	2.40417	Europe/Paris	1138
+		Bolivar		US	NY					43.07118	-75.8888	America/New_York	1138
+		Bonikouassikro		CI	81					6.86336	-4.54889	Africa/Abidjan	1134
+bofoue-ngatakro		Bofoué-Ngatakro		CI	81					7.39772	-3.99081	Africa/Abidjan	1131
+bossematie		Bossematié		CI	94					6.60798	-3.44162	Africa/Abidjan	1130
+		Boise City		US	OK					36.72947	-102.51324	America/Chicago	1127
+		Bohi		CI	92					7.92487	-2.86207	Africa/Abidjan	1127
+boisme		Boismé		FR	75					46.77472	-0.43573	Europe/Paris	1123
+		Boling		US	TX					29.26441	-95.94384	America/Chicago	1122
+		Bobrivnyk		UA	18					50.23518	34.30559	Europe/Kyiv	1120
+		Bourgneuf		FR	75					46.16676	-1.02444	Europe/Paris	1120
+bourguebus		Bourguébus		FR	28					49.12187	-0.29786	Europe/Paris	1118
+		Bogza		RO	40					45.50798	27.19773	Europe/Bucharest	1116
+boernichen		Börnichen		DE	13					50.7501	13.14075	Europe/Berlin	1116
+		Bora Bassa		IT	05					44.04636	12.18066	Europe/Rome	1115
+		Bonea		IT	04					41.07312	14.61683	Europe/Rome	1114
+bol'shaya tura		Bol’shaya Tura		RU	93					51.61642	114.11242	Asia/Chita	1111
+		Bogata		US	TX					33.47067	-95.21384	America/Chicago	1111
+		Bodensdorf		AT	02					46.69111	13.97111	Europe/Vienna	1109
+		Bouni		KM	02					-11.48694	43.38833	Indian/Comoro	1104
+		Boiscommun		FR	24					48.03576	2.38333	Europe/Paris	1104
+bouille-loretz		Bouillé-Loretz		FR	75					47.07911	-0.27178	Europe/Paris	1103
+		Boyceville		US	WI					45.04357	-92.04101	America/Chicago	1103
+		Bonlez		BE	WAL					50.70211	4.68859	Europe/Brussels	1102
+boedefeld		Bödefeld		DE	07					51.24753	8.39224	Europe/Berlin	1102
+		Boca del Monte		MX	30					17.61423	-95.73117	America/Mexico_City	1101
+		Bobr		BY	05					54.33992	29.27288	Europe/Minsk	1100
+		Boofzheim		FR	44					48.33186	7.68071	Europe/Paris	1100
+		Bogdaniec		PL	76					52.68897	15.07127	Europe/Warsaw	1100
+bogatyr'		Bogatyr’		RU	65					53.429	49.96	Europe/Samara	1098
+bogove		Bogovë		AL	40					40.57111	20.15	Europe/Tirane	1098
+		Bowraville		AU	02					-30.64997	152.85146	Australia/Sydney	1098
+		Boynes		FR	24					48.11822	2.36006	Europe/Paris	1098
+		Borgo Grappa		IT	07					41.40212	12.96053	Europe/Rome	1097
+		Bow		GB	ENG					50.8	-3.81667	Europe/London	1095
+		Bornich		DE	08					50.12687	7.7658	Europe/Berlin	1093
+		Bobosso		CI	90					8.51364	-4.12264	Africa/Abidjan	1090
+		Borrentin		DE	12					53.80968	12.96718	Europe/Berlin	1089
+		Bochojbo Alto		MX	05					16.73583	-92.71694	America/Mexico_City	1088
+bozkoey		Bozköy		TR	09					37.9418	27.6317	Europe/Istanbul	1086
+		Bobolia		RO	30					45.09395	25.74259	Europe/Bucharest	1086
+		Boothbay Harbor		US	ME					43.8523	-69.6281	America/New_York	1086
+		Bolhan		UA	23					48.14373	28.73097	Europe/Kyiv	1082
+bourebo		Bourébo		CI	97					7.71513	-5.7218	Africa/Abidjan	1082
+		Bouagleu I		CI	78					7.19947	-8.12411	Africa/Abidjan	1079
+		Bowling Green		US	MD					39.6237	-78.80446	America/New_York	1077
+		Bodega Bay		US	CA					38.33325	-123.04806	America/Los_Angeles	1077
+		Bohdalov		CZ	80					49.47921	15.87582	Europe/Prague	1074
+		Bohynivka		UA	04					48.48872	36.35367	Europe/Kyiv	1073
+bosovice		Bošovice		CZ	78					49.05351	16.83676	Europe/Prague	1071
+		Boa Entrada		CV	15					15.115	-23.668	Atlantic/Cape_Verde	1071
+		Bosaro		IT	20					44.99878	11.76471	Europe/Rome	1067
+boussieres		Boussières		FR	27					47.15866	5.90314	Europe/Paris	1065
+bolovanis		Bolovăniș		RO	04					46.61633	26.05263	Europe/Bucharest	1064
+		Bonpland		AR	06					-29.81708	-57.42974	America/Argentina/Cordoba	1063
+		Bohn		CI	82					5.31578	-4.49481	Africa/Abidjan	1062
+		Bolivar		US	WV					39.32343	-77.75277	America/New_York	1060
+bouzy-la-foret		Bouzy-la-Forêt		FR	24					47.8512	2.37773	Europe/Paris	1059
+bohoulema		Bohouléma		CI	97					8.07173	-6.14258	Africa/Abidjan	1056
+		Bouvesse-Quirieu		FR	84					45.7931	5.41496	Europe/Paris	1056
+botersen		Bötersen		DE	06					53.13675	9.31558	Europe/Berlin	1055
+		Bouldercombe		AU	04					-23.57054	150.46951	Australia/Brisbane	1054
+bolayir		Bolayır		TR	17					40.51498	26.75725	Europe/Istanbul	1053
+		Boko		KZ	12510143					49.05632	81.63721	Asia/Almaty	1052
+		Bodonal de la Sierra		ES	57					38.14751	-6.5595	Europe/Madrid	1052
+		Bonefeld		DE	08					50.52388	7.48932	Europe/Berlin	1052
+		Bonnefamille		FR	84					45.59956	5.12489	Europe/Paris	1052
+		Bobokro		CI	90					7.72741	-4.77298	Africa/Abidjan	1051
+		Bodedern		GB	WLS					53.29232	-4.50303	Europe/London	1051
+		Bolsterlang		DE	02					47.46667	10.23333	Europe/Berlin	1048
+		Borgoforte		IT	09					45.05185	10.75018	Europe/Rome	1048
+		Borgo di Terzo		IT	09					45.72078	9.89096	Europe/Rome	1046
+		Bogart		US	GA					33.94928	-83.53461	America/New_York	1042
+		Bouroumasso		CI	77					9.68076	-7.15475	Africa/Abidjan	1039
+		Borgo Lotti		IT	07					41.76414	12.555	Europe/Rome	1039
+		Bockhorst		DE	06					53.03296	7.57576	Europe/Berlin	1037
+		Bouttencourt		FR	32					49.93725	1.63431	Europe/Paris	1036
+		Boonville		US	CA					39.00907	-123.36612	America/Los_Angeles	1035
+		Bonti		CI	81					6.59775	-5.21856	Africa/Abidjan	1034
+		Boianchuk		UA	03					48.49033	25.95393	Europe/Kyiv	1033
+		Bocas		MX	24					22.51817	-101.02186	America/Mexico_City	1033
+		Borisova Griva		RU	42					60.08936	30.97727	Europe/Moscow	1032
+		Bottens		CH	VD					46.61596	6.66149	Europe/Zurich	1030
+bossiere		Bossière		BE	WAL					50.5185	4.69605	Europe/Brussels	1030
+bonefla		Bonéfla		CI	96					7.25747	-6.25669	Africa/Abidjan	1029
+		Bohuslavice		CZ	82					50.31263	16.08858	Europe/Prague	1027
+		Booie		AU	04					-26.53677	151.94181	Australia/Brisbane	1027
+boquineni		Boquiñeni		ES	52					41.84804	-1.25246	Europe/Madrid	1026
+		Bovenau		DE	10					54.33026	9.82479	Europe/Berlin	1025
+		Borgata Marina		IT	03					39.97136	16.62091	Europe/Rome	1022
+		Bovekerke		BE	VLG					51.05429	2.96324	Europe/Brussels	1021
+		Bonnanaro		IT	14					40.53265	8.76389	Europe/Rome	1021
+bolatau		Bolătău		RO	04					46.63345	26.40149	Europe/Bucharest	1018
+		Bouville		FR	28					49.56193	0.89514	Europe/Paris	1018
+		Bourgogne		FR	44					49.34962	4.07111	Europe/Paris	1018
+		Borcut		RO	25					47.482	23.84071	Europe/Bucharest	1017
+		Bomarsund		AX	212					60.21234	20.24023	Europe/Mariehamn	1016
+		Bournoncle-Saint-Pierre		FR	84					45.34351	3.3183	Europe/Paris	1016
+		Bosdarros		FR	75					43.20996	-0.36168	Europe/Paris	1016
+bogdanesti		Bogdănești		RO	38					46.44965	27.72679	Europe/Bucharest	1014
+		Botlhapatlou		BW	06					-24.02591	25.48976	Africa/Gaborone	1013
+		Boeil-Bezing		FR	75					43.22154	-0.2667	Europe/Paris	1013
+		Box		FI	01					60.31048	25.40002	Europe/Helsinki	1011
+		Boroyaradougou		CI	90					7.95261	-4.50023	Africa/Abidjan	1011
+		Bolivar		US	NY					42.06673	-78.16779	America/New_York	1006
+boelcek		Bölcek		TR	35					39.18277	27.42517	Europe/Istanbul	1004
+		Boxted		GB	ENG					51.94878	0.91002	Europe/London	1004
+		Bodio		CH	TI					46.37808	8.90991	Europe/Zurich	1001
+botosesti-paia		Botoşeşti-Paia		RO	17					44.4	23.26667	Europe/Bucharest	994
+		Bobrowniki		PL	73					52.78086	18.96026	Europe/Warsaw	980
+		Bogogno		IT	12					45.66307	8.53473	Europe/Rome	978
+		Bogatoye		UA	11					45.02933	34.76732	Europe/Simferopol	973
+		Bossico		IT	09					45.82839	10.04506	Europe/Rome	965
+		Bozova		TR	07					37.21611	30.28583	Europe/Istanbul	935
+		Botarell		ES	56					41.13627	0.98919	Europe/Madrid	933
+bolimow		Bolimów		PL	74					52.07671	20.16352	Europe/Warsaw	930
+		Bogoria		PL	84					50.65175	21.26	Europe/Warsaw	930
+		Bosio		IT	12					44.64975	8.79285	Europe/Rome	925
+		Boville Ernica		IT	07					41.64252	13.4727	Europe/Rome	918
+		Bolzano Novarese		IT	12					45.76266	8.44248	Europe/Rome	912
+		Borzytuchom		PL	82					54.20021	17.36801	Europe/Warsaw	902
+boltana		Boltaña		ES	52					42.4455	0.06802	Europe/Madrid	897
+		Boynitsa		BG	63					43.9573	22.53238	Europe/Sofia	884
+		Bobrowice		PL	76					51.9485	15.09058	Europe/Warsaw	884
+		Boca de Cupe		PA	05					8.03464	-77.58614	America/Panama	877
+		Borgo Velino		IT	07					42.40508	13.0565	Europe/Rome	867
+		Borghetto di Borbera		IT	12					44.72945	8.94346	Europe/Rome	866
+		Borzonasca		IT	08					44.42002	9.38851	Europe/Rome	833
+		Borgorose		IT	07					42.19077	13.23282	Europe/Rome	824
+		Bocksdorf		AT	01					47.14256	16.17784	Europe/Vienna	813
+		Bocoyna		MX	06					27.84097	-107.5889	America/Chihuahua	796
+		Boca		IT	12					45.67897	8.40873	Europe/Rome	776
+		Bot		ES	56					41.00916	0.38392	Europe/Madrid	768
+		Borriana		IT	12					45.50781	8.0386	Europe/Rome	755
+		Botta		IT	09					45.83222	9.53257	Europe/Rome	751
+		Borgomasino		IT	12					45.36205	7.98811	Europe/Rome	738
+		Borki		PL	75					51.72161	22.52129	Europe/Warsaw	732
+boyaca		Boyacá		CO	36					5.45371	-73.3625	America/Bogota	731
+		Bosentino-Migazzone		IT	17					46.0018	11.22318	Europe/Rome	728
+		Bonavigo		IT	20					45.25831	11.27944	Europe/Rome	720
+		Bottidda		IT	14					40.39242	9.01039	Europe/Rome	717
+		Borgo San Siro		IT	09					45.23506	8.91334	Europe/Rome	714
+		Bolano		IT	08					44.1877	9.89488	Europe/Rome	712
+		Bonifati		IT	03					39.58595	15.90163	Europe/Rome	707
+		Boniewo		PL	73					52.46532	18.89116	Europe/Warsaw	700
+boeluekyazi		Bölükyazı		TR	13					38.32748	42.17448	Europe/Istanbul	696
+		Bomba		IT	01					42.03343	14.36656	Europe/Rome	682
+		Boceguillas		ES	55					41.33641	-3.63828	Europe/Madrid	678
+		Bondo		IT	17					46.0003	10.69197	Europe/Rome	677
+		Borkowice		PL	78					51.32025	20.68339	Europe/Warsaw	658
+		Bogdana		RO	38					46.52668	27.63278	Europe/Bucharest	627
+		Bordolano		IT	09					45.2917	9.98731	Europe/Rome	621
+		Bondione		IT	09					46.03541	10.00832	Europe/Rome	619
+		Borca		IT	20					46.43452	12.2223	Europe/Rome	617
+		Bogdanovci		HR	18					45.34083	18.93083	Europe/Zagreb	614
+		Borghetto di Vara		IT	08					44.22368	9.72118	Europe/Rome	611
+bolvasnita		Bolvașnița		RO	12					45.34558	22.31012	Europe/Bucharest	610
+		Bompensiere		IT	15					37.4724	13.7814	Europe/Rome	610
+		Boschi Sant'Anna		IT	20					45.21768	11.3562	Europe/Rome	603
+		Bordano		IT	06					46.31528	13.10529	Europe/Rome	602
+		Bonassola		IT	08					44.18323	9.58422	Europe/Rome	597
+bobalna		Bobâlna		RO	13					47.14385	23.64461	Europe/Bucharest	588
+borrassa		Borrassà		ES	56					42.22316	2.9261	Europe/Madrid	581
+		Borgoratto Alessandrino		IT	12					44.83625	8.53854	Europe/Rome	577
+		Boevange-sur-Attert		LU	ME					49.77256	6.01532	Europe/Luxembourg	576
+bolivar		Bolívar		PE	06					-6.97681	-79.17801	America/Lima	571
+boca de huergano		Boca de Huérgano		ES	55					42.97287	-4.92419	Europe/Madrid	564
+		Bow Brickhill		GB	ENG					52.0028	-0.68064	Europe/London	562
+		Bous		LU	RM					49.55389	6.32917	Europe/Luxembourg	560
+		Bohonal de Ibor		ES	57					39.78457	-5.485	Europe/Madrid	546
+		Borgo		IT	12					44.40527	7.93839	Europe/Rome	540
+		Borbona		IT	07					42.50939	13.13206	Europe/Rome	533
+		Bossolasco		IT	12					44.52818	8.04993	Europe/Rome	523
+botesti		Botești		RO	28					47.052	26.74863	Europe/Bucharest	501
+		Botorrita		ES	52					41.50706	-1.03104	Europe/Madrid	474
+		Bolognesi		PE	02					-8.35052	-78.05023	America/Lima	470
+		Bogda		RO	36					45.97833	21.5725	Europe/Bucharest	465
+		Bonastre		ES	56					41.22031	1.43936	Europe/Madrid	459
+		Bormida		IT	08					44.27813	8.23235	Europe/Rome	453
+		Borrenes		ES	55					42.49019	-6.72338	Europe/Madrid	452
+		Bobrowo		PL	73					53.28549	19.27053	Europe/Warsaw	441
+		Borghi		IT	05					44.03223	12.35618	Europe/Rome	433
+		Borgofranco sul Po		IT	09					45.04658	11.2093	Europe/Rome	420
+		Boydton		US	VA					36.66764	-78.3875	America/New_York	416
+bolanos de campos		Bolaños de Campos		ES	55					42.0068	-5.28428	Europe/Madrid	410
+		Bobbio Pellice		IT	12					44.80854	7.11691	Europe/Rome	409
+		Bohoyo		ES	55					40.31584	-5.44294	Europe/Madrid	402
+		Borowie		PL	78					51.94908	21.7658	Europe/Warsaw	400
+		Bortigiadas		IT	14					40.89167	9.04352	Europe/Rome	400
+		Boulaide		LU	WI					49.88778	5.81639	Europe/Luxembourg	396
+		Bogen		NO	09					68.52647	16.9928	Europe/Oslo	395
+borzechow		Borzechów		PL	75					51.09258	22.28414	Europe/Warsaw	390
+		Bocenago		IT	17					46.11858	10.75884	Europe/Rome	389
+		Bobadilla del Campo		ES	55					41.20432	-5.02294	Europe/Madrid	379
+		Bowbells		US	ND					48.80308	-102.246	America/Chicago	377
+		Borgomaro		IT	08					43.9753	7.94408	Europe/Rome	361
+		Boada		ES	55					40.81569	-6.30611	Europe/Madrid	359
+		Bolulla		ES	60					38.67529	-0.11184	Europe/Madrid	355
+		Borrello		IT	01					41.9173	14.30535	Europe/Rome	355
+		Boca del Monte		PA	02					8.35644	-82.11687	America/Panama	355
+		Borobia		ES	55					41.66481	-1.89615	Europe/Madrid	340
+		Bozzole		IT	12					45.06934	8.60561	Europe/Rome	331
+		Bore		IT	05					44.71866	9.79207	Europe/Rome	326
+boro		Boró		PA	10					8.17201	-81.30121	America/Panama	326
+		Bolbeno		IT	17					46.0326	10.73787	Europe/Rome	326
+		Borgo Pace		IT	10					43.65808	12.29317	Europe/Rome	320
+		Boca de Balsa		PA	12					8.52995	-82.03132	America/Panama	304
+boveda del rio almar		Bóveda del Río Almar		ES	55					40.85719	-5.2103	Europe/Madrid	290
+borova lada		Borová Lada		CZ	79					48.98983	13.65986	Europe/Prague	276
+		Bourscheid		LU	DI					49.90862	6.0675	Europe/Luxembourg	275
+		Borutta		IT	14					40.52236	8.74352	Europe/Rome	273
+		Bortolot		IT	20					46.38608	12.17371	Europe/Rome	271
+		Bocco		IT	08					44.35111	9.30333	Europe/Rome	261
+		Bova		IT	03					37.99507	15.9319	Europe/Rome	238
+		Borgiallo		IT	12					45.41758	7.66984	Europe/Rome	230
+		Bolognano		IT	01					42.21814	13.96011	Europe/Rome	227
+		Bondone		IT	17					45.80649	10.55027	Europe/Rome	223
+		Borgo di Ranzo		IT	08					44.05963	8.01495	Europe/Rome	219
+		Boca Chica		PA	02					8.22038	-82.21852	America/Panama	215
+		Borgo		IT	12					45.63882	8.11508	Europe/Rome	211
+		Borgo Priolo		IT	09					44.96632	9.14835	Europe/Rome	205
+		Bogajo		ES	55					40.9071	-6.53065	Europe/Madrid	194
+		Boroneddu		IT	14					40.11262	8.87023	Europe/Rome	184
+		Boniches		ES	54					39.98333	-1.61667	Europe/Madrid	167
+		Bonilla de la Sierra		ES	55					40.53063	-5.26452	Europe/Madrid	161
+		Boadilla del Camino		ES	55					42.25934	-4.34525	Europe/Madrid	160
+		Bolivia		US	NC					34.06767	-78.14833	America/New_York	151
+		Botija		ES	57					39.34498	-6.07318	Europe/Madrid	150
+bordon		Bordón		ES	52					40.6865	-0.32216	Europe/Madrid	142
+		Borgoratto Mormorolo		IT	09					44.92889	9.19402	Europe/Rome	140
+		Bolognola		IT	10					42.99319	13.2268	Europe/Rome	140
+		Bobadilla		ES	27					42.31873	-2.75992	Europe/Madrid	136
+		Bocigas		ES	55					41.2307	-4.68128	Europe/Madrid	128
+		Bonansa		ES	52					42.42691	0.66692	Europe/Madrid	106
+		Boccioleto		IT	12					45.83047	8.11282	Europe/Rome	99
+		Bordalba		ES	52					41.41667	-2.06667	Europe/Madrid	92
+		Borghetto d'Arroscia		IT	08					44.05672	7.98076	Europe/Rome	77
+		Booneville		US	KY					37.4762	-83.67491	America/New_York	76
+		Bosnasco		IT	09					45.064	9.35692	Europe/Rome	76
+		Borau		ES	52					42.65858	-0.58846	Europe/Madrid	74
+		Bocos de Duero		ES	55					41.62339	-4.07048	Europe/Madrid	72
+		Borjabad		ES	55					41.55245	-2.36625	Europe/Madrid	56
+		Bosiljevo		HR	05					45.41343	15.28775	Europe/Zagreb	44
+boqueron		Boquerón		PA	10					8.24351	-80.85837	America/Panama	38
+		Bonvicino		IT	12					44.50354	8.01754	Europe/Rome	34
+		Bosia		IT	12					44.60244	8.14734	Europe/Rome	28
+		Boada de Campos		ES	55					41.98957	-4.8773	Europe/Madrid	22
+		Borgomale		IT	12					44.62034	8.13224	Europe/Rome	20
+		Bosanski Petrovac		BA	01					44.55537	16.36897	Europe/Sarajevo	4
+bogazici		Boğaziçi		TR	35					38.03472	27.55944	Europe/Istanbul	0
+		Boztepe		TR	40					39.26972	34.26111	Europe/Istanbul	0
+bozoglak		Bozoğlak		TR	24					39.62292	38.80194	Europe/Istanbul	0
+		Bozburun		TR	48					36.69495	28.04336	Europe/Istanbul	0
+		Borlu		TR	45					38.75291	28.46744	Europe/Istanbul	0
+boeguertlen		Böğürtlen		TR	63					37.16632	38.0811	Europe/Istanbul	0
+bogazliyan		Boğazlıyan		TR	66					39.18877	35.24537	Europe/Istanbul	0
+		Botlikh		RU	17					42.66531	46.2203	Europe/Moscow	0
+		Bondari		RU	72					52.94972	42.06011	Europe/Moscow	0
+bol'shoy tsaryn		Bol’shoy Tsaryn		RU	24					47.84982	45.42722	Europe/Moscow	0
+bol'shoye nagatkino		Bol’shoye Nagatkino		RU	81					54.51888	47.97123	Europe/Ulyanovsk	0
+bol'shoye ignatovo		Bol’shoye Ignatovo		RU	46					55.01727	45.57503	Europe/Moscow	0
+bol'shiye kaybitsy		Bol’shiye Kaybitsy		RU	73					55.40331	48.18552	Europe/Moscow	0
+bol'shiye berezniki		Bol’shiye Berezniki		RU	46					54.17478	45.96703	Europe/Moscow	0
+bol'shaya sosnova		Bol’shaya Sosnova		RU	90					57.6698	54.59998	Asia/Yekaterinburg	0
+bol'shaya martynovka		Bol’shaya Martynovka		RU	61					47.27366	41.66721	Europe/Moscow	0
+bol'shaya glushitsa		Bol’shaya Glushitsa		RU	65					52.39286	50.47131	Europe/Samara	0
+bol'shaya chernigovka		Bol’shaya Chernigovka		RU	65					52.09287	50.86829	Europe/Samara	0
+bol'shaya atnya		Bol’shaya Atnya		RU	73					56.25059	49.45161	Europe/Moscow	0
+		Bolgatovo		RU	60					56.80306	28.94876	Europe/Moscow	0
+		Borozenske		UA	08					47.17707	33.42042	Europe/Kyiv	0
+		Boratyn		UA	24					50.70415	25.35522	Europe/Kyiv	0
+		Bokiima		UA	19					50.48427	25.46898	Europe/Kyiv	0
+		Bochechky		UA	21					51.29853	33.41407	Europe/Kyiv	0
+		Bobrytsia		UA	01					49.80193	31.41474	Europe/Kyiv	0
+		Borsuky		UA	22					49.88628	25.98361	Europe/Kyiv	0
+		Boremel		UA	19					50.47104	25.19307	Europe/Kyiv	0
+		Bov		BG	58					43.03257	23.37751	Europe/Sofia	0
+		Boztepe		TR	60					40.18778	35.8875	Europe/Istanbul	0
+boyali		Boyalı		TR	37					41.0271	33.3041	Europe/Istanbul	0
+		Bolaman		TR	52					41.03435	37.59409	Europe/Istanbul	0
+bogazkale		Boğazkale		TR	19					40.02191	34.60947	Europe/Istanbul	0
+bogazkaya		Boğazkaya		TR	55					41.45	35.86667	Europe/Istanbul	0
+bodzechow		Bodzechów		PL	84					50.90715	21.43715	Europe/Warsaw	0
+		Bosilegrad		RS	SE					42.5011	22.47238	Europe/Belgrade	0
+		Boljevac		RS	SE					43.83028	21.95306	Europe/Belgrade	0
+		Bojnik		RS	SE					43.01224	21.721	Europe/Belgrade	0
+bogadi		Bogaḍi̇̄		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.4192	83.38457	Asia/Kathmandu	0
+boran		Borāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.15974	85.05507	Asia/Kathmandu	0
+bol'shoy uluy		Bol’shoy Uluy		RU	91					56.65885	90.58374	Asia/Krasnoyarsk	0
+bol'shoye sorokino		Bol’shoye Sorokino		RU	78					56.63592	69.81833	Asia/Yekaterinburg	0
+bol'shiye uki		Bol’shiye Uki		RU	54					56.94697	72.62898	Asia/Omsk	0
+		Bog'don		UZ	15					40.41517	67.17946	Asia/Samarkand	0
+bog'ot		Bog’ot		UZ	05					41.35415	60.81787	Asia/Samarkand	0
+bor-udzuur		Bor-Üdzüür		MN	12					45.8	92.28333	Asia/Hovd	0
+		Botaqara		KZ	12					50.05928	73.71524	Asia/Almaty	0
+boegdoer		Bögdör		CN	13					44.97299	81.02265	Asia/Shanghai	0
+		Bofeng		CN	13					44.15568	87.98301	Asia/Shanghai	0
+bo`ston shahri		Bo‘ston Shahri		UZ	09					41.84607	60.94744	Asia/Samarkand	0
+bong son		Bồng Sơn		VN	52					14.42907	109.0156	Asia/Ho_Chi_Minh	0
+		Bo Thong		TH	46					13.27886	101.44187	Asia/Bangkok	0
+		Borabue		TH	24					16.04179	103.11506	Asia/Bangkok	0
+		Bo Kluea		TH	04					19.15029	101.1556	Asia/Bangkok	0
+		Borong		ID	18					-8.8125	120.60972	Asia/Makassar	0
+		Bosnik		ID	36					-1.1572	136.2283	Asia/Jayapura	0
+		Boroko		ID	31					0.9083	123.2679	Asia/Makassar	0
+		Bonjol		ID	24					-0.01785	100.22748	Asia/Jakarta	0
+		Bonebone		ID	38					-2.6005	120.5195	Asia/Makassar	0
+		Bondokodi		ID	18					-9.5943	118.9934	Asia/Makassar	0
+		Bolaang		ID	31					0.9411	124.1556	Asia/Makassar	0
+		Bolangitang		ID	31					0.9068	123.3067	Asia/Makassar	0
+		Bola		ID	18					-8.7419	122.2958	Asia/Makassar	0
+		Bokat		ID	21					1.08848	121.50238	Asia/Makassar	0
+		Bojongmanik Girang		ID	33					-6.5843	106.1662	Asia/Jakarta	0
+		Bojonegara		ID	33					-5.97	106.0955	Asia/Jakarta	0
+		Bogorejo		ID	07					-6.9404	111.5186	Asia/Jakarta	0
+		Bobong		ID	29					-1.94625	124.38394	Asia/Jayapura	0
+		Boawae		ID	18					-8.7639	121.1694	Asia/Makassar	0
+		Bonifacio		PH	10					8.0525	123.6142	Asia/Manila	0
+		Bontoc		PH	08					10.3556	124.9697	Asia/Manila	0
+		Boliney		PH	15					17.40773	120.78115	Asia/Manila	0
+		Bolinao		PH	01					16.3883	119.8923	Asia/Manila	0
+		Bokod		PH	15					16.4895	120.8313	Asia/Manila	0
+		Boye		CN	10					38.45635	115.45397	Asia/Shanghai	0
+		Bobai		CN	16					22.2757	109.97163	Asia/Shanghai	0
+		Bornuur		MN	18					48.46667	106.26667	Asia/Ulaanbaatar	0
+bohot		Böhöt		MN	08					45.23223	108.28245	Asia/Ulaanbaatar	0
+bodi		Bodĭ		MN	02					45.41171	100.574	Asia/Ulaanbaatar	0
+		Bom Jesus		AO	19					-9.16667	13.56667	Africa/Luanda	0
+		Bolongongo		AO	05					-8.46448	15.2482	Africa/Luanda	0
+		Bolorunduro		NG	48					7.16586	4.9637	Africa/Lagos	0
+		Boje		NG	22					6.28428	8.92062	Africa/Lagos	0
+		Bogoro		NG	46					9.66904	9.60528	Africa/Lagos	0
+		Bodinga		NG	51					12.84413	5.15001	Africa/Lagos	0
+		Bode Osi		NG	42					7.74874	4.22833	Africa/Lagos	0
+		Boussouma		BF	05					12.91069	-1.0819	Africa/Ouagadougou	0
+bonrepos i mirambell		Bonrepòs i Mirambell		ES	60					39.51667	-0.36667	Europe/Madrid	0
+		Boulaouane		MA	06					32.85995	-8.05555	Africa/Casablanca	0
+		Boudinar		MA	02					35.15601	-3.62358	Africa/Casablanca	0
+		Bouabout		MA	07					31.26554	-9.17865	Africa/Casablanca	0
+		Bouarouss		MA	03					34.36	-4.81	Africa/Casablanca	0
+		Boukhalef		MA	01					35.7328	-5.89954	Africa/Casablanca	0
+		Boyton		GB	ENG					50.7	-4.38333	Europe/London	0
+		Boynton		GB	ENG					54.09746	-0.26479	Europe/London	0
+		Box		GB	ENG					51.41472	-2.24556	Europe/London	0
+		Bowes		GB	ENG					54.5164	-2.01599	Europe/London	0
+		Bower Chalke		GB	ENG					51.0	-1.96667	Europe/London	0
+		Bottesford		GB	ENG					53.55	-0.65	Europe/London	0
+		Bodenham		GB	ENG					52.15	-2.68333	Europe/London	0
+		Bollmora		SE	26					59.24196	18.22762	Europe/Stockholm	0
+boveda		Bóveda		ES	58					42.62359	-7.48482	Europe/Madrid	0
+borreda		Borredà		ES	56					42.13564	1.99428	Europe/Madrid	0
+		Bolvir		ES	56					42.41775	1.87986	Europe/Madrid	0
+		Bovera		ES	56					41.31667	0.65	Europe/Madrid	0
+		Boyton		GB	ENG					51.155	-2.07111	Europe/London	0
+bondo caila		Bondo Caíla		AO	04					-17.31667	18.35	Africa/Luanda	0
+		Botera		AO	06					-11.61623	14.26277	Africa/Luanda	0
+		Bolonguera		AO	01					-13.54492	13.57744	Africa/Luanda	0
+		Boa Entrada		AO	06					-10.86541	14.32964	Africa/Luanda	0
+		Boa Vista do Ramos		BR	04					-2.96972	-57.58684	America/Manaus	0
+		Bolivia		CU	07					22.08444	-78.34068	America/Havana	0
+boca de sabalos		Boca de Sábalos		NI	14					11.05	-84.46667	America/Managua	0
+boca de rio		Boca de Río		VE	17					10.96712	-64.17951	America/Caracas	0
+bolivar		Bolívar		EC	09					0.44604	-80.04376	America/Guayaquil	0
+boyaca		Boyacá		EC	14					-0.56972	-80.17763	America/Guayaquil	0
+borbon		Borbón		EC	09					1.08814	-78.98954	America/Guayaquil	0
+bolivar		Bolívar		EC	05					0.50245	-77.90533	America/Guayaquil	0
+bolivar		Bolívar		CO	09					1.83994	-76.96889	America/Bogota	0
+		Bocas de Satinga		CO	20					2.34814	-78.32571	America/Bogota	0
+boca de rio indio		Boca de Río Indio		PA	04					9.19273	-80.19068	America/Panama	0
+boca de rio chiriqui		Boca de Río Chiriquí		PA	12					8.84065	-81.56461	America/Panama	0
+		Bolognesi		PE	25					-10.06444	-74.005	America/Lima	0
+		Boru		ID	18					-8.5252	122.7108	Asia/Makassar	0
+		Borgheim		NO	20					59.22629	10.40745	Europe/Oslo	0
+		Bokn		NO	14					59.23062	5.43524	Europe/Oslo	0
+borsa		Børsa		NO	21					63.32672	10.0692	Europe/Oslo	0
+		Bobek		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.01853	87.0332	Asia/Kathmandu	0
+		Bokhim		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.19121	87.03539	Asia/Kathmandu	0
+		Boya Ghalegaun		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.28827	87.10312	Asia/Kathmandu	0
+		Boya		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.2759	87.1234	Asia/Kathmandu	0
+		Boya		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.27355	87.12645	Asia/Kathmandu	0
+		Boya Patal		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.28082	87.08841	Asia/Kathmandu	0
+		Boktam		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.24655	87.14352	Asia/Kathmandu	0
+		Bobok		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.24212	86.95331	Asia/Kathmandu	0
+		Boksetar		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.91867	87.00981	Asia/Kathmandu	0
+		Bokhimtar		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.91873	87.04523	Asia/Kathmandu	0
+		Boyak		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.39522	87.06526	Asia/Kathmandu	0
+		Bojhe		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.14242	87.0581	Asia/Kathmandu	0
+		Boragaun		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.16702	87.1231	Asia/Kathmandu	0
+		Bogatakot		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33164	80.4086	Asia/Kathmandu	0
+		Bogata Pandegaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32034	80.40275	Asia/Kathmandu	0
+		Bodapathi		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16355	80.40725	Asia/Kathmandu	0
+		Bodakot		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2125	80.4121	Asia/Kathmandu	0
+		Bod		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.8494	81.56444	Asia/Kathmandu	0
+		Boharagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13988	81.48337	Asia/Kathmandu	0
+		Boharatol		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.112	82.18446	Asia/Kathmandu	0
+		Bokati		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.12705	82.18313	Asia/Kathmandu	0
+		Bodipur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.82808	82.54218	Asia/Kathmandu	0
+		Bogati		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13351	82.33887	Asia/Kathmandu	0
+		Bokre		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05296	82.68198	Asia/Kathmandu	0
+		Boharabada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21173	81.20078	Asia/Kathmandu	0
+		Boldi		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.08694	82.55314	Asia/Kathmandu	0
+		Bobangaira		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.12875	82.48985	Asia/Kathmandu	0
+		Botalpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.11655	82.25624	Asia/Kathmandu	0
+		Boragaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.21405	82.28086	Asia/Kathmandu	0
+		Boharigaun		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.68549	80.51476	Asia/Kathmandu	0
+		Boharigaun		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.87209	80.57902	Asia/Kathmandu	0
+		Bogad		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.8096	80.66868	Asia/Kathmandu	0
+		Boranse		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.70659	80.46004	Asia/Kathmandu	0
+		Botgaun		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.95578	80.71472	Asia/Kathmandu	0
+		Borena		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21787	81.40882	Asia/Kathmandu	0
+		Bokrang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.00936	84.93813	Asia/Kathmandu	0
+		Borang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.02663	84.97014	Asia/Kathmandu	0
+		Borbot		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.99556	83.23218	Asia/Kathmandu	0
+		Borang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.16192	85.0582	Asia/Kathmandu	0
+		Bokhri		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.9504	87.29588	Asia/Kathmandu	0
+		Bodhe		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.93091	87.43813	Asia/Kathmandu	0
+		Bokre		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.03697	87.31761	Asia/Kathmandu	0
+		Bodaredanda		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.97433	87.35879	Asia/Kathmandu	0
+		Bokre		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.04321	87.30799	Asia/Kathmandu	0
+		Bokre		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.04774	87.39636	Asia/Kathmandu	0
+		Boch		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.68412	85.98763	Asia/Kathmandu	0
+		Boharagaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.60356	86.10827	Asia/Kathmandu	0
+		Bolde		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.57204	86.16012	Asia/Kathmandu	0
+		Bojenigaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.60317	86.21998	Asia/Kathmandu	0
+		Bodale		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64013	86.2419	Asia/Kathmandu	0
+		Bodale		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.6388	86.20758	Asia/Kathmandu	0
+		Bojmu		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.70147	86.17164	Asia/Kathmandu	0
+		Botle		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.61655	85.97655	Asia/Kathmandu	0
+		Bojeni		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.74142	86.14326	Asia/Kathmandu	0
+		Bogadi Risedi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03589	80.77861	Asia/Kathmandu	0
+		Bohara Kadwani		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02872	80.75434	Asia/Kathmandu	0
+		Botado		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19834	81.00612	Asia/Kathmandu	0
+		Bokrebans		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.38717	83.27879	Asia/Kathmandu	0
+		Bokatigaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11727	80.95199	Asia/Kathmandu	0
+		Bode Dhipu		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27403	80.98186	Asia/Kathmandu	0
+		Bokrebas		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.40136	83.2713	Asia/Kathmandu	0
+		Borakhet		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16411	80.95404	Asia/Kathmandu	0
+		Bokada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10376	80.76304	Asia/Kathmandu	0
+		Boharagaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12321	80.79679	Asia/Kathmandu	0
+		Bogati		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27921	81.09227	Asia/Kathmandu	0
+		Borbada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03944	81.04462	Asia/Kathmandu	0
+		Bosayal		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35016	80.83895	Asia/Kathmandu	0
+		Bogata		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2762	80.80089	Asia/Kathmandu	0
+		Boharagaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27145	80.79703	Asia/Kathmandu	0
+		Boragau		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22218	80.90204	Asia/Kathmandu	0
+		Bobang		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.39793	83.0879	Asia/Kathmandu	0
+		Bogaligaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.05206	84.59226	Asia/Kathmandu	0
+		Bohari-Bhanjyang		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.98687	84.49813	Asia/Kathmandu	0
+		Bolang		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.02453	84.80807	Asia/Kathmandu	0
+		Bohoragaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.05317	84.51912	Asia/Kathmandu	0
+		Bojeni		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.14791	84.70177	Asia/Kathmandu	0
+		Bogdul		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.11402	84.72662	Asia/Kathmandu	0
+		Bohoragaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.0362	84.66876	Asia/Kathmandu	0
+		Bohara		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.10023	83.26192	Asia/Kathmandu	0
+		Botegaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.97757	83.47234	Asia/Kathmandu	0
+		Bote Gaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.08039	83.34179	Asia/Kathmandu	0
+		Botegaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.02597	83.41991	Asia/Kathmandu	0
+		Botegaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.02269	83.42536	Asia/Kathmandu	0
+		Boraghat		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.11229	83.4084	Asia/Kathmandu	0
+		Bote		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.04007	83.28283	Asia/Kathmandu	0
+		Bote Gaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.04871	83.37213	Asia/Kathmandu	0
+		Boharapanigaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.1796	83.18784	Asia/Kathmandu	0
+		Bote Gaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.05598	83.37123	Asia/Kathmandu	0
+		Bokche gauda		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.88568	81.87808	Asia/Kathmandu	0
+		Bodomoro		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.09709	81.31405	Asia/Kathmandu	0
+		Boksi Thumka		NP	1	Ilam	इलाम	Koshi	कोशी	26.81875	87.73933	Asia/Kathmandu	0
+		Borungdanda		NP	1	Ilam	इलाम	Koshi	कोशी	26.81485	87.87724	Asia/Kathmandu	0
+		Bohoribote		NP	1	Ilam	इलाम	Koshi	कोशी	26.92262	87.80444	Asia/Kathmandu	0
+		Boksithumka		NP	1	Ilam	इलाम	Koshi	कोशी	26.85673	87.78586	Asia/Kathmandu	0
+		Bor		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.1382	83.60309	Asia/Kathmandu	0
+		Borthana		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.78153	82.24323	Asia/Kathmandu	0
+		Boharagaun		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.69005	82.18766	Asia/Kathmandu	0
+		Bokse		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.26714	83.57607	Asia/Kathmandu	0
+		Bokabasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.60931	88.10108	Asia/Kathmandu	0
+		Bolechok		NP	1	Jhapa	झापा	Koshi	कोशी	26.54256	87.81111	Asia/Kathmandu	0
+		Bogalamari		NP	1	Jhapa	झापा	Koshi	कोशी	26.42445	88.00881	Asia/Kathmandu	0
+		Bokrajhadi		NP	1	Jhapa	झापा	Koshi	कोशी	26.46927	87.93655	Asia/Kathmandu	0
+		Boharatol		NP	1	Jhapa	झापा	Koshi	कोशी	26.64184	87.76848	Asia/Kathmandu	0
+		Bollechaur		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.24541	81.916	Asia/Kathmandu	0
+		Boharagaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.26717	82.18553	Asia/Kathmandu	0
+		Bota		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.4328	82.06576	Asia/Kathmandu	0
+		Bohara Bada		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.26842	82.12086	Asia/Kathmandu	0
+		Boharaphant		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.21027	83.42288	Asia/Kathmandu	0
+		Bokse		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.5846	81.15272	Asia/Kathmandu	0
+		Bonamchaur		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.2363	83.42465	Asia/Kathmandu	0
+		Bolugaun		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.32872	81.71916	Asia/Kathmandu	0
+		Boharagaun		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.10924	81.65016	Asia/Kathmandu	0
+		Boktapur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.71781	82.97831	Asia/Kathmandu	0
+		Bot Gaun		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.69601	83.16095	Asia/Kathmandu	0
+		Boksikuna		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.16911	84.08654	Asia/Kathmandu	0
+		Botegaun		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.13967	84.2211	Asia/Kathmandu	0
+		Bosan		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.64774	85.27323	Asia/Kathmandu	0
+		Bohratar		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.75572	85.29497	Asia/Kathmandu	0
+		Boratar		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.73716	85.29901	Asia/Kathmandu	0
+		Bomthali		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.74739	85.40607	Asia/Kathmandu	0
+		Bosigaun		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.67854	85.25278	Asia/Kathmandu	0
+		Bokhbahal		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.61603	85.26921	Asia/Kathmandu	0
+		Bolde		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.53783	85.76326	Asia/Kathmandu	0
+		Botegaun		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.1728	83.63764	Asia/Kathmandu	0
+		Bohare		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.56609	85.68941	Asia/Kathmandu	0
+		Bokse		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.54952	85.82633	Asia/Kathmandu	0
+		Bolakhegaun		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.58416	85.48155	Asia/Kathmandu	0
+		Bolkhegaun		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.58628	85.47406	Asia/Kathmandu	0
+		Boran		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.41184	85.43027	Asia/Kathmandu	0
+		Bogatigaun		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.6172	85.52768	Asia/Kathmandu	0
+		Boksi		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.66246	85.75706	Asia/Kathmandu	0
+		Boyan		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.35072	86.77694	Asia/Kathmandu	0
+		Boje		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.18396	86.55448	Asia/Kathmandu	0
+		Bolpa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.09089	86.74348	Asia/Kathmandu	0
+		Bonga Dobhan		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.39692	83.1968	Asia/Kathmandu	0
+		Bongakhani		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.43237	83.18643	Asia/Kathmandu	0
+		Boribot		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.2826	86.81248	Asia/Kathmandu	0
+		Bora		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.12377	86.89069	Asia/Kathmandu	0
+		Bopung		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.14664	86.8768	Asia/Kathmandu	0
+		Bora		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.12765	86.89505	Asia/Kathmandu	0
+		Bopung		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.15003	86.86997	Asia/Kathmandu	0
+		Bophai		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.17135	86.82501	Asia/Kathmandu	0
+		Boramtung		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.91493	86.88044	Asia/Kathmandu	0
+		Bongakhani		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.42931	83.18004	Asia/Kathmandu	0
+		Bojheni		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.95545	86.8303	Asia/Kathmandu	0
+		Boharagaun		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.37241	83.059	Asia/Kathmandu	0
+		Boyatar		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.37371	86.87564	Asia/Kathmandu	0
+		Bobu		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.3439	86.84879	Asia/Kathmandu	0
+		Bopung		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.96518	86.94829	Asia/Kathmandu	0
+		Bolde		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.50053	85.37141	Asia/Kathmandu	0
+		Borcha		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.64773	85.36115	Asia/Kathmandu	0
+		Boragaun		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.11087	84.49239	Asia/Kathmandu	0
+		Bohorabesi		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.21546	84.39132	Asia/Kathmandu	0
+		Bohoragaun		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.21254	84.38835	Asia/Kathmandu	0
+		Bothugaun		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.08725	84.237	Asia/Kathmandu	0
+		Bokedah		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.47066	85.03486	Asia/Kathmandu	0
+		Bokhar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.50366	85.12269	Asia/Kathmandu	0
+		Bokhar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.50237	85.11506	Asia/Kathmandu	0
+		Boketol		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.25411	85.3536	Asia/Kathmandu	0
+		Bokethumki		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.24411	85.23391	Asia/Kathmandu	0
+		Bokedol		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.2458	85.35725	Asia/Kathmandu	0
+		Bojadamar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.23413	85.35713	Asia/Kathmandu	0
+		Boldadanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.47787	85.2377	Asia/Kathmandu	0
+		Boteni		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.55996	84.7937	Asia/Kathmandu	0
+		Bosiphant		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.5932	85.08068	Asia/Kathmandu	0
+		Botgaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.23845	85.47971	Asia/Kathmandu	0
+		Botbari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.55663	84.85529	Asia/Kathmandu	0
+		Bojo Gumba		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.66684	84.03549	Asia/Kathmandu	0
+		Bojhotang Goth		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.67491	84.04001	Asia/Kathmandu	0
+		Borabandh		NP	1	Morang	मोरङ	Koshi	कोशी	26.5635	87.4379	Asia/Kathmandu	0
+		Bogatitol		NP	1	Morang	मोरङ	Koshi	कोशी	26.62361	87.42832	Asia/Kathmandu	0
+		Boharatol		NP	1	Morang	मोरङ	Koshi	कोशी	26.58927	87.48548	Asia/Kathmandu	0
+		Bona		NP	1	Morang	मोरङ	Koshi	कोशी	26.83789	87.63049	Asia/Kathmandu	0
+		Bokre		NP	1	Morang	मोरङ	Koshi	कोशी	26.77404	87.61863	Asia/Kathmandu	0
+		Bogaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54706	80.47747	Asia/Kathmandu	0
+		Bobang		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.50997	83.36695	Asia/Kathmandu	0
+		Bonam		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.58339	83.24391	Asia/Kathmandu	0
+		Bojha		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.81613	84.22077	Asia/Kathmandu	0
+		Botuke Deurali		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.69202	83.80118	Asia/Kathmandu	0
+		Bojhadi		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.79238	84.10742	Asia/Kathmandu	0
+		Bojhadithar		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.79658	84.11391	Asia/Kathmandu	0
+		Botetol		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.66839	84.24631	Asia/Kathmandu	0
+		Boharigaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4925	80.59991	Asia/Kathmandu	0
+		Bohare		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.96443	85.25591	Asia/Kathmandu	0
+		Bohare		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.95884	85.25213	Asia/Kathmandu	0
+		Bogatigaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.92915	85.16461	Asia/Kathmandu	0
+		Bolgaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93836	85.46253	Asia/Kathmandu	0
+		Bolung		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.97164	85.41453	Asia/Kathmandu	0
+		Bolojo		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.99621	85.44621	Asia/Kathmandu	0
+		Bolantar		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.95652	85.09248	Asia/Kathmandu	0
+		Boharapani		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.91785	85.18017	Asia/Kathmandu	0
+		Bomlo		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.96475	85.2884	Asia/Kathmandu	0
+		Bohare		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.9359	85.30278	Asia/Kathmandu	0
+		Bolamche		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.95053	85.42083	Asia/Kathmandu	0
+		Boldogang		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.05117	85.0906	Asia/Kathmandu	0
+		Bokedhunga		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.9311	85.38092	Asia/Kathmandu	0
+		Bohare		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.27903	86.58921	Asia/Kathmandu	0
+		Bogrichhap		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.30831	86.63051	Asia/Kathmandu	0
+		Bojetar		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.44393	86.33618	Asia/Kathmandu	0
+		Bolgati		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.42747	86.28282	Asia/Kathmandu	0
+		Borigaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.63595	80.67224	Asia/Kathmandu	0
+		Bote Gaun		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.75376	83.47302	Asia/Kathmandu	0
+		Botuke		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.785	83.65129	Asia/Kathmandu	0
+		Borya		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.78932	83.69066	Asia/Kathmandu	0
+		Botma		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.86399	83.84066	Asia/Kathmandu	0
+		Bokhar Chhahara		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85404	83.41565	Asia/Kathmandu	0
+		Bokhar Gaun		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85369	83.41102	Asia/Kathmandu	0
+		Bohoratal		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.09461	87.59919	Asia/Kathmandu	0
+		Bodi Swara		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.26039	83.67686	Asia/Kathmandu	0
+		Bothatol		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.23808	84.71399	Asia/Kathmandu	0
+		Borkhala		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42959	80.52172	Asia/Kathmandu	0
+		Bolde		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.20513	82.98402	Asia/Kathmandu	0
+		Boje		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.49276	85.99832	Asia/Kathmandu	0
+		Botal		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.52624	85.92581	Asia/Kathmandu	0
+		Bojini		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.54299	85.84967	Asia/Kathmandu	0
+		Bogatidanda		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.32284	86.17973	Asia/Kathmandu	0
+		Bolungbolung		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.28699	86.22242	Asia/Kathmandu	0
+		Boharbesi		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.49639	86.07975	Asia/Kathmandu	0
+		Boharagaun		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.43339	86.13632	Asia/Kathmandu	0
+		Bokejhunda		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.08669	85.26436	Asia/Kathmandu	0
+		Boketar		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	27.98237	85.18575	Asia/Kathmandu	0
+		Borigaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42712	80.89052	Asia/Kathmandu	0
+		Boribang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.18054	82.46368	Asia/Kathmandu	0
+		Bojupujne		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.30581	82.68716	Asia/Kathmandu	0
+		Bojupujne		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3026	82.69221	Asia/Kathmandu	0
+		Boksithala		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33687	82.40722	Asia/Kathmandu	0
+		Bobangaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.34931	82.83923	Asia/Kathmandu	0
+		Bojyang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.27706	82.77684	Asia/Kathmandu	0
+		Boppa		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.57206	82.72651	Asia/Kathmandu	0
+		Boragaun		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62075	82.45434	Asia/Kathmandu	0
+		Bojeri		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.64758	82.55866	Asia/Kathmandu	0
+		Bogadi		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54784	80.86516	Asia/Kathmandu	0
+		Bodarbar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.48225	83.57533	Asia/Kathmandu	0
+		Bogadi		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.42024	83.38643	Asia/Kathmandu	0
+		Bohiya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.56324	83.47702	Asia/Kathmandu	0
+		Bogadiya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.43616	83.31517	Asia/Kathmandu	0
+		Bojhaghari		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.45135	82.09574	Asia/Kathmandu	0
+		Boragaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.39545	82.27062	Asia/Kathmandu	0
+		Bokse		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.3538	87.23224	Asia/Kathmandu	0
+		Boharatar		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.29159	87.21087	Asia/Kathmandu	0
+		Boyang		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.44628	87.15168	Asia/Kathmandu	0
+		Boktang		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.46489	87.10934	Asia/Kathmandu	0
+		Boharagaun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61027	81.25458	Asia/Kathmandu	0
+		Bode Barsain		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57475	86.57849	Asia/Kathmandu	0
+		Boriya		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.53256	86.732	Asia/Kathmandu	0
+		Boriya		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.52704	86.74099	Asia/Kathmandu	0
+		Bodarhat		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.5998	86.67053	Asia/Kathmandu	0
+		Bodarhat		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.5907	86.66574	Asia/Kathmandu	0
+		Boraha		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.59168	86.59853	Asia/Kathmandu	0
+		Bochani		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.70634	86.97191	Asia/Kathmandu	0
+		Bodantol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.98037	85.71308	Asia/Kathmandu	0
+		Borakanda		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43098	81.17255	Asia/Kathmandu	0
+		Botetol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.11429	85.48348	Asia/Kathmandu	0
+		Bohoredanda		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.09766	85.73847	Asia/Kathmandu	0
+		Bobaye Chuli		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.95989	81.02326	Asia/Kathmandu	0
+		Bogati		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.30391	85.88192	Asia/Kathmandu	0
+		Bokse		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.06057	86.23591	Asia/Kathmandu	0
+		Bore		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28436	85.92599	Asia/Kathmandu	0
+		Bokse		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.15962	86.0114	Asia/Kathmandu	0
+		Bojapani		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16817	86.09051	Asia/Kathmandu	0
+		Boksitar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.11874	86.14835	Asia/Kathmandu	0
+		Boretar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.40742	85.89702	Asia/Kathmandu	0
+		Bokse		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.06871	86.23515	Asia/Kathmandu	0
+		Bogati		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.26218	85.90607	Asia/Kathmandu	0
+		Bojhegaun		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.21809	85.89642	Asia/Kathmandu	0
+		Bogati Bada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46184	81.13868	Asia/Kathmandu	0
+		Boteni		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2631	85.59609	Asia/Kathmandu	0
+		Bokse		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.33732	85.7301	Asia/Kathmandu	0
+		Bohariphant		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.10763	86.20637	Asia/Kathmandu	0
+		Boje		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.14323	86.21046	Asia/Kathmandu	0
+		Bolgaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.95971	85.63166	Asia/Kathmandu	0
+		Bodgaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.7267	85.64236	Asia/Kathmandu	0
+		Bokse		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.8091	85.77028	Asia/Kathmandu	0
+		Bolde		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.94472	85.7973	Asia/Kathmandu	0
+		Bolgang		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	28.01127	85.51556	Asia/Kathmandu	0
+		Bolamche		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.93975	85.48983	Asia/Kathmandu	0
+		Boldegaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.89263	85.49683	Asia/Kathmandu	0
+		Bolde		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.82092	85.69857	Asia/Kathmandu	0
+		Bokchen		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.93505	85.95225	Asia/Kathmandu	0
+		Bokse		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.68153	85.81157	Asia/Kathmandu	0
+		Bodu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.54442	86.70551	Asia/Kathmandu	0
+		Bom		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.6802	86.73299	Asia/Kathmandu	0
+		Bokswanr		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.54343	86.90246	Asia/Kathmandu	0
+		Bodiri		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.52298	86.89332	Asia/Kathmandu	0
+		Bogal		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.46179	86.68189	Asia/Kathmandu	0
+		Bodu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.49093	86.6526	Asia/Kathmandu	0
+		Bogal		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.41335	86.64852	Asia/Kathmandu	0
+		Boldok		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.52312	86.57529	Asia/Kathmandu	0
+		Boksa		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.40801	86.61803	Asia/Kathmandu	0
+		Bordartol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.51875	86.94278	Asia/Kathmandu	0
+		Bogaidastol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.54196	87.23139	Asia/Kathmandu	0
+		Bohori		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.61571	81.93625	Asia/Kathmandu	0
+		Boldhik		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52492	81.77409	Asia/Kathmandu	0
+		Bola		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.87244	81.08758	Asia/Kathmandu	0
+		Bola		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.87752	81.08472	Asia/Kathmandu	0
+		Bokse		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.46942	81.69253	Asia/Kathmandu	0
+		Boldemadu		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.67029	81.67959	Asia/Kathmandu	0
+		Botechaur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.42174	81.8981	Asia/Kathmandu	0
+		Botechaur		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94015	83.52534	Asia/Kathmandu	0
+		Bodikholagaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09089	83.79442	Asia/Kathmandu	0
+		Bohoragaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.16102	83.78972	Asia/Kathmandu	0
+		Bohadanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95336	83.88954	Asia/Kathmandu	0
+		Botetar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.89067	83.80151	Asia/Kathmandu	0
+		Bordanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95391	83.69568	Asia/Kathmandu	0
+		Bogatidanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.14895	83.83478	Asia/Kathmandu	0
+		Botlang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98507	83.71664	Asia/Kathmandu	0
+		Bodi Bhanjyang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97816	83.72884	Asia/Kathmandu	0
+		Bogatidanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97843	83.77804	Asia/Kathmandu	0
+		Bojhadi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.8702	84.31115	Asia/Kathmandu	0
+		Bojhadi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.85102	84.33993	Asia/Kathmandu	0
+		Bordanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.82485	84.3449	Asia/Kathmandu	0
+		Bohoragaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.02716	84.41353	Asia/Kathmandu	0
+		Botgaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98995	84.43319	Asia/Kathmandu	0
+		Boma		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.93111	83.9962	Asia/Kathmandu	0
+		Boma		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.93181	84.00337	Asia/Kathmandu	0
+		Boteter		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04054	84.24383	Asia/Kathmandu	0
+		Borabanda		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36599	81.34361	Asia/Kathmandu	0
+		Botgaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.06148	84.46114	Asia/Kathmandu	0
+		Bojadi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.93728	84.13012	Asia/Kathmandu	0
+		Boharithumka		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.02334	84.28768	Asia/Kathmandu	0
+		Boksigaira		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.02788	84.26523	Asia/Kathmandu	0
+		Botetar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00716	84.25151	Asia/Kathmandu	0
+		Botegaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.99515	84.25617	Asia/Kathmandu	0
+		Bokse		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.08225	84.347	Asia/Kathmandu	0
+		Bodok		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.28512	87.89256	Asia/Kathmandu	0
+		Boje		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.33893	87.67864	Asia/Kathmandu	0
+		Boharadin		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.32006	87.69809	Asia/Kathmandu	0
+		Bojhe		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.35861	87.66112	Asia/Kathmandu	0
+		Bokhim		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.38761	87.79605	Asia/Kathmandu	0
+		Bokre		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.20411	87.74542	Asia/Kathmandu	0
+		Bokhim		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.19076	87.70016	Asia/Kathmandu	0
+		Bokre		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.1359	87.47132	Asia/Kathmandu	0
+		Bokredanda		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.10346	87.5005	Asia/Kathmandu	0
+		Bokredanda		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.12383	87.46884	Asia/Kathmandu	0
+		Boptang		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.8649	87.0748	Asia/Kathmandu	0
+		Boktang		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.84838	87.12717	Asia/Kathmandu	0
+		Boptang		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.85068	87.12316	Asia/Kathmandu	0
+		Bohoribot		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.90706	86.54005	Asia/Kathmandu	0
+		Boblung		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.86788	86.83602	Asia/Kathmandu	0
+		Bobare		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.11386	86.66858	Asia/Kathmandu	0
+		Bose		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.99307	86.49071	Asia/Kathmandu	0
+		Bokse		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.81596	86.69998	Asia/Kathmandu	0
+		Bokse		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.80534	86.69871	Asia/Kathmandu	0
+		Boje		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.81208	86.6115	Asia/Kathmandu	0
+		Bokedhik		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.83155	86.63847	Asia/Kathmandu	0
+		Boringbasti		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.24476	81.63658	Asia/Kathmandu	0
+		Boringbasti		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.24604	81.64625	Asia/Kathmandu	0
+		Bodingbasti		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.24335	81.68854	Asia/Kathmandu	0
+		Boksa		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05154	81.17955	Asia/Kathmandu	0
+		Bodin Tol		NP	2	Bara	बारा	Madhesh	मधेश	27.15589	85.00687	Asia/Kathmandu	0
+		Boha		NP	2	Bara	बारा	Madhesh	मधेश	26.92738	85.11516	Asia/Kathmandu	0
+		Bodhban		NP	2	Bara	बारा	Madhesh	मधेश	27.09336	85.10972	Asia/Kathmandu	0
+		Bodhban		NP	2	Bara	बारा	Madhesh	मधेश	27.08902	85.10986	Asia/Kathmandu	0
+		Bokatiya		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.21176	81.45099	Asia/Kathmandu	0
+		Bojhdanda		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.61266	85.4197	Asia/Kathmandu	0
+		Bode		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.6933	85.39477	Asia/Kathmandu	0
+		Boz-Adyr		KG	09					39.9986	71.07338	Asia/Bishkek	0
+		Bolou		ID	18					-10.4979	121.9733	Asia/Makassar	0
+		Bomomani		ID	PT					-4.0659	135.8182	Asia/Jayapura	0
+		Bofuer		ID	39					-3.0114	133.7626	Asia/Jayapura	0
+		Bontang Baru		ID	14					0.1194	117.4866	Asia/Makassar	0
+bodegau		Boḍegāũ		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.69139	85.38833	Asia/Kathmandu	0
+bolgan		Bolgāṅ		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	28.00968	85.51532	Asia/Kathmandu	0
+bolbot		Bolboṭ		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.36426	85.60333	Asia/Kathmandu	0
+bolunbolun		Boluṅboluṅ		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.2871	86.22061	Asia/Kathmandu	0
+		Boh		NG	55					9.78187	11.27882	Africa/Lagos	0
+bolan		Bolāṅ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.02378	84.80467	Asia/Kathmandu	0
+boran		Borāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.02566	84.96688	Asia/Kathmandu	0
+bokran		Bokrāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.00988	84.93524	Asia/Kathmandu	0
+bojhdada		Bojhḍā̃ḍā		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.61242	85.41573	Asia/Kathmandu	0
+		Botawa		ID	36					-2.21	136.44722	Asia/Jayapura	0
+		Botum Sakor		KH	08					11.1872	103.47117	Asia/Phnom_Penh	0
+		Bourei Cholsar		KH	19					10.83431	105.01851	Asia/Phnom_Penh	0
+borabadh		Borābā̃dh		NP	1	Morang	मोरङ	Koshi	कोशी	26.56509	87.43256	Asia/Kathmandu	0
+borundada		Boruṅḍā̃ḍā		NP	1	Ilam	इलाम	Koshi	कोशी	26.81395	87.87465	Asia/Kathmandu	0
+boktan		Boktāṅ		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.84655	87.12489	Asia/Kathmandu	0
+boptan		Boptāṅ		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.86375	87.07097	Asia/Kathmandu	0
+boptan		Boptāṅ		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.84788	87.11863	Asia/Kathmandu	0
+bochahi		Bochahi̇̄		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.70501	86.97258	Asia/Kathmandu	0
+boblun		Bobluṅ		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.86602	86.83663	Asia/Kathmandu	0
+		Boske		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.81424	86.69867	Asia/Kathmandu	0
+bopun		Bopuṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.96357	86.94575	Asia/Kathmandu	0
+botegau		Boṭegāũ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.97606	83.46889	Asia/Kathmandu	0
+bordada		Borḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95367	83.6934	Asia/Kathmandu	0
+botlan		Boṭlāṅ		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98354	83.71425	Asia/Kathmandu	0
+bohadada		Bohaḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95137	83.89107	Asia/Kathmandu	0
+bosiphat		Bosi̇̄phā̃ṭ		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.59162	85.07805	Asia/Kathmandu	0
+botgau		Boṭgāũ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.99191	84.43378	Asia/Kathmandu	0
+bohari bhanjyan		Bohari̇̄ Bhaṅjyāṅ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.98473	84.49413	Asia/Kathmandu	0
+bordada		Borḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.8239	84.34207	Asia/Kathmandu	0
+bojepani		Bojepāni̇̄		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.01921	86.64687	Asia/Kathmandu	0
+bopun		Bopuṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.14892	86.87089	Asia/Kathmandu	0
+bokredada		Bokreḍā̃ḍā		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.10371	87.49707	Asia/Kathmandu	0
+		Bonggang		KR	16					35.0117	127.58128	Asia/Seoul	0
+boktan		Boktāṅ		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.46342	87.10594	Asia/Kathmandu	0
+boyan		Boyaṅ		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.44621	87.1501	Asia/Kathmandu	0
+		Bohje		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.14193	87.05713	Asia/Kathmandu	0
+		Bongnae		KR	16					34.89322	127.13128	Asia/Seoul	0
+boradadi		Borāḍā̃ḍi̇̄		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.73022	80.56453	Asia/Kathmandu	0
+borinbasti		Boriṅbasti̇̄		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.24116	81.63489	Asia/Kathmandu	0
+boragau		Borāgāũ		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.61968	82.44895	Asia/Kathmandu	0
+bojyan		Bojyāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.27428	82.77514	Asia/Kathmandu	0
+bolivar		Bolívar		PE	13					-7.15395	-77.70263	America/Lima	0
+boundore		Boundoré		BF	12					13.44114	0.90735	Africa/Ouagadougou	0
+bokswar		Bokswār		NP	1			Koshi	कोशी	27.54162	86.90233	Asia/Kathmandu	0
+botgau		Botgāũ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.9547	80.70808	Asia/Kathmandu	0
+borta		Bortā		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.56365	81.78672	Asia/Kathmandu	0
+bolugau		Bolugāũ		NP	6			Karnali Pradesh	कर्णाली	29.32833	81.7264	Asia/Kathmandu	0
+boriya		Boriyā		NP	5			Lumbini Province	लुम्बिनी	27.78732	83.69015	Asia/Kathmandu	0
+bote gau		Bote Gāū̃		NP	5			Lumbini Province	लुम्बिनी	27.75078	83.47238	Asia/Kathmandu	0
+boban		Bobāṅ		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.50683	83.36713	Asia/Kathmandu	0
+bogau		Bogāũ		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54611	80.47451	Asia/Kathmandu	0
+boqueron		Boquerón		PE	25					-9.0595	-75.63601	America/Lima	0
+borabada		Borābāḍā		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36411	81.34328	Asia/Kathmandu	0
+		Bodoquena		BR	11					-20.55114	-56.67576	America/Campo_Grande	0
+boban		Bobāṅ		NP	5			Lumbini Province	लुम्बिनी	28.39647	83.083	Asia/Kathmandu	0
+		Bokre		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.40293	83.30322	Asia/Kathmandu	0
+botegau		Boṭegāũ		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.08658	84.23706	Asia/Kathmandu	0
+bonopolis		Bonópolis		BR	29					-13.65099	-49.83252	America/Sao_Paulo	0
+botetar		Boṭeṭār		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03805	84.24298	Asia/Kathmandu	0
+botgau		Boṭgāũ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.06071	84.45997	Asia/Kathmandu	0

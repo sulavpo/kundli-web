@@ -1,0 +1,89 @@
+		Hrodna		BY	03					53.6758	23.82887	Europe/Minsk	363718
+hradec kralove		Hradec Králové		CZ	82					50.20923	15.83277	Europe/Prague	90596
+		Hruzkyi		UA	05					48.0651	37.93619	Europe/Kyiv	52265
+		Hrazdan		AM	05					40.5169	44.75591	Asia/Yerevan	49500
+hrubieszow		Hrubieszów		PL	75					50.80502	23.89251	Europe/Warsaw	18605
+		Hranice		CZ	84					49.54796	17.73469	Europe/Prague	17910
+		Hrebinka		UA	18					50.12017	32.42966	Europe/Kyiv	10541
+		Hresivskyi		UA	11					45.00804	34.02657	Europe/Simferopol	9835
+		Hryhoriopol		MD	58					47.15413	29.30008	Europe/Chisinau	9456
+		Hrushovo		UA	25					48.00677	23.77426	Europe/Kyiv	8500
+hradek nad nisou		Hrádek nad Nisou		CZ	83					50.85279	14.84455	Europe/Prague	8001
+		Hrajel		LB	05					34.01722	35.79244	Asia/Beirut	8000
+hrinova		Hriňová		SK	01					48.57787	19.52574	Europe/Bratislava	7045
+		Hronov		CZ	82					50.47968	16.1823	Europe/Prague	6516
+		Hrushky		UA	12					50.45305	30.42741	Europe/Kyiv	6500
+		Hradyzk		UA	18					49.23943	33.13941	Europe/Kyiv	6248
+		Hrastnik		SI	34					46.14655	15.08456	Europe/Ljubljana	5621
+hradec nad moravici		Hradec nad Moravicí		CZ	85					49.87042	17.87843	Europe/Prague	5444
+		Hradenytsi		UA	17					46.59691	30.00244	Europe/Kyiv	4668
+		Hryshkivtsi		UA	27					49.93415	28.60819	Europe/Kyiv	4175
+		Hrushivka		UA	04					47.58371	34.01523	Europe/Kyiv	3998
+hrusovany u brna		Hrušovany u Brna		CZ	78					49.03863	16.59429	Europe/Prague	3545
+		Hrytsiv		UA	09					49.97186	27.21687	Europe/Kyiv	3454
+hrusovany nad jevisovkou		Hrušovany nad Jevišovkou		CZ	78					48.82991	16.40271	Europe/Prague	3309
+		Hranovnica		SK	05					48.98947	20.30903	Europe/Bratislava	3204
+hrustin		Hruštín		SK	08					49.32393	19.34695	Europe/Bratislava	3133
+		Hrtkovci		RS	VO					44.88155	19.76374	Europe/Belgrade	2855
+hradek		Hrádek		CZ	87					49.71316	13.65296	Europe/Prague	2705
+		Hrvatski Leskovac		HR	21					45.74327	15.88975	Europe/Zagreb	2659
+		Hraniv		UA	23					48.87086	29.56307	Europe/Kyiv	2312
+		Hrodivka		UA	05					48.26087	37.38258	Europe/Kyiv	2299
+		Hrushivka		UA	11					45.02161	34.97238	Europe/Simferopol	2269
+		Hrun		UA	21					50.23621	34.60946	Europe/Kyiv	2220
+hrnciarovce nad parnou		Hrnčiarovce nad Parnou		SK	07					48.34261	17.56767	Europe/Bratislava	2196
+hroznetin		Hroznětín		CZ	81					50.3094	12.8718	Europe/Prague	2162
+hrebec		Hřebeč		CZ	88					50.13595	14.16446	Europe/Prague	2159
+		Hreljin		HR	12					45.2825	14.59917	Europe/Zagreb	2139
+		Hryshyne		UA	05					48.32759	37.08055	Europe/Kyiv	2115
+		Hrozyntsi		UA	03					48.42517	26.14864	Europe/Kyiv	2113
+		Hranice		CZ	81					50.30459	12.17577	Europe/Prague	2070
+		Hrob		CZ	89					50.65919	13.72676	Europe/Prague	1987
+		Hromivka		UA	08					46.31171	34.09615	Europe/Kyiv	1980
+		Hrubna		UA	03					48.45568	27.07309	Europe/Kyiv	1937
+hradek		Hrádek		CZ	85					49.61661	18.7372	Europe/Prague	1917
+hrochuv tynec		Hrochův Týnec		CZ	86					49.95946	15.91054	Europe/Prague	1899
+		Hrudky		UA	24					51.68328	24.94071	Europe/Kyiv	1850
+		Hryhorivka		UA	08					46.28988	33.73415	Europe/Kyiv	1814
+hruba borsa		Hrubá Borša		SK	02					48.18135	17.48266	Europe/Bratislava	1792
+		Hrotovice		CZ	80					49.1077	16.06067	Europe/Prague	1784
+		Hrymailiv		UA	22					49.32962	26.0139	Europe/Kyiv	1778
+hrusica		Hrušica		SI	H4					46.445	14.01778	Europe/Ljubljana	1722
+hrusky		Hrušky		CZ	78					48.79272	16.97404	Europe/Prague	1654
+		Hradec nad Svitavou		CZ	86					49.71143	16.48058	Europe/Prague	1584
+hrdejovice		Hrdějovice		CZ	79					49.01893	14.47857	Europe/Prague	1560
+		Hrvace		HR	15					43.76333	16.615	Europe/Zagreb	1483
+		Hrvatska Kostajnica		HR	14					45.23167	16.53917	Europe/Zagreb	1439
+hrochot		Hrochoť		SK	01					48.65567	19.31284	Europe/Bratislava	1433
+		Hreyhove		UA	16					47.11433	32.30029	Europe/Kyiv	1422
+		Hrunyky		UA	25					48.1437	23.65707	Europe/Kyiv	1416
+		Hremiach		UA	02					52.34006	33.28482	Europe/Kyiv	1399
+		Hromnice		CZ	87					49.84907	13.44146	Europe/Prague	1349
+hradek		Hrádek		CZ	87					49.26127	13.4985	Europe/Prague	1347
+		Hruzko-Zorianske		UA	05					47.9442	38.087	Europe/Kyiv	1333
+hradistko		Hradištko		CZ	88					49.86828	14.40935	Europe/Prague	1320
+		Hreblia		UA	25					48.28434	23.05376	Europe/Kyiv	1312
+		Hrabove		UA	17					48.02341	29.03594	Europe/Kyiv	1293
+hrascica		Hrašćica		HR	16					46.32494	16.29427	Europe/Zagreb	1270
+		Hrvatini		SI	50					45.58278	13.75667	Europe/Ljubljana	1232
+hrasce turopoljsko		Hrašće Turopoljsko		HR	21					45.73042	16.00518	Europe/Zagreb	1232
+		Hryhorivka		UA	26					47.32895	36.2765	Europe/Kyiv	1210
+		Hryhorivka		UA	26					47.69431	35.35698	Europe/Kyiv	1205
+		Hrushivka		UA	03					48.18022	25.96726	Europe/Kyiv	1187
+hrabyne		Hrabyně		CZ	85					49.88249	18.05483	Europe/Prague	1184
+		Hromy		UA	01					48.6641	30.1863	Europe/Kyiv	1160
+hroznova lhota		Hroznová Lhota		CZ	78					48.90784	17.41697	Europe/Prague	1153
+		Hrushivka		UA	16					48.02453	30.93492	Europe/Kyiv	1150
+hruby sur		Hrubý Šúr		SK	02					48.17041	17.42086	Europe/Bratislava	1130
+		Hrastje		SI	B2					46.21667	14.4	Europe/Ljubljana	1051
+		Hrechane		UA	04					48.7375	34.50697	Europe/Kyiv	1004
+		Hrebenyky		UA	17					46.88964	29.80864	Europe/Kyiv	1004
+		Hrpelje		SI	35					45.60722	13.94278	Europe/Ljubljana	792
+		Hrvatska Dubica		HR	14					45.19111	16.80028	Europe/Zagreb	774
+		Hrechani Pody		UA	04					47.78507	33.46238	Europe/Kyiv	643
+hrib-loski potok		Hrib-Loški Potok		SI	66					45.70688	14.61674	Europe/Ljubljana	373
+hrascina		Hrašćina		HR	07					46.11061	16.22698	Europe/Zagreb	76
+		Hrebinky		UA	13					49.95304	30.17876	Europe/Kyiv	0
+hresa		Hreša		BA	02					43.878	18.49699	Europe/Sarajevo	0
+		Hridayanagar		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.52966	82.76974	Asia/Kathmandu	0
+hrdauna ghat		Hrdaunā Ghāṭ		NP	5			Lumbini Province	लुम्बिनी	27.49797	82.97649	Asia/Kathmandu	0

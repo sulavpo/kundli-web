@@ -1,0 +1,1112 @@
+		Amman		JO	16					31.95522	35.94503	Asia/Amman	1275857
+		Amritsar		IN	23					31.62234	74.87534	Asia/Kolkata	1159227
+		Amsterdam		NL	07					52.37403	4.88969	Europe/Amsterdam	741636
+		Amravati		IN	16					20.93333	77.75	Asia/Kolkata	647057
+		Ambattur		IN	25					13.09818	80.16152	Asia/Kolkata	466205
+		Amagasaki		JP	13					34.71667	135.41667	Asia/Tokyo	459593
+		Ambato		EC	19					-1.24908	-78.61675	America/Guayaquil	387309
+		Ambon		ID	28					-3.69583	128.18333	Asia/Jayapura	347288
+		Ambarnath		IN	16					19.2	73.16667	Asia/Kolkata	253475
+		Americana		BR	27					-22.73917	-47.33139	America/Sao_Paulo	246655
+		Amarapura		MM	08					21.90709	96.04894	Asia/Yangon	237618
+amol		Āmol		IR	35					36.46961	52.35072	Asia/Tehran	237528
+		Amarillo		US	TX					35.222	-101.8313	America/Chicago	198645
+ambala		Ambāla		IN	10					30.36099	76.79782	Asia/Kolkata	195153
+		Amadora		PT	14					38.75382	-9.23083	Europe/Lisbon	178858
+		Amroha		IN	36					28.90314	78.46984	Asia/Kolkata	176253
+		Amsterdam Nieuw-West		NL	07					52.3565	4.80636	Europe/Amsterdam	151677
+		Amsterdam-Zuid		NL	07					52.34691	4.87683	Europe/Amsterdam	144432
+		Amsterdam-West		NL	07					52.37761	4.86601	Europe/Amsterdam	143842
+		Amiens		FR	32					49.9	2.3	Europe/Paris	143086
+		Amersfoort		NL	09					52.155	5.3875	Europe/Amsterdam	139914
+		Amsterdam-Oost		NL	07					52.35206	4.93353	Europe/Amsterdam	135767
+		Amaigbo		NG	45					5.78917	7.83829	Africa/Lagos	127300
+		Ampang		MY	14					3.15	101.76667	Asia/Kuala_Lumpur	126285
+		Amherst		US	NY					42.97839	-78.79976	America/New_York	122366
+ambikapur		Ambikāpur		IN	37					23.11892	83.19537	Asia/Kolkata	121071
+		Amanfrom		GH	01					5.53532	-0.39827	Africa/Accra	119467
+		Amreli		IN	09					21.59983	71.21169	Asia/Kolkata	117967
+		Amasya		TR	05					40.65333	35.83306	Europe/Istanbul	114921
+		Ambur		IN	25					12.79163	78.71644	Asia/Kolkata	114608
+		Ambala Sadar		IN	10					30.33544	76.86265	Asia/Kolkata	104974
+		Amaravati		IN	02					16.514	80.516	Asia/Kolkata	103000
+		Amalner		IN	16					21.03983	75.05887	Asia/Kolkata	97369
+		Amozoc de Mota		MX	21					19.04611	-98.045	America/Mexico_City	95322
+		Amsterdam-Zuidoost		NL	07					52.3075	4.97222	Europe/Amsterdam	87854
+		Amsterdam-Centrum		NL	07					52.37406	4.89938	Europe/Amsterdam	86422
+		Ama		JP	01					35.18307	136.7997	Asia/Tokyo	86126
+		Amakusa		JP	21					32.45861	130.19306	Asia/Tokyo	83082
+		Ambalantota		LK	34					6.1196	81.0214	Asia/Colombo	80506
+		Amstelveen		NL	07					52.30083	4.86389	Europe/Amsterdam	79639
+		Am Timan		TD	13					11.0433	20.28342	Africa/Ndjamena	74691
+ambajogai		Ambājogāi		IN	16					18.73312	76.38616	Asia/Kolkata	74114
+amatitlan		Amatitlán		GT	07					14.4774	-90.63489	America/Guatemala	71836
+		Ambovombe		MG	52					-25.17838	46.08722	Indian/Antananarivo	69265
+		Amparo		BR	27					-22.70111	-46.76444	America/Sao_Paulo	68008
+		Ambilobe		MG	71					-13.2	49.05	Indian/Antananarivo	66029
+		Ambarawa		ID	07					-7.26333	110.3975	Asia/Jakarta	65096
+		Ames		US	IA					42.03471	-93.61994	America/Chicago	65060
+amur		Āmūr		IN	40					18.79284	78.27666	Asia/Kolkata	64023
+		Ambanja		MG	71					-13.669	48.453	Indian/Antananarivo	63884
+		Ambalangoda		LK	34					6.2355	80.0538	Asia/Colombo	56783
+		Amuntai		ID	12					-2.41773	115.24941	Asia/Makassar	55560
+amalapuram		Amalāpuram		IN	02					16.57868	82.00609	Asia/Kolkata	53231
+		Amora		PT	19					38.62961	-9.11557	Europe/Lisbon	52577
+		Amahai		ID	28					-3.33984	128.91975	Asia/Jayapura	50478
+		Ambatondrazaka		MG	33					-17.83333	48.41667	Indian/Antananarivo	50463
+		Amboasary		MG	53					-25.03333	46.38333	Indian/Antananarivo	48705
+		Ami		JP	14					36.03333	140.2	Asia/Tokyo	48553
+ambah		Ambāh		IN	35					26.70423	78.22678	Asia/Kolkata	47177
+		Amursk		RU	30					50.23221	136.89703	Asia/Vladivostok	46993
+		Ambalavao		MG	21					-21.83333	46.93333	Indian/Antananarivo	45784
+		Amberg		DE	02					49.44287	11.86267	Europe/Berlin	44737
+		Amadeo		PH	40					14.17056	120.92361	Asia/Manila	44190
+		Amontada		BR	06					-3.36167	-39.83167	America/Fortaleza	43829
+		Ampara		LK	37					7.29754	81.68202	Asia/Colombo	43720
+		Ambositra		MG	22					-20.53034	47.24344	Indian/Antananarivo	43504
+		Amagi		JP	07					33.41804	130.65413	Asia/Tokyo	42312
+		Amangarh		PK	03					34.00584	71.92971	Asia/Karachi	42123
+amarante do maranhao		Amarante do Maranhão		BR	13					-5.56667	-46.74222	America/Fortaleza	41729
+		Amancio		CU	13					20.82876	-77.5786	America/Havana	41523
+		Amami		JP	18					28.3769	129.49379	Asia/Tokyo	41390
+		Ampanihy		MG	51					-24.6937	44.74581	Indian/Antananarivo	40244
+		Amherst		US	MA					42.36723	-72.51852	America/New_York	39833
+amudalavalasa		Amudālavalasa		IN	02					18.41025	83.90295	Asia/Kolkata	39799
+		Ambatofinandrahana		MG	22					-20.55284	46.80365	Indian/Antananarivo	39618
+		Amambai		BR	11					-23.10417	-55.22583	America/Campo_Grande	39325
+		Amargosa		BR	05					-13.03028	-39.60472	America/Bahia	36521
+aminpur		Amīnpur		IN	40					17.5242	78.32273	Asia/Kolkata	36452
+		Ameca		MX	14					20.54783	-104.0461	America/Mexico_City	36156
+		Ambasamudram		IN	25					8.71068	77.4519	Asia/Kolkata	35645
+		Ambato Boeny		MG	41					-16.46667	46.71667	Indian/Antananarivo	35432
+		Amparafaravola		MG	33					-17.5876	48.22391	Indian/Antananarivo	35266
+		Amnat Charoen		TH	77					15.85851	104.62883	Asia/Bangkok	34769
+		Ambatolampy		MG	12					-19.38333	47.41667	Indian/Antananarivo	34198
+americo brasiliense		Américo Brasiliense		BR	27					-21.72444	-48.10167	America/Sao_Paulo	33757
+amli		Āmli		IN	52					20.28333	73.01667	Asia/Kolkata	33369
+		Ambodimanga II		MG	32					-17.26667	49.16667	Indian/Antananarivo	33000
+		Amlapura		ID	02					-8.45	115.61667	Asia/Makassar	31869
+		Amlapura city		ID	02					-8.44869	115.60621	Asia/Makassar	31869
+		Amecameca		MX	15					19.12384	-98.76649	America/Mexico_City	31687
+		Ambad		IN	16					19.61301	75.78906	Asia/Kolkata	31553
+amir kola		Amīr Kolā		IR	35					36.59673	52.6658	Asia/Tehran	30478
+		Amlai		IN	35					23.19838	81.58064	Asia/Kolkata	30354
+		Amla		IN	35					21.92485	78.12786	Asia/Kolkata	30215
+amin'yevo		Amin’yevo		RU	48					55.7	37.46667	Europe/Moscow	30000
+		Amdjarass		TD	27					16.06666	22.83536	Africa/Ndjamena	29793
+amballur		Amballūr		IN	13					10.43431	76.26341	Asia/Kolkata	29341
+		Amphoe Sikhiu		TH	27					14.89944	101.70833	Asia/Bangkok	28681
+ambikapuram		Ambikāpuram		IN	13					10.79385	76.65303	Asia/Kolkata	28592
+		Ambodifotatra		MG	32					-16.98333	49.85	Indian/Antananarivo	28406
+		American Fork		US	UT					40.3769	-111.79576	America/Denver	28326
+		Amirdzhan		AZ	09					40.42639	49.98361	Asia/Baku	28203
+		Ammi Moussa		DZ	51					35.86781	1.11143	Africa/Algiers	27530
+		Amba Giorgis		ET	46					12.76889	37.62389	Africa/Addis_Ababa	27300
+		Amizour		DZ	18					36.64022	4.90131	Africa/Algiers	25825
+		Amandelbult		ZA	09					-24.81811	27.29659	Africa/Johannesburg	25587
+		Amarpur		IN	34					25.03967	86.90247	Asia/Kolkata	25336
+		Ambohidratrimo		MG	11					-18.818	47.43382	Indian/Antananarivo	25163
+		Ambam		CM	14					2.38333	11.28333	Africa/Douala	25052
+		Ampahana		MG	72					-14.75	50.21667	Indian/Antananarivo	25000
+amelia rodrigues		Amélia Rodrigues		BR	05					-12.39904	-38.75519	America/Bahia	24138
+		Ammanford		GB	WLS					51.79279	-3.98833	Europe/London	23709
+		Amersham		GB	ENG					51.66667	-0.61667	Europe/London	21731
+		Amposta		ES	56					40.70995	0.57856	Europe/Madrid	21240
+		Ampasimanolotra		MG	31					-18.81667	49.06667	Indian/Antananarivo	21000
+		American Canyon		US	CA					38.17492	-122.2608	America/Los_Angeles	20554
+		Ampthill		GB	ENG					52.02694	-0.49567	Europe/London	20026
+ampere		Ampére		BR	18					-25.915	-53.47278	America/Sao_Paulo	19620
+amarpatan		Amarpātan		IN	35					24.31371	80.97703	Asia/Kolkata	19409
+		Ammainaickanur		IN	25					10.16707	77.91318	Asia/Kolkata	19257
+		Amherst Center		US	MA					42.37537	-72.51925	America/New_York	19065
+amlagora		Āmlāgora		IN	28					22.84616	87.33559	Asia/Kolkata	19038
+amargadhi		Amargaḍhi̇̄		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29922	80.58333	Asia/Kathmandu	19014
+		Amod		IN	09					21.99317	72.87047	Asia/Kolkata	18742
+		Amaraji		BR	30					-8.38306	-35.4525	America/Recife	18335
+		Amesbury		US	MA					42.85842	-70.93005	America/New_York	18313
+		Amsterdam		US	NY					42.93869	-74.18819	America/New_York	18008
+		Amvrosiyivka		UA	05					47.79062	38.47851	Europe/Kyiv	17998
+		Amos		CA	10					48.56688	-78.11624	America/Toronto	17918
+		Amorebieta		ES	59					43.21667	-2.73333	Europe/Madrid	17842
+		Ambaji		IN	09					24.33174	72.84564	Asia/Kolkata	17753
+		Amersham on the Hill		GB	ENG					51.67468	-0.60742	Europe/London	17719
+		Amet		IN	24					25.30609	73.9258	Asia/Kolkata	17434
+		Amarante		BR	20					-6.24316	-42.84544	America/Fortaleza	17234
+		Amroli		IN	09					21.25084	72.83878	Asia/Kolkata	17082
+		Ambohitrolomahitsy		MG	11					-18.7	47.68333	Indian/Antananarivo	17000
+		Amboanjo		MG	26					-22.0	47.85	Indian/Antananarivo	17000
+amaliada		Amaliáda		GR	ESYE23					37.79842	21.35068	Europe/Athens	16763
+amta		Āmta		IN	28					22.58344	88.01039	Asia/Kolkata	16753
+ambasa		Āmbāsa		IN	26					23.936	91.85436	Asia/Kolkata	16285
+ampliacion san mateo		Ampliación San Mateo		MX	15					19.61639	-99.14722	America/Mexico_City	16250
+		Ambarakaraka		MG	71					-13.5	48.86667	Indian/Antananarivo	16114
+		Americus		US	GA					32.07239	-84.23269	America/New_York	16028
+		Amizmiz		MA	07					31.21673	-8.23184	Africa/Casablanca	15685
+		Amstetten		AT	03					48.1229	14.87206	Europe/Vienna	15559
+		Amlash		IR	08					37.0966	50.18709	Asia/Tehran	15444
+america dourada		América Dourada		BR	05					-11.45528	-41.43611	America/Bahia	15137
+amingarh		Amīngarh		IN	19					16.05662	75.94773	Asia/Kolkata	15073
+		Amudat		UG	N					1.95	34.95	Africa/Kampala	15000
+		Ammon		US	ID					43.46964	-111.96664	America/Boise	14960
+		Amersfoort		ZA	07					-27.00941	29.86643	Africa/Johannesburg	14778
+		Amloh		IN	23					30.60837	76.23199	Asia/Kolkata	14696
+ammapettai		Ammāpettai		IN	25					10.79476	79.31986	Asia/Kolkata	14572
+		Ambahta		IN	36					29.85706	77.33583	Asia/Kolkata	14303
+		Ambikapur Part-X		IN	03					24.79925	92.79196	Asia/Kolkata	14283
+amarwara		Amarwāra		IN	35					22.2978	79.16943	Asia/Kolkata	14141
+		Amajari		BR	25					3.65222	-61.37056	America/Boa_Vista	13927
+		Amherstburg		CA	08					42.10009	-83.09985	America/Toronto	13910
+amanganj		Amānganj		IN	35					24.42664	80.03579	Asia/Kolkata	13886
+amethi		Amethī		IN	36					26.15696	81.80519	Asia/Kolkata	13684
+america		América		AR	01					-35.49771	-62.97434	America/Argentina/Buenos_Aires	13619
+		Amondara		TJ	03					39.51435	67.8108	Asia/Dushanbe	13380
+		Amay		BE	WAL					50.54829	5.30974	Europe/Brussels	13307
+amberieu-en-bugey		Ambérieu-en-Bugey		FR	84					45.95932	5.3516	Europe/Paris	13260
+		Amilly		FR	24					47.97281	2.77186	Europe/Paris	13106
+ambares-et-lagrave		Ambarès-et-Lagrave		FR	75					44.92737	-0.49141	Europe/Paris	12955
+		Ampil Pram Daeum		KH	29					13.26005	102.76972	Asia/Phnom_Penh	12822
+		Amapala		HN	17					13.29222	-87.65389	America/Tegucigalpa	12743
+		Amboise		FR	24					47.41249	0.98266	Europe/Paris	12685
+		Amuquhu		CN	15					34.81145	102.68685	Asia/Shanghai	12623
+		Am Hagenring		DE	06					52.27256	10.54213	Europe/Berlin	12602
+ammur		Ammūr		IN	25					12.975	79.36279	Asia/Kolkata	12513
+amungan		Amuñgan		PH	03					15.3652	119.9582	Asia/Manila	12357
+		Ambohimahasoa		MG	21					-21.11667	47.21667	Indian/Antananarivo	12291
+		Amper		NG	49					9.35509	9.70121	Africa/Lagos	12212
+		Amethi		IN	36					28.01667	81.05	Asia/Kolkata	12206
+amaga		Amagá		CO	02					6.04001	-75.70315	America/Bogota	12170
+		Amherst		US	OH					41.39782	-82.22238	America/New_York	12135
+		Ambleside		CA	02					49.32777	-123.14375	America/Vancouver	11998
+		Amarpur		IN	26					23.5257	91.65879	Asia/Kolkata	11906
+		Ambicapur Pt VIII		IN	03					24.82088	92.77543	Asia/Kolkata	11691
+		Ambriz		AO	19					-7.84632	13.10784	Africa/Luanda	11640
+amatura		Amaturá		BR	04					-3.37463	-68.20214	America/Manaus	11411
+		Amriswil		CH	TG					47.54699	9.29586	Europe/Zurich	11351
+		Amaji		JP	13					34.99147	134.75852	Asia/Tokyo	11231
+amelekia		Amélékia		CI	94					6.83036	-3.57522	Africa/Abidjan	11192
+amatitan		Amatitán		MX	14					20.83423	-103.73016	America/Mexico_City	11006
+		Amgaon		IN	16					21.37196	80.38446	Asia/Kolkata	10972
+amu'er jingtao shequ		Amu’er Jingtao Shequ		CN	08					52.86122	123.14895	Asia/Shanghai	10811
+		Ammavarikuppam		IN	25					13.17794	79.41278	Asia/Kolkata	10750
+		Amha		IN	34					26.05181	86.69062	Asia/Kolkata	10396
+amanpur		Amānpur		IN	36					27.71222	78.73788	Asia/Kolkata	10362
+		Amurrio		ES	59					43.05	-3.0	Europe/Madrid	10286
+amady ounare		Amady Ounaré		SN	15					15.34714	-13.01647	Africa/Dakar	10175
+amneville		Amnéville		FR	44					49.25671	6.13414	Europe/Paris	10162
+		Amesbury		GB	ENG					51.17509	-1.78064	Europe/London	10116
+		Ambodivoara		MG	72					-14.33333	49.98333	Indian/Antananarivo	10000
+ambagarh chauki		Ambāgarh Chauki		IN	37					20.77644	80.74608	Asia/Kolkata	9889
+amlame		Amlamé		TG	25					7.46667	0.9	Africa/Lome	9870
+		Ameal		PT	17					41.16667	-8.6	Europe/Lisbon	9763
+		Amalfi		CO	02					6.91016	-75.07764	America/Bogota	9733
+		Amagunze		NG	47					6.33063	7.65247	Africa/Lagos	9598
+		Amityville		US	NY					40.67899	-73.41707	America/New_York	9486
+		Amherst		CA	07					45.83345	-64.19874	America/Halifax	9404
+amal		Åmål		SE	28					59.051	12.70492	Europe/Stockholm	9373
+		Amoriakro		CI	94					7.09941	-3.52821	Africa/Abidjan	9203
+		Amposta		ES	29					40.42613	-3.62204	Europe/Madrid	9126
+amatlan de los reyes		Amatlán de los Reyes		MX	30					18.84658	-96.91595	America/Mexico_City	9123
+		Amaxac de Guerrero		MX	29					19.34661	-98.17057	America/Mexico_City	9114
+		Ambulong		PH	40					14.08804	121.06127	Asia/Manila	9074
+		Amian		CI	94					6.46745	-3.64043	Africa/Abidjan	8958
+		Amkhera		IN	35					23.21334	79.93336	Asia/Kolkata	8957
+		Amantea		IT	03					39.12658	16.07512	Europe/Rome	8917
+		Amingaon		IN	03					26.18491	91.6786	Asia/Kolkata	8855
+ammapettai		Ammāpettai		IN	25					11.61975	77.74264	Asia/Kolkata	8552
+		Amguri		IN	03					26.81482	94.52614	Asia/Kolkata	8494
+		Amarkantak		IN	35					22.67486	81.75908	Asia/Kolkata	8416
+		Amiret Hajjaj		TN	16					35.50128	10.82032	Africa/Tunis	8121
+		Ambohitrandriamanitra		MG	11					-19.08333	47.78333	Indian/Antananarivo	8000
+		Ambicapur Pt VI		IN	03					24.78262	92.78919	Asia/Kolkata	7971
+		Amherstview		CA	08					44.22327	-76.64538	America/Toronto	7959
+amapa		Amapá		BR	03					2.045	-50.78821	America/Belem	7943
+		Ambert		FR	84					45.54944	3.74164	Europe/Paris	7901
+		Amini		IN	14					11.11408	72.71907	Asia/Kolkata	7843
+ammanur		Ammanūr		IN	25					13.06505	79.65303	Asia/Kolkata	7731
+		Am Dam		TD	25					12.76667	20.48333	Africa/Ndjamena	7729
+		Amealco de Bonfil		MX	22					20.18659	-100.14438	America/Mexico_City	7698
+		Ametista do Sul		BR	23					-27.36056	-53.18167	America/Sao_Paulo	7650
+		Amara		RO	22					44.61667	27.31667	Europe/Bucharest	7557
+		Ampov Prey		KH	07					11.38712	104.87958	Asia/Phnom_Penh	7538
+		Amargarh		IN	23					30.46207	76.01438	Asia/Kolkata	7339
+		Ambarvale		AU	02					-34.08942	150.79656	Australia/Sydney	7333
+ampelona		Ampelóna		GR	ESYE14					39.74481	22.36575	Europe/Athens	7257
+amapa do maranhao		Amapá do Maranhão		BR	13					-1.67629	-46.01338	America/Fortaleza	7170
+		Ambaliyasan		IN	09					23.44986	72.42333	Asia/Kolkata	7072
+		Amory		US	MS					33.98428	-88.4881	America/Chicago	7067
+ampelakia		Ampelákia		GR	ESYE31					37.95055	23.52803	Europe/Athens	6985
+		Amassoma		NG	52					4.97032	6.10915	Africa/Lagos	6970
+		Amani		CI	82					5.69753	-4.72254	Africa/Abidjan	6957
+		Ambo		PE	10					-10.13083	-76.20472	America/Lima	6865
+		Ambridge		US	PA					40.58923	-80.22506	America/New_York	6859
+amfissa		Ámfissa		GR	ESYE24					38.52813	22.37713	Europe/Athens	6854
+		Amarante		PT	17					41.27271	-8.08245	Europe/Lisbon	6782
+		Ambalema		CO	28					4.78405	-74.76268	America/Bogota	6683
+ammapattinam		Ammāpattinam		IN	25					10.01534	79.23137	Asia/Kolkata	6652
+		Amalia		ZA	10					-27.24836	25.04581	Africa/Johannesburg	6566
+		Amby		NL	05					50.86215	5.73226	Europe/Amsterdam	6535
+		Ambler		US	PA					40.15455	-75.22157	America/New_York	6505
+		Ambivali T. Tungartan		IN	16					18.89775	73.17291	Asia/Kolkata	6497
+		Amoriki		CI	81					7.08793	-4.16155	Africa/Abidjan	6420
+		Amagi		JP	18					27.81667	128.9	Asia/Tokyo	6350
+		Ambara		IN	35					22.19022	78.67079	Asia/Kolkata	6282
+		Amqui		CA	10					48.46382	-67.43134	America/Toronto	6261
+		Amiret Touazra		TN	16					35.48639	10.76283	Africa/Tunis	6261
+		Amas		PH	12					7.05694	124.98389	Asia/Manila	6219
+		Ampfing		DE	02					48.254	12.41515	Europe/Berlin	6188
+		Amasra		TR	87					41.74633	32.38633	Europe/Istanbul	6177
+		Ambleside		CA	01					53.42994	-113.59916	America/Edmonton	6173
+		Amga		RU	63					60.89939	131.98175	Asia/Yakutsk	6151
+		Amboli		IN	09					21.28851	72.95062	Asia/Kolkata	6137
+amarynthos		Amárynthos		GR	ESYE24					38.393	23.88492	Europe/Athens	6085
+		Amble		GB	ENG					55.33333	-1.58333	Europe/London	6025
+		Ambohitseheno		MG	11					-18.78333	47.8	Indian/Antananarivo	6000
+		Amanalco de Becerra		MX	15					19.31667	-100.01667	America/Mexico_City	5990
+americo de campos		Américo de Campos		BR	27					-20.29917	-49.73167	America/Sao_Paulo	5975
+		Amardad		IN	09					21.69713	69.72057	Asia/Kolkata	5872
+amarastii de jos		Amărăştii de Jos		RO	17					43.95	24.16667	Europe/Bucharest	5870
+		Amras		AT	07					47.25	11.41667	Europe/Vienna	5771
+		Amazcala		MX	22					20.70014	-100.26265	America/Mexico_City	5768
+		Amaroo		AU	01					-35.16959	149.12802	Australia/Sydney	5628
+		Amangbo		CI	82					6.0206	-4.37141	Africa/Abidjan	5602
+		Amelia		IT	18					42.55177	12.42076	Europe/Rome	5537
+		Amourj		MR	01					16.10916	-7.21387	Africa/Nouakchott	5509
+amoeneburg		Amöneburg		DE	05					50.79595	8.9233	Europe/Berlin	5390
+		Amacuzac		MX	17					18.59861	-99.36944	America/Mexico_City	5368
+		Amuri		FI	06					61.49957	23.74459	Europe/Helsinki	5353
+		Amaral Ferrador		BR	23					-30.87833	-52.2575	America/Sao_Paulo	5310
+		Amayuca		MX	17					18.72413	-98.79762	America/Mexico_City	5287
+		Amplepuis		FR	84					45.9726	4.3303	Europe/Paris	5261
+		Americano do Brasil		BR	29					-16.25472	-49.98278	America/Sao_Paulo	5259
+		Amiret El Fhoul		TN	16					35.44446	10.82765	Africa/Tunis	5255
+amirabad		Amīrābād		IR	26					35.68183	50.79536	Asia/Tehran	5221
+ambleve		Amblève		BE	WAL					50.35357	6.17002	Europe/Brussels	5221
+		Amurzet		RU	89					47.69447	131.09603	Asia/Vladivostok	5213
+		Amaragui		CI	76					5.81337	-6.71579	Africa/Abidjan	5178
+		Amerongen		NL	09					52.0025	5.45972	Europe/Amsterdam	5085
+		Ambar		TR	21					37.85305	40.52798	Europe/Istanbul	5063
+		Ambepur		IN	16					18.68826	72.98553	Asia/Kolkata	5035
+am altamir		Ām Ālṭamīr		IR	15					31.25026	48.55545	Asia/Tehran	5004
+		Ambazac		FR	75					45.95733	1.39975	Europe/Paris	5004
+		Ambatolaona		MG	11					-18.93333	47.9	Indian/Antananarivo	5000
+		Amalfi		IT	04					40.6349	14.60238	Europe/Rome	4933
+		Amelia		US	OH					39.0284	-84.21771	America/New_York	4932
+		Amor		PT	13					39.80404	-8.85984	Europe/Lisbon	4870
+		Amzya		RU	08					56.2346	54.385	Asia/Yekaterinburg	4843
+amapora		Amaporã		BR	18					-23.09583	-52.7875	America/Sao_Paulo	4762
+		Amathur		IN	25					9.56286	77.85886	Asia/Kolkata	4708
+		Amatenango del Valle		MX	05					16.52722	-92.43472	America/Mexico_City	4661
+		Amite		US	LA					30.72657	-90.50898	America/Chicago	4640
+		Amlabad		IN	38					23.68696	86.37664	Asia/Kolkata	4636
+aman salekro		Aman Salékro		CI	81					7.25208	-5.58005	Africa/Abidjan	4585
+		Amparo do Serra		BR	15					-20.50722	-42.8025	America/Sao_Paulo	4541
+		Amgala		EH						26.28729	-11.13547	Africa/El_Aaiun	4398
+		American Falls		US	ID					42.78602	-112.85444	America/Boise	4321
+		Amagoru		KE	13					0.63157	34.32773	Africa/Nairobi	4182
+amfilochia		Amfilochía		GR	ESYE23					38.85944	21.16639	Europe/Athens	4022
+		Ambalasoa		MG	53					-23.11667	46.0	Indian/Antananarivo	4000
+		Amstetten		DE	01					48.57876	9.87388	Europe/Berlin	3999
+		Ampatuan		PH	14					6.86667	124.46667	Asia/Manila	3962
+amatan		Amatán		MX	05					17.37329	-92.81795	America/Merida	3947
+		Amelinghausen		DE	06					53.12397	10.21274	Europe/Berlin	3915
+amarastii de sus		Amărăştii de Sus		RO	17					43.98333	24.15	Europe/Bucharest	3879
+		Amendingen		DE	02					48.00302	10.17918	Europe/Berlin	3724
+		Ampuero		ES	39					43.34268	-3.41667	Europe/Madrid	3713
+amyntaio		Amýntaio		GR	ESYE13					40.68967	21.67974	Europe/Athens	3671
+		Amberley		US	OH					39.20478	-84.428	America/New_York	3591
+		Ampsin		BE	WAL					50.54153	5.2779	Europe/Brussels	3576
+		Amerang		DE	02					47.99139	12.30795	Europe/Berlin	3574
+amiriyeh		Amīrīyeh		IR	25					36.02784	54.13996	Asia/Tehran	3561
+		Ambikanagar		IN	19					15.12723	74.65699	Asia/Kolkata	3556
+		Amtzell		DE	01					47.7	9.75	Europe/Berlin	3530
+		Amilcingo		MX	17					18.74399	-98.77158	America/Mexico_City	3515
+		Ameide		NL	09					51.955	4.9625	Europe/Amsterdam	3500
+		Amesti		US	CA					36.96356	-121.77912	America/Los_Angeles	3478
+amleang		Âmleăng		KH	03					11.7996	104.34389	Asia/Phnom_Penh	3466
+		Amity Gardens		US	PA					40.27426	-75.73519	America/New_York	3402
+		Amatillo		MX	12					16.82028	-99.66611	America/Mexico_City	3298
+		Amaralina		BR	29					-13.92639	-49.29722	America/Sao_Paulo	3268
+amrala		Amrāla		IN	36					28.77998	77.60874	Asia/Kolkata	3263
+		Amethyst Harbour		CA	08					48.54267	-88.87291	America/Toronto	3247
+		Amlwch		GB	WLS					53.40986	-4.34712	Europe/London	3211
+amatlan de canas		Amatlán de Cañas		MX	18					20.80779	-104.40521	America/Mazatlan	3157
+		Amuri A		FI	06					61.50094	23.74435	Europe/Helsinki	3073
+ambes		Ambès		FR	75					45.01127	-0.53219	Europe/Paris	3058
+		Ammerzoden		NL	03					51.74917	5.22083	Europe/Amsterdam	3040
+amorinopolis		Amorinópolis		BR	29					-16.61917	-51.09361	America/Sao_Paulo	3007
+		Amirabad		PK	03					34.18729	73.09078	Asia/Karachi	3000
+amfikleia		Amfíkleia		GR	ESYE24					38.63912	22.59171	Europe/Athens	2996
+		Amfreville-la-Mi-Voie		FR	28					49.40755	1.13871	Europe/Paris	2927
+		Amaury		MU	19					-20.13083	57.65917	Indian/Mauritius	2912
+		Amacueca		MX	14					20.0116	-103.60015	America/Mexico_City	2875
+		Amexhe		MX	11					20.55166	-100.58488	America/Mexico_City	2869
+		Amorim		PT	17					41.40503	-8.75046	Europe/Lisbon	2856
+		Amery		US	WI					45.30691	-92.36214	America/Chicago	2834
+		Amoukoukro		CI	81					7.11557	-3.62834	Africa/Abidjan	2829
+		Ambuclao		PH	15					16.48333	120.75	Asia/Manila	2822
+ambrieres-les-vallees		Ambrières-les-Vallées		FR	52					48.40214	-0.63108	Europe/Paris	2786
+		Amberley		NZ	E9					-43.15589	172.72975	Pacific/Auckland	2780
+		Amaru		RO	11					44.93333	26.58333	Europe/Bucharest	2749
+amygdaleonas		Amygdaleónas		GR	ESYE11					40.96346	24.36007	Europe/Athens	2724
+		Amuco de la Reforma		MX	12					18.29361	-100.63972	America/Mexico_City	2703
+		Amacalan		PH	03					15.5815	120.6112	Asia/Manila	2693
+		Amurskoye		UA	11					45.27822	34.12823	Europe/Simferopol	2687
+		Amzacea		RO	14					43.95	28.4	Europe/Bucharest	2647
+		Amaravati		IN	19					14.5159	75.81934	Asia/Kolkata	2628
+		Ameglia		IT	08					44.07089	9.966	Europe/Rome	2617
+		Ambleside		GB	ENG					54.43261	-2.96167	Europe/London	2529
+		Amazar		RU	93					53.85595	120.87175	Asia/Chita	2527
+amixtlan		Amixtlán		MX	21					20.04778	-97.79918	America/Mexico_City	2518
+		Amangouakro		CI	81					6.86664	-3.76973	Africa/Abidjan	2490
+		Amucao		PH	03					15.46405	120.68643	Asia/Manila	2478
+		Amelia		US	LA					29.66632	-91.10204	America/Chicago	2459
+		Amagbagan		PH	01					16.0914	120.5232	Asia/Manila	2443
+		Amlimay		PH	15					16.69377	120.83704	Asia/Manila	2405
+		Amboy		US	IL					41.7142	-89.32871	America/Chicago	2356
+		Amulung		PH	02					17.8357	121.72375	Asia/Manila	2354
+		Amoeiro		ES	58					42.41667	-7.95	Europe/Madrid	2354
+		Amio		PH	07					9.3571	122.9413	Asia/Manila	2349
+		Amanikro		CI	82					6.17933	-4.63629	Africa/Abidjan	2345
+		Amacuitlapilco		MX	17					18.69611	-98.81167	America/Mexico_City	2332
+		Ampuis		FR	84					45.48925	4.81001	Europe/Paris	2311
+		Ama		JP	36					36.09317	133.09159	Asia/Tokyo	2293
+		Amuri B		FI	06					61.4989	23.74586	Europe/Helsinki	2280
+		Amdos		PH	07					9.8821	123.0972	Asia/Manila	2247
+		Ambronay		FR	84					46.00467	5.36273	Europe/Paris	2238
+		Amparo		BR	17					-7.56806	-37.06361	America/Fortaleza	2234
+		Amaga		PH	13					8.53083	126.07028	Asia/Manila	2230
+		Amapa		MX	18					21.78418	-105.25422	America/Mazatlan	2226
+amirabad		Amīrābād		IR	35					36.79305	53.34912	Asia/Tehran	2222
+		Amorosi		IT	04					41.20273	14.46598	Europe/Rome	2218
+		Amherst		US	VA					37.58514	-79.05141	America/New_York	2210
+		Amarete		BO	04					-15.23736	-68.98517	America/La_Paz	2203
+		Ambulong		PH	06					11.5793	122.4987	Asia/Manila	2195
+		Amatepec		MX	15					18.68222	-100.18583	America/Mexico_City	2187
+amparo do sao francisco		Amparo do São Francisco		BR	28					-10.13389	-36.92972	America/Maceio	2170
+amanabad		Amānābād		IR	34					34.00784	49.91456	Asia/Tehran	2135
+amarasti		Amărăşti		RO	39					44.76667	24.15	Europe/Bucharest	2109
+		Ammerndorf		DE	02					49.42335	10.85011	Europe/Berlin	2099
+ambelokipoi		Ambelókipoi		GR	ESYE22					37.75809	20.87248	Europe/Athens	2082
+		Ampusungan		PH	15					16.7804	120.7247	Asia/Manila	2077
+		Ambunti		PG	11					-4.21717	142.81832	Pacific/Port_Moresby	2073
+		Amodio-Massariola		IT	04					40.88872	14.09091	Europe/Rome	2024
+		Ambleteuse		FR	32					50.81041	1.60876	Europe/Paris	2023
+		Ammerthal		DE	02					49.44123	11.76181	Europe/Berlin	2017
+		Ammerschwihr		FR	44					48.12548	7.28282	Europe/Paris	2009
+		Ambarita		ID	26					2.6814	98.8311	Asia/Jakarta	2000
+		Amanvillers		FR	44					49.16784	6.04367	Europe/Paris	1981
+		Ambrolauri		GE	70					42.52322	43.14982	Asia/Tbilisi	1952
+		Amancy		FR	84					46.07294	6.3289	Europe/Paris	1949
+		Amilly		FR	24					48.44333	1.39349	Europe/Paris	1942
+amatlan		Amatlán		MX	30					21.33365	-97.75666	America/Mexico_City	1925
+		Amina		DO	27					19.54813	-70.99599	America/Santo_Domingo	1910
+		Amanvi		CI	92					7.96972	-3.13889	Africa/Abidjan	1906
+ambia		Ambía		ES	58					42.20578	-7.73707	Europe/Madrid	1885
+		Ambivere		IT	09					45.71958	9.55015	Europe/Rome	1879
+		Amandola		IT	10					42.97826	13.35453	Europe/Rome	1871
+amiaes de baixo		Amiães de Baixo		PT	18					39.44296	-8.73358	Europe/Lisbon	1851
+ampliacion la hincada		Ampliación la Hincada		MX	24					22.21528	-99.23611	America/Mexico_City	1850
+		Ampass		AT	07					47.26251	11.46226	Europe/Vienna	1827
+		Amoragui		CI	76					5.40195	-6.65143	Africa/Abidjan	1826
+		Ambierle		FR	84					46.10558	3.89323	Europe/Paris	1767
+amirabad		Amīrābād		IR	38					35.73679	49.99352	Asia/Tehran	1766
+		Amblainville		FR	32					49.20443	2.12242	Europe/Paris	1757
+		Amstenrade		NL	05					50.93917	5.92361	Europe/Amsterdam	1740
+		Amara		RO	11					45.24866	27.29244	Europe/Bucharest	1733
+		Amaroni		IT	03					38.79424	16.44809	Europe/Rome	1724
+		Ambo Village		KI	01					1.35317	173.04259	Pacific/Tarawa	1688
+		Ambrosden		GB	ENG					51.87087	-1.12129	Europe/London	1662
+		Amonkro		CI	81					7.08498	-5.03104	Africa/Abidjan	1661
+		Amasia		AM	07					40.95566	43.78379	Asia/Yerevan	1651
+amatitlan de azueta		Amatitlán de Azueta		MX	21					18.17631	-98.0764	America/Mexico_City	1647
+		Amberd		AM	03					40.24177	44.27128	Asia/Yerevan	1645
+		Amity		US	OR					45.11567	-123.20733	America/Los_Angeles	1641
+		Amorofikroum		CI	92					7.60106	-3.14964	Africa/Abidjan	1616
+		Amaseno		IT	07					41.46705	13.33457	Europe/Rome	1616
+		Amboy		US	WA					45.91011	-122.44649	America/Los_Angeles	1608
+		Amou		FR	75					43.59292	-0.74714	Europe/Paris	1587
+		Ammerstol		NL	11					51.9275	4.80833	Europe/Amsterdam	1580
+		Amanlis		FR	53					48.00627	-1.47642	Europe/Paris	1568
+		Amherst		CA	10					46.05009	-74.76596	America/Toronto	1559
+		Amden		CH	SG					47.14888	9.14233	Europe/Zurich	1557
+		Amigo Beach		CA	08					44.6919	-79.39317	America/Toronto	1545
+amberieux-en-dombes		Ambérieux-en-Dombes		FR	84					45.99894	4.90126	Europe/Paris	1529
+		Amstelveldbuurt		NL	07					52.364	4.89829	Europe/Amsterdam	1525
+		Amani-N'Guessankro		CI	82					6.17448	-4.41683	Africa/Abidjan	1511
+		Ames Lake		US	WA					47.63288	-121.96623	America/Los_Angeles	1486
+		Amica		IT	03					39.60085	16.66694	Europe/Rome	1403
+		Amado Nervo		MX	05					17.23107	-92.24581	America/Mexico_City	1362
+		Ambillou		FR	24					47.451	0.4473	Europe/Paris	1359
+		Amanalco de Becerra		MX	15					19.25316	-100.02011	America/Mexico_City	1349
+amotfors		Åmotfors		SE	22					59.76191	12.36211	Europe/Stockholm	1347
+aminabad		Amīnābād		IR	42					36.4251	59.4887	Asia/Tehran	1342
+		Ambon		FR	53					47.55416	-2.55655	Europe/Paris	1341
+		Amodi		CI	92					8.13484	-3.0707	Africa/Abidjan	1337
+		Amberg		DE	02					48.06667	10.68333	Europe/Berlin	1323
+		Ama		US	LA					29.95215	-90.29647	America/Chicago	1316
+		Amendolara		IT	03					39.95162	16.58293	Europe/Rome	1270
+amatitlan		Amatitlán		MX	30					18.43158	-95.73319	America/Mexico_City	1251
+		Ampil		KH	27					14.04652	103.54616	Asia/Phnom_Penh	1247
+		Ambra		IT	16					43.41465	11.60291	Europe/Rome	1247
+		Amdalai		GM	05					13.43194	-16.7225	Africa/Banjul	1245
+amado gomez		Amado Gómez		MX	27					18.14773	-93.35579	America/Merida	1218
+		Ambleny		FR	32					49.38079	3.18447	Europe/Paris	1208
+		Amfreville		FR	28					49.25	-0.23333	Europe/Paris	1198
+		Ampflwang		AT	04					48.08333	13.56667	Europe/Vienna	1187
+		America		NL	05					51.43667	5.97917	Europe/Amsterdam	1175
+		Ames		US	TX					31.52099	-97.77947	America/Chicago	1171
+		Amagansett		US	NY					40.97371	-72.14369	America/New_York	1165
+		Amonkro		CI	98					6.96964	-5.42841	Africa/Abidjan	1152
+amir rud		Amīr Rūd		IR	35					36.63439	51.56669	Asia/Tehran	1150
+		Amougies		BE	WAL					50.74446	3.50675	Europe/Brussels	1132
+		Ameluca		MX	21					20.56344	-97.82571	America/Mexico_City	1126
+		Amankro		CI	81					7.41642	-3.99542	Africa/Abidjan	1105
+ampliacion tezoyuca		Ampliación Tezoyuca		MX	15					19.58301	-98.92531	America/Mexico_City	1100
+		Amelia Court House		US	VA					37.34293	-77.98056	America/New_York	1099
+		Amato		IT	03					38.38333	16.13333	Europe/Rome	1086
+		Amato		IT	03					38.37355	15.96097	Europe/Rome	1086
+ammochori		Ammochóri		GR	ESYE13					40.78203	21.48458	Europe/Athens	1077
+america libre		América Libre		MX	05					16.61462	-92.99185	America/Mexico_City	1073
+ampeleies		Ampeleíes		GR	ESYE12					40.83417	22.38767	Europe/Athens	1070
+		Amasia		AM	03					40.08331	43.96668	Asia/Yerevan	1069
+		Ames		US	TX					30.05383	-94.74353	America/Chicago	1064
+		Amatrice		IT	07					42.62664	13.29509	Europe/Rome	1046
+		Amherst		US	WI					44.45081	-89.28484	America/Chicago	1038
+amatlan de quetzalcoatl		Amatlán de Quetzalcóatl		MX	17					18.97912	-99.03617	America/Mexico_City	1029
+		Amieva		ES	34					43.24403	-5.0746	Europe/Madrid	873
+		Amaro		IT	06					46.37367	13.09368	Europe/Rome	836
+		Ampezzo		IT	06					46.41459	12.79634	Europe/Rome	813
+		Amato		IT	03					38.94179	16.4622	Europe/Rome	807
+		Amatenango de la Frontera		MX	05					15.43487	-92.11515	America/Mexico_City	781
+		Amashca		PE	02					-9.23943	-77.64649	America/Lima	730
+		Ampudia		ES	55					41.91608	-4.78033	Europe/Madrid	677
+amli		Åmli		NO	42					58.76566	8.48392	Europe/Oslo	572
+		Amusco		ES	55					42.17306	-4.47018	Europe/Madrid	494
+		Ameno		IT	12					45.78897	8.44	Europe/Rome	491
+		Amlach		AT	07					46.81639	12.76361	Europe/Vienna	489
+		Ambar		PE	15					-10.73333	-77.26667	America/Lima	462
+amorgos		Amorgós		GR	ESYE42					36.83175	25.89821	Europe/Athens	397
+		Ambite		ES	29					40.3319	-3.18034	Europe/Madrid	381
+		Amoroto		ES	59					43.32634	-2.51349	Europe/Madrid	364
+		Ambel		ES	52					41.79472	-1.6152	Europe/Madrid	332
+		Amblar		IT	17					46.39541	11.14677	Europe/Rome	204
+		Amavida		ES	55					40.57371	-5.06541	Europe/Madrid	190
+		Amusquillo		ES	55					41.74853	-4.30117	Europe/Madrid	162
+		Ameyugo		ES	55					42.65617	-3.0617	Europe/Madrid	98
+		Amayuelas de Arriba		ES	55					42.21108	-4.4888	Europe/Madrid	38
+		Amidon		US	ND					46.48223	-103.32185	America/Denver	21
+		Amuria		UG	E					2.00361	33.65111	Africa/Kampala	0
+		Amolatar		UG	N					1.61556	32.83972	Africa/Kampala	0
+amioun		Amioûn		LB	09					34.3	35.80889	Asia/Beirut	0
+		Amboasary		MG	53					-24.33333	45.95	Indian/Antananarivo	0
+amanzi		Amānzī		AF	23					30.21144	66.04765	Asia/Kabul	0
+		Amphawa		TH	54					13.42436	99.95688	Asia/Bangkok	0
+amraiya		Amraiyā		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.68395	80.44267	Asia/Kathmandu	0
+amalekhganj	अमलेखगञ्ज	Amalekhgañj	अमलेखगञ्ज	NP	2	Bara	बारा	Madhesh	मधेश	27.27971	84.98902	Asia/Kathmandu	0
+amiliya		Amiliyā		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.97325	82.2061	Asia/Kathmandu	0
+		Amardaha		NP	1	Morang	मोरङ	Koshi	कोशी	26.53755	87.55682	Asia/Kathmandu	0
+		Amir Timur		UZ	14					41.01944	68.94083	Asia/Tashkent	0
+		Amangeldi		KZ	13					50.18271	65.18966	Asia/Qostanay	0
+		Ampana		ID	21					-0.86901	121.58367	Asia/Makassar	0
+		Ambuten		ID	08					-6.8885	113.7392	Asia/Jakarta	0
+		Amparita		ID	38					-3.9937	119.8122	Asia/Makassar	0
+		Amardalay		MN	08					46.12572	106.37426	Asia/Ulaanbaatar	0
+		Amgalang		CN	20					48.25	118.2	Asia/Shanghai	0
+		Ambiula		AO	15					-7.44488	14.64858	Africa/Luanda	0
+		Amaigbo		NG	28					5.73016	7.1151	Africa/Lagos	0
+		Amouguer		MA	08					32.27491	-4.93535	Africa/Casablanca	0
+		Amerzgane		MA	08					31.0437	-7.21037	Africa/Casablanca	0
+		Amersid		MA	05					32.74983	-4.47063	Africa/Casablanca	0
+		Amalou		MA	09					30.19153	-8.74873	Africa/Casablanca	0
+		Amares		PT	04					41.63091	-8.35117	Europe/Lisbon	0
+amezqueta		Amezketa		ES	59					43.04813	-2.08541	Europe/Madrid	0
+amot		Åmot		NO	17					59.56974	7.98871	Europe/Oslo	0
+		Ambleston		GB	WLS					51.89583	-4.90722	Europe/London	0
+amboiva		Amboíva		AO	06					-11.52653	14.7374	Africa/Luanda	0
+		Ambatillo		EC	19					-1.22873	-78.65821	America/Guayaquil	0
+		Amotape		PE	20					-4.88167	-81.01556	America/Lima	0
+		Aminga		AR	12					-28.84771	-66.93024	America/Argentina/La_Rioja	0
+		Amahusu		ID	28					-3.72525	128.1471	Asia/Jayapura	0
+		Amruth		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26491	81.1463	Asia/Kathmandu	0
+		Amraisain		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1836	81.1792	Asia/Kathmandu	0
+		Ambo		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09175	81.44186	Asia/Kathmandu	0
+		Ambote		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.16106	87.22517	Asia/Kathmandu	0
+		Ambote		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.35608	87.15204	Asia/Kathmandu	0
+		Ambote		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.08988	87.04997	Asia/Kathmandu	0
+		Ambote		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.39366	87.13279	Asia/Kathmandu	0
+		Ambote		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.39918	87.12352	Asia/Kathmandu	0
+		Amelbada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.7871	81.55231	Asia/Kathmandu	0
+		Amjira		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.97309	87.15049	Asia/Kathmandu	0
+		Ambote		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.24564	87.1849	Asia/Kathmandu	0
+		Ambot		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.25188	87.1857	Asia/Kathmandu	0
+		Amrauli Bajar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.44644	84.29926	Asia/Kathmandu	0
+		Amgaira		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98771	81.38908	Asia/Kathmandu	0
+		Amritpani		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.64754	84.59773	Asia/Kathmandu	0
+		Amiliya		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.4943	84.29638	Asia/Kathmandu	0
+		Ambabas		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.46767	84.28328	Asia/Kathmandu	0
+		Amarbasti		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.60815	84.38713	Asia/Kathmandu	0
+		Amritnagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.58721	84.28577	Asia/Kathmandu	0
+		Amiliya		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.63916	84.52074	Asia/Kathmandu	0
+		Amon		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18963	81.04588	Asia/Kathmandu	0
+		Amattebada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19406	81.08004	Asia/Kathmandu	0
+		Ampani		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1455	80.53774	Asia/Kathmandu	0
+		Amilkhocha		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05671	80.45464	Asia/Kathmandu	0
+		Ampani		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12796	80.37888	Asia/Kathmandu	0
+		Ampani		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12858	80.37293	Asia/Kathmandu	0
+		Amthala		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.17208	80.31219	Asia/Kathmandu	0
+		Ambada		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.7543	81.62706	Asia/Kathmandu	0
+		Amalchaur		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.86535	81.80012	Asia/Kathmandu	0
+		Amilikholagaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.75621	81.69773	Asia/Kathmandu	0
+		Amrukh		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.9377	81.56025	Asia/Kathmandu	0
+		Amgaira		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.88835	81.52026	Asia/Kathmandu	0
+		Amarsain		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.87235	81.53388	Asia/Kathmandu	0
+		Amaledanda		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.92175	81.20775	Asia/Kathmandu	0
+		Amare		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.78603	81.81887	Asia/Kathmandu	0
+		Amri		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.98756	81.46454	Asia/Kathmandu	0
+		Amtola		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.00821	81.45532	Asia/Kathmandu	0
+		Amkana		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.04132	81.48664	Asia/Kathmandu	0
+		Amindanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.94388	83.18891	Asia/Kathmandu	0
+		Amuwakot		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.19097	82.17819	Asia/Kathmandu	0
+		Amuwa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.18642	82.17401	Asia/Kathmandu	0
+		Amuwa naka		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.76642	82.32155	Asia/Kathmandu	0
+		Amiledanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.04587	83.16168	Asia/Kathmandu	0
+		Amdanda		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.95402	82.7557	Asia/Kathmandu	0
+		Amdahar		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.10412	82.41131	Asia/Kathmandu	0
+		Amigaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94537	81.42374	Asia/Kathmandu	0
+		Ambapur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.02573	82.24878	Asia/Kathmandu	0
+		Amiltari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.01591	82.24711	Asia/Kathmandu	0
+		Amdanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.96098	83.17407	Asia/Kathmandu	0
+		Amiltari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.01183	82.25335	Asia/Kathmandu	0
+		Ambapur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.02571	82.25418	Asia/Kathmandu	0
+		Amkholi		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.00935	82.25497	Asia/Kathmandu	0
+		Amdhara		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.08095	82.52598	Asia/Kathmandu	0
+		Amiliya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.97783	82.20008	Asia/Kathmandu	0
+		Amiliya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.97201	82.20993	Asia/Kathmandu	0
+		Ammapur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.0424	82.51109	Asia/Kathmandu	0
+		Ammapur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.03425	82.44985	Asia/Kathmandu	0
+		Amdanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.05305	82.97137	Asia/Kathmandu	0
+		Ambas		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.21105	82.29952	Asia/Kathmandu	0
+		Amritpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13278	82.27748	Asia/Kathmandu	0
+		Amtoli		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.68081	80.51208	Asia/Kathmandu	0
+		Amile		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.03024	83.16515	Asia/Kathmandu	0
+		Amakur		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.69741	80.47474	Asia/Kathmandu	0
+		Amkur		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66036	80.4682	Asia/Kathmandu	0
+		Amarkhu		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.735	85.05013	Asia/Kathmandu	0
+		Ambote		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.07457	84.87137	Asia/Kathmandu	0
+		Amale		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.72958	85.20487	Asia/Kathmandu	0
+		Amdanda		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76893	84.7944	Asia/Kathmandu	0
+		Amiltar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.79355	84.83953	Asia/Kathmandu	0
+		Amdandagaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.83294	84.94081	Asia/Kathmandu	0
+		Ambote		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.93293	84.99124	Asia/Kathmandu	0
+		Amilchhap		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.81288	84.93087	Asia/Kathmandu	0
+		Amantar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.80285	84.9266	Asia/Kathmandu	0
+		Amrai		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.89031	84.81654	Asia/Kathmandu	0
+		Amarai		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.98723	83.21807	Asia/Kathmandu	0
+		Amkot		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.86092	84.80053	Asia/Kathmandu	0
+		Amreni		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.94535	87.298	Asia/Kathmandu	0
+		Amabot		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.89893	83.30795	Asia/Kathmandu	0
+		Amja		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.86641	83.23536	Asia/Kathmandu	0
+		Amile		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.06353	83.18326	Asia/Kathmandu	0
+		Ambote		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.98437	87.21097	Asia/Kathmandu	0
+		Amkate		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.05968	83.20475	Asia/Kathmandu	0
+		Amchok		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.8838	87.3083	Asia/Kathmandu	0
+		Amartar		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.92728	86.13646	Asia/Kathmandu	0
+		Amdanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.93201	83.25371	Asia/Kathmandu	0
+		Amarkhana		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.76905	86.07262	Asia/Kathmandu	0
+		Amdanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.87905	83.29938	Asia/Kathmandu	0
+		Amatol		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.82941	86.08807	Asia/Kathmandu	0
+		Amarahi		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.86117	83.07748	Asia/Kathmandu	0
+		Amani		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28748	80.77162	Asia/Kathmandu	0
+		Amaltukra		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98735	80.84933	Asia/Kathmandu	0
+		Amtoda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09786	81.08136	Asia/Kathmandu	0
+		Amgada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02732	80.97019	Asia/Kathmandu	0
+		Amaltukra		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28815	80.91175	Asia/Kathmandu	0
+		Amala Kharka		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27112	80.93407	Asia/Kathmandu	0
+		Amaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10849	80.76695	Asia/Kathmandu	0
+		Amalachaur		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.19761	83.63767	Asia/Kathmandu	0
+		Amtale		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25066	81.07167	Asia/Kathmandu	0
+		Amali		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.99775	81.0758	Asia/Kathmandu	0
+		Amtadi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.97714	81.08163	Asia/Kathmandu	0
+		Amkot		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2318	80.91683	Asia/Kathmandu	0
+		Amile		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.2899	83.22356	Asia/Kathmandu	0
+		Ammani		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08095	80.72882	Asia/Kathmandu	0
+		Amdora		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30767	80.82958	Asia/Kathmandu	0
+		Amdora		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30622	80.82286	Asia/Kathmandu	0
+		Amala Bhanjyang		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.99947	84.74216	Asia/Kathmandu	0
+		Amalichaur		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.00236	84.54945	Asia/Kathmandu	0
+		Amraitar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.98965	84.50848	Asia/Kathmandu	0
+		Amilichaur		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.99955	84.54547	Asia/Kathmandu	0
+		Amare		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.03655	84.59135	Asia/Kathmandu	0
+		Amiltar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.96695	84.43806	Asia/Kathmandu	0
+		Ambote		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.98377	84.50688	Asia/Kathmandu	0
+		Amdanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.14103	84.66728	Asia/Kathmandu	0
+		Amraitar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.00567	84.50725	Asia/Kathmandu	0
+		Amle		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.08176	84.74415	Asia/Kathmandu	0
+		Amle		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.08252	84.72006	Asia/Kathmandu	0
+		Amalapani		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.00347	84.57643	Asia/Kathmandu	0
+		Amrai		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.01632	84.6003	Asia/Kathmandu	0
+		Amdanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.96549	84.64217	Asia/Kathmandu	0
+		Amdanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.93009	84.56552	Asia/Kathmandu	0
+		Amdanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.94431	84.57116	Asia/Kathmandu	0
+		Amlapani		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.99896	84.58032	Asia/Kathmandu	0
+		Ambote		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.97968	84.59429	Asia/Kathmandu	0
+		Amar Arwathok		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.98793	83.29934	Asia/Kathmandu	0
+		Amarpur		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.13348	83.16841	Asia/Kathmandu	0
+		Amarpurgaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.16068	83.16051	Asia/Kathmandu	0
+		Amlabot		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12774	83.32527	Asia/Kathmandu	0
+		Amrai		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.15618	83.25368	Asia/Kathmandu	0
+		Amarai		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.21799	83.23228	Asia/Kathmandu	0
+		Amdanda		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.03434	83.24081	Asia/Kathmandu	0
+		Ambot		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.07925	83.36023	Asia/Kathmandu	0
+		Amla Goth		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.68666	81.86279	Asia/Kathmandu	0
+		Amchok		NP	1	Ilam	इलाम	Koshi	कोशी	26.9648	87.73548	Asia/Kathmandu	0
+		Amlise		NP	1	Ilam	इलाम	Koshi	कोशी	26.79601	87.8373	Asia/Kathmandu	0
+		Ambote		NP	1	Ilam	इलाम	Koshi	कोशी	26.90867	87.82591	Asia/Kathmandu	0
+		Ambigaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.85285	88.06748	Asia/Kathmandu	0
+		Amlisegaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.85803	88.01732	Asia/Kathmandu	0
+		Ambitar		NP	1	Ilam	इलाम	Koshi	कोशी	26.83841	88.16172	Asia/Kathmandu	0
+		Amchaur		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.76156	82.0972	Asia/Kathmandu	0
+		Amraichaur		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.68211	82.00502	Asia/Kathmandu	0
+		Amarsina		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.67882	82.01301	Asia/Kathmandu	0
+		Amdangi		NP	1	Jhapa	झापा	Koshi	कोशी	26.70867	88.15814	Asia/Kathmandu	0
+		Amlise		NP	1	Jhapa	झापा	Koshi	कोशी	26.75375	88.18165	Asia/Kathmandu	0
+		Amchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.70491	87.68145	Asia/Kathmandu	0
+		Amarghutu		NP	1	Jhapa	झापा	Koshi	कोशी	26.52864	88.00629	Asia/Kathmandu	0
+		Amdangi		NP	1	Jhapa	झापा	Koshi	कोशी	26.49654	87.68914	Asia/Kathmandu	0
+		Amaldagi		NP	1	Jhapa	झापा	Koshi	कोशी	26.70656	87.96219	Asia/Kathmandu	0
+		Amaldagi		NP	1	Jhapa	झापा	Koshi	कोशी	26.69758	87.95778	Asia/Kathmandu	0
+		Amgachhi		NP	1	Jhapa	झापा	Koshi	कोशी	26.43694	87.76986	Asia/Kathmandu	0
+		Ambari		NP	1	Jhapa	झापा	Koshi	कोशी	26.56204	87.83119	Asia/Kathmandu	0
+		Amjwani		NP	1	Jhapa	झापा	Koshi	कोशी	26.41045	88.04122	Asia/Kathmandu	0
+		Ambari		NP	1	Jhapa	झापा	Koshi	कोशी	26.4355	87.99444	Asia/Kathmandu	0
+		Amarbasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.47498	88.06882	Asia/Kathmandu	0
+		Amaldagi		NP	1	Jhapa	झापा	Koshi	कोशी	26.64663	87.74666	Asia/Kathmandu	0
+		Ambarpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64518	81.15001	Asia/Kathmandu	0
+		Ambari		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.78058	80.72351	Asia/Kathmandu	0
+		Ambari		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.57443	80.92606	Asia/Kathmandu	0
+		Amthala		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9189	80.68098	Asia/Kathmandu	0
+		Amgauda		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9196	80.90013	Asia/Kathmandu	0
+		Amdala		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93866	80.94215	Asia/Kathmandu	0
+		Amsera		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00244	80.7182	Asia/Kathmandu	0
+		Amkhaiya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.71583	80.87666	Asia/Kathmandu	0
+		Ambasa		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.67233	80.89457	Asia/Kathmandu	0
+		Amauri		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.60274	81.13653	Asia/Kathmandu	0
+		Amaura		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.59899	81.13646	Asia/Kathmandu	0
+		Amrawati		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.5899	81.15912	Asia/Kathmandu	0
+		Amrawati		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.5859	81.16874	Asia/Kathmandu	0
+		Amrawati		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.58024	81.16395	Asia/Kathmandu	0
+		Amphanta		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.74236	80.92606	Asia/Kathmandu	0
+		Amphanta		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.72192	80.98885	Asia/Kathmandu	0
+		Ampani		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.80607	81.15416	Asia/Kathmandu	0
+		Amalachaur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.73412	81.19812	Asia/Kathmandu	0
+		Ambasa		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.49665	81.08265	Asia/Kathmandu	0
+		Amtada		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.18407	81.61279	Asia/Kathmandu	0
+		Amarbasti		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.68767	80.52845	Asia/Kathmandu	0
+		Amarbasti		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.69167	80.53536	Asia/Kathmandu	0
+		Ambhoj		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.85092	80.08215	Asia/Kathmandu	0
+		Amshubarmabasti		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.67469	80.4221	Asia/Kathmandu	0
+		Amraiya (Mayurbasti)		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.68552	80.44572	Asia/Kathmandu	0
+		Amraiya (Aishwaryabasti)		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.68647	80.43474	Asia/Kathmandu	0
+		Amthala		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9869	80.21545	Asia/Kathmandu	0
+		Amahawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.47625	83.1685	Asia/Kathmandu	0
+		Amahawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.63923	82.99201	Asia/Kathmandu	0
+		Amauli		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.65864	83.11546	Asia/Kathmandu	0
+		Amarlonaha		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.48772	83.04685	Asia/Kathmandu	0
+		Amauli		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.54133	82.79497	Asia/Kathmandu	0
+		Amalachaur		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.22828	84.05113	Asia/Kathmandu	0
+		Ambote		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.12892	84.00435	Asia/Kathmandu	0
+		Ambote		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.23932	83.92599	Asia/Kathmandu	0
+		Amala Bisauni		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.26227	83.97051	Asia/Kathmandu	0
+		Ambakuna		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.14186	84.09768	Asia/Kathmandu	0
+		Amchuti		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20136	84.03762	Asia/Kathmandu	0
+		Amate		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.16969	83.97918	Asia/Kathmandu	0
+		Amintara		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18446	83.98887	Asia/Kathmandu	0
+		Amarsimha Chok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20636	84.00539	Asia/Kathmandu	0
+		Amalbas		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.43739	85.74818	Asia/Kathmandu	0
+		Amilchaurdanda		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.55363	85.50604	Asia/Kathmandu	0
+		Amalbas		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.38697	85.55076	Asia/Kathmandu	0
+		Amilchaur		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.55295	85.48537	Asia/Kathmandu	0
+		Amaltari		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.58064	85.73334	Asia/Kathmandu	0
+		Amaldol		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.66167	85.49975	Asia/Kathmandu	0
+		Ambote		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.07567	86.73647	Asia/Kathmandu	0
+		Ambote		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.27005	86.72728	Asia/Kathmandu	0
+		Ambote		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.02303	86.77831	Asia/Kathmandu	0
+		Ambote		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.38651	86.70288	Asia/Kathmandu	0
+		Ambote		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.31448	86.79916	Asia/Kathmandu	0
+		Ambote		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.94366	86.82201	Asia/Kathmandu	0
+		Ambotebesi		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.22289	84.45402	Asia/Kathmandu	0
+		Amreni		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.3687	84.33826	Asia/Kathmandu	0
+		Amdanda		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.1278	84.25589	Asia/Kathmandu	0
+		Amledanda		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.11065	84.45657	Asia/Kathmandu	0
+		Amarpur		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.75477	85.80965	Asia/Kathmandu	0
+		Amdanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.51057	85.03331	Asia/Kathmandu	0
+		Ampudol		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.63929	85.15037	Asia/Kathmandu	0
+		Amrisogharigaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.23596	85.32737	Asia/Kathmandu	0
+		Amdanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.59948	84.95862	Asia/Kathmandu	0
+		Ambatar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.4043	85.19064	Asia/Kathmandu	0
+		Amdanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.41188	85.19152	Asia/Kathmandu	0
+		Ambas		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.41627	85.33891	Asia/Kathmandu	0
+		Ambasbesi		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.43016	85.34103	Asia/Kathmandu	0
+		Amling		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.53318	85.10861	Asia/Kathmandu	0
+		Amdanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.53383	84.88833	Asia/Kathmandu	0
+		Amdanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.45328	85.13815	Asia/Kathmandu	0
+		Ambote		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.45457	85.17611	Asia/Kathmandu	0
+		Amatsan Himal		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.83478	84.14827	Asia/Kathmandu	0
+		Amahi		NP	1	Morang	मोरङ	Koshi	कोशी	26.43822	87.39892	Asia/Kathmandu	0
+		Amgachhi		NP	1	Morang	मोरङ	Koshi	कोशी	26.43409	87.53829	Asia/Kathmandu	0
+		Amjhoki		NP	1	Morang	मोरङ	Koshi	कोशी	26.63715	87.32791	Asia/Kathmandu	0
+		Amdanda		NP	1	Morang	मोरङ	Koshi	कोशी	26.53062	87.61228	Asia/Kathmandu	0
+		Ambote		NP	1	Morang	मोरङ	Koshi	कोशी	26.79234	87.54703	Asia/Kathmandu	0
+		Amjugi		NP	1	Morang	मोरङ	Koshi	कोशी	26.75169	87.40468	Asia/Kathmandu	0
+		Amjungi		NP	1	Morang	मोरङ	Koshi	कोशी	26.74042	87.39465	Asia/Kathmandu	0
+		Ambari		NP	1	Morang	मोरङ	Koshi	कोशी	26.62878	87.64813	Asia/Kathmandu	0
+		Amtola		NP	1	Morang	मोरङ	Koshi	कोशी	26.46399	87.46533	Asia/Kathmandu	0
+		Amartol		NP	1	Morang	मोरङ	Koshi	कोशी	26.63598	87.55916	Asia/Kathmandu	0
+		Amjhokhi		NP	1	Morang	मोरङ	Koshi	कोशी	26.5351	87.35971	Asia/Kathmandu	0
+		Amahi		NP	1	Morang	मोरङ	Koshi	कोशी	26.50987	87.25978	Asia/Kathmandu	0
+		Amraini		NP	1	Morang	मोरङ	Koshi	कोशी	26.79621	87.51336	Asia/Kathmandu	0
+		Ama		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.52225	81.79885	Asia/Kathmandu	0
+		Ambot		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.3984	83.44975	Asia/Kathmandu	0
+		Amapuri		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.69302	84.26558	Asia/Kathmandu	0
+		Amaipichhe		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.67603	84.26566	Asia/Kathmandu	0
+		Amaraud		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.56113	83.62197	Asia/Kathmandu	0
+		Amahawa		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.55826	83.61477	Asia/Kathmandu	0
+		Amabas		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.59049	83.80596	Asia/Kathmandu	0
+		Amarban		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.55453	83.84053	Asia/Kathmandu	0
+		Amaniganj		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.44062	83.69859	Asia/Kathmandu	0
+		Amaltari		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.56385	84.08993	Asia/Kathmandu	0
+		Amaltarighat		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.55731	84.09469	Asia/Kathmandu	0
+		Amarapuri		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.67059	84.25474	Asia/Kathmandu	0
+		Amdanda		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.82148	84.03319	Asia/Kathmandu	0
+		Amawa		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.51461	83.60239	Asia/Kathmandu	0
+		Amrasa		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.63942	84.00877	Asia/Kathmandu	0
+		Amare		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.83148	85.15477	Asia/Kathmandu	0
+		Amdandagaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.86444	85.04675	Asia/Kathmandu	0
+		Ampasaura		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.98473	85.10405	Asia/Kathmandu	0
+		Ambote		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.99767	85.15185	Asia/Kathmandu	0
+		Amagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9324	81.27402	Asia/Kathmandu	0
+		Amthang		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.95191	85.088	Asia/Kathmandu	0
+		Ambote		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.78115	85.14584	Asia/Kathmandu	0
+		Amare		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.94124	85.29756	Asia/Kathmandu	0
+		Ampuchet		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.02542	85.07453	Asia/Kathmandu	0
+		Ambote		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93898	85.3877	Asia/Kathmandu	0
+		Amilbote		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.89	85.24564	Asia/Kathmandu	0
+		Ambote		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.25551	86.33365	Asia/Kathmandu	0
+		Amjani		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.27853	86.44969	Asia/Kathmandu	0
+		Ambote		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.30082	86.43785	Asia/Kathmandu	0
+		Amile		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.91122	83.32908	Asia/Kathmandu	0
+		Amrai		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.84106	83.60607	Asia/Kathmandu	0
+		Amalbas		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.88132	83.38146	Asia/Kathmandu	0
+		Amile		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85856	83.32748	Asia/Kathmandu	0
+		Amile		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.84287	83.32637	Asia/Kathmandu	0
+		Amrai		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.91714	83.42665	Asia/Kathmandu	0
+		Amrai		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.84529	83.68838	Asia/Kathmandu	0
+		Amdanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89049	83.53744	Asia/Kathmandu	0
+		Amdanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83452	83.52163	Asia/Kathmandu	0
+		Ambote		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.24997	87.74356	Asia/Kathmandu	0
+		Amarpur		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.25977	87.7606	Asia/Kathmandu	0
+		Ambote		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.25579	87.75322	Asia/Kathmandu	0
+		Amarpur		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.26196	87.74497	Asia/Kathmandu	0
+		Amtadi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40825	80.47093	Asia/Kathmandu	0
+		Amale		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.1492	87.81536	Asia/Kathmandu	0
+		Amlabun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.08146	87.73167	Asia/Kathmandu	0
+		Ambote		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.24991	87.75572	Asia/Kathmandu	0
+		Amale		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.21977	87.79096	Asia/Kathmandu	0
+		Ammedani		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.18753	87.73091	Asia/Kathmandu	0
+		Ambote		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.28121	87.86001	Asia/Kathmandu	0
+		Amshu Bhanjyan		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.17483	87.86246	Asia/Kathmandu	0
+		Ambote		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.04911	87.63655	Asia/Kathmandu	0
+		Ambote		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.05186	87.62209	Asia/Kathmandu	0
+		Amdanda		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.19994	83.71723	Asia/Kathmandu	0
+		Ambot		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.25791	83.71765	Asia/Kathmandu	0
+		Amphidanda		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.17285	83.76152	Asia/Kathmandu	0
+		Ambot		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.18379	83.65953	Asia/Kathmandu	0
+		Amdigaun		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.10388	83.62872	Asia/Kathmandu	0
+		Amalla		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.16888	83.69	Asia/Kathmandu	0
+		Ambot		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.03219	83.65088	Asia/Kathmandu	0
+		Amarpatti		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.00634	84.79935	Asia/Kathmandu	0
+		Amuwatola		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.18191	84.75247	Asia/Kathmandu	0
+		Amuwapost		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.38593	84.55751	Asia/Kathmandu	0
+		Amiladhik		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.89553	82.7854	Asia/Kathmandu	0
+		Amili		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.95549	82.97339	Asia/Kathmandu	0
+		Ambare		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.978	82.85679	Asia/Kathmandu	0
+		Amdanda		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.10181	82.64383	Asia/Kathmandu	0
+		Ampata		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.09121	82.61621	Asia/Kathmandu	0
+		Amdanda		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.12167	82.90135	Asia/Kathmandu	0
+		Ambot		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.12246	82.98394	Asia/Kathmandu	0
+		Amdanda		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.03332	82.75716	Asia/Kathmandu	0
+		Amghat		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.01298	82.8055	Asia/Kathmandu	0
+		Ambas		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.4672	86.10713	Asia/Kathmandu	0
+		Ambote		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.46274	86.07787	Asia/Kathmandu	0
+		Amphe		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.47731	86.1888	Asia/Kathmandu	0
+		Amalbote		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.4322	86.24829	Asia/Kathmandu	0
+		Ambatol		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.00053	85.37642	Asia/Kathmandu	0
+		Amtola		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.99885	85.37221	Asia/Kathmandu	0
+		Amarpatti		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.94985	85.29952	Asia/Kathmandu	0
+		Amtawa		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.04694	85.3201	Asia/Kathmandu	0
+		Amredanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.13937	82.54918	Asia/Kathmandu	0
+		Amilidanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3009	82.79519	Asia/Kathmandu	0
+		Ambote		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.30299	82.77629	Asia/Kathmandu	0
+		Amilechaur		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.23875	82.54728	Asia/Kathmandu	0
+		Amla Takura		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62094	82.2371	Asia/Kathmandu	0
+		Amachaur		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.675	82.20063	Asia/Kathmandu	0
+		Amaisero		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.61083	82.29277	Asia/Kathmandu	0
+		Amtachaur		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.63427	82.61405	Asia/Kathmandu	0
+		Amahawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.40709	83.26947	Asia/Kathmandu	0
+		Amawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.59608	83.41769	Asia/Kathmandu	0
+		Amawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.55357	83.45743	Asia/Kathmandu	0
+		Amauli		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.55138	83.31791	Asia/Kathmandu	0
+		Ami		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.6608	83.31561	Asia/Kathmandu	0
+		Amarhawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.56012	83.49748	Asia/Kathmandu	0
+		Amari		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.44748	83.24205	Asia/Kathmandu	0
+		Amari		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.44575	83.24005	Asia/Kathmandu	0
+		Amarhawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.56212	83.49209	Asia/Kathmandu	0
+		Amari		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.5454	83.39439	Asia/Kathmandu	0
+		Amawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.47757	83.51118	Asia/Kathmandu	0
+		Amawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.36462	83.34756	Asia/Kathmandu	0
+		Amarganj		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.4591	83.3127	Asia/Kathmandu	0
+		Amrai Takura		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.37029	82.2087	Asia/Kathmandu	0
+		Amalapani		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.41711	82.19983	Asia/Kathmandu	0
+		Amra		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.4892	82.02543	Asia/Kathmandu	0
+		Amra		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.48507	82.02329	Asia/Kathmandu	0
+		Amkholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.51087	82.04403	Asia/Kathmandu	0
+		Ambans		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.28283	81.80208	Asia/Kathmandu	0
+		Amraikholi		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.51512	82.33708	Asia/Kathmandu	0
+		Amaruwa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.22518	87.28574	Asia/Kathmandu	0
+		Amale		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.3024	87.24674	Asia/Kathmandu	0
+		Ambote		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.30187	87.29357	Asia/Kathmandu	0
+		Ambote		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.26899	87.23019	Asia/Kathmandu	0
+		Amrang		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.54846	87.26245	Asia/Kathmandu	0
+		Amraiya		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.53959	86.58949	Asia/Kathmandu	0
+		Amaha		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.66359	86.57497	Asia/Kathmandu	0
+		Amtol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.10293	85.62054	Asia/Kathmandu	0
+		Ambote		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.32135	85.86232	Asia/Kathmandu	0
+		Amale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.31874	85.86143	Asia/Kathmandu	0
+		Ambote		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.02946	86.29628	Asia/Kathmandu	0
+		Ambote		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.266	86.03323	Asia/Kathmandu	0
+		Amale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27723	85.93632	Asia/Kathmandu	0
+		Ambote		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22605	86.13726	Asia/Kathmandu	0
+		Ambote		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.13004	86.13484	Asia/Kathmandu	0
+		Amarise		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.07924	86.24827	Asia/Kathmandu	0
+		Amaha		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09108	85.98525	Asia/Kathmandu	0
+		Ambote		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.40765	85.8286	Asia/Kathmandu	0
+		Ambas		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20613	85.77396	Asia/Kathmandu	0
+		Ambatar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.36516	85.70075	Asia/Kathmandu	0
+		Amare		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.3636	85.92157	Asia/Kathmandu	0
+		Ambote		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.10669	86.22142	Asia/Kathmandu	0
+		Ambakharka		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.98372	85.8213	Asia/Kathmandu	0
+		Ambathang		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.96383	85.54462	Asia/Kathmandu	0
+		Am Bagar		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5018	81.12292	Asia/Kathmandu	0
+		Ambote		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.83843	85.58248	Asia/Kathmandu	0
+		Amale		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.83149	85.50056	Asia/Kathmandu	0
+		Amale		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.82566	85.49693	Asia/Kathmandu	0
+		Amdunge		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.901	85.65182	Asia/Kathmandu	0
+		Amahi		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.75655	86.49258	Asia/Kathmandu	0
+		Ambas		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.84983	86.41197	Asia/Kathmandu	0
+		Amiletar		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.84523	86.41614	Asia/Kathmandu	0
+		Ambule		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.90024	86.41039	Asia/Kathmandu	0
+		Amchok Charari		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.69445	86.37112	Asia/Kathmandu	0
+		Amha		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.73395	86.2402	Asia/Kathmandu	0
+		Amras		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.48838	86.6886	Asia/Kathmandu	0
+		Amphu Gyabjen		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.88356	86.87085	Asia/Kathmandu	0
+		Ambulapcha La		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.86827	86.92792	Asia/Kathmandu	0
+		Amalbote		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.36155	86.65736	Asia/Kathmandu	0
+		Amduwa		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.42372	87.23243	Asia/Kathmandu	0
+		Amahi Belha		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.46148	87.19585	Asia/Kathmandu	0
+		Amattol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.49023	87.20703	Asia/Kathmandu	0
+		Amarhat		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.83174	87.29575	Asia/Kathmandu	0
+		Amaha		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.7059	87.25501	Asia/Kathmandu	0
+		Amjhoki		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.63406	87.29046	Asia/Kathmandu	0
+		Amjhoki		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.63367	87.29624	Asia/Kathmandu	0
+		Amdali		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.61291	81.59341	Asia/Kathmandu	0
+		Amilachaur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.45272	81.71197	Asia/Kathmandu	0
+		Amliseni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.41729	81.696	Asia/Kathmandu	0
+		Amrahi		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.43532	81.96266	Asia/Kathmandu	0
+		Amila Takura		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.76575	81.26096	Asia/Kathmandu	0
+		Amsoti		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.43469	81.90813	Asia/Kathmandu	0
+		Ambapur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.47199	81.82709	Asia/Kathmandu	0
+		Amalakhali		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.72846	81.50883	Asia/Kathmandu	0
+		Amliseni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.43662	81.65886	Asia/Kathmandu	0
+		Amilabari		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.49877	81.58173	Asia/Kathmandu	0
+		Amalachaur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.50655	81.72406	Asia/Kathmandu	0
+		Amaldanda		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.60442	81.69076	Asia/Kathmandu	0
+		Amgado		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08688	81.37724	Asia/Kathmandu	0
+		Amaldanda		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.57846	81.71763	Asia/Kathmandu	0
+		Amkot		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.39634	81.38287	Asia/Kathmandu	0
+		Amgado		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08472	81.3734	Asia/Kathmandu	0
+		Amdanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98164	83.91897	Asia/Kathmandu	0
+		Ambot		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94323	83.63441	Asia/Kathmandu	0
+		Amdanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.04436	83.7786	Asia/Kathmandu	0
+		Amala Bhanjyang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94629	83.95322	Asia/Kathmandu	0
+		Amlis		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5378	81.49397	Asia/Kathmandu	0
+		Amilathum		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.9346	83.74321	Asia/Kathmandu	0
+		Amilathum		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.9309	83.75029	Asia/Kathmandu	0
+		Amdanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.11236	83.85154	Asia/Kathmandu	0
+		Amaldanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.00287	83.71483	Asia/Kathmandu	0
+		Amdanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.84611	84.52997	Asia/Kathmandu	0
+		Ambote		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.97576	83.99408	Asia/Kathmandu	0
+		Amdanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.8605	84.32794	Asia/Kathmandu	0
+		Amarmudi Lek		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44908	81.80549	Asia/Kathmandu	0
+		Amdanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01736	84.39174	Asia/Kathmandu	0
+		Amdanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03523	84.36754	Asia/Kathmandu	0
+		Amdanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01599	84.33949	Asia/Kathmandu	0
+		Ambote		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.99737	84.44319	Asia/Kathmandu	0
+		Amdanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98163	84.15603	Asia/Kathmandu	0
+		Amdandabesi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.83102	84.46409	Asia/Kathmandu	0
+		Amdanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.82904	84.4543	Asia/Kathmandu	0
+		Amarsain		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07488	81.39744	Asia/Kathmandu	0
+		Amaldanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.76183	84.34541	Asia/Kathmandu	0
+		Amdanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.9489	84.09815	Asia/Kathmandu	0
+		Amreni		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.02589	84.19021	Asia/Kathmandu	0
+		Amtari		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04923	83.99583	Asia/Kathmandu	0
+		Amadanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96497	84.14524	Asia/Kathmandu	0
+		Amdala		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07219	81.12337	Asia/Kathmandu	0
+		Amreni		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03719	84.20865	Asia/Kathmandu	0
+		Amdanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04773	84.35991	Asia/Kathmandu	0
+		Amreni		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98663	84.29098	Asia/Kathmandu	0
+		Amleswanra		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.09104	84.15775	Asia/Kathmandu	0
+		Ambote		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.08715	84.34064	Asia/Kathmandu	0
+		Amjilosa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.56864	87.85842	Asia/Kathmandu	0
+		Amrewa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.33488	87.89575	Asia/Kathmandu	0
+		Amale		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.27777	87.67038	Asia/Kathmandu	0
+		Ambote		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.33121	87.64504	Asia/Kathmandu	0
+		Ambote		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.36961	87.67067	Asia/Kathmandu	0
+		Amritpurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.14858	81.638	Asia/Kathmandu	0
+		Amarwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.14624	81.63421	Asia/Kathmandu	0
+		Ambatar		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.38482	87.9191	Asia/Kathmandu	0
+		Ambun		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.18199	87.52009	Asia/Kathmandu	0
+		Ambung  Puchhar		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.17544	87.5314	Asia/Kathmandu	0
+		Ambote		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.19171	87.68064	Asia/Kathmandu	0
+		Ambote		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.19577	87.61157	Asia/Kathmandu	0
+		Amphuwa		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.15652	87.49045	Asia/Kathmandu	0
+		Amdim		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.15219	87.48652	Asia/Kathmandu	0
+		Amphuwa		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.1501	87.5007	Asia/Kathmandu	0
+		Ambote		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.0062	87.4544	Asia/Kathmandu	0
+		Amarhawa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.07571	81.67816	Asia/Kathmandu	0
+		Amalchuri		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.82072	86.92201	Asia/Kathmandu	0
+		Amsal		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.81343	86.94284	Asia/Kathmandu	0
+		Ambote		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.88765	86.90558	Asia/Kathmandu	0
+		Ambote		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.10207	86.38819	Asia/Kathmandu	0
+		Ambote		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.03526	86.66566	Asia/Kathmandu	0
+		Amtai		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.95737	86.3595	Asia/Kathmandu	0
+		Amritpurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.01543	81.71586	Asia/Kathmandu	0
+		Ambote		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.8621	87.08991	Asia/Kathmandu	0
+		Amladanda		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.0273	86.70628	Asia/Kathmandu	0
+		Ambote		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.93015	86.52693	Asia/Kathmandu	0
+		Amiletar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.92279	86.53142	Asia/Kathmandu	0
+		Ambote		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.10316	86.46206	Asia/Kathmandu	0
+		Amlise		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.88224	86.86692	Asia/Kathmandu	0
+		Ambote		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.11872	86.64741	Asia/Kathmandu	0
+		Ambasi		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.74627	86.94434	Asia/Kathmandu	0
+		Ambasi		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.74899	86.94016	Asia/Kathmandu	0
+		Ambasi		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.74303	86.93794	Asia/Kathmandu	0
+		Ambasi		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.75315	86.93998	Asia/Kathmandu	0
+		Ambote		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.91503	86.59804	Asia/Kathmandu	0
+		Amritpur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.12088	81.59877	Asia/Kathmandu	0
+		Amuwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.00313	82.09987	Asia/Kathmandu	0
+		Amuwagaun		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.11147	81.7967	Asia/Kathmandu	0
+		Amahawa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.16949	81.54048	Asia/Kathmandu	0
+		Amarpatti		NP	2	Bara	बारा	Madhesh	मधेश	26.9589	85.10427	Asia/Kathmandu	0
+		Amarpatti		NP	2	Bara	बारा	Madhesh	मधेश	26.95523	85.10393	Asia/Kathmandu	0
+		Amalekhganj		NP	2	Bara	बारा	Madhesh	मधेश	27.28091	84.98325	Asia/Kathmandu	0
+		Amritganj		NP	2	Bara	बारा	Madhesh	मधेश	26.89229	85.12066	Asia/Kathmandu	0
+		Amaw		NP	2	Bara	बारा	Madhesh	मधेश	27.03922	85.15615	Asia/Kathmandu	0
+		Amuwa		NP	2	Bara	बारा	Madhesh	मधेश	27.05765	85.03405	Asia/Kathmandu	0
+		Amadar		NP	2	Bara	बारा	Madhesh	मधेश	27.12797	84.98769	Asia/Kathmandu	0
+		Amarpur		NP	2	Bara	बारा	Madhesh	मधेश	26.87978	85.14161	Asia/Kathmandu	0
+		Amwa		NP	2	Bara	बारा	Madhesh	मधेश	26.92341	84.9821	Asia/Kathmandu	0
+		Amwa		NP	2	Bara	बारा	Madhesh	मधेश	26.91731	84.97816	Asia/Kathmandu	0
+		Amuwatola		NP	2	Bara	बारा	Madhesh	मधेश	27.05015	85.02163	Asia/Kathmandu	0
+		Amohiya		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.29887	81.55904	Asia/Kathmandu	0
+		Amreni		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.51653	81.32284	Asia/Kathmandu	0
+		Ambasa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.5102	81.32158	Asia/Kathmandu	0
+		Ambarpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.39738	81.24654	Asia/Kathmandu	0
+		Ambarpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.39943	81.25202	Asia/Kathmandu	0
+		Amatte		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2307	81.23278	Asia/Kathmandu	0
+		Amtek		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.15891	87.08643	Asia/Kathmandu	0
+		Amlal		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.20951	86.96276	Asia/Kathmandu	0
+		Amuru		UG	N					2.81388	31.93868	Africa/Kampala	0
+ampelokipoi		Ampelókipoi		GR	ESYE12					40.65304	22.92624	Europe/Athens	0
+		Ambathan		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.96417	85.53389	Asia/Kathmandu	0
+amthan		Āmthāṅ		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.95028	85.08565	Asia/Kathmandu	0
+ambabesi		Ambābesi̇̄		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.42691	85.33931	Asia/Kathmandu	0
+		Ambote		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.87388	83.92174	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76845	84.79092	Asia/Kathmandu	0
+ambiguu		Ambi̇̄gūũ		NP	1	Ilam	इलाम	Koshi	कोशी	26.85153	88.06481	Asia/Kathmandu	0
+amdagi		Āmḍā̃gi̇̄		NP	1	Jhapa	झापा	Koshi	कोशी	26.70704	88.1561	Asia/Kathmandu	0
+amdagi		Āmḍā̃gi̇̄		NP	1	Jhapa	झापा	Koshi	कोशी	26.49619	87.68675	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89035	83.53455	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98301	83.91812	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	1	Morang	मोरङ	Koshi	कोशी	26.52965	87.61258	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.50888	85.02999	Asia/Kathmandu	0
+amlin		Āmliṅ		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.53186	85.10617	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.94822	84.09513	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96416	84.14636	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98181	84.15428	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.81957	84.0311	Asia/Kathmandu	0
+amaldada		Amalḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.76151	84.34512	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.85929	84.3293	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.82822	84.45552	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.93001	84.56645	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.94308	84.56862	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.84421	84.5311	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.96406	84.64062	Asia/Kathmandu	0
+amdadagau		Āmḍā̃ḍāgāũ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.83181	84.93404	Asia/Kathmandu	0
+amladada		Āmlāḍā̃ḍā		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.02628	86.70367	Asia/Kathmandu	0
+ampani		Āmpāni̇̄		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.99854	80.56224	Asia/Kathmandu	0
+ampani		Āmpāni̇̄		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.89752	80.62431	Asia/Kathmandu	0
+amraiya		Amraiyā		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.68566	80.43538	Asia/Kathmandu	0
+amphata		Āmphā̃ṭā		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.74047	80.92421	Asia/Kathmandu	0
+amphata		Āmphā̃ṭā		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.72085	80.9899	Asia/Kathmandu	0
+		Ampati		IN	18					25.4623	89.93325	Asia/Kolkata	0
+amaledada		Amaleḍā̃ḍā		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.91986	81.20626	Asia/Kathmandu	0
+amgau		Amgāũ		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93292	81.27027	Asia/Kathmandu	0
+amigau		Āmi̇̄gāũ		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94421	81.42064	Asia/Kathmandu	0
+amlakhali		Amlākhāli̇̄		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.72691	81.50634	Asia/Kathmandu	0
+amaldada		Amalḍā̃ḍā		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.60445	81.68922	Asia/Kathmandu	0
+amaldada		Amalḍā̃ḍā		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.57706	81.71776	Asia/Kathmandu	0
+ambas		Āmbā̃s		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.28113	81.79815	Asia/Kathmandu	0
+amlachaur		Amlāchaur		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.63336	82.61138	Asia/Kathmandu	0
+amilidada		Amiliḍā̃ḍā		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.29796	82.79082	Asia/Kathmandu	0
+		Amile		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.20766	82.81338	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.11831	82.89996	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.05137	82.97109	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.53239	84.88809	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.59831	84.95663	Asia/Kathmandu	0
+amran		Āmrāṅ		NP	1			Koshi	कोशी	27.54791	87.26575	Asia/Kathmandu	0
+amkhet		Āmkhet		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.69368	80.41068	Asia/Kathmandu	0
+amtola		Āmtolā		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.71296	80.38105	Asia/Kathmandu	0
+ambebun		Ā̃mbebuṅ		NP	1			Koshi	कोशी	27.38963	87.61643	Asia/Kathmandu	0
+amdadagau		Āmḍā̃ḍāgāũ		NP	1			Koshi	कोशी	27.8627	85.04443	Asia/Kathmandu	0
+amaravati		Amarāvati		IN	02					16.54167	80.51528	Asia/Kolkata	0
+amhawa		Amhawā		NP	5			Lumbini Province	लुम्बिनी	27.45905	83.75308	Asia/Kathmandu	0
+ambas		Āmbās		NP	4			Gandaki Pradesh	गण्डकी	27.55609	83.839	Asia/Kathmandu	0
+ama		Āmā		NP	5			Lumbini Province	लुम्बिनी	27.42271	83.26428	Asia/Kathmandu	0
+ambot		Āmboṭ		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.96396	83.20017	Asia/Kathmandu	0
+amindada		Aminḍā̃ḍā		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.94183	83.18723	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.95918	83.17543	Asia/Kathmandu	0
+am dada		Ām Ḍā̃ḍā		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.03245	83.24043	Asia/Kathmandu	0
+amdada		Ā̃mḍāḍā		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.87786	83.29716	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.95269	82.75353	Asia/Kathmandu	0
+amalabedi		Amalābeḍi̇̄		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.18486	83.36529	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.1007	82.64123	Asia/Kathmandu	0
+		Amaybamba		PE	08					-13.28727	-73.26655	America/Lima	0
+		Amarillos		EC	12					-3.8723	-79.69316	America/Guayaquil	0
+amantani		Amantaní		PE	21					-15.65718	-69.71825	America/Lima	0
+amdada		Āmḍā̃ḍā		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.19886	83.71558	Asia/Kathmandu	0
+amaldada		Amalḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.00143	83.7123	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.11178	83.84959	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.04352	83.77786	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.12629	84.2525	Asia/Kathmandu	0
+amdada		Ā̃mḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03425	84.37017	Asia/Kathmandu	0
+amdada		Ā̃mḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.0156	84.33993	Asia/Kathmandu	0
+amledada		Amleḍā̃ḍā		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.11219	84.45836	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01631	84.39411	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.13928	84.66447	Asia/Kathmandu	0
+amtola		Āmtolā		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28832	80.73742	Asia/Kathmandu	0
+amsoti		Āmsoti̇̄		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01793	80.60045	Asia/Kathmandu	0
+ambote		Āmboṭe		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09271	86.20316	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83189	83.52223	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.93212	83.25355	Asia/Kathmandu	0
+amdada		Āmḍā̃ḍā		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.03147	82.75775	Asia/Kathmandu	0
+ampani		Āmpāni̇̄		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03252	80.62824	Asia/Kathmandu	0

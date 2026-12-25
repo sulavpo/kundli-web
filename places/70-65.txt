@@ -1,0 +1,1624 @@
+		Peshawar		PK	03					34.008	71.57849	Asia/Karachi	4758762
+		Perth		AU	08					-31.95224	115.8614	Australia/Perth	2384371
+		Pekanbaru		ID	37					0.51667	101.44167	Asia/Jakarta	1167599
+		Pest		HU	05					47.5	19.08333	Europe/Budapest	1001748
+		Perm		RU	90					58.01046	56.25017	Asia/Yekaterinburg	982419
+		Petaling Jaya		MY	12					3.10726	101.60671	Asia/Kuala_Lumpur	807879
+		Pelentong		MY	01					1.5243	103.824	Asia/Kuala_Lumpur	583640
+		Penza		RU	57					53.19568	45.01075	Europe/Moscow	523553
+		Pereira		CO	24					4.81428	-75.69488	America/Bogota	467269
+		Petrolina		BR	30					-9.39861	-40.50083	America/Recife	418444
+petionville		Pétionville		HT	11					18.5125	-72.28528	America/Port-au-Prince	376834
+		Petare		VE	15					10.47679	-66.80786	America/Caracas	364684
+		Pengze		CN	03					29.89885	116.54572	Asia/Shanghai	350000
+		Pelotas		BR	23					-31.76997	-52.34101	America/Sao_Paulo	336150
+		Pekalongan		ID	07					-6.8886	109.6753	Asia/Jakarta	324564
+		Percut		ID	26					3.6253	98.864	Asia/Jakarta	311063
+petropolis		Petrópolis		BR	21					-22.505	-43.17861	America/Sao_Paulo	294926
+		Pematangsiantar		ID	26					2.9595	99.0687	Asia/Jakarta	279198
+		Petrozavodsk		RU	28					61.78491	34.34691	Europe/Moscow	279190
+petah tiqva		Petaẖ Tiqva		IL	02					32.0888	34.88666	Asia/Jerusalem	270403
+penalolen		Peñalolén		CL	12					-33.46836	-70.53411	America/Santiago	241599
+		Pemba		MZ	01					-12.97395	40.51775	Africa/Maputo	232932
+		Petropavl		KZ	16					54.87343	69.15065	Asia/Almaty	200920
+		Peicheng		CN	04					34.73611	116.92472	Asia/Shanghai	195363
+		Peoria		US	AZ					33.5806	-112.23738	America/Phoenix	190985
+		Pemalang		ID	07					-6.89193	109.38263	Asia/Jakarta	184149
+		Petropavlovsk-Kamchatsky		RU	92					53.06393	158.62751	Asia/Kamchatka	181216
+		Pembroke Pines		US	FL					26.00315	-80.22394	America/New_York	166611
+		Pedreira		BR	27					-23.70675	-46.64982	America/Sao_Paulo	163586
+		Peterborough		GB	ENG					52.57364	-0.24777	Europe/London	163379
+		Perbaungan		ID	26					3.5679	98.956	Asia/Jakarta	157174
+		Pengpu		CN	23					31.2855	121.4367	Asia/Shanghai	152725
+pecs		Pécs		HU	02					46.07617	18.22814	Europe/Budapest	145347
+peristeri		Peristéri		GR	ESYE31					38.01539	23.69187	Europe/Athens	139981
+		Petapa		GT	07					14.50189	-90.56196	America/Guatemala	135447
+		Pervouralsk		RU	71					56.90528	59.94361	Asia/Yekaterinburg	133600
+		Petrogradka		RU	66					59.96567	30.31154	Europe/Moscow	130455
+		Perugia		IT	18					43.1122	12.38878	Europe/Rome	120137
+		Pescara		IT	01					42.4584	14.20283	Europe/Rome	119554
+		Peoria		US	IL					40.69365	-89.58899	America/Chicago	115070
+petrzalka		Petržalka		SK	02					48.12331	17.12866	Europe/Bratislava	112380
+		Perpignan		FR	76					42.69764	2.89541	Europe/Paris	110706
+		Pelabuhanratu		ID	30					-6.9875	106.55139	Asia/Jakarta	109523
+		Pearland		US	TX					29.56357	-95.28605	America/Chicago	108821
+		Perdizes		BR	27					-23.53872	-46.68093	America/Sao_Paulo	102391
+		Perling		MY	01					1.48061	103.68381	Asia/Kuala_Lumpur	101263
+		Pechersk		UA	12					50.44441	30.52348	Europe/Kyiv	100900
+		Penzing		AT	09					48.2	16.26667	Europe/Vienna	98176
+		Pendang		MY	02					5.99516	100.47885	Asia/Kuala_Lumpur	94033
+		Pergamino		AR	01					-33.89101	-60.57462	America/Argentina/Buenos_Aires	91399
+		Perus		BR	27					-23.40472	-46.75472	America/Sao_Paulo	87823
+		Peterborough		CA	08					44.30012	-78.31623	America/Toronto	85807
+penaflor		Peñaflor		CL	12					-33.60627	-70.87649	America/Santiago	85671
+		Pernik		BG	49					42.59671	23.03318	Europe/Sofia	82467
+		Pesaro		IT	10					43.90921	12.9164	Europe/Rome	77241
+		Pedro Juan Caballero		PY	02					-22.54925	-55.7387	America/Asuncion	75109
+		Perris		US	CA					33.78252	-117.22865	America/Los_Angeles	74971
+		Peterhof		RU	66					59.88333	29.9	Europe/Moscow	73199
+		Peckham		GB	ENG					51.47403	-0.06969	Europe/London	71552
+		Pengcheng		CN	10					36.43111	114.17	Asia/Shanghai	68442
+peruibe		Peruíbe		BR	27					-24.32	-46.99833	America/Sao_Paulo	68352
+		Perai		MY	09					5.38333	100.38333	Asia/Kuala_Lumpur	65301
+		Pesqueira		BR	30					-8.35778	-36.69639	America/Recife	62722
+		Pedro Leopoldo		BR	15					-19.61806	-44.04306	America/Sao_Paulo	62580
+		Pervomaysk		UA	16					48.04478	30.84784	Europe/Kyiv	62426
+		Petrodvorets		RU	66					59.89565	29.80145	Europe/Moscow	61973
+penapolis		Penápolis		BR	27					-21.41972	-50.0775	America/Sao_Paulo	61679
+		Pecangaan		ID	07					-6.6978	110.7107	Asia/Jakarta	61046
+		Petaluma		US	CA					38.23242	-122.63665	America/Los_Angeles	60438
+		Penedo		BR	02					-10.29028	-36.58639	America/Maceio	60189
+petroupolis		Petroúpolis		GR	ESYE31					38.04187	23.68494	Europe/Athens	58979
+pestlorinc		Pestlőrinc		HU	05					47.42977	19.21592	Europe/Budapest	58722
+		Petauke		ZM	03					-14.24117	31.31975	Africa/Lusaka	58156
+		Pessac		FR	75					44.80565	-0.6324	Europe/Paris	57944
+petlad		Petlād		IN	09					22.47681	72.79995	Asia/Kolkata	55330
+periya semur		Periya Semūr		IN	25					11.36088	77.68952	Asia/Kolkata	55282
+		Pemangkat		ID	11					1.16667	108.96667	Asia/Pontianak	54259
+		Pensacola		US	FL					30.42131	-87.21691	America/Chicago	53724
+		Perth Amboy		US	NJ					40.50677	-74.26542	America/New_York	52682
+		Peabody		US	MA					42.52787	-70.92866	America/New_York	52504
+		Pedregal		PA	08					9.0661	-79.42577	America/Panama	51641
+peranampattu		Peranāmpattu		IN	25					12.9343	78.7189	Asia/Kolkata	51271
+pelengana		Pèlèngana		ML	05					13.4274	-6.222	Africa/Bamako	50552
+		Peine		DE	06					52.31928	10.2352	Europe/Berlin	49953
+		Perintalmanna		IN	13					10.97724	76.22541	Asia/Kolkata	49723
+		Perambalur		IN	25					11.23333	78.88333	Asia/Kolkata	49648
+peddapuram		Peddāpuram		IN	02					17.07701	82.13836	Asia/Kolkata	49477
+peje		Pejë		XK	10097359					42.65913	20.28828	Europe/Belgrade	48962
+		Pearl City		US	HI					21.39734	-157.97516	Pacific/Honolulu	47698
+		Perth		GB	SCT					56.39522	-3.43139	Europe/London	47350
+		Pechora		RU	34					65.14717	57.22439	Europe/Moscow	46113
+		Penco		CL	06					-36.74075	-72.99528	America/Santiago	46091
+		Pederneiras		BR	27					-22.35167	-48.775	America/Sao_Paulo	44827
+		Penn Hills		US	PA					40.50118	-79.83922	America/New_York	44610
+pena grande		Peña Grande		ES	29					40.47456	-3.72236	Europe/Madrid	44341
+petrosani		Petroşani		RO	21					45.41667	23.36667	Europe/Bucharest	44187
+		Pedra Branca		BR	06					-5.45417	-39.71722	America/Fortaleza	43309
+		Pedreira		BR	27					-22.74194	-46.90139	America/Sao_Paulo	43112
+		Perungudi		IN	25					12.96095	80.24094	Asia/Kolkata	43111
+		Periyakulam		IN	25					10.12268	77.54372	Asia/Kolkata	42976
+		Perumbaikad		IN	13					9.61827	76.53127	Asia/Kolkata	42839
+		Peddapalli		IN	40					18.61357	79.37442	Asia/Kolkata	41171
+		Peachtree Corners		US	GA					33.9701	-84.22159	America/New_York	40978
+		Peringathur		IN	13					11.7137	75.58599	Asia/Kolkata	40292
+pereslavl'-zalesskiy		Pereslavl’-Zalesskiy		RU	88					56.73912	38.85966	Europe/Moscow	40283
+penjamo		Pénjamo		MX	11					20.43134	-101.72403	America/Mexico_City	40070
+		Pekan Bahapal		ID	26					3.11313	99.17352	Asia/Jakarta	40000
+		Pehowa		IN	10					29.97897	76.58249	Asia/Kolkata	39101
+		Pedro II		BR	20					-4.42472	-41.45861	America/Fortaleza	37894
+		Pen		IN	16					18.73734	73.09603	Asia/Kolkata	37852
+		Pentecoste		BR	06					-3.79278	-39.27028	America/Fortaleza	37813
+		Perote		MX	30					19.56233	-97.24235	America/Mexico_City	37516
+		Perunkalattu		IN	25					12.91823	80.08245	Asia/Kolkata	37342
+pehonko		Péhonko		BJ	08					10.22746	2.00192	Africa/Porto-Novo	37217
+		Pedreiras		BR	13					-4.56889	-44.59194	America/Fortaleza	37050
+		Peringottupulam		IN	13					11.02682	76.0987	Asia/Kolkata	36602
+pehuajo		Pehuajó		AR	01					-35.81081	-61.89897	America/Argentina/Buenos_Aires	36507
+		Pennsauken		US	NJ					39.95622	-75.05795	America/New_York	36332
+petrolandia		Petrolândia		BR	30					-8.97917	-38.21944	America/Recife	36104
+pesterzsebet		Pesterzsébet		HU	05					47.43333	19.11667	Europe/Budapest	36045
+		Petagas		MY	16					5.91161	116.04991	Asia/Kuching	35844
+		Perumanna		IN	13					11.2529	75.89059	Asia/Kolkata	35460
+		Peachtree City		US	GA					33.39678	-84.59576	America/New_York	35240
+perunad		Perunād		IN	13					8.94899	76.64274	Asia/Kolkata	35173
+		Peruvallur		IN	13					11.10483	75.93269	Asia/Kolkata	34941
+perigueux		Périgueux		FR	75					45.18691	0.71439	Europe/Paris	34770
+		Peng Siang		SG						1.37995	103.74066	Asia/Singapore	33860
+		Penticton		CA	02					49.48062	-119.58584	America/Vancouver	33761
+		Penha		BR	26					-26.76944	-48.64583	America/Sao_Paulo	33663
+		Petrovsk		RU	67					52.30881	45.38992	Europe/Saratov	33622
+		Peixoto de Azevedo		BR	14					-10.22306	-54.97972	America/Cuiaba	33599
+		Pekin		US	IL					40.56754	-89.64066	America/Chicago	33223
+		Penalva		BR	13					-3.29417	-45.17361	America/Fortaleza	32511
+		Petersburg		US	VA					37.22793	-77.40193	America/New_York	32477
+		Pekan		MY	06					3.4836	103.3996	Asia/Kuala_Lumpur	31826
+		Petrich		BG	38					41.39846	23.20702	Europe/Sofia	30722
+		Pedana		IN	02					16.25582	81.14378	Asia/Kolkata	30721
+		Petrovskaya		RU	47					55.55	37.78333	Europe/Moscow	30000
+		Pedras de Fogo		BR	17					-7.40194	-35.11639	America/Fortaleza	29662
+		Peliyagoda		LK	36					6.9685	79.8836	Asia/Colombo	28784
+		Perry Hall		US	MD					39.41261	-76.46357	America/New_York	28474
+		Perumbavoor		IN	13					10.10695	76.47366	Asia/Kolkata	28110
+penaranda		Peñaranda		PH	03					15.35116	121.00393	Asia/Manila	27465
+		Permatang Kuching		MY	09					5.46339	100.38144	Asia/Kuala_Lumpur	27191
+perumpavur		Perumpāvūr		IN	13					10.11544	76.47611	Asia/Kolkata	27105
+		Petershagen		DE	07					52.37513	8.96538	Europe/Berlin	27090
+		Pedro Betancourt		CU	03					22.72778	-81.28872	America/Havana	26761
+		Pearl		US	MS					32.27459	-90.13203	America/Chicago	26462
+		Pereiaslav		UA	13					50.06739	31.44969	Europe/Kyiv	26273
+		Pennsport		US	PA					39.92761	-75.15045	America/New_York	26000
+		Periyanayakkanpalaiyam		IN	25					11.15255	76.95159	Asia/Kolkata	25930
+perama		Pérama		GR	ESYE31					37.96775	23.5721	Europe/Athens	25389
+		Petrila		RO	21					45.45	23.41667	Europe/Bucharest	25234
+		Petit-Bourg		GP	GP					16.19163	-61.5914	America/Guadeloupe	24994
+		Perundurai		IN	25					11.27564	77.58794	Asia/Kolkata	24930
+		Perevalsk		UA	14					48.43921	38.82839	Europe/Kyiv	24817
+		Pepa		CD	29					-7.69811	29.7772	Africa/Lubumbashi	24767
+		Pezinok		SK	02					48.28986	17.26664	Europe/Bratislava	24443
+perez		Pérez		AR	21					-32.99835	-60.76791	America/Argentina/Cordoba	24436
+		Pedra Azul		BR	15					-16.00528	-41.29722	America/Sao_Paulo	24410
+pedro do rosario		Pedro do Rosário		BR	13					-2.97236	-45.35126	America/Fortaleza	24320
+		Pereira Barreto		BR	27					-20.63833	-51.10917	America/Sao_Paulo	24095
+		Perico		CU	03					22.76889	-81.01845	America/Havana	24073
+		Peekskill		US	NY					41.29009	-73.92042	America/New_York	24043
+		Penugonda		IN	02					16.65363	81.7455	Asia/Kolkata	23654
+pethapur		Pethāpur		IN	09					23.26307	72.67386	Asia/Kolkata	23497
+		Penarth		GB	WLS					51.4386	-3.17342	Europe/London	23437
+		Pedro Carbo		EC	10					-1.81619	-80.23431	America/Guayaquil	23372
+		Pekan Nenas		MY	01					1.51	103.5141	Asia/Kuala_Lumpur	23292
+		Peringat		MY	03					6.03333	102.28333	Asia/Kuala_Lumpur	23288
+pehladpur bangar		Pehlādpur Bāngar		IN	07					28.75058	77.081	Asia/Kolkata	22968
+		Pelham		US	AL					33.28567	-86.80999	America/Chicago	22885
+		Pedra		BR	30					-8.49694	-36.94083	America/Recife	22795
+		Pedro Meoqui		MX	06					28.26847	-105.48051	America/Chihuahua	22574
+		Peravurani		IN	25					10.29035	79.20156	Asia/Kolkata	22084
+petatlan		Petatlán		MX	12					17.53819	-101.26922	America/Mexico_City	21659
+pedro canario		Pedro Canário		BR	08					-18.03028	-40.15056	America/Bahia	21522
+		Perrysburg		US	OH					41.557	-83.62716	America/New_York	21423
+perdoes		Perdões		BR	15					-21.09083	-45.09139	America/Sao_Paulo	21384
+		Penja		CM	05					4.63911	9.67987	Africa/Douala	21367
+pefki		Péfki		GR	ESYE31					38.06019	23.79264	Europe/Athens	21352
+		Perinjanam		IN	13					10.31328	76.14847	Asia/Kolkata	21012
+peritoro		Peritoró		BR	13					-4.38333	-44.33333	America/Fortaleza	20479
+		Peterlee		GB	ENG					54.76032	-1.33649	Europe/London	20300
+		Penukonda		IN	02					14.08286	77.59473	Asia/Kolkata	20220
+		Pelabuhan Klang		MY	12					2.99959	101.39287	Asia/Kuala_Lumpur	20000
+		Pertuis		FR	93					43.69415	5.50291	Europe/Paris	19926
+		Penzance		GB	ENG					50.11861	-5.53715	Europe/London	19872
+		Peto		MX	31					20.1261	-88.92302	America/Merida	19821
+petrovsk-zabaykal'skiy		Petrovsk-Zabaykal’skiy		RU	93					51.2758	108.84714	Asia/Chita	19713
+pennadam		Pennādam		IN	25					11.40389	79.24156	Asia/Kolkata	19494
+		Perdriel		AR	13					-33.0749	-68.8884	America/Argentina/Mendoza	19321
+		Peterhead		GB	SCT					57.50517	-1.78435	Europe/London	19060
+		Petworth		US	DC					38.94594	-77.02498	America/New_York	18983
+		Pedroso		PT	17					41.41103	-8.74897	Europe/Lisbon	18963
+		Pedra Preta		BR	14					-16.62306	-54.47389	America/Cuiaba	18722
+		Peshtera		BG	48					42.03372	24.29995	Europe/Sofia	18676
+		Peacehaven		GB	ENG					50.7927	-0.00652	Europe/London	18579
+peraia		Peraía		GR	ESYE12					40.49874	22.92617	Europe/Athens	18326
+pelezi		Pélézi		CI	96					7.28174	-6.81449	Africa/Abidjan	18278
+		Pelahiivka		UA	05					48.10752	38.61338	Europe/Kyiv	17877
+peddanayakkanpalaiyam		Peddanāyakkanpālaiyam		IN	25					11.65104	78.50872	Asia/Kolkata	17678
+pennagaram		Pennāgaram		IN	25					12.13433	77.89525	Asia/Kolkata	17480
+pecanha		Peçanha		BR	15					-18.54861	-42.55694	America/Sao_Paulo	17446
+		Pedregal		PA	02					8.37698	-82.42947	America/Panama	17427
+		Periyakottai		IN	25					10.59095	77.27967	Asia/Kolkata	17356
+		Petawawa		CA	08					45.89452	-77.28007	America/Toronto	17187
+		Pebane		MZ	09					-17.26417	38.135	Africa/Maputo	17167
+		Perdizes		BR	15					-19.35278	-47.29278	America/Sao_Paulo	17151
+		Pedra Branca do Amapari		BR	03					0.77806	-51.94361	America/Belem	17067
+		Pendleton		US	OR					45.67207	-118.7886	America/Los_Angeles	16881
+		Pendino		IT	04					40.84708	14.26321	Europe/Rome	16848
+		Peralassery		IN	13					11.83223	75.48252	Asia/Kolkata	16821
+		Penrith		GB	ENG					54.66579	-2.75757	Europe/London	16700
+peruwelz		Péruwelz		BE	WAL					50.50819	3.59373	Europe/Brussels	16647
+		Peqin		AL	43					41.04611	19.75111	Europe/Tirane	16580
+		Pelileo		EC	19					-1.33057	-78.54523	America/Guayaquil	16572
+		Petitgoa I		CI	76					6.12024	-6.71253	Africa/Abidjan	16457
+		Petersberg		DE	05					50.56002	9.71295	Europe/Berlin	16410
+penonome		Penonomé		PA	03					8.51889	-80.35727	America/Panama	16250
+pelhrimov		Pelhřimov		CZ	80					49.43134	15.22336	Europe/Prague	16233
+		Penicuik		GB	SCT					55.83116	-3.22608	Europe/London	16150
+		Penzberg		DE	02					47.75293	11.377	Europe/Berlin	16079
+		Petit Grabo		CI	76					5.26902	-7.31421	Africa/Abidjan	16054
+		Petershausen-West		DE	01					47.67411	9.17787	Europe/Berlin	16021
+		Pecan Grove		US	TX					29.62607	-95.73162	America/Chicago	15963
+perere		Pèrèrè		BJ	10					9.79721	2.98403	Africa/Porto-Novo	15927
+		Pestovo		RU	52					58.59382	35.80244	Europe/Moscow	15910
+		Pearl River		US	NY					41.05899	-74.02181	America/New_York	15876
+		Petushki		RU	83					55.92721	39.46072	Europe/Moscow	15866
+		Persianovka		RU	61					47.52729	39.4193	Europe/Moscow	15730
+		Periyapatti		IN	25					11.20516	78.15118	Asia/Kolkata	15690
+		Peniche		PT	13					39.3558	-9.38112	Europe/Lisbon	15662
+		Perry Vale		GB	ENG					51.43639	-0.04442	Europe/London	15618
+		Peer		BE	VLG					51.1303	5.45952	Europe/Brussels	15551
+		Pedregulho		BR	27					-20.25694	-47.47667	America/Sao_Paulo	15525
+		Pengerang		MY	01					1.3651	104.1118	Asia/Kuala_Lumpur	15494
+		Perry		US	GA					32.45821	-83.73157	America/New_York	15457
+periban de ramos		Peribán de Ramos		MX	16					19.52032	-102.41526	America/Mexico_City	15434
+penha de franca		Penha de França		IN	33					15.51705	73.83537	Asia/Kolkata	15342
+pekon		Pèkon		MM	11					19.86766	97.00668	Asia/Yangon	15323
+		Pereiro		BR	06					-6.04167	-38.45972	America/Fortaleza	15274
+petlawad		Petlāwad		IN	35					23.01102	74.79772	Asia/Kolkata	15174
+		Perchtoldsdorf		AT	03					48.11935	16.26607	Europe/Vienna	15047
+pergamos		Pérgamos		CY	03					35.04167	33.70833	Asia/Nicosia	15000
+		Peresvet		RU	47					56.42302	38.17612	Europe/Moscow	15000
+		Petersfield		GB	ENG					51.00495	-0.93375	Europe/London	14974
+		Perole		IN	13					12.25729	75.1393	Asia/Kolkata	14965
+		Petrov Val		RU	84					50.14337	45.20958	Europe/Volgograd	14853
+pelawal		Pelāwāl		IN	38					24.01582	85.33787	Asia/Kolkata	14848
+		Pervomaysk		RU	51					54.8686	43.80347	Europe/Moscow	14810
+pefine		Pefiné		GW	00					11.87244	-15.5945	Africa/Bissau	14808
+		Pedro Afonso		BR	31					-8.9675	-48.17472	America/Araguaina	14731
+		Peshkopi		AL	41					41.685	20.42858	Europe/Tirane	14710
+		Pegnitz		DE	02					49.75216	11.54187	Europe/Berlin	14279
+		Pendra		IN	37					22.77548	81.95968	Asia/Kolkata	14120
+		Pedappai		IN	25					12.88537	80.02205	Asia/Kolkata	14063
+		Peabiru		BR	18					-23.91278	-52.34306	America/Sao_Paulo	14007
+		Pengkalan Chepa		MY	03					6.17471	102.28802	Asia/Kuala_Lumpur	14000
+		Pedro Alexandre		BR	05					-10.01252	-37.89466	America/Bahia	13954
+		Petrovaradin		RS	VO					45.24667	19.87944	Europe/Belgrade	13917
+		Pembroke		CA	08					45.81681	-77.11616	America/Toronto	13882
+		Pemagatshel		BT	14					27.03795	91.40305	Asia/Thimphu	13864
+		Pedro Velho		BR	22					-6.43917	-35.22139	America/Fortaleza	13824
+pennathur		Pennāthur		IN	25					12.24681	79.22592	Asia/Kolkata	13718
+		Perth city centre		AU	08					-31.95289	115.85152	Australia/Perth	13670
+		Pell City		US	AL					33.58621	-86.28609	America/Chicago	13646
+pefka		Péfka		GR	ESYE12					40.65806	22.99378	Europe/Athens	13435
+		Perumahan Negara Panchor		BN	00					4.96667	115.01667	Asia/Brunei	13358
+		Penrith		AU	02					-33.75	150.7	Australia/Sydney	13343
+		Petrovskaya		RU	38					45.43139	37.955	Europe/Moscow	13340
+		Peramangalam		IN	13					10.57329	76.1689	Asia/Kolkata	13260
+		Pechory		RU	60					57.81642	27.6119	Europe/Moscow	13246
+pe de serra		Pé de Serra		BR	05					-11.83389	-39.6125	America/Bahia	13243
+		Pervomayskiy		RU	72					53.2463	40.28911	Europe/Moscow	13196
+pecel		Pécel		HU	16					47.48962	19.34162	Europe/Budapest	13193
+peissenberg		Peißenberg		DE	02					47.80466	11.0699	Europe/Berlin	13148
+		Pervomayskiy		RU	93					51.66297	115.6242	Asia/Chita	13141
+		Perleberg		DE	11					53.07518	11.8574	Europe/Berlin	13102
+		Pellaro		IT	03					38.01667	15.65	Europe/Rome	13000
+		Petrinja		HR	14					45.4375	16.29	Europe/Zagreb	12963
+		Petershagen		DE	11					52.52078	13.78748	Europe/Berlin	12931
+perier		Périer		FR	93					43.27755	5.37925	Europe/Paris	12897
+		Pecica		RO	02					46.16667	21.06667	Europe/Bucharest	12804
+		Peddaboddepalle		IN	02					17.66064	82.62957	Asia/Kolkata	12781
+		Perehinske		UA	06					48.81118	24.19196	Europe/Kyiv	12681
+		Pelham		US	NH					42.73453	-71.32451	America/New_York	12676
+		Penshurst		AU	02					-33.96667	151.08333	Australia/Sydney	12673
+		Pedley		US	CA					33.97529	-117.47588	America/Los_Angeles	12672
+		Perya		IN	13					11.83334	75.85408	Asia/Kolkata	12659
+		Petrovo-Krasnosillya		UA	14					48.29662	38.87892	Europe/Kyiv	12642
+petite-ile		Petite-Île		RE	RE					-21.35327	55.56427	Indian/Reunion	12617
+pedroucos		Pedrouços		PT	17					41.1888	-8.58624	Europe/Lisbon	12553
+		Perafita		PT	17					41.18252	-8.2545	Europe/Lisbon	12538
+		Petukhovo		RU	40					55.06917	67.90194	Asia/Yekaterinburg	12367
+		Periyakoduveri		IN	25					11.47781	77.29898	Asia/Kolkata	12330
+penal		Peñal		TT	PED					10.16667	-61.46667	America/Port_of_Spain	12281
+pendencias		Pendências		BR	22					-5.26	-36.72222	America/Fortaleza	12278
+perdigao		Perdigão		BR	15					-19.95278	-45.08417	America/Sao_Paulo	12268
+		Petoa		HN	16					15.26939	-88.28878	America/Tegucigalpa	12135
+		Peiting		DE	02					47.79549	10.92951	Europe/Berlin	12106
+		Pedara		IT	15					37.62386	15.05672	Europe/Rome	12089
+peragam		Pēragam		IN	13					10.59885	76.02402	Asia/Kolkata	12072
+		Pennsville		US	NJ					39.65345	-75.51659	America/New_York	11888
+		Pendrecht		NL	11					51.87152	4.46901	Europe/Amsterdam	11885
+penarroya-pueblonuevo		Peñarroya-Pueblonuevo		ES	51					38.3	-5.26667	Europe/Madrid	11883
+persembe		Perşembe		TR	52					41.06556	37.77139	Europe/Istanbul	11808
+		Pedralbes		ES	56					41.39046	2.11019	Europe/Madrid	11800
+		Pescantina		IT	20					45.48548	10.86796	Europe/Rome	11743
+		Pescia		IT	16					43.8871	10.68849	Europe/Rome	11567
+		Penwood		JM	08					18.00982	-76.83347	America/Jamaica	11563
+		Pengkalan Batu		BN	00					4.78333	114.83333	Asia/Brunei	11560
+		Pergine Valsugana		IT	17					46.06434	11.23758	Europe/Rome	11538
+		Pelsall		GB	ENG					52.6291	-1.96738	Europe/London	11371
+		Peschanokopskoye		RU	61					46.19448	41.08148	Europe/Moscow	11340
+pedersoere		Pedersöre		FI	15					63.65	22.68333	Europe/Helsinki	11330
+perola		Pérola		BR	18					-23.80472	-53.68361	America/Sao_Paulo	11321
+		Pelaya		CO	10					8.68819	-73.66451	America/Bogota	11306
+		Pechea		RO	18					45.63333	27.8	Europe/Bucharest	11287
+		Pedro de Toledo		BR	27					-24.27472	-47.23278	America/Sao_Paulo	11281
+		Pembroke Parish		BM	05					32.30019	-64.79204	Atlantic/Bermuda	11160
+		Pego		ES	60					38.84305	-0.11707	Europe/Madrid	11133
+		Perur		IN	02					13.61883	79.38255	Asia/Kolkata	11127
+		Pedro Luro		AR	01					-39.50149	-62.68011	America/Argentina/Buenos_Aires	11114
+		Peri Mirim		BR	13					-2.5775	-44.85417	America/Fortaleza	11108
+		Pedernales		DO	16					18.03562	-71.7467	America/Santo_Domingo	11072
+		Peru		US	IN					40.75365	-86.06888	America/Indiana/Indianapolis	11060
+		Perrelos		PH	07					10.1169	123.6738	Asia/Manila	10971
+		Penistone		GB	ENG					53.52572	-1.63027	Europe/London	10956
+		Peligros		ES	51					37.23231	-3.62901	Europe/Madrid	10910
+		Pervomayskiy		RU	76					54.04482	37.50875	Europe/Moscow	10885
+		Pernes-les-Fontaines		FR	93					43.99802	5.05906	Europe/Paris	10868
+		Pedralva		BR	15					-22.24278	-45.46583	America/Sao_Paulo	10760
+		Pelmo Park-Humberlea		CA	08					43.71752	-79.52828	America/Toronto	10722
+		Petal		US	MS					31.34656	-89.26006	America/Chicago	10701
+		Periyapatti		IN	25					10.75812	77.27087	Asia/Kolkata	10647
+		Peixing		CN	33					30.12609	107.51789	Asia/Shanghai	10593
+pestujhely		Pestújhely		HU	05					47.5398	19.13363	Europe/Budapest	10571
+		Penig		DE	13					50.93336	12.70422	Europe/Berlin	10557
+		Peakhurst		AU	02					-33.96288	151.05161	Australia/Sydney	10450
+		Pedras de Maria da Cruz		BR	15					-15.60667	-44.39139	America/Sao_Paulo	10433
+		Peraiyur		IN	25					9.73579	77.78955	Asia/Kolkata	10394
+		Pedro		KY	00					19.27581	-81.27487	America/Cayman	10394
+		Pella		US	IA					41.40805	-92.91631	America/Chicago	10363
+		Petegem-aan-de-Leie		BE	VLG					50.96667	3.53333	Europe/Brussels	10332
+		Petrikov		BY	02					52.1299	28.49625	Europe/Minsk	10278
+		Pescaria Brava		BR	26					-28.3743	-48.88277	America/Sao_Paulo	10190
+		Penaga		MY	09					5.52719	100.3841	Asia/Kuala_Lumpur	10138
+		Petrusburg		ZA	03					-29.11597	25.41435	Africa/Johannesburg	10106
+		Penetanguishene		CA	08					44.7834	-79.91637	America/Toronto	10077
+		Pedra Badejo		CV	16					15.1375	-23.53083	Atlantic/Cape_Verde	10038
+		Petite-Bourgogne		CA	10					45.48867	-73.56812	America/Toronto	10000
+		Pearsall		US	TX					28.89219	-99.09503	America/Chicago	9980
+		Peru		US	IL					41.32753	-89.12897	America/Chicago	9952
+		Pedro Escobedo		MX	22					20.50232	-100.14469	America/Mexico_City	9946
+		Pennypack		US	PA					40.06678	-75.04545	America/New_York	9898
+		Petaquillas		MX	12					17.48586	-99.45607	America/Mexico_City	9801
+		Periyapattinam		IN	25					9.27263	78.90232	Asia/Kolkata	9730
+		Pereshchepyne		UA	04					49.02512	35.36885	Europe/Kyiv	9720
+		Perevolotskiy		RU	55					51.87766	54.19007	Asia/Yekaterinburg	9667
+		Pembroke Dock		GB	WLS					51.69161	-4.94036	Europe/London	9657
+		Pero		IT	09					45.51017	9.08704	Europe/Rome	9626
+petrolina de goias		Petrolina de Goiás		BR	29					-16.095	-49.33806	America/Sao_Paulo	9573
+		Petritor - Ost		DE	06					52.26841	10.50717	Europe/Berlin	9556
+		Pepinster		BE	WAL					50.56568	5.80386	Europe/Brussels	9530
+		Pervomayskiy		RU	13					54.86639	61.17028	Asia/Yekaterinburg	9524
+		Pecos		US	TX					31.42291	-103.49323	America/Chicago	9517
+		Peixe		BR	31					-12.025	-48.53917	America/Araguaina	9438
+		Pennathur		IN	25					12.84664	79.11083	Asia/Kolkata	9425
+		Petit Raffray		MU	19					-20.02022	57.62296	Indian/Mauritius	9410
+		Perl		DE	09					49.47169	6.38134	Europe/Berlin	9405
+		Persan		FR	11					49.15335	2.27218	Europe/Paris	9314
+		Perryton		US	TX					36.40003	-100.80265	America/Chicago	9252
+		Perevoz		RU	51					55.5957	44.5454	Europe/Moscow	9228
+		Pencoed		GB	WLS					51.52371	-3.50016	Europe/London	9166
+pesthidegkut		Pesthidegkút		HU	05					47.55764	18.96443	Europe/Budapest	9087
+		Pervomayskoye		RU	17					43.91904	46.71019	Europe/Moscow	9073
+pelissanne		Pélissanne		FR	93					43.6326	5.1522	Europe/Paris	9064
+peronne		Péronne		FR	32					49.93218	2.9363	Europe/Paris	9011
+		Perondi		AL	40					40.77889	19.92306	Europe/Tirane	9005
+		Petit Badien		CI	82					5.2567	-4.63988	Africa/Abidjan	8987
+		Pervomayskoye		RU	17					42.49634	47.89581	Europe/Moscow	8930
+		Pendembu		SL	01					8.09807	-10.69429	Africa/Freetown	8780
+		Petit-Couronne		FR	28					49.38333	1.01667	Europe/Paris	8761
+perols		Pérols		FR	76					43.5647	3.95034	Europe/Paris	8753
+		Pereiras		BR	27					-23.07611	-47.97583	America/Sao_Paulo	8737
+		Pekan Serkat		MY	01					1.3033	103.4894	Asia/Kuala_Lumpur	8668
+		Peumo		CL	08					-34.38689	-71.17559	America/Santiago	8667
+pezenas		Pézenas		FR	76					43.45997	3.42258	Europe/Paris	8647
+perumpandi		Perumpāndi		IN	25					10.96868	79.37435	Asia/Kolkata	8620
+		Pease Bay		KY	00					19.28781	-81.24166	America/Cayman	8558
+		Petit-Canal		GP	GP					16.37913	-61.48716	America/Guadeloupe	8554
+		Pereyaslovskaya		RU	38					45.84121	39.02379	Europe/Moscow	8542
+		Pessano Con Bornago		IT	09					45.54937	9.38145	Europe/Rome	8524
+		Petrie		AU	04					-27.26667	152.98333	Australia/Brisbane	8494
+		Perkasie		US	PA					40.37205	-75.29268	America/New_York	8471
+		Pervomayske		UA	11					45.71744	33.85596	Europe/Simferopol	8470
+		Perry Heights		US	OH					40.79534	-81.47345	America/New_York	8441
+		Perryville		US	MO					37.72422	-89.86122	America/Chicago	8398
+		Peebles		GB	SCT					55.6519	-3.1888	Europe/London	8380
+		Petone		NZ	G2					-41.22827	174.87019	Pacific/Auckland	8370
+perur		Perūr		IN	25					10.97519	76.91292	Asia/Kolkata	8341
+		Pelplin		PL	82					53.92834	18.6977	Europe/Warsaw	8320
+		Pemuco		CL	18					-36.97792	-72.09611	America/Santiago	8300
+petrovec		Петровец		MK	79					41.93889	21.615	Europe/Skopje	8298
+		Peixe-Boi		BR	16					-1.19194	-47.31222	America/Belem	8285
+		Penbrooke Meadows		CA	01					51.046	-113.95	America/Edmonton	8235
+		Peinnegon		MM	17					16.88177	96.10346	Asia/Yangon	8233
+		Pewaukee		US	WI					43.08057	-88.2612	America/Chicago	8208
+		Pensilvania		CO	37					5.38346	-75.16122	America/Bogota	8173
+		Petit Valley		TT	DMN					10.69974	-61.54717	America/Port_of_Spain	8140
+		Pesochnyy		RU	66					60.12295	30.16404	Europe/Moscow	8130
+		Perry		US	IA					41.8386	-94.10718	America/Chicago	8089
+		Penafiel		PT	17					41.20835	-8.28285	Europe/Lisbon	8065
+		Perros-Guirec		FR	53					48.81411	-3.4437	Europe/Paris	8062
+		Peddikuppam		IN	25					13.44101	80.12175	Asia/Kolkata	8044
+		Petersham		AU	02					-33.8946	151.15495	Australia/Sydney	8040
+		Peresyp		UA	17					46.53492	30.72664	Europe/Kyiv	8000
+permet		Përmet		AL	45					40.23361	20.35167	Europe/Tirane	7980
+		Pencahue		CL	11					-35.39346	-71.80054	America/Santiago	7924
+		Periyanegamam		IN	25					10.74317	77.10296	Asia/Kolkata	7913
+		Pervomayka		KZ	02					43.37361	76.94	Asia/Almaty	7874
+		Peng Chau		HK	NIS					22.28333	114.03333	Asia/Hong_Kong	7821
+		Peretu		RO	35					44.05	25.08333	Europe/Bucharest	7816
+		Pereyaslavka		RU	30					47.965	135.06356	Asia/Vladivostok	7815
+		Perito Moreno		AR	20					-46.5905	-70.92574	America/Argentina/Rio_Gallegos	7812
+		Penkridge		GB	ENG					52.72556	-2.1156	Europe/London	7791
+pedro munoz		Pedro Muñoz		ES	54					39.40285	-2.94664	Europe/Madrid	7789
+perenchies		Pérenchies		FR	32					50.67013	2.97024	Europe/Paris	7761
+		Peschiera del Garda		IT	20					45.43912	10.68614	Europe/Rome	7733
+		Penhalonga		ZW	01					-18.89112	32.69781	Africa/Harare	7681
+		Pelarco		CL	11					-35.38442	-71.44508	America/Santiago	7632
+		Pershore		GB	ENG					52.11163	-2.07586	Europe/London	7626
+		Pebble Creek		US	FL					28.14835	-82.34565	America/New_York	7622
+periyakkurichchi		Periyākkurichchi		IN	25					11.54004	79.48943	Asia/Kolkata	7599
+		Petropavlovka		RU	11					50.61213	105.32351	Asia/Irkutsk	7582
+		Pembroke		GB	WLS					51.67464	-4.91286	Europe/London	7552
+pedro osorio		Pedro Osório		BR	23					-31.86557	-52.82718	America/Sao_Paulo	7484
+		Peymeinade		FR	93					43.64244	6.87583	Europe/Paris	7465
+		Pembroke		US	NH					43.14675	-71.45757	America/New_York	7461
+peniscola		Peníscola		ES	60					40.3574	0.40692	Europe/Madrid	7447
+		Pedrinhas		BR	28					-11.19167	-37.67389	America/Maceio	7396
+perumanallur		Perumānallūr		IN	25					11.20503	77.35889	Asia/Kolkata	7356
+petrvald		Petřvald		CZ	85					49.831	18.3894	Europe/Prague	7350
+		Penryn		GB	ENG					50.16812	-5.10416	Europe/London	7326
+		Pedra Bonita		BR	15					-20.52056	-42.33	America/Sao_Paulo	7320
+		Pestretsy		RU	73					55.75408	49.6511	Europe/Moscow	7311
+		Pervomaisc		MD	58					46.73253	29.9617	Europe/Chisinau	7300
+		Peremyshliany		UA	15					49.66929	24.55759	Europe/Kyiv	7284
+		Petershausen-Ost		DE	01					47.6721	9.191	Europe/Berlin	7248
+		Peralta		DO	01					18.58164	-70.77029	America/Santo_Domingo	7236
+peris		Periş		RO	43					44.68472	26.01389	Europe/Bucharest	7235
+		Perungulam		IN	25					8.64133	77.99847	Asia/Kolkata	7203
+		Pennant Hills		AU	02					-33.73783	151.07216	Australia/Sydney	7199
+		Perobal		BR	18					-23.89611	-53.40972	America/Sao_Paulo	7189
+petange		Pétange		LU	ES					49.55833	5.88056	Europe/Luxembourg	7187
+		Peque		CO	02					7.02123	-75.90926	America/Bogota	7155
+pettampalaiyam		Pettāmpālaiyam		IN	25					11.3499	77.57058	Asia/Kolkata	7152
+		Petrove		UA	10					48.33809	33.2653	Europe/Kyiv	7150
+		Pendle Hill		AU	02					-33.80402	150.95543	Australia/Sydney	7150
+		Perry		US	FL					30.11766	-83.58274	America/New_York	7055
+		Pelham		US	NY					40.90982	-73.80791	America/New_York	7048
+		Petite-Rosselle		FR	44					49.21177	6.85607	Europe/Paris	6973
+		Petropavlivka		UA	04					48.46353	36.43061	Europe/Kyiv	6944
+		Pedro Gomes		BR	11					-18.10056	-54.55194	America/Campo_Grande	6941
+		Peresichna		UA	07					50.02452	35.97871	Europe/Kyiv	6894
+		Peregian Springs		AU	04					-26.48801	153.07577	Australia/Brisbane	6887
+		Pelagiada		RU	70					45.20639	42.02361	Europe/Moscow	6871
+		Pedra Lavrada		BR	17					-6.75778	-36.47083	America/Fortaleza	6859
+penuelas		Peñuelas		PR	111					18.05635	-66.72156	America/Puerto_Rico	6847
+perene		Perené		PE	12					-10.9489	-75.22645	America/Lima	6844
+		Peace River		CA	01					56.23715	-117.29176	America/Edmonton	6842
+		Pertek		TR	62					38.86574	39.32273	Europe/Istanbul	6837
+		Pearl City		NI	18					12.34294	-83.67123	America/Managua	6809
+		Petalcingo		MX	05					17.22715	-92.41511	America/Mexico_City	6775
+		Petrosino		IT	15					37.71271	12.49964	Europe/Rome	6761
+		Peskovka		RU	33					59.04478	52.36057	Europe/Kirov	6746
+		Pedda bhogili		IN	02					18.6612	83.3784	Asia/Kolkata	6733
+petrolandia		Petrolândia		BR	26					-27.53528	-49.69806	America/Sao_Paulo	6716
+		Petrovka		UA	11					45.49776	34.28816	Europe/Simferopol	6714
+		Pecquencourt		FR	32					50.3785	3.21277	Europe/Paris	6703
+		Petrova Dubrava		RU	65					53.3	50.36667	Europe/Samara	6699
+		Petra-Dubrava		RU	65					53.29613	50.36554	Europe/Samara	6699
+		Perechyn		UA	25					48.73494	22.47718	Europe/Kyiv	6683
+		Pea Ridge		US	WV					38.41397	-82.31987	America/New_York	6650
+		Peelo		NL	01					53.01719	6.56208	Europe/Amsterdam	6635
+		Petropavlovskaya		RU	38					45.08189	40.45125	Europe/Moscow	6632
+		Pestravka		RU	65					52.4033	49.95837	Europe/Samara	6623
+		Periam		RO	36					46.05	20.86667	Europe/Bucharest	6563
+		Pedra Bela		BR	27					-22.79306	-46.44306	America/Sao_Paulo	6557
+		Pearlgate		CA	05					47.5019	-52.80324	America/St_Johns	6555
+		Periquito		BR	15					-19.15527	-42.24125	America/Sao_Paulo	6553
+		Pedreguer		ES	60					38.79312	0.03411	Europe/Madrid	6547
+pecigrad		Pećigrad		BA	01					45.05444	15.89694	Europe/Sarajevo	6514
+		Pereiro		PT	17					41.17376	-8.65476	Europe/Lisbon	6501
+		Pervomayskoye		RU	04					52.59888	85.25769	Asia/Barnaul	6500
+		Petropavlivska Borshchahivka		UA	13					50.43379	30.32871	Europe/Kyiv	6485
+perumbakkam		Perumbākkam		IN	25					13.03949	79.81327	Asia/Kolkata	6462
+perigny		Périgny		FR	75					46.15447	-1.09688	Europe/Paris	6460
+		Peishi		CN	33					31.00715	110.09543	Asia/Shanghai	6460
+peronnas		Péronnas		FR	84					46.18338	5.21052	Europe/Paris	6411
+		Pedrezuela		ES	29					40.74277	-3.5998	Europe/Madrid	6391
+		Peetri		EE	01					59.39468	24.81452	Europe/Tallinn	6352
+		Pelican Bay		US	FL					26.2312	-81.80564	America/New_York	6346
+		Pericos		MX	25					25.08093	-107.69966	America/Mazatlan	6341
+		Pembroke Park		US	FL					25.98787	-80.17477	America/New_York	6333
+		Pedras Rubras		PT	17					41.24356	-8.66726	Europe/Lisbon	6300
+		Peasedown Saint John		GB	ENG					51.31667	-2.42417	Europe/London	6263
+penaranda de bracamonte		Peñaranda de Bracamonte		ES	55					40.90108	-5.20026	Europe/Madrid	6260
+		Perozinho		PT	17					41.06513	-8.58531	Europe/Lisbon	6259
+		Pedro Avelino		BR	22					-5.52167	-36.38806	America/Fortaleza	6242
+pedrao		Pedrão		BR	05					-12.14573	-38.64251	America/Bahia	6235
+perola d'oeste		Pérola d'Oeste		BR	18					-25.82502	-53.74051	America/Sao_Paulo	6221
+		Pellegrini		AR	01					-36.26725	-63.16518	America/Argentina/Buenos_Aires	6213
+		Pelican Waters		AU	04					-26.83354	153.10013	Australia/Brisbane	6213
+		Perseverance		SC						-4.60445	55.46428	Indian/Mahe	6209
+		Pepper Pike		US	OH					41.47839	-81.46373	America/New_York	6204
+		Peralam		IN	25					10.96285	79.66082	Asia/Kolkata	6149
+		Pedernales		MX	16					19.14082	-101.46981	America/Mexico_City	6131
+		Pembury		GB	ENG					51.14296	0.32187	Europe/London	6128
+		Peruvila		IN	25					8.18549	77.39612	Asia/Kolkata	6090
+		Perdekop		ZA	07					-27.16575	29.62364	Africa/Johannesburg	6087
+		Pengdong		CN	33					29.38621	108.82305	Asia/Shanghai	6066
+pegomas		Pégomas		FR	93					43.59662	6.93211	Europe/Paris	6052
+petresti		Petreşti		RO	16					44.65	25.33333	Europe/Bucharest	6020
+		Penne		IT	01					42.45474	13.92754	Europe/Rome	5985
+		Pedernales		EC	14					0.07168	-80.05216	America/Guayaquil	5983
+		Peoria Heights		US	IL					40.74726	-89.57398	America/Chicago	5979
+		Pervari		TR	74					37.93573	42.54927	Europe/Istanbul	5974
+		Petershausen		DE	02					48.40967	11.47056	Europe/Berlin	5965
+		Peka		LS	12					-28.96883	27.76258	Africa/Maseru	5937
+		Petritor - Nord		DE	06					52.27712	10.50161	Europe/Berlin	5900
+perrenjas		Përrenjas		AL	43					41.07306	20.54889	Europe/Tirane	5847
+		Perstorp		SE	27					56.13829	13.39476	Europe/Stockholm	5847
+		Pedemonte		IT	08					44.50307	8.92614	Europe/Rome	5824
+		Pemex		MX	27					17.88302	-92.47947	America/Merida	5822
+		Pervomayskoye		RU	75					57.07486	86.24145	Asia/Tomsk	5817
+		Perg		AT	04					48.25	14.63333	Europe/Vienna	5812
+pernioe		Perniö		FI	02					60.2	23.13333	Europe/Helsinki	5809
+peranamallur		Peranamallūr		IN	25					12.57052	79.43332	Asia/Kolkata	5801
+		Pedrengo		IT	09					45.69598	9.73495	Europe/Rome	5799
+pedro regis		Pedro Régis		BR	17					-6.63952	-35.27607	America/Fortaleza	5766
+		Petrovice		CZ	52					50.03399	14.54676	Europe/Prague	5753
+		Peralta		ES	32					42.33834	-1.80035	Europe/Madrid	5722
+		Petoskey		US	MI					45.37334	-84.95533	America/Detroit	5719
+		Peseux		CH	NE					46.98704	6.88903	Europe/Zurich	5716
+		Petilia Policastro		IT	03					39.11293	16.78167	Europe/Rome	5704
+		Pesqueira		MX	26					29.37972	-110.89611	America/Hermosillo	5699
+		Penn Wynne		US	PA					39.98622	-75.27546	America/New_York	5697
+perugorria		Perugorría		AR	06					-29.34077	-58.60826	America/Argentina/Cordoba	5685
+		Pevely		US	MO					38.28339	-90.39512	America/Chicago	5652
+		Petrolia		CA	08					42.882	-82.152	America/Toronto	5632
+		Perumagalur		IN	25					10.19778	79.19174	Asia/Kolkata	5604
+		Pedro Ruiz Gallo		PE	01					-5.94527	-77.97993	America/Lima	5602
+		Pelham Manor		US	NY					40.89538	-73.80708	America/New_York	5594
+		Petricani		RO	28					47.16667	26.46667	Europe/Bucharest	5580
+		Peddie		ZA	05					-33.20059	27.11385	Africa/Johannesburg	5580
+peringandur		Peringandūr		IN	13					10.62457	76.19879	Asia/Kolkata	5577
+		Perth		CA	08					44.90011	-76.24939	America/Toronto	5573
+		Pernem		IN	33					15.723	73.79511	Asia/Kolkata	5555
+		Pedro Amaro		MX	17					18.59639	-99.17306	America/Mexico_City	5551
+		Perelyub		RU	67					51.86292	50.35412	Europe/Saratov	5549
+petrele		Petrelë		AL	50					41.25306	19.85306	Europe/Tirane	5542
+perisoru		Perişoru		RO	41					44.45	27.55	Europe/Bucharest	5535
+		Pentling		DE	02					48.98343	12.0587	Europe/Berlin	5485
+pesqueria		Pesquería		MX	19					25.78563	-100.05143	America/Monterrey	5465
+penafiel		Peñafiel		ES	55					41.60165	-4.11418	Europe/Madrid	5455
+		Pereiro de Aguiar		ES	58					42.34524	-7.80008	Europe/Madrid	5443
+		Pentre		GB	WLS					51.65429	-3.49133	Europe/London	5424
+penuela		Peñuela		MX	30					18.86421	-96.89449	America/Mexico_City	5421
+		Pearston		ZA	05					-32.5822	25.13832	Africa/Johannesburg	5410
+		Perezville		US	TX					26.22452	-98.40057	America/Chicago	5376
+		Peel		IM	9782188					54.22209	-4.69099	Europe/Isle_of_Man	5374
+		Pelton		GB	ENG					54.87305	-1.6095	Europe/London	5366
+		Perushtitsa		BG	51					42.05	24.55	Europe/Sofia	5350
+		Pervomayskoye		RU	27					43.93847	42.476	Europe/Moscow	5345
+petite riviere		Petite Rivière		MU	12					-20.19551	57.44592	Indian/Mauritius	5331
+		Pengkalan Kundor		MY	02					6.07794	100.36038	Asia/Kuala_Lumpur	5328
+		Petrovsk		RU	88					57.01039	39.26928	Europe/Moscow	5324
+		Pecan Plantation		US	TX					32.36042	-97.67558	America/Chicago	5294
+		Peal de Becerro		ES	51					37.91338	-3.12148	Europe/Madrid	5277
+penon blanco		Peñón Blanco		MX	10					24.79204	-104.03424	America/Monterrey	5271
+		Perieni		RO	38					46.3	27.61667	Europe/Bucharest	5258
+		Pea Ridge		US	AR					36.45396	-94.1152	America/Chicago	5242
+		Pechenizhyn		UA	06					48.51668	24.88317	Europe/Kyiv	5240
+		Pervomayskiy		RU	04					52.9173	81.6624	Asia/Barnaul	5238
+petyonara		Pétyonara		CI	90					8.43064	-5.11429	Africa/Abidjan	5225
+		Peno		RU	77					56.92521	32.74376	Europe/Moscow	5187
+		Peitz		DE	11					51.85841	14.41138	Europe/Berlin	5179
+		Pennsylvania Avenue SE		US	DC					38.86817	-76.95803	America/New_York	5151
+perez millan		Pérez Millán		AR	01					-33.7702	-60.09376	America/Argentina/Buenos_Aires	5137
+		Peypin		FR	93					43.38503	5.57788	Europe/Paris	5133
+		Petersaurach		DE	02					49.3	10.75	Europe/Berlin	5116
+		Pesca		CO	36					5.55	-73.05	America/Bogota	5113
+		Pechenihy		UA	07					49.86931	36.9386	Europe/Kyiv	5112
+		Pervomayskoye		RU	04					53.72111	84.01833	Asia/Barnaul	5103
+		Perry		US	OK					36.28949	-97.2881	America/Chicago	5097
+		Pervomayskiy		RU	33					59.06389	49.28833	Europe/Kirov	5054
+		Pedrera		ES	51					37.22604	-4.8942	Europe/Madrid	5049
+peso da regua		Peso da Régua		PT	21					41.16318	-7.78901	Europe/Lisbon	5048
+		Pequizeiro		BR	31					-8.59361	-48.93417	America/Araguaina	5038
+		Pervomayskaya		RU	12					43.40331	45.52343	Europe/Moscow	5026
+		Peralillo		CL	08					-34.47804	-71.48043	America/Santiago	5024
+petite-foret		Petite-Forêt		FR	32					50.36667	3.48333	Europe/Paris	5017
+		Penn Yan		US	NY					42.6609	-77.05386	America/New_York	5014
+		Peachland		CA	02					49.76862	-119.74633	America/Vancouver	5006
+pereybere		Péreybère		MU	19					-19.99883	57.5885	Indian/Mauritius	5000
+petrovice u karvine		Petrovice u Karviné		CZ	85					49.89587	18.54779	Europe/Prague	4973
+		Pemulwuy		AU	02					-33.82274	150.92395	Australia/Sydney	4957
+		Penns Grove		US	NJ					39.72956	-75.46797	America/New_York	4945
+		Peciu Nou		RO	36					45.60639	21.05778	Europe/Bucharest	4937
+		Pezze di Greco		IT	13					40.81004	17.41333	Europe/Rome	4917
+		Periyagaram		IN	25					12.48941	78.51806	Asia/Kolkata	4916
+		Petrykivka		UA	04					48.7264	34.61901	Europe/Kyiv	4896
+		Peppermill Village		US	MD					38.89472	-76.88654	America/New_York	4895
+		Petit-Bondoukou		CI	76					5.60407	-6.64765	Africa/Abidjan	4889
+		Peculiar		US	MO					38.71918	-94.45856	America/Chicago	4885
+petfuerdo		Pétfürdő		HU	23					47.16667	18.11667	Europe/Budapest	4877
+pecky		Pečky		CZ	88					50.09043	15.03017	Europe/Prague	4874
+peronnes		Péronnes		BE	WAL					50.43782	4.14906	Europe/Brussels	4855
+penteli		Pentéli		GR	ESYE31					38.05	23.86667	Europe/Athens	4851
+		Pevek		RU	15					69.70279	170.30708	Asia/Anadyr	4837
+		Peseggia-Gardigiano		IT	20					45.56167	12.17944	Europe/Rome	4798
+		Pero Pinheiro		PT	14					38.85783	-9.32352	Europe/Lisbon	4792
+		Perez		PH	40					14.19465	121.92636	Asia/Manila	4788
+		Pernis		NL	11					51.88833	4.38889	Europe/Amsterdam	4785
+		Pegau		DE	13					51.16715	12.25144	Europe/Berlin	4759
+		Penitas		US	TX					26.23063	-98.44474	America/Chicago	4715
+		Perry		US	UT					41.46494	-112.03245	America/Denver	4702
+		Pegognaga		IT	09					44.99456	10.85967	Europe/Rome	4676
+		Peterculter		GB	SCT					57.09929	-2.26588	Europe/London	4560
+		Peleduy		RU	63					59.62889	112.74056	Asia/Yakutsk	4556
+pehe-zarabaon		Péhê-Zarabaon		CI	78					6.92937	-7.76294	Africa/Abidjan	4553
+		Pervoye Maya		RU	86					50.8905	39.59332	Europe/Moscow	4512
+		Penn Estates		US	PA					41.0375	-75.23956	America/New_York	4493
+		Pervomayskoye		RU	42					60.35922	29.7424	Europe/Moscow	4473
+		Pepel		SL	02					8.58611	-13.05444	Africa/Freetown	4462
+		Perryville		US	MD					39.56011	-76.07134	America/New_York	4437
+		Pennypack Woods		US	PA					40.05428	-75.016	America/New_York	4328
+		Pekmezli		TR	63					36.75361	39.45	Europe/Istanbul	4300
+		Peize		NL	01					53.14667	6.49722	Europe/Amsterdam	4295
+		Perlez		RS	VO					45.20813	20.38197	Europe/Belgrade	4283
+		Pedras Grandes		BR	26					-28.43583	-49.185	America/Sao_Paulo	4245
+		Pendleton		US	IN					39.99754	-85.74664	America/Indiana/Indianapolis	4219
+		Pennside		US	PA					40.33732	-75.87854	America/New_York	4215
+pete		Pété		SN	14					16.10798	-13.94973	Africa/Dakar	4211
+		Peredovaya		RU	38					44.11722	41.47556	Europe/Moscow	4204
+pestisani		Peştişani		RO	19					45.06667	23.03333	Europe/Bucharest	4187
+		Pestyaki		RU	21					56.70914	42.66952	Europe/Moscow	4172
+		Pegasus		NZ	E9					-43.30832	172.69013	Pacific/Auckland	4170
+perkata		Perkáta		HU	08					47.04701	18.78734	Europe/Budapest	4166
+		Pequi		BR	15					-19.63278	-44.65889	America/Sao_Paulo	4155
+		Pergola		IT	10					43.55485	12.83633	Europe/Rome	4137
+petresti		Petrești		RO	01					45.92102	23.56083	Europe/Bucharest	4120
+		Peotone		US	IL					41.33226	-87.78532	America/Chicago	4120
+pedra do indaia		Pedra do Indaiá		BR	15					-20.25833	-45.20889	America/Sao_Paulo	4112
+		Pecan Acres		US	TX					32.97013	-97.47474	America/Chicago	4099
+		Peyrolles-en-Provence		FR	93					43.64545	5.58492	Europe/Paris	4084
+		Pegueros		MX	14					20.95327	-102.66821	America/Mexico_City	4063
+pecsvarad		Pécsvárad		HU	02					46.16033	18.42321	Europe/Budapest	4024
+perrenjas-fshat		Përrenjas-Fshat		AL	43					41.06667	20.53528	Europe/Tirane	4015
+		Peremetnoe		KZ	07					51.19801	50.85291	Asia/Oral	4003
+		Pechersk		RU	69					54.85355	32.03154	Europe/Moscow	4000
+		Peguera		ES	07					39.53751	2.44806	Europe/Madrid	3988
+perieti		Perieţi		RO	29					44.4	24.55	Europe/Bucharest	3963
+perna		Pernå		FI	01					60.44869	26.03187	Europe/Helsinki	3938
+pedrogao grande		Pedrógão Grande		PT	13					39.91835	-8.1459	Europe/Lisbon	3915
+petritsi		Petrítsi		GR	ESYE25					37.0067	21.83657	Europe/Athens	3900
+		Perovo		UA	11					44.92513	34.05753	Europe/Simferopol	3890
+		Pennsburg		US	PA					40.39093	-75.49212	America/New_York	3873
+peczniew		Pęczniew		PL	74					51.80384	18.72311	Europe/Warsaw	3871
+		Pearcedale		AU	07					-38.203	145.23488	Australia/Melbourne	3867
+pena flores (palo verde)		Peña Flores (Palo Verde)		MX	17					18.86722	-98.96833	America/Mexico_City	3867
+		Pepillo Salcedo		DO	15					19.69841	-71.74513	America/Santo_Domingo	3866
+		Peregian Beach		AU	04					-26.481	153.096	Australia/Brisbane	3863
+		Pembroke		MT	40					35.93024	14.47793	Europe/Malta	3842
+pereleshino		Perelëshino		RU	86					51.7378	40.1375	Europe/Moscow	3795
+perisani		Perişani		RO	39					45.38333	24.4	Europe/Bucharest	3781
+		Pembina Strip		CA	03					49.82394	-97.15154	America/Winnipeg	3760
+		Pearsall		AU	08					-31.78117	115.81823	Australia/Perth	3748
+pejucara		Pejuçara		BR	23					-28.42333	-53.65583	America/Sao_Paulo	3745
+		Pertteli		FI	02					60.43333	23.26667	Europe/Helsinki	3740
+		Pedra Branca		BR	17					-7.42722	-38.0675	America/Fortaleza	3739
+		Penguin		AU	06					-41.12258	146.07318	Australia/Hobart	3728
+		Pell Lake		US	WI					42.53807	-88.35093	America/Chicago	3722
+		Pelham		US	GA					31.12802	-84.15304	America/New_York	3708
+		Penzing		DE	02					48.07481	10.92745	Europe/Berlin	3707
+		Peski		RU	47					55.21626	38.76262	Europe/Moscow	3705
+		Petrokamenskoye		RU	71					57.716	60.6484	Asia/Yekaterinburg	3688
+penaflor		Peñaflor		ES	51					37.70892	-5.34504	Europe/Madrid	3688
+		Petropavlovskaya		RU	12					43.38007	45.82816	Europe/Moscow	3686
+		Pemberwick		US	CT					41.02565	-73.66068	America/New_York	3680
+		Pedraza		CO	38					10.18739	-74.91504	America/Bogota	3677
+		Perquenco		CL	04					-38.42178	-72.3773	America/Santiago	3654
+peci		Peći		BA	01					44.63139	16.7825	Europe/Sarajevo	3650
+		Pelym		RU	71					61.016	61.988	Asia/Yekaterinburg	3647
+		Perth		US	NY					43.01757	-74.19402	America/New_York	3646
+perieti		Perieţi		RO	22					44.55	27.21667	Europe/Bucharest	3638
+		Pewsey		GB	ENG					51.33855	-1.76545	Europe/London	3634
+		Pedra Grande		BR	22					-5.15028	-35.87889	America/Fortaleza	3618
+		Pearl River		US	MS					32.78347	-89.22784	America/Chicago	3601
+		Pennington		AU	05					-34.85758	138.5316	Australia/Adelaide	3599
+		Peshkovo		RU	61					47.01659	39.39156	Europe/Moscow	3596
+		Peralta		US	NM					34.837	-106.69058	America/Denver	3585
+		Penrose		US	CO					38.425	-105.02276	America/Denver	3582
+		Pescador		BR	15					-18.35694	-41.59806	America/Sao_Paulo	3570
+		Penyffordd		GB	WLS					53.14829	-3.04584	Europe/London	3554
+pena blanca		Peña Blanca		HN	06					15.53333	-88.05	America/Tegucigalpa	3552
+petaejaevesi		Petäjävesi		FI	13					62.25	25.2	Europe/Helsinki	3548
+		Petsamo		FI	06					61.50722	23.79656	Europe/Helsinki	3543
+		Pen Argyl		US	PA					40.86871	-75.2549	America/New_York	3541
+		Petit-Rechain		BE	WAL					50.61489	5.83417	Europe/Brussels	3522
+		Perry		US	NY					42.71562	-78.00556	America/New_York	3516
+petit-pedro		Petit-Pédro		CI	76					4.77349	-6.55203	Africa/Abidjan	3514
+		Peras		MX	12					17.35919	-98.23718	America/Mexico_City	3511
+		Petritor - West		DE	06					52.26609	10.49382	Europe/Berlin	3508
+pestera		Peştera		RO	14					44.18333	28.13333	Europe/Bucharest	3496
+		Pescina		IT	01					42.02351	13.65116	Europe/Rome	3492
+		Petit		CI	95					5.66919	-5.34348	Africa/Abidjan	3480
+perasma		Pérasma		GR	ESYE13					40.75289	21.46765	Europe/Athens	3478
+		Petersfield		JM	16					18.26158	-78.07117	America/Jamaica	3454
+pelussin		Pélussin		FR	84					45.41951	4.68365	Europe/Paris	3441
+		Peshtigo		US	WI					45.05443	-87.74927	America/Chicago	3430
+		Peltolammi		FI	06					61.45352	23.74771	Europe/Helsinki	3429
+		Perevalne		UA	11					44.84838	34.31271	Europe/Simferopol	3426
+		Peyrehorade		FR	75					43.54496	-1.10068	Europe/Paris	3419
+		Periana		ES	51					36.92931	-4.19163	Europe/Madrid	3404
+		Peschici		IT	13					41.94521	16.01612	Europe/Rome	3396
+		Pernate		IT	12					45.45958	8.67845	Europe/Rome	3391
+		Penge		ZA	09					-24.38689	30.2884	Africa/Johannesburg	3377
+		Pechbonnieu		FR	76					43.70403	1.46654	Europe/Paris	3357
+		Perehonivka		UA	10					48.5323	30.52194	Europe/Kyiv	3354
+		Penjamillo de Degollado		MX	16					20.10437	-101.93347	America/Mexico_City	3353
+		Pewsum		DE	06					53.43269	7.09538	Europe/Berlin	3352
+		Pequeri		BR	15					-21.83417	-43.12056	America/Sao_Paulo	3351
+		Pedrajas de San Esteban		ES	55					41.34145	-4.58225	Europe/Madrid	3349
+pedrinopolis		Pedrinópolis		BR	15					-19.22778	-47.46222	America/Sao_Paulo	3344
+		Pennington		ZA	02					-30.36847	30.7025	Africa/Johannesburg	3337
+		Peaceful Valley		US	WA					48.93815	-122.14733	America/Los_Angeles	3324
+perivolia		Perivólia		GR	ESYE43					35.48491	23.99421	Europe/Athens	3320
+		Pedra do Anta		BR	15					-20.59722	-42.71361	America/Sao_Paulo	3311
+pehe		Péhé		CI	78					6.56334	-8.30405	Africa/Abidjan	3290
+		Pegswood		GB	ENG					55.1793	-1.64525	Europe/London	3280
+		Perham		US	MN					46.5944	-95.57254	America/Chicago	3278
+		Penhold		CA	01					52.13342	-113.8687	America/Edmonton	3277
+		Petrivske		UA	07					49.17421	36.89548	Europe/Kyiv	3275
+		Pettendorf		DE	02					49.35475	12.35926	Europe/Berlin	3268
+pereleshinskiy		Perelëshinskiy		RU	86					51.71767	40.19563	Europe/Moscow	3257
+		Penacova		PT	07					40.26884	-8.28237	Europe/Lisbon	3254
+		Pedavena		IT	20					46.03951	11.8831	Europe/Rome	3221
+		Perranporth		GB	ENG					50.34377	-5.15558	Europe/London	3210
+peremyshl'		Peremyshl’		RU	25					54.2638	36.16029	Europe/Moscow	3199
+		Perepravnaya		RU	38					44.3366	40.7849	Europe/Moscow	3186
+		Petrignano		IT	18					43.10269	12.53239	Europe/Rome	3184
+		Pello		FI	19					66.77364	23.96255	Europe/Helsinki	3182
+		Pespire		HN	02					13.59222	-87.36167	America/Tegucigalpa	3172
+pehlivankoey		Pehlivanköy		TR	39					41.34812	26.92522	Europe/Istanbul	3153
+pehiri		Péhiri		CI	76					5.78105	-6.62135	Africa/Abidjan	3152
+		Pevensey		GB	ENG					50.81966	0.33963	Europe/London	3152
+		Pendleton		US	SC					34.65177	-82.78375	America/New_York	3152
+		Peresadivka		UA	16					47.11353	32.1908	Europe/Kyiv	3141
+		Pelouo		CI	87					10.03548	-5.28369	Africa/Abidjan	3139
+		Petrodolynske		UA	17					46.43382	30.40377	Europe/Kyiv	3118
+		Pedemonte		IT	20					45.50302	10.91865	Europe/Rome	3111
+		Peterborough		US	NH					42.87064	-71.95175	America/New_York	3103
+		Pervalka		LT	58					55.41486	21.09774	Europe/Vilnius	3097
+		Pegalajar		ES	51					37.74008	-3.64946	Europe/Madrid	3095
+		Perce		CA	10					48.48794	-64.29852	America/Toronto	3095
+		Penparcau		GB	WLS					52.40333	-4.07417	Europe/London	3088
+petofibanya		Petőfibánya		HU	11					47.7696	19.69988	Europe/Budapest	3061
+		Peynier		FR	93					43.44837	5.64139	Europe/Paris	3059
+		Pemzashen		AM	07					40.58612	43.94311	Asia/Yerevan	3055
+		Pervomayskyi		UA	05					47.97331	38.78999	Europe/Kyiv	3045
+		Pecineaga		RO	14					43.9	28.5	Europe/Bucharest	3040
+		Petrykiv		UA	22					49.52782	25.58097	Europe/Kyiv	3033
+petra		Pétra		GR	ESYE41					39.32682	26.17648	Europe/Athens	3029
+		Pesochnoye		RU	88					58.00597	39.17717	Europe/Moscow	3005
+		Pembroke		US	NC					34.68016	-79.19504	America/New_York	3004
+		Petrivka-Romenska		UA	18					50.37025	33.74736	Europe/Kyiv	3003
+pezilla-la-riviere		Pézilla-la-Rivière		FR	76					42.69488	2.77018	Europe/Paris	3002
+		Perre		BE	VLG					50.88914	3.86098	Europe/Brussels	3000
+		Peritiba		BR	26					-27.37306	-51.90389	America/Sao_Paulo	2992
+		Pescarenico		IT	09					45.84468	9.39914	Europe/Rome	2988
+penablanca		Peñablanca		PH	02					17.63342	121.78117	Asia/Manila	2983
+		Penbrook		US	PA					40.27537	-76.84803	America/New_York	2974
+		Perlesreut		DE	02					48.78181	13.4384	Europe/Berlin	2971
+perolandia		Perolândia		BR	29					-17.52861	-52.06417	America/Sao_Paulo	2964
+		Petrovirivka		UA	17					47.23792	30.32701	Europe/Kyiv	2954
+		Penedono		PT	22					40.98875	-7.39386	Europe/Lisbon	2952
+		Petersburg		US	AK					56.8125	-132.95556	America/Sitka	2948
+pepleu ii		Pépleu II		CI	78					6.85426	-8.19801	Africa/Abidjan	2945
+		Pedrola		ES	52					41.79102	-1.21357	Europe/Madrid	2945
+		Petrovskiy		RU	21					56.6421	40.32026	Europe/Moscow	2943
+persinari		Perșinari		RO	16					44.80185	25.4988	Europe/Bucharest	2938
+		Peij		NL	05					51.09417	5.89583	Europe/Amsterdam	2935
+		Perosa Argentina		IT	12					44.95909	7.19167	Europe/Rome	2932
+		Petranka		UA	06					48.90526	24.30618	Europe/Kyiv	2929
+		Pedro Abad		ES	51					37.96686	-4.4556	Europe/Madrid	2922
+		Perth		AU	06					-41.57231	147.17096	Australia/Hobart	2907
+		Pervomayskoye		UA	11					45.06191	35.16395	Europe/Simferopol	2880
+		Pea Ridge		US	AR					33.92066	-91.33679	America/Chicago	2879
+pedini		Pediní		GR	ESYE21					39.59994	20.84261	Europe/Athens	2871
+petrachioaia		Petrăchioaia		RO	43					44.58099	26.31269	Europe/Bucharest	2866
+		Pevensey Bay		GB	ENG					50.81242	0.34864	Europe/London	2864
+		Petacciato		IT	11					42.00827	14.86026	Europe/Rome	2858
+		Perkins		US	OK					35.97394	-97.03364	America/Chicago	2857
+petrovo-dal'neye		Petrovo-Dal’neye		RU	47					55.74679	37.17347	Europe/Moscow	2850
+		Petropavlovskoye		RU	04					52.07292	84.10854	Asia/Barnaul	2839
+		Pearl Beach		US	MI					42.6267	-82.59769	America/Detroit	2829
+pelczyce		Pełczyce		PL	87					53.04354	15.30447	Europe/Warsaw	2808
+		Pedrinhas Paulista		BR	27					-22.81506	-50.79245	America/Sao_Paulo	2804
+		Perk		BE	VLG					50.93571	4.49615	Europe/Brussels	2800
+		Pechenga		RU	49					69.52587	31.17027	Europe/Moscow	2791
+pedranopolis		Pedranópolis		BR	27					-20.2475	-50.11028	America/Sao_Paulo	2787
+		Pericei		RO	31					47.23333	22.88333	Europe/Bucharest	2785
+		Pedra Mole		BR	28					-10.61667	-37.68694	America/Maceio	2778
+		Pervomayske		UA	16					47.04274	32.43996	Europe/Kyiv	2763
+		Pedra Dourada		BR	15					-20.83028	-42.15417	America/Sao_Paulo	2757
+		Perring Loch		US	MD					39.35269	-76.58478	America/New_York	2752
+		Pen Lucy		US	MD					39.33974	-76.60498	America/New_York	2741
+		Petralia Sottana		IT	15					37.80919	14.09293	Europe/Rome	2738
+		Petelea		RO	27					46.72892	24.70654	Europe/Bucharest	2735
+pezoan		Pézoan		CI	96					6.45925	-6.57062	Africa/Abidjan	2732
+		Peaslake		GB	ENG					51.19156	-0.44658	Europe/London	2731
+		Peccioli		IT	16					43.54963	10.7172	Europe/Rome	2715
+		Petacalco		MX	12					17.98102	-102.10859	America/Mexico_City	2715
+petrochori		Petrochóri		GR	ESYE11					41.08742	24.84092	Europe/Athens	2709
+		Petra		ES	07					39.61351	3.11312	Europe/Madrid	2707
+		Pech		DE	07					50.65319	7.11219	Europe/Berlin	2707
+		Petrushiv		UA	25					48.07622	23.77926	Europe/Kyiv	2687
+		Pearisburg		US	VA					37.32673	-80.73702	America/New_York	2678
+		Penta-di-Casinca		FR	94					42.46579	9.45884	Europe/Paris	2670
+		Peutie		BE	VLG					50.92998	4.45187	Europe/Brussels	2667
+		Petrova		RO	25					47.82981	24.21533	Europe/Bucharest	2664
+		Persico Dosimo		IT	09					45.18587	10.10517	Europe/Rome	2657
+		Pellestrina		IT	20					45.27716	12.30238	Europe/Rome	2651
+periers		Périers		FR	28					49.18667	-1.40762	Europe/Paris	2647
+		Perwez		BE	WAL					50.62426	4.81354	Europe/Brussels	2632
+		Petit-Mars		FR	52					47.39439	-1.45492	Europe/Paris	2629
+		Pedregoso		MX	32					22.25324	-101.7591	America/Mexico_City	2629
+		Petlalcingo		MX	21					18.08463	-97.9175	America/Mexico_City	2621
+		Peveragno		IT	12					44.3206	7.61859	Europe/Rome	2604
+		Pennington		US	NJ					40.32844	-74.79072	America/New_York	2598
+		Penn-Fallsway		US	MD					39.29753	-76.60867	America/New_York	2594
+		Pervorossiyskoye		KZ	15					49.71739	83.8486	Asia/Almaty	2583
+		Peksimet		TR	48					37.04134	27.27497	Europe/Istanbul	2575
+		Pemberton		CA	02					50.31641	-122.80273	America/Vancouver	2574
+		Perho		FI	16					63.21667	24.41667	Europe/Helsinki	2572
+petervasara		Pétervására		HU	11					48.01667	20.1	Europe/Budapest	2568
+pese		Pesé		PA	06					7.90863	-80.61433	America/Panama	2565
+petalidi		Petalídi		GR	ESYE25					36.95847	21.92703	Europe/Athens	2555
+		Petorca		CL	01					-32.25231	-70.93478	America/Santiago	2548
+penvenan		Penvénan		FR	53					48.81182	-3.2955	Europe/Paris	2545
+		Petworth		GB	ENG					50.98669	-0.61	Europe/London	2544
+pena		Peña		PH	05					12.089	123.9384	Asia/Manila	2537
+		Penmaenmawr		GB	WLS					53.26667	-3.93333	Europe/London	2535
+		Penzlin		DE	12					53.50398	13.08537	Europe/Berlin	2532
+		Pearl River		US	LA					30.37603	-89.7484	America/Chicago	2530
+		Penngrove		US	CA					38.29964	-122.66665	America/Los_Angeles	2522
+		Petersburg		US	WV					38.99261	-79.12392	America/New_York	2520
+		Pedro Laurentino		BR	20					-8.06833	-42.285	America/Fortaleza	2514
+		Penrose/Fayette Street Outreach		US	MD					39.29112	-76.65739	America/New_York	2514
+		Pearce		AU	08					-31.66667	116.01667	Australia/Perth	2511
+		Pepperell		US	MA					42.66592	-71.5884	America/New_York	2504
+		pedda nakkalapalem		IN	02					15.8668	80.16202	Asia/Kolkata	2500
+		Pearce		AU	01					-35.36222	149.08338	Australia/Sydney	2498
+		Petropavlivka		UA	07					49.72052	37.70905	Europe/Kyiv	2486
+		Peyrins		FR	84					45.09331	5.04513	Europe/Paris	2478
+pella		Pélla		GR	ESYE12					40.76169	22.52637	Europe/Athens	2476
+pegeia		Pégeia		CY	06					34.88385	32.38188	Asia/Nicosia	2462
+perales de tajuna		Perales de Tajuña		ES	29					40.2313	-3.35021	Europe/Madrid	2462
+		Peik Swei		MM	17					16.72593	96.06932	Asia/Yangon	2461
+		Pelican Rapids		US	MN					46.57079	-96.08311	America/Chicago	2461
+petrona		Petronà		IT	03					39.0437	16.75796	Europe/Rome	2448
+		Pembroke		US	GA					32.13634	-81.62348	America/New_York	2445
+		Perreux		FR	84					46.04004	4.12663	Europe/Paris	2444
+		Pedra Preta		BR	22					-5.5825	-36.10472	America/Fortaleza	2441
+pehcevo		Pehčevo		MK	78					41.76252	22.88982	Europe/Skopje	2440
+		Permatang Pasir		MY	09					5.41628	100.43864	Asia/Kuala_Lumpur	2439
+		Pedralba		ES	60					39.6	-0.71667	Europe/Madrid	2436
+		Pezzano-Filetta		IT	04					40.69773	14.86971	Europe/Rome	2434
+		Pego		PT	18					39.46146	-8.14955	Europe/Lisbon	2431
+		Pemberton Heights		US	NJ					39.96261	-74.67877	America/New_York	2423
+		Pennautier		FR	76					43.24577	2.31882	Europe/Paris	2409
+		Pers-Jussy		FR	84					46.10594	6.26955	Europe/Paris	2386
+pelasgia		Pelasgía		GR	ESYE24					38.94813	22.8398	Europe/Athens	2383
+		Peyruis		FR	93					44.0288	5.94032	Europe/Paris	2375
+per		Pér		HU	09					47.61153	17.80632	Europe/Budapest	2372
+peristasi		Perístasi		GR	ESYE12					40.27443	22.54164	Europe/Athens	2367
+peaule		Péaule		FR	53					47.58099	-2.35652	Europe/Paris	2362
+		Pernitz		AT	03					47.89759	15.96022	Europe/Vienna	2356
+		Petersburg		US	IN					38.49199	-87.27862	America/Indiana/Petersburg	2347
+		Petting		DE	02					47.91232	12.81512	Europe/Berlin	2346
+		Pein Hne Kone		MM	17					16.63814	96.03009	Asia/Yangon	2345
+		Perryman		US	MD					39.46955	-76.2044	America/New_York	2342
+		Pernumia		IT	20					45.25899	11.78721	Europe/Rome	2339
+		Petit-Guiglo		CI	78					6.35186	-8.21802	Africa/Abidjan	2337
+		Pellouailles-les-Vignes		FR	52					47.52172	-0.43954	Europe/Paris	2333
+		Pecetto		IT	12					45.0176	7.75107	Europe/Rome	2323
+		Pensamento		CV	14					14.9339	-23.51983	Atlantic/Cape_Verde	2322
+petimpe		Pétimpé		CI	95					5.71885	-5.21054	Africa/Abidjan	2320
+		Peakhurst Heights		AU	02					-33.97735	151.05557	Australia/Sydney	2312
+perignat-les-sarlieve		Pérignat-lès-Sarliève		FR	84					45.73657	3.1396	Europe/Paris	2307
+		Perebykivtsi		UA	03					48.58701	26.13817	Europe/Kyiv	2292
+		Pentyrch		GB	WLS					51.52889	-3.295	Europe/London	2287
+		Pellenberg		BE	VLG					50.87245	4.79394	Europe/Brussels	2283
+		Pedtad		PH	12					7.16056	124.81444	Asia/Manila	2278
+		Pemfling		DE	02					49.26667	12.61667	Europe/Berlin	2267
+		Pervomayskoye		UA	11					45.11207	34.06478	Europe/Simferopol	2247
+		Pequot Lakes		US	MN					46.60302	-94.30944	America/Chicago	2243
+		Penthalaz		CH	VD					46.61077	6.52519	Europe/Zurich	2241
+		Pershyi Zanasyp		UA	18					49.06516	33.43293	Europe/Kyiv	2240
+		Percy		FR	28					48.91714	-1.18916	Europe/Paris	2236
+		Pershagen		SE	26					59.15494	17.6534	Europe/Stockholm	2235
+pecinci		Pećinci		RS	VO					44.90889	19.96639	Europe/Belgrade	2232
+pefkochori		Pefkochóri		GR	ESYE12					39.98784	23.61219	Europe/Athens	2228
+		Pescasseroli		IT	01					41.80343	13.78707	Europe/Rome	2224
+		Pericos		MX	18					22.04924	-105.35422	America/Mazatlan	2222
+		Pennfield		CA	04					45.10157	-66.73896	America/Moncton	2222
+		Penndel		US	PA					40.15205	-74.91656	America/New_York	2221
+		Petkovci		BA	02					44.46849	19.07466	Europe/Sarajevo	2212
+		Pervoye Maya		RU	51					56.41593	43.65221	Europe/Moscow	2210
+		Pelayos de la Presa		ES	29					40.36051	-4.33462	Europe/Madrid	2197
+peristerona		Peristeróna		CY	04					35.12928	33.07858	Asia/Nicosia	2190
+		Petersburg		US	IL					40.01172	-89.84817	America/Chicago	2190
+		Pescate		IT	09					45.83348	9.39395	Europe/Rome	2188
+		Pervoye Maya		RU	51					56.16403	44.71955	Europe/Moscow	2173
+perbal		Perbál		HU	16					47.58957	18.76099	Europe/Budapest	2167
+		Peltola		FI	09					61.05471	28.19457	Europe/Helsinki	2165
+pesteana jiu		Peșteana Jiu		RO	19					44.84695	23.30401	Europe/Bucharest	2157
+		Pedra Rolada		CV	11					16.88166	-24.96937	Atlantic/Cape_Verde	2138
+		Penitro		IT	07					41.27328	13.69262	Europe/Rome	2132
+		Petit Trou de Nippes		HT	15					18.52535	-73.50815	America/Port-au-Prince	2130
+		Pecatonica		US	IL					42.31391	-89.35928	America/Chicago	2124
+		Peille		FR	93					43.80296	7.40191	Europe/Paris	2123
+pescaderia		Pescadería		DO	03					18.26766	-71.16612	America/Santo_Domingo	2116
+		Pedagaggi		IT	15					37.19182	14.93654	Europe/Rome	2114
+		Pedalino		IT	15					37.0232	14.58116	Europe/Rome	2113
+		Pearson		US	GA					31.2977	-82.85237	America/New_York	2112
+		Peruc		CZ	89					50.3425	13.95986	Europe/Prague	2109
+		Pegram		US	TN					36.10061	-87.05112	America/Chicago	2108
+		Perry		US	MI					42.82642	-84.21941	America/Detroit	2100
+		Perthes		FR	11					48.47821	2.55509	Europe/Paris	2093
+		Pemberton Heights		CA	02					49.33056	-123.10833	America/Vancouver	2090
+		Pertunmaa		FI	10					61.5	26.48333	Europe/Helsinki	2089
+perigny		Périgny		FR	11					48.69656	2.55537	Europe/Paris	2087
+		Peapack		US	NJ					40.71677	-74.65655	America/New_York	2086
+		Perfugas		IT	14					40.83231	8.88354	Europe/Rome	2085
+		Penkun		DE	12					53.29848	14.23696	Europe/Berlin	2082
+		Pedro Corto		DO	23					18.84856	-71.41041	America/Santo_Domingo	2067
+		Pedras Altas		BR	23					-31.71667	-53.58778	America/Sao_Paulo	2061
+		Petegem		BE	VLG					50.83333	3.55	Europe/Brussels	2060
+		Peschadoires		FR	84					45.82622	3.49255	Europe/Paris	2060
+		Petegem-aan-de-Schelde		BE	VLG					50.83344	3.55609	Europe/Brussels	2060
+pedro r. fernandez		Pedro R. Fernández		AR	06					-28.75115	-58.6549	America/Argentina/Cordoba	2058
+		Pegs Creek		AU	08					-20.7383	116.83278	Australia/Perth	2043
+		Peceneaga		RO	37					45.01667	28.13333	Europe/Bucharest	2042
+		Perdasdefogu		IT	14					39.67959	9.44082	Europe/Rome	2042
+		Pesceana		RO	39					44.87333	24.134	Europe/Bucharest	2017
+		Pella WC		ZA	11					-33.53957	18.52149	Africa/Johannesburg	2014
+		Petrashivka		UA	03					48.1	26.1	Europe/Kyiv	2008
+petnehaza		Petneháza		HU	18					48.06084	22.07485	Europe/Budapest	1993
+		Pea		TO	02					-21.17178	-175.23502	Pacific/Tongatapu	1991
+petroussa		Petroússa		GR	ESYE11					41.1947	24.01731	Europe/Athens	1985
+		Pesac		RO	36					45.9959	20.83522	Europe/Bucharest	1983
+		Peyghambar		IR	26					35.5407	51.0441	Asia/Tehran	1980
+peteri		Péteri		HU	16					47.39104	19.40981	Europe/Budapest	1970
+		Petit-Rocher		CA	04					47.78271	-65.71747	America/Moncton	1954
+peta		Péta		GR	ESYE21					39.16667	21.03472	Europe/Athens	1952
+pera		Pêra		PT	09					37.12296	-8.34115	Europe/Lisbon	1951
+		Petro-Chemical Complex INA		IN	09					22.37549	73.11812	Asia/Kolkata	1951
+		Peggau		AT	06					47.2	15.35	Europe/Vienna	1949
+		Petrijevci		HR	10					45.61278	18.53528	Europe/Zagreb	1948
+		Pennville		US	PA					39.78954	-76.99804	America/New_York	1947
+		Pelican Narrows		CA	11					55.16685	-102.9341	America/Regina	1942
+		Pen-clawdd		GB	WLS					51.64028	-4.09917	Europe/London	1935
+pellana		Pellána		GR	ESYE25					37.20611	22.3214	Europe/Athens	1931
+		Pederobba		IT	20					45.87567	11.94977	Europe/Rome	1927
+		Petit Yapo		CI	82					5.79486	-4.13626	Africa/Abidjan	1923
+pedasi		Pedasí		PA	07					7.53034	-80.02699	America/Panama	1920
+		Pedace-Perito		IT	03					39.27639	16.33639	Europe/Rome	1915
+pedu'el		Pedu’el		PS	WE					32.06241	35.05321	Asia/Jerusalem	1910
+		Penz		AT	03					48.03333	14.48333	Europe/Vienna	1905
+		Pesagot		PS	WE					31.89904	35.22417	Asia/Jerusalem	1903
+		Pertegada		IT	06					45.72179	13.04379	Europe/Rome	1899
+		Perches		HT	10					19.52201	-71.92323	America/Port-au-Prince	1889
+		Pettstadt		DE	02					49.82996	10.92839	Europe/Berlin	1886
+		Peqan		XK	10097361					42.38361	20.82194	Europe/Belgrade	1883
+pellerd		Pellérd		HU	02					46.03438	18.15403	Europe/Budapest	1881
+petonkaha		Pétonkaha		CI	90					8.8081	-5.39358	Africa/Abidjan	1877
+perivolia		Perivólia		CY	03					34.82894	33.58272	Asia/Nicosia	1876
+pentalofos		Pentálofos		GR	ESYE12					40.74296	22.85256	Europe/Athens	1871
+		Perriers-sur-Andelle		FR	28					49.41487	1.37098	Europe/Paris	1865
+petrestii de jos		Petreştii de Jos		RO	13					46.58333	23.65	Europe/Bucharest	1861
+		Peia		IT	09					45.79949	9.89926	Europe/Rome	1861
+pelegodi		Pélégodi		CI	92					8.30413	-2.72706	Africa/Abidjan	1857
+		Penanjong		BN	04					4.83793	114.68014	Asia/Brunei	1856
+		Pescopagano		IT	02					40.83494	15.39946	Europe/Rome	1851
+perez de galeana		Pérez de Galeana		MX	15					19.97948	-99.14127	America/Mexico_City	1844
+petris		Petriş		RO	02					46.05	22.38333	Europe/Bucharest	1842
+perama		Pérama		GR	ESYE21					39.69331	20.84656	Europe/Athens	1841
+		Pesse		NL	01					52.7725	6.45417	Europe/Amsterdam	1840
+		Pecna		PL	86					52.18333	16.8	Europe/Warsaw	1825
+		Pedaso		IT	10					43.09839	13.84083	Europe/Rome	1818
+pejelagartero 1ra. seccion (plataforma)		Pejelagartero 1ra. Sección (Plataforma)		MX	27					18.055	-93.82472	America/Mexico_City	1817
+		Pedro Teixeira		BR	15					-21.70639	-43.74556	America/Sao_Paulo	1810
+pesca		Pešca		ME	03					42.82889	19.86472	Europe/Podgorica	1805
+		Pennington Gap		US	VA					36.75842	-83.02711	America/New_York	1805
+petite riviere de nippes		Petite Rivière de Nippes		HT	15					18.47611	-73.23495	America/Port-au-Prince	1794
+		Penygroes		GB	WLS					53.05502	-4.28535	Europe/London	1793
+		Pepeekeo		US	HI					19.83361	-155.10722	Pacific/Honolulu	1789
+peteye		Pétéyé		CI	92					8.39416	-3.09348	Africa/Abidjan	1787
+		Peillac		FR	53					47.71346	-2.21954	Europe/Paris	1787
+		Peaugres		FR	84					45.28651	4.72845	Europe/Paris	1785
+pepowo		Pępowo		PL	86					51.76569	17.12661	Europe/Warsaw	1780
+		Peregu Mare		RO	02					46.23333	20.9	Europe/Bucharest	1770
+pencin		Pěnčín		CZ	83					50.68769	15.23593	Europe/Prague	1769
+		Pelindaba		ZA	07					-24.60752	31.01168	Africa/Johannesburg	1768
+		Pey Posht		IR	11					26.88	55.9269	Asia/Tehran	1766
+pedricena		Pedriceña		MX	10					25.11634	-103.78847	America/Monterrey	1765
+		Peebles		US	OH					38.94896	-83.40575	America/New_York	1764
+		Perrigny		FR	27					46.66744	5.58456	Europe/Paris	1762
+		Perelhal		PT	04					41.53075	-8.68982	Europe/Lisbon	1749
+perisor		Perișor		RO	17					44.14331	23.47509	Europe/Bucharest	1743
+		Perrecy-les-Forges		FR	27					46.61453	4.2138	Europe/Paris	1734
+peron		Péron		FR	84					46.19053	5.92524	Europe/Paris	1729
+petrvald		Petřvald		CZ	85					49.70872	18.15719	Europe/Prague	1728
+		Perryopolis		US	PA					40.08702	-79.7506	America/New_York	1728
+pedernec		Pédernec		FR	53					48.59738	-3.27037	Europe/Paris	1725
+		Petersdorf		DE	02					48.51667	11.03333	Europe/Berlin	1719
+		Pedroche		ES	51					38.42848	-4.76325	Europe/Madrid	1711
+		Penagos		ES	39					43.35216	-3.81382	Europe/Madrid	1704
+perrigny-les-dijon		Perrigny-lès-Dijon		FR	27					47.26648	5.00628	Europe/Paris	1703
+		Petrivtsi		UA	18					49.87751	33.51587	Europe/Kyiv	1685
+		Peachytown		CA	05					47.50738	-52.99448	America/St_Johns	1684
+		Peltola		FI	17					65.01324	25.51437	Europe/Helsinki	1679
+		Pervoavgustovskiy		RU	41					52.2264	35.0552	Europe/Moscow	1677
+penuelas (el cienegal)		Peñuelas (El Cienegal)		MX	01					21.7225	-102.27583	America/Mexico_City	1670
+		Pernes		FR	32					50.48437	2.41253	Europe/Paris	1667
+		Pensilva		GB	ENG					50.50302	-4.41491	Europe/London	1663
+perama		Pérama		GR	ESYE43					35.3703	24.70345	Europe/Athens	1655
+		Peltre		FR	44					49.0748	6.22721	Europe/Paris	1654
+penjamo		Pénjamo		MX	27					18.43444	-93.09306	America/Mexico_City	1653
+		Perieni		RO	23					47.38469	27.47453	Europe/Bucharest	1650
+petresti		Petreşti		RO	32					47.6	22.36667	Europe/Bucharest	1646
+		Perry Park		US	CO					39.25666	-104.99248	America/Denver	1646
+		Pernocari-Presinaci		IT	03					38.61184	16.00463	Europe/Rome	1644
+		Pelican Bay		US	TX					32.92096	-97.51836	America/Chicago	1635
+		Pejivalle		CR	02					9.81253	-83.70378	America/Costa_Rica	1630
+		Peach Lake		US	NY					41.36759	-73.5779	America/New_York	1629
+penestin		Pénestin		FR	53					47.48151	-2.47558	Europe/Paris	1627
+		Perry		US	OH					41.76033	-81.14093	America/New_York	1627
+pedro sanchez		Pedro Sánchez		DO	28					18.86375	-69.10868	America/Santo_Domingo	1621
+		Penn Valley		US	CA					39.196	-121.19107	America/Los_Angeles	1621
+		Petrovice		SK	08					49.25787	18.52349	Europe/Bratislava	1620
+		Peosta		US	IA					42.45056	-90.85041	America/Chicago	1618
+		Pezzaze		IT	09					45.77629	10.23597	Europe/Rome	1613
+		Penn North		US	MD					39.31212	-76.64259	America/New_York	1613
+		Peppermint Grove		AU	08					-31.99878	115.7682	Australia/Perth	1610
+		Peujard		FR	75					45.0368	-0.43977	Europe/Paris	1606
+		Pettinengo		IT	12					45.61306	8.10422	Europe/Rome	1599
+		Peru		US	NY					44.57838	-73.5268	America/New_York	1591
+		Petrivka		UA	18					49.74256	34.98442	Europe/Kyiv	1584
+		Peru		US	ME					44.50673	-70.40534	America/New_York	1575
+		Perth-Andover		CA	04					46.73551	-67.70393	America/Moncton	1574
+		Petten		NL	07					52.76667	4.66111	Europe/Amsterdam	1570
+		Peyrestortes		FR	76					42.75395	2.85102	Europe/Paris	1561
+pewel slemienska		Pewel Ślemieńska		PL	83					49.68968	19.33431	Europe/Warsaw	1555
+		Pewel Wielka		PL	83					49.67457	19.37482	Europe/Warsaw	1548
+		Penrhyndeudraeth		GB	WLS					52.93333	-4.06667	Europe/London	1546
+		Peraleda de la Mata		ES	57					39.85288	-5.46065	Europe/Madrid	1545
+perdika		Pérdika		GR	ESYE21					39.36967	20.30419	Europe/Athens	1543
+		Percoto		IT	06					45.97471	13.32304	Europe/Rome	1542
+		Petite Anse		HT	03					19.63011	-73.15499	America/Port-au-Prince	1539
+		Peterborough		AU	05					-32.97205	138.84073	Australia/Adelaide	1530
+		Pewee Valley		US	KY					38.31062	-85.48746	America/New_York	1529
+		Perla de Acapulco		MX	05					16.7957	-91.47793	America/Mexico_City	1527
+		Pervomayskiy		RU	51					56.61474	43.35825	Europe/Moscow	1526
+		Petite Case Noyale		MU	12					-20.404	57.371	Indian/Mauritius	1525
+		Petit		CI	78					7.02541	-7.43438	Africa/Abidjan	1525
+		Pencuyut		MX	31					20.29335	-89.28894	America/Merida	1524
+		Petreu		RO	05					47.33738	22.29607	Europe/Bucharest	1517
+		Pekre		SI	J2					46.54722	15.59556	Europe/Ljubljana	1517
+petit-rederching		Petit-Réderching		FR	44					49.05494	7.3064	Europe/Paris	1511
+		Perrusson		FR	24					47.09873	1.01438	Europe/Paris	1511
+		Pettenbach		AT	04					47.96016	14.01692	Europe/Vienna	1506
+		Perrignier		FR	84					46.30558	6.43928	Europe/Paris	1504
+		Penobsquis		CA	04					45.77626	-65.381	America/Moncton	1500
+		Pechersk Quarter		UA	13					51.5282	30.76729	Europe/Kyiv	1500
+		Peremoha		UA	12					50.43869	30.392	Europe/Kyiv	1500
+		Pecq		BE	WAL					50.68619	3.33789	Europe/Brussels	1498
+		Pechbrunn		DE	02					49.96667	12.16667	Europe/Berlin	1493
+		Petrovac na Moru		ME	05					42.20556	18.9425	Europe/Podgorica	1485
+		Pencaitland		GB	SCT					55.90727	-2.8949	Europe/London	1480
+petenou		Péténou		CI	90					7.84199	-5.41376	Africa/Abidjan	1479
+		Pericotepec		MX	21					18.6067	-97.63098	America/Mexico_City	1479
+		Peru		US	NY					43.08229	-76.40799	America/New_York	1479
+		Petitcodiac		CA	04					45.93935	-65.1802	America/Moncton	1476
+		Peuerbach		AT	04					48.3453	13.77205	Europe/Vienna	1475
+periyiali		Periyiáli		GR	ESYE25					37.94041	22.83946	Europe/Athens	1474
+pestis		Peștiș		RO	05					47.07252	22.41226	Europe/Bucharest	1468
+pechabou		Péchabou		FR	76					43.50132	1.50769	Europe/Paris	1461
+pedro garcia		Pedro García		DO	25					19.59202	-70.65256	America/Santo_Domingo	1457
+petofiszallas		Petőfiszállás		HU	01					46.62175	19.8621	Europe/Budapest	1453
+penuelas		Peñuelas		MX	11					20.71708	-101.29695	America/Mexico_City	1438
+		Perryville		US	AR					35.00481	-92.80267	America/Chicago	1432
+		Pelham		US	MA					42.39315	-72.4037	America/New_York	1428
+		Pemberville		US	OH					41.41089	-83.46104	America/New_York	1423
+		Peramoga		BY	02					52.3973	31.071	Europe/Minsk	1423
+		Perkam		DE	02					48.85528	12.43979	Europe/Berlin	1411
+		Petrivsk		UA	17					46.44711	28.9701	Europe/Kyiv	1410
+perii brosteni		Perii Broșteni		RO	35					44.20336	25.26377	Europe/Bucharest	1400
+		Perkivtsi		UA	03					48.44747	26.65056	Europe/Kyiv	1399
+		Penobscot		US	ME					44.46452	-68.71114	America/New_York	1397
+		Peor Es Nada		CL	08					-34.78238	-71.04045	America/Santiago	1391
+		Pemberton		US	NJ					39.97206	-74.68294	America/New_York	1383
+penalsordo		Peñalsordo		ES	57					38.82019	-5.11405	Europe/Madrid	1379
+		Penola		AU	05					-37.3752	140.83678	Australia/Adelaide	1376
+pezmatlan		Pezmatlán		MX	21					19.84664	-97.48529	America/Mexico_City	1375
+perdikkas		Perdíkkas		GR	ESYE13					40.56001	21.69764	Europe/Athens	1372
+		Pezens		FR	76					43.25446	2.26868	Europe/Paris	1372
+		Pennigsehl		DE	06					52.64181	9.0263	Europe/Berlin	1364
+		Pesche		IT	11					41.60552	14.2762	Europe/Rome	1363
+		Pettineo		IT	15					37.96793	14.29118	Europe/Rome	1362
+		Petrovice		CZ	88					49.55426	14.33737	Europe/Prague	1362
+pely		Pély		HU	11					47.48333	20.35	Europe/Budapest	1359
+		Pelahatchie		US	MS					32.31292	-89.79841	America/Chicago	1356
+		Peachester		AU	04					-26.84551	152.884	Australia/Brisbane	1350
+		Peridot		US	AZ					33.31034	-110.45538	America/Phoenix	1350
+		Petrijanec		HR	16					46.34917	16.225	Europe/Zagreb	1349
+		Pegolotte		IT	20					45.19178	12.03791	Europe/Rome	1346
+pery		Péry		CH	BE					47.19398	7.24913	Europe/Zurich	1342
+		Pearlington		US	MS					30.24658	-89.61117	America/Chicago	1332
+perivolakion		Perivolákion		GR	ESYE12					40.74418	23.03571	Europe/Athens	1331
+		Pencran		FR	53					48.4376	-4.23433	Europe/Paris	1330
+		Penguanzhuang		CN	28					39.48417	117.81333	Asia/Shanghai	1329
+		Pecos		US	NM					35.5742	-105.67502	America/Denver	1324
+peronnes		Péronnes		BE	WAL					50.55156	3.45374	Europe/Brussels	1318
+		Pessione		IT	12					44.96504	7.84115	Europe/Rome	1318
+		Perroy		CH	VD					46.4669	6.35349	Europe/Zurich	1315
+		Petites Anses		GP	GP					15.84993	-61.64457	America/Guadeloupe	1314
+		Petekkaya		TR	21					38.09482	39.43552	Europe/Istanbul	1313
+		Pengakro		CI	92					7.33	-3.26139	Africa/Abidjan	1313
+		Petzenkirchen		AT	03					48.14693	15.15465	Europe/Vienna	1311
+		Pecka		CZ	82					50.48034	15.60822	Europe/Prague	1311
+		Petro-Slavyanka		RU	66					59.80222	30.50694	Europe/Moscow	1308
+		Pervomaisc		MD	67					46.69857	29.09089	Europe/Chisinau	1306
+		Petrovskiy		RU	43					52.24159	40.64976	Europe/Moscow	1304
+		Persenbeug		AT	03					48.18733	15.08809	Europe/Vienna	1303
+perignat-sur-allier		Pérignat-sur-Allier		FR	84					45.72843	3.23184	Europe/Paris	1302
+		Petrov		CZ	78					48.88196	17.2781	Europe/Prague	1302
+		Perfilovo		RU	20					54.41083	100.48454	Asia/Irkutsk	1300
+perivoli		Perivóli		GR	ESYE22					39.41936	20.01469	Europe/Athens	1297
+		Petriolo		IT	10					43.22141	13.46173	Europe/Rome	1294
+pestisu mare		Peștișu Mare		RO	21					45.80192	22.92704	Europe/Bucharest	1293
+pelarat		Pelārat		IR	28					32.46481	51.57873	Asia/Tehran	1289
+peceneg ilova		Pečeneg Ilova		BA	02					44.96753	17.70071	Europe/Sarajevo	1287
+		Pezzana		IT	12					45.26152	8.48396	Europe/Rome	1282
+		Perego		IT	09					45.73758	9.36295	Europe/Rome	1280
+pestisu mic		Peştişu Mic		RO	21					45.8	22.88333	Europe/Bucharest	1272
+peissen		Peißen		DE	14					51.74347	11.75756	Europe/Berlin	1271
+		Peillon		FR	93					43.77861	7.38278	Europe/Paris	1270
+		Pelousey		FR	27					47.27538	5.92263	Europe/Paris	1268
+penas de san pedro		Peñas de San Pedro		ES	54					38.7288	-2.005	Europe/Madrid	1259
+		Petit-Nado		CI	76					4.76201	-6.80805	Africa/Abidjan	1252
+perigneux		Périgneux		FR	84					45.44077	4.15569	Europe/Paris	1250
+		Pearly Beach		ZA	11					-34.66277	19.49647	Africa/Johannesburg	1248
+		Petronell-Carnuntum		AT	03					48.11296	16.86582	Europe/Vienna	1245
+		Pedro Bernardo		ES	55					40.24214	-4.90963	Europe/Madrid	1243
+		Pellezzano		IT	04					40.72521	14.75744	Europe/Rome	1243
+		Peteranec		HR	06					46.19222	16.89167	Europe/Zagreb	1240
+pelendri		Peléndri		CY	05					34.89597	32.96817	Asia/Nicosia	1237
+		Petrov nad Desnou		CZ	84					50.00581	17.04413	Europe/Prague	1237
+penuelas		Peñuelas		MX	11					20.88042	-101.85356	America/Mexico_City	1237
+penamiller		Peñamiller		MX	22					21.05352	-99.81542	America/Mexico_City	1234
+pesteana de jos		Peșteana de Jos		RO	19					44.83333	23.26974	Europe/Bucharest	1231
+		Pettorazza Grimani		IT	20					45.13585	11.98779	Europe/Rome	1231
+pedro martinez		Pedro Martínez		ES	51					37.5029	-3.23134	Europe/Madrid	1229
+		Petkovica		RS	SE					44.66627	19.43923	Europe/Belgrade	1227
+		Perach		DE	02					48.26667	12.76667	Europe/Berlin	1225
+		Penyabong		MY	01					1.63109	104.1469	Asia/Kuala_Lumpur	1218
+		Peceiu		RO	31					47.12415	22.86238	Europe/Bucharest	1208
+perouges		Pérouges		FR	84					45.9044	5.17695	Europe/Paris	1208
+		Perranwell		GB	ENG					50.21333	-5.12053	Europe/London	1207
+		Peremyliv		UA	22					49.2571	25.92898	Europe/Kyiv	1202
+		Peillonnex		FR	84					46.12861	6.37715	Europe/Paris	1202
+		Peri		FR	94					42.00345	8.92066	Europe/Paris	1198
+		Peotillos		MX	24					22.49386	-100.61128	America/Mexico_City	1198
+		Petrosino		IT	15					37.88392	14.79912	Europe/Rome	1193
+		Pemucho		MX	24					21.19738	-98.83015	America/Mexico_City	1187
+pechucalco 2da. seccion (las cruces)		Pechucalco 2da. Sección (Las Cruces)		MX	27					18.12694	-93.19056	America/Mexico_City	1180
+		Petina		IT	04					40.53211	15.37346	Europe/Rome	1178
+		Pedro Santana		DO	11					19.10515	-71.69498	America/Santo_Domingo	1170
+		Peyrat-de-Bellac		FR	75					46.14183	1.03686	Europe/Paris	1168
+		Penedo Gordo		PT	03					37.98477	-7.91651	Europe/Lisbon	1167
+		Pescarolo		IT	09					45.19387	10.18647	Europe/Rome	1164
+		Pentone		IT	03					38.98579	16.5825	Europe/Rome	1163
+		Petrivka		UA	16					46.99814	31.76372	Europe/Kyiv	1160
+		Pellworm		DE	10					54.5161	8.64512	Europe/Berlin	1152
+		Peipin		FR	93					44.13778	5.95722	Europe/Paris	1144
+		Peabody		US	KS					38.16946	-97.1067	America/Chicago	1144
+		Pennisi		IT	15					37.64945	15.12385	Europe/Rome	1143
+perachora		Perachóra		GR	ESYE25					38.03021	22.94902	Europe/Athens	1141
+		Pettneu		AT	07					47.14595	10.33655	Europe/Vienna	1141
+peyrat-le-chateau		Peyrat-le-Château		FR	75					45.81376	1.7726	Europe/Paris	1140
+		Pechucalco		MX	27					18.09361	-93.16611	America/Mexico_City	1139
+		Peralta		MX	11					20.47389	-101.40849	America/Mexico_City	1134
+		Pettenasco		IT	12					45.81657	8.40702	Europe/Rome	1133
+		Petersburg		US	MI					41.90116	-83.71494	America/Detroit	1131
+		Petersburg		US	TX					33.86952	-101.59739	America/Chicago	1131
+		Perevoloki		RU	65					53.2458	49.1793	Europe/Samara	1130
+perisoru		Perișoru		RO	08					45.11268	27.49817	Europe/Bucharest	1125
+		Pesco Sannita		IT	04					41.23273	14.81122	Europe/Rome	1125
+		Petropavlivka		UA	17					46.34171	29.56007	Europe/Kyiv	1120
+		Pezzan		IT	20					45.69341	12.09616	Europe/Rome	1120
+		Pesmes		FR	27					47.28008	5.56698	Europe/Paris	1117
+		Pencader		GB	WLS					52.0008	-4.26575	Europe/London	1107
+		Peyrilhac		FR	75					45.95067	1.13403	Europe/Paris	1105
+persani		Perșani		RO	09					45.7816	25.21285	Europe/Bucharest	1104
+		Pero		IT	20					45.70635	12.34867	Europe/Rome	1104
+		Pervomayskiy		RU	47					55.06696	38.66489	Europe/Moscow	1103
+		Petrella Tifernina		IT	11					41.69135	14.69751	Europe/Rome	1097
+		Peterhead		AU	05					-34.83118	138.49892	Australia/Adelaide	1097
+pena blanca		Peña Blanca		MX	06					29.28967	-107.71088	America/Chihuahua	1092
+peissen		Peißen		DE	14					51.50265	12.05737	Europe/Berlin	1091
+		Petrie Terrace		AU	04					-27.46298	153.01312	Australia/Brisbane	1091
+pena del panal		Peña del Panal		MX	16					19.77333	-101.18944	America/Mexico_City	1091
+petris		Petriș		RO	06					47.10301	24.62314	Europe/Bucharest	1090
+		Peach Springs		US	AZ					35.52916	-113.42549	America/Phoenix	1090
+petin		Petín		ES	58					42.38191	-7.12899	Europe/Madrid	1088
+		Petit Bordel		VC	03					13.28711	-61.24458	America/St_Vincent	1084
+		Petrova Ves		SK	07					48.71943	17.1619	Europe/Bratislava	1081
+		Pembroke		US	VA					37.31957	-80.63895	America/New_York	1081
+		Pennsboro		US	WV					39.28508	-80.96844	America/New_York	1080
+		Pellegrue		FR	75					44.74335	0.07487	Europe/Paris	1075
+		Petralia Soprana		IT	15					37.80064	14.10813	Europe/Rome	1074
+pelopi		Pelópi		GR	ESYE23					37.67444	21.59344	Europe/Athens	1073
+pepieux		Pépieux		FR	76					43.29755	2.67825	Europe/Paris	1072
+		Peklenica		HR	09					46.49706	16.4734	Europe/Zagreb	1072
+		Pershozvanivka		UA	14					48.33778	39.42556	Europe/Kyiv	1071
+		Peyriac-Minervois		FR	76					43.29091	2.56591	Europe/Paris	1070
+		Peshki		RU	47					56.13333	37.06667	Europe/Moscow	1063
+		Pelago		IT	16					43.77255	11.50148	Europe/Rome	1061
+pera		Péra		CY	04					35.0335	33.25413	Asia/Nicosia	1060
+		Peruvian Vale		VC	01					13.17711	-61.14356	America/St_Vincent	1060
+		Pescocostanzo		IT	01					41.88722	14.06614	Europe/Rome	1055
+		Pender		US	NE					42.11416	-96.70726	America/Chicago	1051
+petrosnita		Petroșnița		RO	12					45.32351	22.2592	Europe/Bucharest	1050
+		Peregu Mic		RO	02					46.25021	20.94885	Europe/Bucharest	1047
+		Pettnau		AT	07					47.29204	11.15962	Europe/Vienna	1047
+		Pelm		DE	08					50.23188	6.69076	Europe/Berlin	1047
+		Petkum		DE	06					53.3345	7.27585	Europe/Berlin	1043
+peroy-les-gombries		Péroy-les-Gombries		FR	32					49.16248	2.84556	Europe/Paris	1042
+		Peremyl		UA	24					50.39445	25.15713	Europe/Kyiv	1041
+perignac		Pérignac		FR	75					45.62409	-0.46513	Europe/Paris	1041
+persunari		Perșunari		RO	30					45.05682	26.44784	Europe/Bucharest	1039
+peplos		Péplos		GR	ESYE11					40.95755	26.26577	Europe/Athens	1037
+		Perekhrestove		UA	17					47.43529	29.79827	Europe/Kyiv	1035
+		Petigny		BE	WAL					50.05739	4.53307	Europe/Brussels	1033
+		Peyriac-de-Mer		FR	76					43.08715	2.95725	Europe/Paris	1032
+		Petrivka		UA	17					46.31283	29.95259	Europe/Kyiv	1031
+		Pellingen		DE	08					49.67552	6.67085	Europe/Berlin	1027
+		Perai		GM	04					13.38333	-14.03333	Africa/Banjul	1026
+pena pobre		Peña Pobre		PR	103					18.21551	-65.82211	America/Puerto_Rico	1024
+		Penryn		US	PA					40.20509	-76.36829	America/New_York	1024
+		Perama		GR	ESYE22					39.58289	19.9122	Europe/Athens	1021
+perstejn		Perštejn		CZ	89					50.38166	13.1102	Europe/Prague	1017
+		Pemberton		AU	08					-34.44311	116.03689	Australia/Perth	1016
+pentaplatano		Pentaplátano		GR	ESYE12					40.81902	22.41903	Europe/Athens	1015
+petresti		Petrești		RO	03					45.04364	24.88989	Europe/Bucharest	1014
+peteinos		Peteinós		GR	ESYE11					41.10056	24.89847	Europe/Athens	1014
+		Petiville		FR	28					49.46078	0.5874	Europe/Paris	1014
+		Pescia Romana		IT	07					42.39963	11.49651	Europe/Rome	1013
+pena colorada		Peña Colorada		MX	20					17.47778	-97.79417	America/Mexico_City	1012
+		Petrivka		UA	05					48.7237	37.55801	Europe/Kyiv	1010
+pehe kanhouebli		Péhé Kanhouébli		CI	78					6.47505	-8.47385	Africa/Abidjan	1004
+		Petronou		CI	92					7.7875	-3.69306	Africa/Abidjan	1003
+pende		Pendé		FR	32					50.16055	1.58541	Europe/Paris	1003
+		Petit-Noir		FR	27					46.93333	5.33333	Europe/Paris	1002
+		Pemenang		ID	17					-8.40401	116.10255	Asia/Makassar	1000
+		Pellio Intelvi		IT	09					45.97988	9.05864	Europe/Rome	999
+		Pennabilli		IT	05					43.81746	12.26708	Europe/Rome	980
+		Perales del Puerto		ES	57					40.15596	-6.68192	Europe/Madrid	976
+		Petrizzi		IT	03					38.70179	16.47187	Europe/Rome	946
+		Pelkosenniemi		FI	19					67.11083	27.51056	Europe/Helsinki	922
+		Pelabravo		ES	55					40.93658	-5.57916	Europe/Madrid	919
+		Pesnica		SI	89					46.60694	15.67667	Europe/Ljubljana	913
+		Penna in Teverina		IT	18					42.49342	12.35845	Europe/Rome	905
+petrola		Pétrola		ES	54					38.82628	-1.55662	Europe/Madrid	874
+petres		Petrés		ES	60					39.68333	-0.3	Europe/Madrid	867
+		Pescolanciano		IT	11					41.67972	14.33658	Europe/Rome	857
+		Penally		GB	WLS					51.65986	-4.72399	Europe/London	848
+		Perdaxius		IT	14					39.16028	8.61083	Europe/Rome	842
+		Pedemonte		IT	20					45.9084	11.30859	Europe/Rome	830
+		Peschanoye		UA	11					44.84342	33.60921	Europe/Simferopol	820
+pena blanca		Peña Blanca		PA	07					7.72035	-80.2837	America/Panama	804
+		Pertlstein		AT	06					46.94056	15.96167	Europe/Vienna	801
+		Petritoli		IT	10					43.06809	13.66385	Europe/Rome	783
+perzow		Perzów		PL	86					51.27625	17.8097	Europe/Warsaw	774
+		Pederiva		IT	20					45.42254	11.46568	Europe/Rome	771
+perusic		Perušić		HR	08					44.64944	15.38333	Europe/Zagreb	752
+penalba		Peñalba		ES	52					41.50087	-0.03798	Europe/Madrid	723
+		Pertica Bassa		IT	09					45.75339	10.37247	Europe/Rome	711
+		Pernegg an der Mur		AT	06					47.35979	15.34236	Europe/Vienna	706
+		Pereto		IT	01					42.05821	13.10231	Europe/Rome	693
+		Pereruela		ES	55					41.4165	-5.87812	Europe/Madrid	660
+		Pescosolido		IT	07					41.74864	13.6569	Europe/Rome	652
+		Perca		IT	17					46.79343	11.98339	Europe/Rome	639
+		Perdiguera		ES	52					41.75458	-0.63148	Europe/Madrid	610
+		Pertica Alta		IT	09					45.74239	10.34417	Europe/Rome	608
+		Perledo		IT	09					46.01529	9.2956	Europe/Rome	608
+		Pellizzano		IT	17					46.3098	10.7579	Europe/Rome	601
+		Pescorocchiano		IT	07					42.20623	13.14715	Europe/Rome	599
+penaranda de duero		Peñaranda de Duero		ES	55					41.68849	-3.47863	Europe/Madrid	587
+		Pergine Valdarno		IT	16					43.47028	11.68552	Europe/Rome	577
+		Penna San Giovanni		IT	10					43.05608	13.42539	Europe/Rome	554
+		Perinaldo		IT	08					43.86689	7.67194	Europe/Rome	545
+		Petlovac		HR	10					45.75833	18.52806	Europe/Zagreb	532
+		Pertusio		IT	12					45.35565	7.64152	Europe/Rome	526
+		Pettorano sul Gizio		IT	01					41.97326	13.96001	Europe/Rome	515
+		Pella		IT	12					45.79722	8.38444	Europe/Rome	508
+		Pedrosa de Duero		ES	55					41.71289	-3.98804	Europe/Madrid	498
+		Pedraza		ES	55					41.13092	-3.81116	Europe/Madrid	497
+penausende		Peñausende		ES	55					41.28662	-5.86755	Europe/Madrid	490
+		Perosa Canavese		IT	12					45.39706	7.83082	Europe/Rome	484
+		Pezuela de las Torres		ES	29					40.41613	-3.17363	Europe/Madrid	481
+		Peglio		IT	10					43.69646	12.49785	Europe/Rome	472
+		Perito		IT	04					40.29854	15.14746	Europe/Rome	468
+		Pecetto di Valenza		IT	12					44.98904	8.66996	Europe/Rome	459
+		Pessinetto		IT	12					45.28675	7.41531	Europe/Rome	456
+		Perano		IT	01					42.1046	14.39581	Europe/Rome	451
+		Pertosa		IT	04					40.54346	15.45009	Europe/Rome	446
+penaparda		Peñaparda		ES	55					40.32093	-6.66948	Europe/Madrid	439
+		Pedivigliano		IT	03					39.11034	16.30486	Europe/Rome	432
+		Pellegrino Parmense		IT	05					44.7295	9.9324	Europe/Rome	420
+		Perdifumo		IT	04					40.26694	15.01652	Europe/Rome	418
+penaflor de hornija		Peñaflor de Hornija		ES	55					41.71159	-4.98333	Europe/Madrid	409
+		Pedrosillo de los Aires		ES	55					40.71524	-5.70511	Europe/Madrid	401
+		Perwang am Grabensee		AT	04					48.00692	13.083	Europe/Vienna	381
+		Peleagonzalo		ES	55					41.48175	-5.48304	Europe/Madrid	380
+		Pelugo		IT	17					46.0885	10.72387	Europe/Rome	377
+pelahustan		Pelahustán		ES	54					40.17599	-4.59842	Europe/Madrid	364
+		Pedrosa de la Vega		ES	55					42.48159	-4.74678	Europe/Madrid	361
+penas chatas		Peñas Chatas		PA	06					8.01788	-80.80217	America/Panama	358
+		Pettoranello del Molise		IT	11					41.57331	14.27839	Europe/Rome	351
+		Pennapiedimonte		IT	01					42.15563	14.19432	Europe/Rome	350
+peraleda de san roman		Peraleda de San Román		ES	57					39.7413	-5.38726	Europe/Madrid	348
+		Pernersdorf		AT	03					48.7	16.01667	Europe/Vienna	348
+		Peguerinos		ES	55					40.6262	-4.23154	Europe/Madrid	346
+		Perlsdorf		AT	06					46.91361	15.81417	Europe/Vienna	337
+		Peranzanes		ES	55					42.87725	-6.63383	Europe/Madrid	331
+		Penna Sant'Andrea		IT	01					42.59403	13.77215	Europe/Rome	318
+		Pessina Cremonese		IT	09					45.18505	10.24815	Europe/Rome	315
+		Pertengo		IT	12					45.23606	8.41651	Europe/Rome	305
+		Perchau am Sattel		AT	06					47.1	14.45	Europe/Vienna	304
+		Perales del Alfambra		ES	52					40.63383	-1.00181	Europe/Madrid	303
+		Petriano		IT	10					43.77935	12.73214	Europe/Rome	303
+		Pescopennataro		IT	11					41.87777	14.29398	Europe/Rome	281
+		Pedraza de Alba		ES	55					40.75502	-5.37524	Europe/Madrid	279
+		Percile		IT	07					42.09497	12.91048	Europe/Rome	277
+		Pennadomo		IT	01					42.00394	14.32338	Europe/Rome	263
+		Petrella Salto		IT	07					42.29405	13.06794	Europe/Rome	260
+penarandilla		Peñarandilla		ES	55					40.88348	-5.3936	Europe/Madrid	256
+		Peleas de Abajo		ES	55					41.3926	-5.68966	Europe/Madrid	254
+		Petruro Irpino		IT	04					41.03192	14.79754	Europe/Rome	247
+		Perrero		IT	12					44.93849	7.11263	Europe/Rome	243
+		Perales		PA	07					7.77687	-80.3214	America/Panama	230
+		Perilla de Castro		ES	55					41.7254	-5.87636	Europe/Madrid	219
+		Peral de Arlanza		ES	55					42.07612	-4.07733	Europe/Madrid	219
+		Pedrosa del Rey		ES	55					41.55617	-5.20466	Europe/Madrid	217
+		Pedrosillo de Alba		ES	55					40.82277	-5.39506	Europe/Madrid	216
+		Pesoz		ES	34					43.25	-6.86667	Europe/Madrid	214
+		Pescosansonesco Nuovo		IT	01					42.25524	13.8848	Europe/Rome	213
+		Pernegg		AT	03					48.737	15.629	Europe/Vienna	207
+		Pescaglia		IT	16					43.96517	10.41292	Europe/Rome	207
+pedrosa del principe		Pedrosa del Príncipe		ES	55					42.24918	-4.19849	Europe/Madrid	206
+penalver		Peñalver		ES	54					40.5814	-2.8889	Europe/Madrid	204
+		Pecco		IT	12					45.45206	7.77742	Europe/Rome	202
+		Petrovsko		HR	07					46.16806	15.84083	Europe/Zagreb	197
+		Peglio		IT	09					46.16039	9.29474	Europe/Rome	197
+pelarrodriguez		Pelarrodríguez		ES	55					40.88723	-6.21271	Europe/Madrid	193
+		Peralejos de Abajo		ES	55					41.00469	-6.36238	Europe/Madrid	186
+penacaballera		Peñacaballera		ES	55					40.34353	-5.86121	Europe/Madrid	184
+		Peraltilla		ES	52					42.05407	-0.0184	Europe/Madrid	183
+		Penango		IT	12					45.03295	8.25174	Europe/Rome	182
+		Peque		ES	55					42.07297	-6.27489	Europe/Madrid	171
+		Pescueza		ES	57					39.91807	-6.64589	Europe/Madrid	170
+		Peralejos de las Truchas		ES	54					40.59336	-1.90953	Europe/Madrid	167
+		Peromingo		ES	55					40.46386	-5.77238	Europe/Madrid	145
+		Pecorara		IT	05					44.87582	9.38387	Europe/Rome	141
+		Pelayos		ES	55					40.64985	-5.5758	Europe/Madrid	131
+penalba de avila		Peñalba de Ávila		ES	55					40.77266	-4.74595	Europe/Madrid	130
+		Perlo		IT	12					44.33183	8.08554	Europe/Rome	130
+		Pertusa		ES	52					42.00214	-0.12732	Europe/Madrid	127
+penalen		Peñalén		ES	54					40.6656	-2.06999	Europe/Madrid	125
+		Pedrosillo el Ralo		ES	55					41.06305	-5.54794	Europe/Madrid	124
+		Pedroso de Acim		ES	57					39.82522	-6.41251	Europe/Madrid	118
+		Pedraza de Campos		ES	55					41.98419	-4.73524	Europe/Madrid	116
+		Peracense		ES	52					40.64099	-1.47075	Europe/Madrid	108
+		Pennewang		AT	04					48.13333	13.85	Europe/Vienna	107
+		Perales		ES	55					42.19398	-4.58105	Europe/Madrid	103
+		Peralveche		ES	54					40.61078	-2.44957	Europe/Madrid	101
+		Pedroso		ES	27					42.29959	-2.71889	Europe/Madrid	99
+pedrosa del paramo		Pedrosa del Páramo		ES	55					42.44208	-3.9719	Europe/Madrid	99
+		Perarolo di Cadore		IT	20					46.39383	12.35636	Europe/Rome	99
+		Peralejos		ES	52					40.48433	-1.03408	Europe/Madrid	87
+		Pesquera		ES	39					43.08223	-4.07932	Europe/Madrid	84
+		Perloz		IT	19					45.61386	7.80811	Europe/Rome	82
+		Perletto		IT	12					44.59934	8.21304	Europe/Rome	64
+		Pelayos del Arroyo		ES	55					41.05086	-3.94104	Europe/Madrid	62
+		Peralejos de Arriba		ES	55					41.0041	-6.33362	Europe/Madrid	60
+		Petit Fenis		IT	19					45.75115	7.46391	Europe/Rome	59
+		Pezzolo Valle Uzzone		IT	12					44.53874	8.19394	Europe/Rome	51
+		Pedesina		IT	09					46.08189	9.54944	Europe/Rome	34
+petilla de aragon		Petilla de Aragón		ES	32					42.45	-1.11667	Europe/Madrid	32
+		Perosillo		ES	55					41.39294	-4.14115	Europe/Madrid	25
+pelagicevo		Pelagićevo		BA	02					44.90105	18.59185	Europe/Sarajevo	4
+		Petrovskoye		RU	72					52.62961	40.2477	Europe/Moscow	0
+		Petropavlovka		RU	86					50.09985	40.88216	Europe/Moscow	0
+		Pervomayskiy		RU	55					51.90481	51.64571	Asia/Yekaterinburg	0
+		Pechora		RU	34					65.13527	57.19952	Europe/Moscow	0
+		Petro-Mykhailivka		UA	26					48.0595	35.23112	Europe/Kyiv	0
+		Pererisl		UA	06					48.69585	24.63558	Europe/Kyiv	0
+		Pendik		TR	34					40.8775	29.2725	Europe/Istanbul	0
+pecenek		Peçenek		TR	68					40.41857	32.30833	Europe/Istanbul	0
+persembe		Perşembe		TR	85					41.41867	32.15984	Europe/Istanbul	0
+		Perlejewo		PL	81					52.56676	22.56457	Europe/Warsaw	0
+		Petran		AL	45					40.20944	20.41833	Europe/Tirane	0
+		Petrovac		RS	SE					44.37694	21.41917	Europe/Belgrade	0
+		Petrusville		ZA	08					-30.08113	24.6593	Africa/Johannesburg	0
+		Peureulak		ID	01					4.8098	97.8902	Asia/Jakarta	0
+		Penaron		ID	01					4.6407	97.6842	Asia/Jakarta	0
+		Pematang Raya		ID	26					2.9658	98.8473	Asia/Jakarta	0
+		Petakbehandang		ID	13					-2.0775	113.4364	Asia/Pontianak	0
+		Peranap		ID	37					-0.5449	101.9837	Asia/Jakarta	0
+		Peninjawan		ID	32					-3.86945	104.38233	Asia/Jakarta	0
+		Pengandonan		ID	32					-4.05421	103.87668	Asia/Jakarta	0
+		Pendolo		ID	21					-2.0746	120.6851	Asia/Makassar	0
+		Pembuanghulu		ID	13					-2.5094	112.1515	Asia/Pontianak	0
+		Pelau		ID	28					-3.5204	128.4681	Asia/Jayapura	0
+		Pelaihari		ID	12					-3.7987	114.7788	Asia/Makassar	0
+		Pelabuhan Dagang		ID	05					-1.1463	103.08494	Asia/Jakarta	0
+		Pedamaran		ID	32					-3.4884	104.8376	Asia/Jakarta	0
+		Penajam		ID	14					-1.24919	116.76968	Asia/Makassar	0
+penarrubia		Peñarrubia		PH	15					17.5647	120.6519	Asia/Manila	0
+		Penglai		CN	32					30.58217	105.25141	Asia/Shanghai	0
+		Pekalongan		ID	15					-5.08277	105.35885	Asia/Jakarta	0
+pedra do feitico		Pedra do Feitiço		AO	16					-5.91869	12.96274	Africa/Luanda	0
+		Pechina		ES	51					36.91619	-2.43689	Europe/Madrid	0
+		Petton		GB	ENG					52.83333	-2.83333	Europe/London	0
+		Pertenhall		GB	ENG					52.27934	-0.41448	Europe/London	0
+		Peover Superior		GB	ENG					53.25	-2.35	Europe/London	0
+		Penybont		GB	WLS					52.26667	-3.3	Europe/London	0
+		Penllyn		GB	WLS					51.47444	-3.47889	Europe/London	0
+		Pengam		GB	WLS					51.66528	-3.22694	Europe/London	0
+		Pencoyd		GB	ENG					51.93333	-2.7	Europe/London	0
+		Peakirk		GB	ENG					52.64567	-0.27294	Europe/London	0
+		Penela		PT	07					40.03333	-8.38333	Europe/Lisbon	0
+		Penamacor		PT	06					40.16895	-7.16987	Europe/Lisbon	0
+		Peralada		ES	56					42.30823	3.0091	Europe/Madrid	0
+		Penelles		ES	56					41.75	0.96667	Europe/Madrid	0
+		Peza e Madhe		AL	50					41.2175	19.69611	Europe/Tirane	0
+perparim		Përparim		AL	43					41.05	19.79917	Europe/Tirane	0
+		Petrovo		BA	02					44.62804	18.35323	Europe/Sarajevo	0
+		Petnjica		ME	23					42.90966	19.96364	Europe/Podgorica	0
+		Pennard		GB	WLS					51.57627	-4.08691	Europe/London	0
+		Penaforte		BR	06					-7.82895	-39.07539	America/Fortaleza	0
+pedro canario		Pedro Canário		BR	08					-18.29664	-39.95299	America/Sao_Paulo	0
+		Pedregal		VE	11					11.02142	-70.12106	America/Caracas	0
+		Pedraza La Vieja		VE	05					7.9168	-71.05934	America/Caracas	0
+		Pedernales		VE	09					9.971	-62.252	America/Caracas	0
+		Perucho		EC	18					0.11012	-78.42423	America/Guayaquil	0
+		Penipe		EC	06					-1.56592	-78.53159	America/Guayaquil	0
+		Pedro Vicente Maldonado		EC	18					0.08527	-79.05095	America/Guayaquil	0
+pedro pablo gomez		Pedro Pablo Gómez		EC	14					-1.62688	-80.56084	America/Guayaquil	0
+		Pelejo		PE	22					-6.21667	-75.81667	America/Lima	0
+		Pebas		PE	16					-3.32879	-71.85505	America/Lima	0
+pena blanca		Peña Blanca		PA	12					8.47011	-81.68797	America/Panama	0
+		Pengkok		ID	08					-7.1667	111.6099	Asia/Jakarta	0
+		Penataban Krajan Satu		ID	08					-8.2072	114.3563	Asia/Jakarta	0
+		Petoosang		ID	41					-3.4277	118.9906	Asia/Makassar	0
+		Pekutatan		ID	02					-8.4207	114.8228	Asia/Makassar	0
+		Penengahan		ID	15					-5.7706	105.6969	Asia/Jakarta	0
+		Pemni		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.77526	81.56561	Asia/Kathmandu	0
+		Pekla		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.02079	87.06981	Asia/Kathmandu	0
+		Petare		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.82047	81.56769	Asia/Kathmandu	0
+		Petari		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.72639	81.62568	Asia/Kathmandu	0
+		Petari		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.72585	81.62061	Asia/Kathmandu	0
+		Peda		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.19683	82.19041	Asia/Kathmandu	0
+		Pedikholagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.22826	82.20803	Asia/Kathmandu	0
+		Pedikholagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.22605	82.21252	Asia/Kathmandu	0
+		Pedikholagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.22041	82.21088	Asia/Kathmandu	0
+		Peda		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.11372	82.45052	Asia/Kathmandu	0
+		Perani		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.07971	82.39126	Asia/Kathmandu	0
+		Peddetola		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.03644	82.24141	Asia/Kathmandu	0
+		Pedi		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.12449	82.52791	Asia/Kathmandu	0
+		Petare		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.71696	84.93898	Asia/Kathmandu	0
+		Petare		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.70385	84.93666	Asia/Kathmandu	0
+		Pelam		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.95685	87.36369	Asia/Kathmandu	0
+		Pelekpang		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.95282	87.35022	Asia/Kathmandu	0
+		Pewang		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.05918	87.21224	Asia/Kathmandu	0
+		Pegugaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.83101	86.07557	Asia/Kathmandu	0
+		Pelegaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.79949	86.05725	Asia/Kathmandu	0
+		Pehero		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.88388	83.17227	Asia/Kathmandu	0
+		Penjetung		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.53113	85.09873	Asia/Kathmandu	0
+		Pega Phant		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12196	83.26677	Asia/Kathmandu	0
+		Pega		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12769	83.26608	Asia/Kathmandu	0
+		Pega		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.13432	83.2654	Asia/Kathmandu	0
+		Pesa		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.05185	81.70769	Asia/Kathmandu	0
+		Peltimari		NP	1	Ilam	इलाम	Koshi	कोशी	26.69401	87.74688	Asia/Kathmandu	0
+		Peltimari		NP	1	Ilam	इलाम	Koshi	कोशी	26.70304	87.74233	Asia/Kathmandu	0
+		Petaripakha		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.84725	82.17703	Asia/Kathmandu	0
+		Petarikanda		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.72659	82.14315	Asia/Kathmandu	0
+		Pendarghutu		NP	1	Jhapa	झापा	Koshi	कोशी	26.44235	87.77307	Asia/Kathmandu	0
+		Peskarbasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.47827	87.87561	Asia/Kathmandu	0
+		Peskarbasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.47588	87.87026	Asia/Kathmandu	0
+		Pere		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.30506	82.35925	Asia/Kathmandu	0
+		Perhani		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.49811	80.98795	Asia/Kathmandu	0
+		Perani		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.7071	80.84623	Asia/Kathmandu	0
+		Penson Camp		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20013	83.99754	Asia/Kathmandu	0
+		Pelunga		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.15367	84.17419	Asia/Kathmandu	0
+		Pepata		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.46214	85.70907	Asia/Kathmandu	0
+		Peyare		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.16004	83.40279	Asia/Kathmandu	0
+		Pelung		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.20963	86.89335	Asia/Kathmandu	0
+		Petitol		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.45292	85.10441	Asia/Kathmandu	0
+		Perwakhupi		NP	1	Morang	मोरङ	Koshi	कोशी	26.48299	87.59306	Asia/Kathmandu	0
+		Perwakhupi		NP	1	Morang	मोरङ	Koshi	कोशी	26.47916	87.59435	Asia/Kathmandu	0
+		Petiyapada		NP	1	Morang	मोरङ	Koshi	कोशी	26.49497	87.55559	Asia/Kathmandu	0
+		Per		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.60376	81.97808	Asia/Kathmandu	0
+		Peng Pengla		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.30187	83.98989	Asia/Kathmandu	0
+		Pene		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.54108	83.53346	Asia/Kathmandu	0
+		Pelgha		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.82261	84.24577	Asia/Kathmandu	0
+		Peluka		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.74622	84.01181	Asia/Kathmandu	0
+		Petar		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.8532	85.09867	Asia/Kathmandu	0
+		Pemaswanra		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.94948	85.30474	Asia/Kathmandu	0
+		Peku		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.22587	86.48018	Asia/Kathmandu	0
+		Peltadi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61655	80.66262	Asia/Kathmandu	0
+		Pelabas Danda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.90403	83.35277	Asia/Kathmandu	0
+		Pelabas		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.90354	83.36896	Asia/Kathmandu	0
+		Pelkachaur		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82129	83.37414	Asia/Kathmandu	0
+		Pelya		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45588	80.41861	Asia/Kathmandu	0
+		Pekuwa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.93826	87.63804	Asia/Kathmandu	0
+		Pekuwa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.93225	87.61075	Asia/Kathmandu	0
+		Perunga		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.25073	87.95702	Asia/Kathmandu	0
+		Perunge		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.25364	87.96033	Asia/Kathmandu	0
+		Perunge		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.20373	87.87002	Asia/Kathmandu	0
+		Pewakhet		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.03035	83.69523	Asia/Kathmandu	0
+		Pel		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44962	80.35734	Asia/Kathmandu	0
+		Pedi		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13186	82.77087	Asia/Kathmandu	0
+		Pelimati		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.97159	82.77925	Asia/Kathmandu	0
+		Pel		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46091	80.43489	Asia/Kathmandu	0
+		Petasi		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.4401	86.08314	Asia/Kathmandu	0
+		Pekarnas		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.5786	86.39269	Asia/Kathmandu	0
+		Pelko		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.20871	85.36396	Asia/Kathmandu	0
+		Pemdang Karpu		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.2248	85.68508	Asia/Kathmandu	0
+		Peri		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.35559	85.72111	Asia/Kathmandu	0
+		Petbharwa		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.9998	85.19235	Asia/Kathmandu	0
+		Pedikholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33665	82.3822	Asia/Kathmandu	0
+		Pewa		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.40816	82.67799	Asia/Kathmandu	0
+		Pechchaur		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.78762	82.39666	Asia/Kathmandu	0
+		Pedi		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.53378	82.59354	Asia/Kathmandu	0
+		Pedikholagaun		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.6132	82.27449	Asia/Kathmandu	0
+		Peugha		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.58267	82.3829	Asia/Kathmandu	0
+		Pedikhet		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.58765	82.38912	Asia/Kathmandu	0
+		Pelma		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.65756	82.94294	Asia/Kathmandu	0
+		Pedi		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.60272	82.63139	Asia/Kathmandu	0
+		Petbaniya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.58413	83.55604	Asia/Kathmandu	0
+		Perarahani		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.61822	83.53338	Asia/Kathmandu	0
+		Pedarhawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.35913	83.34301	Asia/Kathmandu	0
+		Pedikholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.4831	82.0392	Asia/Kathmandu	0
+		Pedikholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.48737	82.04027	Asia/Kathmandu	0
+		Pedi		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.32058	82.16085	Asia/Kathmandu	0
+		Pete		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.2595	81.97445	Asia/Kathmandu	0
+		Pedi		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.32048	82.2383	Asia/Kathmandu	0
+		Pedikholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.35478	82.2786	Asia/Kathmandu	0
+		Pedikholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.50544	82.33519	Asia/Kathmandu	0
+		Pedikholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.47254	82.2195	Asia/Kathmandu	0
+		Pelungma		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.50464	87.07506	Asia/Kathmandu	0
+		Pelungma		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.50031	87.07473	Asia/Kathmandu	0
+		Pepuwa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.56264	87.33085	Asia/Kathmandu	0
+		Pewa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.61213	87.39931	Asia/Kathmandu	0
+		Pepuwa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.58157	87.33693	Asia/Kathmandu	0
+		Pelangdanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09546	86.27803	Asia/Kathmandu	0
+		Pelunge		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.32451	85.57395	Asia/Kathmandu	0
+		Pepta		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.83242	85.78805	Asia/Kathmandu	0
+		Peringal		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50371	81.0964	Asia/Kathmandu	0
+		Petku		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.73187	85.87692	Asia/Kathmandu	0
+		Pelmang		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.52269	86.84566	Asia/Kathmandu	0
+		Pekarnas		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.44414	86.57137	Asia/Kathmandu	0
+		Pethya		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.69646	81.63306	Asia/Kathmandu	0
+		Pelli		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95145	83.65164	Asia/Kathmandu	0
+		Pelakot		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98063	83.67484	Asia/Kathmandu	0
+		Pelkachaur		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.05691	83.8409	Asia/Kathmandu	0
+		Peneba		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.31697	87.85628	Asia/Kathmandu	0
+		Pesuwa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.35971	87.88541	Asia/Kathmandu	0
+		Penjithangga		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.87372	87.91724	Asia/Kathmandu	0
+		Pedang		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37803	87.86853	Asia/Kathmandu	0
+		Pedari		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.16557	81.61796	Asia/Kathmandu	0
+		Petware		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.13928	87.56305	Asia/Kathmandu	0
+		Perani		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.11738	81.80005	Asia/Kathmandu	0
+		Perhawa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.32856	81.40876	Asia/Kathmandu	0
+		Pereni		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.47555	81.31096	Asia/Kathmandu	0
+penthereaz		Penthéréaz		CH	VD					46.68171	6.6039	Europe/Zurich	0
+		Peuleumat		ID	01					3.52725	97.03086	Asia/Jakarta	0
+		Pegasing		ID	01					4.57669	96.77592	Asia/Jakarta	0
+		Peukanbada		ID	01					5.53606	95.2284	Asia/Jakarta	0
+		Pendawanbaru		ID	12					-2.5303	115.2418	Asia/Makassar	0
+		Petani		ID	29					0.32884	128.6527	Asia/Jayapura	0
+		Perranarworthal		GB	ENG					50.20575	-5.11993	Europe/London	0
+pendar khola		Pendar Kholā		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.95985	85.64844	Asia/Kathmandu	0
+pelandada		Pelaṅḍā̃ḍā		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09466	86.27524	Asia/Kathmandu	0
+		Peam Ro		KH	14					11.30852	105.28366	Asia/Phnom_Penh	0
+		Peam Chor		KH	14					11.09877	105.22114	Asia/Phnom_Penh	0
+		Pechreada		KH	10					12.55254	107.42393	Asia/Phnom_Penh	0
+		Petrovskoye		RU	60					56.69755	28.645	Europe/Moscow	0
+pelun		Peluṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.20967	86.89249	Asia/Kathmandu	0
+pewan		Pewāṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.05956	87.20835	Asia/Kathmandu	0
+petarikada		Peṭāri̇̄kā̃ḍā		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.72514	82.13954	Asia/Kathmandu	0
+		Pemalang		ID	07					-6.92267	109.38521	Asia/Jakarta	0
+pelunma		Peluṅmā		NP	1			Koshi	कोशी	27.50356	87.07158	Asia/Kathmandu	0
+pedan		Pedāṅ		NP	1			Koshi	कोशी	27.37345	87.86078	Asia/Kathmandu	0
+pelman		Pelmāṅ		NP	1			Koshi	कोशी	27.5218	86.84036	Asia/Kathmandu	0
+		Pelileo Grande		EC	19					-1.32969	-78.52784	America/Guayaquil	0
+		Peixoto de Azevedo		BR	14					-10.24391	-54.99178	America/Cuiaba	0

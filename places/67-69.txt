@@ -1,0 +1,541 @@
+		Giza		EG	08					30.00944	31.20861	Africa/Cairo	4367343
+		Gifu		JP	09					35.42291	136.76039	Asia/Tokyo	402557
+gia lam		Gia Lâm		VN	01					21.02	105.939	Asia/Bangkok	309353
+gijon		Gijón		ES	34					43.53573	-5.66152	Europe/Madrid	271780
+		Gilbert		US	AZ					33.35283	-111.78903	America/Phoenix	247542
+		Gilgit		PK	07					35.91869	74.31245	Asia/Karachi	216760
+		Gimpo-si		KR	13					37.62361	126.71417	Asia/Seoul	203391
+		Gijang		KR	10					35.24417	129.21389	Asia/Seoul	176388
+		Gisenyi		RW	14					-1.70278	29.25639	Africa/Kigali	172357
+		Girga		EG	24					26.33721	31.89295	Africa/Cairo	151256
+		Gimcheon		KR	14					36.12176	128.11981	Asia/Seoul	150000
+gia rai		Giá Rai		VN	96					9.23444	105.45833	Asia/Ho_Chi_Minh	145340
+		Gingoog		PH	10					8.82778	125.09972	Asia/Manila	138895
+		Giresun		TR	28					40.91698	38.38741	Europe/Istanbul	125682
+		Giridih		IN	38					24.18622	86.30875	Asia/Kolkata	114533
+giron		Girón		CO	26					7.0682	-73.16981	America/Bogota	108466
+		Girardot City		CO	33					4.30079	-74.80754	America/Bogota	107324
+		Gillingham		GB	ENG					51.38914	0.54863	Europe/London	101187
+		Girona		ES	56					41.98311	2.82493	Europe/Madrid	100266
+		Ginowan		JP	47					26.26265	127.76147	Asia/Tokyo	100125
+giessen		Gießen		DE	05					50.58727	8.67554	Europe/Berlin	89179
+		Gitarama		RW	15					-2.07444	29.75667	Africa/Kigali	87613
+gia nghia		Gia Nghĩa		VN	68					12.00423	107.69074	Asia/Ho_Chi_Minh	85082
+		Giugliano in Campania		IT	04					40.92849	14.20197	Europe/Rome	80269
+giang vo		Giảng Võ		VN	01					21.03066	105.81252	Asia/Bangkok	76658
+		Gion		JP	11					34.43333	132.46667	Asia/Tokyo	68713
+		Gitega		BI	13					-3.42708	29.92463	Africa/Bujumbura	64904
+		Gimbi		ET	51					9.17031	35.83491	Africa/Addis_Ababa	64300
+		Githunguri		KE	22					-1.05754	36.77625	Africa/Nairobi	63319
+		Githunguri		KE	31					-1.29996	36.99047	Africa/Nairobi	63319
+		Gilgil		KE	39					-0.50397	36.31845	Africa/Nairobi	60711
+		Givatayim		IL	05					32.07225	34.81253	Asia/Jerusalem	60644
+		Giurgiu		RO	42					43.88664	25.9627	Europe/Bucharest	54551
+		Gilroy		US	CA					37.00578	-121.56828	America/Los_Angeles	53231
+giddarbaha		Giddarbāha		IN	23					30.19953	74.66627	Asia/Kolkata	45370
+		Gifhorn		DE	06					52.47944	10.55223	Europe/Berlin	43000
+		Gisborne		NZ	F1					-38.65333	178.00417	Pacific/Auckland	38100
+ginch'i		Gīnch’ī		ET	51					9.03333	38.15	Africa/Addis_Ababa	37600
+		Giyani		ZA	09					-23.30246	30.71868	Africa/Johannesburg	37024
+		Girau do Ponciano		BR	02					-9.88417	-36.82889	America/Maceio	36102
+		Gigante		CO	16					2.38678	-75.54736	America/Bogota	36055
+gidole		Gīdolē		ET	56					5.65	37.36667	Africa/Addis_Ababa	35500
+giddalur		Giddalūr		IN	02					15.37439	78.92609	Asia/Kolkata	35150
+		Gillette		US	WY					44.29109	-105.50222	America/Denver	32649
+		Giambellino		IT	09					45.4464	9.13731	Europe/Rome	31176
+gizycko		Giżycko		PL	85					54.03811	21.76441	Europe/Warsaw	29972
+		Gihombo		RW	14					-2.21896	29.2343	Africa/Kigali	29843
+		Giv'at Shmuel		IL	05					32.07817	34.84858	Asia/Jerusalem	29405
+		Gil		IN	23					30.84692	75.86362	Asia/Kolkata	28884
+gierloz		Gierłoż		PL	85					54.08134	21.49551	Europe/Warsaw	28351
+giannitsa		Giannitsá		GR	ESYE12					40.79194	22.4075	Europe/Athens	27817
+		Gibara		CU	12					21.10982	-76.13031	America/Havana	27603
+		Gingee		IN	25					12.25282	79.41727	Asia/Kolkata	27045
+		Gibraltar		GI	00					36.14474	-5.35257	Europe/Gibraltar	26544
+		Giussano		IT	09					45.70004	9.2089	Europe/Rome	25916
+		Ginan		JP	09					35.38834	136.78483	Asia/Tokyo	25881
+		Gitesi		RW	14					-2.1139	29.4022	Africa/Kigali	24859
+gimja bet maryam		Gimja Bēt Maryam		ET	46					10.85	36.88333	Africa/Addis_Ababa	24800
+		Ginja Bet		ET	46					10.85029	36.89277	Africa/Addis_Ababa	24800
+		Gioia del Colle		IT	13					40.79968	16.92298	Europe/Rome	24184
+		Giarre		IT	15					37.7244	15.18165	Europe/Rome	24138
+		Gif-sur-Yvette		FR	11					48.68333	2.13333	Europe/Paris	23541
+gimbicho		Gīmbīcho		ET	55					7.45	37.63333	Africa/Addis_Ababa	22900
+gilan-e gharb		Gīlān-e Gharb		IR	13					34.1421	45.9203	Asia/Tehran	22331
+		Gikongoro		RW	15					-2.46397	29.57389	Africa/Kigali	21029
+		Giardinetti-Tor Vergata		IT	07					41.85305	12.61853	Europe/Rome	20680
+		Giulianova		IT	01					42.75381	13.9665	Europe/Rome	20490
+		Giengen an der Brenz		DE	01					48.62219	10.24312	Europe/Berlin	20201
+		Gilly		BE	WAL					50.42449	4.4789	Europe/Brussels	20043
+		Giovinazzo		IT	13					41.185	16.67054	Europe/Rome	19186
+		Gioia Tauro		IT	03					38.4251	15.8975	Europe/Rome	18769
+		Givors		FR	84					45.59063	4.76878	Europe/Paris	18198
+		Gilching		DE	02					48.10755	11.2936	Europe/Berlin	16859
+		Ginosa		IT	13					40.5769	16.75655	Europe/Rome	16151
+		Ginsheim-Gustavsburg		DE	05					49.9711	8.34532	Europe/Berlin	16043
+girua		Giruá		BR	23					-28.02833	-54.34972	America/Sao_Paulo	16013
+		Gien		FR	24					47.69332	2.63094	Europe/Paris	15966
+giv`at hananya		Giv`at H̱ananya		IL	06					31.76667	35.23333	Asia/Jerusalem	15500
+		Giaginskaya		RU	01					44.86208	40.07195	Europe/Moscow	15169
+		Gibsonton		US	FL					27.85364	-82.38259	America/New_York	14234
+		Gipsy Hill		GB	ENG					51.42742	-0.092	Europe/London	13712
+		Gines		ES	51					37.38647	-6.07729	Europe/Madrid	13471
+		Gidi		IN	38					23.69086	85.36413	Asia/Kolkata	13356
+		Gisors		FR	28					49.28178	1.7801	Europe/Paris	12363
+giannouli		Giánnouli		GR	ESYE14					39.66717	22.39597	Europe/Athens	12277
+gibraleon		Gibraleón		ES	51					37.37628	-6.96895	Europe/Madrid	12258
+		Giffnock		GB	SCT					55.80373	-4.29488	Europe/London	12070
+		Givat Zeev		PS	WE					31.86145	35.16861	Asia/Hebron	11764
+		Giaveno		IT	12					45.04435	7.34722	Europe/Rome	11540
+		Girard Estate		US	PA					39.92345	-75.18462	America/New_York	11259
+gilbues		Gilbués		BR	20					-9.83167	-45.34389	America/Fortaleza	11166
+		Gistel		BE	VLG					51.15612	2.96387	Europe/Brussels	11084
+		Giffoni Valle Piana		IT	04					40.71811	14.94235	Europe/Rome	10992
+		Gislaved		SE	08					57.3044	13.54078	Europe/Stockholm	10180
+		Gigant		RU	61					46.50665	41.34185	Europe/Moscow	10034
+		Giesen		DE	06					52.19716	9.8989	Europe/Berlin	9909
+		Girard		US	OH					41.15395	-80.70147	America/New_York	9599
+		Gifford		US	FL					27.67531	-80.40922	America/New_York	9590
+		Gignac-la-Nerthe		FR	93					43.39287	5.23586	Europe/Paris	9146
+		Gillingham		GB	ENG					51.03833	-2.27611	Europe/London	8822
+		Gig Harbor		US	WA					47.32926	-122.58013	America/Los_Angeles	8753
+		Gisborne		AU	07					-37.48858	144.59421	Australia/Melbourne	8725
+		Girrawheen		AU	08					-31.84103	115.83978	Australia/Perth	8672
+		Giriftu		KE	54					2.00039	39.75191	Africa/Nairobi	7935
+		Gingelom		BE	VLG					50.74792	5.13422	Europe/Brussels	7930
+		Gilford		US	NH					43.54758	-71.40674	America/New_York	7849
+		Giubiasco		CH	TI					46.17246	9.00793	Europe/Zurich	7752
+gilau		Gilău		RO	13					46.73245	23.36174	Europe/Bucharest	7745
+		Gilberts		US	IL					42.10336	-88.37286	America/Chicago	7638
+		Gizilhajili		AZ	21					40.57723	46.85776	Asia/Baku	7500
+		Givet		FR	44					50.13796	4.82545	Europe/Paris	7448
+gidam		Gīdam		IN	37					18.97431	81.39894	Asia/Kolkata	7440
+		Gidrotorf		RU	51					56.47562	43.53813	Europe/Moscow	7424
+		Girov		RO	28					46.95	26.51667	Europe/Bucharest	7396
+gizel'		Gizel’		RU	68					43.04	44.57083	Europe/Moscow	7256
+		Gizo		SB	11					-8.10303	156.84186	Pacific/Guadalcanal	7177
+givi		Gīvī		IR	32					37.68585	48.34204	Asia/Tehran	7101
+		Gio Linh		VN	44					16.9248	107.08438	Asia/Bangkok	7002
+		Gibong		PH	06					11.86338	122.03941	Asia/Manila	6919
+		Gibsons		CA	02					49.39539	-123.50555	America/Vancouver	6821
+		Giardini-Naxos		IT	15					37.82755	15.26713	Europe/Rome	6802
+		Gibsonville		US	NC					36.10569	-79.54225	America/New_York	6773
+		Girey		RU	38					45.4012	40.6587	Europe/Moscow	6712
+		Girvan		GB	SCT					55.24255	-4.85551	Europe/London	6650
+		Gilleleje		DK	17					56.12196	12.31056	Europe/Copenhagen	6598
+		Givrag		AZ	35					39.39939	45.11513	Asia/Baku	6500
+		Gilze		NL	06					51.54417	4.94028	Europe/Amsterdam	6300
+gieres		Gières		FR	84					45.17997	5.78935	Europe/Paris	6299
+		Giudecca		IT	20					45.42477	12.32906	Europe/Rome	6147
+		Ginebra		CO	29					3.72548	-76.2669	America/Bogota	6088
+		Girifalco		IT	03					38.82594	16.42688	Europe/Rome	5874
+		Gioiosa Ionica		IT	03					38.32723	16.30407	Europe/Rome	5849
+		Ginoza		JP	47					26.4829	127.97779	Asia/Tokyo	5833
+		Gia Hanh		VN	42					18.42446	105.68717	Asia/Bangkok	5825
+		Githiga A		KE	22					-1.08693	36.73405	Africa/Nairobi	5565
+		Girraween		AU	02					-33.799	150.943	Australia/Sydney	5537
+		Ginneken		NL	06					51.56593	4.7931	Europe/Amsterdam	5370
+		Giarmata		RO	36					45.83833	21.31083	Europe/Bucharest	5357
+		Giporlos		PH	08					11.12	125.44944	Asia/Manila	5258
+		Giessendam		NL	11					51.83257	4.83583	Europe/Amsterdam	5235
+		Give		DK	21					55.84523	9.23769	Europe/Copenhagen	5215
+		Gilmer		US	TX					32.72875	-94.94244	America/Chicago	5187
+		Giddings		US	TX					30.18272	-96.93637	America/Chicago	5064
+		Gignac		FR	76					43.65207	3.55096	Europe/Paris	5025
+		Gieten		NL	01					53.005	6.76389	Europe/Amsterdam	4885
+		Gironella		ES	56					42.03433	1.88019	Europe/Madrid	4834
+		Gilbertsville		US	PA					40.3201	-75.61018	America/New_York	4832
+		Giberville		FR	28					49.18158	-0.28386	Europe/Paris	4802
+		Giessenburg		NL	11					51.85083	4.89028	Europe/Amsterdam	4800
+		Gibsonia		US	FL					28.11474	-81.97369	America/New_York	4571
+		Gibraltar		US	MI					42.09504	-83.18965	America/Detroit	4531
+		Gierle		BE	VLG					51.26852	4.86733	Europe/Brussels	4488
+		Giebelstadt		DE	02					49.65308	9.94441	Europe/Berlin	4379
+		Gingen an der Fils		DE	01					48.65979	9.78092	Europe/Berlin	4365
+gilandeh		Gīlāndeh		IR	08					36.98529	50.55654	Asia/Tehran	4273
+		Gilowice		PL	83					49.71277	19.31045	Europe/Warsaw	4259
+		Giroc		RO	36					45.69417	21.23583	Europe/Bucharest	4250
+		Gillen		AU	03					-23.70915	133.86596	Australia/Darwin	4201
+		Giubega		RO	17					44.1274	23.40757	Europe/Bucharest	4166
+		Gits		BE	VLG					50.99687	3.09564	Europe/Brussels	4127
+		Gieboldehausen		DE	06					51.60962	10.21619	Europe/Berlin	4120
+		Giedlarowa		PL	80					50.22689	22.40593	Europe/Warsaw	4096
+		Giraltovce		SK	05					49.11398	21.51731	Europe/Bratislava	3994
+		Gigean		FR	76					43.50028	3.71167	Europe/Paris	3977
+		Gitgit		ID	02					-8.1885	115.1366	Asia/Makassar	3876
+		Girton		GB	ENG					52.23333	0.08333	Europe/London	3836
+		Gilena		ES	51					37.2515	-4.91442	Europe/Madrid	3811
+gieraltowice		Gierałtowice		PL	83					50.22486	18.73384	Europe/Warsaw	3752
+		Givry		FR	27					46.78202	4.74262	Europe/Paris	3741
+		Gibbstown		US	NJ					39.82511	-75.28352	America/New_York	3739
+		Gistrup		DK	19					56.9943	9.99085	Europe/Copenhagen	3679
+		Gighera		RO	17					43.85	23.8	Europe/Bucharest	3609
+		Ginza		JP	40					35.67184	139.76717	Asia/Tokyo	3608
+		Gimry		RU	17					42.75974	46.83959	Europe/Moscow	3599
+		Gilles Plains		AU	05					-34.85	138.65	Australia/Adelaide	3564
+		Giswil		CH	OW					46.83333	8.18065	Europe/Zurich	3563
+		Givoletto		IT	12					45.16225	7.49642	Europe/Rome	3557
+		Gibson		US	AR					34.88426	-92.2357	America/Chicago	3543
+		Gilserberg		DE	05					50.95	9.06667	Europe/Berlin	3470
+		Giavera del Montello		IT	20					45.79374	12.16667	Europe/Rome	3462
+		Gilberdyke		GB	ENG					53.75297	-0.73892	Europe/London	3430
+		Gibson City		US	IL					40.45843	-88.3846	America/Chicago	3409
+		Gilazi		AZ	63					40.87392	49.34376	Asia/Baku	3400
+		Gijzegem		BE	VLG					50.98602	4.04938	Europe/Brussels	3383
+		Giano dell'Umbria		IT	18					42.83384	12.57777	Europe/Rome	3383
+		Giorgilorio		IT	13					40.38683	18.14873	Europe/Rome	3360
+		Giehun		SL	01					7.88405	-11.04908	Africa/Freetown	3350
+giulesti		Giuleşti		RO	25					47.81667	23.93333	Europe/Bucharest	3328
+		Giteranyi		BI	18					-2.48417	30.465	Africa/Bujumbura	3320
+		Giromagny		FR	27					47.74272	6.82733	Europe/Paris	3294
+		Gigmoto		PH	05					13.7796	124.39	Asia/Manila	3259
+		Gilmanton		US	NH					43.42425	-71.41452	America/New_York	3259
+		Gioseni		RO	04					46.42925	26.99239	Europe/Bucharest	3243
+		Giralang		AU	01					-35.21093	149.096	Australia/Sydney	3242
+		Gioiosa Marea		IT	15					38.17373	14.89932	Europe/Rome	3238
+giurgita		Giurgiţa		RO	17					44.01667	23.63333	Europe/Bucharest	3195
+		Gillespie		US	IL					39.12977	-89.81954	America/Chicago	3176
+		Gitagum		PH	10					8.59667	124.40639	Asia/Manila	3126
+		Gibeon		NA	30					-25.12213	17.76935	Africa/Windhoek	3118
+		Gillieston Heights		AU	02					-32.76164	151.52863	Australia/Sydney	3113
+		Gipf-Oberfrick		CH	AG					47.49875	8.00497	Europe/Zurich	3102
+		Gilgandra		AU	02					-31.71173	148.66252	Australia/Sydney	3095
+giurgiulesti		Giurgiuleşti		MD	64					45.48167	28.19722	Europe/Chisinau	3074
+		Gimbsheim		DE	08					49.77778	8.375	Europe/Berlin	3066
+		Gigaquit		PH	13					9.59444	125.6975	Asia/Manila	3064
+		Girard		US	PA					42.00033	-80.31812	America/New_York	3023
+		Givisiez		CH	FR					46.81201	7.12639	Europe/Zurich	3010
+giulvaz		Giulvăz		RO	36					45.54889	20.98444	Europe/Bucharest	2992
+		Giarratana		IT	15					37.04741	14.79454	Europe/Rome	2932
+giao liem		Giáo Liêm		VN	44					16.85	107.15	Asia/Ho_Chi_Minh	2871
+		Gimont		FR	76					43.62638	0.8764	Europe/Paris	2852
+		Giehun		SL	01					8.55518	-11.04278	Africa/Freetown	2845
+		Gibbons		CA	01					53.83345	-113.33531	America/Edmonton	2790
+		Girard		US	KS					37.51116	-94.83802	America/Chicago	2760
+		Giesbeek		NL	03					51.99333	6.06667	Europe/Amsterdam	2745
+gilly-sur-isere		Gilly-sur-Isère		FR	84					45.65917	6.35096	Europe/Paris	2736
+		Gibsonia		US	PA					40.63007	-79.9695	America/New_York	2733
+		Gilmore		AU	01					-35.41994	149.13481	Australia/Sydney	2701
+		Ginatilan		PH	07					9.5694	123.3128	Asia/Manila	2699
+		Gimo		SE	21					60.17304	18.18507	Europe/Stockholm	2698
+giuvarasti		Giuvărăşti		RO	29					43.8	24.7	Europe/Bucharest	2676
+		Giawang		PH	07					9.7922	124.509	Asia/Manila	2652
+		Gidgegannup		AU	08					-31.75441	116.18746	Australia/Perth	2651
+		Gibsonburg		US	OH					41.3845	-83.32048	America/New_York	2564
+		Gimigliano		IT	03					38.97338	16.53165	Europe/Rome	2552
+		Gilfach Goch		GB	WLS					51.59213	-3.47296	Europe/London	2532
+		Giulianello		IT	07					41.6861	12.87917	Europe/Rome	2519
+giv'at brenner		Giv‘at Brenner		IL	02					31.86684	34.80097	Asia/Jerusalem	2518
+		Gibgos		PH	05					13.859	123.7675	Asia/Manila	2477
+		Gines-Patay		PH	06					10.9357	122.4932	Asia/Manila	2476
+		Gimampang		PH	10					8.47139	124.29667	Asia/Manila	2472
+		Gilston		AU	04					-28.03333	153.3	Australia/Brisbane	2413
+		Giovo		IT	17					46.15581	11.15278	Europe/Rome	2392
+		Ginabuyan		PH	08					11.2383	124.4047	Asia/Manila	2391
+		Giammoro		IT	15					38.20372	15.30666	Europe/Rome	2382
+		Gibato		PH	06					11.2251	122.8143	Asia/Manila	2360
+giesshuebl		Gießhübl		AT	03					48.0978	16.23479	Europe/Vienna	2335
+		Gillmoss		GB	ENG					53.46107	-2.89455	Europe/London	2320
+		Gilwern		GB	WLS					51.82475	-3.09355	Europe/London	2263
+		Giacciano con Baruchella		IT	20					45.06718	11.4504	Europe/Rome	2255
+		Girdwood		US	AK					60.9425	-149.16639	America/Anchorage	2250
+		Gimli		CA	03					50.63362	-96.99066	America/Winnipeg	2246
+		Gibbsboro		US	NJ					39.83817	-74.96489	America/New_York	2244
+gievres		Gièvres		FR	24					47.27847	1.66943	Europe/Paris	2214
+		Gianico		IT	09					45.86559	10.17486	Europe/Rome	2137
+		Giethoorn		NL	15					52.74	6.07917	Europe/Amsterdam	2130
+		Gilet		ES	60					39.6786	-0.32506	Europe/Madrid	2118
+		Givenchy-en-Gohelle		FR	32					50.3908	2.7732	Europe/Paris	2114
+		Gioia dei Marsi		IT	01					41.95697	13.69057	Europe/Rome	2099
+		Gittelde		DE	06					51.7984	10.1878	Europe/Berlin	2087
+giv'at avni		Giv‘at Avni		IL	03					32.77522	35.43829	Asia/Jerusalem	2049
+		Girard		US	IL					39.44644	-89.78093	America/Chicago	2027
+		Gila Bend		US	AZ					32.94782	-112.71683	America/Phoenix	2025
+giv'at ela		Giv‘at Ela		IL	03					32.7232	35.2449	Asia/Jerusalem	1964
+		Giffone		IT	03					38.43957	16.14898	Europe/Rome	1881
+		Gissi		IT	01					42.01803	14.54484	Europe/Rome	1881
+		Gibbon		US	NE					40.74835	-98.8448	America/Chicago	1879
+		Giurdignano		IT	13					40.12367	18.43155	Europe/Rome	1836
+		Gili Air		ID	17					-8.35783	116.0824	Asia/Makassar	1800
+		Gilbert		US	MN					47.48882	-92.46491	America/Chicago	1792
+		Gironico al Piano		IT	09					45.80138	9.00314	Europe/Rome	1760
+		Gilman		US	IL					40.7667	-87.99226	America/Chicago	1754
+		Giuliana		IT	15					37.6728	13.23737	Europe/Rome	1742
+		Giovi-Ponte alla Chiassa		IT	16					43.52634	11.86558	Europe/Rome	1715
+gilova		Gīlovā		IR	08					37.27951	49.80809	Asia/Tehran	1706
+		Giardinello		IT	15					38.08706	13.15648	Europe/Rome	1699
+		Gilat		IL	01					31.3276	34.65202	Asia/Jerusalem	1666
+		Giessen		NL	06					51.79	5.03056	Europe/Amsterdam	1640
+		Gilberto Camacho		MX	21					20.37365	-97.88546	America/Mexico_City	1633
+		Giurgeni		RO	22					44.744	27.855	Europe/Bucharest	1629
+		Girraween		AU	03					-12.52528	131.09566	Australia/Darwin	1626
+		Girardi-Bellavista-Terrazze		IT	07					42.10266	12.5796	Europe/Rome	1616
+		Girvas		RU	28					62.47962	33.68482	Europe/Moscow	1592
+		Gilford		GB	NIR					54.37256	-6.36126	Europe/London	1583
+		Gidy		FR	24					47.98539	1.83816	Europe/Paris	1580
+		Giffers		CH	FR					46.7623	7.20845	Europe/Zurich	1566
+		Giba		IT	14					39.07151	8.6358	Europe/Rome	1559
+		Gingst		DE	12					54.45654	13.25737	Europe/Berlin	1554
+		Gidle		PL	74					50.96199	19.47181	Europe/Warsaw	1540
+		Gielow		DE	12					53.69756	12.74521	Europe/Berlin	1506
+		Gili Trawangan		ID	17					-8.34897	116.037	Asia/Makassar	1500
+		Givry		BE	WAL					50.37826	4.02932	Europe/Brussels	1496
+		Gillenfeld		DE	08					50.1279	6.90383	Europe/Berlin	1493
+		Ginestra Fiorentina		IT	16					43.70939	11.07384	Europe/Rome	1489
+		Girardville		US	PA					40.79148	-76.28356	America/New_York	1486
+girisu de cris		Girișu de Criș		RO	05					47.06416	21.76108	Europe/Bucharest	1482
+		Giraldo		CO	02					6.68013	-75.95259	America/Bogota	1464
+gildardo magana (los angeles)		Gildardo Magaña (Los Ángeles)		MX	16					19.54889	-102.45861	America/Mexico_City	1460
+		Gimel		CH	VD					46.50945	6.30736	Europe/Zurich	1454
+		Gilberton		AU	05					-34.90051	138.6126	Australia/Adelaide	1442
+		Giussago		IT	09					45.28417	9.13996	Europe/Rome	1427
+		Gizzeria		IT	03					38.98025	16.20671	Europe/Rome	1416
+		Givrand		FR	52					46.67131	-1.88561	Europe/Paris	1400
+		Gill		US	MA					42.64036	-72.49953	America/New_York	1387
+		Giarmata-Vii		RO	36					45.7996	21.30026	Europe/Bucharest	1371
+		Gillett		US	WI					44.88999	-88.30732	America/Chicago	1353
+		Giv'ot Bar		IL	01					31.3565	34.75525	Asia/Jerusalem	1352
+		Giovenzano		IT	09					45.27322	9.11605	Europe/Rome	1336
+		Girards Hill		AU	02					-28.81693	153.27786	Australia/Sydney	1329
+gileiri		Giléiri		CI	95					5.74802	-5.30998	Africa/Abidjan	1326
+		Giera		RO	36					45.40722	20.99222	Europe/Bucharest	1310
+		Gilley		FR	27					47.0474	6.48257	Europe/Paris	1310
+		Gilette		FR	93					43.84976	7.16346	Europe/Paris	1302
+		Gilita		MX	07					25.39363	-103.20032	America/Monterrey	1285
+giv'at hayyim ihud		Giv‘at H̱ayyim Iẖud		IL	02					32.39959	34.93266	Asia/Jerusalem	1283
+giv'at ye'arim		Giv‘at Ye‘arim		IL	06					31.78653	35.09182	Asia/Jerusalem	1271
+		Girod		DE	08					50.45	7.91667	Europe/Berlin	1262
+giv'ati		Giv‘ati		IL	01					31.733	34.67995	Asia/Jerusalem	1261
+		Giacalone		IT	15					38.03276	13.23695	Europe/Rome	1253
+gieraltowice		Gierałtowice		PL	77					49.94426	19.3907	Europe/Warsaw	1252
+		Gil Bispo		CV	15					15.10863	-23.65992	Atlantic/Cape_Verde	1252
+		Giuggianello		IT	13					40.09383	18.36894	Europe/Rome	1249
+		Giove		IT	18					42.50988	12.33015	Europe/Rome	1238
+		Gilowice		PL	83					49.99505	19.09613	Europe/Warsaw	1214
+		Gimzo		IL	02					31.92776	34.94045	Asia/Jerusalem	1206
+		Giraumont		FR	44					49.17076	5.91448	Europe/Paris	1191
+		Giersleben		DE	14					51.76667	11.56667	Europe/Berlin	1187
+		Giv'on HaHadasha		IL						31.84927	35.16106	Asia/Jerusalem	1171
+giurtelecu simleului		Giurtelecu Șimleului		RO	31					47.2968	22.79557	Europe/Bucharest	1149
+		Giri		CI	78					7.22529	-7.34574	Africa/Abidjan	1149
+gilgilcay		Gilgilçay		AZ	53					41.13932	49.09038	Asia/Baku	1147
+		Gilsdorf		LU	DI					49.86499	6.17979	Europe/Luxembourg	1145
+		Gin Gin		AU	04					-24.99363	151.95808	Australia/Brisbane	1144
+		Gilten		DE	06					52.70722	9.57579	Europe/Berlin	1132
+		Giekau		DE	10					54.319	10.50553	Europe/Berlin	1129
+		Ginestas		FR	76					43.26824	2.87243	Europe/Paris	1129
+		Gironde-sur-Dropt		FR	75					44.58333	-0.08333	Europe/Paris	1122
+		Gilbert		US	IA					42.10693	-93.64966	America/Chicago	1116
+gielniow		Gielniów		PL	78					51.40076	20.48126	Europe/Warsaw	1100
+		Gifford		US	IL					40.30587	-88.02115	America/Chicago	1092
+		Gilon		IL	03					32.90434	35.2347	Asia/Jerusalem	1092
+		Gilbert Creek		US	WV					37.57594	-81.89484	America/New_York	1090
+		Giroussens		FR	76					43.76221	1.77556	Europe/Paris	1089
+		Gilcrest		US	CO					40.28193	-104.77775	America/Denver	1083
+gietrzwald		Gietrzwałd		PL	85					53.74617	20.23742	Europe/Warsaw	1070
+		Ginasservis		FR	93					43.67088	5.84911	Europe/Paris	1067
+		Gideon		US	MO					36.45201	-89.91926	America/Chicago	1041
+giebultow		Giebułtów		PL	77					50.14556	19.87856	Europe/Warsaw	1032
+		Gillonnay		FR	84					45.39251	5.29413	Europe/Paris	1024
+		Giavenale		IT	20					45.70006	11.40002	Europe/Rome	1014
+		Giardina Gallotti		IT	15					37.35073	13.52272	Europe/Rome	1008
+		Gillam		CA	03					56.34745	-94.70808	America/Winnipeg	1007
+giv'at hayyim me'uhad		Giv‘at H̱ayyim Me’uẖad		IL	02					32.39176	34.93005	Asia/Jerusalem	1006
+		Ginestar		ES	56					41.04184	0.6329	Europe/Madrid	963
+		Giuliano Teatino		IT	01					42.3122	14.28082	Europe/Rome	908
+		Giuliano di Roma		IT	07					41.53933	13.28028	Europe/Rome	900
+		Giustenice		IT	08					44.17293	8.24305	Europe/Rome	895
+		Gioia Sannitica		IT	04					41.29965	14.44381	Europe/Rome	814
+		Giustino		IT	17					46.1513	10.76777	Europe/Rome	734
+		Ginestra		IT	02					40.93092	15.73497	Europe/Rome	707
+		Giarole		IT	12					45.06148	8.5673	Europe/Rome	702
+		Gioi		IT	04					40.2897	15.21806	Europe/Rome	696
+		Gibson		US	GA					33.23348	-82.59541	America/New_York	657
+		Giano Vetusto		IT	04					41.20272	14.19342	Europe/Rome	653
+		Girasole		IT	14					39.95205	9.66098	Europe/Rome	651
+gierzwald		Gierzwałd		PL	85					53.54128	20.08867	Europe/Warsaw	638
+gizalki		Gizałki		PL	86					52.04267	17.76936	Europe/Warsaw	583
+		Giaglione		IT	12					45.13919	7.01534	Europe/Rome	563
+		Giglio Castello		IT	16					42.36486	10.9014	Europe/Rome	557
+		Giave		IT	14					40.45224	8.75175	Europe/Rome	527
+		Gionghi-Cappella		IT	17					45.9368	11.27478	Europe/Rome	483
+		Ginestra degli Schiavoni		IT	04					41.27992	15.04374	Europe/Rome	468
+		Gignese		IT	12					45.86396	8.50943	Europe/Rome	457
+		Gignod		IT	19					45.77996	7.2964	Europe/Rome	412
+		Gildone		IT	11					41.50901	14.7402	Europe/Rome	400
+		Giungano		IT	04					40.3945	15.10792	Europe/Rome	399
+gistain		Gistaín		ES	52					42.5911	0.33478	Europe/Madrid	158
+		Gimileo		ES	27					42.54992	-2.82237	Europe/Madrid	139
+gimialcon		Gimialcón		ES	55					40.87705	-5.12308	Europe/Madrid	108
+		Giusvalla		IT	08					44.44794	8.39415	Europe/Rome	98
+		Giuncugnano		IT	16					44.21055	10.24719	Europe/Rome	91
+		Gifflenga		IT	12					45.49306	8.23223	Europe/Rome	22
+		Girmeli		TR	72					37.11106	41.4196	Europe/Istanbul	0
+girma		Girmā		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.45073	83.65768	Asia/Kathmandu	0
+		Gia Ray		VN	75					10.92615	107.40172	Asia/Ho_Chi_Minh	0
+giong rieng		Giồng Riềng		VN	91					9.90974	105.31433	Asia/Ho_Chi_Minh	0
+giong trom		Giồng Trôm		VN	86					10.15021	106.50606	Asia/Ho_Chi_Minh	0
+		Gianyar		ID	02					-8.5435	115.3272	Asia/Makassar	0
+		Giwa		NG	23					11.31568	7.44957	Africa/Lagos	0
+		Girei		NG	35					9.36526	12.54621	Africa/Lagos	0
+		Gidan Madi		NG	51					13.29575	4.97467	Africa/Lagos	0
+		Giade		NG	46					11.39083	10.19987	Africa/Lagos	0
+		Gildersome		GB	ENG					53.7614	-1.63147	Europe/London	0
+giron		Girón		EC	02					-3.16042	-79.14752	America/Guayaquil	0
+		Gima		EC	02					-3.19109	-78.95787	America/Guayaquil	0
+		Girardota		CO	02					6.37747	-75.44883	America/Bogota	0
+		Giddhetol		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.38317	87.03805	Asia/Kathmandu	0
+		Gitanagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.61519	84.39064	Asia/Kathmandu	0
+		Gilla		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3306	80.75544	Asia/Kathmandu	0
+		Gitachaur		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.93846	81.66683	Asia/Kathmandu	0
+		Gidhaniya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.85313	82.43679	Asia/Kathmandu	0
+		Gidhaniya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13257	82.14985	Asia/Kathmandu	0
+		Gidhaniya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.0179	82.25573	Asia/Kathmandu	0
+		Gidhaniya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.87425	82.43179	Asia/Kathmandu	0
+		Gidhaniya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.88172	82.42545	Asia/Kathmandu	0
+		Gidhiniya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13557	82.22271	Asia/Kathmandu	0
+		Githapani		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.06295	82.50467	Asia/Kathmandu	0
+		Githepani		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05737	82.50386	Asia/Kathmandu	0
+		Githepani		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.06118	82.49408	Asia/Kathmandu	0
+		Githapatal		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62708	80.44439	Asia/Kathmandu	0
+		Giddhe		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.88526	87.3762	Asia/Kathmandu	0
+		Giddhabar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.95741	86.32134	Asia/Kathmandu	0
+		Giddha Birta		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.69504	86.08082	Asia/Kathmandu	0
+		Giddha Manipatti		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.70022	86.07195	Asia/Kathmandu	0
+		Giddha Kulmanipatti Navatoli		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.69715	86.05633	Asia/Kathmandu	0
+		Gidregaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.62347	86.20496	Asia/Kathmandu	0
+		Githe		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.19079	83.63546	Asia/Kathmandu	0
+		Girichauka		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37941	80.87269	Asia/Kathmandu	0
+		Gilla		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26232	80.80904	Asia/Kathmandu	0
+		Girisain		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40415	81.03475	Asia/Kathmandu	0
+		Gija		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.03481	83.50992	Asia/Kathmandu	0
+		Giduwa		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.99538	83.53718	Asia/Kathmandu	0
+		Gitang		NP	1	Ilam	इलाम	Koshi	कोशी	27.06409	87.93581	Asia/Kathmandu	0
+		Ginuwa		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.30163	83.41725	Asia/Kathmandu	0
+		Gimachaur		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.68287	82.11033	Asia/Kathmandu	0
+		Gima		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.68	82.11468	Asia/Kathmandu	0
+		Giddhe		NP	1	Jhapa	झापा	Koshi	कोशी	26.77218	88.15457	Asia/Kathmandu	0
+		Giddhe		NP	1	Jhapa	झापा	Koshi	कोशी	26.73396	88.02207	Asia/Kathmandu	0
+		Girigaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.64401	87.95925	Asia/Kathmandu	0
+		Giritola		NP	1	Jhapa	झापा	Koshi	कोशी	26.45756	87.72724	Asia/Kathmandu	0
+		Girigaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.68353	88.13236	Asia/Kathmandu	0
+		Gideniya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64273	81.12986	Asia/Kathmandu	0
+		Gideniya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.6427	81.12143	Asia/Kathmandu	0
+		Gidhaniya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.72819	80.83192	Asia/Kathmandu	0
+		Githara		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01772	80.57223	Asia/Kathmandu	0
+		Githechaur		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22305	83.41793	Asia/Kathmandu	0
+		Girichok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.29987	83.78837	Asia/Kathmandu	0
+		Girim		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.37983	83.88841	Asia/Kathmandu	0
+		Girigaun		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.15176	83.99505	Asia/Kathmandu	0
+		Girdim		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.38271	85.52278	Asia/Kathmandu	0
+		Girigaun		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.98616	86.91961	Asia/Kathmandu	0
+		Gimdi		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.42898	85.37565	Asia/Kathmandu	0
+		Gimdi		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.42562	85.37331	Asia/Kathmandu	0
+		Girechaur		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.16868	84.35348	Asia/Kathmandu	0
+		Gilung		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.21927	84.23702	Asia/Kathmandu	0
+		Girigaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.4013	85.09664	Asia/Kathmandu	0
+		Gimdi		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.59112	84.96576	Asia/Kathmandu	0
+		Gingum		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.60127	84.87614	Asia/Kathmandu	0
+		Gidhagada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58073	80.42634	Asia/Kathmandu	0
+		Girdaliya		NP	1	Morang	मोरङ	Koshi	कोशी	26.54565	87.55164	Asia/Kathmandu	0
+		Giritol		NP	1	Morang	मोरङ	Koshi	कोशी	26.56786	87.46299	Asia/Kathmandu	0
+		Giddhedanda		NP	1	Morang	मोरङ	Koshi	कोशी	26.85688	87.56568	Asia/Kathmandu	0
+		Gidhaniya		NP	1	Morang	मोरङ	Koshi	कोशी	26.56281	87.33297	Asia/Kathmandu	0
+		Gilahan		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.59194	82.02188	Asia/Kathmandu	0
+		Gilauji		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.60781	81.96418	Asia/Kathmandu	0
+		Gidoliya		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.58944	81.96095	Asia/Kathmandu	0
+		Githani		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.39151	83.53708	Asia/Kathmandu	0
+		Girwari		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.68282	84.05258	Asia/Kathmandu	0
+		Girwari		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.68022	84.05418	Asia/Kathmandu	0
+		Gindreswar		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.8474	84.05854	Asia/Kathmandu	0
+		Gididanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.73645	83.61358	Asia/Kathmandu	0
+		Gijindanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.78791	83.61224	Asia/Kathmandu	0
+		Gijanchaur		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.75917	83.59293	Asia/Kathmandu	0
+		Giddheshwar		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.3554	83.59749	Asia/Kathmandu	0
+		Gijang		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.25183	83.72544	Asia/Kathmandu	0
+		Githechaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13097	82.87253	Asia/Kathmandu	0
+		Girichaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.06234	82.89016	Asia/Kathmandu	0
+		Githechaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13056	82.87614	Asia/Kathmandu	0
+		Gijantar		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.2769	86.22408	Asia/Kathmandu	0
+		Giddhe		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.42225	86.13299	Asia/Kathmandu	0
+		Gilluwa		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.5207	86.29349	Asia/Kathmandu	0
+		Gigang		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.09631	85.2669	Asia/Kathmandu	0
+		Gichhang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.38893	82.86901	Asia/Kathmandu	0
+		Giddhamare		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.55312	82.52618	Asia/Kathmandu	0
+		Gija		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.77309	82.35965	Asia/Kathmandu	0
+		Githakot		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.68475	82.28585	Asia/Kathmandu	0
+		Githakot Jyula		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.68084	82.30279	Asia/Kathmandu	0
+		Gilbang		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.66764	82.47021	Asia/Kathmandu	0
+		Gidaiya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.59268	83.38819	Asia/Kathmandu	0
+		Gidahiya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.545	83.27888	Asia/Kathmandu	0
+		Gitanagar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.65089	83.46299	Asia/Kathmandu	0
+		Girkhella		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55846	81.05072	Asia/Kathmandu	0
+		Giddhe		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.34398	81.75606	Asia/Kathmandu	0
+		Girau		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.63666	80.93528	Asia/Kathmandu	0
+		Githachaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.43606	82.11835	Asia/Kathmandu	0
+		Githachaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.42899	82.1213	Asia/Kathmandu	0
+		Githikholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.36248	82.24647	Asia/Kathmandu	0
+		Gimbar		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.75945	87.38148	Asia/Kathmandu	0
+		Giddhe		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.34007	87.194	Asia/Kathmandu	0
+		Gidre		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.16922	87.40571	Asia/Kathmandu	0
+		Gidkhora		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.58148	86.8941	Asia/Kathmandu	0
+		Gidkhora		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57961	86.89294	Asia/Kathmandu	0
+		Gidkhora		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57352	86.89192	Asia/Kathmandu	0
+		Gidkhora		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57016	86.893	Asia/Kathmandu	0
+		Gidkhora		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57511	86.89802	Asia/Kathmandu	0
+		Gidkhora		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.579	86.88277	Asia/Kathmandu	0
+		Giritol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.99159	85.42922	Asia/Kathmandu	0
+		Gijani		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.03984	86.13651	Asia/Kathmandu	0
+		Girba		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45999	81.03747	Asia/Kathmandu	0
+		Giripuritol		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.26848	85.73946	Asia/Kathmandu	0
+		Ginchaur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22738	86.25486	Asia/Kathmandu	0
+		Gijenchaur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.10089	86.17476	Asia/Kathmandu	0
+		Giranchaur		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.79209	85.55464	Asia/Kathmandu	0
+		Gijet		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.94384	85.57681	Asia/Kathmandu	0
+		Githipata		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50653	81.08399	Asia/Kathmandu	0
+		Gijahokharka		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.53146	86.84623	Asia/Kathmandu	0
+		Girpu		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5381	81.02456	Asia/Kathmandu	0
+		Gitibisauna		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.86371	81.2435	Asia/Kathmandu	0
+		Gittara		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.53042	81.90548	Asia/Kathmandu	0
+		Giddhamare		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.71954	81.4928	Asia/Kathmandu	0
+		Giththe		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.55283	81.76066	Asia/Kathmandu	0
+		Giminekholagaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.73803	81.47404	Asia/Kathmandu	0
+		Gijantis		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97237	83.91577	Asia/Kathmandu	0
+		Giddha Gaira		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95285	83.82083	Asia/Kathmandu	0
+		Ginchaur		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.12084	83.91715	Asia/Kathmandu	0
+		Ginchaur		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.8822	83.93584	Asia/Kathmandu	0
+		Gijindanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09871	83.80375	Asia/Kathmandu	0
+		Gillang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.92711	83.87846	Asia/Kathmandu	0
+		Gillan		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.92639	83.866	Asia/Kathmandu	0
+		Giranchaur		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91425	84.46251	Asia/Kathmandu	0
+		Gijandanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.94352	84.05488	Asia/Kathmandu	0
+		Gimmigela		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.77108	88.0692	Asia/Kathmandu	0
+		Ginaretar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.15068	86.37879	Asia/Kathmandu	0
+		Gijingtar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.09826	86.40254	Asia/Kathmandu	0
+		Ginaritar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.12695	86.37236	Asia/Kathmandu	0
+		Gijara		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.12217	81.61608	Asia/Kathmandu	0
+		Gitapur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.15384	81.67012	Asia/Kathmandu	0
+		Gijara		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.13872	81.52271	Asia/Kathmandu	0
+		Gidarpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.41511	81.31233	Asia/Kathmandu	0
+		Gidarpurwa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.33287	81.31513	Asia/Kathmandu	0
+		Gidarpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.52655	81.21283	Asia/Kathmandu	0
+		Gidarpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.5217	81.21357	Asia/Kathmandu	0
+		Giri Tol		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.17777	81.4611	Asia/Kathmandu	0
+		Gidarpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.20244	81.4717	Asia/Kathmandu	0
+gia binh		Gia Bình		VN	24					21.05938	106.17468	Asia/Bangkok	0
+gia loc		Gia Lộc		VN	31					20.86783	106.3	Asia/Bangkok	0
+gigan		Gigāṅ		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.09423	85.26608	Asia/Kathmandu	0
+gijintar		Gijiṅṭār		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.09669	86.40127	Asia/Kathmandu	0
+girigau		Giri̇̄gāũ		NP	1	Jhapa	झापा	Koshi	कोशी	26.68211	88.12749	Asia/Kathmandu	0
+giriau		Giri̇̄āũ		NP	1	Jhapa	झापा	Koshi	कोशी	26.64157	87.95393	Asia/Kathmandu	0
+gidarahi		Gidarāhi̇̄		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.64106	86.59587	Asia/Kathmandu	0
+gidkhora akhadahatol		Gidkhorā Akhaḍahāṭol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57855	86.87639	Asia/Kathmandu	0
+gidkhora sahujitol		Gidkhorā Sāhuji̇̄ṭol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57677	86.8901	Asia/Kathmandu	0
+gitan		Gitāṅ		NP	1	Ilam	इलाम	Koshi	कोशी	27.06238	87.93608	Asia/Kathmandu	0
+gilban		Gilbāṅ		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.66515	82.46742	Asia/Kathmandu	0
+gilaha		Gilāhā̃		NP	6			Karnali Pradesh	कर्णाली	29.59052	82.02074	Asia/Kathmandu	0
+gidaha		Gidāhā		NP	5			Lumbini Province	लुम्बिनी	27.44806	83.78578	Asia/Kathmandu	0
+gididada		Giḍi̇̄ḍā̃ḍā		NP	5			Lumbini Province	लुम्बिनी	27.73399	83.61041	Asia/Kathmandu	0
+gichhen		Gichheṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.38685	82.86575	Asia/Kathmandu	0
+gijan		Gijān		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.25131	83.72516	Asia/Kathmandu	0
+gilun		Giluṅ		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.2171	84.23849	Asia/Kathmandu	0

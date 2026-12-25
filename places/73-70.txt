@@ -1,0 +1,373 @@
+		Spokane		US	WA					47.65966	-117.42908	America/Los_Angeles	229447
+		Springs		ZA	06					-26.25	28.4	Africa/Johannesburg	186394
+		Spring Valley		US	NV					36.10803	-115.245	America/Los_Angeles	178395
+		Springfield		US	MO					37.21533	-93.29824	America/Chicago	170188
+		Springfield		US	MA					42.10148	-72.58981	America/New_York	154341
+		Split		HR	15					43.50891	16.43915	Europe/Zagreb	149830
+		Spanish Town		JM	10					17.99107	-76.95742	America/Jamaica	145018
+		Springfield		US	IL					39.80172	-89.64371	America/Chicago	114394
+		Spring Hill		US	FL					28.47688	-82.52546	America/New_York	98621
+		Sparks		US	NV					39.53491	-119.75269	America/Los_Angeles	96094
+		Spokane Valley		US	WA					47.67323	-117.23937	America/Los_Angeles	94919
+		Springdale		US	AR					36.18674	-94.12881	America/Chicago	77859
+		Spijkenisse		NL	11					51.845	4.32917	Europe/Amsterdam	74988
+		Springfield		US	OR					44.04624	-123.02203	America/Los_Angeles	60870
+		Springfield		US	OH					39.92423	-83.80882	America/New_York	59680
+		Spring		US	TX					30.07994	-95.41716	America/Chicago	54298
+		Speyer		DE	08					49.32083	8.43111	Europe/Berlin	50343
+spassk-dal'niy		Spassk-Dal’niy		RU	59					44.60059	132.82042	Asia/Vladivostok	45265
+		Spandau		DE	16					52.5511	13.19921	Europe/Berlin	39653
+		Spruce Grove		CA	01					53.53344	-113.91874	America/Edmonton	38985
+		Spanish Fork		US	UT					40.11496	-111.65492	America/Denver	37935
+		Spartanburg		US	SC					34.94957	-81.93205	America/New_York	37867
+		Spring Hill		US	TN					35.75118	-86.93	America/Chicago	36055
+spisska nova ves		Spišská Nová Ves		SK	03					48.94464	20.56153	Europe/Bratislava	34855
+		Spring Valley		US	NY					41.11315	-74.04375	America/New_York	32598
+		Springville		US	UT					40.16523	-111.61075	America/Denver	32286
+		Spalding		GB	ENG					52.78709	-0.15141	Europe/London	30556
+		Springfield Gardens		US	NY					40.66312	-73.76221	America/New_York	30515
+		Springfield		US	VA					38.78928	-77.1872	America/New_York	30484
+		Springe		DE	06					52.20845	9.55416	Europe/Berlin	29828
+		Spring Valley		US	CA					32.74477	-116.99892	America/Los_Angeles	28205
+		Spanaway		US	WA					47.10399	-122.43457	America/Los_Angeles	27227
+sprockhoevel		Sprockhövel		DE	07					51.34669	7.24343	Europe/Berlin	26400
+		Spinaceto		IT	07					41.77861	12.44236	Europe/Rome	24219
+		Spinea-Orgnano		IT	20					45.49107	12.155	Europe/Rome	23710
+		Springfield		US	PA					39.93067	-75.32019	America/New_York	23363
+		Springvale		AU	07					-37.94853	145.15274	Australia/Melbourne	22174
+		Speke		GB	ENG					53.34071	-2.841	Europe/London	21403
+		Sparta		US	NJ					41.03343	-74.63849	America/New_York	19722
+		Spanish Lake		US	MO					38.78783	-90.21594	America/Chicago	19650
+		Spoleto		IT	18					42.74071	12.73899	Europe/Rome	19266
+		Springboro		US	OH					39.55228	-84.23327	America/New_York	18213
+		Spennymoor		GB	ENG					54.6988	-1.60229	Europe/London	17766
+		Springfield		US	TN					36.50921	-86.885	America/Chicago	16808
+		Sparta		GR	ESYE25					37.07446	22.43009	Europe/Athens	16239
+		Spenge		DE	07					52.14021	8.48475	Europe/Berlin	15625
+		Springfield Lakes		AU	04					-27.66757	152.92488	Australia/Brisbane	15081
+		Spanish Springs		US	NV					39.64908	-119.70741	America/Los_Angeles	15064
+		Spiesen-Elversberg		DE	09					49.31667	7.13333	Europe/Berlin	14570
+		Springdale		US	NJ					39.881	-74.97	America/New_York	14518
+		Springfield		US	NJ					40.70491	-74.31723	America/New_York	14429
+		Spitak		AM	06					40.83131	44.27019	Asia/Yerevan	13574
+		Spring Lake		US	NC					35.16794	-78.97281	America/New_York	13234
+		Sprimont		BE	WAL					50.50922	5.6595	Europe/Brussels	12945
+		Spittal an der Drau		AT	02					46.8	13.5	Europe/Vienna	12880
+		Springvale South		AU	07					-37.96667	145.15	Australia/Melbourne	12766
+		Spiez		CH	BE					46.68473	7.69111	Europe/Zurich	12594
+		Spaichingen		DE	01					48.07477	8.73508	Europe/Berlin	12466
+		Spring Creek		US	NV					40.72659	-115.5859	America/Los_Angeles	12361
+		Speedway		US	IN					39.80227	-86.26721	America/Indiana/Indianapolis	12127
+		Spreitenbach		CH	AG					47.42285	8.36792	Europe/Zurich	11875
+		Spilimbergo		IT	06					46.11345	12.89241	Europe/Rome	11789
+		Spearfish		US	SD					44.49082	-103.85937	America/Denver	11283
+		Spencer		US	IA					43.14136	-95.14444	America/Chicago	11212
+		Springdale		US	OH					39.287	-84.48522	America/New_York	11182
+		Spaoh		MY	11					1.5	111.5	Asia/Kuching	11063
+		Spuyten Duyvil		US	NY					40.88121	-73.91736	America/New_York	10971
+		Spa		BE	WAL					50.48375	5.86674	Europe/Brussels	10756
+		Springbok		ZA	08					-29.66434	17.8865	Africa/Johannesburg	10438
+		Spresiano		IT	20					45.77908	12.25628	Europe/Rome	10287
+		Spitalfields		GB	ENG					51.5202	-0.07436	Europe/London	10286
+		Spangen		NL	11					51.91688	4.43539	Europe/Amsterdam	10285
+		Spryfield		CA	07					44.61163	-63.61771	America/Halifax	10118
+		Spreydon		NZ	E9					-43.5567	172.61689	Pacific/Auckland	9970
+		Spruce Hill		US	PA					39.95273	-75.21034	America/New_York	9935
+		Spearwood		AU	08					-32.10534	115.77797	Australia/Perth	9872
+		Springbank Hill		CA	01					51.03254	-114.19481	America/Edmonton	9840
+		Sparta		US	WI					43.94413	-90.81291	America/Chicago	9679
+		Springfield		US	FL					30.15326	-85.61132	America/Chicago	9442
+spata		Spáta		GR	ESYE31					37.96163	23.91514	Europe/Athens	9198
+		Springwood		AU	04					-27.61183	153.12899	Australia/Brisbane	9141
+		Spilamberto		IT	05					44.53273	11.01697	Europe/Rome	8770
+		Spassk-Ryazanskiy		RU	62					54.40844	40.37664	Europe/Moscow	8655
+		Spotswood		US	NJ					40.39177	-74.39848	America/New_York	8476
+		Springwood		AU	02					-33.7	150.55	Australia/Sydney	8358
+		Spelle		DE	06					52.36352	7.47396	Europe/Berlin	8327
+		Spicchio-Sovigliana		IT	16					43.73016	10.93921	Europe/Rome	8249
+		Spring Valley Lake		US	CA					34.49364	-117.26832	America/Los_Angeles	8220
+		Spanish Fort		US	AL					30.67491	-87.91527	America/Chicago	8065
+		Spring Hill		US	MA					42.38591	-71.10927	America/New_York	7873
+		Spotts		KY	00					19.2742	-81.31256	America/Cayman	7609
+		Spring Hill		AU	04					-27.46141	153.02311	Australia/Brisbane	7213
+		Spassk		RU	57					53.92559	43.18394	Europe/Moscow	7175
+		Sparanise		IT	04					41.18788	14.09628	Europe/Rome	7175
+		Springfield		AU	04					-27.65365	152.91716	Australia/Brisbane	6705
+spisska bela		Spišská Belá		SK	05					49.18725	20.45948	Europe/Bratislava	6663
+		Spirovo		RU	77					57.41963	34.98102	Europe/Moscow	6640
+		Spinazzola		IT	13					40.96399	16.09111	Europe/Rome	6613
+		Springs		US	NY					41.01621	-72.15924	America/New_York	6592
+		Spino d'Adda		IT	09					45.40086	9.48674	Europe/Rome	6584
+		Spezzano Albanese		IT	03					39.66854	16.30939	Europe/Rome	6525
+		Spring Lake Park		US	MN					45.10774	-93.238	America/Chicago	6473
+		Spinetta Marengo		IT	12					44.88554	8.6775	Europe/Rome	6392
+		Spratzern		AT	03					48.17044	15.61844	Europe/Vienna	6376
+		Speichersdorf		DE	02					49.87133	11.78123	Europe/Berlin	6284
+		Spreckelsville		US	HI					20.89694	-156.415	Pacific/Honolulu	6276
+		Springlands		NZ	F4					-41.50851	173.93726	Pacific/Auckland	6200
+		Spangenberg		DE	05					51.11644	9.6627	Europe/Berlin	6039
+		Spasskoye		RU	59					44.61208	132.79884	Asia/Vladivostok	6038
+		Spring Hill		US	KS					38.74306	-94.82552	America/Chicago	5981
+		Spas-Klepiki		RU	62					55.13758	40.17997	Europe/Moscow	5942
+		Spring Ridge		US	MD					39.40149	-77.35248	America/New_York	5795
+		Spring Grove		US	IL					42.44363	-88.23648	America/Chicago	5711
+		Spencer		US	MA					42.24398	-71.9923	America/New_York	5700
+		Spirano		IT	09					45.58144	9.66863	Europe/Rome	5549
+		Spring Valley		US	IL					41.32754	-89.19981	America/Chicago	5314
+		Spokoynaya		RU	38					44.2468	41.4015	Europe/Moscow	5291
+		Spalt		DE	02					49.17553	10.92453	Europe/Berlin	5216
+		Springfield		US	MI					42.32643	-85.23916	America/Detroit	5192
+		Spas-Demensk		RU	25					54.41222	34.02257	Europe/Moscow	5114
+		Springhill		US	LA					33.00597	-93.46684	America/Chicago	5097
+		Sparta		US	TN					35.9259	-85.46414	America/Chicago	5096
+		Spallumcheen		CA	02					50.40146	-119.22039	America/Vancouver	5055
+		Spirit Lake		US	IA					43.42218	-95.10222	America/Chicago	5018
+		Spanbroek		NL	07					52.69833	4.96111	Europe/Amsterdam	5005
+		Sports Square		CN	30					22.72421	113.8311	Asia/Shanghai	5000
+		Spry		US	PA					39.91843	-76.68497	America/New_York	4891
+		Spring Lake Heights		US	NJ					40.152	-74.039	America/New_York	4713
+spantov		Spanţov		RO	41					44.11667	26.78333	Europe/Bucharest	4616
+		Spadafora		IT	15					38.22349	15.38178	Europe/Rome	4547
+		Sparks		US	TX					31.67261	-106.2397	America/Denver	4529
+		Spring Garden		CA	07					44.64155	-63.58249	America/Halifax	4469
+		Springfontein		ZA	03					-30.26391	25.70401	Africa/Johannesburg	4431
+		Sparta		US	IL					38.12311	-89.70177	America/Chicago	4419
+		Spello		IT	18					42.99231	12.66632	Europe/Rome	4410
+		Spiridonovka		RU	65					53.09248	50.64621	Europe/Samara	4387
+		Spakenburg		NL	09					52.25	5.36667	Europe/Amsterdam	4375
+		Specchia		IT	13					39.93913	18.29784	Europe/Rome	4348
+		Springville		US	NY					42.5084	-78.66725	America/New_York	4339
+		Sprengenbos		NL	03					52.21902	5.94163	Europe/Amsterdam	4315
+		Spring Park		CA	09					46.24955	-63.14403	America/Halifax	4312
+		Sparta		US	MI					43.16086	-85.71004	America/Detroit	4311
+		Speedwell		US	TN					36.45869	-83.87186	America/New_York	4278
+		Spindale		US	NC					35.36012	-81.92927	America/New_York	4263
+		Spring Farm		AU	02					-34.06851	150.71182	Australia/Sydney	4263
+		Spoorwijk		NL	11					52.05347	4.31339	Europe/Amsterdam	4255
+		Spotsylvania Courthouse		US	VA					38.19791	-77.58777	America/New_York	4239
+		Spy		BE	WAL					50.48143	4.70944	Europe/Brussels	4236
+		Spielberg bei Knittelfeld		AT	06					47.21667	14.78333	Europe/Vienna	4228
+		Sparks		US	TX					30.92852	-97.35972	America/Chicago	4211
+		Springville		US	AL					33.77505	-86.47191	America/Chicago	4198
+		Spruce Cliff		CA	01					51.05035	-114.14048	America/Edmonton	4195
+		Spiegelau		DE	02					48.91517	13.36229	Europe/Berlin	4132
+		Spackenkill		US	NY					41.65593	-73.91347	America/New_York	4123
+		Spotswood		NZ	F9					-39.07224	174.03438	Pacific/Auckland	4060
+		Spencer		US	OK					35.52284	-97.37726	America/Chicago	4027
+		Spasskoye		RU	51					55.85811	45.69608	Europe/Moscow	4023
+		Sprendlingen		DE	08					49.86667	7.98333	Europe/Berlin	4014
+spetses		Spétses		GR	ESYE31					37.26191	23.15943	Europe/Athens	4001
+		Sparwood		CA	02					49.73332	-114.88532	America/Edmonton	3990
+		Speicher		CH	AR					47.4109	9.44335	Europe/Zurich	3985
+		Springfield		US	VT					43.29841	-72.48231	America/New_York	3979
+		Spurgeon		US	TN					36.43955	-82.4557	America/New_York	3957
+		Spytkowice		PL	77					49.99671	19.51103	Europe/Warsaw	3898
+		Spotorno		IT	08					44.22638	8.41647	Europe/Rome	3841
+		Spring House		US	PA					40.18539	-75.22768	America/New_York	3804
+		Spanish Town		VG	00					18.4481	-64.43474	America/Tortola	3800
+		Sprenkelaar		NL	03					52.22512	5.99922	Europe/Amsterdam	3775
+spisske podhradie		Spišské Podhradie		SK	05					49.00088	20.75307	Europe/Bratislava	3769
+		Spoltore		IT	01					42.45501	14.13988	Europe/Rome	3693
+		Spean Thma		KH	22					11.46702	104.89139	Asia/Phnom_Penh	3649
+		Speightstown		BB	09					13.25072	-59.64396	America/Barbados	3634
+		Sprundel		NL	06					51.5375	4.59722	Europe/Amsterdam	3625
+		Spring Valley		US	TX					29.78967	-95.50355	America/Chicago	3611
+		Sperone		IT	04					40.95251	14.60524	Europe/Rome	3599
+		Spixworth		GB	ENG					52.68529	1.32027	Europe/London	3598
+		Spencerport		US	NY					43.18645	-77.8039	America/New_York	3589
+		Spaarndam		NL	07					52.4125	4.68333	Europe/Amsterdam	3560
+		Spraitbach		DE	01					48.88065	9.76217	Europe/Berlin	3550
+		Spreenhagen		DE	11					52.34325	13.87663	Europe/Berlin	3530
+		Spilsby		GB	ENG					53.17363	0.09373	Europe/London	3440
+		Spezzano della Sila		IT	03					39.30033	16.33923	Europe/Rome	3419
+		Spencer Park		AU	08					-35.00515	117.90005	Australia/Perth	3405
+		Spicheren		FR	44					49.19252	6.96611	Europe/Paris	3393
+		Spytkowice		PL	77					49.57744	19.83341	Europe/Warsaw	3390
+		Springdale		US	PA					40.5409	-79.78394	America/New_York	3375
+		Spearman		US	TX					36.19837	-101.19238	America/Chicago	3375
+		Spitsevka		RU	70					45.12306	42.5125	Europe/Moscow	3374
+spacince		Špačince		SK	07					48.44019	17.60735	Europe/Bratislava	3370
+		Spaubeek		NL	05					50.94	5.84306	Europe/Amsterdam	3360
+		Spongano		IT	13					40.01782	18.36563	Europe/Rome	3335
+		Spring City		US	PA					40.17677	-75.54769	America/New_York	3322
+spisske vlachy		Spišské Vlachy		SK	03					48.94746	20.79574	Europe/Bratislava	3313
+		Springvale		US	ME					43.46675	-70.79367	America/New_York	3292
+		Spencer		US	NC					35.69236	-80.43478	America/New_York	3291
+		Speers Point		AU	02					-32.96383	151.62618	Australia/Sydney	3193
+		Spekholzerheide		NL	05					50.85559	6.02471	Europe/Amsterdam	3175
+		Spydeberg		NO	13					59.61709	11.08559	Europe/Oslo	3166
+		Spanish Lookout		BZ	02					17.26278	-89.00917	America/Belize	3108
+		Springfield		US	KY					37.68534	-85.22218	America/New_York	3055
+spalene porici		Spálené Poříčí		CZ	87					49.61371	13.60556	Europe/Prague	3034
+		Spaske		UA	04					48.6577	35.04966	Europe/Kyiv	3017
+		Sperlonga		IT	07					41.25897	13.43302	Europe/Rome	3008
+		Springs		ZA	06					-26.25837	28.47173	Africa/Johannesburg	2996
+		Springdale		US	MD					38.93761	-76.83886	America/New_York	2994
+		Spas		UA	06					48.88717	24.06293	Europe/Kyiv	2976
+		Speicher		DE	08					49.93333	6.63333	Europe/Berlin	2970
+		Spring Lake		US	NJ					40.15345	-74.02819	America/New_York	2965
+spissky stiavnik		Spišský Štiavnik		SK	05					48.99373	20.35852	Europe/Bratislava	2949
+		Spisska Sobota		SK	05					49.06487	20.31784	Europe/Bratislava	2909
+		Springfield		US	GA					32.37241	-81.3115	America/New_York	2889
+		Spring Arbor		US	MI					42.20504	-84.55274	America/Detroit	2881
+		Springtown		US	TX					32.96596	-97.68364	America/Chicago	2811
+		Springdale		US	SC					33.95932	-81.10898	America/New_York	2783
+		Springhill		CA	07					45.65015	-64.04873	America/Halifax	2743
+spercheiada		Spercheiáda		GR	ESYE24					38.90656	22.12792	Europe/Athens	2691
+		Spaniard's Bay		CA	05					47.61659	-53.28138	America/St_Johns	2630
+		Spooner		US	WI					45.82245	-91.88934	America/Chicago	2586
+		Spotswood		AU	07					-37.82975	144.88516	Australia/Melbourne	2578
+		Springdale		US	SC					34.68931	-80.78618	America/New_York	2574
+		Spermezeu		RO	06					47.3	24.15	Europe/Bucharest	2573
+spodnje hoce		Spodnje Hoče		SI	H1					46.49956	15.64886	Europe/Ljubljana	2555
+		Spay		FR	52					47.92382	0.1508	Europe/Paris	2545
+		Spence		AU	01					-35.19873	149.06438	Australia/Sydney	2501
+spring		Şpring		RO	01					45.96667	23.78333	Europe/Bucharest	2492
+		Spring Lake		US	MI					43.07696	-86.197	America/Detroit	2480
+		Spring Valley		US	MN					43.68691	-92.38906	America/Chicago	2413
+		Spruce Meadows		CA	05					47.60266	-52.72408	America/St_Johns	2288
+		Spencer		US	IN					39.28671	-86.76251	America/Indiana/Indianapolis	2271
+		Spring Mount		US	PA					40.27566	-75.45657	America/New_York	2259
+		Spillern		AT	03					48.38333	16.25	Europe/Vienna	2222
+		Spencerville		US	OH					40.70894	-84.35356	America/New_York	2200
+		Spencer		US	WV					38.80203	-81.35095	America/New_York	2195
+spisska stara ves		Spišská Stará Ves		SK	05					49.38297	20.35959	Europe/Bratislava	2187
+		Sperenberg		DE	11					52.14113	13.365	Europe/Berlin	2180
+		Spiegelberg		DE	01					49.04083	9.44444	Europe/Berlin	2178
+		Spring Grove		US	PA					39.87454	-76.86581	America/New_York	2168
+		Spiro		US	OK					35.24121	-94.61994	America/Chicago	2167
+		Spentrup		DK	18					56.53703	10.03792	Europe/Copenhagen	2155
+		Spruce Pine		US	NC					35.9154	-82.06456	America/New_York	2134
+		Spalbeek		BE	VLG					50.94918	5.22391	Europe/Brussels	2127
+		Spruce Avenue		CA	01					53.56254	-113.49993	America/Edmonton	2120
+		Sparrow Bush		US	NY					41.40009	-74.72322	America/New_York	2097
+		Spirit Lake		US	ID					47.96629	-116.86853	America/Los_Angeles	2086
+		Springdale		CA	05					49.49995	-56.06492	America/St_Johns	2080
+		Springfield		US	MN					44.23885	-94.97582	America/Chicago	2068
+		Spay		DE	08					50.25881	7.64839	Europe/Berlin	2056
+		Spalding		AU	08					-28.73525	114.63651	Australia/Perth	2045
+		Springdale Heights		AU	02					-36.03095	146.94783	Australia/Sydney	2020
+		Spezzano Piccolo		IT	03					39.2901	16.34211	Europe/Rome	2013
+		Sparks		US	GA					31.16686	-83.43738	America/New_York	2007
+		Spring City		US	TN					35.69201	-84.86078	America/New_York	1995
+sperieteni		Speriețeni		RO	16					44.76611	25.45223	Europe/Bucharest	1982
+		Spetalen		NO	34					60.18333	11.9	Europe/Oslo	1969
+		Spartak		UA	05					48.08054	37.76854	Europe/Kyiv	1956
+		Springerville		US	AZ					34.13355	-109.28834	America/Phoenix	1954
+		Spardorf		DE	02					49.60854	11.05585	Europe/Berlin	1953
+		Springfield		US	SD					42.85417	-97.89729	America/Chicago	1953
+		Spangler		US	PA					40.64285	-78.7728	America/New_York	1942
+		Spencer		US	WI					44.75774	-90.2968	America/Chicago	1921
+spezet		Spézet		FR	53					48.19226	-3.71585	Europe/Paris	1881
+		Spinnerstown		US	PA					40.43899	-75.43712	America/New_York	1826
+		Sparneck		DE	02					50.16214	11.84349	Europe/Berlin	1802
+		Sparta		US	MO					37.00116	-93.08157	America/Chicago	1792
+		Sparks		US	GA					33.08793	-82.73764	America/New_York	1760
+		Spechbach		DE	01					49.34639	8.88333	Europe/Berlin	1734
+		Sparta		US	NC					36.50541	-81.12092	America/New_York	1726
+		Spring Park		US	MN					44.93524	-93.63218	America/Chicago	1705
+spytihnev		Spytihněv		CZ	90					49.14115	17.49808	Europe/Prague	1692
+		Spodnji Duplek		SI	26					46.50362	15.74523	Europe/Ljubljana	1689
+		Splendora		US	TX					30.23299	-95.16104	America/Chicago	1684
+		Springvale		AU	02					-35.16687	147.33058	Australia/Sydney	1680
+		Spring Green		US	WI					43.17527	-90.0679	America/Chicago	1648
+		Spencer		US	TN					35.74729	-85.46664	America/Chicago	1634
+		Spreyton		AU	06					-41.23524	146.35108	Australia/Hobart	1615
+		Spiru Haret		RO	08					44.86715	27.74463	Europe/Bucharest	1606
+		Spierdijk		NL	07					52.65083	4.94306	Europe/Amsterdam	1600
+		Spencerville		US	MD					39.11427	-76.97831	America/New_York	1594
+		Springfield		US	NE					41.08194	-96.13446	America/Chicago	1584
+		Spandaryan		AM	07					40.66105	44.01551	Asia/Yerevan	1573
+		Spornitz		DE	12					53.40749	11.71864	Europe/Berlin	1568
+		Sparkill		US	NY					41.03121	-73.92708	America/New_York	1565
+		Spassk		RU	29					52.747	87.7545	Asia/Novokuznetsk	1556
+		Spas-Zaulok		RU	47					56.48333	36.56667	Europe/Moscow	1553
+		Spinadesco		IT	09					45.14917	9.92637	Europe/Rome	1529
+		Springbrook		CA	01					52.1792	-113.87981	America/Edmonton	1507
+		Spodnja Idrija		SI	36					46.03194	14.02722	Europe/Ljubljana	1501
+		Spanish Wells		BS	53					25.54717	-76.76405	America/Nassau	1500
+		Springfield Lake		CA	07					44.81349	-63.74456	America/Halifax	1500
+		Speldhurst		GB	ENG					51.15076	0.21947	Europe/London	1436
+		Spital am Pyhrn		AT	04					47.66487	14.34014	Europe/Vienna	1435
+		Spinoso		IT	02					40.26921	15.96658	Europe/Rome	1429
+		Spasskoye-Lutovinovo		RU	56					53.37012	36.62297	Europe/Moscow	1411
+spodnje skofije		Spodnje Škofije		SI	50					45.57167	13.7925	Europe/Ljubljana	1402
+		Springfield		US	CO					37.40835	-102.61436	America/Denver	1396
+sprancenata		Sprâncenata		RO	29					44.08333	24.63333	Europe/Bucharest	1393
+		Springville		US	VA					37.19651	-81.40288	America/New_York	1371
+		Speelheide		NL	06					51.50607	5.40519	Europe/Amsterdam	1355
+		Sproatley		GB	ENG					53.79379	-0.1913	Europe/London	1350
+		Spycker		FR	32					50.96915	2.32184	Europe/Paris	1350
+spatarei		Spătărei		RO	35					43.88848	25.1365	Europe/Bucharest	1346
+spisic-bukovica		Špišić-Bukovica		HR	17					45.85722	17.29944	Europe/Zagreb	1346
+		Spring Valley		US	WI					44.84524	-92.2388	America/Chicago	1342
+		Sparta'		IT	15					38.29371	15.53503	Europe/Rome	1315
+		Sprakensehl		DE	06					52.76668	10.49177	Europe/Berlin	1313
+		Spring Hope		US	NC					35.94515	-78.11193	America/New_York	1313
+		Springfield		US	NY					42.83618	-74.85348	America/New_York	1312
+		Sparta		US	GA					33.2757	-82.97626	America/New_York	1293
+		Spring Grove		US	MN					43.56108	-91.63598	America/Chicago	1293
+		Spitz		AT	03					48.3656	15.41416	Europe/Vienna	1270
+		Sperry		US	OK					36.29731	-95.99139	America/Chicago	1268
+		Springside		GB	SCT					55.61514	-4.59062	Europe/London	1260
+		Spencerville		US	NM					36.82	-108.05813	America/Denver	1258
+		Spinimbecco		IT	20					45.14398	11.37202	Europe/Rome	1250
+spinus		Spinuş		RO	05					47.2	22.2	Europe/Bucharest	1245
+		Spiazzo		IT	17					46.1036	10.73937	Europe/Rome	1243
+spuz		Spuž		ME	07					42.515	19.195	Europe/Podgorica	1241
+		Spijk		NL	04					53.39	6.8375	Europe/Amsterdam	1220
+spabrucken		Spabrücken		DE	08					49.9	7.71667	Europe/Berlin	1218
+		Spilinga		IT	03					38.62825	15.90572	Europe/Rome	1209
+		Spur		US	TX					33.47648	-100.85569	America/Chicago	1205
+		Spicer		US	MN					45.23302	-94.94001	America/Chicago	1196
+		Speinshart		DE	02					49.79002	11.81949	Europe/Berlin	1181
+		Spormaggiore		IT	17					46.21853	11.04805	Europe/Rome	1174
+		Spartimento		IT	04					40.89105	14.47236	Europe/Rome	1172
+		Spofforth		GB	ENG					53.95427	-1.44848	Europe/London	1169
+		Spirit River		CA	01					55.78327	-118.83607	America/Edmonton	1157
+		Spainkbos		NL	03					52.22228	5.94738	Europe/Amsterdam	1155
+		Spratton		GB	ENG					52.32447	-0.95386	Europe/London	1150
+		Spring Valley		US	AZ					34.34503	-112.15905	America/Phoenix	1148
+		Springville		US	IA					42.05945	-91.44267	America/Chicago	1139
+		Speers		US	PA					40.12452	-79.87977	America/New_York	1132
+		Spring Glen		US	UT					39.65941	-110.85349	America/Denver	1126
+		Sprengenweg-Noord		NL	03					52.21839	5.95068	Europe/Amsterdam	1120
+		Springsure		AU	04					-24.11478	148.08849	Australia/Brisbane	1115
+		Spiere		BE	VLG					50.7189	3.35626	Europe/Brussels	1107
+		Spergau		DE	14					51.29347	12.02292	Europe/Berlin	1095
+spindleruv mlyn		Špindlerův Mlýn		CZ	82					50.72615	15.60944	Europe/Prague	1089
+		Spianate		IT	16					43.81075	10.7151	Europe/Rome	1089
+		Spechtenkamp		NL	09					52.13926	5.01758	Europe/Amsterdam	1080
+		Spatenhof		AT	06					46.9625	15.36111	Europe/Vienna	1021
+		Spiesheim		DE	08					49.81028	8.1275	Europe/Berlin	1012
+		Spannberg		AT	03					48.46393	16.73647	Europe/Vienna	1010
+speracedes		Spéracèdes		FR	93					43.6485	6.85889	Europe/Paris	1007
+		Springfield		US	NH					43.49507	-72.03342	America/New_York	1007
+sperchogeia		Sperchógeia		GR	ESYE25					37.07405	22.06248	Europe/Athens	1004
+		Spring Ridge		US	PA					40.35287	-75.98994	America/New_York	1003
+		Spring City		US	UT					39.48246	-111.49602	America/Denver	1002
+		Spigno Saturnia Inferiore		IT	07					41.31146	13.73685	Europe/Rome	954
+		Spinone al Lago		IT	09					45.76476	9.92157	Europe/Rome	947
+		Spital am Semmering		AT	06					47.61345	15.75096	Europe/Vienna	906
+		Sparone		IT	12					45.41442	7.54516	Europe/Rome	847
+		Spinetoli		IT	10					42.88984	13.76497	Europe/Rome	840
+		Spadola		IT	03					38.60378	16.337	Europe/Rome	770
+		Spielfeld		AT	06					46.70556	15.63722	Europe/Vienna	698
+		Spiczyn		PL	75					51.34128	22.75354	Europe/Warsaw	697
+		Sporminore		IT	17					46.23692	11.02919	Europe/Rome	639
+		Sperlinga		IT	15					37.76653	14.35075	Europe/Rome	600
+		Spineda		IT	09					45.0614	10.51165	Europe/Rome	532
+		Spulber		RO	40					45.75186	26.7608	Europe/Bucharest	500
+		Spittal		GB	WLS					51.86889	-4.9425	Europe/London	494
+		Spera		IT	17					46.07031	11.50899	Europe/Rome	476
+		Spessa		IT	09					45.11356	9.34856	Europe/Rome	321
+		Spigno Monferrato		IT	12					44.54314	8.33395	Europe/Rome	299
+		Spinete		IT	11					41.54431	14.48743	Europe/Rome	288
+		Spineto Scrivia		IT	12					44.83735	8.87375	Europe/Rome	272
+		Springview		US	NE					42.82444	-99.74901	America/Chicago	236
+		Spigno Saturnia Superiore		IT	07					41.31425	13.70888	Europe/Rome	231
+		Spriana		IT	09					46.2203	9.86425	Europe/Rome	86
+		Spasovo		BG	40					43.70168	28.30399	Europe/Sofia	0
+spin boldak		Spīn Bōldak		AF	23					31.00575	66.40001	Asia/Kabul	0
+sperah		Spērah		AF	37					33.20204	69.5152	Asia/Kabul	0
+		Spotsylvania		US	VA					38.20096	-77.58915	America/New_York	0

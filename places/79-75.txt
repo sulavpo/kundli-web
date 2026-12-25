@@ -1,0 +1,310 @@
+		Yunfu		CN	30					22.92787	112.03809	Asia/Shanghai	2612800
+		Yulin		CN	16					22.6305	110.14686	Asia/Shanghai	1056743
+		Yueyang		CN	11					29.37455	113.09481	Asia/Shanghai	991465
+		Yuncheng		CN	24					35.02306	110.99278	Asia/Shanghai	680036
+		Yuanping		CN	24					38.71528	112.7575	Asia/Shanghai	526000
+		Yunusobod		UZ	13					41.37139	69.27944	Asia/Tashkent	352000
+		Yunlong		CN	04					34.25281	117.25167	Asia/Shanghai	345393
+		Yuci		CN	24					37.68028	112.73194	Asia/Shanghai	235929
+		Yunjinghong		CN	29					22.01479	100.79843	Asia/Shanghai	205523
+		Yuen Long San Hui		HK	NYL					22.43333	114.03333	Asia/Hong_Kong	200000
+		Yuen Long		HK	NYL					22.44518	114.02621	Asia/Hong_Kong	200000
+		Yuzhno-Sakhalinsk		RU	64					46.9543	142.73559	Asia/Sakhalin	198973
+		Yuen Long Kau Hui		HK	NYL					22.44831	114.03199	Asia/Hong_Kong	169600
+		Yushu		CN	06					33.00118	97.00893	Asia/Shanghai	141308
+		Yuepu		CN	23					31.42694	121.42139	Asia/Shanghai	139328
+		Yushu		CN	05					44.82751	126.54063	Asia/Shanghai	124736
+		Yuanlin		TW	04					23.95671	120.57608	Asia/Taipei	124725
+		Yuyao		CN	02					30.05	121.14944	Asia/Shanghai	114177
+		Yuxi		CN	29					24.355	102.54222	Asia/Shanghai	103829
+		Yuma		US	AZ					32.72532	-114.6244	America/Phoenix	95548
+		Yuzivskyi		UA	05					48.0	37.80006	Europe/Kyiv	94228
+		Yunnanyi		CN	29					25.4245	100.689	Asia/Shanghai	93671
+		Yulinshi		CN	26					38.29181	109.73753	Asia/Shanghai	90870
+		Yuzhou		CN	09					34.15474	113.46811	Asia/Shanghai	87961
+		Yurga		RU	29					55.72306	84.88611	Asia/Novokuznetsk	84220
+		Yudong		CN	33					29.385	106.51944	Asia/Shanghai	81408
+		Yuktae-dong		KP	03					40.02472	128.15972	Asia/Pyongyang	76427
+yurihonjo		Yurihonjō		JP	02					39.3895	140.05813	Asia/Tokyo	76077
+		Yuanshang		CN	25					36.76833	120.34556	Asia/Shanghai	74253
+		Yunyang		CN	09					33.44743	112.71422	Asia/Shanghai	73922
+yueksekova		Yüksekova		TR	70					37.57362	44.28716	Europe/Istanbul	71729
+		Yumbo		CO	29					3.58236	-76.49147	America/Bogota	71436
+		Yukuhashi		JP	07					33.72873	130.983	Asia/Tokyo	71426
+		Yunmen		CN	33					30.08274	106.32376	Asia/Shanghai	68698
+		Yuba City		US	CA					39.14045	-121.61691	America/Los_Angeles	66941
+		Yunmeng Chengguanzhen		CN	12					31.06251	113.76545	Asia/Shanghai	64390
+		Yucheng		CN	25					34.92889	116.46528	Asia/Shanghai	62365
+		Yuxia		CN	26					34.06153	108.62905	Asia/Shanghai	60206
+		Yutan		CN	11					28.25831	112.56048	Asia/Shanghai	55312
+		Yunjin		CN	32					29.0818	105.64329	Asia/Shanghai	54385
+		Yucaipa		US	CA					34.03363	-117.04309	America/Los_Angeles	53328
+		Yunshan		CN	25					36.82417	120.22611	Asia/Shanghai	52249
+yuki		Yūki		JP	14					36.3	139.88333	Asia/Tokyo	50645
+		Yuexi		CN	33					30.91127	108.15926	Asia/Shanghai	47802
+		Yumbe		UG	N					3.46506	31.24689	Africa/Kampala	47600
+		Yuqunweng		CN	13					43.87444	81.62056	Asia/Urumqi	46759
+		Yuzawa		JP	02					39.16667	140.5	Asia/Tokyo	44346
+		Yurimaguas		PE	16					-5.90181	-76.12234	America/Lima	41827
+		Yuntai		CN	33					30.13894	107.20487	Asia/Shanghai	40328
+yuzhnoural'sk		Yuzhnoural’sk		RU	13					54.44845	61.26434	Asia/Yekaterinburg	39200
+		Yuanyang		CN	33					29.66572	106.55749	Asia/Shanghai	37009
+		Yufu		JP	30					33.1956	131.37829	Asia/Tokyo	32772
+		Yubileyny		RU	47					55.93333	37.83333	Europe/Moscow	32508
+		Yurigaoka		JP	07					33.84661	130.62963	Asia/Tokyo	31007
+		Yushan		CN	33					29.53284	108.42504	Asia/Shanghai	30981
+		Yugorsk		RU	32					61.31226	63.33067	Asia/Yekaterinburg	30878
+		Yujia		CN	33					30.8115	107.95377	Asia/Shanghai	30454
+		Yunlong		CN	33					30.5228	107.64196	Asia/Shanghai	29673
+		Yunji		CN	33					29.91943	107.34041	Asia/Shanghai	27564
+		Yuanyang		CN	15					34.78768	104.77531	Asia/Shanghai	26352
+		Yukon		US	OK					35.50672	-97.76254	America/Chicago	25892
+		Yushkovo		RU	47					55.55741	36.97176	Europe/Moscow	25324
+		Yuriria		MX	11					20.21075	-101.13194	America/Mexico_City	25216
+yusuf as-siddiq		Yūsuf aṣ-Ṣiddīq		EG	04					29.385	30.557	Africa/Cairo	23965
+		Yufengshan		CN	33					29.71975	106.72342	Asia/Shanghai	23917
+yurecuaro		Yurécuaro		MX	16					20.33954	-102.28219	America/Mexico_City	23843
+		Yugawara		JP	19					35.15	139.06667	Asia/Tokyo	23426
+		Yuli		CN	13					41.33699	86.25663	Asia/Shanghai	22474
+		Yucca Valley		US	CA					34.11417	-116.43224	America/Los_Angeles	21600
+yur'yev-pol'skiy		Yur’yev-Pol’skiy		RU	83					56.5046	39.67931	Europe/Moscow	19906
+		Yuzhnyy		RU	04					53.25417	83.69361	Asia/Barnaul	19515
+yumurtalik		Yumurtalık		TR	81					36.76863	35.78938	Europe/Istanbul	17654
+		Yujing		TW	04					23.12493	120.46138	Asia/Taipei	16597
+		Yuxi		CN	33					30.32392	105.77743	Asia/Shanghai	16463
+		Yunshan		CN	15					34.76063	105.79252	Asia/Shanghai	16220
+		Yulong		CN	33					29.54615	105.81044	Asia/Shanghai	16072
+		Yumare		VE	22					10.59703	-68.67328	America/Caracas	15661
+		Yutz		FR	44					49.35571	6.1926	Europe/Paris	15659
+yumen		Yùmén		CN	15					40.29145	97.04541	Asia/Shanghai	15612
+		Yulong		CN	15					33.51003	105.1812	Asia/Shanghai	15397
+		Yu Chui		HK	NST					22.38059	114.2053	Asia/Hong_Kong	14944
+		Yuzha		RU	21					56.58374	42.01177	Europe/Moscow	14678
+		Yura		JP	41					35.48333	133.75	Asia/Tokyo	14228
+		Yupan		CN	15					34.91651	104.91558	Asia/Shanghai	14227
+		Yunak		TR	71					38.81418	31.73223	Europe/Istanbul	14050
+		Yuza		JP	44					39.01573	139.92909	Asia/Tokyo	13615
+yuryuzan'		Yuryuzan’		RU	13					54.86333	58.42194	Asia/Yekaterinburg	13424
+		Yundum		GM	05					13.34556	-16.67278	Africa/Banjul	13162
+		Yuet Wu		HK	NTM					22.37529	113.96814	Asia/Hong_Kong	12513
+		Yuelai		CN	33					30.20531	108.26699	Asia/Shanghai	12298
+		Yuasa		JP	43					34.03686	135.18041	Asia/Tokyo	11960
+		Yunguyo		PE	21					-16.25	-69.08333	America/Lima	11946
+		Yulee		US	FL					30.6319	-81.60649	America/New_York	11491
+yuezuencue yil		Yüzüncü Yıl		TR	04					39.70278	43.03899	Europe/Istanbul	11489
+yur'yevets		Yur’yevets		RU	21					57.31213	43.10395	Europe/Moscow	11488
+		Yungay		CL	18					-37.11977	-72.01984	America/Santiago	11177
+		Yumbel		CL	06					-37.0982	-72.56084	America/Santiago	11111
+		Yuntai		CN	15					33.44634	105.66561	Asia/Shanghai	10962
+		Yuzhno-Sukhokumsk		RU	17					44.66033	45.6475	Europe/Moscow	10665
+		Yuelai		CN	33					29.73012	106.54489	Asia/Shanghai	10654
+		Yuchi		CN	33					30.26577	108.22354	Asia/Shanghai	10607
+		Yuye shequ		CN	30					22.56606	113.86888	Asia/Shanghai	10086
+		Yunoo		JP	06					35.79324	136.19614	Asia/Tokyo	10002
+		Yurigaoka		JP	19					35.6047	139.51714	Asia/Tokyo	9832
+		Yuanmen		CN	15					34.79722	105.8925	Asia/Shanghai	9830
+		Yushima		JP	40					35.70603	139.76699	Asia/Tokyo	9810
+		Yuehai Residential		CN	30					22.51388	113.92917	Asia/Shanghai	9732
+		Yuanjue		CN	33					29.55846	105.31719	Asia/Shanghai	9629
+		Yuli		NG	46					9.69707	10.2735	Africa/Lagos	9549
+		Yuehai		CN	30					22.5481	113.94705	Asia/Shanghai	8743
+		Yutsa		RU	70					43.95639	43.01278	Europe/Moscow	8702
+		Yuhuang		CN	15					33.29227	105.22467	Asia/Shanghai	8468
+yuzaki		Yūzaki		JP	28					34.58669	135.77851	Asia/Tokyo	8167
+		Yue Wan Estate		HK	HEA					22.26592	114.24129	Asia/Hong_Kong	7998
+		Yukhnov		RU	25					54.74403	35.23233	Europe/Moscow	7934
+		Yuzawa		JP	29					36.93804	138.81331	Asia/Tokyo	7926
+		Yurgamysh		RU	40					55.3749	64.46043	Asia/Yekaterinburg	7888
+		Yugo-Kamskiy		RU	90					57.7026	55.5904	Asia/Yekaterinburg	7779
+		Yuzhno-Kurilsk		RU	64					44.02734	145.86146	Asia/Sakhalin	7777
+		Yuto		AR	10					-23.64281	-64.47162	America/Argentina/Jujuy	7732
+yuvacik		Yuvacık		TR	41					40.68815	29.96738	Europe/Istanbul	7338
+yubari		Yūbari		JP	12					43.03778	141.95778	Asia/Tokyo	7334
+		Yuzaixue		CN	30					22.49682	113.87212	Asia/Shanghai	7020
+		Yusufeli		TR	08					40.82042	41.53743	Europe/Istanbul	6847
+		Yudi		CN	33					29.00326	108.91545	Asia/Shanghai	6303
+		Yushu		CN	15					33.95978	106.00571	Asia/Shanghai	6012
+		Yung Shue Wan		HK	NIS					22.22623	114.11241	Asia/Hong_Kong	6000
+		Yurty		RU	20					56.0498	97.6348	Asia/Irkutsk	5902
+		Yuni		PH	40					13.4124	122.4846	Asia/Manila	5714
+		Yura		PE	04					-16.25223	-71.67969	America/Lima	5686
+		Yuguan		CN	15					33.63539	106.16716	Asia/Shanghai	5645
+		Yuncos		ES	54					40.0859	-3.87106	Europe/Madrid	5615
+		Yuni		JP	12					43.00722	141.78444	Asia/Tokyo	5426
+		Yumaguzino		RU	08					52.90412	56.39329	Asia/Yekaterinburg	5353
+		Yulin		CN	33					31.67517	109.48636	Asia/Shanghai	5336
+yusefabad		Yūsefābād		IR	26					35.5813	51.052	Asia/Tehran	5308
+		Yungay		PE	02					-9.13833	-77.74361	America/Lima	5269
+		Yunusemre		TR	04					39.24478	42.88052	Europe/Istanbul	5226
+		Yue On Court		HK	HSO					22.24304	114.15746	Asia/Hong_Kong	5175
+		Yuquanying		CN	21					38.1377	105.985	Asia/Shanghai	5030
+		Yu'hu Bay		CN	30					22.57401	113.85422	Asia/Shanghai	5008
+		Yumbing		PH	10					9.23933	124.65778	Asia/Manila	4930
+yusefabad-e qavam		Yūsefābād-e Qavām		IR	26					35.6786	50.9025	Asia/Tehran	4895
+		Yuty		PY	05					-26.61415	-56.24727	America/Asuncion	4774
+		Yuezhao		CN	15					33.14059	105.16108	Asia/Shanghai	4663
+		Yurginskoye		RU	78					56.81911	67.39294	Asia/Yekaterinburg	4606
+		Yuhe		CN	15					32.99907	105.48614	Asia/Shanghai	4539
+		Yuzhnyy		RU	38					45.0025	40.47472	Europe/Moscow	4504
+yutenji		Yūtenji		JP	40					35.63785	139.69344	Asia/Tokyo	4459
+		Yulei		CN	15					32.84056	105.00806	Asia/Shanghai	4360
+		Yukamenskoye		RU	80					57.8878	52.245	Europe/Samara	4278
+		Yurino		RU	45					56.29441	46.30198	Europe/Moscow	4199
+		Yushala		RU	71					57.07611	64.26011	Asia/Yekaterinburg	4169
+		Yurla		RU	90					59.32379	54.32209	Asia/Yekaterinburg	4058
+		Yunomae		JP	21					32.28333	130.98333	Asia/Tokyo	4046
+		Yuyecun		CN	30					22.5681	113.86585	Asia/Shanghai	3822
+		Yuma		US	CO					40.12221	-102.72521	America/Denver	3596
+		Yurovka		RU	38					45.1147	37.41882	Europe/Moscow	3510
+		Yuzhna Lomuvatka		UA	14					48.43829	38.53116	Europe/Kyiv	3408
+yuxari salahli		Yuxarı Salahlı		AZ	40					41.24347	45.26685	Asia/Baku	3406
+		Yuzhnyy		RU	38					44.72111	39.87918	Europe/Moscow	3320
+		Yusuhara		JP	20					33.38333	132.91667	Asia/Tokyo	3307
+		Yunquera		ES	51					36.73252	-4.92122	Europe/Madrid	3298
+		Yunwu		CN	33					30.6006	109.12537	Asia/Shanghai	3287
+yukari		Yukarı		TR	88					40.04109	43.65822	Europe/Istanbul	3246
+		Yuzhnyy		RU	23					54.54837	20.59843	Europe/Kaliningrad	3111
+		Yupiltepeque		GT	11					14.19705	-89.79262	America/Guatemala	3028
+		Yue Fai Court		HK	HSO					22.2498	114.15678	Asia/Hong_Kong	3025
+		Yubilyeyny		BY	05					53.8191	27.5215	Europe/Minsk	3000
+		Yuganets		RU	51					56.2508	43.23069	Europe/Moscow	2991
+		Yurivka		UA	14					48.50452	38.97841	Europe/Kyiv	2893
+		Yurkivka		UA	01					49.01082	31.08797	Europe/Kyiv	2887
+		Yue Kwong Chuen		HK	HSO					22.25158	114.15764	Asia/Hong_Kong	2679
+		Yushan		CN	07					26.90863	118.56713	Asia/Shanghai	2640
+		Yumani		BO	04					-16.03574	-69.14843	America/La_Paz	2500
+		Yuncler		ES	54					40.04079	-3.89979	Europe/Madrid	2467
+		Yunquera de Henares		ES	54					40.75139	-3.1626	Europe/Madrid	2420
+		Yug		RU	90					57.7293	56.172	Asia/Yekaterinburg	2412
+		Yubo		PH	06					10.3896	123.069	Asia/Manila	2373
+yuscaran		Yuscarán		HN	07					13.94439	-86.85241	America/Tegucigalpa	2371
+		Yuhexin		CN	30					22.56502	113.87899	Asia/Shanghai	2301
+		Yuzhnyy-Kospashskiy		RU	90					58.9725	57.759	Asia/Yekaterinburg	2275
+		Yulara		AU	03					-25.2406	130.9889	Australia/Darwin	2244
+		Yunus Emre Mahallesi		TR	88					39.88439	43.99164	Europe/Istanbul	2196
+		Yuryivka		UA	04					48.74323	36.01692	Europe/Kyiv	2193
+		Yudomari		JP	18					30.2347	130.47942	Asia/Tokyo	2034
+		Yuyama		JP	21					32.32872	131.05477	Asia/Tokyo	2033
+yuecekapi		Yücekapı		TR	04					39.75295	42.7386	Europe/Istanbul	2019
+yuezbasilar		Yüzbaşılar		TR	88					39.99759	44.05096	Europe/Istanbul	1936
+		Yukhari Dashkasan		AZ	16					40.49357	46.07175	Asia/Baku	1900
+		Yurkivtsi		UA	03					48.50197	25.93335	Europe/Kyiv	1846
+		Yuala		CI	96					7.56667	-6.51667	Africa/Abidjan	1778
+		Yunakivka		UA	21					51.12262	35.0385	Europe/Kyiv	1741
+yusufpasa		Yusufpaşa		TR	84					40.60865	43.09419	Europe/Istanbul	1714
+		Yustis		MX	11					20.58201	-100.86439	America/Mexico_City	1713
+yuzbash kandi		Yūzbāsh Kandī		IR	33					37.1019	46.1148	Asia/Tehran	1693
+yunusoglu		Yunusoğlu		TR	81					36.81627	35.27784	Europe/Istanbul	1669
+		Yubileynyy		RU	90					58.7794	57.7822	Asia/Yekaterinburg	1656
+yukarigoecmez		Yukarıgöçmez		TR	04					39.30306	42.90635	Europe/Istanbul	1625
+yuxari aran		Yuxarı Aran		AZ	12					39.73361	47.655	Asia/Baku	1623
+		Yuvileyne		UA	08					46.48739	33.21514	Europe/Kyiv	1558
+yueregil		Yüreğil		TR	03					39.0248	31.02672	Europe/Istanbul	1491
+		Yuvaca		TR	09					37.64639	27.2529	Europe/Istanbul	1463
+yusef reza		Yūsef Reẕā		IR	26					35.3575	51.6927	Asia/Tehran	1453
+yunaki		Yūnakī		IR	03					31.26395	51.23216	Asia/Tehran	1449
+		Yuguzhuang		CN	28					39.64	117.35889	Asia/Shanghai	1442
+		Yungaburra		AU	04					-17.27058	145.58335	Australia/Brisbane	1357
+		Yuva		TR	75					38.24476	34.15368	Europe/Istanbul	1347
+yukaricamurlu		Yukarıçamurlu		TR	88					39.94972	44.39722	Europe/Istanbul	1329
+		Yushkozero		RU	28					64.7505	32.10756	Europe/Moscow	1300
+yuwangala		Ýuwangala		TM	02					38.44526	56.50009	Asia/Ashgabat	1286
+yukari tasyalak		Yukarı Taşyalak		TR	63					36.96306	40.13194	Europe/Istanbul	1268
+		Yutan		US	NE					41.245	-96.39725	America/Chicago	1212
+		Yuzvyn		UA	23					49.203	28.22068	Europe/Kyiv	1200
+		Yuvallim		IL	03					32.87756	35.27031	Asia/Jerusalem	1179
+		Yutanduchi de Guerrero		MX	20					17.0402	-97.29795	America/Mexico_City	1148
+		Yuzhynets		UA	03					48.53812	25.66149	Europe/Kyiv	1128
+yukarikasikara		Yukarıkaşıkara		TR	33					38.34556	30.86695	Europe/Istanbul	1068
+yukari kuepkiran		Yukarı Küpkıran		TR	04					39.70667	43.255	Europe/Istanbul	1062
+yukari kuembet		Yukarı Kümbet		TR	84					40.13881	43.12749	Europe/Istanbul	1026
+		Yuyapichis		PE	10					-9.62789	-74.97459	America/Lima	739
+yupan		Yupán		PE	02					-8.61473	-77.9687	America/Lima	689
+		Yungar		PE	02					-9.37782	-77.59224	America/Lima	595
+		Yufrus		YE	25					13.45529	43.94704	Asia/Aden	0
+yuecebag		Yücebağ		TR	76					38.39367	41.26713	Europe/Istanbul	0
+yuntdag		Yuntdağ		TR	35					38.93167	27.21361	Europe/Istanbul	0
+yueregir		Yüreğir		TR	81					36.97439	35.35916	Europe/Istanbul	0
+yus'va		Yus’va		RU	90					58.96521	54.96012	Asia/Yekaterinburg	0
+yur'ya		Yur’ya		RU	33					59.04453	49.27533	Europe/Kirov	0
+yueruek		Yürük		TR	59					40.93553	27.06631	Europe/Istanbul	0
+		Yuepuhu		CN	13					39.23503	76.76819	Asia/Shanghai	0
+yul'yevka		Yul’yevka		KZ	13					52.11775	64.27539	Asia/Qostanay	0
+		Yumen		CN	15					40.28333	97.2	Asia/Shanghai	0
+		Yuanquan		CN	15					40.5	95.8	Asia/Shanghai	0
+		Yushan		CN	01					31.67265	118.48456	Asia/Shanghai	0
+		Yuzhong Chengguanzhen		CN	15					35.84278	104.1125	Asia/Shanghai	0
+		Yuyue		CN	12					30.0182	113.96325	Asia/Shanghai	0
+		Yuzhou		CN	10					39.83246	114.57594	Asia/Shanghai	0
+		Yuxi		CN	18					28.889	107.594	Asia/Shanghai	0
+		Yutian		CN	10					39.88169	117.74796	Asia/Shanghai	0
+		Yuping		CN	29					22.97693	103.71085	Asia/Shanghai	0
+		Yunxian Chengguanzhen		CN	12					32.83129	110.80875	Asia/Shanghai	0
+		Yunxixian Chengguanzhen		CN	12					32.98276	110.42306	Asia/Shanghai	0
+		Yunxi		CN	32					31.2264	105.38614	Asia/Shanghai	0
+		Yunxi		CN	11					29.47328	113.2458	Asia/Shanghai	0
+		Yunling		CN	07					23.95384	117.33603	Asia/Shanghai	0
+		Yunhe		CN	29					26.5601	100.17625	Asia/Shanghai	0
+		Yuncheng		CN	25					35.59833	115.93472	Asia/Shanghai	0
+		Yujin		CN	32					29.20909	103.94556	Asia/Shanghai	0
+		Yueyang		CN	24					36.2896	111.91454	Asia/Shanghai	0
+		Yuecheng		CN	32					28.64157	102.5087	Asia/Shanghai	0
+		Yucheng		CN	25					36.93099	116.65691	Asia/Shanghai	0
+		Yuanshan		CN	30					24.36959	114.48962	Asia/Shanghai	0
+		Yuanmou		CN	29					25.70589	101.86875	Asia/Shanghai	0
+		Yuanling		CN	11					28.44861	110.40222	Asia/Shanghai	0
+		Yuanjiazhuang		CN	26					33.52319	107.983	Asia/Shanghai	0
+		Yuanba		CN	32					32.32563	105.96178	Asia/Shanghai	0
+		Yuanyang		CN	09					35.0581	113.94184	Asia/Shanghai	0
+		Yuhai		CN	21					36.98129	105.90606	Asia/Shanghai	0
+		Yunzhong		CN	24					39.82707	113.09622	Asia/Shanghai	0
+		Yutai		CN	25					35.00337	116.64503	Asia/Shanghai	0
+		Yuseong		KR	19					36.35389	127.33667	Asia/Seoul	0
+		Yunxing		CN	24					39.9991	112.69787	Asia/Shanghai	0
+		Yuquan		CN	24					40.44259	113.97442	Asia/Shanghai	0
+		Yuto		CO	11					5.53111	-76.63578	America/Bogota	0
+		Yuracmarca		PE	02					-8.73761	-77.9036	America/Lima	0
+		Yuracyacu		PE	22					-5.93139	-77.22667	America/Lima	0
+		Yunga		PE	18					-16.2	-70.68333	America/Lima	0
+		Yucay		PE	08					-13.32139	-72.08222	America/Lima	0
+		Yunji		CN	11					26.6932	112.66748	Asia/Shanghai	0
+		Yushan		CN	04					31.67748	120.80134	Asia/Shanghai	0
+		Yuanzhou		CN	03					27.79846	114.37608	Asia/Shanghai	0
+		Yuling		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.72205	84.738	Asia/Kathmandu	0
+		Yuldo		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.48209	83.01633	Asia/Kathmandu	0
+		Yune		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.2238	84.65232	Asia/Kathmandu	0
+		Yuche		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.37929	84.1673	Asia/Kathmandu	0
+		Yunga		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.28026	84.0734	Asia/Kathmandu	0
+		Yutuki		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.59834	85.27477	Asia/Kathmandu	0
+		Yutimat		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.61236	85.27836	Asia/Kathmandu	0
+		Yutara		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.24656	84.22567	Asia/Kathmandu	0
+		Yunri		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.15949	84.51724	Asia/Kathmandu	0
+		Yunru		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.20771	84.31076	Asia/Kathmandu	0
+		Yughar		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.67086	84.22215	Asia/Kathmandu	0
+		Yungang		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.10011	85.31326	Asia/Kathmandu	0
+		Yubra		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.26995	85.57925	Asia/Kathmandu	0
+		Yurba		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.00696	85.30325	Asia/Kathmandu	0
+		Yupubang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.38451	82.80764	Asia/Kathmandu	0
+		Yuribang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.61013	82.74726	Asia/Kathmandu	0
+		Yuddhanagar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.55499	83.53787	Asia/Kathmandu	0
+		Yuddhapur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.03401	85.46631	Asia/Kathmandu	0
+		Yuna		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.68769	81.69919	Asia/Kathmandu	0
+		Yuanhe		CN	04					31.39929	120.61445	Asia/Shanghai	0
+		Yunyang		CN	04					31.99563	119.56463	Asia/Shanghai	0
+		Yulong		CN	04					33.38324	120.13058	Asia/Shanghai	0
+yunlan		Yuṅlāṅ		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.10007	85.30953	Asia/Kathmandu	0
+yuragoth		Yurāgoṭh		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.97454	86.20188	Asia/Kathmandu	0
+yulin		Yuliṅ		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.72187	84.73584	Asia/Kathmandu	0
+		Yuchi		KR	16					34.80247	126.83899	Asia/Seoul	0
+		Yureo		KR	16					34.87102	127.18702	Asia/Seoul	0
+		Yubaraj		NP	1	Morang	मोरङ	Koshi	कोशी	26.65182	87.34537	Asia/Kathmandu	0
+		Yulin		CN	16					22.65541	110.17819	Asia/Shanghai	0
+		Yufeng		CN	16					24.31756	109.45569	Asia/Shanghai	0
+yuga		Yũgā		NP	4			Gandaki Pradesh	गण्डकी	28.27882	84.07085	Asia/Kathmandu	0
+		Yunhe		CN	10					38.30922	116.83199	Asia/Shanghai	0
+		Yuhua		CN	10					38.00989	114.52793	Asia/Shanghai	0
+yuru		Yũru		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.20727	84.30843	Asia/Kathmandu	0
+yuri		Yũri̇̄		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.15857	84.51686	Asia/Kathmandu	0
+		Yueyang		CN	11					29.36778	113.12019	Asia/Shanghai	0
+		Yuanhui		CN	09					33.56611	114.0278	Asia/Shanghai	0
+		Yuwangtai		CN	09					34.77437	114.34305	Asia/Shanghai	0

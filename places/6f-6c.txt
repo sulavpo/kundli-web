@@ -1,0 +1,511 @@
+		Olinda		BR	30					-8.00889	-34.85528	America/Recife	364717
+		Oldham		GB	ENG					53.54051	-2.1183	Europe/London	237110
+		Olongapo		PH	03					14.82917	120.28278	Asia/Manila	221178
+		Olsztyn		PL	85					53.78376	20.49272	Europe/Warsaw	169793
+		Oldenburg		DE	06					53.14039	8.21479	Europe/Berlin	159218
+		Olathe		US	KS					38.8814	-94.81913	America/Chicago	134305
+		Olmaliq		UZ	14					40.84472	69.59833	Asia/Tashkent	133400
+		Olanchito		HN	18					15.48131	-86.57415	America/Tegucigalpa	124286
+		Oleksiyivka		UA	07					50.04516	36.19322	Europe/Kyiv	100500
+		Oleksandrivskyi		UA	05					47.96788	37.80335	Europe/Kyiv	100330
+		Olomouc		CZ	84					49.59552	17.25175	Europe/Prague	99496
+		Olupona		NG	42					7.60039	4.19264	Africa/Lagos	95002
+olavarria		Olavarría		AR	01					-36.89384	-60.32319	America/Argentina/Buenos_Aires	89721
+		Oleksandriya		UA	10					48.67466	33.11761	Europe/Kyiv	76097
+		Olbia		IT	14					40.92337	9.49802	Europe/Rome	60345
+oltinko`l		Oltinko‘l		UZ	09					43.06874	58.90372	Asia/Samarkand	59122
+		Olympia		US	WA					47.04491	-122.90169	America/Los_Angeles	55733
+olimpia		Olímpia		BR	27					-20.73722	-48.91472	America/Sao_Paulo	55130
+		Ol Kalou		KE	43					-0.27088	36.37917	Africa/Nairobi	47795
+		Olavanna		IN	13					11.21836	75.83248	Asia/Kolkata	43895
+		Olival		PT	14					38.77079	-9.25015	Europe/Lisbon	42961
+		Oliveira		BR	15					-20.69639	-44.82722	America/Sao_Paulo	40576
+		Olney		US	PA					40.04122	-75.12379	America/New_York	39154
+		Olkusz		PL	77					50.2813	19.56503	Europe/Warsaw	37744
+olesnica		Oleśnica		PL	72					51.21338	17.38986	Europe/Warsaw	36956
+		Olive Branch		US	MS					34.96176	-89.82953	America/Chicago	36010
+		Old City		PS	WE					31.77667	35.23417	Asia/Hebron	36000
+		Oleiros		ES	58					43.33333	-8.31667	Europe/Madrid	35559
+		Oleksandrivska Slobidka		UA	12					50.41827	30.47807	Europe/Kyiv	34100
+		Olney		US	MD					39.15316	-77.06692	America/New_York	33844
+		Olivais		PT	14					38.76994	-9.10674	Europe/Lisbon	33788
+		Olot		ES	56					42.18096	2.49012	Europe/Madrid	33524
+olawa		Oława		PL	72					50.9466	17.2926	Europe/Warsaw	33029
+		Oldenzaal		NL	15					52.31333	6.92917	Europe/Amsterdam	31410
+olbin		Ołbin		PL	72					51.12132	17.05303	Europe/Warsaw	31216
+		Oliver-Valdefierro		ES	52					41.64454	-0.93349	Europe/Madrid	30228
+olhao		Olhão		PT	09					37.0286	-7.8411	Europe/Lisbon	29239
+		Oliva		ES	60					38.91971	-0.11935	Europe/Madrid	28419
+		Olindina		BR	05					-11.36667	-38.33333	America/Bahia	28304
+		Old Harbour		JM	10					17.94144	-77.10898	America/Jamaica	26024
+		Olpe		DE	07					51.02899	7.85139	Europe/Berlin	25686
+		Oltiariq		UZ	03					40.39194	71.47417	Asia/Tashkent	25543
+		Oleshky		UA	08					46.62553	32.72426	Europe/Kyiv	24639
+		Oliveira do Douro		PT	17					41.12466	-8.58463	Europe/Lisbon	24407
+		Olching		DE	02					48.2	11.33333	Europe/Berlin	23978
+		Old Bridge		US	NJ					40.41483	-74.36543	America/New_York	23753
+		Old Shinyanga		TZ	15					-3.55	33.4	Africa/Dar_es_Salaam	23747
+		Olenegorsk		RU	49					68.1432	33.25287	Europe/Moscow	23670
+		Oltu		TR	25					40.53945	41.98722	Europe/Istanbul	23504
+		Olesa de Montserrat		ES	56					41.54372	1.89407	Europe/Madrid	23301
+oltenita		Olteniţa		RO	41					44.08333	26.63333	Europe/Bucharest	22624
+		Olivet		FR	24					47.86219	1.8991	Europe/Paris	22604
+		Oliveira dos Brejinhos		BR	05					-12.31694	-42.89611	America/Bahia	21810
+		Old Trafford		GB	ENG					53.45756	-2.28818	Europe/London	21447
+olho d'agua das flores		Olho d'Água das Flores		BR	02					-9.53611	-37.29389	America/Maceio	21132
+		Olympic		HK	KYT					22.31939	114.15736	Asia/Hong_Kong	19373
+		Old Jamestown		US	MO					38.83494	-90.28511	America/Chicago	19184
+		Olten		CH	SO					47.34999	7.90329	Europe/Zurich	18362
+olho d'agua das cunhas		Olho d’Água das Cunhãs		BR	13					-4.13873	-45.11881	America/Fortaleza	17919
+		Olari		FI	01					60.17239	24.72713	Europe/Helsinki	16929
+		Olecko		PL	85					54.03374	22.50704	Europe/Warsaw	15923
+		Olsberg		DE	07					51.35613	8.48899	Europe/Berlin	15814
+		Old Swan		GB	ENG					53.41392	-2.90889	Europe/London	15596
+		Oliwa		PL	82					54.40723	18.55363	Europe/Warsaw	14618
+		Oldsmar		US	FL					28.03418	-82.6651	America/New_York	14170
+olpad		Olpād		IN	09					21.33649	72.75161	Asia/Kolkata	14091
+		Ollioules		FR	93					43.1399	5.84766	Europe/Paris	13916
+		Olean		US	NY					42.07756	-78.42974	America/New_York	13870
+		Olivehurst		US	CA					39.09545	-121.55219	America/Los_Angeles	13656
+olinda nova do maranhao		Olinda Nova do Maranhão		BR	13					-2.99806	-44.99694	America/Fortaleza	13577
+		Olympia Heights		US	FL					25.72677	-80.35533	America/New_York	13488
+		Ol Kalau South Settlement		KE	43					-0.27444	36.33999	Africa/Nairobi	13234
+olhos de agua		Olhos de Água		PT	09					37.09024	-8.19168	Europe/Lisbon	13221
+		Olot Shahri		UZ	02					39.415	63.80333	Asia/Samarkand	13200
+		Oliva		AR	05					-32.03823	-63.57063	America/Argentina/Cordoba	12890
+		Oluta		MX	30					17.92972	-94.89662	America/Mexico_City	12709
+		Oleggio		IT	12					45.59674	8.64213	Europe/Rome	12655
+		Oloron-Sainte-Marie		FR	75					43.19441	-0.61069	Europe/Paris	12611
+olmue		Olmué		CL	01					-32.99577	-71.19136	America/Santiago	12499
+		Olgiate Olona		IT	09					45.63706	8.88147	Europe/Rome	12215
+		Olfen		DE	07					51.70787	7.37893	Europe/Berlin	12133
+		Old Yundum		GM	05					13.3625	-16.68611	Africa/Banjul	12042
+		Olivenza		ES	57					38.68269	-7.10046	Europe/Madrid	11977
+		Oliveira de Azemeis		PT	02					40.84101	-8.47555	Europe/Lisbon	11771
+olivenca		Olivença		BR	02					-9.51861	-37.19056	America/Maceio	11657
+		Olbernhau		DE	13					50.6587	13.3425	Europe/Berlin	11162
+		Olonne-sur-Mer		FR	52					46.53524	-1.77293	Europe/Paris	11157
+		Oldbury		GB	ENG					52.5	-2.01667	Europe/London	10830
+		Olgiate Comasco		IT	09					45.78436	8.96816	Europe/Rome	10733
+		Old Saybrook		US	CT					41.29177	-72.3762	America/New_York	10627
+		Oloitokitok		KE	19					-2.92724	37.5103	Africa/Nairobi	10568
+		Olesno		PL	79					50.87698	18.42094	Europe/Warsaw	10236
+		Olevsk		UA	27					51.22482	27.65228	Europe/Kyiv	10032
+		Olonets		RU	28					60.98106	32.97261	Europe/Moscow	10005
+		Olagadam		IN	25					11.56558	77.64284	Asia/Kolkata	9958
+		Oldenburg in Holstein		DE	10					54.29498	10.89043	Europe/Berlin	9940
+		Olaya Herrera		CO	20					1.24803	-77.49085	America/Bogota	9820
+		Olmos		PE	14					-5.98472	-79.74528	America/Lima	9800
+		Oldbawn		IE	L					53.27556	-6.3675	Europe/Dublin	9784
+		Old Man Bay		KY	00					19.34419	-81.17652	America/Cayman	9682
+		Olaine		LV	A2					56.79583	23.93726	Europe/Riga	9654
+		Olympic Village		CA	02					49.26997	-123.11185	America/Vancouver	9423
+		Old East York		CA	08					43.69678	-79.33549	America/Toronto	9233
+		Olds		CA	01					51.78341	-114.10199	America/Edmonton	9209
+		Old Jeswang		GM	01					13.45861	-16.66333	Africa/Banjul	9064
+		Olney		US	IL					38.73088	-88.08532	America/Chicago	9005
+		Olmsted Falls		US	OH					41.37505	-81.90819	America/New_York	8889
+		Olyokminsk		RU	63					60.3743	120.4203	Asia/Yakutsk	8813
+		Olivares		ES	51					37.41802	-6.15603	Europe/Madrid	8759
+		Old Orchard Beach		US	ME					43.51731	-70.37755	America/New_York	8624
+olho d'agua do casado		Olho d'Água do Casado		BR	02					-9.50194	-37.83389	America/Maceio	8522
+olamze		Olamzé		CM	14					2.21667	11.08333	Africa/Douala	8518
+		Olvera		ES	51					36.93418	-5.26678	Europe/Madrid	8515
+		Oleksandrivka		UA	10					48.968	32.23968	Europe/Kyiv	8464
+		Olovyannaya		RU	93					50.94627	115.57553	Asia/Chita	8247
+		Old Forge		US	PA					41.37119	-75.73491	America/New_York	8048
+		Oleksiyevo-Druzhkivka		UA	05					48.57909	37.60941	Europe/Kyiv	7959
+		Old Harbour Bay		JM	10					17.90918	-77.09718	America/Jamaica	7912
+		Olivette		US	MO					38.66533	-90.37595	America/Chicago	7870
+		Olombo		CG	08					-1.2653	15.89996	Africa/Brazzaville	7821
+		Olingan		PH	09					8.5381	123.3216	Asia/Manila	7806
+		Old Town		US	ME					44.93423	-68.64531	America/New_York	7624
+ol'gino		Ol’gino		RU	42					59.83702	29.92266	Europe/Moscow	7600
+		Oleksandrivka		UA	17					46.32868	30.63562	Europe/Kyiv	7600
+		Olsztynek		PL	85					53.58374	20.28471	Europe/Warsaw	7591
+olofstroem		Olofström		SE	02					56.2773	14.53402	Europe/Stockholm	7526
+		Oliena		IT	14					40.27617	9.40193	Europe/Rome	7264
+		Old Windsor		GB	ENG					51.45807	-0.58674	Europe/London	7168
+		Olutanga		PH	09					7.31056	122.84639	Asia/Manila	7133
+		Old Jefferson		US	LA					30.38269	-91.01705	America/Chicago	6980
+		Olginate		IT	09					45.79126	9.41869	Europe/Rome	6979
+		Old Harlow		GB	ENG					51.78353	0.13381	Europe/London	6968
+oltaszyn		Ołtaszyn		PL	72					51.06176	17.02869	Europe/Warsaw	6948
+		Ollon		CH	VD					46.29524	6.99314	Europe/Zurich	6665
+		Old Greenwich		US	CT					41.02287	-73.56485	America/New_York	6611
+		Olney		GB	ENG					52.15345	-0.70201	Europe/London	6477
+		Oleksandrivsk		UA	14					48.58611	39.18946	Europe/Kyiv	6401
+		Olevano sul Tusciano		IT	04					40.65721	15.02305	Europe/Rome	6399
+		Ola		RU	44					59.58032	151.29946	Asia/Magadan	6347
+		Olocuilta		SV	06					13.56972	-89.11722	America/El_Salvador	6324
+		Olgiate Molgora		IT	09					45.73028	9.40335	Europe/Rome	6311
+olula del rio		Olula del Río		ES	51					37.35445	-2.29754	Europe/Madrid	6244
+		Oliveira do Bairro		PT	02					40.5146	-8.49386	Europe/Lisbon	6239
+		Oliveira		PT	04					41.47819	-8.46965	Europe/Lisbon	6222
+		Old City		US	PA					39.9465	-75.14684	America/New_York	6197
+olho d'agua		Olho d'Água		BR	17					-7.22778	-37.75056	America/Fortaleza	6060
+		Old Tappan		US	NJ					41.01065	-73.99125	America/New_York	6016
+		Olival Basto		PT	14					38.79079	-9.16621	Europe/Lisbon	5959
+		Olbersdorf		DE	13					50.87304	14.77035	Europe/Berlin	5948
+olinala		Olinalá		MX	12					17.77841	-98.73937	America/Mexico_City	5792
+		Oleksandrivka		UA	05					48.70744	36.9127	Europe/Kyiv	5740
+		Oleksandrivka		UA	05					47.92073	37.57872	Europe/Kyiv	5740
+		Oleiros		PT	06					39.91893	-7.9137	Europe/Lisbon	5721
+		Olival		PT	17					41.05024	-8.54416	Europe/Lisbon	5715
+		Oliva de la Frontera		ES	57					38.27595	-6.91873	Europe/Madrid	5682
+		Olevano Romano		IT	07					41.85869	13.03601	Europe/Rome	5614
+olulung'a		Olulung’a		KE	41					-1.00268	35.66336	Africa/Nairobi	5609
+		Olodio		CI	76					4.71589	-7.46696	Africa/Abidjan	5554
+		Old Bethpage		US	NY					40.7626	-73.45318	America/New_York	5523
+olhos d'agua		Olhos d'Água		BR	15					-17.39694	-43.57333	America/Sao_Paulo	5385
+		Old Fig Garden		US	CA					36.79885	-119.80515	America/Los_Angeles	5365
+olstykke		Ølstykke		DK	17					55.79567	12.15509	Europe/Copenhagen	5348
+olias del rey		Olías del Rey		ES	54					39.94436	-3.98684	Europe/Madrid	5336
+ol'ginskaya		Ol’ginskaya		RU	61					47.18732	39.95187	Europe/Moscow	5255
+		Oleksandrivka		UA	16					47.69009	31.27756	Europe/Kyiv	5200
+		Oleszyce		PL	80					50.1675	23.03481	Europe/Warsaw	5193
+		Olyphant		US	PA					41.46841	-75.60297	America/New_York	5111
+		Oliver		CA	02					49.18306	-119.5524	America/Vancouver	5094
+		Olenino		RU	77					56.20917	33.48888	Europe/Moscow	5079
+		Olympia Fields		US	IL					41.51337	-87.67421	America/Chicago	4988
+		Oliveirinha		PT	02					40.60715	-8.59198	Europe/Lisbon	4971
+		Ollainville		FR	11					48.59081	2.21936	Europe/Paris	4883
+		Old Kilpatrick		GB	SCT					55.92241	-4.45567	Europe/London	4850
+		Oltintopkan		TJ	03					40.65425	69.59811	Asia/Dushanbe	4823
+		Olst		NL	15					52.3375	6.10972	Europe/Amsterdam	4780
+		Olszyna		PL	72					51.0671	15.37228	Europe/Warsaw	4739
+		Oleksandriyske		UA	10					48.60444	32.98851	Europe/Kyiv	4718
+		Oliveira do Hospital		PT	07					40.3618	-7.86014	Europe/Lisbon	4704
+		Oleshnyk		UA	25					48.16532	22.96249	Europe/Kyiv	4696
+		Old Westbury		US	NY					40.78871	-73.59957	America/New_York	4678
+		Olenivka		UA	05					47.8272	37.65982	Europe/Kyiv	4513
+ol'ginskaya		Ol’ginskaya		RU	38					45.9461	38.54864	Europe/Moscow	4441
+olho d'agua grande		Olho d'Água Grande		BR	02					-10.05833	-36.81667	America/Maceio	4384
+		Old Bar		AU	02					-31.9694	152.58807	Australia/Sydney	4366
+ol'ga		Ol’ga		RU	59					43.74667	135.29419	Asia/Vladivostok	4328
+ol'khovatka		Ol’khovatka		RU	86					50.27927	39.29357	Europe/Moscow	4068
+		Old Tuxedo		CA	03					49.87142	-97.21323	America/Winnipeg	4042
+olleo		Olléo		CI	87					9.60842	-5.78626	Africa/Abidjan	4041
+		Olivia		MU	13					-20.28778	57.73097	Indian/Mauritius	3980
+		Olsene		BE	VLG					50.93422	3.46389	Europe/Brussels	3936
+olho d'agua do borges		Olho d'Água do Borges		BR	22					-5.95639	-37.70556	America/Fortaleza	3905
+ol'gino		Ol’gino		RU	66					60.00928	30.11559	Europe/Moscow	3903
+		Olhopil		UA	23					48.17961	29.48856	Europe/Kyiv	3897
+		Old Basing		GB	ENG					51.26667	-1.03333	Europe/London	3876
+		Olne		BE	WAL					50.58994	5.74662	Europe/Brussels	3836
+		Olivarez		US	TX					26.22841	-97.99223	America/Chicago	3827
+		Olmen		BE	VLG					51.14228	5.14999	Europe/Brussels	3778
+		Oliver		US	MD					39.30802	-76.5993	America/New_York	3771
+		Olofstorp		SE	28					57.80444	12.17131	Europe/Stockholm	3746
+olgod		Ølgod		DK	21					55.80682	8.62859	Europe/Copenhagen	3714
+		Old Beach		AU	06					-42.77758	147.26659	Australia/Hobart	3667
+		Oleksandrivka		UA	17					46.61147	30.86444	Europe/Kyiv	3660
+		Olmedo		IT	14					40.65156	8.38021	Europe/Rome	3643
+		Olshanske		UA	16					47.1724	31.76498	Europe/Kyiv	3622
+		Olivedos		BR	17					-6.99056	-36.24417	America/Fortaleza	3580
+		Olmedo		ES	55					41.28706	-4.68878	Europe/Madrid	3570
+		Old Mystic		US	CT					41.39149	-71.96174	America/New_York	3554
+		Olur		TR	25					40.82165	42.13055	Europe/Istanbul	3546
+		Olite-Erriberri		ES	32					42.47971	-1.65196	Europe/Madrid	3431
+		Ol Donyo		KE	31					-1.084	37.25274	Africa/Nairobi	3353
+		Olteni		RO	35					44.18333	25.28333	Europe/Bucharest	3352
+		Old Reynella		AU	05					-35.10353	138.53365	Australia/Adelaide	3349
+		Olvega		ES	55					41.77901	-1.98391	Europe/Madrid	3346
+		Olovo		BA	01					44.1277	18.58065	Europe/Sarajevo	3305
+		Oldebroek		NL	03					52.445	5.90139	Europe/Amsterdam	3275
+		Oliver Springs		US	TN					36.04452	-84.34437	America/New_York	3237
+		Oldmeldrum		GB	SCT					57.33492	-2.3199	Europe/London	3230
+		Olen		BE	VLG					51.14391	4.8598	Europe/Brussels	3209
+		Olemps		FR	76					44.34638	2.5514	Europe/Paris	3208
+		Old Woking		GB	ENG					51.30215	-0.54163	Europe/London	3192
+		Olney		US	TX					33.37066	-98.75284	America/Chicago	3179
+		Olym		RU	41					51.682	38.17652	Europe/Moscow	3128
+oligbe		Oligbé		CI	95					5.56463	-5.24677	Africa/Abidjan	3111
+		Old Toongabbie		AU	02					-33.78763	150.96897	Australia/Sydney	3085
+		Olyka		UA	24					50.72272	25.81208	Europe/Kyiv	3060
+oltenesti		Olteneşti		RO	38					46.58333	27.9	Europe/Bucharest	3041
+		Oltina		RO	14					44.16667	27.66667	Europe/Bucharest	3030
+		Olszynka		PL	82					54.33747	18.66732	Europe/Warsaw	3016
+		Old Stores		KY	00					19.39273	-81.39358	America/Cayman	3008
+		Oleskiw		CA	01					53.49777	-113.60726	America/Edmonton	2995
+		Olhynka		UA	05					47.69527	37.50895	Europe/Kyiv	2929
+		Olcea		RO	05					46.68333	21.98333	Europe/Bucharest	2909
+		Oldendorf		DE	06					53.59068	9.25325	Europe/Berlin	2834
+		Olenguruone		KE	39					-0.5861	35.68769	Africa/Nairobi	2787
+		Olofstorp		SE	28					58.25	14.0	Europe/Stockholm	2783
+		Old Guildford		AU	02					-33.86429	150.98395	Australia/Sydney	2682
+		Olivar		CL	08					-34.20968	-70.81944	America/Santiago	2646
+olho d'agua do piaui		Olho d'Água do Piauí		BR	20					-5.84139	-42.575	America/Fortaleza	2637
+olimpio noronha		Olímpio Noronha		BR	15					-22.06778	-45.26389	America/Sao_Paulo	2555
+		Oliver		US	PA					39.91869	-79.71782	America/New_York	2535
+oleo		Óleo		BR	27					-22.94139	-49.34194	America/Sao_Paulo	2512
+		Olimpo		PR	057					18.00191	-66.10822	America/Puerto_Rico	2493
+		Oldisleben		DE	15					51.30975	11.17112	Europe/Berlin	2476
+		Oleksandrivka		UA	17					45.89067	28.94747	Europe/Kyiv	2457
+olpiny		Ołpiny		PL	77					49.80686	21.20464	Europe/Warsaw	2447
+		Oldemarkt		NL	15					52.82083	5.975	Europe/Amsterdam	2435
+		Olea		PH	01					15.86237	120.49366	Asia/Manila	2434
+		Old Orchard		US	PA					40.65788	-75.26212	America/New_York	2434
+		Oleksandriya		UA	19					50.73472	26.34675	Europe/Kyiv	2397
+		Olmos Park		US	TX					29.47884	-98.48752	America/Chicago	2390
+		Old Town		US	MD					39.294	-76.60719	America/New_York	2370
+		Olivia		US	MN					44.77635	-94.98972	America/Chicago	2356
+		Olsztyn		PL	83					50.75185	19.26737	Europe/Warsaw	2331
+		Oleshyn		UA	09					49.47055	26.93801	Europe/Kyiv	2309
+		Oleksandrivka		UA	25					48.13446	23.50949	Europe/Kyiv	2279
+		Olenyok		RU	63					68.50472	112.4485	Asia/Yakutsk	2265
+		Olivella		ES	56					41.31667	1.81667	Europe/Madrid	2264
+		Old Brookville		US	NY					40.83204	-73.60485	America/New_York	2214
+		Oltrona di San Mamette		IT	09					45.75578	8.97673	Europe/Rome	2203
+		Oliveri		IT	15					38.12515	15.06068	Europe/Rome	2157
+		Olton		US	TX					34.18341	-102.13463	America/Chicago	2137
+		Ol Joro Orok		KE	43					-0.07473	36.36288	Africa/Nairobi	2116
+		Old Kilcullen		IE	L					53.10639	-6.76528	Europe/Dublin	2110
+		Oliveto Citra		IT	04					40.69039	15.23346	Europe/Rome	2051
+		Old Saybrook Center		US	CT					41.29123	-72.37176	America/New_York	2039
+		Oliveira Fortes		BR	15					-21.33889	-43.45639	America/Sao_Paulo	2027
+		Ollantaytambo		PE	08					-13.25722	-72.26306	America/Lima	2000
+		Olga		US	FL					26.71896	-81.7123	America/New_York	1952
+olsted		Ølsted		DK	17					55.92318	12.07071	Europe/Copenhagen	1946
+		Olaria		BR	15					-21.86083	-43.93722	America/Sao_Paulo	1945
+		Ologeni		RO	30					44.7337	25.95059	Europe/Bucharest	1934
+olesna		Olešná		SK	08					49.4236	18.67624	Europe/Bratislava	1929
+		Olari		RO	02					46.38333	21.55	Europe/Bucharest	1905
+		Olintla		MX	21					20.10196	-97.68427	America/Mexico_City	1889
+oliva de merida		Oliva de Mérida		ES	57					38.79051	-6.12402	Europe/Madrid	1888
+olsany u prostejova		Olšany u Prostějova		CZ	84					49.53635	17.16494	Europe/Prague	1867
+		Olkahinen		FI	06					61.52526	23.94325	Europe/Helsinki	1853
+		Oleksandrivka		UA	17					46.44254	29.45463	Europe/Kyiv	1834
+		Oleggio Castello		IT	12					45.74887	8.52713	Europe/Rome	1833
+		Olintepec		MX	17					18.74056	-98.98722	America/Mexico_City	1827
+		Oleksiivka		UA	07					49.39838	36.28664	Europe/Kyiv	1820
+		Olhalvo		PT	14					39.09893	-9.06545	Europe/Lisbon	1806
+ol'ginka		Ol’ginka		RU	38					44.2075	38.89111	Europe/Moscow	1800
+olesnica		Oleśnica		PL	84					50.45357	21.06457	Europe/Warsaw	1800
+		Olaszliszka		HU	04					48.25	21.43333	Europe/Budapest	1799
+		Olathe		US	CO					38.60499	-107.98229	America/Denver	1798
+		Olyshivka		UA	02					51.21862	31.33582	Europe/Kyiv	1794
+		Oliana		ES	56					42.06895	1.31353	Europe/Madrid	1787
+		Olinda		AU	07					-37.85	145.36667	Australia/Melbourne	1773
+		Olm		LU	LU					49.65722	6.00028	Europe/Luxembourg	1763
+		Olibribouo		CI	95					6.0151	-5.874	Africa/Abidjan	1759
+olesnice		Olešnice		CZ	78					49.55755	16.42169	Europe/Prague	1757
+olcuatitan		Olcuatitán		MX	27					18.19031	-92.96128	America/Mexico_City	1732
+olazagutia		Olazagutía		ES	32					42.87584	-2.19538	Europe/Madrid	1713
+		Olesno		PL	77					50.20152	20.92578	Europe/Warsaw	1708
+		Olza		PL	83					49.95393	18.3391	Europe/Warsaw	1699
+		Oleksiivka		UA	17					46.12058	30.06219	Europe/Kyiv	1695
+		Olopa		GT	04					14.69229	-89.35003	America/Guatemala	1690
+		Oltre Brenta		IT	20					45.41207	11.99803	Europe/Rome	1680
+		Old Road Town		KN	13					17.32215	-62.80337	America/St_Kitts	1647
+		Olonzac		FR	76					43.28383	2.7303	Europe/Paris	1633
+olovi		Oloví		CZ	81					50.25113	12.55877	Europe/Prague	1618
+		Olivet		US	MI					42.44143	-84.92415	America/Detroit	1610
+		Olive Hill		US	KY					38.30008	-83.17407	America/New_York	1599
+olusjerd		Olūsjerd		IR	34					34.95758	50.34409	Asia/Tehran	1594
+		Ollignies		BE	WAL					50.68794	3.86229	Europe/Brussels	1539
+		Oldersum		DE	06					53.32764	7.34216	Europe/Berlin	1533
+		Olbendorf		AT	01					47.18333	16.2	Europe/Vienna	1449
+		Olenevka		UA	11					45.38333	32.53333	Europe/Simferopol	1441
+oldrisov		Oldřišov		CZ	85					49.9913	17.96074	Europe/Prague	1438
+olszowka		Olszówka		PL	77					49.61455	20.02885	Europe/Warsaw	1435
+olanesti		Olănești		RO	39					45.18209	24.2599	Europe/Bucharest	1423
+		Olesko		UA	15					49.96233	24.89336	Europe/Kyiv	1418
+		Olivet		US	NJ					39.54817	-75.15463	America/New_York	1408
+		Old Noarlunga		AU	05					-35.18209	138.50138	Australia/Adelaide	1407
+		Oleye		BE	WAL					50.71396	5.28133	Europe/Brussels	1401
+		Olesa de Bonesvalls		ES	56					41.35435	1.84907	Europe/Madrid	1396
+		Olla		US	LA					31.90294	-92.24319	America/Chicago	1386
+		Oldcastle		IE	L					53.76648	-7.16284	Europe/Dublin	1384
+		Ollolai		IT	14					40.16805	9.17776	Europe/Rome	1354
+		Olivet		US	TN					35.21425	-88.20031	America/Chicago	1350
+		Oleksandrivka		UA	16					46.83786	32.76344	Europe/Kyiv	1336
+		Oletta		FR	94					42.62991	9.35431	Europe/Paris	1335
+olculu		Olçulu		TR	84					40.56462	43.24697	Europe/Istanbul	1331
+		Oldehove		NL	04					53.30333	6.39583	Europe/Amsterdam	1330
+		Oltza		ES	32					42.85	-1.76667	Europe/Madrid	1326
+		Olomana		US	HI					21.37725	-157.75602	Pacific/Honolulu	1312
+		Old River-Winfree		US	TX					29.86828	-94.8327	America/Chicago	1288
+		Oley		US	PA					40.38759	-75.78964	America/New_York	1282
+		Oldenswort		DE	10					54.37243	8.93996	Europe/Berlin	1278
+		Olhivka		UA	08					46.79243	33.19597	Europe/Kyiv	1266
+		Ola		US	AR					35.03231	-93.22323	America/Chicago	1250
+		Old Leake		GB	ENG					53.03108	0.09873	Europe/London	1242
+		Olcott		US	NY					43.33783	-78.71476	America/New_York	1241
+		Ollastra		IT	14					39.95095	8.73423	Europe/Rome	1233
+oliveira de fatima		Oliveira de Fátima		BR	31					-10.70778	-48.90667	America/Araguaina	1211
+		Oldendorf		DE	10					53.95341	9.45858	Europe/Berlin	1210
+		Olmito		US	TX					26.02174	-97.53415	America/Chicago	1210
+		Olteanca		RO	35					43.83047	24.79597	Europe/Bucharest	1209
+		Oldeberkoop		NL	02					52.93788	6.13089	Europe/Amsterdam	1190
+		Olost		ES	56					41.9854	2.09457	Europe/Madrid	1188
+		Olinda, CDP		US	HI					20.82368	-156.29236	Pacific/Honolulu	1188
+olsbruecken		Olsbrücken		DE	08					49.53884	7.65857	Europe/Berlin	1187
+		Old West End		CA	05					47.54879	-52.72651	America/St_Johns	1180
+		Olmeto		FR	94					41.71724	8.91783	Europe/Paris	1176
+		Olho Marinho		PT	13					39.32791	-9.23179	Europe/Lisbon	1158
+		Old Montrose		VC	04					13.16679	-61.22891	America/St_Vincent	1146
+		Oleksiyvka		UA	03					48.41	27.26302	Europe/Kyiv	1142
+		Olocau		ES	60					39.7	-0.53333	Europe/Madrid	1127
+		Olszanica		PL	72					51.20672	15.8004	Europe/Warsaw	1118
+olynthos		Ólynthos		GR	ESYE12					40.29147	23.34205	Europe/Athens	1111
+olsany		Olšany		CZ	84					49.96509	16.85894	Europe/Prague	1108
+		Olszana		PL	77					49.56748	20.52126	Europe/Warsaw	1107
+		Olszanica		PL	80					49.47741	22.44382	Europe/Warsaw	1100
+		Oliveira do Mondego		PT	07					40.32305	-8.22367	Europe/Lisbon	1079
+		Olgun		TR	21					38.08786	39.84779	Europe/Istanbul	1075
+		Oleksandrivka		UA	08					46.11732	33.47793	Europe/Kyiv	1075
+		Olenyne		UA	24					51.53693	25.31017	Europe/Kyiv	1057
+		Oleksandrivka		UA	26					46.5367	35.48685	Europe/Kyiv	1049
+		Olbramovice		CZ	78					48.9848	16.40239	Europe/Prague	1048
+		Olloniego		ES	34					43.29878	-5.82357	Europe/Madrid	1039
+		Old Erowal Bay		AU	02					-35.0846	150.64568	Australia/Sydney	1031
+		Oleksiivka		UA	08					46.28827	32.23882	Europe/Kyiv	1027
+		Ol'yavidovo		RU	47					56.5033	37.7516	Europe/Moscow	1026
+		Olteni		RO	43					44.39307	25.95021	Europe/Bucharest	1022
+		Oldendorf		DE	06					53.15613	10.21532	Europe/Berlin	1019
+		Olstorp		SE	18					58.81667	16.63333	Europe/Stockholm	1017
+		Olstorp		SE	28					57.82277	12.27696	Europe/Stockholm	1017
+		Olveston		GB	ENG					51.58032	-2.5775	Europe/London	1015
+		Oltedal		NO	14					58.8286	6.03687	Europe/Oslo	1013
+olafsvik		Ólafsvík		IS	45					64.89429	-23.70918	Atlantic/Reykjavik	1010
+		Olari		RO	29					44.30783	24.20857	Europe/Bucharest	1003
+olesesti		Oleșești		RO	40					45.84781	27.10097	Europe/Bucharest	1001
+		Ollersdorf im Burgenland		AT	01					47.18333	16.16667	Europe/Vienna	933
+		Olaberria		ES	59					43.02726	-2.20349	Europe/Madrid	930
+		Olmeneta		IT	09					45.2354	10.02318	Europe/Rome	920
+		Olzai		IT	14					40.18238	9.14679	Europe/Rome	894
+olen		Ølen		NO	14					59.60437	5.80799	Europe/Oslo	891
+		Olari		RO	30					44.78482	26.21728	Europe/Bucharest	792
+		Olombrada		ES	55					41.41492	-4.16071	Europe/Madrid	781
+		Olevano di Lomellina		IT	09					45.21322	8.7175	Europe/Rome	745
+		Olaya		CO	02					6.62773	-75.8127	America/Bogota	710
+		Olcenengo		IT	12					45.36346	8.30983	Europe/Rome	701
+		Olius		ES	56					42.01035	1.5646	Europe/Madrid	632
+		Olanu		RO	39					44.86667	24.3	Europe/Bucharest	524
+		Olivadi		IT	03					38.72558	16.4237	Europe/Rome	508
+olivares de jucar		Olivares de Júcar		ES	54					39.76101	-2.35589	Europe/Madrid	506
+		Oltre Il Colle		IT	09					45.88949	9.76925	Europe/Rome	503
+		Olto		PE	01					-6.1025	-77.95944	America/Lima	498
+		Oliete		ES	52					40.99791	-0.67429	Europe/Madrid	474
+		Oliveto Lucano		IT	02					40.53554	16.18547	Europe/Rome	473
+		Olszanka		PL	79					50.79514	17.4789	Europe/Warsaw	447
+olszowka		Olszówka		PL	86					52.1903	18.86258	Europe/Warsaw	440
+		Olmo al Brembo		IT	09					45.97006	9.65034	Europe/Rome	404
+ola		Olá		PA	03					8.42024	-80.65051	America/Panama	384
+		Olmillos de Castro		ES	55					41.73179	-5.96791	Europe/Madrid	368
+		Olia Speciosa		IT	14					39.27806	9.525	Europe/Rome	340
+		Olivares de Duero		ES	55					41.63755	-4.36547	Europe/Madrid	326
+		Olderdalen		NO	18					69.60407	20.53272	Europe/Oslo	322
+		Ollauri		ES	27					42.54256	-2.83448	Europe/Madrid	299
+		Olmos de Ojeda		ES	55					42.72274	-4.42446	Europe/Madrid	287
+		Oliva de Plasencia		ES	57					40.11227	-6.08648	Europe/Madrid	260
+		Olba		ES	52					40.13333	-0.61667	Europe/Madrid	242
+		Olivetta San Michele		IT	08					43.87872	7.51504	Europe/Rome	238
+		Oldenico		IT	12					45.40276	8.38103	Europe/Rome	221
+		Olmeda del Rey		ES	54					39.8	-2.08333	Europe/Madrid	215
+oloriz		Olóriz		ES	32					42.63522	-1.61276	Europe/Madrid	212
+		Olmos de Esgueva		ES	55					41.68815	-4.52255	Europe/Madrid	210
+		Oltressenda Alta		IT	09					45.91519	9.94486	Europe/Rome	194
+		Olmedillo de Roa		ES	55					41.78362	-3.93419	Europe/Madrid	186
+		Olula de Castro		ES	51					37.17475	-2.4743	Europe/Madrid	148
+olmedilla de alarcon		Olmedilla de Alarcón		ES	54					39.61667	-2.1	Europe/Madrid	145
+		Olmedo de Camaces		ES	55					40.87967	-6.6236	Europe/Madrid	137
+		Olocau del Rey		ES	60					40.63775	-0.34041	Europe/Madrid	132
+olves		Olvés		ES	52					41.23965	-1.64647	Europe/Madrid	130
+		Olmeda de Cobeta		ES	54					40.85971	-2.1828	Europe/Madrid	112
+		Olleros		PE	01					-6.04861	-77.64583	America/Lima	104
+		Olivola		IT	12					45.03725	8.36784	Europe/Rome	92
+olmos de penafiel		Olmos de Peñafiel		ES	55					41.57142	-4.04316	Europe/Madrid	79
+		Olivet		US	SD					43.24082	-97.67534	America/Chicago	73
+		Ollomont		IT	19					45.84976	7.3106	Europe/Rome	62
+		Olejua		ES	32					42.62329	-2.14202	Europe/Madrid	55
+		Olmeda de la Cuesta		ES	54					40.31088	-2.47592	Europe/Madrid	43
+		Olea de Boedo		ES	55					42.6099	-4.4504	Europe/Madrid	42
+olmillos de muno		Olmillos de Muñó		ES	55					42.20322	-3.93911	Europe/Madrid	39
+		Olmedilla de Eliz		ES	54					40.30232	-2.41952	Europe/Madrid	30
+		Oliva Gessi		IT	09					45.00597	9.17317	Europe/Rome	19
+		Olmo Gentile		IT	12					44.58574	8.24694	Europe/Rome	14
+		Olonkinbyen		SJ	22					70.9221	-8.7187	Arctic/Longyearbyen	14
+ol'khovka		Ol’khovka		RU	84					49.85921	44.56234	Europe/Volgograd	0
+		Olesha		UA	06					48.83357	25.13621	Europe/Kyiv	0
+olanchungola		Olāṅchuṅgolā		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.67978	87.77886	Asia/Kathmandu	0
+ole jyula		Ole Jyulā		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.50808	82.33243	Asia/Kathmandu	0
+oligau		Oli̇̄gāũ		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42145	81.34934	Asia/Kathmandu	0
+olan		Olāṅ		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.22309	84.63922	Asia/Kathmandu	0
+oltinko`l		Oltinko‘l		UZ	01					40.80104	72.17306	Asia/Tashkent	0
+oldziyt		Öldziyt		MN	01					48.52843	101.37394	Asia/Ulaanbaatar	0
+oldziyt		Öldziyt		MN	07					44.68333	109.01667	Asia/Ulaanbaatar	0
+		Olafulihaa		ID	18					-10.631	123.2347	Asia/Makassar	0
+		Oleh		NG	36					5.46186	6.20624	Africa/Lagos	0
+		Oliveira de Frades		PT	22					40.73357	-8.17481	Europe/Lisbon	0
+		Olvan		ES	56					42.06667	1.9	Europe/Madrid	0
+		Olivos		AR	01					-34.50872	-58.48026	America/Argentina/Buenos_Aires	0
+		Olintepeque		GT	13					14.88605	-91.51472	America/Guatemala	0
+		Olmedo		EC	12					-3.93435	-79.64646	America/Guayaquil	0
+		Olmedo		EC	14					-1.39527	-80.2108	America/Guayaquil	0
+		Olleros		PE	02					-9.66682	-77.46563	America/Lima	0
+		Olta		AR	12					-30.63024	-66.26671	America/Argentina/La_Rioja	0
+		Ollachea		PE	21					-13.79403	-70.4722	America/Lima	0
+		Olehsari		ID	08					-8.2158	114.3193	Asia/Jakarta	0
+		Olangtang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.00391	87.00143	Asia/Kathmandu	0
+		Oligaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33382	80.63233	Asia/Kathmandu	0
+		Ollo Boda		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.15797	80.41167	Asia/Kathmandu	0
+		Olikedanda		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.79034	81.78262	Asia/Kathmandu	0
+		Oligaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.79432	81.62902	Asia/Kathmandu	0
+		Olikharka		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.95926	82.69346	Asia/Kathmandu	0
+		Olikharka		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.9767	82.73232	Asia/Kathmandu	0
+		Olang		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.17812	87.34825	Asia/Kathmandu	0
+		Olantar		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.87986	87.34056	Asia/Kathmandu	0
+		Olamchhum		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.99038	87.21637	Asia/Kathmandu	0
+		Olantar		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.87338	87.33637	Asia/Kathmandu	0
+		Olitar		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.74742	86.17969	Asia/Kathmandu	0
+		Olikapti		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.5937	86.16227	Asia/Kathmandu	0
+		Oligaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16139	80.97187	Asia/Kathmandu	0
+		Olkatte		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12149	80.79685	Asia/Kathmandu	0
+		Oligaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35122	80.79511	Asia/Kathmandu	0
+		Olang		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.13645	84.67503	Asia/Kathmandu	0
+		Olibang		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.14146	83.3891	Asia/Kathmandu	0
+		Olli Goth		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.63168	81.74597	Asia/Kathmandu	0
+		Olani		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.89351	80.51811	Asia/Kathmandu	0
+		Olani (Pokhari Plat)		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.87314	80.52562	Asia/Kathmandu	0
+		Olena		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.15346	81.73233	Asia/Kathmandu	0
+		Oldigi		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.2135	84.41801	Asia/Kathmandu	0
+		Olsedanda		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.15496	84.58366	Asia/Kathmandu	0
+		Olkeswanra		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.14691	84.50175	Asia/Kathmandu	0
+		Olesa		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.80147	83.57778	Asia/Kathmandu	0
+		Ola		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34875	81.2424	Asia/Kathmandu	0
+		Olane		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.00482	87.63065	Asia/Kathmandu	0
+		Olane		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.99429	87.62787	Asia/Kathmandu	0
+		Olane		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.9896	87.61825	Asia/Kathmandu	0
+		Olibara		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.60947	82.5107	Asia/Kathmandu	0
+		Oligaun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51185	81.01625	Asia/Kathmandu	0
+		Ola		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3398	81.25416	Asia/Kathmandu	0
+		Oligaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.5378	82.33707	Asia/Kathmandu	0
+		Ole Jyula		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.51045	82.33237	Asia/Kathmandu	0
+		Oligaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.4786	82.29775	Asia/Kathmandu	0
+		Oligau		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4242	81.34682	Asia/Kathmandu	0
+		Olyandi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.03155	83.83098	Asia/Kathmandu	0
+		Olyandi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.03156	83.88415	Asia/Kathmandu	0
+		Olyana		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41025	81.4176	Asia/Kathmandu	0
+		Olisain		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37906	81.33439	Asia/Kathmandu	0
+		Olangchunggola		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.68044	87.78271	Asia/Kathmandu	0
+		Olungma		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37377	87.90971	Asia/Kathmandu	0
+		Olok		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.3042	87.76407	Asia/Kathmandu	0
+		Ola		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34961	81.24783	Asia/Kathmandu	0
+		Oligaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16093	81.28551	Asia/Kathmandu	0
+olantan		Olāṅtān		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.00177	86.99929	Asia/Kathmandu	0
+olan		Olāṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.17561	87.34684	Asia/Kathmandu	0
+oligau		Oli̇̄gāũ		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.7938	81.62798	Asia/Kathmandu	0
+olkedada		Olkeḍā̃ḍā		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.78887	81.78126	Asia/Kathmandu	0
+oligau		Oli̇̄gāũ		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.53479	82.33221	Asia/Kathmandu	0
+oligau		Oli̇̄gāũ		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.47769	82.29576	Asia/Kathmandu	0
+olunma		Oluṅmā		NP	1			Koshi	कोशी	27.37269	87.90673	Asia/Kathmandu	0
+		Olak		NP	1			Koshi	कोशी	27.3039	87.76047	Asia/Kathmandu	0
+oligau		Oli̇̄gāũ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.15936	81.28231	Asia/Kathmandu	0
+olibagar		Oli̇̄bagar		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.0866	81.27397	Asia/Kathmandu	0
+oliban		Olibāṅ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.14095	83.38468	Asia/Kathmandu	0
+oligau		Oli̇̄gāũ		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50893	81.01402	Asia/Kathmandu	0
+olsedada		Olseḍā̃ḍā		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.15247	84.58017	Asia/Kathmandu	0
+olan		Olāṅ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.13491	84.67269	Asia/Kathmandu	0
+oligau		Oli̇̄gāũ		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.15904	80.97095	Asia/Kathmandu	0

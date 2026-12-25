@@ -1,0 +1,1409 @@
+		Phoenix		US	AZ					33.44838	-112.07404	America/Phoenix	1650070
+		Philadelphia		US	PA					39.95238	-75.16362	America/New_York	1573916
+		Phnom Penh		KH	22					11.56245	104.91601	Asia/Phnom_Penh	1573544
+		Phu Quoc		VN	91					10.22409	103.97156	Asia/Ho_Chi_Minh	294419
+phu my		Phú Mỹ		VN	79					10.63333	107.06667	Asia/Ho_Chi_Minh	287055
+pho yen		Phổ Yên		VN	19					21.41978	105.8899	Asia/Bangkok	231363
+phan thiet		Phan Thiết		VN	68					10.92889	108.10208	Asia/Ho_Chi_Minh	228536
+phan rang-thap cham		Phan Rang-Tháp Chàm		VN	56					11.56432	108.98858	Asia/Ho_Chi_Minh	207998
+		Phra Pradaeng		TH	42					13.65855	100.53362	Asia/Bangkok	196129
+		Phusro		IN	38					23.75644	86.0051	Asia/Kolkata	185555
+phuc yen		Phúc Yên		VN	25					21.23695	105.70483	Asia/Bangkok	180000
+phu quoc		Phú Quốc		VN	91					10.28715	104.01047	Asia/Ho_Chi_Minh	179480
+phu ly		Phủ Lý		VN	37					20.54531	105.91221	Asia/Bangkok	136654
+		Phasi Charoen		TH	40					13.71466	100.43691	Asia/Bangkok	122070
+phong gjien		Phong Điền		VN	46					16.58321	107.36438	Asia/Bangkok	114820
+		Phool Nagar		PK	04					31.2024	73.94857	Asia/Karachi	114530
+		Phalaborwa		ZA	09					-23.94299	31.14107	Africa/Johannesburg	109468
+phagwara		Phagwāra		IN	23					31.22452	75.77387	Asia/Kolkata	100146
+phong gjien		Phong Điền		VN	92					9.99753	105.6673	Asia/Ho_Chi_Minh	98424
+phu tho		Phú Thọ		VN	25					21.39963	105.22221	Asia/Bangkok	91650
+		Phra Khanong		TH	40					13.70185	100.60157	Asia/Bangkok	90354
+		Phuthaditjhaba		ZA	03					-28.52423	28.81582	Africa/Johannesburg	84258
+		Phulwari Sharif		IN	34					25.57765	85.07246	Asia/Kolkata	81740
+		Phuket		TH	62					7.89059	98.3981	Asia/Bangkok	79308
+		Pharr		US	TX					26.1948	-98.18362	America/Chicago	76538
+		Phaya Thai		TH	40					13.7803	100.54261	Asia/Bangkok	70238
+phuc loi		Phúc Lợi		VN	01					21.04507	105.9294	Asia/Bangkok	66790
+		Phitsanulok		TH	12					16.82481	100.25858	Asia/Bangkok	62584
+		Phalia		PK	04					32.43104	73.579	Asia/Karachi	62453
+		Phra Phutthabat		TH	37					14.72609	100.79584	Asia/Bangkok	57008
+phong thanh		Phong Thạnh		VN	96					9.32361	105.34639	Asia/Ho_Chi_Minh	53912
+		Phaltan		IN	16					17.99113	74.43177	Asia/Kolkata	53202
+		Phra Nakhon		TH	40					13.76512	100.49864	Asia/Bangkok	51231
+		Phra Nakhon Si Ayutthaya		TH	36					14.35167	100.57739	Asia/Bangkok	50830
+		Phetchabun		TH	14					16.41904	101.16056	Asia/Bangkok	50656
+		Phalodi		IN	24					27.13102	72.36826	Asia/Kolkata	49914
+phu khuong		Phú Khương		VN	80					11.28333	106.13333	Asia/Ho_Chi_Minh	47966
+		Phetchaburi		TH	56					13.11189	99.94467	Asia/Bangkok	46601
+phumi youl toung		Phumĭ Yoŭl Toŭng		KH	19					11.28233	104.73796	Asia/Phnom_Penh	44395
+phumi veal sre		Phumĭ Véal Srê		KH	19					10.98081	104.77828	Asia/Phnom_Penh	44270
+		Phatthalung		TH	66					7.61786	100.07792	Asia/Bangkok	43522
+phu thuong		Phú Thương		VN	01					21.08734	105.80671	Asia/Bangkok	39322
+		Phrae		TH	07					18.14589	100.14103	Asia/Bangkok	38538
+		Phola		ZA	07					-26.002	29.034	Africa/Johannesburg	38202
+		Phultala		BD	82					22.71673	89.51194	Asia/Dhaka	37985
+		Phenix City		US	AL					32.47098	-85.00077	America/New_York	37570
+phulbani		Phulbāni		IN	21					20.48101	84.23063	Asia/Kolkata	37371
+		Photharam		TH	52					13.69234	99.84969	Asia/Bangkok	36248
+		Phichit		TH	13					16.44184	100.34879	Asia/Bangkok	35760
+		Phuntsholing		BT	06					26.85164	89.38837	Asia/Thimphu	27658
+		Phulera		IN	24					26.87401	75.24171	Asia/Kolkata	26091
+phu quy		Phú Quý		VN	68					10.5166	108.93292	Asia/Ho_Chi_Minh	25267
+phumi veal tonsay		Phumĭ Véal Tônsay		KH	04					11.69616	104.58062	Asia/Phnom_Penh	25168
+phuoc an		Phước An		VN	66					12.71298	108.30148	Asia/Ho_Chi_Minh	25120
+		Phillaur		IN	23					31.01887	75.79111	Asia/Kolkata	24688
+		Phomolong		ZA	03					-28.01274	27.08234	Africa/Johannesburg	24635
+		Phulpur		IN	36					25.54895	82.0895	Asia/Kolkata	22886
+		Phanat Nikhom		TH	46					13.44655	101.18454	Asia/Bangkok	21924
+phumi tnaot		Phumĭ Tnaôt		KH	05					12.94731	104.56914	Asia/Phnom_Penh	21727
+		Phayao		TH	41					19.19203	99.87883	Asia/Bangkok	21058
+		Phibun Mangsahan		TH	75					15.24467	105.22908	Asia/Bangkok	19883
+		Phak Hai		TH	36					14.45682	100.36998	Asia/Bangkok	19386
+		Phan Thong		TH	46					13.46997	101.0931	Asia/Bangkok	18708
+		Phalauda		IN	36					29.18824	77.82996	Asia/Kolkata	18545
+		Phirangipuram		IN	02					16.29078	80.26233	Asia/Kolkata	17335
+		Phu Khiao		TH	26					16.3765	102.12853	Asia/Bangkok	17122
+phaphund		Phaphūnd		IN	36					26.59888	79.46437	Asia/Kolkata	16675
+		Phoenixville		US	PA					40.13038	-75.51491	America/New_York	16658
+phum anlung vil		Phum Ânlŭng Vĭl		KH	29					13.08339	103.23503	Asia/Phnom_Penh	16479
+phumi ampil leu		Phumĭ Âmpĭl Leu		KH	02					12.00923	105.43409	Asia/Phnom_Penh	16110
+		Phu Kradueng		TH	18					16.88425	101.88467	Asia/Bangkok	16079
+		Phanom Sarakham		TH	44					13.74872	101.34888	Asia/Bangkok	16057
+phu gjo		Phú Đô		VN	01					21.01667	105.76667	Asia/Bangkok	15983
+phuoc hoa		Phước Hòa		VN	75					12.1	107.11667	Asia/Ho_Chi_Minh	15418
+		Phon Charoen		TH	17					18.03333	103.16667	Asia/Bangkok	15208
+		Phek		IN	17					25.66667	94.5	Asia/Kolkata	15118
+phu loc		Phú Lộc		VN	92					9.42838	105.74111	Asia/Ho_Chi_Minh	15099
+		Phon		TH	22					15.816	102.59981	Asia/Bangkok	14596
+		Phillipsburg		US	NJ					40.69371	-75.19018	America/New_York	14515
+		Phelan		US	CA					34.42611	-117.57228	America/Los_Angeles	14304
+phumi anhchaeum		Phumĭ Ânhchaeum		KH	31					11.84714	105.71424	Asia/Phnom_Penh	13832
+phongsali		Phôngsali		LA	18					21.6808	102.1003	Asia/Vientiane	13500
+		Phuljhuri		BD	85					22.2	90.06667	Asia/Dhaka	13205
+		Phai Sali		TH	16					15.60003	100.64937	Asia/Bangkok	13088
+		Phimai		TH	27					15.22324	102.49473	Asia/Bangkok	13084
+phup kalan		Phūp Kalān		IN	35					26.64454	78.87359	Asia/Kolkata	12657
+		Phanom Thuan		TH	50					14.13031	99.69858	Asia/Bangkok	12469
+		Philippsburg		DE	01					49.2317	8.46074	Europe/Berlin	12359
+		Phayuha Khiri		TH	16					15.45525	100.13533	Asia/Bangkok	12271
+		Pho Thong		TH	35					14.66634	100.40871	Asia/Bangkok	12200
+phu tuc		Phú Túc		VN	52					13.19682	108.69043	Asia/Ho_Chi_Minh	12000
+phung nghia		Phụng Nghia		VN	01					20.95	105.71667	Asia/Bangkok	11500
+		Phrai Bueng		TH	30					14.74833	104.36261	Asia/Bangkok	11494
+phumi angkor borei		Phumĭ Ângkôr Borei		KH	19					10.99497	104.97477	Asia/Phnom_Penh	11134
+		Phayakkhaphum Phisai		TH	24					15.51631	103.19367	Asia/Bangkok	10212
+		Phang Nga		TH	61					8.45091	98.52985	Asia/Bangkok	9676
+phulpur		Phūlpur		IN	36					26.07779	82.87608	Asia/Kolkata	8893
+		Phakamisa		ZA	05					-32.93328	27.4571	Africa/Johannesburg	8806
+		Phatsima		ZA	10					-25.3946	27.0149	Africa/Johannesburg	8796
+phumi khchau		Phumĭ Khchau		KH	02					11.91556	105.13711	Asia/Phnom_Penh	8711
+pho chau		Phố Châu		VN	42					18.51335	105.42411	Asia/Bangkok	8481
+		Phamong		LS	15					-30.24809	27.8014	Africa/Maseru	8402
+		Philippeville		BE	WAL					50.19612	4.54374	Europe/Brussels	8051
+phuc son		Phúc Sơn		VN	40					18.96667	105.05	Asia/Ho_Chi_Minh	7746
+phumi tnaot chum		Phumĭ Tnaôt Chŭm		KH	05					12.52314	105.06288	Asia/Phnom_Penh	7652
+		Philadelphia		US	MS					32.77152	-89.11673	America/Chicago	7391
+phong chau		Phong Châu		VN	01					21.23931	105.43247	Asia/Ho_Chi_Minh	7346
+		Phillip Island		AU	07					-38.48349	145.23102	Australia/Melbourne	7071
+		Phalombe		MW	S					-15.80635	35.65067	Africa/Blantyre	7040
+ph'av		Ph’av		KH	02					12.02816	104.96478	Asia/Phnom_Penh	6967
+phumi kouk kong		Phumĭ Koŭk Kóng		KH	14					11.72915	105.58272	Asia/Phnom_Penh	6676
+phumi andong snay		Phumĭ Ândong Snay		KH	03					12.16682	104.66882	Asia/Phnom_Penh	6441
+phariha		Pharihā		IN	36					27.32166	78.47267	Asia/Kolkata	6380
+		Phulwartanr		IN	38					23.77303	86.23207	Asia/Kolkata	5884
+phuc trach		Phúc Trạch		VN	42					18.13333	105.76667	Asia/Ho_Chi_Minh	5550
+		Phrao		TH	02					19.36586	99.20187	Asia/Bangkok	5499
+phu loc		Phú Lộc		VN	42					18.4408	105.67075	Asia/Bangkok	5425
+phumi andong pouthi		Phumĭ Ândong Poŭthĭ		KH	18					11.35975	105.80812	Asia/Phnom_Penh	5012
+		Phalempin		FR	32					50.51691	3.01584	Europe/Paris	4719
+		Phalsbourg		FR	44					48.76771	7.2582	Europe/Paris	4663
+		Philomath		US	OR					44.54012	-123.3676	America/Los_Angeles	4599
+		Philippsthal		DE	05					50.83948	10.00906	Europe/Berlin	4570
+		Phoenix		US	OR					42.27541	-122.81809	America/Los_Angeles	4553
+		Philippolis		ZA	03					-30.26556	25.27427	Africa/Johannesburg	4370
+		Phoenix Lake		US	CA					38.00594	-120.30702	America/Los_Angeles	4269
+phum krakor		Phum Krâkôr		KH	09					12.49519	106.02248	Asia/Phnom_Penh	4182
+phu ninh		Phù Ninh		VN	01					21.08333	105.95	Asia/Ho_Chi_Minh	4000
+phong lang		Phổng Lăng		VN	14					21.46463	103.67036	Asia/Ho_Chi_Minh	3792
+phuong linh		Phương Linh		VN	25					21.46709	105.09871	Asia/Ho_Chi_Minh	3679
+		Phulra		PK	03					34.33524	73.05555	Asia/Karachi	3544
+		Philipstown		ZA	08					-30.43733	24.47261	Africa/Johannesburg	3365
+		Philippi		US	WV					39.15232	-80.04036	America/New_York	3256
+		Phillip		AU	01					-35.35035	149.09151	Australia/Sydney	3079
+phumi nipech		Phumĭ Nĭpéch		KH	05					12.9223	104.78128	Asia/Phnom_Penh	3009
+		Phing		CI	78					6.96943	-7.82646	Africa/Abidjan	2912
+phumi kate vat		Phumĭ Katê Vat		KH	23					13.80575	107.24607	Asia/Phnom_Penh	2745
+		Philipsburg		US	PA					40.89645	-78.22057	America/New_York	2715
+		Phillipsburg		US	KS					39.75612	-99.32399	America/Chicago	2524
+phumi romeas		Phumĭ Rôméas		KH	03					12.06904	104.52382	Asia/Phnom_Penh	2468
+		Phoenix		US	NY					43.23118	-76.30076	America/New_York	2311
+phaeton		Phaëton		HT	10					19.67525	-71.89691	America/Port-au-Prince	2297
+		Phippsburg		US	ME					43.82064	-69.81477	America/New_York	2190
+		Phaweni		ZA	09					-22.88181	30.77882	Africa/Johannesburg	2077
+phumi trapeang montrei		Phumĭ Trâpeăng Môntrei		KH	21					10.69563	104.57725	Asia/Phnom_Penh	2000
+		Phoenix		US	IL					41.61115	-87.63477	America/Chicago	1958
+		Phelps		US	NY					42.95756	-77.05747	America/New_York	1945
+		Phillip		AU	02					-31.13333	150.85	Australia/Sydney	1909
+		Phalpota		IN	23					31.09775	75.82559	Asia/Kolkata	1736
+		Phillipston		US	MA					42.5487	-72.13286	America/New_York	1649
+phumi achen		Phumĭ Achén		KH	09					12.87717	105.93833	Asia/Phnom_Penh	1527
+phumi au loek		Phumĭ Âu Lœ̆k		KH	05					13.52018	105.07261	Asia/Phnom_Penh	1504
+		Philo		US	IL					40.00698	-88.1581	America/Chicago	1464
+phumi prey chek		Phumĭ Prey Chék		KH	21					10.65428	104.57124	Asia/Phnom_Penh	1450
+phumi sre kan		Phumĭ Srê Kăn		KH	21					10.66588	104.60602	Asia/Phnom_Penh	1430
+phumi youl toung		Phumĭ Yoŭl Toŭng		KH	09					12.88339	105.86107	Asia/Phnom_Penh	1426
+		Phum Pir		KH	23					13.71435	106.98947	Asia/Phnom_Penh	1412
+		Philipsburg		SX						18.026	-63.04582	America/Lower_Princes	1400
+		Phillips		US	WI					45.69663	-90.40043	America/Chicago	1388
+		Philmont		US	NY					42.24842	-73.65318	America/New_York	1318
+		Philandersbron		ZA	08					-26.81168	20.09484	Africa/Johannesburg	1295
+		Phil Campbell		US	AL					34.35093	-87.70642	America/Chicago	1235
+		Philadelphia		US	NY					44.1545	-75.70882	America/New_York	1223
+		Phum Ti Muoy		KH	08					11.5266	102.98675	Asia/Phnom_Penh	1167
+phum kaoh trung		Phum Kaôh Trŭng		KH	09					12.4964	105.99169	Asia/Phnom_Penh	1039
+		Phillips		US	ME					44.82311	-70.33951	America/New_York	1029
+		Philipsburg		US	MT					46.33215	-113.29423	America/Denver	884
+		Philip		US	SD					44.03943	-101.66514	America/Denver	751
+		Phrom Khiri		TH	64					8.52333	99.82275	Asia/Bangkok	0
+		Phrasaeng		TH	60					8.56781	99.24756	Asia/Bangkok	0
+		Phran Kratai		TH	11					16.66511	99.58894	Asia/Bangkok	0
+		Phop Phra		TH	08					16.38461	98.69028	Asia/Bangkok	0
+		Phipun		TH	64					8.56036	99.60703	Asia/Bangkok	0
+		Phato		TH	58					9.79089	98.77658	Asia/Bangkok	0
+		Phanom		TH	60					8.85475	98.81267	Asia/Bangkok	0
+		Phan		TH	03					19.55395	99.74045	Asia/Bangkok	0
+phunamtar		Phunāmṭār		NP	1	Ilam	इलाम	Koshi	कोशी	26.82986	87.65745	Asia/Kathmandu	0
+phulbari		Phulbāri̇̄		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.5962	80.70645	Asia/Kathmandu	0
+phulbari		Phulbāri		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.78958	85.33228	Asia/Kathmandu	0
+phukrugau		Phukrugāũ		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.65358	82.32695	Asia/Kathmandu	0
+phugau		Phugāũ		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.77301	84.27658	Asia/Kathmandu	0
+		Phorche		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.8469	86.7492	Asia/Kathmandu	0
+phophagau		Phophāgāũ		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.51909	82.86756	Asia/Kathmandu	0
+phogau		Phogāũ		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.45702	82.91723	Asia/Kathmandu	0
+		Phidim		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.14556	87.76698	Asia/Kathmandu	0
+		Phembu		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.50732	87.78925	Asia/Kathmandu	0
+pharpin		Pharpiṅ		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.61166	85.2664	Asia/Kathmandu	0
+		Phaphlu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.51366	86.58548	Asia/Kathmandu	0
+phalamsangu		Phalāmsāngu		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.8	85.76667	Asia/Kathmandu	0
+phalaban		Phalābāṅ		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.27325	82.27749	Asia/Kathmandu	0
+		Phattepur		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.73576	86.93231	Asia/Kathmandu	0
+phu yen		Phù Yên		VN	14					21.26331	104.64439	Asia/Bangkok	0
+phu vang		Phú Vang		VN	46					16.43911	107.71438	Asia/Bangkok	0
+phu thong		Phủ Thông		VN	19					22.27314	105.87943	Asia/Bangkok	0
+phu phong		Phú Phong		VN	52					13.90964	108.91903	Asia/Ho_Chi_Minh	0
+phung hiep		Phụng Hiệp		VN	92					9.77972	105.7338	Asia/Ho_Chi_Minh	0
+phu my		Phù Mỹ		VN	52					14.17182	109.04888	Asia/Ho_Chi_Minh	0
+phu cat		Phù Cát		VN	52					14.00316	109.05804	Asia/Ho_Chi_Minh	0
+phong tho		Phong Thổ		VN	12					22.54433	103.29776	Asia/Bangkok	0
+phat diem		Phát Diệm		VN	37					20.09054	106.08323	Asia/Bangkok	0
+		Phatthana Nikhom		TH	34					14.856	100.98893	Asia/Bangkok	0
+		Phayu		TH	30					14.90851	104.39101	Asia/Bangkok	0
+		Pha Khao		TH	18					17.06507	102.02965	Asia/Bangkok	0
+		Phu Wiang		TH	22					16.65259	102.37555	Asia/Bangkok	0
+		Phutthaisong		TH	28					15.54783	103.02467	Asia/Bangkok	0
+		Phu Ruea		TH	18					17.4538	101.36231	Asia/Bangkok	0
+		Phu Pha Man		TH	22					16.64888	101.90097	Asia/Bangkok	0
+		Phu Luang		TH	18					17.1392	101.66392	Asia/Bangkok	0
+		Phrom Phiram		TH	12					17.03352	100.2019	Asia/Bangkok	0
+		Phrom Buri		TH	33					14.79058	100.45316	Asia/Bangkok	0
+		Phra Yuen		TH	22					16.3293	102.65182	Asia/Bangkok	0
+		Pho Thale		TH	13					16.09269	100.26089	Asia/Bangkok	0
+		Pho Sai		TH	75					15.82586	105.26064	Asia/Bangkok	0
+		Phon Sai		TH	25					15.48797	103.99642	Asia/Bangkok	0
+		Phon Phisai		TH	17					18.02106	103.07664	Asia/Bangkok	0
+		Phichai		TH	10					17.28764	100.0867	Asia/Bangkok	0
+		Phen		TH	76					17.69614	102.90689	Asia/Bangkok	0
+		Phanom Phrai		TH	25					15.67783	104.11025	Asia/Bangkok	0
+		Phanna Nikhom		TH	20					17.35245	103.85032	Asia/Bangkok	0
+		Phang Khon		TH	20					17.39051	103.71692	Asia/Bangkok	0
+		Phana		TH	77					15.68231	104.84603	Asia/Bangkok	0
+		Phachi		TH	36					14.44968	100.72881	Asia/Bangkok	0
+		Phaya Mengrai		TH	03					19.84922	100.15358	Asia/Bangkok	0
+phonthong		Phônthong		LA	02					15.10116	105.65416	Asia/Vientiane	0
+		Phon Charoen		TH	81					18.03143	103.70996	Asia/Bangkok	0
+		Phanom Dong Rak		TH	29					14.44575	103.30508	Asia/Bangkok	0
+		Phara		PE	21					-14.15222	-69.66517	America/Lima	0
+		Phra Phrom		TH	64					8.33911	99.90092	Asia/Bangkok	0
+		Phu Kam Yao		TH	41					19.2705	99.97011	Asia/Bangkok	0
+		Phu Phiang		TH	04					18.74264	100.79951	Asia/Bangkok	0
+		Phakdi Chumphon		TH	26					15.90517	101.42228	Asia/Bangkok	0
+		Phlapphla Chai		TH	28					14.73011	103.16728	Asia/Bangkok	0
+		Phibun Rak		TH	76					17.55312	103.05794	Asia/Bangkok	0
+		Phonphisai		TH	17					18.02106	103.07664	Asia/Bangkok	0
+		Phu Phan		TH	20					16.99891	103.97347	Asia/Bangkok	0
+		Phu Sing		TH	30					14.54744	104.13167	Asia/Bangkok	0
+		Pho Si Suwan		TH	30					15.22929	104.0767	Asia/Bangkok	0
+		Phon Na Kaeo		TH	20					17.22122	104.28995	Asia/Bangkok	0
+		Phra Thong Kham		TH	27					15.306	101.983	Asia/Bangkok	0
+		Phedi		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.22507	87.04814	Asia/Kathmandu	0
+		Phyakre		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.28571	87.16289	Asia/Kathmandu	0
+		Phedi		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.41122	86.97029	Asia/Kathmandu	0
+		Phalate		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.25067	87.05726	Asia/Kathmandu	0
+		Phalante		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.25597	87.0587	Asia/Kathmandu	0
+		Phosretar		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.11587	87.22253	Asia/Kathmandu	0
+		Phulau		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.3101	87.05329	Asia/Kathmandu	0
+		Phaparbari		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.31057	87.04278	Asia/Kathmandu	0
+		Phalamdhunga		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.01283	87.11633	Asia/Kathmandu	0
+		Phulbari		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.99549	87.13481	Asia/Kathmandu	0
+		Phaldanda		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.16336	87.00251	Asia/Kathmandu	0
+		Phungre		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.14526	86.94404	Asia/Kathmandu	0
+		Phalante		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.10159	87.08181	Asia/Kathmandu	0
+		Phyakla		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.3905	87.10735	Asia/Kathmandu	0
+		Phalante		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.40621	87.12207	Asia/Kathmandu	0
+		Phalamkhani		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.10272	86.95516	Asia/Kathmandu	0
+		Phinturang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.98826	87.03732	Asia/Kathmandu	0
+		Phalante		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.02107	87.10093	Asia/Kathmandu	0
+		Phattepur Dobhan		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.04653	87.17642	Asia/Kathmandu	0
+		Phungla		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.28124	87.00601	Asia/Kathmandu	0
+		Phuintang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.98925	86.98157	Asia/Kathmandu	0
+		Phulauriya		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.58492	84.62958	Asia/Kathmandu	0
+		Phosrepani		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.78078	84.52787	Asia/Kathmandu	0
+		Phisling		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.84295	84.66141	Asia/Kathmandu	0
+		Phoksing		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.85555	84.57622	Asia/Kathmandu	0
+		Phulbari		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.65015	84.37586	Asia/Kathmandu	0
+		Phulbari		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.65254	84.3707	Asia/Kathmandu	0
+		Phwatar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.78596	84.44241	Asia/Kathmandu	0
+		Phapenigaun		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.58822	84.58767	Asia/Kathmandu	0
+		Phasera		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.60314	84.54391	Asia/Kathmandu	0
+		Phaserni		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.60064	84.53495	Asia/Kathmandu	0
+		Phasrang		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.68779	84.70017	Asia/Kathmandu	0
+		Phaltane		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05737	81.28782	Asia/Kathmandu	0
+		Phallekharka		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04417	80.51486	Asia/Kathmandu	0
+		Phinnekot		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29959	80.65846	Asia/Kathmandu	0
+		Phaldadi		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26002	80.66537	Asia/Kathmandu	0
+		Phaaparegaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19722	80.66606	Asia/Kathmandu	0
+		Phairat		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03333	80.48036	Asia/Kathmandu	0
+		Phatabanjh		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38365	80.56186	Asia/Kathmandu	0
+		Pharsigade		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.86307	81.69084	Asia/Kathmandu	0
+		Phurkesalla		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.73719	81.69953	Asia/Kathmandu	0
+		Phaparkot		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13395	81.43438	Asia/Kathmandu	0
+		Phagu		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.94741	81.66773	Asia/Kathmandu	0
+		Phursalu		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.91585	81.82059	Asia/Kathmandu	0
+		Phulechaur		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.98145	81.48647	Asia/Kathmandu	0
+		Phalepath		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.02407	83.11133	Asia/Kathmandu	0
+		Phulbaritol		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.98242	82.4123	Asia/Kathmandu	0
+		Phurkesalli Kotgaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.06554	82.13038	Asia/Kathmandu	0
+		Phanta		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.03359	82.60652	Asia/Kathmandu	0
+		Phalide		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.995	82.68987	Asia/Kathmandu	0
+		Phachkalawa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.09168	82.32595	Asia/Kathmandu	0
+		Phohara		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.87035	82.39192	Asia/Kathmandu	0
+		Phohari naka		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.77205	82.31313	Asia/Kathmandu	0
+		Phachakpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.87331	82.44411	Asia/Kathmandu	0
+		Phachakpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.00862	82.45672	Asia/Kathmandu	0
+		Phalkapur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.86197	82.58043	Asia/Kathmandu	0
+		Phat		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05897	82.64411	Asia/Kathmandu	0
+		Phalide		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.0563	82.58232	Asia/Kathmandu	0
+		Phursekhali		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05913	82.49712	Asia/Kathmandu	0
+		Pholya		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.6941	80.50952	Asia/Kathmandu	0
+		Phalamkhilli		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.01273	83.03089	Asia/Kathmandu	0
+		Phara		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.87569	80.5873	Asia/Kathmandu	0
+		Phaleda		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.64197	80.46652	Asia/Kathmandu	0
+		Phursegaun		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.9225	80.63248	Asia/Kathmandu	0
+		Phulchimpani		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.98965	80.71362	Asia/Kathmandu	0
+		Phusrekhali		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.67771	80.48787	Asia/Kathmandu	0
+		Phalda		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.6897	80.48731	Asia/Kathmandu	0
+		Phadke		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.76297	80.40325	Asia/Kathmandu	0
+		Phute Pairogaun		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.7912	80.7922	Asia/Kathmandu	0
+		Phurke Khola		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.79725	84.84961	Asia/Kathmandu	0
+		Phursamata		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.90099	83.03109	Asia/Kathmandu	0
+		Phedigaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7837	85.06662	Asia/Kathmandu	0
+		Phedigaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77835	85.06985	Asia/Kathmandu	0
+		Phalangi		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.02545	84.93091	Asia/Kathmandu	0
+		Phachhimtar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.80047	84.71744	Asia/Kathmandu	0
+		Phosretar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.83192	85.02008	Asia/Kathmandu	0
+		Phyakse		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.87357	84.95759	Asia/Kathmandu	0
+		Phyakse		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.87876	84.95848	Asia/Kathmandu	0
+		Phisphise tar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.81874	84.84806	Asia/Kathmandu	0
+		Phasindanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.98576	83.24381	Asia/Kathmandu	0
+		Phale		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.85598	84.82177	Asia/Kathmandu	0
+		Phaledi		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.87873	84.8357	Asia/Kathmandu	0
+		Phulkharka		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.06	84.91902	Asia/Kathmandu	0
+		Phakphuk		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.84833	84.83806	Asia/Kathmandu	0
+		Phulbari		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.02782	84.86471	Asia/Kathmandu	0
+		Phogatpur		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.73272	85.12361	Asia/Kathmandu	0
+		Phyangaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.18808	85.11006	Asia/Kathmandu	0
+		Phuwarak		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.86635	87.46851	Asia/Kathmandu	0
+		Phukanden		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.91045	87.41485	Asia/Kathmandu	0
+		Phedapjung		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.86747	87.52406	Asia/Kathmandu	0
+		Phurketar		NP	1	Morang	मोरङ	Koshi	कोशी	26.85747	87.51247	Asia/Kathmandu	0
+		Phalametar		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.89462	87.33248	Asia/Kathmandu	0
+		Phukte		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.91209	87.33346	Asia/Kathmandu	0
+		Phujuluk		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.97216	87.36781	Asia/Kathmandu	0
+		Phangsuwa		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.95797	87.34081	Asia/Kathmandu	0
+		Phakiswa Ksetritol		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.90087	87.35934	Asia/Kathmandu	0
+		Phedakchung		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.88962	87.36018	Asia/Kathmandu	0
+		Phalante		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.07746	87.24115	Asia/Kathmandu	0
+		Phalante		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.05908	87.34012	Asia/Kathmandu	0
+		Phedi		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.08239	87.35184	Asia/Kathmandu	0
+		Phokthum		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.9249	87.39954	Asia/Kathmandu	0
+		Phokchuwa		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.92451	87.38305	Asia/Kathmandu	0
+		Phengdengma		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.91849	87.37225	Asia/Kathmandu	0
+		Phaphre		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.05806	83.19329	Asia/Kathmandu	0
+		Phalametar		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.9702	87.45544	Asia/Kathmandu	0
+		Phikal Bhanjyang		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.90151	87.2579	Asia/Kathmandu	0
+		Phaunduwa		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.04144	87.24564	Asia/Kathmandu	0
+		Phangduwa		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.03548	87.2875	Asia/Kathmandu	0
+		Phadire		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.00954	87.43123	Asia/Kathmandu	0
+		Phulbariya		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.65268	86.15233	Asia/Kathmandu	0
+		Phulbariya		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.89951	86.09207	Asia/Kathmandu	0
+		Phulgama		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.63233	85.90045	Asia/Kathmandu	0
+		Phulgama		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.64435	85.90777	Asia/Kathmandu	0
+		Phulgama		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.63666	85.90834	Asia/Kathmandu	0
+		Phildtol		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.75194	85.919	Asia/Kathmandu	0
+		Phechaha		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.63223	85.88326	Asia/Kathmandu	0
+		Pharedandagaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.85848	86.10506	Asia/Kathmandu	0
+		Phusre		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.78915	86.10995	Asia/Kathmandu	0
+		Phadke		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.52821	86.04027	Asia/Kathmandu	0
+		Phurlung		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.66053	86.01576	Asia/Kathmandu	0
+		Phulapa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.6772	86.08758	Asia/Kathmandu	0
+		Phasimai		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64937	86.08168	Asia/Kathmandu	0
+		Phedapasal		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64038	85.92583	Asia/Kathmandu	0
+		Phedi		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.66025	86.13816	Asia/Kathmandu	0
+		Pheldar		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.81882	86.12981	Asia/Kathmandu	0
+		Phalate		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.59063	85.96778	Asia/Kathmandu	0
+		Phasku		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.61951	86.02838	Asia/Kathmandu	0
+		Phyangphyang		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.60128	86.11299	Asia/Kathmandu	0
+		Phedi		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.82964	86.23164	Asia/Kathmandu	0
+		Phurkesalla		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.5542	86.01792	Asia/Kathmandu	0
+		Phalante		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.72999	86.16641	Asia/Kathmandu	0
+		Phapul		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64341	86.17371	Asia/Kathmandu	0
+		Phokte		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.63145	85.97977	Asia/Kathmandu	0
+		Phaparswanra		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.73153	86.15458	Asia/Kathmandu	0
+		Phedi		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64212	86.02293	Asia/Kathmandu	0
+		Phalantpani		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04157	81.36748	Asia/Kathmandu	0
+		Phedi		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.52589	86.09335	Asia/Kathmandu	0
+		Phyatalgaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.53417	86.12528	Asia/Kathmandu	0
+		Phyatal		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.53382	86.12227	Asia/Kathmandu	0
+		Phalachaur		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.89542	83.1337	Asia/Kathmandu	0
+		Phalante		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.59513	86.02834	Asia/Kathmandu	0
+		Phedigaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.72507	86.07685	Asia/Kathmandu	0
+		Phaselung		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.69676	86.05268	Asia/Kathmandu	0
+		Phalante		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.70618	86.02855	Asia/Kathmandu	0
+		Phulauni		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.69564	86.02401	Asia/Kathmandu	0
+		Phulping		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.58581	86.20577	Asia/Kathmandu	0
+		Phogaun		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.45855	82.91997	Asia/Kathmandu	0
+		Phulak		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.4613	82.93818	Asia/Kathmandu	0
+		Phalang		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.45367	82.95147	Asia/Kathmandu	0
+		Phophagaun		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.51995	82.86782	Asia/Kathmandu	0
+		Phungphung Chuli		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.27476	82.77064	Asia/Kathmandu	0
+		Phulching		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.01298	82.6559	Asia/Kathmandu	0
+		Phoi		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.00788	82.73673	Asia/Kathmandu	0
+		Phalwa		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.3939	83.27322	Asia/Kathmandu	0
+		Phaledi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20627	80.94546	Asia/Kathmandu	0
+		Phaledi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19572	80.94502	Asia/Kathmandu	0
+		Pharetolakhet		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09995	81.06675	Asia/Kathmandu	0
+		Pharkedanda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08068	81.01647	Asia/Kathmandu	0
+		Phul Goth		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.3796	83.25341	Asia/Kathmandu	0
+		Phalle Gado		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26054	80.96726	Asia/Kathmandu	0
+		Phaleda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11256	80.79038	Asia/Kathmandu	0
+		Phedi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.97283	81.06785	Asia/Kathmandu	0
+		Philmeri		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.29346	83.38754	Asia/Kathmandu	0
+		Phulaut		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27943	81.043	Asia/Kathmandu	0
+		Phaledi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0976	80.67613	Asia/Kathmandu	0
+		Phaparebato		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07878	80.83014	Asia/Kathmandu	0
+		Phujerigod		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.24015	80.90243	Asia/Kathmandu	0
+		Phiramtal		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10104	80.72238	Asia/Kathmandu	0
+		Phingath		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13009	80.69865	Asia/Kathmandu	0
+		Phatak Halna		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32962	81.04327	Asia/Kathmandu	0
+		Phuchyungkharka		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.57991	85.13695	Asia/Kathmandu	0
+		Phurbe		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.52528	85.09349	Asia/Kathmandu	0
+		Phaudargaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.05968	84.59055	Asia/Kathmandu	0
+		Phimaldanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.05041	84.6005	Asia/Kathmandu	0
+		Phirphire		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.05158	84.57248	Asia/Kathmandu	0
+		Phedi		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.98042	84.44535	Asia/Kathmandu	0
+		Phurdung		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.47381	83.03686	Asia/Kathmandu	0
+		Phaliyaghar		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.46003	83.04885	Asia/Kathmandu	0
+		Phedi Bajar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.91354	84.54398	Asia/Kathmandu	0
+		Phinam		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.00806	84.65253	Asia/Kathmandu	0
+		Phundanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.92734	84.67967	Asia/Kathmandu	0
+		Phattarbari		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.08005	84.5713	Asia/Kathmandu	0
+		Phinamtar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.11741	84.64173	Asia/Kathmandu	0
+		Phaguni Block		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.57755	83.03901	Asia/Kathmandu	0
+		Phinam		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.12924	84.64164	Asia/Kathmandu	0
+		Phalbang		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.18258	84.89315	Asia/Kathmandu	0
+		Phurkedanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.14411	84.63019	Asia/Kathmandu	0
+		Phalame		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.0515	84.53634	Asia/Kathmandu	0
+		Phalamkhani		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.04681	84.5349	Asia/Kathmandu	0
+		Phenamdi		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.90639	84.57179	Asia/Kathmandu	0
+		Phalpu		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.15381	84.65875	Asia/Kathmandu	0
+		Phedi		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.02026	84.59805	Asia/Kathmandu	0
+		Phukna Chok		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.12311	84.69572	Asia/Kathmandu	0
+		Phunchok		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.14248	84.71607	Asia/Kathmandu	0
+		Phurbujetar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.15607	84.69622	Asia/Kathmandu	0
+		Philim		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.39732	84.8994	Asia/Kathmandu	0
+		Phurkedanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.86462	84.68736	Asia/Kathmandu	0
+		Phurkedanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.88372	84.69102	Asia/Kathmandu	0
+		Phaibang		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.29831	84.89093	Asia/Kathmandu	0
+		Phusenang		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.20709	84.73005	Asia/Kathmandu	0
+		Pharsawa Gaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.97958	83.28519	Asia/Kathmandu	0
+		Phoksingaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.07577	83.50647	Asia/Kathmandu	0
+		Phurse Pokhara		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.09705	83.48248	Asia/Kathmandu	0
+		Phurlungaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.04847	83.43637	Asia/Kathmandu	0
+		Phusrekhani		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.05237	83.55072	Asia/Kathmandu	0
+		Phalamedanda		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.02827	83.24243	Asia/Kathmandu	0
+		Phurkedada Kharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.46625	83.11777	Asia/Kathmandu	0
+		Phapar Rasi		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.70638	81.85205	Asia/Kathmandu	0
+		Phule		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.03498	81.29481	Asia/Kathmandu	0
+		Phupharka Kharka		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.14203	81.63988	Asia/Kathmandu	0
+		Pharuwachen		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.06273	81.62533	Asia/Kathmandu	0
+		Phatkalna		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.83449	81.95375	Asia/Kathmandu	0
+		Phucha		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.83452	81.96676	Asia/Kathmandu	0
+		Phaunyachaur		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.88998	82.2746	Asia/Kathmandu	0
+		Phadera Jiula		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.65857	81.8689	Asia/Kathmandu	0
+		Phaderagaun Chanphetadi		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.6618	81.86945	Asia/Kathmandu	0
+		Phaderagaun		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.63712	81.85527	Asia/Kathmandu	0
+		Phuike		NP	1	Ilam	इलाम	Koshi	कोशी	26.76026	87.69897	Asia/Kathmandu	0
+		Phunamtar		NP	1	Ilam	इलाम	Koshi	कोशी	26.82823	87.65948	Asia/Kathmandu	0
+		Phalante Bajar		NP	1	Ilam	इलाम	Koshi	कोशी	27.00965	87.79458	Asia/Kathmandu	0
+		Phoktegaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.99877	87.79485	Asia/Kathmandu	0
+		Phijara		NP	1	Ilam	इलाम	Koshi	कोशी	26.92136	87.75752	Asia/Kathmandu	0
+		Phedi		NP	1	Ilam	इलाम	Koshi	कोशी	26.97608	88.1166	Asia/Kathmandu	0
+		Phakphoktar		NP	1	Ilam	इलाम	Koshi	कोशी	26.80557	88.12751	Asia/Kathmandu	0
+		Phatak		NP	1	Ilam	इलाम	Koshi	कोशी	27.03163	88.05447	Asia/Kathmandu	0
+		Phedikholagaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.98391	88.04939	Asia/Kathmandu	0
+		Phajigaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.85092	88.10426	Asia/Kathmandu	0
+		Phanchebun		NP	1	Ilam	इलाम	Koshi	कोशी	27.05395	87.95382	Asia/Kathmandu	0
+		Phagugaun		NP	1	Ilam	इलाम	Koshi	कोशी	27.04065	87.95452	Asia/Kathmandu	0
+		Phulbari Dhapad		NP	1	Ilam	इलाम	Koshi	कोशी	26.76529	87.85404	Asia/Kathmandu	0
+		Phulbari		NP	1	Ilam	इलाम	Koshi	कोशी	26.75739	87.85732	Asia/Kathmandu	0
+		Phulbari		NP	1	Ilam	इलाम	Koshi	कोशी	26.74833	87.85285	Asia/Kathmandu	0
+		Phemeguru		NP	1	Ilam	इलाम	Koshi	कोशी	27.03994	87.94278	Asia/Kathmandu	0
+		Phusre Bhanjyang		NP	1	Ilam	इलाम	Koshi	कोशी	26.98947	87.79163	Asia/Kathmandu	0
+		Phikkal Bajar		NP	1	Ilam	इलाम	Koshi	कोशी	26.89882	88.06902	Asia/Kathmandu	0
+		Phuetappa		NP	1	Ilam	इलाम	Koshi	कोशी	26.94626	87.70381	Asia/Kathmandu	0
+		Phusre		NP	1	Ilam	इलाम	Koshi	कोशी	27.02845	87.88276	Asia/Kathmandu	0
+		Phedi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.35543	83.35406	Asia/Kathmandu	0
+		Phattejung		NP	1	Ilam	इलाम	Koshi	कोशी	26.93199	87.86086	Asia/Kathmandu	0
+		Phulbari		NP	1	Ilam	इलाम	Koshi	कोशी	26.8541	87.8356	Asia/Kathmandu	0
+		Phulbari		NP	1	Ilam	इलाम	Koshi	कोशी	26.84557	87.83602	Asia/Kathmandu	0
+		Phalat		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.84262	82.09663	Asia/Kathmandu	0
+		Phalphule		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.84864	82.12743	Asia/Kathmandu	0
+		Phumda		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.93275	82.50374	Asia/Kathmandu	0
+		Phumda		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.93593	82.49408	Asia/Kathmandu	0
+		Phalma		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.76894	81.93993	Asia/Kathmandu	0
+		Phupunthane		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.74011	82.08605	Asia/Kathmandu	0
+		Phumna		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.75044	82.07166	Asia/Kathmandu	0
+		Phumna		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.75733	82.06977	Asia/Kathmandu	0
+		Pharsena		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.69104	82.05072	Asia/Kathmandu	0
+		Phulbari		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.69498	82.20285	Asia/Kathmandu	0
+		Pharula		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.72236	82.19364	Asia/Kathmandu	0
+		Phulchaudi Danda		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.83406	82.28672	Asia/Kathmandu	0
+		Phedi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.20014	83.59685	Asia/Kathmandu	0
+		Phapaekhet		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.19844	83.57868	Asia/Kathmandu	0
+		Phulbari Goth		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.96182	82.18039	Asia/Kathmandu	0
+		Phulbari		NP	1	Jhapa	झापा	Koshi	कोशी	26.6661	87.97125	Asia/Kathmandu	0
+		Phulbari		NP	1	Jhapa	झापा	Koshi	कोशी	26.65858	87.96857	Asia/Kathmandu	0
+		Phadani		NP	1	Jhapa	झापा	Koshi	कोशी	26.72403	88.16167	Asia/Kathmandu	0
+		Phedi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.29758	83.58724	Asia/Kathmandu	0
+		Pharsadangi		NP	1	Jhapa	झापा	Koshi	कोशी	26.44178	88.02953	Asia/Kathmandu	0
+		Phulbari		NP	1	Jhapa	झापा	Koshi	कोशी	26.56477	87.92755	Asia/Kathmandu	0
+		Phaguwa		NP	1	Jhapa	झापा	Koshi	कोशी	26.70418	87.67117	Asia/Kathmandu	0
+		Phatibari		NP	1	Jhapa	झापा	Koshi	कोशी	26.59708	87.98915	Asia/Kathmandu	0
+		Phulbasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.43138	87.95527	Asia/Kathmandu	0
+		Phakirdip Bazar		NP	1	Jhapa	झापा	Koshi	कोशी	26.50462	87.69744	Asia/Kathmandu	0
+		Phakirdip		NP	1	Jhapa	झापा	Koshi	कोशी	26.50067	87.69588	Asia/Kathmandu	0
+		Phulbasitol		NP	1	Jhapa	झापा	Koshi	कोशी	26.62387	88.10078	Asia/Kathmandu	0
+		Pharkagachhi		NP	1	Jhapa	झापा	Koshi	कोशी	26.38905	88.01399	Asia/Kathmandu	0
+		Phattepur		NP	1	Jhapa	झापा	Koshi	कोशी	26.43645	87.69842	Asia/Kathmandu	0
+		Phutanichok		NP	1	Jhapa	झापा	Koshi	कोशी	26.53207	88.06838	Asia/Kathmandu	0
+		Phutagachha		NP	1	Jhapa	झापा	Koshi	कोशी	26.40689	88.04309	Asia/Kathmandu	0
+		Phulbari		NP	1	Jhapa	झापा	Koshi	कोशी	26.4156	88.04685	Asia/Kathmandu	0
+		Phaktep		NP	1	Jhapa	झापा	Koshi	कोशी	26.62358	87.80302	Asia/Kathmandu	0
+		Phaktep		NP	1	Jhapa	झापा	Koshi	कोशी	26.61766	87.80234	Asia/Kathmandu	0
+		Phanphole		NP	1	Jhapa	झापा	Koshi	कोशी	26.75965	88.09009	Asia/Kathmandu	0
+		Phulgachhi		NP	1	Jhapa	झापा	Koshi	कोशी	26.5193	87.88552	Asia/Kathmandu	0
+		Pharsadangi		NP	1	Jhapa	झापा	Koshi	कोशी	26.59303	87.81873	Asia/Kathmandu	0
+		Phulgachhi		NP	1	Jhapa	झापा	Koshi	कोशी	26.51234	87.87614	Asia/Kathmandu	0
+		Phulgachhi		NP	1	Jhapa	झापा	Koshi	कोशी	26.51792	87.87156	Asia/Kathmandu	0
+		Phutasili		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.43898	81.99327	Asia/Kathmandu	0
+		Phoi		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.26044	82.24116	Asia/Kathmandu	0
+		Phanchaur		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.24398	82.10792	Asia/Kathmandu	0
+		Pharse Bada		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.33074	81.98958	Asia/Kathmandu	0
+		Pher		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.41259	81.94726	Asia/Kathmandu	0
+		Phunggragaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.32312	82.02502	Asia/Kathmandu	0
+		Phanchaur		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.27154	82.14042	Asia/Kathmandu	0
+		Phaparchaur		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.26397	83.50252	Asia/Kathmandu	0
+		Phulbasti		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.90871	80.6511	Asia/Kathmandu	0
+		Phandiya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.54528	80.99363	Asia/Kathmandu	0
+		Phandiya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.55212	81.00579	Asia/Kathmandu	0
+		Phalate		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.91061	80.8755	Asia/Kathmandu	0
+		Phalate		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9098	80.8722	Asia/Kathmandu	0
+		Phalkapur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.56439	80.7995	Asia/Kathmandu	0
+		Phulbari		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.59712	80.70933	Asia/Kathmandu	0
+		Phedi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.14883	83.50181	Asia/Kathmandu	0
+		Pharam		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.75377	80.92149	Asia/Kathmandu	0
+		Pharam		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.74812	80.92018	Asia/Kathmandu	0
+		Phalate		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02148	80.62893	Asia/Kathmandu	0
+		Phapargada		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05611	80.56158	Asia/Kathmandu	0
+		Phaltude		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0473	80.60689	Asia/Kathmandu	0
+		Phedi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22585	83.42117	Asia/Kathmandu	0
+		Phakalpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.77928	80.60014	Asia/Kathmandu	0
+		Pharsathai		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.75265	81.24769	Asia/Kathmandu	0
+		Pharsathai		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.7522	81.25118	Asia/Kathmandu	0
+		Phale Bisauna		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.71744	81.14054	Asia/Kathmandu	0
+		Pharsathai		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.74968	81.24397	Asia/Kathmandu	0
+		Phaliya Bisauna		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.72809	81.09279	Asia/Kathmandu	0
+		Pharsathai		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.75001	81.25006	Asia/Kathmandu	0
+		Phulbari		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.17971	83.38061	Asia/Kathmandu	0
+		Phukot(Pate Dil)		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.2427	81.66178	Asia/Kathmandu	0
+		Phagoti		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.32909	81.81437	Asia/Kathmandu	0
+		Phuleli		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94126	80.37534	Asia/Kathmandu	0
+		Phuleli		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93692	80.37142	Asia/Kathmandu	0
+		Phatiya		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64372	80.42404	Asia/Kathmandu	0
+		Phatiya		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64638	80.41397	Asia/Kathmandu	0
+		Phatiya		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.65156	80.41358	Asia/Kathmandu	0
+		Phorsalkhet		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.77177	82.93931	Asia/Kathmandu	0
+		Phattepur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.6502	82.99032	Asia/Kathmandu	0
+		Phulika		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.57401	83.14621	Asia/Kathmandu	0
+		Phulwapur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.43587	83.21962	Asia/Kathmandu	0
+		Phareni		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.62271	82.78768	Asia/Kathmandu	0
+		Pharena		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.61367	82.78278	Asia/Kathmandu	0
+		Phaparkhet		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.21349	83.38344	Asia/Kathmandu	0
+		Phedarath		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.62201	83.13694	Asia/Kathmandu	0
+		Phattepur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.69779	82.843	Asia/Kathmandu	0
+		Phultise		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.36646	83.73285	Asia/Kathmandu	0
+		Phokedanda		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.29367	83.82965	Asia/Kathmandu	0
+		Phulbang		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.34685	83.79242	Asia/Kathmandu	0
+		Phyaureko Tudo		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.22922	83.94228	Asia/Kathmandu	0
+		Phallapani		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.27883	83.88654	Asia/Kathmandu	0
+		Phulbari		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.23028	84.00263	Asia/Kathmandu	0
+		Phalamedhap		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.15988	84.08373	Asia/Kathmandu	0
+		Phaparkhet		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.27362	83.47521	Asia/Kathmandu	0
+		Phutunge		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.32666	83.87834	Asia/Kathmandu	0
+		Phalamkhani		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.34414	83.87845	Asia/Kathmandu	0
+		Phartar		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.26273	84.20394	Asia/Kathmandu	0
+		Phulu		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.42599	84.19397	Asia/Kathmandu	0
+		Phoksing		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.16134	83.97682	Asia/Kathmandu	0
+		Phedi Patan		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.17045	83.98998	Asia/Kathmandu	0
+		Phulbari		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.22896	83.99678	Asia/Kathmandu	0
+		Phale Patan		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18941	83.99454	Asia/Kathmandu	0
+		Phale Patan		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.19018	84.00027	Asia/Kathmandu	0
+		Phulbari		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.17752	84.00057	Asia/Kathmandu	0
+		Phalete		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.19133	83.92413	Asia/Kathmandu	0
+		Phurlung		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.21101	83.87819	Asia/Kathmandu	0
+		Philinghari		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.21279	83.86016	Asia/Kathmandu	0
+		Phapretar		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.15449	84.12057	Asia/Kathmandu	0
+		Phalante		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.27387	83.77974	Asia/Kathmandu	0
+		Phurse		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.24682	83.35888	Asia/Kathmandu	0
+		Phaichok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.10056	84.19915	Asia/Kathmandu	0
+		Phimro		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.32264	84.07877	Asia/Kathmandu	0
+		Phalyankot		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.15181	84.20942	Asia/Kathmandu	0
+		Phuyalgaun		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.74965	85.43616	Asia/Kathmandu	0
+		Phedigaun		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.79309	85.37177	Asia/Kathmandu	0
+		Phulchokigaun		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.60562	85.26142	Asia/Kathmandu	0
+		Phutung		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.76266	85.31757	Asia/Kathmandu	0
+		Phuyalgaun		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.75266	85.43447	Asia/Kathmandu	0
+		Phuyalthok		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.76393	85.28277	Asia/Kathmandu	0
+		Phaika		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.73686	85.36403	Asia/Kathmandu	0
+		Phalate		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.1341	83.54822	Asia/Kathmandu	0
+		Phuyalgaun		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.71707	85.4086	Asia/Kathmandu	0
+		Phakhel Bhaniyang		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.60094	85.24683	Asia/Kathmandu	0
+		Phusredanda		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.40698	85.77715	Asia/Kathmandu	0
+		Phurkethali		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.46152	85.44732	Asia/Kathmandu	0
+		Phyangkhola		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.52721	85.54525	Asia/Kathmandu	0
+		Phaparchaur		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.52712	85.50927	Asia/Kathmandu	0
+		Phechhe		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.53395	85.75323	Asia/Kathmandu	0
+		Phalante		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.61485	85.74002	Asia/Kathmandu	0
+		Phalamtar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.42693	85.51172	Asia/Kathmandu	0
+		Phalate		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.44695	85.53408	Asia/Kathmandu	0
+		Phoksingtar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.41353	85.64508	Asia/Kathmandu	0
+		Phirim		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.3592	85.57108	Asia/Kathmandu	0
+		Phedalidanda		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.58595	85.80163	Asia/Kathmandu	0
+		Phaskot Karkigaun		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.59484	85.57068	Asia/Kathmandu	0
+		Phapharchaur		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.59335	85.46325	Asia/Kathmandu	0
+		Phusredanda		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.55876	85.67094	Asia/Kathmandu	0
+		Phaskot		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.59571	85.57959	Asia/Kathmandu	0
+		Phalamegaun		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.60401	85.43967	Asia/Kathmandu	0
+		Phetar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.50508	85.62565	Asia/Kathmandu	0
+		Phurkesalla		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.11106	83.59557	Asia/Kathmandu	0
+		Phoi		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.50456	85.61395	Asia/Kathmandu	0
+		Phetar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.50562	85.62315	Asia/Kathmandu	0
+		Phetar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.50071	85.61854	Asia/Kathmandu	0
+		Phagar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.63749	85.79579	Asia/Kathmandu	0
+		Pheparku		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.34806	86.77857	Asia/Kathmandu	0
+		Phedi		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.22068	86.6974	Asia/Kathmandu	0
+		Phokti		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.21586	86.68155	Asia/Kathmandu	0
+		Phuleli		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.23043	86.73256	Asia/Kathmandu	0
+		Phoktong		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.9677	86.90855	Asia/Kathmandu	0
+		Phalate		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.20491	86.9194	Asia/Kathmandu	0
+		Pho		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.42128	83.22541	Asia/Kathmandu	0
+		Phulbang		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.40484	83.20175	Asia/Kathmandu	0
+		Phagatpur		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.98487	86.87029	Asia/Kathmandu	0
+		Phusre		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.17346	86.56644	Asia/Kathmandu	0
+		Phaktang		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.90603	86.82583	Asia/Kathmandu	0
+		Phalante		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.27955	86.77792	Asia/Kathmandu	0
+		Phurlung Kharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.4421	83.18559	Asia/Kathmandu	0
+		Phedi		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.15005	86.75552	Asia/Kathmandu	0
+		Phulbisauna		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.27289	86.82345	Asia/Kathmandu	0
+		Phulbari		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.034	86.85449	Asia/Kathmandu	0
+		Phadkane		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.17933	86.80693	Asia/Kathmandu	0
+		Phalate		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.01941	86.79235	Asia/Kathmandu	0
+		Phedi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.45647	83.17657	Asia/Kathmandu	0
+		Phedi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.44723	83.17455	Asia/Kathmandu	0
+		Phedi		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.30851	86.91352	Asia/Kathmandu	0
+		Phataksi		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.35657	86.69601	Asia/Kathmandu	0
+		Phaparswanra		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.35401	86.72534	Asia/Kathmandu	0
+		Phedi		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.32417	86.77255	Asia/Kathmandu	0
+		Phemadanda		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.91537	86.78024	Asia/Kathmandu	0
+		Phalate		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.12447	86.82985	Asia/Kathmandu	0
+		Pharsidol		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.61037	85.3053	Asia/Kathmandu	0
+		Phidol		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.66649	85.35456	Asia/Kathmandu	0
+		Phantthok		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.6206	85.34038	Asia/Kathmandu	0
+		Phaidol		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.57986	85.32826	Asia/Kathmandu	0
+		Phurkedanda		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.45936	85.28024	Asia/Kathmandu	0
+		Pharsa		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.31405	83.26213	Asia/Kathmandu	0
+		Phedikuna		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.13602	84.42784	Asia/Kathmandu	0
+		Phremku		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.32796	84.25073	Asia/Kathmandu	0
+		Phant		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.19436	84.60341	Asia/Kathmandu	0
+		Phulbari		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.10663	84.46987	Asia/Kathmandu	0
+		Phedi		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.15468	84.31808	Asia/Kathmandu	0
+		Phyauli		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44792	80.32865	Asia/Kathmandu	0
+		Phaleni		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.25704	84.48327	Asia/Kathmandu	0
+		Phadka		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.27583	84.5224	Asia/Kathmandu	0
+		Phrejo		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.2853	84.29193	Asia/Kathmandu	0
+		Phaijara		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.351	84.41823	Asia/Kathmandu	0
+		Phulingiri Madi		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.21311	84.57237	Asia/Kathmandu	0
+		Phulingiri		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.19887	84.5748	Asia/Kathmandu	0
+		Phattahalla		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.53241	80.5245	Asia/Kathmandu	0
+		Phedi		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.19529	84.29052	Asia/Kathmandu	0
+		Phorjung		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.21204	84.51467	Asia/Kathmandu	0
+		Phrumche		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.19532	84.53789	Asia/Kathmandu	0
+		Phosre		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.18694	84.33407	Asia/Kathmandu	0
+		Phalandanda		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.10731	84.23909	Asia/Kathmandu	0
+		Phujelgaun		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.1928	84.47569	Asia/Kathmandu	0
+		Phaliya Sangu(Dalal)		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.18695	84.4187	Asia/Kathmandu	0
+		Phulmurung		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.25963	84.3041	Asia/Kathmandu	0
+		Phulbariya		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.89255	85.80376	Asia/Kathmandu	0
+		Phulhatta		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.67365	85.81713	Asia/Kathmandu	0
+		Phukaha		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.91043	85.75811	Asia/Kathmandu	0
+		Phulbariya		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.74867	85.84083	Asia/Kathmandu	0
+		Phulbaritol		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.92765	85.88328	Asia/Kathmandu	0
+		Phungdal		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.45722	85.12545	Asia/Kathmandu	0
+		Phapung		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.65307	85.12947	Asia/Kathmandu	0
+		Pharsetar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.59521	84.91836	Asia/Kathmandu	0
+		Phaparbari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.57331	85.12877	Asia/Kathmandu	0
+		Phakhal		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.61117	85.13605	Asia/Kathmandu	0
+		Phurke		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.61918	85.12345	Asia/Kathmandu	0
+		Phuldhunga		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.66295	84.91299	Asia/Kathmandu	0
+		Phaplang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.25493	85.19678	Asia/Kathmandu	0
+		Phirimsir		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.24704	85.24835	Asia/Kathmandu	0
+		Phirimsir		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.24691	85.25142	Asia/Kathmandu	0
+		Phakhelchaur		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.60401	85.23265	Asia/Kathmandu	0
+		Phakhel		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.59977	85.23604	Asia/Kathmandu	0
+		Phedi Makaibari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.65751	85.21195	Asia/Kathmandu	0
+		Phaparbari Thulogaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.35539	85.35799	Asia/Kathmandu	0
+		Phaparbari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.35173	85.35133	Asia/Kathmandu	0
+		Pharseni		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.35042	85.34664	Asia/Kathmandu	0
+		Phurkechaur		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.36749	85.16733	Asia/Kathmandu	0
+		Phedi Belghari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.3937	85.15116	Asia/Kathmandu	0
+		Phulbari		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.39941	85.16651	Asia/Kathmandu	0
+		Phaplang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.48471	85.24424	Asia/Kathmandu	0
+		Phikrepakha		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.42614	85.06458	Asia/Kathmandu	0
+		Pharibang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.59272	84.75336	Asia/Kathmandu	0
+		Phantbajar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.63353	85.06312	Asia/Kathmandu	0
+		Phirkegaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.43465	85.2381	Asia/Kathmandu	0
+		Phadtola		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.57978	80.43117	Asia/Kathmandu	0
+		Phugaun Gomren		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.77629	84.2578	Asia/Kathmandu	0
+		Phugaun Ghomiong		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.77371	84.2593	Asia/Kathmandu	0
+		Phugaun Ubi		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.77042	84.26389	Asia/Kathmandu	0
+		Phugaun		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.77362	84.27943	Asia/Kathmandu	0
+		Phugaun Goth		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.81989	84.3611	Asia/Kathmandu	0
+		Phu		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.73479	84.23807	Asia/Kathmandu	0
+		Phutiyatol		NP	1	Morang	मोरङ	Koshi	कोशी	26.52144	87.54683	Asia/Kathmandu	0
+		Phulgachhi		NP	1	Morang	मोरङ	Koshi	कोशी	26.51104	87.55707	Asia/Kathmandu	0
+		Phatte Bahadurtol		NP	1	Morang	मोरङ	Koshi	कोशी	26.55339	87.45409	Asia/Kathmandu	0
+		Phoklend		NP	1	Morang	मोरङ	Koshi	कोशी	26.65835	87.41302	Asia/Kathmandu	0
+		Phedi		NP	1	Morang	मोरङ	Koshi	कोशी	26.7875	87.50309	Asia/Kathmandu	0
+		Phedi		NP	1	Morang	मोरङ	Koshi	कोशी	26.78324	87.50327	Asia/Kathmandu	0
+		Phadani Lawaghat		NP	1	Morang	मोरङ	Koshi	कोशी	26.3858	87.28802	Asia/Kathmandu	0
+		Pharsadangi		NP	1	Morang	मोरङ	Koshi	कोशी	26.51337	87.49376	Asia/Kathmandu	0
+		Phoktiyatol		NP	1	Morang	मोरङ	Koshi	कोशी	26.44504	87.63975	Asia/Kathmandu	0
+		Phultol		NP	1	Morang	मोरङ	Koshi	कोशी	26.46099	87.34278	Asia/Kathmandu	0
+		Phadani		NP	1	Morang	मोरङ	Koshi	कोशी	26.72472	87.48555	Asia/Kathmandu	0
+		Phagutol		NP	1	Morang	मोरङ	Koshi	कोशी	26.63444	87.59555	Asia/Kathmandu	0
+		Phutanichok		NP	1	Morang	मोरङ	Koshi	कोशी	26.46592	87.59679	Asia/Kathmandu	0
+		Phangduwa		NP	1	Morang	मोरङ	Koshi	कोशी	26.83805	87.47922	Asia/Kathmandu	0
+		Phaiba		NP	1	Morang	मोरङ	Koshi	कोशी	26.85766	87.4954	Asia/Kathmandu	0
+		Phaiba		NP	1	Morang	मोरङ	Koshi	कोशी	26.85119	87.50463	Asia/Kathmandu	0
+		Phedabajung		NP	1	Morang	मोरङ	Koshi	कोशी	26.85779	87.52004	Asia/Kathmandu	0
+		Phante		NP	1	Morang	मोरङ	Koshi	कोशी	26.77054	87.36079	Asia/Kathmandu	0
+		Phukela		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.60802	81.9513	Asia/Kathmandu	0
+		Photu		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.69955	81.99056	Asia/Kathmandu	0
+		Phainpata		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.61261	82.14247	Asia/Kathmandu	0
+		Phuli		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.57965	82.1253	Asia/Kathmandu	0
+		Phuwa		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.20448	83.95115	Asia/Kathmandu	0
+		Phalyak		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.8263	83.75096	Asia/Kathmandu	0
+		Phalyak		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.82877	83.74924	Asia/Kathmandu	0
+		Phanyakawa		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.06089	84.00744	Asia/Kathmandu	0
+		Phatgaun		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.44581	83.57223	Asia/Kathmandu	0
+		Phagam		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.51275	83.65482	Asia/Kathmandu	0
+		Phulbari		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.41382	83.36836	Asia/Kathmandu	0
+		Phursing		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.51692	83.5637	Asia/Kathmandu	0
+		Phedi		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.58792	83.53742	Asia/Kathmandu	0
+		Phaliyagaun		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.49915	83.33147	Asia/Kathmandu	0
+		Phaliyagaun		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.50233	83.31908	Asia/Kathmandu	0
+		Phuldanda		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.43188	83.51261	Asia/Kathmandu	0
+		Phulbang		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.39263	83.32273	Asia/Kathmandu	0
+		Phalate		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.42825	83.69292	Asia/Kathmandu	0
+		Phaparkhet		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.37383	83.50178	Asia/Kathmandu	0
+		Phulbari		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.466	83.7473	Asia/Kathmandu	0
+		Phulbariya		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.50216	83.70406	Asia/Kathmandu	0
+		Pharauli		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.56086	83.70181	Asia/Kathmandu	0
+		Phalante		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93475	85.20817	Asia/Kathmandu	0
+		Phaldungra		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.99209	81.30061	Asia/Kathmandu	0
+		Phurkesallo		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87065	85.32459	Asia/Kathmandu	0
+		Phedipakha		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.90835	85.12693	Asia/Kathmandu	0
+		Phuyaldanda		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.88934	85.26578	Asia/Kathmandu	0
+		Phalante		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.91974	85.02562	Asia/Kathmandu	0
+		Phasang		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.99013	85.06978	Asia/Kathmandu	0
+		Phedibesi		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.91388	85.25495	Asia/Kathmandu	0
+		Phirkep Ddevighat		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.86374	85.09951	Asia/Kathmandu	0
+		Phirkepkot		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.915	85.09622	Asia/Kathmandu	0
+		Phautpur		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.95207	85.2551	Asia/Kathmandu	0
+		Phalante		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87134	85.40716	Asia/Kathmandu	0
+		Phattak Halla		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52887	80.50822	Asia/Kathmandu	0
+		Phaparkhet		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.92698	85.43183	Asia/Kathmandu	0
+		Phalante		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.97955	85.03398	Asia/Kathmandu	0
+		Phedigaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.83639	85.3374	Asia/Kathmandu	0
+		Pharsidanda		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.88472	85.24283	Asia/Kathmandu	0
+		Phediguth		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.30543	86.34095	Asia/Kathmandu	0
+		Phulbari		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.32437	86.31902	Asia/Kathmandu	0
+		Photi		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.47523	86.31947	Asia/Kathmandu	0
+		Phedi		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.41978	86.36725	Asia/Kathmandu	0
+		Phalante		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.39801	86.36253	Asia/Kathmandu	0
+		Phedi		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.32902	86.56497	Asia/Kathmandu	0
+		Phedigaun		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.2089	86.47186	Asia/Kathmandu	0
+		Phasku		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.2202	86.53906	Asia/Kathmandu	0
+		Phalante		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.29228	86.35898	Asia/Kathmandu	0
+		Phoksi		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.32335	86.49486	Asia/Kathmandu	0
+		Phalame		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.2767	86.23356	Asia/Kathmandu	0
+		Phapare		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.43841	86.41003	Asia/Kathmandu	0
+		Phetale		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.42064	86.32534	Asia/Kathmandu	0
+		Phoksingtar		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.24773	86.38998	Asia/Kathmandu	0
+		Phalamkhani		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.23565	86.56754	Asia/Kathmandu	0
+		Phosran		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.92177	83.46893	Asia/Kathmandu	0
+		Phulung		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.88899	83.58071	Asia/Kathmandu	0
+		Phekphant		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.84107	83.38723	Asia/Kathmandu	0
+		Phek		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.84352	83.39558	Asia/Kathmandu	0
+		Phekphant		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83735	83.39423	Asia/Kathmandu	0
+		Phoksingkot		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82885	83.97458	Asia/Kathmandu	0
+		Phurkechaur		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83364	83.97919	Asia/Kathmandu	0
+		Phoksindanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89833	83.69904	Asia/Kathmandu	0
+		Phenchechaur		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.79279	83.67591	Asia/Kathmandu	0
+		Phanchebas		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.80801	83.67927	Asia/Kathmandu	0
+		Phenchebas		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.8001	83.68192	Asia/Kathmandu	0
+		Pharlung		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76815	83.66121	Asia/Kathmandu	0
+		Pharlung		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76548	83.6512	Asia/Kathmandu	0
+		Phalale		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.901	83.55328	Asia/Kathmandu	0
+		Phekluk		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.88534	83.87608	Asia/Kathmandu	0
+		Phekluk		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.88395	83.8722	Asia/Kathmandu	0
+		Phurangdi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.8362	83.74186	Asia/Kathmandu	0
+		Phalidi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.6342	80.64519	Asia/Kathmandu	0
+		Phurangdi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83355	83.74757	Asia/Kathmandu	0
+		Phedapa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.26363	87.77347	Asia/Kathmandu	0
+		Phodarpati		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.26555	87.73756	Asia/Kathmandu	0
+		Phalante		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.27144	87.6984	Asia/Kathmandu	0
+		Phuluwa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.16839	87.77306	Asia/Kathmandu	0
+		Phedi		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.24349	87.99051	Asia/Kathmandu	0
+		Phedi		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.25845	87.97901	Asia/Kathmandu	0
+		Phalaicha		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.27273	87.95273	Asia/Kathmandu	0
+		Pheduntham		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.35649	88.05133	Asia/Kathmandu	0
+		Phalder		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41585	80.47742	Asia/Kathmandu	0
+		Phiwa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.9548	87.55442	Asia/Kathmandu	0
+		Phokte		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.10646	87.88244	Asia/Kathmandu	0
+		Phokte		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.10934	87.87358	Asia/Kathmandu	0
+		Phulpa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.09875	87.84354	Asia/Kathmandu	0
+		Phejung		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.11506	87.84397	Asia/Kathmandu	0
+		Phemesuwa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.10067	87.69899	Asia/Kathmandu	0
+		Phakchuwa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.04464	87.65309	Asia/Kathmandu	0
+		Phikuwa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.97818	87.57085	Asia/Kathmandu	0
+		Phalut		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.20921	88.01553	Asia/Kathmandu	0
+		Phalante		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.1535	87.78782	Asia/Kathmandu	0
+		Phewadin		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.14991	87.79637	Asia/Kathmandu	0
+		Phaparbari		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.24565	87.88583	Asia/Kathmandu	0
+		Phaklung		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.28366	87.91723	Asia/Kathmandu	0
+		Phaktep		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.05081	87.7241	Asia/Kathmandu	0
+		Phalante		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.17336	87.90893	Asia/Kathmandu	0
+		Phokte		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.16601	87.97387	Asia/Kathmandu	0
+		Phaleketar		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.13597	87.9895	Asia/Kathmandu	0
+		Phasebung		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.16742	87.87284	Asia/Kathmandu	0
+		Phasebung		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.16695	87.87941	Asia/Kathmandu	0
+		Phedayak		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.09025	87.76715	Asia/Kathmandu	0
+		Phunchebung		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.21303	87.80483	Asia/Kathmandu	0
+		Phagune		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.23364	87.84419	Asia/Kathmandu	0
+		Phasingla		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.16493	87.82603	Asia/Kathmandu	0
+		Phikal		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.05881	87.67218	Asia/Kathmandu	0
+		Phoksing		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.08388	83.59831	Asia/Kathmandu	0
+		Phalhalni		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.28715	83.70251	Asia/Kathmandu	0
+		Phata		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.2923	83.63654	Asia/Kathmandu	0
+		Phulbari		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.15756	83.69665	Asia/Kathmandu	0
+		Phedithanti		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.25708	83.81249	Asia/Kathmandu	0
+		Phalate		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.28548	83.74605	Asia/Kathmandu	0
+		Phausin		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.30658	83.60828	Asia/Kathmandu	0
+		Phapre		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.24721	83.68647	Asia/Kathmandu	0
+		Phalamkhani		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.122	83.69492	Asia/Kathmandu	0
+		Phalamkhani		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.1267	83.69398	Asia/Kathmandu	0
+		Phalebas Dil		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.15323	83.64121	Asia/Kathmandu	0
+		Phalebas		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.15918	83.64374	Asia/Kathmandu	0
+		Phalebas khanigaun		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.16724	83.65382	Asia/Kathmandu	0
+		Phatike		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.18399	83.7466	Asia/Kathmandu	0
+		Phetkuna		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44952	80.56595	Asia/Kathmandu	0
+		Phatike		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.18318	83.75129	Asia/Kathmandu	0
+		Phalla		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.1477	83.65387	Asia/Kathmandu	0
+		Phedi		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.30516	83.69051	Asia/Kathmandu	0
+		Phalamedanda		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.36093	83.60511	Asia/Kathmandu	0
+		Phatkedhunga		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.34138	83.58712	Asia/Kathmandu	0
+		Pharse		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.29453	83.60478	Asia/Kathmandu	0
+		Phedi		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.16684	83.6855	Asia/Kathmandu	0
+		Phapre		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.16732	83.71719	Asia/Kathmandu	0
+		Phulbariya		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.09433	84.73384	Asia/Kathmandu	0
+		Phulbariya		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.13391	84.83303	Asia/Kathmandu	0
+		Pharahadawa		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.17656	84.76545	Asia/Kathmandu	0
+		Phulkaul		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.08193	84.80872	Asia/Kathmandu	0
+		Phedi		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.23966	83.02789	Asia/Kathmandu	0
+		Phosrabang		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.91262	82.86431	Asia/Kathmandu	0
+		Phulbari		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.11589	82.86934	Asia/Kathmandu	0
+		Phulghat		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.08967	82.79377	Asia/Kathmandu	0
+		Phant		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.22909	82.95253	Asia/Kathmandu	0
+		Phaune Pokhari		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.27263	82.91852	Asia/Kathmandu	0
+		Phatkedhunga		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37371	80.32918	Asia/Kathmandu	0
+		Phopli		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.18746	82.86956	Asia/Kathmandu	0
+		Phopli		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.18664	82.87674	Asia/Kathmandu	0
+		Phapreta		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.23194	82.9738	Asia/Kathmandu	0
+		Phalante		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.2316	83.01997	Asia/Kathmandu	0
+		Phorsakharka		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.229	83.01454	Asia/Kathmandu	0
+		Pharkatri		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.25453	83.02595	Asia/Kathmandu	0
+		Phursedhara		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.10854	83.0507	Asia/Kathmandu	0
+		Phatkedhungga		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37709	80.33028	Asia/Kathmandu	0
+		Phalante		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.40462	86.1674	Asia/Kathmandu	0
+		Phalante		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.35371	86.1664	Asia/Kathmandu	0
+		Phedi		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.46771	86.21123	Asia/Kathmandu	0
+		Pharpu		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.48734	86.16214	Asia/Kathmandu	0
+		Pharpu		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.47692	86.15471	Asia/Kathmandu	0
+		Phyangre		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.58462	85.94601	Asia/Kathmandu	0
+		Phundri		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.2988	86.19944	Asia/Kathmandu	0
+		Phundridobhan		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.27158	86.2176	Asia/Kathmandu	0
+		Phemetar		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.29466	86.23708	Asia/Kathmandu	0
+		Phalampokhari		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.47168	85.89796	Asia/Kathmandu	0
+		Phanjyan		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.46473	85.91711	Asia/Kathmandu	0
+		Phulpa		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.43479	85.97344	Asia/Kathmandu	0
+		Phulasi		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.48036	86.06211	Asia/Kathmandu	0
+		Phati		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.54806	86.29977	Asia/Kathmandu	0
+		Phosre		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.43121	86.0353	Asia/Kathmandu	0
+		Phewalung		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.22371	85.37579	Asia/Kathmandu	0
+		Phamchet		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.00639	85.27618	Asia/Kathmandu	0
+		Phattepur		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.96156	85.28139	Asia/Kathmandu	0
+		Pheraki Khali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47887	80.79947	Asia/Kathmandu	0
+		Phulbariyatol		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.89319	85.2677	Asia/Kathmandu	0
+		Phatuwa Maheshpur		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.82066	85.27995	Asia/Kathmandu	0
+		Phatuha		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.00666	85.20976	Asia/Kathmandu	0
+		Phaltadi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45316	80.82721	Asia/Kathmandu	0
+		Phulbari		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.15687	85.41163	Asia/Kathmandu	0
+		Phulbariya		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.86464	85.33854	Asia/Kathmandu	0
+		Phuldhara		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.18914	82.77962	Asia/Kathmandu	0
+		Phalja		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36697	82.63851	Asia/Kathmandu	0
+		Phalja		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36208	82.63609	Asia/Kathmandu	0
+		Phantabagar		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03488	81.23588	Asia/Kathmandu	0
+		Phagam		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.30904	82.73811	Asia/Kathmandu	0
+		Pharula		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43532	82.41846	Asia/Kathmandu	0
+		Pharuli		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.34072	82.41791	Asia/Kathmandu	0
+		Phalleghar		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36103	82.55836	Asia/Kathmandu	0
+		Phanrang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33236	82.54603	Asia/Kathmandu	0
+		Phalledhara		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.31286	82.62511	Asia/Kathmandu	0
+		Phurkatup		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.26235	82.60993	Asia/Kathmandu	0
+		Pharsachaur		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.26075	82.73247	Asia/Kathmandu	0
+		Phulbas		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.46052	82.42661	Asia/Kathmandu	0
+		Phumidhara		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.48459	82.53293	Asia/Kathmandu	0
+		Phuliban		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.38888	82.80521	Asia/Kathmandu	0
+		Phuntibang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.47492	82.74219	Asia/Kathmandu	0
+		Phuli		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.49364	82.70456	Asia/Kathmandu	0
+		Phalabang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43794	82.84331	Asia/Kathmandu	0
+		Phalbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.47341	82.79852	Asia/Kathmandu	0
+		Phalante		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.75023	82.42692	Asia/Kathmandu	0
+		Phalate		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.75479	82.42433	Asia/Kathmandu	0
+		Phalamedhunga		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.63371	82.41873	Asia/Kathmandu	0
+		Phapardanda		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.54682	82.56124	Asia/Kathmandu	0
+		Phulbang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.65377	82.88541	Asia/Kathmandu	0
+		Phulja		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.65948	82.72699	Asia/Kathmandu	0
+		Phurka		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.65611	82.78193	Asia/Kathmandu	0
+		Phera		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.68306	82.44118	Asia/Kathmandu	0
+		Phurkadanda		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.58583	82.66488	Asia/Kathmandu	0
+		Phurkadanda		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.58952	82.67008	Asia/Kathmandu	0
+		Phalatpani		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03874	81.22138	Asia/Kathmandu	0
+		Phalnai		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.5748	82.78589	Asia/Kathmandu	0
+		Phulbari Dhuri		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.49575	82.6443	Asia/Kathmandu	0
+		Phurkedanda		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.6905	82.56268	Asia/Kathmandu	0
+		Phurka		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.70041	82.67296	Asia/Kathmandu	0
+		Phurkapaira		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.69912	82.68478	Asia/Kathmandu	0
+		Phosala Goth		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.75884	82.8221	Asia/Kathmandu	0
+		Phutphute Danda		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.57473	82.52613	Asia/Kathmandu	0
+		Phechang		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.6054	82.50301	Asia/Kathmandu	0
+		Phukru Jyula		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.66019	82.34644	Asia/Kathmandu	0
+		Phukrugaun		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.65462	82.32844	Asia/Kathmandu	0
+		Pharal Goth		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.79632	82.69954	Asia/Kathmandu	0
+		Phurchekot		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.60035	82.62112	Asia/Kathmandu	0
+		Philinge		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.77769	82.56176	Asia/Kathmandu	0
+		Phulwariya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.40426	83.37959	Asia/Kathmandu	0
+		Pharena		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.39384	83.30383	Asia/Kathmandu	0
+		Pharsatikar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.53828	83.50141	Asia/Kathmandu	0
+		Pharena		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.54994	83.46666	Asia/Kathmandu	0
+		Phachkapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.72878	83.25779	Asia/Kathmandu	0
+		Phauwapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.33724	83.33047	Asia/Kathmandu	0
+		Pharsatikar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.62879	83.39998	Asia/Kathmandu	0
+		Phaltechaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.58653	82.03709	Asia/Kathmandu	0
+		Pharulachaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.56474	82.2945	Asia/Kathmandu	0
+		Pharlebot		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.41538	82.33727	Asia/Kathmandu	0
+		Phuledanda		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.49893	82.08943	Asia/Kathmandu	0
+		Phalante		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.23917	82.35108	Asia/Kathmandu	0
+		Pharula		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.32565	82.06865	Asia/Kathmandu	0
+		Phulbari		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.42613	82.03828	Asia/Kathmandu	0
+		Phallepani		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.27329	82.32772	Asia/Kathmandu	0
+		Phulgaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.47081	82.21219	Asia/Kathmandu	0
+		Phallekharka		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.47476	82.19373	Asia/Kathmandu	0
+		Phalante		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.46348	82.18095	Asia/Kathmandu	0
+		Phalante Jyula		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.35361	82.22187	Asia/Kathmandu	0
+		Phaltekholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.4836	82.29843	Asia/Kathmandu	0
+		Phurkesalla		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.23104	87.27589	Asia/Kathmandu	0
+		Phakling		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.21384	87.28577	Asia/Kathmandu	0
+		Phukam		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.47583	87.31497	Asia/Kathmandu	0
+		Phukam		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.46838	87.31089	Asia/Kathmandu	0
+		Phalante		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.28658	87.32103	Asia/Kathmandu	0
+		Phakadam		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.51859	87.23972	Asia/Kathmandu	0
+		Pharangma		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.77455	87.37219	Asia/Kathmandu	0
+		Phutapad		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54673	80.76223	Asia/Kathmandu	0
+		Phudung		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.23609	87.41451	Asia/Kathmandu	0
+		Phaksi		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.21945	87.31681	Asia/Kathmandu	0
+		Phabing		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.29269	87.44274	Asia/Kathmandu	0
+		Phumrang		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.54764	87.31519	Asia/Kathmandu	0
+		Pheksinda		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.56017	87.2911	Asia/Kathmandu	0
+		Phirphire		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.67149	87.38304	Asia/Kathmandu	0
+		Phaktana		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.42711	87.34219	Asia/Kathmandu	0
+		Phakuwa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.44343	87.41225	Asia/Kathmandu	0
+		Phalante		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.34685	87.39645	Asia/Kathmandu	0
+		Phachyang		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.35544	87.32251	Asia/Kathmandu	0
+		Phedi		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.18836	87.45632	Asia/Kathmandu	0
+		Phungling		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.20832	87.3951	Asia/Kathmandu	0
+		Phattepur		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.50104	86.61725	Asia/Kathmandu	0
+		Phulhara		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.56118	86.58922	Asia/Kathmandu	0
+		Phakira		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.47232	86.69804	Asia/Kathmandu	0
+		Pharsaith		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.5175	86.77203	Asia/Kathmandu	0
+		Phattepur		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.73594	86.94053	Asia/Kathmandu	0
+		Phulkahi		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.57574	86.55256	Asia/Kathmandu	0
+		Phulbadiya		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.60181	86.61541	Asia/Kathmandu	0
+		Pharahadawa		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.9737	85.56577	Asia/Kathmandu	0
+		Phulparasi		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.86611	85.4893	Asia/Kathmandu	0
+		Pharidtol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.94013	85.59098	Asia/Kathmandu	0
+		Phuljorchok		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.03574	85.67832	Asia/Kathmandu	0
+		Phalake		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.15111	85.75285	Asia/Kathmandu	0
+		Phenharatol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.80791	85.49141	Asia/Kathmandu	0
+		Phenhara		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.80558	85.48595	Asia/Kathmandu	0
+		Pheda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24704	86.03433	Asia/Kathmandu	0
+		Phulbari		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.34866	85.7883	Asia/Kathmandu	0
+		Phedi		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2584	85.94683	Asia/Kathmandu	0
+		Phalante		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27432	85.90429	Asia/Kathmandu	0
+		Phosre		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24998	86.13186	Asia/Kathmandu	0
+		Phusre		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.32349	85.49081	Asia/Kathmandu	0
+		Phedi Khola		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09836	86.08976	Asia/Kathmandu	0
+		Phirimkhahare		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.12001	86.14372	Asia/Kathmandu	0
+		Phuelpakha		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16286	86.18107	Asia/Kathmandu	0
+		Phalamchaur		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.38932	85.87193	Asia/Kathmandu	0
+		Phariyatar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.07478	86.25095	Asia/Kathmandu	0
+		Phulbari		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.03895	86.34544	Asia/Kathmandu	0
+		Phulbari		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23025	85.74133	Asia/Kathmandu	0
+		Phitimjhora		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.21365	85.6828	Asia/Kathmandu	0
+		Phosretar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22704	85.90266	Asia/Kathmandu	0
+		Phalametar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23419	85.96343	Asia/Kathmandu	0
+		Phedi		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16171	86.19033	Asia/Kathmandu	0
+		Pharse		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.21416	85.77125	Asia/Kathmandu	0
+		Phungepani		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48438	81.14076	Asia/Kathmandu	0
+		Phalichuri		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.1823	85.91201	Asia/Kathmandu	0
+		Phitinggaun		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17134	85.93743	Asia/Kathmandu	0
+		Phirre		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.1505	85.99251	Asia/Kathmandu	0
+		Phalame		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.18896	86.03925	Asia/Kathmandu	0
+		Phoksing		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20133	86.02708	Asia/Kathmandu	0
+		Phokse		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.26323	85.99669	Asia/Kathmandu	0
+		Phedi		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.19328	86.21651	Asia/Kathmandu	0
+		Pharake		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2339	86.08458	Asia/Kathmandu	0
+		Pheda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23969	86.03242	Asia/Kathmandu	0
+		Phaldu		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.873	85.86595	Asia/Kathmandu	0
+		Pharsila		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.75085	85.58596	Asia/Kathmandu	0
+		Phatkeshwar		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.78204	85.57488	Asia/Kathmandu	0
+		Phulping		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.91118	85.94479	Asia/Kathmandu	0
+		Phulpinkot		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.80472	85.77772	Asia/Kathmandu	0
+		Phakali		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48864	81.08564	Asia/Kathmandu	0
+		Phalamsagu		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.89888	85.76451	Asia/Kathmandu	0
+		Phalate		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.68983	85.7025	Asia/Kathmandu	0
+		Phusre		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.85537	85.69954	Asia/Kathmandu	0
+		Phalame		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.82163	85.58669	Asia/Kathmandu	0
+		Phatepur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.82174	86.27692	Asia/Kathmandu	0
+		Phulbariya		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.84558	86.27051	Asia/Kathmandu	0
+		Phulkaha		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.76934	86.3574	Asia/Kathmandu	0
+		Phulkahakatti		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.75466	86.35959	Asia/Kathmandu	0
+		Phlubariya		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.60136	86.43864	Asia/Kathmandu	0
+		Phulbariya		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.63867	86.17728	Asia/Kathmandu	0
+		Phapare		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.51878	86.714	Asia/Kathmandu	0
+		Phurche		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.55769	86.76412	Asia/Kathmandu	0
+		Phungmuche		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.61227	86.53926	Asia/Kathmandu	0
+		Phurteng		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.56334	86.57788	Asia/Kathmandu	0
+		Phera		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.55813	86.59064	Asia/Kathmandu	0
+		Phoktekharka		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.57599	86.8158	Asia/Kathmandu	0
+		Phakding		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.74163	86.71546	Asia/Kathmandu	0
+		Phawakharka		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.54562	86.87213	Asia/Kathmandu	0
+		Phurke		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.44589	86.70099	Asia/Kathmandu	0
+		Phalante		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.42541	86.73844	Asia/Kathmandu	0
+		Phurlungdanda		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.48015	86.61411	Asia/Kathmandu	0
+		Phari Lapche		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.93055	86.68352	Asia/Kathmandu	0
+		Phang		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.91702	86.71506	Asia/Kathmandu	0
+		Phorchethak		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.84993	86.73816	Asia/Kathmandu	0
+		Phuletate		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.87495	86.70004	Asia/Kathmandu	0
+	फेरिचे	Pheriche	फेरिचे	NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.8968	86.82302	Asia/Kathmandu	0
+		Phulankarpo		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.91025	86.81371	Asia/Kathmandu	0
+		Phorche		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.84994	86.75282	Asia/Kathmandu	0
+		Phusar Goth		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.8637	86.77817	Asia/Kathmandu	0
+		Phorche		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.84646	86.74843	Asia/Kathmandu	0
+		Phulbari		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.44802	86.53513	Asia/Kathmandu	0
+		Phalamkhani		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.53078	86.54259	Asia/Kathmandu	0
+		Phurte		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.81462	86.69465	Asia/Kathmandu	0
+		Phalante		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.34661	86.58874	Asia/Kathmandu	0
+		Phurke		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.34594	86.65972	Asia/Kathmandu	0
+		Phalatne		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.39839	86.65298	Asia/Kathmandu	0
+		Phokte		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.40216	86.57008	Asia/Kathmandu	0
+		Phedi		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.38715	86.60688	Asia/Kathmandu	0
+		Phuleli		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.59334	86.66852	Asia/Kathmandu	0
+		Phatanje		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.44998	86.50454	Asia/Kathmandu	0
+		Pharamtol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.42031	87.23421	Asia/Kathmandu	0
+		Pharsahi		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.53389	87.24256	Asia/Kathmandu	0
+		Pharsahi Nayantol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.53124	87.23254	Asia/Kathmandu	0
+		Phagunitol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.61305	87.0924	Asia/Kathmandu	0
+		Phaudarsthan		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.51349	87.20153	Asia/Kathmandu	0
+		Phaudarsthan		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.50746	87.19915	Asia/Kathmandu	0
+		Phoklend Tapu		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.81205	87.24323	Asia/Kathmandu	0
+		Phusre		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.84217	87.29444	Asia/Kathmandu	0
+		Phuta Dhunga		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54479	81.14613	Asia/Kathmandu	0
+		Phuyaltol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.61406	87.17604	Asia/Kathmandu	0
+		Phursekhal		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.78928	81.38417	Asia/Kathmandu	0
+		Phalatpani		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.88117	81.41057	Asia/Kathmandu	0
+		Phulbari		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.43798	81.87308	Asia/Kathmandu	0
+		Phalante		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.5132	81.74598	Asia/Kathmandu	0
+		Phaita		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.46465	81.72793	Asia/Kathmandu	0
+		Phuklu		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47016	81.76637	Asia/Kathmandu	0
+		Phimikada		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.6568	81.56928	Asia/Kathmandu	0
+		Phulbari		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.50248	81.82165	Asia/Kathmandu	0
+		Phurlungbari		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.49495	81.81508	Asia/Kathmandu	0
+		Phant Jhigni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.42484	81.78543	Asia/Kathmandu	0
+		Phant Jhigni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.42286	81.79195	Asia/Kathmandu	0
+		Phalante		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.35666	81.91233	Asia/Kathmandu	0
+		Phalate		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.64214	81.84178	Asia/Kathmandu	0
+		Phirphiregaira		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.54528	81.79166	Asia/Kathmandu	0
+		Phallikot		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.53017	81.80057	Asia/Kathmandu	0
+		Phallikot		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.53495	81.78573	Asia/Kathmandu	0
+		Phagune		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.75945	81.53108	Asia/Kathmandu	0
+		Phulai		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.75025	81.72863	Asia/Kathmandu	0
+		Pharsekanda		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.82314	81.4704	Asia/Kathmandu	0
+		Phulai		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.75549	81.7247	Asia/Kathmandu	0
+		Phulbari		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.59263	81.70516	Asia/Kathmandu	0
+		Phalante		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.58529	81.5732	Asia/Kathmandu	0
+		Phadilla		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42637	81.45612	Asia/Kathmandu	0
+		Phoksiyar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96903	83.57357	Asia/Kathmandu	0
+		Phulbari		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.88647	83.81424	Asia/Kathmandu	0
+		Phedi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.15497	83.79221	Asia/Kathmandu	0
+		Phaparthum		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.13147	83.84171	Asia/Kathmandu	0
+		Phedikhola Bajar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.15735	83.88989	Asia/Kathmandu	0
+		Phadelabot		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.15284	83.88647	Asia/Kathmandu	0
+		Phalebhatti		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.93789	83.64858	Asia/Kathmandu	0
+		Phalang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.94863	83.67843	Asia/Kathmandu	0
+		Phirse		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.92484	83.82656	Asia/Kathmandu	0
+		Phausing		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.05403	83.76011	Asia/Kathmandu	0
+		Phidinswara		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.01798	83.93946	Asia/Kathmandu	0
+		Phokhara		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52504	81.47428	Asia/Kathmandu	0
+		Phedi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.01589	83.89568	Asia/Kathmandu	0
+		Phaudi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.06028	83.90619	Asia/Kathmandu	0
+		Phapardanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.12127	83.87571	Asia/Kathmandu	0
+		Phaparthum		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.0728	83.82923	Asia/Kathmandu	0
+		Phapardanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.11886	83.87071	Asia/Kathmandu	0
+		Phulbari		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.11676	83.86865	Asia/Kathmandu	0
+		Phulbari		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.11076	83.83173	Asia/Kathmandu	0
+		Phaparkhet		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.14198	83.85758	Asia/Kathmandu	0
+		Phoksingkot		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.8978	83.91403	Asia/Kathmandu	0
+		Phattike		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.92778	83.89835	Asia/Kathmandu	0
+		Phedi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96983	83.58939	Asia/Kathmandu	0
+		Phaudikholagaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98597	83.7076	Asia/Kathmandu	0
+		Phulbari		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97466	83.75947	Asia/Kathmandu	0
+		Phuwase		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.18583	83.77864	Asia/Kathmandu	0
+		Phedi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.17292	83.76954	Asia/Kathmandu	0
+		Phulumthan		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.97804	84.01345	Asia/Kathmandu	0
+		Phalamdanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.9195	84.42971	Asia/Kathmandu	0
+		Phandhara		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33178	81.41368	Asia/Kathmandu	0
+		Phalletola		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33633	81.4018	Asia/Kathmandu	0
+		Phusretar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00431	84.41899	Asia/Kathmandu	0
+		Phidimswanra		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.82965	84.3879	Asia/Kathmandu	0
+		Phoshrepani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.79354	84.4063	Asia/Kathmandu	0
+		Phirkidanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.87312	84.36173	Asia/Kathmandu	0
+		Phirkedanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88303	84.35162	Asia/Kathmandu	0
+		Phurlung		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96928	84.32169	Asia/Kathmandu	0
+		Phaudar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98515	84.18375	Asia/Kathmandu	0
+		Phandhare		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00009	84.22676	Asia/Kathmandu	0
+		Phal Bhanjyang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88866	84.24359	Asia/Kathmandu	0
+		Phuwa		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55565	81.67231	Asia/Kathmandu	0
+		Phapran		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92957	84.00646	Asia/Kathmandu	0
+		Phagunedanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.80975	84.34822	Asia/Kathmandu	0
+		Phosredanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.8016	84.36657	Asia/Kathmandu	0
+		Phapardanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01491	84.16161	Asia/Kathmandu	0
+		Phachyan		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.95369	84.31025	Asia/Kathmandu	0
+		Phaunditar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05231	84.43449	Asia/Kathmandu	0
+		Phurka Chadhauna		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47139	81.39737	Asia/Kathmandu	0
+		Phedikuna		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.10195	84.31221	Asia/Kathmandu	0
+		Phula		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88659	84.1097	Asia/Kathmandu	0
+		Phalthati		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90152	84.02199	Asia/Kathmandu	0
+		Phaduwa		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.89815	84.06194	Asia/Kathmandu	0
+		Phediphant		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.02039	84.29834	Asia/Kathmandu	0
+		Phurlunge		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01863	84.29958	Asia/Kathmandu	0
+		Pharakchaur		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01401	84.29752	Asia/Kathmandu	0
+		Phedikholagaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05061	84.36006	Asia/Kathmandu	0
+		Phungphung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.34718	87.83505	Asia/Kathmandu	0
+		Phakse		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.29122	87.77255	Asia/Kathmandu	0
+		Phatengre		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37265	87.59651	Asia/Kathmandu	0
+		Phungthaple		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.33931	87.58596	Asia/Kathmandu	0
+		Phaiti		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54884	81.77728	Asia/Kathmandu	0
+		Phirin		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.49645	87.7419	Asia/Kathmandu	0
+		Phere		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37485	87.88657	Asia/Kathmandu	0
+		Phuyanlagaun		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36987	81.73016	Asia/Kathmandu	0
+		Phale		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.63929	87.92054	Asia/Kathmandu	0
+		Phudubung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.3318	87.89256	Asia/Kathmandu	0
+		Phokadin		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.41861	87.63349	Asia/Kathmandu	0
+		Phumphedanda		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.41076	87.86572	Asia/Kathmandu	0
+		Phidim		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.33948	87.87235	Asia/Kathmandu	0
+		Phuladin		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.34426	87.87891	Asia/Kathmandu	0
+		Phanwatar		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.33961	87.89005	Asia/Kathmandu	0
+		Phochung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.47054	87.60238	Asia/Kathmandu	0
+		Phenebung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.31116	87.6903	Asia/Kathmandu	0
+		Phuwa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.30683	87.71	Asia/Kathmandu	0
+		Phunguwa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.2799	87.64453	Asia/Kathmandu	0
+		Phoktang		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.27654	87.65755	Asia/Kathmandu	0
+		Phunchebung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37102	87.52749	Asia/Kathmandu	0
+		Phakumba		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37923	87.54934	Asia/Kathmandu	0
+		Phulbari Gadhi		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.41929	87.51592	Asia/Kathmandu	0
+		Phundra		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.3815	87.53764	Asia/Kathmandu	0
+		Phulbari		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.29518	87.6764	Asia/Kathmandu	0
+		Phungling		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.36234	87.66599	Asia/Kathmandu	0
+		Phurumbu		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.41607	87.70944	Asia/Kathmandu	0
+		Phukandin		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.40753	87.70349	Asia/Kathmandu	0
+		Phyaktu		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.34524	87.53944	Asia/Kathmandu	0
+		Phakholing		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.31007	87.84062	Asia/Kathmandu	0
+		Phundruwa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37742	87.85199	Asia/Kathmandu	0
+		Phakcha		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.38587	87.56054	Asia/Kathmandu	0
+		Phamphewa		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.19114	87.50803	Asia/Kathmandu	0
+		Phungsing		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.21023	87.67234	Asia/Kathmandu	0
+		Phakchuwa		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.20753	87.66478	Asia/Kathmandu	0
+		Phalata		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.18993	87.68748	Asia/Kathmandu	0
+		Phayak		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.03723	87.45273	Asia/Kathmandu	0
+		Phejung		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.04408	87.44684	Asia/Kathmandu	0
+		Phokchek		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.04862	87.43603	Asia/Kathmandu	0
+		Phuyalgaun		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.16319	87.50847	Asia/Kathmandu	0
+		Phambu		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.25557	87.61248	Asia/Kathmandu	0
+		Phwartapa		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.06906	87.52643	Asia/Kathmandu	0
+		Phulbari		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.02316	87.46802	Asia/Kathmandu	0
+		Phyauki		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.03778	87.48124	Asia/Kathmandu	0
+		Phakchamara		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.04835	87.4704	Asia/Kathmandu	0
+		Phulek		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.11064	87.4227	Asia/Kathmandu	0
+		Phutaha		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.07388	81.66165	Asia/Kathmandu	0
+		Phiyok		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.25467	87.52337	Asia/Kathmandu	0
+		Phalante		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.16981	87.65616	Asia/Kathmandu	0
+		Phalante		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.16887	87.66214	Asia/Kathmandu	0
+		Phoksingtar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.9788	86.75024	Asia/Kathmandu	0
+		Phyanksuli		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.12059	86.61842	Asia/Kathmandu	0
+		Phyambu		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.0129	86.68869	Asia/Kathmandu	0
+		Phandire		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.04746	86.36776	Asia/Kathmandu	0
+		Phoksetar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.8865	86.6843	Asia/Kathmandu	0
+		Phedi		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.9946	86.40404	Asia/Kathmandu	0
+		Phaktapur		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.86135	87.02662	Asia/Kathmandu	0
+		Phulbari		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.88959	86.70221	Asia/Kathmandu	0
+		Pharse		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.00735	86.72449	Asia/Kathmandu	0
+		Phapre		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.94248	86.65837	Asia/Kathmandu	0
+		Phulbari Chautara		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.93917	86.66879	Asia/Kathmandu	0
+		Phulbari		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.95286	86.44263	Asia/Kathmandu	0
+		Phurke		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.07876	86.54446	Asia/Kathmandu	0
+		Phulbari		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.03516	86.4309	Asia/Kathmandu	0
+		Phedigaun		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.01546	86.41081	Asia/Kathmandu	0
+		Phalate		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.08595	86.58414	Asia/Kathmandu	0
+		Phakirepurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.0265	81.65005	Asia/Kathmandu	0
+		Phedi		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.85332	86.63115	Asia/Kathmandu	0
+		Pharsetol		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.77938	86.67152	Asia/Kathmandu	0
+		Phikaldada		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.89623	86.57126	Asia/Kathmandu	0
+		Phirphire		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.08101	86.3658	Asia/Kathmandu	0
+		Phultekra		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.06255	81.64025	Asia/Kathmandu	0
+		Phattepur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.99245	81.76211	Asia/Kathmandu	0
+		Phattepur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.98821	81.77141	Asia/Kathmandu	0
+		Pharenda		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.98172	81.76202	Asia/Kathmandu	0
+		Pharaila (Pahadipur)		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.21075	81.67895	Asia/Kathmandu	0
+		Phette Nagar		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.20403	81.56009	Asia/Kathmandu	0
+		Phulbariya		NP	2	Bara	बारा	Madhesh	मधेश	26.97534	84.9916	Asia/Kathmandu	0
+		Phulbariya		NP	2	Bara	बारा	Madhesh	मधेश	26.994	84.92938	Asia/Kathmandu	0
+		Phattepur		NP	2	Bara	बारा	Madhesh	मधेश	27.12146	85.02199	Asia/Kathmandu	0
+		Phattepur		NP	2	Bara	बारा	Madhesh	मधेश	27.11883	85.01605	Asia/Kathmandu	0
+		Pheta		NP	2	Bara	बारा	Madhesh	मधेश	27.00256	84.94731	Asia/Kathmandu	0
+		Pheta		NP	2	Bara	बारा	Madhesh	मधेश	27.00001	84.94441	Asia/Kathmandu	0
+		Pharahadawa		NP	2	Bara	बारा	Madhesh	मधेश	27.14489	84.98337	Asia/Kathmandu	0
+		Phutaha		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.15086	81.45733	Asia/Kathmandu	0
+		Phutaha		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.14283	81.46249	Asia/Kathmandu	0
+		Phutaha		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.13241	81.47005	Asia/Kathmandu	0
+		Phulpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.20134	81.45835	Asia/Kathmandu	0
+		Phalkapur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.19063	81.4757	Asia/Kathmandu	0
+		Phutaha		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.15612	81.46084	Asia/Kathmandu	0
+		Phattepur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.40793	81.12856	Asia/Kathmandu	0
+		Phattepur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.402	81.11799	Asia/Kathmandu	0
+		Phattepur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.29535	81.32835	Asia/Kathmandu	0
+		Phulbari		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.19512	81.52574	Asia/Kathmandu	0
+		Phaidhoka		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.68951	85.41513	Asia/Kathmandu	0
+		Phedigaun		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.71128	85.47775	Asia/Kathmandu	0
+		Phaidhoka		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.67074	85.46533	Asia/Kathmandu	0
+phong chau		Phong Châu		VN	25					21.4068	105.31228	Asia/Bangkok	0
+		Phra Samut Chedi		TH	42					13.60222	100.5721	Asia/Bangkok	0
+		Phu Sang		TH	41					19.59903	100.32444	Asia/Bangkok	0
+		Pho Tak		TH	17					17.87486	102.40406	Asia/Bangkok	0
+		Phoi Mahadev		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.20327	81.86099	Asia/Kathmandu	0
+		Phulasi		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.48524	86.29682	Asia/Kathmandu	0
+		Phatkasile		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.76089	85.57761	Asia/Kathmandu	0
+		Phulping Danda		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.75941	85.79475	Asia/Kathmandu	0
+phu my		Phú Mỹ		VN	91					10.59236	105.35573	Asia/Ho_Chi_Minh	0
+phu thai		Phú Thái		VN	31					20.96278	106.5095	Asia/Bangkok	0
+phuc tho		Phúc Thọ		VN	01					21.10345	105.54551	Asia/Bangkok	0
+phung		Phùng		VN	01					21.08902	105.65901	Asia/Bangkok	0
+phu xuyen		Phú Xuyên		VN	01					20.74549	105.91363	Asia/Bangkok	0
+phu ninh		Phú Ninh		VN	48					15.55473	108.41142	Asia/Ho_Chi_Minh	0
+phu hoa		Phú Hòa		VN	52					14.10005	107.96896	Asia/Ho_Chi_Minh	0
+		Phatkeswor		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.7	85.33333	Asia/Kathmandu	0
+phuoc dan		Phước Dân		VN	56					11.52696	108.92996	Asia/Ho_Chi_Minh	0
+phaudegau		Phaudegāũ		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.65816	85.36395	Asia/Kathmandu	0
+phubari		Phūbāri̇̄		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.72452	85.36648	Asia/Kathmandu	0
+phapun		Phāpuṅ		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.65077	85.12682	Asia/Kathmandu	0
+phulchikigau		Phūlchiki̇̄gāũ		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.60474	85.26027	Asia/Kathmandu	0
+phutun		Phuṭuṅ		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.76194	85.31083	Asia/Kathmandu	0
+phakhel bhanjyan		Phākhel Bhañjyāṅ		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.60139	85.24173	Asia/Kathmandu	0
+phasan		Phāsāṅ		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.98885	85.06691	Asia/Kathmandu	0
+phedi		Phedi̇̄		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.05775	85.4579	Asia/Kathmandu	0
+phulpin		Phulpiṅ		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.90954	85.94132	Asia/Kathmandu	0
+phaplu		Phāplu		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64246	86.17109	Asia/Kathmandu	0
+phalamsagu		Phalāmsā̃gu		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.51243	85.60329	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.44794	85.52783	Asia/Kathmandu	0
+phurlun		Phurluṅ		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.65924	86.01392	Asia/Kathmandu	0
+phoksintar		Phoksiṅṭār		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.37322	85.61614	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.58918	85.96535	Asia/Kathmandu	0
+phitingau		Phiṭiṅgāũ		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17174	85.93675	Asia/Kathmandu	0
+phyanphyan		Phyāṅphyāṅ		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.60001	86.11064	Asia/Kathmandu	0
+phunlbari		Phunlbāri̇̄		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.34674	85.78591	Asia/Kathmandu	0
+		Phoksin		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20281	86.02218	Asia/Kathmandu	0
+		Phorse		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.43045	86.03498	Asia/Kathmandu	0
+phadigau		Phadi̇̄gāũ		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.20823	86.47007	Asia/Kathmandu	0
+phaplan		Phāplāṅ		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.48324	85.24211	Asia/Kathmandu	0
+phundal		Phuṅdal		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.45579	85.12376	Asia/Kathmandu	0
+phalban		Phālbāṅ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.18178	84.88983	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.34579	86.58474	Asia/Kathmandu	0
+phurlundada		Phurlunḍā̃ḍā		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.47893	86.61156	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.39889	86.65422	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.2792	86.78171	Asia/Kathmandu	0
+		Phnum Proek		KH	29					13.2235	102.39546	Asia/Phnom_Penh	0
+		Phnum Srok		KH	25					13.74403	103.33892	Asia/Phnom_Penh	0
+		Phnum Kravanh		KH	12					12.35121	103.7694	Asia/Phnom_Penh	0
+		Phnum Sruoch		KH	04					11.385	104.37165	Asia/Phnom_Penh	0
+phansuwa		Phaṅsuwā		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.95686	87.33867	Asia/Kathmandu	0
+phendenma		Pheṅdeṅmā		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.9149	87.3703	Asia/Kathmandu	0
+phajigau		Phājigāũ		NP	1	Ilam	इलाम	Koshi	कोशी	26.85034	88.09874	Asia/Kathmandu	0
+phyaklose		Phyāklose		NP	1	Ilam	इलाम	Koshi	कोशी	26.7101	87.78396	Asia/Kathmandu	0
+phanduwa		Phāṅduwā		NP	1	Morang	मोरङ	Koshi	कोशी	26.83601	87.47388	Asia/Kathmandu	0
+phulbariya		Phūlbariyā		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.6001	86.4348	Asia/Kathmandu	0
+phulkaha		Phūlkāhā		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.90958	85.75364	Asia/Kathmandu	0
+phemadada		Phemāḍā̃ḍā		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.91352	86.77834	Asia/Kathmandu	0
+phaktan		Phākṭāṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.90261	86.8223	Asia/Kathmandu	0
+phokton		Phoktoṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.96651	86.90514	Asia/Kathmandu	0
+pharsadagi		Pharsāḍā̃gi̇̄		NP	1	Jhapa	झापा	Koshi	कोशी	26.4406	88.02559	Asia/Kathmandu	0
+phulun		Phuluṅ		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.88824	83.58168	Asia/Kathmandu	0
+phate		Phā̃ṭe		NP	1	Morang	मोरङ	Koshi	कोशी	26.76929	87.35907	Asia/Kathmandu	0
+phalan		Phalāṅ		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.9462	83.67586	Asia/Kathmandu	0
+phalamdada		Phalāmḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91899	84.42549	Asia/Kathmandu	0
+phundada		Phunḍā̃ḍā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.92588	84.67739	Asia/Kathmandu	0
+phudun		Phuduṅ		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.23286	87.41255	Asia/Kathmandu	0
+phunlin		Phuṅliṅ		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.20343	87.39092	Asia/Kathmandu	0
+phanduwa		Phāṅduwā		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.03342	87.28536	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.05723	87.33712	Asia/Kathmandu	0
+phasran		Phāsrāṅ		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.68708	84.69746	Asia/Kathmandu	0
+phejun		Phejuṅ		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.04139	87.44671	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.4051	87.11787	Asia/Kathmandu	0
+phunla		Phuṅlā		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.27877	87.00349	Asia/Kathmandu	0
+phaldada		Phālḍā̃ḍā		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.16125	87.00243	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.0189	87.09826	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.0986	87.0801	Asia/Kathmandu	0
+phauduwa		Phaũduwā		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.03877	87.24557	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.07542	87.23797	Asia/Kathmandu	0
+phunsin		Phuṅsiṅ		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.20941	87.67252	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.19065	87.68437	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.16815	87.6556	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.15189	87.78549	Asia/Kathmandu	0
+phasinla		Phāsiṅlā		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.16394	87.82588	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.17262	87.90634	Asia/Kathmandu	0
+phejun		Phejuṅ		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.11301	87.84019	Asia/Kathmandu	0
+phaklin		Phākliṅ		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.21212	87.28131	Asia/Kathmandu	0
+phadiya		Phā̃ḍiyā		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.54699	80.9969	Asia/Kathmandu	0
+		Pherzawl		IN	17					24.26227	93.18873	Asia/Kolkata	0
+phinikada		Phinikā̃ḍā		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.65461	81.56822	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.58485	81.57138	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.51154	81.7479	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.35536	81.90805	Asia/Kathmandu	0
+phachkawa		Phachkawā		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.28538	81.38462	Asia/Kathmandu	0
+pharaila		Pharailā		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.20924	81.6819	Asia/Kathmandu	0
+phupunthana		Phupunṭhānā		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.73771	82.08096	Asia/Kathmandu	0
+phechan		Phechaṅ		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.60368	82.49991	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.46245	82.17821	Asia/Kathmandu	0
+pharanma		Phārāṅma		NP	1			Koshi	कोशी	27.77398	87.36903	Asia/Kathmandu	0
+phun phunla		Phuṅ Phuṅla		NP	4			Gandaki Pradesh	गण्डकी	29.29716	83.98847	Asia/Kathmandu	0
+phokedada		Phokeḍā̃ḍā		NP	4			Gandaki Pradesh	गण्डकी	28.29107	83.82817	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	4			Gandaki Pradesh	गण्डकी	28.27297	83.78283	Asia/Kathmandu	0
+phabin		Phābiṅ		NP	1			Koshi	कोशी	27.29213	87.43382	Asia/Kathmandu	0
+phachyan		Phachyāṅ		NP	1			Koshi	कोशी	27.35425	87.31531	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	1			Koshi	कोशी	27.34439	87.39609	Asia/Kathmandu	0
+phunchebun		Phuñchebuṅ		NP	1			Koshi	कोशी	27.25289	87.81766	Asia/Kathmandu	0
+phakholin		Phākholiṅ		NP	1			Koshi	कोशी	27.30973	87.83424	Asia/Kathmandu	0
+phunphun		Phuṅphuṅ		NP	1			Koshi	कोशी	27.34335	87.82697	Asia/Kathmandu	0
+phaklun		Phākluṅ		NP	1			Koshi	कोशी	27.27655	87.91034	Asia/Kathmandu	0
+phawatar		Phā̃wāṭār		NP	1			Koshi	कोशी	27.33686	87.8873	Asia/Kathmandu	0
+phudubun		Phudubuṅ		NP	1			Koshi	कोशी	27.32786	87.88686	Asia/Kathmandu	0
+phumran		Phumrāṅ		NP	1			Koshi	कोशी	27.54591	87.31182	Asia/Kathmandu	0
+phan		Phāṅ		NP	1			Koshi	कोशी	27.91526	86.71257	Asia/Kathmandu	0
+phugau ubi		Phugāũ Ubi̇̄		NP	4			Gandaki Pradesh	गण्डकी	28.76876	84.26968	Asia/Kathmandu	0
+phugau ghomion		Phugāũ Ghomioṅ		NP	4			Gandaki Pradesh	गण्डकी	28.7729	84.27301	Asia/Kathmandu	0
+phugau gomren		Phugāũ Gomren		NP	4			Gandaki Pradesh	गण्डकी	28.77542	84.26688	Asia/Kathmandu	0
+phalan		Phalāṅ		NP	6			Karnali Pradesh	कर्णाली	29.45235	82.95022	Asia/Kathmandu	0
+phakdin		Phākdiṅ		NP	1			Koshi	कोशी	27.74345	86.71237	Asia/Kathmandu	0
+phaiban		Phaibāṅ		NP	4			Gandaki Pradesh	गण्डकी	28.29752	84.89409	Asia/Kathmandu	0
+phochun		Phochuṅ		NP	1			Koshi	कोशी	27.46975	87.59816	Asia/Kathmandu	0
+phusregau		Phusregāũ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.92373	80.63033	Asia/Kathmandu	0
+phaderagau		Phaḍerāgāũ		NP	6			Karnali Pradesh	कर्णाली	29.66019	81.87583	Asia/Kathmandu	0
+phunthapla		Phuṅthāplā		NP	1			Koshi	कोशी	27.33515	87.5827	Asia/Kathmandu	0
+phunlin		Phuṅliṅ		NP	1			Koshi	कोशी	27.36247	87.66196	Asia/Kathmandu	0
+phenebun		Phenebuṅ		NP	1			Koshi	कोशी	27.31199	87.6861	Asia/Kathmandu	0
+phoktan		Phoktāṅ		NP	1			Koshi	कोशी	27.27547	87.65281	Asia/Kathmandu	0
+phaipata		Phai̇̃pāṭā		NP	6			Karnali Pradesh	कर्णाली	29.61105	82.14155	Asia/Kathmandu	0
+phuyalgau		Phuyā̃lgāũ		NP	6			Karnali Pradesh	कर्णाली	29.3694	81.73575	Asia/Kathmandu	0
+phungragau		Phuṅgragāũ		NP	6			Karnali Pradesh	कर्णाली	29.32173	82.02163	Asia/Kathmandu	0
+phinkuwa		Phinkuwā		NP	5			Lumbini Province	लुम्बिनी	27.45514	83.83936	Asia/Kathmandu	0
+phinarwa		Phinarwā		NP	5			Lumbini Province	लुम्बिनी	27.45612	83.83499	Asia/Kathmandu	0
+phurandi		Phuraṅḍi̇̄		NP	5			Lumbini Province	लुम्बिनी	27.83375	83.74165	Asia/Kathmandu	0
+phalame dada		Phalāme Ḍā̃ḍā		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.02812	83.2441	Asia/Kathmandu	0
+phekphat		Phekphā̃ṭ		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83746	83.38882	Asia/Kathmandu	0
+phulban		Phulbāṅ		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.64871	82.88132	Asia/Kathmandu	0
+phalban		Phalbāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.46989	82.79542	Asia/Kathmandu	0
+		Phurke Rukh		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.53664	83.60867	Asia/Kathmandu	0
+phat		Phā̃ṭ		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.22829	82.95239	Asia/Kathmandu	0
+phukot		Phukoṭ		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.24066	81.66048	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.22991	83.01748	Asia/Kathmandu	0
+phokhara		Phokharā		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.15522	83.06544	Asia/Kathmandu	0
+phuldada		Phulḍā̃ḍā		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.43079	83.51093	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.2382	82.3489	Asia/Kathmandu	0
+phata		Phā̃ṭā		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.03271	82.60326	Asia/Kathmandu	0
+phaltano		Phalṭāno		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50019	81.20756	Asia/Kathmandu	0
+phaliya sagu		Phaliyā Sā̃gu		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.18607	84.41738	Asia/Kathmandu	0
+phat		Phā̃ṭ		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.19322	84.60046	Asia/Kathmandu	0
+		Phulbari Sub-watershed planning workshop, Marin RM-5		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2491	85.76462	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.28606	87.31602	Asia/Kathmandu	0
+phalate		Phalā̃ṭe		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.26906	87.69643	Asia/Kathmandu	0

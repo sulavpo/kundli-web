@@ -1,0 +1,1780 @@
+		Minhang		CN	23					31.10881	121.37471	Asia/Shanghai	2716600
+		Minsk		BY	04					53.90019	27.56653	Europe/Minsk	1742124
+		Mianyang		CN	32					31.46784	104.68168	Asia/Shanghai	1550000
+		Milan		IT	09					45.46427	9.18951	Europe/Rome	1371498
+		Mississauga		CA	08					43.5789	-79.6583	America/Toronto	717961
+		Mingguang		CN	01					32.78017	117.96378	Asia/Shanghai	645000
+		Milwaukee		US	WI					43.0389	-87.90647	America/Chicago	563531
+		Mirpur Model Thana		BD	81					23.80931	90.36093	Asia/Dhaka	546503
+		Mianzhu, Deyang, Sichuan		CN	32					31.33786	104.22057	Asia/Shanghai	510000
+		Miami		US	FL					25.77427	-80.19366	America/New_York	487014
+		Mixco		GT	07					14.63077	-90.60711	America/Guatemala	465773
+		Minna		NG	31					9.61524	6.54776	Africa/Lagos	425000
+		Minneapolis		US	MN					44.97997	-93.26384	America/Chicago	410939
+		Miyazaki		JP	25					31.91667	131.41667	Asia/Tokyo	401339
+		Minato		JP	43					34.2152	135.1501	Asia/Tokyo	375339
+		Miguel Hidalgo		MX	09					19.43411	-99.20024	America/Mexico_City	372889
+		Mingora		PK	03					34.7795	72.36265	Asia/Karachi	361112
+		Misratah		LY	72					32.37535	15.09254	Africa/Tripoli	355657
+		Miri		MY	11					4.39928	113.99163	Asia/Kuching	300543
+		Minya		EG	10					28.09193	30.75813	Africa/Cairo	283605
+		Mito		JP	14					36.35	140.45	Asia/Tokyo	270685
+		Mirpur Khas		PK	05					25.5276	69.01255	Asia/Karachi	267833
+		Minato City		JP	40					35.6581	139.7515	Asia/Tokyo	260486
+		Milton Keynes		GB	ENG					52.04172	-0.75583	Europe/London	256385
+		Minamirinkan		JP	19					35.49527	139.44279	Asia/Tokyo	224015
+mirzapur		Mirzāpur		IN	36					25.1449	82.56534	Asia/Kolkata	220029
+		Middelburg		ZA	07					-25.77507	29.46482	Africa/Johannesburg	196263
+		Miraflores		PE	15					-12.11331	-77.03274	America/Lima	187401
+		Miass		RU	13					55.04552	60.10756	Asia/Yekaterinburg	167500
+miyakonojo		Miyakonojō		JP	25					31.73333	131.06667	Asia/Tokyo	161137
+		Miskolc		HU	04					48.10327	20.77806	Europe/Budapest	154521
+mit ghamr		Mīt Ghamr		EG	01					30.71524	31.2592	Africa/Cairo	153754
+		Middlesbrough		GB	ENG					54.57623	-1.23483	Europe/London	142707
+		Misato, Saitama		JP	34					35.84373	139.88347	Asia/Tokyo	142145
+		Mian Channun		PK	04					30.44067	72.35679	Asia/Karachi	140112
+		Miramar		US	FL					25.98731	-80.23227	America/New_York	137132
+		Minoh		JP	32					34.82691	135.47057	Asia/Tokyo	136868
+		Mingaladon		MM	17					16.92406	96.09768	Asia/Yangon	136000
+miandoab		Mīāndoāb		IR	01					36.96667	46.10961	Asia/Tehran	134425
+		Milagro		EC	10					-2.13396	-79.59337	America/Guayaquil	133508
+		Milton		CA	08					43.51681	-79.88294	America/Toronto	132979
+		Midland		US	TX					31.99735	-102.07791	America/Chicago	132524
+		Mingala Tangnyunt		MM	17					16.78855	96.17234	Asia/Yangon	132494
+		Mianwali		PK	04					32.57756	71.52847	Asia/Karachi	129500
+		Miramar		MX	28					22.36094	-97.89997	America/Monterrey	118614
+		Midsayap		PH	12					7.19083	124.53028	Asia/Manila	117365
+		Mingshui		CN	25					36.71667	117.5	Asia/Shanghai	114858
+		Miami Gardens		US	FL					25.94204	-80.2456	America/New_York	113187
+minatitlan		Minatitlán		MX	30					18.00011	-94.5569	America/Mexico_City	112046
+		Mishima		JP	37					35.11667	138.91667	Asia/Tokyo	107851
+mitrovice		Mitrovicë		XK	10097358					42.88333	20.86667	Europe/Belgrade	107045
+mianeh		Mīāneh		IR	33					37.421	47.715	Asia/Tehran	106291
+		Mingachevir		AZ	33					40.76422	47.06227	Asia/Baku	106048
+		Mityana		UG	C					0.4175	32.02278	Africa/Kampala	105200
+		Miryalaguda		IN	40					16.8722	79.56247	Asia/Kolkata	104918
+		Mitte		DE	16					52.52003	13.40489	Europe/Berlin	102338
+minya al qamh		Minyā al Qamḩ		EG	14					30.51552	31.34629	Africa/Cairo	99284
+minab		Mīnāb		IR	11					27.13104	57.08716	Asia/Tehran	97986
+		Mission Viejo		US	CA					33.60002	-117.672	America/Los_Angeles	97156
+		Michurinsk		RU	72					52.90761	40.4823	Europe/Moscow	93499
+		Miami Beach		US	FL					25.79065	-80.13005	America/New_York	92312
+		Mihara		JP	11					34.4	133.08333	Asia/Tokyo	90573
+		Miaohang		CN	23					31.32466	121.43953	Asia/Shanghai	89615
+miragoane		Miragoâne		HT	15					18.44599	-73.08957	America/Port-au-Prince	89202
+		Micheng		CN	29					25.34294	100.48725	Asia/Shanghai	89144
+		Midrand		ZA	06					-25.976	28.118	Africa/Johannesburg	87387
+		Mishan		CN	08					45.55	131.88333	Asia/Shanghai	87257
+		Miaoli		TW	04					24.56427	120.82367	Asia/Taipei	86327
+		Mianyang		CN	26					33.15703	106.69445	Asia/Shanghai	84606
+		Mission		US	TX					26.21591	-98.32529	America/Chicago	83298
+		Mid-City		US	CA					34.04126	-118.36058	America/Los_Angeles	83000
+		Minden		DE	07					52.28953	8.91455	Europe/Berlin	82879
+minyat an nasr		Minyat an Naşr		EG	01					31.12624	31.64313	Africa/Cairo	82429
+		Mijas		ES	51					36.59575	-4.63728	Europe/Madrid	80630
+		Miabi		CD	04					-6.22149	23.39254	Africa/Lubumbashi	79929
+		Milpitas		US	CA					37.42827	-121.90662	America/Los_Angeles	77604
+		Mineralnye Vody		RU	70					44.21028	43.13528	Europe/Moscow	76280
+		Midyat		TR	72					37.41908	41.33909	Europe/Istanbul	76268
+		Miki		JP	13					34.8	134.98333	Asia/Tokyo	75450
+		Mirpur Mathelo		PK	05					28.02136	69.54914	Asia/Karachi	74651
+		Missouri City		US	TX					29.61857	-95.53772	America/Chicago	74139
+		Minusinsk		RU	91					53.70117	91.70797	Asia/Krasnoyarsk	72781
+		Miyang		CN	29					24.40417	103.44278	Asia/Shanghai	72485
+		Migori		KE	36					-1.06343	34.47313	Africa/Nairobi	71668
+		Minami-Alps		JP	46					35.616	138.46344	Asia/Tokyo	71618
+		Missoula		US	MT					46.87215	-113.994	America/Denver	71022
+		Mineiros		BR	29					-17.56944	-52.55111	America/Sao_Paulo	70081
+		Mira Mesa		US	CA					32.9156	-117.14392	America/Los_Angeles	70000
+mithepur		Mīthepur		IN	07					28.4974	77.31856	Asia/Kolkata	69837
+		Minamiarupusu		JP	46					35.60855	138.46473	Asia/Tokyo	69459
+		Mindelo		CV	11					16.89014	-24.98042	Atlantic/Cape_Verde	69013
+		Minggang		CN	09					32.45861	114.04861	Asia/Shanghai	67945
+		Minchinabad		PK	04					30.16356	73.56858	Asia/Karachi	67164
+		Mitoyo		JP	17					34.21052	133.6746	Asia/Tokyo	65713
+		Middletown		US	NJ					40.39428	-74.11709	America/New_York	65490
+		Mitcham		GB	ENG					51.40322	-0.16831	Europe/London	63393
+		Mila		DZ	48					36.45028	6.26444	Africa/Algiers	63251
+		Miaojie		CN	29					25.31232	100.27983	Asia/Shanghai	62540
+		Millcreek		US	UT					40.68689	-111.87549	America/Denver	62139
+		Minglanilla		PH	07					10.24498	123.7964	Asia/Manila	62058
+mizan teferi		Mīzan Teferī		ET	SW					6.99865	35.58879	Africa/Addis_Ababa	62000
+		Miyoshi		JP	01					35.08971	137.08998	Asia/Tokyo	61952
+		Mizusawa		JP	16					39.13333	141.13333	Asia/Tokyo	61281
+		Midelt		MA	05					32.6852	-4.74512	Africa/Casablanca	60390
+		Mirassol		BR	27					-20.81917	-49.52111	America/Sao_Paulo	60303
+		Mirdif		AE	03					25.22443	55.41412	Asia/Dubai	60288
+		Mielec		PL	80					50.28709	21.4239	Europe/Warsaw	59509
+		Mingshui		CN	08					47.17944	125.90284	Asia/Shanghai	59369
+		Mikhaylovsk		RU	70					45.13097	42.02703	Europe/Moscow	59198
+minami-soma		Minami-Sōma		JP	08					37.62908	140.97868	Asia/Tokyo	59005
+		Mikhaylovka		RU	84					50.06187	43.23335	Europe/Volgograd	58898
+		Minbu		MM	15					20.18059	94.87595	Asia/Yangon	57342
+		Midwest City		US	OK					35.44951	-97.3967	America/Chicago	57249
+		Minokamo		JP	09					35.48199	137.02166	Asia/Tokyo	56972
+		Mizuho		JP	09					35.3943	136.66898	Asia/Tokyo	56388
+		Minamiuonuma		JP	29					37.08259	138.87413	Asia/Tokyo	55354
+		Miyakojima		JP	47					24.79016	125.31109	Asia/Tokyo	54908
+		Mingcun		CN	25					36.75361	119.64083	Asia/Shanghai	53926
+		Miyoshi		JP	11					34.8	132.85	Asia/Tokyo	53616
+		Miryang		KR	20					35.49333	128.74889	Asia/Seoul	53103
+		Milford		US	CT					41.22232	-73.0565	America/New_York	52759
+		Mithi		PK	05					24.73701	69.79707	Asia/Karachi	52376
+		Minnetonka		US	MN					44.9133	-93.50329	America/Chicago	51669
+		Mikkeli		FI	10					61.68857	27.27227	Europe/Helsinki	51661
+		Miura		JP	19					35.14	139.61917	Asia/Tokyo	51483
+		Miyako		JP	16					39.64691	141.94057	Asia/Tokyo	51150
+		Midori		JP	10					36.44492	139.28448	Asia/Tokyo	50266
+		Minnetonka Mills		US	MN					44.94107	-93.4419	America/Chicago	50117
+		Mihe		CN	25					36.62096	118.52872	Asia/Shanghai	49545
+		Minot		US	ND					48.23251	-101.29627	America/Chicago	49450
+		Middletown		US	OH					39.51506	-84.39828	America/New_York	48760
+		Mishawaka		US	IN					41.66199	-86.15862	America/Indiana/Indianapolis	48261
+mit salsil		Mīt Salsīl		EG	01					31.16757	31.80125	Africa/Cairo	48166
+		Mission District		US	CA					37.75993	-122.41914	America/Los_Angeles	47234
+		Middletown		US	CT					41.56232	-72.65065	America/New_York	46756
+		Middelburg		NL	10					51.5	3.61389	Europe/Amsterdam	46485
+		Mislata		ES	60					39.47523	-0.41825	Europe/Madrid	46131
+		Milavittan		IN	25					8.81928	78.09087	Asia/Kolkata	45863
+		Middleton		GB	ENG					53.55	-2.2	Europe/London	45589
+		Misterbianco		IT	15					37.51803	15.00913	Europe/Rome	45542
+		Minamiawaji		JP	13					34.27396	134.77512	Asia/Tokyo	45489
+		Mieres		ES	34					43.25	-5.76667	Europe/Madrid	44070
+		Miliana		DZ	35					36.30554	2.2248	Africa/Algiers	43366
+		Miranda		CO	09					3.24987	-76.22807	America/Bogota	43333
+		Milas		TR	48					37.31639	27.78389	Europe/Istanbul	43193
+		Mitsuke		JP	29					37.53333	138.93333	Asia/Tokyo	43180
+		Misawa		JP	03					40.68682	141.38969	Asia/Tokyo	42805
+		Minamishimabara		JP	27					32.67334	130.26747	Asia/Tokyo	42330
+		Midland		US	MI					43.61558	-84.24721	America/Detroit	42200
+misserete		Missérété		BJ	16					6.55872	2.59063	Africa/Porto-Novo	41657
+		Mission		CA	02					49.13298	-122.30258	America/Vancouver	41519
+		Mirafiori Nord		IT	12					45.04248	7.6276	Europe/Rome	41337
+mitsukaido		Mitsukaidō		JP	14					36.01667	139.98333	Asia/Tokyo	41147
+mirzapur		Mirzāpur		BD	81					24.10287	90.09841	Asia/Dhaka	41137
+		Minamiashigara		JP	19					35.31947	139.1096	Asia/Tokyo	40841
+		Mirny		RU	63					62.53528	113.96111	Asia/Yakutsk	40308
+		Mingguang		CN	29					25.49314	98.54153	Asia/Shanghai	40221
+		Mingshan		CN	33					29.87832	107.69921	Asia/Shanghai	39897
+		Minawa		JP	19					35.52278	139.31944	Asia/Tokyo	39869
+		Mibu		JP	38					36.41667	139.8	Asia/Tokyo	39474
+		Miranda de Ebro		ES	55					42.6865	-2.94695	Europe/Madrid	39264
+minakuchicho-matoba		Minakuchichō-matoba		JP	35					34.96667	136.16667	Asia/Tokyo	38986
+		Missira		GW	11					11.86145	-15.60679	Africa/Bissau	38838
+mikolow		Mikołów		PL	83					50.17103	18.9041	Europe/Warsaw	38821
+		Minas		UY	08					-34.37589	-55.23771	America/Montevideo	38645
+		Millerovo		RU	61					48.92523	40.39982	Europe/Moscow	38527
+		Mirriah		NE	07					13.70727	9.15013	Africa/Niamey	38446
+		Miyoshidai		JP	34					35.83318	139.54437	Asia/Tokyo	38434
+		Miaozi		CN	25					36.6386	118.23138	Asia/Shanghai	38147
+		Mizunami		JP	09					35.36667	137.25	Asia/Tokyo	37705
+		Milton		US	GA					34.13216	-84.30067	America/New_York	37547
+minsk mazowiecki		Mińsk Mazowiecki		PL	78					52.17935	21.57251	Europe/Warsaw	37027
+missao velha		Missão Velha		BR	06					-7.24972	-39.14306	America/Fortaleza	36822
+		Mission Bend		US	TX					29.69384	-95.66495	America/Chicago	36501
+		Mim		GH	12					6.90412	-2.56114	Africa/Accra	36211
+		Michalovce		SK	03					48.75434	21.9195	Europe/Bratislava	35874
+		Miyama		JP	07					33.12102	130.50007	Asia/Tokyo	35861
+minamiboso		Minamibōsō		JP	04					35.03126	139.92651	Asia/Tokyo	35831
+		Mirasierra		ES	29					40.49631	-3.71957	Europe/Madrid	35676
+		Misungwi		TZ	12					-2.85	33.08333	Africa/Dar_es_Salaam	35530
+		Milange		MZ	09					-16.09861	35.77	Africa/Maputo	35146
+		Miaoyu		CN	33					30.86868	109.64614	Asia/Shanghai	34913
+		Mirabel		CA	10					45.65008	-74.08251	America/Toronto	34626
+		Mildura		AU	07					-34.18551	142.16251	Australia/Melbourne	34565
+		Miercurea-Ciuc		RO	20					46.35	25.8	Europe/Bucharest	34484
+		Minas de Matahambre		CU	01					22.58692	-83.94567	America/Havana	34419
+		Miramar		AR	01					-38.27161	-57.8389	America/Argentina/Buenos_Aires	34380
+		Miyashiro		JP	34					36.02229	139.72951	Asia/Tokyo	34147
+		Mimico		CA	08					43.61616	-79.51269	America/Toronto	33964
+		Miguel Alves		BR	20					-4.16556	-42.89528	America/Fortaleza	33833
+		Mie		JP	30					32.96667	131.58333	Asia/Tokyo	33695
+		Mirafiori Sud		IT	12					45.02125	7.62314	Europe/Rome	33677
+		Minamikyushu		JP	18					31.34689	130.45612	Asia/Tokyo	33080
+		Minskyi Masyv		UA	12					50.51815	30.46238	Europe/Kyiv	33000
+		Miranda		VE	07					10.15077	-68.39325	America/Caracas	32907
+		Minamisatsuma		JP	18					31.38999	130.28343	Asia/Tokyo	32887
+		Mira Taglio		IT	20					45.4346	12.12942	Europe/Rome	32881
+		Midvale		US	UT					40.61106	-111.89994	America/Denver	32613
+		Mixia		CN	13					38.45396	77.24918	Asia/Shanghai	32419
+		Midoun		TN	28					33.80813	10.99228	Africa/Tunis	32000
+		Milazzo		IT	15					38.22008	15.24023	Europe/Rome	31771
+		Michigan City		US	IN					41.70754	-86.89503	America/Chicago	31459
+		Mimarsinan		TR	34					41.01488	28.56085	Europe/Istanbul	31002
+		Miami Lakes		US	FL					25.90871	-80.30866	America/New_York	30972
+		Minase		JP	32					34.87724	135.6651	Asia/Tokyo	30927
+miguel aleman (la doce)		Miguel Alemán (La Doce)		MX	26					28.84028	-111.4775	America/Hermosillo	30869
+		Mizque		BO	02					-17.94101	-65.34016	America/La_Paz	30481
+minudasht		Mīnūdasht		IR	37					37.23015	55.37211	Asia/Tehran	30085
+		Mikhalkovo		RU	48					55.68333	37.43333	Europe/Moscow	30000
+mitu		Mitú		CO	30					1.25744	-70.23551	America/Bogota	29850
+minad		Mīnād		IN	13					8.85031	76.69516	Asia/Kolkata	29716
+		Micolene		MZ	06					-16.73333	39.23333	Africa/Maputo	29686
+miranpur katra		Mīrānpur Katra		IN	36					28.02963	79.66778	Asia/Kolkata	29626
+		Middle Village		US	NY					40.71649	-73.88125	America/New_York	29491
+		Minamata		JP	21					32.21667	130.4	Asia/Tokyo	29428
+		Mioveni		RO	03					44.95905	24.94198	Europe/Bucharest	29062
+		Milford Mill		US	MD					39.34788	-76.76997	America/New_York	29042
+minacu		Minaçu		BR	29					-13.53306	-48.22	America/Sao_Paulo	28793
+		Mill Park		AU	07					-37.66667	145.06667	Australia/Melbourne	28712
+		Milak		IN	36					28.61031	79.16997	Asia/Kolkata	28505
+migdal ha'emeq		Migdal Ha‘Emeq		IL	03					32.67788	35.24158	Asia/Jerusalem	28430
+		Miracema		BR	21					-21.41222	-42.19667	America/Sao_Paulo	28411
+minjur		Mīnjūr		IN	25					13.27951	80.25815	Asia/Kolkata	28337
+		Millville		US	NJ					39.40206	-75.03934	America/New_York	28230
+		Miranda		BR	11					-20.24056	-56.37833	America/Campo_Grande	28220
+		Miguel Pereira		BR	21					-22.45389	-43.46889	America/Sao_Paulo	28123
+		Miyaodai		JP	07					33.84661	130.71276	Asia/Tokyo	28114
+		Mima		JP	39					34.05493	134.13963	Asia/Tokyo	28055
+		Mirnyy		RU	06					62.76437	40.33855	Europe/Moscow	28000
+mirandopolis		Mirandópolis		BR	27					-21.13361	-51.10167	America/Sao_Paulo	27983
+		Missour		MA	03					33.04893	-3.98947	Africa/Casablanca	27937
+		Middletown		US	NY					41.44593	-74.42293	America/New_York	27812
+mi'eso		Mī’ēso		ET	51					9.23478	40.75593	Africa/Addis_Ababa	27700
+		Mililani Town		US	HI					21.4504	-158.01503	Pacific/Honolulu	27629
+		Mirassol d'Oeste		BR	14					-15.67572	-58.09021	America/Cuiaba	27511
+miranpur		Mīrānpur		IN	36					29.29026	77.94939	Asia/Kolkata	27390
+minami-oi		Minami-ōi		JP	40					35.59283	139.73367	Asia/Tokyo	27201
+		Milton		US	MA					42.24954	-71.06616	America/New_York	27003
+		Miandrarivo		MG	12					-19.43333	46.75	Indian/Antananarivo	27000
+		Misantla		MX	30					19.92992	-96.85194	America/Mexico_City	26827
+		Milliken		CA	08					43.82499	-79.29872	America/Toronto	26572
+		Mitha Tiwana		PK	04					32.2454	72.10615	Asia/Karachi	26390
+		Miyawaka		JP	07					33.71706	130.64117	Asia/Tokyo	26298
+		Mirganj		IN	34					26.37345	84.33489	Asia/Kolkata	26240
+		Misburg		DE	06					52.39006	9.85199	Europe/Berlin	26114
+		Milagres		BR	06					-7.31333	-38.94556	America/Fortaleza	25900
+		Miguel Calmon		BR	05					-11.42889	-40.595	America/Bahia	25894
+		Mint Hill		US	NC					35.17959	-80.64729	America/New_York	25627
+mixquiahuala de juarez		Mixquiahuala de Juárez		MX	13					20.23	-99.2143	America/Mexico_City	25510
+		Middle River		US	MD					39.33427	-76.43941	America/New_York	25191
+		Milford		US	MA					42.13982	-71.51617	America/New_York	25055
+		Mian Sahib		PK	05					28.15341	68.64182	Asia/Karachi	25000
+		Midstream		ZA	06					-25.91849	28.19881	Africa/Johannesburg	25000
+		Minning		CN	21					38.2487	105.97068	Asia/Shanghai	24696
+		Mimoso do Sul		BR	08					-21.06417	-41.36639	America/Sao_Paulo	24475
+		Minas Novas		BR	15					-17.21861	-42.59028	America/Sao_Paulo	24405
+		Midland		CA	08					44.7501	-79.88296	America/Toronto	24353
+		Miramas		FR	93					43.58508	5.00268	Europe/Paris	24173
+		Mile End		CA	10					45.5237	-73.59631	America/Toronto	23977
+miahuatlan de porfirio diaz		Miahuatlán de Porfirio Díaz		MX	20					16.329	-96.59606	America/Mexico_City	23940
+		Miano		IT	04					40.88816	14.25339	Europe/Rome	23896
+		Miranda do Norte		BR	13					-3.56516	-44.58018	America/Fortaleza	23864
+		Min Ga Lar Don Zay		MM	17					16.92316	96.11643	Asia/Yangon	23588
+		Mikuni		JP	06					36.21494	136.14832	Asia/Tokyo	23480
+		Misburg-Nord		DE	06					52.39681	9.86027	Europe/Berlin	23369
+		Millau		FR	76					44.09973	3.07848	Europe/Paris	23307
+		Mine		JP	45					34.18681	131.21624	Asia/Tokyo	23247
+		Middleborough		US	MA					41.89316	-70.91115	America/New_York	23116
+		Millbrae		US	CA					37.59855	-122.38719	America/Los_Angeles	22795
+		Mingda		CN	33					30.7263	107.65726	Asia/Shanghai	22686
+		Middelburg		ZA	05					-31.49285	25.00633	Africa/Johannesburg	22380
+		Midlothian		US	TX					32.48236	-96.99445	America/Chicago	22318
+mile		Mīlē		ET	45					11.42172	40.76282	Africa/Addis_Ababa	21700
+		Miandrivazo		MG	54					-19.52905	45.45559	Indian/Antananarivo	21627
+		Michle		CZ	52					50.04795	14.46217	Europe/Prague	21402
+		Mililani Mauka		US	HI					21.47793	-157.99452	Pacific/Honolulu	21075
+		Mirador		BR	13					-6.37083	-44.36306	America/Fortaleza	21031
+		Mindouli		CG	06					3.10278	18.51111	Africa/Brazzaville	20985
+		Minas		CU	05					21.48764	-77.6094	America/Havana	20863
+		Milwaukie		US	OR					45.44623	-122.63926	America/Los_Angeles	20830
+		Mino		JP	09					35.53333	136.91667	Asia/Tokyo	20749
+		Michelena		VE	20					7.95642	-72.24235	America/Caracas	20539
+mit abu ghalib		Mīt Abū Ghālib		EG	20					31.28837	31.67719	Africa/Cairo	20470
+		Miyata		JP	07					33.70811	130.65297	Asia/Tokyo	20421
+		Middletown		US	DE					39.44956	-75.71632	America/New_York	20372
+		Millburn		US	NJ					40.72482	-74.30404	America/New_York	20149
+		Mill Creek		US	WA					47.8601	-122.2043	America/Los_Angeles	20043
+		Miamisburg		US	OH					39.64284	-84.28661	America/New_York	20034
+		Mikumi		TZ	10					-7.40409	36.98309	Africa/Dar_es_Salaam	20000
+minamishibetsucho		Minamishibetsuchō		JP	12					44.15399	142.37307	Asia/Tokyo	19794
+		Miracatu		BR	27					-24.28139	-47.45972	America/Sao_Paulo	19643
+mishohirajo		Mishōhirajō		JP	05					32.96367	132.5661	Asia/Tokyo	19601
+miguelopolis		Miguelópolis		BR	27					-20.17944	-48.03194	America/Sao_Paulo	19441
+		Misilmeri		IT	15					38.03183	13.44795	Europe/Rome	19171
+		Mineola		US	NY					40.74927	-73.64068	America/New_York	19139
+		Mir Pur Turk		IN	07					28.70493	77.26424	Asia/Kolkata	19098
+		Middleton		US	WI					43.09722	-89.50429	America/Chicago	18979
+		Milledgeville		US	GA					33.08014	-83.2321	America/New_York	18931
+		Miyako		JP	07					33.6992	130.92007	Asia/Tokyo	18825
+		Mirfield		GB	ENG					53.67343	-1.69636	Europe/London	18800
+		Mission Hill		US	MA					42.33437	-71.10845	America/New_York	18722
+miedzyrzecz		Międzyrzecz		PL	76					52.44461	15.57801	Europe/Warsaw	18669
+		Mitry-Mory		FR	11					48.98333	2.61667	Europe/Paris	18562
+		Mirangaba		BR	05					-10.95444	-40.57583	America/Bahia	18474
+		Minakami		JP	10					36.68818	138.98632	Asia/Tokyo	18383
+		Mitake		JP	09					35.41667	137.13333	Asia/Tokyo	18363
+		Midlothian		US	VA					37.50598	-77.64916	America/New_York	18320
+		Milpa Alta		MX	09					19.19251	-99.02317	America/Mexico_City	18274
+		Mitras Poniente		MX	19					25.77583	-100.42583	America/Monterrey	18246
+mignoure		Mignouré		CI	96					7.4875	-6.78821	Africa/Abidjan	18180
+		Mililani Mauka / Launani Valley		US	HI					21.47885	-157.98799	Pacific/Honolulu	18072
+		Miracema do Tocantins		BR	31					-9.56722	-48.39167	America/Araguaina	17936
+		Middelkerke		BE	VLG					51.18532	2.82077	Europe/Brussels	17789
+		Middelharnis		NL	11					51.7575	4.16528	Europe/Amsterdam	17554
+		Miramichi		CA	04					47.02895	-65.50186	America/Moncton	17537
+		Miharu		JP	08					37.43333	140.48333	Asia/Tokyo	17471
+		Mirandola		IT	05					44.88515	11.06902	Europe/Rome	17380
+		Middletown		US	RI					41.54566	-71.29144	America/New_York	17303
+		Michelstadt		DE	05					49.67569	9.00373	Europe/Berlin	17279
+miedzyrzec podlaski		Międzyrzec Podlaski		PL	75					51.9864	22.78248	Europe/Warsaw	17158
+		Minaminagareyama		JP	04					35.8401	139.89864	Asia/Tokyo	17064
+		Miyazu		JP	22					35.53638	135.19934	Asia/Tokyo	16988
+		Mihona		IN	35					26.28373	78.98048	Asia/Kolkata	16935
+		Mifune		JP	21					32.71667	130.8222	Asia/Tokyo	16901
+		Mitcham		AU	07					-37.81667	145.2	Australia/Melbourne	16795
+		Mizdah		LY	80					31.44934	12.9853	Africa/Tripoli	16735
+		Mittweida		DE	13					50.98622	12.97537	Europe/Berlin	16619
+		Minamichita		JP	01					34.67644	137.00522	Asia/Tokyo	16617
+		Midar		MA	02					34.94025	-3.53311	Africa/Casablanca	16402
+		Middelfart		DK	21					55.50591	9.73054	Europe/Copenhagen	16277
+		Minturno		IT	07					41.26294	13.74583	Europe/Rome	16236
+		Midway		US	FL					30.40648	-87.00553	America/Chicago	16115
+		Mirante do Paranapanema		BR	27					-22.29194	-51.90639	America/Sao_Paulo	15917
+		Minamiminowa		JP	26					35.87291	137.97503	Asia/Tokyo	15797
+milanowek		Milanówek		PL	78					52.11879	20.67155	Europe/Warsaw	15784
+		Mill Creek East		US	WA					47.83602	-122.18766	America/Los_Angeles	15709
+		Middleburg Heights		US	OH					41.36144	-81.81291	America/New_York	15696
+		Mitchell		US	SD					43.70943	-98.0298	America/Chicago	15669
+		Miyota		JP	26					36.33656	138.51288	Asia/Tokyo	15562
+		Mizil		RO	30					45.01667	26.45	Europe/Bucharest	15532
+		Mile 91		SL	02					8.46596	-12.21457	Africa/Freetown	15491
+		Minas de Marcona		PE	11					-15.21194	-75.11028	America/Lima	15478
+		Mid Levels		HK	HCW					22.28399	114.14958	Asia/Hong_Kong	15464
+		Mikuriya		JP	41					35.51242	133.49737	Asia/Tokyo	15370
+mirganj		Mīrganj		IN	36					28.54012	79.20817	Asia/Kolkata	15335
+		Miguelturra		ES	54					38.96442	-3.89047	Europe/Madrid	15316
+		Millbrook		US	AL					32.47986	-86.36192	America/Chicago	15314
+		Mijdrecht		NL	09					52.20667	4.8625	Europe/Amsterdam	15230
+		Minami-aoyama		JP	40					35.66463	139.71547	Asia/Tokyo	15177
+		Mirano		IT	20					45.49458	12.10775	Europe/Rome	15139
+		Miranda		AU	02					-34.03857	151.10005	Australia/Sydney	15111
+		Misrikh		IN	36					27.43137	80.53157	Asia/Kolkata	15007
+		Midlothian		US	IL					41.62531	-87.71755	America/Chicago	14847
+		Mineral Wells		US	TX					32.80846	-98.11282	America/Chicago	14754
+		Mississippi Mills		CA	08					45.23341	-76.19939	America/Toronto	14740
+		Milovice		CZ	88					50.22596	14.88863	Europe/Prague	14609
+		Mirandiba		BR	30					-8.12028	-38.72944	America/Recife	14605
+		Miami Springs		US	FL					25.82232	-80.2895	America/New_York	14490
+		Mizunashi		JP	08					37.1824	139.80061	Asia/Tokyo	14451
+		Mill Valley		US	CA					37.90604	-122.54498	America/Los_Angeles	14394
+		Mineros		BO	08					-17.11918	-63.23226	America/La_Paz	14385
+		Mildenhall		GB	ENG					52.34446	0.51086	Europe/London	14382
+		Misasi		TZ	12					-3.0	33.08333	Africa/Dar_es_Salaam	14170
+mirabad		Mīrābād		AF	19					30.43624	61.8383	Asia/Kabul	14160
+milha		Milhã		BR	06					-5.675	-39.19389	America/Fortaleza	14123
+		Mindelheim		DE	02					48.04578	10.49222	Europe/Berlin	14122
+		Mirinzal		BR	13					-2.065	-44.78417	America/Fortaleza	13978
+		Misau		NG	46					11.3137	10.46664	Africa/Lagos	13957
+		Middlesex		US	NJ					40.5726	-74.49265	America/New_York	13934
+miahuatlan		Miahuatlán		MX	21					18.54983	-97.43953	America/Mexico_City	13909
+miraima		Miraíma		BR	06					-3.56944	-39.97	America/Fortaleza	13894
+		Miarinarivo		MG	13					-18.95873	46.90553	Indian/Antananarivo	13883
+		Mixin		CN	33					30.37985	105.76781	Asia/Shanghai	13854
+		Mirabela		BR	15					-16.26278	-44.16444	America/Sao_Paulo	13651
+mirai		Miraí		BR	15					-21.19528	-42.61417	America/Sao_Paulo	13633
+		Miami		US	OK					36.87451	-94.87746	America/Chicago	13611
+		Millbury		US	MA					42.19398	-71.76007	America/New_York	13606
+		Middlewich		GB	ENG					53.19296	-2.44402	Europe/London	13595
+		Milford Haven		GB	WLS					51.71278	-5.0341	Europe/London	13582
+		Miguel Auza		MX	32					24.29445	-103.45113	America/Mexico_City	13551
+		Minalin		PH	03					14.9676	120.6828	Asia/Manila	13527
+		Miranorte		BR	31					-9.52944	-48.59	America/Araguaina	13493
+		Mickten		DE	13					51.08271	13.70871	Europe/Berlin	13389
+		Minas de Oro		HN	04					14.79611	-87.34654	America/Tegucigalpa	13341
+mittegrossefehn		Mittegroßefehn		DE	06					53.39049	7.56052	Europe/Berlin	13314
+		Middleburg		US	FL					30.06885	-81.86038	America/New_York	13008
+		Midsomer Norton		GB	ENG					51.28567	-2.48591	Europe/London	13000
+		Mid-Cambridge		US	MA					42.37205	-71.10598	America/New_York	12988
+		Mikhaylov		RU	62					54.23227	39.02915	Europe/Moscow	12907
+		Milngavie		GB	SCT					55.94071	-4.32311	Europe/London	12840
+		Minden		US	LA					32.61543	-93.28684	America/Chicago	12690
+		Middle Valley		US	TN					35.1959	-85.18468	America/New_York	12684
+		Minabe		JP	43					33.76857	135.31845	Asia/Tokyo	12561
+		Mirandela		PT	05					41.48739	-7.18695	Europe/Lisbon	12504
+		Midleton		IE	M					51.91526	-8.18052	Europe/Dublin	12496
+		Minto		AU	02					-34.03333	150.85	Australia/Sydney	12461
+		Midland Acres		KY	00					19.29862	-81.22061	America/Cayman	12410
+		Miller Place		US	NY					40.95982	-72.99621	America/New_York	12339
+		Minamisanriku		JP	24					38.67807	141.44314	Asia/Tokyo	12225
+		Mirwah Gorchani		PK	05					25.30981	69.05019	Asia/Karachi	12139
+		Min Kone		MM	17					17.3519	96.2103	Asia/Yangon	12127
+		Miringa		NG	27					10.73115	12.14626	Africa/Lagos	12117
+		Mirontsi		KM	01					-12.1604	44.40986	Indian/Comoro	11955
+		Mingyu		CN	33					29.3069	107.11792	Asia/Shanghai	11934
+		Minari		JP	36					35.2	133.0	Asia/Tokyo	11849
+		Mikashevichy		BY	01					52.2173	27.476	Europe/Minsk	11823
+		Minehead		GB	ENG					51.20452	-3.48284	Europe/London	11757
+miechow		Miechów		PL	77					50.35648	20.02788	Europe/Warsaw	11735
+		Mitai		JP	25					32.7	131.3	Asia/Tokyo	11642
+mikun'		Mikun’		RU	34					62.35472	50.07714	Europe/Moscow	11502
+		Mikhaylovskoye		RU	04					51.82228	79.72136	Asia/Barnaul	11467
+		Mions		FR	84					45.66302	4.95292	Europe/Paris	11424
+		Miesbach		DE	02					47.78903	11.83382	Europe/Berlin	11354
+		Milicz		PL	72					51.5277	17.27137	Europe/Warsaw	11304
+		Minooka		US	IL					41.45531	-88.26173	America/Chicago	11243
+mineiros do tiete		Mineiros do Tietê		BR	27					-22.40944	-48.45056	America/Sao_Paulo	11230
+		Missal		BR	18					-25.09194	-54.2475	America/Sao_Paulo	11064
+		Millington		US	TN					35.34147	-89.89731	America/Chicago	11027
+		Mineral del Monte		MX	13					20.13896	-98.67473	America/Mexico_City	11015
+miedzychod		Międzychód		PL	86					52.59882	15.89696	Europe/Warsaw	10994
+		Minamiise		JP	23					34.34967	136.69945	Asia/Tokyo	10989
+		Mitchellville		US	MD					38.92	-76.808	America/New_York	10967
+		Milton-Parc		CA	10					45.51004	-73.57455	America/Toronto	10961
+		Miaoxi		CN	33					29.05016	108.45902	Asia/Shanghai	10955
+		Miastko		PL	82					54.00283	16.98263	Europe/Warsaw	10954
+		Milagres		BR	05					-12.87	-39.85889	America/Bahia	10893
+		Miami Shores		US	FL					25.86315	-80.19283	America/New_York	10831
+		Mizue		JP	40					35.69441	139.89482	Asia/Tokyo	10827
+		Michendorf		DE	11					52.31352	13.02996	Europe/Berlin	10743
+		Minneola		US	FL					28.57444	-81.74619	America/New_York	10735
+		Middlesboro		US	KY					36.60842	-83.71658	America/New_York	10730
+mikhnevo		Mikhnëvo		RU	47					55.12747	37.95451	Europe/Moscow	10726
+		Mitte		DE	06					52.37458	9.73796	Europe/Berlin	10687
+		Miro Khan		PK	05					27.75985	68.09195	Asia/Karachi	10590
+		Mindif		CM	12					10.39812	14.43635	Africa/Douala	10538
+		Mitzic		GA	09					0.78205	11.54904	Africa/Libreville	10522
+		Mithapur		IN	09					22.41414	69.00885	Asia/Kolkata	10508
+		Middle Island		US	NY					40.88427	-72.93733	America/New_York	10483
+		Mingoyo		TZ	07					-10.10526	39.61859	Africa/Dar_es_Salaam	10480
+		Mikhaylovskoye		RU	68					43.09972	44.63164	Europe/Moscow	10479
+		Minicoy		IN	14					8.28899	73.0617	Asia/Kolkata	10447
+		Miaoba		CN	33					31.93615	108.51786	Asia/Shanghai	10342
+		Miajadas		ES	57					39.15127	-5.90841	Europe/Madrid	10338
+		Milford		US	DE					38.91261	-75.42797	America/New_York	10252
+		Mikhaylovsk		RU	71					56.43583	59.12	Asia/Yekaterinburg	10209
+		Mirante		BR	05					-14.24194	-40.77833	America/Bahia	10187
+mianrud		Mīānrūd		IR	15					32.15373	48.4403	Asia/Tehran	10110
+		Mirik		IN	28					26.88817	88.19007	Asia/Kolkata	10109
+		Miadanandriana		MG	11					-19.03333	47.78333	Indian/Antananarivo	10000
+mihail kogalniceanu		Mihail Kogălniceanu		RO	14					44.36798	28.46	Europe/Bucharest	9970
+		Mirdad Muafi		PK	04					30.67676	72.92855	Asia/Karachi	9933
+mina' daba		Mīnā’ Dabā		OM	07					25.65056	56.26516	Asia/Muscat	9863
+		Middleton		US	MA					42.59509	-71.01616	America/New_York	9859
+		Micheweni		TZ	13					-4.96667	39.83333	Africa/Dar_es_Salaam	9838
+		Minnehaha		US	WA					45.65901	-122.6271	America/Los_Angeles	9771
+		Mihalgazi		TR	26					40.02621	30.57707	Europe/Istanbul	9677
+		Milton		US	FL					30.63241	-87.03969	America/Chicago	9628
+		Miramar		PE	13					-8.17945	-78.99381	America/Lima	9614
+		Miltenberg		DE	02					49.70452	9.26725	Europe/Berlin	9613
+		Mizhhirya		UA	25					48.52435	23.50091	Europe/Kyiv	9567
+		Miasskoye		RU	13					55.28155	61.89266	Asia/Yekaterinburg	9524
+		Minamino		JP	40					35.62594	139.31956	Asia/Tokyo	9513
+		Minano		JP	34					36.07356	139.09994	Asia/Tokyo	9497
+		Mission		US	KS					39.02778	-94.65579	America/Chicago	9491
+		Mierlo		NL	06					51.44	5.61944	Europe/Amsterdam	9405
+mirjaveh		Mīrjāveh		IR	04					29.0148	61.44959	Asia/Tehran	9359
+		Milevsko		CZ	79					49.45089	14.36	Europe/Prague	9343
+		Mikhaylovka		RU	59					43.93356	132.00895	Asia/Vladivostok	9300
+milajerd		Mīlājerd		IR	34					34.62206	49.20798	Asia/Tehran	9288
+		Mirnoye		UA	11					44.9833	34.0616	Europe/Simferopol	9284
+		Miribel		FR	84					45.8258	4.9544	Europe/Paris	9282
+mindresti		Mîndreşti		MD	91					47.50525	28.27687	Europe/Chisinau	9280
+		Miches		DO	28					18.98364	-69.0476	America/Santo_Domingo	9273
+		Minervino Murge		IT	13					41.08264	16.07861	Europe/Rome	9242
+		Mirante da Serra		BR	24					-11.02972	-62.675	America/Porto_Velho	9235
+		Milnrow		GB	ENG					53.61115	-2.11266	Europe/London	9227
+		Millview		CA	07					44.70934	-63.67035	America/Halifax	9189
+		Middletown		US	PA					40.19981	-76.73108	America/New_York	9117
+		Mirebalais		HT	07					18.83455	-72.1048	America/Port-au-Prince	9082
+		Micco		US	FL					27.88058	-80.50033	America/New_York	9052
+		Miyada		JP	26					35.76667	137.95	Asia/Tokyo	9051
+		Minnampalli		IN	25					11.00054	78.11805	Asia/Kolkata	9031
+		Minatomirai		JP	19					35.45958	139.6303	Asia/Tokyo	8975
+		Miradouro		BR	15					-20.89056	-42.3425	America/Sao_Paulo	8968
+		Midland		US	WA					47.16704	-122.40484	America/Los_Angeles	8962
+		Miagao		PH	06					10.6442	122.2352	Asia/Manila	8881
+		Mirpur Bhtoro		PK	05					24.72852	68.2601	Asia/Karachi	8866
+		Minignan		CI	77					9.99744	-7.83593	Africa/Abidjan	8855
+		Milford		US	NH					42.83536	-71.64896	America/New_York	8835
+milagres do maranhao		Milagres do Maranhão		BR	13					-3.58139	-42.60944	America/Fortaleza	8818
+		Milaor		PH	05					13.5961	123.1772	Asia/Manila	8809
+		Miles City		US	MT					46.40834	-105.84056	America/Denver	8796
+		Miaoya		CN	33					29.44593	107.31952	Asia/Shanghai	8752
+		Mittenwalde		DE	11					52.26007	13.53945	Europe/Berlin	8730
+		Mishkino		RU	40					55.33765	63.91451	Asia/Yekaterinburg	8712
+		Mionica		BA	01					44.86646	18.46603	Europe/Sarajevo	8701
+		Milton		US	WA					47.24816	-122.3129	America/Los_Angeles	8697
+		Mirto		IT	03					39.60069	16.7739	Europe/Rome	8684
+		Migennes		FR	27					47.96548	3.51787	Europe/Paris	8637
+		Midalam		IN	25					8.22162	77.26168	Asia/Kolkata	8625
+		Miguel Ahumada		MX	06					30.61861	-106.51222	America/Chihuahua	8575
+		Milcovul		RO	40					45.65	27.25	Europe/Bucharest	8547
+		Mierzyn		PL	87					53.43004	14.4653	Europe/Warsaw	8494
+		Midway City		US	CA					33.74474	-117.98923	America/Los_Angeles	8485
+		Millersville		US	PA					39.99788	-76.35413	America/New_York	8420
+milisauti		Milişăuţi		RO	34					47.78333	26.0	Europe/Bucharest	8399
+		Mitchelton		AU	04					-27.41667	152.96667	Australia/Brisbane	8387
+		Mirpur Sakro		PK	05					24.54692	67.62797	Asia/Karachi	8371
+min'yar		Min’yar		RU	13					55.07333	57.555	Asia/Yekaterinburg	8364
+		Mill Creek		US	PA					39.96622	-75.21546	America/New_York	8324
+		Miraflores		CO	36					5.19608	-73.14504	America/Bogota	8274
+mil'kovo		Mil’kovo		RU	92					54.69469	158.61884	Asia/Kamchatka	8251
+milici		Milići		BA	02					44.17016	19.09195	Europe/Sarajevo	8210
+mision san pablo		Misión San Pablo		MX	19					25.74	-100.14417	America/Monterrey	8174
+milattur		Milattūr		IN	25					10.85759	79.23938	Asia/Kolkata	8131
+		Miroslava		RO	23					47.15	27.51667	Europe/Bucharest	8127
+		Mirrabooka		AU	08					-31.85963	115.86587	Australia/Perth	8085
+		Mikhaylovskaya		RU	38					44.99472	40.59639	Europe/Moscow	8050
+		Miranda		PH	06					10.3047	122.8778	Asia/Manila	8040
+		Mikasa		JP	12					43.25581	141.88818	Asia/Tokyo	8040
+		Millis		US	MA					42.1676	-71.35784	America/New_York	8040
+miahuatlan		Miahuatlán		MX	21					18.29163	-97.28789	America/Mexico_City	8016
+		Mittenwald		DE	02					47.4422	11.26187	Europe/Berlin	7996
+		Minato		JP	37					34.63771	138.89164	Asia/Tokyo	7877
+		Middletown		US	KY					38.24535	-85.53885	America/Kentucky/Louisville	7874
+		Mill Plain		US	WA					45.6429	-122.49398	America/Los_Angeles	7874
+		Miranda do Corvo		PT	07					40.09318	-8.33261	Europe/Lisbon	7857
+minakshipuram		Mīnākshipuram		IN	25					9.9908	77.37085	Asia/Kolkata	7846
+minas de barroteran		Minas de Barroterán		MX	07					27.65241	-101.28365	America/Monterrey	7842
+		Milan		US	TN					35.91979	-88.75895	America/Chicago	7813
+		Militello in Val di Catania		IT	15					37.27594	14.79342	Europe/Rome	7798
+		Minuwangoda		LK	36					7.1663	79.9533	Asia/Colombo	7772
+		Minuyan		PH	06					10.51366	123.1049	Asia/Manila	7771
+		Miory		BY	07					55.6222	27.6281	Europe/Minsk	7756
+		Mill End		GB	ENG					51.63877	-0.50094	Europe/London	7700
+		Mira		PT	07					40.42892	-8.73746	Europe/Lisbon	7682
+		Mikulov		CZ	78					48.80556	16.6378	Europe/Prague	7552
+		Mishelevka		RU	20					52.8575	103.17194	Asia/Irkutsk	7529
+milan		Milán		CO	08					1.29034	-75.50757	America/Bogota	7507
+mihailesti		Mihăileşti		RO	42					44.32667	25.90833	Europe/Bucharest	7506
+minas do leao		Minas do Leão		BR	23					-30.14022	-52.04513	America/Sao_Paulo	7505
+		Miranda do Douro		PT	05					41.49692	-6.27308	Europe/Lisbon	7482
+		Middletown		US	PA					40.64399	-75.3324	America/New_York	7441
+		Mikhaylovka		RU	20					52.9589	103.2846	Asia/Irkutsk	7410
+		Midland Beach		US	NY					40.57316	-74.09459	America/New_York	7402
+		Mirnyy		RU	65					53.50642	50.27658	Europe/Samara	7393
+		Midland Park		US	NJ					40.98926	-74.1407	America/New_York	7329
+		Mindarie		AU	08					-31.68932	115.70698	Australia/Perth	7326
+		Middleborough Center		US	MA					41.8946	-70.92618	America/New_York	7319
+		Minzhu		CN	30					22.72111	113.77722	Asia/Shanghai	7290
+		Mitterteich		DE	02					49.95141	12.24206	Europe/Berlin	7252
+		Mindszent		HU	06					46.52362	20.19038	Europe/Budapest	7243
+miacatlan		Miacatlán		MX	17					18.76526	-99.35901	America/Mexico_City	7212
+		Mill Bay		CA	02					48.65	-123.55	America/Vancouver	7200
+		Minnetrista		US	MN					44.9383	-93.71774	America/Chicago	7178
+		Mills River		US	NC					35.38845	-82.56679	America/New_York	7162
+		Miami		AU	04					-28.07173	153.44158	Australia/Brisbane	7162
+		Mirjhapar		IN	09					23.21896	69.63358	Asia/Kolkata	7109
+		Minzhu		CN	33					29.36306	107.16714	Asia/Shanghai	7092
+		Mikuszowice		PL	83					49.78115	19.05287	Europe/Warsaw	7075
+		Mims		US	FL					28.66527	-80.84478	America/New_York	7058
+		Milltown		US	NJ					40.45622	-74.44321	America/New_York	7049
+miasteczko slaskie		Miasteczko Śląskie		PL	83					50.50262	18.93949	Europe/Warsaw	7044
+		Milton-Freewater		US	OR					45.93263	-118.38774	America/Los_Angeles	7035
+		Miloslavov		SK	02					48.10585	17.29997	Europe/Bratislava	7005
+		Mirecourt		FR	44					48.30089	6.13282	Europe/Paris	6998
+		Miraflores de la Sierra		ES	29					40.8155	-3.76213	Europe/Madrid	6990
+mircea voda		Mircea Vodă		RO	14					44.28333	28.16667	Europe/Bucharest	6983
+		Middlebury		US	CT					41.52787	-73.12761	America/New_York	6974
+		Middle Ridge		AU	04					-27.60709	151.96688	Australia/Brisbane	6934
+		Milton		US	PA					41.01203	-76.84774	America/New_York	6928
+		Minapasoc		PH	06					10.69885	123.349	Asia/Manila	6885
+		Milford		US	OH					39.17534	-84.29438	America/New_York	6876
+		Miaoquan		CN	33					28.64037	109.00399	Asia/Shanghai	6874
+		Mina Clavero		AR	05					-31.72945	-65.00501	America/Argentina/Cordoba	6855
+		Mira Monte		US	CA					34.43361	-119.28511	America/Los_Angeles	6854
+		Michelau		DE	02					50.16233	11.11207	Europe/Berlin	6839
+		Middleton		US	ID					43.70683	-116.62014	America/Boise	6828
+mircesti		Mirceşti		RO	23					47.08333	26.83333	Europe/Bucharest	6797
+		Milson		NZ	F3					-40.32825	175.61021	Pacific/Auckland	6740
+		Milton Upper Mills		US	MA					42.26121	-71.09533	America/New_York	6725
+mision de chichimecas		Misión de Chichimecas		MX	11					21.28979	-100.49219	America/Mexico_City	6716
+		Millersville		US	TN					36.37116	-86.71	America/Chicago	6700
+		Minante Segundo		PH	02					16.9022	121.76191	Asia/Manila	6697
+		Millrise		CA	01					50.91667	-114.08472	America/Edmonton	6655
+		Minusio		CH	TI					46.17769	8.81473	Europe/Zurich	6653
+		Miyahara		JP	21					33.12266	131.07011	Asia/Tokyo	6590
+		Middlebury (village)		US	VT					44.01553	-73.16937	America/New_York	6588
+		Minehama-menagata		JP	02					40.31744	140.04065	Asia/Tokyo	6577
+		Mimizan		FR	75					44.20135	-1.22873	Europe/Paris	6565
+		Miyanoura		JP	18					30.4269	130.57151	Asia/Tokyo	6544
+milton brandao		Milton Brandão		BR	20					-4.70257	-41.4486	America/Fortaleza	6542
+		Miramar		CR	07					10.0925	-84.72978	America/Costa_Rica	6540
+		Millidgeville		CA	04					45.3017	-66.10319	America/Moncton	6527
+		Midhurst		GB	ENG					50.98559	-0.74003	Europe/London	6514
+mitraon		Mitrāon		IN	07					28.60623	76.94598	Asia/Kolkata	6512
+		Midnapore		CA	01					50.91532	-114.05903	America/Edmonton	6480
+		Milford		US	MI					42.59364	-83.59939	America/Detroit	6472
+		Ministro Andreazza		BR	24					-11.07417	-61.51694	America/Porto_Velho	6466
+		Mistelbach		AT	03					48.57	16.57667	Europe/Vienna	6463
+		Mingtong		CN	33					31.77319	108.54104	Asia/Shanghai	6437
+		Misasa		JP	41					35.41	133.89472	Asia/Tokyo	6407
+		Milliken		US	CO					40.32943	-104.85525	America/Denver	6388
+		Miyajuku		JP	44					38.30139	140.14139	Asia/Tokyo	6366
+		Mincivan		AZ	69					39.03023	46.72329	Asia/Baku	6353
+mimon		Mimoň		CZ	83					50.65869	14.72474	Europe/Prague	6321
+		Mill		NL	06					51.68833	5.77917	Europe/Amsterdam	6289
+		Milse		DE	07					52.05988	8.61671	Europe/Berlin	6265
+mihaesti		Mihăeşti		RO	39					45.03333	24.25	Europe/Bucharest	6263
+mistrato		Mistrató		CO	24					5.29622	-75.8839	America/Bogota	6263
+		Mila Doce		US	TX					26.22618	-97.95889	America/Chicago	6222
+		Milford		GB	ENG					51.17272	-0.65042	Europe/London	6220
+		Miyaly		KZ	06					48.88548	53.79168	Asia/Atyrau	6213
+minakshinayakkanpatti		Mīnākshināyakkanpatti		IN	25					10.37593	77.95703	Asia/Kolkata	6182
+mihail kogalniceanu		Mihail Kogălniceanu		RO	22					44.68333	27.73333	Europe/Bucharest	6181
+migne		Migné		FR	75					46.62756	0.31483	Europe/Paris	6164
+		Miramar Beach		US	FL					30.37437	-86.35856	America/Chicago	6146
+		Minalur		IN	13					10.62495	76.22147	Asia/Kolkata	6120
+misliyah		Mislīyah		SA	17					17.45988	42.5572	Asia/Riyadh	6117
+		Minien East		PH	01					15.97723	120.48127	Asia/Manila	6111
+		Midland		AU	08					-31.88909	116.0107	Australia/Perth	6105
+		Milano Due		IT	09					45.49979	9.26577	Europe/Rome	6087
+		Middenbeemster		NL	07					52.54917	4.9125	Europe/Amsterdam	6070
+		Milagros		PH	05					12.21814	123.50951	Asia/Manila	6009
+mirabad		Mīrābād		IR	01					36.4053	45.372	Asia/Tehran	6000
+		Milan		US	MI					42.08532	-83.68244	America/Detroit	5983
+		Millom		GB	ENG					54.21072	-3.272	Europe/London	5980
+mirpur		Mīrpur		IN	23					30.6119	76.85331	Asia/Kolkata	5967
+		Mirchi		IN	34					25.55541	85.21394	Asia/Kolkata	5938
+		Milharado		PT	14					38.94732	-9.19914	Europe/Lisbon	5935
+		Miyanshahr		IR	07					28.7175	53.85763	Asia/Tehran	5912
+mittelschontal		Mittelschöntal		DE	01					48.94615	9.3952	Europe/Berlin	5872
+micheldorf in oberoesterreich		Micheldorf in Oberösterreich		AT	04					47.87764	14.13357	Europe/Vienna	5854
+		Mitzpe Ramon		IL	01					30.60944	34.80111	Asia/Jerusalem	5843
+miao		Miāo		IN	30					27.49335	96.18118	Asia/Kolkata	5841
+mihaesti		Mihăeşti		RO	03					45.11667	25.0	Europe/Bucharest	5825
+		Mikomeseng		GQ	07					2.13609	10.61322	Africa/Malabo	5813
+		Mishkino		RU	08					53.9997	59.1064	Asia/Yekaterinburg	5808
+		Missaglia		IT	09					45.70656	9.33471	Europe/Rome	5781
+		Milton Center		US	MA					42.25427	-71.08005	America/New_York	5763
+		Miercurea Nirajului		RO	27					46.53333	24.8	Europe/Bucharest	5741
+		Mittagong		AU	02					-34.45002	150.44572	Australia/Sydney	5725
+		Mihai Viteazu		RO	13					46.53333	23.75	Europe/Bucharest	5659
+		Mitrofanovka		RU	86					49.97083	39.69389	Europe/Moscow	5643
+		Minchinbury		AU	02					-33.78724	150.82956	Australia/Sydney	5627
+		Minfla		CI	96					7.52299	-6.04404	Africa/Abidjan	5602
+		Milton		US	WI					42.77556	-88.944	America/Chicago	5593
+		Milot		HT	09					19.60837	-72.21319	America/Port-au-Prince	5534
+		Mizhirah		SA	17					16.82611	42.73333	Asia/Riyadh	5529
+		Minot Air Force Base		US	ND					48.42087	-101.33914	America/Chicago	5521
+miedzyzdroje		Międzyzdroje		PL	87					53.92921	14.45097	Europe/Warsaw	5502
+		Mishkovo-Pohorilove		UA	16					46.9946	32.1099	Europe/Kyiv	5484
+		Milove		UA	14					49.37615	40.13647	Europe/Kyiv	5418
+mir bachah kot		Mīr Bachah Kōṯ		AF	13					34.74999	69.11899	Asia/Kabul	5405
+		Miguel Hidalgo		MX	27					18.25476	-93.30589	America/Merida	5397
+		Mitchell Park		AU	05					-35.01031	138.56266	Australia/Adelaide	5384
+mibrigue		Mibrigué		CI	87					10.28504	-5.795	Africa/Abidjan	5380
+		Minamida		JP	16					40.21516	141.41845	Asia/Tokyo	5378
+		Miramar		PT	17					41.06775	-8.65045	Europe/Lisbon	5360
+		Milhaud		FR	76					43.78986	4.30737	Europe/Paris	5321
+		Ming Wah Dai Ha		HK	HEA					22.27778	114.23108	Asia/Hong_Kong	5299
+		Milford		NZ	E7					-36.77158	174.76585	Pacific/Auckland	5290
+		Min Ga Lun		MM	17					16.57786	96.4619	Asia/Yangon	5273
+		Midfield		US	AL					33.4615	-86.90888	America/Chicago	5222
+		Middleton Grange		AU	02					-33.91704	150.84186	Australia/Sydney	5181
+		Miba		CN	15					33.54272	105.7819	Asia/Shanghai	5175
+		Miguel Esteban		ES	54					39.52448	-3.07618	Europe/Madrid	5170
+miklostelep		Miklóstelep		HU	05					47.44666	19.19539	Europe/Budapest	5152
+		Milton Village		US	MA					42.26677	-71.07172	America/New_York	5123
+		Milan		US	IL					41.45309	-90.57208	America/Chicago	5096
+		Mirleft		MA	10					29.57829	-10.03245	Africa/Casablanca	5092
+mino		Miño		ES	58					43.35	-8.2	Europe/Madrid	5092
+		Mirabella Imbaccari		IT	15					37.32702	14.44605	Europe/Rome	5085
+miresu mare		Mireşu Mare		RO	25					47.5	23.33333	Europe/Bucharest	5054
+mihaileni		Mihăileni		RO	07					47.96667	26.15	Europe/Bucharest	5037
+		Mittenaar		DE	05					50.7	8.38333	Europe/Berlin	5020
+		Miraflores		CO	14					1.33667	-71.95111	America/Bogota	5007
+		Mios		FR	75					44.6056	-0.93721	Europe/Paris	5002
+		Mihintale		LK	30					8.3593	80.5103	Asia/Colombo	5000
+min'ancun		Min’ancun		CN	07					26.05022	119.50002	Asia/Shanghai	5000
+		Mistretta		IT	15					37.92823	14.3578	Europe/Rome	4976
+		Mizusawa		JP	44					38.43417	140.10139	Asia/Tokyo	4956
+minador do negrao		Minador do Negrão		BR	02					-9.30528	-36.86472	America/Maceio	4938
+		Minta		CM	11					4.58333	12.8	Africa/Douala	4934
+		Millicent		AU	05					-37.59389	140.34947	Australia/Adelaide	4924
+		Minerbio		IT	05					44.61811	11.47257	Europe/Rome	4903
+milly-la-foret		Milly-la-Forêt		FR	11					48.404	2.47015	Europe/Paris	4860
+		Mitreni		RO	41					44.16667	26.6	Europe/Bucharest	4831
+		Mitsamiouli		KM	02					-11.38472	43.28444	Indian/Comoro	4811
+		Michanovichi		BY	05					53.73937	27.69276	Europe/Minsk	4800
+		Mier		MX	28					26.43017	-99.15159	America/Monterrey	4762
+		Midway North		US	TX					26.18776	-98.01708	America/Chicago	4752
+		Midway		US	NC					35.95347	-80.2181	America/New_York	4742
+		Miami Heights		US	OH					39.16506	-84.7205	America/New_York	4731
+		Minalabac		PH	05					13.5687	123.1838	Asia/Manila	4724
+		Mirissa city		LK	34					5.94655	80.45831	Asia/Colombo	4695
+		Miloslavskoye		RU	62					53.58121	39.4476	Europe/Moscow	4693
+		Miskolctapolca		HU	04					48.06334	20.74751	Europe/Budapest	4693
+minatitlan		Minatitlán		MX	08					19.36667	-104.06667	America/Mexico_City	4691
+		Middenmeer		NL	07					52.80667	4.99861	Europe/Amsterdam	4690
+		Michigan Center		US	MI					42.23309	-84.32718	America/Detroit	4672
+mirassolandia		Mirassolândia		BR	27					-20.61667	-49.46389	America/Sao_Paulo	4669
+		Mintraching		DE	02					48.95357	12.24209	Europe/Berlin	4668
+		Mid-Town Belvedere		US	MD					39.30406	-76.61659	America/New_York	4666
+		Mississauga Beach		CA	08					43.25876	-79.08625	America/Toronto	4662
+		Midway		US	UT					40.51218	-111.47435	America/Denver	4646
+		Mica		RO	27					46.36667	24.41667	Europe/Bucharest	4626
+		Mineola		US	TX					32.66319	-95.48829	America/Chicago	4625
+		Miusynsk		UA	14					48.0775	38.90364	Europe/Kyiv	4603
+		Mineral de Angangueo		MX	16					19.62056	-100.28436	America/Mexico_City	4601
+		Mission Bay		NZ	E7					-36.85472	174.83167	Pacific/Auckland	4590
+minatitlan		Minatitlán		MX	08					19.3875	-104.0493	America/Mexico_City	4588
+		Mineo		IT	15					37.26494	14.69381	Europe/Rome	4567
+		Midlands		MU	17					-20.338	57.567	Indian/Mauritius	4546
+		Mimet		FR	93					43.41427	5.50579	Europe/Paris	4505
+		Mission		CA	01					51.03368	-114.06959	America/Edmonton	4505
+		Mina		MX	19					26.0011	-100.52988	America/Monterrey	4495
+mieroszow		Mieroszów		PL	72					50.66589	16.18883	Europe/Warsaw	4480
+		Minvoul		GA	09					2.15161	12.132	Africa/Libreville	4469
+		Middletown		US	MD					39.44371	-77.54471	America/New_York	4469
+		Millinocket		US	ME					45.65727	-68.70976	America/New_York	4466
+milowka		Milówka		PL	83					49.5554	19.09072	Europe/Warsaw	4448
+miraguai		Miraguaí		BR	23					-27.49417	-53.68611	America/Sao_Paulo	4427
+		Miatli		RU	17					43.08173	46.8286	Europe/Moscow	4424
+		Millis-Clicquot		US	MA					42.1648	-71.35442	America/New_York	4403
+		Mils bei Solbad Hall		AT	07					47.28333	11.53333	Europe/Vienna	4377
+		Middelplaas		ZA	07					-25.71808	31.55094	Africa/Johannesburg	4365
+		Mile End		AU	05					-34.92654	138.57033	Australia/Adelaide	4353
+		Milford on Sea		GB	ENG					50.72561	-1.59004	Europe/London	4348
+		Mikhaylovka		RU	08					54.805	55.89193	Asia/Yekaterinburg	4344
+milheiros		Milheirós		PT	17					41.21478	-8.58837	Europe/Lisbon	4342
+milheiros de poiares		Milheirós de Poiares		PT	02					40.92163	-8.46788	Europe/Lisbon	4339
+		Mittelherwigsdorf		DE	13					50.91667	14.76667	Europe/Berlin	4334
+		Middle Sackville		CA	07					44.817	-63.715	America/Halifax	4329
+		Misano Adriatico		IT	05					43.97714	12.69805	Europe/Rome	4325
+		Mironeasa		RO	23					46.96667	27.41667	Europe/Bucharest	4324
+		Miliroc		PH	05					13.3449	123.702	Asia/Manila	4324
+		Minderhout		BE	VLG					51.41709	4.76292	Europe/Brussels	4264
+		Minersville		US	PA					40.69065	-76.26217	America/New_York	4258
+		Mitchell		US	IN					38.73283	-86.4736	America/Indiana/Indianapolis	4252
+		Misinto		IT	09					45.66142	9.08129	Europe/Rome	4250
+		Minlagas		PH	10					8.87833	125.03889	Asia/Manila	4235
+		Migdol		ZA	10					-26.90414	25.45243	Africa/Johannesburg	4224
+		Millsboro		US	DE					38.5915	-75.2913	America/New_York	4216
+		Missillac		FR	52					47.48217	-2.15926	Europe/Paris	4180
+		Mingzhong		CN	33					31.73313	108.81515	Asia/Shanghai	4173
+		Mirsk		PL	72					50.97054	15.38567	Europe/Warsaw	4150
+		Mirande		FR	76					43.51443	0.40389	Europe/Paris	4135
+		Miran Shah		PK	03					33.00059	70.07117	Asia/Karachi	4131
+		Minerbe		IT	20					45.23198	11.35249	Europe/Rome	4112
+		Midsalip		PH	09					8.0	123.26667	Asia/Manila	4069
+micesti		Miceşti		RO	03					44.95	24.86667	Europe/Bucharest	4061
+		Milltown		IE	L					53.31301	-6.2453	Europe/Dublin	4049
+		Middle Park		AU	07					-37.85116	144.96201	Australia/Melbourne	4028
+		Middlegate		CA	02					49.21667	-122.95	America/Vancouver	4000
+		Mietingen		DE	01					48.18333	9.9	Europe/Berlin	3986
+miravania		Miravânia		BR	15					-14.74111	-44.40361	America/Sao_Paulo	3985
+		Miercurea Sibiului		RO	33					45.88333	23.8	Europe/Bucharest	3981
+		Mitocu Dragomirnei		RO	34					47.73333	26.25	Europe/Bucharest	3976
+		Milperra		AU	02					-33.93934	150.98148	Australia/Sydney	3961
+		Milton of Campsie		GB	SCT					55.9612	-4.16508	Europe/London	3950
+		Miengo		ES	39					43.42861	-3.99866	Europe/Madrid	3914
+		Millstadt		US	IL					38.46144	-90.09178	America/Chicago	3896
+		Mineral Ridge		US	OH					41.14006	-80.76897	America/New_York	3892
+		Mizumotomachi		JP	12					43.83764	144.59606	Asia/Tokyo	3883
+		Middle Park		AU	04					-27.55596	152.92223	Australia/Brisbane	3864
+		Mistelgau		DE	02					49.9126	11.46586	Europe/Berlin	3858
+miklavz na dravskem polju		Miklavž na Dravskem Polju		SI	J4					46.50613	15.69704	Europe/Ljubljana	3854
+mikolajki		Mikołajki		PL	85					53.80288	21.57011	Europe/Warsaw	3851
+		Mittelbiberach		DE	01					48.08333	9.75	Europe/Berlin	3818
+		Mintiu Gherlii		RO	13					47.05	23.95	Europe/Bucharest	3806
+		Mica		RO	13					47.13333	23.93333	Europe/Bucharest	3799
+		Misheronskiy		RU	47					55.71927	39.73835	Europe/Moscow	3790
+		Millas		FR	76					42.69203	2.69508	Europe/Paris	3789
+		Minas de Corrales		UY	13					-31.57375	-55.47075	America/Montevideo	3788
+		Mills		US	WY					42.84052	-106.36586	America/Denver	3785
+		Mignaloux-Beauvoir		FR	75					46.54311	0.4145	Europe/Paris	3784
+		Mira		PT	13					39.54315	-8.71505	Europe/Lisbon	3775
+		Mildenau		DE	13					50.58689	13.07263	Europe/Berlin	3749
+		Minduri		BR	15					-21.68194	-44.60389	America/Sao_Paulo	3741
+		Mitchelstown		IE	M					52.26583	-8.26806	Europe/Dublin	3740
+mihailesti		Mihăileşti		RO	11					44.91667	26.66667	Europe/Bucharest	3719
+		Mizia		BG	64					43.68623	23.85371	Europe/Sofia	3712
+		Micula		RO	32					47.9	22.95	Europe/Bucharest	3707
+		Mildstedt		DE	10					54.46395	9.09861	Europe/Berlin	3697
+		Millvale		US	PA					40.48007	-79.97839	America/New_York	3689
+		Minerva		US	OH					40.72978	-81.10538	America/New_York	3678
+		Mirrormont		US	WA					47.46232	-121.99567	America/Los_Angeles	3659
+		Mill Courtland Woodside Park		CA	08					43.43848	-80.48391	America/Toronto	3639
+		Michelfeld		DE	01					49.0975	9.67861	Europe/Berlin	3638
+michalowo		Michałowo		PL	81					53.03492	23.60996	Europe/Warsaw	3621
+		Miskindzha		RU	17					41.42402	47.84669	Europe/Moscow	3611
+		Mirow		DE	12					53.50433	11.50162	Europe/Berlin	3609
+		Millery		FR	84					45.63232	4.78207	Europe/Paris	3604
+mihalt		Mihalţ		RO	01					46.15	23.73333	Europe/Bucharest	3601
+		Mission Hills		US	KS					39.01778	-94.6169	America/Chicago	3601
+		Miggiano		IT	13					39.9618	18.31119	Europe/Rome	3595
+mircea voda		Mircea Vodă		RO	08					45.11667	27.38333	Europe/Bucharest	3594
+		Mission Hills		US	CA					34.68609	-120.43683	America/Los_Angeles	3576
+		Mieszkowice		PL	87					52.7873	14.49346	Europe/Warsaw	3562
+		Middlebury		US	IN					41.67533	-85.7061	America/Indiana/Indianapolis	3562
+miloslaw		Miłosław		PL	86					52.20318	17.48955	Europe/Warsaw	3560
+		Minoa		US	NY					43.07618	-76.00075	America/New_York	3523
+		Mifflinburg		US	PA					40.91758	-77.04775	America/New_York	3520
+		Mirnyy		RU	33					58.49333	47.65389	Europe/Kirov	3508
+		Mindelo		PT	17					41.31527	-8.72124	Europe/Lisbon	3491
+mina mexico		Mina México		MX	15					19.41124	-99.72983	America/Mexico_City	3479
+		Mid Calder		GB	SCT					55.89261	-3.48002	Europe/London	3460
+		Mindupok		PH	12					6.09056	124.42333	Asia/Manila	3437
+mikepercs		Mikepércs		HU	10					47.45	21.63333	Europe/Budapest	3430
+		Mireval		FR	76					43.5086	3.8017	Europe/Paris	3413
+		Micoud		LC	08					13.81667	-60.9	America/St_Lucia	3406
+		Miatzin		CI	82					6.04432	-3.9069	Africa/Abidjan	3402
+		Michelbach an der Bilz		DE	01					49.07028	9.7625	Europe/Berlin	3401
+		Midland		US	NC					35.22737	-80.50062	America/New_York	3379
+		Mizoch		UA	19					50.39956	26.14171	Europe/Kyiv	3365
+mirereni		Miréréni		YT	97617					-12.78867	45.14113	Indian/Mayotte	3364
+		Missidougou		CI	97					8.56102	-6.07221	Africa/Abidjan	3336
+		Mingo Junction		US	OH					40.32174	-80.6098	America/New_York	3324
+mi'ilya		Mi‘ilyā		IL	03					33.02763	35.25634	Asia/Jerusalem	3323
+		Mimongo		GA	04					-1.61952	11.60675	Africa/Libreville	3307
+		Mirabello		IT	05					44.82295	11.45669	Europe/Rome	3306
+		Middleville		US	MI					42.71309	-85.46196	America/Detroit	3301
+		Mitunguu		KE	35					-0.10886	37.7826	Africa/Nairobi	3293
+		Minde		PT	18					39.51631	-8.68799	Europe/Lisbon	3293
+		Mihai Viteazu		RO	14					44.63333	28.68333	Europe/Bucharest	3291
+		Midway		US	FL					30.49548	-84.45435	America/New_York	3276
+		Mileto		IT	03					38.6078	16.06751	Europe/Rome	3258
+		Milan		US	NM					35.16976	-107.89089	America/Denver	3250
+		Miller		AU	02					-33.92089	150.88469	Australia/Sydney	3250
+		Miramont-de-Guyenne		FR	75					44.60182	0.36078	Europe/Paris	3247
+miahuatlan		Miahuatlán		MX	30					19.70794	-96.87082	America/Mexico_City	3240
+mihail kogalniceanu		Mihail Kogălniceanu		RO	37					45.03333	28.73333	Europe/Bucharest	3210
+		Milbank		US	SD					45.21913	-96.63562	America/Chicago	3192
+		Miaray		PH	10					7.57472	125.04444	Asia/Manila	3190
+		Mirnyy		RU	81					54.36607	48.72939	Europe/Ulyanovsk	3171
+miejska gorka		Miejska Górka		PL	86					51.65573	16.95826	Europe/Warsaw	3169
+miedzybrodzie bialskie		Międzybrodzie Bialskie		PL	83					49.78747	19.19741	Europe/Warsaw	3154
+		Millersburg		US	OH					40.55451	-81.91792	America/New_York	3151
+		Millesimo		IT	08					44.36695	8.20354	Europe/Rome	3132
+		Mickleham		AU	07					-37.53664	144.90204	Australia/Melbourne	3132
+mitsoudje		Mitsoudjé		KM	02					-11.81209	43.28043	Indian/Comoro	3129
+		Mira Estrela		BR	27					-19.97944	-50.13722	America/Sao_Paulo	3126
+		Middlebury		US	IN					39.26421	-87.1189	America/Indiana/Indianapolis	3103
+		Minchau		CA	01					53.46806	-113.40833	America/Edmonton	3099
+		Mirskoy		RU	38					45.5439	40.3998	Europe/Moscow	3095
+		Milton		US	NY					43.03369	-73.85262	America/New_York	3087
+michoacan de ocampo		Michoacán de Ocampo		MX	02					32.46576	-115.30849	America/Tijuana	3086
+		Mitwitz		DE	02					50.25111	11.20818	Europe/Berlin	3076
+		Mikkola		FI	01					60.34075	25.09981	Europe/Helsinki	3071
+		Mirepoix		FR	76					43.0884	1.87367	Europe/Paris	3062
+milosesti		Miloşeşti		RO	22					44.73333	27.23333	Europe/Bucharest	3056
+		Minapan		PH	12					6.815	124.85861	Asia/Manila	3055
+		Miniac-Morvan		FR	53					48.51425	-1.89976	Europe/Paris	3045
+		Mianay		PH	06					11.4716	122.7011	Asia/Manila	3042
+		Miners Rest		AU	07					-37.4808	143.80107	Australia/Melbourne	3042
+		Milizac		FR	53					48.46698	-4.56675	Europe/Paris	3038
+		Milton		US	LA					30.10381	-92.07651	America/Chicago	3030
+		Milford		US	IA					43.32469	-95.15	America/Chicago	3018
+		Miroslav		CZ	78					48.94767	16.31252	Europe/Prague	3017
+		Milagro		ES	32					42.2416	-1.76588	Europe/Madrid	3016
+		Mikhaylovka		RU	41					52.2317	35.3767	Europe/Moscow	3012
+		Minden		US	NE					40.49863	-98.94786	America/Chicago	3006
+		Minden		US	NV					38.95407	-119.76573	America/Los_Angeles	3001
+		Mileanca		RO	07					48.08333	26.7	Europe/Bucharest	2985
+		Miller		CA	01					53.61084	-113.41276	America/Edmonton	2972
+miclesti		Micleşti		RO	38					46.81667	27.83333	Europe/Bucharest	2961
+		Mindyak		RU	08					54.0231	58.7891	Asia/Yekaterinburg	2955
+		Midland		US	PA					40.25896	-80.21811	America/New_York	2944
+		Mizur		RU	68					42.85133	44.0544	Europe/Moscow	2934
+		Millen		US	GA					32.80405	-81.94928	America/New_York	2925
+		Mineral Springs		US	NC					34.93793	-80.66868	America/New_York	2908
+mikinai		Mikínai		GR	ESYE25					37.71947	22.74569	Europe/Athens	2885
+		Milaca		US	MN					45.7558	-93.65441	America/Chicago	2883
+		Miratovac		RS	SE					42.25846	21.66456	Europe/Belgrade	2872
+		Mistissini		CA	10					50.41832	-73.86895	America/Toronto	2869
+		Miguel Hidalgo		MX	06					28.15361	-105.39389	America/Chihuahua	2850
+		Minster		US	OH					40.3931	-84.37606	America/New_York	2845
+		Middle Swan		AU	08					-31.85	116.01667	Australia/Perth	2841
+		Milena		IT	15					37.47133	13.73613	Europe/Rome	2840
+		Middlemount		AU	04					-22.81226	148.69926	Australia/Brisbane	2825
+		Milton		US	DE					38.77761	-75.30991	America/New_York	2824
+		Minori		IT	04					40.6503	14.62684	Europe/Rome	2822
+		Miluvatka		UA	14					49.33989	38.16781	Europe/Kyiv	2818
+		Migliarino		IT	16					43.76589	10.33951	Europe/Rome	2807
+		Misano di Gera d'Adda		IT	09					45.46946	9.62129	Europe/Rome	2806
+		Milborne Port		GB	ENG					50.96605	-2.46248	Europe/London	2802
+mirosi		Miroşi		RO	03					44.41667	24.93333	Europe/Bucharest	2789
+		Mitcheldean		GB	ENG					51.8644	-2.4895	Europe/London	2783
+		Midway Point		AU	06					-42.7948	147.52883	Australia/Hobart	2780
+		Millville		US	MA					42.02788	-71.5809	America/New_York	2772
+miedzylesie		Międzylesie		PL	72					50.14778	16.66712	Europe/Warsaw	2766
+		Migliarino		IT	05					44.76993	11.93304	Europe/Rome	2763
+mirabad		Mīrābād		IR	28					32.86325	51.04615	Asia/Tehran	2758
+		Mileb		PH	14					6.89861	124.58389	Asia/Manila	2758
+misburg-sued		Misburg-Süd		DE	06					52.3807	9.87102	Europe/Berlin	2745
+		Milyutinskaya		RU	61					48.62823	41.66941	Europe/Moscow	2743
+		Mirkovci		HR	18					45.26972	18.85111	Europe/Zagreb	2731
+		Mintlaw		GB	SCT					57.52414	-2.00099	Europe/London	2720
+		Mija		RO	16					44.91356	25.67585	Europe/Bucharest	2719
+		Mihai Bravu		RO	42					44.14056	26.06278	Europe/Bucharest	2718
+		Middelbeers		NL	06					51.46667	5.25	Europe/Amsterdam	2715
+		Miami Gardens		US	FL					25.97981	-80.20255	America/New_York	2706
+		Miradolo Terme		IT	09					45.17094	9.44442	Europe/Rome	2702
+michalowice		Michałowice		PL	78					52.17435	20.88089	Europe/Warsaw	2699
+		Missouri Valley		US	IA					41.55638	-95.88779	America/Chicago	2695
+		Middlefield		US	OH					41.462	-81.07371	America/New_York	2693
+milakowo		Miłakowo		PL	85					54.00923	20.07125	Europe/Warsaw	2691
+		Mitterndorf an der Fischa		AT	03					47.99739	16.47357	Europe/Vienna	2685
+milejow		Milejów		PL	75					51.23226	22.92443	Europe/Warsaw	2676
+mierzecice		Mierzęcice		PL	83					50.44504	19.12934	Europe/Warsaw	2676
+		Mina		PH	06					10.9313	122.5745	Asia/Manila	2665
+		Milltimber		GB	SCT					57.10424	-2.24099	Europe/London	2660
+		Mikuszowice Krakowskie		PL	83					49.7893	19.07604	Europe/Warsaw	2660
+		Mihai Bravu		RO	37					44.95	28.65	Europe/Bucharest	2640
+		Milton		US	WV					38.43453	-82.13236	America/New_York	2637
+miroslawiec		Mirosławiec		PL	87					53.34071	16.08793	Europe/Warsaw	2616
+mihaileni		Mihăileni		RO	20					46.46667	25.81667	Europe/Bucharest	2605
+		Mikrorayon Fabryky Banknotnoho Paperu		UA	27					50.75572	29.22665	Europe/Kyiv	2600
+		Miravci		MK	33					41.30925	22.43641	Europe/Skopje	2573
+		Midland		US	PA					40.63257	-80.44645	America/New_York	2566
+		Middledrift		ZA	05					-32.81851	26.98812	Africa/Johannesburg	2563
+		Minuri		PH	02					16.53233	121.85532	Asia/Manila	2546
+		Millersburg		US	PA					40.53953	-76.96081	America/New_York	2536
+		Miedzno		PL	83					50.96994	18.98111	Europe/Warsaw	2529
+		Mignagola		IT	20					45.68868	12.32154	Europe/Rome	2529
+		Millbank		AU	04					-24.87536	152.32217	Australia/Brisbane	2526
+		Minyama		AU	04					-26.69573	153.12353	Australia/Brisbane	2524
+		Millner		AU	03					-12.39186	130.86252	Australia/Darwin	2512
+		Mirim Doce		BR	26					-27.19639	-50.07667	America/Sao_Paulo	2511
+		Milmort		BE	WAL					50.69037	5.59323	Europe/Brussels	2507
+minas de sao domingos		Minas de São Domingos		PT	03					37.67322	-7.49765	Europe/Lisbon	2500
+		Minchinhampton		GB	ENG					51.70675	-2.18502	Europe/London	2500
+		Midwoud		NL	07					52.71667	5.075	Europe/Amsterdam	2500
+miescisko		Mieścisko		PL	86					52.74357	17.33213	Europe/Warsaw	2500
+miekinia		Miękinia		PL	72					51.18844	16.73595	Europe/Warsaw	2500
+		Mineral Point		US	WI					42.86	-90.17985	America/Chicago	2494
+		Midway		US	TN					36.30011	-82.42375	America/New_York	2491
+		Minallo		PH	02					16.98685	121.85394	Asia/Manila	2490
+		Middleport		US	OH					39.00175	-82.04875	America/New_York	2474
+		Mikulovice		CZ	84					50.29854	17.32155	Europe/Prague	2462
+		Mimia		CI	96					6.65042	-6.51316	Africa/Abidjan	2460
+mizpe yeriho		Miẕpé Yeriẖo		IL	06					31.81672	35.39405	Asia/Jerusalem	2453
+		Minnedosa		CA	03					50.24532	-99.84364	America/Winnipeg	2449
+mihalaseni		Mihălăşeni		RO	07					47.88333	27.06667	Europe/Bucharest	2438
+		Micmac Village		CA	07					44.68375	-63.55793	America/Halifax	2429
+		Miguel Hidalgo		MX	05					16.10391	-91.77832	America/Mexico_City	2428
+		Mirebeau		FR	75					46.78541	0.18184	Europe/Paris	2408
+		Mitterfels		DE	02					48.97633	12.67848	Europe/Berlin	2405
+		Middlestown		GB	ENG					53.65079	-1.59762	Europe/London	2402
+		Mixquiapan		MX	30					19.69982	-97.27945	America/Mexico_City	2395
+		Midland City		US	AL					31.31906	-85.49382	America/Chicago	2386
+		Miguel Riglos		AR	11					-36.8537	-63.68857	America/Argentina/Salta	2385
+micasasa		Micăsasa		RO	33					46.088	24.111	Europe/Bucharest	2384
+		Mission Canyon		US	CA					34.45083	-119.71291	America/Los_Angeles	2381
+mikulasovice		Mikulášovice		CZ	89					50.96507	14.36368	Europe/Prague	2375
+		Mirabella Eclano		IT	04					41.04496	15.00022	Europe/Rome	2375
+		Miltach		DE	02					49.16196	12.76843	Europe/Berlin	2359
+		Mismaloya (Fraccionamiento Pedregal de Santa Martha)		MX	14					20.60694	-103.17139	America/Mexico_City	2356
+		Minolos		PH	07					10.1019	123.4727	Asia/Manila	2355
+miedzyborz		Międzybórz		PL	72					51.39626	17.6661	Europe/Warsaw	2354
+		Mihla		DE	15					51.07617	10.33175	Europe/Berlin	2353
+mire de tibaes		Mire de Tibães		PT	04					41.55602	-8.47902	Europe/Lisbon	2344
+		Miglionico		IT	02					40.56763	16.49964	Europe/Rome	2342
+		Minot		US	ME					44.08563	-70.32006	America/New_York	2337
+milomlyn		Miłomłyn		PL	85					53.76449	19.838	Europe/Warsaw	2336
+		Mieste		DE	14					52.48226	11.2064	Europe/Berlin	2335
+		Middle Island		KN	13					17.3259	-62.81055	America/St_Kitts	2332
+mindiloglion		Mindilóglion		GR	ESYE23					38.18387	21.70133	Europe/Athens	2331
+		Middlebush		US	NJ					40.4976	-74.52932	America/New_York	2326
+miedziana gora		Miedziana Góra		PL	84					50.9368	20.55096	Europe/Warsaw	2317
+		Minorca		US	LA					31.57933	-91.48179	America/Chicago	2317
+		Mitchellville		US	IA					41.6686	-93.35771	America/Chicago	2304
+		Minglanilla		ES	54					39.53333	-1.6	Europe/Madrid	2300
+		Milton		AU	04					-27.47039	153.00312	Australia/Brisbane	2300
+miraslau		Mirăslău		RO	01					46.36667	23.71667	Europe/Bucharest	2298
+		Millbridge		AU	08					-33.30617	115.735	Australia/Perth	2296
+		Mionnay		FR	84					45.89824	4.92808	Europe/Paris	2293
+		Miyake		JP	40					34.08991	139.5195	Asia/Tokyo	2273
+		Minervino di Lecce		IT	13					40.09025	18.42139	Europe/Rome	2268
+		Middletown		US	IN					40.05727	-85.5372	America/Indiana/Indianapolis	2260
+miedzyrzecze gorne		Międzyrzecze Górne		PL	83					49.84405	18.94157	Europe/Warsaw	2257
+		Miserey-Salines		FR	27					47.28638	5.97387	Europe/Paris	2252
+		Mir		BY	03					53.4544	26.467	Europe/Minsk	2248
+		Miorcani		RO	07					48.20223	26.85279	Europe/Bucharest	2248
+mirsid		Mirşid		RO	31					47.23333	23.13333	Europe/Bucharest	2246
+		Mikhaylovka		UA	11					45.52838	34.64058	Europe/Simferopol	2241
+		Midway South		US	TX					26.15694	-98.02011	America/Chicago	2239
+		Mirador		BR	18					-23.2575	-52.77639	America/Sao_Paulo	2238
+mirosov		Mirošov		CZ	87					49.68782	13.65807	Europe/Prague	2237
+		Minto		CA	04					46.08483	-66.06217	America/Moncton	2234
+		Milford		US	ME					44.94618	-68.64392	America/New_York	2233
+minushahr		Mīnūshahr		IR	15					30.35225	48.22217	Asia/Tehran	2231
+		Michelbach		DE	05					50.22817	8.05861	Europe/Berlin	2227
+		Milnthorpe		GB	ENG					54.22785	-2.76939	Europe/London	2199
+		Michaels Park		CA	01					53.47778	-113.44861	America/Edmonton	2196
+		Minanga Norte		PH	02					17.45233	121.78533	Asia/Manila	2191
+misliyah		Mislīyah		PS	WE					32.38613	35.2878	Asia/Hebron	2187
+		Mielno		PL	87					54.26086	16.0621	Europe/Warsaw	2184
+		Min Ga Lun Kya Khat Kone Lay		MM	17					16.35896	96.12545	Asia/Yangon	2172
+		Milsons Point		AU	02					-33.846	151.21192	Australia/Sydney	2170
+mittel-gruendau		Mittel-Gründau		DE	05					50.2292	9.11041	Europe/Berlin	2165
+		Milot		AL	48					41.68389	19.71556	Europe/Tirane	2157
+		Mihoveni		RO	34					47.67994	26.1822	Europe/Bucharest	2152
+		Miaga		PH	05					12.2376	123.8167	Asia/Manila	2149
+		Mikhalkove		UA	03					48.56672	27.29662	Europe/Kyiv	2139
+miandasht		Mīāndasht		IR	35					36.68175	52.65339	Asia/Tehran	2132
+		Midway		US	PA					39.80843	-77.00276	America/New_York	2125
+		Mirboo North		AU	07					-38.40101	146.16135	Australia/Melbourne	2120
+		Millers Creek		US	NC					36.1893	-81.23759	America/New_York	2112
+		Minanga Norte		PH	02					17.7604	121.72944	Asia/Manila	2111
+		Mislea		RO	30					45.09668	25.82444	Europe/Bucharest	2110
+		Migues		UY	02					-34.48759	-55.62793	America/Montevideo	2109
+		Milford		US	NE					40.77445	-97.05059	America/Chicago	2107
+		Middelstum		NL	04					53.34667	6.64167	Europe/Amsterdam	2105
+		Mirzec		PL	84					51.13466	21.0571	Europe/Warsaw	2100
+		Millepini		IT	09					45.46967	9.33763	Europe/Rome	2098
+		Millswood		AU	05					-34.95505	138.58888	Australia/Adelaide	2086
+		Mityayevo		UA	11					45.23423	33.7015	Europe/Simferopol	2085
+		Mitterskirchen		DE	02					48.35	12.73333	Europe/Berlin	2078
+		Miliyeve		UA	03					48.32731	25.28925	Europe/Kyiv	2071
+		Miehlen		DE	08					50.22574	7.83196	Europe/Berlin	2070
+		Miranda		PR	145					18.38662	-66.38378	America/Puerto_Rico	2057
+		Milsbeek		NL	05					51.725	5.94861	Europe/Amsterdam	2055
+milin		Milín		CZ	88					49.63192	14.046	Europe/Prague	2053
+		Minonk		US	IL					40.90448	-89.03452	America/Chicago	2053
+mihai voda		Mihai Vodă		RO	42					44.43916	25.81957	Europe/Bucharest	2039
+		Miles		AU	04					-26.65836	150.18822	Australia/Brisbane	2030
+		Mitoc		RO	07					48.1	27.03333	Europe/Bucharest	2023
+		Miyajima		JP	11					34.29907	132.32186	Asia/Tokyo	2018
+		Minzhucun		CN	30					22.72679	113.78212	Asia/Shanghai	2011
+		Milton		NZ	F7					-46.12083	169.96944	Pacific/Auckland	2009
+		Midway		US	GA					31.80577	-81.43066	America/New_York	2007
+miroslavesti		Miroslăvești		RO	30					44.80383	26.08689	Europe/Bucharest	2005
+		Mikenaungea		MM	05					15.95846	98.42721	Asia/Yangon	2005
+		Minneapolis		US	KS					39.12194	-97.7067	America/Chicago	2002
+mietne		Miętne		PL	78					51.92135	21.57457	Europe/Warsaw	2000
+		Miejsce Piastowe		PL	80					49.6344	21.78735	Europe/Warsaw	2000
+milkowice		Miłkowice		PL	72					51.25601	16.07231	Europe/Warsaw	2000
+		Miramichi River Valley		CA	04					46.61496	-65.90167	America/Moncton	1996
+		Mislesevo		MK	E6					41.185	20.70861	Europe/Skopje	1988
+		Miane		IT	20					45.94341	12.09246	Europe/Rome	1985
+		Miramar		AR	05					-30.91508	-62.67504	America/Argentina/Cordoba	1979
+micfalau		Micfalău		RO	15					46.05342	25.83737	Europe/Bucharest	1975
+mikulcice		Mikulčice		CZ	78					48.81643	17.05107	Europe/Prague	1973
+		Midreshet Ben-Gurion		IL	01					30.85154	34.7834	Asia/Jerusalem	1972
+miedzylesie		Międzylesie		PL	76					52.14487	15.38283	Europe/Warsaw	1971
+		Millville		US	UT					41.6816	-111.823	America/Denver	1970
+		Miraselva		BR	18					-22.96611	-51.48472	America/Sao_Paulo	1966
+miserieux		Misérieux		FR	84					45.97433	4.8134	Europe/Paris	1965
+mihaesti		Mihăeşti		RO	29					44.13333	24.78333	Europe/Bucharest	1957
+		Migdal		IL	03					32.83931	35.50206	Asia/Jerusalem	1952
+		Mineral Wells		US	WV					39.178	-81.51207	America/New_York	1950
+miechow charsznica		Miechów Charsznica		PL	77					50.39599	19.95031	Europe/Warsaw	1942
+		Milotice		CZ	78					48.95528	17.14241	Europe/Prague	1941
+		Miron Costin		RO	28					46.9203	26.80567	Europe/Bucharest	1939
+		Mitterndorf		AT	07					47.57728	12.16968	Europe/Vienna	1938
+mitterdorf im muerztal		Mitterdorf im Mürztal		AT	06					47.53333	15.51667	Europe/Vienna	1935
+mithymna		Míthymna		GR	ESYE41					39.36781	26.17639	Europe/Athens	1933
+		Midlum		DE	06					53.73135	8.61695	Europe/Berlin	1933
+		Mieussy		FR	84					46.13369	6.52416	Europe/Paris	1916
+		Millisle		GB	NIR					54.60638	-5.52973	Europe/London	1914
+miroslovesti		Miroslovești		RO	23					47.15	26.65	Europe/Bucharest	1912
+		Milnathort		GB	SCT					56.22688	-3.4193	Europe/London	1910
+		Millet		CA	01					53.09415	-113.47056	America/Edmonton	1905
+		Minzapan		MX	30					18.13664	-94.72622	America/Mexico_City	1900
+		Mittersill		AT	05					47.28333	12.48333	Europe/Vienna	1888
+		Mirefleurs		FR	84					45.69319	3.2237	Europe/Paris	1887
+		Milan		US	IN					39.12117	-85.13135	America/Indiana/Indianapolis	1886
+		Midwolda		NL	04					53.195	7.01389	Europe/Amsterdam	1885
+		Mirkovo		BG	58					42.7	23.98333	Europe/Sofia	1882
+		Mill City		US	OR					44.75401	-122.47814	America/Los_Angeles	1875
+		Mile Square		CA	08					44.23709	-76.62243	America/Toronto	1875
+		Middleton		CA	07					44.94284	-65.07022	America/Halifax	1873
+		Middle East		US	MD					39.30151	-76.58982	America/New_York	1872
+		Mignano Monte Lungo		IT	04					41.40592	13.98552	Europe/Rome	1870
+		Misterton		GB	ENG					53.44492	-0.85032	Europe/London	1862
+		Mislinja		SI	76					46.44141	15.20027	Europe/Ljubljana	1862
+		Mieders		AT	07					47.16667	11.38333	Europe/Vienna	1861
+		Milton		US	VT					44.63977	-73.11041	America/New_York	1861
+		Milan		US	MO					40.20224	-93.12521	America/Chicago	1852
+miribel-les-echelles		Miribel-les-Échelles		FR	84					45.43155	5.7081	Europe/Paris	1849
+		Milo		US	ME					45.25366	-68.98587	America/New_York	1847
+		Mischii		RO	17					44.38333	23.85	Europe/Bucharest	1841
+mikro dereio		Mikró Déreio		GR	ESYE11					41.31564	26.09982	Europe/Athens	1836
+		Mitcham		AU	05					-34.97892	138.62184	Australia/Adelaide	1832
+		Mikstat		PL	86					51.53236	17.97378	Europe/Warsaw	1832
+		Milpillas		MX	14					20.50144	-102.53418	America/Mexico_City	1826
+		Mio		US	MI					44.65224	-84.12973	America/Detroit	1826
+		Mickle Trafford		GB	ENG					53.22146	-2.83225	Europe/London	1822
+		Middleport		US	NY					42.79062	-75.5599	America/New_York	1822
+		Miletino		MK	12					41.90753	21.01601	Europe/Skopje	1820
+		Mircha		IN	34					25.54676	85.21858	Asia/Kolkata	1816
+		Milmersdorf		DE	11					53.11185	13.6415	Europe/Berlin	1814
+		Michelsneukirchen		DE	02					49.12291	12.55284	Europe/Berlin	1806
+		Mitchell		AU	02					-33.42732	149.55674	Australia/Sydney	1799
+		Millars Well		AU	08					-20.74168	116.81731	Australia/Perth	1794
+		Minsin		MM	10					25.52972	95.37909	Asia/Yangon	1789
+		Middleport		US	NY					43.21256	-78.47641	America/New_York	1788
+		Mietoinen		FI	02					60.63333	21.93333	Europe/Helsinki	1785
+		Miandetta		AU	06					-41.1955	146.35322	Australia/Hobart	1784
+		Miami		US	AZ					33.39922	-110.86872	America/Phoenix	1783
+		Millwood		US	WA					47.68128	-117.28271	America/Los_Angeles	1783
+mikro monastiri		Mikró Monastíri		GR	ESYE12					40.7043	22.54112	Europe/Athens	1779
+		Middlesex		US	VT					44.29284	-72.67928	America/New_York	1779
+		Mijnsheerenland		NL	11					51.79667	4.4875	Europe/Amsterdam	1775
+		Mina Vieja		MX	15					19.5525	-99.94389	America/Mexico_City	1771
+minga pora		Minga Porá		PY	01					-24.87544	-54.93395	America/Asuncion	1770
+		Miraflores		AR	02					-28.59924	-65.90366	America/Argentina/Catamarca	1763
+		Michurinskoye		RU	42					60.5642	29.86232	Europe/Moscow	1755
+		Mittelhausbergen		FR	44					48.61436	7.69009	Europe/Paris	1753
+		Milzano		IT	09					45.27358	10.19927	Europe/Rome	1748
+michow		Michów		PL	75					51.52573	22.31435	Europe/Warsaw	1746
+		Minnertsga		NL	02					53.25104	5.59513	Europe/Amsterdam	1745
+		Milton of Leys		GB	SCT					57.45125	-4.17592	Europe/London	1740
+mijlocenii bargaului		Mijlocenii Bârgăului		RO	06					47.21592	24.68936	Europe/Bucharest	1736
+		Miglianico		IT	01					42.35773	14.29179	Europe/Rome	1731
+		Michelbeke		BE	VLG					50.8355	3.76249	Europe/Brussels	1728
+		Migliaro		IT	05					44.79916	11.9744	Europe/Rome	1728
+		Minamiura		JP	30					33.72256	131.64696	Asia/Tokyo	1725
+		Milpas Viejas		MX	18					22.3654	-105.47521	America/Mazatlan	1712
+		Midway		US	FL					28.79027	-81.2309	America/New_York	1705
+miresu mare		Mireșu Mare		RO	30					45.13508	26.37714	Europe/Bucharest	1702
+		Minaya		ES	54					39.27052	-2.32176	Europe/Madrid	1701
+		Midway		US	KY					38.15091	-84.68383	America/New_York	1701
+miehikkaelae		Miehikkälä		FI	08					60.66667	27.7	Europe/Helsinki	1697
+		Mistley		GB	ENG					51.94331	1.08254	Europe/London	1696
+		Millbrook		CA	08					44.15012	-78.44954	America/Toronto	1695
+		Miramar		ES	60					38.95036	-0.14007	Europe/Madrid	1675
+		Millgrove		AU	07					-37.75527	145.65347	Australia/Melbourne	1666
+		Mitchell		US	NE					41.94024	-103.80856	America/Denver	1666
+		Mirovice		CZ	79					49.51555	14.03582	Europe/Prague	1658
+		Minco		US	OK					35.31284	-97.94449	America/Chicago	1656
+		Minyaylivka		UA	17					46.37824	29.52021	Europe/Kyiv	1645
+		Mira Mar		AU	08					-35.01517	117.90096	Australia/Perth	1644
+mirebeau-sur-beze		Mirebeau-sur-Bèze		FR	27					47.39828	5.32093	Europe/Paris	1639
+		Minfeld		DE	08					49.07167	8.14528	Europe/Berlin	1637
+		Mihai Bravu		RO	08					44.78469	27.72144	Europe/Bucharest	1632
+		Miske		HU	01					46.44643	19.03308	Europe/Budapest	1632
+		Mittelstetten		DE	02					48.25	11.1	Europe/Berlin	1630
+		Miremont		FR	76					43.37042	1.41697	Europe/Paris	1617
+		Milton		AU	02					-35.31644	150.4361	Australia/Sydney	1616
+milly-sur-therain		Milly-sur-Thérain		FR	32					49.5024	1.99605	Europe/Paris	1615
+		Mill Hall		US	PA					41.10729	-77.48443	America/New_York	1615
+		Mittelberg		AT	08					47.35127	10.17197	Europe/Vienna	1610
+		Millen		BE	VLG					50.78619	5.55616	Europe/Brussels	1603
+		Mignanego		IT	08					44.52748	8.91412	Europe/Rome	1603
+michalowice		Michałowice		PL	77					50.15898	19.98044	Europe/Warsaw	1600
+		Millers Point		AU	02					-33.85957	151.20406	Australia/Sydney	1599
+		Mirkah		PS	WE					32.39583	35.23807	Asia/Hebron	1592
+miedzna		Miedźna		PL	83					49.98225	19.04883	Europe/Warsaw	1588
+		Milis		IT	14					40.05045	8.63702	Europe/Rome	1584
+		Middle Winterslow		GB	ENG					51.09346	-1.65453	Europe/London	1579
+		Mithra		IN	23					31.11841	75.65179	Asia/Kolkata	1579
+		Mitteleschenbach		DE	02					49.21186	10.79784	Europe/Berlin	1573
+mitropoli		Mitrópoli		GR	ESYE14					39.33933	21.83751	Europe/Athens	1572
+		Miquihuana		MX	28					23.57618	-99.75313	America/Monterrey	1565
+		Milford		US	IN					41.40977	-85.84555	America/Indiana/Indianapolis	1562
+		Millstreet		IE	M					52.05935	-9.06031	Europe/Dublin	1555
+		Mickleton		GB	ENG					52.09152	-1.76623	Europe/London	1554
+		Millmerran		AU	04					-27.87913	151.27058	Australia/Brisbane	1548
+milas		Milaş		RO	06					46.81667	24.43333	Europe/Bucharest	1546
+		Millersburg		US	OR					44.68095	-123.06148	America/Los_Angeles	1539
+		Mirabello Sannitico		IT	11					41.51628	14.67315	Europe/Rome	1538
+mixtlan		Mixtlán		MX	14					20.43974	-104.40864	America/Mexico_City	1538
+		Minsterley		GB	ENG					52.63989	-2.92807	Europe/London	1532
+miguel valdez quintero (el corazon)		Miguel Valdez Quintero (El Corazón)		MX	25					24.49417	-107.31778	America/Mazatlan	1530
+		Milford		CA	04					45.26587	-66.10978	America/Moncton	1528
+		Milano Marittima		IT	05					44.27409	12.35172	Europe/Rome	1524
+		Milanovac		HR	17					45.79972	17.38694	Europe/Zagreb	1515
+		Mineri		RO	37					45.16472	28.71573	Europe/Bucharest	1512
+		Mirani		AU	04					-21.15729	148.86217	Australia/Brisbane	1504
+		Mixcum		MX	05					15.02534	-92.14085	America/Mexico_City	1502
+		Micheroux		BE	WAL					50.62475	5.71847	Europe/Brussels	1501
+		Milroy		US	PA					40.71396	-77.59055	America/New_York	1498
+michalow		Michałów		PL	75					50.54709	23.60361	Europe/Warsaw	1485
+		Mircze		PL	75					50.65164	23.89604	Europe/Warsaw	1480
+		Milam		US	TX					31.4324	-93.84574	America/Chicago	1480
+mitrousi		Mitroúsi		GR	ESYE12					41.07041	23.46064	Europe/Athens	1479
+		Midvale		AU	08					-31.88881	116.03288	Australia/Perth	1471
+		Minieri		RO	30					44.98372	25.76083	Europe/Bucharest	1470
+		Middelrode		NL	06					51.66417	5.41944	Europe/Amsterdam	1465
+mikhmas		Mikhmās		PS	WE					31.8721	35.27596	Asia/Hebron	1461
+		Miren		SI	J5					45.8954	13.60815	Europe/Ljubljana	1460
+		Mi Patria es Primero		MX	26					28.05082	-110.67804	America/Hermosillo	1455
+		Mirambeau		FR	75					45.37332	-0.57078	Europe/Paris	1453
+		Miyashita		JP	08					37.47104	139.64216	Asia/Tokyo	1452
+		Mironu		RO	34					47.48799	26.00952	Europe/Bucharest	1445
+		Mixtla		MX	21					18.90502	-97.89554	America/Mexico_City	1444
+		Minabo		CI	90					7.97247	-5.45366	Africa/Abidjan	1441
+		Missen-Wilhams		DE	02					47.6	10.11667	Europe/Berlin	1441
+		Mignault		BE	WAL					50.53016	4.15758	Europe/Brussels	1439
+		Mirabel-aux-Baronnies		FR	84					44.31002	5.09962	Europe/Paris	1439
+		Middleburgh		US	NY					42.59869	-74.33292	America/New_York	1437
+		Miller		US	SD					44.51831	-98.98843	America/Chicago	1437
+		Millbrook		US	NY					41.78509	-73.69402	America/New_York	1425
+		Mizhlisne		UA	25					48.17469	22.85867	Europe/Kyiv	1421
+micesti		Micești		RO	01					46.10141	23.55573	Europe/Bucharest	1420
+		Milan		US	NH					44.57339	-71.18508	America/New_York	1418
+		Mieszka I		PL	83					49.82673	19.02719	Europe/Warsaw	1417
+mikolajki pomorskie		Mikołajki Pomorskie		PL	82					53.85131	19.16574	Europe/Warsaw	1416
+		Mielkendorf		DE	10					54.28337	10.04111	Europe/Berlin	1414
+mision chaquena		Misión Chaqueña		AR	17					-23.26094	-63.74038	America/Argentina/Salta	1410
+		Mishicot		US	WI					44.23916	-87.64119	America/Chicago	1407
+milcovatu		Milcovățu		RO	42					44.2657	25.69882	Europe/Bucharest	1405
+		Mirocin		PL	80					50.04237	22.55596	Europe/Warsaw	1405
+		Micolo		ST	02					0.40314	6.68857	Africa/Sao_Tome	1404
+		Millhill		US	MD					39.27928	-76.65683	America/New_York	1404
+		Milton		US	NY					41.65982	-73.95708	America/New_York	1403
+		Miedzna		PL	78					52.46778	22.08947	Europe/Warsaw	1400
+		Milheeze		NL	06					51.50167	5.77917	Europe/Amsterdam	1400
+		Mirna		SI	O6					45.95166	15.0619	Europe/Ljubljana	1398
+		Mihovljan		HR	09					46.40586	16.44627	Europe/Zagreb	1391
+		Middleton		CA	07					45.71659	-63.17932	America/Halifax	1391
+		Miraflores		MX	03					23.36975	-109.77436	America/Mazatlan	1384
+		Mile and a Quarter		BB	09					13.26597	-59.62207	America/Barbados	1382
+mirereni		Miréréni		YT	97606					-12.90708	45.15295	Indian/Mayotte	1372
+		Min Yan Aung		MM	11					21.82417	98.64245	Asia/Yangon	1370
+mitterberghuetten		Mitterberghütten		AT	05					47.4	13.21667	Europe/Vienna	1368
+		Mineralni Bani		BG	43					41.91667	25.35	Europe/Sofia	1367
+		Mirnaya		RU	93					50.75604	116.05267	Asia/Chita	1367
+		Mickhausen		DE	02					48.24171	10.64026	Europe/Berlin	1367
+		Mirandilla		ES	57					39.002	-6.28893	Europe/Madrid	1363
+		Minneota		US	MN					44.55885	-95.98559	America/Chicago	1363
+mielan		Miélan		FR	76					43.42942	0.30785	Europe/Paris	1360
+		Midtown		US	TN					35.87952	-84.5641	America/New_York	1360
+		Mitchell		US	IL					38.76199	-90.08538	America/Chicago	1356
+mihatovici		Mihatovići		BA	01					44.54277	18.56743	Europe/Sarajevo	1353
+		Michac		MX	21					19.85241	-98.05127	America/Mexico_City	1348
+		Milan		US	OH					41.29755	-82.60545	America/New_York	1347
+miguel hidalgo 2da. seccion b (la natividad)		Miguel Hidalgo 2da. Sección B (La Natividad)		MX	27					18.07861	-93.35056	America/Mexico_City	1346
+		Milagros		MX	32					22.50085	-102.18383	America/Mexico_City	1339
+		Milford		US	UT					38.39691	-113.01079	America/Denver	1331
+		Milbridge		US	ME					44.53536	-67.88083	America/New_York	1330
+milikov		Milíkov		CZ	85					49.58565	18.71943	Europe/Prague	1325
+		Middletown		US	CA					38.7524	-122.61499	America/Los_Angeles	1323
+michalow-reginow		Michałów-Reginów		PL	78					52.41711	20.96595	Europe/Warsaw	1318
+		Mihajlovo		RS	VO					45.47085	20.41508	Europe/Belgrade	1318
+miguel leao		Miguel Leão		BR	20					-5.68056	-42.73861	America/Fortaleza	1318
+		Minerva Park		US	OH					40.07645	-82.94379	America/New_York	1318
+		Miladinovci		MK	36					41.98029	21.64982	Europe/Skopje	1315
+		Middletown		US	VA					39.02761	-78.28056	America/New_York	1315
+		Mikhmoret		IL	02					32.40519	34.87254	Asia/Jerusalem	1314
+		Middleburg		US	PA					40.78592	-77.0472	America/New_York	1314
+miretice		Miřetice		CZ	86					49.84126	15.88472	Europe/Prague	1313
+		Miralcamp		ES	56					41.60516	0.87987	Europe/Madrid	1307
+		Mid-Govans		US	MD					39.35743	-76.60582	America/New_York	1302
+		Middle Cove		AU	02					-33.7928	151.21248	Australia/Sydney	1298
+		Mittertreffling		AT	04					48.33868	14.36505	Europe/Vienna	1293
+mitziton		Mitzitón		MX	05					16.64639	-92.54333	America/Mexico_City	1293
+		Mikulino		RU	47					56.45188	35.60685	Europe/Moscow	1292
+		Midway		US	LA					31.69212	-92.15236	America/Chicago	1291
+		Mignon		US	AL					33.18345	-86.26109	America/Chicago	1284
+		Midakro		CI	81					6.88186	-3.78424	Africa/Abidjan	1282
+		Millport		GB	SCT					55.75348	-4.92559	Europe/London	1280
+		Milingimbi		AU	03					-12.10188	134.91901	Australia/Darwin	1279
+		Milcoiu		RO	39					45.05	24.46667	Europe/Bucharest	1276
+mishmar ha'emeq		Mishmar Ha‘Emeq		IL	03					32.60961	35.14276	Asia/Jerusalem	1271
+		Missirikoro		CI	97					8.50728	-6.14183	Africa/Abidjan	1271
+		Mission Beach		AU	04					-17.86885	146.10392	Australia/Brisbane	1271
+micestii de campie		Miceştii de Câmpie		RO	06					46.86667	24.31667	Europe/Bucharest	1270
+		Mineville		US	NY					44.09283	-73.51818	America/New_York	1269
+mimosa-poggio verde-nuova comunita		Mimosa-Poggio Verde-Nuova Comunità		IT	11					41.53871	14.66879	Europe/Rome	1268
+		Mirnovka		UA	11					45.69083	34.30966	Europe/Simferopol	1259
+		Miamitown		US	OH					39.21589	-84.70411	America/New_York	1259
+		Mixtlalcingo		MX	17					18.80333	-98.90028	America/Mexico_City	1257
+		Midsland		NL	02					53.38215	5.28528	Europe/Amsterdam	1255
+		Mifflinville		US	PA					41.03231	-76.30799	America/New_York	1253
+micevec		Mičevec		HR	20					45.7521	16.05831	Europe/Zagreb	1251
+		Millhouse Green		GB	ENG					53.5249	-1.67163	Europe/London	1250
+		Millbury		US	OH					41.56616	-83.42465	America/New_York	1249
+		Mill Woods Town Centre		CA	01					53.45639	-113.42751	America/Edmonton	1247
+		Michimaloya		MX	13					20.10214	-99.39727	America/Mexico_City	1242
+		Milford		US	IL					40.62837	-87.69614	America/Chicago	1242
+		Minare		TR	63					36.93083	39.00444	Europe/Istanbul	1240
+		Mirabello Monferrato		IT	12					45.03496	8.52385	Europe/Rome	1239
+		Minster Lovell		GB	ENG					51.79274	-1.5483	Europe/London	1236
+miekinia		Miękinia		PL	77					50.15557	19.60871	Europe/Warsaw	1232
+		Migliarina		IT	05					44.81042	10.836	Europe/Rome	1229
+		Mitrofanovka		UA	11					45.45114	34.67883	Europe/Simferopol	1226
+michalow		Michałów		PL	75					50.73727	23.02297	Europe/Warsaw	1224
+		Minier		US	IL					40.43365	-89.31315	America/Chicago	1224
+		Miravalles		MX	21					19.3413	-97.53854	America/Mexico_City	1222
+		Milford		US	PA					39.95313	-79.10419	America/New_York	1222
+		Mildmay		CA	08					44.043	-81.11889	America/Toronto	1219
+		Mission		US	SD					43.30584	-100.65819	America/Chicago	1215
+		Mier y Noriega		MX	19					23.42272	-100.11922	America/Monterrey	1214
+		Minden		AU	04					-27.55965	152.54493	Australia/Brisbane	1212
+		Miguel Hidalgo		MX	21					19.75764	-97.28209	America/Mexico_City	1212
+		Mikoma		US	MS					33.95039	-90.28398	America/Chicago	1209
+		Millthorpe		AU	02					-33.44601	149.18539	Australia/Sydney	1208
+		Mira		ES	54					39.71667	-1.43333	Europe/Madrid	1208
+		Milford		US	NJ					40.56871	-75.09462	America/New_York	1204
+		Midpines		US	CA					37.54438	-119.92045	America/Los_Angeles	1204
+		Millstream		AU	04					-17.65318	145.41401	Australia/Brisbane	1204
+mirkow		Mirków		PL	72					51.16105	17.17026	Europe/Warsaw	1200
+		Minamidaito		JP	47					25.82987	131.23234	Asia/Tokyo	1200
+mistrice		Mistřice		CZ	90					49.08668	17.53597	Europe/Prague	1181
+		Mitsushima		JP	26					35.26667	137.85	Asia/Tokyo	1178
+		Mitchell		AU	04					-26.4849	147.9742	Australia/Brisbane	1178
+		Miguel Hidalgo		MX	05					16.3506	-92.62852	America/Mexico_City	1178
+		Middle Rasen		GB	ENG					53.38722	-0.36202	Europe/London	1174
+		Mitterpullendorf		AT	01					47.49325	16.52129	Europe/Vienna	1169
+misca		Mișca		RO	02					46.6028	21.59998	Europe/Bucharest	1165
+miasteczko krajenskie		Miasteczko Krajeńskie		PL	86					53.09784	17.00478	Europe/Warsaw	1163
+		Millbourne		US	PA					39.96345	-75.25018	America/New_York	1162
+		Mineral Springs		US	AR					33.87512	-93.9138	America/Chicago	1161
+		Mihai Bravu		RO	05					47.2578	21.93811	Europe/Bucharest	1160
+		Mission River		AU	04					-12.59509	141.9576	Australia/Brisbane	1160
+		Michelau		DE	02					49.90556	10.43064	Europe/Berlin	1147
+		Miquelon		PM	97501					47.0975	-56.38139	America/Miquelon	1141
+minabad		Mīnābād		IR	32					38.4661	48.51769	Asia/Tehran	1139
+		Millers Falls		US	MA					42.58203	-72.49259	America/New_York	1139
+mihalyi		Mihályi		HU	09					47.51384	17.09507	Europe/Budapest	1137
+		Milanere		IT	12					45.10436	7.43373	Europe/Rome	1136
+michalow		Michałów		PL	84					50.49541	20.46178	Europe/Warsaw	1133
+		Mittelhof		DE	08					50.77517	7.80466	Europe/Berlin	1130
+minihy-treguier		Minihy-Tréguier		FR	53					48.77543	-3.22877	Europe/Paris	1128
+miteguekaha		Mitéguékaha		CI	87					9.62545	-5.45519	Africa/Abidjan	1126
+		Middleton		AU	05					-35.51047	138.70377	Australia/Adelaide	1122
+		Mitterhofen		AT	05					47.38333	12.8	Europe/Vienna	1118
+		Mieleras		MX	07					25.39932	-103.26706	America/Monterrey	1116
+		Milford		US	WI					43.10083	-88.84677	America/Chicago	1116
+		Mirotice		CZ	79					49.42908	14.03697	Europe/Prague	1114
+miloradz		Miłoradz		PL	82					54.01392	18.91846	Europe/Warsaw	1114
+		Miguel Utrilla (Los Chorros)		MX	05					16.94278	-92.47972	America/Mexico_City	1113
+		Milverton		GB	ENG					51.02333	-3.25222	Europe/London	1112
+		Michelhausen		AT	03					48.29085	15.93893	Europe/Vienna	1107
+milanow		Milanów		PL	75					51.70374	22.8883	Europe/Warsaw	1105
+ministro ramos mexia		Ministro Ramos Mexía		AR	16					-40.50704	-67.26062	America/Argentina/Salta	1101
+		Miguel Hidalgo		MX	30					20.55286	-97.50207	America/Mexico_City	1101
+		Milejczyce		PL	81					52.51967	23.13206	Europe/Warsaw	1100
+		Milesburg		US	PA					40.94173	-77.785	America/New_York	1100
+		Milford Station		CA	07					45.0408	-63.43636	America/Halifax	1100
+		Midtown-Edmondson		US	MD					39.29627	-76.65014	America/New_York	1096
+mikropolis		Mikrópolis		GR	ESYE11					41.19351	23.8157	Europe/Athens	1094
+		Minor		US	AL					33.53733	-86.94055	America/Chicago	1094
+mircestii noi		Mirceștii Noi		RO	40					45.75072	27.2726	Europe/Bucharest	1091
+		Milz		DE	15					50.3776	10.53757	Europe/Berlin	1091
+		Mimbaste		FR	75					43.64887	-0.97383	Europe/Paris	1089
+		Mitspe Aviv		IL	03					32.83907	35.19921	Asia/Jerusalem	1088
+		Milton-Montford		US	MD					39.30062	-76.58312	America/New_York	1088
+		Misija		MX	05					17.26611	-92.38167	America/Mexico_City	1087
+		Midway		US	AR					36.38534	-92.46183	America/Chicago	1084
+		Mittelhausen		DE	15					51.04082	11.00576	Europe/Berlin	1080
+mihaiesti		Mihăiești		RO	34					47.51563	26.21734	Europe/Bucharest	1074
+		Mineville		CA	07					44.69163	-63.37466	America/Halifax	1073
+		Miravalle		MX	01					21.9725	-102.31139	America/Mexico_City	1071
+		Mittelschefflenz		DE	01					49.4016	9.27987	Europe/Berlin	1070
+		Minetto		US	NY					43.39812	-76.47744	America/New_York	1069
+		Mirandol-Bourgnounac		FR	76					44.14193	2.16676	Europe/Paris	1067
+		Milborne St Andrew		GB	ENG					50.77829	-2.28114	Europe/London	1062
+		Michal na Ostrove		SK	07					48.01667	17.51667	Europe/Bratislava	1062
+		Minlaton		AU	05					-34.77101	137.59576	Australia/Adelaide	1060
+		Middelsluis		NL	11					51.7425	4.44167	Europe/Amsterdam	1060
+		Mishmeret		IL	02					32.22676	34.9186	Asia/Jerusalem	1059
+miedzyrzecze dolne		Międzyrzecze Dolne		PL	83					49.85477	18.95378	Europe/Warsaw	1059
+		Mittelneufnach		DE	02					48.17642	10.59754	Europe/Berlin	1058
+		Miguel Hidalgo		MX	05					17.90639	-93.1175	America/Mexico_City	1056
+mirabad		Mīrābād		IR	01					36.9871	45.0158	Asia/Tehran	1052
+mihaileni		Mihăileni		RO	33					45.98333	24.35	Europe/Bucharest	1050
+		Millersport		US	OH					39.90006	-82.53405	America/New_York	1049
+mikusovce		Mikušovce		SK	06					49.06356	18.20655	Europe/Bratislava	1048
+		Mielen-boven-Aalst		BE	VLG					50.75644	5.21421	Europe/Brussels	1047
+		Mitterndorf im Steirischen Salzkammergut		AT	06					47.55556	13.93187	Europe/Vienna	1043
+midvagur		Miðvágur		FO	VG					62.05111	-7.19389	Atlantic/Faroe	1040
+		Mirepeix		FR	75					43.18949	-0.25067	Europe/Paris	1040
+		Mineral de la Luz		MX	11					21.06414	-101.33793	America/Mexico_City	1040
+miola di pine		Miola di Pinè		IT	17					46.12668	11.2485	Europe/Rome	1038
+		Millington		US	MI					43.28141	-83.52968	America/Detroit	1037
+		Mission		US	OR					45.67041	-118.68359	America/Los_Angeles	1037
+		Mixdorf		DE	11					52.2	14.4	Europe/Berlin	1035
+		Misentea		RO	20					46.32714	25.89506	Europe/Bucharest	1029
+mitspenetofa		Mitspe Netofa		IL	03					32.80241	35.38675	Asia/Jerusalem	1029
+		Minturn		US	CO					39.58637	-106.43086	America/Denver	1026
+		Mihai Viteazu		RO	41					44.34864	27.07361	Europe/Bucharest	1025
+		Milpillas		MX	06					27.20455	-108.64491	America/Chihuahua	1025
+		Mishmarot		IL	04					32.48794	34.98588	Asia/Jerusalem	1024
+		Miguel Negrete		MX	21					18.95222	-97.82917	America/Mexico_City	1022
+		Micondo		ST	02					0.17121	6.67729	Africa/Sao_Tome	1022
+mire		Miré		FR	52					47.75752	-0.49177	Europe/Paris	1019
+		Michapa		MX	17					18.70153	-99.4807	America/Mexico_City	1019
+misca		Mișca		RO	05					47.26291	22.25914	Europe/Bucharest	1017
+mihalceni		Mihălceni		RO	40					45.44493	27.30466	Europe/Bucharest	1016
+		Mill Neck		US	NY					40.88704	-73.55512	America/New_York	1015
+		Milagres		PT	13					39.79002	-8.79351	Europe/Lisbon	1006
+		Mishmar HaNegev		IL	01					31.36416	34.7187	Asia/Jerusalem	1005
+		Minyininba		CI	97					8.80694	-6.81361	Africa/Abidjan	1004
+		Minkler		US	CA					36.72384	-119.45818	America/Los_Angeles	1003
+		Miranda de Arga		ES	32					42.48337	-1.82759	Europe/Madrid	993
+mirna pec		Mirna Peč		SI	J6					45.85944	15.08307	Europe/Ljubljana	990
+		Milford		US	PA					41.32232	-74.80239	America/New_York	980
+		Miranda		IT	11					41.64434	14.24643	Europe/Rome	961
+		Mihovljan		HR	07					46.13306	15.97222	Europe/Zagreb	956
+		Mifflintown		US	PA					40.5698	-77.39693	America/New_York	926
+		Mieleszyn		PL	86					52.66868	17.49779	Europe/Warsaw	921
+		Mijares		ES	55					40.29655	-4.83651	Europe/Madrid	906
+		Millstatt		AT	02					46.80417	13.58056	Europe/Vienna	889
+		Mirto		IT	15					38.08439	14.74609	Europe/Rome	874
+		Mitrofani		RO	39					44.73268	24.2091	Europe/Bucharest	866
+		Minety		GB	ENG					51.61667	-1.95	Europe/London	854
+		Mili		MH	320					6.0815	171.73502	Pacific/Majuro	854
+milos		Mílos		GR	ESYE42					36.74536	24.4265	Europe/Athens	819
+		Miglierina		IT	03					38.9506	16.47233	Europe/Rome	799
+		Miravet		ES	56					41.0393	0.59665	Europe/Madrid	797
+		Middlebourne		US	WV					39.4923	-80.90372	America/New_York	790
+		Milna		HR	15					43.32667	16.45083	Europe/Zagreb	775
+miaczyn		Miączyn		PL	75					50.73825	23.5013	Europe/Warsaw	749
+		Mirabel		ES	57					39.8623	-6.23274	Europe/Madrid	742
+		Michurinskoye		UA	11					45.0743	34.70672	Europe/Simferopol	723
+		Miesenbach		AT	03					47.84035	15.98236	Europe/Vienna	703
+		Micheldorf		AT	02					46.914	14.43061	Europe/Vienna	678
+		Mirgas		PE	02					-9.07921	-77.09339	America/Lima	654
+		Militello Rosmarino		IT	15					38.04575	14.67584	Europe/Rome	646
+mikleus		Mikleuš		HR	17					45.61861	17.80389	Europe/Zagreb	646
+miastkow koscielny		Miastków Kościelny		PL	78					51.88407	21.82528	Europe/Warsaw	630
+		Miagliano		IT	12					45.61346	8.04472	Europe/Rome	628
+		Milo		IT	15					37.7245	15.11554	Europe/Rome	619
+		Miami		US	TX					35.69143	-100.63819	America/Chicago	589
+		Micereces de Tera		ES	55					41.98886	-5.87133	Europe/Madrid	571
+		Millares		ES	60					39.25	-0.76667	Europe/Madrid	567
+		Mils bei Imst		AT	07					47.20616	10.67485	Europe/Vienna	559
+miranda del castanar		Miranda del Castañar		ES	55					40.48448	-5.99581	Europe/Madrid	558
+		Mischendorf		AT	01					47.19277	16.31444	Europe/Vienna	551
+		Missanello		IT	02					40.28311	16.1665	Europe/Rome	523
+		Milagros		ES	55					41.575	-3.69907	Europe/Madrid	494
+		Mineral del Chico		MX	13					20.21498	-98.73097	America/Mexico_City	481
+		Mildenhall		GB	ENG					51.4256	-1.69988	Europe/London	477
+		Miedzichowo		PL	86					52.37581	15.95876	Europe/Warsaw	471
+		Midsund		NO	08					62.67387	6.67412	Europe/Oslo	468
+mingorria		Mingorría		ES	55					40.75192	-4.66583	Europe/Madrid	465
+		Mixtla de Altamirano		MX	30					18.59591	-96.99293	America/Mexico_City	446
+		Michaelerberg		AT	06					47.41083	13.89333	Europe/Vienna	434
+		Mickleton		GB	ENG					54.60807	-2.04998	Europe/London	413
+		Miasino		IT	12					45.80197	8.42972	Europe/Rome	398
+		Milpuc		PE	01					-6.49361	-77.435	America/Lima	386
+miranda de azan		Miranda de Azán		ES	55					40.88752	-5.68182	Europe/Madrid	384
+		Michaelnbach		AT	04					48.28788	13.83144	Europe/Vienna	383
+		Miazzina		IT	12					45.97566	8.52308	Europe/Rome	369
+		Miramar		PA	01					8.9975	-82.24344	America/Panama	346
+		Mieza		ES	55					41.16424	-6.69137	Europe/Madrid	325
+		Miraflores		PE	15					-12.27417	-75.85024	America/Lima	322
+		Mioglia		IT	08					44.49214	8.41435	Europe/Rome	282
+		Milles de la Polvorosa		ES	55					41.92339	-5.73309	Europe/Madrid	263
+		Mitterlabill		AT	06					46.88917	15.63556	Europe/Vienna	227
+		Minnewaukan		US	ND					48.07139	-99.25236	America/Chicago	224
+		Millanes		ES	57					39.84917	-5.58079	Europe/Madrid	182
+		Miracosta		PE	06					-6.40477	-79.28382	America/Lima	180
+		Mitterkirchen im Machland		AT	04					48.18795	14.69593	Europe/Vienna	179
+		Mitterdorf an der Raab		AT	06					47.16667	15.6	Europe/Vienna	176
+		Millena		ES	60					38.73082	-0.36274	Europe/Madrid	173
+miguelanez		Migueláñez		ES	55					41.12155	-4.3641	Europe/Madrid	171
+		Millana		ES	54					40.50717	-2.57116	Europe/Madrid	165
+		Miramar		PA	04					9.57544	-79.33573	America/Panama	154
+		Mironcillo		ES	55					40.55435	-4.82449	Europe/Madrid	136
+		Mirambel		ES	52					40.58733	-0.34266	Europe/Madrid	132
+		Millbrook		GB	ENG					52.03882	-0.52438	Europe/London	130
+		Micigliano		IT	07					42.45203	13.05318	Europe/Rome	125
+		Minucciano		IT	16					44.17	10.20807	Europe/Rome	123
+		Milmarcos		ES	54					41.08622	-1.87652	Europe/Madrid	116
+		Mirabueno		ES	54					40.94479	-2.72438	Europe/Madrid	106
+		Miraveche		ES	55					42.67396	-3.19947	Europe/Madrid	103
+		Miedes de Atienza		ES	54					41.26672	-2.96375	Europe/Madrid	103
+		Micieces de Ojeda		ES	55					42.69078	-4.46166	Europe/Madrid	102
+mino de san esteban		Miño de San Esteban		ES	55					41.53584	-3.34579	Europe/Madrid	76
+miralrio		Miralrío		ES	54					40.88901	-2.9434	Europe/Madrid	68
+		Mirafuentes		ES	32					42.62297	-2.27966	Europe/Madrid	60
+		Mianos		ES	52					42.58544	-0.95478	Europe/Madrid	45
+		Minwakh		YE	04					16.80035	48.10854	Asia/Aden	0
+midi		Mīdī		YE	22					16.32101	42.81299	Asia/Aden	0
+milah		Milāḩ		YE	20					14.41617	44.78622	Asia/Aden	0
+mismiyah		Mismīyah		SY	06					33.12902	36.39402	Asia/Damascus	0
+		Mitoma		UG	W					-0.68417	30.07	Africa/Kampala	0
+mihaliccik		Mihalıçcık		TR	26					39.86594	31.49572	Europe/Istanbul	0
+		Mishkino		RU	08					55.53332	55.96253	Asia/Yekaterinburg	0
+		Mikhaylovskiy		RU	67					51.76742	48.58975	Europe/Saratov	0
+mihesu de campie		Miheşu de Câmpie		RO	27					46.68333	24.15	Europe/Bucharest	0
+mirow		Mirów		PL	78					51.1972	21.0329	Europe/Warsaw	0
+		Miras		AL	46					40.50917	20.92833	Europe/Tirane	0
+		Mionica		RS	SE					44.25194	20.08167	Europe/Belgrade	0
+miray		Mīray		AF	08					33.32462	68.44068	Asia/Kabul	0
+mizan 'alaqahdari		Mīzān ‘Alāqahdārī		AF	28					32.17635	66.51271	Asia/Kabul	0
+miran		Mīrān		AF	27					34.22037	68.31259	Asia/Kabul	0
+		Mingajik		AF	31					37.0279	66.12817	Asia/Kabul	0
+minbo		Miṅbo		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.85248	86.82007	Asia/Kathmandu	0
+minh luong		Minh Lương		VN	91					9.90248	105.1595	Asia/Ho_Chi_Minh	0
+		Minh Long		VN	51					14.93218	108.70328	Asia/Ho_Chi_Minh	0
+		Min Buri		TH	40					13.81339	100.73155	Asia/Bangkok	0
+		Mingxi		CN	07					26.35885	117.19694	Asia/Shanghai	0
+		Mingzhou		CN	10					36.98013	115.26199	Asia/Shanghai	0
+		Mingxing		CN	24					37.42639	112.54417	Asia/Shanghai	0
+		Minquan Chengguanzhen		CN	09					34.66449	115.13299	Asia/Shanghai	0
+		Minjian		CN	32					28.84622	103.54575	Asia/Shanghai	0
+		Mingfeng		CN	12					31.06167	111.64278	Asia/Shanghai	0
+min'an		Min’an		CN	11					29.4595	109.437	Asia/Shanghai	0
+		Miluo		CN	11					28.80798	113.06896	Asia/Shanghai	0
+		Mianchi		CN	09					34.76727	111.75871	Asia/Shanghai	0
+		Minqing		CN	07					26.22482	118.85968	Asia/Shanghai	0
+		Mishan		CN	08					45.52812	131.84	Asia/Shanghai	0
+ming'antu		Ming’antu		CN	20					42.30278	114.99333	Asia/Shanghai	0
+		Minj		PG	22					-5.90752	144.69159	Pacific/Port_Moresby	0
+		Milunga		AO	15					-6.92489	16.34934	Africa/Luanda	0
+		Milando		AO	12					-8.81503	17.55458	Africa/Luanda	0
+		Miconje		AO	03					-4.45	12.88333	Africa/Luanda	0
+		Micanda		AO	12					-8.51445	16.36386	Africa/Luanda	0
+		Minjibir		NG	29					12.17765	8.65782	Africa/Lagos	0
+		Miga		NG	39					12.2388	9.71362	Africa/Lagos	0
+		Michika		NG	35					10.62042	13.38928	Africa/Lagos	0
+		Mitchel Troy		GB	WLS					51.78728	-2.73731	Europe/London	0
+		Milton Bryan		GB	ENG					51.95	-0.58333	Europe/London	0
+		Milston		GB	ENG					51.20621	-1.76901	Europe/London	0
+		Millington		GB	ENG					53.95	-0.73333	Europe/London	0
+		Millbrook		GB	ENG					50.34925	-4.21506	Europe/London	0
+		Mitterbach am Erlaufsee		AT	03					47.81396	15.29537	Europe/Vienna	0
+		Miesenbach bei Birkfeld		AT	06					47.36961	15.76025	Europe/Vienna	0
+		Mieming		AT	07					47.3	10.98333	Europe/Vienna	0
+		Mieres		ES	56					42.12247	2.6385	Europe/Madrid	0
+mimoso de goias		Mimoso de Goiás		BR	29					-15.0585	-48.1617	America/Sao_Paulo	0
+		Mirimire		VE	11					11.1602	-68.72604	America/Caracas	0
+		Mira		EC	05					0.55069	-78.04034	America/Guayaquil	0
+		Mindo		EC	18					-0.05201	-78.77633	America/Guayaquil	0
+		Miraflores		PE	10					-9.49396	-76.8187	America/Lima	0
+		Miguel de La Borda		PA	04					9.15398	-80.30595	America/Panama	0
+		Milagro		AR	12					-31.00831	-65.99103	America/Argentina/La_Rioja	0
+		Miraflores		PE	04					-16.39809	-71.51987	America/Lima	0
+		Milanchok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67188	84.44633	Asia/Kathmandu	0
+		Mills Area		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.69218	84.42844	Asia/Kathmandu	0
+		Mini Bajar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.61698	84.62536	Asia/Kathmandu	0
+		Milanchok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.61763	84.28615	Asia/Kathmandu	0
+		Mishrachok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.65684	84.54778	Asia/Kathmandu	0
+		Milan Bajar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.72437	84.59843	Asia/Kathmandu	0
+		Mina		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16565	80.32474	Asia/Kathmandu	0
+		Mimirke		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.72449	81.63165	Asia/Kathmandu	0
+		Minikot		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.01128	83.11504	Asia/Kathmandu	0
+		Mirauli		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.11988	82.20713	Asia/Kathmandu	0
+		Milan Chok		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.04637	82.48047	Asia/Kathmandu	0
+		Milmili		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.7152	80.50987	Asia/Kathmandu	0
+		Misarpatti		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.75441	86.06917	Asia/Kathmandu	0
+		Mithileshwar Mauwahi		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.7959	86.01075	Asia/Kathmandu	0
+		Miya Gaun		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.98249	83.15561	Asia/Kathmandu	0
+		Milke		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.92952	86.1267	Asia/Kathmandu	0
+		Miyalbot		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.20178	83.63577	Asia/Kathmandu	0
+		Milim		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.18495	84.70097	Asia/Kathmandu	0
+		Mindapuk		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.26042	84.85966	Asia/Kathmandu	0
+		Mimnekothum		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.10719	83.33935	Asia/Kathmandu	0
+		Min Pokhara		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.9984	83.42628	Asia/Kathmandu	0
+		Misunga		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.02729	83.33159	Asia/Kathmandu	0
+		Mimi		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.74582	82.08297	Asia/Kathmandu	0
+		Mimi		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.75323	82.08686	Asia/Kathmandu	0
+		Miheldanda		NP	1	Ilam	इलाम	Koshi	कोशी	26.98438	88.06283	Asia/Kathmandu	0
+		Mirik		NP	1	Ilam	इलाम	Koshi	कोशी	27.05778	87.99135	Asia/Kathmandu	0
+		Mijaregaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.93619	88.01435	Asia/Kathmandu	0
+		Mihelbote		NP	1	Ilam	इलाम	Koshi	कोशी	26.95098	88.08384	Asia/Kathmandu	0
+		Mithyangra		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.70563	82.12624	Asia/Kathmandu	0
+		Mithyangra		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.70897	82.12275	Asia/Kathmandu	0
+		Mirka		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.78502	81.97108	Asia/Kathmandu	0
+		Miyabari		NP	1	Jhapa	झापा	Koshi	कोशी	26.62612	88.01842	Asia/Kathmandu	0
+		Miyanbari		NP	1	Jhapa	झापा	Koshi	कोशी	26.62813	88.01912	Asia/Kathmandu	0
+		Mildanda		NP	1	Jhapa	झापा	Koshi	कोशी	26.68511	87.97184	Asia/Kathmandu	0
+		Milanchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.71715	88.17509	Asia/Kathmandu	0
+		Misindhura		NP	1	Jhapa	झापा	Koshi	कोशी	26.52378	87.75752	Asia/Kathmandu	0
+		Milchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.60604	88.08211	Asia/Kathmandu	0
+		Milanchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.6405	87.98294	Asia/Kathmandu	0
+		Mildanda		NP	1	Jhapa	झापा	Koshi	कोशी	26.6241	87.66891	Asia/Kathmandu	0
+		Mildanda		NP	1	Jhapa	झापा	Koshi	कोशी	26.6685	88.09609	Asia/Kathmandu	0
+		Milchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.64186	87.79606	Asia/Kathmandu	0
+		Mildanda		NP	1	Jhapa	झापा	Koshi	कोशी	26.62903	88.08774	Asia/Kathmandu	0
+		Miyanbari		NP	1	Jhapa	झापा	Koshi	कोशी	26.62677	88.08493	Asia/Kathmandu	0
+		Milchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.58939	87.71591	Asia/Kathmandu	0
+		Milanchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.56327	87.7091	Asia/Kathmandu	0
+		Milgaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.44807	87.95615	Asia/Kathmandu	0
+		Milgaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.44489	87.96031	Asia/Kathmandu	0
+		Milanchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.57396	88.01121	Asia/Kathmandu	0
+		Misratar		NP	1	Jhapa	झापा	Koshi	कोशी	26.76175	87.96616	Asia/Kathmandu	0
+		Milanchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.7355	87.96851	Asia/Kathmandu	0
+		Miyatol		NP	1	Jhapa	झापा	Koshi	कोशी	26.58737	87.69192	Asia/Kathmandu	0
+		Mithaiwalagaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.70069	88.10253	Asia/Kathmandu	0
+		Milanchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.69094	88.00775	Asia/Kathmandu	0
+		Milanchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.60088	87.81184	Asia/Kathmandu	0
+		Milanchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.62089	87.75887	Asia/Kathmandu	0
+		Micha		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.2736	82.15928	Asia/Kathmandu	0
+		Milan Chok		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.70684	80.55294	Asia/Kathmandu	0
+		Miju Bada		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.3381	81.76476	Asia/Kathmandu	0
+		Mildanda		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.81954	80.49428	Asia/Kathmandu	0
+		Mijhuniya		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.62929	82.80528	Asia/Kathmandu	0
+		Mitahawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.61307	82.92134	Asia/Kathmandu	0
+		Milan Chok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.15538	84.08778	Asia/Kathmandu	0
+		Midi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.35188	83.82792	Asia/Kathmandu	0
+		Mirsa		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.36677	83.96259	Asia/Kathmandu	0
+		Mijuredanda		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.22836	84.18735	Asia/Kathmandu	0
+		Misa		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.39572	84.15589	Asia/Kathmandu	0
+		Mije		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.41705	84.18853	Asia/Kathmandu	0
+		Miruwa		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.24055	83.98347	Asia/Kathmandu	0
+		Milan Chok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.208	83.97368	Asia/Kathmandu	0
+		Miruwa Chok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.24434	83.98803	Asia/Kathmandu	0
+		Milan Chok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20176	84.00426	Asia/Kathmandu	0
+		Min Bhawan		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.68759	85.34023	Asia/Kathmandu	0
+		Misagaun		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.72561	85.55903	Asia/Kathmandu	0
+		Midinchhap		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.65972	85.55463	Asia/Kathmandu	0
+		Milche		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.4148	85.4505	Asia/Kathmandu	0
+		Michotar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.60662	85.54096	Asia/Kathmandu	0
+		Miduswanra		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.2482	84.47108	Asia/Kathmandu	0
+		Misragaun		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.13867	84.34926	Asia/Kathmandu	0
+		Milang		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.23749	84.29255	Asia/Kathmandu	0
+		Misrigaun		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.20293	84.50954	Asia/Kathmandu	0
+		Misedanda		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.21701	84.54265	Asia/Kathmandu	0
+		Mipra		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.38019	84.39376	Asia/Kathmandu	0
+		Mirchaiyatol		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.89392	85.81156	Asia/Kathmandu	0
+		Mildanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.45467	84.90499	Asia/Kathmandu	0
+		Milerpa Cave		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.64234	84.04408	Asia/Kathmandu	0
+		Milanchok		NP	1	Morang	मोरङ	Koshi	कोशी	26.50878	87.31518	Asia/Kathmandu	0
+		Milanchok		NP	1	Morang	मोरङ	Koshi	कोशी	26.57774	87.52218	Asia/Kathmandu	0
+		Miltol		NP	1	Morang	मोरङ	Koshi	कोशी	26.64954	87.43171	Asia/Kathmandu	0
+		Miltol		NP	1	Morang	मोरङ	Koshi	कोशी	26.5567	87.28561	Asia/Kathmandu	0
+		Miyatol		NP	1	Morang	मोरङ	Koshi	कोशी	26.67863	87.37721	Asia/Kathmandu	0
+		Milanchok		NP	1	Morang	मोरङ	Koshi	कोशी	26.40632	87.31871	Asia/Kathmandu	0
+		Milandanda		NP	1	Morang	मोरङ	Koshi	कोशी	26.6157	87.59495	Asia/Kathmandu	0
+		Milanchok		NP	1	Morang	मोरङ	Koshi	कोशी	26.59592	87.54748	Asia/Kathmandu	0
+		Milanchok		NP	1	Morang	मोरङ	Koshi	कोशी	26.5277	87.28605	Asia/Kathmandu	0
+		Miyantol		NP	1	Morang	मोरङ	Koshi	कोशी	26.52361	87.25104	Asia/Kathmandu	0
+		Mildada		NP	1	Morang	मोरङ	Koshi	कोशी	26.65931	87.63563	Asia/Kathmandu	0
+		Misi		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.62158	83.63031	Asia/Kathmandu	0
+		Mithukaram		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.84046	84.10594	Asia/Kathmandu	0
+		Minamkot		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.83295	84.08401	Asia/Kathmandu	0
+		Misauliya		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.5891	83.71778	Asia/Kathmandu	0
+		Mirchauli		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.58682	83.72099	Asia/Kathmandu	0
+		Misragaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.90058	85.30016	Asia/Kathmandu	0
+		Mirchet		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.00774	85.13199	Asia/Kathmandu	0
+		Mishraphant		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.91406	85.30713	Asia/Kathmandu	0
+		Mijartol		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.84522	85.32048	Asia/Kathmandu	0
+		Mishragaun		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.34581	86.31558	Asia/Kathmandu	0
+		Midan Gaun		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.75599	83.65777	Asia/Kathmandu	0
+		Mityal		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.79695	83.93264	Asia/Kathmandu	0
+		Mityal		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76163	83.91433	Asia/Kathmandu	0
+		Mityal		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.768	83.93216	Asia/Kathmandu	0
+		Milan Chok		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.32812	83.59255	Asia/Kathmandu	0
+		Mithlang		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.01564	83.60596	Asia/Kathmandu	0
+		Milanchok		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.14732	84.93245	Asia/Kathmandu	0
+		Mirjapur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.08067	84.66846	Asia/Kathmandu	0
+		Mirjapur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.07564	84.66929	Asia/Kathmandu	0
+		Mitheap		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.9437	82.82152	Asia/Kathmandu	0
+		Mirsing		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.08446	82.62787	Asia/Kathmandu	0
+		Mithuawa		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.88448	85.2724	Asia/Kathmandu	0
+		Mirul		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.47581	82.63122	Asia/Kathmandu	0
+		Mirul sibari		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.46824	82.62604	Asia/Kathmandu	0
+		Mirul sibari		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.4657	82.62038	Asia/Kathmandu	0
+		Miujakhor		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3886	82.78034	Asia/Kathmandu	0
+		Misidanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3727	82.53417	Asia/Kathmandu	0
+		Misibang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33935	82.59758	Asia/Kathmandu	0
+		Mijhang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.26487	82.71518	Asia/Kathmandu	0
+		Milan Chok		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.24064	82.82762	Asia/Kathmandu	0
+		Mirgubhalne		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.62711	82.80468	Asia/Kathmandu	0
+		Minmihawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.57067	83.30047	Asia/Kathmandu	0
+		Mirgauliya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.62545	83.53223	Asia/Kathmandu	0
+		Midhawaliya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.52031	83.45204	Asia/Kathmandu	0
+		Mirgauliya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.51802	83.46344	Asia/Kathmandu	0
+		Mirindin		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.43828	87.34454	Asia/Kathmandu	0
+		Miyantol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.63544	86.66104	Asia/Kathmandu	0
+		Mirchaiyatol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.93967	85.70691	Asia/Kathmandu	0
+		Miyankhor		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.97769	85.66023	Asia/Kathmandu	0
+		Miyankhor (Birendra Bajar)		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.97217	85.66016	Asia/Kathmandu	0
+		Milanchok		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.10961	85.51292	Asia/Kathmandu	0
+		Mithuwa		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.81471	85.42483	Asia/Kathmandu	0
+		Miyantol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.93649	85.68554	Asia/Kathmandu	0
+		Mirja Hathiaul		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.77561	85.3587	Asia/Kathmandu	0
+		Mirjapur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.79615	85.38965	Asia/Kathmandu	0
+		Mirjapurtol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.78888	85.38703	Asia/Kathmandu	0
+		Mirjapur Mathtol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.80517	85.39066	Asia/Kathmandu	0
+		Mithalapur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.02968	85.4406	Asia/Kathmandu	0
+		MidiBagad		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58222	80.86273	Asia/Kathmandu	0
+		Midi		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58678	80.86714	Asia/Kathmandu	0
+		Mirre		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.6867	85.80197	Asia/Kathmandu	0
+		Mirchaiya		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.86015	86.17203	Asia/Kathmandu	0
+		Mirchaiya		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.86327	86.17814	Asia/Kathmandu	0
+		Mirjapur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.65921	86.45861	Asia/Kathmandu	0
+		Mirchaiya		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.82533	86.24939	Asia/Kathmandu	0
+		Mirchaiya		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.83217	86.25454	Asia/Kathmandu	0
+		Miklakharka		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.55007	86.91337	Asia/Kathmandu	0
+		Minbo La		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.8476	86.88858	Asia/Kathmandu	0
+		Mindupakhe		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.46952	86.59639	Asia/Kathmandu	0
+		Mikiyun Goth		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.84068	86.78352	Asia/Kathmandu	0
+		Milingo		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.84638	86.78156	Asia/Kathmandu	0
+		Minbo		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.85405	86.82239	Asia/Kathmandu	0
+		Mingmo		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.86173	86.6356	Asia/Kathmandu	0
+		Miyantol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.47434	87.21087	Asia/Kathmandu	0
+		Miyantol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.57459	87.14392	Asia/Kathmandu	0
+		Milanchok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.80251	87.29693	Asia/Kathmandu	0
+		Miyantol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.55972	87.27719	Asia/Kathmandu	0
+		Miyantol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.57899	87.29031	Asia/Kathmandu	0
+		Milanchok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.66205	87.28506	Asia/Kathmandu	0
+		Miyantol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.64134	87.26544	Asia/Kathmandu	0
+		Miyantol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.5939	87.23561	Asia/Kathmandu	0
+		Milanchok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.77116	87.3227	Asia/Kathmandu	0
+		Milanchok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.61933	87.03767	Asia/Kathmandu	0
+		Miyantol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.61276	87.03731	Asia/Kathmandu	0
+		Miltol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.52857	87.22181	Asia/Kathmandu	0
+		Milan Choak		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.84546	81.31373	Asia/Kathmandu	0
+		Migu		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48653	81.79086	Asia/Kathmandu	0
+		Mijardanda		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.56958	81.717	Asia/Kathmandu	0
+		Mirachandi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96767	83.56016	Asia/Kathmandu	0
+		Mirudanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.15099	83.88896	Asia/Kathmandu	0
+		Minangkot		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96653	83.82544	Asia/Kathmandu	0
+		Mirdi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99954	83.86281	Asia/Kathmandu	0
+		Mitdanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.922	83.74675	Asia/Kathmandu	0
+		Milanchowk		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.87915	83.91983	Asia/Kathmandu	0
+		Mirmi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97243	83.58148	Asia/Kathmandu	0
+		Mirdi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98743	83.77536	Asia/Kathmandu	0
+		Milian Chok		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91027	84.52774	Asia/Kathmandu	0
+		Migi		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33636	81.41565	Asia/Kathmandu	0
+		Mirindi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01745	84.03437	Asia/Kathmandu	0
+		Minamkot		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03239	84.0315	Asia/Kathmandu	0
+		Miyagaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.93741	83.99163	Asia/Kathmandu	0
+		Mirchhulun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.95615	84.09672	Asia/Kathmandu	0
+		Miniswanra		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.95146	84.08986	Asia/Kathmandu	0
+		Mijethum		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00336	84.1633	Asia/Kathmandu	0
+		Mishra Dihi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.10588	84.31279	Asia/Kathmandu	0
+		Mistur		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12034	81.22391	Asia/Kathmandu	0
+		Migran		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.51815	87.72613	Asia/Kathmandu	0
+		Mikladin		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.50746	87.61467	Asia/Kathmandu	0
+		Mitlung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.41542	87.69152	Asia/Kathmandu	0
+		Mishratar		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.2938	87.84388	Asia/Kathmandu	0
+		Miktela		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.29286	87.81198	Asia/Kathmandu	0
+		Minasika		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.05799	86.65067	Asia/Kathmandu	0
+		Milahaniyan		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.11191	81.69527	Asia/Kathmandu	0
+		Miyapurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.88075	81.89717	Asia/Kathmandu	0
+		Milanchok		NP	2	Bara	बारा	Madhesh	मधेश	27.08157	85.08515	Asia/Kathmandu	0
+		Miltol		NP	2	Bara	बारा	Madhesh	मधेश	27.2407	85.15052	Asia/Kathmandu	0
+	मिरकोट गोरखा	Mirkot	मिरकोट गोरखा	NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.99406	84.5372	Asia/Kathmandu	0
+		Mindiptana		ID	PS					-5.86386	140.69253	Asia/Jayapura	0
+		Middle Marsyangdi Hydroelectric Power Plant		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.189	84.4195	Asia/Kathmandu	0
+miterisagu		Miteri̇̄sā̃gu		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.97533	85.9584	Asia/Kathmandu	0
+		Mirones		PA	12					8.55735	-81.7275	America/Panama	0
+mithuawa		Miṭhuāwā		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.88428	85.31712	Asia/Kathmandu	0
+mithuawa		Miṭhuāwā		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.81282	85.42398	Asia/Kathmandu	0
+		Mittakpheap		KH	28					10.62268	103.52473	Asia/Phnom_Penh	0
+micheldorf in kaernten		Micheldorf in Kärnten		AT	02					46.91465	14.42733	Europe/Vienna	0
+miyakhor		Miyā̃khor		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.97532	85.65736	Asia/Kathmandu	0
+miyatol		Miyā̃ṭol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.93577	85.68284	Asia/Kathmandu	0
+miyabari		Miyā̃bāri̇̄		NP	1	Jhapa	झापा	Koshi	कोशी	26.62548	88.08495	Asia/Kathmandu	0
+mildada		Milḍā̃ḍā		NP	1	Jhapa	झापा	Koshi	कोशी	26.62887	88.08739	Asia/Kathmandu	0
+mildada		Milḍā̃ḍā		NP	1	Jhapa	झापा	Koshi	कोशी	26.66642	88.09471	Asia/Kathmandu	0
+mijaregau		Mijāregāũ		NP	1	Ilam	इलाम	Koshi	कोशी	26.93104	88.01193	Asia/Kathmandu	0
+miheldada		Mihelḍā̃ḍā		NP	1	Ilam	इलाम	Koshi	कोशी	26.98258	88.05856	Asia/Kathmandu	0
+mildada		Milḍā̃ḍā		NP	1	Jhapa	झापा	Koshi	कोशी	26.68541	87.97325	Asia/Kathmandu	0
+miyatol		Miyā̃ṭol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.61207	87.03849	Asia/Kathmandu	0
+miyatol		Miyā̃ṭol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.57243	87.14225	Asia/Kathmandu	0
+miyatol		Miyā̃ṭol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.59067	87.23244	Asia/Kathmandu	0
+miyatol		Miyā̃ṭol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.52146	87.24736	Asia/Kathmandu	0
+miyatol		Miyā̃ṭol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.64168	87.26396	Asia/Kathmandu	0
+miyatol		Miyāṭol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.55838	87.27514	Asia/Kathmandu	0
+miyatol		Miyā̃ṭol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.57771	87.28733	Asia/Kathmandu	0
+		Mimasaka		JP	31					35.04138	134.22443	Asia/Tokyo	0
+		Miyoshi		JP	39					33.92541	133.85674	Asia/Tokyo	0
+		Mijo		KR	20					34.7128	128.04605	Asia/Seoul	0
+mitdada		Mitḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.9199	83.74308	Asia/Kathmandu	0
+minankot		Mināṅkoṭ		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96568	83.82289	Asia/Kathmandu	0
+mildada		Milḍā̃ḍā		NP	1	Jhapa	झापा	Koshi	कोशी	26.62328	87.66879	Asia/Kathmandu	0
+milandada		Milanḍā̃ḍā		NP	1	Morang	मोरङ	Koshi	कोशी	26.61336	87.59454	Asia/Kathmandu	0
+miniswara		Mini̇̄swā̃rā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.95153	84.08489	Asia/Kathmandu	0
+		Mitaka		JP	40					35.68361	139.56002	Asia/Tokyo	0
+mildada		Milḍā̃ḍā		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.45285	84.90411	Asia/Kathmandu	0
+		Miryeok		KR	16					34.80134	127.08749	Asia/Seoul	0
+mildada		Milḍā̃ḍā		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.81676	80.49523	Asia/Kathmandu	0
+mijardada		Mijārḍā̃ḍā		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.56649	81.71439	Asia/Kathmandu	0
+misidada		Misiḍā̃ḍā		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37048	82.53236	Asia/Kathmandu	0
+minmo		Miṅmo		NP	1			Koshi	कोशी	27.86084	86.63519	Asia/Kathmandu	0
+mi		Mi̇̄		NP	4			Gandaki Pradesh	गण्डकी	29.13129	84.02668	Asia/Kathmandu	0
+miyatol		Miyā̃ṭol		NP	2			Madhesh	मधेश	26.63506	86.66222	Asia/Kathmandu	0
+midi bagad		Miḍi̇̄ Bagaḍ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.57636	80.86421	Asia/Kathmandu	0
+mitlun		Mitluṅ		NP	1			Koshi	कोशी	27.41434	87.69239	Asia/Kathmandu	0
+		Mignada		GN	K					11.63353	-9.63254	Africa/Conakry	0
+milgau		Milgāũ		NP	1			Koshi	कोशी	26.44643	87.95529	Asia/Kathmandu	0
+mijhin		Mijhiṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.26384	82.7136	Asia/Kathmandu	0
+mirsin		Mirsiṅ		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.08301	82.62543	Asia/Kathmandu	0
+mirudada		Miruḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.1494	83.88646	Asia/Kathmandu	0
+		Milagro		EC	08					-3.628	-79.66126	America/Guayaquil	0
+milchauraha		Milchaurāhā		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08555	80.55793	Asia/Kathmandu	0
+		Michalowo		PL	85					53.72593	19.37199	Europe/Warsaw	0
+miyatol		Miyā̃ṭol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.47255	87.2076	Asia/Kathmandu	0
+milli		Milli̇̄		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.68722	85.43278	Asia/Kathmandu	0

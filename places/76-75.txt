@@ -1,0 +1,60 @@
+vung tau		Vũng Tàu		VN	79					10.34599	107.08426	Asia/Ho_Chi_Minh	464860
+		Vuosaari		FI	01					60.20963	25.14195	Europe/Helsinki	38961
+vuyyuru		Vuyyūru		IN	02					16.36307	80.84406	Asia/Kolkata	36755
+		Vushtrri		XK	10097358					42.82306	20.9675	Europe/Belgrade	30651
+		Vught		NL	06					51.65333	5.2875	Europe/Amsterdam	25043
+		Vukovar		HR	18					45.35161	19.00225	Europe/Zagreb	22255
+		Vulcan		RO	21					45.38333	23.26667	Europe/Bucharest	19772
+		Vura		SB	14					-9.44203	159.98877	Pacific/Guadalcanal	18753
+vulcanesti		Vulcăneşti		MD	51					45.68492	28.40613	Europe/Chisinau	14352
+		Vuhledar		UA	05					47.77973	37.24999	Europe/Kyiv	14144
+		Vuktyl		RU	34					63.8478	57.30987	Europe/Moscow	13693
+		Vubatalai		IN	25					11.35974	76.76495	Asia/Kolkata	10852
+		Vurnary		RU	16					55.49044	46.96479	Europe/Moscow	10825
+vu ban		Vụ Bản		VN	25					20.4642	105.44348	Asia/Bangkok	9497
+vuong loc		Vượng Lộc		VN	42					18.4806	105.73372	Asia/Bangkok	8866
+		Vuores		FI	06					61.431	23.81184	Europe/Helsinki	7449
+		Vuhlehirsk		UA	05					48.31488	38.27179	Europe/Kyiv	7294
+		Vuokatti		FI	18					64.14466	28.28196	Europe/Helsinki	6183
+		Vulcan		RO	09					45.63333	25.41667	Europe/Bucharest	5493
+vurpar		Vurpăr		RO	01					46.0	23.46667	Europe/Bucharest	5215
+		Vuvulane		SZ	02					-26.07427	31.87672	Africa/Mbabane	4155
+vulturesti		Vultureşti		RO	34					47.51667	26.45	Europe/Bucharest	3771
+		Vukovije Donje		BA	01					44.46209	18.74941	Europe/Sarajevo	3535
+		Vucht		BE	VLG					50.97832	5.711	Europe/Brussels	3410
+		Vulturu		RO	40					45.61667	27.41667	Europe/Bucharest	3344
+		Vuwani		ZA	09					-23.13524	30.42136	Africa/Johannesburg	3343
+		Vurghun		AZ	05					41.09524	45.47111	Asia/Baku	3200
+vulcana bai		Vulcana Băi		RO	16					45.07982	25.38219	Europe/Bucharest	2972
+vulturesti		Vultureşti		RO	29					44.73333	24.31667	Europe/Bucharest	2790
+		Vulpeni		RO	29					44.46667	23.91667	Europe/Bucharest	2669
+		Vuolijoki		FI	18					64.18538	26.99547	Europe/Helsinki	2557
+		Vulcana-Pandele		RO	16					45.01558	25.39319	Europe/Bucharest	2480
+vu quang		Vũ Quang		VN	42					18.38385	105.5059	Asia/Bangkok	2449
+		Vutcani		RO	38					46.46667	27.96667	Europe/Bucharest	2391
+vurpar		Vurpăr		RO	33					45.9	24.35	Europe/Bucharest	2322
+vulturesti		Vultureşti		RO	38					46.81667	27.53333	Europe/Bucharest	2320
+		Vulaines-sur-Seine		FR	11					48.43186	2.76476	Europe/Paris	2273
+		Vultureni		RO	04					46.36667	27.28333	Europe/Bucharest	2171
+vulturesti		Vulturești		RO	03					45.06618	25.08347	Europe/Bucharest	1984
+		Vulcan		CA	01					50.40008	-113.25189	America/Edmonton	1917
+		Vuren		NL	03					51.825	5.04583	Europe/Amsterdam	1880
+		Vuadens		CH	FR					46.61545	7.01732	Europe/Zurich	1835
+		Vuzenica		SI	E6					46.59662	15.16346	Europe/Ljubljana	1580
+		Vultureni		RO	13					46.96667	23.56667	Europe/Bucharest	1551
+		Vulcana de Sus		RO	16					45.10125	25.35826	Europe/Bucharest	1433
+		Vuhokesa		SB	14					-9.4357	159.96305	Pacific/Guadalcanal	1328
+		Vue		FR	52					47.19865	-1.88108	Europe/Paris	1324
+		Vuhliar		UA	05					48.01599	38.05886	Europe/Kyiv	1245
+vukatane		Vukatanë		AL	49					42.02806	19.54778	Europe/Tirane	1113
+vulcaneasa		Vulcăneasa		RO	40					45.77388	26.90981	Europe/Bucharest	1101
+		Vurste		BE	VLG					50.94321	3.68307	Europe/Brussels	1031
+		Vuka		HR	10					45.43389	18.505	Europe/Zagreb	764
+		Vulturu		RO	14					44.65	28.26667	Europe/Bucharest	741
+vucilcevo		Vučilčevo		HR	20					45.9574	15.71966	Europe/Zagreb	130
+		Vuonnabahta		NO	05					70.17278	28.55598	Europe/Oslo	0
+vung liem		Vũng Liêm		VN	86					10.09576	106.18548	Asia/Ho_Chi_Minh	0
+		Vuarrens		CH	VD					46.68578	6.64793	Europe/Zurich	0
+vu thu		Vũ Thư		VN	33					20.43671	106.29116	Asia/Bangkok	0
+vuong		Vương		VN	33					20.7011	106.11751	Asia/Bangkok	0
+		Vuisternens-devant-Romont		CH	FR					46.65312	6.92958	Europe/Zurich	0

@@ -1,0 +1,85 @@
+		Aachen		DE	07					50.77664	6.08342	Europe/Berlin	265208
+		Aalborg		DK	19					57.048	9.9187	Europe/Copenhagen	142937
+		Aalst		BE	VLG					50.93604	4.0355	Europe/Brussels	77534
+		Aalen		DE	01					48.83777	10.0933	Europe/Berlin	67085
+aarsal		Aarsâl		LB	11					34.17944	36.42083	Asia/Beirut	50000
+		Aarschot		BE	VLG					50.98715	4.83695	Europe/Brussels	27656
+		Aarau		CH	AG					47.39254	8.04422	Europe/Zurich	21503
+		Aalten		NL	03					51.925	6.58056	Europe/Amsterdam	19141
+		Aalter		BE	VLG					51.09017	3.44693	Europe/Brussels	18802
+		Aabenraa		DK	21					55.04434	9.41741	Europe/Copenhagen	16401
+		Aartselaar		BE	VLG					51.13412	4.38678	Europe/Brussels	14193
+		Aalsmeer		NL	07					52.25917	4.75972	Europe/Amsterdam	13730
+		Aalanden		NL	15					52.53334	6.10069	Europe/Amsterdam	13375
+aajaltoun		Aajaltoûn		LB	05					33.96528	35.68278	Asia/Beirut	10000
+		Aars		DK	19					56.80399	9.51441	Europe/Copenhagen	8474
+		Aadorf		CH	TG					47.49204	8.90099	Europe/Zurich	7620
+		Aarburg		CH	AG					47.32067	7.89986	Europe/Zurich	6828
+aaitanit		Aaïtanît		LB	08					33.56139	35.67028	Asia/Beirut	6800
+		Aamadi		IN	37					20.77097	81.48991	Asia/Kolkata	6600
+		Aalburg		NL	06					51.75482	5.13156	Europe/Amsterdam	6588
+		Aachar Leak		KH	05					12.72553	104.89426	Asia/Phnom_Penh	5805
+		Aarle-Rixtel		NL	06					51.50976	5.63839	Europe/Amsterdam	5125
+		Aartrijke		BE	VLG					51.11915	3.09076	Europe/Brussels	4837
+		Aarwangen		CH	BE					47.23845	7.76854	Europe/Zurich	4171
+		Aanislag		PH	05					13.0748	123.703	Asia/Manila	4061
+		Aarberg		CH	BE					47.04439	7.27578	Europe/Zurich	3911
+		Aalst		NL	06					51.39667	5.47778	Europe/Amsterdam	3480
+		Aasiaat		GL	11839534					68.70869	-52.86366	America/Nuuk	3005
+		Aarsele		BE	VLG					50.99663	3.41954	Europe/Brussels	2959
+		Aalbeke		BE	VLG					50.77848	3.22952	Europe/Brussels	2922
+		Aanjar		LB	08					33.72778	35.93111	Asia/Beirut	2400
+		Aach		DE	01					47.8424	8.85384	Europe/Berlin	2248
+		Aaigem		BE	VLG					50.88921	3.93674	Europe/Brussels	2098
+		Aardenburg		NL	10					51.27333	3.44722	Europe/Amsterdam	2005
+		Aalden		NL	01					52.79	6.71806	Europe/Amsterdam	1625
+		Aalst		NL	03					51.7825	5.12778	Europe/Amsterdam	1580
+		Aagtekerke		NL	10					51.54667	3.50972	Europe/Amsterdam	1245
+		Aach		DE	08					49.78333	6.6	Europe/Berlin	1151
+		Aalma ech Chaab		LB	06					33.10454	35.18195	Asia/Beirut	1080
+aats'i		Aats’i		GE	02					43.13639	40.73222	Asia/Tbilisi	1061
+		Aar		IN	24					24.50774	73.57687	Asia/Kolkata	1007
+		Aas		NO	21					63.05	11.65	Europe/Oslo	0
+		Aakhali		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06825	80.50887	Asia/Kathmandu	0
+		Aamsaini		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1493	80.46459	Asia/Kathmandu	0
+		Aasurpa		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35777	80.63589	Asia/Kathmandu	0
+		Aad		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2313	80.43093	Asia/Kathmandu	0
+		Aarukharka		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.73869	81.73964	Asia/Kathmandu	0
+		Aaltigaira		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.70314	81.69871	Asia/Kathmandu	0
+		Aatipakhar		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.8177	82.54542	Asia/Kathmandu	0
+		Aamkhet		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.69425	80.41221	Asia/Kathmandu	0
+		Aamtola		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.71445	80.38338	Asia/Kathmandu	0
+		Aamtola		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29042	80.7385	Asia/Kathmandu	0
+		Aarukharka		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0532	80.67987	Asia/Kathmandu	0
+		Aarubata		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05183	80.7378	Asia/Kathmandu	0
+		Aati		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14799	80.72626	Asia/Kathmandu	0
+		Aare		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.13407	80.698	Asia/Kathmandu	0
+		Aaletar		NP	1	Ilam	इलाम	Koshi	कोशी	26.77886	87.9257	Asia/Kathmandu	0
+		Aaptari		NP	1	Ilam	इलाम	Koshi	कोशी	26.77799	87.87556	Asia/Kathmandu	0
+		Aarubote		NP	1	Ilam	इलाम	Koshi	कोशी	26.83719	87.99431	Asia/Kathmandu	0
+		Aanandaganj		NP	1	Jhapa	झापा	Koshi	कोशी	26.63039	88.00522	Asia/Kathmandu	0
+		Aanpghachhi		NP	1	Jhapa	झापा	Koshi	कोशी	26.66842	88.06319	Asia/Kathmandu	0
+		Aasiram		NP	1	Jhapa	झापा	Koshi	कोशी	26.58128	88.02944	Asia/Kathmandu	0
+		Aasmanbari		NP	1	Jhapa	झापा	Koshi	कोशी	26.55516	88.00734	Asia/Kathmandu	0
+		Aasamitol		NP	1	Jhapa	झापा	Koshi	कोशी	26.65039	88.16297	Asia/Kathmandu	0
+		Aayabari		NP	1	Jhapa	झापा	Koshi	कोशी	26.65394	88.13679	Asia/Kathmandu	0
+		Aambagiya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.76369	80.72555	Asia/Kathmandu	0
+		Aampani		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.89832	80.62349	Asia/Kathmandu	0
+		Aamsera		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00092	80.71717	Asia/Kathmandu	0
+		Aampani		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03402	80.62879	Asia/Kathmandu	0
+		Aampani		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00056	80.56365	Asia/Kathmandu	0
+		Aamsoti		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02139	80.6022	Asia/Kathmandu	0
+		Aamsera		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00222	80.60204	Asia/Kathmandu	0
+		Aaurahaniya		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.57237	82.92232	Asia/Kathmandu	0
+		Aamchaura		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45279	80.31978	Asia/Kathmandu	0
+		Aabar		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.6431	85.86818	Asia/Kathmandu	0
+		Aagepur		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.67456	85.83081	Asia/Kathmandu	0
+		Aala		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54508	80.40391	Asia/Kathmandu	0
+		Aansidhara		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.58918	82.09611	Asia/Kathmandu	0
+		Aambas		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.55668	83.83865	Asia/Kathmandu	0
+		Aatitar		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.9173	82.84213	Asia/Kathmandu	0
+		Aaruma		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5565	80.53255	Asia/Kathmandu	0
+		Aama		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.42291	83.26567	Asia/Kathmandu	0
+		Aasidawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.58818	83.2378	Asia/Kathmandu	0
+		Aarkhabang		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.22	83.13	Asia/Kathmandu	0
+aapkholigau		Ā̃āpkholi̇̄gāũ		NP	6			Karnali Pradesh	कर्णाली	28.48724	81.59636	Asia/Kathmandu	0

@@ -1,0 +1,1774 @@
+		London		GB	ENG					51.50853	-0.12574	Europe/London	8961989
+		Los Angeles		US	CA					34.05223	-118.24368	America/Los_Angeles	3820914
+lome		Lomé		TG	24					6.12874	1.22154	Africa/Lome	2188376
+		Longyan		CN	07					25.07485	117.01775	Asia/Shanghai	1025087
+lodz		Łódź		PL	74					51.77058	19.47395	Europe/Warsaw	639890
+		Louisville		US	KY					38.25424	-85.75941	America/Kentucky/Louisville	624444
+		Londrina		BR	18					-23.31028	-51.16278	America/Sao_Paulo	581382
+		Loni		IN	36					28.75143	77.29023	Asia/Kolkata	516082
+		Loudi		CN	11					27.73444	111.99444	Asia/Shanghai	497171
+		Long Beach		US	CA					33.76696	-118.18923	America/Los_Angeles	474140
+		Longshan		CN	05					42.88545	125.1367	Asia/Shanghai	465249
+		London		CA	08					42.98339	-81.23304	America/Toronto	422324
+		Lobito		AO	01					-12.3644	13.53601	Africa/Luanda	393079
+		Long Bien		VN	01					21.03333	105.9	Asia/Bangkok	347829
+		Logan City		AU	04					-27.63917	153.10944	Australia/Brisbane	345098
+long xuyen		Long Xuyên		VN	91					10.38639	105.43518	Asia/Ho_Chi_Minh	286140
+		Loja		EC	12					-3.99313	-79.20422	America/Guayaquil	274112
+		Longling County		CN	29					24.58663	98.68934	Asia/Shanghai	270000
+		Los Mochis		MX	25					25.79097	-108.99825	America/Mazatlan	256613
+		Los Teques		VE	15					10.34954	-67.04266	America/Caracas	252242
+		Longueuil		CA	10					45.5152	-73.46818	America/Toronto	229330
+		Longgang		CN	30					22.72289	114.26326	Asia/Shanghai	215273
+		Loa Janan		ID	14					-0.58295	117.09503	Asia/Makassar	212816
+long khanh		Long Khánh		VN	75					10.92655	107.24783	Asia/Ho_Chi_Minh	171276
+		Longfeng		CN	08					46.53168	125.1038	Asia/Shanghai	152074
+logrono		Logroño		ES	27					42.46615	-2.45115	Europe/Madrid	151164
+		Lodhran		PK	04					29.5339	71.63244	Asia/Karachi	144512
+los angeles		Los Ángeles		CL	06					-37.46973	-72.35366	America/Santiago	125430
+		Longshui		CN	33					29.56555	105.76205	Asia/Shanghai	121609
+		Longjing		CN	05					42.77131	129.42307	Asia/Shanghai	117185
+los banos		Los Baños		PH	40					14.17025	121.24181	Asia/Manila	117030
+		Lower Hutt		NZ	G2					-41.21667	174.91667	Pacific/Auckland	114200
+		Louga		SN	13					15.61867	-16.22436	Africa/Dakar	113365
+		Lomas de Zamora		AR	01					-34.7574	-58.40279	America/Argentina/Buenos_Aires	111897
+		Lowell		US	MA					42.63342	-71.31617	America/New_York	110699
+		Longjiang		CN	08					47.33601	123.196	Asia/Shanghai	106384
+		Lo Prado		CL	12					-33.4443	-70.72552	America/Santiago	104316
+		Los Puertos de Altagracia		VE	23					10.71492	-71.52168	America/Caracas	101527
+		Los Rastrojos		VE	13					10.02588	-69.24166	America/Caracas	100497
+		Lod		IL	02					31.95257	34.89167	Asia/Jerusalem	94189
+		Lorca		ES	31					37.67119	-1.7017	Europe/Madrid	93079
+		Longonjo		AO	08					-12.90795	15.24845	Africa/Luanda	92103
+		Longmont		US	CO					40.16721	-105.10193	America/Denver	92088
+		Longquan		CN	29					24.67193	102.1613	Asia/Shanghai	91534
+		Lodja		CD	27					-3.52105	23.6005	Africa/Lubumbashi	91409
+		Lorena		BR	27					-22.73083	-45.12472	America/Sao_Paulo	89125
+		Londonderry County Borough		GB	NIR					54.99721	-7.30917	Europe/London	87153
+		Louis Trichardt		ZA	09					-23.04385	29.90319	Africa/Johannesburg	86854
+		Longnan		CN	15					33.39791	104.91703	Asia/Shanghai	85826
+		Los Reyes Acaquilpan		MX	15					19.35822	-98.97671	America/Mexico_City	85359
+		Lodwar		KE	51					3.11988	35.59642	Africa/Nairobi	82970
+		Longview		US	TX					32.5007	-94.74049	America/Chicago	82287
+		Loushanguan		CN	18					28.1368	106.822	Asia/Shanghai	80344
+		Loveland		US	CO					40.39776	-105.07498	America/Denver	75182
+		Longgang		CN	33					29.69744	105.71369	Asia/Shanghai	74605
+		Logan Square		US	IL					41.92337	-87.69922	America/Chicago	73702
+		Lost Mountain		US	GA					33.94066	-84.70244	America/New_York	73312
+		Lowestoft		GB	ENG					52.47523	1.75167	Europe/London	71327
+		Loures		PT	14					38.83091	-9.16845	Europe/Lisbon	66231
+		Longshan		CN	29					24.60089	98.70418	Asia/Shanghai	65192
+		Loughborough		GB	ENG					52.76667	-1.2	Europe/London	64884
+		Lodi		US	CA					38.1302	-121.27245	America/Los_Angeles	64596
+		Lorain		US	OH					41.45282	-82.18237	America/New_York	63647
+		Los Andes		CL	01					-32.83369	-70.59827	America/Santiago	63009
+lomza		Łomża		PL	81					53.17806	22.05935	Europe/Warsaw	62019
+		Longfeng		CN	12					30.38793	109.50706	Asia/Shanghai	61862
+long my		Long Mỹ		VN	92					9.68141	105.57226	Asia/Ho_Chi_Minh	61781
+		Lobnya		RU	47					56.02714	37.46793	Europe/Moscow	61772
+		Lokoja		NG	41					7.79688	6.74048	Africa/Lagos	60579
+		Longgang		CN	25					37.65181	120.33063	Asia/Shanghai	60444
+		Longgu		CN	04					34.90333	116.80667	Asia/Shanghai	59086
+		Los Patios		CO	21					7.83793	-72.5037	America/Bogota	58661
+		Lonavla		IN	16					18.75275	73.40575	Asia/Kolkata	58562
+		Loum		CM	05					4.7182	9.7351	Africa/Douala	58554
+		Los Dos Caminos		VE	15					10.49389	-66.82863	America/Caracas	58168
+		Lorient		FR	53					47.74817	-3.37177	Europe/Paris	58112
+		Longtan		CN	33					28.75716	108.96414	Asia/Shanghai	57769
+		Lop Buri		TH	34					14.79808	100.65397	Asia/Bangkok	57761
+lohardaga		Lohārdagā		IN	38					23.43305	84.67992	Asia/Kolkata	57411
+		Longshi		CN	33					30.21469	106.45743	Asia/Shanghai	56142
+		Lozova		UA	07					48.89066	36.31412	Europe/Kyiv	54026
+		Los Polvorines		AR	01					-34.50316	-58.70596	America/Argentina/Buenos_Aires	53354
+		Louveira		BR	27					-23.08639	-46.95056	America/Sao_Paulo	51847
+		Lower Sackville		CA	07					44.77599	-63.67865	America/Halifax	51749
+		Logan		US	UT					41.73549	-111.83439	America/Denver	50371
+		LOHAS Park		HK	NSK					22.29315	114.27245	Asia/Hong_Kong	50000
+		Long Eaton		GB	ENG					52.89855	-1.27136	Europe/London	47898
+		Lota		CL	06					-37.08994	-73.1577	America/Santiago	47339
+		Lokossa		BJ	15					6.63869	1.71674	Africa/Porto-Novo	47246
+loerrach		Lörrach		DE	01					47.61497	7.66457	Europe/Berlin	47002
+		Lohja		FI	01					60.24859	24.06534	Europe/Helsinki	45686
+		Loreto		IT	09					45.49027	9.22258	Europe/Rome	44572
+		Lompoc		US	CA					34.63915	-120.45794	America/Los_Angeles	44164
+		Lombard		US	IL					41.88003	-88.00784	America/Chicago	43797
+		Lomonosov		RU	66					59.90612	29.77253	Europe/Moscow	42505
+		Lokeren		BE	VLG					51.10364	3.99339	Europe/Brussels	41438
+		Loma Bonita		MX	20					18.10766	-95.88053	America/Mexico_City	40934
+		Lodi		IT	09					45.30989	9.50085	Europe/Rome	40767
+		Lorica		CO	12					9.23648	-75.8135	America/Bogota	40605
+lordegan		Lordegān		IR	03					31.51338	50.82672	Asia/Tehran	40528
+loehne		Löhne		DE	07					52.18848	8.6922	Europe/Berlin	39521
+		Los Reyes de Salgado		MX	16					19.58854	-102.47333	America/Mexico_City	39209
+		Longshan		CN	15					35.03194	106.08056	Asia/Shanghai	37976
+		Los Rosales		ES	29					40.35572	-3.68855	Europe/Madrid	37808
+		Loralai		PK	02					30.37051	68.59795	Asia/Karachi	37787
+		Los Banos		US	CA					37.05828	-120.84992	America/Los_Angeles	37457
+		Longview		US	WA					46.13817	-122.93817	America/Los_Angeles	36848
+		Los Palacios y Villafranca		ES	51					37.16181	-5.92433	Europe/Madrid	36824
+		Longtan		CN	33					29.44631	107.10217	Asia/Shanghai	36511
+		Los Realejos		ES	53					28.38487	-16.58275	Atlantic/Canary	36405
+		Longxing		CN	33					29.70199	106.7911	Asia/Shanghai	36297
+		Lodi - Corvetto		IT	09					45.43581	9.22879	Europe/Rome	36129
+		Lobos		AR	01					-35.18537	-59.09788	America/Argentina/Buenos_Aires	35719
+		Longhe		CN	33					29.83957	107.98508	Asia/Shanghai	35701
+		Longhe		CN	33					30.01753	107.18044	Asia/Shanghai	35561
+		Loei		TH	18					17.49052	101.72749	Asia/Bangkok	35273
+		Los Angeles		ES	29					40.35579	-3.69914	Europe/Madrid	34827
+		Longqiao		CN	33					29.71034	107.29437	Asia/Shanghai	34541
+logiya		Logīya		ET	45					11.72615	40.9797	Africa/Addis_Ababa	34500
+		Lower West Side		US	IL					41.8542	-87.66561	America/Chicago	34410
+		Longfeng		CN	33					29.81527	106.42906	Asia/Shanghai	33981
+		Long Beach		US	NY					40.58844	-73.65791	America/New_York	33550
+		Loughton		GB	ENG					52.43333	-2.56667	Europe/London	33346
+		Lola		GN	N					7.8	-8.53333	Africa/Conakry	32555
+		Lower Earley		GB	ENG					51.42708	-0.91979	Europe/London	32000
+		Lommel		BE	VLG					51.23074	5.31349	Europe/Brussels	31993
+		Longju		CN	33					30.6109	108.63518	Asia/Shanghai	31982
+		Lohmar		DE	07					50.83868	7.21399	Europe/Berlin	31339
+		Long Branch		US	NJ					40.30428	-73.99236	America/New_York	30941
+		Los Gatos		US	CA					37.22661	-121.97468	America/Los_Angeles	30705
+		Lokbatan		AZ	09					40.3256	49.73376	Asia/Baku	30694
+		Los Altos		US	CA					37.38522	-122.11413	America/Los_Angeles	30671
+		Longsheng		CN	33					29.08139	106.81639	Asia/Shanghai	30661
+		Lomme		FR	32					50.64358	2.98715	Europe/Paris	29892
+lowicz		Łowicz		PL	74					52.10714	19.94525	Europe/Warsaw	29809
+		Lobatse		BW	16					-25.22435	25.67728	Africa/Gaborone	29772
+		Lower Wong Tai Sin Estate (I & II)		HK	KWT					22.33923	114.19441	Asia/Hong_Kong	29542
+		Louvain-la-Neuve		BE	WAL					50.66829	4.61443	Europe/Brussels	29521
+		Longfellow Community		US	MN					44.94256	-93.22557	America/Chicago	29295
+		Longxing		CN	33					30.19191	106.0588	Asia/Shanghai	28746
+		Losal		IN	24					27.4	74.91667	Asia/Kolkata	28504
+longavi		Longaví		CL	11					-35.96496	-71.6836	America/Santiago	28499
+		Longsha		CN	33					30.63965	108.23701	Asia/Shanghai	28127
+		Lohne		DE	06					52.66561	8.23826	Europe/Berlin	28089
+		Lovech		BG	46					43.13227	24.71763	Europe/Sofia	27910
+		Longhua		CN	33					29.21028	106.20725	Asia/Shanghai	27849
+loutete		Loutété		CG	01					-4.29611	13.85083	Africa/Brazzaville	27726
+		Longton		GB	ENG					52.98333	-2.13333	Europe/London	27214
+long thanh		Long Thành		VN	75					10.78909	106.95029	Asia/Ho_Chi_Minh	27084
+		Longchi		CN	25					36.94529	119.32532	Asia/Shanghai	25923
+		Lopez		PH	40					13.884	122.2604	Asia/Manila	25752
+		Los Palacios		CU	01					22.58756	-83.24757	America/Havana	25703
+		Long Island City		US	NY					40.74482	-73.94875	America/New_York	25595
+		Lochearn		US	MD					39.34066	-76.72219	America/New_York	25333
+		Lockport		US	IL					41.58948	-88.05784	America/Chicago	25175
+		Longcheng		CN	15					35.00096	105.97339	Asia/Shanghai	25055
+		Lodi		US	NJ					40.88232	-74.0832	America/New_York	24835
+		Longchi		CN	33					28.60996	109.04919	Asia/Shanghai	24814
+		Longxing		CN	33					30.25079	105.90853	Asia/Shanghai	24526
+		Loreto		MX	32					22.27194	-101.98602	America/Mexico_City	24260
+		Loha		IN	16					18.94484	77.11553	Asia/Kolkata	24125
+		Loma Linda		US	CA					34.04835	-117.26115	America/Los_Angeles	24045
+		Longowal		IN	23					30.19846	75.6819	Asia/Kolkata	23851
+		Los Barrios		ES	51					36.18482	-5.49213	Europe/Madrid	23513
+		Lobeda		DE	15					50.89562	11.60191	Europe/Berlin	23508
+		Lofthouse		GB	ENG					53.72947	-1.49697	Europe/London	23458
+		Loves Park		US	IL					42.32002	-89.05816	America/Chicago	23455
+		Lonar		IN	16					19.98533	76.52046	Asia/Kolkata	23416
+		Loanda		BR	18					-22.92306	-53.13722	America/Sao_Paulo	23242
+		Loandjili		CG	15					-4.75611	11.85778	Africa/Brazzaville	23204
+		Loon op Zand		NL	06					51.6275	5.075	Europe/Amsterdam	23000
+lohara		Lohāra		IN	16					20.38983	78.09027	Asia/Kolkata	22664
+		Lormont		FR	75					44.8765	-0.51919	Europe/Paris	22636
+		Losser		NL	15					52.26083	7.00417	Europe/Amsterdam	22431
+		Lordelo do Ouro		PT	17					41.15059	-8.64845	Europe/Lisbon	22270
+		Lolodorf		CM	14					3.23333	10.73333	Africa/Douala	22252
+		Lodeynoye Pole		RU	42					60.72564	33.56063	Europe/Moscow	22164
+		Losino-Petrovskiy		RU	47					55.87006	38.19318	Europe/Moscow	22116
+		Loos		FR	32					50.60982	3.01874	Europe/Paris	22107
+		Loma de Gato		PH	03					14.78869	120.99889	Asia/Manila	21990
+		Logan		US	PA					40.02845	-75.15157	America/New_York	21926
+		Los Reyes Acozac		MX	15					19.77366	-98.98274	America/Mexico_City	21910
+		Loja		ES	51					37.16887	-4.15129	Europe/Madrid	21574
+		Loncoche		CL	04					-39.36708	-72.63087	America/Santiago	21458
+loebtau		Löbtau		DE	13					51.04358	13.69444	Europe/Berlin	21205
+		Lomita		US	CA					33.79224	-118.31507	America/Los_Angeles	20785
+		Longjumeau		FR	11					48.69307	2.29431	Europe/Paris	20771
+		Loschwitz		DE	13					51.05386	13.81393	Europe/Berlin	20696
+		Lons-le-Saunier		FR	27					46.67535	5.55575	Europe/Paris	20678
+		Lockport		US	NY					43.17061	-78.69031	America/New_York	20624
+		Louisville		US	CO					39.97776	-105.13193	America/Denver	20396
+		Loudima		CG	01					-4.11616	13.06755	Africa/Brazzaville	20391
+		Longfeng		CN	33					30.26816	106.02282	Asia/Shanghai	20334
+		Los Llanos de Aridane		ES	53					28.65851	-17.91821	Atlantic/Canary	20171
+		Lower Lonsdale		CA	02					49.31406	-123.0725	America/Vancouver	19718
+		Lochristi		BE	VLG					51.09644	3.83194	Europe/Brussels	19696
+		Loznica		RS	SE					44.53118	19.24267	Europe/Belgrade	19515
+los alamos		Los Álamos		CL	06					-37.62797	-73.46008	America/Santiago	19494
+		Longkong		CN	33					30.04477	107.9149	Asia/Shanghai	19435
+		Lomas del Sur		MX	14					20.4925	-103.4175	America/Mexico_City	19413
+		Longmen		CN	33					30.79819	107.68712	Asia/Shanghai	19380
+lora del rio		Lora del Río		ES	51					37.65896	-5.52751	Europe/Madrid	19352
+		Louviers		FR	28					49.21667	1.16667	Europe/Paris	19220
+		Longjing		CN	33					31.08943	109.88728	Asia/Shanghai	19130
+		Lonand		IN	16					18.04041	74.18719	Asia/Kolkata	18723
+		Lobakuya		CI	76					5.09053	-6.34438	Africa/Abidjan	18713
+		Lorton		US	VA					38.70428	-77.22776	America/New_York	18610
+		Lom		BG	47					43.8317	23.23793	Europe/Sofia	18593
+		Longchang		CN	18					26.66667	107.91667	Asia/Shanghai	18563
+loebau		Löbau		DE	13					51.09954	14.66738	Europe/Berlin	18374
+		Los Vilos		CL	07					-31.91292	-71.50045	America/Santiago	18275
+		Longlin		CN	15					33.94278	105.06739	Asia/Shanghai	18148
+		Lop		CN	13					37.07891	80.18182	Asia/Shanghai	18127
+long dien		Long Diền		VN	79					10.48333	107.21667	Asia/Ho_Chi_Minh	18093
+		Louny		CZ	89					50.35699	13.79667	Europe/Prague	18061
+loule		Loulé		PT	09					37.13772	-8.01968	Europe/Lisbon	17930
+		Logansport		US	IN					40.75448	-86.35667	America/Indiana/Indianapolis	17793
+		Los Toldos		AR	01					-34.99997	-61.03874	America/Argentina/Buenos_Aires	17752
+		Louth		GB	ENG					53.36664	-0.00438	Europe/London	17382
+		Lom Sak		TH	14					16.77983	101.24225	Asia/Bangkok	17309
+		Loikaw		MM	06					19.67798	97.20975	Asia/Yangon	17293
+		Lospalos		TL	LA					-8.52167	126.99833	Asia/Dili	17186
+		Longshe		CN	33					29.53086	108.21126	Asia/Shanghai	17163
+		Londuimbali		AO	08					-12.23712	15.31697	Africa/Luanda	17000
+long'e		Long’e		CN	18					25.80722	109.2125	Asia/Shanghai	16928
+		Longfield		GB	ENG					51.3969	0.30212	Europe/London	16808
+los reyes de juarez		Los Reyes de Juárez		MX	21					18.94918	-97.80379	America/Mexico_City	16683
+		Losheim		DE	09					49.5099	6.74549	Europe/Berlin	16660
+		Lower Moyamensing		US	PA					39.91956	-75.16475	America/New_York	16481
+		Loma Plata		PY	24					-22.3829	-59.83549	America/Asuncion	16460
+		Loxstedt		DE	06					53.47095	8.64584	Europe/Berlin	16382
+		Lochapada		IN	21					19.32873	84.80065	Asia/Kolkata	16377
+		Loboc		PH	07					9.63833	124.03482	Asia/Manila	16312
+		Longxi		CN	33					31.30223	109.63552	Asia/Shanghai	16304
+		Lohr am Main		DE	02					49.98922	9.57223	Europe/Berlin	16127
+logouale		Logoualé		CI	78					7.10769	-7.55207	Africa/Abidjan	16106
+		Longsight		GB	ENG					53.45801	-2.20104	Europe/London	16007
+		Loboville		CI	76					6.13656	-6.84096	Africa/Abidjan	16006
+		Locarno		CH	TI					46.17086	8.79953	Europe/Zurich	15824
+		Lourdes		FR	76					43.09461	-0.04611	Europe/Paris	15786
+		Longmeadow		US	MA					42.0501	-72.58287	America/New_York	15784
+los alcazares		Los Alcázares		ES	31					37.74425	-0.85041	Europe/Madrid	15674
+		Long Beach		US	MS					30.35048	-89.15282	America/Chicago	15555
+		Logoysk		BY	05					54.2064	27.8512	Europe/Minsk	15543
+		Lognes		FR	11					48.83541	2.62998	Europe/Paris	15519
+		Loyang		SG	00					1.37861	103.97167	Asia/Singapore	15340
+		Los Lunas		US	NM					34.80617	-106.73336	America/Denver	15336
+lomianki		Łomianki		PL	78					52.33413	20.88602	Europe/Warsaw	15315
+		Lougheed		CA	02					49.2481	-122.89236	America/Vancouver	15300
+		Loimaa		FI	02					60.84972	23.0561	Europe/Helsinki	15248
+		Lormi		IN	37					22.27434	81.70181	Asia/Kolkata	15156
+		Loniya		IN	35					22.06178	78.91258	Asia/Kolkata	14989
+		Loreto		MX	03					26.01217	-111.34888	America/Mazatlan	14724
+		Longwy		FR	44					49.5217	5.76192	Europe/Paris	14695
+		Los Palmitos		CO	27					9.37899	-75.26769	America/Bogota	14385
+		Lovisa		FI	01					60.45659	26.22505	Europe/Helsinki	14362
+		Lorenteggio		IT	09					45.45349	9.13247	Europe/Rome	14318
+		Los Osos		US	CA					35.31109	-120.8324	America/Los_Angeles	14276
+		Lopatinskiy		RU	47					55.34101	38.72366	Europe/Moscow	14219
+loberia		Lobería		AR	01					-38.16338	-58.78185	America/Argentina/Buenos_Aires	14215
+		Lok Fu		HK	KWT					22.33727	114.18725	Asia/Hong_Kong	14170
+		Longwood		US	FL					28.70305	-81.3384	America/New_York	14085
+		Lobatera		VE	20					7.93005	-72.24679	America/Caracas	14041
+		Lopik		NL	09					51.9725	4.94861	Europe/Amsterdam	14013
+loharu		Lohāru		IN	10					28.42993	75.80779	Asia/Kolkata	13937
+		Lons		FR	75					43.31505	-0.41105	Europe/Paris	13872
+		Longuenesse		FR	32					50.73395	2.2352	Europe/Paris	13838
+		Lohfelden		DE	05					51.26667	9.53333	Europe/Berlin	13825
+		Lombardijen		NL	11					51.8738	4.52192	Europe/Amsterdam	13785
+		Loudaya		MA	07					31.63348	-8.24893	Africa/Casablanca	13775
+		Lopatino		RU	47					55.52799	37.64666	Europe/Moscow	13687
+		Lobogba		CI	76					5.98014	-6.73576	Africa/Abidjan	13608
+		Lotte		DE	07					52.27675	7.91736	Europe/Berlin	13580
+		Lohogaon		IN	16					18.59921	73.92701	Asia/Kolkata	13529
+		Lockhart		US	TX					29.88494	-97.67	America/Chicago	13446
+		Longtanzi		CN	33					29.50081	105.79715	Asia/Shanghai	13258
+		Lone Tree		US	CO					39.55171	-104.8863	America/Denver	13175
+loeningen		Löningen		DE	06					52.73644	7.75741	Europe/Berlin	13096
+		Lockhart		US	FL					28.61944	-81.44257	America/New_York	13060
+lowshan		Lowshān		IR	08					36.62981	49.51282	Asia/Tehran	13032
+		Lontras		BR	26					-27.16611	-49.54194	America/Sao_Paulo	12873
+		Lowertown		CA	08					45.43193	-75.69319	America/Toronto	12824
+		Lorsch		DE	05					49.65	8.56667	Europe/Berlin	12744
+		Longxi		CN	33					29.46963	108.51554	Asia/Shanghai	12692
+		Lokichar		KE	51					2.38116	35.65123	Africa/Nairobi	12676
+lombardia		Lombardía		MX	16					19.15806	-102.05111	America/Mexico_City	12610
+		Loveland		US	OH					39.26895	-84.26383	America/New_York	12585
+		Los Arabos		CU	03					22.72959	-80.72084	America/Havana	12504
+lomas de san sebastian		Lomas de San Sebastián		MX	15					19.37913	-98.92526	America/Mexico_City	12372
+		Lomma		SE	27					55.67244	13.06849	Europe/Stockholm	12368
+		Lochem		NL	03					52.15917	6.41111	Europe/Amsterdam	12360
+losning		Løsning		DK	18					55.80236	9.69539	Europe/Copenhagen	12220
+		Loreto		BR	13					-7.08444	-45.14111	America/Fortaleza	12214
+		Lonigo		IT	20					45.38576	11.38402	Europe/Rome	12110
+		Los Alamos		US	NM					35.88808	-106.30697	America/Denver	12019
+lokot'		Lokot’		RU	10					52.57472	34.57673	Europe/Moscow	11853
+lomas de san agustin		Lomas de San Agustín		MX	14					20.5275	-103.46778	America/Mexico_City	11836
+		Long		TH	07					18.07422	99.83073	Asia/Bangkok	11802
+		Lovington		US	NM					32.94401	-103.34855	America/Denver	11800
+		Lower Burrell		US	PA					40.55312	-79.75727	America/New_York	11761
+		Lokichokio		KE	51					4.20771	34.35378	Africa/Nairobi	11626
+loutraki		Loutráki		GR	ESYE25					37.9783	22.97781	Europe/Athens	11564
+		Los Corrales de Buelna		ES	39					43.26358	-4.07262	Europe/Madrid	11519
+		Los Alamitos		US	CA					33.80307	-118.07256	America/Los_Angeles	11449
+lousa		Lousã		PT	07					40.11673	-8.24921	Europe/Lisbon	11445
+		Lorch		DE	01					48.79833	9.6914	Europe/Berlin	11418
+		Loganville		US	GA					33.839	-83.90074	America/New_York	11248
+		Logan Square		US	PA					39.95569	-75.17054	America/New_York	11213
+		Lourdes		PH	03					14.96667	120.68333	Asia/Manila	11155
+		Longtai		CN	15					34.59885	104.89626	Asia/Shanghai	11063
+		Londonderry		US	NH					42.86509	-71.37395	America/New_York	11037
+		Lokhvytsya		UA	18					50.36444	33.27153	Europe/Kyiv	11014
+		Loano		IT	08					44.12777	8.25743	Europe/Rome	11014
+		Lonate Pozzolo		IT	09					45.59213	8.75194	Europe/Rome	10958
+		Longford		IE	L					53.72536	-7.79823	Europe/Dublin	10952
+		Longdong		CN	15					34.62647	106.19095	Asia/Shanghai	10814
+		Lowes Island		US	VA					39.05983	-77.35221	America/New_York	10756
+		Lokomotivnyy		RU	13					53.0448	60.61563	Asia/Yekaterinburg	10663
+lobez		Łobez		PL	87					53.63918	15.62129	Europe/Warsaw	10609
+loudeac		Loudéac		FR	53					48.1776	-2.7558	Europe/Paris	10552
+loc ninh		Lộc Ninh		VN	75					11.84476	106.59073	Asia/Ho_Chi_Minh	10504
+		Locri		IT	03					38.23868	16.25957	Europe/Rome	10486
+		Longshi		CN	33					29.55913	105.61695	Asia/Shanghai	10477
+loessnitz		Lößnitz		DE	13					50.62181	12.73147	Europe/Berlin	10433
+lohian		Lohiān		IN	23					31.16185	75.2097	Asia/Kolkata	10362
+		Longfeng		CN	15					33.39584	105.04572	Asia/Shanghai	10207
+		Lollar		DE	05					50.64652	8.70495	Europe/Berlin	10143
+		Lower Valley		KY	00					19.2804	-81.28431	America/Cayman	10125
+		Longji		CN	33					29.46196	105.40473	Asia/Shanghai	10111
+		Long Branch		CA	08					43.5914	-79.53252	America/Toronto	10084
+		London		US	OH					39.88645	-83.44825	America/New_York	10060
+		Lordelo		PT	17					41.23451	-8.40297	Europe/Lisbon	10035
+		Lovina		ID	02					-8.14927	115.03999	Asia/Makassar	10000
+lodhikheda		Lodhīkheda		IN	35					21.58235	78.85911	Asia/Kolkata	9994
+		Lok Fu Estate		HK	KWT					22.33719	114.18672	Asia/Hong_Kong	9944
+		London Colney		GB	ENG					51.72453	-0.29646	Europe/London	9800
+		Lokbonoun		CI	90					8.06667	-5.26667	Africa/Abidjan	9780
+		Longsha		CN	33					30.13471	108.18394	Asia/Shanghai	9648
+		Lourosa		PT	02					40.9842	-8.55142	Europe/Lisbon	9619
+		Lorraine		CA	10					45.6803	-73.78622	America/Toronto	9613
+		Longveaek		KH	03					11.8688	104.75424	Asia/Phnom_Penh	9606
+		Lock Haven		US	PA					41.13701	-77.44693	America/New_York	9604
+		Lopou		CI	82					5.42176	-4.46967	Africa/Abidjan	9587
+		Longvic		FR	27					47.28754	5.06341	Europe/Paris	9527
+		Loon		PH	07					9.7998	123.7929	Asia/Manila	9484
+		Lowell		US	IN					41.29142	-87.42059	America/Chicago	9450
+loc binh		Lộc Bình		VN	20					21.75873	106.92335	Asia/Bangkok	9427
+		Loosdrecht		NL	07					52.207	5.071	Europe/Amsterdam	9410
+		Longido		TZ	26					-2.73319	36.69773	Africa/Dar_es_Salaam	9403
+		Louvres		FR	11					49.0446	2.50479	Europe/Paris	9323
+		Los Lagos		CL	17					-39.8635	-72.80914	America/Santiago	9277
+		Lovendegem		BE	VLG					51.10168	3.61298	Europe/Brussels	9272
+		Loharda		IN	35					22.59183	76.59569	Asia/Kolkata	9202
+lourinha		Lourinhã		PT	14					39.24166	-9.31254	Europe/Lisbon	9196
+		Loga		NE	03					13.6132	3.2358	Africa/Niamey	9164
+		Louisville		US	OH					40.83728	-81.25955	America/New_York	9126
+		Locate di Triulzi		IT	09					45.35691	9.22516	Europe/Rome	9010
+loviguie i		Loviguié I		CI	82					5.80761	-4.33836	Africa/Abidjan	8952
+		Logatec		SI	64					45.9168	14.22652	Europe/Ljubljana	8942
+		Lomas de Barrillas		MX	30					18.14806	-94.52639	America/Mexico_City	8915
+		Longdendale		GB	ENG					53.46667	-2.0	Europe/London	8873
+		Lovrin		RO	36					45.96806	20.77028	Europe/Bucharest	8851
+lokken		Løkken		DK	19					57.37047	9.71466	Europe/Copenhagen	8828
+		Lontra		BR	15					-15.90333	-44.305	America/Sao_Paulo	8790
+		Lobuche		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.94806	86.81017	Asia/Kathmandu	8767
+		Lovosice		CZ	89					50.51504	14.05103	Europe/Prague	8744
+		Lok Man Sun Chuen		HK	KKC					22.3163	114.18616	Asia/Hong_Kong	8696
+		Loua		CI	95					6.43822	-5.60554	Africa/Abidjan	8694
+		Lodi		FR	93					43.28663	5.38882	Europe/Paris	8673
+logten		Løgten		DK	18					56.27459	10.31181	Europe/Copenhagen	8623
+		Longqiao		CN	33					30.6153	109.36445	Asia/Shanghai	8609
+		Lowell		US	AR					36.25535	-94.13076	America/Chicago	8549
+		Lochdale		CA	02					49.27373	-122.96479	America/Vancouver	8535
+		Loudun		FR	75					47.00788	0.08296	Europe/Paris	8510
+		Lodelinsart		BE	WAL					50.43138	4.44886	Europe/Brussels	8489
+		Los Altos Hills		US	CA					37.37966	-122.13746	America/Los_Angeles	8419
+		Longxing		CN	15					33.59864	105.1929	Asia/Shanghai	8410
+		Lobva		RU	71					59.18538	60.51846	Asia/Yekaterinburg	8403
+		Lorgues		FR	93					43.49325	6.3615	Europe/Paris	8237
+		Loenen aan de Vecht		NL	09					52.21	5.02222	Europe/Amsterdam	8222
+		Lonato		IT	09					45.46079	10.47732	Europe/Rome	8186
+		Long Grove		US	IL					42.17836	-87.99785	America/Chicago	8166
+		Los Santos de Maimona		ES	57					38.45	-6.38333	Europe/Madrid	8126
+		London		US	KY					37.12898	-84.08326	America/New_York	8126
+		Londontowne		US	MD					38.93345	-76.54941	America/New_York	8018
+lower prince's quarter		Lower Prince’s Quarter		SX	00					18.04987	-63.03789	America/Lower_Princes	8000
+loffingen		Löffingen		DE	01					47.88405	8.34384	Europe/Berlin	7939
+		Los Muermos		CL	14					-41.39556	-73.46237	America/Santiago	7876
+		Los Aquijes		PE	11					-14.09667	-75.69083	America/Lima	7848
+		Long Mountain		MU	16					-20.151	57.573	Indian/Mauritius	7775
+		Lomazzo		IT	09					45.6967	9.03427	Europe/Rome	7772
+		Losoncinegyed		HU	05					47.48441	19.08172	Europe/Budapest	7704
+		Los Olivos		MX	14					20.43917	-103.23778	America/Mexico_City	7647
+		Loppi		FI	05					60.71667	24.45	Europe/Helsinki	7622
+		Longleng		IN	20					26.48989	94.81772	Asia/Kolkata	7613
+loukolela		Loukoléla		CG	13					-1.03806	17.11389	Africa/Brazzaville	7602
+		Lomas de Sargentillo		EC	10					-1.88082	-80.08354	America/Guayaquil	7542
+		Longridge		GB	ENG					53.83212	-2.59964	Europe/London	7526
+		Louveciennes		FR	11					48.86115	2.11463	Europe/Paris	7523
+lodeve		Lodève		FR	76					43.73178	3.31959	Europe/Paris	7515
+los ruisenores		Los Ruiseñores		MX	14					20.71083	-103.69139	America/Mexico_City	7493
+		Locorotondo		IT	13					40.75661	17.32392	Europe/Rome	7471
+		Louvroil		FR	32					50.26427	3.96272	Europe/Paris	7446
+		Lothair		ZA	07					-26.38939	30.43526	Africa/Johannesburg	7306
+		Loganlea		AU	04					-27.67535	153.13472	Australia/Brisbane	7296
+		Longboat Key		US	FL					27.41254	-82.65899	America/New_York	7266
+		Loreto		IT	10					43.43617	13.61232	Europe/Rome	7212
+losice		Łosice		PL	78					52.21129	22.71801	Europe/Warsaw	7207
+		Lomo de Arico		ES	53					28.16667	-16.48333	Atlantic/Canary	7189
+		Lodi Vecchio		IT	09					45.30422	9.4176	Europe/Rome	7170
+		Los Sauces		CL	04					-37.98119	-72.83393	America/Santiago	7169
+		Loos-en-Gohelle		FR	32					50.45786	2.79215	Europe/Paris	7150
+		Loches		FR	24					47.12858	0.99522	Europe/Paris	7132
+		Los Barreros		ES	31					37.62829	-0.99774	Europe/Madrid	7127
+		Logan		US	OH					39.54007	-82.4071	America/New_York	7117
+loevgaerdet		Lövgärdet		SE	28					57.81555	12.03861	Europe/Stockholm	7113
+		Los Serranos		US	CA					33.97279	-117.70811	America/Los_Angeles	7099
+lohara		Lohāra		IN	37					21.85	81.13333	Asia/Kolkata	7017
+		Lohne		DE	06					52.50067	7.22091	Europe/Berlin	7000
+		Longtian		CN	33					31.97427	108.63474	Asia/Shanghai	6983
+		Los Corralitos		AR	13					-32.90107	-68.69758	America/Argentina/Mendoza	6928
+lodygowice		Łodygowice		PL	83					49.72992	19.13939	Europe/Warsaw	6925
+		Lobozoa		CI	76					6.21819	-6.95554	Africa/Abidjan	6923
+		Lossiemouth		GB	SCT					57.72136	-3.28341	Europe/London	6840
+		Loomis		US	CA					38.82129	-121.193	America/Los_Angeles	6836
+		Lockwood		US	MT					45.81912	-108.41486	America/Denver	6797
+lohaghat		Lohaghāt		IN	39					29.40356	80.08965	Asia/Kolkata	6758
+		Longwa		MM	10					26.66172	95.22004	Asia/Kolkata	6703
+		Longwood - Winton Grove		US	CA					37.65934	-122.10926	America/Los_Angeles	6700
+		Lower Allen		US	PA					40.22648	-76.90053	America/New_York	6694
+		Loma de Cabrera		DO	04					19.43333	-71.6	America/Santo_Domingo	6679
+		Loon-Plage		FR	32					50.99647	2.2177	Europe/Paris	6640
+		Los Frentones		AR	03					-26.40706	-61.41284	America/Argentina/Cordoba	6610
+		Lomas de Santa Anita		MX	02					32.54278	-116.65139	America/Tijuana	6604
+		Lochgelly		GB	SCT					56.12826	-3.30964	Europe/London	6586
+		Lomas Verdes		MX	30					19.50446	-96.88899	America/Mexico_City	6583
+		Los Fresnos		US	TX					26.07174	-97.47637	America/Chicago	6582
+		Longsheng		CN	33					30.77537	107.55001	Asia/Shanghai	6576
+		Lower Allston		US	MA					42.36465	-71.12583	America/New_York	6570
+lossburg		Loßburg		DE	01					48.4	8.45	Europe/Berlin	6533
+		Loshnitsa		BY	05					54.2796	28.7649	Europe/Minsk	6524
+		Los Barriales		AR	13					-33.09968	-68.56881	America/Argentina/Mendoza	6517
+		Lovejoy		US	GA					33.43622	-84.31437	America/New_York	6487
+lochow		Łochów		PL	78					52.53076	21.68158	Europe/Warsaw	6486
+loeddekoepinge		Löddeköpinge		SE	27					55.76667	13.01667	Europe/Stockholm	6481
+		Louhans		FR	27					46.62637	5.22468	Europe/Paris	6466
+		Lozuvatka		UA	04					48.06014	33.28138	Europe/Kyiv	6412
+		Long Jetty		AU	02					-33.35917	151.48834	Australia/Sydney	6399
+		Loacan		PH	15					16.55	120.66667	Asia/Manila	6371
+		Loanhead		GB	SCT					55.87945	-3.15874	Europe/London	6350
+		Long Ditton		GB	ENG					51.38432	-0.32041	Europe/London	6343
+		Louisville		US	MS					33.12374	-89.05506	America/Chicago	6314
+		Lozen		BG	42					42.6027	23.47589	Europe/Sofia	6312
+lorqui		Lorquí		ES	31					38.08261	-1.25103	Europe/Madrid	6293
+los yebenes		Los Yébenes		ES	54					39.58158	-3.87058	Europe/Madrid	6224
+		Loganholme		AU	04					-27.68444	153.1864	Australia/Brisbane	6222
+		Loisinga		IN	21					20.86667	83.51667	Asia/Kolkata	6220
+		Loncura		CL	01					-32.78778	-71.50556	America/Santiago	6174
+		Longpont-sur-Orge		FR	11					48.64171	2.29278	Europe/Paris	6149
+		Loqueb Este		PH	01					15.94481	120.44607	Asia/Manila	6141
+		Londa		IN	19					15.46907	74.51906	Asia/Kolkata	6131
+		Lomara		CI	87					10.35174	-6.33887	Africa/Abidjan	6127
+lorinci		Lőrinci		HU	11					47.73295	19.67867	Europe/Budapest	6089
+		Losone		CH	TI					46.16866	8.75928	Europe/Zurich	6070
+		Los Ranchos de Albuquerque		US	NM					35.16199	-106.6428	America/Denver	6063
+		Lolgorien		KE	41					-1.22906	34.80711	Africa/Nairobi	6053
+lobao		Lobão		PT	02					40.98664	-8.48566	Europe/Lisbon	6049
+		Lotlhakane		BW	10					-25.08612	25.4586	Africa/Gaborone	6045
+		Loyev		BY	02					51.94115	30.79343	Europe/Minsk	6028
+		Lommatzsch		DE	13					51.19537	13.30917	Europe/Berlin	5999
+		Los Santos		PA	07					7.93445	-80.41218	America/Panama	5970
+		Locharbriggs		GB	SCT					55.10337	-3.58438	Europe/London	5960
+		Lomnice nad Popelkou		CZ	83					50.53062	15.37341	Europe/Prague	5957
+		Los Zacatones		MX	24					22.96139	-102.05556	America/Mexico_City	5913
+		Logan Central		AU	04					-27.64385	153.10725	Australia/Brisbane	5891
+		Long Lama		MY	11					3.76667	114.4	Asia/Kuching	5870
+		Louiseville		CA	10					46.25594	-72.94145	America/Toronto	5819
+		Lorengau		PG	13					-2.0341	147.27173	Pacific/Port_Moresby	5806
+loriol-sur-drome		Loriol-sur-Drôme		FR	84					44.74703	4.81719	Europe/Paris	5803
+		Locust Grove		US	GA					33.34595	-84.10908	America/New_York	5790
+		Louterwater		ZA	05					-33.80009	23.66382	Africa/Johannesburg	5785
+		Lohra		DE	05					50.73333	8.63333	Europe/Berlin	5775
+		Longuyon		FR	44					49.44181	5.60508	Europe/Paris	5773
+		Loukhi		RU	28					66.07501	33.0487	Europe/Moscow	5764
+		Lochau		AT	08					47.53333	9.75	Europe/Vienna	5747
+		Loudon		US	TN					35.73285	-84.33381	America/New_York	5731
+		Loreto		PH	13					8.18694	125.85306	Asia/Manila	5730
+		Lomas de Altavista		MX	15					19.36139	-98.94472	America/Mexico_City	5704
+		Loison-sous-Lens		FR	32					50.43796	2.85322	Europe/Paris	5683
+		Los Berros		AR	18					-31.95271	-68.65423	America/Argentina/San_Juan	5674
+		Lokossou		CI	78					6.60116	-7.37859	Africa/Abidjan	5645
+		Loma la Paz		MX	19					25.71111	-100.13472	America/Monterrey	5629
+		Long Beach		US	NC					33.91045	-78.11777	America/New_York	5618
+		Loch Raven		US	MD					39.36142	-76.58183	America/New_York	5611
+		Los Altos		AR	02					-28.04501	-65.49764	America/Argentina/Catamarca	5609
+		Los Gabatos		ES	31					37.63333	-1.0	Europe/Madrid	5581
+		Lopez Jaena		PH	06					10.8478	123.4141	Asia/Manila	5573
+		Loughrea		IE	C					53.19694	-8.56694	Europe/Dublin	5556
+		Lockleys		AU	05					-34.92588	138.52803	Australia/Adelaide	5546
+		Los Llanos		DO	24					18.62035	-69.49581	America/Santo_Domingo	5529
+		Lobbes		BE	WAL					50.35258	4.26716	Europe/Brussels	5467
+		Los Chavez		US	NM					34.72571	-106.75726	America/Denver	5446
+		Los Arcos		MX	17					18.88722	-99.02417	America/Mexico_City	5446
+		Los Copeles		NI	04					12.20869	-85.31241	America/Managua	5406
+		Loreto		PH	13					10.36361	125.57306	Asia/Manila	5397
+		Lochbuie		US	CO					40.00721	-104.71608	America/Denver	5390
+		Longmen		CN	07					24.95972	118.08889	Asia/Shanghai	5370
+		Los Dolores		ES	31					37.63977	-1.00462	Europe/Madrid	5369
+		Lolobo		CI	98					6.95892	-5.26581	Africa/Abidjan	5361
+		Lopez Jaena		PH	12					6.47591	124.69828	Asia/Manila	5352
+lochgau		Löchgau		DE	01					49.00361	9.10639	Europe/Berlin	5352
+		Lozivskyi		UA	05					48.01854	37.71952	Europe/Kyiv	5300
+		Los Villares		ES	51					37.69146	-3.81868	Europe/Madrid	5289
+		Lotoshino		RU	47					56.23435	35.64406	Europe/Moscow	5286
+		Longtang		CN	33					29.06816	107.98681	Asia/Shanghai	5280
+		Lovere		IT	09					45.81379	10.06995	Europe/Rome	5255
+		Long Ashton		GB	ENG					51.42997	-2.66098	Europe/London	5254
+		Lone Grove		US	OK					34.17537	-97.26279	America/Chicago	5213
+		Loiyangalani		KE	34					2.74439	36.7146	Africa/Nairobi	5193
+		Longueau		FR	32					49.87226	2.3588	Europe/Paris	5180
+		Looe		GB	ENG					50.35778	-4.45418	Europe/London	5112
+		Longba		CN	15					33.62476	105.29447	Asia/Shanghai	5111
+		Los Tuzos		MX	13					20.05389	-98.75639	America/Mexico_City	5087
+lourical		Louriçal		PT	13					40.0039	-8.73736	Europe/Lisbon	5085
+		Lougang		CN	30					22.76965	113.84928	Asia/Shanghai	5000
+		Lower Aiea		US	HI					21.37852	-157.93224	Pacific/Honolulu	4921
+		Loppem		BE	VLG					51.15662	3.19599	Europe/Brussels	4913
+lord's bank		Lord’s Bank		BZ	01					17.54462	-88.33328	America/Belize	4876
+		Los Algodones		MX	02					32.7	-114.73333	America/Tijuana	4874
+		Longview		US	NC					35.7293	-81.38342	America/New_York	4871
+		Louwsburg		ZA	02					-27.57857	31.2894	Africa/Johannesburg	4865
+		Lontzen		BE	WAL					50.68126	6.00712	Europe/Brussels	4862
+		Los Montesinos		ES	60					38.02822	-0.74501	Europe/Madrid	4844
+		Loftus		GB	ENG					54.55543	-0.89459	Europe/London	4824
+		Lozivskyi		UA	14					48.56241	38.88197	Europe/Kyiv	4822
+		Loeches		ES	29					40.38343	-3.4146	Europe/Madrid	4805
+		Logradouro		BR	17					-6.61656	-35.44013	America/Fortaleza	4797
+		Los Altos		MX	30					21.51315	-97.75528	America/Mexico_City	4771
+		Loknya		RU	60					56.82621	30.14064	Europe/Moscow	4762
+		Lonsee		DE	01					48.5434	9.91999	Europe/Berlin	4759
+		Londiani		KE	21					-0.16552	35.59359	Africa/Nairobi	4758
+		Los Silos		ES	53					28.3661	-16.81552	Atlantic/Canary	4757
+		Lodosa		ES	32					42.42269	-2.07741	Europe/Madrid	4721
+		Lot		BE	VLG					50.7679	4.27711	Europe/Brussels	4698
+		Lomintsevskiy		RU	76					53.98548	37.66471	Europe/Moscow	4666
+		Los Torrentes		MX	30					19.20194	-96.21139	America/Mexico_City	4665
+		Los Antiguos		AR	20					-46.54892	-71.6312	America/Argentina/Rio_Gallegos	4655
+		Lohsa		DE	13					51.38333	14.4	Europe/Berlin	4641
+		Long Sutton		GB	ENG					51.21978	-0.94293	Europe/London	4633
+		Lobato		BR	18					-23.00833	-51.95056	America/Sao_Paulo	4601
+		Los Guerra		MX	28					26.3914	-99.07888	America/Monterrey	4566
+		Lordelo		PT	04					41.37411	-8.38016	Europe/Lisbon	4560
+		Lobamba		SZ	01					-26.46667	31.2	Africa/Mbabane	4557
+		Longo		CI	90					8.97579	-5.39915	Africa/Abidjan	4534
+		Lombocan		PH	13					9.00767	125.50558	Asia/Manila	4521
+		Louogba		CI	76					5.55078	-6.72445	Africa/Abidjan	4520
+		Lost Creek		US	TX					30.29548	-97.84445	America/Chicago	4509
+lohnberg		Löhnberg		DE	05					50.51299	8.27202	Europe/Berlin	4502
+		Lomagna		IT	09					45.6664	9.37654	Europe/Rome	4497
+		Losevo		RU	86					50.67732	40.04881	Europe/Moscow	4476
+louvigne-du-desert		Louvigné-du-Désert		FR	53					48.48155	-1.12414	Europe/Paris	4467
+		Los Molinos		ES	29					40.71578	-4.07402	Europe/Madrid	4452
+los rios		Los Ríos		DO	02					18.52131	-71.59106	America/Santo_Domingo	4440
+		Long Stratton		GB	ENG					52.48803	1.23478	Europe/London	4434
+		Lok Hin Terrace		HK	HEA					22.26424	114.2412	Asia/Hong_Kong	4425
+		Lonate Ceppino		IT	09					45.70863	8.87936	Europe/Rome	4406
+		Loma Alta		MX	15					19.69095	-99.44881	America/Mexico_City	4402
+lopatari		Lopătari		RO	11					45.48333	26.58333	Europe/Bucharest	4385
+lo de juarez		Lo de Juárez		MX	11					20.76833	-101.34111	America/Mexico_City	4378
+		Lomitas		MX	27					18.06471	-92.96144	America/Mexico_City	4347
+		Lopezville		US	TX					26.23813	-98.15973	America/Chicago	4333
+		Lobo-Akoudzin		CI	82					5.85088	-3.82291	Africa/Abidjan	4332
+loncopue		Loncopué		AR	15					-38.07309	-70.61445	America/Argentina/Salta	4323
+		Logan Village		AU	04					-27.76832	153.10762	Australia/Brisbane	4322
+		Lopatino		RU	57					52.61949	45.81184	Europe/Moscow	4318
+loiza		Loíza		PR	087					18.43134	-65.88016	America/Puerto_Rico	4311
+		Loenhout		BE	VLG					51.39947	4.64404	Europe/Brussels	4302
+		Loseto		IT	13					41.04214	16.84917	Europe/Rome	4279
+		Louisburg		US	KS					38.61946	-94.68079	America/Chicago	4276
+louveigne		Louveigné		BE	WAL					50.53015	5.71547	Europe/Brussels	4267
+		Loma Pelada		MX	11					20.57222	-101.29417	America/Mexico_City	4262
+		Lonoke		US	AR					34.78398	-91.89986	America/Chicago	4249
+		Loitz		DE	12					53.44186	13.38835	Europe/Berlin	4236
+		Lorane		US	PA					40.28843	-75.85465	America/New_York	4236
+		Longding		IN	30					26.88412	95.31946	Asia/Kolkata	4234
+los angeles		Los Ángeles		MX	25					25.60239	-108.48093	America/Mazatlan	4217
+		Los Menucos		AR	16					-40.84402	-68.08718	America/Argentina/Salta	4214
+		Long Hill		US	CT					41.35399	-72.0523	America/New_York	4205
+		Lochmoor Waterway Estates		US	FL					26.64424	-81.90981	America/New_York	4204
+		Lockerbie		GB	SCT					55.12302	-3.35635	Europe/London	4190
+locmiquelic		Locmiquélic		FR	53					47.7251	-3.34066	Europe/Paris	4181
+		Loudwater		GB	ENG					51.61073	-0.70153	Europe/London	4170
+		Louoboua		CI	96					6.57798	-6.37134	Africa/Abidjan	4168
+		Loria Bessica		IT	20					45.73	11.8654	Europe/Rome	4168
+		Los Algarrobos		PA	02					8.49674	-82.42417	America/Panama	4160
+lorvao		Lorvão		PT	07					40.25938	-8.31683	Europe/Lisbon	4158
+		Locate Varesino		IT	09					45.68969	8.92992	Europe/Rome	4113
+		Long Bedian		MY	11					3.8	114.73333	Asia/Kuching	4107
+		Lowood		AU	04					-27.46555	152.57625	Australia/Brisbane	4106
+		Loftus		AU	02					-34.04467	151.04646	Australia/Sydney	4092
+		Louisville		US	TN					35.82175	-84.04796	America/New_York	4092
+		Los Angeles		PH	13					9.0125	125.60806	Asia/Manila	4054
+		Los Botados		DO	32					18.73226	-69.99536	America/Santo_Domingo	4054
+		Lorelei		CA	01					53.62347	-113.50001	America/Edmonton	4030
+		Longjing		CN	30					22.56368	113.96811	Asia/Shanghai	4016
+		Los Reyes		MX	15					19.68116	-99.7615	America/Mexico_City	4012
+		Loreggia		IT	20					45.59733	11.94769	Europe/Rome	4010
+		Los Laureles		CL	04					-38.25818	-73.0594	America/Santiago	4010
+louros		Loúros		GR	ESYE21					39.166	20.75608	Europe/Athens	3987
+		Lopera		ES	51					37.94542	-4.21463	Europe/Madrid	3986
+		Longoni		YT	97610					-12.73426	45.16298	Indian/Mayotte	3983
+locmine		Locminé		FR	53					47.887	-2.83575	Europe/Paris	3976
+longeville-les-metz		Longeville-lès-Metz		FR	44					49.11403	6.13612	Europe/Paris	3970
+		Los Corrales		ES	51					37.09918	-4.98429	Europe/Madrid	3958
+		Loxton		AU	05					-34.4502	140.56908	Australia/Adelaide	3947
+		Loma Larga		MX	15					19.6275	-99.34611	America/Mexico_City	3945
+		Lower Pawaa		US	HI					21.29849	-157.8404	Pacific/Honolulu	3941
+		Los Altos		MX	30					19.4456	-97.20186	America/Mexico_City	3934
+		Loreto Aprutino		IT	01					42.43104	13.98057	Europe/Rome	3930
+logstor		Løgstør		DK	19					56.96245	9.2583	Europe/Copenhagen	3929
+		Lokvine		BA	01					44.20466	17.85665	Europe/Sarajevo	3928
+		Logobia		CI	95					6.18527	-5.78868	Africa/Abidjan	3917
+		Lokosovo		RU	32					61.13333	74.81667	Asia/Yekaterinburg	3915
+		Los Reyes		MX	13					20.15538	-98.16372	America/Mexico_City	3910
+		Lowell		US	MI					42.93364	-85.34196	America/Detroit	3906
+		Lolo		US	MT					46.75881	-114.08094	America/Denver	3892
+		Lower Grand Lagoon		US	FL					30.14409	-85.75076	America/Chicago	3881
+longeville-les-saint-avold		Longeville-lès-Saint-Avold		FR	44					49.11689	6.64327	Europe/Paris	3872
+		Loctudy		FR	53					47.83216	-4.16837	Europe/Paris	3867
+		Loven		NL	06					51.5648	5.09748	Europe/Amsterdam	3865
+		Lousame		ES	58					42.76477	-8.84926	Europe/Madrid	3862
+		Lourches		FR	32					50.31354	3.35258	Europe/Paris	3859
+		Longview Heights		US	WA					46.18039	-122.95706	America/Los_Angeles	3851
+		Londonderry		AU	02					-33.64656	150.73515	Australia/Sydney	3848
+		Lonsdale		US	MN					44.48024	-93.42856	America/Chicago	3843
+lomnicka		Lomnička		SK	05					49.24972	20.56955	Europe/Bratislava	3839
+		Lower Plenty		AU	07					-37.73333	145.11667	Australia/Melbourne	3832
+		Lourdes		PH	05					13.3899	123.3735	Asia/Manila	3791
+		Longbranch		US	WA					47.20898	-122.7568	America/Los_Angeles	3784
+		Longford		AU	06					-41.60512	147.11887	Australia/Hobart	3769
+		Lom		CZ	89					50.59328	13.65729	Europe/Prague	3762
+		Long Buckby		GB	ENG					52.3026	-1.08113	Europe/London	3759
+		Lostorf		CH	SO					47.38372	7.94655	Europe/Zurich	3749
+		Lokachi		UA	24					50.73898	24.64872	Europe/Kyiv	3746
+		Los Algarrobos Arriba		PA	02					8.52001	-82.42451	America/Panama	3727
+		Loch Lomond		US	VA					38.78623	-77.47804	America/New_York	3701
+lopez		López		CO	09					2.43333	-76.8	America/Bogota	3699
+		Log		RU	84					49.48437	43.86125	Europe/Volgograd	3695
+		Longreach		AU	04					-23.44212	144.24921	Australia/Brisbane	3690
+lofele		Lofélé		CI	87					10.02878	-5.47535	Africa/Abidjan	3680
+		Lonquimay		CL	04					-38.45389	-71.37049	America/Santiago	3677
+		Loughlinstown		IE	L					53.24389	-6.13306	Europe/Dublin	3665
+		Loudoun Valley Estates		US	VA					38.98081	-77.5079	America/New_York	3656
+		Lowell		US	NC					35.26792	-81.10285	America/New_York	3649
+		Logon		PH	07					11.3303	124.1146	Asia/Manila	3644
+		Lobong		PH	01					16.0815	120.4704	Asia/Manila	3641
+		Lo Arado		MX	14					19.62139	-104.53444	America/Mexico_City	3617
+		Los Helechos		AR	14					-27.557	-55.076	America/Argentina/Cordoba	3616
+		Lopare		BA	02					44.63498	18.8434	Europe/Sarajevo	3614
+		Losynivka		UA	02					50.84436	31.91776	Europe/Kyiv	3583
+		Lopez Jaena		PH	10					8.5528	123.7615	Asia/Manila	3575
+		Los Naranjos		MX	30					18.35448	-96.16547	America/Mexico_City	3573
+		Lobanovo		RU	90					57.8595	56.3026	Asia/Yekaterinburg	3563
+		Louisburg		US	NC					36.09904	-78.30111	America/New_York	3553
+		Loddon		GB	ENG					52.5327	1.48183	Europe/London	3552
+		Los Olvera		MX	22					20.53349	-100.40901	America/Mexico_City	3539
+		Loulo		CI	87					10.37206	-5.8131	Africa/Abidjan	3537
+		Loperhet		FR	53					48.37544	-4.30641	Europe/Paris	3524
+		Long Lake		US	IL					42.37085	-88.12758	America/Chicago	3515
+		Lokve		RS	VO					45.15198	21.03073	Europe/Belgrade	3511
+		Longtan		CN	33					29.83912	108.26609	Asia/Shanghai	3510
+		Loiching		DE	02					48.61667	12.43333	Europe/Berlin	3506
+		Loksa		EE	01					59.57639	25.72139	Europe/Tallinn	3463
+logumkloster		Løgumkloster		DK	21					55.05941	8.95508	Europe/Copenhagen	3458
+		Logan Reserve		AU	04					-27.72414	153.09002	Australia/Brisbane	3454
+		Loma		SL	02					9.75931	-12.03383	Africa/Freetown	3435
+		Loyalhanna		US	PA					40.32257	-79.36226	America/New_York	3428
+		Lockland		US	OH					39.22922	-84.45772	America/New_York	3426
+		Los Tigres (San Marcos)		MX	30					17.89056	-95.34944	America/Mexico_City	3425
+		Lopatyn		UA	15					50.21959	24.84705	Europe/Kyiv	3418
+		Los Amates		GT	09					15.25645	-89.09723	America/Guatemala	3417
+		Lowville		US	NY					43.78674	-75.49185	America/New_York	3416
+los charruas		Los Charrúas		AR	08					-31.17038	-58.18569	America/Argentina/Cordoba	3414
+		Long Gully		AU	07					-36.74305	144.25788	Australia/Melbourne	3408
+		Locust Valley		US	NY					40.87593	-73.59707	America/New_York	3406
+lososina dolna		Łososina Dolna		PL	77					49.74977	20.63129	Europe/Warsaw	3400
+		Loxahatchee Groves		US	FL					26.68368	-80.27977	America/New_York	3397
+		Lockridge		AU	08					-31.88168	115.95031	Australia/Perth	3390
+		Looc		PH	41					12.2605	121.9926	Asia/Manila	3389
+		Lobuni		ET	56					4.83333	36.1	Africa/Addis_Ababa	3363
+		Los Prietos		MX	11					20.57535	-101.26651	America/Mexico_City	3359
+		Long Prairie		US	MN					45.97469	-94.86558	America/Chicago	3347
+		Los Chiles		CR	01					11.03253	-84.71544	America/Costa_Rica	3342
+		Loerieheuwel		ZA	05					-33.87596	25.02064	Africa/Johannesburg	3339
+		Lograto		IT	09					45.48458	10.05664	Europe/Rome	3333
+		Logouata		CI	95					6.47164	-5.96454	Africa/Abidjan	3312
+		Lordstown		US	OH					41.16561	-80.85758	America/New_York	3300
+		Lohmen		DE	13					50.98831	14.00268	Europe/Berlin	3298
+		Louisiana		US	MO					39.44894	-91.05153	America/Chicago	3296
+		Lomas de Tenopalco		MX	15					19.70341	-99.11195	America/Mexico_City	3288
+		Lomboy		PH	03					15.49255	120.71723	Asia/Manila	3282
+		Lohou		CI	97					8.17012	-6.91005	Africa/Abidjan	3265
+		Loyola		US	CA					37.35133	-122.10052	America/Los_Angeles	3261
+		Lower Palolo		US	HI					21.29279	-157.80175	Pacific/Honolulu	3257
+		Lockeford		US	CA					38.16353	-121.14994	America/Los_Angeles	3233
+loamnes		Loamneş		RO	33					45.93333	24.1	Europe/Bucharest	3231
+lomabad		Lomābād		IR	26					35.64261	50.95811	Asia/Tehran	3227
+		Los Molinos		MX	30					19.59565	-97.21513	America/Mexico_City	3215
+los juries		Los Juríes		AR	22					-28.46293	-62.11024	America/Argentina/Cordoba	3212
+lobzenica		Łobżenica		PL	86					53.26244	17.25574	Europe/Warsaw	3211
+		Lorette		CA	03					49.73919	-96.87232	America/Winnipeg	3208
+		Lonzo		CI	87					10.03565	-5.39735	Africa/Abidjan	3204
+		Lorette		FR	84					45.51105	4.58242	Europe/Paris	3202
+		Lopukhiv		UA	25					48.36988	23.97141	Europe/Kyiv	3199
+		Lourdes		PH	10					8.525	124.43222	Asia/Manila	3198
+		Lomovka		RU	08					53.91944	58.36722	Asia/Yekaterinburg	3178
+		Lota		AU	04					-27.46923	153.1858	Australia/Brisbane	3171
+		Lozorno		SK	02					48.33364	17.04322	Europe/Bratislava	3165
+lovcenac		Lovćenac		RS	VO					45.6816	19.69205	Europe/Belgrade	3161
+		Lososina		RU	30					48.99943	140.31701	Asia/Vladivostok	3151
+		Losar de la Vera		ES	57					40.12158	-5.60454	Europe/Madrid	3146
+		Lonneu		CI	78					7.038	-8.09132	Africa/Abidjan	3135
+		Los Valles		MX	02					32.3925	-116.955	America/Tijuana	3135
+		Los Robles		MX	30					18.97386	-96.1174	America/Mexico_City	3119
+		Loncin		BE	WAL					50.66655	5.50509	Europe/Brussels	3118
+		Loubria		CI	96					6.51497	-6.71796	Africa/Abidjan	3111
+		Looc		PH	40					14.1648	120.6293	Asia/Manila	3092
+lostice		Loštice		CZ	84					49.7447	16.92892	Europe/Prague	3078
+louverne		Louverné		FR	52					48.1226	-0.71749	Europe/Paris	3077
+		Lonoy		PH	06					11.51222	122.55333	Asia/Manila	3076
+loewenstein		Löwenstein		DE	01					49.09558	9.38	Europe/Berlin	3070
+		Loosdorf		AT	03					48.2	15.4	Europe/Vienna	3064
+		Los Cafetales		MX	05					14.86745	-92.302	America/Mexico_City	3054
+		Lobo		PH	40					13.6481	121.2112	Asia/Manila	3052
+		Lodi		US	WI					43.31388	-89.52651	America/Chicago	3052
+		Loket		CZ	81					50.186	12.75405	Europe/Prague	3050
+		Los Negros		BO	08					-17.73333	-63.43333	America/La_Paz	3046
+		Lobith		NL	03					51.8625	6.11806	Europe/Amsterdam	3045
+		Lohtaja		FI	16					64.02472	23.50482	Europe/Helsinki	3043
+		Lower Wilhelmina		US	HI					21.28155	-157.79437	Pacific/Honolulu	3039
+		Long Lawford		GB	ENG					52.38176	-1.30716	Europe/London	3007
+		Londres		AR	02					-27.71257	-67.13551	America/Argentina/Catamarca	3004
+logresti		Logreşti		RO	19					44.9	23.7	Europe/Bucharest	3001
+		Lollianwala		PK	04					32.66457	73.55776	Asia/Karachi	3000
+		Longtown		GB	ENG					55.00925	-2.96722	Europe/London	3000
+		Long Pond		CA	05					47.51309	-52.96549	America/St_Johns	3000
+		Lossan		CI	76					5.02992	-6.30911	Africa/Abidjan	2998
+		Lower Mount Royal		CA	01					51.0375	-114.08611	America/Edmonton	2990
+lo pagan		Lo Pagán		ES	31					37.81761	-0.78832	Europe/Madrid	2986
+		Lorup		DE	06					52.92495	7.64339	Europe/Berlin	2986
+		Loro Ciuffenna		IT	16					43.58827	11.62885	Europe/Rome	2986
+		Loyola/Notre Dame		US	MD					39.3493	-76.62116	America/New_York	2986
+		Loznitsa		BG	52					43.36667	26.6	Europe/Sofia	2971
+		Locust		US	NC					35.25987	-80.42534	America/New_York	2966
+		Lovozero		RU	49					68.00557	35.01872	Europe/Moscow	2963
+		Lowesville		US	NC					35.41708	-81.01119	America/New_York	2945
+loecknitz		Löcknitz		DE	12					53.28632	11.77921	Europe/Berlin	2919
+		Lower McCully		US	HI					21.29005	-157.82859	Pacific/Honolulu	2912
+		Lochwinnoch		GB	SCT					55.79521	-4.63034	Europe/London	2900
+		Long Melford		GB	ENG					52.07481	0.71639	Europe/London	2898
+		Lower Waiau		US	HI					21.39594	-157.96507	Pacific/Honolulu	2897
+		Locust Point		US	MD					39.26945	-76.59204	America/New_York	2893
+		Lorris		FR	24					47.8895	2.51478	Europe/Paris	2883
+lomas de rio medio cuatro		Lomas de Río Medio Cuatro		MX	30					19.19333	-96.21056	America/Mexico_City	2882
+		Loza de los Padres		MX	11					21.07085	-101.54609	America/Mexico_City	2875
+		Loubert		FR	75					45.91422	0.58617	Europe/Paris	2870
+		Lovran		HR	12					45.29194	14.27417	Europe/Zagreb	2859
+		Loreto		AR	06					-27.76835	-57.2753	America/Argentina/Cordoba	2856
+lobo-hope		Lobo-Hopé		CI	82					5.89592	-3.86461	Africa/Abidjan	2851
+		Los Molares		ES	51					37.15704	-5.71802	Europe/Madrid	2838
+		Lozovo		MK	60					41.78364	21.90615	Europe/Skopje	2836
+loding		Løding		NO	09					67.30055	14.73852	Europe/Oslo	2835
+		Los Hidalgos		DO	18					19.73333	-71.03333	America/Santo_Domingo	2805
+		Los Surgentes		AR	05					-32.98472	-62.02199	America/Argentina/Cordoba	2804
+		Lotenhulle		BE	VLG					51.0502	3.46162	Europe/Brussels	2801
+		Longtan		CN	11					27.41139	110.53639	Asia/Shanghai	2800
+longtou'an		Longtou’an		CN	11					27.67028	110.33611	Asia/Shanghai	2790
+		Lokolo		CI	97					8.9192	-6.47538	Africa/Abidjan	2783
+		Loza		RU	47					56.25922	38.21375	Europe/Moscow	2775
+los rodriguez		Los Rodríguez		MX	11					21.04105	-100.64281	America/Mexico_City	2773
+		Lomas de Tejeda		MX	14					20.46387	-103.40685	America/Mexico_City	2773
+loutropoli thermis		Loutrópoli Thermís		GR	ESYE41					39.18019	26.48558	Europe/Athens	2772
+		Lodi		US	OH					41.03339	-82.01209	America/New_York	2768
+los rodriguez		Los Rodríguez		MX	11					20.93678	-101.36349	America/Mexico_City	2760
+		Los Navalmorales		ES	54					39.72526	-4.64227	Europe/Madrid	2759
+		Lookan		PH	14					5.037	120.1027	Asia/Manila	2758
+loten		Løten		NO	34					60.81941	11.34209	Europe/Oslo	2754
+		Los Cedrales		PY	01					-25.65668	-54.72272	America/Asuncion	2754
+		Los Navalucillos		ES	54					39.66665	-4.64205	Europe/Madrid	2748
+		Longongara		CI	92					8.51366	-3.42616	Africa/Abidjan	2745
+		Longtown		US	OK					35.24538	-95.51276	America/Chicago	2739
+		Loogootee		US	IN					38.67699	-86.91417	America/Indiana/Vincennes	2722
+		Los Gigantes		ES	53					28.24361	-16.84153	Atlantic/Canary	2721
+los condores		Los Cóndores		AR	05					-32.32003	-64.27859	America/Argentina/Cordoba	2720
+		Lobouayo		CI	76					5.85754	-6.58853	Africa/Abidjan	2719
+		Los Mangos		MX	30					18.24361	-95.12222	America/Mexico_City	2699
+		Loffenau		DE	01					48.77214	8.38463	Europe/Berlin	2695
+		Loughman		US	FL					28.24196	-81.56674	America/New_York	2680
+lobstaedt		Lobstädt		DE	13					51.13361	12.44861	Europe/Berlin	2675
+lovasbereny		Lovasberény		HU	08					47.30997	18.55177	Europe/Budapest	2674
+		Loyola		PH	13					8.33492	126.33366	Asia/Manila	2673
+		Lostwithiel		GB	ENG					50.40784	-4.67023	Europe/London	2659
+long coc		Long Cốc		VN	25					21.11842	105.06047	Asia/Bangkok	2658
+		Lolotique		SV	09					13.55	-88.35	America/El_Salvador	2654
+		Lovlinskaya		RU	38					45.51611	40.24	Europe/Moscow	2638
+		Longos		PH	01					16.10734	120.39658	Asia/Manila	2638
+		Loreto		MX	32					23.85032	-103.01083	America/Mexico_City	2637
+		Looc		PH	41					13.72036	120.24982	Asia/Manila	2627
+		Loudonville		US	OH					40.63534	-82.23321	America/New_York	2625
+lobon		Lobón		ES	57					38.84876	-6.62365	Europe/Madrid	2611
+		Loris		US	SC					34.05628	-78.8903	America/New_York	2591
+		Longare		IT	20					45.47726	11.60696	Europe/Rome	2568
+loutra aidhipsou		Loutrá Aidhipsoú		GR	ESYE24					38.85695	23.04739	Europe/Athens	2560
+		Louannec		FR	53					48.79425	-3.41117	Europe/Paris	2547
+		Loyettes		FR	84					45.77663	5.20687	Europe/Paris	2541
+loma de san jose		Loma de San José		MX	15					19.64222	-99.32778	America/Mexico_City	2541
+		Lochsloy		US	WA					48.05149	-122.03208	America/Los_Angeles	2533
+		Lope de Vega		PH	08					12.2983	124.6238	Asia/Manila	2532
+		Lockport		US	LA					29.64605	-90.53925	America/Chicago	2531
+		Lordsburg		US	NM					32.35036	-108.70866	America/Denver	2531
+		Lobios		ES	58					42.40746	-7.53164	Europe/Madrid	2512
+		Los Cerrillos		UY	02					-34.605	-56.35639	America/Montevideo	2508
+		Longobucco		IT	03					39.4483	16.6105	Europe/Rome	2501
+		Loiano		IT	05					44.26806	11.32841	Europe/Rome	2498
+		Loreo		IT	20					45.06213	12.18812	Europe/Rome	2497
+los ramirez		Los Ramírez		MX	11					21.01917	-101.64463	America/Mexico_City	2473
+lobogueguia		Loboguéguia		CI	96					6.84239	-6.59697	Africa/Abidjan	2472
+		Loburg		DE	14					52.11509	12.0784	Europe/Berlin	2467
+		Los Gavilanes		MX	14					20.56949	-103.45405	America/Mexico_City	2466
+		Loburn		NZ	E9					-43.25	172.53333	Pacific/Auckland	2460
+		Longlaville		FR	44					49.53443	5.80048	Europe/Paris	2457
+		Louisa		US	KY					38.11425	-82.60321	America/New_York	2455
+		Longueil-Annel		FR	32					49.46908	2.86464	Europe/Paris	2453
+		Longlisuo		CN	18					26.41417	109.10222	Asia/Shanghai	2450
+		Longwarry		AU	07					-38.11279	145.76849	Australia/Melbourne	2436
+		Lomas de la Maestranza		MX	16					19.6875	-101.33028	America/Mexico_City	2432
+		Longniddry		GB	SCT					55.97543	-2.89593	Europe/London	2430
+		Lovell		US	WY					44.83745	-108.38956	America/Denver	2422
+		Lolol		CL	08					-34.73703	-71.6107	America/Santiago	2419
+		Los Cedros		MX	14					20.3898	-103.2325	America/Mexico_City	2416
+		Lost Hills		US	CA					35.61635	-119.69429	America/Los_Angeles	2412
+		Lompret		FR	32					50.66931	2.98968	Europe/Paris	2406
+		Los Belones		ES	31					37.62157	-0.77866	Europe/Madrid	2394
+		Lotzwil		CH	BE					47.19135	7.79102	Europe/Zurich	2391
+		Lochgilphead		GB	SCT					56.03796	-5.43206	Europe/London	2390
+		Lomira		US	WI					43.59138	-88.44371	America/Chicago	2384
+		Lomas de San Juan		MX	12					16.98518	-99.80376	America/Mexico_City	2377
+		Lourdes		PH	03					15.0193	120.8511	Asia/Manila	2370
+		Longyearbyen		SJ	21					78.22334	15.64689	Arctic/Longyearbyen	2368
+		Loma Rica		US	CA					39.31183	-121.41774	America/Los_Angeles	2368
+		Loppersum		NL	04					53.33167	6.74722	Europe/Amsterdam	2365
+		Logy Bay-Middle Cove-Outer Cove		CA	05					47.63319	-52.68134	America/St_Johns	2364
+		Louisville		US	GA					33.00154	-82.41124	America/New_York	2358
+		Los Naranjos		MX	05					17.26446	-92.61972	America/Mexico_City	2348
+		Lobbach		DE	01					49.37519	8.88884	Europe/Berlin	2344
+		Los Reyes Quiahuixtlan		MX	29					19.33955	-98.25155	America/Mexico_City	2342
+		Long Crendon		GB	ENG					51.77294	-0.99684	Europe/London	2335
+loebejuen		Löbejün		DE	14					51.63533	11.90106	Europe/Berlin	2335
+		Loma Bonita		MX	17					18.93144	-99.17564	America/Mexico_City	2332
+		Longara		IT	05					44.5711	11.30386	Europe/Rome	2326
+		Locoal-Mendon		FR	53					47.7052	-3.10796	Europe/Paris	2322
+lonyaytelep		Lónyaytelep		HU	05					47.45036	19.18283	Europe/Budapest	2319
+lopsmarka		Løpsmarka		NO	09					67.31343	14.44934	Europe/Oslo	2308
+		Locon		FR	32					50.57029	2.66629	Europe/Paris	2304
+		Los Llanos		PR	043					18.05524	-66.40573	America/Puerto_Rico	2301
+		Longstanton		GB	ENG					52.28076	0.04558	Europe/London	2294
+		Looc		PH	10					8.84333	124.79167	Asia/Manila	2292
+		Lofall		US	WA					47.81192	-122.65841	America/Los_Angeles	2289
+		Lombog		PH	07					9.7788	124.4174	Asia/Manila	2276
+		Lozanne		FR	84					45.85733	4.6807	Europe/Paris	2275
+		Lovely Banks		AU	07					-38.06667	144.33333	Australia/Melbourne	2271
+		Los Pocitos		MX	22					20.79955	-100.31456	America/Mexico_City	2264
+		Longperrier		FR	11					49.04844	2.66571	Europe/Paris	2260
+		Los Laureles		MX	04					19.48778	-89.99444	America/Merida	2251
+loire-sur-rhone		Loire-sur-Rhône		FR	84					45.55	4.8	Europe/Paris	2244
+		Loma Bonita		MX	15					19.18722	-100.215	America/Mexico_City	2244
+los angeles tetela		Los Ángeles Tetela		MX	21					18.88995	-98.16712	America/Mexico_City	2237
+		Lojane		MK	59					42.23276	21.6655	Europe/Skopje	2234
+		Los Arcos		PH	13					8.63278	125.98556	Asia/Manila	2234
+		Lowdham		GB	ENG					53.01205	-1.00483	Europe/London	2234
+		Louargat		FR	53					48.56613	-3.33864	Europe/Paris	2231
+		Lorolwana		BW	10					-25.32691	24.48947	Africa/Gaborone	2225
+		Louvigny		FR	28					49.15715	-0.39376	Europe/Paris	2222
+		Los Hueros		ES	29					40.4438	-3.34958	Europe/Madrid	2220
+		Lomachyntsi		UA	03					48.58434	27.3801	Europe/Kyiv	2217
+		Los Azulitos		MX	14					21.8461	-101.96527	America/Mexico_City	2217
+lobnitz		Löbnitz		DE	13					51.59238	12.46347	Europe/Berlin	2216
+		Loiri Porto San Paolo		IT	14					40.84262	9.4982	Europe/Rome	2214
+		Looc		PH	08					11.4788	124.5542	Asia/Manila	2209
+logrosan		Logrosán		ES	57					39.33641	-5.49281	Europe/Madrid	2204
+		Los Cerritos		MX	22					20.56161	-100.06341	America/Mexico_City	2202
+		Loma Larga (Barrio de Loma Larga)		MX	15					19.86722	-99.11611	America/Mexico_City	2196
+		Longarone		IT	20					46.26579	12.29992	Europe/Rome	2191
+		Logan Lake		CA	02					50.49225	-120.8149	America/Vancouver	2190
+		Losinyy		RU	71					57.13862	61.06663	Asia/Yekaterinburg	2189
+		Los Cavazos		MX	28					26.14743	-98.34611	America/Matamoros	2187
+		Lottstetten		DE	01					47.63333	8.56667	Europe/Berlin	2179
+los ramirez		Los Ramírez		MX	32					23.84628	-103.03192	America/Mexico_City	2177
+		Lobethal		AU	05					-34.90455	138.87477	Australia/Adelaide	2174
+		Lomas de Chapultepec		MX	12					16.71499	-99.60963	America/Mexico_City	2173
+		Longeville-sur-Mer		FR	52					46.41667	-1.5	Europe/Paris	2171
+		Loma Blanca		MX	06					31.5793	-106.29759	America/Ojinaga	2169
+		Lousada		PT	17					41.27822	-8.27993	Europe/Lisbon	2166
+		Loma Linda		MX	22					20.40061	-100.03134	America/Mexico_City	2161
+loue		Loué		FR	52					47.99545	-0.15372	Europe/Paris	2158
+		Lovenjoel		BE	VLG					50.85852	4.78094	Europe/Brussels	2157
+		Lohberg		DE	02					49.17604	13.10549	Europe/Berlin	2151
+		Lozhki		RU	47					56.09387	37.10873	Europe/Moscow	2141
+		Longages		FR	76					43.35531	1.2397	Europe/Paris	2141
+		Loenen		NL	03					52.1175	6.01944	Europe/Amsterdam	2135
+		Loury		FR	24					47.99944	2.08474	Europe/Paris	2114
+		Lochmaben		GB	SCT					55.13011	-3.44286	Europe/London	2100
+		Lono		PH	06					11.51361	122.72972	Asia/Manila	2096
+		Loo		EE	01					59.43123	24.94949	Europe/Tallinn	2093
+lorzweiler		Lörzweiler		DE	08					49.89833	8.29472	Europe/Berlin	2085
+		Los Aztecas		MX	28					22.50015	-98.61348	America/Monterrey	2077
+		Lower Mitcham		AU	05					-34.97731	138.60493	Australia/Adelaide	2076
+		Lozzo Atestino		IT	20					45.29384	11.60495	Europe/Rome	2072
+		Lomello		IT	09					45.12001	8.79612	Europe/Rome	2065
+		Longtown		GB	ENG					51.95	-2.98333	Europe/London	2064
+		Longueville		AU	02					-33.83285	151.16531	Australia/Sydney	2061
+		Lorenz Park		US	NY					42.2637	-73.76846	America/New_York	2053
+		Lower Chittering		AU	08					-31.58333	116.11667	Australia/Perth	2048
+lodenice		Loděnice		CZ	88					49.99486	14.15785	Europe/Prague	2040
+		Los Molinos		US	CA					40.02127	-122.10027	America/Los_Angeles	2037
+		Lone Pine		US	CA					36.60626	-118.06462	America/Los_Angeles	2035
+		Los Telares		AR	22					-28.98507	-63.4504	America/Argentina/Cordoba	2032
+		Locmayan		PH	06					10.4726	122.519	Asia/Manila	2024
+		Long Bennington		GB	ENG					52.99314	-0.75803	Europe/London	2018
+lokoshaza		Lőkösháza		HU	03					46.43333	21.23333	Europe/Budapest	2017
+		Lostau		DE	14					52.20871	11.73795	Europe/Berlin	2014
+		Los Ocotes		MX	11					20.41521	-101.96144	America/Mexico_City	2011
+los cordobas		Los Córdobas		CO	12					8.89403	-76.35455	America/Bogota	2007
+		Loriol-du-Comtat		FR	93					44.07653	5.00065	Europe/Paris	2006
+		Lower Pearl City		US	HI					21.40293	-157.95758	Pacific/Honolulu	2005
+los platanos		Los Plátanos		MX	05					17.00556	-92.74264	America/Mexico_City	1992
+loensboda		Lönsboda		SE	27					56.4	14.31667	Europe/Stockholm	1986
+		Lohe-Rickelshof		DE	10					54.18803	9.07066	Europe/Berlin	1985
+		Long Neck		US	DE					38.62011	-75.15074	America/New_York	1980
+		Lovrenc na Pohorju		SI	I8					46.54134	15.39166	Europe/Ljubljana	1977
+		Los Algarrobos		PA	10					8.11291	-81.01524	America/Panama	1977
+lodingen		Lødingen		NO	09					68.41373	15.99626	Europe/Oslo	1976
+		Loma Grande		MX	30					18.9225	-97.23083	America/Mexico_City	1976
+lojt kirkeby		Løjt Kirkeby		DK	21					55.08959	9.46084	Europe/Copenhagen	1975
+loucovice		Loučovice		CZ	79					48.62019	14.25747	Europe/Prague	1955
+		Lourdes		BR	27					-20.96694	-50.22417	America/Sao_Paulo	1950
+loucna nad desnou		Loučná nad Desnou		CZ	84					50.07433	17.09052	Europe/Prague	1949
+		Lopandino		RU	10					52.46889	34.81679	Europe/Moscow	1938
+		Lovettsville		US	VA					39.2726	-77.63666	America/New_York	1934
+		Low Etherley		GB	ENG					54.65349	-1.74315	Europe/London	1929
+		Lonnerstadt		DE	02					49.69882	10.76711	Europe/Berlin	1919
+		Lombron		FR	52					48.0785	0.4179	Europe/Paris	1917
+		Lonneker		NL	15					52.25083	6.91111	Europe/Amsterdam	1910
+		Los Varela		AR	02					-27.93003	-65.87153	America/Argentina/Catamarca	1908
+		Los Alamos		US	CA					34.74443	-120.27821	America/Los_Angeles	1890
+		Lozove		UA	11					44.90109	34.15993	Europe/Simferopol	1889
+		Lookout Mountain		US	TN					34.99424	-85.3494	America/New_York	1884
+logstrup		Løgstrup		DK	18					56.51032	9.33538	Europe/Copenhagen	1881
+		Loverval		BE	WAL					50.37519	4.47332	Europe/Brussels	1881
+		Long Valley		US	NJ					40.78593	-74.78016	America/New_York	1879
+		Lovelock		US	NV					40.17935	-118.47348	America/Los_Angeles	1878
+		London		US	CA					36.47606	-119.44318	America/Los_Angeles	1869
+lotfabad		Loţfābād		IR	42					37.51796	59.34073	Asia/Tehran	1865
+		Longueville		FR	11					48.51503	3.24677	Europe/Paris	1862
+		Los Remedios		MX	16					19.97709	-102.67947	America/Mexico_City	1854
+		Los Tepetates		MX	12					17.06027	-99.24651	America/Mexico_City	1852
+		Long Ampan Aing or Abanang		MY	11					2.65671	114.73675	Asia/Kuching	1850
+		Londerzeel		BE	VLG					51.00468	4.30304	Europe/Brussels	1842
+		London Village		KI	02					1.98487	-157.47502	Pacific/Kiritimati	1829
+		Long Beach		US	MD					38.46096	-76.46884	America/New_York	1821
+lobodno		Łobodno		PL	83					50.93079	18.9909	Europe/Warsaw	1810
+		Loma de Zempoala		MX	11					20.2912	-101.08081	America/Mexico_City	1800
+		Long Lake		US	MN					44.98663	-93.57162	America/Chicago	1800
+		Lo de Marcos		MX	18					20.95231	-105.3549	America/Mazatlan	1792
+		Loukouayo		CI	96					6.4597	-6.26421	Africa/Abidjan	1786
+		Loxley		US	AL					30.61825	-87.75305	America/Chicago	1785
+		Lowry Crossing		US	TX					33.15484	-96.54721	America/Chicago	1780
+los angeles		Los Ángeles		MX	11					20.55361	-100.94167	America/Mexico_City	1780
+		Los Dolores (Las Quince Letras)		MX	11					21.31778	-100.56583	America/Mexico_City	1778
+		Loma Alta Taxhimay		MX	15					19.84222	-99.40806	America/Mexico_City	1772
+		Los Taxtes		MX	25					25.91593	-108.93535	America/Mazatlan	1771
+		Louisdale		CA	07					45.60686	-61.06636	America/Halifax	1770
+		Lower Kingswood		GB	ENG					51.26968	-0.2123	Europe/London	1760
+		Lower King		AU	08					-34.95778	117.93833	Australia/Perth	1755
+		Longone al Segrino		IT	09					45.81428	9.25144	Europe/Rome	1753
+		Los Parques		MX	19					25.79073	-100.46992	America/Monterrey	1749
+		Loretto		US	TN					35.07786	-87.43974	America/Chicago	1747
+		Locking		GB	ENG					51.33327	-2.91387	Europe/London	1742
+		Londonderry		US	VT					43.22646	-72.80649	America/New_York	1742
+		Los Riegos		MX	05					16.30457	-92.12425	America/Mexico_City	1740
+		Lorena		US	TX					31.38656	-97.21556	America/Chicago	1737
+		Lodrino		IT	09					45.71969	10.27767	Europe/Rome	1717
+		Lotzorai		IT	14					39.9694	9.6635	Europe/Rome	1715
+		Lodrone-Darzo		IT	17					45.82962	10.5356	Europe/Rome	1713
+lode		Lodè		IT	14					40.59137	9.53873	Europe/Rome	1709
+		Los Reyes Tlanechicolpan		MX	21					19.0325	-98.3525	America/Mexico_City	1706
+		Loupoigne		BE	WAL					50.59806	4.44448	Europe/Brussels	1703
+lomazy		Łomazy		PL	75					51.90435	23.17656	Europe/Warsaw	1700
+lopez rayon		López Rayón		MX	28					22.4975	-98.45996	America/Monterrey	1695
+lofos		Lófos		GR	ESYE12					40.24395	22.38033	Europe/Athens	1694
+		Lockney		US	TX					34.12452	-101.44155	America/Chicago	1689
+		Los Naranjos		HN	06					14.94398	-88.03654	America/Tegucigalpa	1684
+		Locara		IT	20					45.41207	11.33262	Europe/Rome	1684
+		Long Itchington		GB	ENG					52.28396	-1.39243	Europe/London	1683
+		Lomo		CI	92					7.87833	-3.01474	Africa/Abidjan	1677
+		Loma de San Miguel		MX	15					19.34194	-99.79167	America/Mexico_City	1676
+		Lonquimay		AR	11					-36.46641	-63.62362	America/Argentina/Salta	1672
+		Los Cerritos		MX	30					18.07893	-94.61581	America/Mexico_City	1670
+		Loupian		FR	76					43.44952	3.61333	Europe/Paris	1664
+		Los Nietos		ES	31					37.64876	-0.78484	Europe/Madrid	1660
+lomnice nad luznici		Lomnice nad Lužnicí		CZ	79					49.08468	14.71727	Europe/Prague	1660
+		Logonna-Daoulas		FR	53					48.32096	-4.2989	Europe/Paris	1659
+		Los Tepames		MX	08					19.09389	-103.6225	America/Mexico_City	1655
+		Logan		US	WV					37.84871	-81.99346	America/New_York	1649
+		Loyada		DJ	07					11.46111	43.25278	Africa/Djibouti	1646
+		Londolovit		PG	15					-3.06767	152.637	Pacific/Port_Moresby	1644
+		Log pri Brezovici		SI	O4					46.01667	14.36667	Europe/Ljubljana	1634
+		Los Fierros		MX	11					20.1938	-100.75968	America/Mexico_City	1633
+		Lone Star		US	TX					33.78566	-95.38773	America/Chicago	1631
+		Longny-au-Perche		FR	28					48.52984	0.75239	Europe/Paris	1630
+		Lotskyne		UA	16					47.20529	32.39137	Europe/Kyiv	1629
+		Los Cues		MX	22					20.50194	-100.26417	America/Mexico_City	1622
+lopuszka wielka		Łopuszka Wielka		PL	80					49.93454	22.39305	Europe/Warsaw	1621
+		Louisa		US	VA					38.02514	-78.00416	America/New_York	1621
+		Loyga		RU	06					61.07845	44.6075	Europe/Moscow	1618
+losinge		Losingé		CI	77					9.44211	-7.02979	Africa/Abidjan	1616
+los angeles		Los Ángeles		MX	10					25.51861	-103.56173	America/Monterrey	1616
+		Losenstein		AT	04					47.92428	14.43672	Europe/Vienna	1604
+		Los Romeros		MX	13					20.02958	-98.41568	America/Mexico_City	1601
+losiow		Łosiów		PL	79					50.79096	17.56594	Europe/Warsaw	1600
+		Lozianskyi		UA	25					48.54843	23.46668	Europe/Kyiv	1592
+longpre-les-corps-saints		Longpré-les-Corps-Saints		FR	32					50.01239	1.99287	Europe/Paris	1591
+		Los Arana		MX	15					19.70878	-99.50212	America/Mexico_City	1590
+		Longwood		IE	L					53.45389	-6.92194	Europe/Dublin	1581
+		Lookout Mountain		US	GA					34.97758	-85.35774	America/New_York	1579
+		Loloiasca		RO	30					44.96808	26.29141	Europe/Bucharest	1575
+		Los Herreras		MX	19					25.90803	-99.40584	America/Monterrey	1565
+		Longlier		BE	WAL					49.85384	5.45009	Europe/Brussels	1564
+		Logansport		US	LA					31.97545	-93.99797	America/Chicago	1564
+		Los Cristales (Talican)		MX	21					19.87237	-97.59424	America/Mexico_City	1560
+		Los Pescados		MX	30					19.56065	-97.14905	America/Mexico_City	1555
+		Lomitas		HN	18					15.1	-87.21667	America/Tegucigalpa	1552
+		Loyat		FR	53					47.98984	-2.38329	Europe/Paris	1550
+		Lozove		UA	09					49.29376	27.30208	Europe/Kyiv	1548
+		Loma de la Esperanza		MX	11					20.65929	-101.55653	America/Mexico_City	1541
+loedoese		Lödöse		SE	28					58.02994	12.15934	Europe/Stockholm	1540
+louvigne-de-bais		Louvigné-de-Bais		FR	53					48.04829	-1.33167	Europe/Paris	1539
+		Lodrino		CH	TI					46.30016	8.97986	Europe/Zurich	1526
+		Lone Star		US	TX					32.94402	-94.70715	America/Chicago	1525
+		Loveland Park		US	OH					39.29978	-84.26327	America/New_York	1523
+lof		Löf		DE	08					50.23333	7.43333	Europe/Berlin	1519
+		Los Laureles		AR	21					-29.36847	-59.73634	America/Argentina/Cordoba	1519
+		Longueil-Sainte-Marie		FR	32					49.35723	2.71844	Europe/Paris	1516
+		Longi		IT	15					38.02617	14.75306	Europe/Rome	1514
+		Lok		RS	VO					45.21583	20.21222	Europe/Belgrade	1509
+lopuszna		Łopuszna		PL	77					49.47281	20.13021	Europe/Warsaw	1508
+los organos de san agustin		Los Órganos de San Agustín		MX	12					16.93483	-99.82352	America/Mexico_City	1506
+loma de bacum		Loma de Bácum		MX	26					27.58757	-110.08632	America/Hermosillo	1503
+		Low Ackworth		GB	ENG					53.65023	-1.32334	Europe/London	1500
+		Lourdes		CO	21					7.94411	-72.83253	America/Bogota	1500
+		Los Saucitos		MX	12					16.98599	-99.29888	America/Mexico_City	1490
+		Los Nicolases		MX	11					20.85806	-101.3175	America/Mexico_City	1481
+		Lokwabe		BW	00					-24.16667	21.83333	Africa/Gaborone	1473
+		Logovskoye		RU	04					53.4943	84.2016	Asia/Barnaul	1473
+		Los Roques		VE	24					11.94836	-66.67835	America/Caracas	1471
+		Locmariaquer		FR	53					47.56926	-2.94515	Europe/Paris	1468
+		Logan		US	IA					41.64305	-95.7889	America/Chicago	1465
+		Lozzo di Cadore		IT	20					46.48644	12.44493	Europe/Rome	1463
+		Los Saucos		MX	15					19.16507	-99.99774	America/Mexico_City	1458
+		Los Santos de la Humosa		ES	29					40.49968	-3.25332	Europe/Madrid	1454
+		Lominchar		ES	54					40.09061	-3.96713	Europe/Madrid	1453
+		Lombez		FR	76					43.47543	0.91039	Europe/Paris	1451
+		Lorino		RU	15					65.50306	-171.70387	Asia/Anadyr	1450
+loma de juarez		Loma de Juárez		MX	15					19.43519	-100.09052	America/Mexico_City	1448
+		Longford		AU	07					-38.16237	147.08591	Australia/Melbourne	1444
+		Los Pozos		MX	05					16.6477	-92.40726	America/Mexico_City	1436
+		Longnes		FR	11					48.92002	1.58705	Europe/Paris	1435
+		Longvilly		BE	WAL					50.02633	5.83829	Europe/Brussels	1432
+		Lormaison		FR	32					49.25647	2.10575	Europe/Paris	1431
+		Los Limones		MX	16					19.60073	-102.53027	America/Mexico_City	1429
+		Los Tangos		HN	05					15.14585	-88.67931	America/Tegucigalpa	1424
+losina		Losiná		CZ	87					49.66919	13.44833	Europe/Prague	1421
+		Los Pollos		PA	03					8.40698	-80.15715	America/Panama	1419
+		Los Condes		MX	32					23.83889	-103.07861	America/Mexico_City	1418
+		Lomas de Vallejos		AR	06					-27.73767	-57.91981	America/Argentina/Cordoba	1415
+		Lone Tree		US	IA					41.48808	-91.42599	America/Chicago	1415
+		Lodetto		IT	09					45.55099	10.03175	Europe/Rome	1413
+		Loving		US	NM					32.28623	-104.09577	America/Denver	1409
+		Los Charcos		MX	16					20.26559	-102.40766	America/Mexico_City	1406
+		Locust Grove		US	OK					36.20009	-95.16774	America/Chicago	1406
+		Lower Broadheath		GB	ENG					52.21379	-2.27724	Europe/London	1406
+		Lozan		TR	04					39.79687	42.67412	Europe/Istanbul	1405
+		Lobanovo		UA	11					45.77552	34.24236	Europe/Simferopol	1402
+loevstaloet		Lövstalöt		SE	21					59.9574	17.57826	Europe/Stockholm	1399
+		Longchamps		BE	WAL					50.0534	5.69032	Europe/Brussels	1398
+los martinez		Los Martínez		ES	31					37.81841	-1.0788	Europe/Madrid	1392
+		Lomas de Tepemecatl		MX	09					19.23861	-99.23944	America/Mexico_City	1392
+		Losne		FR	27					47.0985	5.26216	Europe/Paris	1391
+lorrez-le-bocage-preaux		Lorrez-le-Bocage-Préaux		FR	11					48.23333	2.9	Europe/Paris	1391
+		Lormes		FR	27					47.28964	3.81714	Europe/Paris	1389
+		Los Blancos		AR	17					-23.60988	-62.59542	America/Argentina/Salta	1385
+		Longhoughton		GB	ENG					55.43131	-1.61691	Europe/London	1383
+		Los Berros		MX	15					19.39894	-100.05757	America/Mexico_City	1383
+		Los Lorenzos		MX	11					21.07183	-101.37586	America/Mexico_City	1380
+		Londa		IT	16					43.86344	11.56425	Europe/Rome	1377
+		Loretto		US	PA					40.50313	-78.6303	America/New_York	1376
+loucen		Loučeň		CZ	88					50.28537	15.02049	Europe/Prague	1375
+		Loyers		BE	WAL					50.46324	4.95136	Europe/Brussels	1373
+		Locquirec		FR	53					48.69243	-3.64554	Europe/Paris	1367
+		Los Galvanes		MX	11					21.06794	-100.80284	America/Mexico_City	1364
+		Long Beach		US	WA					46.35232	-124.05432	America/Los_Angeles	1364
+		Louieville		ZA	07					-25.67704	31.30575	Africa/Johannesburg	1364
+		Long Beach		AU	02					-35.701	150.215	Australia/Sydney	1362
+		Los Nogales		MX	16					19.8567	-102.15673	America/Mexico_City	1360
+		Lo de Lamedo		MX	18					21.53719	-104.93915	America/Mazatlan	1356
+		Lomas de San Pablo		MX	15					19.2025	-98.91778	America/Mexico_City	1354
+		Loshchynivka		UA	17					45.4745	28.82093	Europe/Kyiv	1350
+		Lombardsijde		BE	VLG					51.15	2.75	Europe/Brussels	1348
+		Louis Trichardt Airforce Base		ZA	09					-23.15265	29.70407	Africa/Johannesburg	1345
+		Lower West Lynn		CA	02					49.32025	-123.04974	America/Vancouver	1345
+		Lomnice		CZ	81					50.21174	12.63267	Europe/Prague	1344
+		Loiron		FR	52					48.05971	-0.93536	Europe/Paris	1342
+lomas de san martin		Lomas de San Martín		MX	19					25.74722	-100.11972	America/Monterrey	1329
+		Los Lotes		PA	08					9.12542	-79.29101	America/Panama	1323
+		Los Sabinos		MX	13					20.32921	-98.66397	America/Mexico_City	1323
+		Lochovice		CZ	88					49.85318	13.98126	Europe/Prague	1322
+		Los Planes		HN	12					14.05	-88.01667	America/Tegucigalpa	1320
+lown-e sadat		Lown-e Sādāt		IR	16					34.88375	46.70075	Asia/Tehran	1316
+loma del rio		Loma del Río		MX	15					19.60056	-99.35056	America/Mexico_City	1316
+		Longlac		CA	08					49.78169	-86.5348	America/Toronto	1316
+		Lourdes		MX	22					20.51274	-100.47654	America/Mexico_City	1315
+locquemeau		Locquémeau		FR	53					48.72409	-3.56374	Europe/Paris	1311
+		Los Santos		CO	26					7.17	-73.09306	America/Bogota	1310
+		Loro Piceno		IT	10					43.16442	13.41162	Europe/Rome	1308
+		Lombardore		IT	12					45.2358	7.73703	Europe/Rome	1308
+		Loreggiola		IT	20					45.60892	11.91899	Europe/Rome	1306
+		Lorn		AU	02					-32.72701	151.57245	Australia/Sydney	1305
+		Lower Doon		CA	08					43.3928	-80.40746	America/Toronto	1305
+		Los Bahuises		MX	26					27.11667	-109.46722	America/Hermosillo	1303
+		Long Creek		US	IL					39.81198	-88.84757	America/Chicago	1302
+		Lomnice		CZ	78					49.40462	16.41359	Europe/Prague	1300
+		Londoko		RU	89					49.01924	131.99059	Asia/Vladivostok	1298
+		Loreto Stazione		IT	10					43.44792	13.62016	Europe/Rome	1298
+loutros		Loutrós		GR	ESYE12					40.58873	22.39976	Europe/Athens	1296
+		Loosbroek		NL	06					51.67833	5.50694	Europe/Amsterdam	1295
+		Los Arcos		ES	32					42.57076	-2.19275	Europe/Madrid	1295
+		Lower Lake		US	CA					38.91045	-122.61026	America/Los_Angeles	1294
+		Loma		US	CO					39.19581	-108.81316	America/Denver	1293
+		Los Lirios		MX	30					18.50003	-95.38862	America/Mexico_City	1292
+		Los Guajes		MX	16					20.26036	-102.14297	America/Mexico_City	1292
+		Los Mancera		MX	11					20.47028	-100.80389	America/Mexico_City	1291
+		Loss		ZA	02					-28.10478	30.82101	Africa/Johannesburg	1290
+		Lockport Heights		US	LA					29.65049	-90.54647	America/Chicago	1286
+		Longeville-en-Barrois		FR	44					48.74242	5.20905	Europe/Paris	1285
+		Los Mogotes		MX	12					16.9418	-100.07737	America/Mexico_City	1284
+		Longastrino		IT	05					44.58848	12.00982	Europe/Rome	1280
+		Los Pilares		MX	29					19.27159	-97.94703	America/Mexico_City	1280
+lopuszno		Łopuszno		PL	84					50.94864	20.25081	Europe/Warsaw	1279
+		Lomas del Real		MX	28					22.5206	-97.90033	America/Monterrey	1279
+		Logovardi		MK	06					41.03096	21.40967	Europe/Skopje	1272
+		Loma de Guadalupe (La Biznaga)		MX	15					19.65219	-99.36873	America/Mexico_City	1271
+		Longiano		IT	05					44.07446	12.3297	Europe/Rome	1270
+		Lockyer		AU	08					-35.00567	117.85875	Australia/Perth	1270
+		Louisbourg		CA	07					45.92046	-59.97099	America/Glace_Bay	1265
+		Los Pinos		MX	30					18.44389	-95.24333	America/Mexico_City	1265
+lobichau		Löbichau		DE	15					50.89383	12.26366	Europe/Berlin	1263
+		Los Encinos		MX	21					19.17917	-98.39833	America/Mexico_City	1261
+		Loisin		FR	84					46.29227	6.3101	Europe/Paris	1259
+		Loleu		CI	78					7.15374	-8.134	Africa/Abidjan	1258
+		Los Dulces Nombres		MX	11					20.64806	-100.96472	America/Mexico_City	1258
+		Loma de San Francisco		MX	15					19.28333	-99.80917	America/Mexico_City	1252
+loeberoed		Löberöd		SE	27					55.7761	13.52414	Europe/Stockholm	1251
+longfosse		Longfossé		FR	32					50.65217	1.80693	Europe/Paris	1250
+		Louplande		FR	52					47.95	-0.05	Europe/Paris	1247
+		Loma de Sogotegoyo		MX	30					18.21896	-94.97373	America/Mexico_City	1245
+		Loza		UA	25					48.29259	23.03521	Europe/Kyiv	1245
+		Low Bradley		GB	ENG					53.93217	-1.99646	Europe/London	1244
+		Loyal		US	WI					44.73691	-90.49597	America/Chicago	1239
+		Los Cides		MX	13					19.80354	-98.52176	America/Mexico_City	1238
+loche		Loché		MX	31					21.38864	-88.14608	America/Merida	1237
+		Lozza		IT	09					45.77567	8.85773	Europe/Rome	1234
+		Longuich		DE	08					49.80841	6.76832	Europe/Berlin	1233
+		Loma de los Carmona		MX	30					19.10621	-96.39376	America/Mexico_City	1233
+		Loganville		US	PA					39.85566	-76.70747	America/New_York	1232
+		Loipersbach im Burgenland		AT	01					47.69656	16.47919	Europe/Vienna	1229
+		Longecourt-en-Plaine		FR	27					47.19783	5.14956	Europe/Paris	1226
+		Loma Alta		MX	21					19.79716	-98.02712	America/Mexico_City	1226
+		Logan		GB	SCT					55.45466	-4.23514	Europe/London	1220
+		Los Palacios		MX	05					14.85718	-92.25821	America/Mexico_City	1217
+		Lommersweiler		BE	WAL					50.24	6.165	Europe/Brussels	1215
+		Looberghe		FR	32					50.91694	2.27439	Europe/Paris	1214
+		Los Conquistadores		AR	08					-30.59017	-58.46865	America/Argentina/Cordoba	1214
+		Longforgan		GB	SCT					56.45732	-3.11437	Europe/London	1210
+		Logicoop		NC	02					-22.23528	166.43455	Pacific/Noumea	1208
+		Lorquin		FR	44					48.67102	6.99915	Europe/Paris	1207
+		Lone Oak		US	TN					35.20063	-85.36413	America/Chicago	1206
+		Loreto		AR	14					-27.33177	-55.52499	America/Argentina/Cordoba	1201
+		Los Pilares		MX	16					20.32573	-102.37262	America/Mexico_City	1199
+		Los Otates		MX	11					20.40047	-101.48211	America/Mexico_City	1199
+		Los Almendros		MX	12					17.61167	-101.43917	America/Mexico_City	1198
+		Lorgies		FR	32					50.5688	2.79034	Europe/Paris	1197
+		Lorne		AU	07					-38.54043	143.97636	Australia/Melbourne	1196
+logouale		Logoualé		CI	78					7.23696	-7.77916	Africa/Abidjan	1195
+londinieres		Londinières		FR	28					49.83187	1.40232	Europe/Paris	1195
+		Lobatos		MX	32					22.82407	-103.40599	America/Mexico_City	1192
+		Locust Fork		US	AL					33.9076	-86.61527	America/Chicago	1192
+		Lomas de Santa Cruz		MX	21					18.92444	-97.73	America/Mexico_City	1190
+los idolos		Los Ídolos		MX	30					19.4127	-96.51807	America/Mexico_City	1189
+		Lourmarin		FR	93					43.76385	5.36264	Europe/Paris	1188
+		Lozna		RO	31					47.31667	23.46667	Europe/Bucharest	1187
+		Lokhovo		UA	25					48.50515	22.67555	Europe/Kyiv	1186
+		Lofer		AT	05					47.58475	12.69333	Europe/Vienna	1185
+		Longkamp		DE	08					49.89044	7.11764	Europe/Berlin	1182
+		Lower Halstow		GB	ENG					51.37395	0.66819	Europe/London	1180
+		Lo		BE	VLG					50.98036	2.74965	Europe/Brussels	1179
+		Loriguilla		ES	60					39.49016	-0.57143	Europe/Madrid	1177
+		Los Barriles		MX	03					23.68273	-109.69953	America/Mazatlan	1174
+		Los Arcos		MX	11					21.04923	-101.68726	America/Mexico_City	1174
+		Louisville		US	NE					40.99778	-96.16224	America/Chicago	1174
+		Longchamp		FR	27					47.25973	5.28694	Europe/Paris	1171
+		Lorenzo		US	TX					33.67064	-101.53516	America/Chicago	1171
+		Lottum		NL	05					51.46167	6.16111	Europe/Amsterdam	1170
+		Lonnig		DE	08					50.31002	7.40509	Europe/Berlin	1170
+		Los Ramones		MX	19					25.69722	-99.62478	America/Monterrey	1169
+		Long Beach		US	IN					41.73893	-86.85697	America/Chicago	1162
+loukisia		Loukísia		GR	ESYE24					38.47946	23.44796	Europe/Athens	1161
+		Louzy		FR	75					47.01175	-0.18691	Europe/Paris	1161
+		Los Achotes		MX	12					17.60056	-101.4175	America/Mexico_City	1161
+loniene		Loniéné		CI	90					8.31164	-4.74665	Africa/Abidjan	1158
+		Louga I		CI	76					5.04801	-6.21015	Africa/Abidjan	1152
+		Loma Tendida		MX	11					20.37568	-101.31149	America/Mexico_City	1152
+los canos		Los Caños		MX	01					21.78167	-102.4675	America/Mexico_City	1150
+		Lozno-Oleksandrivka		UA	14					49.83976	38.74114	Europe/Kyiv	1149
+		Lotialga		CI	90					8.85997	-5.57029	Africa/Abidjan	1148
+loutraki		Loutráki		GR	ESYE12					40.97116	21.94659	Europe/Athens	1146
+		Los Caminos		HN	06					14.95045	-87.97531	America/Tegucigalpa	1146
+		Loma Bonita		MX	15					19.26333	-99.44722	America/Mexico_City	1146
+los angeles		Los Ángeles		MX	20					17.39485	-95.1654	America/Mexico_City	1144
+		Los Hucuares		MX	16					19.89752	-102.49584	America/Mexico_City	1144
+		Los Dolores		MX	16					20.05827	-100.32108	America/Mexico_City	1144
+		Lonaconing		US	MD					39.56592	-78.9803	America/New_York	1144
+		Lolobo		CI	90					7.72208	-5.39562	Africa/Abidjan	1143
+		Longwick		GB	ENG					51.73607	-0.85676	Europe/London	1143
+		Lozuvatka		UA	04					48.46609	33.88399	Europe/Kyiv	1142
+		Los Sauces		MX	12					18.26614	-99.83535	America/Mexico_City	1141
+		Longchaumois		FR	27					46.46228	5.93052	Europe/Paris	1138
+		Lompico		US	CA					37.1055	-122.05274	America/Los_Angeles	1137
+		Los Naranjos Esquipulas		MX	20					15.98167	-96.45889	America/Mexico_City	1136
+loma de guamuchil		Loma de Guamúchil		MX	26					27.61063	-109.98763	America/Hermosillo	1135
+los alamos		Los Álamos		MX	07					28.35611	-100.94636	America/Monterrey	1133
+lopadea noua		Lopadea Nouă		RO	01					46.2909	23.81901	Europe/Bucharest	1132
+		Los Olivos		US	CA					34.66776	-120.11487	America/Los_Angeles	1132
+		Los Naranjos		MX	30					18.33111	-95.24167	America/Mexico_City	1132
+loperec		Lopérec		FR	53					48.27749	-4.04805	Europe/Paris	1129
+los garcias		Los Garcías		MX	21					18.80333	-97.39417	America/Mexico_City	1129
+lotofaga		Lotofagā		WS	03					-13.97643	-171.85781	Pacific/Apia	1126
+		Long Whatton		GB	ENG					52.80577	-1.28506	Europe/London	1124
+		Lochau		DE	14					51.39738	12.05303	Europe/Berlin	1124
+		Lone Jack		US	MO					38.87084	-94.17383	America/Chicago	1124
+loehningen		Löhningen		CH	SH					47.70121	8.55236	Europe/Zurich	1124
+		Los Arquitos		MX	01					21.92194	-102.38613	America/Mexico_City	1120
+		Lokavec		SI	01					45.90167	13.87972	Europe/Ljubljana	1119
+		Los Divorciados		MX	23					19.07687	-88.45647	America/Cancun	1118
+		Logan Elm Village		US	OH					39.56978	-82.95185	America/New_York	1118
+loutra		Loutrá		GR	ESYE41					39.05695	26.54476	Europe/Athens	1116
+		Loonbeek		BE	VLG					50.80941	4.60971	Europe/Brussels	1116
+		Louisville		US	IL					38.77227	-88.50255	America/Chicago	1116
+		Los Benitos		MX	22					20.685	-99.95611	America/Mexico_City	1116
+		Los Indios		US	TX					26.04924	-97.74499	America/Chicago	1114
+		Lower Economy		CA	07					45.40129	-63.98589	America/Halifax	1111
+		Los Anastacios		PA	02					8.53027	-82.42295	America/Panama	1110
+		Los Pozos		MX	25					23.00944	-106.1525	America/Mazatlan	1110
+lo de jesus (campo romero)		Lo de Jesús (Campo Romero)		MX	25					24.68	-107.54556	America/Mazatlan	1108
+		Los Conos		MX	01					21.89674	-101.99608	America/Mexico_City	1108
+		Lovington		US	IL					39.71559	-88.63256	America/Chicago	1108
+		Lopar		HR	12					44.8325	14.73028	Europe/Zagreb	1107
+		Lowellville		US	OH					41.03534	-80.53646	America/New_York	1107
+		Loivre		FR	44					49.34619	3.97978	Europe/Paris	1105
+		Los Reyes Acatlixhuayan		MX	15					19.20928	-98.88262	America/Mexico_City	1105
+		Los Corazones		MX	20					16.21026	-94.07391	America/Mexico_City	1104
+		Los Hinojosos		ES	54					39.60417	-2.82572	Europe/Madrid	1098
+		Los Sauces		MX	27					18.03335	-92.91693	America/Mexico_City	1097
+loeberitz		Löberitz		DE	14					51.65393	12.14655	Europe/Berlin	1096
+		Los Toldos		AR	17					-22.28037	-64.69892	America/Argentina/Salta	1096
+		Loza de Barrera		MX	11					20.98436	-101.53003	America/Mexico_City	1096
+		Los Liros		MX	12					16.73972	-98.21722	America/Mexico_City	1095
+		Loma Angosta		MX	30					18.7821	-96.67129	America/Mexico_City	1094
+		Los Aguajes		MX	18					21.10736	-104.35432	America/Mazatlan	1094
+		Longhope		GB	ENG					51.86667	-2.45	Europe/London	1092
+		Lowell		US	OR					43.91846	-122.78368	America/Los_Angeles	1087
+		Lomas de Romero		MX	21					18.91444	-97.71722	America/Mexico_City	1087
+		Lomas de Tlatelolco		MX	02					32.48306	-116.80167	America/Tijuana	1086
+		Loceri		IT	14					39.85816	9.58368	Europe/Rome	1081
+		Los Hoyos		MX	26					30.12444	-109.78222	America/Hermosillo	1080
+		Los Pinos		MX	05					16.92083	-92.10861	America/Mexico_City	1073
+		Loma de Yerbabuena		MX	11					21.06056	-101.44944	America/Mexico_City	1073
+		Loma Bonita		MX	05					17.78697	-92.07651	America/Mexico_City	1071
+		Loma Alta		HN	16					15.39818	-88.56251	America/Tegucigalpa	1067
+		Long Clawson		GB	ENG					52.83725	-0.9288	Europe/London	1066
+		Louvie-Juzon		FR	75					43.08646	-0.41928	Europe/Paris	1059
+		Lockenhaus		AT	01					47.40753	16.41623	Europe/Vienna	1058
+		Lomm		NL	05					51.44833	6.17222	Europe/Amsterdam	1055
+		Los Olivos		MX	14					19.20778	-102.86194	America/Mexico_City	1054
+		Loriga		PT	11					40.32513	-7.68952	Europe/Lisbon	1053
+		Lozinghem		FR	32					50.51554	2.50209	Europe/Paris	1050
+		Los Cenotes		MX	27					17.63458	-91.0384	America/Mexico_City	1047
+		London		US	AR					35.32897	-93.25296	America/Chicago	1046
+		Loma Chapultepec		MX	20					18.11972	-96.83917	America/Mexico_City	1042
+		Loukouyakro		CI	81					6.57727	-4.87497	Africa/Abidjan	1040
+		Lomas de Ahuatepec		MX	17					18.97139	-99.18972	America/Mexico_City	1040
+		Los Llanitos		HN	02					13.28694	-87.33444	America/Tegucigalpa	1040
+		Lower Cowan Heights		CA	05					47.52686	-52.77138	America/St_Johns	1040
+		Loddin		DE	12					54.02252	14.00754	Europe/Berlin	1037
+		Los Cocos		AR	05					-30.92548	-64.50251	America/Argentina/Cordoba	1035
+		Lodo Grande		MX	12					17.60972	-99.21194	America/Mexico_City	1035
+		Lower Beechmont		AU	04					-28.04751	153.24572	Australia/Brisbane	1035
+lomantan		Lomantán		MX	05					16.43999	-92.06445	America/Mexico_City	1034
+		Loupiac		FR	75					44.62436	-0.29829	Europe/Paris	1032
+		Lockhart		AU	02					-35.22333	146.71816	Australia/Sydney	1030
+		Los Cajones		MX	16					19.20941	-101.91341	America/Mexico_City	1029
+		Lower Brailes		GB	ENG					52.05034	-1.54176	Europe/London	1027
+		Loma Bonita		MX	21					18.51333	-96.86778	America/Mexico_City	1027
+		Loureira		PT	13					39.65997	-8.68787	Europe/Lisbon	1024
+		Lozna		RO	07					47.95144	26.27723	Europe/Bucharest	1021
+		Los Amores		AR	21					-28.1026	-59.97771	America/Argentina/Cordoba	1021
+		Los Pocitos		MX	14					20.53771	-103.93793	America/Mexico_City	1019
+		Los Desmontes		MX	11					19.95688	-100.7397	America/Mexico_City	1016
+		Los Remedios		MX	11					21.18523	-100.19943	America/Mexico_City	1015
+		Lovell		US	ME					44.12674	-70.89173	America/New_York	1013
+		Loup City		US	NE					41.27557	-98.96675	America/Chicago	1012
+		Lovagny		FR	84					45.90377	6.03281	Europe/Paris	1011
+		Los Otates		MX	18					21.70335	-105.37633	America/Mazatlan	1009
+		Loma del Refugio		MX	26					27.12194	-109.45917	America/Hermosillo	1008
+		Lombriasco		IT	12					44.84094	7.63593	Europe/Rome	1007
+loutra oraias elenis		Loutrá Oraías Elénis		GR	ESYE25					37.86466	22.99614	Europe/Athens	1005
+loutro		Loutró		GR	ESYE23					38.95208	21.20489	Europe/Athens	1002
+		Locumba		PE	23					-17.61317	-70.76266	America/Lima	993
+		Los Canelos		PA	06					8.12217	-80.70526	America/Panama	965
+		Los Reyes		MX	30					18.67062	-97.0429	America/Mexico_City	963
+		Longar		PE	01					-6.38511	-77.54636	America/Lima	957
+		Lopatinec		HR	09					46.43333	16.38333	Europe/Zagreb	906
+		Longhorsley		GB	ENG					55.24586	-1.76914	Europe/London	887
+lonevag		Lonevåg		NO	46					60.52556	5.49563	Europe/Oslo	874
+		Longares		ES	52					41.40308	-1.16876	Europe/Madrid	850
+		Lora de Estepa		ES	51					37.26926	-4.82759	Europe/Madrid	815
+loranze		Loranzè		IT	12					45.44269	7.81328	Europe/Rome	810
+loipersdorf bei fuerstenfeld		Loipersdorf bei Fürstenfeld		AT	06					47.0	16.1	Europe/Vienna	779
+		Lorentzweiler		LU	ME					49.70131	6.14234	Europe/Luxembourg	772
+		Lozzolo		IT	12					45.61894	8.32284	Europe/Rome	748
+		Locana		IT	12					45.41419	7.45712	Europe/Rome	740
+		Locatello		IT	09					45.83518	9.53405	Europe/Rome	740
+		Lona-Lases		IT	17					46.14421	11.21958	Europe/Rome	729
+		Lovas		HR	18					45.22639	19.17111	Europe/Zagreb	728
+loranca de tajuna		Loranca de Tajuña		ES	54					40.44368	-3.11082	Europe/Madrid	711
+		Lolotla		MX	13					20.84099	-98.71749	America/Mexico_City	703
+		Lovero		IT	09					46.2314	10.22856	Europe/Rome	638
+		Los Olivos		PA	07					7.91852	-80.48801	America/Panama	618
+		Loa		US	UT					38.40276	-111.64296	America/Denver	588
+		Longhena		IT	09					45.43768	10.05967	Europe/Rome	586
+		Lozoya		ES	29					40.94949	-3.79086	Europe/Madrid	568
+lopiennik gorny		Łopiennik Górny		PL	75					51.0408	23.01833	Europe/Warsaw	563
+		Losine		IT	09					45.98349	10.31616	Europe/Rome	559
+		Lorenzago di Cadore		IT	20					46.47954	12.45984	Europe/Rome	553
+		Los Cerritos		PA	06					7.79952	-80.60641	America/Panama	531
+		Loporzano		ES	52					42.16137	-0.32337	Europe/Madrid	529
+		Lovingston		US	VA					37.75986	-78.87086	America/New_York	520
+		Los Castillos		PA	10					8.02459	-81.11667	America/Panama	510
+		Los Pozos		PA	06					7.78805	-80.64569	America/Panama	508
+lovrec		Lovreć		HR	15					43.48761	16.98632	Europe/Zagreb	488
+		Loculi		IT	14					40.40696	9.61056	Europe/Rome	487
+		Losa del Obispo		ES	60					39.7	-0.86667	Europe/Madrid	478
+		Lobor		HR	07					46.15085	16.06525	Europe/Zagreb	477
+		Loretto		AT	01					47.91559	16.5179	Europe/Vienna	475
+		Lokve		HR	12					45.35889	14.74861	Europe/Zagreb	464
+		Los Naranjos		PA	02					8.79419	-82.44557	America/Panama	452
+loniow		Łoniów		PL	84					50.56443	21.52599	Europe/Warsaw	450
+		Los Asientos		PA	07					7.51848	-80.13289	America/Panama	430
+		Loarre		ES	52					42.31432	-0.62588	Europe/Madrid	412
+		Lozio		IT	09					45.98569	10.26096	Europe/Rome	405
+		Los Castillos		PA	06					7.98744	-80.61926	America/Panama	400
+		Longano		IT	11					41.52199	14.24665	Europe/Rome	390
+		Lockington		GB	ENG					53.91415	-0.48572	Europe/London	374
+		Lowick		GB	ENG					55.65044	-1.97809	Europe/London	373
+lola		Lolá		PA	10					8.09263	-81.46653	America/Panama	364
+lokvicic		Lokvičič		HR	15					43.46345	17.09155	Europe/Zagreb	358
+		Lodine		IT	14					40.14926	9.21873	Europe/Rome	349
+		Lonya Chico		PE	01					-6.22938	-77.95501	America/Lima	345
+los angeles		Los Ángeles		PA	07					7.88463	-80.35497	America/Panama	342
+		Lorenzana		IT	16					43.53533	10.53477	Europe/Rome	329
+logresti mosteni		Logrești Moșteni		RO	19					44.90663	23.7048	Europe/Bucharest	308
+loruens		Lorüns		AT	08					47.13306	9.85	Europe/Vienna	294
+		Losacino		ES	55					41.68084	-6.07986	Europe/Madrid	291
+		Longobardi		IT	03					39.21059	16.07464	Europe/Rome	283
+los angeles		Los Ángeles		PA	02					8.52571	-82.20286	America/Panama	250
+		Lovinac		HR	08					44.39139	15.68556	Europe/Zagreb	242
+		Loich		AT	03					47.99578	15.40163	Europe/Vienna	216
+		Longhi		IT	20					45.90744	11.31132	Europe/Rome	211
+		Longuita		PE	01					-6.41417	-77.96861	America/Lima	198
+		Loscos		ES	52					41.08108	-1.04433	Europe/Madrid	179
+		Lorsica		IT	08					44.43415	9.27677	Europe/Rome	167
+		Los Llanitos		PA	13					8.59853	-80.0932	America/Panama	146
+		Loreglia		IT	12					45.90687	8.37132	Europe/Rome	130
+		Los Higos		PA	10					8.20553	-80.86022	America/Panama	127
+		Lobras		ES	51					36.92849	-3.2123	Europe/Madrid	125
+		Loscorrales		ES	52					42.25451	-0.64296	Europe/Madrid	113
+		Longone Sabino		IT	07					42.2726	12.96653	Europe/Rome	102
+		Lobera de Onsella		ES	52					42.47848	-1.02208	Europe/Madrid	66
+		Los Cerros de Paja		PA	06					7.72064	-80.67081	America/Panama	61
+longas		Longás		ES	52					42.48092	-0.9342	Europe/Madrid	57
+		Lomas		ES	55					42.27362	-4.55095	Europe/Madrid	54
+		Loazzolo		IT	12					44.66904	8.25844	Europe/Rome	35
+		Loma Yuca		PA	12					8.72184	-81.40208	America/Panama	17
+lovua		Lóvua		AO	17					-7.34225	20.17227	Africa/Luanda	0
+		Lopushne		UA	22					49.91782	25.46922	Europe/Kyiv	0
+		Loknytsia		UA	19					51.80966	25.84036	Europe/Kyiv	0
+lovua do zambeze		Lóvua do Zambeze		AO	14					-11.55572	23.54642	Africa/Luanda	0
+		Loyish Shaharchasi		UZ	10					39.87904	66.75055	Asia/Samarkand	0
+lokanda		Lokanḍā		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.65608	81.34223	Asia/Kathmandu	0
+long phu		Long Phú		VN	92					9.61025	106.11881	Asia/Ho_Chi_Minh	0
+		Lom Kao		TH	14					16.88614	101.22894	Asia/Bangkok	0
+		Loeng Nok Tha		TH	72					16.2075	104.55528	Asia/Bangkok	0
+		Long Pujungan		ID	42					2.58769	115.79478	Asia/Makassar	0
+		Longnawang		ID	42					1.78931	114.9013	Asia/Makassar	0
+		Longkali		ID	14					-1.5218	116.3205	Asia/Makassar	0
+		Longikis		ID	14					-1.5834	116.2061	Asia/Makassar	0
+		Lolak		ID	31					0.8755	124.0098	Asia/Makassar	0
+		Lodoyo		ID	08					-8.1613	112.2173	Asia/Jakarta	0
+		Loakulu		ID	14					-0.51489	117.01567	Asia/Makassar	0
+		Loay		PH	07					9.6006	124.0142	Asia/Manila	0
+		Longquan		CN	24					36.69525	110.95564	Asia/Shanghai	0
+		Longquan		CN	11					25.90139	112.21167	Asia/Shanghai	0
+		Longxing		CN	24					35.61297	111.21925	Asia/Shanghai	0
+		Longzhou		CN	10					38.43814	114.54953	Asia/Shanghai	0
+		Longbo		CN	11					25.92922	111.6222	Asia/Shanghai	0
+		Longquan		CN	24					39.08446	112.19119	Asia/Shanghai	0
+		Longgang		CN	24					35.68941	112.15798	Asia/Shanghai	0
+		Longcheng		CN	03					29.89688	116.55546	Asia/Shanghai	0
+		Loufan		CN	24					38.0918	111.80721	Asia/Shanghai	0
+		Longzhou		CN	16					22.35268	106.84526	Asia/Shanghai	0
+		Longyao		CN	10					37.35208	114.77242	Asia/Shanghai	0
+		Longxu		CN	16					23.41667	111.23333	Asia/Shanghai	0
+		Longxian Chengguanzhen		CN	26					34.90734	106.84965	Asia/Shanghai	0
+		Longsheng		CN	16					25.79979	110.00517	Asia/Shanghai	0
+		Longquan		CN	32					30.5613	104.26893	Asia/Shanghai	0
+		Longping		CN	18					25.43367	106.74716	Asia/Shanghai	0
+		Longnan		CN	03					24.90478	114.79735	Asia/Shanghai	0
+		Longjin		CN	07					26.18197	116.81464	Asia/Shanghai	0
+		Longde Chengguanzhen		CN	21					35.6125	106.11667	Asia/Shanghai	0
+		Longchuan		CN	29					25.16152	101.29418	Asia/Shanghai	0
+		Longcheng		CN	01					34.18448	116.95077	Asia/Shanghai	0
+		Longcheng		CN	29					24.89827	102.79965	Asia/Shanghai	0
+long'an		Long’an		CN	32					32.40934	104.52868	Asia/Shanghai	0
+long'an		Long’an		CN	16					23.1685	107.69217	Asia/Shanghai	0
+		Longquan		CN	24					36.11736	113.18571	Asia/Shanghai	0
+		Longquan		CN	24					40.3638	113.66616	Asia/Shanghai	0
+		Longhua		CN	10					41.31167	117.725	Asia/Shanghai	0
+		Lombe		AO	12					-9.48718	16.15256	Africa/Luanda	0
+		Loango		CG	04					-4.65602	11.81032	Africa/Brazzaville	0
+		Loumbila		BF	11					12.51863	-1.3734	Africa/Ouagadougou	0
+		Lower Bullingham		GB	ENG					52.03333	-2.7	Europe/London	0
+		Loughton		GB	ENG					52.03037	-0.78642	Europe/London	0
+		Longnor		GB	ENG					52.6	-2.75	Europe/London	0
+		Londesborough		GB	ENG					53.88333	-0.68333	Europe/London	0
+loedersdorf		Lödersdorf		AT	06					46.95861	15.94333	Europe/Vienna	0
+		Lobios		ES	58					41.87493	-8.08783	Europe/Madrid	0
+		Losacio		ES	55					41.71092	-6.04059	Europe/Madrid	0
+		Longa		AO	CBG					-14.60564	18.47849	Africa/Luanda	0
+		Lola		AO	13					-14.30496	13.60725	Africa/Luanda	0
+		Lonhe		AO	06					-10.82562	15.55151	Africa/Luanda	0
+		Loma Alta		MX	28					22.88418	-99.02605	America/Monterrey	0
+		Los Guasimitos		VE	05					8.66435	-70.23216	America/Caracas	0
+		Los Guayos		VE	07					10.18932	-67.93828	America/Caracas	0
+		Los Encuentros		EC	20					-3.75993	-78.64803	America/Guayaquil	0
+		Los Andes		EC	05					0.49808	-77.93833	America/Guayaquil	0
+		Los Santos		CO	26					6.75343	-73.10473	America/Bogota	0
+lopez		López		CO	09					2.8454	-77.24791	America/Bogota	0
+		Los Organos		PE	20					-4.17806	-81.12472	America/Lima	0
+los banos del inca		Los Baños del Inca		PE	06					-7.16382	-78.46484	America/Lima	0
+		Lonya Grande		PE	01					-6.095	-78.42139	America/Lima	0
+		Longotea		PE	13					-7.06667	-77.91667	America/Lima	0
+		Lobitos		PE	20					-4.45674	-81.28487	America/Lima	0
+		Los Valles		PA	10					8.44613	-81.19663	America/Panama	0
+los corotues		Los Corotúes		PA	10					8.41171	-81.0997	America/Panama	0
+		Los Palos		PE	23					-18.28557	-70.43856	America/Lima	0
+		Locroja		PE	09					-12.74031	-74.4418	America/Lima	0
+lopez		López		MX	06					27.00226	-105.0339	America/Chihuahua	0
+		Lolayan		ID	31					0.646	124.3074	Asia/Makassar	0
+		Longgang		CN	19					40.72146	120.92558	Asia/Shanghai	0
+		Loen		MH	340					7.76007	168.23072	Pacific/Majuro	0
+		Lokokrangan		ID	17					-8.255	116.2591	Asia/Makassar	0
+		Losap		FM	03					6.894	152.74	Pacific/Chuuk	0
+		Loksiram		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.12437	87.01919	Asia/Kathmandu	0
+		Loksiram		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.1288	87.02449	Asia/Kathmandu	0
+		Logwahang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.02704	87.14411	Asia/Kathmandu	0
+		Lodra		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.6198	84.56812	Asia/Kathmandu	0
+		Lohbang		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.77522	84.66398	Asia/Kathmandu	0
+		Loling		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.70571	84.7878	Asia/Kathmandu	0
+		Lokhani		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.57599	84.18135	Asia/Kathmandu	0
+		Lotauti		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.70785	84.60593	Asia/Kathmandu	0
+		Loda		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38114	80.53442	Asia/Kathmandu	0
+		Loharbada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20748	81.10029	Asia/Kathmandu	0
+		Lordeu		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31262	80.72183	Asia/Kathmandu	0
+		Loda Laksmipur		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36265	80.53436	Asia/Kathmandu	0
+		Lopa		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.17998	80.35566	Asia/Kathmandu	0
+		Logena		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.72212	81.69674	Asia/Kathmandu	0
+		Lohose		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.97186	81.70885	Asia/Kathmandu	0
+		Lodhe		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.90211	81.51292	Asia/Kathmandu	0
+		Lod		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.82961	81.83192	Asia/Kathmandu	0
+		Lodde		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.89401	81.49166	Asia/Kathmandu	0
+		Lomararikholagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.78627	82.43508	Asia/Kathmandu	0
+		Lokharpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.82044	82.49108	Asia/Kathmandu	0
+		Loharpani		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.99796	82.71579	Asia/Kathmandu	0
+		Lode		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.96307	81.42699	Asia/Kathmandu	0
+		Lohasur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.04207	82.47764	Asia/Kathmandu	0
+		Lohakot		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.68407	80.46214	Asia/Kathmandu	0
+		Lodegad		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.95818	81.39173	Asia/Kathmandu	0
+		Lokuwa		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.08112	84.86363	Asia/Kathmandu	0
+		Longlabari		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.92599	87.3654	Asia/Kathmandu	0
+		Lophadin		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.89187	87.45067	Asia/Kathmandu	0
+		Lopsedanda		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.85573	87.34205	Asia/Kathmandu	0
+		Lohana		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.70554	85.95525	Asia/Kathmandu	0
+		Lohana		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.70237	85.95414	Asia/Kathmandu	0
+		Lotagaun		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	27.11142	85.92418	Asia/Kathmandu	0
+		Loting		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.82386	86.10377	Asia/Kathmandu	0
+		Lose		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.55929	86.08391	Asia/Kathmandu	0
+		Lohara		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.6632	86.28625	Asia/Kathmandu	0
+		Longkung		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.96309	83.34324	Asia/Kathmandu	0
+		Lonje		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.13019	83.19088	Asia/Kathmandu	0
+		Lochagaun		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.92684	82.90273	Asia/Kathmandu	0
+		Lochakholagaun		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.93378	82.90052	Asia/Kathmandu	0
+		Loka		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.03013	82.78452	Asia/Kathmandu	0
+		Lowar Bada		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.05939	82.73128	Asia/Kathmandu	0
+		Lowar Bada		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.12934	82.57144	Asia/Kathmandu	0
+		Lodyam		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29812	80.98501	Asia/Kathmandu	0
+		Lodeghat		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02388	81.14245	Asia/Kathmandu	0
+		Lotekuda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01356	81.07593	Asia/Kathmandu	0
+		Lotani		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98734	81.05957	Asia/Kathmandu	0
+		Lokhara		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03648	80.866	Asia/Kathmandu	0
+		Loraghat		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09887	80.99606	Asia/Kathmandu	0
+		Loli		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14391	80.99256	Asia/Kathmandu	0
+		Lopagaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.92658	84.58367	Asia/Kathmandu	0
+		Lokpa		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.38353	84.90871	Asia/Kathmandu	0
+		Longjha		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.9668	83.51698	Asia/Kathmandu	0
+		Lodpata		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.66854	81.78858	Asia/Kathmandu	0
+		Lokhrumba		NP	1	Ilam	इलाम	Koshi	कोशी	26.96059	87.71739	Asia/Kathmandu	0
+		Lokhrumba		NP	1	Ilam	इलाम	Koshi	कोशी	26.96438	87.70854	Asia/Kathmandu	0
+		Lodiya		NP	1	Ilam	इलाम	Koshi	कोशी	26.81026	87.91436	Asia/Kathmandu	0
+		Lodiya		NP	1	Ilam	इलाम	Koshi	कोशी	26.80171	87.91702	Asia/Kathmandu	0
+		Lose		NP	1	Ilam	इलाम	Koshi	कोशी	27.00992	88.06403	Asia/Kathmandu	0
+		Loksang		NP	1	Ilam	इलाम	Koshi	कोशी	26.94722	87.96132	Asia/Kathmandu	0
+		Loksangdanda		NP	1	Ilam	इलाम	Koshi	कोशी	26.94941	87.97129	Asia/Kathmandu	0
+		Lodni		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.79228	81.97866	Asia/Kathmandu	0
+		Lotpakha		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.72153	81.87525	Asia/Kathmandu	0
+		Lotpakha		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.71944	81.87188	Asia/Kathmandu	0
+		Lohobari		NP	1	Jhapa	झापा	Koshi	कोशी	26.68112	88.06322	Asia/Kathmandu	0
+		Lodabari		NP	1	Jhapa	झापा	Koshi	कोशी	26.54658	87.73901	Asia/Kathmandu	0
+		Lodhabari		NP	1	Jhapa	झापा	Koshi	कोशी	26.3641	88.01429	Asia/Kathmandu	0
+		Loharpatti		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.77093	80.59843	Asia/Kathmandu	0
+		Lohagadh		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.61437	81.04922	Asia/Kathmandu	0
+		Loharpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.64284	81.10085	Asia/Kathmandu	0
+		Loharpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.63734	81.09142	Asia/Kathmandu	0
+		Loinipani		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.20461	83.43416	Asia/Kathmandu	0
+		Lokhri		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.60893	81.00284	Asia/Kathmandu	0
+		Loharpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.68095	80.96793	Asia/Kathmandu	0
+		Lose		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.66645	81.23862	Asia/Kathmandu	0
+		Loharpur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.65565	80.8115	Asia/Kathmandu	0
+		Lode		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.32717	81.78624	Asia/Kathmandu	0
+		Lokhada		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.17659	81.5639	Asia/Kathmandu	0
+		Loda		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.14808	81.88446	Asia/Kathmandu	0
+		Loharpur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.87357	80.34688	Asia/Kathmandu	0
+		Loharpur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.85689	80.34819	Asia/Kathmandu	0
+		Loharpur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.8824	80.35437	Asia/Kathmandu	0
+		Loharauli		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.46475	83.0234	Asia/Kathmandu	0
+		Lodhadih		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.45563	83.21416	Asia/Kathmandu	0
+		Logai		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.6987	83.15704	Asia/Kathmandu	0
+		Lohokil		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.74208	85.39564	Asia/Kathmandu	0
+		Lolung		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.75027	85.29694	Asia/Kathmandu	0
+		Lohasal		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.7388	85.34322	Asia/Kathmandu	0
+		Lohangkot		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.67694	85.23856	Asia/Kathmandu	0
+		Lokil		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.54973	85.77411	Asia/Kathmandu	0
+		Lokpa		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.44836	85.62768	Asia/Kathmandu	0
+		Lokps		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.43442	85.61151	Asia/Kathmandu	0
+		Loyachok		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.64599	85.3176	Asia/Kathmandu	0
+		Lopchantol		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.9539	85.85061	Asia/Kathmandu	0
+		Loharpatti		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.79787	85.85103	Asia/Kathmandu	0
+		Lochana		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.66228	85.8397	Asia/Kathmandu	0
+		Loja		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.68057	84.84983	Asia/Kathmandu	0
+		Lothar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.58557	84.73657	Asia/Kathmandu	0
+		Lodmar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.29326	85.21768	Asia/Kathmandu	0
+		Longyodanda		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.61133	84.09004	Asia/Kathmandu	0
+		Lohandrabasti		NP	1	Morang	मोरङ	Koshi	कोशी	26.58952	87.38903	Asia/Kathmandu	0
+		Lokejhoda		NP	1	Morang	मोरङ	Koshi	कोशी	26.65319	87.42067	Asia/Kathmandu	0
+		Lokhara		NP	1	Morang	मोरङ	Koshi	कोशी	26.75743	87.49793	Asia/Kathmandu	0
+		Lokhara		NP	1	Morang	मोरङ	Koshi	कोशी	26.74706	87.4958	Asia/Kathmandu	0
+		Lochani		NP	1	Morang	मोरङ	Koshi	कोशी	26.64008	87.31626	Asia/Kathmandu	0
+		Lohasur		NP	1	Morang	मोरङ	Koshi	कोशी	26.562	87.38086	Asia/Kathmandu	0
+		Lohasur		NP	1	Morang	मोरङ	Koshi	कोशी	26.55492	87.38731	Asia/Kathmandu	0
+		Lohasur		NP	1	Morang	मोरङ	Koshi	कोशी	26.56115	87.37551	Asia/Kathmandu	0
+		Lohagada		NP	1	Morang	मोरङ	Koshi	कोशी	26.47774	87.64811	Asia/Kathmandu	0
+		Loharankhop		NP	1	Morang	मोरङ	Koshi	कोशी	26.80802	87.62592	Asia/Kathmandu	0
+		Lohandraghat		NP	1	Morang	मोरङ	Koshi	कोशी	26.47481	87.36511	Asia/Kathmandu	0
+		Loli		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.58872	81.86405	Asia/Kathmandu	0
+		Lokhada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.6371	80.60343	Asia/Kathmandu	0
+		Lomanthang		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.18391	83.96267	Asia/Kathmandu	0
+		Loharauli		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.48687	83.66726	Asia/Kathmandu	0
+		Lokhani		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.62691	84.15217	Asia/Kathmandu	0
+		Logai		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.64908	84.18724	Asia/Kathmandu	0
+		Lokaha		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.68065	84.16069	Asia/Kathmandu	0
+		Loditar		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.0175	85.0029	Asia/Kathmandu	0
+		Lodasaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52076	80.40273	Asia/Kathmandu	0
+		Losardi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.84043	83.87706	Asia/Kathmandu	0
+		Lokhuwa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.0169	87.5534	Asia/Kathmandu	0
+		Lobrekuti		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.09917	87.78742	Asia/Kathmandu	0
+		Lokse		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.1631	87.86982	Asia/Kathmandu	0
+		Loripa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.0765	87.63766	Asia/Kathmandu	0
+		Lopre		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.37357	83.60853	Asia/Kathmandu	0
+		Lopre		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.36589	83.6135	Asia/Kathmandu	0
+		Lodhiyatola		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.14128	84.74135	Asia/Kathmandu	0
+		Loharaijar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42027	80.53216	Asia/Kathmandu	0
+		Lohar Bhau		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43118	80.52193	Asia/Kathmandu	0
+		Lohata		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.203	83.00207	Asia/Kathmandu	0
+		Lobran		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.50594	85.84743	Asia/Kathmandu	0
+		Lorti		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.30892	86.21072	Asia/Kathmandu	0
+		Lopra		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.46689	85.88456	Asia/Kathmandu	0
+		Lodor		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.17979	85.28839	Asia/Kathmandu	0
+		Losebang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.35723	82.50064	Asia/Kathmandu	0
+		Losebang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.35559	82.49601	Asia/Kathmandu	0
+		Loribini		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43092	82.38552	Asia/Kathmandu	0
+		Lolekholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.23702	82.47177	Asia/Kathmandu	0
+		Lodchaur		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.46074	82.41244	Asia/Kathmandu	0
+		Lodchaur		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.45614	82.41009	Asia/Kathmandu	0
+		Lokhada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44307	80.74551	Asia/Kathmandu	0
+		Loharekaphal		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.73297	82.41819	Asia/Kathmandu	0
+		Lochban		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.68113	82.46094	Asia/Kathmandu	0
+		Loribang		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.64263	82.40208	Asia/Kathmandu	0
+		Lota		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.75435	82.33359	Asia/Kathmandu	0
+		Lotgaira		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.67327	82.54091	Asia/Kathmandu	0
+		Loli		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23648	81.17214	Asia/Kathmandu	0
+		Lojani		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38042	80.3636	Asia/Kathmandu	0
+		Lonadihawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.56153	83.25399	Asia/Kathmandu	0
+		LotuGajari		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52415	80.96141	Asia/Kathmandu	0
+		Lotubhatgau		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51957	80.94704	Asia/Kathmandu	0
+		Lodhpur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.48718	83.34763	Asia/Kathmandu	0
+		Loharauli		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.53155	83.50908	Asia/Kathmandu	0
+		Lodhpurwa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.43546	83.35469	Asia/Kathmandu	0
+		Lodhapurwa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.43198	83.32684	Asia/Kathmandu	0
+		Lodhapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.53585	83.51871	Asia/Kathmandu	0
+		Lodpurwa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.57528	83.32767	Asia/Kathmandu	0
+		Loti Damar		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.31987	81.91235	Asia/Kathmandu	0
+		Lohase		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.31244	81.98268	Asia/Kathmandu	0
+		Lohapin		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.37507	82.18005	Asia/Kathmandu	0
+		Lotaune		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.28925	82.24575	Asia/Kathmandu	0
+		Lomanda		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.63183	81.12609	Asia/Kathmandu	0
+		Lokepangma		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.40743	87.18816	Asia/Kathmandu	0
+		Lohakot		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.28505	87.25153	Asia/Kathmandu	0
+		Loktam		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.4494	87.26488	Asia/Kathmandu	0
+		Lokharam		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.47409	86.75617	Asia/Kathmandu	0
+		Lohajara		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.61304	86.83191	Asia/Kathmandu	0
+		Lohajara		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.60528	86.83832	Asia/Kathmandu	0
+		Lodhawa		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.91218	85.62192	Asia/Kathmandu	0
+		Lopchantol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.12204	85.50578	Asia/Kathmandu	0
+		Losekharka		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.16249	85.67231	Asia/Kathmandu	0
+		Lopchandihi		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.16228	85.68484	Asia/Kathmandu	0
+		Losedanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.0385	86.35758	Asia/Kathmandu	0
+		Lose		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.01924	86.24655	Asia/Kathmandu	0
+		Lose		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.02295	86.25134	Asia/Kathmandu	0
+		Longarpa		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.77855	85.94509	Asia/Kathmandu	0
+		Lokanda		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.65709	81.34514	Asia/Kathmandu	0
+		Losetol		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.81137	86.34896	Asia/Kathmandu	0
+		Lokhada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41716	81.14548	Asia/Kathmandu	0
+		Loga		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.60798	80.84639	Asia/Kathmandu	0
+		Lole		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.60815	86.45904	Asia/Kathmandu	0
+		Lokchesko		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.5349	86.87206	Asia/Kathmandu	0
+		Losku		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.49749	86.66367	Asia/Kathmandu	0
+		Lola		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	28.0101	86.8753	Asia/Kathmandu	0
+		Lopharma		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.87805	86.72645	Asia/Kathmandu	0
+		Lobuche		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.97018	86.78453	Asia/Kathmandu	0
+		Loding		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.54028	86.5419	Asia/Kathmandu	0
+		Lokhim		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.4416	86.74312	Asia/Kathmandu	0
+		Lokhim		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.43848	86.75513	Asia/Kathmandu	0
+		Lopra		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.44751	86.77311	Asia/Kathmandu	0
+		Losku		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.38332	86.6712	Asia/Kathmandu	0
+		Lohani		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.6452	87.23633	Asia/Kathmandu	0
+		Losetol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.80794	87.25366	Asia/Kathmandu	0
+		Lohani		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.64399	87.24322	Asia/Kathmandu	0
+		Lohani		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.64104	87.24835	Asia/Kathmandu	0
+		Lohakhani		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.58898	81.96429	Asia/Kathmandu	0
+		Lodegaira		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.87264	81.38578	Asia/Kathmandu	0
+		Lohardera		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.63732	81.92083	Asia/Kathmandu	0
+		Lose		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.51429	81.8407	Asia/Kathmandu	0
+		Lode		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.44329	81.82554	Asia/Kathmandu	0
+		Lode		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.44017	81.83176	Asia/Kathmandu	0
+		Lolasari		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.15883	83.85295	Asia/Kathmandu	0
+		Lohadanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02476	83.79889	Asia/Kathmandu	0
+		Lolanga		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.05703	83.79884	Asia/Kathmandu	0
+		Lohidanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.96016	83.68691	Asia/Kathmandu	0
+		Lohose		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.11005	83.85979	Asia/Kathmandu	0
+		Loyagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10133	81.37585	Asia/Kathmandu	0
+		Lokhardhum		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.90369	83.94459	Asia/Kathmandu	0
+		Lorpang		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.84964	84.54507	Asia/Kathmandu	0
+		Lohi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.9478	84.43621	Asia/Kathmandu	0
+		Lohi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.94284	84.43259	Asia/Kathmandu	0
+		Lohi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.93926	84.43831	Asia/Kathmandu	0
+		Loktetar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.02681	84.04207	Asia/Kathmandu	0
+		Lokma		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.94888	84.25649	Asia/Kathmandu	0
+		Lokma		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91348	84.27972	Asia/Kathmandu	0
+		Lochdanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88713	84.14365	Asia/Kathmandu	0
+		Lohodanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88685	84.05626	Asia/Kathmandu	0
+		Lohodanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88125	84.0639	Asia/Kathmandu	0
+		Lorindin		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.40441	87.67855	Asia/Kathmandu	0
+		Lowagaun		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.55386	87.81472	Asia/Kathmandu	0
+		Lokumba		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.29546	87.95573	Asia/Kathmandu	0
+		Loguwa		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.17741	87.54584	Asia/Kathmandu	0
+		Loktam		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.18328	87.64934	Asia/Kathmandu	0
+		Lokharim		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.04426	86.67014	Asia/Kathmandu	0
+		Loharanpurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.01966	81.66403	Asia/Kathmandu	0
+		Loniyanpurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.06601	81.67475	Asia/Kathmandu	0
+		Loliyanpurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.03483	81.65299	Asia/Kathmandu	0
+		Lodhaigaun		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.04132	81.64558	Asia/Kathmandu	0
+		Lohasanda		NP	2	Bara	बारा	Madhesh	मधेश	27.11236	84.97105	Asia/Kathmandu	0
+		Lodhiyatola		NP	2	Bara	बारा	Madhesh	मधेश	27.02673	85.02049	Asia/Kathmandu	0
+		Lokil		NP	2	Bara	बारा	Madhesh	मधेश	27.3225	85.10116	Asia/Kathmandu	0
+		Lohagadh		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.43057	81.18664	Asia/Kathmandu	0
+		Lokharpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.19702	81.48053	Asia/Kathmandu	0
+		Loharpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.51289	81.18158	Asia/Kathmandu	0
+		Lohakanthali		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.6782	85.36452	Asia/Kathmandu	0
+		Loboae		ID	18					-10.5048	121.828	Asia/Makassar	0
+		Longshan		CN	22					40.32015	116.62909	Asia/Shanghai	0
+		Loang		ID	18					-8.471	123.2849	Asia/Makassar	0
+		Longsha		CN	08					47.31825	123.94628	Asia/Shanghai	0
+		Louqiao		CN	02					28.01061	120.63218	Asia/Shanghai	0
+		Long Peso		ID	42					2.69028	116.7849	Asia/Makassar	0
+		Long Beluah		ID	42					2.75992	117.08905	Asia/Makassar	0
+		Long Bang		ID	42					2.84792	116.90454	Asia/Makassar	0
+		Long Layu		ID	42					3.61023	115.69993	Asia/Makassar	0
+		Long Loreh		ID	42					3.1679	116.47027	Asia/Makassar	0
+		Lontar		ID	12					-3.9751	116.0698	Asia/Makassar	0
+loc thang		Lộc Thắng		VN	68					11.62836	107.83508	Asia/Ho_Chi_Minh	0
+long ho		Long Hồ		VN	86					10.19281	106.01229	Asia/Ho_Chi_Minh	0
+		Loklaga		ID	12					-2.71244	115.3728	Asia/Makassar	0
+lolun		Loluṅ		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.7496	85.29566	Asia/Kathmandu	0
+lohankot		Lohaṅkoṭ		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.67465	85.23777	Asia/Kathmandu	0
+lotin		Loṭiṅ		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.82252	86.10535	Asia/Kathmandu	0
+lopchandhi		Lopchanḍhi̇̄		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.16317	85.68875	Asia/Kathmandu	0
+		Lotu		ID	26					1.4299	97.35365	Asia/Jakarta	0
+lonlabari		Loṅlābāri̇̄		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.9233	87.36303	Asia/Kathmandu	0
+		Lose		NP	1	Ilam	इलाम	Koshi	कोशी	26.67712	87.84913	Asia/Kathmandu	0
+		Loitzenberg		AT	04					48.27291	14.55259	Europe/Vienna	0
+lopsedada		Lopseḍā̃ḍā		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.85541	87.33757	Asia/Kathmandu	0
+lohidada		Lohi̇̄ḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95967	83.68416	Asia/Kathmandu	0
+loksan		Loksāṅ		NP	1	Ilam	इलाम	Koshi	कोशी	26.9465	87.9586	Asia/Kathmandu	0
+loksandada		Loksāṅḍā̃ḍā		NP	1	Ilam	इलाम	Koshi	कोशी	26.94916	87.96812	Asia/Kathmandu	0
+lohodada		Lohoḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88235	84.05705	Asia/Kathmandu	0
+lochdada		Lochḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88658	84.14106	Asia/Kathmandu	0
+lopagau		Lopāgāũ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.92451	84.58562	Asia/Kathmandu	0
+lopran		Loprāṅ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.84768	84.54423	Asia/Kathmandu	0
+lohban		Lohbāṅ		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.77459	84.6617	Asia/Kathmandu	0
+lohadatar		Lohaḍāṭār		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.57855	84.09886	Asia/Kathmandu	0
+lolin		Loli̇̄ṅ		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.70501	84.78738	Asia/Kathmandu	0
+lokepanma		Lokepāṅmā		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.40566	87.18517	Asia/Kathmandu	0
+lobde		Lobḍe		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.89217	81.49107	Asia/Kathmandu	0
+		Los Morillas		ES	51					37.29192	-2.1292	Europe/Madrid	0
+lowagau		Lowāgāū		NP	1			Koshi	कोशी	27.55248	87.81188	Asia/Kathmandu	0
+lonkun		Loṅkuṅ		NP	6			Karnali Pradesh	कर्णाली	28.95925	83.34472	Asia/Kathmandu	0
+lodin		Lodiṅ		NP	1			Koshi	कोशी	27.53856	86.54142	Asia/Kathmandu	0
+loyagau		Loyāgāũ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.09844	81.37485	Asia/Kathmandu	0
+		Lose		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.54617	83.57587	Asia/Kathmandu	0
+		Loma de Franco		EC	08					-3.34262	-79.79299	America/Guayaquil	0
+		Longtan		CN	05					43.90799	126.55686	Asia/Shanghai	0
+lorkha		Lorkhā		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45604	80.54128	Asia/Kathmandu	0
+long'an		Long’an		CN	09					36.09406	114.30328	Asia/Shanghai	0
+lokpa		Lokpā		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.43339	85.60867	Asia/Kathmandu	0
+		Longfeng		CN	08					46.55938	125.12706	Asia/Shanghai	0
+		Longting		CN	09					34.81305	114.32387	Asia/Shanghai	0

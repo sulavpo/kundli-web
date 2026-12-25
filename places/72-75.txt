@@ -1,0 +1,821 @@
+rui'an		Rui’an		CN	02					27.77605	120.65859	Asia/Shanghai	1125000
+		Ruiru		KE	22					-1.14665	36.96087	Africa/Nairobi	490120
+		Rustenburg		ZA	10					-25.66756	27.24208	Africa/Johannesburg	373695
+		Rufisque		SN	01					14.71542	-17.27334	Africa/Dakar	295459
+		Russeifa		JO	17					32.01778	36.04639	Asia/Amman	268237
+		Rugao		CN	04					32.37035	120.57649	Asia/Shanghai	257400
+		Rufisque est		SN	01					14.7162	-17.27283	Africa/Dakar	221066
+		Rutchenkivskyi		UA	05					47.97597	37.69677	Europe/Kyiv	168029
+		Rubtsovsk		RU	04					51.51473	81.20613	Asia/Barnaul	161065
+		Rudrapur		IN	39					28.98	79.4	Asia/Kolkata	154554
+		Ruqi		SO	21					9.97293	43.4276	Africa/Mogadishu	148702
+ruda slaska		Ruda Śląska		PL	83					50.2584	18.85632	Europe/Warsaw	146189
+		Rustavi		GE	68					41.56271	44.9787	Asia/Tbilisi	128249
+		Rudnyy		KZ	13					52.97244	63.11055	Asia/Qostanay	124000
+		Ruse		BG	53					43.84872	25.9534	Europe/Sofia	121168
+		Rustaq		OM	02					23.39083	57.42444	Asia/Muscat	120000
+		Ruwa		ZW	04					-17.88972	31.24472	Africa/Harare	94083
+		Rubio		VE	20					7.70156	-72.35551	America/Caracas	93197
+		Rutoma		UG	W					-0.56667	30.38333	Africa/Kampala	86100
+		Rukban		JO	15					33.31405	38.70342	Asia/Amman	85000
+		Rutshuru		CD	11					-1.18666	29.44669	Africa/Lubumbashi	82680
+		Russas		BR	06					-4.94028	-37.97583	America/Fortaleza	78882
+		Rugby		GB	ENG					52.37092	-1.26417	Europe/London	78117
+		Rueil-Malmaison		FR	11					48.8765	2.18967	Europe/Paris	76616
+		Rundu		NA	40					-17.91796	19.77314	Africa/Windhoek	75180
+rubi		Rubí		ES	56					41.49226	2.03305	Europe/Madrid	72987
+		Runcorn		GB	ENG					53.34174	-2.73124	Europe/London	61145
+		Runan		CN	09					33.00016	114.34587	Asia/Shanghai	60202
+ruesselsheim am main		Rüsselsheim am Main		DE	05					49.98955	8.42251	Europe/Berlin	59730
+		Rumonge		BI	26					-3.9736	29.4386	Africa/Bujumbura	55599
+		Rubizhne		UA	14					49.00849	38.37972	Europe/Kyiv	55247
+ruropolis		Rurópolis		BR	16					-4.09556	-54.91028	America/Santarem	51500
+		Ruzayevka		RU	46					54.06004	44.94899	Europe/Moscow	49311
+rudsar		Rūdsar		IR	08					37.13696	50.29174	Asia/Tehran	47502
+		Rumia		PL	82					54.57092	18.38802	Europe/Warsaw	44791
+		Rudow		DE	16					52.42407	13.48529	Europe/Berlin	42631
+		Rujewa		TZ	09					-8.7	34.38333	Africa/Dar_es_Salaam	42013
+		Ruteng		ID	18					-8.61139	120.46444	Asia/Makassar	41533
+		Rusape		ZW	01					-18.52785	32.12843	Africa/Harare	37906
+		Rushden		GB	ENG					52.28927	-0.60184	Europe/London	37584
+		Rukungiri		UG	W					-0.84111	29.94194	Africa/Kampala	37200
+rudan		Rūdān		IR	11					27.44194	57.19198	Asia/Tehran	36121
+		Rutland		CA	02					49.89977	-119.38567	America/Vancouver	34800
+		Rubidoux		US	CA					33.99613	-117.4056	America/Los_Angeles	34280
+		Ruma		RS	VO					45.00806	19.82222	Europe/Belgrade	32229
+		Rumbek		SS	04					6.80619	29.67742	Africa/Juba	32083
+		Ruislip		GB	ENG					51.57344	-0.42341	Europe/London	31000
+		Rutherglen		GB	SCT					55.82885	-4.21376	Europe/London	30950
+rudarpur		Rūdarpur		IN	36					26.44467	83.61302	Asia/Kolkata	30873
+		Ruy Barbosa		BR	05					-12.28389	-40.49389	America/Bahia	30857
+		Russellville		US	AR					35.27842	-93.13379	America/Chicago	29166
+		Rusera		IN	34					25.75355	86.02597	Asia/Kolkata	28781
+		Ruidian		CN	29					25.53171	98.40855	Asia/Shanghai	28612
+rudehen		Rūdehen		IR	26					35.73338	51.90587	Asia/Tehran	28533
+rufa'a		Rufā‘a		SD	38					14.75969	33.36754	Africa/Khartoum	28374
+		Rusanivka		UA	12					50.43996	30.59682	Europe/Kyiv	27400
+ruzomberok		Ružomberok		SK	08					49.0748	19.30751	Europe/Bratislava	26671
+		Rumoi		JP	12					43.93444	141.64278	Asia/Tokyo	26454
+		Rugeley		GB	ENG					52.7593	-1.93694	Europe/London	26156
+		Rummelsburg		DE	16					52.50146	13.4934	Europe/Berlin	25697
+rustaq		Rustāq		AF	26					37.12604	69.83045	Asia/Kabul	25636
+		Rumphi		MW	N					-11.01863	33.85746	Africa/Blantyre	25216
+rumah		Rumāḩ		SA	10					25.56395	47.16408	Asia/Riyadh	25031
+		Rudolstadt		DE	15					50.72043	11.34046	Europe/Berlin	24852
+		Ruaha		TZ	10					-7.65685	36.98299	Africa/Dar_es_Salaam	24000
+		Ruvo di Puglia		IT	13					41.11758	16.48421	Europe/Rome	23938
+ruwandiz		Ṟuwandiz		IQ	11					36.6114	44.52194	Asia/Baghdad	22943
+		Rubanda		UG	W					-1.18833	29.84611	Africa/Kampala	22800
+		Ruston		US	LA					32.52321	-92.63793	America/Chicago	22340
+		Rulenge		TZ	19					-2.7175	30.6325	Africa/Dar_es_Salaam	22069
+		Ruhango		RW	15					-2.2246	29.79088	Africa/Kigali	21478
+rublevo		Rublëvo		RU	48					55.78514	37.35481	Europe/Moscow	20000
+		Ruangwa		TZ	07					-10.06667	38.93333	Africa/Dar_es_Salaam	20000
+		Rubiataba		BR	29					-15.16444	-49.80333	America/Sao_Paulo	19947
+		Rutherford		US	NJ					40.82649	-74.10681	America/New_York	18690
+		Rufino		AR	21					-34.26237	-62.71128	America/Argentina/Cordoba	18361
+		Rubino		CI	82					6.07	-4.31056	Africa/Abidjan	18180
+		Rutigliano		IT	13					41.00997	17.00558	Europe/Rome	17674
+		Ruskin		US	FL					27.72086	-82.43315	America/New_York	17208
+		Rura		IN	36					26.49001	79.90108	Asia/Kolkata	15908
+		Rutland		US	VT					43.61062	-72.97261	America/New_York	15824
+		Rubaare		UG	W					-1.08389	30.20167	Africa/Kampala	14900
+		Rumst		BE	VLG					51.08153	4.42217	Europe/Brussels	14521
+		Runcorn		AU	04					-27.59756	153.07699	Australia/Brisbane	14434
+		Rumbeke		BE	VLG					50.93248	3.16716	Europe/Brussels	14265
+		Ruiz		MX	18					21.95053	-105.1449	America/Mazatlan	14050
+		Ruza		RU	47					55.70172	36.19321	Europe/Moscow	13480
+		Rustington		GB	ENG					50.81027	-0.50674	Europe/London	13210
+		Rumilly		FR	84					45.86116	5.94513	Europe/Paris	13077
+		Rumuruti		KE	29					0.2725	36.53806	Africa/Nairobi	13056
+		Runka		NG	24					12.44788	7.30918	Africa/Lagos	12665
+		Runaway Bay		JM	09					18.45962	-77.3357	America/Jamaica	12358
+		Rubiera		IT	05					44.65158	10.7794	Europe/Rome	12001
+		Rutherford		AU	02					-32.71667	151.53333	Australia/Sydney	11788
+		Rurrenabaque		BO	03					-14.44125	-67.52781	America/La_Paz	11749
+		Rudersberg		DE	01					48.88515	9.52927	Europe/Berlin	11726
+ruethen		Rüthen		DE	07					51.4909	8.43596	Europe/Berlin	11299
+		Ruyigi		BI	21					-3.47639	30.24861	Africa/Bujumbura	11046
+rudbar		Rūdbār		AF	19					30.15	62.6	Asia/Kabul	11034
+		Ruislip Manor		GB	ENG					51.56975	-0.40959	Europe/London	11000
+		Rumburk		CZ	89					50.95151	14.55699	Europe/Prague	10780
+		Ruppichteroth		DE	07					50.84367	7.48409	Europe/Berlin	10749
+		Rute		ES	51					37.3269	-4.36827	Europe/Madrid	10559
+		Rundle		CA	01					51.07419	-113.97079	America/Edmonton	10545
+		Rurki		IN	23					30.36953	76.47415	Asia/Kolkata	10509
+		Rubim		BR	15					-16.37472	-40.5375	America/Sao_Paulo	10298
+runosmaeki		Runosmäki		FI	02					60.48919	22.25169	Europe/Helsinki	10296
+		Rutesheim		DE	01					48.80808	8.94536	Europe/Berlin	10222
+		Runnymede-Bloor West Village		CA	08					43.65927	-79.48571	America/Toronto	10070
+		Rung		KH	31					11.73474	106.21437	Asia/Phnom_Penh	10039
+		Rustic		CA	08					43.71161	-79.49809	America/Toronto	9941
+ruedesheim am rhein		Rüdesheim am Rhein		DE	05					49.9789	7.92442	Europe/Berlin	9921
+		Ruoqiang		CN	13					39.0197	88.16629	Asia/Urumqi	9872
+		Runkel		DE	05					50.40574	8.15457	Europe/Berlin	9872
+		Russellville		US	AL					34.50787	-87.72864	America/Chicago	9847
+		Ruwaished		JO	15					32.5041	38.2011	Asia/Amman	9805
+		Rudnya		RU	69					54.94712	31.09228	Europe/Moscow	9615
+rueti		Rüti		CH	ZH					47.25603	8.85552	Europe/Zurich	9576
+		Runxi		CN	33					29.07954	107.91766	Asia/Shanghai	9441
+run		Rūn		IN	24					26.84298	73.79307	Asia/Kolkata	9241
+		Rum		AT	07					47.28333	11.45	Europe/Vienna	9190
+		Rubirizi		UG	W					-0.29889	30.13361	Africa/Kampala	9100
+		Ruffano		IT	13					39.98195	18.24974	Europe/Rome	9091
+		Rutana		BI	20					-3.9279	29.992	Africa/Bujumbura	9075
+		Rustam		PK	05					27.96705	68.80386	Asia/Karachi	9048
+		Runaway Bay		AU	04					-27.91386	153.39775	Australia/Brisbane	8970
+		Ruma		NG	24					12.8626	7.23469	Africa/Lagos	8857
+		Rutherford		CA	01					53.41833	-113.52989	America/Edmonton	8407
+		Runnemede		US	NJ					39.85234	-75.06795	America/New_York	8381
+ruzyne		Ruzyně		CZ	52					50.09033	14.31287	Europe/Prague	8188
+		Rudnya		RU	84					50.806	44.55626	Europe/Volgograd	8062
+		Rupahi Town		IN	03					26.41971	92.74563	Asia/Kolkata	8052
+ruelzheim		Rülzheim		DE	08					49.15312	8.29287	Europe/Berlin	7917
+		Ruska Poliana		UA	01					49.417	31.92009	Europe/Kyiv	7780
+		Ruidoso		US	NM					33.33175	-105.67304	America/Denver	7739
+ruyan		Rūyān		IR	35					36.56892	51.96305	Asia/Tehran	7731
+		Ruelle-sur-Touvre		FR	75					45.67976	0.22925	Europe/Paris	7597
+rurka kalan		Rurka Kalān		IN	23					31.12277	75.6996	Asia/Kolkata	7467
+		Rudne		UA	15					49.83333	23.9	Europe/Kyiv	7350
+		Rumyantsevo		RU	47					55.97278	36.53417	Europe/Moscow	7345
+		Ruhstorf		DE	02					48.53976	12.68305	Europe/Berlin	7098
+		Russellville		US	KY					36.84532	-86.88722	America/Chicago	7056
+		Ruisbroek		BE	VLG					50.79015	4.29771	Europe/Brussels	7041
+		Rumson		US	NJ					40.37205	-73.99903	America/New_York	6926
+		Ruskeasuo		FI	01					60.20093	24.90523	Europe/Helsinki	6922
+rudravati		Rudrāvati		IN	25					10.87434	77.4103	Asia/Kolkata	6807
+		Rudnik nad Sanem		PL	80					50.44152	22.24856	Europe/Warsaw	6770
+		Ruhla		DE	15					50.89296	10.36573	Europe/Berlin	6757
+		Russi		IT	05					44.37645	12.03335	Europe/Rome	6697
+		Russkaya Polyana		RU	54					53.77999	73.88384	Asia/Omsk	6454
+		Ruswil		CH	LU					47.08425	8.12645	Europe/Zurich	6432
+		Ruhpolding		DE	02					47.76667	12.65	Europe/Berlin	6419
+		Ruddington		GB	ENG					52.89254	-1.14953	Europe/London	6404
+		Rusko		FI	02					60.53333	22.21667	Europe/Helsinki	6397
+		Ruginoasa		RO	23					47.25	26.85	Europe/Bucharest	6220
+rucar		Rucăr		RO	03					45.4	25.16667	Europe/Bucharest	6142
+		Russell		CA	08					45.2501	-75.36602	America/Toronto	6135
+		Ruske Pole		UA	25					48.05734	23.53513	Europe/Kyiv	6112
+		Rushville		US	IN					39.60921	-85.44636	America/Indiana/Indianapolis	6077
+		Ruurlo		NL	03					52.08833	6.45	Europe/Amsterdam	5940
+		Ruhuha		RW	11					-2.30403	30.05134	Africa/Kigali	5842
+		Ruddervoorde		BE	VLG					51.09589	3.20743	Europe/Brussels	5832
+runiz		Rūnīz		IR	07					29.192	53.7687	Asia/Tehran	5760
+		Runcu		RO	19					45.11667	23.13333	Europe/Bucharest	5760
+ruhabad		Rūḩābād		IR	29					30.80638	56.52093	Asia/Tehran	5708
+		Rupert		US	ID					42.61908	-113.67723	America/Boise	5705
+		Rubelita		BR	15					-16.4075	-42.2625	America/Sao_Paulo	5679
+		Ruskington		GB	ENG					53.04544	-0.38692	Europe/London	5637
+		Rusk		US	TX					31.79601	-95.15022	America/Chicago	5618
+		Rupea		RO	09					46.03333	25.21667	Europe/Bucharest	5610
+		Rungis		FR	11					48.74607	2.35275	Europe/Paris	5583
+rudna		Rudná		CZ	88					50.03502	14.23435	Europe/Prague	5560
+		Rudnichnyy		RU	33					59.61702	52.47033	Europe/Kirov	5555
+		Ruse		AU	02					-34.06976	150.84168	Australia/Sydney	5520
+		Ruthin		GB	WLS					53.11368	-3.31782	Europe/London	5461
+		Rudiano		IT	09					45.48952	9.88606	Europe/Rome	5445
+		Russkiy Kameshkir		RU	57					52.85955	46.08861	Europe/Moscow	5305
+		Rudky		UA	15					49.65349	23.48669	Europe/Kyiv	5278
+		Ruscova		RO	25					47.79289	24.28546	Europe/Bucharest	5183
+rumlang		Rümlang		CH	ZH					47.45041	8.52993	Europe/Zurich	5144
+		Ruiselede		BE	VLG					51.04039	3.39416	Europe/Brussels	5129
+		Rue de France		FR	93					43.69468	7.2543	Europe/Paris	5108
+		Russkiy		RU	59					43.0224	131.8601	Asia/Vladivostok	5080
+		Rural Saanich		CA	02					48.49734	-123.42876	America/Vancouver	5025
+		Ruska Lozova		UA	07					50.14213	36.28612	Europe/Kyiv	5018
+		Ruzhyn		UA	27					49.72175	29.21874	Europe/Kyiv	4993
+		Rupiabathan		IN	03					26.40538	91.34316	Asia/Kolkata	4981
+		Rusthall		GB	ENG					51.13643	0.22931	Europe/London	4976
+		Runyenjes		KE	15					-0.42304	37.57043	Africa/Nairobi	4943
+		Rumes		BE	WAL					50.5545	3.30535	Europe/Brussels	4918
+		Russell Lea		AU	02					-33.85889	151.14111	Australia/Sydney	4917
+		Running Springs		US	CA					34.20779	-117.1092	America/Los_Angeles	4862
+		Ruisbroek		BE	VLG					51.08832	4.33127	Europe/Brussels	4860
+rudnany		Rudňany		SK	03					48.8816	20.68015	Europe/Bratislava	4838
+rusanesti		Rusăneşti		RO	29					43.93333	24.6	Europe/Bucharest	4819
+		Rufina		IT	16					43.82396	11.48673	Europe/Rome	4809
+rusanj		Rušanj		RS	SE					44.68477	20.44993	Europe/Belgrade	4769
+		Ruciane-Nida		PL	85					53.64161	21.53964	Europe/Warsaw	4722
+		Ruokolahti		FI	09					61.28333	28.83333	Europe/Helsinki	4721
+		Russko-Vysotskoye		RU	42					59.69963	29.94404	Europe/Moscow	4711
+		Rusagonis		CA	04					45.80276	-66.6204	America/Moncton	4661
+ruschlikon		Rüschlikon		CH	ZH					47.30688	8.55135	Europe/Zurich	4653
+		Ruski Krstur		RS	VO					45.56392	19.42002	Europe/Belgrade	4585
+		Russell		US	KS					38.89527	-98.86103	America/Chicago	4534
+rudkobing		Rudkøbing		DK	21					54.93639	10.71019	Europe/Copenhagen	4521
+ruckersdorf		Rückersdorf		DE	02					49.49757	11.24751	Europe/Berlin	4518
+		Rural View		AU	04					-21.06447	149.1646	Australia/Brisbane	4509
+ruse		Ruše		SI	L3					46.54013	15.5179	Europe/Ljubljana	4503
+ruhen		Rühen		DE	06					52.4856	10.88642	Europe/Berlin	4452
+		Rudnogorsk		RU	20					57.2639	103.7519	Asia/Irkutsk	4441
+ruginesti		Rugineşti		RO	40					46.06667	27.11667	Europe/Bucharest	4438
+		Runcu		RO	16					45.18333	25.38333	Europe/Bucharest	4435
+		Rusovce		SK	02					48.05495	17.14457	Europe/Bratislava	4388
+		Ruukki		FI	17					64.66667	25.1	Europe/Helsinki	4386
+		Rumenka		RS	VO					45.294	19.74306	Europe/Belgrade	4367
+		Rumelifeneri		TR	34					41.23345	29.11068	Europe/Istanbul	4337
+		Rudnichnyy		RU	29					56.08469	86.24988	Asia/Novokuznetsk	4308
+		Rutherford		US	PA					40.26898	-76.76803	America/New_York	4303
+rusetu		Ruşeţu		RO	11					44.95	27.21667	Europe/Bucharest	4254
+		Ruskeasanta		FI	01					60.31263	25.00857	Europe/Helsinki	4251
+		Rutul		RU	17					41.53439	47.42399	Europe/Moscow	4237
+		Rumford		US	ME					44.55367	-70.5509	America/New_York	4218
+		Rudnichnyy		RU	71					59.70118	60.28817	Asia/Yekaterinburg	4201
+		Russkiy Aktash		RU	73					55.0384	52.1214	Europe/Moscow	4195
+		Rutherfordton		US	NC					35.36929	-81.95677	America/New_York	4182
+		Rupperswil		CH	AG					47.40131	8.12877	Europe/Zurich	4137
+		Ruy		FR	84					45.5864	5.32143	Europe/Paris	4090
+		Ruhland		DE	11					51.45755	13.86643	Europe/Berlin	4083
+		Ruffec		FR	75					46.02883	0.1984	Europe/Paris	4047
+rushon		Rŭshon		TJ	01					37.94487	71.55745	Asia/Dushanbe	4031
+		Ruovesi		FI	06					61.98575	24.05714	Europe/Helsinki	4002
+		Rubanivka		UA	08					46.998	34.17008	Europe/Kyiv	3927
+		Rumboci		BA	01					43.83154	17.50273	Europe/Sarajevo	3854
+rubineia		Rubinéia		BR	27					-20.17944	-51.00222	America/Sao_Paulo	3833
+		Rupa		IN	30					27.20484	92.4008	Asia/Kolkata	3812
+rujayb		Rūjayb		PS	WE					32.19061	35.29332	Asia/Hebron	3805
+		Rudolfstetten		CH	AG					47.37101	8.38083	Europe/Zurich	3800
+		Rudozem		BG	57					41.48751	24.84945	Europe/Sofia	3783
+ruyan		Rūyān		IR	25					36.35038	55.0025	Asia/Tehran	3770
+		Rus		ES	51					38.04759	-3.46254	Europe/Madrid	3727
+		Rudamina		LT	65					54.59306	25.35047	Europe/Vilnius	3713
+		Rupt-sur-Moselle		FR	44					47.92271	6.66291	Europe/Paris	3707
+		Rucphen		NL	06					51.53167	4.55833	Europe/Amsterdam	3660
+rumelikavagi		Rumelikavağı		TR	34					41.18196	29.07248	Europe/Istanbul	3657
+		Rusko Selo		RS	VO					45.76291	20.57117	Europe/Belgrade	3657
+rueti / dorfzentrum, suedl. teil		Rüti / Dorfzentrum, Südl. Teil		CH	ZH					47.25368	8.85654	Europe/Zurich	3618
+		Rust		DE	01					48.26667	7.73333	Europe/Berlin	3577
+		Ruacana		NA	32					-17.42817	14.41504	Africa/Windhoek	3537
+ruemlang / ruemlang (dorfkern)		Rümlang / Rümlang (Dorfkern)		CH	ZH					47.4494	8.53255	Europe/Zurich	3528
+		Rummu		EE	01					59.53528	24.79972	Europe/Tallinn	3488
+		Rush		US	NY					42.9959	-77.64556	America/New_York	3478
+rudboneh		Rūdboneh		IR	08					37.25626	50.00772	Asia/Tehran	3441
+		Rukshyn		UA	03					48.48872	26.40028	Europe/Kyiv	3438
+		Rubano		IT	20					45.42514	11.79146	Europe/Rome	3434
+		Ruseni		RO	28					46.79841	26.53943	Europe/Bucharest	3415
+		Ruiz de Montoya		AR	14					-26.97088	-55.05067	America/Argentina/Cordoba	3374
+		Rundle Heights		CA	01					53.56106	-113.39384	America/Edmonton	3359
+		Rummanah		PS	WE					32.52451	35.2048	Asia/Hebron	3275
+rushnavand		Rūshnāvand		IR	42					34.46655	58.91165	Asia/Tehran	3272
+		Russell		US	KY					38.5173	-82.69766	America/New_York	3260
+		Rumchek		KH	02					12.09168	105.51117	Asia/Phnom_Penh	3235
+		Rue		FR	32					50.2715	1.67163	Europe/Paris	3235
+		Ruy Barbosa		BR	22					-5.88139	-35.93472	America/Fortaleza	3206
+rurka khurd		Rūrka Khurd		IN	23					31.12104	75.79512	Asia/Kolkata	3194
+		Rupelmonde		BE	VLG					51.12931	4.29434	Europe/Brussels	3151
+		Rural Hall		US	NC					36.24042	-80.29338	America/New_York	3126
+		Rudelzhausen		DE	02					48.6	11.76667	Europe/Berlin	3114
+		Ruabon		GB	WLS					52.9878	-3.03883	Europe/London	3091
+rueti / westlicher dorfteil		Rüti / Westlicher Dorfteil		CH	ZH					47.25548	8.8449	Europe/Zurich	3083
+		Ruderting		DE	02					48.65	13.41667	Europe/Berlin	3074
+		Rush City		US	MN					45.68551	-92.96549	America/Chicago	3072
+		Ruskeala		RU	28					61.93191	30.58902	Europe/Moscow	3000
+		Ruaudin		FR	52					47.94499	0.26632	Europe/Paris	2994
+		Rushville		US	IL					40.12116	-90.56318	America/Chicago	2972
+rudabanya		Rudabánya		HU	04					48.38333	20.63333	Europe/Budapest	2941
+rueningen		Rüningen		DE	06					52.22123	10.50405	Europe/Berlin	2932
+		Ruakaka		NZ	F6					-35.90818	174.45019	Pacific/Auckland	2910
+		Rudzyensk		BY	05					53.5983	27.8621	Europe/Minsk	2900
+rueti / oberdorf		Rüti / Oberdorf		CH	ZH					47.25894	8.86512	Europe/Zurich	2875
+		Ruoholahti		FI	01					60.1628	24.91592	Europe/Helsinki	2863
+		Rugby		US	ND					48.36889	-99.99625	America/Chicago	2846
+ruotsinpyhtaeae		Ruotsinpyhtää		FI	01					60.5268	26.46203	Europe/Helsinki	2836
+		Rumillies		BE	WAL					50.62105	3.44325	Europe/Brussels	2818
+		Ruien		BE	VLG					50.76865	3.48581	Europe/Brussels	2795
+		Ruleville		US	MS					33.72595	-90.55148	America/Chicago	2790
+		Ruelisheim		FR	44					47.82405	7.35744	Europe/Paris	2786
+		Rudy		PL	83					50.19003	18.45334	Europe/Warsaw	2768
+		Ruzsa		HU	06					46.28806	19.74714	Europe/Budapest	2764
+		Russell Island		AU	04					-27.64867	153.38124	Australia/Brisbane	2747
+rubiacea		Rubiácea		BR	27					-21.30056	-50.72667	America/Sao_Paulo	2700
+		Rugles		FR	28					48.82212	0.70979	Europe/Paris	2697
+		Ruzhany		BY	01					52.86586	24.89073	Europe/Minsk	2642
+		Rudnik		PL	77					49.85243	19.8474	Europe/Warsaw	2641
+rujiena		Rūjiena		LV	31					57.89752	25.33155	Europe/Riga	2633
+		Ruinen		NL	01					52.7625	6.35417	Europe/Amsterdam	2610
+		Rus		RO	31					47.28333	23.6	Europe/Bucharest	2608
+		Ruidoso Downs		US	NM					33.32897	-105.60443	America/Denver	2586
+rudraprayag		Rudraprayāg		IN	39					30.28467	78.98354	Asia/Kolkata	2571
+		Rudnyy		RU	59					44.27798	134.9622	Asia/Vladivostok	2567
+		Rushcutters Bay		AU	02					-33.8748	151.22799	Australia/Sydney	2534
+		Russell Springs		US	KY					37.05618	-85.08857	America/Chicago	2511
+		Rugge		NL	11					51.89921	4.15231	Europe/Amsterdam	2495
+		Russley		NZ	E9					-43.51833	172.53013	Pacific/Auckland	2493
+		Ruda nad Moravou		CZ	84					49.981	16.87782	Europe/Prague	2490
+		Ruinerwold		NL	01					52.72333	6.24861	Europe/Amsterdam	2485
+		Rulani		ZA	07					-24.88407	31.37773	Africa/Johannesburg	2485
+rusne		Rusnė		LT	58					55.2982	21.3712	Europe/Vilnius	2484
+		Rudenkivka		UA	18					49.32531	34.40491	Europe/Kyiv	2440
+		Rubigen		CH	BE					46.89868	7.5446	Europe/Zurich	2426
+		Russikon		CH	ZH					47.39669	8.77515	Europe/Zurich	2415
+rudesheim		Rüdesheim		DE	08					49.84546	7.81452	Europe/Berlin	2408
+ruetihof		Rütihof		CH	AG					47.43997	8.27116	Europe/Zurich	2400
+		Rudolfov		CZ	79					48.99339	14.54179	Europe/Prague	2384
+ruohonpaeae		Ruohonpää		FI	02					60.46966	22.22148	Europe/Helsinki	2375
+		Ruen		BG	39					42.8	27.28333	Europe/Sofia	2339
+		Runding		DE	02					49.21513	12.76208	Europe/Berlin	2336
+rudnaya pristan'		Rudnaya Pristan’		RU	59					44.35811	135.81064	Asia/Vladivostok	2332
+		Rubik		AL	48					41.77444	19.78611	Europe/Tirane	2332
+		Rutherglen		AU	07					-36.0543	146.46212	Australia/Melbourne	2330
+ruderswil		Rüderswil		CH	BE					46.98374	7.72167	Europe/Zurich	2329
+rudiskes		Rūdiškės		LT	65					54.51609	24.83084	Europe/Vilnius	2300
+		Ruggell		LI	06					47.23799	9.5254	Europe/Vaduz	2295
+		Ruoms		FR	84					44.45294	4.34202	Europe/Paris	2241
+rusii munti		Ruşii Munţi		RO	27					46.91667	24.85	Europe/Bucharest	2216
+		Ruhmannsfelden		DE	02					48.98327	12.98347	Europe/Berlin	2190
+		Rummen		BE	VLG					50.88912	5.16521	Europe/Brussels	2177
+		Rusinovo		MK	04					41.68728	22.80849	Europe/Skopje	2173
+		Russell Lake		CA	07					44.6633	-63.52761	America/Halifax	2146
+rud pish		Rūd Pīsh		IR	08					37.23304	49.3877	Asia/Tehran	2140
+		Rutland Park		CA	01					51.0204	-114.13628	America/Edmonton	2140
+		Rulles		BE	WAL					49.71805	5.55959	Europe/Brussels	2129
+		Rutland		US	MA					42.36954	-71.94813	America/New_York	2111
+		Rutland		US	WI					42.87889	-89.35012	America/Chicago	2060
+		Rumat al-Hayb		IL	03					32.77749	35.30457	Asia/Jerusalem	2047
+		Rural Hill		US	TN					36.114	-86.52	America/Chicago	2007
+rudnik		Rudník		CZ	82					50.59517	15.73362	Europe/Prague	1993
+		Rudgwick		GB	ENG					51.08735	-0.45164	Europe/London	1955
+ruthi		Rüthi		CH	SG					47.2948	9.53857	Europe/Zurich	1945
+		Rusutsu		JP	12					42.73417	140.87278	Asia/Tokyo	1940
+rueggisberg		Rüeggisberg		CH	BE					46.82216	7.4389	Europe/Zurich	1933
+		Rust		AT	01					47.80122	16.67158	Europe/Vienna	1921
+		Ruski Filvarky		UA	09					48.66521	26.57243	Europe/Kyiv	1900
+		Russkiy Kukmor		RU	45					56.67167	48.14139	Europe/Moscow	1895
+runiz-e sofla		Rūnīz-e Soflá		IR	07					29.20451	53.67074	Asia/Tehran	1880
+rudnitz		Rüdnitz		DE	11					52.72137	13.62502	Europe/Berlin	1875
+		Ruppertshofen		DE	01					48.88275	9.81506	Europe/Berlin	1868
+		Rudina		SK	08					49.2888	18.73545	Europe/Bratislava	1850
+		Ruardean		GB	ENG					51.85501	-2.55054	Europe/London	1849
+		Rubiana		IT	12					45.13622	7.38439	Europe/Rome	1838
+		Rubelles		FR	11					48.55327	2.67593	Europe/Paris	1837
+rusca montana		Rusca Montană		RO	12					45.56741	22.45816	Europe/Bucharest	1820
+		Rullstorf		DE	06					53.28645	10.52972	Europe/Berlin	1819
+		Ruginoasa		RO	28					46.98622	26.70635	Europe/Bucharest	1803
+rueckersdorf		Rückersdorf		DE	11					51.56955	13.57226	Europe/Berlin	1773
+		Rudo		BA	02					43.61781	19.36719	Europe/Sarajevo	1760
+ruzindol		Ružindol		SK	07					48.37177	17.49113	Europe/Bratislava	1749
+rubesi		Rubeši		HR	12					45.36694	14.34806	Europe/Zagreb	1730
+		Rudniki		PL	83					50.87851	19.24616	Europe/Warsaw	1726
+		Rudawa		PL	77					50.12151	19.71239	Europe/Warsaw	1720
+		Rushford		US	MN					43.8083	-91.75293	America/Chicago	1712
+		Ruderatshofen		DE	02					47.81667	10.58333	Europe/Berlin	1709
+runovic		Runović		HR	15					43.38685	17.23911	Europe/Zagreb	1706
+ruschegg		Rüschegg		CH	BE					46.77977	7.39167	Europe/Zurich	1697
+		Russkinskiye		RU	32					62.1538	73.60102	Asia/Yekaterinburg	1691
+		Rudersdorf		AT	01					47.0513	16.12	Europe/Vienna	1688
+rurange-les-thionville		Rurange-lès-Thionville		FR	44					49.27599	6.23184	Europe/Paris	1680
+		Runcu Salvei		RO	06					47.34382	24.32529	Europe/Bucharest	1665
+		Ruds-Vedby		DK	20					55.54093	11.37957	Europe/Copenhagen	1661
+		Rutten		NL	16					52.80497	5.69796	Europe/Amsterdam	1655
+		Rudziniec		PL	83					50.35324	18.40914	Europe/Warsaw	1633
+		Ruitz		FR	32					50.46643	2.58876	Europe/Paris	1622
+		Rudna		PL	72					51.50981	16.26363	Europe/Warsaw	1619
+		Ruskoivanivka		UA	17					46.3693	29.7658	Europe/Kyiv	1613
+		Rumney		US	NH					43.80535	-71.81258	America/New_York	1576
+		Ruski Komarivtsi		UA	25					48.52062	22.43849	Europe/Kyiv	1576
+		Ruoti		IT	02					40.7166	15.68369	Europe/Rome	1572
+rumilly-en-cambresis		Rumilly-en-Cambrésis		FR	32					50.12691	3.21874	Europe/Paris	1553
+		Rully		FR	27					46.87499	4.74322	Europe/Paris	1547
+ruehme - lincolnsdlg.		Rühme - Lincolnsdlg.		DE	06					52.3071	10.52032	Europe/Berlin	1517
+		Rural East-Country Squire		CA	08					43.52075	-80.49736	America/Toronto	1510
+		Russell Vale		AU	02					-34.35542	150.89434	Australia/Sydney	1502
+		Rusiec		PL	74					51.32444	18.98506	Europe/Warsaw	1500
+ruemmingen		Rümmingen		DE	01					47.6412	7.64198	Europe/Berlin	1494
+		Ruska Mokra		UA	25					48.35121	23.8987	Europe/Kyiv	1490
+		Rural Retreat		US	VA					36.89373	-81.27593	America/New_York	1485
+		Rusca		RO	12					45.14517	22.33859	Europe/Bucharest	1481
+		Rueda		ES	55					41.41231	-4.95885	Europe/Madrid	1476
+		Ruffiac		FR	53					47.81859	-2.28226	Europe/Paris	1452
+		Ruppertsweiler		DE	08					49.19707	7.68957	Europe/Berlin	1449
+rummana		Rummāna		IL	03					32.78855	35.311	Asia/Jerusalem	1446
+		Russellton		US	PA					40.61146	-79.837	America/New_York	1440
+rummelsheim		Rümmelsheim		DE	08					49.93307	7.85977	Europe/Berlin	1435
+		Rumegies		FR	32					50.48877	3.35131	Europe/Paris	1434
+		Rustburg		US	VA					37.27681	-79.10085	America/New_York	1431
+		Ruotula		FI	06					61.50239	23.83698	Europe/Helsinki	1421
+		Rufford		GB	ENG					53.63375	-2.81662	Europe/London	1420
+		Ruppertsberg		DE	08					49.40028	8.19611	Europe/Berlin	1416
+		Runaway Bay		US	TX					33.16789	-97.87837	America/Chicago	1408
+		Russell		US	PA					41.94145	-79.13505	America/New_York	1408
+		Rudka		PL	81					52.72439	22.72676	Europe/Warsaw	1400
+		Ruda		IT	06					45.83986	13.40177	Europe/Rome	1399
+ruille-sur-loir		Ruillé-sur-Loir		FR	52					47.75096	0.6205	Europe/Paris	1368
+		Russells Point		US	OH					40.47116	-83.89272	America/New_York	1360
+		Rufling		AT	04					48.27839	14.21674	Europe/Vienna	1359
+		Rutherford College		US	NC					35.74846	-81.52259	America/New_York	1341
+		Rudniki		PL	83					50.52134	19.4313	Europe/Warsaw	1338
+		Rudna Wielka		PL	80					50.08799	21.94759	Europe/Warsaw	1318
+		Rushworth		AU	07					-36.58669	145.0175	Australia/Melbourne	1315
+		Rutki-Kossaki		PL	81					53.08932	22.44011	Europe/Warsaw	1300
+rucareni		Rucăreni		RO	40					45.99438	26.65496	Europe/Bucharest	1299
+rumpel		Rümpel		DE	10					53.7853	10.35015	Europe/Berlin	1289
+		Rush Springs		US	OK					34.78257	-97.95698	America/Chicago	1275
+rudak		Rūdak		IR	38					35.69376	49.89348	Asia/Tehran	1270
+		Runanga		NZ	G3					-42.39828	171.25013	Pacific/Auckland	1270
+		Ruzhintsi		BG	63					43.62179	22.83286	Europe/Sofia	1269
+		Rubbestadneset		NO	46					59.81559	5.26822	Europe/Oslo	1264
+ruehme - vorwerksdlg.		Rühme - Vorwerksdlg.		DE	06					52.29573	10.52323	Europe/Berlin	1260
+rugland		Rügland		DE	02					49.4	10.58333	Europe/Berlin	1258
+		Russ		FR	44					48.496	7.25911	Europe/Paris	1251
+rudbal		Rūdbāl		IR	07					28.7194	52.62127	Asia/Tehran	1222
+		Rubla		RO	11					45.353	27.07525	Europe/Bucharest	1219
+		Ruoshui		CN	11					27.00194	109.96667	Asia/Shanghai	1210
+		Rumska		RS	SE					44.57261	19.58988	Europe/Belgrade	1208
+		Rudeni		RO	43					44.47242	25.97325	Europe/Bucharest	1203
+		Russell		US	GA					33.97872	-83.70017	America/New_York	1203
+		Rudnik		RS	SE					44.13982	20.49398	Europe/Belgrade	1201
+ruebeland		Rübeland		DE	14					51.75591	10.8466	Europe/Berlin	1201
+		Ruminghem		FR	32					50.85922	2.15838	Europe/Paris	1200
+		Rutledge		US	TN					36.28092	-83.5149	America/New_York	1187
+		Rusocice		PL	77					49.99604	19.60648	Europe/Warsaw	1164
+		Ruppach-Goldhausen		DE	08					50.46667	7.88333	Europe/Berlin	1155
+		Rudziczka		PL	83					50.03608	18.76225	Europe/Warsaw	1152
+		Ruckersville		US	VA					38.23319	-78.36917	America/New_York	1141
+		Runcu		RO	39					45.16667	24.45	Europe/Bucharest	1138
+		Ruja		RO	33					46.01175	24.65048	Europe/Bucharest	1135
+		Rudnytsya		UA	23					48.25964	28.93372	Europe/Kyiv	1132
+ruffey-les-echirey		Ruffey-lès-Echirey		FR	27					47.36667	5.08333	Europe/Paris	1125
+rud bardeh		Rūd Bardeh		IR	08					37.18818	49.6973	Asia/Tehran	1120
+		Ruesga		ES	55					42.86413	-4.52942	Europe/Madrid	1120
+		Runsong		CN	18					26.87	109.097	Asia/Shanghai	1114
+		Rutherford		US	TN					36.12757	-88.9859	America/Chicago	1109
+		Rue		CH	FR					46.61916	6.82225	Europe/Zurich	1108
+		Russange		FR	44					49.48283	5.95204	Europe/Paris	1103
+		Russiaville		US	IN					40.41754	-86.27138	America/Indiana/Indianapolis	1098
+		Ruprechtshofen		AT	03					48.13648	15.27675	Europe/Vienna	1089
+		Rude		HR	20					45.76667	15.66667	Europe/Zagreb	1087
+rugasesti		Rugășești		RO	13					47.23147	23.87326	Europe/Bucharest	1086
+		Rum Point		KY						19.36415	-81.26145	America/Cayman	1079
+		Rui Vaz		CV	14					15.03524	-23.59983	Atlantic/Cape_Verde	1078
+		Ruda-Huta		PL	75					51.23666	23.59486	Europe/Warsaw	1076
+		Rugendorf		DE	02					50.2	11.46667	Europe/Berlin	1071
+		Ruhwinkel		DE	10					54.09348	10.22061	Europe/Berlin	1069
+		Runge		US	TX					28.88331	-97.71305	America/Chicago	1062
+		Rumersheim-le-Haut		FR	44					47.85124	7.52079	Europe/Paris	1050
+		Ruchyi		UA	11					45.78564	33.66093	Europe/Simferopol	1047
+		Ruyton-XI-Towns		GB	ENG					52.79555	-2.90318	Europe/London	1040
+		Rupite		BG	38					41.44245	23.24168	Europe/Sofia	1037
+rudna mala		Rudna Mała		PL	80					50.09889	21.96021	Europe/Warsaw	1023
+rudinska		Rudinská		SK	08					49.31496	18.71762	Europe/Bratislava	1022
+		Rushmere		US	VA					37.06681	-76.67635	America/New_York	1018
+ruscica		Ruščica		HR	02					45.14667	18.07944	Europe/Zagreb	1006
+		Ruente		ES	39					43.25826	-4.26791	Europe/Madrid	992
+		Ruvo del Monte		IT	02					40.84951	15.54217	Europe/Rome	920
+		Rusakovka		UA	11					45.12369	34.47458	Europe/Simferopol	918
+		Rudnik		PL	83					50.12729	18.18598	Europe/Warsaw	916
+		Rushville		US	NE					42.71832	-102.46406	America/Denver	850
+		Rumo		IT	17					46.44141	11.01857	Europe/Rome	811
+rusinow		Rusinów		PL	78					51.43678	20.58701	Europe/Warsaw	751
+		Ruinas		IT	14					39.90631	8.89705	Europe/Rome	717
+		Rugvica		HR	20					45.74435	16.23316	Europe/Zagreb	704
+		Rutino		IT	04					40.30072	15.07328	Europe/Rome	663
+		Rubielos de Mora		ES	52					40.18894	-0.65307	Europe/Madrid	662
+		Ruda Maleniecka		PL	84					51.14592	20.22377	Europe/Warsaw	610
+		Ruidera		ES	54					38.97775	-2.88321	Europe/Madrid	598
+		Rueglio		IT	12					45.46826	7.75462	Europe/Rome	557
+		Rudnik		PL	75					50.88035	22.97293	Europe/Warsaw	543
+		Rubite		ES	51					36.80947	-3.34816	Europe/Madrid	507
+ruestorf		Rüstorf		AT	04					48.04326	13.78982	Europe/Vienna	498
+		Rucava		LV	DN					56.16314	21.16156	Europe/Riga	495
+ruffre		Ruffrè		IT	17					46.41481	11.17777	Europe/Rome	336
+		Ruviano		IT	04					41.21063	14.40983	Europe/Rome	317
+rubi de bracamonte		Rubí de Bracamonte		ES	55					41.21421	-4.92491	Europe/Madrid	304
+		Ruffia		IT	12					44.70598	7.60391	Europe/Rome	252
+ruzic		Ružić		HR	13					43.82412	16.25668	Europe/Zagreb	228
+rupia		Rupià		ES	56					42.01667	3.01667	Europe/Madrid	210
+		Rugat		ES	60					38.87933	-0.36115	Europe/Madrid	196
+		Ruden		AT	02					46.65833	14.77639	Europe/Vienna	189
+		Rubena		ES	55					42.38746	-3.57485	Europe/Madrid	176
+		Ruesca		ES	52					41.2835	-1.48142	Europe/Madrid	85
+		Ruanes		ES	57					39.32814	-6.01347	Europe/Madrid	80
+		Rucandio		ES	55					42.75111	-3.54166	Europe/Madrid	76
+		Ruhnu		EE	14					57.80028	23.24833	Europe/Tallinn	64
+		Rubiales		ES	52					40.27623	-1.27167	Europe/Madrid	64
+		Rueda de la Sierra		ES	54					40.91795	-1.85439	Europe/Madrid	55
+rubielos de la cerida		Rubielos de la Cérida		ES	52					40.77058	-1.21291	Europe/Madrid	53
+		Rublacedo de Abajo		ES	55					42.55332	-3.50236	Europe/Madrid	43
+		Rutzenham		AT	04					48.06076	13.71883	Europe/Vienna	36
+		Ruino		IT	09					44.91145	9.27553	Europe/Rome	24
+	रुकुम (पश्चिम)	Rukum	रुकुम (पश्चिम)	NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62997	82.45602	Asia/Kathmandu	0
+	रुपन्देही	Rupandehi	रुपन्देही	NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.5	83.45	Asia/Kathmandu	0
+	रुकुम (पूर्व)	Rukum	रुकुम (पूर्व)	NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.62013	82.61745	Asia/Kathmandu	0
+rudum		Ruḑūm		YE	05					14.0851	47.74314	Asia/Aden	0
+rujm ash shami al gharbi		Rujm ash Shāmī al Gharbī		JO	16					31.83693	36.00492	Asia/Amman	0
+		Rutki		PL	81					53.09119	22.43539	Europe/Warsaw	0
+		Rukaj		AL	41					41.68361	20.01917	Europe/Tirane	0
+ru-ye sang		Rū-ye Sang		AF	05					35.31999	67.63387	Asia/Kabul	0
+		Rutog		CN	14					33.41844	79.63919	Asia/Shanghai	0
+		Rummin-dei		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.48619	83.27714	Asia/Kathmandu	0
+rumjatar		Rumjāṭār		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.30281	86.54699	Asia/Kathmandu	0
+rumalgau		Rumālgāũ		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.81	82.09258	Asia/Kathmandu	0
+rukumkot	रुकुमकोट	Rukumkoṭ	रुकुमकोट	NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.62013	82.61745	Asia/Kathmandu	0
+		Rueso		TH	31					6.39364	101.51847	Asia/Bangkok	0
+		Rumbia		ID	22					-4.62767	122.00472	Asia/Makassar	0
+		Rubaru		ID	08					-6.9581	113.753	Asia/Jakarta	0
+		Ruyang		CN	09					34.15191	112.46731	Asia/Shanghai	0
+		Rulong		CN	32					30.94116	100.31087	Asia/Shanghai	0
+		Rulin		CN	11					26.34704	110.26627	Asia/Shanghai	0
+		Rucheng		CN	04					32.38833	120.55528	Asia/Shanghai	0
+		Rucheng Chengguanzhen		CN	11					25.53641	113.71547	Asia/Shanghai	0
+		Ruzhou		CN	09					34.16167	112.82972	Asia/Shanghai	0
+		Rushall		GB	ENG					51.28333	-1.81667	Europe/London	0
+		Rumelange		LU	ES					49.45964	6.03089	Europe/Luxembourg	0
+		Ruzhdie		AL	44					40.67083	19.69833	Europe/Tirane	0
+		Rumisapa		PE	22					-6.44874	-76.4718	America/Lima	0
+		Rumung		FM	04					9.622	138.154	Pacific/Chuuk	0
+rudbar		Rūdbār		IR	29					28.02899	57.9961	Asia/Tehran	0
+		Ruo		FM	03					8.609	152.2455	Pacific/Chuuk	0
+rumah		Rumāh		YE	04					17.45532	50.57789	Asia/Aden	0
+		Rumala		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.24437	86.92679	Asia/Kathmandu	0
+		Runa		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.4171	86.92947	Asia/Kathmandu	0
+		Rupse		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.9356	87.04869	Asia/Kathmandu	0
+		Runti		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.76787	81.56016	Asia/Kathmandu	0
+		Rupathumki		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.15367	86.93516	Asia/Kathmandu	0
+		Rupalang		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.84137	84.64089	Asia/Kathmandu	0
+		Rupaligaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30887	80.65302	Asia/Kathmandu	0
+		Rungayal		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36303	80.48131	Asia/Kathmandu	0
+		Rulphe		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20635	80.56105	Asia/Kathmandu	0
+		Rumayalkharka		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2695	80.69367	Asia/Kathmandu	0
+		Rumayal		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26907	80.70624	Asia/Kathmandu	0
+		Rujya		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37422	80.64368	Asia/Kathmandu	0
+		Rulakot		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30007	80.70466	Asia/Kathmandu	0
+		Rupalibheta		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28362	80.42193	Asia/Kathmandu	0
+		Rupaligadgaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28137	80.41018	Asia/Kathmandu	0
+		Ruinpata		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29233	80.36695	Asia/Kathmandu	0
+		Rubasbunga		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20424	80.4312	Asia/Kathmandu	0
+		Rumaldev		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.92911	81.59728	Asia/Kathmandu	0
+		Rumi		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.79836	81.8714	Asia/Kathmandu	0
+		Rumalthan		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.78543	81.64137	Asia/Kathmandu	0
+		Rupakhet		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.85889	81.71823	Asia/Kathmandu	0
+		Rundigaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.83388	81.5701	Asia/Kathmandu	0
+		Ruja		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.89279	81.64232	Asia/Kathmandu	0
+		Rumgaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.80344	81.84133	Asia/Kathmandu	0
+		Rupse		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.89658	81.48708	Asia/Kathmandu	0
+		Rupakot		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.89271	82.73333	Asia/Kathmandu	0
+		Rupachaur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.9911	82.59803	Asia/Kathmandu	0
+		Ruima		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13165	82.50893	Asia/Kathmandu	0
+		Rune		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.89423	82.60326	Asia/Kathmandu	0
+		Runara		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.68231	80.43529	Asia/Kathmandu	0
+		Rugru		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.80123	80.7762	Asia/Kathmandu	0
+		Rupakot		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.72458	85.1934	Asia/Kathmandu	0
+		Rudin		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75509	84.72264	Asia/Kathmandu	0
+		Runlabesi		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77374	84.8316	Asia/Kathmandu	0
+		Rupakhetigaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.74238	85.16131	Asia/Kathmandu	0
+		Rudrabari		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.94552	87.33099	Asia/Kathmandu	0
+		Rupatar		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.15459	87.30004	Asia/Kathmandu	0
+		Ruptar		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.12432	87.25289	Asia/Kathmandu	0
+		Runchemma		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.89797	87.25979	Asia/Kathmandu	0
+		Rupaitha		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.68773	85.93224	Asia/Kathmandu	0
+		Rudauli Purbatol		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.73338	86.04383	Asia/Kathmandu	0
+		Rudauli		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.7339	86.03529	Asia/Kathmandu	0
+		Rupthang		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.85094	86.03268	Asia/Kathmandu	0
+		Rupasedhunga		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.63003	86.24668	Asia/Kathmandu	0
+		Rukheni		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.5921	86.05737	Asia/Kathmandu	0
+		Rupagad		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.97571	82.86321	Asia/Kathmandu	0
+		Rung		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.01421	82.66989	Asia/Kathmandu	0
+		Rupani		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.89468	82.79908	Asia/Kathmandu	0
+		Rupa		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.86658	82.99524	Asia/Kathmandu	0
+		Rupa		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.86597	83.00058	Asia/Kathmandu	0
+		Rum		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.0059	82.8263	Asia/Kathmandu	0
+		Rumbata		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.99763	82.83549	Asia/Kathmandu	0
+		Rumail		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00446	80.78543	Asia/Kathmandu	0
+		Rupaskanda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10767	80.57762	Asia/Kathmandu	0
+		Ruwakhet		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23631	80.80456	Asia/Kathmandu	0
+		Rukhanthumdanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.9622	84.73576	Asia/Kathmandu	0
+		Ruding		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76951	84.81748	Asia/Kathmandu	0
+		Rumchet		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.24726	84.90883	Asia/Kathmandu	0
+		Rumchet		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.25367	84.90841	Asia/Kathmandu	0
+		Rumchetbeshi		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.25718	84.8976	Asia/Kathmandu	0
+		Rupchetalgaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.29608	84.78385	Asia/Kathmandu	0
+		Rupina La		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.36089	84.7245	Asia/Kathmandu	0
+		Rungadanda		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.03381	83.31542	Asia/Kathmandu	0
+		Rungkhabas Daha		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.02842	83.32023	Asia/Kathmandu	0
+		Rungkha		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.02248	83.32666	Asia/Kathmandu	0
+		Rumigaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.19205	83.21303	Asia/Kathmandu	0
+		Rudrabenigaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.97196	83.47136	Asia/Kathmandu	0
+		Rumga Kot		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.96862	83.34919	Asia/Kathmandu	0
+		Rupakotgaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.06112	83.3835	Asia/Kathmandu	0
+		Rupatar		NP	1	Ilam	इलाम	Koshi	कोशी	26.93173	87.77133	Asia/Kathmandu	0
+		Rup		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.41311	83.00474	Asia/Kathmandu	0
+		Rungsung		NP	1	Ilam	इलाम	Koshi	कोशी	26.94805	88.10288	Asia/Kathmandu	0
+		Rulukbesi		NP	1	Ilam	इलाम	Koshi	कोशी	26.98222	87.97046	Asia/Kathmandu	0
+		Rupa		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.98076	82.51299	Asia/Kathmandu	0
+		Ruwa		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.82413	82.03858	Asia/Kathmandu	0
+		Rupakot		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.7142	82.13254	Asia/Kathmandu	0
+		Rungara		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.93099	82.25147	Asia/Kathmandu	0
+		Rumsil		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.97844	82.22775	Asia/Kathmandu	0
+		Rumalgaun		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.81231	82.09657	Asia/Kathmandu	0
+		Rukadhari		NP	1	Jhapa	झापा	Koshi	कोशी	26.61575	87.96118	Asia/Kathmandu	0
+		Rupchanbadi		NP	1	Jhapa	झापा	Koshi	कोशी	26.59843	87.92967	Asia/Kathmandu	0
+		Rupakhani		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.2312	83.48096	Asia/Kathmandu	0
+		Ruhimari Bhatiyatol		NP	1	Jhapa	झापा	Koshi	कोशी	26.49947	87.89503	Asia/Kathmandu	0
+		Rudila		NP	1	Jhapa	झापा	Koshi	कोशी	26.61301	87.86898	Asia/Kathmandu	0
+		Ruhimari		NP	1	Jhapa	झापा	Koshi	कोशी	26.5083	87.88658	Asia/Kathmandu	0
+		Ruhimari		NP	1	Jhapa	झापा	Koshi	कोशी	26.49793	87.88483	Asia/Kathmandu	0
+		Rupakot		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.3684	81.99089	Asia/Kathmandu	0
+		Rupichhada		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.25681	81.92699	Asia/Kathmandu	0
+		Rugagaun		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.3191	82.03593	Asia/Kathmandu	0
+		Runibuji		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.44532	81.03577	Asia/Kathmandu	0
+		Ruru		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.11154	81.83259	Asia/Kathmandu	0
+		Rum		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.3647	81.88887	Asia/Kathmandu	0
+		Rupsa		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.23127	81.54869	Asia/Kathmandu	0
+		Rupsa Lagna		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.23338	81.57698	Asia/Kathmandu	0
+		Rudrapur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.59314	82.87168	Asia/Kathmandu	0
+		Ruj		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.97356	81.24891	Asia/Kathmandu	0
+		Rupgangj		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.52217	82.77259	Asia/Kathmandu	0
+		Rugauli		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.58938	83.07148	Asia/Kathmandu	0
+		Rupseni		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.48216	83.23494	Asia/Kathmandu	0
+		Rudi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.27371	83.82319	Asia/Kathmandu	0
+		Rumja		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.3628	83.95182	Asia/Kathmandu	0
+		Rudi Dobhan		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20107	84.19679	Asia/Kathmandu	0
+		Rupakot		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.15722	84.13763	Asia/Kathmandu	0
+		Rupsetar		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.75312	85.42061	Asia/Kathmandu	0
+		Ruksetar		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.74953	85.4211	Asia/Kathmandu	0
+		Rumti		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.58238	85.81145	Asia/Kathmandu	0
+		Ruptar		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.14046	86.44725	Asia/Kathmandu	0
+		Rumdu		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.98815	86.78419	Asia/Kathmandu	0
+		Rumalung		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.08849	86.77284	Asia/Kathmandu	0
+		Rupakot		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.26083	86.77894	Asia/Kathmandu	0
+		Rughalung		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.30778	86.8089	Asia/Kathmandu	0
+		Ruyal		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.28847	86.82861	Asia/Kathmandu	0
+		Rubung		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.26049	86.72015	Asia/Kathmandu	0
+		Rumala		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.33772	86.7431	Asia/Kathmandu	0
+		Rumala		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.35741	86.83125	Asia/Kathmandu	0
+		Rumbola		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.18838	86.85099	Asia/Kathmandu	0
+		Rupse		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.56662	85.30476	Asia/Kathmandu	0
+		Rukche		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.58531	84.92029	Asia/Kathmandu	0
+		Ruprang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.60779	84.89615	Asia/Kathmandu	0
+		Rupse		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.62287	85.10913	Asia/Kathmandu	0
+		Rupse		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.62752	85.10261	Asia/Kathmandu	0
+		Ruseni		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54125	80.7356	Asia/Kathmandu	0
+		Runchedanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.46823	84.86576	Asia/Kathmandu	0
+		Rupachori		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.58404	84.76407	Asia/Kathmandu	0
+		Ruduwa		NP	1	Morang	मोरङ	Koshi	कोशी	26.79207	87.44671	Asia/Kathmandu	0
+		Rum		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.63379	81.95652	Asia/Kathmandu	0
+		Rum		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.57078	82.02895	Asia/Kathmandu	0
+		Ruga		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.56038	82.16405	Asia/Kathmandu	0
+		Ruh		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.49368	82.00241	Asia/Kathmandu	0
+		Runma		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.43369	83.36715	Asia/Kathmandu	0
+		Rudbang		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.50986	83.40612	Asia/Kathmandu	0
+		Rum		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.39675	83.33864	Asia/Kathmandu	0
+		Rumse		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.73201	84.07926	Asia/Kathmandu	0
+		Rumlabas		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.7442	83.95616	Asia/Kathmandu	0
+		Rudauli		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.63709	84.16863	Asia/Kathmandu	0
+		Ruchang		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.82227	84.05573	Asia/Kathmandu	0
+		Rupchet		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.08391	85.15593	Asia/Kathmandu	0
+		Rupsepani		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.82632	85.08205	Asia/Kathmandu	0
+		Rupsepani		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.82484	85.0897	Asia/Kathmandu	0
+		Ruping		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.79	85.13154	Asia/Kathmandu	0
+		Rupli		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41544	80.49774	Asia/Kathmandu	0
+		Rupalli		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41686	80.50029	Asia/Kathmandu	0
+		Rupse		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.29242	86.46043	Asia/Kathmandu	0
+		Rupnalu		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.30103	86.56765	Asia/Kathmandu	0
+		Rung		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89768	83.36603	Asia/Kathmandu	0
+		Rupdanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85629	83.69641	Asia/Kathmandu	0
+		Rupdanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85336	83.69195	Asia/Kathmandu	0
+		Rupse		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.8003	83.61222	Asia/Kathmandu	0
+		Rupse Bhanjyang		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76545	83.91597	Asia/Kathmandu	0
+		Rupse Bhanjiyang		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.77246	83.91009	Asia/Kathmandu	0
+		Rupse		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.76187	83.88302	Asia/Kathmandu	0
+		Rupse		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81138	83.62118	Asia/Kathmandu	0
+		Ruj		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.97639	81.26089	Asia/Kathmandu	0
+		Ruj		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.96988	81.25621	Asia/Kathmandu	0
+		Rumta		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.15409	83.65715	Asia/Kathmandu	0
+		Rugdi		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.19558	83.68635	Asia/Kathmandu	0
+		Rumale		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13091	82.67608	Asia/Kathmandu	0
+		Rujim		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.23226	82.96072	Asia/Kathmandu	0
+		Rumbang		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.24546	82.93114	Asia/Kathmandu	0
+		Rumdanda		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.08714	82.66869	Asia/Kathmandu	0
+		Rupakot		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.07759	82.6856	Asia/Kathmandu	0
+		Rum		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.08011	82.65031	Asia/Kathmandu	0
+		Runa		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.47468	86.28864	Asia/Kathmandu	0
+		Rupakot		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.47625	85.86323	Asia/Kathmandu	0
+		Rupakot		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.47246	85.85396	Asia/Kathmandu	0
+		Rupini		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.56983	85.85565	Asia/Kathmandu	0
+		Rupsepani		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	27.99089	85.23229	Asia/Kathmandu	0
+		Runa		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.32354	85.52817	Asia/Kathmandu	0
+		Rune		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36033	82.50374	Asia/Kathmandu	0
+		Rulbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37299	82.76237	Asia/Kathmandu	0
+		Runtabang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.30002	82.64924	Asia/Kathmandu	0
+		Ruinibang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.25314	82.73361	Asia/Kathmandu	0
+		Rumti		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.25273	82.53946	Asia/Kathmandu	0
+		Rumti		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.2505	82.53991	Asia/Kathmandu	0
+		Rujyagaun		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.77452	82.31195	Asia/Kathmandu	0
+		Ruisani		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44301	80.61079	Asia/Kathmandu	0
+		Rukumegaun(Rimegaun)		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.64864	82.20844	Asia/Kathmandu	0
+		Rumkholagau		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.61673	82.38966	Asia/Kathmandu	0
+		Rukhdhale		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.54289	82.59131	Asia/Kathmandu	0
+		Ruli		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.62423	82.65846	Asia/Kathmandu	0
+		Rujikholagaun		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.53114	82.75434	Asia/Kathmandu	0
+		Ruchibang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.51041	82.82776	Asia/Kathmandu	0
+		Rubang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.53024	82.68623	Asia/Kathmandu	0
+		Rupcha		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.56333	82.67976	Asia/Kathmandu	0
+		Rujkot		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61556	80.6382	Asia/Kathmandu	0
+		Runne		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.64856	82.6439	Asia/Kathmandu	0
+		Rupsepani		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.68856	82.23577	Asia/Kathmandu	0
+		Rungha		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.56534	82.45504	Asia/Kathmandu	0
+		Rugha		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.55608	82.4656	Asia/Kathmandu	0
+		Ruwakada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49624	80.91128	Asia/Kathmandu	0
+		Rumalbara		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.60653	82.62065	Asia/Kathmandu	0
+		Rumalbara		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.60879	82.62754	Asia/Kathmandu	0
+		Rumalkhet		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.59929	82.6266	Asia/Kathmandu	0
+		Rupail		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50832	80.88157	Asia/Kathmandu	0
+		Rudlapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.40165	83.35606	Asia/Kathmandu	0
+		Rudrapur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.61774	83.27114	Asia/Kathmandu	0
+		Ruina Bagar		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56137	81.21109	Asia/Kathmandu	0
+		Rupakhani		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.42542	82.0875	Asia/Kathmandu	0
+		Rupakot		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.32979	82.09645	Asia/Kathmandu	0
+		Rumale Pipli		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.58633	82.17996	Asia/Kathmandu	0
+		Rumalgaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.55053	82.1673	Asia/Kathmandu	0
+		Rukma		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.74212	87.39835	Asia/Kathmandu	0
+		Rujkot		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62859	80.80584	Asia/Kathmandu	0
+		Rumaila		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.64204	81.30005	Asia/Kathmandu	0
+		Rupatoli		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.6245	81.29598	Asia/Kathmandu	0
+		Rumkot		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.69735	81.26778	Asia/Kathmandu	0
+		Rupani Kariyahi		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.63079	86.7193	Asia/Kathmandu	0
+		Rupani		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.63055	86.71678	Asia/Kathmandu	0
+		Rupnagar		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.65039	86.8963	Asia/Kathmandu	0
+		Rumlekandh		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42622	81.17877	Asia/Kathmandu	0
+		Runo		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44452	81.06546	Asia/Kathmandu	0
+		Ruptar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.43618	85.79774	Asia/Kathmandu	0
+		Ruwanigaun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47261	81.15139	Asia/Kathmandu	0
+		Rupakot		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.33005	85.97406	Asia/Kathmandu	0
+		Ruchani		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09165	86.0138	Asia/Kathmandu	0
+		Rupedhar		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48294	81.05816	Asia/Kathmandu	0
+		Rudalpur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.78582	86.24883	Asia/Kathmandu	0
+		Rukdokharka		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.56205	86.84595	Asia/Kathmandu	0
+		RuinBagad		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62369	80.84218	Asia/Kathmandu	0
+		Rula		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49309	80.95924	Asia/Kathmandu	0
+		Rukura		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.43354	86.64325	Asia/Kathmandu	0
+		Runga		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.38456	86.59428	Asia/Kathmandu	0
+		Rudeu		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.89363	81.23206	Asia/Kathmandu	0
+		Rumdi		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62808	81.69701	Asia/Kathmandu	0
+		Rupa Thumki		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.4127	81.92891	Asia/Kathmandu	0
+		Rupse		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.52989	81.69235	Asia/Kathmandu	0
+		Ruga		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.404	81.43228	Asia/Kathmandu	0
+		Rupaswara		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.19266	83.82018	Asia/Kathmandu	0
+		Rusedanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95716	83.62712	Asia/Kathmandu	0
+		Rupakhani		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.9769	83.60716	Asia/Kathmandu	0
+		Rumandi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95263	83.71945	Asia/Kathmandu	0
+		Rumsi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92813	84.32986	Asia/Kathmandu	0
+		Rupetar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05794	84.45938	Asia/Kathmandu	0
+		Ruptar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.85697	84.15369	Asia/Kathmandu	0
+		Rupakotphedi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.12506	84.38626	Asia/Kathmandu	0
+		Rupakot		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.11556	84.38973	Asia/Kathmandu	0
+		Ruksepani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.11495	84.36147	Asia/Kathmandu	0
+		Rupakotphedi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.12654	84.3886	Asia/Kathmandu	0
+		Rugin		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59525	81.76861	Asia/Kathmandu	0
+		Rukheni		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.09797	84.36356	Asia/Kathmandu	0
+		Rudi		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42182	81.74475	Asia/Kathmandu	0
+		Ruwala		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.96599	86.71493	Asia/Kathmandu	0
+		Rupala		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.07082	86.65897	Asia/Kathmandu	0
+		Rupatar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.87772	86.94518	Asia/Kathmandu	0
+		Runche Bhanjyang		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.03567	86.57056	Asia/Kathmandu	0
+		Runche		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.06366	86.59527	Asia/Kathmandu	0
+		Rupani		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.7688	86.79432	Asia/Kathmandu	0
+		Rusten		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.89657	87.13414	Asia/Kathmandu	0
+		Rupatar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.09669	86.53469	Asia/Kathmandu	0
+		Rupauliya		NP	2	Bara	बारा	Madhesh	मधेश	26.96237	85.16825	Asia/Kathmandu	0
+		Rudanipur (Jayapur)		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.30782	81.37018	Asia/Kathmandu	0
+		Rueyres		CH	VD					46.69337	6.69213	Europe/Zurich	0
+		Rundeng		ID	26					2.68554	97.83494	Asia/Jakarta	0
+rung thong		Rừng Thông		VN	38					19.81906	105.73279	Asia/Bangkok	0
+		Rudra Beni		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.975	83.476	Asia/Kathmandu	0
+		Rusip		ID	01					4.66808	96.60995	Asia/Jakarta	0
+rupin		Rupiṅ		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.78585	85.12922	Asia/Kathmandu	0
+rupsepani		Rupsepāni̇̄		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	27.98837	85.22931	Asia/Kathmandu	0
+		Rumuodomaya		NG	50					4.89333	7.00228	Africa/Lagos	0
+		Rupaidiha		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.0218	81.6021	Asia/Kathmandu	0
+rubun		Rubuṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.26261	86.72198	Asia/Kathmandu	0
+		Ruessei Kaev		KH	22					11.62439	104.90941	Asia/Phnom_Penh	0
+		Rumduol		KH	18					11.15888	105.82261	Asia/Phnom_Penh	0
+rudin		Rudiṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76918	84.81365	Asia/Kathmandu	0
+runsun		Ruṅsuṅ		NP	1	Ilam	इलाम	Koshi	कोशी	26.9475	88.10007	Asia/Kathmandu	0
+rumjatar		Rumjāṭār		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.86317	86.53353	Asia/Kathmandu	0
+rusedada		Ruseḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95566	83.6245	Asia/Kathmandu	0
+ruchan		Ruchāṅ		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.82028	84.05433	Asia/Kathmandu	0
+rukhathumdada		Rukhāthumḍā̃ḍā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.95903	84.74145	Asia/Kathmandu	0
+rueegsau		Rüegsau		CH	BE					47.02483	7.67395	Europe/Zurich	0
+ruemligen		Rümligen		CH	BE					46.82975	7.49542	Europe/Zurich	0
+rueti bei lyssach		Rüti bei Lyssach		CH	BE					47.05684	7.57679	Europe/Zurich	0
+rumalun		Rumāluṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.08787	86.76983	Asia/Kathmandu	0
+rumgau		Rumgāũ		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.80211	81.83851	Asia/Kathmandu	0
+rukumegau		Rukumegāũ		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.64834	82.20806	Asia/Kathmandu	0
+rulban		Rulbāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37068	82.75918	Asia/Kathmandu	0
+rupran		Ruprāṅ		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.60757	84.89502	Asia/Kathmandu	0
+		Rumshil		NP	6			Karnali Pradesh	कर्णाली	28.97511	82.2325	Asia/Kathmandu	0
+run		Ruṅ		NP	6			Karnali Pradesh	कर्णाली	29.01224	82.66796	Asia/Kathmandu	0
+rupsin bhanjyan		Rupsiṅ Bhañjyāṅ		NP	5			Lumbini Province	लुम्बिनी	27.76404	83.91248	Asia/Kathmandu	0
+rupauliya		Rupauli̇̄yā		NP	5			Lumbini Province	लुम्बिनी	27.47535	83.83776	Asia/Kathmandu	0
+rupdada		Rupḍā̃ḍā		NP	5			Lumbini Province	लुम्बिनी	27.85323	83.69231	Asia/Kathmandu	0
+rupganj		Rupgaṅj		NP	5			Lumbini Province	लुम्बिनी	27.52023	82.77339	Asia/Kathmandu	0
+runga dada		Ruṅgā Ḍā̃ḍā		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.03383	83.31419	Asia/Kathmandu	0
+runkha		Ruṅkhā		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.02008	83.32147	Asia/Kathmandu	0
+run		Ruṅ		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.89621	83.36361	Asia/Kathmandu	0
+rupgad		Rupgāḍ		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.97441	82.86622	Asia/Kathmandu	0
+ruban		Rubāṅ		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.52937	82.68681	Asia/Kathmandu	0
+rupsethan		Rupsethān		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.55173	83.62882	Asia/Kathmandu	0
+		Rumipamba		EC	24					-0.08423	-76.98602	America/Guayaquil	0
+rumban		Rumbāṅ		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.24411	82.93096	Asia/Kathmandu	0
+rumdada		Rumḍā̃ḍā		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.08499	82.66508	Asia/Kathmandu	0
+		Rujan		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45809	80.33949	Asia/Kathmandu	0

@@ -1,0 +1,7 @@
+		's-Hertogenbosch		NL	06					51.69917	5.30417	Europe/Amsterdam	160783
+		's-Gravenzande		NL	11					52.00167	4.16528	Europe/Amsterdam	19190
+		's-Gravenland		NL	11					51.92336	4.55315	Europe/Amsterdam	10000
+		's-Gravenwezel		BE	VLG					51.26267	4.56113	Europe/Brussels	6379
+		's-Heerenberg		NL	03					51.8767	6.25877	Europe/Amsterdam	4720
+		's Gravenmoer		NL	06					51.65594	4.94076	Europe/Amsterdam	2315
+		's-Gravenvoeren		BE	VLG					50.75872	5.76113	Europe/Brussels	1455

@@ -1,0 +1,935 @@
+		Yantai		CN	25					37.47649	121.44081	Asia/Shanghai	7102100
+		Yangzhou		CN	04					32.39722	119.43583	Asia/Shanghai	4559797
+		Yangon		MM	17					16.80528	96.15611	Asia/Yangon	4477638
+		Yancheng		CN	04					33.3575	120.1573	Asia/Shanghai	1615717
+yaounde		Yaoundé		CM	11					3.86667	11.51667	Africa/Douala	1299369
+		Yangjiang		CN	30					21.85563	111.96272	Asia/Shanghai	1292987
+		Yangpu		CN	23					31.26193	121.51904	Asia/Shanghai	1210800
+		Yangquan		CN	24					37.8575	113.56333	Asia/Shanghai	731228
+		Ya'an		CN	32					29.98521	102.999	Asia/Shanghai	612056
+		Yaroslavl		RU	88					57.62987	39.87368	Europe/Moscow	608722
+		Yazd		IR	40					31.89722	54.3675	Asia/Tehran	477905
+yan'an		Yan’an		CN	26					36.59889	109.49167	Asia/Shanghai	475234
+		Yanzhou		CN	25					35.55278	116.82861	Asia/Shanghai	375500
+		Yangsan		KR	20					35.34199	129.03358	Asia/Seoul	358074
+		Yanji		CN	05					42.88825	129.50241	Asia/Shanghai	326957
+		Yangshuo		CN	16					24.78081	110.48967	Asia/Shanghai	300000
+		Yamoussoukro		CI	81					6.82055	-5.27674	Africa/Abidjan	275686
+		Yao		JP	32					34.61667	135.6	Asia/Tokyo	273213
+		Yamagata		JP	44					38.23333	140.36667	Asia/Tokyo	248772
+		Yamato		JP	19					35.47276	139.45101	Asia/Tokyo	242065
+		Yakutsk		RU	63					62.03114	129.72288	Asia/Yakutsk	235600
+		Yamuna Nagar		IN	10					30.12796	77.28371	Asia/Kolkata	217071
+		Yanghang		CN	23					31.37022	121.43742	Asia/Shanghai	204564
+		Yanbu		SA	05					24.08954	38.0618	Asia/Riyadh	200161
+		Yachiyo		JP	04					35.73531	140.12445	Asia/Tokyo	199498
+		Yamaguchi		JP	45					34.18333	131.46667	Asia/Tokyo	193966
+		Yawnghwe		MM	11					20.65973	96.93376	Asia/Yangon	188083
+		Yangcheng		CN	33					29.99968	106.25604	Asia/Shanghai	186242
+		Yasenevo		RU	48					55.60686	37.51991	Europe/Moscow	180000
+		Yangju		KR	13					37.83311	127.06169	Asia/Seoul	179923
+		Yangchun		CN	30					22.16667	111.78333	Asia/Shanghai	153547
+		Yaizu		JP	37					34.86877	138.31952	Asia/Tokyo	139578
+yavatmal		Yavatmāl		IN	16					20.39324	78.13201	Asia/Kolkata	128175
+		Yakeshi		CN	20					49.28333	120.73333	Asia/Shanghai	116284
+		Yaritagua		VE	22					10.08081	-69.1242	America/Caracas	113343
+		Yautepec		MX	17					18.88188	-99.06715	America/Mexico_City	105780
+		Yanjia		CN	33					29.82758	106.99734	Asia/Shanghai	100000
+		Yasuj		IR	05					30.66824	51.58796	Asia/Tehran	96786
+		Yakima		US	WA					46.60207	-120.5059	America/Los_Angeles	93701
+		Yala		TH	70					6.53995	101.28128	Asia/Bangkok	93558
+		Yashio		JP	34					35.82255	139.83905	Asia/Tokyo	93363
+		Yatou		CN	25					37.1566	122.43762	Asia/Shanghai	91517
+		Yaroslavskiy		RU	48					55.88333	37.71667	Europe/Moscow	91000
+yangp'yong		Yangp'yŏng		KR	13					37.48972	127.49056	Asia/Seoul	83367
+yamatokoriyama		Yamatokōriyama		JP	28					34.60658	135.77033	Asia/Tokyo	83285
+		Yacuiba		BO	09					-22.01643	-63.67753	America/La_Paz	82803
+		Yan Nawa		TH	40					13.69634	100.54212	Asia/Bangkok	81521
+		Yanta		CN	25					36.24111	115.66722	Asia/Shanghai	79196
+		Yalta		UA	11					44.50218	34.16624	Europe/Simferopol	77003
+		Yaxing		CN	31					19.44778	109.26273	Asia/Shanghai	76427
+		Yangliuqing		CN	28					39.1375	116.99972	Asia/Shanghai	76387
+		Yanggu		CN	25					36.11056	115.77528	Asia/Shanghai	74725
+		Yadgir		IN	19					16.77007	77.13755	Asia/Kolkata	74294
+		Yawata		JP	22					34.87009	135.7027	Asia/Tokyo	71656
+		Yalova		TR	92					40.65501	29.27693	Europe/Istanbul	71289
+		Yachimata		JP	04					35.65	140.31667	Asia/Tokyo	68769
+		Yanghe		CN	21					38.27852	106.24776	Asia/Shanghai	67901
+		Yan Besar		MY	02					5.7989	100.37264	Asia/Kuala_Lumpur	67653
+		Yaoji		CN	04					34.06667	117.81667	Asia/Shanghai	65897
+		Yanagawa		JP	07					33.16667	130.4	Asia/Tokyo	64475
+		Yangzhou		CN	26					33.22192	107.54267	Asia/Shanghai	64349
+		Yangcun		CN	28					39.36389	117.06028	Asia/Shanghai	63756
+		Yambol		BG	65					42.48243	26.50006	Europe/Sofia	63656
+		Yangambi		CD	30					0.76755	24.43973	Africa/Lubumbashi	62082
+		Yamato-Takada		JP	28					34.51667	135.75	Asia/Tokyo	61744
+yangiyul		Yangiyŭl		UZ	14					41.11202	69.0471	Asia/Tashkent	61700
+		Yanliang		CN	26					34.65918	109.22921	Asia/Shanghai	60891
+		Yazman		PK	04					29.12122	71.74459	Asia/Karachi	60738
+		Yaowan		CN	04					34.18333	118.06667	Asia/Shanghai	60668
+		Yame		JP	07					33.22792	130.64873	Asia/Tokyo	60608
+		Yamethin		MM	08					20.43189	96.13875	Asia/Yangon	59867
+		Yagoua		CM	12					10.34107	15.23288	Africa/Douala	59069
+yavne		Yavné		IL	02					31.87808	34.73983	Asia/Jerusalem	58090
+		Yantongshan		CN	05					43.29194	126.00944	Asia/Shanghai	57515
+		Yashan		CN	16					22.1975	109.94194	Asia/Shanghai	56629
+		Yanam		IN	02					16.73308	82.21364	Asia/Kolkata	55626
+		Yangtun		CN	04					34.88333	116.88333	Asia/Shanghai	53417
+		Yartsevo		RU	69					55.06491	32.69693	Europe/Moscow	52706
+		Yasu		JP	35					35.10053	136.01778	Asia/Tokyo	50695
+		Yanghe		CN	25					36.13806	119.91353	Asia/Shanghai	50371
+		Yamaga		JP	21					33.01667	130.68911	Asia/Tokyo	49082
+		Yanguan		CN	15					34.26389	105.46389	Asia/Shanghai	44954
+		Yangiyer		UZ	16					40.275	68.8225	Asia/Tashkent	44200
+		Yatomi		JP	01					35.1053	136.73378	Asia/Tokyo	43025
+		Yaguajay		CU	14					22.32693	-79.23687	America/Havana	42218
+yatta		Yaţţā		PS	WE					31.4459	35.09443	Asia/Hebron	41425
+yabrud		Yabrūd		SY	08					33.96921	36.65729	Asia/Damascus	40502
+		Yambio		SS	10					4.57083	28.39417	Africa/Juba	40382
+		Yagry		RU	06					64.59417	39.81028	Europe/Moscow	40000
+yalvac		Yalvaç		TR	33					38.29556	31.17778	Europe/Istanbul	39145
+yasugicho		Yasugichō		JP	36					35.42146	133.24224	Asia/Tokyo	38875
+		Yako		BF	10					12.9591	-2.26075	Africa/Ouagadougou	38679
+		Yasynuvata		UA	05					48.12678	37.85924	Europe/Kyiv	37600
+yaval		Yāval		IN	16					21.16772	75.69762	Asia/Kolkata	36706
+yabelo		Yabēlo		ET	51					4.88333	38.08333	Africa/Addis_Ababa	36300
+		Yaita		JP	38					36.8	139.93333	Asia/Tokyo	36275
+		Yamarugley		ET	52					6.80768	46.08482	Africa/Addis_Ababa	36000
+		Yalutorovsk		RU	78					56.65317	66.30048	Asia/Yekaterinburg	35892
+		Yakami		JP	39					34.1385	134.50185	Asia/Tokyo	35246
+		Yau Tong		HK	KKT					22.29569	114.23599	Asia/Hong_Kong	34755
+		Yanamalakuduru		IN	02					16.48531	80.66746	Asia/Kolkata	34177
+		Yawa		CN	13					37.4119	79.51429	Asia/Shanghai	33949
+		Yamanashi		JP	46					35.67152	138.69827	Asia/Tokyo	33435
+		Yablonovskiy		RU	01					44.98901	38.94324	Europe/Moscow	33431
+yarim		Yarīm		YE	23					14.29804	44.37795	Asia/Aden	33050
+		Yanai		JP	45					33.96667	132.11667	Asia/Tokyo	32490
+		Yamashita		JP	20					33.56554	133.70284	Asia/Tokyo	32207
+		Yamoto		JP	24					38.42738	141.21487	Asia/Tokyo	32028
+		Yawatahama		JP	05					33.45737	132.4328	Asia/Tokyo	31987
+		Yanqi		CN	13					42.06321	86.57185	Asia/Shanghai	31773
+		Yaring		TH	69					6.86617	101.36894	Asia/Bangkok	31111
+		Yaese		JP	47					26.12733	127.7432	Asia/Tokyo	30941
+		Yany Kapu		UA	11					45.95547	33.79261	Europe/Simferopol	30700
+		Yanwo		CN	33					30.33178	106.07357	Asia/Shanghai	30424
+		Yantai		CN	33					30.1467	107.3196	Asia/Shanghai	29695
+		Yau Ma Tei		HK	KYT					22.3138	114.16857	Asia/Hong_Kong	29644
+		Yamaguma		JP	07					33.42118	130.6136	Asia/Tokyo	29591
+		Yara		CU	09					20.27417	-76.95227	America/Havana	28944
+		Yakuplu		TR	34					40.98894	28.67582	Europe/Istanbul	28811
+yangiqo`rg`on		Yangiqo‘rg‘on		UZ	06					41.19474	71.72385	Asia/Tashkent	28422
+		Yahaba		JP	16					39.61114	141.14743	Asia/Tokyo	28056
+		Yanaul		RU	08					56.27233	54.92964	Asia/Yekaterinburg	27963
+		Yaguachi Nuevo		EC	10					-2.09757	-79.69261	America/Guayaquil	27947
+		Yamagata		JP	09					35.47619	136.7721	Asia/Tokyo	27356
+		Yalgo		BF	05					12.93333	-0.85	Africa/Ouagadougou	26340
+		Yabayo		CI	76					5.93876	-6.59826	Africa/Abidjan	26037
+		Yanzibu		CN	04					34.50561	117.70222	Asia/Shanghai	25714
+		Yarmouth		US	MA					41.70567	-70.22863	America/New_York	25243
+yamazakicho-nakabirose		Yamazakichō-nakabirose		JP	13					35.0	134.55	Asia/Tokyo	25115
+yahyali		Yahyalı		TR	38					38.10228	35.35704	Europe/Istanbul	25019
+		Yaypan		UZ	03					40.37583	70.81556	Asia/Tashkent	24900
+		Yangiobod		UZ	14					41.11919	70.09406	Asia/Tashkent	24900
+		Yanjing		CN	33					29.94494	106.35025	Asia/Shanghai	24680
+		Yanfolila		ML	06					11.18333	-8.15	Africa/Bamako	24399
+		Yanacancha		PE	19					-10.66585	-76.25525	America/Lima	24105
+		Yanggu		KR	06					38.10583	127.98944	Asia/Seoul	24027
+		Yauri		PE	08					-14.79083	-71.40986	America/Lima	23867
+		Yate		GB	ENG					51.54074	-2.41839	Europe/London	23703
+		Yanacancha		PE	10					-10.24111	-76.64556	America/Lima	23175
+yakinca		Yakınca		TR	44					38.30533	38.23828	Europe/Istanbul	23063
+		Yafran		LY	80					32.06329	12.52859	Africa/Tripoli	22680
+		Yarumal		CO	02					6.96321	-75.41738	America/Bogota	22368
+		Yatsuomachi-higashikumisaka		JP	42					36.56667	137.13333	Asia/Tokyo	22205
+		Yabu		JP	13					35.40304	134.77118	Asia/Tokyo	22177
+yaloke		Yaloké		CF	17					5.31953	17.10114	Africa/Bangui	21710
+		Yasothon		TH	72					15.79408	104.1451	Asia/Bangkok	21643
+		Yamaranguila		HN	10					14.28333	-88.24199	America/Tegucigalpa	21633
+		Yashiro		JP	13					34.91667	134.96667	Asia/Tokyo	21554
+		Yarovoye		RU	04					52.92656	78.57508	Asia/Barnaul	21195
+		Yachiyo		JP	14					36.18229	139.89096	Asia/Tokyo	21026
+yanagawamachi-saiwaicho		Yanagawamachi-saiwaichō		JP	08					37.85	140.6	Asia/Tokyo	20807
+		Yateley		GB	ENG					51.34305	-0.82985	Europe/London	20334
+		Yauco		PR	153					18.03496	-66.8499	America/Puerto_Rico	20295
+		Yamata		JP	34					36.08171	139.37162	Asia/Tokyo	19732
+		Yajiang		CN	33					29.45477	107.37369	Asia/Shanghai	19636
+		Yaransk		RU	33					57.30496	47.87387	Europe/Kirov	19557
+		Yarm		GB	ENG					54.50364	-1.35793	Europe/London	19184
+yatagan		Yatağan		TR	48					37.34025	28.14279	Europe/Istanbul	19020
+		Yahotyn		UA	13					50.27535	31.76343	Europe/Kyiv	18995
+yafa		Yāfā		IL	03					32.68923	35.27832	Asia/Jerusalem	18837
+		Yasnogorsk		RU	76					54.48091	37.6982	Europe/Moscow	18022
+		Yagoona		AU	02					-33.9049	151.01996	Australia/Sydney	17908
+		Yae		JP	11					34.68333	132.53333	Asia/Tokyo	17763
+		Yachi		JP	44					38.42194	140.30833	Asia/Tokyo	17641
+		Yangjiaying		CN	24					39.48055	111.69301	Asia/Shanghai	17624
+		Yasnyy		RU	55					51.03534	59.87234	Asia/Yekaterinburg	17359
+		Yabuki		JP	08					37.2	140.31667	Asia/Tokyo	17287
+		Yangirabot		UZ	07					40.02539	65.96095	Asia/Samarkand	17000
+yajalon		Yajalón		MX	05					17.17291	-92.33392	America/Mexico_City	16622
+		Yanqul		OM	09					23.58645	56.53969	Asia/Muscat	16599
+		Yabase		JP	41					35.5	133.68333	Asia/Tokyo	16365
+		Yaiza		ES	53					28.95678	-13.76535	Atlantic/Canary	16289
+		Yakumo		JP	12					42.25389	140.26917	Asia/Tokyo	15826
+yamjal		Yamjāl		IN	40					17.26944	78.57667	Asia/Kolkata	15689
+		Yarraville		AU	07					-37.81667	144.9	Australia/Melbourne	15636
+		Yadagirigutta		IN	40					17.58894	78.94336	Asia/Kolkata	15232
+		Yashkino		RU	29					55.87377	85.4338	Asia/Novokuznetsk	15197
+		Yamada		JP	16					39.46667	141.95	Asia/Tokyo	15195
+yakasse-attobrou		Yakassé-Attobrou		CI	82					6.18174	-3.65111	Africa/Abidjan	14907
+		Yangjiao		CN	33					29.3979	107.60649	Asia/Shanghai	14659
+		Yaletown		CA	02					49.27608	-123.11772	America/Vancouver	14583
+		Yankton		US	SD					42.87111	-97.39728	America/Chicago	14557
+		Yashikira		NG	30					9.76794	3.398	Africa/Lagos	14454
+yangi marg`ilon		Yangi Marg‘ilon		UZ	03					40.42722	71.71889	Asia/Tashkent	14114
+		Yau Yat Chuen		HK	KSS					22.33101	114.17413	Asia/Hong_Kong	14059
+		Yakage		JP	31					34.62849	133.59237	Asia/Tokyo	14041
+yan'anxiang		Yan’anxiang		CN	15					34.46001	104.91673	Asia/Shanghai	13871
+		Yamanobe		JP	44					38.29111	140.26667	Asia/Tokyo	13725
+yahualica de gonzalez gallo		Yahualica de González Gallo		MX	14					21.17978	-102.88611	America/Mexico_City	13655
+		Yaguaraparo		VE	19					10.56839	-62.82628	America/Caracas	13610
+yaoude		Yaoudé		CI	78					6.5588	-7.44612	Africa/Abidjan	13587
+		Yamada		JP	21					32.69678	130.96469	Asia/Tokyo	13503
+ya'bad		Ya‘bad		PS	WE					32.44566	35.16822	Asia/Hebron	13477
+		Yanghe		CN	15					34.51831	105.0077	Asia/Shanghai	13400
+		Yang Talat		TH	23					16.39982	103.36785	Asia/Bangkok	13360
+		Yaya		RU	29					56.19905	86.43421	Asia/Novokuznetsk	13238
+		Yanxi		CN	33					30.29705	108.12682	Asia/Shanghai	13159
+		Yamabuki		JP	26					35.57652	137.90026	Asia/Tokyo	12811
+		Yavoriv		UA	15					49.93774	23.38355	Europe/Kyiv	12785
+yakasseme		Yakassémé		CI	82					5.81052	-3.9511	Africa/Abidjan	12733
+		Yakhroma		RU	47					56.30055	37.4577	Europe/Moscow	12666
+		Yagoori		SO	22					8.75167	46.96361	Africa/Mogadishu	12190
+		Yamakiya		JP	08					37.60526	140.66054	Asia/Tokyo	12170
+yaripur		Yāripur		IN	12					33.72249	75.0181	Asia/Kolkata	12123
+		Yajiang		CN	33					28.45935	109.17753	Asia/Shanghai	11936
+yamasa		Yamasá		DO	32					18.77315	-70.02583	America/Santo_Domingo	11595
+		Yabe		JP	19					35.57203	139.38638	Asia/Tokyo	11590
+		Yangba		CN	15					33.01027	105.76643	Asia/Shanghai	11583
+		Yazoo City		US	MS					32.85513	-90.40565	America/Chicago	11245
+yalikavak		Yalıkavak		TR	48					37.10528	27.29722	Europe/Istanbul	11227
+yangi qal'ah		Yangī Qal‘ah		AF	26					37.46572	69.61131	Asia/Kabul	11100
+		Yakymivka		UA	26					46.7011	35.16334	Europe/Kyiv	11069
+		Yaotsu		JP	09					35.46667	137.15	Asia/Tokyo	11036
+		Yampil		UA	23					48.24056	28.28141	Europe/Kyiv	10957
+yacopi		Yacopí		CO	33					5.45948	-74.33823	America/Bogota	10887
+		Yadrin		RU	16					55.94052	46.20622	Europe/Moscow	10735
+		Yayva		RU	90					59.3347	57.2592	Asia/Yekaterinburg	10615
+		Yacuanquer		CO	20					1.11577	-77.40169	America/Bogota	10579
+		Yandong		CN	18					26.09861	108.96639	Asia/Shanghai	10506
+yagtyyol		Ýagtyýol		TM	00					37.80344	62.02294	Asia/Ashgabat	10488
+yamchi		Yāmchī		IR	33					38.5234	45.6377	Asia/Tehran	10392
+		Yakakent		TR	35					38.50786	27.0734	Europe/Istanbul	10307
+		Yacheng		CN	15					34.32278	105.13528	Asia/Shanghai	10267
+		Yatton		GB	ENG					51.38839	-2.82353	Europe/London	10251
+		Yak'airike		CN	13					38.196	76.96505	Asia/Urumqi	10204
+		Yangri		CN	12					31.73986	110.81493	Asia/Shanghai	10085
+		Yangliujie		CN	18					26.36667	107.5	Asia/Shanghai	10057
+		Yangshi		CN	33					30.81431	109.04568	Asia/Shanghai	10027
+		Yaroslavskiy		RU	59					44.18624	132.22865	Asia/Vladivostok	10010
+		Yamuna Vihar		IN	07					28.69876	77.27371	Asia/Kolkata	10000
+		Yaou		CI	94					5.79773	-3.13823	Africa/Abidjan	9999
+		Yantzaza		EC	20					-3.83299	-78.76122	America/Guayaquil	9970
+yakasse-feyasse		Yakassé-Feyassé		CI	94					6.9557	-3.4126	Africa/Abidjan	9934
+		Yanshan		CN	33					30.55435	108.30908	Asia/Shanghai	9845
+		Yanhanshan		CN	30					22.53685	113.98249	Asia/Shanghai	9808
+		Yamakita		JP	19					35.36344	139.07975	Asia/Tokyo	9761
+		Yairipok		IN	17					24.67792	94.04767	Asia/Kolkata	9569
+		Yarula		HN	12					14.11667	-88.08333	America/Tegucigalpa	9185
+		Yaxley		GB	ENG					52.51768	-0.25852	Europe/London	9174
+yacoeoua		Yacoéoua		CI	76					5.97747	-6.48762	Africa/Abidjan	9164
+		Yauya		PE	02					-8.99135	-77.29147	America/Lima	9092
+		Yamada		JP	07					33.66322	130.488	Asia/Tokyo	9068
+		Yasnogorsk		RU	93					50.87344	115.69558	Asia/Chita	8873
+		Yavornytske		UA	04					48.40458	35.27933	Europe/Kyiv	8836
+		Yanwan		CN	33					31.1957	109.5301	Asia/Shanghai	8682
+yangala		Ýaňgala		TM	01					38.12317	57.9471	Asia/Ashgabat	8657
+		Yanchep		AU	08					-31.54678	115.63171	Australia/Perth	8571
+		Yasinya		UA	25					48.2726	24.36029	Europe/Kyiv	8559
+		Yapleu		CI	78					7.09056	-7.71028	Africa/Abidjan	8519
+yayci		Yaycı		AZ	35					38.94052	45.73244	Asia/Baku	8500
+		Yanjia		CN	15					34.92307	106.37383	Asia/Shanghai	8325
+yayladagi		Yayladağı		TR	31					35.9025	36.06272	Europe/Istanbul	8308
+		Yagunovskiy		RU	29					55.2828	85.978	Asia/Novokuznetsk	8199
+yaslyk		Ýaşlyk		TM	01					37.78014	58.88904	Asia/Ashgabat	8172
+		Yavuzeli		TR	83					37.31772	37.56824	Europe/Istanbul	8170
+		Yaremche		UA	06					48.44886	24.55335	Europe/Kyiv	8094
+		Yarega		RU	34					63.43543	53.5765	Europe/Moscow	8092
+		Yasnohirka		UA	05					48.77369	37.55401	Europe/Kyiv	8030
+		Yachigoya		JP	08					37.87671	140.90528	Asia/Tokyo	7905
+		Yangyong		CN	15					34.6459	103.47198	Asia/Shanghai	7849
+		Yasnaya		RU	93					50.82826	115.80313	Asia/Chita	7785
+		Yavas		RU	46					54.4159	42.8491	Europe/Moscow	7783
+		Yandev		NG	26					7.36308	9.04235	Africa/Lagos	7750
+		Yahiko		JP	29					37.7	138.83333	Asia/Tokyo	7705
+		Yallahs		JM	14					17.8748	-76.56245	America/Jamaica	7644
+		Yao		TD	01					12.8488	17.55656	Africa/Ndjamena	7639
+		Yarrawonga		AU	07					-36.01923	145.99973	Australia/Sydney	7630
+yardimli		Yardımlı		AZ	66					38.90771	48.24052	Asia/Baku	7623
+		Yabassi		CM	05					4.45697	9.96822	Africa/Douala	7560
+		Yarmolyntsi		UA	09					49.19271	26.83437	Europe/Kyiv	7381
+		Yandong		CN	33					29.28576	108.23809	Asia/Shanghai	7334
+		Yangebup		AU	08					-32.12065	115.81623	Australia/Perth	7312
+yashkul'		Yashkul’		RU	24					46.1709	45.34213	Europe/Moscow	7203
+yampil'		Yampil’		UA	21					51.94765	33.78759	Europe/Kyiv	7200
+		Yardville		US	NJ					40.18122	-74.66432	America/New_York	7186
+yaguaron		Yaguarón		PY	15					-25.56219	-57.28662	America/Asuncion	7181
+		Yar		RU	80					58.2458	52.1054	Europe/Samara	7122
+		Yamrat		NG	46					10.11161	9.82604	Africa/Lagos	7098
+		Yabucoa		PR	151					18.05052	-65.87933	America/Puerto_Rico	6952
+		Yarkovo		RU	78					57.40332	67.06787	Asia/Yekaterinburg	6925
+		Yamba		AU	02					-29.4375	153.35914	Australia/Sydney	6913
+		Yajiwa		NG	27					11.38623	12.71992	Africa/Lagos	6880
+		Yarmouth		CA	07					43.83345	-66.11557	America/Halifax	6829
+		Yanuah Jat		IL	03					32.9798	35.23806	Asia/Jerusalem	6679
+yacimientos rio turbio		Yacimientos Río Turbio		AR	20					-51.53642	-72.33786	America/Argentina/Rio_Gallegos	6650
+		Yanuh-Jat		IL	03					32.98515	35.2491	Asia/Jerusalem	6614
+yasyldepe		Ýaşyldepe		TM	01					37.80344	58.84373	Asia/Ashgabat	6563
+		Yass		AU	02					-34.84036	148.90987	Australia/Sydney	6454
+yaprakli		Yapraklı		TR	82					40.75785	33.77819	Europe/Istanbul	6394
+		Yala		CI	96					7.37778	-6.82639	Africa/Abidjan	6313
+		Yalga		RU	46					54.12567	45.12958	Europe/Moscow	6204
+yalintas		Yalıntaş		TR	16					40.01836	28.39846	Europe/Istanbul	6193
+yalihueyuek		Yalıhüyük		TR	71					37.30077	32.08548	Europe/Istanbul	6116
+		Yangsha		CN	15					34.83155	103.66816	Asia/Shanghai	6042
+		Yakoruda		BG	38					42.02528	23.68417	Europe/Sofia	6008
+		Yanahuanca		PE	19					-10.51667	-76.49861	America/Lima	5992
+		Yaphank		US	NY					40.83677	-72.91705	America/New_York	5945
+		Yazykovo		RU	08					55.21988	56.13532	Asia/Yekaterinburg	5929
+		Yanda Bayo		NG	46					11.5071	10.7459	Africa/Lagos	5927
+		Yarmouth		US	ME					43.80064	-70.18672	America/New_York	5869
+		Yavuz		TR	04					39.72148	43.04985	Europe/Istanbul	5752
+yaguara		Yaguará		CO	16					2.66355	-75.51753	America/Bogota	5724
+		Yayas de Viajama		DO	01					18.6071	-70.92753	America/Santo_Domingo	5669
+		Yaguate		DO	33					18.3353	-70.18113	America/Santo_Domingo	5610
+		Yanga		MX	30					18.83288	-96.79837	America/Mexico_City	5598
+		Yantarnyy		RU	23					54.87102	19.94016	Europe/Kaliningrad	5527
+		Yaobou		CI	82					5.7115	-4.41274	Africa/Abidjan	5520
+		Yalta		UA	05					46.96098	37.27446	Europe/Kyiv	5519
+		Yapton		GB	ENG					50.8209	-0.613	Europe/London	5459
+		Yaroslavskaya		RU	38					44.61056	40.46417	Europe/Moscow	5458
+		Yanhe		CN	33					32.05904	108.39583	Asia/Shanghai	5444
+		Yarmouth Port		US	MA					41.70205	-70.24947	America/New_York	5320
+		Yagoshima		JP	08					37.26868	139.88718	Asia/Tokyo	5264
+		Yamanaka		JP	46					35.42452	138.84208	Asia/Tokyo	5179
+yazihan		Yazıhan		TR	44					38.59292	38.17327	Europe/Istanbul	5156
+		Yarkovo		RU	53					54.8056	82.5989	Asia/Novosibirsk	5149
+		Yakakent		TR	55					41.6325	35.52889	Europe/Istanbul	5086
+		Yasnaya Polyana		RU	70					44.0225	42.7539	Europe/Moscow	5064
+		Yamky		UA	12					50.44487	30.49328	Europe/Kyiv	5000
+		Yakovlevka		RU	59					44.42678	133.47582	Asia/Vladivostok	4996
+		Yadamah		SA	16					18.52917	44.20306	Asia/Riyadh	4983
+		Yavlenka		KZ	16					54.34525	68.4574	Asia/Almaty	4945
+		Yazykovo		RU	81					54.2922	47.3891	Europe/Ulyanovsk	4918
+		Yarkoye Pole		UA	11					45.20581	35.19848	Europe/Simferopol	4914
+		Yar-Sale		RU	87					66.8654	70.83784	Asia/Yekaterinburg	4885
+		Yasenskaya		RU	38					46.35753	38.26863	Europe/Moscow	4855
+		Yamanto		AU	04					-27.66027	152.73863	Australia/Brisbane	4846
+yavne'el		Yavne’el		IL	03					32.70598	35.50409	Asia/Jerusalem	4801
+yarqa		Yarqā		JO	02					31.97583	35.69638	Asia/Amman	4786
+		Yashalta		RU	24					46.33849	42.27268	Europe/Moscow	4723
+yahseli		Yahşeli		TR	35					38.6151	27.11182	Europe/Istanbul	4718
+		Yadio		CI	82					6.07276	-4.07399	Africa/Abidjan	4603
+yassegouine		Yasségouiné		CI	78					7.52592	-8.01362	Africa/Abidjan	4495
+		Yaonahuac		MX	21					19.87076	-97.46587	America/Mexico_City	4489
+		Yanino-1		RU	42					59.94808	30.55914	Europe/Moscow	4452
+		Yad Binyamin		IL	02					31.7974	34.82083	Asia/Jerusalem	4338
+		Yakovlevskoye		RU	47					55.44194	37.94806	Europe/Moscow	4330
+		Yauhquemehcan		MX	29					19.40697	-98.1823	America/Mexico_City	4204
+		Yallambie		AU	07					-37.72515	145.09352	Australia/Melbourne	4162
+		Yasky		UA	17					46.50966	30.07587	Europe/Kyiv	4145
+		Yanase		JP	21					32.21923	130.79385	Asia/Tokyo	4070
+		Yalkhoy-Mokhk		RU	12					43.10528	46.19045	Europe/Moscow	4058
+yaglidere		Yağlıdere		TR	69					40.54432	39.52762	Europe/Istanbul	4058
+		Yago		MX	18					21.8369	-105.06375	America/Mazatlan	3965
+		Yaresky		UA	18					49.83822	33.9126	Europe/Kyiv	3958
+		Yarensk		RU	06					62.17359	49.0978	Europe/Moscow	3929
+		Yayladere		TR	12					39.22614	40.0695	Europe/Istanbul	3925
+		Yagodnoye		RU	44					62.52725	149.62502	Asia/Magadan	3921
+		Yanaoca		PE	08					-14.21806	-71.43167	America/Lima	3913
+yali		Yalí		CO	02					6.67457	-74.8343	America/Bogota	3908
+yalabad		Yalābād		IR	34					34.95379	50.30722	Asia/Tehran	3761
+		Yaffo-Abongoua		CI	81					6.58655	-4.03113	Africa/Abidjan	3739
+		Yangezhuang		CN	28					39.99639	117.69028	Asia/Shanghai	3722
+		Yangdian		CN	15					33.93332	106.42656	Asia/Shanghai	3695
+		Yavaros		MX	26					26.70507	-109.52033	America/Hermosillo	3692
+		Yangon Rubber Chan		MM	17					16.68074	95.93943	Asia/Yangon	3687
+		Yakoucun		CN	07					24.67194	118.63722	Asia/Shanghai	3660
+		Yangzhong		CN	07					26.70556	119.37444	Asia/Shanghai	3640
+		Yasynivka		UA	05					48.13184	37.9446	Europe/Kyiv	3622
+		Yarrabilba		AU	04					-27.80864	153.11163	Australia/Brisbane	3608
+yalquz aghaj		Yālqūz Āghāj		IR	33					38.4824	45.6519	Asia/Tehran	3537
+yasukand		Yāsūkand		IR	16					36.2838	47.74635	Asia/Tehran	3490
+		Yandyki		RU	07					45.76913	47.12577	Europe/Astrakhan	3411
+yarada		Yārāda		IN	02					17.65872	83.27419	Asia/Kolkata	3406
+		Yaksatovo		RU	07					46.24343	48.01514	Europe/Astrakhan	3376
+		Yantikovo		RU	16					55.82158	47.91036	Europe/Moscow	3331
+		Yarrow		CA	02					49.08207	-122.05034	America/Vancouver	3326
+		Yanaizu		JP	08					37.52416	139.72167	Asia/Tokyo	3304
+		Yam		RU	47					55.48785	37.74458	Europe/Moscow	3244
+		Yamae		JP	21					32.24674	130.76651	Asia/Tokyo	3238
+		Yala		KE	46					0.09438	34.53602	Africa/Nairobi	3237
+		Yablanitsa		BG	46					43.02813	24.10244	Europe/Sofia	3237
+		Yae Kyaw		MM	17					16.7799	96.00861	Asia/Yangon	3237
+		Yamnytsia		UA	06					48.98618	24.70774	Europe/Kyiv	3223
+		Yantian		CN	07					26.85333	119.8575	Asia/Shanghai	3190
+		Yae Kyaw		MM	17					16.70114	96.34205	Asia/Yangon	3126
+		Yarumela		HN	12					14.33578	-87.64557	America/Tegucigalpa	3059
+		Yae Kyaw Su		MM	17					16.67635	96.04359	Asia/Yangon	3034
+yaxcaba		Yaxcabá		MX	31					20.5475	-88.82692	America/Merida	3007
+yanis'yarvi		Yanis’yarvi		RU	28					61.89127	30.94849	Europe/Moscow	3000
+		Yarralumla		AU	01					-35.2998	149.10585	Australia/Sydney	2930
+		Yadkinville		US	NC					36.13458	-80.65951	America/New_York	2927
+		Yangjiapo		CN	28					39.29417	117.8875	Asia/Shanghai	2899
+yatma		Yatmā		PS	WE					32.10889	35.26909	Asia/Hebron	2897
+		Yarra Glen		AU	07					-37.65794	145.37416	Australia/Melbourne	2852
+		Yaxkukul		MX	31					21.062	-89.41902	America/Merida	2825
+		Yalkoba		MX	31					20.79167	-88.03673	America/Merida	2808
+yakapinar		Yakapınar		TR	81					36.97342	35.62043	Europe/Istanbul	2801
+		Yakamia		AU	08					-35.00392	117.87828	Australia/Perth	2760
+yakasse		Yakassé		CI	92					7.77923	-3.50834	Africa/Abidjan	2713
+		Yarrawarrah		AU	02					-34.05351	151.03563	Australia/Sydney	2691
+		Yaxe		MX	20					16.72532	-96.47242	America/Mexico_City	2683
+		Yakimovo		BG	47					43.63472	23.3535	Europe/Sofia	2665
+		Yakovlevo		RU	09					50.85475	36.44614	Europe/Moscow	2629
+		Yasuda		JP	20					33.43563	133.98501	Asia/Tokyo	2614
+		Yarma		TR	71					37.81149	32.88278	Europe/Istanbul	2601
+		Yalizava		BY	06					53.3994	29.0048	Europe/Minsk	2600
+		Yaniklar		TR	48					36.70827	29.05081	Europe/Istanbul	2598
+		Yae Twin Kone		MM	17					16.81761	95.96	Asia/Yangon	2587
+		Yarrabah		AU	04					-16.99454	145.89716	Australia/Brisbane	2579
+		Yarnton		GB	ENG					51.80448	-1.31149	Europe/London	2545
+		Yanghou		CN	07					26.64083	118.50806	Asia/Shanghai	2530
+		Yarra Junction		AU	07					-37.78192	145.6143	Australia/Melbourne	2522
+		Yaouda		CI	95					6.49151	-5.55185	Africa/Abidjan	2490
+yalikoey		Yalıköy		TR	09					37.41638	27.22307	Europe/Istanbul	2485
+yabarak		Yabārak		IR	26					35.619	50.9941	Asia/Tehran	2478
+		Yangon Pauk		MM	17					16.71245	96.04631	Asia/Yangon	2476
+		Yagunovo		RU	29					55.24645	86.01097	Asia/Novokuznetsk	2471
+		Yaokimkroum		CI	92					7.60096	-3.00403	Africa/Abidjan	2466
+		Yakushyntsi		UA	23					49.26063	28.36236	Europe/Kyiv	2463
+		Yapak		PH	06					11.95	121.93333	Asia/Manila	2450
+		Yaponka		UA	11					45.36849	36.46099	Europe/Simferopol	2450
+		Yardley		US	PA					40.24566	-74.846	America/New_York	2441
+yazdekan		Yazdekān		IR	01					38.4076	44.7953	Asia/Tehran	2437
+		Yanglong		CN	06					38.80761	98.43418	Asia/Shanghai	2404
+yaniqli		Yanıqlı		AZ	58					40.8432	45.6803	Asia/Baku	2395
+		Yazdel		IR	28					34.0923	51.3639	Asia/Tehran	2391
+		Yalyalup		AU	08					-33.67496	115.41449	Australia/Perth	2391
+yantal'		Yantal’		RU	20					56.8471	105.2542	Asia/Irkutsk	2383
+		Yantarne		UA	11					45.43473	34.22134	Europe/Simferopol	2368
+		Yandina		AU	04					-26.56165	152.95595	Australia/Brisbane	2368
+		Yaogotouo		CI	78					6.84729	-8.28465	Africa/Abidjan	2360
+yampil'		Yampil’		UA	05					48.93555	37.95634	Europe/Kyiv	2302
+		Yanantifla		CI	96					6.59286	-6.04458	Africa/Abidjan	2298
+yalaguina		Yalagüina		NI	09					13.48383	-86.49305	America/Managua	2265
+		Yaldhurst		NZ	E9					-43.51667	172.51667	Pacific/Auckland	2250
+		Yapo-Gare		CI	82					5.79742	-4.13774	Africa/Abidjan	2240
+		Yaokro		CI	92					7.2978	-3.21938	Africa/Abidjan	2237
+yasid		Yāşīd		PS	WE					32.29688	35.27757	Asia/Hebron	2226
+		Yasna Polyana		UA	05					48.74436	37.52769	Europe/Kyiv	2200
+yan cheshmeh		Yān Cheshmeh		IR	03					32.66865	50.72643	Asia/Tehran	2190
+		Yaqqir		PS	WE					32.14969	35.11528	Asia/Jerusalem	2183
+		Yadibikro		CI	81					7.10427	-5.35893	Africa/Abidjan	2173
+yapeyu		Yapeyú		AR	06					-29.46907	-56.81837	America/Argentina/Cordoba	2124
+		Yatayti Calle		AR	06					-29.02831	-58.9123	America/Argentina/Cordoba	2114
+		Yarram		AU	07					-38.56479	146.67557	Australia/Melbourne	2072
+		Yablochnyy		RU	64					47.15156	142.0571	Asia/Sakhalin	2062
+yayladuezue		Yayladüzü		TR	04					39.82297	42.30397	Europe/Istanbul	2061
+		Yale Heights		US	MD					39.27612	-76.69056	America/New_York	2046
+		Yabluniv		UA	06					48.40235	24.94038	Europe/Kyiv	2042
+		Yanoshi		UA	25					48.25371	22.62702	Europe/Kyiv	2030
+yaylacik		Yaylacık		TR	16					40.17333	28.90176	Europe/Istanbul	2022
+		Yalakdere		TR	41					40.60636	29.56225	Europe/Istanbul	2015
+		Yanceyville		US	NC					36.40403	-79.33613	America/New_York	2004
+		Yabian		CN	30					22.74198	113.81216	Asia/Shanghai	2002
+		Yakivtsi		UA	18					49.62643	34.56936	Europe/Kyiv	2000
+		Yablunytsia		UA	06					48.31107	24.48363	Europe/Kyiv	1986
+yatova		Yátova		ES	60					39.38333	-0.8	Europe/Madrid	1982
+		Yabrasso		CI	92					7.44379	-3.46982	Africa/Abidjan	1972
+		Yasenove Druhe		UA	17					47.89931	30.01188	Europe/Kyiv	1919
+		Yangjinzhuang		CN	28					39.885	117.39806	Asia/Shanghai	1915
+		Yale		US	MI					43.13003	-82.79826	America/Detroit	1905
+yafi-kouamekro		Yafi-Kouamékro		CI	81					7.0499	-4.29621	Africa/Abidjan	1896
+		Yashanal		MX	05					16.82889	-92.45194	America/Mexico_City	1893
+		Yampil		UA	09					49.96195	26.23867	Europe/Kyiv	1873
+yate-barrage		Yaté-Barrage		NC	02					-22.15	166.88333	Pacific/Noumea	1871
+		Yamkino		RU	47					55.92088	38.40417	Europe/Moscow	1865
+		Yasha		MX	05					16.39141	-92.06878	America/Mexico_City	1862
+		Yanguileu		CI	78					7.6785	-8.10992	Africa/Abidjan	1855
+		Yayvantepe		TR	72					37.29987	41.52027	Europe/Istanbul	1813
+		Yaokro		CI	81					7.74595	-3.9857	Africa/Abidjan	1813
+		Yaplassou		CI	90					7.48317	-5.26986	Africa/Abidjan	1812
+		Yarkoye		UA	11					45.6912	34.26323	Europe/Simferopol	1807
+yazikent		Yazıkent		TR	09					37.6925	28.38694	Europe/Istanbul	1802
+		Yakovlevo		RU	42					60.29409	29.488	Europe/Moscow	1800
+yaffo-attie		Yaffo-Attié		CI	82					6.53998	-3.93405	Africa/Abidjan	1777
+		Yashchykove		UA	14					48.40287	38.73783	Europe/Kyiv	1766
+		Yackandandah		AU	07					-36.31371	146.83958	Australia/Melbourne	1763
+yavrudogan		Yavrudoğan		TR	07					36.87896	31.3107	Europe/Istanbul	1749
+		Yaylakonak		TR	02					37.82407	38.08212	Europe/Istanbul	1736
+		Yaffo-Agni		CI	81					6.55324	-3.93502	Africa/Abidjan	1726
+		Yaviza		PA	05					8.15835	-77.69276	America/Panama	1700
+		Yango		CI	92					7.70964	-2.99308	Africa/Abidjan	1692
+		Yacolt		US	WA					45.86595	-122.40621	America/Los_Angeles	1686
+		Yae Twin Kone		MM	17					17.11747	95.91273	Asia/Yangon	1664
+		Yaltem		MX	05					16.84402	-92.79057	America/Mexico_City	1664
+		Yaxhachen		MX	31					20.05177	-89.56604	America/Merida	1633
+		Ya		CI	81					7.16775	-4.37435	Africa/Abidjan	1633
+		Yambirno		RU	62					54.1231	42.0911	Europe/Moscow	1623
+		Yarragon		AU	07					-38.20525	146.06079	Australia/Melbourne	1621
+yarisli		Yarışlı		TR	03					38.5475	30.64611	Europe/Istanbul	1609
+yasuf		Yāsūf		PS	WE					32.10841	35.23784	Asia/Hebron	1604
+		Yanmen		CN	11					27.855	109.74028	Asia/Shanghai	1590
+yayli		Yaylı		TR	72					37.2023	40.75417	Europe/Istanbul	1581
+		Yaoshi		CN	11					26.29306	110.78917	Asia/Shanghai	1580
+		Yaroomba		AU	04					-26.55126	153.09701	Australia/Brisbane	1579
+		Yapokpa		CI	82					5.80595	-4.14354	Africa/Abidjan	1546
+		Yarrambat		AU	07					-37.63751	145.13486	Australia/Melbourne	1542
+		Yasuoka		JP	26					35.37753	137.84602	Asia/Tokyo	1542
+		Yagur		IL	04					32.74256	35.07786	Asia/Jerusalem	1507
+yanisli		Yanışlı		TR	32					36.1638	33.49965	Europe/Istanbul	1501
+		Yallourn North		AU	07					-38.16053	146.36449	Australia/Melbourne	1492
+yalikoey		Yalıköy		TR	34					41.48121	28.29798	Europe/Istanbul	1484
+yaprakbasi		Yaprakbaşı		TR	21					37.65409	40.54635	Europe/Istanbul	1483
+		Yae Hpyu Twin		MM	17					16.62111	96.08984	Asia/Yangon	1478
+		Yalankoz		TR	83					37.22117	37.40732	Europe/Istanbul	1477
+		Yaurel		PR	015					18.02691	-66.05711	America/Puerto_Rico	1468
+yasga		Ýasga		TM	02					39.70768	55.5576	Asia/Ashgabat	1460
+		Yakpabo-Sakassou		CI	81					6.92752	-4.8869	Africa/Abidjan	1460
+		Yablunivka		UA	25					48.01177	23.51055	Europe/Kyiv	1451
+		Yaguacire		HN	08					14.01573	-87.216	America/Tegucigalpa	1449
+		Yaka		TR	33					38.10055	31.04108	Europe/Istanbul	1447
+yalcinkaya		Yalçınkaya		TR	04					39.17726	42.84801	Europe/Istanbul	1434
+yagca		Yağca		TR	07					37.06274	30.55824	Europe/Istanbul	1405
+		Yahualica		MX	13					20.95371	-98.38049	America/Mexico_City	1398
+		Yataity del Norte		PY	17					-24.84752	-56.35538	America/Asuncion	1392
+		Yavkyne		UA	16					47.26913	32.61095	Europe/Kyiv	1391
+		Yapokoi		CI	82					5.80863	-3.68406	Africa/Abidjan	1383
+		Yaroslavka		UA	17					46.07618	29.87163	Europe/Kyiv	1376
+		Yatunpu		CN	11					26.155	109.62667	Asia/Shanghai	1370
+		Yalding		GB	ENG					51.22387	0.4292	Europe/London	1365
+		Yamatohama		JP	18					28.36077	129.39413	Asia/Tokyo	1364
+		Yalaha		US	FL					28.7386	-81.80869	America/New_York	1364
+		Yauyupe		HN	07					13.74306	-87.06	America/Tegucigalpa	1363
+		Yaoshi		CN	11					27.63944	109.53028	Asia/Shanghai	1350
+		Yakhnyky		UA	18					50.41708	33.25373	Europe/Kyiv	1339
+		Yatala		AU	04					-27.71667	153.21667	Australia/Brisbane	1334
+		Yates Center		US	KS					37.88115	-95.73332	America/Chicago	1331
+		Yakasinek		TR	03					38.55167	31.1725	Europe/Istanbul	1330
+		Yakovlivka		UA	05					48.71189	38.14609	Europe/Kyiv	1330
+yabligue		Yabligué		CI	78					7.02834	-7.41144	Africa/Abidjan	1320
+yaylali		Yaylalı		TR	07					36.51444	32.10591	Europe/Istanbul	1272
+		Yangor		NR	01					-0.53536	166.91048	Pacific/Nauru	1258
+		Yana		MM	10					25.61501	95.44476	Asia/Yangon	1255
+		Yad Rambam		IL	02					31.89973	34.89988	Asia/Jerusalem	1246
+ya'qub lengeh		Ya‘qūb Lengeh		IR	35					36.84155	53.34905	Asia/Tehran	1246
+		Yastrubynove		UA	16					47.50562	31.39348	Europe/Kyiv	1243
+yaginoezue		Yağınözü		TR	55					41.16902	35.39547	Europe/Istanbul	1240
+		Yamachiche		CA	10					46.28175	-72.82873	America/Toronto	1240
+		Yarove		UA	17					46.04494	29.09588	Europe/Kyiv	1234
+		Yarivka		UA	03					48.35915	26.52994	Europe/Kyiv	1223
+		Yale		US	OK					36.11423	-96.69919	America/Chicago	1223
+yakasse-akidom		Yakassé-Akidom		CI	92					7.80469	-2.88424	Africa/Abidjan	1201
+		Yahilnytsia		UA	22					48.94145	25.749	Europe/Kyiv	1200
+		Yavuzlu		TR	90					36.69551	37.27197	Europe/Istanbul	1190
+		Yaropolets		RU	47					56.13333	35.83317	Europe/Moscow	1184
+yarhiv		Yarẖiv		IL	02					32.1542	34.96868	Asia/Jerusalem	1182
+		Yainville		FR	28					49.45371	0.8292	Europe/Paris	1150
+		Yaxcopoil		MX	31					20.74545	-89.72231	America/Merida	1149
+		Yashresh		IL	02					31.91517	34.84825	Asia/Jerusalem	1145
+		Yangtou		CN	18					27.68944	109.41389	Asia/Shanghai	1145
+yazir		Yazır		TR	07					36.47556	29.97194	Europe/Istanbul	1120
+		Yaruchel		HN	14					14.52794	-88.81579	America/Tegucigalpa	1105
+		Yaren		NR	14					-0.55085	166.9252	Pacific/Nauru	1100
+		Yabli-Guinglo		CI	78					7.02942	-7.45184	Africa/Abidjan	1097
+yaego		Yaégo		CI	92					8.35601	-2.95615	Africa/Abidjan	1094
+		Yamhill		US	OR					45.3415	-123.18733	America/Los_Angeles	1094
+		Yarravel		AU	02					-31.04295	152.76191	Australia/Sydney	1093
+		Yarrow Point		US	WA					47.64621	-122.21735	America/Los_Angeles	1081
+yarimca		Yarımca		TR	23					38.65806	39.76243	Europe/Istanbul	1080
+yagcilar		Yağcılar		TR	45					38.67301	27.29168	Europe/Istanbul	1080
+yahsiler		Yahşiler		TR	20					37.64489	28.88051	Europe/Istanbul	1070
+		Yanishpole		RU	28					62.11095	34.27013	Europe/Moscow	1069
+		Yarraman		AU	04					-26.84167	151.98138	Australia/Brisbane	1045
+yakacik		Yakacık		TR	05					40.896	35.4291	Europe/Istanbul	1038
+		Yallingup		AU	08					-33.64592	115.03514	Australia/Perth	1034
+yamacoba		Yamaçoba		TR	83					37.17242	37.08849	Europe/Istanbul	1029
+		Yamango		PE	20					-5.18114	-79.75055	America/Lima	973
+		Yarkoye Pole		UA	11					45.61293	34.31834	Europe/Simferopol	948
+yarusyacan		Yarusyacán		PE	19					-10.49006	-76.19651	America/Lima	917
+		Yarmouth		GB	ENG					50.70529	-1.49929	Europe/London	912
+		Yanas		PE	10					-9.71457	-76.74891	America/Lima	894
+		Yauli		PE	12					-11.71334	-75.47449	America/Lima	843
+yauyucan		Yauyucán		PE	06					-6.67714	-78.81866	America/Lima	802
+		Yasnopolyanskoye		UA	11					45.94097	34.35262	Europe/Simferopol	723
+		Yambrasbamba		PE	01					-5.73581	-77.92487	America/Lima	661
+		Yanaca		PE	03					-14.22574	-73.16012	America/Lima	648
+		Yanacancha		PE	12					-12.20105	-75.38647	America/Lima	586
+		Yarpuzlu		TR	02					38.05414	38.5213	Europe/Istanbul	571
+		Yangas		PE	15					-11.69509	-76.84686	America/Lima	568
+		Yanama		PE	02					-9.02094	-77.47102	America/Lima	556
+		Yanaquihua		PE	04					-15.77511	-72.87583	America/Lima	554
+		Yaurisque		PE	08					-13.66134	-71.92267	America/Lima	492
+yalnizcam		Yalnızçam		TR	86					41.06444	42.50081	Europe/Istanbul	369
+		Yarabamba		PE	04					-16.54691	-71.47527	America/Lima	323
+yamac		Yamaç		TR	12					38.77623	40.43894	Europe/Istanbul	315
+		Yanac		PE	02					-8.6179	-77.86362	America/Lima	311
+		Yanguas de Eresma		ES	55					41.07201	-4.23905	Europe/Madrid	202
+		Yaroslavichi		RU	42					60.49275	34.50806	Europe/Moscow	200
+		Yape		PA	11					8.09839	-77.59817	America/Panama	170
+		Yanguas		ES	55					42.10171	-2.33986	Europe/Madrid	129
+		Yarhisar		TR	11					40.21673	29.87088	Europe/Istanbul	79
+		Yazyurdu		TR	58					38.79926	36.9319	Europe/Istanbul	0
+		Yaylak		TR	63					37.38268	38.33892	Europe/Istanbul	0
+		Yayla		TR	12					38.63092	40.52793	Europe/Istanbul	0
+yaygin		Yaygın		TR	49					38.89748	41.30613	Europe/Istanbul	0
+		Yavu		TR	58					39.79202	36.20603	Europe/Istanbul	0
+		Yarpuz		TR	91					37.04824	36.43066	Europe/Istanbul	0
+yardimci		Yardımcı		TR	63					37.02091	39.00533	Europe/Istanbul	0
+		Yarbasan		TR	45					38.98889	28.80806	Europe/Istanbul	0
+		Yanarsu		TR	74					38.03641	41.55227	Europe/Istanbul	0
+yalinca		Yalınca		TR	65					37.85657	43.5223	Europe/Istanbul	0
+yalangoez		Yalangöz		TR	31					36.5768	36.50766	Europe/Istanbul	0
+yahsihan		Yahşihan		TR	79					39.85028	33.45294	Europe/Istanbul	0
+yagcilar		Yağcılar		TR	10					39.41712	28.38109	Europe/Istanbul	0
+		Yazykovo		RU	08					54.69178	55.0099	Asia/Yekaterinburg	0
+yakshur-bod'ya		Yakshur-Bod’ya		RU	80					57.184	53.16117	Europe/Samara	0
+yats'kivka		Yats’kivka		UA	05					49.17996	37.52379	Europe/Kyiv	0
+		Yaryshiv		UA	23					48.51356	27.63199	Europe/Kyiv	0
+		Yarun		UA	27					50.54672	27.46291	Europe/Kyiv	0
+		Yaroslavychi		UA	19					50.64161	25.42889	Europe/Kyiv	0
+		Yablunivka		UA	02					50.45924	32.18394	Europe/Kyiv	0
+		Yavuzkemal		TR	28					40.69329	38.33723	Europe/Istanbul	0
+yagmurdere		Yağmurdere		TR	69					40.57487	39.86244	Europe/Istanbul	0
+yaglidere		Yağlıdere		TR	28					40.85672	38.62035	Europe/Istanbul	0
+yahya khel		Yaḩyá Khēl		AF	29					32.93742	68.64622	Asia/Kabul	0
+		Yan Ta Khao		TH	65					7.38622	99.66692	Asia/Bangkok	0
+		Yangi Mirishkor		UZ	08					38.85143	65.27789	Asia/Samarkand	0
+		Yanduo		CN	14					30.65722	97.5731	Asia/Shanghai	0
+yarsa		Yārsā		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.01783	85.30632	Asia/Kathmandu	0
+yari		Yāri̇̄		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.11057	81.42587	Asia/Kathmandu	0
+yapkel		Yāpkel		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.00654	81.77212	Asia/Kathmandu	0
+yangar		Yāṅgar		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.06416	81.60398	Asia/Kathmandu	0
+yamphodin		Yāmphodin		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.45597	87.89765	Asia/Kathmandu	0
+yakkabog` shahri		Yakkabog‘ Shahri		UZ	08					38.97664	66.68867	Asia/Samarkand	0
+		Yangi-Nishon Shahri		UZ	08					38.64501	65.68952	Asia/Samarkand	0
+		Yangibozor		UZ	05					41.71157	60.53394	Asia/Samarkand	0
+yangibozor qishlog'i		Yangibozor Qishlog’i		UZ	02					40.03839	64.38587	Asia/Samarkand	0
+		Yangiariq		UZ	05					41.36583	60.60438	Asia/Samarkand	0
+		Yang Si Surat		TH	24					15.68361	103.10311	Asia/Bangkok	0
+		Yang Chum Noi		TH	30					15.26453	104.39769	Asia/Bangkok	0
+		Yarang		TH	69					6.75986	101.29339	Asia/Bangkok	0
+		Yaha		TH	70					6.4797	101.132	Asia/Bangkok	0
+		Yaozhou		CN	26					34.90528	108.97	Asia/Shanghai	0
+		Yaohua		CN	04					32.12152	118.8717	Asia/Shanghai	0
+		Yaodu		CN	01					30.1	117.01667	Asia/Shanghai	0
+		Yaocheng		CN	10					37.3325	114.70139	Asia/Shanghai	0
+		Yantan		CN	32					29.27396	104.8738	Asia/Shanghai	0
+		Yansi		CN	01					29.82365	118.33792	Asia/Shanghai	0
+		Yanshan		CN	10					38.05735	117.22466	Asia/Shanghai	0
+		Yanling		CN	09					34.0986	114.18559	Asia/Shanghai	0
+		Yanling		CN	32					29.53065	104.66108	Asia/Shanghai	0
+		Yankou		CN	32					30.35115	106.28669	Asia/Shanghai	0
+		Yanjing		CN	32					27.42699	101.50968	Asia/Shanghai	0
+		Yanjin		CN	09					35.14664	114.19411	Asia/Shanghai	0
+		Yanjin		CN	29					28.11221	104.23251	Asia/Shanghai	0
+		Yangxin		CN	25					37.64472	117.57667	Asia/Shanghai	0
+		Yangling		CN	26					34.27173	108.07891	Asia/Shanghai	0
+		Yangcheng		CN	24					35.4922	112.40428	Asia/Shanghai	0
+		Yancheng		CN	09					33.59782	114.00938	Asia/Shanghai	0
+		Yacha		CN	31					19.23056	109.4475	Asia/Shanghai	0
+		Yaofeng		CN	24					35.13861	111.21222	Asia/Shanghai	0
+		Yancheng		CN	24					38.91538	111.86928	Asia/Shanghai	0
+		Yangjiaping		CN	33					29.50512	106.50135	Asia/Shanghai	0
+		Yancheng		CN	32					29.65068	104.06723	Asia/Shanghai	0
+		Yancheng		CN	32					29.74357	103.56679	Asia/Shanghai	0
+		Yanshi		CN	09					34.72419	112.78365	Asia/Shanghai	0
+		Yangying		CN	25					35.81805	115.94807	Asia/Shanghai	0
+		Yanta		CN	26					34.20636	108.9524	Asia/Shanghai	0
+		Yanshou		CN	08					45.44432	128.30451	Asia/Shanghai	0
+		Yanqing		CN	22					40.46093	115.9715	Asia/Shanghai	0
+		Yabo		NG	51					12.72217	5.01329	Africa/Lagos	0
+		Yana		NG	46					11.40724	10.01345	Africa/Lagos	0
+		Yazor		GB	ENG					52.11667	-2.86667	Europe/London	0
+		Yatton		GB	ENG					51.96667	-2.53333	Europe/London	0
+		Yaracal		VE	11					10.96985	-68.54648	America/Caracas	0
+yaruquies		Yaruquíes		EC	06					-1.68908	-78.67636	America/Guayaquil	0
+yaruqui		Yaruquí		EC	18					-0.16544	-78.31627	America/Guayaquil	0
+		Yanayacu		EC	19					-1.43361	-78.66487	America/Guayaquil	0
+		Yamana		EC	12					-4.00016	-79.69839	America/Guayaquil	0
+yautan		Yaután		PE	02					-9.51191	-77.99637	America/Lima	0
+		Yarumayo		PE	10					-10.00457	-76.46873	America/Lima	0
+yantalo		Yantaló		PE	22					-5.97417	-77.02	America/Lima	0
+		Yacus		PE	10					-9.98457	-76.50534	America/Lima	0
+yamparaez		Yamparáez		BO	01					-19.18929	-65.12329	America/La_Paz	0
+		Yauyos		PE	15					-12.45944	-75.91722	America/Lima	0
+		Yauli		PE	12					-11.66645	-76.08652	America/Lima	0
+		Yauca		PE	04					-15.66111	-74.52722	America/Lima	0
+		Yanque		PE	04					-15.64917	-71.65778	America/Lima	0
+		Yanahuaya		PE	21					-14.25882	-69.1693	America/Lima	0
+		Yanahuara		PE	04					-16.38639	-71.54	America/Lima	0
+		Yanac		PE	11					-13.20761	-75.78405	America/Lima	0
+		Yanahuanca		PE	19					-10.49139	-76.51667	America/Lima	0
+		Yauyos		PE	12					-11.78115	-75.4991	America/Lima	0
+		Yaku Chepang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.19049	87.188	Asia/Kathmandu	0
+		Yangchungtar		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.22517	86.95422	Asia/Kathmandu	0
+		Yangma		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.37516	86.97616	Asia/Kathmandu	0
+		Yangma		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.37891	87.00587	Asia/Kathmandu	0
+		Yangi		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.45721	87.1036	Asia/Kathmandu	0
+		Yangi		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.45544	87.10773	Asia/Kathmandu	0
+		Yaku Jimigaun		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.18489	87.17224	Asia/Kathmandu	0
+		Yangchhungpa		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.27644	87.0091	Asia/Kathmandu	0
+		Yakubirta		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.16447	87.18591	Asia/Kathmandu	0
+		Yangpang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.24479	87.17589	Asia/Kathmandu	0
+		Yajnapurichok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.66806	84.41177	Asia/Kathmandu	0
+		Yakrang		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.81751	84.52803	Asia/Kathmandu	0
+		Yaurali		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.68104	84.73564	Asia/Kathmandu	0
+		Yamchet		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.12877	85.04532	Asia/Kathmandu	0
+		Yangpang		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.11071	87.33295	Asia/Kathmandu	0
+		Yaksa		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.12359	87.35142	Asia/Kathmandu	0
+		Yanglabung		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.11004	87.37658	Asia/Kathmandu	0
+		Yanglawung		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.1164	87.37359	Asia/Kathmandu	0
+		Yakte		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.9481	87.35922	Asia/Kathmandu	0
+		Yakserung		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.89104	87.36667	Asia/Kathmandu	0
+		Yanglikham		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.93679	87.40372	Asia/Kathmandu	0
+		Yadukoha		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.72949	86.10004	Asia/Kathmandu	0
+		Yarsa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.81169	86.1245	Asia/Kathmandu	0
+		Yarsa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.72703	86.19562	Asia/Kathmandu	0
+		Yarsa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.72442	86.17781	Asia/Kathmandu	0
+		Yarsa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.63319	86.22424	Asia/Kathmandu	0
+		Yarsa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.69547	86.16944	Asia/Kathmandu	0
+		Yarsa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.63323	86.16657	Asia/Kathmandu	0
+		Yarsa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.79678	86.1938	Asia/Kathmandu	0
+		Yamba		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.74013	86.23219	Asia/Kathmandu	0
+		Yarsa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.65322	86.31663	Asia/Kathmandu	0
+		Yaja		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.34114	82.82998	Asia/Kathmandu	0
+		Yalmya Bhot		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.50518	82.75805	Asia/Kathmandu	0
+		Yapcha Goth		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.1235	82.57233	Asia/Kathmandu	0
+		Yalakot		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.85876	83.00657	Asia/Kathmandu	0
+		Yangjer Gumba		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.49685	83.10088	Asia/Kathmandu	0
+		Yanang Bhanjyang		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.50687	83.31408	Asia/Kathmandu	0
+		Yanjirkharka		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.54696	85.11512	Asia/Kathmandu	0
+		Yangdol Bhanjyang		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.68313	85.11775	Asia/Kathmandu	0
+		Yagechhe		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.50208	85.06963	Asia/Kathmandu	0
+		Yarju		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.48765	84.98145	Asia/Kathmandu	0
+		Yagrakharka		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.54236	85.02436	Asia/Kathmandu	0
+		Yangkot		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.92242	84.51213	Asia/Kathmandu	0
+		Yamkang		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.20449	84.84965	Asia/Kathmandu	0
+		Yarsa		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.18198	84.91714	Asia/Kathmandu	0
+		Yandisimle		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.90815	84.69122	Asia/Kathmandu	0
+		Yandigaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.89999	84.6917	Asia/Kathmandu	0
+		Yangodanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.25478	84.84699	Asia/Kathmandu	0
+		Yadungaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.95498	83.45783	Asia/Kathmandu	0
+		Yangchu		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.22262	81.42244	Asia/Kathmandu	0
+		Yalbang		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.05763	81.62784	Asia/Kathmandu	0
+		Yangsi Gumba		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.08551	81.38196	Asia/Kathmandu	0
+		Yari		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.11177	81.42298	Asia/Kathmandu	0
+		Yangugaun		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.96118	81.79104	Asia/Kathmandu	0
+		Yansible		NP	1	Ilam	इलाम	Koshi	कोशी	26.84244	87.70074	Asia/Kathmandu	0
+		Yahule		NP	1	Ilam	इलाम	Koshi	कोशी	27.01465	87.81697	Asia/Kathmandu	0
+		Yangre		NP	1	Ilam	इलाम	Koshi	कोशी	26.82674	88.05426	Asia/Kathmandu	0
+		Yangma		NP	1	Ilam	इलाम	Koshi	कोशी	27.02989	87.94253	Asia/Kathmandu	0
+		Yaksi		NP	1	Ilam	इलाम	Koshi	कोशी	26.94679	87.83021	Asia/Kathmandu	0
+		Yang		NP	1	Ilam	इलाम	Koshi	कोशी	26.88113	88.06053	Asia/Kathmandu	0
+		Yannam		NP	1	Ilam	इलाम	Koshi	कोशी	26.85664	87.86248	Asia/Kathmandu	0
+		Yakpi		NP	1	Ilam	इलाम	Koshi	कोशी	27.02326	87.95452	Asia/Kathmandu	0
+		Yasok		NP	1	Jhapa	झापा	Koshi	कोशी	26.63046	87.8087	Asia/Kathmandu	0
+		Yalambarchok		NP	1	Jhapa	झापा	Koshi	कोशी	26.64961	87.84142	Asia/Kathmandu	0
+		Yangkot		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.13905	83.62557	Asia/Kathmandu	0
+		Yabai		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.85925	80.97243	Asia/Kathmandu	0
+		Yangdi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.25871	83.96073	Asia/Kathmandu	0
+		Yarma		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.24055	84.19616	Asia/Kathmandu	0
+		Yangjakot		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.24929	84.10843	Asia/Kathmandu	0
+		Yanjakot		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.2604	84.09816	Asia/Kathmandu	0
+		Yatkha		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.70705	85.30934	Asia/Kathmandu	0
+		Yacho		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.66563	85.27509	Asia/Kathmandu	0
+		Yammaidada		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.48124	85.62627	Asia/Kathmandu	0
+		Yapatar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.59656	85.52247	Asia/Kathmandu	0
+		Yanbel		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.53339	85.72595	Asia/Kathmandu	0
+		Yaksa		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.95885	86.84932	Asia/Kathmandu	0
+		Yaksa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.31134	86.91771	Asia/Kathmandu	0
+		Yangsolatar		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.09894	86.79341	Asia/Kathmandu	0
+		Yangsolatar		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.09252	86.79241	Asia/Kathmandu	0
+		Yamkha		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.13788	86.77998	Asia/Kathmandu	0
+		Yaspa		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.49489	85.29166	Asia/Kathmandu	0
+		Yangrang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.52178	85.015	Asia/Kathmandu	0
+		Yakkharka		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.72626	83.97569	Asia/Kathmandu	0
+		Yalambarchok		NP	1	Morang	मोरङ	Koshi	कोशी	26.63321	87.42138	Asia/Kathmandu	0
+		Yamnathtol		NP	1	Morang	मोरङ	Koshi	कोशी	26.65689	87.44019	Asia/Kathmandu	0
+		Yansila		NP	1	Morang	मोरङ	Koshi	कोशी	26.80066	87.62879	Asia/Kathmandu	0
+		Yadavtol		NP	1	Morang	मोरङ	Koshi	कोशी	26.52733	87.28984	Asia/Kathmandu	0
+		Yangsila		NP	1	Morang	मोरङ	Koshi	कोशी	26.83071	87.38492	Asia/Kathmandu	0
+		Yansila		NP	1	Morang	मोरङ	Koshi	कोशी	26.8327	87.3728	Asia/Kathmandu	0
+		Yala Bhangyang		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.65096	82.8259	Asia/Kathmandu	0
+		Yalakang		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.64259	82.79652	Asia/Kathmandu	0
+		Yachebu		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.2345	83.97011	Asia/Kathmandu	0
+		Yamda		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.98972	83.83203	Asia/Kathmandu	0
+		Yaragaun		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.09682	84.0024	Asia/Kathmandu	0
+		Yabra		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.01277	85.01845	Asia/Kathmandu	0
+		Yanda		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.38366	86.42696	Asia/Kathmandu	0
+		Yamgha		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.91394	83.58013	Asia/Kathmandu	0
+		Yabuni		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.0188	87.6006	Asia/Kathmandu	0
+		Yangkhuwa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.00162	87.61318	Asia/Kathmandu	0
+		Yangsibung		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.03497	87.7121	Asia/Kathmandu	0
+		Yangsibung		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.03304	87.71553	Asia/Kathmandu	0
+		Yakling		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.27236	87.99845	Asia/Kathmandu	0
+		Yakse		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.01586	87.67752	Asia/Kathmandu	0
+		Yakumba		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.03622	87.66452	Asia/Kathmandu	0
+		Yangsibung		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.2645	87.83011	Asia/Kathmandu	0
+		Yankhuwa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.99728	87.61086	Asia/Kathmandu	0
+		Yamsara		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.05344	87.79042	Asia/Kathmandu	0
+		Yakse		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.08764	87.6627	Asia/Kathmandu	0
+		Yangsuwa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.08143	87.83769	Asia/Kathmandu	0
+		Yakserung		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.09125	87.78106	Asia/Kathmandu	0
+		Yandin		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.10288	87.76472	Asia/Kathmandu	0
+		Yawadanda		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.18993	87.78215	Asia/Kathmandu	0
+		Yanngam		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.16389	87.83714	Asia/Kathmandu	0
+		Yangyeppa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.18007	87.84067	Asia/Kathmandu	0
+		Yasok Bajar		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.06751	87.65282	Asia/Kathmandu	0
+		Yarikholagaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.02922	82.83184	Asia/Kathmandu	0
+		Yasarbu		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.55927	86.3148	Asia/Kathmandu	0
+		Yasarbu		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.55445	86.30825	Asia/Kathmandu	0
+		Yari		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.2721	82.53338	Asia/Kathmandu	0
+		Yaibang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.50837	82.7085	Asia/Kathmandu	0
+		Yamdhara		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.52037	82.76256	Asia/Kathmandu	0
+		Yamakhar		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.65888	82.92881	Asia/Kathmandu	0
+		Yamdang		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.48985	87.07054	Asia/Kathmandu	0
+		Yaphudanda		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.47021	87.1787	Asia/Kathmandu	0
+		Yamdangaun		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.48785	87.2009	Asia/Kathmandu	0
+		Yangsijung		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.3657	87.36721	Asia/Kathmandu	0
+		Yangsijung		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.36075	87.37457	Asia/Kathmandu	0
+		Yangluwa		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.57324	87.22331	Asia/Kathmandu	0
+		Yangsijung		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.29382	87.46145	Asia/Kathmandu	0
+		Yangsema		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.49815	87.01979	Asia/Kathmandu	0
+		Yachamkha		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.53333	87.1023	Asia/Kathmandu	0
+		Yangden		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.55468	87.17784	Asia/Kathmandu	0
+		Yaphu Mulgaun		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.50525	87.17652	Asia/Kathmandu	0
+		Yaphu		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.50092	87.18106	Asia/Kathmandu	0
+		Yadavtol		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.58084	86.8941	Asia/Kathmandu	0
+		Yanadanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.09152	86.29072	Asia/Kathmandu	0
+		Yangri		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.97408	85.6338	Asia/Kathmandu	0
+		Yarmala		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.86797	85.98809	Asia/Kathmandu	0
+		Yarsa		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.83981	85.90477	Asia/Kathmandu	0
+		Yarsa		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.88213	85.74851	Asia/Kathmandu	0
+		Yanlakot		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.82799	85.80051	Asia/Kathmandu	0
+		Yambalama		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.9642	85.55475	Asia/Kathmandu	0
+		Yarsa		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.97661	85.65404	Asia/Kathmandu	0
+		Yatam		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.90159	85.78419	Asia/Kathmandu	0
+		Yarsa		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.82471	85.7071	Asia/Kathmandu	0
+		Yasuka		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.53975	86.70737	Asia/Kathmandu	0
+		Yarmakhu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.53929	86.37865	Asia/Kathmandu	0
+		Yaren		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.85222	86.79654	Asia/Kathmandu	0
+		Yasa Thak		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.84345	86.57716	Asia/Kathmandu	0
+		Yar		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.45965	86.7926	Asia/Kathmandu	0
+		Yapel		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.59805	86.66803	Asia/Kathmandu	0
+		Yadavtol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.57878	87.14103	Asia/Kathmandu	0
+		Yadavtol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.46594	87.14133	Asia/Kathmandu	0
+		Yadavtol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.48244	87.1372	Asia/Kathmandu	0
+		Yadavtol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.60615	87.03009	Asia/Kathmandu	0
+		Yadi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.98856	83.86555	Asia/Kathmandu	0
+		Yawadi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09024	83.80927	Asia/Kathmandu	0
+		Yangchok		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.93036	84.46043	Asia/Kathmandu	0
+		Yampaphant		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.94846	84.45523	Asia/Kathmandu	0
+		Yangsing		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.10323	84.41349	Asia/Kathmandu	0
+		Yamdikholagaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01755	84.23708	Asia/Kathmandu	0
+		Yakse		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.30819	87.60439	Asia/Kathmandu	0
+		Yaden		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.53555	87.81059	Asia/Kathmandu	0
+		Yangkhapa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.32612	87.86292	Asia/Kathmandu	0
+		Yanglapu		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.30748	87.6985	Asia/Kathmandu	0
+		Yangma		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.82027	87.86763	Asia/Kathmandu	0
+		Yakahi		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.55994	87.62126	Asia/Kathmandu	0
+		Yangpang		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.39829	87.86408	Asia/Kathmandu	0
+		Yanglijung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.35902	87.65371	Asia/Kathmandu	0
+		Yaphre		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.40957	87.72539	Asia/Kathmandu	0
+		Yakchipa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.48853	87.63138	Asia/Kathmandu	0
+		Yasang		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.52211	87.84596	Asia/Kathmandu	0
+		Yangthung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.38979	87.83933	Asia/Kathmandu	0
+		Yangu		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.38124	87.8313	Asia/Kathmandu	0
+		Yarung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.36195	87.84519	Asia/Kathmandu	0
+		Yamasimha		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.31787	87.74492	Asia/Kathmandu	0
+		Yakteli		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.39331	87.56297	Asia/Kathmandu	0
+		Yansimbe		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.32537	87.76791	Asia/Kathmandu	0
+		Yamphudin		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.45841	87.90229	Asia/Kathmandu	0
+		Yakhagaun		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.21008	87.73116	Asia/Kathmandu	0
+		Yangsila		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.14313	87.58183	Asia/Kathmandu	0
+		Yabara		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.19376	87.55538	Asia/Kathmandu	0
+		Yangkhuwa		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.18888	87.6239	Asia/Kathmandu	0
+		Yanbung		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.26899	87.53251	Asia/Kathmandu	0
+		Yangkhuwa		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.13087	87.59729	Asia/Kathmandu	0
+		Yangkhuwa		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.18032	87.63591	Asia/Kathmandu	0
+		Yali		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.07793	86.66416	Asia/Kathmandu	0
+		Yarikholagaun		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.04168	86.61272	Asia/Kathmandu	0
+		Yamtar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.95629	86.64991	Asia/Kathmandu	0
+		Yamtar Bhanjyang		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.94892	86.65115	Asia/Kathmandu	0
+		Yangdol		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.67253	85.46209	Asia/Kathmandu	0
+		Yangba		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.04976	87.03124	Asia/Kathmandu	0
+		Yangming		CN	08					44.59435	129.6285	Asia/Shanghai	0
+		Yanqiao		CN	04					31.68918	120.278	Asia/Shanghai	0
+		Yangsa		KR	12					37.79872	126.408	Asia/Seoul	0
+		Yangzi Jianglu		CN	13					43.77332	87.58879	Asia/Shanghai	0
+		Yanji		CN	09					33.9653	116.451	Asia/Shanghai	0
+yala		Yālā		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.21674	85.60732	Asia/Kathmandu	0
+yamkan		Yāmkāṅ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.20554	84.84973	Asia/Kathmandu	0
+		Yakutiye		TR	25					39.89821	41.26916	Europe/Istanbul	0
+yanma		Yāṅmā		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.37017	86.97184	Asia/Kathmandu	0
+yanlikham		Yāṅli̇̄khām		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.93568	87.40045	Asia/Kathmandu	0
+		Yatsushiro		JP	21					32.55723	130.65285	Asia/Tokyo	0
+		Yamagata		JP	09					35.58306	136.7585	Asia/Tokyo	0
+		Yasugi		JP	36					35.33613	133.18382	Asia/Tokyo	0
+yansibe		Yāṅsibe		NP	1	Ilam	इलाम	Koshi	कोशी	26.84114	87.69832	Asia/Kathmandu	0
+yanran		Yāṅrāṅ		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.52005	85.01196	Asia/Kathmandu	0
+yagchok		Yā̃gchok		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.9288	84.4587	Asia/Kathmandu	0
+yampaphat		Yāmpāphā̃ṭ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.94703	84.45214	Asia/Kathmandu	0
+yankot		Yāṅkoṭ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.92088	84.51154	Asia/Kathmandu	0
+yakran		Yākrāṅ		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.81564	84.52611	Asia/Kathmandu	0
+yanchuntar		Yāṅchuṅṭār		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.22301	86.95244	Asia/Kathmandu	0
+yansolatar		Yaṅsolāṭār		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.09546	86.78935	Asia/Kathmandu	0
+yanpan		Yāṅpāṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.10941	87.32977	Asia/Kathmandu	0
+yanlawun		Yāṅlāwuṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.11255	87.3678	Asia/Kathmandu	0
+yarban		Yārbāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.73747	84.72615	Asia/Kathmandu	0
+yakuniya		Yākuniyā		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.20963	84.83108	Asia/Kathmandu	0
+yansema		Yāṅsemā		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.49571	87.01582	Asia/Kathmandu	0
+yamdan		Yāmdāṅ		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.48821	87.06712	Asia/Kathmandu	0
+yagi		Yā̃gi̇̄		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.45459	87.09945	Asia/Kathmandu	0
+yaphudada		Yāphuḍā̃ḍā		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.46934	87.17463	Asia/Kathmandu	0
+yanchhunpa		Yāṅchhuṅpā		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.27408	87.00645	Asia/Kathmandu	0
+yanpan		Yāṅpāṅ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.2434	87.17268	Asia/Kathmandu	0
+yanba		Yāṅbā		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.04854	87.02849	Asia/Kathmandu	0
+yansila		Yāṅsilā		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.14306	87.5811	Asia/Kathmandu	0
+yankhuwa		Yāṅkhuwā		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.13015	87.5934	Asia/Kathmandu	0
+yankhuwa		Yāṅkhuwā		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.18864	87.6187	Asia/Kathmandu	0
+yankhuwa		Yāṅkhuwā		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.17989	87.63335	Asia/Kathmandu	0
+yansibun		Yāṅsibuṅ		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.03269	87.71208	Asia/Kathmandu	0
+yawadada		Yawāḍā̃ḍā		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.18855	87.77841	Asia/Kathmandu	0
+yannam		Yāṅnām		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.16273	87.83165	Asia/Kathmandu	0
+yanyeppa		Yāṅyeppā		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.17814	87.83753	Asia/Kathmandu	0
+yansuwa		Yāṅsuwā		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.07876	87.8342	Asia/Kathmandu	0
+yanma		Yāṅmā		NP	1	Ilam	इलाम	Koshi	कोशी	27.02908	87.94009	Asia/Kathmandu	0
+		Yanping		CN	07					26.63811	118.16819	Asia/Shanghai	0
+yanma		Yāṅmā		NP	1			Koshi	कोशी	27.81962	87.86519	Asia/Kathmandu	0
+yaphu mulau		Yāphu Mulāũ		NP	1			Koshi	कोशी	27.50379	87.17352	Asia/Kathmandu	0
+yanden		Yāṅden		NP	1			Koshi	कोशी	27.55064	87.17232	Asia/Kathmandu	0
+yanluwa		Yāṅluwā		NP	1			Koshi	कोशी	27.57237	87.2171	Asia/Kathmandu	0
+yandi		Yāṅdi̇̄		NP	4			Gandaki Pradesh	गण्डकी	28.25711	83.95981	Asia/Kathmandu	0
+yanthun		Yāṅthuṅ		NP	1			Koshi	कोशी	27.38632	87.8358	Asia/Kathmandu	0
+yagu		Yā̃gu		NP	1			Koshi	कोशी	27.3796	87.82859	Asia/Kathmandu	0
+yanpan		Yāṅpāṅ		NP	1			Koshi	कोशी	27.39541	87.8553	Asia/Kathmandu	0
+yansijun		Yāṅsijuṅ		NP	1			Koshi	कोशी	27.29074	87.45831	Asia/Kathmandu	0
+yansijun		Yāṅsijuṅ		NP	1			Koshi	कोशी	27.36046	87.36818	Asia/Kathmandu	0
+yankhapa		Yāṅkhāpā		NP	1			Koshi	कोशी	27.32465	87.86052	Asia/Kathmandu	0
+yarun		Yāruṅ		NP	1			Koshi	कोशी	27.36225	87.83543	Asia/Kathmandu	0
+yansibun		Yāṅsibuṅ		NP	1			Koshi	कोशी	27.2649	87.82331	Asia/Kathmandu	0
+yaklin		Yākliṅ		NP	1			Koshi	कोशी	27.27031	87.9956	Asia/Kathmandu	0
+yasan		Yāsaṅ		NP	1			Koshi	कोशी	27.52199	87.84127	Asia/Kathmandu	0
+yalban		Yālbāṅ		NP	6			Karnali Pradesh	कर्णाली	30.05802	81.62456	Asia/Kathmandu	0
+yaragau		Yārāgāũ		NP	4			Gandaki Pradesh	गण्डकी	29.09479	83.9994	Asia/Kathmandu	0
+		Yanshan		CN	16					25.10307	110.28203	Asia/Shanghai	0
+yangodada		Yāṅgoḍā̃ḍā		NP	4			Gandaki Pradesh	गण्डकी	28.25156	84.84744	Asia/Kathmandu	0
+yanbun		Yāṅbuṅ		NP	1			Koshi	कोशी	27.26722	87.52841	Asia/Kathmandu	0
+yanlapu		Yaṅlāpu		NP	1			Koshi	कोशी	27.30542	87.69593	Asia/Kathmandu	0
+yanlijun		Yāṅlijuṅ		NP	1			Koshi	कोशी	27.35767	87.65017	Asia/Kathmandu	0
+yarcholu		Yārcholu		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.52312	81.63244	Asia/Kathmandu	0
+yaiban		Yāibāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.50778	82.71005	Asia/Kathmandu	0
+		Yauli		PE	09					-12.76974	-74.85131	America/Lima	0
+yansin		Yāṅsiṅ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.10322	84.41268	Asia/Kathmandu	0

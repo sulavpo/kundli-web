@@ -30,6 +30,9 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" sizes="48x48" href="favicon.png?v=2"/>
 
+  <!-- Start the app code without waiting for the loader script. -->
+  <link rel="preload" href="main.dart.js" as="script">
+
   <title>Kundali</title>
   <link rel="manifest" href="manifest.json">
   <style>
@@ -63,7 +66,7 @@
         <path d="M2 2H98V98H2Z M2 2L98 98 M98 2L2 98 M50 2L98 50L50 98L2 50Z"/>
       </svg>
       <h1>कुण्डली</h1>
-      <div class="note">लोड हुँदैछ… · Loading… (first load ~8 MB)</div>
+      <div class="note">लोड हुँदैछ… · Loading… (first load ~3 MB)</div>
       <p id="inapp" style="display:none;color:#E8BF74;font-weight:bold;max-width:320px;margin:16px auto">
         This in-app browser can't run Kundali. Tap ⋯ or the share icon and choose
         "Open in Safari" / "Open in browser".

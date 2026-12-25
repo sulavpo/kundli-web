@@ -1,0 +1,22 @@
+a coruna		A Coruña		ES	58					43.37135	-8.396	Europe/Madrid	250438
+		A Yun Pa		VN	52					13.40025	108.43503	Asia/Ho_Chi_Minh	35058
+		A Estrada		ES	58					42.68911	-8.48842	Europe/Madrid	20661
+a pobra do caraminal		A Pobra do Caramiñal		ES	58					42.60295	-8.93824	Europe/Madrid	9440
+		A dos Cunhados		PT	14					39.15237	-9.2972	Europe/Lisbon	6594
+a luoi		A Lưới		VN	46					16.27228	107.23385	Asia/Bangkok	5019
+a rua		A Rúa		ES	58					42.40048	-7.10268	Europe/Madrid	4975
+		A Ramallosa		ES	58					42.11156	-8.81734	Europe/Madrid	4788
+a bana		A Baña		ES	58					42.9618	-8.75784	Europe/Madrid	3505
+		A Dun		MM	17					16.71155	95.85189	Asia/Yangon	2891
+a tieng		A Tiêng		VN	48					15.90577	107.49077	Asia/Ho_Chi_Minh	2587
+		A Ngo		VN	46					16.25772	107.2438	Asia/Ho_Chi_Minh	2404
+		A Pobra do Brollon		ES	58					42.55612	-7.3914	Europe/Madrid	2372
+		A Ting		VN	48					15.98626	107.82744	Asia/Ho_Chi_Minh	2243
+a roang hai		A Roàng Hai		VN	46					16.11247	107.39699	Asia/Bangkok	1976
+		A Xan		VN	48					15.80769	107.31603	Asia/Ho_Chi_Minh	1815
+a vuong		A Vương		VN	48					15.96545	107.54911	Asia/Ho_Chi_Minh	1806
+		A dos Francos		PT	13					39.32272	-9.04743	Europe/Lisbon	1701
+a i afjord		Å i Åfjord		NO	21					63.96068	10.22468	Europe/Oslo	1145
+		A Rooi		VN	48					15.87548	107.62824	Asia/Ho_Chi_Minh	1119
+		A Veiga		ES	58					42.25004	-7.0261	Europe/Madrid	0
+		A Guarda		ES	58					41.90131	-8.87423	Europe/Madrid	0

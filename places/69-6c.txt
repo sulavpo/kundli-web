@@ -1,0 +1,223 @@
+		Ilorin		NG	30					8.49664	4.54214	Africa/Lagos	1080000
+		Ile-Ife		NG	42					7.4824	4.56032	Africa/Lagos	560000
+		Iloilo		PH	06					10.69694	122.56444	Asia/Manila	473728
+		Iligan		PH	10					8.2289	124.24344	Asia/Manila	342618
+		Ilesa		NG	42					7.62789	4.74161	Africa/Lagos	325000
+		Iligan City		PH	12					8.25	124.4	Asia/Manila	312323
+ilheus		Ilhéus		BR	05					-14.79909	-39.03228	America/Bahia	189149
+		Ila Orangun		NG	42					8.01714	4.90421	Africa/Lagos	179192
+		Ilford		GB	ENG					51.55765	0.07278	Europe/London	168168
+		Ilagan		PH	02					17.14854	121.88924	Asia/Manila	164020
+ilam		Īlām		IR	10					33.6374	46.4227	Asia/Tehran	140940
+		Ilobu		NG	42					7.83879	4.48672	Africa/Lagos	118089
+		Ilebo		CD	18					-4.33111	20.58638	Africa/Lubumbashi	117245
+ilion		Ílion		GR	ESYE31					38.03333	23.7	Europe/Athens	84793
+ilioupoli		Ilioúpoli		GR	ESYE31					37.93149	23.76779	Europe/Athens	78153
+ilidza		Ilidža		BA	01					43.83148	18.30697	Europe/Sarajevo	71277
+		Ilkal		IN	19					15.95923	76.11351	Asia/Kolkata	60242
+		Ilo		PE	18					-17.63185	-71.34108	America/Lima	53476
+		Ilaro		NG	16					6.88901	3.01416	Africa/Lagos	46999
+		Ilkeston		GB	ENG					52.97055	-1.30951	Europe/London	40953
+		Ilopango		SV	10					13.70167	-89.10944	America/El_Salvador	38890
+		Ilmenau		DE	15					50.68322	10.91858	Europe/Berlin	38834
+		Ilhabela		BR	27					-23.77806	-45.35806	America/Sao_Paulo	35591
+ilawa		Iława		PL	85					53.59601	19.56849	Europe/Warsaw	32557
+illela		Illéla		NE	06					14.4605	5.2437	Africa/Niamey	30439
+		Ilula		TZ	04					-7.6766	36.03658	Africa/Dar_es_Salaam	29193
+ilgin		Ilgın		TR	71					38.27917	31.91389	Europe/Istanbul	27423
+		Illkirch-Graffenstaden		FR	44					48.52894	7.71523	Europe/Paris	27261
+		Ilha Solteira		BR	27					-20.43278	-51.3425	America/Sao_Paulo	26788
+		Ilaiyankudi		IN	25					9.62512	78.62434	Asia/Kolkata	24767
+ilha de itamaraca		Ilha de Itamaracá		BR	30					-7.74778	-34.82556	America/Recife	24540
+		Ilchester		US	MD					39.226	-76.789	America/New_York	23476
+il'skiy		Il’skiy		RU	38					44.84222	38.56686	Europe/Moscow	22970
+		Illapel		CL	07					-31.63349	-71.16967	America/Santiago	22816
+		Ilave		PE	21					-16.08333	-69.66667	America/Lima	22200
+		Illescas		ES	54					40.12213	-3.84704	Europe/Madrid	21264
+		Ile-des-Soeurs		CA	10					45.46033	-73.54817	America/Toronto	20461
+		Ilembula		TZ	30					-8.9	34.58333	Africa/Dar_es_Salaam	18870
+		Illingen		DE	09					49.37362	7.04758	Europe/Berlin	18488
+ilam		Ilām		NP	1	Ilam	इलाम	Koshi	कोशी	26.90943	87.92824	Asia/Kathmandu	17491
+		Illela		NG	51					13.73064	5.29777	Africa/Lagos	17461
+		Ilongero		TZ	16					-4.66667	34.86667	Africa/Dar_es_Salaam	17342
+ilhavo		Ílhavo		PT	02					40.60188	-8.67021	Europe/Lisbon	17236
+		Ilhota		BR	26					-26.89972	-48.82722	America/Sao_Paulo	17046
+		Ilanskiy		RU	91					56.2354	96.06667	Asia/Krasnoyarsk	16668
+ilkhchi		Īlkhchī		IR	33					37.9373	45.979	Asia/Tehran	16574
+		Illertissen		DE	02					48.22336	10.10347	Europe/Berlin	16522
+		Ilinden		MK	36					41.99297	21.58084	Europe/Skopje	16406
+		Illzach		FR	44					47.7742	7.35175	Europe/Paris	15457
+ilovays'k		Ilovays’k		UA	05					47.92498	38.20235	Europe/Kyiv	15447
+		Ilkley		GB	ENG					53.92449	-1.82326	Europe/London	14809
+iluppur		Iluppūr		IN	25					10.51347	78.62357	Asia/Kolkata	14127
+		Ilha Comprida		BR	27					-24.74111	-47.54	America/Sao_Paulo	13419
+		Illizi		DZ	46					26.48333	8.46667	Africa/Algiers	13029
+		Ilgaz		TR	82					40.92511	33.62586	Europe/Istanbul	12963
+ilica		Ilıca		TR	25					39.94653	41.0952	Europe/Istanbul	12922
+		Ilinge		ZA	05					-31.97676	27.04267	Africa/Johannesburg	12806
+ilicinea		Ilicínea		BR	15					-20.93583	-45.83278	America/Sao_Paulo	12741
+		Ilmajoki		FI	14					62.73333	22.56667	Europe/Helsinki	12473
+		Ilsede		DE	06					52.2634	10.19922	Europe/Berlin	12241
+		Ilovlya		RU	84					49.30007	43.98441	Europe/Volgograd	11930
+		Ilampillai		IN	25					11.60659	78.00676	Asia/Kolkata	11797
+		Illintsi		UA	23					49.10544	29.20589	Europe/Kyiv	11284
+		Ilfracombe		GB	ENG					51.2093	-4.11344	Europe/London	11042
+		Illora		ES	51					37.28771	-3.88109	Europe/Madrid	10440
+		Ilanji		IN	25					8.96045	77.28002	Asia/Kolkata	10282
+		Ilam		NZ	E9					-43.51833	172.57013	Pacific/Auckland	10100
+		Ilek		RU	55					51.52696	53.3824	Asia/Yekaterinburg	9898
+		Ilitha		ZA	05					-32.89243	27.5305	Africa/Johannesburg	9757
+		Ilabaya		PE	23					-17.42072	-70.51276	America/Lima	9492
+		Ilha Grande		BR	20					-2.85205	-41.81686	America/Fortaleza	9274
+		Ilnytsia		UA	25					48.35662	23.07616	Europe/Kyiv	9050
+		Ilha das Flores		BR	28					-10.43639	-36.54	America/Maceio	8321
+il'inskiy		Il’inskiy		RU	47					55.61902	38.11818	Europe/Moscow	8284
+		Ilsfeld		DE	01					49.05548	9.24598	Europe/Berlin	8214
+		Ilion		US	NY					43.01507	-75.03543	America/New_York	7926
+		Il		KE	19					-2.09761	36.79224	Africa/Nairobi	7812
+		Ilare		NG	48					7.35067	5.11333	Africa/Lagos	7685
+		Ilvesheim		DE	01					49.47404	8.5674	Europe/Berlin	7667
+		Illushi		NG	37					6.67033	6.62907	Africa/Lagos	7340
+		Ilyinogorsk		RU	51					56.22775	42.95385	Europe/Moscow	7267
+		Illawong		AU	02					-34.0	151.03333	Australia/Sydney	7206
+		Illingen		DE	01					48.95616	8.92459	Europe/Berlin	7205
+		Ilog		PH	06					10.0266	122.7684	Asia/Manila	6741
+il'inka		Il’inka		RU	07					46.2383	47.90068	Europe/Astrakhan	6427
+		Ilsenburg		DE	14					51.86695	10.67817	Europe/Berlin	6326
+		Ilshofen		DE	01					49.17015	9.91825	Europe/Berlin	6058
+ilijas		Ilijaš		BA	01					43.95128	18.27128	Europe/Sarajevo	5855
+		Ilminster		GB	ENG					50.92684	-2.91009	Europe/London	5808
+ile-de-lameque		Île-de-Lamèque		CA	04					47.84661	-64.59607	America/Moncton	5627
+ille-sur-tet		Ille-sur-Têt		FR	76					42.67083	2.62066	Europe/Paris	5470
+		Ilava		SK	06					48.99769	18.2353	Europe/Bratislava	5411
+		Iluka		AU	08					-31.73554	115.73058	Australia/Perth	5168
+ilza		Iłża		PL	78					51.16313	21.23979	Europe/Warsaw	5121
+		Illa de Arousa		ES	58					42.56376	-8.87258	Europe/Madrid	5020
+ilic		İliç		TR	24					39.45654	38.56474	Europe/Istanbul	5003
+		Ilola		FI	01					60.32657	25.01295	Europe/Helsinki	4923
+		Illasit		KE	19					-2.95887	37.57112	Africa/Nairobi	4631
+		Ilirska Bistrica		SI	38					45.56757	14.24571	Europe/Ljubljana	4553
+		Ilaskhan-Yurt		RU	12					43.2791	46.10229	Europe/Moscow	4496
+		Ilulissat		GL	11839537					69.21981	-51.09861	America/Nuuk	4413
+		Ilomantsi		FI	12					62.67162	30.93276	Europe/Helsinki	4327
+il'inskoye		Il’inskoye		RU	47					55.24917	37.95805	Europe/Moscow	4320
+il'inka		Il’inka		RU	11					52.11944	107.27083	Asia/Irkutsk	4200
+ilopolis		Ilópolis		BR	23					-28.92667	-52.12417	America/Sao_Paulo	4157
+il'inskiy pogost		Il’inskiy Pogost		RU	47					55.47785	38.90906	Europe/Moscow	4000
+		Ilogbo		NG	16					6.72211	3.16189	Africa/Lagos	3996
+		Ilia		RO	21					45.93333	22.65	Europe/Bucharest	3967
+ilowa		Iłowa		PL	76					51.5006	15.1998	Europe/Warsaw	3892
+		Ilok		HR	18					45.22222	19.37694	Europe/Zagreb	3842
+		Ileana		RO	41					44.51667	26.66667	Europe/Bucharest	3805
+ilici		Ilići		BA	01					43.34765	17.76848	Europe/Sarajevo	3688
+il'inskoye-khovanskoye		Il’inskoye-Khovanskoye		RU	21					56.97269	39.76611	Europe/Moscow	3562
+		Ilihan		PH	40					13.631	121.0709	Asia/Manila	3544
+		Ilangay		PH	11					6.91284	126.05008	Asia/Manila	3460
+ilva mica		Ilva Mică		RO	06					47.31667	24.66667	Europe/Bucharest	3431
+		Illueca		ES	52					41.53818	-1.62747	Europe/Madrid	3375
+		Illerrieden		DE	01					48.27017	10.05155	Europe/Berlin	3320
+		Ilovka		RU	09					50.7053	38.6373	Europe/Moscow	3308
+		Ilihan		PH	07					10.9054	123.9704	Asia/Manila	3245
+		Ilaya		PH	12					5.81528	125.22667	Asia/Manila	3201
+		Ilfeld		DE	15					51.5757	10.78469	Europe/Berlin	3134
+		Ilaya		PH	09					8.5459	123.4308	Asia/Manila	3123
+ili'ili		Ili‘ili		AS	050					-14.35167	-170.74694	Pacific/Pago_Pago	3073
+		Illasi		IT	20					45.46663	11.18165	Europe/Rome	3029
+il'insko-podomskoye		Il’insko-Podomskoye		RU	06					61.12022	47.97627	Europe/Moscow	2973
+		Iloni		YT	97607					-12.84553	45.19037	Indian/Mayotte	2970
+		Illnau		CH	ZH					47.4113	8.72125	Europe/Zurich	2964
+		Ilpoinen		FI	02					60.42267	22.28499	Europe/Helsinki	2889
+ilowo -osada		Iłowo -Osada		PL	85					53.16808	20.29295	Europe/Warsaw	2800
+		Ilembo		TZ	09					-9.25	33.38333	Africa/Dar_es_Salaam	2607
+		Ilva Mare		RO	06					47.36667	24.9	Europe/Bucharest	2574
+		Ileanda		RO	31					47.33333	23.63333	Europe/Bucharest	2546
+ilandza		Ilandža		RS	VO					45.16897	20.92008	Europe/Belgrade	2426
+		Illmitz		AT	01					47.76148	16.80024	Europe/Vienna	2385
+		Ilanz		CH	GR					46.77413	9.20461	Europe/Zurich	2321
+		Ilderton		CA	08					43.07924	-81.38051	America/Toronto	2250
+il'ichevo		Il’ichevo		RU	91					53.27889	91.84028	Asia/Krasnoyarsk	2239
+ilmmunster		Ilmmünster		DE	02					48.48333	11.5	Europe/Berlin	2204
+		Illange		FR	44					49.32617	6.17953	Europe/Paris	2190
+		Ilchester		GB	ENG					51.00587	-2.67981	Europe/London	2153
+ilisesti		Ilișești		RO	34					47.60878	26.05061	Europe/Bucharest	2126
+		Ilioilio		PH	01					15.9616	119.7658	Asia/Manila	2123
+il'ka		Il’ka		RU	11					51.72126	108.52485	Asia/Irkutsk	2100
+		Illschwang		DE	02					49.45	11.68333	Europe/Berlin	2091
+		Ilbono		IT	14					39.89258	9.54582	Europe/Rome	2071
+		Illfurth		FR	44					47.6741	7.26607	Europe/Paris	2044
+		Ilovica		MK	11					41.47224	22.8048	Europe/Skopje	2042
+ilukste		Ilūkste		LV	AN					55.97754	26.29655	Europe/Riga	2036
+ilyasli		İlyaslı		TR	64					38.60389	29.20056	Europe/Istanbul	2035
+		Illmensee		DE	01					47.86229	9.37235	Europe/Berlin	2030
+		Illnau / Unter-Illnau		CH	ZH					47.40787	8.72607	Europe/Zurich	2011
+il'ich		Il’ich		RU	38					45.42488	36.77402	Europe/Moscow	2000
+		Iluka		AU	02					-29.40147	153.35112	Australia/Sydney	1969
+		Iles		CO	20					0.9704	-77.52146	America/Bogota	1879
+		Ilychyovo		UA	11					45.28348	35.73864	Europe/Simferopol	1858
+		Ilpendam		NL	07					52.46333	4.95	Europe/Amsterdam	1835
+		Ilieni		RO	15					45.8	25.76667	Europe/Bucharest	1826
+		Ilama		HN	16					15.06809	-88.22311	America/Tegucigalpa	1811
+ilja		Iĺja		BY	05					54.4167	27.2958	Europe/Minsk	1800
+		Illescas		MX	24					23.24066	-102.14463	America/Mexico_City	1727
+		Iliatenco		MX	12					17.04537	-98.68607	America/Mexico_City	1707
+il'inskoye		Il’inskoye		RU	77					56.96667	37.18333	Europe/Moscow	1607
+ile des chenes		Ile des Chênes		CA	03					49.7106	-96.98893	America/Winnipeg	1546
+ilidag		Ilıdağ		TR	09					37.94276	28.04191	Europe/Istanbul	1534
+		Ilba		RO	25					47.7128	23.35765	Europe/Bucharest	1501
+		Ileza		RU	06					61.05328	43.90021	Europe/Moscow	1430
+		Iliokentima		GR	ESYE11					40.94931	24.78859	Europe/Athens	1405
+il'ichevo		Il’ichëvo		RU	42					60.26808	29.7523	Europe/Moscow	1400
+ilovita		Iloviţa		RO	26					44.75639	22.47278	Europe/Bucharest	1397
+		Illinka		UA	17					46.68136	30.6377	Europe/Kyiv	1350
+		Ilichanka		UA	17					46.61204	30.8124	Europe/Kyiv	1321
+		Illies		FR	32					50.56144	2.83011	Europe/Paris	1281
+		Ilbesheim		DE	08					49.18277	8.05363	Europe/Berlin	1234
+		Illats		FR	75					44.59755	-0.37315	Europe/Paris	1214
+		Ilberstedt		DE	14					51.8	11.66667	Europe/Berlin	1207
+		Il Romito		IT	16					43.64908	10.64538	Europe/Rome	1197
+		Ilz		AT	06					47.08649	15.92676	Europe/Vienna	1192
+		Ilir		RU	20					55.22473	100.68498	Asia/Irkutsk	1150
+		Illinka		UA	11					45.81784	33.79482	Europe/Simferopol	1140
+		Illinivka		UA	05					48.49382	37.66321	Europe/Kyiv	1124
+		Illas		ES	34					43.49716	-5.97499	Europe/Madrid	1022
+		Ilyichevo		UA	11					45.24524	35.07127	Europe/Simferopol	938
+		Illorai		IT	14					40.35271	9.0017	Europe/Rome	892
+ilovat		Ilovăț		RO	26					44.81197	22.76333	Europe/Bucharest	793
+		Illana		ES	54					40.18442	-2.90889	Europe/Madrid	756
+ilamatlan		Ilamatlán		MX	30					20.78053	-98.4432	America/Mexico_City	717
+ilow		Iłów		PL	78					52.33953	20.0273	Europe/Warsaw	690
+		Illano		ES	34					43.33385	-6.8656	Europe/Madrid	565
+		Illar		ES	51					36.98562	-2.63871	Europe/Madrid	415
+		Ilche		ES	52					41.95702	0.05728	Europe/Madrid	258
+illan de vacas		Illán de Vacas		ES	54					39.97079	-4.55743	Europe/Madrid	8
+	इलाम	Ilam	इलाम	NP	1	Ilam	इलाम	Koshi	कोशी	26.90943	87.92824	Asia/Kathmandu	0
+ilica		Ilıca		TR	10					39.87583	27.77639	Europe/Istanbul	0
+ilicalar		Ilıcalar		TR	12					38.98034	40.67394	Europe/Istanbul	0
+il'inskoye		Il’inskoye		RU	60					56.92362	28.52499	Europe/Moscow	0
+il'inskiy		Il’inskiy		RU	90					58.56993	55.69503	Asia/Yekaterinburg	0
+		Illo		KR	16					34.85258	126.48952	Asia/Seoul	0
+		Ilgwang		KR	10					35.264	129.23349	Asia/Seoul	0
+		Iloffa		NG	30					8.09321	5.14258	Africa/Lagos	0
+		Ile-Oluji		NG	48					7.21309	4.86902	Africa/Lagos	0
+		Ilemona		NG	30					8.10992	4.66059	Africa/Lagos	0
+		Ile-Ogbo		NG	42					7.62129	4.24531	Africa/Lagos	0
+		Ilawe-Ekiti		NG	54					7.59881	5.1047	Africa/Lagos	0
+		Ilapo		EC	06					-1.54201	-78.58667	America/Guayaquil	0
+		Ila		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.06289	82.57131	Asia/Kathmandu	0
+		ILchhali		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26225	80.92695	Asia/Kathmandu	0
+		Ilig Lagna		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.06448	81.58748	Asia/Kathmandu	0
+		Ilig		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.07254	81.5895	Asia/Kathmandu	0
+		Ilamebasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.64676	88.1498	Asia/Kathmandu	0
+		Iluwabari		NP	1	Jhapa	झापा	Koshi	कोशी	26.62392	87.88853	Asia/Kathmandu	0
+		Iluwabari		NP	1	Jhapa	झापा	Koshi	कोशी	26.64219	87.88761	Asia/Kathmandu	0
+		Iluwabari		NP	1	Jhapa	झापा	Koshi	कोशी	26.63102	87.88889	Asia/Kathmandu	0
+		Ilim		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.32847	86.76033	Asia/Kathmandu	0
+		Ilee		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.82622	83.77055	Asia/Kathmandu	0
+		Ilichhire		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.61331	86.31815	Asia/Kathmandu	0
+		Ilunga		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95089	83.62648	Asia/Kathmandu	0
+ilkadim		İlkadım		TR	55					41.28732	36.29046	Europe/Istanbul	0
+		Ilaga		ID	PT					-3.95	137.4	Asia/Jayapura	0
+		Illitsch		AT	02					46.53855	13.86681	Europe/Vienna	0
+ilma		Īlma		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.9315	81.67139	Asia/Kathmandu	0
+iladada		Ĩlāḍā̃ḍā		NP	1			Koshi	कोशी	27.58464	87.79797	Asia/Kathmandu	0
+ilagau		Ĩlāgāũ		NP	1			Koshi	कोशी	27.56991	87.79083	Asia/Kathmandu	0

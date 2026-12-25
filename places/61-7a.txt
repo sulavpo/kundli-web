@@ -1,0 +1,137 @@
+		Azcapotzalco		MX	09					19.48698	-99.18594	America/Mexico_City	414711
+az-zuhur		Az-Zuhūr		EG	19					31.26504	32.26405	Africa/Cairo	266381
+az zawiyah		Az Zāwīyah		LY	68					32.7571	12.72764	Africa/Tripoli	200000
+az zulfi		Az Zulfī		SA	10					26.29945	44.81542	Asia/Riyadh	125000
+		Az Zubayr		IQ	02					30.39213	47.70175	Asia/Baghdad	122676
+		Azamgarh		IN	36					26.06832	83.18358	Asia/Kolkata	116644
+		Azare		NG	46					11.67478	10.19069	Africa/Lagos	105687
+		Azimpur		BD	81					23.7298	90.3854	Asia/Dhaka	96641
+		Azumino		JP	26					36.28815	137.88705	Asia/Tokyo	94222
+		Azov		RU	61					47.1069	39.41486	Europe/Moscow	82133
+		Azul		AR	01					-36.77803	-59.85848	America/Argentina/Buenos_Aires	64884
+		Azrou		MA	03					33.43443	-5.22126	Africa/Casablanca	59348
+		Azua		DO	01					18.45319	-70.7349	America/Santo_Domingo	59139
+az za'ayin		Az̧ Z̧a‘āyin		QA	13					25.57744	51.48306	Asia/Qatar	54339
+az zulayl		Az̧ Z̧ulayl		JO	17					32.1208	36.28008	Asia/Amman	50931
+		Azusa		US	CA					34.13362	-117.90756	America/Los_Angeles	49690
+azadshahr		Āzādshahr		IR	37					37.08641	55.17222	Asia/Tehran	47590
+azna		Aznā		IR	23					33.45643	49.45646	Asia/Tehran	47489
+azna		Aznā		IR	23					33.6095	48.9307	Asia/Tehran	47482
+azarshahr		Āz̄arshahr		IR	33					37.759	45.9783	Asia/Tehran	44887
+		Azemmour		MA	06					33.28952	-8.3425	Africa/Casablanca	44683
+		Azilal		MA	05					31.96156	-6.57109	Africa/Casablanca	42062
+		Azogues		EC	04					-2.73982	-78.84561	America/Guayaquil	34877
+		Aznakayevo		RU	73					54.85821	53.08006	Europe/Moscow	34750
+		Azuqueca de Henares		ES	54					40.56566	-3.26753	Europe/Madrid	34685
+		Azzaba		DZ	31					36.73944	7.10528	Africa/Algiers	33766
+azhiyur		Azhiyūr		IN	13					11.69348	75.56013	Asia/Kolkata	30023
+az zabadani		Az Zabadānī		SY	08					33.72488	36.1005	Asia/Damascus	29549
+az zahiriyah		Az̧ Z̧āhirīyah		PS	WE					31.40967	34.97329	Asia/Hebron	27616
+		Azhoor		IN	13					8.64415	76.79897	Asia/Kolkata	27390
+az zarqa		Az Zarqā		EG	20					31.20864	31.63528	Africa/Cairo	26955
+		Azazga		DZ	14					36.74472	4.37222	Africa/Algiers	26515
+az zahra'		Az Zahrā’		LY	81					32.67889	12.87327	Africa/Tripoli	25684
+azhikkod		Azhikkōd		IN	13					11.91985	75.33549	Asia/Kolkata	25195
+		Azla		MA	01					35.55303	-5.24472	Africa/Casablanca	22985
+		Azambuja		PT	14					39.07029	-8.86822	Europe/Lisbon	21422
+az zuwaytinah		Az Zuwaytīnah		LY	83					30.9522	20.12022	Africa/Tripoli	21015
+		Azacualpa		HN	16					14.71218	-88.0901	America/Tegucigalpa	20210
+az zayniyah qibli		Az Zaynīyah Qiblī		EG	28					25.75089	32.6776	Africa/Cairo	20000
+azeitao		Azeitão		PT	19					38.51919	-9.0139	Europe/Lisbon	18877
+azaguie		Azaguié		CI	82					5.62984	-4.08204	Africa/Abidjan	17987
+		Azamino		JP	19					35.5699	139.54482	Asia/Tokyo	17682
+az zuwaydah		Az Zuwāydah		PS	GZ					31.43954	34.38053	Asia/Gaza	16688
+		Azhatebage		CN	13					38.65883	77.4664	Asia/Shanghai	15846
+		Azpeitia		ES	59					43.18246	-2.26693	Europe/Madrid	14786
+		Azevedo		PT	17					41.15	-8.56667	Europe/Lisbon	14000
+azangaro		Azángaro		PE	21					-14.91416	-70.19846	America/Lima	13290
+		Azor		IL	05					32.02449	34.80595	Asia/Jerusalem	13067
+		Azalea Park		US	FL					28.54111	-81.30062	America/New_York	12556
+		Aziz		DZ	06					35.82331	2.45154	Africa/Algiers	12500
+		Azzano Decimo		IT	06					45.90937	12.6642	Europe/Rome	12320
+		Azenha		PT	17					41.07651	-8.62468	Europe/Lisbon	12260
+		Azle		US	TX					32.89513	-97.54586	America/Chicago	11693
+azhagiapandipuram		Azhagiapāndipuram		IN	25					8.30066	77.44394	Asia/Kolkata	11392
+az zabyah		Az̧ Z̧abyah		SA	17					17.11788	42.66694	Asia/Riyadh	11287
+		Azkoitia		ES	59					43.17744	-2.31129	Europe/Madrid	11266
+az zallaq		Az Zallāq		BH	17					26.0475	50.48639	Asia/Bahrain	9095
+		Azara		IN	03					26.12408	91.61161	Asia/Kolkata	8780
+		Azuaga		ES	57					38.26667	-5.68333	Europe/Madrid	8242
+		Azhikkal		IN	13					11.94043	75.30512	Asia/Kolkata	8117
+		Azzano San Paolo		IT	09					45.65798	9.67305	Europe/Rome	7131
+		Azitan		CN	15					34.70862	103.31281	Asia/Shanghai	6881
+azabu-juban		Azabu-jūban		JP	40					35.65597	139.73534	Asia/Tokyo	6394
+		Aztec		US	NM					36.82223	-107.99285	America/Denver	6147
+az zaytuniyah		Az Zaytūnīyah		PS	WE					31.95403	35.1624	Asia/Hebron	6107
+		Azacualpa		HN	16					15.34364	-88.55226	America/Tegucigalpa	5949
+aznalcollar		Aznalcóllar		ES	51					37.51914	-6.26988	Europe/Madrid	5839
+		Az Zawr		KW	02					29.4425	48.27472	Asia/Kuwait	5750
+		Azatan		AM	07					40.71959	43.82727	Asia/Yerevan	5655
+aznav		Aznāv		IR	09					34.29986	48.8576	Asia/Tehran	5411
+		Azovo		RU	54					54.70462	73.02377	Asia/Omsk	5311
+		Azinhaga		PT	14					39.05	-9.35	Europe/Lisbon	5001
+		Azuga		RO	30					45.45	25.55	Europe/Bucharest	4961
+azadi		Āzādī		IR	15					32.40408	48.25176	Asia/Tehran	4957
+az zawiyah		Az Zāwiyah		PS	WE					32.09627	35.03982	Asia/Hebron	4917
+		Azagra		PH	07					9.4779	123.1367	Asia/Manila	4688
+		Azilda		CA	08					46.55008	-81.09975	America/Toronto	4663
+		Azzate		IT	09					45.77803	8.79414	Europe/Rome	4443
+		Azueira		PT	14					39.00698	-9.28875	Europe/Lisbon	4434
+		Azara		AR	14					-28.06067	-55.67709	America/Argentina/Cordoba	4382
+azoyu		Azoyú		MX	12					16.73306	-98.60155	America/Mexico_City	4211
+		Azovskaya		RU	38					44.79083	38.62639	Europe/Moscow	3960
+		Azumbilla		MX	21					18.64552	-97.39815	America/Mexico_City	3914
+		Azagra		ES	32					42.3	-1.9	Europe/Madrid	3756
+az zababidah		Az Zabābidah		PS	WE					32.38665	35.32411	Asia/Hebron	3751
+		Azovske		UA	11					45.58604	34.5668	Europe/Simferopol	3656
+aznalcazar		Aznalcázar		ES	51					37.30422	-6.24963	Europe/Madrid	3647
+az za'ayyim		Az Za‘ayyim		PS	WE					31.78852	35.26511	Asia/Hebron	3373
+aze		Azé		FR	52					47.8222	-0.68333	Europe/Paris	3336
+		Azdavay		TR	37					41.64267	33.3	Europe/Istanbul	3287
+		Azay-le-Rideau		FR	24					47.26405	0.47132	Europe/Paris	3275
+		Azanka		RU	71					58.04012	64.78927	Asia/Yekaterinburg	3210
+		Azatavan		AM	02					39.98608	44.50568	Asia/Yerevan	2991
+		Azatamut		AM	09					40.98847	45.2067	Asia/Yerevan	2923
+		Azay-sur-Cher		FR	24					47.34966	0.84562	Europe/Paris	2873
+		Azzano Mella		IT	09					45.45458	10.11717	Europe/Rome	2854
+		Azovs'ke		UA	26					46.80373	36.67938	Europe/Kyiv	2473
+azaguie blida		Azaguié Blida		CI	93					5.52561	-4.0908	Africa/Abidjan	2279
+		Azoia		PT	14					38.77586	-9.47664	Europe/Lisbon	2276
+		Azovske		UA	08					46.26439	34.86368	Europe/Kyiv	2263
+azmanabad		Āzmanābād		IR	04					27.25154	60.93885	Asia/Tehran	1959
+		Azteca		MX	05					16.21775	-93.94557	America/Mexico_City	1829
+		Azanovo		RU	45					56.71806	48.22417	Europe/Moscow	1764
+		Azun Atme		PS	WE					32.12167	35.02036	Asia/Hebron	1746
+		Azinhaga		PT	18					39.34877	-8.53005	Europe/Lisbon	1620
+azay-le-brule		Azay-le-Brûlé		FR	75					46.40117	-0.24711	Europe/Paris	1604
+		Azuretti		CI	94					5.20498	-3.77778	Africa/Abidjan	1514
+		Aztalan		US	WI					43.07278	-88.86233	America/Chicago	1485
+az zubaydat		Az Zubaydāt		PS	WE					32.1733	35.53005	Asia/Hebron	1403
+		Azyartso		BY	05					53.8397	27.3917	Europe/Minsk	1247
+aztlan		Aztlán		MX	05					16.76919	-92.92316	America/Mexico_City	1148
+		Azille		FR	76					43.27843	2.65935	Europe/Paris	1086
+		Azeglio		IT	12					45.42283	7.99222	Europe/Rome	1029
+aze		Azé		FR	24					47.85141	0.99829	Europe/Paris	1022
+		Azzano		IT	09					45.98096	9.20284	Europe/Rome	1014
+		Azay-le-Ferron		FR	24					46.85097	1.07084	Europe/Paris	1001
+		Azzio		IT	09					45.88468	8.70853	Europe/Rome	764
+		Azzanello		IT	09					45.31312	9.91973	Europe/Rome	675
+		Azuara		ES	52					41.25822	-0.87078	Europe/Madrid	672
+azuebar		Azuébar		ES	60					39.83333	-0.36667	Europe/Madrid	357
+azutan		Azután		ES	54					39.78564	-5.1273	Europe/Madrid	324
+		Azzano d'Asti		IT	12					44.87345	8.26684	Europe/Rome	304
+		Azofra		ES	27					42.424	-2.80086	Europe/Madrid	280
+		Azzone		IT	09					45.97903	10.11284	Europe/Rome	264
+		Azara		ES	52					42.07033	-0.02921	Europe/Madrid	194
+azangaro		Azángaro		PE	15					-12.99751	-75.8366	America/Lima	194
+		Azlor		ES	52					42.09427	-0.04594	Europe/Madrid	151
+		Azuelo		ES	32					42.60844	-2.34987	Europe/Madrid	43
+az zahir		Az Zāhir		YE	20					13.96667	45.48333	Asia/Aden	0
+		Az Zuhrah		YE	08					15.72377	42.99582	Asia/Aden	0
+az zaydiyah		Az Zaydīyah		YE	08					15.33049	43.00633	Asia/Aden	0
+az zahir		Az Zāhir		YE	21					16.31733	44.49505	Asia/Aden	0
+az zali`ah		Az̧ Z̧alī‘ah		YE	04					15.01667	48.01667	Asia/Aden	0
+az ziyarah		Az Ziyārah		SY	10					35.68482	36.33867	Asia/Damascus	0
+		Az Zarbah		SY	09					36.06771	36.98012	Asia/Damascus	0
+		Azare		NG	27					10.52583	12.29115	Africa/Lagos	0
+		Azgour		MA	07					31.13753	-8.31488	Africa/Casablanca	0

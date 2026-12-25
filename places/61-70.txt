@@ -1,0 +1,365 @@
+aparecida de goiania		Aparecida de Goiânia		BR	29					-16.82333	-49.24389	America/Sao_Paulo	527796
+		Apeldoorn		NL	03					52.21	5.96944	Europe/Amsterdam	136670
+		Apucarana		BR	18					-23.55083	-51.46083	America/Sao_Paulo	134910
+		Apalit		PH	03					14.95333	120.77	Asia/Manila	121057
+		Apopa		SV	10					13.80722	-89.17917	America/El_Salvador	112158
+apatzingan		Apatzingán		MX	16					19.08864	-102.35704	America/Mexico_City	102362
+apartado		Apartadó		CO	02					7.88299	-76.62587	America/Bogota	86438
+		Aprilia		IT	07					41.59452	12.65419	Europe/Rome	74977
+		Appleton		US	WI					44.26193	-88.41538	America/Chicago	74139
+		Apple Valley		US	CA					34.50083	-117.18588	America/Los_Angeles	72174
+		Apomu		NG	42					7.35156	4.18335	Africa/Lagos	71656
+		Aparri		PH	02					18.3566	121.6406	Asia/Manila	68368
+		Apac		UG	N					1.97556	32.53861	Africa/Kampala	67700
+		Apatity		RU	49					67.58267	33.41339	Europe/Moscow	61186
+		Apple Valley		US	MN					44.73191	-93.21772	America/Chicago	51221
+		Apizaco		MX	29					19.41333	-98.14358	America/Mexico_City	49506
+		Apopka		US	FL					28.67617	-81.51186	America/New_York	48382
+		Apex		US	NC					35.73265	-78.85029	America/New_York	45585
+ap mot		Ấp Một		VN	92					9.84217	105.53602	Asia/Ho_Chi_Minh	42766
+		Apsheronsk		RU	38					44.4599	39.73005	Europe/Moscow	40451
+		Apia		WS	10					-13.83333	-171.76666	Pacific/Apia	40407
+		Apache Junction		US	AZ					33.41505	-111.54958	America/Phoenix	38074
+		Aparecida		BR	27					-22.84694	-45.22972	America/Sao_Paulo	36185
+		Apodi		BR	22					-5.66417	-37.79889	America/Fortaleza	36093
+ap long thanh		Ấp Long Thạnh		VN	91					10.76067	105.27428	Asia/Ho_Chi_Minh	34198
+apostoles		Apóstoles		AR	14					-27.91421	-55.75355	America/Argentina/Cordoba	30278
+		Apaseo el Alto		MX	11					20.45632	-100.62125	America/Mexico_City	27991
+		Aparecida do Taboado		BR	11					-20.08667	-51.09361	America/Campo_Grande	27674
+		Apan		MX	13					19.71052	-98.45108	America/Mexico_City	26642
+aplahoue		Aplahoué		BJ	12					6.93333	1.68333	Africa/Porto-Novo	26340
+		Apaseo el Grande		MX	11					20.54555	-100.68787	America/Mexico_City	26121
+apiai		Apiaí		BR	27					-24.50944	-48.8425	America/Sao_Paulo	24886
+		Apolda		DE	15					51.02624	11.51638	Europe/Berlin	24793
+		Apas		PH	07					10.34076	123.90261	Asia/Manila	22566
+apui		Apuí		BR	04					-7.19722	-59.89139	America/Manaus	22359
+ap ho phong		Ấp Hô Phòng		VN	96					9.22583	105.41861	Asia/Ho_Chi_Minh	22317
+ap phuoc tinh		Ấp Phước Tĩnh		VN	79					10.4	107.18333	Asia/Ho_Chi_Minh	22106
+		Aplerbeck		DE	07					51.48333	7.55	Europe/Berlin	21600
+		Apam		GH	04					5.285	-0.746	Africa/Accra	20147
+		Apengjiang		CN	33					29.15196	108.74289	Asia/Shanghai	18596
+		Apatin		RS	VO					45.6726	18.978	Europe/Belgrade	18320
+apora		Aporá		BR	05					-11.66028	-38.08139	America/Bahia	17788
+		Aprelevka		RU	47					55.55194	37.0801	Europe/Moscow	17780
+apicum-acu		Apicum-Açu		BR	13					-1.52823	-45.07862	America/Fortaleza	17519
+		Apostolove		UA	04					47.65983	33.71952	Europe/Kyiv	15828
+		Apostol Santiago		ES	29					40.4764	-3.65942	Europe/Madrid	15435
+ap binh chau		Ấp Bình Châu		VN	79					10.55	107.55	Asia/Ho_Chi_Minh	15344
+apuiares		Apuiarés		BR	06					-3.94889	-39.43167	America/Fortaleza	14672
+		Apollo Beach		US	FL					27.77308	-82.40759	America/New_York	14055
+		Apaxco de Ocampo		MX	15					19.97539	-99.17388	America/Mexico_City	13836
+		Apricena		IT	13					41.78629	15.44394	Europe/Rome	13195
+		Appingedam		NL	04					53.32167	6.85833	Europe/Amsterdam	12364
+		Appouessou		CI	94					6.54846	-3.42755	Africa/Abidjan	12150
+ap phu hoa		Ấp Phú Hòa		VN	91					10.9	105.13333	Asia/Ho_Chi_Minh	12098
+		Ap Lei Chau Estate		HK	HSO					22.24473	114.15052	Asia/Hong_Kong	11960
+		Apt		FR	93					43.87638	5.39635	Europe/Paris	11609
+aperibe		Aperibé		BR	21					-21.62083	-42.10278	America/Sao_Paulo	11420
+		Apen		DE	06					53.22128	7.80947	Europe/Berlin	10992
+appukkudal		Āppukkudal		IN	25					11.46845	77.57664	Asia/Kolkata	10610
+		Apatou		GF	GF					5.15526	-54.34311	America/Cayenne	10059
+ap binh chanh		Ấp Bình Chánh		VN	91					10.55329	105.25808	Asia/Ho_Chi_Minh	10000
+apiuna		Apiúna		BR	26					-27.03556	-49.38972	America/Sao_Paulo	9811
+		Apolinario Saravia		AR	17					-24.43232	-63.9956	America/Argentina/Salta	9480
+ap xuan son		Ấp Xuân Sơn		VN	79					10.65	107.35	Asia/Ho_Chi_Minh	9117
+ap tan my		Ấp Tân Mỹ		VN	82					10.61667	105.51667	Asia/Ho_Chi_Minh	8923
+ap tan ngai		Ấp Tân Ngãi		VN	86					10.23333	106.28333	Asia/Ho_Chi_Minh	8887
+apiacas		Apiacás		BR	14					-9.54361	-57.44917	America/Cuiaba	8692
+		Apahida		RO	13					46.81667	23.75	Europe/Bucharest	8658
+		Aparecida		BR	17					-6.78444	-38.08667	America/Fortaleza	7960
+		Appouasso		CI	94					5.96305	-3.17605	Africa/Abidjan	7622
+apulia e fao		Apúlia e Fão		PT	04					41.51194	-8.77288	Europe/Lisbon	7301
+apiaca		Apiacá		BR	08					-21.15361	-41.5675	America/Sao_Paulo	7223
+apelacao		Apelação		PT	14					38.81387	-9.13225	Europe/Lisbon	7182
+		Applewood		US	CO					39.75778	-105.1625	America/Denver	7160
+		Apprompron		CI	94					6.29219	-3.31526	Africa/Abidjan	7102
+apetatitlan antonio carbajal		Apetatitlán Antonio Carbajal		MX	29					19.33622	-98.17912	America/Mexico_City	7026
+apia		Apía		CO	24					5.1069	-75.94241	America/Bogota	6940
+		Appiano Gentile		IT	09					45.73499	8.98103	Europe/Rome	6926
+		Apuarema		BR	05					-13.85639	-39.74389	America/Bahia	6913
+		Applewood Park		CA	01					51.04306	-113.925	America/Edmonton	6830
+		Applecross		AU	08					-32.01667	115.83333	Australia/Perth	6676
+		Apra		IN	23					31.08628	75.87907	Asia/Kolkata	6258
+		Aptos		US	CA					36.97717	-121.8994	America/Los_Angeles	6220
+		Aparan		AM	01					40.59297	44.35945	Asia/Yerevan	6167
+		Appen		DE	10					53.65813	9.74582	Europe/Berlin	5838
+		Apastepeque		SV	12					13.66667	-88.78333	America/El_Salvador	5785
+		Appenzell		CH	AI					47.33103	9.40996	Europe/Zurich	5649
+		Apron-Pronou		CI	94					7.00129	-3.36017	Africa/Abidjan	5543
+		Appley Bridge		GB	ENG					53.57781	-2.7209	Europe/London	5270
+		Apotgan		GU	TM					13.48817	144.77644	Pacific/Guam	5224
+		Aparecida do Rio Negro		BR	31					-9.95167	-47.97222	America/Araguaina	5067
+		Apple Valley		US	OH					40.4389	-82.35391	America/New_York	5058
+		Apastovo		RU	73					55.20123	48.51127	Europe/Moscow	4575
+apulia		Apúlia		PT	04					41.48512	-8.76413	Europe/Lisbon	4394
+		Apango		MX	12					17.74109	-99.32801	America/Mexico_City	4345
+apore		Aporé		BR	29					-18.96528	-51.92639	America/Sao_Paulo	4325
+		Aparecida d'Oeste		BR	27					-20.44944	-50.87972	America/Sao_Paulo	4124
+		Apulo		CO	33					4.51952	-74.59293	America/Bogota	4084
+		Appelscha		NL	02					52.95526	6.35053	Europe/Amsterdam	4035
+apta		Āpta		IN	16					18.85413	73.12963	Asia/Kolkata	4007
+		Apriltsi		BG	46					42.84142	24.91759	Europe/Sofia	3851
+		Aplaya		PH	10					8.60861	124.76806	Asia/Manila	3730
+		Apateu		RO	02					46.61667	21.78333	Europe/Bucharest	3622
+		Aplaya		PH	40					14.32106	121.11369	Asia/Manila	3446
+		Appoigny		FR	27					47.87467	3.52524	Europe/Paris	3137
+ap long tho		Ấp Long Thọ		VN	86					10.13333	106.03333	Asia/Ho_Chi_Minh	3126
+		Apold		RO	27					46.11667	24.81667	Europe/Bucharest	3086
+		Appleby-in-Westmorland		GB	ENG					54.57704	-2.48978	Europe/London	3048
+		Apensen		DE	06					53.43832	9.61737	Europe/Berlin	2987
+		Appignano		IT	10					43.36276	13.34768	Europe/Rome	2987
+		Appelterre-Eichem		BE	VLG					50.81597	3.97808	Europe/Brussels	2981
+		Apurawan		PH	41					9.5994	118.3489	Asia/Manila	2943
+		Apra Harbor		GU	SR					13.42827	144.65252	Pacific/Guam	2930
+apata		Apaţa		RO	09					45.95	25.51667	Europe/Bucharest	2929
+apatfalva		Apátfalva		HU	06					46.16667	20.58333	Europe/Budapest	2920
+		Aparecida do Rio Doce		BR	29					-18.29889	-51.14528	America/Sao_Paulo	2907
+		Apsley		GB	ENG					51.73641	-0.4678	Europe/London	2900
+		Apiadji		CI	82					5.94551	-3.83879	Africa/Abidjan	2866
+		Apalina		RO	27					46.75212	24.69447	Europe/Bucharest	2863
+		Appels		BE	VLG					51.03225	4.06141	Europe/Brussels	2862
+		Apprieu		FR	84					45.39591	5.49993	Europe/Paris	2854
+		Apa		RO	32					47.76667	23.2	Europe/Bucharest	2842
+		Apad		PH	05					13.815	122.7664	Asia/Manila	2755
+		Apc		HU	11					47.79419	19.69429	Europe/Budapest	2754
+		Apelern		DE	06					52.28979	9.3358	Europe/Berlin	2673
+		Apozol		MX	32					21.47044	-103.09016	America/Mexico_City	2626
+		Appin		AU	02					-34.20347	150.78644	Australia/Sydney	2586
+		Appimandoum		CI	92					7.89569	-2.87273	Africa/Abidjan	2569
+		Apango de Zaragoza		MX	21					19.06833	-97.94028	America/Mexico_City	2500
+		Apison		US	TN					35.02396	-85.02384	America/New_York	2469
+		Apele Vii		RO	17					44.06667	24.06667	Europe/Bucharest	2462
+		Apitong		PH	41					13.2391	121.2075	Asia/Manila	2402
+		Aptos Hills-Larkin Valley		US	CA					36.96064	-121.83404	America/Los_Angeles	2381
+		Apagy		HU	18					47.96431	21.93539	Europe/Budapest	2348
+		Apipilulco		MX	12					18.1931	-99.67081	America/Mexico_City	2344
+		Apostolache		RO	30					45.13333	26.26667	Europe/Bucharest	2311
+		Apalachicola		US	FL					29.726	-84.9856	America/New_York	2281
+		Appledore		GB	ENG					51.05	-4.2	Europe/London	2161
+		Apoya		PH	07					9.2207	122.9053	Asia/Manila	2127
+		Aporo		MX	16					19.67027	-100.40974	America/Mexico_City	2120
+		Aparagra		CI	95					6.14106	-5.14555	Africa/Abidjan	2107
+		Apaga		AM	03					40.09729	44.25293	Asia/Yerevan	2105
+		Apostag		HU	01					46.88208	18.9621	Europe/Budapest	2099
+		Apud		PH	05					13.13928	123.29164	Asia/Manila	2071
+		Apapantilla		MX	21					20.40356	-97.84665	America/Mexico_City	2061
+		Appel		DE	06					53.3906	9.74565	Europe/Berlin	1930
+		Apoderado		MX	25					22.90795	-105.9237	America/Mazatlan	1923
+		Apeo		MX	16					19.88722	-100.34194	America/Mexico_City	1897
+		Apetlon		AT	01					47.74394	16.8302	Europe/Vienna	1760
+		Appomattox		US	VA					37.35709	-78.82529	America/New_York	1759
+		Apo		MX	16					19.42636	-102.41015	America/Mexico_City	1738
+		Apatauyan		MX	21					19.79911	-97.4444	America/Mexico_City	1700
+		Appalachia		US	VA					36.90676	-82.78183	America/New_York	1671
+apanteopan		Apantéopan		MX	21					19.3582	-97.19104	America/Mexico_City	1647
+		Apollo		US	PA					40.58145	-79.56643	America/New_York	1588
+		Aprica		IT	09					46.1522	10.14884	Europe/Rome	1585
+		Apollo Bay		AU	07					-38.7594	143.67219	Australia/Melbourne	1580
+apa asau		Apa Asău		RO	04					46.49682	26.37373	Europe/Bucharest	1579
+		Aprigliano		IT	03					39.24228	16.34046	Europe/Rome	1551
+		Apulco		MX	32					21.38776	-102.68198	America/Mexico_City	1526
+		Apoldu de Jos		RO	33					45.86667	23.85	Europe/Bucharest	1506
+		Apas		MX	05					16.71066	-92.79335	America/Mexico_City	1485
+ap hoa thanh		Ấp Hòa Thanh		VN	68					11.03333	108.16667	Asia/Ho_Chi_Minh	1474
+apfelstaedt		Apfelstädt		DE	15					50.90157	10.88977	Europe/Berlin	1433
+		Apache		US	OK					34.89368	-98.36589	America/Chicago	1430
+		Apple Mountain Lake		US	VA					38.92428	-78.10139	America/New_York	1396
+		Appenheim		DE	08					49.93	8.03333	Europe/Berlin	1393
+		Apollensdorf		DE	14					51.87634	12.55012	Europe/Berlin	1386
+aputzio de juarez		Aputzio de Juárez		MX	16					19.34098	-100.34797	America/Mexico_City	1383
+		Apalani		MX	12					16.85361	-99.58944	America/Mexico_City	1371
+		Appleton		US	MN					45.19691	-96.01977	America/Chicago	1341
+		Appleton Thorn		GB	ENG					53.35045	-2.54488	Europe/London	1324
+		Appleton		US	ME					44.28924	-69.25088	America/New_York	1321
+		Apaj		HU	16					47.11325	19.08806	Europe/Budapest	1287
+		Aprozi		RO	41					44.26616	26.50213	Europe/Bucharest	1264
+		Appietto		FR	94					42.01426	8.76855	Europe/Paris	1218
+		Apples		CH	VD					46.55237	6.42889	Europe/Zurich	1201
+		Apremont		FR	52					46.75009	-1.74082	Europe/Paris	1199
+		Apecchio		IT	10					43.55914	12.42163	Europe/Rome	1186
+		Apple Creek		US	OH					40.75172	-81.8393	America/New_York	1184
+		Aparhant		HU	21					46.32868	18.44896	Europe/Budapest	1154
+aporka		Áporka		HU	16					47.23333	19.01667	Europe/Budapest	1142
+		Apalachin		US	NY					42.06952	-76.15465	America/New_York	1131
+apsalos		Ápsalos		GR	ESYE12					40.8924	22.05709	Europe/Athens	1121
+		Apollosa		IT	04					41.09156	14.69625	Europe/Rome	1114
+apapataro		Apapátaro		MX	22					20.46806	-100.36861	America/Mexico_City	1114
+apatzingan		Apatzingán		MX	27					17.60892	-91.0648	America/Merida	1096
+		Appleton City		US	MO					38.19058	-94.02939	America/Chicago	1092
+		Aplington		US	IA					42.58415	-92.88436	America/Chicago	1079
+		Appiakro		CI	81					6.32901	-4.53829	Africa/Abidjan	1072
+		Apfeldorf		DE	02					47.9	10.93333	Europe/Berlin	1056
+		Appignano del Tronto		IT	10					42.89805	13.6622	Europe/Rome	1049
+		Apantla		MX	12					17.03972	-99.16944	America/Mexico_City	1027
+		Apiro		IT	10					43.3929	13.13045	Europe/Rome	954
+		Apongo		PE	05					-14.01327	-73.93247	America/Lima	898
+		Ape		LV	D1					57.53928	26.69291	Europe/Riga	773
+		Apazapan		MX	30					19.32072	-96.71874	America/Mexico_City	686
+apace		Apače		SI	N9					46.69779	15.90932	Europe/Ljubljana	543
+		Apricale		IT	08					43.88033	7.65993	Europe/Rome	451
+		Appleby		GB	ENG					53.62198	-0.56612	Europe/London	305
+		Apfelberg		AT	06					47.2	14.83333	Europe/Vienna	214
+		Apice Vecchio		IT	04					41.12012	14.93104	Europe/Rome	37
+		Apel		ZA	09					-24.41445	29.74991	Africa/Johannesburg	0
+		Apala		ID	38					-4.6125	120.3136	Asia/Makassar	0
+		Apapa		NG	05					6.4488	3.35901	Africa/Lagos	0
+		Appleton		GB	ENG					53.3524	-2.57183	Europe/London	0
+		Aplao		PE	04					-16.07583	-72.49389	America/Lima	0
+		Apata		PE	12					-11.85461	-75.35344	America/Lima	0
+		Appling		US	GA					33.54608	-82.3173	America/New_York	0
+		Aptari		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.37744	87.14023	Asia/Kathmandu	0
+		Aphare		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.89348	80.63267	Asia/Kathmandu	0
+		Aphra		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.01004	83.14597	Asia/Kathmandu	0
+		Apkholagaun		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.99638	83.08655	Asia/Kathmandu	0
+		Aprichhap		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.87346	84.81351	Asia/Kathmandu	0
+		Apswara		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.92622	84.91414	Asia/Kathmandu	0
+		Aphlaipu		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.68737	86.16855	Asia/Kathmandu	0
+		Apchin		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.39516	83.23256	Asia/Kathmandu	0
+		Apchaur		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.84695	84.70027	Asia/Kathmandu	0
+		Apswanra		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.95779	84.7442	Asia/Kathmandu	0
+		Aptar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.86654	84.7476	Asia/Kathmandu	0
+		Apswanra		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.99534	84.64472	Asia/Kathmandu	0
+		Apchaur		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.83006	84.70285	Asia/Kathmandu	0
+		Apkharka		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.79987	84.82569	Asia/Kathmandu	0
+		Apun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.21213	84.6512	Asia/Kathmandu	0
+		Apswara		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.9371	84.69215	Asia/Kathmandu	0
+		Apswanra		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.91537	84.58899	Asia/Kathmandu	0
+		Apswanra		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.01621	84.67545	Asia/Kathmandu	0
+		Apchaur		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12	83.35017	Asia/Kathmandu	0
+		Aphra Danda		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.10593	83.16428	Asia/Kathmandu	0
+		Ap Chaur		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.17289	83.31118	Asia/Kathmandu	0
+		Apdanda		NP	1	Ilam	इलाम	Koshi	कोशी	26.81562	87.86692	Asia/Kathmandu	0
+		Apjhola		NP	1	Ilam	इलाम	Koshi	कोशी	26.72027	87.71088	Asia/Kathmandu	0
+		Aptari		NP	1	Ilam	इलाम	Koshi	कोशी	26.77549	87.87244	Asia/Kathmandu	0
+		Aptar		NP	1	Ilam	इलाम	Koshi	कोशी	26.79187	87.80863	Asia/Kathmandu	0
+		Apthyare		NP	1	Ilam	इलाम	Koshi	कोशी	26.98987	87.74249	Asia/Kathmandu	0
+		Aptari		NP	1	Jhapa	झापा	Koshi	कोशी	26.64781	87.86244	Asia/Kathmandu	0
+		Apu		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.11479	84.07203	Asia/Kathmandu	0
+		Apu Bhanjyang		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.12272	84.07222	Asia/Kathmandu	0
+		Apu		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.21616	84.10626	Asia/Kathmandu	0
+		Aphre		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.20866	83.56104	Asia/Kathmandu	0
+		Aptar		NP	1	Morang	मोरङ	Koshi	कोशी	26.76394	87.56735	Asia/Kathmandu	0
+		Aprethok		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87292	85.10323	Asia/Kathmandu	0
+		Appani		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87342	85.09566	Asia/Kathmandu	0
+		Aphredanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85321	83.76752	Asia/Kathmandu	0
+		Aphar		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.88187	83.60472	Asia/Kathmandu	0
+		Apthare		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.19948	87.77448	Asia/Kathmandu	0
+		Apthare		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.22711	87.83284	Asia/Kathmandu	0
+		Aphauni		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.05555	84.86454	Asia/Kathmandu	0
+		Apchaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.05362	82.71429	Asia/Kathmandu	0
+		Aphrekholagaun		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15281	82.98833	Asia/Kathmandu	0
+		Apchaur		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.43486	85.93448	Asia/Kathmandu	0
+		Aphale Pokhara		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.18138	82.77503	Asia/Kathmandu	0
+		Apsipo		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.64309	82.92255	Asia/Kathmandu	0
+		Apung		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.4265	87.37952	Asia/Kathmandu	0
+		Apung		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.42095	87.37706	Asia/Kathmandu	0
+		Aputalidanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.04378	86.27854	Asia/Kathmandu	0
+		Apdanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17325	86.12954	Asia/Kathmandu	0
+		Aptar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.06732	86.24358	Asia/Kathmandu	0
+		Aptar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.11567	86.17146	Asia/Kathmandu	0
+		Aptar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.1107	86.19945	Asia/Kathmandu	0
+		Aphla		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49469	81.11206	Asia/Kathmandu	0
+		Aphala Bagar		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50202	81.11227	Asia/Kathmandu	0
+		Apsana		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.95162	86.60403	Asia/Kathmandu	0
+		Apthari		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.69212	81.53463	Asia/Kathmandu	0
+		Apgaira		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.52538	81.77701	Asia/Kathmandu	0
+		Aptar		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.59856	81.6754	Asia/Kathmandu	0
+		Aptar		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.60021	81.68245	Asia/Kathmandu	0
+		Apchaur		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.9136	83.75058	Asia/Kathmandu	0
+		Aphredanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92405	84.35217	Asia/Kathmandu	0
+		Apthyare		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.16569	87.66692	Asia/Kathmandu	0
+		Aptar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.96217	86.50757	Asia/Kathmandu	0
+		Apraha		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.87296	86.86563	Asia/Kathmandu	0
+		Aptar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.00034	86.51447	Asia/Kathmandu	0
+		Apui		ID	18					-8.2732	124.7231	Asia/Makassar	0
+apchaur		Āpchaur		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.72789	85.20902	Asia/Kathmandu	0
+apchaur		Āpchaur		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.68573	85.02651	Asia/Kathmandu	0
+aptar		Āpṭār		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.35202	85.54765	Asia/Kathmandu	0
+aptar		Āpṭār		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.29199	85.60715	Asia/Kathmandu	0
+aptar		Āpṭār		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.30101	85.57355	Asia/Kathmandu	0
+apchauri		Āpchauri̇̄		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.10375	85.73724	Asia/Kathmandu	0
+apchaur		Ā̃pchaur		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.01116	84.91562	Asia/Kathmandu	0
+apswara		Ā̃pswā̃rā		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.29567	86.62064	Asia/Kathmandu	0
+apbote		Ā̃pboṭe		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.87812	87.33138	Asia/Kathmandu	0
+apgairi		Ā̃pgairi̇̄		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76327	84.81028	Asia/Kathmandu	0
+aptar		Ā̃pṭār		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.78524	84.8325	Asia/Kathmandu	0
+ape		Ā̃pe		NP	1	Ilam	इलाम	Koshi	कोशी	26.76518	88.06051	Asia/Kathmandu	0
+apgachhi		Ā̃pgāchhi̇̄		NP	1	Ilam	इलाम	Koshi	कोशी	26.81049	88.17296	Asia/Kathmandu	0
+apghachhi		Ā̃pghāchhi̇̄		NP	1	Jhapa	झापा	Koshi	कोशी	26.66904	88.06342	Asia/Kathmandu	0
+apgachhi		Ā̃pgāchhi̇̄		NP	1	Jhapa	झापा	Koshi	कोशी	26.51616	88.08363	Asia/Kathmandu	0
+apgachhi		Ā̃pgāchhi̇̄		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.68846	87.28172	Asia/Kathmandu	0
+aptari		Ā̃pṭāri̇̄		NP	1	Ilam	इलाम	Koshi	कोशी	26.79022	87.80513	Asia/Kathmandu	0
+apdada		Āpḍā̃ḍā		NP	1	Ilam	इलाम	Koshi	कोशी	26.81385	87.8646	Asia/Kathmandu	0
+aptar		Ā̃pṭār		NP	1	Morang	मोरङ	Koshi	कोशी	26.75914	87.43486	Asia/Kathmandu	0
+apdada		Ā̃pḍā̃ḍā		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.79554	86.91061	Asia/Kathmandu	0
+apdamar		Ā̃pdamār		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.83852	86.93475	Asia/Kathmandu	0
+apsota		Ā̃psotā		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.83083	86.66139	Asia/Kathmandu	0
+aptar		Ā̃pṭār		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.8291	86.51075	Asia/Kathmandu	0
+apchauri		Ā̃pchauri̇̄		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.83291	86.60519	Asia/Kathmandu	0
+apdada		Ā̃pḍā̃ḍā		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.9193	86.67621	Asia/Kathmandu	0
+aptar		Ā̃pṭār		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.96016	86.71972	Asia/Kathmandu	0
+aptar		Ā̃pṭār		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.91926	86.4613	Asia/Kathmandu	0
+apdada		Ā̃pḍā̃ḍā		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	26.98292	86.28069	Asia/Kathmandu	0
+apchaudi		Ā̃pchauḍi̇̄		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.8922	86.22735	Asia/Kathmandu	0
+		Apae		KR	16					34.86689	126.31279	Asia/Seoul	0
+appata		Ā̃ppāṭā		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.94186	82.63469	Asia/Kathmandu	0
+aphkholagau		Āphkholāgāũ		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.9949	83.08441	Asia/Kathmandu	0
+aptar		Ā̃pṭār		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.83071	87.26649	Asia/Kathmandu	0
+aptar		Āpṭā̃r		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.77977	87.31847	Asia/Kathmandu	0
+aptar		Ā̃pṭār		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.79498	87.31384	Asia/Kathmandu	0
+apchaur		Ā̃pchaur		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.85932	85.1546	Asia/Kathmandu	0
+apchaur		Ā̃pchaur		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.51961	85.04877	Asia/Kathmandu	0
+apchaur		Ā̃pchaur		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.52496	85.08956	Asia/Kathmandu	0
+apthok		Ā̃pthok		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92289	84.17448	Asia/Kathmandu	0
+apthok		Ā̃pthok		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90677	84.23487	Asia/Kathmandu	0
+aptari		Ā̃pṭāri̇̄		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.86701	84.06925	Asia/Kathmandu	0
+apswara		Āpswā̃rā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.95796	84.29779	Asia/Kathmandu	0
+aphredada		Āphreḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92178	84.34767	Asia/Kathmandu	0
+aptar		Ā̃pṭār		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.75569	84.32859	Asia/Kathmandu	0
+apswara		Ā̃pswā̃rā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.99488	84.64502	Asia/Kathmandu	0
+apchaur		Ā̃pchaur		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.87615	84.53818	Asia/Kathmandu	0
+apswara		Ā̃pswā̃rā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.91437	84.58629	Asia/Kathmandu	0
+apdada		Ā̃pḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.83635	84.53557	Asia/Kathmandu	0
+apswara		Ā̃pswā̃rā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.95697	84.74141	Asia/Kathmandu	0
+apchaur		Ā̃pchaur		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.92068	84.89961	Asia/Kathmandu	0
+aptari		Ā̃ptāri̇̄		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.70639	84.44136	Asia/Kathmandu	0
+appani		Ā̃ppāni̇̄		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.6422	84.68542	Asia/Kathmandu	0
+aptar		Ā̃pṭār		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.66447	84.69292	Asia/Kathmandu	0
+aptari		Ā̃pṭāri̇̄		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.37762	87.24114	Asia/Kathmandu	0
+apathari		Ā̃pāthari̇̄		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.69105	81.53446	Asia/Kathmandu	0
+apkholagau		Ā̃pkholāgāũ		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.45848	81.86749	Asia/Kathmandu	0
+apgaira		Ā̃pgairā		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.46061	81.92602	Asia/Kathmandu	0
+ap takura		Ā̃p Ṭākurā		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.3893	81.8946	Asia/Kathmandu	0
+apchaur		Ā̃pchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.43212	81.99725	Asia/Kathmandu	0
+apkholi		Ā̃pkholi̇̄		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.39104	81.89875	Asia/Kathmandu	0
+apgairi		Ā̃pgairi̇̄		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.32302	81.86839	Asia/Kathmandu	0
+apsuti		Ā̃psuti̇̄		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.4385	81.68199	Asia/Kathmandu	0
+apdhara		Ā̃pdhārā		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15306	82.82599	Asia/Kathmandu	0
+ap pata		Ā̃p Pāṭā		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.10203	82.93598	Asia/Kathmandu	0
+aptari		Ā̃pṭāri̇̄		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.69824	84.17721	Asia/Kathmandu	0
+apun		Āpuṅ		NP	1			Koshi	कोशी	27.42463	87.37302	Asia/Kathmandu	0
+apchok		Ā̃pchok		NP	1			Koshi	कोशी	27.25668	87.76516	Asia/Kathmandu	0
+apchaur		Ā̃pchaur		NP	1			Koshi	कोशी	27.86472	85.01125	Asia/Kathmandu	0
+apchaur		Ā̃pchaur		NP	5			Lumbini Province	लुम्बिनी	27.83751	83.58748	Asia/Kathmandu	0
+aphredada		Āphreḍā̃ḍā		NP	5			Lumbini Province	लुम्बिनी	27.85123	83.76499	Asia/Kathmandu	0
+apchaur		Ā̃pchaur		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.8247	83.12415	Asia/Kathmandu	0
+apchaur		Ā̃pchaur		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.89129	82.82524	Asia/Kathmandu	0
+aphar		Ā̃phar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52726	80.47376	Asia/Kathmandu	0
+apchaur		Ā̃pchaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.0623	82.82353	Asia/Kathmandu	0
+apchaur		Ā̃pchaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.07216	82.78202	Asia/Kathmandu	0
+apiacas		Apiacás		BR	14					-9.5622	-57.39011	America/Cuiaba	0
+aphala		Āphalā		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61141	80.71595	Asia/Kathmandu	0
+apchaur		Ā̃pchaur		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.23857	82.63427	Asia/Kathmandu	0
+		Apumiri		NG	45					5.51398	7.44758	Africa/Lagos	0
+apchaur		Ā̃pchaur		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.10988	84.3076	Asia/Kathmandu	0
+apchaur		Āpchaur		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.10373	84.48484	Asia/Kathmandu	0
+apgairi		Ā̃pgairi̇̄		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.06541	84.45715	Asia/Kathmandu	0
+aptar		Ā̃pṭār		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.02221	84.48862	Asia/Kathmandu	0
+appipal		Ā̃ppipal		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.07057	84.53914	Asia/Kathmandu	0
+apswara		Ā̃pswā̃rā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.08434	84.67662	Asia/Kathmandu	0
+apchaur		Ā̃pchaur		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.02591	84.62784	Asia/Kathmandu	0
+aptyad		Aptyāḍ		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44435	80.2509	Asia/Kathmandu	0
+aphalbatta		Aphalbaṭṭā		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27235	80.45897	Asia/Kathmandu	0
+aptar		Ā̃pṭār		NP	1	Morang	मोरङ	Koshi	कोशी	26.79138	87.36667	Asia/Kathmandu	0
+apchaur		Ā̃pchaur		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75633	84.99594	Asia/Kathmandu	0
+apswara		Ā̃pswā̃rā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.01581	84.67508	Asia/Kathmandu	0

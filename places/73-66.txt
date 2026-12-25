@@ -1,0 +1,12 @@
+		Sfax		TN	32					34.74056	10.76028	Africa/Tunis	280566
+sfantu gheorghe		Sfântu Gheorghe		RO	15					45.86667	25.78333	Europe/Bucharest	50080
+		Sfizef		DZ	30					35.23464	-0.24435	Africa/Algiers	27914
+		Sferracavallo		IT	15					38.2	13.28333	Europe/Rome	7800
+sfantu gheorghe		Sfântu Gheorghe		RO	22					44.65	26.83333	Europe/Bucharest	2154
+		Sforzacosta		IT	10					43.25676	13.42284	Europe/Rome	2102
+		Sferracavallo		IT	18					42.72631	12.09569	Europe/Rome	1990
+sfintesti		Sfinţeşti		RO	35					44.18333	25.1	Europe/Bucharest	1437
+		Sfaranda		IT	15					38.05815	14.83147	Europe/Rome	1294
+sfarcea		Sfârcea		RO	17					44.48613	23.54661	Europe/Bucharest	1130
+sfantu gheorghe		Sfântu Gheorghe		RO	37					44.896	29.59294	Europe/Bucharest	979
+		Sfruz		IT	17					46.33961	11.12377	Europe/Rome	313

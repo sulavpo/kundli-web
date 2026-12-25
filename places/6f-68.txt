@@ -1,0 +1,41 @@
+		Ohafia-Ifigh		NG	45					5.61455	7.81191	Africa/Lagos	73355
+		Ohligs		DE	07					51.15	7.0	Europe/Berlin	43063
+		Ohrid		MK	E2					41.11701	20.80175	Europe/Skopje	42033
+		Ohangaron		UZ	14					40.90639	69.63833	Asia/Tashkent	37784
+oharu		Ōharu		JP	01					35.17457	136.82014	Asia/Tokyo	32399
+ohegy		Óhegy		HU	05					47.47803	19.1479	Europe/Budapest	25842
+ohringen		Öhringen		DE	01					49.19884	9.5072	Europe/Berlin	22765
+ohara		Ōhara		JP	04					35.24761	140.39289	Asia/Tokyo	20226
+		Ohlsdorf		DE	04					53.62594	10.03145	Europe/Berlin	14942
+		Ohain		BE	WAL					50.69885	4.4698	Europe/Brussels	5977
+ohira		Ōhira		JP	24					38.47138	140.8715	Asia/Tokyo	5918
+		Ohn Hne Kone		MM	17					17.10699	96.2563	Asia/Yangon	4620
+		Ohey		BE	WAL					50.4357	5.12375	Europe/Brussels	4324
+ohningen		Öhningen		DE	01					47.66186	8.88674	Europe/Berlin	3761
+		Ohioville		US	PA					40.67923	-80.49479	America/New_York	3473
+		Ohlstadt		DE	02					47.63333	11.23333	Europe/Berlin	3368
+		Ohope Beach		NZ	E8					-37.97519	177.07588	Pacific/Auckland	3250
+		Ohlsbach		DE	01					48.43222	7.99384	Europe/Berlin	3176
+		Ohanavan		AM	01					40.3485	44.38717	Asia/Yerevan	2738
+		Ohorn		DE	13					51.17199	14.04669	Europe/Berlin	2500
+		Ohuatipa		MX	13					20.89308	-98.26092	America/Mexico_City	2130
+		Ohmden		DE	01					48.64599	9.52698	Europe/Berlin	1733
+		Ohuapan		MX	30					19.25222	-96.98673	America/Mexico_City	1666
+		Ohrobec		CZ	88					49.94172	14.43203	Europe/Prague	1571
+		Ohakune		NZ	F3					-39.40824	175.40021	Pacific/Auckland	1570
+		Ohsweken		CA	08					43.06681	-80.11635	America/Toronto	1500
+		Ohuilapam		MX	30					18.40204	-95.26279	America/Mexico_City	1474
+		Ohrady		SK	07					47.98333	17.7	Europe/Bratislava	1359
+		Ohlungen		FR	44					48.81352	7.70225	Europe/Paris	1347
+		Ohinemutu		NZ	E8					-38.15	176.28333	Pacific/Auckland	1260
+		Ohatchee		US	AL					33.78343	-86.00247	America/Chicago	1146
+		Ohkay Owingeh		US	NM					36.05082	-106.06897	America/Denver	1143
+		Ohlsdorf		AT	04					47.96073	13.79145	Europe/Vienna	1093
+		Ohrazenice		CZ	83					50.59765	15.12596	Europe/Prague	1055
+		Ohaba		RO	01					46.06667	23.78333	Europe/Bucharest	916
+		Ohanes		ES	51					37.03861	-2.74524	Europe/Madrid	865
+ohaba lunga		Ohaba Lungă		RO	36					45.9074	21.98535	Europe/Bucharest	418
+		Ohamrekot		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.95899	81.57966	Asia/Kathmandu	0
+		Ohauda		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.14893	81.58616	Asia/Kathmandu	0
+		Ohebung		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.86325	83.74352	Asia/Kathmandu	0
+		Ohhapadi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81544	83.76197	Asia/Kathmandu	0

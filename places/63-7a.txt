@@ -1,0 +1,56 @@
+czestochowa		Częstochowa		PL	83					50.79646	19.12409	Europe/Warsaw	248125
+		Czechowice-Dziedzice		PL	83					49.91342	19.00479	Europe/Warsaw	34703
+czeladz		Czeladź		PL	83					50.31542	19.07824	Europe/Warsaw	34308
+		Czerwionka-Leszczyny		PL	83					50.15007	18.67762	Europe/Warsaw	28740
+czluchow		Człuchów		PL	82					53.66722	17.35883	Europe/Warsaw	13350
+czarnkow		Czarnków		PL	86					52.90214	16.56413	Europe/Warsaw	11562
+czarna bialostocka		Czarna Białostocka		PL	81					53.30509	23.28146	Europe/Warsaw	9592
+		Czersk		PL	82					53.79589	17.97647	Europe/Warsaw	9390
+		Czaplinek		PL	87					53.55775	16.23333	Europe/Warsaw	6933
+		Czarne		PL	82					53.6842	16.93834	Europe/Warsaw	6035
+		Czaniec		PL	83					49.85071	19.25354	Europe/Warsaw	5536
+		Czerwonak		PL	86					52.46459	16.98169	Europe/Warsaw	5432
+czempin		Czempiń		PL	86					52.14404	16.76408	Europe/Warsaw	5093
+czarny bor		Czarny Bór		PL	72					50.77083	16.1305	Europe/Warsaw	4769
+czerwiensk		Czerwieńsk		PL	76					52.01289	15.42317	Europe/Warsaw	4197
+		Czemierniki		PL	75					51.67298	22.63887	Europe/Warsaw	3700
+		Czarny Dunajec		PL	77					49.43663	19.85161	Europe/Warsaw	3594
+		Czarna Woda		PL	82					53.84458	18.10006	Europe/Warsaw	3227
+czyzowice		Czyżowice		PL	83					49.9849	18.40433	Europe/Warsaw	3128
+czarnowasy		Czarnowąsy		PL	79					50.72858	17.89819	Europe/Warsaw	3108
+		Czudec		PL	80					49.94487	21.84134	Europe/Warsaw	2900
+		Czernikowo		PL	73					52.94688	18.93803	Europe/Warsaw	2752
+czyzew		Czyżew		PL	81					52.79768	22.31237	Europe/Warsaw	2670
+		Czeremcha		PL	81					52.51667	23.35	Europe/Warsaw	2640
+		Czerniejewo		PL	86					52.4264	17.48925	Europe/Warsaw	2612
+		Czarna		PL	80					50.06717	21.25614	Europe/Warsaw	2474
+czlopa		Człopa		PL	87					53.08856	16.12098	Europe/Warsaw	2370
+czchow		Czchów		PL	77					49.83726	20.68056	Europe/Warsaw	2256
+		Czernica		PL	83					50.08391	18.40068	Europe/Warsaw	2100
+czarkow		Czarków		PL	83					50.01833	18.90678	Europe/Warsaw	1924
+czernichow		Czernichów		PL	77					49.9892	19.68115	Europe/Warsaw	1707
+		Czarna		PL	80					50.10979	22.18165	Europe/Warsaw	1600
+		Czermin		PL	80					50.33911	21.33356	Europe/Warsaw	1557
+czarna gora		Czarna Góra		PL	77					49.37662	20.13047	Europe/Warsaw	1506
+		Czaszyn		PL	80					49.44854	22.2165	Europe/Warsaw	1433
+czarnozyly		Czarnożyły		PL	74					51.28533	18.56106	Europe/Warsaw	1300
+		Czarnocin		PL	74					51.59142	19.68158	Europe/Warsaw	1300
+		Czapury		PL	86					52.31719	16.91268	Europe/Warsaw	1256
+		Czarnochowice		PL	77					50.00471	20.0679	Europe/Warsaw	1245
+czerwinsk nad wisla		Czerwińsk Nad Wisłą		PL	78					52.39828	20.3096	Europe/Warsaw	1200
+		Czernica		PL	72					51.04609	17.2451	Europe/Warsaw	1186
+czulow		Czułów		PL	77					50.05956	19.70106	Europe/Warsaw	1119
+czarna dabrowka		Czarna Dąbrówka		PL	82					54.35631	17.56456	Europe/Warsaw	1112
+czajkow		Czajków		PL	86					51.49197	18.32726	Europe/Warsaw	1100
+		Czerwonka		PL	85					53.91627	20.89685	Europe/Warsaw	1090
+		Czerniewice		PL	73					52.51157	19.08694	Europe/Warsaw	1027
+		Czastary		PL	74					51.25869	18.31953	Europe/Warsaw	1024
+czernichow		Czernichów		PL	83					49.75443	19.20947	Europe/Warsaw	1021
+		Czarna		PL	80					49.33116	22.65896	Europe/Warsaw	792
+		Czermin		PL	86					51.95008	17.74957	Europe/Warsaw	789
+		Czerniewice		PL	74					51.65419	20.15553	Europe/Warsaw	730
+		Czerwin		PL	78					52.94905	21.75842	Europe/Warsaw	700
+		Czernice Borowe		PL	78					53.03197	20.71944	Europe/Warsaw	480
+		Czarnia		PL	78					53.35614	21.1952	Europe/Warsaw	457
+		Czarnocin		PL	84					50.3408	20.5162	Europe/Warsaw	410
+		Czerwonka		PL	78					52.89254	21.21494	Europe/Warsaw	150

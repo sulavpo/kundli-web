@@ -1,0 +1,4 @@
+		E--Gaun		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.61191	80.71862	Asia/Kathmandu	0
+		E--Gaun		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.62176	80.72011	Asia/Kathmandu	0
+e-gau		E-Gāũ		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.62216	80.71415	Asia/Kathmandu	0
+e-gau		E-Gāũ		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.6096	80.71525	Asia/Kathmandu	0

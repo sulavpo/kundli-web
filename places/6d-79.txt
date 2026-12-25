@@ -1,0 +1,177 @@
+		Mysuru		IN	19					12.29791	76.63925	Asia/Kolkata	920550
+		Mykolayiv		UA	16					46.97625	31.99296	Europe/Kyiv	470011
+my tho		Mỹ Tho		VN	82					10.36004	106.35996	Asia/Ho_Chi_Minh	270700
+		Mymensingh		BD	H					24.75636	90.40646	Asia/Dhaka	225126
+		Myeik		MM	12					12.43954	98.60028	Asia/Yangon	173298
+		Mytishchi		RU	47					55.91099	37.72964	Europe/Moscow	160542
+		Myingyan		MM	08					21.46002	95.3884	Asia/Yangon	141713
+		Mykilska Borshchahivka		UA	12					50.42638	30.37442	Europe/Kyiv	127400
+my hao		Mỹ Hào		VN	33					20.91667	106.08333	Asia/Bangkok	115608
+myonggan-dong		Myŏnggan-dong		KP	17					41.13722	129.49472	Asia/Pyongyang	99557
+		Myitkyina		MM	04					25.38327	97.39637	Asia/Yangon	90894
+myslowice		Mysłowice		PL	83					50.20745	19.16668	Europe/Warsaw	72124
+		Mykytivskyi		UA	05					48.31421	38.00378	Europe/Kyiv	70474
+myongch'on		Myŏngch’ŏn		KP	17					41.07056	129.42917	Asia/Pyongyang	65797
+		Myaungmya		MM	03					16.59875	94.92111	Asia/Yangon	58205
+		Myaydo		MM	15					19.36838	95.21512	Asia/Yangon	57395
+		My Drarga		MA	09					30.37733	-9.47342	Africa/Casablanca	55631
+		Myrnohrad		UA	05					48.3099	37.26513	Europe/Kyiv	46098
+		Myawaddy		MM	05					16.68911	98.50893	Asia/Yangon	45000
+		Myski		RU	29					53.71631	87.79652	Asia/Novokuznetsk	44082
+		Myanaung		MM	03					18.28651	95.32014	Asia/Yangon	42252
+		Myrhorod		UA	18					49.96464	33.60861	Europe/Kyiv	39575
+myszkow		Myszków		PL	83					50.5752	19.32461	Europe/Warsaw	33273
+		Myrtle Beach		US	SC					33.68906	-78.88669	America/New_York	31035
+		Myoko		JP	29					37.02534	138.25561	Asia/Tokyo	30383
+		Mytilene		GR	ESYE41					39.10772	26.55529	Europe/Athens	28322
+my lai		Mỹ Lại		VN	51					15.18764	108.88904	Asia/Ho_Chi_Minh	23978
+my khe		Mỹ Khê		VN	51					15.15	108.9	Asia/Ho_Chi_Minh	23978
+		Myenigon		MM	17					16.80623	96.13506	Asia/Yangon	18614
+		Myo Thit Ka		MM	17					16.87373	96.09702	Asia/Yangon	18491
+myyrmaeki		Myyrmäki		FI	01					60.26711	24.84713	Europe/Helsinki	18393
+myslenice		Myślenice		PL	77					49.83383	19.9383	Europe/Warsaw	17686
+		Myrtle Grove		US	FL					30.42103	-87.30747	America/Chicago	15870
+myoden		Myōden		JP	04					35.69355	139.92902	Asia/Tokyo	14646
+		Mykolayiv		UA	15					49.5255	23.9779	Europe/Kyiv	14498
+		Mykolaivka		UA	05					48.86193	37.76835	Europe/Kyiv	14210
+		Myllypuro		FI	01					60.22207	25.06741	Europe/Helsinki	12821
+mysliborz		Myślibórz		PL	87					52.92382	14.86785	Europe/Warsaw	12092
+		Mykhaylivka		UA	26					47.26863	35.22207	Europe/Kyiv	11949
+		Myrnyi		UA	04					48.38919	35.00277	Europe/Kyiv	11476
+		Myronivka		UA	13					49.66007	30.98225	Europe/Kyiv	11103
+		Mykonos		GR	ESYE42					37.44529	25.32872	Europe/Athens	10704
+		Myjava		SK	06					48.75876	17.56866	Europe/Bratislava	10626
+		Myrzakent		KZ	10					40.66338	68.5451	Asia/Almaty	9752
+		Myrtle Grove		US	NC					34.13462	-77.88165	America/New_York	8875
+		Mystic Island		US	NJ					39.54428	-74.38237	America/New_York	8493
+		Myskhako		RU	38					44.66147	37.76406	Europe/Moscow	7954
+		Myo Thit Ga		MM	17					16.86508	96.09879	Asia/Yangon	7869
+my loc		Mỹ Lộc		VN	42					18.36531	105.75327	Asia/Bangkok	7061
+		Myadzyel		BY	05					54.87894	26.93619	Europe/Minsk	6822
+		Myers Corner		US	NY					41.6062	-73.87291	America/New_York	6790
+mynaemaeki		Mynämäki		FI	02					60.67915	21.99274	Europe/Helsinki	6271
+		Myshkin		RU	88					57.79027	38.454	Europe/Moscow	5932
+		Mysen		NO	13					59.55354	11.32578	Europe/Oslo	5516
+myrina		Mýrina		GR	ESYE41					39.87483	25.06359	Europe/Athens	5406
+		Mykulychyn		UA	06					48.409	24.609	Europe/Kyiv	5221
+myslakowice		Mysłakowice		PL	72					50.84123	15.77894	Europe/Warsaw	5100
+		Myrtletown		US	CA					40.78874	-124.13034	America/Los_Angeles	4675
+		Mytchett		GB	ENG					51.2882	-0.72866	Europe/London	4624
+		Myasnikyan		AM	03					40.18048	43.91949	Asia/Yerevan	4582
+		Myurego		RU	17					42.41087	47.69304	Europe/Moscow	4548
+		Mykolaivka		UA	21					50.94141	34.37373	Europe/Kyiv	4457
+mystras		Mystrás		GR	ESYE25					37.06853	22.37216	Europe/Athens	4238
+		Myrnyi		UA	11					45.30788	33.03501	Europe/Simferopol	4209
+		Mystic		US	CT					41.35427	-71.96646	America/New_York	4205
+		Mytholmroyd		GB	ENG					53.73065	-1.98258	Europe/London	3949
+		Myhove		UA	03					48.15612	25.37574	Europe/Kyiv	3693
+		Mykolayivka		UA	17					47.53898	30.76007	Europe/Kyiv	3629
+		Mykulyntsi		UA	22					49.39187	25.60685	Europe/Kyiv	3604
+		Myrtle Creek		US	OR					43.02012	-123.29312	America/Los_Angeles	3459
+		Mykhaylivka		UA	11					45.11325	33.61071	Europe/Simferopol	3325
+		Myrtleford		AU	07					-36.56104	146.72371	Australia/Melbourne	3285
+		Myerstown		US	PA					40.37454	-76.30273	America/New_York	3140
+		Myllytulli		FI	17					65.01578	25.48313	Europe/Helsinki	3067
+		Mylau		DE	13					50.61861	12.26535	Europe/Berlin	3041
+		Mya Kaing		MM	17					16.58588	96.52793	Asia/Yangon	3034
+mysiadlo		Mysiadło		PL	78					52.10216	21.01856	Europe/Warsaw	3000
+		Myszyniec		PL	78					53.38055	21.34961	Europe/Warsaw	2980
+		Mynai		UA	25					48.5888	22.27502	Europe/Kyiv	2973
+		Myrne		UA	26					46.95033	35.4415	Europe/Kyiv	2944
+		Myropillia		UA	21					51.0244	35.24517	Europe/Kyiv	2873
+		Myrne		UA	26					46.71826	35.26426	Europe/Kyiv	2859
+		Myrtle Bank		AU	05					-34.96057	138.63377	Australia/Adelaide	2826
+		Mykhailo-Kotsiubynske		UA	02					51.4512	31.07822	Europe/Kyiv	2797
+		Myauk Chaung		MM	17					16.54715	96.03914	Asia/Yangon	2784
+		Mysholovka		UA	12					50.37439	30.53054	Europe/Kyiv	2600
+		Mykhaylivka		UA	17					45.94961	29.69661	Europe/Kyiv	2577
+		Myrtle Point		US	OR					43.06483	-124.13899	America/Los_Angeles	2514
+		Myrne		UA	17					46.4681	30.37136	Europe/Kyiv	2443
+		Mykhailivka		UA	14					48.4976	38.90043	Europe/Kyiv	2350
+		Myllyoja		FI	17					65.01908	25.55286	Europe/Helsinki	2345
+		Myan-Gokro		CI	90					8.00934	-5.41871	Africa/Abidjan	2334
+		Mykhailivka		UA	08					46.28108	32.65337	Europe/Kyiv	2152
+		Mykolaivka		UA	14					48.59042	39.52212	Europe/Kyiv	2135
+		Myhiia		UA	16					48.03496	30.95376	Europe/Kyiv	2099
+		Myre		NO	09					68.914	15.07843	Europe/Oslo	2086
+myslachowice		Myślachowice		PL	77					50.18514	19.48116	Europe/Warsaw	2081
+		Myrnopillia		UA	17					46.0584	29.39282	Europe/Kyiv	2043
+		Myshkavichy		BY	06					53.2172	29.512	Europe/Minsk	2000
+		Mykhaylivska Borshchahivka		UA	12					50.40848	30.4164	Europe/Kyiv	2000
+		Myre		NO	09					69.10588	15.96308	Europe/Oslo	1995
+mytilinioi		Mytilinioí		GR	ESYE41					37.72716	26.90747	Europe/Athens	1982
+		Myaundzha		RU	44					63.04421	147.1821	Asia/Magadan	1977
+		Myatlevo		RU	25					54.89693	35.67619	Europe/Moscow	1969
+		Myshuryn Rih		UA	04					48.82689	33.95112	Europe/Kyiv	1945
+		Mykhaylo-Laryne		UA	16					47.10757	32.20426	Europe/Kyiv	1918
+		Myaree		AU	08					-32.04	115.81761	Australia/Perth	1914
+		Myrne		UA	08					46.25004	33.46561	Europe/Kyiv	1880
+		Mytikas		GR	ESYE24					38.44373	23.65365	Europe/Athens	1808
+		Myazhysyatki		BY	06					53.7776	30.1765	Europe/Minsk	1807
+		Mys-Kamennyy		RU	87					68.45972	73.59028	Asia/Yekaterinburg	1745
+		Myersville		US	MD					39.5051	-77.56638	America/New_York	1708
+myrskylae		Myrskylä		FI	01					60.66965	25.8475	Europe/Helsinki	1706
+		Mykolayivka		UA	17					46.37305	29.40531	Europe/Kyiv	1678
+myto		Mýto		CZ	87					49.78904	13.73461	Europe/Prague	1640
+		Myrne		UA	05					47.42623	37.73436	Europe/Kyiv	1631
+		Myrne		UA	05					48.86317	37.54157	Europe/Kyiv	1587
+		Mykhaylivka		UA	16					47.13689	31.62523	Europe/Kyiv	1574
+		Myrne		UA	17					45.58001	29.46065	Europe/Kyiv	1548
+		Mykolayivka		UA	17					45.90706	30.22221	Europe/Kyiv	1516
+		Mykhalcha		UA	03					48.24848	25.85207	Europe/Kyiv	1490
+		Mynkivtsi		UA	09					48.85358	27.10879	Europe/Kyiv	1479
+myggenaes		Myggenäs		SE	28					58.06176	11.74936	Europe/Stockholm	1460
+		Mykolaivka		UA	17					46.30549	30.33226	Europe/Kyiv	1448
+		Mylor Bridge		GB	ENG					50.18506	-5.07963	Europe/London	1443
+		Mykolayivka		UA	17					47.53673	30.24611	Europe/Kyiv	1423
+		Myrivka		UA	13					49.92974	30.62215	Europe/Kyiv	1335
+		Mynaral		KZ	17					45.44344	73.65453	Asia/Almaty	1303
+myllymaeki		Myllymäki		FI	09					60.9616	28.0304	Europe/Helsinki	1269
+		Mykolaivka		UA	16					47.75293	32.84704	Europe/Kyiv	1264
+		Mykhailivka		UA	18					49.29895	34.86465	Europe/Kyiv	1264
+		Mykolayivka-Novorosiyska		UA	17					46.13444	29.90417	Europe/Kyiv	1218
+myrsini		Myrsíni		GR	ESYE23					37.92117	21.237	Europe/Athens	1213
+		Myaksa		RU	85					58.8889	38.1938	Europe/Moscow	1143
+myki		Mýki		GR	ESYE11					41.24384	24.92084	Europe/Athens	1130
+		Mylor		AU	05					-35.04303	138.759	Australia/Adelaide	1091
+		Mylove		UA	08					47.06562	33.62979	Europe/Kyiv	1071
+		Myloradove		UA	18					49.82238	34.75309	Europe/Kyiv	1059
+		Myrove		UA	04					47.77272	34.73042	Europe/Kyiv	1028
+		Mykilske		UA	10					48.96655	33.05003	Europe/Kyiv	1012
+		Mykolayivske		UA	16					46.92924	32.1256	Europe/Kyiv	1006
+mykanow		Mykanów		PL	83					50.9236	19.2005	Europe/Warsaw	1002
+		Myra		NO	42					58.74921	8.86254	Europe/Oslo	781
+		Mysovoe		UA	11					45.44788	35.83528	Europe/Simferopol	429
+	म्याग्दी	Myagdi	म्याग्दी	NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.34664	83.56699	Asia/Kathmandu	0
+		Mykolaivka		UA	21					51.05614	34.66442	Europe/Kyiv	0
+		Mykolaivka		UA	04					48.36143	34.68506	Europe/Kyiv	0
+		Myropil		UA	27					50.10965	27.69689	Europe/Kyiv	0
+		Mykhailiuchka		UA	09					50.28842	27.30929	Europe/Kyiv	0
+		Mykhailivka		UA	26					47.95371	35.257	Europe/Kyiv	0
+		Mykhailo-Lukasheve		UA	26					47.95491	35.59088	Europe/Kyiv	0
+my xuyen		Mỹ Xuyên		VN	92					9.56006	105.98984	Asia/Ho_Chi_Minh	0
+my tho		Mỹ Thọ		VN	82					10.44267	105.69508	Asia/Ho_Chi_Minh	0
+my loc		Mỹ Lộc		VN	37					20.44111	106.10238	Asia/Bangkok	0
+		Myal Neta		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.97113	83.20155	Asia/Kathmandu	0
+		Myal Neta		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.96798	83.19277	Asia/Kathmandu	0
+		Myahalpani		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.00642	83.20909	Asia/Kathmandu	0
+		Myaltuppa		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.96509	83.2646	Asia/Kathmandu	0
+		Myal Pokhari		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.98278	83.14036	Asia/Kathmandu	0
+		Myalkhal		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.20726	83.03972	Asia/Kathmandu	0
+		Myaudi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23	83.5379	Asia/Kathmandu	0
+		Myaudi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22305	83.53904	Asia/Kathmandu	0
+		Myagdi Matha		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.66419	83.32299	Asia/Kathmandu	0
+		Myangrung		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85678	83.72969	Asia/Kathmandu	0
+		Myari		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61808	81.24345	Asia/Kathmandu	0
+		Myabari		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.07372	84.28816	Asia/Kathmandu	0
+		Myanglung		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.11571	87.54184	Asia/Kathmandu	0
+		Myanglung Bajar		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.12408	87.54347	Asia/Kathmandu	0
+		Myachha		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.84268	87.11571	Asia/Kathmandu	0
+		Myliach		UA	19					51.6746	26.74409	Europe/Kyiv	0
+		Myrohoshcha Druha		UA	19					50.42335	25.85499	Europe/Kyiv	0
+		Myakhu		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.11259	86.35749	Asia/Kathmandu	0
+my phuoc		Mỹ Phước		VN	82					10.47711	106.19256	Asia/Ho_Chi_Minh	0
+		Myroliubne		UA	09					49.65674	27.20135	Europe/Kyiv	0
+myanlun		Myāṅluṅ		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.11565	87.5399	Asia/Kathmandu	0
+		Myoryang		KR	16					35.25755	126.54315	Asia/Seoul	0
+myanrun		Myāṅruṅ		NP	5			Lumbini Province	लुम्बिनी	27.85579	83.72716	Asia/Kathmandu	0

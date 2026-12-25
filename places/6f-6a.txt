@@ -1,0 +1,70 @@
+		Ojo de Agua		MX	15					19.68028	-99.01	America/Mexico_City	386290
+ojima		Ōjima		JP	40					35.68917	139.83282	Asia/Tokyo	63254
+		Ojiya		JP	29					37.3	138.8	Asia/Tokyo	34704
+		Ojinaga		MX	06					29.56689	-104.54487	America/Ojinaga	28040
+		Oji		JP	28					34.5986	135.70214	Asia/Tokyo	24043
+oji		Ōji		JP	40					35.75736	139.7372	Asia/Tokyo	23651
+		Ojus		US	FL					25.94843	-80.1506	America/New_York	18036
+		Ojuelos de Jalisco		MX	14					21.86367	-101.59336	America/Mexico_City	11881
+		Ojai		US	CA					34.44805	-119.24289	America/Los_Angeles	7627
+		Ojocaliente		MX	01					21.87703	-102.67527	America/Mexico_City	6914
+ojwah		Ojwāh		IN	07					28.56938	76.9084	Asia/Kolkata	4856
+ojaksar		Ojāksar		IR	35					36.68812	52.61087	Asia/Tehran	3511
+		Ojdula		RO	15					45.98333	26.25	Europe/Bucharest	3464
+		Ojo de Agua de Palmillas		MX	25					22.61972	-105.60389	America/Mazatlan	2833
+		Ojojona		HN	08					13.93389	-87.29583	America/Tegucigalpa	2790
+		Ojika		JP	27					33.18333	129.06667	Asia/Tokyo	2588
+ojen		Ojén		ES	51					36.56486	-4.85561	Europe/Madrid	2347
+		Ojo de Agua		HN	07					14.01667	-86.35	America/Tegucigalpa	2330
+		Ojo de Agua		MX	15					19.21542	-99.77132	America/Mexico_City	2083
+		Ojo de Agua del Refugio		MX	11					21.01441	-100.3174	America/Mexico_City	1796
+		Ojo de Agua de Ballesteros		MX	11					20.22831	-100.82561	America/Mexico_City	1764
+		Ojo de Agua		MX	13					19.97635	-99.44498	America/Mexico_City	1648
+		Ojo Seco		MX	11					20.38626	-100.79622	America/Mexico_City	1571
+		Ojitos		MX	32					24.30879	-103.34438	America/Mexico_City	1490
+		Ojakkala		FI	01					60.36881	24.38425	Europe/Helsinki	1426
+		Ojo de Agua de la Trinidad		MX	11					20.39278	-100.63227	America/Mexico_City	1408
+		Ojo de Agua de Solano		MX	24					21.98533	-100.07946	America/Mexico_City	1373
+		Ojos de Agua		HN	05					14.7057	-88.81617	America/Tegucigalpa	1340
+		Ojo Caliente		MX	24					21.84678	-100.75375	America/Mexico_City	1305
+		Ojo de Agua de Bucio		MX	16					19.78045	-100.72801	America/Mexico_City	1264
+		Ojo de Agua		MX	15					19.97117	-99.46974	America/Mexico_City	1221
+		Ojo de Agua		MX	24					22.44378	-100.09283	America/Mexico_City	1213
+		Ojo de Agua		MX	22					20.34773	-100.03501	America/Mexico_City	1185
+		Ojos de Agua		HN	04					14.6	-87.93333	America/Tegucigalpa	1146
+		Ojo de Agua		MX	05					16.15773	-91.75794	America/Mexico_City	1119
+		Ojite Rancho Nuevo		MX	30					20.96944	-97.52806	America/Mexico_City	1116
+ojo de agua de moran		Ojo de Agua de Morán		MX	14					20.59472	-102.52972	America/Mexico_City	1113
+		Ojo de Agua		MX	24					21.96149	-99.11417	America/Mexico_City	1107
+		Ojo de Agua de Mendoza		MX	11					20.16566	-100.56949	America/Mexico_City	1090
+		Ojo de Agua de Crucitas		MX	01					21.96411	-101.95182	America/Mexico_City	1078
+		Ojo de Rana		MX	16					20.0477	-102.89301	America/Mexico_City	1057
+ojrzen		Ojrzeń		PL	78					52.7657	20.54315	Europe/Warsaw	750
+ojos		Ojós		ES	31					38.147	-1.34261	Europe/Madrid	597
+		Ojos Negros		ES	52					40.7375	-1.49875	Europe/Madrid	526
+		Ojacastro		ES	27					42.3472	-3.0049	Europe/Madrid	218
+		Ojos-Albos		ES	55					40.70596	-4.51633	Europe/Madrid	58
+ojhena		Ojhenā		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.99171	80.71924	Asia/Kathmandu	0
+		Oju		NG	26					6.84526	8.41914	Africa/Lagos	0
+		Ojoto		NG	25					6.05842	6.86124	Africa/Lagos	0
+		Oji River		NG	47					6.25563	7.27025	Africa/Lagos	0
+		Ojota		NG	05					6.57806	3.38686	Africa/Lagos	0
+		Ojagi		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.03571	84.94527	Asia/Kathmandu	0
+		Ojhathum		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.01236	83.19741	Asia/Kathmandu	0
+		Ojhagaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08724	80.79306	Asia/Kathmandu	0
+		Ojhagaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12583	80.6919	Asia/Kathmandu	0
+		Ojheli		NP	1	Ilam	इलाम	Koshi	कोशी	26.82434	88.04872	Asia/Kathmandu	0
+		Ojhena		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.99274	80.72115	Asia/Kathmandu	0
+		Ojhawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.67341	82.86035	Asia/Kathmandu	0
+		Ojhagaun		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20174	84.15945	Asia/Kathmandu	0
+		Ojhatar		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.61329	85.65352	Asia/Kathmandu	0
+		Ojhabesi		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.56686	85.64997	Asia/Kathmandu	0
+		Ojhaban		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.59481	82.30143	Asia/Kathmandu	0
+		Ojhagaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98901	84.41606	Asia/Kathmandu	0
+		Oja		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.06852	83.98679	Asia/Kathmandu	0
+		Ojagaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.08585	84.26737	Asia/Kathmandu	0
+		Ojhagaun		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.4053	87.64716	Asia/Kathmandu	0
+		Ojithok		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.35625	87.79259	Asia/Kathmandu	0
+ojhagau		Ojhāgāũ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98741	84.41407	Asia/Kathmandu	0
+ojhagau		Ojhāgāũ		NP	1			Koshi	कोशी	27.40121	87.64411	Asia/Kathmandu	0
+ojagau		Ojāgāũ		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.08442	84.26523	Asia/Kathmandu	0

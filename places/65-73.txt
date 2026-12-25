@@ -1,0 +1,501 @@
+		Esenyurt		TR	34					41.02697	28.67732	Europe/Istanbul	983571
+eskisehir		Eskişehir		TR	26					39.77667	30.52056	Europe/Istanbul	921630
+		Essen		DE	07					51.45657	7.01228	Europe/Berlin	593085
+		Esenler		TR	34					41.0435	28.87619	Europe/Istanbul	520235
+		Esna		EG	23					25.29336	32.55402	Africa/Cairo	462787
+		Eslamshahr		IR	26					35.55222	51.23504	Asia/Tehran	450000
+		Espoo		FI	01					60.2052	24.6522	Europe/Helsinki	323910
+		Esmeraldas		EC	09					0.9592	-79.65397	America/Guayaquil	218727
+		Escuintla		GT	06					14.30097	-90.78816	America/Guatemala	156313
+		Escondido		US	CA					33.11921	-117.08642	America/Los_Angeles	151038
+		Esuk Oron		NG	21					4.80293	8.25341	Africa/Lagos	112033
+		Escalante		PH	06					10.84028	123.49917	Asia/Manila	97050
+esteli		Estelí		NI	05					13.09291	-86.35589	America/Managua	96422
+		Esslingen		DE	01					48.73961	9.30473	Europe/Berlin	92390
+eslamabad-e gharb		Eslāmābād-e Gharb		IR	13					34.1089	46.52988	Asia/Tehran	90559
+		Esmeraldas		BR	15					-19.7625	-44.31389	America/Sao_Paulo	85598
+		Essaouira		MA	07					31.5125	-9.77	Africa/Casablanca	85137
+		Esteio		BR	23					-29.86139	-51.17917	America/Sao_Paulo	76137
+		Esbjerg		DK	21					55.47028	8.45187	Europe/Copenhagen	71698
+		Eskilstuna		SE	18					59.36661	16.5077	Europe/Stockholm	67359
+		Estepona		ES	51					36.42764	-5.14589	Europe/Madrid	67012
+estancia		Estância		BR	28					-11.26833	-37.43833	America/Maceio	65078
+		Escada		BR	30					-8.35917	-35.22361	America/Recife	62174
+esfarayen		Esfarāyen		IR	43					37.07645	57.51009	Asia/Tehran	59490
+		Espinal		CO	28					4.14924	-74.88429	America/Bogota	56213
+		Eschweiler		DE	07					50.81854	6.27184	Europe/Berlin	55778
+		Estancia		PH	06					11.4551	123.152	Asia/Manila	54882
+		Esher		GB	ENG					51.36969	-0.36693	Europe/London	52392
+estancia velha		Estância Velha		BR	23					-29.64833	-51.17389	America/Sao_Paulo	50672
+		eSikhaleni		ZA	02					-28.87097	31.89961	Africa/Johannesburg	49265
+		Esplugues de Llobregat		ES	56					41.37732	2.08809	Europe/Madrid	46355
+		Esperanza		DO	27					19.58469	-70.98489	America/Santo_Domingo	42169
+		Esperantina		BR	20					-3.90167	-42.23361	America/Fortaleza	40970
+espirito santo do pinhal		Espírito Santo do Pinhal		BR	27					-22.19591	-46.74884	America/Sao_Paulo	39816
+		Essex		US	MD					39.30927	-76.47496	America/New_York	39262
+		Es Senia		DZ	09					35.64779	-0.62397	Africa/Algiers	39064
+		Esperanza		MX	26					27.58046	-109.93119	America/Hermosillo	38969
+		Esplanada		BR	05					-11.79611	-37.945	America/Bahia	37578
+		Esch-sur-Alzette		LU	ES					49.49583	5.98056	Europe/Luxembourg	36625
+estahban		Estahbān		IR	07					29.1266	54.0421	Asia/Tehran	36410
+		Esperanza		AR	21					-31.44957	-60.93153	America/Argentina/Cordoba	35885
+		Esim		GH	09					4.86641	-2.24181	Africa/Accra	35487
+		Esposende		PT	04					41.5361	-8.78201	Europe/Lisbon	34625
+		Estreito		BR	13					-6.55573	-47.44149	America/Fortaleza	33294
+		Esik		KZ	01					43.3552	77.45245	Asia/Almaty	32995
+		Espinho		PT	02					41.00763	-8.64125	Europe/Lisbon	32786
+		Estrela		BR	23					-29.50194	-51.96639	America/Sao_Paulo	32183
+esperanca		Esperança		BR	17					-7.03306	-35.85722	America/Fortaleza	31231
+		Estero		US	FL					26.43814	-81.80675	America/New_York	30799
+		Escuinapa de Hidalgo		MX	25					22.83474	-105.77766	America/Mazatlan	30790
+		Espinosa		BR	15					-14.92611	-42.81917	America/Sao_Paulo	30443
+eshtehard		Eshtehārd		IR	44					35.7255	50.3662	Asia/Tehran	29993
+escarcega		Escárcega		MX	04					18.60891	-90.74544	America/Merida	29477
+espigao doeste		Espigão dOeste		BR	24					-11.52472	-61.01278	America/Porto_Velho	29414
+		Esztergom		HU	12					47.7928	18.74148	Europe/Budapest	28785
+		Esquel		AR	04					-42.91147	-71.31947	America/Argentina/Catamarca	28486
+eseka		Eséka		CM	11					3.65	10.76667	Africa/Douala	27928
+		Estcourt		ZA	02					-29.01269	29.86619	Africa/Johannesburg	26444
+		Esquina		AR	06					-30.01476	-59.5289	America/Argentina/Cordoba	26399
+		Espelkamp		DE	07					52.38141	8.62303	Europe/Berlin	26378
+		Espargos		CV	08					16.75524	-22.9446	Atlantic/Cape_Verde	24500
+		Estrela		BR	23					-28.06111	-50.93833	America/Sao_Paulo	24200
+		Espera Feliz		BR	15					-20.65028	-41.90722	America/Sao_Paulo	24102
+		Estoril		PT	14					38.70571	-9.39773	Europe/Lisbon	23700
+estacio		Estácio		BR	21					-22.91817	-43.20397	America/Sao_Paulo	23260
+		Estrella		ES	29					40.41409	-3.66553	Europe/Madrid	22649
+		Eschborn		DE	05					50.14328	8.57111	Europe/Berlin	22403
+		Esparreguera		ES	56					41.53809	1.87025	Europe/Madrid	21855
+		Esquilino		IT	07					41.89931	12.5139	Europe/Rome	21263
+		Essendon		AU	07					-37.74981	144.9109	Australia/Melbourne	21240
+		Essling		AT	09					48.21289	16.52442	Europe/Vienna	21200
+		Eschwege		DE	05					51.18386	10.05329	Europe/Berlin	21191
+esquias		Esquías		HN	04					14.74392	-87.3712	America/Tegucigalpa	21009
+		Esquipulas		GT	04					14.56571	-89.35166	America/Guatemala	20674
+		Esmeralda		CU	05					21.85207	-78.11694	America/Havana	20274
+		Eselsberg		DE	01					48.40978	9.95138	Europe/Berlin	19075
+esloev		Eslöv		SE	27					55.83928	13.30393	Europe/Stockholm	18592
+esperantinopolis		Esperantinópolis		BR	13					-4.87697	-44.88208	America/Fortaleza	18311
+		Escuque		VE	21					9.29687	-70.67189	America/Caracas	18128
+		Eslam Qaleh		AF	11					34.66667	61.06667	Asia/Kabul	18086
+		Espoonlahti		FI	01					60.15054	24.65307	Europe/Helsinki	17697
+		Eshowe		ZA	02					-28.88649	31.4699	Africa/Johannesburg	17663
+		Esquimalt		CA	02					48.43569	-123.41174	America/Vancouver	17655
+		Estreito		BR	13					-5.78333	-43.25	America/Fortaleza	17647
+		Esperanza		PH	05					11.7365	124.042	Asia/Manila	17534
+		Este		IT	20					45.22338	11.66379	Europe/Rome	16963
+		Estelle		US	LA					29.84576	-90.10674	America/Chicago	16377
+		Estrela de Alagoas		BR	02					-9.39028	-36.76	America/Maceio	15701
+		Espumoso		BR	23					-28.72472	-52.84972	America/Sao_Paulo	15594
+		Esparza		CR	07					9.99197	-84.66628	America/Costa_Rica	15575
+		Espiye		TR	28					40.94705	38.70299	Europe/Istanbul	15058
+		Estella-Lizarra		ES	32					42.67182	-2.03226	Europe/Madrid	14238
+		Esperance		AU	08					-33.85919	121.89164	Australia/Perth	13883
+		Esil		KZ	03					51.95453	66.40772	Asia/Almaty	13504
+		Esneux		BE	WAL					50.53596	5.56775	Europe/Brussels	13497
+		Esgueira		PT	02					40.64899	-8.62943	Europe/Lisbon	13431
+		Esenguly		TM	02					37.46797	53.97951	Asia/Ashgabat	12918
+		Espartinas		ES	51					37.38154	-6.12578	Europe/Madrid	12648
+		Estepa		ES	51					37.29263	-4.87896	Europe/Madrid	12632
+		Escanaba		US	MI					45.74525	-87.06458	America/Detroit	12334
+estacion manuel		Estación Manuel		MX	28					22.72871	-98.32182	America/Monterrey	12077
+escazu		Escazú		CR	08					9.91887	-84.13989	America/Costa_Rica	12071
+		Essau		GM	07					13.48389	-16.53472	Africa/Banjul	11758
+		Espita		MX	31					21.01062	-88.30672	America/Merida	11551
+espergaerde		Espergærde		DK	17					55.99464	12.54733	Europe/Copenhagen	11524
+		Estiva		BR	15					-22.46278	-46.01722	America/Sao_Paulo	11502
+		Esmoriz		PT	02					40.95773	-8.62753	Europe/Lisbon	11393
+		Estiva Gerbi		BR	27					-22.27139	-46.94472	America/Sao_Paulo	11295
+		Estevan		CA	11					49.13337	-102.98422	America/Regina	11258
+		Essenbach		DE	02					48.61332	12.21833	Europe/Berlin	11070
+esme		Eşme		TR	64					38.39976	28.96905	Europe/Istanbul	11000
+		Esquipulas del Norte		HN	15					15.3	-86.53333	America/Tegucigalpa	10781
+espirito santo		Espírito Santo		BR	22					-6.33222	-35.30944	America/Fortaleza	10620
+		Esperanza		CU	16					22.44649	-80.09644	America/Havana	10462
+espanola		Española		US	NM					35.99113	-106.08058	America/Denver	10224
+		Essex Junction		US	VT					44.49061	-73.11096	America/New_York	10111
+		Essen		BE	VLG					51.46791	4.46901	Europe/Brussels	10000
+eslamabad		Eslāmābād		IR	26					35.56047	51.51884	Asia/Tehran	9999
+		Escuintla		MX	05					15.31944	-92.65833	America/Mexico_City	9570
+		Escaudain		FR	32					50.33315	3.3443	Europe/Paris	9479
+		Estrela d'Oeste		BR	27					-20.28778	-50.40083	America/Sao_Paulo	9417
+		Estremoz		PT	08					38.84432	-7.58585	Europe/Lisbon	9350
+estreito de camara de lobos		Estreito de Câmara de Lobos		PT	10					32.6612	-17.00014	Atlantic/Madeira	9348
+		Estaimpuis		BE	WAL					50.70485	3.26785	Europe/Brussels	9340
+		Eslohe		DE	07					51.25369	8.16949	Europe/Berlin	9304
+		Eschenbach		CH	SG					47.23981	8.92156	Europe/Zurich	9175
+eshkanan		Eshkanān		IR	07					27.2293	53.6082	Asia/Tehran	9115
+		Estanzuela		GT	22					14.99777	-89.57285	America/Guatemala	8937
+		Eskiarab		UZ	03					40.36972	71.41861	Asia/Tashkent	8781
+estombar		Estômbar		PT	09					37.14629	-8.48505	Europe/Lisbon	8590
+		Esashi		JP	12					44.93528	142.58472	Asia/Tokyo	8578
+		Es Molinar		ES	07					39.5614	2.67517	Europe/Madrid	8376
+estoi		Estói		PT	09					37.09503	-7.89445	Europe/Lisbon	8331
+		Essex		CA	08					42.17509	-82.82483	America/Toronto	8233
+		Essen		DE	06					52.7228	7.93721	Europe/Berlin	8185
+		Esashi		JP	12					41.86275	140.1271	Asia/Tokyo	8117
+essey-les-nancy		Essey-lès-Nancy		FR	44					48.705	6.22691	Europe/Paris	8090
+		Esperanza		MX	21					18.85853	-97.37641	America/Mexico_City	7833
+		Estinnes-au-Val		BE	WAL					50.41016	4.10477	Europe/Brussels	7573
+		Escalon		US	CA					37.79781	-120.99792	America/Los_Angeles	7523
+		Esperantina		BR	31					-5.34278	-48.51139	America/Araguaina	7493
+		Es Castell		ES	07					39.8776	4.2899	Europe/Madrid	7440
+eslamiyeh		Eslāmīyeh		IR	41					34.04565	58.2204	Asia/Tehran	7108
+		Es Somaa		TN	19					36.54364	10.78065	Africa/Tunis	7019
+		Eston		GB	ENG					54.55932	-1.1434	Europe/London	7005
+		Esens		DE	06					53.64866	7.61267	Europe/Berlin	6856
+		Estrela do Sul		BR	15					-18.74556	-47.69278	America/Sao_Paulo	6840
+		Esqueda		MX	26					30.7275	-109.58781	America/Hermosillo	6749
+estacion bamoa		Estación Bamoa		MX	25					25.7075	-108.31311	America/Mazatlan	6733
+espirito santo do dourado		Espírito Santo do Dourado		BR	15					-22.04639	-45.95083	America/Sao_Paulo	6611
+estacion santa engracia		Estación Santa Engracia		MX	28					24.01528	-99.20194	America/Monterrey	6606
+		Esparragal		ES	31					38.03333	-1.08333	Europe/Madrid	6420
+		Essingen		DE	01					48.80859	10.02773	Europe/Berlin	6383
+estacion naranjo		Estación Naranjo		MX	25					25.80623	-108.48132	America/Mazatlan	6307
+		Estes Park		US	CO					40.37721	-105.52167	America/Denver	6257
+		Esentepe		TR	35					38.51205	27.0624	Europe/Istanbul	6224
+		Esperanza		PH	13					8.67694	125.64694	Asia/Manila	6193
+		Escalquens		FR	76					43.51835	1.56093	Europe/Paris	6162
+		Estherville		US	IA					43.40163	-94.83276	America/Chicago	6011
+		Esperanza		PH	12					6.72306	124.51972	Asia/Manila	6009
+		Estaires		FR	32					50.64574	2.72782	Europe/Paris	5979
+		Estancias de Florida		PR	054					18.36662	-66.56962	America/Puerto_Rico	5972
+eslamabad		Eslāmābād		IR	11					27.3836	57.1619	Asia/Tehran	5618
+		Esbly		FR	11					48.9052	2.81235	Europe/Paris	5609
+estebania		Estebanía		DO	01					18.4577	-70.6435	America/Santo_Domingo	5591
+estacao		Estação		BR	23					-27.91083	-52.26	America/Sao_Paulo	5582
+		Esperalvillo		DO	32					18.81509	-70.03557	America/Santo_Domingo	5445
+		Espoonlahden keskus		FI	01					60.14972	24.65513	Europe/Helsinki	5359
+		Eskhar		UA	07					49.79736	36.59025	Europe/Kyiv	5349
+eslamabad		Eslāmābād		IR	15					32.30304	48.51573	Asia/Tehran	5298
+		Esperanza		PH	07					10.6995	124.3143	Asia/Manila	5257
+estacion camet		Estación Camet		AR	01					-37.88876	-57.60563	America/Argentina/Buenos_Aires	5241
+		Esterwegen		DE	06					52.99288	7.63327	Europe/Berlin	5208
+		Estavayer-le-Lac		CH	FR					46.84876	6.8465	Europe/Zurich	5061
+estacion de cartama		Estación de Cártama		ES	51					36.73333	-4.61667	Europe/Madrid	5000
+esfahlan		Esfahlān		IR	33					37.9928	46.11	Asia/Tehran	4939
+		Estenfeld		DE	02					49.82896	10.00588	Europe/Berlin	4907
+		Essesteijn		NL	11					52.08534	4.37263	Europe/Amsterdam	4900
+		Espenau		DE	05					51.39664	9.47021	Europe/Berlin	4876
+		Essington		GB	ENG					52.6291	-2.0577	Europe/London	4829
+eslamabad		Eslāmābād		IR	26					35.626	51.2989	Asia/Tehran	4820
+espigao alto do iguacu		Espigão Alto do Iguaçu		BR	18					-25.42516	-52.84035	America/Sao_Paulo	4797
+		Escalerillas		MX	24					22.11167	-101.07305	America/Mexico_City	4778
+		Espakeh		IR	04					26.84004	60.1731	Asia/Tehran	4719
+		Espanola		CA	08					46.25837	-81.76649	America/Toronto	4682
+		Espalion		FR	76					44.52237	2.76265	Europe/Paris	4652
+		Eschau		FR	44					48.48897	7.71644	Europe/Paris	4641
+		Esquivias		ES	54					40.1044	-3.76677	Europe/Madrid	4634
+		Esvres		FR	24					47.28537	0.78588	Europe/Paris	4492
+		Estanzuela		MX	30					19.46081	-96.85819	America/Mexico_City	4492
+		Estacion		PH	03					15.69944	120.60833	Asia/Manila	4478
+		Estrella		PH	03					15.75	121.03333	Asia/Manila	4463
+		Eschen		LI	02					47.21071	9.52223	Europe/Vaduz	4459
+		Esporles		ES	07					39.66794	2.57867	Europe/Madrid	4457
+esfahanak		Eşfahānak		IR	28					32.56584	51.75044	Asia/Tehran	4414
+		Estipona		PH	03					15.5902	120.6377	Asia/Manila	4351
+		Escautpont		FR	32					50.41875	3.55341	Europe/Paris	4324
+espirito santo do turvo		Espírito Santo do Turvo		BR	27					-22.69222	-49.43028	America/Sao_Paulo	4157
+		Eschau		DE	02					49.81889	9.2592	Europe/Berlin	4129
+		Estanislao del Campo		AR	09					-25.05358	-60.09066	America/Argentina/Cordoba	4055
+eslamabad		Eslāmābād		IR	09					34.29944	48.85431	Asia/Tehran	4031
+		Eskoriatza		ES	59					43.01829	-2.52598	Europe/Madrid	4000
+		Espaly-Saint-Marcel		FR	84					45.0479	3.86557	Europe/Paris	3971
+		Eschede		DE	06					52.73494	10.2354	Europe/Berlin	3894
+estero del idolo		Estero del Ídolo		MX	30					20.89022	-97.65877	America/Mexico_City	3833
+		Essekhinat		MA	03					34.03394	-4.86151	Africa/Casablanca	3831
+		Esentepe		TR	55					41.00515	36.14038	Europe/Istanbul	3825
+estacion juanita		Estación Juanita		MX	30					17.80889	-95.2175	America/Mexico_City	3813
+		Espera		ES	51					36.87446	-5.806	Europe/Madrid	3810
+esse		Essé		CM	11					4.1	11.9	Africa/Douala	3803
+		Espejo		ES	51					37.6798	-4.55355	Europe/Madrid	3796
+		Eschershausen		DE	06					51.92664	9.64282	Europe/Berlin	3794
+estrees-saint-denis		Estrées-Saint-Denis		FR	32					49.42602	2.64293	Europe/Paris	3769
+		Escatawpa		US	MS					30.487	-88.552	America/Chicago	3722
+		Estancia		PH	05					13.3589	123.6796	Asia/Manila	3708
+		Esperance		US	WA					47.78899	-122.35541	America/Los_Angeles	3601
+		Esfeden		IR	41					33.64574	59.77717	Asia/Tehran	3598
+		Eschlkam		DE	02					49.29883	12.91573	Europe/Berlin	3575
+		Espiritu		PH	01					17.9809	120.6569	Asia/Manila	3566
+esfanjan		Esfanjān		IR	33					37.9031	46.1744	Asia/Tehran	3544
+		Eskasoni 3		CA	07					45.94522	-60.61617	America/Glace_Bay	3521
+		Estrablin		FR	84					45.51546	4.96173	Europe/Paris	3492
+estacion san jose		Estación San José		MX	32					23.18972	-102.78472	America/Mexico_City	3487
+		Essene		BE	VLG					50.90163	4.13743	Europe/Brussels	3445
+		Eschlikon		CH	TG					47.46361	8.96381	Europe/Zurich	3425
+		Essexville		US	MI					43.6153	-83.84192	America/Detroit	3396
+escaudoeuvres		Escaudœuvres		FR	32					50.2	3.26667	Europe/Paris	3375
+		Esentepe		TR	81					37.04208	35.22737	Europe/Istanbul	3350
+esfandabad		Esfandābād		IR	26					35.6382	50.9383	Asia/Tehran	3311
+		Essoyla		RU	28					61.86983	33.14901	Europe/Moscow	3300
+		Esine		IT	09					45.92515	10.25102	Europe/Rome	3289
+		Esperanza		PH	07					10.7027	124.4143	Asia/Manila	3251
+esperanca do sul		Esperança do Sul		BR	23					-27.36299	-53.99001	America/Sao_Paulo	3226
+		Estrela do Norte		BR	29					-13.86833	-49.0725	America/Sao_Paulo	3205
+		Esmeralda		BR	23					-28.05361	-51.19028	America/Sao_Paulo	3195
+		Escholzmatt		CH	LU					46.9135	7.93426	Europe/Zurich	3192
+		Essenheim		DE	08					49.93056	8.15556	Europe/Berlin	3161
+		Esen		BE	VLG					51.0294	2.90189	Europe/Brussels	3152
+		Estacada		US	OR					45.28957	-122.3337	America/Los_Angeles	3152
+		Eslarn		DE	02					49.58345	12.52156	Europe/Berlin	3117
+		Esparto		US	CA					38.69213	-122.01719	America/Los_Angeles	3108
+		Estrela Velha		BR	23					-29.17667	-53.15917	America/Sao_Paulo	3070
+eslamabad		Eslāmābād		IR	32					39.58335	47.71484	Asia/Tehran	3068
+eschollbruecken		Eschollbrücken		DE	05					49.81141	8.56695	Europe/Berlin	3020
+esh sheikh dannun		Esh Sheikh Dannūn		IL	03					32.9941	35.14805	Asia/Jerusalem	2996
+eselnita		Eşelniţa		RO	26					44.69917	22.36222	Europe/Bucharest	2994
+		Escheburg		DE	10					53.4671	10.30945	Europe/Berlin	2988
+		Essendon North		AU	07					-37.74225	144.90546	Australia/Melbourne	2985
+esfeshad		Esfeshād		IR	41					33.75935	59.2771	Asia/Tehran	2900
+		Essert		FR	27					47.63342	6.81702	Europe/Paris	2891
+		Espenhain		DE	13					51.18926	12.47885	Europe/Berlin	2843
+estacion apostoles		Estación Apóstoles		AR	14					-27.91202	-55.80868	America/Argentina/Cordoba	2819
+estrela do indaia		Estrela do Indaiá		BR	15					-19.52222	-45.7875	America/Sao_Paulo	2772
+		Esperanza		PH	11					7.49167	125.72806	Asia/Manila	2723
+		Estrela do Norte		BR	27					-22.48806	-51.66028	America/Sao_Paulo	2703
+		Escalona		ES	54					40.1669	-4.40484	Europe/Madrid	2700
+		Espinal		MX	30					20.25817	-97.40028	America/Mexico_City	2676
+		Esmeralda		PH	01					15.86722	120.715	Asia/Manila	2674
+		Estaca		PH	07					9.6933	124.2722	Asia/Manila	2661
+espana		España		PH	41					12.38414	122.49901	Asia/Manila	2624
+		Estipac		MX	14					20.36238	-103.72282	America/Mexico_City	2618
+		Estrella		PH	41					13.32898	121.31092	Asia/Manila	2615
+estacion penjamo		Estación Pénjamo		MX	11					20.39391	-101.6929	America/Mexico_City	2615
+		Eski Gediz		TR	43					39.04519	29.4349	Europe/Istanbul	2612
+estancia de animas		Estancia de Ánimas		MX	32					22.49131	-101.99261	America/Mexico_City	2605
+		Eschol Park		AU	02					-34.02982	150.80957	Australia/Sydney	2576
+		Eschelbronn		DE	01					49.31944	8.86528	Europe/Berlin	2572
+eshkavand		Eshkāvand		IR	28					32.57883	51.75915	Asia/Tehran	2557
+		Esperanza		MX	22					20.64565	-100.11097	America/Mexico_City	2537
+escolasticas		Escolásticas		MX	22					20.42789	-100.21216	America/Mexico_City	2510
+		Essex Village		US	CT					41.35544	-72.39101	America/New_York	2495
+essomes-sur-marne		Essômes-sur-Marne		FR	32					49.02881	3.37571	Europe/Paris	2483
+		Escobares		US	TX					26.41062	-98.96253	America/Chicago	2451
+espanita		Españita		MX	29					19.46286	-98.42434	America/Mexico_City	2445
+		Ester		US	AK					64.84722	-148.01444	America/Anchorage	2422
+		Eschenau		DE	01					49.13761	9.40115	Europe/Berlin	2400
+		Esperanza		PH	12					6.49804	124.66741	Asia/Manila	2398
+		Espiel		ES	51					38.2	-5.01667	Europe/Madrid	2332
+esperance trebuchet		Espérance Trébuchet		MU	19					-20.06972	57.64194	Indian/Mauritius	2323
+		Eschenbach		DE	01					48.65264	9.67037	Europe/Berlin	2316
+		Estela		PT	17					41.44944	-8.75166	Europe/Lisbon	2307
+		Esmeralda		MX	10					25.74254	-103.4308	America/Monterrey	2249
+		Esteros		MX	28					22.5201	-98.12637	America/Monterrey	2230
+		Esigodini		ZW	07					-20.28979	28.92261	Africa/Harare	2228
+		Escalaplano		IT	14					39.62574	9.3535	Europe/Rome	2220
+		Estella		AU	02					-35.07254	147.35748	Australia/Sydney	2196
+		Esterhazy		CA	11					50.65001	-102.08426	America/Regina	2194
+		Estrela Dalva		BR	15					-21.74194	-42.46111	America/Sao_Paulo	2186
+		Esperanza East		PH	02					17.02327	121.68402	Asia/Manila	2181
+		Esquelbecq		FR	32					50.88694	2.43215	Europe/Paris	2181
+esperaza		Espéraza		FR	76					42.93503	2.22082	Europe/Paris	2175
+		Estefania		PH	02					17.79952	121.7231	Asia/Manila	2165
+		Essex Fells		US	NJ					40.82454	-74.28459	America/New_York	2159
+		Escacena del Campo		ES	51					37.40837	-6.3887	Europe/Madrid	2156
+eskaman		Eskamān		IR	26					35.6117	51.1166	Asia/Tehran	2143
+		Eshera		GE	02					43.04056	40.93583	Asia/Tbilisi	2141
+		Esperanza		PH	10					8.18083	124.00722	Asia/Manila	2141
+		Estagel		FR	76					42.77276	2.69819	Europe/Paris	2129
+		Espoon Keskus		FI	01					60.20475	24.65233	Europe/Helsinki	2057
+		Estill Springs		US	TN					35.27064	-86.12804	America/Chicago	2044
+		Essingen		DE	08					49.23583	8.17472	Europe/Berlin	2043
+		Estinnes-au-Mont		BE	WAL					50.39692	4.09653	Europe/Brussels	2042
+		Espelette		FR	75					43.34052	-1.44798	Europe/Paris	2032
+		Esselbach		DE	02					49.85528	9.52583	Europe/Berlin	2018
+estacion consuelo		Estación Consuelo		MX	06					28.33204	-105.5944	America/Chihuahua	1981
+		Espinosa de los Monteros		ES	55					43.07754	-3.55365	Europe/Madrid	1970
+		Esso		RU	92					55.92736	158.70731	Asia/Kamchatka	1965
+estacion joaquin		Estación Joaquín		MX	11					20.56134	-101.52043	America/Mexico_City	1960
+		Esnandes		FR	75					46.24992	-1.1159	Europe/Paris	1959
+		Estill		US	SC					32.75489	-81.24205	America/New_York	1950
+		Estey's Bridge		CA	04					46.035	-66.714	America/Moncton	1908
+esfarjan		Esfarjān		IR	28					31.66575	51.91553	Asia/Tehran	1904
+		Essegnon		CI	82					5.99467	-4.45556	Africa/Abidjan	1890
+		Eschach		DE	01					48.88832	9.86999	Europe/Berlin	1874
+		Esko		US	MN					46.70578	-92.36325	America/Chicago	1869
+		Estancia del Llano		MX	11					20.51093	-100.72672	America/Mexico_City	1863
+esperanca nova		Esperança Nova		BR	18					-23.72389	-53.81083	America/Sao_Paulo	1849
+		Esch		NL	06					51.61083	5.29028	Europe/Amsterdam	1820
+		Estark		IR	28					34.0227	51.2374	Asia/Tehran	1800
+		Esman		UA	21					51.76966	34.06517	Europe/Kyiv	1800
+		Espeland		NO	46					60.38249	5.4657	Europe/Oslo	1793
+estates of fort lauderdale  (historical)		Estates of Fort Lauderdale (historical)		US	FL					26.0522	-80.17939	America/New_York	1791
+		Escobal		PA	04					9.14758	-79.9638	America/Panama	1790
+estacion corral		Estación Corral		MX	26					27.62889	-109.96611	America/Hermosillo	1788
+		Estissac		FR	44					48.2692	3.80515	Europe/Paris	1746
+		Estancia de Guadalupe		MX	32					22.28207	-101.65819	America/Mexico_City	1744
+		Estell Manor		US	NJ					39.41206	-74.74239	America/New_York	1731
+		Esch		AT	05					47.8403	13.09223	Europe/Vienna	1721
+		Esanatoglia		IT	10					43.25248	12.9493	Europe/Rome	1720
+		Esk		AU	04					-27.23895	152.42223	Australia/Brisbane	1718
+		Estrada		MX	11					20.5295	-100.86564	America/Mexico_City	1715
+		Estevelles		FR	32					50.47653	2.90928	Europe/Paris	1713
+esenboga		Esenboğa		TR	68					40.134	32.98525	Europe/Istanbul	1712
+esporoes		Esporões		PT	04					41.51006	-8.41729	Europe/Lisbon	1709
+		Estorf		DE	06					52.5885	9.14147	Europe/Berlin	1709
+		Esquibien		FR	53					48.02506	-4.56139	Europe/Paris	1707
+		Esen		UA	25					48.39194	22.27283	Europe/Kyiv	1677
+		Essars		FR	32					50.54868	2.6662	Europe/Paris	1672
+estacion conchos		Estación Conchos		MX	06					27.97609	-105.28866	America/Chihuahua	1670
+		Estero Hondo		DO	18					19.82712	-71.17411	America/Santo_Domingo	1649
+		Eschenlohe		DE	02					48.01731	12.03012	Europe/Berlin	1647
+		Espy		US	PA					41.0062	-76.40994	America/New_York	1642
+		Esternay		FR	44					48.73232	3.56159	Europe/Paris	1639
+		Estreito da Calheta		PT	10					32.73704	-17.18674	Atlantic/Madeira	1630
+estacion obispo		Estación Obispo		MX	25					24.29306	-107.15944	America/Mazatlan	1622
+		Estancia		US	NM					34.75839	-106.05585	America/Denver	1597
+		Esthal		DE	08					49.38333	7.98333	Europe/Berlin	1567
+eshkardasht		Eshkārdasht		IR	35					36.64032	51.44185	Asia/Tehran	1561
+		Esquipulas Palo Gordo		GT	17					14.94135	-91.82564	America/Guatemala	1533
+		Estero de Milpas		MX	30					21.25433	-97.45031	America/Mexico_City	1529
+		Esparragalejo		ES	57					38.9433	-6.43549	Europe/Madrid	1524
+		Espel		NL	16					52.72417	5.64167	Europe/Amsterdam	1515
+		Esquipulas		CR	01					10.05676	-84.42337	America/Costa_Rica	1512
+		Eschenz		CH	TG					47.64793	8.87472	Europe/Zurich	1508
+		Estaimbourg		BE	WAL					50.67998	3.30785	Europe/Brussels	1508
+		Esquerdes		FR	32					50.70414	2.18851	Europe/Paris	1506
+		Essan Kouakoukro		CI	81					7.37168	-4.70139	Africa/Abidjan	1505
+		Estanzuela de Romero		MX	11					20.18398	-100.50374	America/Mexico_City	1505
+		Estorf		DE	06					53.57601	9.20271	Europe/Berlin	1484
+		Essex		US	MA					42.63204	-70.78283	America/New_York	1471
+estacion mogone		Estación Mogoñé		MX	20					16.99472	-95.03667	America/Mexico_City	1466
+		Escalonilla		ES	54					39.9257	-4.35095	Europe/Madrid	1458
+estacion de apulco		Estación de Apulco		MX	13					20.28611	-98.3475	America/Mexico_City	1438
+		Eslettes		FR	28					49.5482	1.05515	Europe/Paris	1431
+		Espino		PR	011					18.27634	-67.11935	America/Puerto_Rico	1422
+		Essendon West		AU	07					-37.75489	144.88338	Australia/Melbourne	1416
+		Estanzuela		MX	24					22.26889	-101.00806	America/Mexico_City	1379
+		Establiments		ES	07					39.619	2.62707	Europe/Madrid	1377
+		Estillac		FR	75					44.15716	0.56421	Europe/Paris	1374
+esme		Eşme		TR	72					37.15486	40.64121	Europe/Istanbul	1316
+		Espargo		PT	02					40.92462	-8.57495	Europe/Lisbon	1309
+		Eschentzwiller		FR	44					47.7127	7.39773	Europe/Paris	1309
+		Esgos		ES	58					42.32549	-7.69691	Europe/Madrid	1294
+estacion llano		Estación Llano		MX	26					30.36226	-111.10309	America/Hermosillo	1292
+esenpinar		Esenpınar		TR	32					36.59043	34.11392	Europe/Istanbul	1287
+estacion dobladero		Estación Dobladero		MX	30					18.115	-95.76611	America/Mexico_City	1266
+estacion capomas		Estación Capomas		MX	25					25.60092	-108.22332	America/Mazatlan	1265
+		Essuikro		CI	94					6.63024	-4.3	Africa/Abidjan	1262
+		Esnemez		TR	04					39.4648	43.90723	Europe/Istanbul	1247
+espave		Espavé		PA	13					8.66339	-79.8725	America/Panama	1236
+estacion tuzantan		Estación Tuzantán		MX	05					15.10547	-92.45076	America/Merida	1225
+esqueheries		Esquéhéries		FR	32					49.98391	3.74743	Europe/Paris	1222
+		Essigny-le-Grand		FR	32					49.77865	3.27774	Europe/Paris	1216
+		Esslingen		CH	ZH					47.28325	8.71038	Europe/Zurich	1203
+		Escoutoux		FR	84					45.81942	3.56336	Europe/Paris	1201
+		Escalerilla Lagunas		MX	12					17.37806	-98.84667	America/Mexico_City	1196
+estacion camacho		Estación Camacho		MX	32					24.44023	-102.37323	America/Mexico_City	1189
+		Estremera		ES	29					40.18333	-3.1	Europe/Madrid	1180
+		Estivella		ES	60					39.71667	-0.35	Europe/Madrid	1164
+		Esperanza		BZ	02					17.17453	-89.04415	America/Belize	1162
+		Esther		US	MO					37.85033	-90.49874	America/Chicago	1161
+estrella de belen		Estrella de Belén		MX	05					17.38722	-91.95861	America/Mexico_City	1151
+escatron		Escatrón		ES	52					41.29149	-0.32308	Europe/Madrid	1145
+estacion de san francisco		Estación de San Francisco		MX	11					21.03722	-101.82472	America/Mexico_City	1140
+		Escanaffles		BE	WAL					50.75743	3.45294	Europe/Brussels	1138
+estacion tamuin		Estación Tamuín		MX	24					22.0775	-98.81111	America/Mexico_City	1130
+		Eskihisar		TR	09					37.90341	28.1313	Europe/Istanbul	1129
+estacion la piedad		Estación la Piedad		MX	11					20.3675	-101.99806	America/Mexico_City	1123
+		Esparragosa de la Serena		ES	57					38.651	-5.60657	Europe/Madrid	1118
+		Essondale		CA	02					49.22972	-122.81111	America/Vancouver	1116
+		Esches		FR	32					49.22086	2.16595	Europe/Paris	1113
+eshta'ol		Eshta’ol		IL	06					31.78072	35.00994	Asia/Jerusalem	1112
+		Escucha		ES	52					40.79467	-0.81012	Europe/Madrid	1097
+		Essel		DE	06					52.69131	9.64141	Europe/Berlin	1095
+		Esperanza		PR	147					18.09719	-65.47071	America/Puerto_Rico	1092
+		Estapilla		MX	27					17.54451	-91.4058	America/Mexico_City	1089
+estacion rosales		Estación Rosales		MX	25					24.83682	-107.57985	America/Mazatlan	1085
+		Escamillas		MX	25					23.27217	-106.2467	America/Mazatlan	1083
+		Esfuerzos Unidos		MX	10					24.82142	-104.99022	America/Monterrey	1083
+		Eskilstrup		DK	20					54.85574	11.88668	Europe/Copenhagen	1066
+escuadron doscientos uno		Escuadrón Doscientos Uno		MX	07					25.67463	-103.349	America/Monterrey	1066
+		Estivareilles		FR	84					46.42526	2.61872	Europe/Paris	1058
+		Espinho		PT	04					41.54802	-8.36195	Europe/Lisbon	1057
+estacion porvenir		Estación Porvenir		UY	11					-32.37085	-57.85371	America/Montevideo	1055
+escolin de olarte		Escolín de Olarte		MX	30					20.49823	-97.42298	America/Mexico_City	1055
+		Esparragosa de Lares		ES	57					38.97517	-5.26968	Europe/Madrid	1054
+estacion pescaderos		Estación Pescaderos		MX	02					32.31088	-115.13819	America/Tijuana	1051
+estrees		Estrées		FR	32					50.30079	3.0698	Europe/Paris	1047
+eskifjoerdur		Eskifjörður		IS	38					65.07306	-14.01525	Atlantic/Reykjavik	1043
+		Esentepe		TR	04					39.79322	42.67449	Europe/Istanbul	1029
+esfahran		Esfahrān		IR	28					32.51861	51.47487	Asia/Tehran	1026
+		Eschbach		FR	44					48.87465	7.73609	Europe/Paris	1012
+estacion corralejo		Estación Corralejo		MX	11					20.47	-101.61639	America/Mexico_City	1008
+		Essing		DE	02					48.93467	11.78972	Europe/Berlin	1002
+escanuela		Escañuela		ES	51					37.87885	-4.03376	Europe/Madrid	930
+		Esperia		IT	07					41.38237	13.68491	Europe/Rome	903
+		Escurial		ES	57					39.16857	-5.88465	Europe/Madrid	883
+		Eslida		ES	60					39.88333	-0.3	Europe/Madrid	856
+		Estadilla		ES	52					42.05657	0.24343	Europe/Madrid	831
+		Estelnic		RO	15					46.10445	26.21262	Europe/Bucharest	814
+estepar		Estépar		ES	55					42.27731	-3.89946	Europe/Madrid	786
+espeluy		Espelúy		ES	51					38.0318	-3.86309	Europe/Madrid	771
+		Escalante		ES	39					43.43678	-3.51347	Europe/Madrid	763
+escuzar		Escúzar		ES	51					37.06219	-3.76126	Europe/Madrid	745
+esplus		Esplús		ES	52					41.7987	0.27586	Europe/Madrid	734
+		Esterzili		IT	14					39.78041	9.28357	Europe/Rome	716
+		Esino Lario		IT	09					45.99437	9.33399	Europe/Rome	698
+		Espinosa de Henares		ES	54					40.90053	-3.06956	Europe/Madrid	668
+		Escalona del Prado		ES	55					41.16682	-4.12272	Europe/Madrid	628
+		Escolca		IT	14					39.69861	9.12139	Europe/Rome	624
+		Espinoso del Rey		ES	54					39.65333	-4.78371	Europe/Madrid	599
+		Eschenau		AT	03					48.04825	15.56694	Europe/Vienna	572
+		Escobedo		MX	07					27.23372	-101.41314	America/Monterrey	533
+		Essendine		GB	ENG					52.70187	-0.4525	Europe/London	448
+esponella		Esponellà		ES	56					42.16667	2.8	Europe/Madrid	434
+		Espirdo		ES	55					40.99764	-4.07331	Europe/Madrid	422
+		Esporlatu		IT	14					40.38456	8.98983	Europe/Rome	408
+		Estique Pampa		PE	23					-17.53845	-70.03249	America/Lima	402
+		Espot		ES	56					42.57838	1.08666	Europe/Madrid	388
+		Estellencs		ES	07					39.65338	2.4813	Europe/Madrid	386
+		Espolla		ES	56					42.3912	3.00064	Europe/Madrid	385
+		Escarabajosa de Cabezas		ES	55					41.1047	-4.19411	Europe/Madrid	357
+		Esguevillas de Esgueva		ES	55					41.75018	-4.38062	Europe/Madrid	342
+esch-sur-sure		Esch-sur-Sûre		LU	WI					49.91139	5.93639	Europe/Luxembourg	333
+		Estercuel		ES	52					40.855	-0.63208	Europe/Madrid	312
+		Espino de la Orbada		ES	55					41.10693	-5.42515	Europe/Madrid	311
+		Escurial de la Sierra		ES	55					40.61731	-5.9552	Europe/Madrid	294
+		Escorca		ES	07					39.82138	2.86941	Europe/Madrid	293
+		Espeja		ES	55					40.56565	-6.71582	Europe/Madrid	272
+		Estique		PE	23					-17.54203	-70.01855	America/Lima	262
+		Escobar de Polendos		ES	55					41.09079	-4.13117	Europe/Madrid	245
+		Espeja de San Marcelino		ES	55					41.80227	-3.2223	Europe/Madrid	237
+		Escariche		ES	54					40.40553	-3.0531	Europe/Madrid	222
+		Espinosa de Villagonzalo		ES	55					42.47949	-4.37218	Europe/Madrid	221
+		Espinosa de Cerrato		ES	55					41.96679	-3.95346	Europe/Madrid	208
+espejon		Espejón		ES	55					41.83023	-3.25936	Europe/Madrid	200
+		Escorihuela		ES	52					40.544	-0.97078	Europe/Madrid	200
+		Estada		ES	52					42.07201	0.23219	Europe/Madrid	197
+espadanedo		Espadañedo		ES	55					42.11618	-6.39419	Europe/Madrid	185
+		Estubeny		ES	60					39.01792	-0.62379	Europe/Madrid	183
+		Espronceda		ES	32					42.59707	-2.30524	Europe/Madrid	160
+		Eslava		ES	32					42.56459	-1.45947	Europe/Madrid	154
+		Estollo		ES	27					42.32953	-2.85092	Europe/Madrid	129
+		Escamilla		ES	54					40.54979	-2.56292	Europe/Madrid	104
+		Espinosa de Cervera		ES	55					41.89683	-3.46858	Europe/Madrid	97
+		Escopete		ES	54					40.41324	-3.0046	Europe/Madrid	74
+		Escobar de Campos		ES	55					42.31337	-4.96573	Europe/Madrid	70
+		Espadilla		ES	60					40.03333	-0.35	Europe/Madrid	58
+estables		Establés		ES	54					41.00767	-2.02438	Europe/Madrid	52
+		Esplegares		ES	54					40.8565	-2.37084	Europe/Madrid	52
+espadana		Espadaña		ES	55					41.06085	-6.28457	Europe/Madrid	47
+escobosa de almazan		Escobosa de Almazán		ES	55					41.48626	-2.3714	Europe/Madrid	36
+		Espinosa del Camino		ES	55					42.4059	-3.28019	Europe/Madrid	35
+estriegana		Estriégana		ES	54					41.05821	-2.52363	Europe/Madrid	24
+		Estepa de San Juan		ES	55					41.92661	-2.33322	Europe/Madrid	11
+		Eskil		TR	75					38.40167	33.41306	Europe/Istanbul	0
+		Esendere		TR	70					37.71144	44.60099	Europe/Istanbul	0
+esen		Eşen		TR	48					36.4548	29.28154	Europe/Istanbul	0
+		Eskipazar		TR	89					40.94298	32.53091	Europe/Istanbul	0
+esiroglu		Esiroğlu		TR	61					40.87331	39.68829	Europe/Istanbul	0
+esencay		Esençay		TR	05					40.66806	36.38028	Europe/Istanbul	0
+		Essang		ID	31					4.45752	126.7319	Asia/Makassar	0
+		Es Migjorn Gran		ES	07					39.94657	4.05121	Europe/Madrid	0
+		Estarreja		PT	02					40.75648	-8.57207	Europe/Lisbon	0
+		Esquipulas		NI	12					12.66446	-85.78734	America/Managua	0
+		Esam		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.37508	86.24718	Asia/Kathmandu	0
+		Esam Majuwa		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.37428	86.27962	Asia/Kathmandu	0
+		Esam		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.38221	86.24314	Asia/Kathmandu	0
+		Esam		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.37645	86.25226	Asia/Kathmandu	0
+		Esma Rajasthal		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.1304	83.13679	Asia/Kathmandu	0
+estacion de pucara		Estación de Pucará		PE	21					-15.03365	-70.33814	America/Lima	0

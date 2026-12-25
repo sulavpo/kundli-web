@@ -1,0 +1,9 @@
+		Mkushi		ZM	02					-13.62015	29.3939	Africa/Lusaka	45927
+		Mkhuhlu		ZA	07					-24.98776	31.2385	Africa/Johannesburg	42969
+		Mkuranga		TZ	02					-7.11799	39.20782	Africa/Dar_es_Salaam	28037
+		Mkoani		TZ	20					-5.36667	39.65	Africa/Dar_es_Salaam	23719
+		Mkhchyan		AM	02					40.02228	44.4917	Asia/Yerevan	5022
+		Mkokotoni		TZ	22					-5.87506	39.25523	Africa/Dar_es_Salaam	2572
+		Mkukwini		ZA	05					-31.97144	27.43361	Africa/Johannesburg	1970
+		Mkuze		ZA	02					-27.61641	32.03861	Africa/Johannesburg	0
+		Mkpat Enin		NG	21					4.73478	7.74897	Africa/Lagos	0

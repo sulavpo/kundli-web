@@ -1,0 +1,95 @@
+		Ajegunle		NG	05					6.45197	3.33115	Africa/Lagos	550000
+		Ajmer		IN	24					26.4521	74.63867	Asia/Kolkata	542321
+		Ajman		AE	02					25.40177	55.47878	Asia/Dubai	490035
+		Ajdabiya		LY	83					30.75545	20.22625	Africa/Tripoli	131773
+		Ajapnyak		AM	11					40.19917	44.47056	Asia/Yerevan	122800
+		Ajax		CA	08					43.85012	-79.03288	America/Toronto	119677
+		Ajaccio		FR	94					41.91886	8.73812	Europe/Paris	54364
+ajanur		Ajānūr		IN	13					12.33614	75.09297	Asia/Kolkata	33079
+		Ajka		HU	23					47.10196	17.55892	Europe/Budapest	31407
+ajab shir		Ajab Shīr		IR	33					37.4776	45.8943	Asia/Tehran	29675
+		Ajalpan		MX	21					18.37908	-97.25867	America/Mexico_City	28031
+		Ajim		TN	28					33.72638	10.75664	Africa/Tunis	24294
+ajnala		Ajnāla		IN	23					31.84473	74.76295	Asia/Kolkata	21107
+		Ajiki		JP	04					35.83333	140.23333	Asia/Tokyo	20127
+		Ajara		IN	16					16.11601	74.21097	Asia/Kolkata	17257
+		Ajaigarh		IN	35					24.89879	80.25921	Asia/Kolkata	16656
+		Ajeetgarh		IN	24					27.41933	75.82143	Asia/Kolkata	15414
+		Ajaokuta		NG	41					7.56229	6.65497	Africa/Lagos	15144
+		Ajuda		PT	14					38.70031	-9.20805	Europe/Lisbon	14306
+		Ajmiriganj		BD	86					24.5573	91.24176	Asia/Dhaka	13487
+		Ajasse Ipo		NG	30					8.23333	4.81667	Africa/Lagos	12718
+		Ajijic		MX	14					20.29992	-103.26138	America/Mexico_City	11439
+		Ajuterique		HN	04					14.38304	-87.70965	America/Tegucigalpa	11356
+		Ajjampur		IN	19					13.72794	76.0068	Asia/Kolkata	10795
+		Ajuda		GW	11					11.86035	-15.61351	Africa/Bissau	10429
+		Ajigasawa		JP	03					40.77444	140.20306	Asia/Tokyo	9613
+		Ajuy		PH	06					11.1724	123.0197	Asia/Manila	8695
+		Ajacuba		MX	13					20.09251	-99.12237	America/Mexico_City	7245
+ajdovscina		Ajdovščina		SI	01					45.88601	13.90946	Europe/Ljubljana	6843
+		Ajuricaba		BR	23					-28.23944	-53.77083	America/Sao_Paulo	6720
+ajuchitlan del progreso		Ajuchitlán del Progreso		MX	12					18.15189	-100.48353	America/Mexico_City	6329
+		Ajima		JP	26					35.51667	137.88333	Asia/Tokyo	5973
+		Ajdir		MA	01					35.19537	-3.91166	Africa/Casablanca	5802
+ajuchitlan		Ajuchitlán		MX	22					20.70751	-100.02093	America/Mexico_City	5483
+		Ajab Shir Military Garrison		IR	33					37.49129	45.92604	Asia/Tehran	5423
+ajirlu		Ajīrlū		IR	32					39.621	47.9184	Asia/Tehran	4259
+ajyyap		Ajyýap		TM	02					37.41972	54.15833	Asia/Ashgabat	4042
+		Ajak		HU	18					48.17664	22.06273	Europe/Budapest	3983
+		Ajil		MY	13					5.0829	103.0857	Asia/Kuala_Lumpur	3925
+		Ajo		US	AZ					32.37172	-112.86071	America/Phoenix	3304
+		Ajuchitlancito		MX	22					20.47601	-100.21574	America/Mexico_City	3238
+		Ajalvir		ES	29					40.53205	-3.47841	Europe/Madrid	3096
+ajofrin		Ajofrín		ES	54					39.71088	-3.9822	Europe/Madrid	2183
+		Ajuno		MX	16					19.51262	-101.72229	America/Mexico_City	1737
+		Ajdir		MA	03					34.74347	-3.97582	Africa/Casablanca	1577
+ajilho		Ajilhó		MX	05					16.98376	-92.93804	America/Mexico_City	1271
+		Ajiharacho		JP	32					34.66712	135.52815	Asia/Tokyo	1266
+		Ajani Khurd		IN	16					18.6199	76.94125	Asia/Kolkata	1178
+		Ajain		FR	75					46.20707	1.99711	Europe/Paris	1033
+		Ajamil		ES	27					42.16705	-2.48752	Europe/Madrid	83
+		Ajingi		NG	29					11.96826	9.03679	Africa/Lagos	0
+		Ajaawa		NG	32					7.93118	4.12654	Africa/Lagos	0
+		Ajalli		NG	25					6.04427	7.20864	Africa/Lagos	0
+		Ajaka		NG	41					7.17416	6.82535	Africa/Lagos	0
+		Ajoyani		PE	21					-14.2296	-70.22395	America/Lima	0
+		Ajingare		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.70054	84.59039	Asia/Kathmandu	0
+		Ajaymerukot		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3191	80.55626	Asia/Kathmandu	0
+		Ajgarawa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.8097	82.5813	Asia/Kathmandu	0
+		Ajimara		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.20253	82.26873	Asia/Kathmandu	0
+		Ajek		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.83016	86.05846	Asia/Kathmandu	0
+		Ajirkot		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.15288	84.64253	Asia/Kathmandu	0
+		Ajamir		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.17499	83.12689	Asia/Kathmandu	0
+		Ajmir		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.17113	83.11125	Asia/Kathmandu	0
+		Ajmir		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.1726	83.12241	Asia/Kathmandu	0
+		Ajingare		NP	1	Ilam	इलाम	Koshi	कोशी	26.74501	87.76526	Asia/Kathmandu	0
+		Ajgapal		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.50055	82.9409	Asia/Kathmandu	0
+		Ajgapal		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.50026	82.93391	Asia/Kathmandu	0
+		Ajga		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.50225	82.93938	Asia/Kathmandu	0
+		Ajammare Thumka		NP	1	Ilam	इलाम	Koshi	कोशी	26.89754	87.8442	Asia/Kathmandu	0
+		Ajuwa Tol		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.45269	81.02559	Asia/Kathmandu	0
+		Ajigara		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.52315	82.87498	Asia/Kathmandu	0
+		Ajamarptti		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.67722	85.77646	Asia/Kathmandu	0
+		Ajagaiwa		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.81686	85.89333	Asia/Kathmandu	0
+		Ajagaiwa		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.82673	85.89162	Asia/Kathmandu	0
+		Ajagaiwa		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.8115	85.89846	Asia/Kathmandu	0
+		Ajingare		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.35122	85.23571	Asia/Kathmandu	0
+		Ajingare		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93621	85.12181	Asia/Kathmandu	0
+		Ajgaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4216	80.39827	Asia/Kathmandu	0
+		Ajgaibi		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.90418	85.22231	Asia/Kathmandu	0
+		Ajama		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.39956	83.25663	Asia/Kathmandu	0
+		Ajukholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.39829	82.10653	Asia/Kathmandu	0
+		Ajingar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20486	85.6365	Asia/Kathmandu	0
+		Ajinggar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17186	85.63769	Asia/Kathmandu	0
+		Ajatotki		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56504	81.45818	Asia/Kathmandu	0
+		Ajingare		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.90367	83.95198	Asia/Kathmandu	0
+		Ajibung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37259	87.69381	Asia/Kathmandu	0
+		Ajira		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.24609	87.52945	Asia/Kathmandu	0
+		Ajingare		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.82853	86.94783	Asia/Kathmandu	0
+		Ajingaretol		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.79257	86.92542	Asia/Kathmandu	0
+		Ajgada		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.76633	86.86329	Asia/Kathmandu	0
+		Ajingare		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.87446	86.55036	Asia/Kathmandu	0
+ajingar		Ajiṅgar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.1712	85.64038	Asia/Kathmandu	0
+		Ajigare		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.78666	81.20344	Asia/Kathmandu	0
+ajibun		Ājibuṅ		NP	1			Koshi	कोशी	27.37206	87.68988	Asia/Kathmandu	0
+ajgau		Ājgāũ		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42096	80.39721	Asia/Kathmandu	0

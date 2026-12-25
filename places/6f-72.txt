@@ -1,0 +1,604 @@
+		Ordos		CN	20					39.6086	109.78157	Asia/Shanghai	2153638
+		Oran		DZ	09					35.69906	-0.63588	Africa/Algiers	803329
+orumiyeh		Orūmīyeh		IR	01					37.55274	45.07605	Asia/Tehran	577307
+		Orenburg		RU	55					51.76712	55.09883	Asia/Yekaterinburg	564773
+		Orlando		US	FL					28.53834	-81.37924	America/New_York	334854
+		Oral		KZ	07					51.24601	51.42558	Asia/Oral	330000
+orel		Orël		RU	56					52.96879	36.0791	Europe/Moscow	303696
+		Orsk		RU	55					51.23206	58.48802	Asia/Yekaterinburg	246836
+		Ormoc		PH	08					11.00639	124.6075	Asia/Manila	238545
+		Ordu		TR	52					40.97782	37.89047	Europe/Istanbul	229214
+		Oruro		BO	05					-17.97153	-67.0932	America/La_Paz	208684
+		Oradea		RO	05					47.0458	21.91833	Europe/Bucharest	183105
+		Orai		IN	36					25.99023	79.45334	Asia/Kolkata	158265
+		Orekhovo-Borisovo		RU	48					55.61252	37.72639	Europe/Moscow	144000
+		Orange		US	CA					33.78779	-117.85311	America/Los_Angeles	140992
+		Orekhovo-Borisovo Severnoye		RU	48					55.61667	37.68333	Europe/Moscow	128000
+orleans		Orléans		CA	08					45.45732	-75.50433	America/Toronto	125937
+		Orizaba		MX	30					18.85195	-97.09957	America/Mexico_City	123182
+		Orekhovo-Zuyevo		RU	47					55.81242	38.99155	Europe/Moscow	120000
+orleans		Orléans		FR	24					47.90248	1.90407	Europe/Paris	116344
+		Orkney		ZA	10					-26.98023	26.67272	Africa/Johannesburg	110052
+		Orsha		BY	07					54.51362	30.40365	Europe/Minsk	101662
+		Orihuela		ES	60					38.08483	-0.94401	Europe/Madrid	101321
+		Orem		US	UT					40.2969	-111.69465	America/Denver	94457
+orang		Ŏrang		KP	17					41.44778	129.65556	Asia/Pyongyang	87757
+oriximina		Oriximiná		BR	16					-1.76556	-55.86611	America/Santarem	74016
+		Oroquieta		PH	10					8.4859	123.8048	Asia/Manila	71373
+		Orita-Eruwa		NG	32					7.55632	3.44107	Africa/Lagos	71027
+		Orion		PH	03					14.62056	120.58167	Asia/Manila	63044
+		Oroqen Zizhiqi		CN	20					50.56667	123.71667	Asia/Shanghai	61582
+		Orland Park		US	IL					41.63031	-87.85394	America/Chicago	58619
+		Orito		CO	22					0.66749	-76.87297	America/Bogota	57774
+		Orhangazi		TR	16					40.48917	29.30889	Europe/Istanbul	51792
+		Oro Valley		US	AZ					32.39091	-110.96649	America/Phoenix	45303
+		Orani		PH	03					14.8006	120.5371	Asia/Manila	44877
+		Orange		AU	02					-33.28397	149.10018	Australia/Sydney	41920
+		Or Yehuda		IL	05					32.02936	34.85281	Asia/Jerusalem	41130
+		Ormond Beach		US	FL					29.28581	-81.05589	America/New_York	40970
+		Oranienburg		DE	11					52.748	13.25194	Europe/Berlin	40793
+orlandia		Orlândia		BR	27					-20.72028	-47.88667	America/Sao_Paulo	38319
+		Oregon City		US	OR					45.35734	-122.60676	America/Los_Angeles	35831
+		Orange		US	NJ					40.77066	-74.23265	America/New_York	34457
+		Orangevale		US	CA					38.67851	-121.22578	America/Los_Angeles	33960
+		Orodara		BF	09					10.98115	-4.91885	Africa/Ouagadougou	33422
+		Oristano		IT	14					39.9036	8.59257	Europe/Rome	31671
+oroshaza		Orosháza		HU	03					46.56667	20.66667	Europe/Budapest	31373
+		Orillia		CA	08					44.60868	-79.42068	America/Toronto	31166
+ortakoey		Ortaköy		TR	75					38.73728	34.03866	Europe/Istanbul	31144
+		Orangeville		CA	08					43.9168	-80.09967	America/Toronto	30734
+		Orange		FR	93					44.13806	4.81025	Europe/Paris	30530
+		Oranjestad		AW	00					12.52398	-70.02703	America/Aruba	29998
+		Orcutt		US	CA					34.86526	-120.436	America/Los_Angeles	28905
+orlova		Orlová		CZ	85					49.84527	18.43011	Europe/Prague	27383
+		Or Akiva		IL	04					32.5064	34.92087	Asia/Jerusalem	25922
+		Orvault		FR	52					47.27117	-1.62361	Europe/Paris	25338
+		Orhei		MD	82					47.38503	28.82535	Europe/Chisinau	24918
+		Orta di Atella		IT	04					40.96441	14.26854	Europe/Rome	24750
+		Ormskirk		GB	ENG					53.56685	-2.88178	Europe/London	24073
+		Orleans		BR	26					-28.35889	-49.29139	America/Sao_Paulo	23661
+		Orcasitas		ES	29					40.36863	-3.71242	Europe/Madrid	23085
+orobo		Orobó		BR	30					-7.745	-35.60222	America/Recife	22412
+		Orahovac		XK	10096859					42.39944	20.65472	Europe/Belgrade	22049
+		Ortigueira		BR	18					-24.20833	-50.94944	America/Sao_Paulo	21960
+		Orbassano		IT	12					45.00547	7.53813	Europe/Rome	21813
+oros		Orós		BR	06					-6.24444	-38.91361	America/Fortaleza	21384
+oraiokastro		Oraiókastro		GR	ESYE12					40.73083	22.91722	Europe/Athens	20852
+orastie		Orăştie		RO	21					45.83333	23.2	Europe/Bucharest	20763
+		Orly		FR	11					48.74792	2.39253	Europe/Paris	20528
+oroszlany		Oroszlány		HU	12					47.48671	18.31225	Europe/Budapest	20271
+		Oregon		US	OH					41.64366	-83.48688	America/New_York	20102
+orunia gorna-gdansk poludnie		Orunia Górna-Gdańsk Południe		PL	82					54.32491	18.61567	Europe/Warsaw	19807
+		Ortaca		TR	48					36.83915	28.76457	Europe/Istanbul	19741
+		Orchards		US	WA					45.66651	-122.56093	America/Los_Angeles	19556
+		Orange		US	TX					30.09299	-93.73655	America/Chicago	19347
+		Orlovskiy		RU	61					46.87441	42.05223	Europe/Moscow	19325
+		Orinda		US	CA					37.87715	-122.17969	America/Los_Angeles	19279
+		Orzesze		PL	83					50.15595	18.77923	Europe/Warsaw	18438
+		Oria		ES	59					43.25541	-2.01873	Europe/Madrid	17842
+		Orsay		FR	11					48.69572	2.18727	Europe/Paris	17817
+		Orta Nova		IT	13					41.32879	15.70994	Europe/Rome	16677
+		Oroville		US	CA					39.51394	-121.55776	America/Los_Angeles	16260
+orestiada		Orestiáda		GR	ESYE11					41.50306	26.52972	Europe/Athens	16221
+		Ora-dong		KR	01					33.48194	126.50639	Asia/Seoul	16037
+		Orient Heights		US	MA					42.3876	-71.00366	America/New_York	15741
+		Orizona		BR	29					-17.03139	-48.29583	America/Sao_Paulo	15725
+		Orimattila		FI	07					60.80487	25.72964	Europe/Helsinki	15628
+		Orange Walk		BZ	04					18.08124	-88.56328	America/Belize	15298
+		Orpington		GB	ENG					51.37457	0.09785	Europe/London	15248
+		Oria		IT	13					40.49999	17.6428	Europe/Rome	14715
+		Orikhiv		UA	26					47.57613	35.78333	Europe/Kyiv	14479
+		Orcasur		ES	29					40.37221	-3.69815	Europe/Madrid	14390
+		Ormeau		AU	04					-27.76791	153.2428	Australia/Brisbane	14180
+orunia-sw. wojciech-lipce		Orunia-Św. Wojciech-Lipce		PL	82					54.31469	18.63685	Europe/Warsaw	14136
+orumanayur		Orumanayūr		IN	13					10.57007	76.02912	Asia/Kolkata	14064
+		Orange		US	CT					41.27843	-73.02566	America/New_York	13956
+		Ore		NG	48					6.74716	4.8761	Africa/Lagos	13905
+oroco		Orocó		BR	30					-8.61563	-39.60035	America/Recife	13613
+		Orangeburg		US	SC					33.49182	-80.85565	America/New_York	13460
+		Ortona		IT	01					42.35087	14.40342	Europe/Rome	13327
+		Ormara		PK	02					25.21018	64.63626	Asia/Karachi	13026
+orikkai		Orīkkai		IN	25					12.80164	79.71106	Asia/Kolkata	12638
+		Ordes		ES	58					43.07654	-8.409	Europe/Madrid	12632
+		Orewa		NZ	E7					-36.581	174.679	Pacific/Auckland	12630
+orsova		Orşova		RO	26					44.72299	22.39619	Europe/Bucharest	12350
+oravita		Oraviţa		RO	12					45.0325	21.68944	Europe/Bucharest	12332
+		Orthez		FR	75					43.48834	-0.77266	Europe/Paris	11857
+orszagut		Országút		HU	05					47.51129	19.02691	Europe/Budapest	11740
+		Orchha		IN	35					25.35192	78.64033	Asia/Kolkata	11511
+		Orange City		US	FL					28.94888	-81.29867	America/New_York	11210
+		Ordubad		AZ	35					38.90961	46.02274	Asia/Baku	10800
+		Ordynskoye		RU	53					54.36225	81.88658	Asia/Novosibirsk	10314
+		Orathanadu		IN	25					10.62324	79.25494	Asia/Kolkata	10247
+		Oratorio		GT	18					14.22806	-90.17583	America/Guatemala	10155
+		Oregon		US	WI					42.92611	-89.38456	America/Chicago	10043
+		Orange Farm		ZA	06					-26.48333	27.86667	Africa/Johannesburg	10000
+		Orzinuovi		IT	09					45.40191	9.92319	Europe/Rome	9973
+		Oriental		MX	21					19.37614	-97.62051	America/Mexico_City	9957
+		Ormesson-sur-Marne		FR	11					48.7863	2.54471	Europe/Paris	9922
+		Orange Cove		US	CA					36.62439	-119.31373	America/Los_Angeles	9598
+		Orono		US	ME					44.88312	-68.67198	America/New_York	9474
+		Orneta		PL	85					54.11483	20.13328	Europe/Warsaw	9412
+orchomenos		Orchomenós		GR	ESYE24					38.4929	22.97962	Europe/Athens	9381
+		Orlu		NG	28					5.79565	7.03513	Africa/Lagos	9351
+		Orczynegyed		HU	05					47.48541	19.08847	Europe/Budapest	9223
+		Ortenberg		DE	05					50.35584	9.05602	Europe/Berlin	9155
+		Oras		PH	08					12.1406	125.4397	Asia/Manila	9022
+		Orhaneli		TR	16					39.90333	28.99056	Europe/Istanbul	8959
+		Oranit		PS	WE					32.13165	34.99094	Asia/Hebron	8955
+		Orivesi		FI	06					61.67766	24.3572	Europe/Helsinki	8846
+		Oropesa del Mar		ES	60					40.09134	0.14115	Europe/Madrid	8830
+		Oromocto		CA	04					45.83512	-66.47917	America/Moncton	8805
+		Orosi		US	CA					36.54495	-119.28734	America/Los_Angeles	8770
+		Orange Park		US	FL					30.16607	-81.70648	America/New_York	8702
+		Orapa		BW	01					-21.3115	25.37642	Africa/Gaborone	8648
+		Orodo		NG	28					5.61667	7.03333	Africa/Lagos	8527
+		Oranjemund		NA	31					-28.55153	16.42728	Africa/Windhoek	8496
+		Orrville		US	OH					40.84367	-81.76402	America/New_York	8491
+orizania		Orizânia		BR	15					-20.50639	-42.21	America/Sao_Paulo	8437
+		Orlov		RU	33					58.53917	48.89166	Europe/Kirov	8400
+		Ortuella		ES	59					43.31113	-3.05617	Europe/Madrid	8360
+		Ormond		AU	07					-37.904	145.039	Australia/Melbourne	8328
+		Oroville East		US	CA					39.51126	-121.47519	America/Los_Angeles	8280
+		Oradell		US	NJ					40.95871	-74.03681	America/New_York	8218
+		Orkanger		NO	21					63.30668	9.85025	Europe/Oslo	8204
+		Orbeasca de Sus		RO	35					44.15	25.31667	Europe/Bucharest	8203
+		Orono		US	MN					44.97135	-93.6044	America/Chicago	8006
+		Ordnance Factory Itarsi		IN	35					22.5733	77.86529	Asia/Kolkata	7878
+		Orichi		RU	33					58.40138	49.05982	Europe/Kirov	7805
+		Orchies		FR	32					50.46667	3.23333	Europe/Paris	7692
+		Orland		US	CA					39.74738	-122.19637	America/Los_Angeles	7550
+		Oress-Krobou		CI	82					5.7324	-4.3947	Africa/Abidjan	7526
+ortakoey		Ortaköy		TR	72					37.22296	40.78404	Europe/Istanbul	7486
+		Orting		US	WA					47.09788	-122.20428	America/Los_Angeles	7446
+		Ormond-by-the-Sea		US	FL					29.34914	-81.06645	America/New_York	7406
+		Origgio		IT	09					45.59676	9.01645	Europe/Rome	7399
+		Orstad		NO	14					58.78526	5.70411	Europe/Oslo	7358
+		Ortenburg		DE	02					48.54597	13.2225	Europe/Berlin	7317
+		Orland Hills		US	IL					41.58531	-87.84311	America/Chicago	7249
+		Orange Lake		US	NY					41.53982	-74.0982	America/New_York	6982
+		Ortega		CO	28					3.93429	-75.21989	America/Bogota	6871
+orzu'iyeh		Orzū’īyeh		IR	29					28.45318	56.35994	Asia/Tehran	6868
+		Orchard Mesa		US	CO					39.048	-108.529	America/Denver	6836
+		Orong		PH	06					9.9373	122.829	Asia/Manila	6772
+		Orshanka		RU	45					56.91729	47.89636	Europe/Moscow	6750
+orasu nou		Oraşu Nou		RO	32					47.83333	23.28333	Europe/Bucharest	6737
+		Or		SE	26					59.37462	17.97724	Europe/Stockholm	6550
+		Oran		IN	36					25.36882	80.7423	Asia/Kolkata	6495
+		Orden		NL	03					52.20113	5.93417	Europe/Amsterdam	6385
+		Oroso		ES	58					42.98333	-8.43333	Europe/Madrid	6378
+orsta		Ørsta		NO	08					62.19983	6.12904	Europe/Oslo	6337
+		Orange City		US	IA					43.00721	-96.05835	America/Chicago	6198
+		Oranjeville		ZA	03					-26.99379	28.20967	Africa/Johannesburg	6189
+		Orotina		CR	01					9.91193	-84.52337	America/Costa_Rica	6135
+		Orlovista		US	FL					28.53834	-81.46035	America/New_York	6123
+		Oriente		BR	27					-22.15278	-50.09083	America/Sao_Paulo	6085
+orbanhegy		Orbánhegy		HU	05					47.49539	19.00583	Europe/Budapest	6074
+		Orta		TR	82					40.6242	33.10928	Europe/Istanbul	6072
+orindiuva		Orindiúva		BR	27					-20.18222	-49.35139	America/Sao_Paulo	6024
+oropoli		Oropolí		HN	07					13.81667	-86.81667	America/Tegucigalpa	6013
+		Orzysz		PL	85					53.80967	21.94811	Europe/Warsaw	5998
+		Orzu		TJ	02					37.5582	68.81952	Asia/Dushanbe	5988
+ordaklu		Ordaklū		IR	33					38.4254	45.8077	Asia/Tehran	5985
+		Orerokpe		NG	36					5.63747	5.89013	Africa/Lagos	5893
+		Orinoco A		ZA	07					-24.76259	31.06516	Africa/Johannesburg	5884
+		Orange Beach		US	AL					30.29437	-87.57359	America/Chicago	5850
+		Orla		IN	38					23.72261	85.48862	Asia/Kolkata	5809
+		Orosei		IT	14					40.37826	9.69248	Europe/Rome	5807
+		Orbetello		IT	16					42.44158	11.2214	Europe/Rome	5779
+		Oreland		US	PA					40.11844	-75.17768	America/New_York	5678
+		Ormiston		AU	04					-27.51667	153.25	Australia/Brisbane	5669
+orgiva		Órgiva		ES	51					36.90259	-3.42379	Europe/Madrid	5649
+		Orcopampa		PE	04					-15.26611	-72.34167	America/Lima	5643
+		Orahovica Donja		BA	01					44.65345	18.36951	Europe/Sarajevo	5612
+orbottyan		Őrbottyán		HU	16					47.68711	19.28239	Europe/Budapest	5495
+		Orvieto		IT	18					42.71924	12.11249	Europe/Rome	5440
+		Orvad		IN	09					20.45269	72.92024	Asia/Kolkata	5420
+		Orsa		SE	10					61.12034	14.6155	Europe/Stockholm	5349
+		Ormsby Place		CA	01					53.49861	-113.64167	America/Edmonton	5314
+		Ornontowice		PL	83					50.19377	18.75435	Europe/Warsaw	5291
+		Orda		RU	90					57.19197	56.90462	Asia/Yekaterinburg	5270
+		Orchard Homes		US	MT					46.86326	-114.04844	America/Denver	5197
+		Orbe		CH	VD					46.72504	6.53069	Europe/Zurich	5132
+orkeny		Örkény		HU	16					47.12991	19.43324	Europe/Budapest	5119
+		Orgeval		FR	11					48.92162	1.9779	Europe/Paris	5081
+		Oryahovo		BG	64					43.73805	23.95874	Europe/Sofia	5007
+		Orford		CA	10					45.38314	-72.20069	America/Toronto	5007
+		Oranmore		IE	C					53.26833	-8.92	Europe/Dublin	4990
+		Orange		US	VA					38.24541	-78.11083	America/New_York	4947
+oratorios		Oratórios		BR	15					-20.43056	-42.80556	America/Sao_Paulo	4917
+		Oran Park		AU	02					-34.00564	150.74032	Australia/Sydney	4728
+orel-izumrud		Orël-Izumrud		RU	38					43.46005	39.92377	Europe/Moscow	4614
+		Orgao		IN	33					15.51397	73.95939	Asia/Kolkata	4602
+		Orlea		RO	29					43.75	24.38333	Europe/Bucharest	4591
+		Orio		ES	59					43.2787	-2.12537	Europe/Madrid	4586
+		Orangeburg		US	NY					41.04649	-73.94958	America/New_York	4568
+		Orelia		AU	08					-32.2333	115.82227	Australia/Perth	4549
+		Ornago		IT	09					45.59987	9.42099	Europe/Rome	4466
+		Orangetree		US	FL					26.29286	-81.58842	America/New_York	4406
+		Oraison		FR	93					43.91726	5.91836	Europe/Paris	4399
+		Orgtrud		RU	83					56.1832	40.6149	Europe/Moscow	4393
+		Orguz		BA	01					43.77414	16.86329	Europe/Sarajevo	4371
+		Oranzherei		RU	07					45.84756	47.56635	Europe/Astrakhan	4367
+		Orosi		CR	02					9.79617	-83.85383	America/Costa_Rica	4350
+		Orgosolo		IT	14					40.2053	9.35445	Europe/Rome	4342
+		Ortisei		IT	17					46.57603	11.67176	Europe/Rome	4306
+		Orizari		MK	F6					41.92262	22.44628	Europe/Skopje	4292
+		Ornans		FR	27					47.10749	6.14306	Europe/Paris	4235
+ormylia		Ormýlia		GR	ESYE12					40.29451	23.54332	Europe/Athens	4227
+		Orcotuna		PE	12					-11.96886	-75.3078	America/Lima	4199
+		Ormidhia		CY	03					34.99176	33.77721	Asia/Nicosia	4189
+		Ortomercato		IT	09					45.45275	9.23062	Europe/Rome	4183
+		Orbeni		RO	04					46.28333	27.01667	Europe/Bucharest	4140
+		Orbaff		CI	82					5.40157	-4.41398	Africa/Abidjan	4124
+		Oracabessa		JM	13					18.40319	-76.94641	America/Jamaica	4100
+		Orti		IT	12					44.9282	8.62379	Europe/Rome	4100
+		Orlovo		RU	86					51.7592	39.5882	Europe/Moscow	4047
+ortisoara		Orţişoara		RO	36					45.96361	21.19833	Europe/Bucharest	4042
+oravska polhora		Oravská Polhora		SK	08					49.52721	19.44069	Europe/Bratislava	4025
+		Oropesa		PE	08					-13.59454	-71.7636	America/Lima	4022
+		Orange		US	MA					42.59036	-72.30981	America/New_York	4018
+		Orkoien		ES	32					42.8238	-1.70485	Europe/Madrid	3996
+		Orte		IT	07					42.46117	12.38635	Europe/Rome	3865
+orasac		Orašac		BA	01					44.63039	16.07443	Europe/Sarajevo	3856
+		Orzhiv		UA	19					50.75227	26.11907	Europe/Kyiv	3835
+ortakoey		Ortaköy		TR	34					41.10154	28.37588	Europe/Istanbul	3835
+		Orazow		TM	01					38.11936	58.34878	Asia/Ashgabat	3777
+		Oraovica		MK	84					41.62583	22.51333	Europe/Skopje	3776
+		Orbey		FR	44					48.12651	7.16455	Europe/Paris	3729
+		Oracle		US	AZ					32.61091	-110.77093	America/Phoenix	3686
+		Orrington		US	ME					44.73118	-68.82643	America/New_York	3666
+orasje		Orašje		BA	01					45.03366	18.69334	Europe/Sarajevo	3613
+		Orscholz		DE	09					49.50593	6.52502	Europe/Berlin	3609
+		Oregon		US	IL					42.01475	-89.33233	America/Chicago	3580
+		Orsago		IT	20					45.92965	12.42712	Europe/Rome	3533
+		Oranga		NZ	E7					-36.9082	174.79019	Pacific/Auckland	3520
+		Orozbekovo		KG	09					40.05689	71.66945	Asia/Bishkek	3503
+		Orsogna		IT	01					42.22344	14.28085	Europe/Rome	3499
+		Orzhytsya		UA	18					49.78949	32.69794	Europe/Kyiv	3488
+		Orry-la-Ville		FR	32					49.13345	2.51139	Europe/Paris	3486
+		Oranienbaum		DE	14					51.7986	12.40583	Europe/Berlin	3476
+orgovany		Orgovány		HU	01					46.75087	19.47259	Europe/Budapest	3472
+oravska lesna		Oravská Lesná		SK	08					49.36753	19.18416	Europe/Bratislava	3461
+		Orahovica		HR	17					45.52954	17.87977	Europe/Zagreb	3384
+		Oreye		BE	WAL					50.73187	5.35818	Europe/Brussels	3373
+		Ortum		KE	55					1.43735	35.35629	Africa/Nairobi	3372
+orlesti		Orleşti		RO	39					44.8	24.21667	Europe/Bucharest	3372
+ortakapi		Ortakapı		TR	84					40.60324	43.09347	Europe/Istanbul	3354
+ormenis		Ormeniş		RO	09					46.01667	25.55	Europe/Bucharest	3325
+		Ortenberg		DE	01					48.45158	7.97178	Europe/Berlin	3284
+		Orange		US	OH					41.44978	-81.48067	America/New_York	3277
+		Orcines		FR	84					45.78246	3.01234	Europe/Paris	3255
+		Oroslavje		HR	07					45.99672	15.91507	Europe/Zagreb	3253
+		Orte Scalo		IT	07					42.43483	12.40783	Europe/Rome	3251
+		Ordzhonikidzevskiy		RU	27					43.84233	41.89636	Europe/Moscow	3246
+		Orhon		MN	23					49.8325	106.13639	Asia/Ulaanbaatar	3245
+		Orlovka		RU	70					44.69139	44.17444	Europe/Moscow	3236
+		Ormes		FR	24					47.94152	1.81823	Europe/Paris	3219
+		Orchard Park		US	NY					42.76756	-78.74392	America/New_York	3206
+		Ora		IT	17					46.34687	11.29747	Europe/Rome	3198
+		Orlat		RO	33					45.75	23.96667	Europe/Bucharest	3193
+		Orellana la Vieja		ES	57					39.00617	-5.53441	Europe/Madrid	3193
+orgeres		Orgères		FR	53					47.99847	-1.66828	Europe/Paris	3143
+		Oriolo Romano		IT	07					42.16261	12.13859	Europe/Rome	3108
+		Ormeau Hills		AU	04					-27.79653	153.2567	Australia/Brisbane	3095
+		Orsingen-Nenzingen		DE	01					47.84272	8.95909	Europe/Berlin	3093
+		Ordino		AD	05					42.55623	1.53319	Europe/Andorra	3066
+		Ornavasso		IT	12					45.96795	8.41584	Europe/Rome	3056
+		Orofino		US	ID					46.47935	-116.25514	America/Los_Angeles	3054
+		Orikhove		UA	11					45.12944	33.6318	Europe/Simferopol	3049
+		Orlivka		UA	17					45.31659	28.44046	Europe/Kyiv	3047
+		Orchard City		US	CO					38.82832	-107.9709	America/Denver	3011
+		Orwigsburg		US	PA					40.65481	-76.10077	America/New_York	3002
+oravske vesele		Oravské Veselé		SK	08					49.46601	19.38338	Europe/Bratislava	2991
+		Orlianske		UA	26					47.3339	35.09869	Europe/Kyiv	2974
+		Orgon		FR	93					43.79108	5.03869	Europe/Paris	2973
+		Ornex		FR	84					46.2727	6.09982	Europe/Paris	2946
+		Orani		IT	14					40.252	9.18149	Europe/Rome	2942
+		Orinoco C		ZA	07					-24.73987	31.10057	Africa/Johannesburg	2858
+orocue		Orocué		CO	32					4.79035	-71.33917	America/Bogota	2835
+		Orbeasca de Jos		RO	35					44.12177	25.32952	Europe/Bucharest	2834
+		Oropesa		ES	54					39.91726	-5.17371	Europe/Madrid	2831
+oreoi		Oreoí		GR	ESYE24					38.95034	23.09191	Europe/Athens	2827
+		Orchidlands Estates		US	HI					19.56084	-155.01527	Pacific/Honolulu	2815
+		Ormesby St Margaret		GB	ENG					52.67506	1.6885	Europe/London	2810
+		Orcet		FR	84					45.70355	3.16884	Europe/Paris	2802
+		Orativ		UA	23					49.18594	29.52889	Europe/Kyiv	2786
+		Orgaz		ES	54					39.64826	-3.87577	Europe/Madrid	2757
+orsieres		Orsières		CH	VS					46.02903	7.14437	Europe/Zurich	2725
+		Orbec		FR	28					49.01667	0.41667	Europe/Paris	2703
+		Ordona		IT	13					41.31501	15.62832	Europe/Rome	2654
+		Oranjewijk		NL	11					52.04922	4.65374	Europe/Amsterdam	2650
+		Orikum		AL	51					40.32528	19.47139	Europe/Tirane	2604
+		Ortaca		TR	72					37.47417	41.55596	Europe/Istanbul	2599
+		Orilske		UA	04					48.58649	34.81417	Europe/Kyiv	2591
+		Orotukan		RU	44					62.26392	151.6698	Asia/Magadan	2560
+		Oro Verde		AR	08					-31.82462	-60.51633	America/Argentina/Cordoba	2548
+		Orange Bay		JM	02					18.3667	-78.30754	America/Jamaica	2546
+ortakoey		Ortaköy		TR	48					37.18193	28.42309	Europe/Istanbul	2537
+		Orsara di Puglia		IT	13					41.28163	15.26765	Europe/Rome	2522
+		Oropi		NZ	E8					-37.83948	176.16105	Pacific/Auckland	2520
+		Ortrand		DE	11					51.37505	13.75982	Europe/Berlin	2507
+		Orp-le-Grand		BE	WAL					50.70331	4.9891	Europe/Brussels	2496
+		Orpund		CH	BE					47.13891	7.30775	Europe/Zurich	2488
+		Orilla del Monte		MX	30					19.65777	-97.29291	America/Mexico_City	2484
+orastioara de sus		Orăştioara de Sus		RO	21					45.73333	23.16667	Europe/Bucharest	2428
+		Orikhivka		UA	17					45.80679	28.90336	Europe/Kyiv	2426
+		Oronogo		US	MO					37.18839	-94.47023	America/Chicago	2425
+		Oria		ES	51					37.4853	-2.29292	Europe/Madrid	2402
+		Orroli		IT	14					39.69237	9.24995	Europe/Rome	2392
+		Orshivtsi		UA	03					48.4196	25.63075	Europe/Kyiv	2382
+orechov		Ořechov		CZ	78					49.11118	16.52329	Europe/Prague	2368
+		Orcq		BE	WAL					50.60322	3.34924	Europe/Brussels	2365
+		Orgerus		FR	11					48.83851	1.70132	Europe/Paris	2364
+		Orzivecchi		IT	09					45.42058	9.96326	Europe/Rome	2358
+		Orune		IT	14					40.40786	9.36963	Europe/Rome	2349
+		Orica		HN	08					14.7	-86.95	America/Tegucigalpa	2342
+ordonez		Ordoñez		AR	05					-32.84114	-62.86595	America/Argentina/Cordoba	2328
+		Orvieto Scalo		IT	18					42.72088	12.13402	Europe/Rome	2285
+		Orsha		RU	77					56.91196	36.22862	Europe/Moscow	2272
+		Orchard Lake		US	MI					42.58309	-83.35938	America/Detroit	2245
+		Ormelle		IT	20					45.7778	12.42429	Europe/Rome	2242
+		Oreavu		RO	11					45.36826	27.02301	Europe/Bucharest	2223
+		Orland		US	ME					44.57035	-68.73586	America/New_York	2219
+		Oriolo		IT	03					40.0532	16.44663	Europe/Rome	2192
+		Oratia		NZ	E7					-36.91667	174.61667	Pacific/Auckland	2180
+ormoz		Ormož		SI	87					46.4121	16.1522	Europe/Ljubljana	2174
+		Orbost		AU	07					-37.69644	148.457	Australia/Melbourne	2164
+		Orlovat		RS	VO					45.24171	20.58089	Europe/Belgrade	2159
+		Orotelli		IT	14					40.30663	9.1215	Europe/Rome	2146
+		Oravais		FI	15					63.30135	22.37821	Europe/Helsinki	2141
+		Orsenigo		IT	09					45.77839	9.17963	Europe/Rome	2134
+		Orleans		US	IN					38.66172	-86.45166	America/Indiana/Indianapolis	2129
+		Orcera		ES	51					38.31742	-2.66487	Europe/Madrid	2116
+		Orlyne		UA	20					44.44685	33.77588	Europe/Simferopol	2106
+		Orba		ES	60					38.78041	-0.06278	Europe/Madrid	2100
+orlienas		Orliénas		FR	84					45.65886	4.71832	Europe/Paris	2094
+		Oradour-sur-Glane		FR	75					45.9333	1.03078	Europe/Paris	2088
+		Orth an der Donau		AT	03					48.14524	16.70089	Europe/Vienna	2086
+		Orania		ZA	08					-29.81381	24.41205	Africa/Johannesburg	2066
+		Orcenico Inferiore		IT	06					45.94977	12.76452	Europe/Rome	2062
+		Orinoco B		ZA	07					-24.73137	31.06501	Africa/Johannesburg	2062
+		Ord		US	NE					41.60334	-98.9262	America/Chicago	2061
+		Oracon		PH	06					10.4782	122.5839	Asia/Manila	2045
+		Orlovskiy		RU	93					51.0419	114.84818	Asia/Chita	2045
+		Orient Hills		ZA	06					-26.03137	27.60266	Africa/Johannesburg	2043
+		Ormiston		GB	SCT					55.91302	-2.93985	Europe/London	2040
+		Orana		AU	08					-34.99601	117.85925	Australia/Perth	2027
+		Orval		FR	24					46.72581	2.47144	Europe/Paris	2010
+		Orlik		RU	11					52.51537	99.82574	Asia/Irkutsk	2008
+ortabag		Ortabağ		TR	80					37.39671	42.9101	Europe/Istanbul	1996
+		Orio Litta		IT	09					45.16244	9.55447	Europe/Rome	1995
+oriente 1ra. seccion		Oriente 1ra. Sección		MX	27					18.33889	-93.20056	America/Mexico_City	1988
+		Orchard Hills		US	PA					40.58618	-79.53143	America/New_York	1952
+		Orzech		PL	83					50.42744	18.92275	Europe/Warsaw	1942
+		Orgiano		IT	20					45.33366	11.45953	Europe/Rome	1914
+		Orchard Hills		AU	02					-33.7823	150.71088	Australia/Sydney	1877
+		Orion		US	IL					41.35476	-90.38152	America/Chicago	1825
+		Ortonville		US	MN					45.30469	-96.44478	America/Chicago	1815
+orleat		Orléat		FR	84					45.86059	3.42083	Europe/Paris	1814
+		Ormalingen		CH	BL					47.46936	7.87248	Europe/Zurich	1803
+		Orehovica		HR	09					46.33167	16.50694	Europe/Zagreb	1803
+orslev		Ørslev		DK	20					55.04356	11.96792	Europe/Copenhagen	1801
+orebic		Orebić		HR	03					42.9767	17.18619	Europe/Zagreb	1794
+		Origny-Sainte-Benoite		FR	32					49.83333	3.5	Europe/Paris	1780
+		Ortucchio		IT	01					41.95525	13.64651	Europe/Rome	1757
+		Orlyk		UA	18					48.85964	34.23279	Europe/Kyiv	1754
+		Orgelet		FR	27					46.52096	5.61049	Europe/Paris	1752
+		Orleix		FR	76					43.27945	0.12043	Europe/Paris	1750
+orbaek		Ørbæk		DK	21					55.25849	10.67075	Europe/Copenhagen	1747
+		Ornbau		DE	02					49.17623	10.65797	Europe/Berlin	1730
+		Ormstown		CA	10					45.13338	-73.99922	America/Toronto	1730
+orechova poton		Orechová Potôň		SK	07					48.01708	17.53806	Europe/Bratislava	1725
+orje		Ørje		NO	13					59.48023	11.66016	Europe/Oslo	1722
+		Oradour-sur-Vayres		FR	75					45.73189	0.86677	Europe/Paris	1713
+		Orchard Grass Hills		US	KY					38.32368	-85.52135	America/New_York	1711
+		Orota		RU	17					42.65915	46.53772	Europe/Moscow	1679
+		Oroville		US	WA					48.93905	-119.43562	America/Los_Angeles	1677
+		Orentano		IT	16					43.77907	10.65939	Europe/Rome	1676
+		Orchamps-Vennes		FR	27					47.13042	6.52468	Europe/Paris	1668
+		Orio al Serio		IT	09					45.6749	9.69083	Europe/Rome	1662
+		Orikhivka		UA	14					48.29083	39.20306	Europe/Kyiv	1656
+		Orocuina		HN	02					13.48167	-87.105	America/Tegucigalpa	1655
+orranteno		Orranteño		MX	06					28.18325	-105.33863	America/Chihuahua	1641
+		Orikhivka		UA	18					49.96968	33.27312	Europe/Kyiv	1628
+ornes		Ørnes		NO	09					66.86878	13.70579	Europe/Oslo	1624
+		Orleans		US	MA					41.78983	-69.98974	America/New_York	1621
+		Orwell		US	OH					41.53506	-80.86814	America/New_York	1609
+		Oranjewoud		NL	02					52.94579	5.95038	Europe/Amsterdam	1575
+		Orjonikidze		AZ	12					39.63571	47.71199	Asia/Baku	1557
+orzechowka		Orzechówka		PL	80					49.7308	21.94519	Europe/Warsaw	1550
+orduna de abajo		Orduña de Abajo		MX	11					20.75806	-100.78278	America/Mexico_City	1538
+		Orbetello Scalo		IT	16					42.44828	11.2481	Europe/Rome	1532
+		Orthen		NL	06					51.70613	5.30468	Europe/Amsterdam	1515
+orum		Ørum		DK	18					56.48072	9.62537	Europe/Copenhagen	1511
+		Orfordville		US	WI					42.62751	-89.25317	America/Chicago	1495
+		Oriovac		HR	02					45.16611	17.76	Europe/Zagreb	1490
+ormosbanya		Ormosbánya		HU	04					48.35	20.65	Europe/Budapest	1463
+		Ortonville		US	MI					42.85225	-83.443	America/Detroit	1463
+origny-en-thierache		Origny-en-Thiérache		FR	32					49.89327	4.01644	Europe/Paris	1456
+		Orizaba		MX	10					23.9575	-104.07389	America/Monterrey	1452
+		Oriental Bay		NZ	G2					-41.29174	174.79385	Pacific/Auckland	1450
+		Oronoco		US	MN					44.16608	-92.53491	America/Chicago	1446
+		Ora		IL	06					31.75519	35.15613	Asia/Jerusalem	1428
+		Oriole Beach		US	FL					30.37381	-87.09136	America/Chicago	1420
+		Orphelinat		NC	02					-22.28238	166.44437	Pacific/Noumea	1414
+		Orciano di Pesaro		IT	10					43.68938	12.97206	Europe/Rome	1413
+		Orba (Infiernito)		MX	25					25.68944	-108.36278	America/Mazatlan	1407
+oriente 6ta. seccion (los mulatos)		Oriente 6ta. Sección (Los Mulatos)		MX	27					18.16722	-93.23583	America/Mexico_City	1398
+		Orangeville		US	UT					39.22719	-111.0535	America/Denver	1394
+		Ordzhonikidze		RU	91					58.45833	95.45944	Asia/Krasnoyarsk	1383
+or		Őr		HU	18					47.97214	22.18737	Europe/Budapest	1380
+		Oriskany		US	NY					43.15729	-75.33267	America/New_York	1375
+		Orle		PL	82					54.64022	18.17057	Europe/Warsaw	1373
+oravsky podzamok		Oravský Podzámok		SK	08					49.25939	19.3569	Europe/Bratislava	1367
+		Orce		ES	51					37.7212	-2.47752	Europe/Madrid	1336
+orud'yevo		Orud’yevo		RU	47					56.43333	37.53333	Europe/Moscow	1334
+		Orange Grove		US	TX					27.95668	-97.93694	America/Chicago	1334
+oropendolas		Oropéndolas		HN	06					15.01667	-87.93333	America/Tegucigalpa	1333
+		Orenhofen		DE	08					49.9	6.65	Europe/Berlin	1326
+		Ormoy		FR	11					48.57489	2.45206	Europe/Paris	1311
+		Orcheta		ES	60					38.56397	-0.26299	Europe/Madrid	1303
+oripaeae		Oripää		FI	02					60.85	22.68333	Europe/Helsinki	1297
+		Orgeo		BE	WAL					49.8339	5.30646	Europe/Brussels	1297
+orlamuende		Orlamünde		DE	15					50.77486	11.51929	Europe/Berlin	1283
+		Oran		US	MO					37.08505	-89.65536	America/Chicago	1277
+		Ormea		IT	12					44.1487	7.91199	Europe/Rome	1276
+orhanli		Orhanlı		TR	35					38.16758	26.952	Europe/Istanbul	1273
+		Orsett		GB	ENG					51.51232	0.36753	Europe/London	1267
+		Ortueri		IT	14					40.03545	8.98591	Europe/Rome	1255
+oriente 1ra. seccion (santo domingo)		Oriente 1ra. Sección (Santo Domingo)		MX	27					18.26417	-93.20306	America/Mexico_City	1244
+		Ortgraben		AT	06					47.45	16.05	Europe/Vienna	1236
+		Orangeville		AU	02					-34.03108	150.60179	Australia/Sydney	1236
+orduna de arriba		Orduña de Arriba		MX	11					20.7654	-100.79294	America/Mexico_City	1227
+oriente 2da. seccion (palma huaca)		Oriente 2da. Sección (Palma Huaca)		MX	27					18.32917	-93.18528	America/Mexico_City	1220
+		Oroftiana		RO	07					48.17758	26.34856	Europe/Bucharest	1219
+		Orchowo		PL	86					52.50938	18.01578	Europe/Warsaw	1210
+oriente 2da. seccion (san cayetano)		Oriente 2da. Sección (San Cayetano)		MX	27					18.18667	-93.22944	America/Mexico_City	1205
+orsant'ia		Orsant’ia		GE	71					42.46777	41.67377	Asia/Tbilisi	1200
+oronsko		Orońsko		PL	78					51.31339	20.99067	Europe/Warsaw	1200
+		Oron-la-Ville		CH	VD					46.57094	6.82557	Europe/Zurich	1198
+		Orodel		RO	17					44.23333	23.23333	Europe/Bucharest	1193
+		Ortaffa		FR	76					42.58025	2.92502	Europe/Paris	1192
+		Ore City		US	TX					32.80014	-94.72076	America/Chicago	1189
+		Orvin		CH	BE					47.16068	7.21368	Europe/Zurich	1181
+		Orashac		MK	75					42.0625	21.79972	Europe/Skopje	1179
+		Orbais		BE	WAL					50.63798	4.76352	Europe/Brussels	1166
+orevita mare		Orevița Mare		RO	26					44.45715	22.91317	Europe/Bucharest	1164
+		Orford		US	NH					43.90535	-72.14009	America/New_York	1162
+		Original Northwood		US	MD					39.33982	-76.59678	America/New_York	1155
+		Ornaisons		FR	76					43.18093	2.83724	Europe/Paris	1146
+		Orsan		FR	76					44.13181	4.66594	Europe/Paris	1143
+		Ormeignies		BE	WAL					50.59501	3.75183	Europe/Brussels	1119
+		Ortiz		MX	26					28.28937	-110.71433	America/Hermosillo	1112
+oropos		Oropós		GR	ESYE31					38.30326	23.75549	Europe/Athens	1111
+		Orlove		UA	26					47.06816	35.58398	Europe/Kyiv	1105
+		Orla		PL	81					52.70546	23.33213	Europe/Warsaw	1100
+oresje		Orešje		HR	20					45.81618	15.80246	Europe/Zagreb	1097
+		Oranjestad		BQ	SE					17.48303	-62.9864	America/Kralendijk	1097
+		Orival		FR	28					49.72429	1.20512	Europe/Paris	1088
+ornaes		Ornäs		SE	10					60.50944	15.54128	Europe/Stockholm	1083
+orgeres-en-beauce		Orgères-en-Beauce		FR	24					48.14636	1.6838	Europe/Paris	1072
+		Orissaare		EE	14					58.55917	23.08262	Europe/Tallinn	1065
+		Orgueil		FR	76					43.90618	1.41071	Europe/Paris	1049
+orlea noua		Orlea Nouă		RO	29					43.75522	24.35834	Europe/Bucharest	1047
+		Orschwihr		FR	44					47.93489	7.23304	Europe/Paris	1046
+		Orchamps		FR	27					47.14751	5.65873	Europe/Paris	1040
+		Orchard Ridge		US	MD					39.31324	-76.55828	America/New_York	1038
+ormanli		Ormanlı		TR	34					41.39383	28.45256	Europe/Istanbul	1035
+		Orwell		GB	ENG					52.1356	-0.01099	Europe/London	1035
+		Orsaria		IT	06					46.03862	13.38247	Europe/Rome	1034
+orasa		Orășa		RO	04					46.42225	26.7437	Europe/Bucharest	1033
+		Ordway		US	CO					38.21806	-103.75606	America/Denver	1032
+oraseni-deal		Orășeni-Deal		RO	07					47.67597	26.67671	Europe/Bucharest	1030
+ormankadi		Ormankadı		TR	16					40.14773	28.45182	Europe/Istanbul	1029
+		Orizabita		MX	13					20.58294	-99.20822	America/Mexico_City	1029
+ornos		Ornós		GR	ESYE42					37.42391	25.32248	Europe/Athens	1025
+ortakoey		Ortaköy		TR	80					37.32783	43.28061	Europe/Istanbul	1023
+		Orzignano		IT	16					43.77408	10.42382	Europe/Rome	1020
+		Orlovskoye		UA	11					45.8107	33.97308	Europe/Simferopol	1014
+		Ortelle		IT	13					40.03371	18.39125	Europe/Rome	1009
+		Oriental de Zapata		MX	13					19.98528	-99.03167	America/Mexico_City	1004
+orly		Orły		PL	80					49.87107	22.80298	Europe/Warsaw	1000
+		Ortovero		IT	08					44.05385	8.0995	Europe/Rome	987
+		Orocovis		PR	107					18.2269	-66.391	America/Puerto_Rico	944
+		Orsomarso		IT	03					39.7991	15.90748	Europe/Rome	931
+		Oratino		IT	11					41.58598	14.59463	Europe/Rome	931
+		Ortacesus		IT	14					39.53904	9.08695	Europe/Rome	916
+		Ortignano Raggiolo		IT	16					43.67995	11.74883	Europe/Rome	852
+		Orco Feglino		IT	08					44.22023	8.32455	Europe/Rome	814
+		Orio Canavese		IT	12					45.32883	7.85991	Europe/Rome	800
+		Ort im Innkreis		AT	04					48.31654	13.43362	Europe/Vienna	781
+		Oregon		US	MO					39.98694	-95.14498	America/Chicago	776
+		Orino		IT	09					45.88148	8.71563	Europe/Rome	734
+		Orta San Giulio		IT	12					45.79727	8.41437	Europe/Rome	677
+		Orria		IT	04					40.29971	15.17116	Europe/Rome	617
+orista		Oristà		ES	56					41.93333	2.06667	Europe/Madrid	591
+		Orihuela del Tremedal		ES	52					40.55	-1.65	Europe/Madrid	590
+		Orleton		GB	ENG					52.3	-2.75	Europe/London	573
+		Ortigosa del Monte		ES	55					40.84182	-4.17724	Europe/Madrid	457
+		Oricola		IT	01					42.04922	13.03939	Europe/Rome	417
+		Orciano Pisano		IT	16					43.49444	10.51151	Europe/Rome	416
+		Orvinio		IT	07					42.13039	12.93762	Europe/Rome	409
+		Ordis		ES	56					42.2183	2.90705	Europe/Madrid	328
+orrius		Òrrius		ES	56					41.55	2.35	Europe/Madrid	307
+		Ortezzano		IT	10					43.03042	13.60531	Europe/Rome	290
+		Orea		ES	54					40.55725	-1.72738	Europe/Madrid	263
+		Orsara Bormida		IT	12					44.69015	8.56275	Europe/Rome	228
+		Ornica		IT	09					45.98892	9.57848	Europe/Rome	209
+		Ortona dei Marsi		IT	01					41.9982	13.72909	Europe/Rome	205
+orpi		Orpí		ES	56					41.5187	1.57536	Europe/Madrid	202
+		Orrios		ES	52					40.58945	-0.98614	Europe/Madrid	178
+		Orendain		ES	59					43.07896	-2.11201	Europe/Madrid	164
+		Orera		ES	52					41.29842	-1.47849	Europe/Madrid	132
+		Oria Arriba		PA	07					7.50749	-80.20603	America/Panama	118
+ortigosa de pestano		Ortigosa de Pestaño		ES	55					41.08741	-4.39516	Europe/Madrid	105
+ores		Orés		ES	52					42.27765	-1.0015	Europe/Madrid	103
+		Orbita		ES	55					40.99846	-4.64833	Europe/Madrid	102
+		Orero		IT	08					44.40835	9.26707	Europe/Rome	97
+		Ortacalar		TR	08					41.27896	41.37887	Europe/Istanbul	92
+orisoain		Orísoain		ES	32					42.60122	-1.60403	Europe/Madrid	83
+		Orle		HR	20					45.68333	16.23333	Europe/Zagreb	71
+		Orbara		ES	32					42.96728	-1.24213	Europe/Madrid	57
+		Oronz		ES	32					42.86873	-1.09683	Europe/Madrid	56
+orisje		Orišje		HR	05					45.40485	15.29114	Europe/Zagreb	39
+		Orcajo		ES	52					41.10975	-1.48933	Europe/Madrid	36
+ortakoey		Ortaköy		TR	58					39.42153	36.23403	Europe/Istanbul	0
+		Ortaklar		TR	09					37.88788	27.50234	Europe/Istanbul	0
+ortyakent yahsi		Ortyakent Yahşi		TR	48					37.04944	27.34833	Europe/Istanbul	0
+		Orekhovo-Borisovo Yuzhnoye		RU	48					55.63333	37.73333	Europe/Moscow	0
+		Orynyn		UA	09					48.76071	26.39544	Europe/Kyiv	0
+ortakoey		Ortaköy		TR	08					41.25104	41.98363	Europe/Istanbul	0
+		Ortakent		TR	58					40.39367	38.01028	Europe/Istanbul	0
+ortakoey		Ortaköy		TR	19					40.27352	35.25175	Europe/Istanbul	0
+ormanli		Ormanlı		TR	85					41.16472	31.61417	Europe/Istanbul	0
+		Orosh		AL	48					41.83333	20.08333	Europe/Tirane	0
+orenje		Orenjë		AL	43					41.28472	20.21194	Europe/Tirane	0
+		Orgil		MN	13					48.58722	99.35083	Asia/Ulaanbaatar	0
+		Oransbari		ID	39					-1.3442	134.2587	Asia/Jayapura	0
+		Orhontuul		MN	16					48.94972	104.97583	Asia/Ulaanbaatar	0
+orgon		Örgön		MN	02					44.73637	100.39135	Asia/Ulaanbaatar	0
+		Orgil		MN	18					48.4538	105.31769	Asia/Ulaanbaatar	0
+		Oron		NG	21					4.82171	8.23504	Africa/Lagos	0
+		Orgreave		GB	ENG					53.38333	-1.36667	Europe/London	0
+		Ortigosa		ES	27					42.17568	-2.70513	Europe/Madrid	0
+ormaiztegui		Ormaiztegi		ES	59					43.04339	-2.25673	Europe/Madrid	0
+oris		Orís		ES	56					42.05967	2.22066	Europe/Madrid	0
+oreja		Orexa		ES	59					43.09382	-2.01119	Europe/Madrid	0
+		Ortiz		VE	12					9.62168	-67.29047	America/Caracas	0
+		Orellana		PE	16					-6.9	-75.16667	America/Lima	0
+		Orurillo		PE	21					-14.72753	-70.51174	America/Lima	0
+		Oropesa		PE	03					-14.25611	-72.555	America/Lima	0
+		Oronccoy		PE	05					-13.38028	-73.43528	America/Lima	0
+		Orlyang		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.81088	84.6213	Asia/Kathmandu	0
+		Orgadi		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20536	80.53385	Asia/Kathmandu	0
+		Orangdanda		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.8024	86.20124	Asia/Kathmandu	0
+		Orkhati Pairo		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.07346	83.38126	Asia/Kathmandu	0
+		Orkhena		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.69196	82.06993	Asia/Kathmandu	0
+		Oradi		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93731	80.71927	Asia/Kathmandu	0
+		Orpach		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.64513	85.36059	Asia/Kathmandu	0
+		Oradpakha		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38945	80.41493	Asia/Kathmandu	0
+		Orad		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9749	81.30502	Asia/Kathmandu	0
+		Oranphun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.20805	87.79792	Asia/Kathmandu	0
+		Orla		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.18942	82.74235	Asia/Kathmandu	0
+		Orla		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.18666	82.73887	Asia/Kathmandu	0
+		Oralban		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36094	82.43523	Asia/Kathmandu	0
+		Oralneta		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.38965	82.49632	Asia/Kathmandu	0
+		Oraldhunga		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.34617	82.3937	Asia/Kathmandu	0
+		Oralkholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.56423	82.28555	Asia/Kathmandu	0
+		Orsail		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.60065	81.31254	Asia/Kathmandu	0
+		Orse		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.87181	86.81373	Asia/Kathmandu	0
+		Oralchaur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.46735	81.87849	Asia/Kathmandu	0
+		Oraste		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.05091	83.91183	Asia/Kathmandu	0
+		Orjha		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.80111	84.32993	Asia/Kathmandu	0
+		Orangdi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.95885	84.28594	Asia/Kathmandu	0
+		Ordumba		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.39493	87.61996	Asia/Kathmandu	0
+		Orak		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.4578	87.60778	Asia/Kathmandu	0
+		Orakpe		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.32625	87.79557	Asia/Kathmandu	0
+ortakoey		Ortaköy		TR	54					40.97305	30.67686	Europe/Istanbul	0
+		Orny		CH	VD					46.66758	6.52639	Europe/Zurich	0
+		Ormosh		KG	09					39.94591	71.26086	Asia/Bishkek	0
+orandada		Orāṅḍā̃ḍā		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.80084	86.2008	Asia/Kathmandu	0
+orandi		Orāṅdi̇̄		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.95724	84.28803	Asia/Kathmandu	0
+orlyan		Orlyāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.81008	84.62243	Asia/Kathmandu	0
+		Orso		NP	1			Koshi	कोशी	27.8712	86.81239	Asia/Kathmandu	0

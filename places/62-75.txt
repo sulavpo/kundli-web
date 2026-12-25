@@ -1,0 +1,2131 @@
+		Busan		KR	10					35.10168	129.03004	Asia/Seoul	3285147
+		Bursa		TR	16					40.19559	29.06013	Europe/Istanbul	3101833
+		Buenos Aires		AR	07					-34.61315	-58.37723	America/Argentina/Buenos_Aires	2891082
+		Bucharest		RO	10					44.43225	26.10626	Europe/Bucharest	1877155
+		Budapest		HU	05					47.49835	19.04045	Europe/Budapest	1741041
+		Budta		PH	14					7.20417	124.43972	Asia/Manila	1273715
+		Bucheon-si		KR	13					37.49889	126.78306	Asia/Seoul	850731
+		Bukavu		CD	12					-2.49077	28.84281	Africa/Lubumbashi	816811
+		Bujumbura		BI	24					-3.38193	29.36142	Africa/Bujumbura	769317
+		Buraydah		SA	08					26.32599	43.97497	Asia/Riyadh	745353
+		Bulawayo		ZW	09					-20.15	28.58333	Africa/Harare	665952
+		Bukit Rahman Putra		MY	12					3.21727	101.5608	Asia/Kuala_Lumpur	607000
+		Bucaramanga		CO	26					7.125	-73.11895	America/Bogota	581130
+		Buda		HU	05					47.5	19.03333	Europe/Budapest	510108
+buon ma thuot		Buôn Ma Thuột		VN	66					12.66747	108.03775	Asia/Ho_Chi_Minh	434256
+		Buenaventura		CO	29					3.58333	-77.0	America/Bogota	432385
+		Bunamwaya		UG	C					0.25344	32.55723	Africa/Kampala	413400
+		Bunia		CD	17					1.55941	30.25224	Africa/Lubumbashi	399282
+		Burewala		PK	04					30.16667	72.65	Asia/Karachi	361664
+		Butuan		PH	13					8.94917	125.54361	Asia/Manila	309709
+		Butembo		CD	11					0.14164	29.29117	Africa/Lubumbashi	286242
+		Bukhara		UZ	02					39.77026	64.43069	Asia/Samarkand	280187
+		Buffalo		US	NY					42.88645	-78.87837	America/New_York	258071
+		Burnaby		CA	02					49.26636	-122.95263	America/Vancouver	249125
+		Buenaventura		CO	29					3.87962	-77.03105	America/Bogota	240387
+		Bunkyo		JP	19					35.5331	139.4217	Asia/Tokyo	240069
+		Buenavista		MX	15					19.60833	-99.16944	America/Mexico_City	216776
+		Bukit Mertajam		MY	09					5.36301	100.4667	Asia/Kuala_Lumpur	212329
+burhanpur		Burhānpur		IN	35					21.30868	76.23026	Asia/Kolkata	210886
+		Burgas		BG	39					42.50651	27.46886	Europe/Sofia	210646
+		Bukit Jalil		MY	14					3.04913	101.68036	Asia/Kuala_Lumpur	200000
+		Bulandshahr		IN	36					28.40392	77.85773	Asia/Kolkata	198612
+butwal	बुटवल	Butwāl	बुटवल	NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.69121	83.45251	Asia/Kathmandu	195054
+bukan		Būkān		IR	01					36.521	46.2089	Asia/Tehran	193501
+		Business Bay		AE	03					25.18544	55.26969	Asia/Dubai	191000
+		Burlington		CA	08					43.38621	-79.83713	America/Toronto	186948
+		Bunda		TZ	08					-2.02153	33.87109	Africa/Dar_es_Salaam	182970
+		Burgos		ES	55					42.34106	-3.70184	Europe/Madrid	176418
+		Bushehr		IR	22					28.96887	50.83657	Asia/Tehran	165377
+bueyuekcekmece		Büyükçekmece		TR	34					41.02072	28.58502	Europe/Istanbul	163140
+		Budaun		IN	36					28.03811	79.12668	Asia/Kolkata	161555
+		Bukit Batok New Town		SG	00					1.35903	103.76368	Asia/Singapore	158030
+		Bumba		CD	25					2.18771	22.46827	Africa/Kinshasa	154586
+		Bukit Merah Estate		SG	00					1.28417	103.82306	Asia/Singapore	151250
+		Burnley		GB	ENG					53.8	-2.23333	Europe/London	149422
+burari		Burāri		IN	07					28.7557	77.19941	Asia/Kolkata	146190
+		Bueng Kum		TH	40					13.78528	100.66958	Asia/Bangkok	145830
+		Bukoba		TZ	19					-1.33167	31.81222	Africa/Dar_es_Salaam	144938
+		Buea		CM	09					4.15342	9.24231	Africa/Douala	140533
+budapest xi. keruelet		Budapest XI. kerület		HU	05					47.47603	19.03605	Europe/Budapest	139049
+		Bukit Panjang New Town		SG	05					1.37972	103.76472	Asia/Singapore	138050
+bush		Būsh		EG	18					29.14816	31.12733	Africa/Cairo	136441
+		Buguma		NG	50					4.73614	6.86236	Africa/Lagos	135404
+		Bulaon		PH	03					15.08262	120.66288	Asia/Manila	131818
+buon ho		Buôn Hồ		VN	66					12.95226	108.2962	Asia/Ho_Chi_Minh	127920
+		Butanta		BR	27					-23.5702	-46.72628	America/Sao_Paulo	123748
+budapest iii. keruelet		Budapest III. kerület		HU	05					47.54157	19.04501	Europe/Budapest	123723
+		Burton upon Trent		GB	ENG					52.80728	-1.64263	Europe/London	122199
+		Bukittinggi		ID	24					-0.30907	100.37055	Asia/Jakarta	121028
+		Bukit Bintang		MY	14					3.14657	101.71023	Asia/Kuala_Lumpur	120529
+budapest xiii. keruelet		Budapest XIII. kerület		HU	05					47.52978	19.08068	Europe/Budapest	113531
+		Bushwick		US	NY					40.69427	-73.91875	America/New_York	112620
+		Butterworth		MY	09					5.3991	100.36382	Asia/Kuala_Lumpur	107591
+		Buhe		CN	12					30.28757	112.22979	Asia/Shanghai	106347
+		Bukama		CD	15					-9.20443	25.85475	Africa/Lubumbashi	105530
+		Burbank		US	CA					34.18084	-118.30897	America/Los_Angeles	105319
+bundi		Būndi		IN	24					25.43855	75.63735	Asia/Kolkata	104919
+buzau		Buzău		RO	11					45.15	26.83333	Europe/Bucharest	103481
+		Buxar		IN	34					25.57548	83.98043	Asia/Kolkata	102861
+		Burayu		ET	51					9.03528	38.66083	Africa/Addis_Ababa	101400
+		Burao		SO	19					9.52213	45.53363	Africa/Mogadishu	99270
+		Burzaco		AR	01					-34.82584	-58.39502	America/Argentina/Buenos_Aires	98859
+budapest iv. keruelet		Budapest IV. kerület		HU	05					47.56182	19.08909	Europe/Budapest	98374
+		Burdur		TR	15					37.72028	30.29083	Europe/Istanbul	95436
+budapest xviii. keruelet		Budapest XVIII. kerület		HU	05					47.44417	19.17595	Europe/Budapest	93225
+		Bugulma		RU	73					54.5378	52.7985	Europe/Moscow	91900
+butajira		Butajīra		ET	55					8.11667	38.36667	Africa/Addis_Ababa	89800
+budapest ii. keruelet		Budapest II. kerület		HU	05					47.51984	19.02218	Europe/Budapest	88729
+		Buzuluk		RU	55					52.77825	52.25854	Asia/Yekaterinburg	87714
+		Bukit Timah		SG	00					1.328	103.791	Asia/Singapore	85900
+		Buena Park		US	CA					33.86751	-117.99812	America/Los_Angeles	83270
+		Bulacan		PH	03					14.79278	120.87889	Asia/Manila	83101
+		Busto Arsizio		IT	09					45.61128	8.84914	Europe/Rome	82538
+budapest viii. keruelet		Budapest VIII. kerület		HU	05					47.48919	19.07012	Europe/Budapest	82222
+bur fu'ad		Būr Fu’ād		EG	19					31.24408	32.31955	Africa/Cairo	81591
+		Bulungu		CD	20					-4.54437	18.60364	Africa/Kinshasa	81393
+		Buta		CD	13					2.78582	24.72997	Africa/Lubumbashi	80751
+		Bustos		PH	03					14.95806	120.91778	Asia/Manila	80565
+budapest xv. keruelet		Budapest XV. kerület		HU	05					47.56263	19.11681	Europe/Budapest	80218
+bumahen		Būmahen		IR	26					35.72972	51.86884	Asia/Tehran	79034
+budapest xvii. keruelet		Budapest XVII. kerület		HU	05					47.47997	19.25388	Europe/Budapest	78250
+		Budge Budge		IN	28					22.48275	88.18176	Asia/Kolkata	76837
+		Bunbury		AU	08					-33.32711	115.64137	Australia/Perth	76452
+budapest xxi. keruelet		Budapest XXI. kerület		HU	05					47.42215	19.06641	Europe/Budapest	76339
+		Buchanan		LR	11					5.87693	-10.04964	Africa/Monrovia	75854
+		Bundaberg		AU	04					-24.86621	152.3479	Australia/Brisbane	73747
+		Busia		KE	13					0.46005	34.11169	Africa/Nairobi	71886
+		Buenavista		PH	13					8.97694	125.40889	Asia/Manila	70691
+budapest xvi. keruelet		Budapest XVI. kerület		HU	05					47.51482	19.17028	Europe/Budapest	68484
+		Bungoma		KE	12					0.5635	34.56055	Africa/Nairobi	68031
+		Budyonnovsk		RU	70					44.78389	44.16583	Europe/Moscow	67962
+buldana		Buldāna		IN	16					20.52933	76.18457	Asia/Kolkata	67431
+		Bununka Kunda		GM	01					13.42722	-16.68528	Africa/Banjul	66449
+buram		Burām		SD	49					10.85826	25.15921	Africa/Khartoum	65473
+		Busia		UG	E					0.46588	34.09221	Africa/Kampala	64900
+		Buckley		GB	WLS					53.16667	-3.08333	Europe/London	63576
+		Buin		CL	12					-33.73257	-70.74281	America/Santiago	63419
+budapest xx. keruelet		Budapest XX. kerület		HU	05					47.43674	19.10093	Europe/Budapest	63371
+		Buduburam		GH	04					5.52314	-0.47718	Africa/Accra	63217
+		Butare		RW	15					-2.59667	29.73944	Africa/Kigali	62823
+		Buynaksk		RU	17					42.81802	47.12684	Europe/Moscow	62689
+		Buenos Aires - Venezia		IT	09					45.47635	9.21484	Europe/Rome	62347
+budapest xix. keruelet		Budapest XIX. kerület		HU	05					47.45293	19.14943	Europe/Budapest	61610
+		Burnsville		US	MN					44.76774	-93.27772	America/Chicago	61481
+		Bury		GB	ENG					53.6	-2.3	Europe/London	61044
+		Buluan		PH	14					6.72028	124.80194	Asia/Manila	60931
+		Bukit Indah		MY	01					1.47999	103.65959	Asia/Kuala_Lumpur	60000
+		Buyeo		KR	17					36.27472	126.90906	Asia/Seoul	59823
+budapest xii. keruelet		Budapest XII. kerület		HU	05					47.49192	19.01493	Europe/Budapest	56544
+		Buthidaung Town		MM	01					20.87537	92.53	Asia/Yangon	55545
+		Buriticupu		BR	13					-4.32124	-46.45468	America/Fortaleza	55499
+		Burauen		PH	08					10.97556	124.89278	Asia/Manila	54635
+		Bukit Tengah		MY	09					5.34605	100.43917	Asia/Kuala_Lumpur	54416
+		Buguruslan		RU	55					53.6554	52.442	Asia/Yekaterinburg	53511
+buique		Buíque		BR	30					-8.62306	-37.15583	America/Recife	53489
+		Buzhuang		CN	25					36.91218	119.5566	Asia/Shanghai	53474
+		Butterworth		ZA	05					-32.33083	28.14981	Africa/Johannesburg	53086
+		Buseresere		TZ	28					-3.04877	31.88542	Africa/Dar_es_Salaam	52870
+		Burlington		US	NC					36.09569	-79.4378	America/New_York	52472
+bulaq abu al 'ila		Būlāq Abū al ‘Ilā		EG	11					30.06041	31.23147	Africa/Cairo	51741
+		Bunawan		PH	13					8.16722	125.99083	Asia/Manila	50999
+		Buckeye		US	AZ					33.37032	-112.58378	America/Phoenix	50876
+budapest xxii. keruelet		Budapest XXII. kerület		HU	05					47.42698	19.04016	Europe/Budapest	50499
+		Burien		US	WA					47.47038	-122.34679	America/Los_Angeles	50467
+		Buni		PK	03					36.27333	72.25929	Asia/Karachi	50000
+		Buenavista		ES	29					40.36709	-3.74608	Europe/Madrid	49151
+		Businga		CD	26					3.33863	20.88577	Africa/Kinshasa	48339
+		Buduran		ID	08					-7.4281	112.7234	Asia/Jakarta	48152
+		Burla		IN	21					21.50976	83.87259	Asia/Kolkata	46698
+buende		Bünde		DE	07					52.19837	8.58644	Europe/Berlin	46365
+bure		Burē		ET	46					10.7	37.06667	Africa/Addis_Ababa	46000
+burj al 'arab al jadidah		Burj al ‘Arab al Jadīdah		EG	06					30.88525	29.57721	Africa/Cairo	45865
+		Bugo		PH	10					8.50833	124.75944	Asia/Manila	45787
+burhanuddin		Burhānuddin		BD	85					22.49518	90.72391	Asia/Dhaka	45670
+		Bulancak		TR	28					40.93805	38.23148	Europe/Istanbul	43635
+		Burleson		US	TX					32.54208	-97.32085	America/Chicago	43625
+		Burlington		US	VT					44.47588	-73.21207	America/New_York	42452
+		Bucha		UA	13					50.54741	30.20879	Europe/Kyiv	42279
+budapest vi. keruelet		Budapest VI. kerület		HU	05					47.50369	19.06583	Europe/Budapest	42120
+		Buffalo Grove		US	IL					42.15141	-87.95979	America/Chicago	41496
+		Bugojno		BA	01					44.05722	17.45083	Europe/Sarajevo	41378
+		Bury St Edmunds		GB	ENG					52.2463	0.71111	Europe/London	41280
+		Burke		US	VA					38.79345	-77.27165	America/New_York	41055
+		Buco Zau		AO	03					-4.76667	12.55	Africa/Luanda	40953
+		Buchholz in der Nordheide		DE	06					53.33038	9.86596	Europe/Berlin	40849
+		Butha-Buthe		LS	11					-28.76659	28.24937	Africa/Maseru	40599
+		Buzi		TW	04					24.21013	120.5725	Asia/Taipei	40467
+		Buritis		BR	24					-10.21167	-63.82861	America/Porto_Velho	40356
+		Buckow		DE	16					52.42162	13.43613	Europe/Berlin	40146
+		Bukit Gambir		MY	01					2.211	102.6546	Asia/Kuala_Lumpur	40000
+		Bullhead City		US	AZ					35.14778	-114.5683	America/Phoenix	39445
+		Buaran		ID	07					-7.05	109.55	Asia/Jakarta	38770
+		Burjassot		ES	60					39.50984	-0.41327	Europe/Madrid	38433
+		Buxtehude		DE	06					53.46994	9.68968	Europe/Berlin	38192
+		Burhaniye		TR	10					39.50041	26.97269	Europe/Istanbul	38083
+		Buston		TJ	03					40.23417	69.69481	Asia/Dushanbe	36900
+		Buyale		UG	W					1.93421	32.11643	Africa/Kampala	36700
+		Butel		MK	F6					42.03083	21.44667	Europe/Skopje	36154
+		Bugiri		UG	E					0.57139	33.74167	Africa/Kampala	36000
+budhana		Budhāna		IN	36					29.28805	77.47534	Asia/Kolkata	35442
+		Bukit Kerinchi		MY	14					3.10628	101.66761	Asia/Kuala_Lumpur	35000
+		Burriana		ES	60					39.88901	-0.08499	Europe/Madrid	34544
+		Butte		US	MT					46.00382	-112.53474	America/Denver	34190
+		Bugembe		UG	E					0.48213	33.24065	Africa/Kampala	33100
+		Burglesum		DE	03					53.16532	8.68873	Europe/Berlin	33000
+		Buer		DE	07					51.5774	7.0518	Europe/Berlin	32919
+		Busesa		UG	E					0.62631	33.60027	Africa/Kampala	32900
+		Buyo		CI	76					6.27534	-6.99704	Africa/Abidjan	32847
+		Bustleton		US	PA					40.08261	-75.03156	America/New_York	32655
+		Bugarama		TZ	19					-2.87056	30.52806	Africa/Dar_es_Salaam	32494
+bulanik		Bulanık		TR	49					39.08656	42.27158	Europe/Istanbul	31430
+		Bussum		NL	07					52.27333	5.16111	Europe/Amsterdam	31334
+		Bugarama		RW	14					-2.6924	29.0077	Africa/Kigali	31086
+		Burgdorf		DE	06					52.44628	10.0064	Europe/Berlin	31051
+		Bubanza		BI	09					-3.0804	29.391	Africa/Bujumbura	30996
+		Buriti		BR	13					-3.94222	-42.925	America/Fortaleza	30799
+		Burgess Hill		GB	ENG					50.95843	-0.13287	Europe/London	30635
+		Bula Atumba		AO	19					-8.67417	14.797	Africa/Luanda	30537
+		Burlingame		US	CA					37.5841	-122.36608	America/Los_Angeles	30459
+		Buwenge		UG	E					0.64996	33.17128	Africa/Kampala	30377
+		Buhi		PH	05					13.4322	123.517	Asia/Manila	30126
+burj islam		Burj Islām		SY	02					35.67396	35.80259	Asia/Damascus	30000
+		Buyende		UG	E					1.15167	33.155	Africa/Kampala	29700
+		Bushekeri		RW	14					-2.4195	29.0908	Africa/Kigali	29680
+		Burirchar		BD	85					22.13991	90.20636	Asia/Dhaka	29542
+		Bujaru		BR	16					-1.515	-48.04472	America/Belem	29427
+		Burntwood		GB	ENG					52.68075	-1.92759	Europe/London	29244
+		Bucak		TR	15					37.45917	30.595	Europe/Istanbul	29234
+bulung'ur shahri		Bulung’ur Shahri		UZ	10					39.76003	67.27441	Asia/Samarkand	29200
+		Burbank		US	IL					41.73392	-87.7795	America/Chicago	29128
+		Budaka		UG	E					1.00389	33.92556	Africa/Kampala	29100
+		Busumbala		GM	05					13.33917	-16.6875	Africa/Banjul	28829
+		Burton		US	MI					42.99947	-83.61634	America/Detroit	28788
+		Buderim		AU	04					-26.68443	153.05705	Australia/Brisbane	28774
+buehl		Bühl		DE	01					48.69676	8.13523	Europe/Berlin	28608
+		Buturlinovka		RU	86					50.82618	40.598	Europe/Moscow	28581
+		Bulan		PH	05					12.67139	123.875	Asia/Manila	28529
+		Bushey		GB	ENG					51.64316	-0.36053	Europe/London	28416
+		Buri Ram		TH	28					14.99433	103.10392	Asia/Bangkok	28283
+		Busogo		RW	13					-1.5584	29.5434	Africa/Kigali	28264
+		Burgos		PH	03					15.72892	120.57224	Asia/Manila	28178
+		Bundoora		AU	07					-37.69825	145.05967	Australia/Melbourne	28068
+		Bultfontein		ZA	03					-28.28756	26.14996	Africa/Johannesburg	27994
+		Bungu		TZ	02					-7.63369	39.05818	Africa/Dar_es_Salaam	27873
+		Buurhakaba		SO	04					2.80257	44.07805	Africa/Mogadishu	27792
+		Burngreave		GB	ENG					53.39302	-1.45789	Europe/London	27481
+		Bulakamba		ID	07					-6.8748	108.9559	Asia/Jakarta	27367
+		Busselton		AU	08					-33.65249	115.3455	Australia/Perth	27233
+		Buzhake		CN	13					37.06568	79.79997	Asia/Shanghai	27137
+		Bukuya		UG	C					0.67861	31.81972	Africa/Kampala	26972
+		Buzen		JP	07					33.61153	131.13002	Asia/Tokyo	26886
+bulqize		Bulqizë		AL	41					41.49167	20.22194	Europe/Tirane	26826
+		Budafok		HU	05					47.42393	19.03635	Europe/Budapest	26782
+		Buy		RU	37					58.47959	41.53587	Europe/Moscow	26486
+budapest v. keruelet		Budapest V. kerület		HU	05					47.49958	19.05115	Europe/Budapest	26284
+budhlada		Budhlāda		IN	23					29.92799	75.56205	Asia/Kolkata	26172
+		Buenaventura Lakes		US	FL					28.33584	-81.35313	America/New_York	26079
+		Bungku		ID	21					-2.5471	121.972	Asia/Makassar	25477
+		Burlington		US	IA					40.80754	-91.11292	America/Chicago	25410
+		Butzbach		DE	05					50.43395	8.67122	Europe/Berlin	25156
+budaors		Budaörs		HU	16					47.46181	18.95845	Europe/Budapest	25089
+		Burg bei Magdeburg		DE	14					52.27152	11.85493	Europe/Berlin	24958
+		Buzovna		AZ	09					40.51903	50.11438	Asia/Baku	24795
+budapest i. keruelet		Budapest I. kerület		HU	05					47.49705	19.03961	Europe/Budapest	24728
+		Burlington		US	MA					42.50482	-71.19561	America/New_York	24498
+		Buritis		BR	15					-15.61778	-46.42333	America/Sao_Paulo	24030
+		Butaleja		UG	E					0.91194	33.95111	Africa/Kampala	24000
+		Buritizeiro		BR	15					-17.35111	-44.96222	America/Sao_Paulo	23910
+buon trap		Buôn Trấp		VN	66					12.48478	108.02982	Asia/Ho_Chi_Minh	23683
+		Bulle		CH	FR					46.61797	7.0569	Europe/Zurich	23438
+		Burnham-on-Sea		GB	ENG					51.23862	-2.9978	Europe/London	23325
+		Bungo-Takada-shi		JP	30					33.5567	131.44506	Asia/Tokyo	23059
+		Bukit Tambun		MY	09					5.27179	100.4601	Asia/Kuala_Lumpur	22900
+		Bushenge		RW	14					-2.4421	28.9824	Africa/Kigali	22624
+		Buriti Bravo		BR	13					-5.83722	-43.83361	America/Fortaleza	22455
+burj al 'arab		Burj al ‘Arab		EG	06					30.90316	29.55276	Africa/Cairo	22444
+buedingen		Büdingen		DE	05					50.29013	9.1114	Europe/Berlin	22411
+		Bundibugyo		UG	W					0.71117	30.06469	Africa/Kampala	22300
+		Buan		KR	03					35.72806	126.73194	Asia/Seoul	22267
+bueren		Büren		DE	07					51.55109	8.55956	Europe/Berlin	22263
+		Butarque		ES	29					40.33719	-3.6763	Europe/Madrid	21316
+		Buritirama		BR	05					-10.70778	-43.63056	America/Bahia	21276
+bundu		Būndu		IN	38					23.16095	85.59007	Asia/Kolkata	21054
+		Burunday		KZ	01					43.35567	76.85477	Asia/Almaty	20996
+butia		Butiá		BR	23					-30.11972	-51.96222	America/Sao_Paulo	20952
+bu'in zahra		Bū’īn Zahrā		IR	38					35.7669	50.0578	Asia/Tehran	20823
+		Buftea		RO	43					44.56139	25.94889	Europe/Bucharest	20691
+buelach		Bülach		CH	ZH					47.52197	8.54049	Europe/Zurich	20443
+		Burnie		AU	06					-41.05584	145.90375	Australia/Hobart	20417
+budapest xxiii. keruelet		Budapest XXIII. kerület		HU	05					47.39788	19.11492	Europe/Budapest	20387
+		Buinsk		RU	73					54.97422	48.29088	Europe/Moscow	20266
+		Buri		BR	27					-23.7975	-48.59278	America/Sao_Paulo	20250
+		Burqin		CN	13					47.70283	86.86375	Asia/Urumqi	20205
+		Buxton		GB	ENG					53.25741	-1.90982	Europe/London	20048
+		Bukit Beruntung		MY	12					3.41558	101.55709	Asia/Kuala_Lumpur	20023
+		Buesaco		CO	20					1.38364	-77.15622	America/Bogota	19951
+		Buriti dos Lopes		BR	20					-3.175	-41.86694	America/Fortaleza	19654
+		Buhimba		UG	W					1.34722	31.30806	Africa/Kampala	19500
+		Burhar		IN	35					23.21494	81.53204	Asia/Kolkata	19289
+		Budai		TW	04					23.37795	120.16154	Asia/Taipei	19268
+bueckeburg		Bückeburg		DE	06					52.26065	9.04939	Europe/Berlin	19221
+		Burscheid		DE	07					51.08468	7.11393	Europe/Berlin	19215
+		Budadiri		UG	E					1.14806	34.32611	Africa/Kampala	19200
+		Burgersdorp		ZA	05					-30.99766	26.32862	Africa/Johannesburg	19159
+		Burlata		ES	32					42.82562	-1.61671	Europe/Madrid	18934
+		Butemba		UG	C					1.15944	31.61083	Africa/Kampala	18800
+		Bur Dubai		AE	03					25.26038	55.29891	Asia/Dubai	18698
+		Buikwe		UG	C					0.3375	33.01056	Africa/Kampala	18500
+buhusi		Buhuşi		RO	04					46.71667	26.7	Europe/Bucharest	18395
+		Buerarema		BR	05					-14.95944	-39.29972	America/Bahia	18269
+		Burghausen		DE	02					48.16925	12.83139	Europe/Berlin	18263
+		Buchen in Odenwald		DE	01					49.52416	9.32293	Europe/Berlin	18226
+		Burwood		AU	02					-33.88333	151.1	Australia/Sydney	18224
+		Budva		ME	05					42.28721	18.83922	Europe/Podgorica	18000
+		Butunduzi		UG	W					0.55473	30.85485	Africa/Kampala	17600
+bu'aale		Bu’aale		SO	08					1.08333	42.58333	Africa/Mogadishu	17475
+		Bukit Rambai		MY	04					2.2594	102.1838	Asia/Kuala_Lumpur	17391
+		Bukit Gemuroh		MY	09					5.29775	100.21147	Asia/Kuala_Lumpur	17379
+		Bulgan		MN	21					48.8125	103.53472	Asia/Ulaanbaatar	17348
+		Buritama		BR	27					-21.06611	-50.14722	America/Sao_Paulo	17210
+busko-zdroj		Busko-Zdrój		PL	84					50.47078	20.71884	Europe/Warsaw	17095
+		Buulobarde		SO	07					3.85375	45.56744	Africa/Mogadishu	16928
+		Bua Yai		TH	27					15.58552	102.42587	Asia/Bangkok	16832
+		Budhni		IN	35					22.78659	77.68109	Asia/Kolkata	16808
+		Busolwe		UG	E					0.85007	33.92624	Africa/Kampala	16800
+		Buckingham		CA	10					45.58563	-75.4208	America/Toronto	16685
+		Burgdorf		CH	BE					47.05901	7.62786	Europe/Zurich	16420
+		Burutu		NG	36					5.35328	5.50826	Africa/Lagos	16410
+		Bukomero		UG	C					0.6975	32.02861	Africa/Kampala	16400
+		Butiama		TZ	08					-1.76667	33.96667	Africa/Dar_es_Salaam	16376
+buzi		Búzi		MZ	05					-19.86439	34.46735	Africa/Maputo	16369
+		Buckhall		US	VA					38.73178	-77.4311	America/New_York	16293
+bucerias		Bucerías		MX	18					20.75821	-105.3362	America/Bahia_Banderas	16161
+		Bumpe		SL	03					7.89209	-11.90541	Africa/Freetown	16123
+		Buraca		PT	14					38.73333	-9.2	Europe/Lisbon	16081
+		Bulolo		PG	14					-7.2036	146.64014	Pacific/Port_Moresby	16042
+		Buffalo		US	MN					45.17191	-93.87469	America/Chicago	16026
+		Buhesi		UG	W					0.58105	30.21011	Africa/Kampala	16000
+		Burlington		US	KY					39.02756	-84.72411	America/New_York	15926
+		Bunjwah		IN	12					33.14584	75.9479	Asia/Kolkata	15899
+		Busembatia		UG	E					0.77725	33.62364	Africa/Kampala	15889
+		Bugaragara		RW	11					-1.29289	30.40766	Africa/Kigali	15732
+		Bukuru		NG	49					9.79399	8.86397	Africa/Lagos	15540
+		Butterfly		HK	NTM					22.37591	113.96251	Asia/Hong_Kong	15488
+buerstadt		Bürstadt		DE	05					49.64266	8.45936	Europe/Berlin	15348
+		Buguda		IN	21					19.80806	84.79084	Asia/Kolkata	15176
+		Bussolengo		IT	20					45.46903	10.85371	Europe/Rome	15170
+		Burwood		AU	07					-37.84978	145.11901	Australia/Melbourne	15147
+		Bull Run		US	VA					38.78373	-77.52055	America/New_York	14983
+		Burbach		DE	07					50.75105	8.07939	Europe/Berlin	14942
+		Burquitlam		CA	02					49.26667	-122.88333	America/Vancouver	14896
+		Buldan		TR	20					38.045	28.83056	Europe/Istanbul	14811
+		Burshtyn		UA	06					49.25193	24.63339	Europe/Kyiv	14737
+buzo		Buzō		JP	34					35.84083	139.6711	Asia/Tokyo	14678
+		Buayan		PH	12					6.11639	125.23472	Asia/Manila	14607
+		Bukit Ho Swee Estate		SG	00					1.28778	103.83	Asia/Singapore	14390
+		Budakeszi		HU	16					47.51083	18.92717	Europe/Budapest	14330
+		Butucu		AW	00					12.47246	-69.91439	America/Aruba	14175
+		Burleigh Waters		AU	04					-28.09975	153.42463	Australia/Brisbane	14117
+		Bute		KE	54					3.35875	39.41968	Africa/Nairobi	14108
+		Bulihan		PH	40					14.2782	120.99503	Asia/Manila	13979
+		Buzurg		IN	35					25.89044	78.34528	Asia/Kolkata	13868
+		Burpengary		AU	04					-27.15746	152.95758	Australia/Brisbane	13779
+		Buford		US	GA					34.12066	-84.00435	America/New_York	13748
+		Burnage		GB	ENG					53.43265	-2.19967	Europe/London	13706
+		Buda		US	TX					30.08521	-97.84028	America/Chicago	13705
+		Bula		PH	05					13.4701	123.278	Asia/Manila	13694
+		Bura Tana		KE	48					-1.19326	39.84049	Africa/Nairobi	13650
+		Buggenhout		BE	VLG					51.0159	4.20173	Europe/Brussels	13510
+		Bunhe		UA	05					48.2214	38.28365	Europe/Kyiv	13495
+		Butler		AU	08					-31.64298	115.70431	Australia/Perth	13473
+		Busto Garolfo		IT	09					45.54809	8.88298	Europe/Rome	13364
+butubre i		Butubré I		CI	76					5.51071	-6.44838	Africa/Abidjan	13344
+buttelborn		Büttelborn		DE	05					49.90333	8.52333	Europe/Berlin	13338
+		Butler		US	PA					40.86118	-79.89533	America/New_York	13289
+		Buco		PH	40					14.08323	120.99016	Asia/Manila	13217
+		Buco		AO	12					-9.55833	16.14639	Africa/Luanda	13217
+		Burladingen		DE	01					48.29111	9.11286	Europe/Berlin	13131
+		Buloh Kasap		MY	01					2.5536	102.764	Asia/Kuala_Lumpur	13088
+		Bulanash		RU	71					57.27825	61.9965	Asia/Yekaterinburg	13056
+		Bunkeflostrand		SE	27					55.54478	12.92375	Europe/Stockholm	13048
+buston		Bŭston		TJ	03					40.52286	69.33307	Asia/Dushanbe	13043
+		Buritirama		BR	13					-5.59278	-47.01778	America/Fortaleza	12918
+		Bujari		BR	01					-9.83056	-67.95222	America/Rio_Branco	12917
+		Buckingham		GB	ENG					51.99968	-0.98779	Europe/London	12890
+		Buchheim		DE	07					50.95152	7.02093	Europe/Berlin	12840
+buenyan		Bünyan		TR	38					38.8463	35.86033	Europe/Istanbul	12821
+		Bulnes		CL	18					-36.74232	-72.29854	America/Santiago	12715
+		Buch		DE	16					52.6347	13.49679	Europe/Berlin	12674
+		Burnham		GB	ENG					51.53534	-0.66579	Europe/London	12500
+		Bullas		ES	31					38.04667	-1.67227	Europe/Madrid	12493
+burgstaedt		Burgstädt		DE	13					50.91333	12.806	Europe/Berlin	12477
+		Bugalagrande		CO	29					4.21134	-76.15682	America/Bogota	12418
+		Bueu		ES	58					42.32458	-8.78497	Europe/Madrid	12331
+		Buluangan		PH	06					10.38707	123.3381	Asia/Manila	12249
+		Buchach		UA	22					49.06234	25.39496	Europe/Kyiv	12171
+		Burke Mountain		CA	02					49.29363	-122.75613	America/Vancouver	12100
+		Burglengenfeld		DE	02					49.20379	12.04452	Europe/Berlin	12095
+		Bugallon		PH	01					15.9528	120.2155	Asia/Manila	12033
+		Bulalacao		PH	41					12.32535	121.34351	Asia/Manila	12027
+		Buchloe		DE	02					48.03719	10.72548	Europe/Berlin	11978
+		Bully-les-Mines		FR	32					50.4438	2.72703	Europe/Paris	11975
+		Bucyrus		US	OH					40.80839	-82.97546	America/New_York	11916
+		Buckhurst Hill		GB	ENG					51.62409	0.03262	Europe/London	11755
+		Burumburum		NG	23					11.39106	8.72341	Africa/Lagos	11689
+		Buenos Aires		CR	07					9.17298	-83.33277	America/Costa_Rica	11680
+		Burgthann		DE	02					49.35202	11.31154	Europe/Berlin	11567
+		Buhodle		SO	19					8.23056	46.32667	Africa/Mogadishu	11373
+		Bulleen		AU	07					-37.76667	145.08333	Australia/Melbourne	11219
+		Butere		KE	20					0.20694	34.49006	Africa/Nairobi	11205
+bur sa'id		Būr Sa‘īd		AE	03					25.261	55.33016	Asia/Dubai	11142
+		Bulog		PH	01					15.9602	120.4017	Asia/Manila	11103
+		Burkburnett		US	TX					34.09787	-98.57061	America/Chicago	11043
+budipuram		Būdipuram		IN	25					10.0035	77.44584	Asia/Kolkata	11022
+		Burgkirchen an der Alz		DE	02					48.16753	12.7325	Europe/Berlin	11006
+budha theh		Budha Thēh		IN	23					31.51774	75.30092	Asia/Kolkata	10979
+		Burleigh Heads		AU	04					-28.1	153.45	Australia/Brisbane	10978
+		Buanoy		PH	07					10.46746	123.6999	Asia/Manila	10955
+bueno brandao		Bueno Brandão		BR	15					-22.44083	-46.35083	America/Sao_Paulo	10911
+buriya		Būriya		IN	10					30.15911	77.35814	Asia/Kolkata	10903
+		Bukowno		PL	77					50.26474	19.45962	Europe/Warsaw	10874
+		Burr Ridge		US	IL					41.74892	-87.91839	America/Chicago	10818
+budateteny		Budatétény		HU	05					47.409	19.021	Europe/Budapest	10715
+		Burwood East		AU	07					-37.85	145.15	Australia/Melbourne	10675
+		Buriti do Tocantins		BR	31					-5.31528	-48.22972	America/Araguaina	10654
+		Burlington		US	WI					42.67807	-88.2762	America/Chicago	10650
+		Bugene		TZ	19					-1.59111	31.14028	Africa/Dar_es_Salaam	10609
+		Buriti Alegre		BR	29					-18.14	-49.04028	America/Sao_Paulo	10495
+		Buyisonto		ZA	07					-24.79013	31.13034	Africa/Johannesburg	10472
+bumbesti-jiu		Bumbeşti-Jiu		RO	19					45.16667	23.4	Europe/Bucharest	10445
+		Burley		US	ID					42.53574	-113.79279	America/Boise	10436
+		Buchs		CH	SG					47.16743	9.47794	Europe/Zurich	10418
+		Bures-sur-Yvette		FR	11					48.69981	2.17064	Europe/Paris	10411
+buenavista tomatlan		Buenavista Tomatlán		MX	16					19.21145	-102.58827	America/Mexico_City	10390
+		Bucov		RO	30					44.96667	26.08333	Europe/Bucharest	10279
+		Buxwaha		IN	35					24.25106	79.28618	Asia/Kolkata	10216
+		Bula		GW	06					12.10389	-15.70806	Africa/Bissau	10213
+		Burgum		NL	02					53.19243	5.99009	Europe/Amsterdam	10190
+buedelsdorf		Büdelsdorf		DE	10					54.31824	9.67301	Europe/Berlin	10144
+		Bussy-Saint-Georges		FR	11					48.84099	2.70165	Europe/Paris	10043
+		Buga		NG	56					8.4834	7.32612	Africa/Lagos	9913
+busteni		Buşteni		RO	30					45.4	25.53333	Europe/Bucharest	9906
+bu'in va miandasht		Bū’īn va Mīāndasht		IR	28					33.07612	50.16432	Asia/Tehran	9889
+		Bulayevo		KZ	16					54.90596	70.44155	Asia/Almaty	9886
+		Buenos Aires		MX	16					18.02444	-102.28583	America/Mexico_City	9868
+		Burnside		NZ	E9					-43.49833	172.56013	Pacific/Auckland	9810
+		Burlington		US	NJ					40.07122	-74.86489	America/New_York	9808
+		Buzdyak		RU	08					54.56924	54.53083	Asia/Yekaterinburg	9752
+		Bugana		NG	41					7.99917	7.58361	Africa/Lagos	9737
+		Bueng Kan		TH	81					18.36303	103.65194	Asia/Bangkok	9712
+		Bu'ayna-Nujaydat		IL	03					32.80966	35.36987	Asia/Jerusalem	9645
+budesti		Budeşti		RO	41					44.23472	26.46583	Europe/Bucharest	9598
+		Burgau		DE	02					48.43159	10.40989	Europe/Berlin	9576
+		Bulford		GB	ENG					51.1893	-1.76009	Europe/London	9519
+bunol		Buñol		ES	60					39.41667	-0.78333	Europe/Madrid	9517
+		Buliisa		UG	W					2.11781	31.41163	Africa/Kampala	9500
+		Bucklands Beach		NZ	E7					-36.8582	174.90019	Pacific/Auckland	9460
+		Buxerolles		FR	75					46.61667	0.48333	Europe/Paris	9415
+		Bubaque		GW	05					11.28333	-15.83333	Africa/Bissau	9244
+buenopolis		Buenópolis		BR	15					-17.87333	-44.18	America/Sao_Paulo	9150
+		Budd Lake		US	NJ					40.87121	-74.73405	America/New_York	8968
+		Burayevo		RU	08					55.84088	55.40831	Asia/Yekaterinburg	8963
+		Buba		GW	02					11.58889	-14.99583	Africa/Bissau	8952
+		Budrio		IT	05					44.53745	11.53439	Europe/Rome	8941
+		Burscough		GB	ENG					53.5964	-2.83972	Europe/London	8799
+		Burlington		US	WA					48.47566	-122.32544	America/Los_Angeles	8633
+		Budenheim		DE	08					50.01667	8.16667	Europe/Berlin	8598
+bueyuekdere		Büyükdere		TR	34					41.16048	29.04154	Europe/Istanbul	8586
+		Buug		PH	09					7.7294	123.0598	Asia/Manila	8558
+		Buda-Kashalyova		BY	02					52.71725	30.5679	Europe/Minsk	8534
+		Bussero		IT	09					45.53407	9.37205	Europe/Rome	8529
+		Bushtyno		UA	25					48.0473	23.48576	Europe/Kyiv	8444
+		Buckie		GB	SCT					57.6757	-2.96238	Europe/London	8430
+		Buryn		UA	21					51.19936	33.83338	Europe/Kyiv	8359
+		Busk		UA	15					49.96548	24.61227	Europe/Kyiv	8355
+		Burela de Cabo		ES	58					43.662	-7.367	Europe/Madrid	8338
+		Burtonsville		US	MD					39.11122	-76.93248	America/New_York	8323
+		Burry Port		GB	WLS					51.68435	-4.24687	Europe/London	8310
+		Bulim		SG	00					1.37444	103.71778	Asia/Singapore	8280
+		Burnaby Heights		CA	02					49.28333	-123.0	America/Vancouver	8280
+buetzow		Bützow		DE	12					53.84133	11.98145	Europe/Berlin	8146
+buhlertal		Bühlertal		DE	01					48.68569	8.18876	Europe/Berlin	8144
+		Buxton		US	ME					43.63786	-70.51894	America/New_York	8136
+buruenesti		Burueneşti		RO	11					45.31667	26.35	Europe/Bucharest	8101
+		Bulacnin		PH	40					13.9903	121.139	Asia/Manila	7985
+		Buenos Aires		PE	20					-5.2671	-79.96759	America/Lima	7932
+		Burrel		AL	41					41.61028	20.00889	Europe/Tirane	7928
+bu`eina		Bu‘eina		IL	03					32.80634	35.36435	Asia/Jerusalem	7900
+		Budel		NL	06					51.27167	5.575	Europe/Amsterdam	7895
+		Burkardroth		DE	02					50.27125	9.99162	Europe/Berlin	7893
+		Buarcos		PT	07					40.16604	-8.8768	Europe/Lisbon	7865
+		Bujalance		ES	51					37.89556	-4.38074	Europe/Madrid	7848
+		Bugasan		PH	14					7.44083	124.25917	Asia/Manila	7754
+		Butner		US	NC					36.13209	-78.75667	America/New_York	7751
+		Buharkent		TR	09					37.96397	28.7427	Europe/Istanbul	7723
+		Butler		US	NJ					41.00371	-74.34154	America/New_York	7701
+		Buenavista		PH	06					10.0327	122.8483	Asia/Manila	7636
+		Burgersfort		ZA	07					-24.67554	30.32877	Africa/Johannesburg	7630
+buzias		Buziaş		RO	36					45.64917	21.60361	Europe/Bucharest	7625
+		Bull Creek		AU	08					-32.05625	115.86242	Australia/Perth	7624
+		Bunde		DE	06					53.18387	7.27334	Europe/Berlin	7588
+		Burnham-on-Crouch		GB	ENG					51.63272	0.81488	Europe/London	7561
+		Buctzotz		MX	31					21.20226	-88.79414	America/Merida	7515
+		Burnside		CA	07					44.70175	-63.60051	America/Halifax	7506
+buon tur		Buôn Tur		VN	66					12.5	108.01667	Asia/Ho_Chi_Minh	7500
+		Burcht		BE	VLG					51.20393	4.34286	Europe/Brussels	7494
+		Bukene		TZ	17					-4.23333	32.88333	Africa/Dar_es_Salaam	7444
+		Buriti dos Montes		BR	20					-5.31194	-41.09722	America/Fortaleza	7434
+		Bussigny		CH	VD					46.5511	6.55597	Europe/Zurich	7408
+		Bunumbu		SL	01					8.17421	-10.86432	Africa/Freetown	7355
+		Buechel		US	KY					38.19507	-85.6519	America/Kentucky/Louisville	7287
+buzim		Bužim		BA	01					45.05361	16.03254	Europe/Sarajevo	7229
+		Buchforst		DE	07					50.95093	7.00579	Europe/Berlin	7177
+busayra		Buşayrā		JO	12					30.73256	35.60943	Asia/Amman	7154
+buenavista de cuellar		Buenavista de Cuéllar		MX	12					18.45937	-99.40821	America/Mexico_City	7131
+		Burkhardtsdorf		DE	13					50.73333	12.91667	Europe/Berlin	7067
+		Bungad		PH	NCR					14.6481	121.024	Asia/Manila	7014
+		Bude		GB	ENG					50.82435	-4.5413	Europe/London	7011
+		Burgkunstadt		DE	02					50.14093	11.25205	Europe/Berlin	6991
+		Burton		US	SC					32.43575	-80.724	America/New_York	6976
+		Bull Savannah		JM	11					17.88678	-77.59022	America/Jamaica	6962
+		Bururi		BI	10					-3.94877	29.62438	Africa/Bujumbura	6929
+		Bursledon		GB	ENG					50.88658	-1.31596	Europe/London	6894
+		Burton Latimer		GB	ENG					52.36368	-0.67853	Europe/London	6890
+		Burnside-Gorge		CA	02					48.44339	-123.37605	America/Vancouver	6875
+bucovice		Bučovice		CZ	78					49.14896	17.00191	Europe/Prague	6859
+		Buena Vista		US	MI					43.4203	-83.89858	America/Detroit	6816
+bucsani		Bucşani		RO	16					44.86667	25.65	Europe/Bucharest	6797
+		Buncrana		IE	U					55.13333	-7.45	Europe/Dublin	6785
+		Budy		UA	07					49.89133	36.02096	Europe/Kyiv	6742
+		Bunguiao		PH	09					7.10444	122.19639	Asia/Manila	6728
+		Burghaun		DE	05					50.69684	9.72453	Europe/Berlin	6713
+		Bulusan		PH	05					12.74936	124.12087	Asia/Manila	6648
+bui xa		Bùi Xá		VN	42					18.38983	105.82503	Asia/Ho_Chi_Minh	6634
+		Buena Vista		US	VA					37.7343	-79.35392	America/New_York	6618
+		Bulimba		AU	04					-27.4499	153.05766	Australia/Brisbane	6612
+		Buchs		CH	AG					47.39358	8.08233	Europe/Zurich	6599
+		Butjadingen		DE	06					53.54722	8.335	Europe/Berlin	6597
+		Burgos		PH	02					17.08914	121.70254	Asia/Manila	6581
+buq'ata		Buq‘ātā		SY	03					33.20111	35.77917	Asia/Damascus	6528
+burabay		Būrabay		KZ	03					53.08382	70.31379	Asia/Almaty	6500
+		Bura		KE	16					-1.09431	39.94185	Africa/Nairobi	6496
+		Busnago		IT	09					45.61648	9.46375	Europe/Rome	6413
+		Burgebrach		DE	02					49.82832	10.74338	Europe/Berlin	6412
+		Burpengary East		AU	04					-27.14447	152.99968	Australia/Brisbane	6398
+		Buturlino		RU	51					55.56694	44.895	Europe/Moscow	6388
+		Burntisland		GB	SCT					56.05865	-3.23664	Europe/London	6370
+		Buizingen		BE	VLG					50.74227	4.25278	Europe/Brussels	6369
+		Bundamba		AU	04					-27.60947	152.81133	Australia/Brisbane	6367
+		Buna Hir		IN	12					34.52428	74.20296	Asia/Kolkata	6348
+		Buia		IT	06					46.21222	13.11691	Europe/Rome	6327
+		Bunnik		NL	09					52.06667	5.19861	Europe/Amsterdam	6315
+		Burwell		GB	ENG					52.27632	0.32732	Europe/London	6309
+buzoesti		Buzoeşti		RO	03					44.58333	24.91667	Europe/Bucharest	6281
+		Burton		AU	05					-34.73339	138.60247	Australia/Adelaide	6242
+		Burnet		US	TX					30.75824	-98.22836	America/Chicago	6239
+		Buguias		PH	15					16.72267	120.82834	Asia/Manila	6192
+		Bugry		RU	42					60.07121	30.39225	Europe/Moscow	6154
+		Buenavista		PH	09					7.23611	122.25528	Asia/Manila	6131
+		Budhapanka		IN	21					20.85826	85.24196	Asia/Kolkata	6129
+		Bununu		NG	46					9.88224	9.68058	Africa/Lagos	6123
+		Buc		FR	11					48.77627	2.12577	Europe/Paris	6120
+buqei'a		Buqei‘a		IL	03					32.97803	35.33362	Asia/Jerusalem	6114
+		Buk		PL	86					52.35532	16.51958	Europe/Warsaw	6102
+		Bulli		AU	02					-34.33834	150.91347	Australia/Sydney	6025
+		Butig		PH	14					7.72444	124.30083	Asia/Manila	6016
+		Bugang		PH	06					10.74185	123.3933	Asia/Manila	6000
+		Burg auf Fehmarn		DE	10					54.43333	11.2	Europe/Berlin	6000
+		Burley in Wharfedale		GB	ENG					53.9102	-1.75798	Europe/London	5996
+		Burnside Heights		AU	07					-37.72691	144.75225	Australia/Melbourne	5995
+		Bushland Beach		AU	04					-19.19134	146.67682	Australia/Brisbane	5990
+		Buga		PH	06					10.71667	122.26667	Asia/Manila	5975
+		Burwell		GB	ENG					53.29305	0.03463	Europe/London	5963
+		Buitenpost		NL	02					53.25166	6.14483	Europe/Amsterdam	5910
+		Buckner		US	KY					38.38368	-85.43996	America/New_York	5837
+		Burnside		AU	07					-37.74937	144.75301	Australia/Melbourne	5800
+		Buluang		PH	05					13.3068	123.3425	Asia/Manila	5758
+		Buttenwiesen		DE	02					48.6	10.71667	Europe/Berlin	5750
+		Burpham		GB	ENG					51.26018	-0.54432	Europe/London	5695
+		Burwood		NZ	E9					-43.5	172.7	Pacific/Auckland	5661
+		Buckhannon		US	WV					38.99399	-80.23203	America/New_York	5657
+		Bububu		TZ	25					-6.1	39.21667	Africa/Dar_es_Salaam	5646
+		Busca		IT	12					44.51625	7.47662	Europe/Rome	5588
+		Burdell		AU	04					-19.25056	146.69877	Australia/Brisbane	5539
+		Buochs		CH	NW					46.97398	8.42279	Europe/Zurich	5524
+		Butgenbach		BE	WAL					50.42689	6.20504	Europe/Brussels	5516
+		Busay		PH	06					10.5378	122.886	Asia/Manila	5503
+		Bunde		NL	05					50.89667	5.73194	Europe/Amsterdam	5500
+		Bunyola		ES	07					39.69634	2.69955	Europe/Madrid	5475
+		Bundaberg North		AU	04					-24.84914	152.34638	Australia/Brisbane	5447
+buchen		Büchen		DE	10					53.48008	10.6176	Europe/Berlin	5442
+bueyuek agri		Büyük Ağrı		TR	04					39.55505	44.06267	Europe/Istanbul	5441
+		Butternut Valley		CA	04					45.83331	-65.5347	America/Moncton	5435
+		Buedu		SL	01					8.2796	-10.37135	Africa/Freetown	5412
+		Bugyi		HU	16					47.22748	19.14664	Europe/Budapest	5412
+		Bussoleno		IT	12					45.1397	7.14432	Europe/Rome	5396
+		Bureya		RU	05					49.81291	129.81276	Asia/Yakutsk	5383
+		Bulalacao		PH	41					11.7435	120.1715	Asia/Manila	5366
+budesti		Budeşti		RO	39					45.05	24.38333	Europe/Bucharest	5362
+		Buchrain		CH	LU					47.09625	8.34729	Europe/Zurich	5341
+		Bullange		BE	WAL					50.40731	6.25749	Europe/Brussels	5340
+		Bungal		IN	23					32.31388	75.74908	Asia/Kolkata	5257
+buchenbach		Büchenbach		DE	02					49.26778	11.05889	Europe/Berlin	5255
+		Bucu		RO	22					44.60532	27.49337	Europe/Bucharest	5232
+		Buenavista del Norte		ES	53					28.37458	-16.86098	Atlantic/Canary	5231
+		Buldern		DE	07					51.86618	7.36724	Europe/Berlin	5230
+		Buayan		PH	12					7.26111	124.52944	Asia/Manila	5216
+		Busalla		IT	08					44.5706	8.94545	Europe/Rome	5216
+		Budleigh Salterton		GB	ENG					50.62983	-3.32181	Europe/London	5185
+		Bukit Damansara		MY	14					3.15045	101.65483	Asia/Kuala_Lumpur	5161
+		Bulata		PH	06					9.8599	122.4016	Asia/Manila	5151
+		Bucecea		RO	07					47.76667	26.43333	Europe/Bucharest	5143
+		Bungay		GB	ENG					52.45434	1.43818	Europe/London	5127
+		Bullsbrook		AU	08					-31.66905	115.9999	Australia/Perth	5102
+		Bum		AZ	38					41.01444	47.77806	Asia/Baku	5095
+		Buellton		US	CA					34.6136	-120.19265	America/Los_Angeles	5082
+		Budhpura		IN	24					25.11275	75.45836	Asia/Kolkata	5070
+		Buenavista		CO	12					9.04963	-76.0028	America/Bogota	5062
+		Burang		CN	14					30.29559	81.17511	Asia/Shanghai	5026
+		Bukit Pinang		MY	02					5.93333	100.45	Asia/Kuala_Lumpur	5012
+		Bulri		PK	05					24.86667	68.33333	Asia/Karachi	4997
+		Bukit Kayu Hitam		MY	02					6.51668	100.41893	Asia/Kuala_Lumpur	4983
+		Butler Beach		US	FL					29.7983	-81.26701	America/New_York	4951
+		Bueng Na Rang		TH	13					16.1712	100.12531	Asia/Bangkok	4948
+		Buntingford		GB	ENG					51.94612	-0.01841	Europe/London	4948
+		Burbank		US	CA					37.32328	-121.93162	America/Los_Angeles	4926
+		Bulverde		US	TX					29.74383	-98.45307	America/Chicago	4925
+busum		Büsum		DE	10					54.13398	8.85756	Europe/Berlin	4904
+bustonqal'a		Bŭstonqal’a		TJ	02					37.84783	68.83125	Asia/Dushanbe	4900
+buermoos		Bürmoos		AT	05					47.98343	12.91786	Europe/Vienna	4899
+		Bulihan		PH	03					14.87581	120.89563	Asia/Manila	4869
+budzyn		Budzyń		PL	86					52.88954	16.98812	Europe/Warsaw	4861
+		Burg Stargard		DE	12					53.49539	13.31018	Europe/Berlin	4780
+busovaca		Busovača		BA	01					44.09769	17.8783	Europe/Sarajevo	4776
+		Bual		PH	12					6.79583	124.91083	Asia/Manila	4742
+		Burnt Forest		KE	52					0.21684	35.4325	Africa/Nairobi	4739
+		Buhoci		RO	04					46.56667	27.01667	Europe/Bucharest	4736
+burma		Burmā		JO	22					32.2193	35.78507	Asia/Amman	4735
+bucesti		Bucești		RO	18					45.6525	27.53008	Europe/Bucharest	4715
+		Busseto		IT	05					44.9794	10.04331	Europe/Rome	4711
+		Bulowice		PL	77					49.8765	19.28873	Europe/Warsaw	4700
+		Butera		IT	15					37.191	14.18232	Europe/Rome	4683
+		Burgwallen-Oude Zijde		NL	07					52.37269	4.89688	Europe/Amsterdam	4683
+		Burla		RU	04					53.34008	78.33461	Asia/Barnaul	4682
+buntesti		Bunteşti		RO	05					46.61667	22.46667	Europe/Bucharest	4676
+		Buscate		IT	09					45.54353	8.81297	Europe/Rome	4656
+		Buffalo		US	WY					44.34831	-106.69894	America/Denver	4632
+		Bucasia		AU	04					-21.03494	149.15726	Australia/Brisbane	4616
+		Burgheim		DE	02					48.70035	11.01599	Europe/Berlin	4616
+		Bucelas		PT	14					38.90193	-9.11885	Europe/Lisbon	4614
+		Buciumeni		RO	16					45.15	25.45	Europe/Bucharest	4604
+		Buena		US	NJ					39.51373	-74.92462	America/New_York	4603
+buzancais		Buzançais		FR	24					46.88877	1.4195	Europe/Paris	4600
+		Buialyk		UA	17					46.91057	30.72032	Europe/Kyiv	4595
+		Burgsolms		DE	05					50.54191	8.40411	Europe/Berlin	4565
+		Burdalyk		TM	04					38.45272	64.37514	Asia/Ashgabat	4558
+		Buckley		US	WA					47.16316	-122.02678	America/Los_Angeles	4550
+		Burg		DE	11					51.83448	14.14856	Europe/Berlin	4549
+		Burdeos		PH	40					14.84302	121.96906	Asia/Manila	4548
+		Bubendorf		CH	BL					47.44586	7.73759	Europe/Zurich	4543
+		Bulacan		PH	11					6.5675	125.42111	Asia/Manila	4518
+		Bubenreuth		DE	02					49.62745	11.01723	Europe/Berlin	4516
+		Buenavista		MX	27					17.91667	-92.53333	America/Mexico_City	4468
+		Buribay		RU	08					51.96167	58.15917	Asia/Yekaterinburg	4461
+		Buenavista		PH	07					10.1379	123.2439	Asia/Manila	4442
+		Bundall		AU	04					-28.01111	153.40479	Australia/Brisbane	4424
+		Buhangin		PH	11					6.49111	125.5475	Asia/Manila	4391
+		Bundoc		PH	03					15.48575	120.71743	Asia/Manila	4387
+		Bubq		AL	42					41.47417	19.65167	Europe/Tirane	4374
+		Buchanan		US	MI					41.82727	-86.36112	America/Detroit	4362
+		Buritizal		BR	27					-20.19111	-47.70833	America/Sao_Paulo	4356
+		Buaysiacobe		MX	26					27.06875	-109.68602	America/Hermosillo	4356
+burgstadt		Bürgstadt		DE	02					49.71476	9.26916	Europe/Berlin	4342
+		Buckhaven		GB	SCT					56.17149	-3.03377	Europe/London	4340
+		Buenavista		CO	38					9.21433	-74.31363	America/Bogota	4339
+		Burgwallen-Nieuwe Zijde		NL	07					52.37522	4.89072	Europe/Amsterdam	4323
+		Burg		DE	10					53.99766	9.25706	Europe/Berlin	4321
+		Buxin		CN	30					22.58581	113.89461	Asia/Shanghai	4319
+		Bulatukan		PH	12					6.9025	125.16083	Asia/Manila	4305
+		Bundia		IN	21					21.78062	83.91393	Asia/Kolkata	4304
+		Buena Vista		BO	08					-17.4583	-63.67126	America/La_Paz	4282
+		Burias		PH	06					11.4463	122.5497	Asia/Manila	4281
+		Busby		AU	02					-33.91124	150.88068	Australia/Sydney	4280
+		Buhl		US	ID					42.59907	-114.75949	America/Boise	4275
+		Buenos Aires		MX	05					14.88953	-92.48152	America/Mexico_City	4260
+		Buzescu		RO	35					44.01667	25.23333	Europe/Bucharest	4243
+		Burago di Molgora		IT	09					45.59648	9.38165	Europe/Rome	4221
+		Bugcaon		PH	10					8.04583	125.11278	Asia/Manila	4218
+		Buenavista		MX	30					18.22794	-94.9329	America/Mexico_City	4212
+		Burnham		US	IL					41.63892	-87.55671	America/Chicago	4210
+		Buttapietra		IT	20					45.3411	10.99915	Europe/Rome	4199
+bucovat		Bucovăţ		RO	17					44.3	23.75	Europe/Bucharest	4175
+		Burlington		ZA	07					-24.62456	31.21988	Africa/Johannesburg	4154
+		Burguillos		ES	51					37.5844	-5.96654	Europe/Madrid	4116
+		Buenavista		MX	22					20.82376	-100.47041	America/Mexico_City	4115
+		Burton		GB	ENG					53.26667	-0.56667	Europe/London	4106
+		Buczkowice		PL	83					49.72858	19.06908	Europe/Warsaw	4102
+		Burgaw		US	NC					34.55211	-77.9261	America/New_York	4100
+		Budu		MY	11					1.76667	111.5	Asia/Kuching	4096
+		Butler		US	MO					38.25863	-94.33051	America/Chicago	4091
+		Bungsuan		PH	06					11.2404	122.6976	Asia/Manila	4089
+		Buenavista		PH	06					10.70111	122.6275	Asia/Manila	4087
+		Bunche Park		US	FL					25.92065	-80.23699	America/New_York	4080
+		Buturugeni		RO	42					44.36528	25.83528	Europe/Bucharest	4078
+		Buena Vista		PA	04					9.27389	-79.6958	America/Panama	4077
+		Bursera		IN	38					23.73451	86.14483	Asia/Kolkata	4070
+		Bungendore		AU	02					-35.25382	149.44007	Australia/Sydney	4067
+		Burias		PH	12					5.71778	125.25361	Asia/Manila	4066
+		Bunkie		US	LA					30.95325	-92.18263	America/Chicago	4066
+		Bukonyo		TZ	08					-1.95	32.93333	Africa/Dar_es_Salaam	4051
+		Bugre		BR	15					-19.42611	-42.24444	America/Sao_Paulo	4041
+		Buckingham		US	FL					26.67507	-81.73203	America/New_York	4036
+		Burtunay		RU	17					42.9886	46.63034	Europe/Moscow	4014
+		Buynichy		BY	06					53.8536	30.2671	Europe/Minsk	4000
+		Burchmulla		UZ	14					41.61667	70.08333	Asia/Tashkent	4000
+burglen		Bürglen		CH	UR					46.87565	8.66539	Europe/Zurich	3996
+bustehrad		Buštěhrad		CZ	88					50.15594	14.18897	Europe/Prague	3995
+buechlberg		Büchlberg		DE	02					48.67112	13.521	Europe/Berlin	3984
+bucsani		Bucşani		RO	42					44.37611	25.65528	Europe/Bucharest	3959
+		Bunker Hill Village		US	TX					29.76745	-95.52994	America/Chicago	3957
+		Buttrio		IT	06					46.01098	13.33354	Europe/Rome	3947
+		Bullet Tree Falls		BZ	02					17.168	-89.111	America/Belize	3932
+budduso		Buddusò		IT	14					40.57723	9.25839	Europe/Rome	3928
+		Bugaan		PH	40					14.03987	120.93609	Asia/Manila	3907
+buergerpark		Bürgerpark		DE	06					52.25142	10.5284	Europe/Berlin	3905
+		Buchenberg		DE	02					47.69593	10.23927	Europe/Berlin	3898
+		Butea		RO	23					47.06667	26.91667	Europe/Bucharest	3893
+		Bungabon		PH	11					7.2221	125.8731	Asia/Manila	3888
+		Bucovineni		RO	07					47.85	26.33333	Europe/Bucharest	3885
+budogoshch'		Budogoshch’		RU	42					59.28158	32.47074	Europe/Moscow	3865
+		Buray		PH	06					10.715	122.45944	Asia/Manila	3863
+		Buzzards Bay		US	MA					41.74538	-70.61809	America/New_York	3859
+bueyuekcavuslu		Büyükçavuşlu		TR	34					41.24002	28.06331	Europe/Istanbul	3840
+		Bujoreni		RO	39					45.14333	24.359	Europe/Bucharest	3830
+		Buggingen		DE	01					47.8475	7.63799	Europe/Berlin	3816
+		Butterhuizen		NL	07					52.65	4.81667	Europe/Amsterdam	3805
+		Buddina		AU	04					-26.69565	153.13302	Australia/Brisbane	3795
+		Bulgarograsso		IT	09					45.74708	9.00644	Europe/Rome	3794
+budeasa mica		Budeasa Mică		RO	03					44.95	24.85	Europe/Bucharest	3789
+		Buenavista		PH	06					10.79874	123.5544	Asia/Manila	3787
+		Bunga		PH	08					11.4838	124.5918	Asia/Manila	3775
+		Burton Joyce		GB	ENG					52.98825	-1.03407	Europe/London	3752
+		Burnopfield		GB	ENG					54.90624	-1.72486	Europe/London	3735
+		Buensuseso		PH	03					15.19333	120.67314	Asia/Manila	3729
+		Burgos		PH	03					16.07181	121.04954	Asia/Manila	3727
+		Burlington		US	CO					39.30611	-102.26936	America/Denver	3720
+		Burg		DE	06					52.40394	9.6929	Europe/Berlin	3717
+		Buliok		PH	12					7.01667	124.7	Asia/Manila	3713
+		Buch		DE	02					48.22479	10.18055	Europe/Berlin	3709
+		Buga		PH	05					13.2966	123.3596	Asia/Manila	3666
+		Bustuchin		RO	19					44.96667	23.73333	Europe/Bucharest	3661
+		Budrio		IT	05					44.09916	12.34033	Europe/Rome	3650
+		Bustamante		MX	19					26.53226	-100.50717	America/Monterrey	3640
+		Burlatskoye		RU	70					45.05639	43.635	Europe/Moscow	3637
+		Burqah		PS	WE					32.30177	35.19263	Asia/Hebron	3631
+		Buckfastleigh		GB	ENG					50.48132	-3.77913	Europe/London	3631
+		Bulawin		PH	03					15.4173	119.9564	Asia/Manila	3612
+		Bulyea Heights		CA	01					53.47497	-113.56948	America/Edmonton	3600
+		Buren		NL	03					51.91167	5.33194	Europe/Amsterdam	3595
+		Burlin		KZ	07					51.42781	52.71076	Asia/Oral	3593
+		Bulgakovo		RU	08					54.4968	55.8843	Asia/Yekaterinburg	3591
+		Bungoy		PH	40					13.99779	121.36564	Asia/Manila	3591
+		Bugalaga		ID	PT					-3.62476	136.59714	Asia/Jayapura	3582
+		Buyo		PH	05					13.1144	123.8666	Asia/Manila	3579
+		Burgrieden		DE	01					48.23333	9.93333	Europe/Berlin	3573
+		Bunk Foss		US	WA					47.96171	-122.09441	America/Los_Angeles	3570
+		Buninyong		AU	07					-37.65019	143.88388	Australia/Melbourne	3568
+		Burgstetten		DE	01					48.92805	9.37239	Europe/Berlin	3515
+		Burgos		PH	13					9.26639	126.18833	Asia/Manila	3513
+		Butka		RU	71					56.71788	63.78661	Asia/Yekaterinburg	3510
+		Burraneer		AU	02					-34.05625	151.1381	Australia/Sydney	3495
+		Bucium-Orlea		RO	21					45.58333	22.96667	Europe/Bucharest	3485
+		Buliran Segundo		PH	03					15.26667	120.86667	Asia/Manila	3476
+		Bualan		PH	14					7.75	124.26667	Asia/Manila	3471
+		Busok		PH	12					6.5082	124.60009	Asia/Manila	3463
+		Buttigliera Alta		IT	12					45.06836	7.43254	Europe/Rome	3443
+butoiesti		Butoieşti		RO	26					44.58333	23.36667	Europe/Bucharest	3438
+budesti		Budeşti		RO	25					47.73333	23.95	Europe/Bucharest	3437
+		Buteni		RO	02					46.31667	22.11667	Europe/Bucharest	3424
+		Bulasa		PH	07					9.93206	123.61802	Asia/Manila	3419
+		Buena Vista		CA	11					52.11115	-106.66589	America/Regina	3419
+		Budila		RO	09					45.66667	25.8	Europe/Bucharest	3405
+		Buch		DE	02					48.65234	12.16311	Europe/Berlin	3405
+		Buff Point		AU	02					-33.22285	151.53125	Australia/Sydney	3405
+buetschwil		Bütschwil		CH	SG					47.36022	9.07213	Europe/Zurich	3393
+		Burgoberbach		DE	02					49.23333	10.58333	Europe/Berlin	3391
+		Bukachacha		RU	93					52.98197	116.90108	Asia/Chita	3372
+		Bulihan		PH	40					13.8091	121.2485	Asia/Manila	3371
+		Buchenbach		DE	01					47.96138	8.00909	Europe/Berlin	3364
+buruienesti		Buruienești		RO	28					46.99595	26.97732	Europe/Bucharest	3361
+		Burtonwood		GB	ENG					53.42948	-2.65852	Europe/London	3361
+		Burgfried		AT	05					47.68004	13.11175	Europe/Vienna	3358
+		Bukay Pait		PH	12					6.56161	124.76706	Asia/Manila	3356
+buergel		Bürgel		DE	15					50.94217	11.75635	Europe/Berlin	3351
+		Bungahan		PH	40					13.94286	120.66178	Asia/Manila	3340
+		Burgbrohl		DE	08					50.45463	7.2772	Europe/Berlin	3332
+buelbuel		Bülbül		TR	84					40.59628	43.08124	Europe/Istanbul	3329
+		Burtenbach		DE	02					48.34051	10.4528	Europe/Berlin	3323
+		Burmakino		RU	88					57.41663	40.23687	Europe/Moscow	3318
+		Budgewoi		AU	02					-33.2339	151.55412	Australia/Sydney	3303
+		Buckenhof		DE	02					49.59324	11.05044	Europe/Berlin	3296
+		Burbank		US	WA					46.19986	-119.01306	America/Los_Angeles	3291
+		Buhovo		BG	42					42.76667	23.56667	Europe/Sofia	3283
+		Burns Beach		AU	08					-31.7206	115.7205	Australia/Perth	3282
+buers		Bürs		AT	08					47.14972	9.8	Europe/Vienna	3275
+		Bugaba		PA	02					8.48606	-82.62023	America/Panama	3263
+		Buda		RO	11					45.5	26.9	Europe/Bucharest	3257
+		Bukal		PH	40					13.9132	121.5264	Asia/Manila	3254
+		Bukal		PH	40					13.8364	121.0939	Asia/Manila	3252
+		Butte		US	AK					61.54222	-149.03333	America/Anchorage	3246
+		Buttenheim		DE	02					49.80365	11.03002	Europe/Berlin	3242
+		Butazon		PH	08					11.3072	124.462	Asia/Manila	3232
+		Buhl		FR	44					47.92806	7.18719	Europe/Paris	3223
+		Bumbuna		SL	02					9.04466	-11.74576	Africa/Freetown	3222
+		Bundaberg South		AU	04					-24.87277	152.35986	Australia/Brisbane	3222
+		Busby		GB	SCT					55.77995	-4.27711	Europe/London	3220
+		Bult		DE	06					52.36512	9.77165	Europe/Berlin	3209
+		Buansa		PH	14					6.0258	120.9614	Asia/Manila	3196
+		Butubut Norte		PH	01					16.8034	120.4344	Asia/Manila	3193
+buk		Bük		HU	22					47.38486	16.75065	Europe/Budapest	3174
+		Burguillos del Cerro		ES	57					38.38008	-6.59037	Europe/Madrid	3170
+budisov nad budisovkou		Budišov nad Budišovkou		CZ	85					49.79511	17.62969	Europe/Prague	3159
+		Burney		US	CA					40.88238	-121.66082	America/Los_Angeles	3154
+		Bulu		PH	02					17.33333	121.76667	Asia/Manila	3149
+burglen		Bürglen		CH	TG					47.54921	9.1495	Europe/Zurich	3149
+buritinopolis		Buritinópolis		BR	29					-14.45722	-46.43722	America/Sao_Paulo	3145
+		Bunyip		AU	07					-38.09789	145.71606	Australia/Melbourne	3131
+		Buchbach		DE	02					48.31231	12.27343	Europe/Berlin	3128
+		Burgberg		DE	02					47.53657	10.28883	Europe/Berlin	3124
+buhlertann		Bühlertann		DE	01					49.04167	9.90861	Europe/Berlin	3123
+		Bugko		PH	08					12.5356	124.7923	Asia/Manila	3120
+		Bulalacao		PH	15					16.8358	120.8085	Asia/Manila	3112
+		Buguey		PH	02					18.28823	121.8331	Asia/Manila	3111
+		Butor		MD	58					47.04225	29.40528	Europe/Chisinau	3102
+		Buur Gaabo		SO	09					-1.21917	41.83725	Africa/Mogadishu	3096
+		Buguggiate		IT	09					45.78227	8.81063	Europe/Rome	3092
+bunesti		Buneşti		RO	38					46.83227	27.96849	Europe/Bucharest	3070
+		Buckner		US	MO					39.13251	-94.19856	America/Chicago	3067
+		Bugac		HU	01					46.68704	19.68074	Europe/Budapest	3066
+		Bula		PH	06					11.448	122.5685	Asia/Manila	3060
+		Buxheim		DE	02					48.0	10.13333	Europe/Berlin	3060
+		Buyuan		PH	06					10.67086	122.3574	Asia/Manila	3056
+		Burgbernheim		DE	02					49.45103	10.32385	Europe/Berlin	3055
+		Burevestnik		RU	51					56.14403	43.78832	Europe/Moscow	3054
+bueddenstedt		Büddenstedt		DE	06					52.17035	11.01877	Europe/Berlin	3051
+bugdayly		Bugdaýly		TM	02					38.49373	54.37778	Asia/Ashgabat	3041
+		Buffalo		US	MO					37.64393	-93.09241	America/Chicago	3040
+		Bulgarra		AU	08					-20.72584	116.85673	Australia/Perth	3035
+		Bury		FR	32					49.31307	2.34401	Europe/Paris	3027
+bucosnita		Bucoşniţa		RO	12					45.3	22.26667	Europe/Bucharest	3025
+		Bunol		PH	03					15.6671	120.8344	Asia/Manila	3021
+		Buenavista		PH	05					12.17639	123.79056	Asia/Manila	3021
+		Bunschoten		NL	09					52.24304	5.37884	Europe/Amsterdam	3015
+		Bualan		PH	14					7.44778	124.2675	Asia/Manila	3007
+buena vista 1ra. seccion		Buena Vista 1ra. Sección		MX	27					18.14417	-92.74972	America/Mexico_City	3005
+		Burkau		DE	13					51.17579	14.17329	Europe/Berlin	3000
+		Bushnell		US	FL					28.66499	-82.11286	America/New_York	2995
+		Buyabod		PH	41					13.4666	122.0526	Asia/Manila	2991
+		Bughea de Jos		RO	03					45.26667	25.0	Europe/Bucharest	2988
+		Burst		BE	VLG					50.91497	3.91636	Europe/Brussels	2987
+		Bullerup		DK	21					55.42686	10.47137	Europe/Copenhagen	2982
+		Bushnell		US	IL					40.55282	-90.50624	America/Chicago	2976
+		Buhayivka		UA	14					48.41767	38.85866	Europe/Kyiv	2972
+		Bugho		PH	08					10.7921	124.9364	Asia/Manila	2948
+		Buies Creek		US	NC					35.41322	-78.73557	America/New_York	2942
+		Bundaberg West		AU	04					-24.87265	152.33647	Australia/Brisbane	2932
+		Buan		PH	14					5.1608	120.0426	Asia/Manila	2929
+		Bukal Sur		PH	40					13.93806	121.38556	Asia/Manila	2919
+		Burbure		FR	32					50.53663	2.46897	Europe/Paris	2898
+		Buttisholz		CH	LU					47.11442	8.09425	Europe/Zurich	2890
+		Bucksport		US	ME					44.57369	-68.79559	America/New_York	2885
+		Burcei		IT	14					39.34379	9.36027	Europe/Rome	2882
+		Buyo		PH	05					13.6813	123.4733	Asia/Manila	2879
+		Bugle		GB	ENG					50.39577	-4.79334	Europe/London	2873
+		Bugsoc		PH	07					9.7834	124.2712	Asia/Manila	2871
+		Budacu de Jos		RO	06					47.08333	24.51667	Europe/Bucharest	2866
+		Bual		PH	12					7.1825	124.50583	Asia/Manila	2857
+		Burgemeesterswijk		NL	03					51.98943	5.89597	Europe/Amsterdam	2850
+		Bughea de Sus		RO	03					45.29812	25.03284	Europe/Bucharest	2849
+		Bulciago		IT	09					45.75058	9.28534	Europe/Rome	2846
+		Butag		PH	05					12.6292	123.9335	Asia/Manila	2833
+		Bullard		US	TX					32.13988	-95.32023	America/Chicago	2832
+		Builth Wells		GB	WLS					52.1494	-3.40469	Europe/London	2829
+		Bugasong		PH	06					11.04464	122.06463	Asia/Manila	2828
+		Bunnell		US	FL					29.46609	-81.25784	America/New_York	2828
+		Busilak		PH	02					16.4775	121.1241	Asia/Manila	2814
+		Burdinne		BE	WAL					50.58454	5.07663	Europe/Brussels	2799
+		Burswood		AU	08					-31.95872	115.90396	Australia/Perth	2780
+		Buciumi		RO	31					47.03333	23.06667	Europe/Bucharest	2776
+		Bundaberg East		AU	04					-24.8586	152.38003	Australia/Brisbane	2776
+		Buckeye Lake		US	OH					39.93368	-82.47238	America/New_York	2760
+		Buena Vista		US	CO					38.84222	-106.13113	America/Denver	2760
+		Buff Bay		JM	07					18.23287	-76.66118	America/Jamaica	2757
+		Burns		US	OR					43.58626	-119.0541	America/Los_Angeles	2757
+		Buliran		PH	03					15.54602	120.95959	Asia/Manila	2753
+		Buenavista		PH	41					13.25511	121.94149	Asia/Manila	2743
+buriti de goias		Buriti de Goiás		BR	29					-16.18083	-50.43111	America/Sao_Paulo	2732
+		Buenavista		MX	14					20.4531	-103.52098	America/Mexico_City	2711
+		Burgsinn		DE	02					50.14968	9.65119	Europe/Berlin	2709
+		Bulo		PH	05					12.4109	123.5672	Asia/Manila	2705
+		Bundanoon		AU	02					-34.65658	150.29623	Australia/Sydney	2703
+		Butler		US	IN					41.42977	-84.87135	America/Indiana/Indianapolis	2701
+bukowina tatrzanska		Bukowina Tatrzańska		PL	77					49.34302	20.10807	Europe/Warsaw	2700
+		Buala		SB	07					-8.14497	159.59212	Pacific/Guadalcanal	2700
+		Burgio		IT	15					37.60094	13.28826	Europe/Rome	2697
+		Bugbrooke		GB	ENG					52.21006	-1.01304	Europe/London	2692
+		Buonconvento		IT	16					43.13314	11.48363	Europe/Rome	2688
+		Buccino		IT	04					40.6367	15.38116	Europe/Rome	2686
+		Buckden		GB	ENG					52.29415	-0.24912	Europe/London	2677
+		Burlington		US	OH					38.4073	-82.53571	America/New_York	2676
+		Burlington		US	OH					41.57227	-84.308	America/New_York	2674
+		Burnettown		US	SC					33.511	-81.852	America/New_York	2673
+		Bulualto		PH	03					15.22127	120.95326	Asia/Manila	2671
+		Burnett Heads		AU	04					-24.76468	152.4127	Australia/Brisbane	2667
+		Buciumeni		RO	18					46.0	27.3	Europe/Bucharest	2658
+		Burano		IT	20					45.48548	12.41696	Europe/Rome	2658
+		Burila Mare		RO	26					44.45278	22.57361	Europe/Bucharest	2656
+		Buan		PH	14					5.5508	120.8815	Asia/Manila	2646
+		Bungarribee		AU	02					-33.77704	150.86799	Australia/Sydney	2629
+		Burirao		PH	41					9.2	118.1	Asia/Manila	2626
+		Budureasa		RO	05					46.67403	22.5006	Europe/Bucharest	2622
+buttstaedt		Buttstädt		DE	15					51.12227	11.41721	Europe/Berlin	2622
+bunesti		Buneşti		RO	39					45.11667	24.18333	Europe/Bucharest	2620
+		Buclad		PH	11					7.52778	125.75056	Asia/Manila	2620
+		Burrell Boom		BZ	01					17.56933	-88.40527	America/Belize	2615
+		Burlington		US	KS					38.19447	-95.74276	America/Chicago	2615
+		Burradoo		AU	02					-34.5032	150.409	Australia/Sydney	2607
+		Burgos		PH	03					15.49465	120.40453	Asia/Manila	2578
+buesnau		Büsnau		DE	01					48.75057	9.08273	Europe/Berlin	2575
+		Buseto Palizzolo		IT	15					38.00339	12.70911	Europe/Rome	2573
+		Bucine		IT	16					43.47685	11.61399	Europe/Rome	2572
+		Budingen		BE	VLG					50.86509	5.09847	Europe/Brussels	2569
+		Buenavista		PH	06					10.61466	123.0994	Asia/Manila	2568
+		Bukit Ibam		MY	06					3.1637	102.9777	Asia/Kuala_Lumpur	2568
+		Buluang		PH	41					12.23336	119.87581	Asia/Manila	2567
+		Buenavista		PH	13					9.115	126.16083	Asia/Manila	2564
+		Buhatan		PH	05					12.9755	124.0478	Asia/Manila	2556
+		Bujan		AL	47					42.32639	20.07639	Europe/Tirane	2550
+		Buch in Tirol		AT	07					47.37447	11.754	Europe/Vienna	2548
+		Buenlag		PH	03					15.62743	120.58199	Asia/Manila	2545
+		Buenavista		MX	16					19.91352	-100.23161	America/Mexico_City	2536
+burea		Bureå		SE	23					64.61667	21.2	Europe/Stockholm	2533
+		Buena Esperanza		AR	19					-34.75787	-65.25362	America/Argentina/San_Luis	2531
+		Bubry		FR	53					47.96345	-3.17347	Europe/Paris	2523
+		Bu Craa		EH	00					26.35389	-12.78389	Africa/El_Aaiun	2519
+budai var		Budai vár		HU	05					47.499	19.0363	Europe/Budapest	2518
+		Burghaslach		DE	02					49.73313	10.6007	Europe/Berlin	2514
+bucovat		Bucovăț		RO	36					45.75569	21.38324	Europe/Bucharest	2512
+		Bularit		PH	03					15.56824	120.62167	Asia/Manila	2512
+burin		Būrīn		PS	WE					32.18452	35.25015	Asia/Hebron	2500
+		Bulihan		PH	40					14.156	120.6441	Asia/Manila	2499
+		Buis-les-Baronnies		FR	84					44.27647	5.27187	Europe/Paris	2497
+		Budmerice		SK	02					48.35756	17.40715	Europe/Bratislava	2497
+		Buj		HU	18					48.1	21.65	Europe/Budapest	2496
+		Buenavista		MX	15					18.94556	-99.65694	America/Mexico_City	2496
+		Busigny		FR	32					50.03424	3.46713	Europe/Paris	2489
+		Buchlovice		CZ	90					49.08627	17.33852	Europe/Prague	2487
+		Bucsa		HU	03					47.2	21.0	Europe/Budapest	2479
+bugdayly		Bugdaýly		TM	01					37.85102	58.74784	Asia/Ashgabat	2479
+		Bued		PH	01					16.16086	119.9988	Asia/Manila	2471
+		Buenavista		PH	07					9.84056	124.2225	Asia/Manila	2454
+		Budoia		IT	06					46.04453	12.53429	Europe/Rome	2449
+		Butulan		PH	11					5.61444	125.43167	Asia/Manila	2436
+		Buagsong		PH	07					10.25302	123.93909	Asia/Manila	2436
+bunesti		Buneşti		RO	09					46.1	25.05	Europe/Bucharest	2435
+		Bussi sul Tirino		IT	01					42.21321	13.82511	Europe/Rome	2432
+		Buckhorn		US	CA					38.45216	-120.52854	America/Los_Angeles	2429
+		Buenavista		PH	06					10.54406	123.4478	Asia/Manila	2428
+		Burhai		IN	38					24.35662	86.54618	Asia/Kolkata	2410
+		Burton upon Stather		GB	ENG					53.64911	-0.68453	Europe/London	2410
+		Buang		PH	05					13.3115	123.6421	Asia/Manila	2402
+bunuel		Buñuel		ES	32					41.98009	-1.44503	Europe/Madrid	2402
+budzow		Budzów		PL	77					49.77622	19.67274	Europe/Warsaw	2400
+		Bucloc		PH	15					17.44113	120.85885	Asia/Manila	2395
+		Bued		PH	01					15.83657	120.65006	Asia/Manila	2392
+buritica		Buriticá		CO	02					6.71873	-75.90734	America/Bogota	2388
+		Buliwao		PH	02					16.48333	121.23333	Asia/Manila	2380
+		Buch am Ahorn		DE	01					49.53909	9.5556	Europe/Berlin	2372
+		Burnside		AU	04					-26.63255	152.94063	Australia/Brisbane	2362
+buces		Buceş		RO	21					46.18333	22.93333	Europe/Bucharest	2355
+		Bulz		RO	05					46.91667	22.68333	Europe/Bucharest	2352
+		Buenavista		PH	07					10.1776	123.6013	Asia/Manila	2351
+bujak		Buják		HU	14					47.88352	19.54381	Europe/Budapest	2343
+		Buzet		HR	04					45.40944	13.96667	Europe/Zagreb	2339
+		Butimanu		RO	16					44.68333	25.9	Europe/Bucharest	2335
+		Buchelay		FR	11					48.97926	1.67026	Europe/Paris	2325
+		Buena Vista		MX	12					16.96231	-98.58079	America/Mexico_City	2324
+buekri		Bükri		TM	01					38.1064	57.97853	Asia/Ashgabat	2316
+		Bulok		GM	05					13.17667	-16.41583	Africa/Banjul	2312
+		Buracan		PH	05					13.6	123.5	Asia/Manila	2309
+bucinisu		Bucinişu		RO	29					43.95	24.25	Europe/Bucharest	2306
+		Buenlag		PH	01					15.82976	120.51139	Asia/Manila	2302
+		Butenky		UA	18					49.23365	34.10939	Europe/Kyiv	2292
+		Burabod		PH	05					13.2686	123.4162	Asia/Manila	2286
+		Busot		ES	60					38.48206	-0.41918	Europe/Madrid	2272
+		Buchanan		US	NY					41.26204	-73.93819	America/New_York	2268
+		Bugas		PH	07					9.89804	123.40492	Asia/Manila	2261
+		Bulembu		SZ	01					-25.95386	31.12715	Africa/Mbabane	2260
+bu ol kheyr		Bū ol Kheyr		IR	22					28.53091	51.09609	Asia/Tehran	2252
+		Burqah		PS	WE					31.89682	35.2543	Asia/Hebron	2238
+buecken		Bücken		DE	06					52.77816	9.13462	Europe/Berlin	2238
+		Burin		CA	05					47.0829	-55.19071	America/St_Johns	2237
+		Bukid		PH	11					5.57167	125.40556	Asia/Manila	2232
+		Bunog		PH	41					9.14028	117.78167	Asia/Manila	2228
+		Buena Vista de la Salud		MX	12					17.25958	-99.50223	America/Mexico_City	2228
+		Burrum Heads		AU	04					-25.18457	152.61263	Australia/Brisbane	2222
+		Buta Ranquil		AR	15					-37.05222	-69.87713	America/Argentina/Salta	2221
+		Butigui		PH	15					17.11534	121.43304	Asia/Manila	2219
+		Bulit		PH	12					7.11528	124.78944	Asia/Manila	2219
+		Buena Vista		US	GA					32.31904	-84.51714	America/New_York	2206
+		Buenavista		PH	05					13.867	123.302	Asia/Manila	2197
+		Bubbiano		IT	09					45.32727	9.01455	Europe/Rome	2190
+bujakow		Bujaków		PL	83					49.85182	19.19432	Europe/Warsaw	2176
+		Buadtasan		PH	12					6.00496	124.61266	Asia/Manila	2174
+		Buxy		FR	27					46.71369	4.70427	Europe/Paris	2171
+buelach / seematt		Bülach / Seematt		CH	ZH					47.51716	8.54651	Europe/Zurich	2171
+		Busdi		PH	10					8.27611	125.25139	Asia/Manila	2168
+		Buenavista		MX	14					20.56811	-103.85187	America/Mexico_City	2163
+		Bungalow		AU	04					-16.93855	145.75634	Australia/Brisbane	2159
+		Bukove		UA	25					48.19044	23.08873	Europe/Kyiv	2154
+buraydij		Buraydīj		SY	10					35.38688	36.46098	Asia/Damascus	2153
+		Bulls		NZ	F3					-40.17487	175.38463	Pacific/Auckland	2150
+		Buenos Aires		CO	09					3.01397	-76.64612	America/Bogota	2144
+		Buciumeni		RO	43					44.54975	25.96419	Europe/Bucharest	2142
+		Buna		US	TX					30.43298	-93.9624	America/Chicago	2142
+		Bulod		PH	07					9.68333	123.15	Asia/Manila	2140
+		Burgos		PH	02					16.8246	121.73313	Asia/Manila	2139
+bushkan		Būshkān		IR	22					28.83121	51.69962	Asia/Tehran	2135
+		Buawan		PH	12					8.31667	124.30306	Asia/Manila	2120
+		Bukit Mandai Village		SG	00					1.41222	103.75667	Asia/Singapore	2120
+		Butry-sur-Oise		FR	11					49.08837	2.19916	Europe/Paris	2108
+		Buti		IT	16					43.72857	10.5845	Europe/Rome	2100
+		Buenavista		MX	30					18.89306	-97.03694	America/Mexico_City	2090
+		Buje		HR	04					45.41	13.66194	Europe/Zagreb	2087
+		Buenavista		CO	23					4.35959	-75.73838	America/Bogota	2084
+		Burgfried		AT	04					48.5199	14.2957	Europe/Vienna	2075
+		Buchin		RO	12					45.36667	22.25	Europe/Bucharest	2073
+		Busing		PH	05					13.15139	122.97139	Asia/Manila	2062
+		Buda		RO	04					46.67111	26.71953	Europe/Bucharest	2060
+		Burley		US	WA					47.41787	-122.63097	America/Los_Angeles	2057
+		Bubikon		CH	ZH					47.26698	8.8179	Europe/Zurich	2052
+budesti		Budeşti		RO	06					46.88333	24.25	Europe/Bucharest	2050
+		Burns Flat		US	OK					35.34894	-99.17036	America/Chicago	2049
+buhlerzell		Bühlerzell		DE	01					49.00333	9.92056	Europe/Berlin	2044
+		Buruk		TR	81					37.04042	35.45504	Europe/Istanbul	2039
+		Burgh le Marsh		GB	ENG					53.16158	0.24484	Europe/London	2026
+		Buena Vista		PR	015					17.99635	-66.05183	America/Puerto_Rico	2026
+		Buckland		US	MA					42.59231	-72.79176	America/New_York	2026
+		Bunga		PH	08					10.7731	124.7847	Asia/Manila	2025
+		Bulgurca		TR	35					38.21611	27.22654	Europe/Istanbul	2024
+		Buchholz		DE	06					53.01126	9.56119	Europe/Berlin	2023
+		Bujoru		RO	35					43.71667	25.56667	Europe/Bucharest	2018
+		Burnham		US	PA					40.63868	-77.56861	America/New_York	2018
+		Buchten		NL	05					51.04333	5.80972	Europe/Amsterdam	2015
+		Bulad		PH	06					10.2548	122.9983	Asia/Manila	2013
+		Buonabitacolo		IT	04					40.26855	15.62119	Europe/Rome	2013
+		Budagovo		RU	20					54.6255	100.13109	Asia/Irkutsk	2000
+buganovci		Buđanovci		RS	VO					44.89388	19.86344	Europe/Belgrade	1999
+		Buenos Aires		MX	30					18.46463	-95.24879	America/Mexico_City	1998
+		Burastan		AM	02					39.98907	44.49785	Asia/Yerevan	1996
+		Bucy-le-Long		FR	32					49.39072	3.39582	Europe/Paris	1996
+		Buxton		AU	02					-34.26017	150.53288	Australia/Sydney	1986
+		Bunclody		IE	L					52.6553	-6.65359	Europe/Dublin	1984
+bugai		Būgai		LT	62					55.41387	22.60894	Europe/Vilnius	1976
+		Butcher's Hill		US	MD					39.28955	-76.5883	America/New_York	1970
+budyne nad ohri		Budyně nad Ohří		CZ	89					50.40427	14.12591	Europe/Prague	1964
+		Bundoran		IE	U					54.47782	-8.28094	Europe/Dublin	1963
+		Buvrinnes		BE	WAL					50.38873	4.2054	Europe/Brussels	1955
+bueron		Büron		CH	LU					47.21192	8.0942	Europe/Zurich	1951
+bulzesti		Bulzeşti		RO	17					44.53333	23.88333	Europe/Bucharest	1944
+		Burlats		FR	76					43.63641	2.31818	Europe/Paris	1938
+		Bull Shoals		US	AR					36.38396	-92.58155	America/Chicago	1933
+		Bullion		FR	11					48.62285	1.99024	Europe/Paris	1931
+		Buffalora-Bettole		IT	09					45.49681	10.27518	Europe/Rome	1928
+buduslau		Buduslău		RO	05					47.4	22.26667	Europe/Bucharest	1926
+		Burstwick		GB	ENG					53.73211	-0.13956	Europe/London	1924
+bucuresci		Bucureşci		RO	21					46.13333	22.9	Europe/Bucharest	1906
+		Bully		FR	84					45.85113	4.58328	Europe/Paris	1906
+bueyuek dalyan		Büyük Dalyan		TR	31					36.28824	36.20903	Europe/Istanbul	1901
+		Buenavista		MX	14					20.38491	-103.21498	America/Mexico_City	1893
+buenavista de juarez		Buenavista de Juárez		MX	21					18.945	-97.82778	America/Mexico_City	1892
+		Buffalo		US	TX					31.46379	-96.05802	America/Chicago	1887
+		Burla		RO	34					47.79033	25.92696	Europe/Bucharest	1885
+		Butler		US	GA					32.55709	-84.23825	America/New_York	1885
+		Burgh Heath		GB	ENG					51.30599	-0.22166	Europe/London	1884
+		Bukit Jambul		MY	09					5.3337	100.28996	Asia/Kuala_Lumpur	1875
+		Bunya		AU	04					-27.3694	152.94331	Australia/Brisbane	1870
+busserach		Büsserach		CH	SO					47.39415	7.54117	Europe/Zurich	1863
+buelach / gstueckt		Bülach / Gstückt		CH	ZH					47.52337	8.54879	Europe/Zurich	1863
+		Bundeena		AU	02					-34.08384	151.15016	Australia/Sydney	1860
+		Buccheri		IT	15					37.12494	14.85222	Europe/Rome	1860
+		Budel-Schoot		NL	06					51.2475	5.56528	Europe/Amsterdam	1860
+		Busselton city centre		AU	08					-33.65078	115.34932	Australia/Perth	1848
+budesti		Budești		RO	40					45.62779	27.05669	Europe/Bucharest	1841
+		Buenavista de Allende		MX	12					17.00074	-99.21255	America/Mexico_City	1841
+		Burghead		GB	SCT					57.70113	-3.48992	Europe/London	1840
+		Buena Vista		MX	19					25.85222	-100.36	America/Monterrey	1833
+		Buxted		GB	ENG					50.99003	0.13441	Europe/London	1831
+		Butler		US	WI					43.10584	-88.06953	America/Chicago	1825
+		Buzet-sur-Tarn		FR	76					43.77977	1.63301	Europe/Paris	1820
+		Buitrago del Lozoya		ES	29					40.9909	-3.63365	Europe/Madrid	1811
+		Bukovany		CZ	81					50.16632	12.57265	Europe/Prague	1808
+		Bussang		FR	44					47.88449	6.85272	Europe/Paris	1803
+		Bugeac		MD	51					46.36554	28.6625	Europe/Chisinau	1800
+		Butler		US	AL					32.08959	-88.22197	America/Chicago	1798
+		Burnt Store Marina		US	FL					26.76507	-82.05092	America/New_York	1793
+		Bua		SE	06					57.2378	12.12187	Europe/Stockholm	1792
+		Buckfield		US	ME					44.28951	-70.36534	America/New_York	1791
+bu		Bû		FR	24					48.79705	1.49702	Europe/Paris	1790
+		Buzhanka		UA	01					49.23593	30.74468	Europe/Kyiv	1782
+		Burns Lake		CA	02					54.22972	-125.76084	America/Vancouver	1779
+		Buky		UA	01					49.08929	30.40901	Europe/Kyiv	1778
+		Burbage		GB	ENG					51.35184	-1.67087	Europe/London	1772
+buerenhayrhan		Bürenhayrhan		MN	12					46.09237	91.54796	Asia/Hovd	1768
+		Buccan		AU	04					-27.75	153.13333	Australia/Brisbane	1764
+		Bunsbeek		BE	VLG					50.84172	4.94522	Europe/Brussels	1763
+		Buenos Aires		MX	02					32.42278	-116.94111	America/Tijuana	1761
+bulgarus		Bulgăruș		RO	36					45.91947	20.82219	Europe/Bucharest	1754
+		Bucium		RO	01					46.23333	23.21667	Europe/Bucharest	1747
+		Bukovlje		HR	02					45.18528	18.07	Europe/Zagreb	1733
+		Buzet		BE	WAL					50.54038	4.36998	Europe/Brussels	1729
+		Bustarviejo		ES	29					40.8572	-3.70766	Europe/Madrid	1727
+		Buffeljagsrivier		ZA	11					-34.04605	20.52687	Africa/Johannesburg	1724
+		Bunker Hill		US	IL					39.04282	-89.95177	America/Chicago	1716
+		Burnt Church		CA	04					47.19887	-65.13958	America/Moncton	1715
+		Burgwallen-Oost		NL	07					52.3729	4.89849	Europe/Amsterdam	1715
+		Buenos Aires		MX	21					20.15333	-97.74833	America/Mexico_City	1711
+		Burguillos de Toledo		ES	54					39.79635	-3.99254	Europe/Madrid	1708
+		Buena Vista		US	CA					37.32133	-121.91662	America/Los_Angeles	1704
+		Bucchianico		IT	01					42.30368	14.18377	Europe/Rome	1702
+		Bukowsko		PL	80					49.48039	22.06329	Europe/Warsaw	1700
+bueyueksofulu		Büyüksofulu		TR	81					37.55394	35.1585	Europe/Istanbul	1692
+		Buenos Aires		NI	15					11.46916	-85.81661	America/Managua	1692
+buhalnita		Buhalnița		RO	23					47.37892	26.91547	Europe/Bucharest	1686
+		Burggen		DE	02					47.77689	10.81724	Europe/Berlin	1686
+		Bulbucata		RO	42					44.28333	25.80333	Europe/Bucharest	1682
+		Buttigliera d'Asti		IT	12					45.02175	7.95103	Europe/Rome	1677
+		Burnsville		US	NC					35.91734	-82.30096	America/New_York	1660
+		Buscoldo		IT	09					45.0943	10.69581	Europe/Rome	1659
+		Burglauer		DE	02					50.27645	10.17939	Europe/Berlin	1658
+		Burgaz		TR	34					40.88265	29.06498	Europe/Istanbul	1655
+		Buzhakan		AM	05					40.45569	44.51947	Asia/Yerevan	1653
+		Buzdohanj		HR	12					45.34528	14.48833	Europe/Zagreb	1648
+buechenbeuren		Büchenbeuren		DE	08					49.92097	7.27999	Europe/Berlin	1647
+		Burchak		UA	26					47.37678	35.30929	Europe/Kyiv	1644
+		Buzovytsya		UA	03					48.49859	26.93221	Europe/Kyiv	1642
+		Burnsville		US	NC					35.11237	-80.24451	America/New_York	1641
+		Buena Vista (Apasco)		MX	27					17.65556	-92.44389	America/Mexico_City	1638
+bustillo del paramo		Bustillo del Páramo		ES	55					42.44126	-5.7928	Europe/Madrid	1630
+		Buckow		DE	11					52.5661	14.07429	Europe/Berlin	1619
+		Buchdorf		DE	02					48.78333	10.83333	Europe/Berlin	1619
+budajeno		Budajenő		HU	16					47.55689	18.80214	Europe/Budapest	1617
+		Burford		CA	08					43.10292	-80.42869	America/Toronto	1615
+buhler		Bühler		CH	AR					47.37348	9.42507	Europe/Zurich	1612
+		Burns Harbor		US	IN					41.62587	-87.13337	America/Chicago	1609
+		Buinsk		RU	16					55.195	47.0608	Europe/Moscow	1606
+bucovat		Bucovăţ		MD	89					47.19064	28.45802	Europe/Chisinau	1600
+		Buellas		FR	84					46.2111	5.1322	Europe/Paris	1594
+		Buena Vista		PY	05					-26.18705	-56.08334	America/Asuncion	1580
+		Budakovo		XK	10097361					42.355	20.925	Europe/Belgrade	1576
+burtraesk		Burträsk		SE	23					64.51667	20.65	Europe/Stockholm	1573
+		Budacu de Sus		RO	06					47.06118	24.65752	Europe/Bucharest	1565
+		Burnhaupt-le-Haut		FR	44					47.73162	7.14437	Europe/Paris	1562
+		Budschop		NL	05					51.28511	5.75898	Europe/Amsterdam	1550
+		Buenos Aires		MX	15					19.61786	-99.66791	America/Mexico_City	1547
+		Budzhak		UA	17					46.30239	29.23965	Europe/Kyiv	1545
+		Buenavista de Trujillo		MX	32					23.15119	-103.18897	America/Mexico_City	1541
+		Budel-Dorplein		NL	06					51.23667	5.5875	Europe/Amsterdam	1540
+		Bullay		DE	08					50.05448	7.1373	Europe/Berlin	1531
+		Buzke		UA	16					47.42993	31.99806	Europe/Kyiv	1529
+		Bulgunnyakhtakh		RU	63					61.29955	128.65077	Asia/Yakutsk	1529
+		Buros		FR	75					43.35256	-0.30959	Europe/Paris	1528
+		Burniston		GB	ENG					54.32385	-0.44813	Europe/London	1523
+		Buchanan Dam		US	TX					30.7399	-98.43114	America/Chicago	1519
+		Burkesville		US	KY					36.79034	-85.37052	America/Chicago	1515
+bucsoaia		Bucșoaia		RO	34					47.53972	25.81118	Europe/Bucharest	1513
+		Buttonwillow		US	CA					35.40052	-119.46956	America/Los_Angeles	1508
+		Bucciano		IT	04					41.07756	14.56898	Europe/Rome	1503
+burias		Buriaș		RO	43					44.73304	25.98053	Europe/Bucharest	1501
+		Bushland		US	TX					35.192	-102.06464	America/Chicago	1500
+		Buchholterberg		CH	BE					46.81351	7.67463	Europe/Zurich	1498
+bulakbasi		Bulakbaşı		TR	88					39.93797	44.25664	Europe/Istanbul	1491
+		Bursuceni		RO	34					47.65097	26.4753	Europe/Bucharest	1489
+bueyuekcat		Büyükçat		TR	31					36.115	36.0774	Europe/Istanbul	1481
+		Bulahdelah		AU	02					-32.40698	152.21185	Australia/Sydney	1480
+		Burgpreppach		DE	02					50.14149	10.64977	Europe/Berlin	1480
+		Bueil		FR	28					48.93189	1.44257	Europe/Paris	1480
+		Buciumi		RO	04					46.2023	26.78445	Europe/Bucharest	1474
+busingen		Büsingen		DE	01					47.69638	8.68759	Europe/Busingen	1473
+		Burns		US	TN					36.05339	-87.31251	America/Chicago	1473
+		Bureng		GM	02					13.41667	-15.28333	Africa/Banjul	1472
+		Busano		IT	12					45.33137	7.65727	Europe/Rome	1467
+		Burgwindheim		DE	02					49.82733	10.59631	Europe/Berlin	1465
+		Burton		US	OH					41.47061	-81.1451	America/New_York	1461
+		Buda		UA	03					48.30839	26.0269	Europe/Kyiv	1452
+		Buckhead Ridge		US	FL					27.13033	-80.89367	America/New_York	1450
+		Bubano		IT	05					44.41341	11.78231	Europe/Rome	1450
+burujon		Burujón		ES	54					39.90113	-4.2973	Europe/Madrid	1449
+		Buhayivka		UA	18					49.42647	32.93959	Europe/Kyiv	1448
+		Buhas		UA	05					47.6375	37.56108	Europe/Kyiv	1446
+		Bunker Hill		US	OR					43.35595	-124.20483	America/Los_Angeles	1444
+		Buttlar		DE	15					50.7577	9.95277	Europe/Berlin	1437
+		Burca		RO	40					45.91224	26.94905	Europe/Bucharest	1434
+buelach / soligaenter		Bülach / Soligänter		CH	ZH					47.52632	8.54106	Europe/Zurich	1434
+		Budeni		RO	34					47.41383	26.65927	Europe/Bucharest	1433
+		Bures Saint Mary		GB	ENG					51.9724	0.77488	Europe/London	1433
+bulgneville		Bulgnéville		FR	44					48.20694	5.8343	Europe/Paris	1433
+		Burrill Lake		AU	02					-35.38716	150.44952	Australia/Sydney	1433
+bussiere-galant		Bussière-Galant		FR	75					45.6269	1.03636	Europe/Paris	1426
+		Busenberg		DE	08					49.13024	7.8293	Europe/Berlin	1418
+buena vista (puxcatan)		Buena Vista (Puxcatán)		MX	27					17.73073	-92.61996	America/Mexico_City	1415
+		Bubesheim		DE	02					48.43333	10.25	Europe/Berlin	1414
+		Buttelstedt		DE	15					51.0765	11.34353	Europe/Berlin	1411
+		Burgos		MX	28					24.94711	-98.79985	America/Monterrey	1404
+		Buenavista		MX	05					16.24278	-91.98778	America/Mexico_City	1403
+		Bustamante		MX	28					23.43581	-99.75776	America/Monterrey	1392
+		Bukovec		CZ	85					49.55114	18.82683	Europe/Prague	1391
+		Burley		GB	ENG					50.828	-1.69977	Europe/London	1384
+		Budrus		PS	WE					31.96687	34.99425	Asia/Hebron	1380
+bucheres		Buchères		FR	44					48.23508	4.1131	Europe/Paris	1375
+		Buza		RO	13					46.9	24.15	Europe/Bucharest	1374
+		Buota Village		KI	01					1.39078	173.13082	Pacific/Tarawa	1373
+budasevo		Budaševo		HR	14					45.47472	16.43667	Europe/Zagreb	1373
+buenavista de cortes		Buenavista de Cortés		MX	11					20.37228	-101.87044	America/Mexico_City	1368
+		Buen Retiro (El Retiro)		MX	25					25.46194	-108.47833	America/Mazatlan	1364
+		Burica		PA	02					8.03389	-82.86866	America/Panama	1360
+buenavista de benito juarez		Buenavista de Benito Juárez		MX	21					18.46034	-98.63735	America/Mexico_City	1359
+bu'in		Bū’īn		IR	36					36.51502	48.90324	Asia/Tehran	1358
+		Buch am Buchrain		DE	02					48.2151	11.99509	Europe/Berlin	1355
+		Burie		FR	75					45.77273	-0.42289	Europe/Paris	1355
+		Buena Vista		MX	21					20.12767	-97.45373	America/Mexico_City	1353
+		Burgettstown		US	PA					40.38201	-80.39284	America/New_York	1352
+		Bucaq		AZ	37					41.07804	47.36981	Asia/Baku	1350
+		Buronga		AU	02					-34.1707	142.1735	Australia/Melbourne	1350
+		Bungetu		RO	16					44.84323	25.53816	Europe/Bucharest	1335
+		Busnes		FR	32					50.58781	2.51827	Europe/Paris	1335
+		Buenos Aires		MX	16					19.07544	-102.1808	America/Mexico_City	1333
+		Buonalbergo		IT	04					41.22236	14.97799	Europe/Rome	1332
+		Buhler		US	KS					38.13445	-97.77005	America/Chicago	1332
+bussieres		Bussières		FR	84					45.8357	4.27123	Europe/Paris	1326
+		Budenets		UA	03					48.08322	25.64906	Europe/Kyiv	1325
+		Burwash		GB	ENG					50.99755	0.38504	Europe/London	1317
+		Buxton		GB	ENG					52.75255	1.29982	Europe/London	1316
+		Bushyhead		US	OK					36.46148	-95.49414	America/Chicago	1314
+		Buffalo		US	OK					36.83559	-99.6304	America/Chicago	1311
+		Bushmills		GB	NIR					55.20493	-6.51918	Europe/London	1309
+buzet-sur-baise		Buzet-sur-Baïse		FR	75					44.25816	0.29889	Europe/Paris	1307
+		Burgeo		CA	05					47.61668	-57.61516	America/St_Johns	1307
+		Bustan HaGalil		IL	03					32.95119	35.08298	Asia/Jerusalem	1305
+		Bunkerville		US	NV					36.77303	-114.12802	America/Los_Angeles	1303
+		Butterwick		GB	ENG					52.98333	0.06667	Europe/London	1302
+butthard		Bütthard		DE	02					49.59913	9.87987	Europe/Berlin	1300
+buehren		Bühren		DE	06					52.80629	8.2188	Europe/Berlin	1300
+		Buffalo		US	IA					41.45642	-90.72347	America/Chicago	1299
+		Buda		RO	38					46.76231	27.42113	Europe/Bucharest	1298
+		Burnhaupt-le-Bas		FR	44					47.71764	7.16148	Europe/Paris	1298
+		Bucquoy		FR	32					50.13973	2.71036	Europe/Paris	1297
+		Buenavista		MX	15					19.79958	-100.04147	America/Mexico_City	1291
+		Bulwer		ZA	02					-29.80593	29.76729	Africa/Johannesburg	1285
+		Busachi		IT	14					40.03422	8.88848	Europe/Rome	1282
+		Budoni		IT	14					40.70467	9.70384	Europe/Rome	1277
+		Buxton		US	NC					35.26768	-75.54237	America/New_York	1273
+		Budenovetc		RU	47					56.37975	37.62774	Europe/Moscow	1268
+		Buchy		FR	28					49.58513	1.35852	Europe/Paris	1267
+		Buffalo		US	SC					34.72569	-81.68343	America/New_York	1266
+		Burgsalach		DE	02					49.03316	11.09766	Europe/Berlin	1262
+		Buffalo (historical)		US	IA					41.3111	-94.00356	America/Chicago	1262
+		Burow		DE	12					53.77372	13.27318	Europe/Berlin	1258
+		Bukovik		MK	F6					41.97103	21.23905	Europe/Skopje	1256
+		Buffalo		US	WV					38.61759	-81.9818	America/New_York	1253
+		Bull Run Mountain Estates		US	VA					38.90372	-77.66166	America/New_York	1251
+bucin		Bučin		MK	54					41.27377	21.31692	Europe/Skopje	1243
+		Burk		DE	02					49.13318	10.47891	Europe/Berlin	1241
+		Burnham		NZ	E9					-43.61667	172.31667	Pacific/Auckland	1239
+bucsesti		Bucșești		RO	04					46.48381	26.5823	Europe/Bucharest	1238
+bueyuekkilicli		Büyükkılıçlı		TR	34					41.16665	28.19053	Europe/Istanbul	1237
+bueyuekkoey		Büyükköy		TR	07					37.15722	30.30611	Europe/Istanbul	1235
+buessleben		Büßleben		DE	15					50.96319	11.11062	Europe/Berlin	1235
+		Buenavista		MX	05					17.22556	-92.52667	America/Mexico_City	1229
+		Burt		US	MI					43.23669	-83.90636	America/Detroit	1228
+buesti		Buești		RO	22					44.54473	27.18729	Europe/Bucharest	1220
+		Burton on the Wolds		GB	ENG					52.78574	-1.12988	Europe/London	1218
+		Bussac-sur-Charente		FR	75					45.78333	-0.63333	Europe/Paris	1215
+		Buznea		RO	23					47.19515	27.01572	Europe/Bucharest	1214
+		Bucha		DE	15					50.88203	11.50933	Europe/Berlin	1211
+		Burwell		US	NE					41.78167	-99.13315	America/Chicago	1211
+		Bukowiec		PL	73					53.43383	18.24048	Europe/Warsaw	1210
+		Buironfosse		FR	32					49.96659	3.83587	Europe/Paris	1209
+		Budey		UA	17					48.05485	29.2772	Europe/Kyiv	1200
+buxieres-les-mines		Buxières-les-Mines		FR	84					46.46807	2.95994	Europe/Paris	1200
+		Bullaburra		AU	02					-33.72922	150.41766	Australia/Sydney	1199
+		Buayums		MX	26					26.86336	-109.43427	America/Hermosillo	1198
+		Buenavista (Matasanos)		MX	05					17.10778	-93.06694	America/Mexico_City	1198
+		Burham		GB	ENG					51.33243	0.47833	Europe/London	1195
+		Bunbury		GB	ENG					53.11559	-2.65151	Europe/London	1195
+		Burnham		US	ME					44.69284	-69.42755	America/New_York	1187
+		Buttwil		CH	AG					47.26828	8.31064	Europe/Zurich	1185
+		Burford		GB	ENG					51.80915	-1.63628	Europe/London	1184
+buridar		Būrīdar		IR	16					35.1997	46.5119	Asia/Tehran	1182
+		Burlington		US	ND					48.27529	-101.42878	America/Chicago	1181
+		Burgohondo		ES	55					40.41416	-4.78509	Europe/Madrid	1180
+		Bukachivtsi		UA	06					49.25425	24.49559	Europe/Kyiv	1179
+		Burringham		GB	ENG					53.57402	-0.73957	Europe/London	1179
+		Buchanan		US	VA					37.52736	-79.67976	America/New_York	1178
+		Burgh by Sands		GB	ENG					54.92181	-3.05671	Europe/London	1176
+		Bully		FR	28					49.10155	-0.40825	Europe/Paris	1175
+		Buenavista Tetela		MX	21					18.91967	-98.17632	America/Mexico_City	1172
+		Budhikhamari		IN	21					22.09214	86.49339	Asia/Kolkata	1170
+		Buliga		RO	22					44.35731	27.79225	Europe/Bucharest	1168
+budisov		Budišov		CZ	80					49.27138	16.00383	Europe/Prague	1168
+		Bukor		RS	SE					44.49523	19.57116	Europe/Belgrade	1167
+		Burzuc		RO	05					47.15552	22.17096	Europe/Bucharest	1166
+		Burdaard		NL	02					53.29421	5.87897	Europe/Amsterdam	1160
+		Buchanan		US	GA					33.8026	-85.18856	America/New_York	1156
+buekkszentkereszt		Bükkszentkereszt		HU	04					48.06667	20.63333	Europe/Budapest	1151
+		Bugis		SG						1.30056	103.85493	Asia/Singapore	1150
+		Burra		AU	05					-33.67171	138.92835	Australia/Adelaide	1149
+		Bulutlu		TR	63					36.73583	39.39389	Europe/Istanbul	1146
+buechel		Büchel		DE	08					50.17289	7.08318	Europe/Berlin	1143
+		Burgschwalbach		DE	08					50.28333	8.08333	Europe/Berlin	1142
+		Buda		RO	30					44.82443	26.18522	Europe/Bucharest	1139
+		Bundenthal		DE	08					49.09549	7.80839	Europe/Berlin	1137
+buekkoesd		Bükkösd		HU	02					46.10751	17.9882	Europe/Budapest	1132
+		Buenos Aires		HN	05					15.03333	-88.96667	America/Tegucigalpa	1131
+		Burgeta		IL	02					32.32399	34.96229	Asia/Jerusalem	1130
+		Buda		RO	23					47.40318	26.67835	Europe/Bucharest	1130
+		Buchholz		DE	10					53.98829	9.22362	Europe/Berlin	1128
+buc		Buč		SI	H6					46.21918	14.71953	Europe/Ljubljana	1118
+		Burylove		UA	16					48.02131	30.3754	Europe/Kyiv	1117
+		Bufalo		PR	017					18.41828	-66.57323	America/Puerto_Rico	1108
+		Budrovci		HR	10					45.27111	18.44861	Europe/Zagreb	1107
+		Bull Valley		US	IL					42.32058	-88.35509	America/Chicago	1104
+		Bubnivska Slobidka		UA	01					49.70262	31.71032	Europe/Kyiv	1103
+		Bucova		RO	12					45.50906	22.63731	Europe/Bucharest	1100
+		Burzenin		PL	74					51.46077	18.83233	Europe/Warsaw	1100
+budzow		Budzów		PL	72					50.59337	16.71038	Europe/Warsaw	1100
+bussiere-dunoise		Bussière-Dunoise		FR	75					46.25845	1.76228	Europe/Paris	1095
+budai		Budăi		RO	23					47.21773	27.22282	Europe/Bucharest	1089
+		Buissonville		BE	WAL					50.21667	5.2	Europe/Brussels	1086
+bueyuek oluklu		Büyük Oluklu		TR	84					40.30754	42.88443	Europe/Istanbul	1083
+		Bufleben		DE	15					51.0	10.73333	Europe/Berlin	1081
+budesti		Budești		RO	28					46.94084	26.71177	Europe/Bucharest	1079
+bucsenesti-lotasi		Bucșenești-Lotași		RO	03					45.01307	24.96845	Europe/Bucharest	1077
+		Buzinove		UA	17					46.98762	30.48569	Europe/Kyiv	1077
+		Bugabita Arriba		PA	02					8.52573	-82.63834	America/Panama	1076
+bueyuekkarabag		Büyükkarabağ		TR	03					38.77722	31.24722	Europe/Istanbul	1075
+		Buzin		HR	21					45.75	16.0	Europe/Zagreb	1074
+bueyuek kardes		Büyük Kardeş		TR	72					37.27183	41.03436	Europe/Istanbul	1066
+		Busso		IT	11					41.55413	14.56103	Europe/Rome	1066
+		Buso		IT	20					45.06491	11.84772	Europe/Rome	1065
+		Burlacha Balka		UA	17					46.33984	30.66446	Europe/Kyiv	1063
+		Buscemi		IT	15					37.08604	14.88499	Europe/Rome	1063
+		Burgwerben		DE	14					51.2227	11.98396	Europe/Berlin	1062
+		Buchbrunn		DE	02					49.75981	10.13686	Europe/Berlin	1061
+		Buttaba		AU	02					-33.05327	151.57866	Australia/Sydney	1059
+bucsenesti		Bucșenești		RO	03					45.30096	24.65841	Europe/Bucharest	1058
+		Burgistein		CH	BE					46.78464	7.49988	Europe/Zurich	1058
+		Buzaky		UA	24					51.6362	24.82473	Europe/Kyiv	1057
+busca		Bușca		RO	29					44.11166	24.80238	Europe/Bucharest	1055
+		Buena Vista		MX	30					19.04278	-96.85667	America/Mexico_City	1054
+		Bulgorello		IT	09					45.72433	9.05524	Europe/Rome	1045
+		Buenos Aires (San Isidro)		MX	30					20.84028	-97.60139	America/Mexico_City	1042
+		Burgau		AT	06					47.14268	16.09643	Europe/Vienna	1040
+		Buggerru		IT	14					39.39831	8.40186	Europe/Rome	1037
+		Bulacani		MK	F6					42.07056	21.50278	Europe/Skopje	1033
+		Bulphan		GB	ENG					51.54612	0.36066	Europe/London	1032
+		Bubsheim		DE	01					48.11667	8.83333	Europe/Berlin	1030
+		Buenavista		MX	21					19.25767	-97.07531	America/Mexico_City	1028
+bubukabad		Būbūkābād		IR	09					35.05986	48.84215	Asia/Tehran	1027
+		Bultei		IT	14					40.4572	9.06367	Europe/Rome	1025
+		Buran		UA	14					48.30003	39.61526	Europe/Kyiv	1023
+		Bughea de Jos		RO	30					45.17985	26.02044	Europe/Bucharest	1021
+		Buyuklu		TR	55					41.14893	36.47818	Europe/Istanbul	1020
+		Buckeystown		US	MD					39.33482	-77.43165	America/New_York	1019
+busevec		Buševec		HR	20					45.63444	16.11972	Europe/Zagreb	1018
+		Burneside		GB	ENG					54.35271	-2.76151	Europe/London	1017
+buger		Búger		ES	07					39.75809	2.98349	Europe/Madrid	1016
+		Bugeat		FR	75					45.59809	1.92727	Europe/Paris	1014
+		Buffalo Narrows		CA	11					55.86086	-108.479	America/Regina	1014
+		Bulanda		IN	23					31.04452	75.42937	Asia/Kolkata	1014
+buettstedt		Büttstedt		DE	15					51.25972	10.30636	Europe/Berlin	1012
+		Bundenbach		DE	08					49.8428	7.37826	Europe/Berlin	1012
+		Bude		US	MS					31.46295	-90.8501	America/Chicago	1012
+		Burbank		AU	04					-27.55584	153.14701	Australia/Brisbane	1009
+bussiere-poitevine		Bussière-Poitevine		FR	75					46.23537	0.90481	Europe/Paris	1007
+		Bucca		AU	04					-24.86667	152.1	Australia/Brisbane	1005
+		Buus		CH	BL					47.50635	7.86414	Europe/Zurich	1005
+budakalasz		Budakalász		HU	16					47.61667	19.05	Europe/Budapest	1003
+busra ash sham		Buşrá ash Shām		SY	06					32.5174	36.48163	Asia/Damascus	1000
+		Burjuc		RO	21					45.95	22.48333	Europe/Bucharest	997
+		Bujaraloz		ES	52					41.49806	-0.1529	Europe/Madrid	997
+		Buczek		PL	74					51.50228	19.16419	Europe/Warsaw	980
+		Bubwith		GB	ENG					53.81905	-0.91968	Europe/London	954
+		Burton Pidsea		GB	ENG					53.76327	-0.10703	Europe/London	944
+		Burgos		IT	14					40.39081	8.99558	Europe/Rome	935
+		Budziszewice		PL	74					51.66739	19.93581	Europe/Warsaw	880
+		Burolo		IT	12					45.48116	7.93392	Europe/Rome	871
+		Bugarra		ES	60					39.61667	-0.76667	Europe/Madrid	860
+		Burganes de Valverde		ES	55					41.9213	-5.78244	Europe/Madrid	845
+		Bucarasica		CO	21					8.04096	-72.86538	America/Bogota	783
+		Buenos Aires		PE	22					-6.79415	-76.32706	America/Lima	780
+		Bugnara		IT	01					42.02383	13.86141	Europe/Rome	776
+		Buronzo		IT	12					45.48018	8.26628	Europe/Rome	749
+		Buriasco		IT	12					44.87222	7.412	Europe/Rome	738
+		Buglio in Monte		IT	09					46.18336	9.67542	Europe/Rome	720
+		Bucknell		GB	ENG					52.35997	-2.95066	Europe/London	717
+		Buchkirchen		AT	04					48.22427	14.02242	Europe/Vienna	700
+		Bujoreni		RO	35					44.11667	25.63333	Europe/Bucharest	638
+buenache de alarcon		Buenache de Alarcón		ES	54					39.65	-2.16667	Europe/Madrid	632
+		Burke		US	SD					43.1825	-99.29205	America/Chicago	589
+buerserberg		Bürserberg		AT	08					47.14644	9.77736	Europe/Vienna	572
+bunesti		Bunești		RO	34					47.52501	26.28826	Europe/Bucharest	570
+		Bulzi		IT	14					40.84666	8.83026	Europe/Rome	529
+budinscina		Budinšćina		HR	07					46.12894	16.20595	Europe/Zagreb	510
+		Buenaventura		ES	54					40.17705	-4.85003	Europe/Madrid	500
+		Bubbio		IT	12					44.66344	8.29514	Europe/Rome	499
+		Buenos Aires		PA	13					8.63146	-79.94775	America/Panama	496
+		Bukovica		SI	P1					45.90083	13.66722	Europe/Ljubljana	475
+buendia		Buendía		ES	54					40.36643	-2.75645	Europe/Madrid	474
+		Bunila		RO	21					45.7	22.66667	Europe/Bucharest	455
+		Buenavista de Valdavia		ES	55					42.63788	-4.61446	Europe/Madrid	431
+		Burfjord		NO	18					69.93804	22.05205	Europe/Oslo	405
+		Buenos Aires		PA	12					8.41453	-81.47993	America/Panama	400
+buron		Burón		ES	55					43.02486	-5.05119	Europe/Madrid	372
+		Bustillo de la Vega		ES	55					42.45605	-4.74115	Europe/Madrid	359
+		Buffalo		US	SD					45.58416	-103.54603	America/Denver	345
+		Bullocks Harbour		BS	32					25.75205	-77.86895	America/Nassau	342
+busquistar		Busquístar		ES	51					36.93796	-3.29444	Europe/Madrid	339
+burbaguena		Burbáguena		ES	52					41.01783	-1.33825	Europe/Madrid	334
+		Butte		US	NE					42.91139	-98.84926	America/Chicago	310
+		Bureta		ES	52					41.81572	-1.48819	Europe/Madrid	297
+		Bulkington		GB	ENG					51.32361	-2.08361	Europe/London	285
+		Budia		ES	54					40.62734	-2.75846	Europe/Madrid	271
+		Buniel		ES	55					42.31197	-3.8223	Europe/Madrid	269
+		Bulkowo		PL	78					52.54087	20.11889	Europe/Warsaw	266
+		Buonvicino		IT	03					39.68877	15.884	Europe/Rome	266
+		Busana		IT	05					44.36886	10.32339	Europe/Rome	240
+		Burrington		GB	ENG					51.32884	-2.74868	Europe/London	237
+		Bulbuente		ES	52					41.8197	-1.60238	Europe/Madrid	232
+		Buchbach		AT	03					47.69648	15.98425	Europe/Vienna	226
+		Busto de Bureba		ES	55					42.6591	-3.26512	Europe/Madrid	213
+		Bufali		ES	60					38.86775	-0.51617	Europe/Madrid	199
+busbanza		Busbanzá		CO	36					5.83047	-72.88419	America/Bogota	164
+		Buenavista		ES	55					40.76763	-5.61139	Europe/Madrid	157
+		Buenamadre		ES	55					40.85705	-6.24987	Europe/Madrid	152
+		Bugedo		ES	55					42.64912	-3.01786	Europe/Madrid	150
+bucakkisla		Bucakkışla		TR	78					36.95443	33.02196	Europe/Istanbul	145
+		Bustillo del Oro		ES	55					41.6746	-5.46158	Europe/Madrid	135
+bueyuekarmutlu		Büyükarmutlu		TR	24					39.5755	38.42722	Europe/Istanbul	121
+		Bucium		RO	01					46.26402	23.1791	Europe/Bucharest	119
+		Bustares		ES	54					41.13333	-3.06667	Europe/Madrid	98
+		Bustillo de Chaves		ES	55					42.13114	-5.09169	Europe/Madrid	96
+		Bubierca		ES	52					41.31482	-1.85386	Europe/Madrid	91
+		Buseno		CH	GR					46.27381	9.10735	Europe/Zurich	90
+		Bujalaro		ES	54					40.93687	-2.88333	Europe/Madrid	80
+bustillo del paramo de carrion		Bustillo del Páramo de Carrión		ES	55					42.35509	-4.7398	Europe/Madrid	79
+		Buccinasco		IT	09					45.40703	9.1083	Europe/Rome	79
+buena		Bueña		ES	52					40.70881	-1.26742	Europe/Madrid	73
+		Buciegas		ES	54					40.33622	-2.4625	Europe/Madrid	62
+		Buitrago		ES	55					41.84735	-2.40858	Europe/Madrid	55
+bulzestii de sus		Bulzeștii de Sus		RO	21					46.3007	22.76118	Europe/Bucharest	47
+		Buberos		ES	55					41.64692	-2.19406	Europe/Madrid	43
+burum		Burūm		YE	04					14.36361	48.97972	Asia/Aden	0
+		Bulbul		SY	09					36.76947	36.81969	Asia/Damascus	0
+		Butebo		UG	E					1.19417	33.92222	Africa/Kampala	0
+		Bushenyi		UG	W					-0.53695	30.18579	Africa/Kampala	0
+		Bulambuli		UG	E					1.309	34.283	Africa/Kampala	0
+		Bukwa		UG	E					1.25917	34.75389	Africa/Kampala	0
+		Bukomansimbi		UG	C					-0.15778	31.60417	Africa/Kampala	0
+		Bukedea		UG	E					1.31694	34.05056	Africa/Kampala	0
+		Bududa		UG	E					1.01118	34.33112	Africa/Kampala	0
+		Bulucan		TR	58					39.7025	37.75972	Europe/Istanbul	0
+bueyuekyurt		Büyükyurt		TR	62					39.25042	39.86916	Europe/Istanbul	0
+burc		Burç		TR	83					37.01362	37.17913	Europe/Istanbul	0
+		Buca		TR	35					38.3983	27.16662	Europe/Istanbul	0
+		Bucak		TR	63					37.8693	39.06199	Europe/Istanbul	0
+		Burri Al Drayssah		SD	29					15.6037	32.5668	Africa/Khartoum	0
+		Buganda		BI	12					-2.9663	29.1944	Africa/Bujumbura	0
+		Buynovichi		BY	02					51.8682	28.54247	Europe/Minsk	0
+		Budeasa		RO	03					45.01667	24.85	Europe/Bucharest	0
+bucerdea-granoasa		Bucerdea-Grânoasă		RO	01					46.2	23.83333	Europe/Bucharest	0
+		Buhryn		UA	19					50.54224	26.53409	Europe/Kyiv	0
+		Budyshche		UA	01					49.52459	31.80374	Europe/Kyiv	0
+bueyuekderbent		Büyükderbent		TR	41					40.70753	30.11434	Europe/Istanbul	0
+bueyuekkoey		Büyükköy		TR	53					41.01489	40.67302	Europe/Istanbul	0
+bueyuekkaristiran		Büyükkarıştıran		TR	39					41.30034	27.54295	Europe/Istanbul	0
+bugdayli		Buğdaylı		TR	10					40.21889	27.77056	Europe/Istanbul	0
+bucimas		Buçimas		AL	46					40.89139	20.68139	Europe/Tirane	0
+		Buz		AL	45					40.445	20.00472	Europe/Tirane	0
+bushtrice		Bushtricë		AL	47					41.87861	20.42194	Europe/Tirane	0
+		Bujanovac		RS	SE					42.45917	21.76667	Europe/Belgrade	0
+bulolah		Bulōlah		AF	05					34.87706	68.0879	Asia/Kabul	0
+burkah		Būrkah		AF	03					36.22242	69.15037	Asia/Kabul	0
+burtibang		Burtibāng		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.32473	83.16426	Asia/Kathmandu	0
+bureli		Bureli̇̄		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.52465	82.02753	Asia/Kathmandu	0
+budhanilkantha		Buḍhānilkanṭha		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.7768	85.36206	Asia/Kathmandu	0
+budhathum		Buḍhāthum		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.0793	84.84523	Asia/Kathmandu	0
+bunmati		Buṅmati̇̄		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.62945	85.30342	Asia/Kathmandu	0
+budhbare		Budhbāre		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.95418	87.66705	Asia/Kathmandu	0
+buthkaiya		Buṭhkaiyā̃		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.46807	81.28772	Asia/Kathmandu	0
+		Buloqboshi		UZ	01					40.62907	72.50212	Asia/Tashkent	0
+		Buyant		MN	03					48.57967	89.5475	Asia/Hovd	0
+		Buyant		MN	12					48.06667	91.81667	Asia/Hovd	0
+		Buyant		MN	09					47.21211	97.60666	Asia/Hovd	0
+		Buyant		MN	02					46.1664	98.69173	Asia/Ulaanbaatar	0
+		Buyanbat		MN	10					46.97838	95.92532	Asia/Hovd	0
+		Bulgan		MN	02					44.78333	98.65	Asia/Ulaanbaatar	0
+		Bugat		MN	19					49.53333	93.81667	Asia/Hovd	0
+		Buga		MN	03					48.95	89.98333	Asia/Hovd	0
+		Buga		MN	10					47.65013	95.0005	Asia/Hovd	0
+bu gjop		Bù Đốp		VN	75					11.95486	106.80018	Asia/Ho_Chi_Minh	0
+		Buntharik		TH	75					14.75639	105.41147	Asia/Bangkok	0
+		Bueng Sam Phan		TH	14					15.83024	100.91938	Asia/Bangkok	0
+		Bueng Khong Long		TH	81					17.96129	104.04667	Asia/Bangkok	0
+		Bua Chet		TH	29					14.52814	103.94567	Asia/Bangkok	0
+		Buakayu		ID	38					-3.1995	119.7232	Asia/Makassar	0
+		Buol		ID	21					1.15631	121.43805	Asia/Makassar	0
+		Buntok		ID	13					-1.72139	114.8397	Asia/Pontianak	0
+		Buniseuri		ID	30					-7.2425	108.3778	Asia/Jakarta	0
+		Bungkal		ID	08					-8.0079	111.4541	Asia/Jakarta	0
+		Bungbulang		ID	30					-7.4568	107.5991	Asia/Jakarta	0
+		Bunga Mas		ID	32					-3.7011	103.3686	Asia/Jakarta	0
+		Bulukumba		ID	38					-5.55	120.18333	Asia/Makassar	0
+		Bulu		ID	07					-6.8587	111.4056	Asia/Jakarta	0
+		Bula		ID	28					-3.1112	130.4954	Asia/Jayapura	0
+		Bukitkemuning		ID	15					-4.85962	104.57373	Asia/Jakarta	0
+		Bunobogu		ID	21					1.0407	121.6126	Asia/Makassar	0
+		Busuanga		PH	41					12.15847	119.91781	Asia/Manila	0
+		Buruanga		PH	06					11.84428	121.88841	Asia/Manila	0
+		Burgos		PH	01					18.51658	120.64492	Asia/Manila	0
+		Burgos		PH	01					17.3324	120.4954	Asia/Manila	0
+		Burgos		PH	01					16.51861	120.46278	Asia/Manila	0
+		Burgos		PH	01					16.0583	119.865	Asia/Manila	0
+		Bumbaran		PH	14					7.8	124.65	Asia/Manila	0
+		Buldon		PH	14					7.50972	124.37139	Asia/Manila	0
+		Buenavista		PH	07					10.08333	124.11611	Asia/Manila	0
+		Bucay		PH	15					17.5404	120.7188	Asia/Manila	0
+		Buadiposo-Buntong		PH	14					7.96667	124.38333	Asia/Manila	0
+		Bueng Bun		TH	30					15.3303	104.04485	Asia/Bangkok	0
+		Bulubulu		ID	38					-4.9127	120.2817	Asia/Makassar	0
+		Buyant		MN	11					46.25	110.83333	Asia/Ulaanbaatar	0
+		Burgaltay		MN	16					49.265	104.74348	Asia/Ulaanbaatar	0
+		Bumbat		MN	15					46.49674	104.11777	Asia/Ulaanbaatar	0
+		Bulgan		MN	13					50.54194	101.51417	Asia/Ulaanbaatar	0
+		Bulgan		MN	14					44.09745	103.54288	Asia/Ulaanbaatar	0
+		Bulagtay		MN	16					49.77594	107.51616	Asia/Ulaanbaatar	0
+		Bulagiyn Denj		MN	01					47.31869	101.11576	Asia/Ulaanbaatar	0
+		Bulag		MN	13					49.85946	100.62687	Asia/Ulaanbaatar	0
+		Bulag		MN	18					48.2	108.48333	Asia/Ulaanbaatar	0
+		Bugat		MN	21					49.06667	103.66583	Asia/Ulaanbaatar	0
+		Bugant		MN	16					49.58333	106.85	Asia/Ulaanbaatar	0
+		Bungo		AO	15					-7.43956	15.38524	Africa/Luanda	0
+		Buenga-Sul		AO	15					-6.94804	15.86225	Africa/Luanda	0
+		Buela		AO	16					-5.91667	14.55	Africa/Luanda	0
+		Bunza		NG	40					12.08821	4.0152	Africa/Lagos	0
+		Buruku		NG	26					7.45961	9.20455	Africa/Lagos	0
+		Bunkure		NG	29					11.69924	8.54127	Africa/Lagos	0
+		Bungudu		NG	57					12.26848	6.55288	Africa/Lagos	0
+		Bukkuyum		NG	57					12.1372	5.46821	Africa/Lagos	0
+bubion		Bubión		ES	51					36.949	-3.35615	Europe/Madrid	0
+		Buni Yadi		NG	44					11.27441	12.00852	Africa/Lagos	0
+		Buddinge		DK	17					55.74818	12.49532	Europe/Copenhagen	0
+		Butcombe		GB	ENG					51.35194	-2.69778	Europe/London	0
+		Burton Constable		GB	ENG					53.81667	-0.2	Europe/London	0
+		Burton		GB	WLS					51.71556	-4.92222	Europe/London	0
+		Burrington		GB	ENG					52.35	-2.81667	Europe/London	0
+		Burley		GB	ENG					52.68512	-0.69609	Europe/London	0
+		Bugthorpe		GB	ENG					54.01082	-0.8226	Europe/London	0
+		Bushat		AL	49					42.11944	19.89972	Europe/Tirane	0
+bubullime		Bubullimë		AL	44					40.81806	19.64083	Europe/Tirane	0
+		Buritirana		BR	13					-5.59164	-47.01531	America/Fortaleza	0
+		Buey Arriba		CU	09					20.17153	-76.75647	America/Havana	0
+		Bum Bum		VE	05					8.27664	-70.76664	America/Caracas	0
+		Buenavista		EC	12					-3.89194	-79.71572	America/Guayaquil	0
+		Buena Vista		EC	08					-3.36335	-79.84495	America/Guayaquil	0
+		Buenavista		CO	27					9.31939	-74.97358	America/Bogota	0
+		Buenavista		CO	12					8.22245	-75.48173	America/Bogota	0
+		Buenavista		CO	36					5.51377	-73.94913	America/Bogota	0
+		Buenos Aires		PE	13					-8.13861	-79.04028	America/Lima	0
+		Buena Vista Alta		PE	02					-9.43228	-78.20654	America/Lima	0
+		Burunga		PA	13					8.96185	-79.67228	America/Panama	0
+		Buckingham		US	VA					37.55015	-78.55556	America/New_York	0
+		Buenos Aires		PE	02					-9.12417	-78.4975	America/Lima	0
+		Bungalawang		ID	31					3.61049	125.47588	Asia/Makassar	0
+		Burri Al Shreef		SD	29					15.6041	32.5813	Africa/Khartoum	0
+		Busungbiu		ID	02					-8.2565	114.9672	Asia/Makassar	0
+		Bueng Samakkhi		TH	11					16.18728	99.97525	Asia/Bangkok	0
+		Buniasih		ID	30					-7.4229	106.7226	Asia/Jakarta	0
+buenzen		Bünzen		CH	AG					47.30977	8.32384	Europe/Zurich	0
+		Bunisari		ID	30					-7.0724	107.9614	Asia/Jakarta	0
+		Buchakot		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.30578	87.17362	Asia/Kathmandu	0
+		Budhogado		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03755	81.38656	Asia/Kathmandu	0
+		Bumdak		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.36266	87.04037	Asia/Kathmandu	0
+		Buwalung		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.10873	86.93335	Asia/Kathmandu	0
+		Budhabaluwa		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.8062	81.54947	Asia/Kathmandu	0
+		Buwalung		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.97511	86.97593	Asia/Kathmandu	0
+		Bungedanda		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.86136	84.63159	Asia/Kathmandu	0
+		Budhikulogaun		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67364	84.54199	Asia/Kathmandu	0
+		Budauli		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.59274	84.55141	Asia/Kathmandu	0
+		Budauli		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.5916	84.55867	Asia/Kathmandu	0
+		Bumtetar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.62759	84.66901	Asia/Kathmandu	0
+		Burshabang		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.69486	84.78591	Asia/Kathmandu	0
+		Buddhanagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.56279	84.23264	Asia/Kathmandu	0
+		Budum		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14054	80.44758	Asia/Kathmandu	0
+		Budali		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3006	80.6353	Asia/Kathmandu	0
+		Budhi Ghatal		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28595	80.57479	Asia/Kathmandu	0
+		Burkeli		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20904	80.64063	Asia/Kathmandu	0
+		Budhichar		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31784	80.48012	Asia/Kathmandu	0
+		Bursa		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2894	80.44827	Asia/Kathmandu	0
+		Burunge		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34559	80.40535	Asia/Kathmandu	0
+		Buda Am		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33715	80.41212	Asia/Kathmandu	0
+		Budakot		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34915	80.47277	Asia/Kathmandu	0
+		Budichal		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18152	80.5732	Asia/Kathmandu	0
+		Bungra		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3375	80.65866	Asia/Kathmandu	0
+		Bunga		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20645	80.38679	Asia/Kathmandu	0
+		Bunga		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.17544	80.33899	Asia/Kathmandu	0
+		Budheli		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.93666	81.5794	Asia/Kathmandu	0
+		Bukeni		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.90902	81.86135	Asia/Kathmandu	0
+		Budhabada tol		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.90735	81.5285	Asia/Kathmandu	0
+		Budhana		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.93033	81.6327	Asia/Kathmandu	0
+		Budha tol		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.93298	81.69784	Asia/Kathmandu	0
+		Butkahawa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.85219	82.55812	Asia/Kathmandu	0
+		Buradarbar		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.11873	82.17148	Asia/Kathmandu	0
+		Butiniyan		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.12105	82.18568	Asia/Kathmandu	0
+		Burkesal		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.08382	82.16763	Asia/Kathmandu	0
+		Budhagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.12387	82.32953	Asia/Kathmandu	0
+		Budagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.12699	82.32822	Asia/Kathmandu	0
+		Budhechaur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.91433	82.74576	Asia/Kathmandu	0
+		Budhanmar		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.00026	82.96774	Asia/Kathmandu	0
+		Bura Tola		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.09391	82.42959	Asia/Kathmandu	0
+		Budhanamar		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.00158	82.97514	Asia/Kathmandu	0
+		Budhaura		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.02632	82.39962	Asia/Kathmandu	0
+		Butaniya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.03742	82.39461	Asia/Kathmandu	0
+		Butkesal		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.02776	82.23479	Asia/Kathmandu	0
+		Buka		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.9808	82.55258	Asia/Kathmandu	0
+		Budakot		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.09845	82.49204	Asia/Kathmandu	0
+		Butanya		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.12228	82.26078	Asia/Kathmandu	0
+		Budune		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.16107	82.28178	Asia/Kathmandu	0
+		Budkhuna		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.75377	80.46527	Asia/Kathmandu	0
+		Bunga		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.68407	80.53125	Asia/Kathmandu	0
+		Buddhee		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	30.09733	80.82452	Asia/Kathmandu	0
+		Buleenatee		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	30.11264	80.89465	Asia/Kathmandu	0
+		BunliBagad		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.72829	80.84994	Asia/Kathmandu	0
+		Buchaura		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.82204	80.59436	Asia/Kathmandu	0
+		Budhakot		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66821	80.44146	Asia/Kathmandu	0
+		Budhathum		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.07706	84.84505	Asia/Kathmandu	0
+		Budha Anp		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77748	84.75258	Asia/Kathmandu	0
+		Bungpung		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76046	84.77921	Asia/Kathmandu	0
+		Budhagada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94921	81.39344	Asia/Kathmandu	0
+		Bungchhap		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.94396	85.00353	Asia/Kathmandu	0
+		Bugbang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.85365	84.89709	Asia/Kathmandu	0
+		Bunchung		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.84143	84.85146	Asia/Kathmandu	0
+		Bunchundobhang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.84492	84.84621	Asia/Kathmandu	0
+		Buttargaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.98161	84.78901	Asia/Kathmandu	0
+		Budhathokigau		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.06559	87.33003	Asia/Kathmandu	0
+		Budhabare		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.05348	87.29067	Asia/Kathmandu	0
+		Bulukpa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.82838	86.1272	Asia/Kathmandu	0
+		Bukuni		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.5224	86.02723	Asia/Kathmandu	0
+		Bute		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.61022	85.94848	Asia/Kathmandu	0
+		Buthu		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.84417	86.23056	Asia/Kathmandu	0
+		Bukuni		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.57271	86.14618	Asia/Kathmandu	0
+		Buldanda		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64834	86.21784	Asia/Kathmandu	0
+		Bungmadanda		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.80009	86.10007	Asia/Kathmandu	0
+		Bulungsi		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.76985	86.16254	Asia/Kathmandu	0
+		Budilose		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.74939	86.14533	Asia/Kathmandu	0
+		Bukuni		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.62955	86.27855	Asia/Kathmandu	0
+		Busti		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.62467	86.09486	Asia/Kathmandu	0
+		Budant		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.11884	81.37663	Asia/Kathmandu	0
+		Bulungkhani		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.80512	86.17207	Asia/Kathmandu	0
+		Buma		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.71445	86.05996	Asia/Kathmandu	0
+		Bulung		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.66218	86.32316	Asia/Kathmandu	0
+		Buklichaur		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.954	82.90086	Asia/Kathmandu	0
+		Buklichaur		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.9649	82.89228	Asia/Kathmandu	0
+		Bungera Goth		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.09036	82.47133	Asia/Kathmandu	0
+		Budar		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.094	80.56536	Asia/Kathmandu	0
+		Budar Bajar		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.08972	80.56746	Asia/Kathmandu	0
+		Bubunsain		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36239	81.00607	Asia/Kathmandu	0
+		Budabajh		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27489	81.00899	Asia/Kathmandu	0
+		Budhbudhe		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.20819	83.62628	Asia/Kathmandu	0
+		Budakot		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29278	81.10573	Asia/Kathmandu	0
+		Bugurad		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36292	80.81189	Asia/Kathmandu	0
+		Bunge Tal		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07379	80.69284	Asia/Kathmandu	0
+		Bunala		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32989	80.86152	Asia/Kathmandu	0
+		Bunala Gilla		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.32213	80.8699	Asia/Kathmandu	0
+		Burause		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.06034	80.87953	Asia/Kathmandu	0
+		Budechar		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05747	80.8679	Asia/Kathmandu	0
+		Budho Sokada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04705	80.85389	Asia/Kathmandu	0
+		Bunggada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22899	80.85358	Asia/Kathmandu	0
+		Budhakholagaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22735	81.06066	Asia/Kathmandu	0
+		Buhargaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21337	80.96424	Asia/Kathmandu	0
+		Budogab		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98375	81.03934	Asia/Kathmandu	0
+		Budhigaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38049	80.96809	Asia/Kathmandu	0
+		Buduwa		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.98358	84.5391	Asia/Kathmandu	0
+		Bur		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.51978	84.8496	Asia/Kathmandu	0
+		Bursi		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.51404	85.07768	Asia/Kathmandu	0
+		Budhikuwa		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.96466	84.44127	Asia/Kathmandu	0
+		Buddhasimha Tar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.17918	84.62547	Asia/Kathmandu	0
+		Budhasingtar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.17648	84.6207	Asia/Kathmandu	0
+		Budhasing		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.17405	84.61944	Asia/Kathmandu	0
+		Burichaur		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.04121	84.52569	Asia/Kathmandu	0
+		Buttar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.8625	84.64354	Asia/Kathmandu	0
+		Buttar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.88035	84.65243	Asia/Kathmandu	0
+		Bungkotghat		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.94126	84.73651	Asia/Kathmandu	0
+		Bukeni		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.26318	83.58957	Asia/Kathmandu	0
+		Buddhigaira		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.11764	84.81372	Asia/Kathmandu	0
+		Bulmagaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.14195	83.16405	Asia/Kathmandu	0
+		Bugenidanda Maidan		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.07539	83.44912	Asia/Kathmandu	0
+		BujumDanda		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.0153	83.54567	Asia/Kathmandu	0
+		Burhathok		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.16686	83.25823	Asia/Kathmandu	0
+		Butil Gaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.0435	83.36514	Asia/Kathmandu	0
+		Butilgaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.04121	83.3614	Asia/Kathmandu	0
+		Budhataja Goyh		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.68067	81.79623	Asia/Kathmandu	0
+		Budho Tanja		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.65267	81.75817	Asia/Kathmandu	0
+		Bukeni		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.84801	81.86209	Asia/Kathmandu	0
+		Bumbada		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.67139	81.85826	Asia/Kathmandu	0
+		Budheli		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.66108	81.85892	Asia/Kathmandu	0
+		Budhagaun		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.65819	81.84863	Asia/Kathmandu	0
+		Budhathok		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.41792	82.99022	Asia/Kathmandu	0
+		Burausya		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.98205	81.83684	Asia/Kathmandu	0
+		Bukuwa		NP	1	Ilam	इलाम	Koshi	कोशी	26.71323	87.71733	Asia/Kathmandu	0
+		Budhijhoda		NP	1	Ilam	इलाम	Koshi	कोशी	26.70764	87.76596	Asia/Kathmandu	0
+		Budhi Sukhani		NP	1	Ilam	इलाम	Koshi	कोशी	26.73609	87.92057	Asia/Kathmandu	0
+		Budhi Sukhangaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.73853	87.95057	Asia/Kathmandu	0
+		Buchchetar		NP	1	Ilam	इलाम	Koshi	कोशी	26.79714	87.96334	Asia/Kathmandu	0
+		Budhabare		NP	1	Ilam	इलाम	Koshi	कोशी	26.9361	87.82857	Asia/Kathmandu	0
+		Bungti		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.33996	83.3824	Asia/Kathmandu	0
+		Burungegaun		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.6729	82.13892	Asia/Kathmandu	0
+		Burunge		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.66657	82.12308	Asia/Kathmandu	0
+		Burause		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.88493	82.1585	Asia/Kathmandu	0
+		Budidanda		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.89057	82.03294	Asia/Kathmandu	0
+		Budiyachaur Danda		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.7672	82.15063	Asia/Kathmandu	0
+		Burdha		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.71949	81.89309	Asia/Kathmandu	0
+		Buryausa		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.85472	82.38582	Asia/Kathmandu	0
+		Bureli		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.69863	82.17653	Asia/Kathmandu	0
+		Budhikharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.19802	83.55042	Asia/Kathmandu	0
+		Budhagaun		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.96455	82.24263	Asia/Kathmandu	0
+		Budhi Khoriya		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.18605	83.53172	Asia/Kathmandu	0
+		Buttabari		NP	1	Jhapa	झापा	Koshi	कोशी	26.64248	88.01659	Asia/Kathmandu	0
+		Budhabare		NP	1	Jhapa	झापा	Koshi	कोशी	26.7228	88.05495	Asia/Kathmandu	0
+		Budhathokigaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.60814	87.96774	Asia/Kathmandu	0
+		Buwalmadi		NP	1	Jhapa	झापा	Koshi	कोशी	26.42403	87.95866	Asia/Kathmandu	0
+		Budhabare		NP	1	Jhapa	झापा	Koshi	कोशी	26.52456	87.96983	Asia/Kathmandu	0
+		Buttabari		NP	1	Jhapa	झापा	Koshi	कोशी	26.48748	87.94363	Asia/Kathmandu	0
+		ButtabariJhoda		NP	1	Jhapa	झापा	Koshi	कोशी	26.48642	87.95437	Asia/Kathmandu	0
+		Buttabari		NP	1	Jhapa	झापा	Koshi	कोशी	26.65563	88.01128	Asia/Kathmandu	0
+		Budu		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.4503	81.99546	Asia/Kathmandu	0
+		Bumra		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.40845	82.13575	Asia/Kathmandu	0
+		Burtha Bada		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.28644	82.18514	Asia/Kathmandu	0
+		Buwa		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.36211	82.00979	Asia/Kathmandu	0
+		Buwa		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.243	81.93667	Asia/Kathmandu	0
+		Bulbule		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.45136	82.12528	Asia/Kathmandu	0
+		Budbude		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.34606	82.04449	Asia/Kathmandu	0
+		Bura Bada		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.06997	82.08338	Asia/Kathmandu	0
+		Budbudi		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.26281	82.05938	Asia/Kathmandu	0
+		Budhi Tola		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93425	80.59094	Asia/Kathmandu	0
+		Bunga		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.92494	80.74528	Asia/Kathmandu	0
+		Budagarbha		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.89568	80.77775	Asia/Kathmandu	0
+		Buddeu		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93232	80.79637	Asia/Kathmandu	0
+		Bunga		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98144	80.70253	Asia/Kathmandu	0
+		Budhokhaligaun		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94062	80.7009	Asia/Kathmandu	0
+		Budbhir		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.96343	80.80142	Asia/Kathmandu	0
+		Bukat		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9302	80.98023	Asia/Kathmandu	0
+		Butkauwa		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.69402	81.03032	Asia/Kathmandu	0
+		Bungar		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03774	80.56426	Asia/Kathmandu	0
+		Butkahawa		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.49722	81.11413	Asia/Kathmandu	0
+		Bukiyakot		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.09566	81.86603	Asia/Kathmandu	0
+		Budakot		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.13041	81.65529	Asia/Kathmandu	0
+		Budhagaun		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.2657	81.59028	Asia/Kathmandu	0
+		Budhike		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.19089	81.60817	Asia/Kathmandu	0
+		Budhisain		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.26269	81.62019	Asia/Kathmandu	0
+		Bukeni		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.19913	83.6202	Asia/Kathmandu	0
+		Butabari		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.68555	80.3917	Asia/Kathmandu	0
+		Butabari		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.6797	80.39124	Asia/Kathmandu	0
+		Buddhabasti		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.62604	80.48565	Asia/Kathmandu	0
+		Buddhabasti		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.62719	80.48164	Asia/Kathmandu	0
+		Butabari		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.69253	80.3849	Asia/Kathmandu	0
+		Bunchi		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.67499	83.2166	Asia/Kathmandu	0
+		Budhapar		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.48604	83.00107	Asia/Kathmandu	0
+		Buthaniya		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.54627	82.87935	Asia/Kathmandu	0
+		Budhi		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.64093	83.01739	Asia/Kathmandu	0
+		Buluhawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.6946	82.84978	Asia/Kathmandu	0
+		Budhi Bajar		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18503	84.04047	Asia/Kathmandu	0
+		Buddha Chok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20693	83.99479	Asia/Kathmandu	0
+		Budhanilakantha		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.77829	85.36607	Asia/Kathmandu	0
+		Buddhanagar		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.68605	85.33425	Asia/Kathmandu	0
+		Budol		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.62544	85.53321	Asia/Kathmandu	0
+		Budol		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.62853	85.53881	Asia/Kathmandu	0
+		Budhakhani		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.43655	85.65259	Asia/Kathmandu	0
+		Burma		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.15712	83.60659	Asia/Kathmandu	0
+		Buchakot		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.58267	85.63721	Asia/Kathmandu	0
+		Budhathokigaun		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.64275	85.49348	Asia/Kathmandu	0
+		Butapol		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.56904	85.54618	Asia/Kathmandu	0
+		Budhapokhari		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.60986	85.45352	Asia/Kathmandu	0
+		Bule		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.66625	85.50751	Asia/Kathmandu	0
+		Bungdel		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.19144	86.55304	Asia/Kathmandu	0
+		Burke		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.4108	86.79798	Asia/Kathmandu	0
+		Buipa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.21537	86.72529	Asia/Kathmandu	0
+		Bukula		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.94738	86.88314	Asia/Kathmandu	0
+		Bula		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.17809	86.64277	Asia/Kathmandu	0
+		Buwasung		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.21927	86.86895	Asia/Kathmandu	0
+		Buwalung		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.22491	86.85543	Asia/Kathmandu	0
+		Buwasung		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.22559	86.88225	Asia/Kathmandu	0
+		Buki Kharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.47374	83.18982	Asia/Kathmandu	0
+		Buyetar		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.92578	86.86563	Asia/Kathmandu	0
+		Bukhu		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.35051	86.80362	Asia/Kathmandu	0
+		Butepa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.18949	86.86069	Asia/Kathmandu	0
+		Bulakichaur		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.52994	85.28285	Asia/Kathmandu	0
+		Bukhel		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.50116	85.36172	Asia/Kathmandu	0
+		Bulu		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.60298	85.32786	Asia/Kathmandu	0
+		Budkot		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.17415	84.54258	Asia/Kathmandu	0
+		Budhidhati		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.94675	85.83593	Asia/Kathmandu	0
+		Bundal		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.46048	85.07207	Asia/Kathmandu	0
+		Budhichaur		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.50374	85.14459	Asia/Kathmandu	0
+		Budhichaur		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.49987	85.14292	Asia/Kathmandu	0
+		Budune		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.32391	85.10834	Asia/Kathmandu	0
+		Bunge		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.33849	85.12353	Asia/Kathmandu	0
+		Bukuti		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.57583	84.93582	Asia/Kathmandu	0
+		Budune		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.36447	85.19704	Asia/Kathmandu	0
+		Budda		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.55202	80.36819	Asia/Kathmandu	0
+		Budhabare		NP	1	Morang	मोरङ	Koshi	कोशी	26.54527	87.56996	Asia/Kathmandu	0
+		Budhanagar		NP	1	Morang	मोरङ	Koshi	कोशी	26.59203	87.44877	Asia/Kathmandu	0
+		Budhahattol		NP	1	Morang	मोरङ	Koshi	कोशी	26.6216	87.46868	Asia/Kathmandu	0
+		Budhabare		NP	1	Morang	मोरङ	Koshi	कोशी	26.62917	87.47104	Asia/Kathmandu	0
+		Budhabare		NP	1	Morang	मोरङ	Koshi	कोशी	26.64457	87.42892	Asia/Kathmandu	0
+		Budil		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59991	80.49871	Asia/Kathmandu	0
+		Buddhanagar Damadigahi		NP	1	Morang	मोरङ	Koshi	कोशी	26.37582	87.28141	Asia/Kathmandu	0
+		Buddhanagar Hathewa		NP	1	Morang	मोरङ	Koshi	कोशी	26.37426	87.30157	Asia/Kathmandu	0
+		Budil		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.60053	80.50084	Asia/Kathmandu	0
+		Buddhanagar Yadavtol		NP	1	Morang	मोरङ	Koshi	कोशी	26.37398	87.29538	Asia/Kathmandu	0
+		Buddhanagar		NP	1	Morang	मोरङ	Koshi	कोशी	26.38283	87.31177	Asia/Kathmandu	0
+		Budhikhap		NP	1	Morang	मोरङ	Koshi	कोशी	26.65616	87.28967	Asia/Kathmandu	0
+		Budhabare		NP	1	Morang	मोरङ	Koshi	कोशी	26.67219	87.38079	Asia/Kathmandu	0
+		Budhabare		NP	1	Morang	मोरङ	Koshi	कोशी	26.72855	87.4741	Asia/Kathmandu	0
+		Buddhachok		NP	1	Morang	मोरङ	Koshi	कोशी	26.65331	87.56598	Asia/Kathmandu	0
+		Budhikhet		NP	1	Morang	मोरङ	Koshi	कोशी	26.76117	87.34936	Asia/Kathmandu	0
+		Bumcha		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.61153	82.02508	Asia/Kathmandu	0
+		Bungda		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66325	80.57585	Asia/Kathmandu	0
+		Budu		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.45031	82.1863	Asia/Kathmandu	0
+		Burause		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.54631	81.96618	Asia/Kathmandu	0
+		Buga		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.52076	81.91195	Asia/Kathmandu	0
+		Bukula		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.41421	83.54385	Asia/Kathmandu	0
+		Bul		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.49661	83.3968	Asia/Kathmandu	0
+		Bul		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.50447	83.4008	Asia/Kathmandu	0
+		Buchek		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.44159	83.51665	Asia/Kathmandu	0
+		Budar		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.35169	83.54656	Asia/Kathmandu	0
+		Bujundhara		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.41553	83.32843	Asia/Kathmandu	0
+		Bulingtar		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.83595	84.18303	Asia/Kathmandu	0
+		Bucheni		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.84937	84.03452	Asia/Kathmandu	0
+		Bugada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49547	80.58144	Asia/Kathmandu	0
+		Budhisera		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.8603	85.31977	Asia/Kathmandu	0
+		Budhasin		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87141	85.06187	Asia/Kathmandu	0
+		Budhasin		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87209	85.05506	Asia/Kathmandu	0
+		Bungtang		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.99514	85.10306	Asia/Kathmandu	0
+		Buwanibesi		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87585	85.12153	Asia/Kathmandu	0
+		Budhunegaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87409	85.21656	Asia/Kathmandu	0
+		Bungaghar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50679	80.42661	Asia/Kathmandu	0
+		Budada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62242	80.70962	Asia/Kathmandu	0
+		Budhasinghat		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.858	85.07756	Asia/Kathmandu	0
+		Budenphant		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.91875	85.30881	Asia/Kathmandu	0
+		Buchiyatar		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87223	85.15411	Asia/Kathmandu	0
+		Budhegaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87329	85.35392	Asia/Kathmandu	0
+		Buldunche		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.97408	85.39369	Asia/Kathmandu	0
+		Budhathokigaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.8526	85.36762	Asia/Kathmandu	0
+		Budhunegaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87642	85.21322	Asia/Kathmandu	0
+		Buldanda		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.32576	86.36408	Asia/Kathmandu	0
+		Bungnam		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.33082	86.44836	Asia/Kathmandu	0
+		Bulnasa		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.40325	86.42228	Asia/Kathmandu	0
+		Buktel		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.51406	86.35202	Asia/Kathmandu	0
+		Burdim		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.39631	86.39845	Asia/Kathmandu	0
+		Budhilek		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.86147	83.77483	Asia/Kathmandu	0
+		Budhikot		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83856	83.62333	Asia/Kathmandu	0
+		Budhikot		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83592	83.61747	Asia/Kathmandu	0
+		Budhar Gaun		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.72967	83.51017	Asia/Kathmandu	0
+		Buga		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44075	80.41659	Asia/Kathmandu	0
+		Budhikot		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.80541	83.38127	Asia/Kathmandu	0
+		Bursnse		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5618	80.64433	Asia/Kathmandu	0
+		Bultar		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.87318	83.87154	Asia/Kathmandu	0
+		Bultar		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.87704	83.88301	Asia/Kathmandu	0
+		Budhi Dhamar		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.79523	83.28783	Asia/Kathmandu	0
+		Budhi Damar		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.79102	83.28376	Asia/Kathmandu	0
+		Butaha		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.8326	84.01424	Asia/Kathmandu	0
+		Bungsingdanda		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.20111	87.94093	Asia/Kathmandu	0
+		Buduk		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.12477	87.85073	Asia/Kathmandu	0
+		Buduk		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.13131	87.85194	Asia/Kathmandu	0
+		Budhuk		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.96439	87.65149	Asia/Kathmandu	0
+		Budhe Rumta		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.30272	83.76011	Asia/Kathmandu	0
+		Busalkharka		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.10272	83.64989	Asia/Kathmandu	0
+		Bumi		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.19893	83.73658	Asia/Kathmandu	0
+		Buddhanagar		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.31416	84.64785	Asia/Kathmandu	0
+		Burgai		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.04469	84.66058	Asia/Kathmandu	0
+		Budhigara		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.90513	82.78676	Asia/Kathmandu	0
+		bukeni		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.97589	82.96441	Asia/Kathmandu	0
+		Bukeni		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.08528	82.92342	Asia/Kathmandu	0
+		Bujathati		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.05047	82.94515	Asia/Kathmandu	0
+		Budhichaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.05145	82.91263	Asia/Kathmandu	0
+		Budhichaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.04916	82.92162	Asia/Kathmandu	0
+		Burdi		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.04077	82.73668	Asia/Kathmandu	0
+		Budhichaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.01383	82.85565	Asia/Kathmandu	0
+		Budhichaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.96244	82.79842	Asia/Kathmandu	0
+		Budhe Pokhara		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.25657	82.89939	Asia/Kathmandu	0
+		Budhi Pokhara		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.24941	82.90204	Asia/Kathmandu	0
+		Bukurchaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.20856	82.95375	Asia/Kathmandu	0
+		Budachaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.08067	82.87626	Asia/Kathmandu	0
+		Budhachaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.08069	82.8705	Asia/Kathmandu	0
+		Buwagadgaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34803	80.31082	Asia/Kathmandu	0
+		Budhichaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.99231	82.77589	Asia/Kathmandu	0
+		Buldandagaun		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.59943	86.32346	Asia/Kathmandu	0
+		Bungdal		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.45976	86.10579	Asia/Kathmandu	0
+		Bungdal		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.45661	86.10191	Asia/Kathmandu	0
+		Budhakholagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.99985	81.22373	Asia/Kathmandu	0
+		Burswa		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.51182	86.28305	Asia/Kathmandu	0
+		Budhakholagaun		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.99151	81.22236	Asia/Kathmandu	0
+		Burke		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.57573	86.22104	Asia/Kathmandu	0
+		Buniyadkatti		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.02342	85.21603	Asia/Kathmandu	0
+		Buniyad		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.02129	85.21848	Asia/Kathmandu	0
+		Butuwakhor		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.07414	85.22374	Asia/Kathmandu	0
+		Budhagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.29168	82.42414	Asia/Kathmandu	0
+		Bundyalko Thauda		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48527	80.65783	Asia/Kathmandu	0
+		Burunga		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37273	82.5469	Asia/Kathmandu	0
+		Budhathok Danda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.14283	82.571	Asia/Kathmandu	0
+		Bungeldanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.54856	82.51094	Asia/Kathmandu	0
+		Budhagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.47504	82.40847	Asia/Kathmandu	0
+		Buranse		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.4937	82.47218	Asia/Kathmandu	0
+		Budhakot		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4254	80.78069	Asia/Kathmandu	0
+		Burokhore		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33497	82.82177	Asia/Kathmandu	0
+		Budagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.41261	82.50271	Asia/Kathmandu	0
+		Budhagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.40835	82.49477	Asia/Kathmandu	0
+		Burbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.44421	82.83129	Asia/Kathmandu	0
+		Burbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.45159	82.81147	Asia/Kathmandu	0
+		Bukeni		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.69696	82.49478	Asia/Kathmandu	0
+		Bugeri		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.59336	82.43917	Asia/Kathmandu	0
+		Buragaun		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.53392	82.55644	Asia/Kathmandu	0
+		Busyani		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.68913	82.36344	Asia/Kathmandu	0
+		Burtibang		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.60035	82.41278	Asia/Kathmandu	0
+		Bukichaur		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.68742	82.25855	Asia/Kathmandu	0
+		Buchi		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.47464	83.59491	Asia/Kathmandu	0
+		Budhar Gaun		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.71527	83.52768	Asia/Kathmandu	0
+		Budhar Gaun		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.69872	83.50872	Asia/Kathmandu	0
+		Budawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.49345	83.35209	Asia/Kathmandu	0
+		Budhabare		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.61482	83.51993	Asia/Kathmandu	0
+		Buchakaiya		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.6609	83.24043	Asia/Kathmandu	0
+		Budha Kaphal		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.56994	82.29047	Asia/Kathmandu	0
+		Burase		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.40406	82.36405	Asia/Kathmandu	0
+		Burase		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.40355	82.3534	Asia/Kathmandu	0
+		Buchchechhap		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.39852	82.19687	Asia/Kathmandu	0
+		Bureli		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.52604	82.02954	Asia/Kathmandu	0
+		Bunga		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51412	81.03714	Asia/Kathmandu	0
+		Burchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.32618	81.9935	Asia/Kathmandu	0
+		Buranse		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.41689	82.12214	Asia/Kathmandu	0
+		Bukichaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.26416	82.28066	Asia/Kathmandu	0
+		Budhathokigaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.42109	82.3185	Asia/Kathmandu	0
+		Bungelgaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.5081	82.33565	Asia/Kathmandu	0
+		Bureli		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.55237	82.14863	Asia/Kathmandu	0
+		Bungim		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.61638	87.28002	Asia/Kathmandu	0
+		Burdhaula Nagna Bhanjyang		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.67942	81.25949	Asia/Kathmandu	0
+		Budhewa		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.59974	86.84961	Asia/Kathmandu	0
+		Burjakanla		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.77351	86.57633	Asia/Kathmandu	0
+		Budhasim		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49513	81.24094	Asia/Kathmandu	0
+		Bungtola		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45	81.17702	Asia/Kathmandu	0
+		Burjatol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.00815	85.67158	Asia/Kathmandu	0
+		Buko Odar		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.84981	81.24206	Asia/Kathmandu	0
+		Buktikhatar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.29225	85.88264	Asia/Kathmandu	0
+		Bubir		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59343	80.88409	Asia/Kathmandu	0
+		Bungbungdanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.08628	86.2564	Asia/Kathmandu	0
+		Bungbunge		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.0832	86.26246	Asia/Kathmandu	0
+		Buwadanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.02923	86.32013	Asia/Kathmandu	0
+		Bukuwadanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.19502	85.92463	Asia/Kathmandu	0
+		Bukka		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.18909	85.92253	Asia/Kathmandu	0
+		Budunekholagaun		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17396	85.9984	Asia/Kathmandu	0
+		Budhane		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17759	86.00784	Asia/Kathmandu	0
+		Budkhori		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59832	81.01468	Asia/Kathmandu	0
+		Budhunchuli		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.33277	85.69394	Asia/Kathmandu	0
+		Bungbunge		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17663	86.17219	Asia/Kathmandu	0
+		Bungathali		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.77503	85.94242	Asia/Kathmandu	0
+		Bugam		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.82729	85.91994	Asia/Kathmandu	0
+		Bundrughyang		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.95375	85.52884	Asia/Kathmandu	0
+		Budepa		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.78633	85.94821	Asia/Kathmandu	0
+		Budhichaur		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.76752	85.66831	Asia/Kathmandu	0
+		Budhathokigaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.71105	85.80419	Asia/Kathmandu	0
+		Budhnagara		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.68834	86.46628	Asia/Kathmandu	0
+		Buddhanagar		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.76296	86.39853	Asia/Kathmandu	0
+		Budhiyajamdaha		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.83922	86.35267	Asia/Kathmandu	0
+		Budhiyachap Tena		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.73228	86.29629	Asia/Kathmandu	0
+		Budhiyachap		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.72436	86.30473	Asia/Kathmandu	0
+		Budhaura		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.60912	86.20328	Asia/Kathmandu	0
+		Budhubar		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.52285	86.71079	Asia/Kathmandu	0
+		Bung		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.51593	86.82884	Asia/Kathmandu	0
+		Budhidanda		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.45745	86.70841	Asia/Kathmandu	0
+		Buldanda		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.56226	86.41716	Asia/Kathmandu	0
+		Bungdel		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.52623	86.37088	Asia/Kathmandu	0
+		Bumburi		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.58185	86.69471	Asia/Kathmandu	0
+		Bupsa		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.61948	86.70669	Asia/Kathmandu	0
+		Busting		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.40653	86.59581	Asia/Kathmandu	0
+		Budhathokitol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.46434	87.20592	Asia/Kathmandu	0
+		Buddhejhora		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.80661	87.16295	Asia/Kathmandu	0
+		Budhasubba Temple		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.82193	87.29652	Asia/Kathmandu	0
+		Budhasubbachok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.80925	87.2916	Asia/Kathmandu	0
+		Budhabare		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.65502	87.0657	Asia/Kathmandu	0
+		Budamel		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.54074	81.02075	Asia/Kathmandu	0
+		Bugadahari		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.50421	87.2359	Asia/Kathmandu	0
+		Bugadahari		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.50187	87.2451	Asia/Kathmandu	0
+		Bugadahari		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.49713	87.24534	Asia/Kathmandu	0
+		Budhanagar		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.68727	87.18564	Asia/Kathmandu	0
+		Budha Puchma		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.90289	81.23112	Asia/Kathmandu	0
+		Budha Puchma		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.89871	81.24666	Asia/Kathmandu	0
+		Budhakhali		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.88655	81.39396	Asia/Kathmandu	0
+		Budali		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25053	81.34179	Asia/Kathmandu	0
+		Bungechaur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.50102	81.795	Asia/Kathmandu	0
+		Buddi Bhule		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.50022	81.76764	Asia/Kathmandu	0
+		Budhabanda		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.4202	81.33851	Asia/Kathmandu	0
+		Bureli		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.45082	81.9727	Asia/Kathmandu	0
+		Budbudi		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.57927	81.62849	Asia/Kathmandu	0
+		Bulbule		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.52351	81.60726	Asia/Kathmandu	0
+		Buthigade		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.44661	81.65348	Asia/Kathmandu	0
+		Budali		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25233	81.34825	Asia/Kathmandu	0
+		Bugechaur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.51341	81.80807	Asia/Kathmandu	0
+		Buti		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.75242	81.38437	Asia/Kathmandu	0
+		Budhalekh		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.76679	81.48356	Asia/Kathmandu	0
+		Bulbule		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.75199	81.47323	Asia/Kathmandu	0
+		Buti		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.74883	81.38582	Asia/Kathmandu	0
+		Bulbule		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.74981	81.47209	Asia/Kathmandu	0
+		Bubai Rakhe		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.67595	81.6837	Asia/Kathmandu	0
+		Bulke		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.4362	81.92588	Asia/Kathmandu	0
+		Budhamare		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.8253	81.45563	Asia/Kathmandu	0
+		Bungadkholagaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.66428	81.32709	Asia/Kathmandu	0
+		Budhako Dar		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.40119	81.48331	Asia/Kathmandu	0
+		Bumdi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.01368	83.98276	Asia/Kathmandu	0
+		Buri Patal Goth		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.50949	81.43478	Asia/Kathmandu	0
+		Budhe Risado		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0963	81.35906	Asia/Kathmandu	0
+		Budhakot		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.00192	83.83762	Asia/Kathmandu	0
+		Budhakot		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.00046	83.84207	Asia/Kathmandu	0
+		Budhakholagaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.12707	83.92088	Asia/Kathmandu	0
+		Budbudi		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47589	81.46487	Asia/Kathmandu	0
+		Buchakhani		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.00369	83.99437	Asia/Kathmandu	0
+		Buchakhani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00036	83.99637	Asia/Kathmandu	0
+		Buchakhani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00042	84.00078	Asia/Kathmandu	0
+		Bunchas		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03059	84.05131	Asia/Kathmandu	0
+		Bunji		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91375	84.13701	Asia/Kathmandu	0
+		Budhakot		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.95409	84.12089	Asia/Kathmandu	0
+		Bunguwa		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.33009	87.85686	Asia/Kathmandu	0
+		Bunrung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.29418	87.91229	Asia/Kathmandu	0
+		Buduksing		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.29076	87.92237	Asia/Kathmandu	0
+		Bungkuleng		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37915	87.72083	Asia/Kathmandu	0
+		Bungdhak		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.33744	87.54317	Asia/Kathmandu	0
+		Burumkhim		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.37768	87.93146	Asia/Kathmandu	0
+		Buddhapur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.14355	81.62212	Asia/Kathmandu	0
+		Buki		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.23201	87.63995	Asia/Kathmandu	0
+		Butaku		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.12437	86.58939	Asia/Kathmandu	0
+		Butku		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.12951	86.5925	Asia/Kathmandu	0
+		Budawatol		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.85073	87.09352	Asia/Kathmandu	0
+		Buikha		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.04454	86.6985	Asia/Kathmandu	0
+		Budathokitar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.90444	86.52174	Asia/Kathmandu	0
+		Budhabudhi		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.97766	86.44801	Asia/Kathmandu	0
+		Buluwa		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.86798	86.80236	Asia/Kathmandu	0
+		Budhasera		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.09163	86.43527	Asia/Kathmandu	0
+		Budhiyagaun		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.11867	81.64118	Asia/Kathmandu	0
+		Buldanda		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.02384	86.50263	Asia/Kathmandu	0
+		Budasain		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03128	81.17176	Asia/Kathmandu	0
+		Buchapur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.17981	81.76414	Asia/Kathmandu	0
+		Bulbuliya		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.0524	81.63155	Asia/Kathmandu	0
+		Budhanipur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.1567	81.59579	Asia/Kathmandu	0
+		Buniyad		NP	2	Bara	बारा	Madhesh	मधेश	27.05845	84.94682	Asia/Kathmandu	0
+		Budabanda		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04457	81.17501	Asia/Kathmandu	0
+		Budhagai		NP	2	Bara	बारा	Madhesh	मधेश	26.98982	85.12936	Asia/Kathmandu	0
+		Bungjor		NP	2	Bara	बारा	Madhesh	मधेश	27.25787	85.13064	Asia/Kathmandu	0
+		Buniyad		NP	2	Bara	बारा	Madhesh	मधेश	27.0601	85.11218	Asia/Kathmandu	0
+		Bude		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.96256	81.33185	Asia/Kathmandu	0
+		Budhakhali		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94749	81.35155	Asia/Kathmandu	0
+		Buddha Nagar		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.30139	81.27775	Asia/Kathmandu	0
+		Butaha		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.20479	81.53265	Asia/Kathmandu	0
+		Budkuwa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.37112	81.23492	Asia/Kathmandu	0
+		Budabada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23526	81.28457	Asia/Kathmandu	0
+		Buthkaiyan		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.47003	81.2925	Asia/Kathmandu	0
+		Butkauwa		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.44715	81.25234	Asia/Kathmandu	0
+		Bungal		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.67078	85.41328	Asia/Kathmandu	0
+		Bugarangtang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.0441	87.0098	Asia/Kathmandu	0
+		Bugarangtang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.0413	87.01557	Asia/Kathmandu	0
+		Bung Khla		TH	81					18.30232	103.97418	Asia/Bangkok	0
+		Buutuo		LR	09					6.8275	-8.3428	Africa/Monrovia	0
+		Buhweju		UG	W					-0.35027	30.30029	Africa/Kampala	0
+		Bua Lai		TH	27					15.66548	102.49881	Asia/Bangkok	0
+		Busalangga		ID	18					-10.804	123.0035	Asia/Makassar	0
+bueyuekorhan		Büyükorhan		TR	16					39.77102	28.88614	Europe/Istanbul	0
+but son		Bút Sơn		VN	38					19.85797	105.85482	Asia/Bangkok	0
+		Buket Teukuh		ID	01					4.80879	97.65893	Asia/Jakarta	0
+		Bulahblangaro		ID	01					5.08626	96.85273	Asia/Jakarta	0
+		Bungoma		KE	12					0.58333	34.58333	Africa/Nairobi	0
+		Buka		PG	07					-5.43261	154.67098	Pacific/Bougainville	0
+		Buli		ID	29					0.68518	128.2909	Asia/Jayapura	0
+		Butia Inferior		BR	23					-28.07115	-54.88533	America/Sao_Paulo	0
+		Burri Al Lamab		SD	29					15.60121	32.57514	Africa/Khartoum	0
+buntan		Buṅtāṅ		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.99254	85.10112	Asia/Kathmandu	0
+buthyaha		Buthyāhā		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93342	85.17151	Asia/Kathmandu	0
+buddekhani		Budḍekhāni̇̄		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.79768	86.06197	Asia/Kathmandu	0
+bulunsi		Buluṅsi̇̄		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.7676	86.16631	Asia/Kathmandu	0
+bundel		Buṅdel		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.52686	86.36848	Asia/Kathmandu	0
+bukini		Bukini̇̄		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.62615	86.2743	Asia/Kathmandu	0
+bulun		Buluṅ		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.66169	86.32341	Asia/Kathmandu	0
+bunnam		Buṅnām		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.32703	86.44788	Asia/Kathmandu	0
+bundal		Buṅdal		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.45742	86.10259	Asia/Kathmandu	0
+bunbunge		Buṅbuṅge		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.1754	86.16868	Asia/Kathmandu	0
+bunbune		Buṅbuṅe		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.0823	86.25947	Asia/Kathmandu	0
+bunbundada		Buṅbuṅḍā̃ḍā		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.08576	86.2561	Asia/Kathmandu	0
+bunjor		Buṅjor		NP	2	Bara	बारा	Madhesh	मधेश	27.25472	85.12695	Asia/Kathmandu	0
+bunmadada		Buṅmāḍā̃ḍā		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.7987	86.0986	Asia/Kathmandu	0
+		Burmeso		ID	36					-2.32611	138.04139	Asia/Jayapura	0
+		Buranga		ID	22					-4.80098	122.98308	Asia/Makassar	0
+		Burri Al Mahas		SD	29					15.6061	32.5597	Africa/Khartoum	0
+bustin		Bustiṅ		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.40756	86.59426	Asia/Kathmandu	0
+budhidada		Buḍhi̇̄ḍā̃ḍā		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.45565	86.70626	Asia/Kathmandu	0
+		Bupyeong		KR	12					37.50533	126.72202	Asia/Seoul	0
+budha ap		Buḍhā Ā̃p		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77554	84.75202	Asia/Kathmandu	0
+bunpun		Buṅpuṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7597	84.77685	Asia/Kathmandu	0
+bunchun		Buṅchuṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.84049	84.84583	Asia/Kathmandu	0
+budhi sukhanigau		Buḍhi̇̄ Sukhāni̇̄gāũ		NP	1	Ilam	इलाम	Koshi	कोशी	26.73635	87.94692	Asia/Kathmandu	0
+bungo-ono		Bungo-ōno		JP	30					32.97152	131.52832	Asia/Tokyo	0
+burgapuri		Burgāpuri̇̄		NP	1	Morang	मोरङ	Koshi	कोशी	26.6216	87.62249	Asia/Kathmandu	0
+bulintar		Buliṅṭār		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.83362	84.17985	Asia/Kathmandu	0
+bundel		Buṅdel		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.19004	86.54959	Asia/Kathmandu	0
+buldada		Bulḍā̃ḍā		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.02209	86.5001	Asia/Kathmandu	0
+bungedada		Buṅgeḍā̃ḍā		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.85943	84.63149	Asia/Kathmandu	0
+bugban		Bugbāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.85346	84.89385	Asia/Kathmandu	0
+buwalun		Buwāluṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.22257	86.85329	Asia/Kathmandu	0
+buwasun		Buwāsuṅ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.22158	86.87527	Asia/Kathmandu	0
+		Busswil bei Melchnau		CH	BE					47.18583	7.83194	Europe/Zurich	0
+bumetar		Bumeṭār		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.6278	84.66752	Asia/Kathmandu	0
+bugarantan		Bugarāṅtāṅ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.04249	87.01029	Asia/Kathmandu	0
+bunsindada		Buṅsiṅḍā̃ḍā		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.20054	87.93621	Asia/Kathmandu	0
+		Bulgap		KR	16					35.20946	126.50768	Asia/Seoul	0
+burtiban		Burtibāṅ		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.55426	82.32062	Asia/Kathmandu	0
+bunjeldada		Buṅjelḍā̃ḍā		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.54822	82.50848	Asia/Kathmandu	0
+buragau		Burāgāũ		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.53321	82.55387	Asia/Kathmandu	0
+busnagade		Busnāgāḍe		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.55392	82.57918	Asia/Kathmandu	0
+burase		Burā̃se		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.41637	82.12054	Asia/Kathmandu	0
+budagau		Buḍāgāũ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.40935	82.49799	Asia/Kathmandu	0
+burase		Burā̃se		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.49168	82.46941	Asia/Kathmandu	0
+		Buduan Ghejeh		ID	08					-7.73871	113.72661	Asia/Jakarta	0
+budidada		Budi̇̄ḍā̃ḍā		NP	6			Karnali Pradesh	कर्णाली	28.88776	82.03543	Asia/Kathmandu	0
+buddhi		Buddhi̇̄		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	30.09625	80.82719	Asia/Kathmandu	0
+buduksin		Buduksiṅ		NP	1			Koshi	कोशी	27.28706	87.92145	Asia/Kathmandu	0
+bunrun		Buṅruṅ		NP	1			Koshi	कोशी	27.29023	87.91095	Asia/Kathmandu	0
+bun		Buṅ		NP	1			Koshi	कोशी	27.51173	86.83191	Asia/Kathmandu	0
+budho taja		Buḍho Tā̃jā		NP	6			Karnali Pradesh	कर्णाली	29.65061	81.76544	Asia/Kathmandu	0
+budhagau		Buḍhāgāũ		NP	6			Karnali Pradesh	कर्णाली	29.65889	81.85648	Asia/Kathmandu	0
+bundhak		Buṅdhāk		NP	1			Koshi	कोशी	27.33647	87.53882	Asia/Kathmandu	0
+bunkulun		Buṅkuluṅ		NP	1			Koshi	कोशी	27.37753	87.71621	Asia/Kathmandu	0
+buketa		Buketā		NP	6			Karnali Pradesh	कर्णाली	29.08169	82.53407	Asia/Kathmandu	0
+budat		Buḍā̃t		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.11746	81.37775	Asia/Kathmandu	0
+budhar gau		Budhar Gāū̃		NP	5			Lumbini Province	लुम्बिनी	27.71167	83.51495	Asia/Kathmandu	0
+budabada		Buḍābā̃ḍā		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04374	81.17297	Asia/Kathmandu	0
+burban		Burbāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.44266	82.82836	Asia/Kathmandu	0
+burban		Burbāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.44958	82.80962	Asia/Kathmandu	0
+budhekharka		Buḍhekharka		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42402	81.36805	Asia/Kathmandu	0
+budha bagar		Buḍhā Bagar		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2993	81.25854	Asia/Kathmandu	0
+budah		Budāh		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25109	81.34466	Asia/Kathmandu	0
+budakot		Buḍākoṭ		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21073	80.41021	Asia/Kathmandu	0
+burlun		Burluṅ		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.27349	83.50964	Asia/Kathmandu	0
+burase		Burā̃se		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56014	80.64145	Asia/Kathmandu	0
+buntola		Buṅtolā		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44885	81.17467	Asia/Kathmandu	0
+bunti		Buṅṭi̇̄		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.33783	83.37958	Asia/Kathmandu	0
+		Buenos Aires		BR	30					-7.72306	-35.3263	America/Recife	0

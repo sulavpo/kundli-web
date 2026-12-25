@@ -1,0 +1,12 @@
+		Ewell		GB	ENG					51.34948	-0.2494	Europe/London	39994
+		Ewing		US	NJ					40.26983	-74.79988	America/New_York	36559
+		Ewarton		JM	10					18.18333	-77.08536	America/Jamaica	12797
+		Ewo		CG	14					-0.87465	14.81648	Africa/Brazzaville	11750
+ewbank da camara		Ewbank da Câmara		BR	15					-21.55081	-43.50914	America/Sao_Paulo	3875
+		Ewuaso		KE	19					-1.14856	36.49712	Africa/Nairobi	2144
+		Ewhurst		GB	ENG					51.15448	-0.44344	Europe/London	1653
+		Ewyas Harold		GB	ENG					51.95358	-2.89325	Europe/London	1007
+		Ewala		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.89512	86.85406	Asia/Kathmandu	0
+		Ewa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.99244	87.64291	Asia/Kathmandu	0
+		Ewa Batase		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.98952	87.65503	Asia/Kathmandu	0
+		Ewadi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99999	83.79005	Asia/Kathmandu	0

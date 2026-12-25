@@ -1,0 +1,212 @@
+		Swansea		GB	WLS					51.62079	-3.94323	Europe/London	300352
+		Swindon		GB	ENG					51.55797	-1.78116	Europe/London	201669
+		Swabi		PK	03					34.12018	72.46982	Asia/Karachi	97363
+swidnica		Świdnica		PL	72					50.84378	16.48859	Europe/Warsaw	60351
+swietochlowice		Świętochłowice		PL	83					50.29636	18.91726	Europe/Warsaw	55600
+		Swedru		GH	04					5.53711	-0.69984	Africa/Accra	54417
+		Swakopmund		NA	29					-22.67842	14.52663	Africa/Windhoek	53009
+swinoujscie		Świnoujście		PL	87					53.91053	14.24712	Europe/Warsaw	40919
+		Swords		IE	L					53.45972	-6.21806	Europe/Dublin	40776
+swidnik		Świdnik		PL	75					51.21898	22.69621	Europe/Warsaw	40050
+		Swadlincote		GB	ENG					52.774	-1.55744	Europe/London	34576
+swarzedz		Swarzędz		PL	86					52.41289	17.08503	Europe/Warsaw	29010
+swiecie		Świecie		PL	73					53.40953	18.44742	Europe/Warsaw	25843
+swiebodzice		Świebodzice		PL	72					50.85974	16.31966	Europe/Warsaw	23228
+		Swinton		GB	ENG					53.5	-2.35	Europe/London	22931
+		Swanley		GB	ENG					51.39717	0.17321	Europe/London	21839
+swiebodzin		Świebodzin		PL	76					52.24751	15.53355	Europe/Warsaw	21757
+		Swellendam		ZA	11					-34.02262	20.44171	Africa/Johannesburg	20993
+		Sweetwater		US	FL					25.76343	-80.37311	America/New_York	20840
+		Swift Current		CA	11					50.28337	-107.80135	America/Swift_Current	16604
+		Swansea		US	MA					41.74816	-71.18977	America/New_York	16525
+swierczewo		Świerczewo		PL	87					53.4273	14.51303	Europe/Warsaw	16034
+		Swanscombe		GB	ENG					51.44713	0.31028	Europe/London	15801
+swidwin		Świdwin		PL	87					53.77464	15.77671	Europe/Warsaw	15725
+		Swieqi		MT	57					35.92154	14.47998	Europe/Malta	14452
+		Swampscott		US	MA					42.47093	-70.91755	America/New_York	13787
+		Swansea		US	IL					38.53394	-89.98899	America/Chicago	13543
+		Swartruggens		ZA	10					-25.65021	26.68856	Africa/Johannesburg	12639
+		Swan Hill		AU	07					-35.33781	143.5544	Australia/Melbourne	11508
+		Sweetwater		US	TX					32.47095	-100.40594	America/Chicago	10809
+		Swanage		GB	ENG					50.60827	-1.95664	Europe/London	10454
+		Sweet Home		US	OR					44.39762	-122.7362	America/Los_Angeles	9270
+		Swissvale		US	PA					40.42368	-79.88283	America/New_York	8855
+		Swan View		AU	08					-31.88333	116.05	Australia/Perth	7735
+		Swainsboro		US	GA					32.59739	-82.33374	America/New_York	7471
+swamimalai		Swāmimalai		IN	25					10.95747	79.32931	Asia/Kolkata	7289
+		Swaffham		GB	ENG					52.6477	0.6857	Europe/London	7258
+		Swroop Nagar		IN	35					23.82734	77.94193	Asia/Kolkata	7258
+		Swanzey		US	NH					42.8698	-72.28175	America/New_York	7224
+		Swifterbant		NL	16					52.56833	5.64306	Europe/Amsterdam	6475
+		Swarthmore		US	PA					39.90206	-75.34991	America/New_York	6211
+		Sweetwater		US	TN					35.60146	-84.46104	America/New_York	5931
+		Swartz Creek		US	MI					42.95725	-83.83051	America/Detroit	5567
+		Swoyersville		US	PA					41.29175	-75.87464	America/New_York	4984
+		Swansea		AU	02					-33.08765	151.63745	Australia/Sydney	4964
+		Swannanoa		US	NC					35.59789	-82.39984	America/New_York	4576
+		Swartz		US	LA					32.56875	-91.98513	America/Chicago	4536
+swieradow-zdroj		Świeradów-Zdrój		PL	72					50.9092	15.34309	Europe/Warsaw	4492
+		Swartklip		ZA	09					-24.93603	27.15838	Africa/Johannesburg	4213
+		Swan River		CA	03					52.1058	-101.26759	America/Winnipeg	4198
+		Swanbourne		AU	08					-31.96878	115.7673	Australia/Perth	3965
+swierklany gorne		Świerklany Górne		PL	83					50.02765	18.5905	Europe/Warsaw	3912
+		Swanton		US	OH					41.58866	-83.89105	America/New_York	3886
+swierklaniec		Świerklaniec		PL	83					50.44237	18.93734	Europe/Warsaw	3786
+		Sweeny		US	TX					29.03886	-95.69856	America/Chicago	3771
+swierklany dolne		Świerklany Dolne		PL	83					50.01827	18.57702	Europe/Warsaw	3420
+		Swansboro		US	NC					34.68766	-77.11912	America/New_York	3149
+		Swillington		GB	ENG					53.76846	-1.4175	Europe/London	3088
+swilcza		Świlcza		PL	80					50.07179	21.89798	Europe/Warsaw	3000
+		Swift Trail Junction		US	AZ					32.72979	-109.71397	America/Phoenix	2935
+		Swanmore		GB	ENG					50.94404	-1.18021	Europe/London	2683
+swieciechowa		Święciechowa		PL	86					51.85503	16.49805	Europe/Warsaw	2640
+		Sweet Grass		CA	01					53.4625	-113.525	America/Edmonton	2636
+		Swedesboro		US	NJ					39.74761	-75.31047	America/New_York	2613
+		Swalluwnest		ZA	07					-26.23218	30.87115	Africa/Johannesburg	2520
+swierzawa		Świerzawa		PL	72					51.01375	15.89516	Europe/Warsaw	2469
+		Swavesey		GB	ENG					52.30155	-0.00476	Europe/London	2463
+		Sway		GB	ENG					50.78685	-1.60294	Europe/London	2421
+		Swanton		US	VT					44.9181	-73.1243	America/New_York	2370
+		Swartzville		US	PA					40.23315	-76.07828	America/New_York	2283
+		Swineshead		GB	ENG					52.94543	-0.15947	Europe/London	2197
+swiatniki gorne		Świątniki Górne		PL	77					49.93429	19.95364	Europe/Warsaw	2125
+swietajno		Świętajno		PL	85					53.56692	21.21546	Europe/Warsaw	2000
+swieta katarzyna		Święta Katarzyna		PL	72					51.02596	17.11464	Europe/Warsaw	2000
+		Swartkop		ZA	08					-28.51852	21.2043	Africa/Johannesburg	1979
+		Swan Hills		CA	01					54.71681	-115.40226	America/Edmonton	1900
+swinna		Świnna		PL	83					49.65802	19.25406	Europe/Warsaw	1891
+		Swetes		AG	06					17.05037	-61.80091	America/Antigua	1837
+swietajno		Swiętajno		PL	85					54.00151	22.3183	Europe/Warsaw	1600
+swinice warckie		Świnice Warckie		PL	74					52.04072	18.91786	Europe/Warsaw	1500
+		Swedeland		US	PA					40.08789	-75.33102	America/New_York	1495
+		Sweet Springs		US	MO					38.96363	-93.41493	America/Chicago	1467
+		Swanville		US	ME					44.52119	-68.99781	America/New_York	1411
+swidnica		Świdnica		PL	76					51.88836	15.39013	Europe/Warsaw	1400
+		Swinford		IE	C					53.93941	-8.94346	Europe/Dublin	1394
+		Swojczyce		PL	72					51.11567	17.12535	Europe/Warsaw	1215
+		Swepsonville		US	NC					36.02125	-79.36141	America/New_York	1204
+		Sweetser		US	IN					40.57198	-85.76915	America/Indiana/Indianapolis	1196
+swiekatowo		Świekatowo		PL	73					53.41864	18.09731	Europe/Warsaw	1077
+		Swarthmoor		GB	ENG					54.18466	-3.11707	Europe/London	1076
+		Swannanoa		NZ	E9					-43.38333	172.46667	Pacific/Auckland	1050
+swiedziebnia		Świedziebnia		PL	73					53.15207	19.55463	Europe/Warsaw	958
+swiecie nad osa		Świecie nad Osą		PL	73					53.444	19.10171	Europe/Warsaw	870
+swiercze		Świercze		PL	78					52.67055	20.7639	Europe/Warsaw	672
+swierzno		Świerzno		PL	87					53.96497	14.96544	Europe/Warsaw	670
+swierczow		Świerczów		PL	79					50.96016	17.7588	Europe/Warsaw	492
+		Swanquarter		US	NC					35.40628	-76.32909	America/New_York	324
+swargadwari		Swargadwāri̇̄		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.12077	82.67415	Asia/Kathmandu	0
+		Swineshead		GB	ENG					52.28029	-0.4501	Europe/London	0
+		Swallowfield		GB	ENG					51.37875	-0.95804	Europe/London	0
+		Swanre		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.41549	87.00903	Asia/Kathmandu	0
+		Swalingtar		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.0972	86.94155	Asia/Kathmandu	0
+		Swamichautara		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.6603	84.41143	Asia/Kathmandu	0
+		Swamighat		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.95862	82.6332	Asia/Kathmandu	0
+		Swanragaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7606	85.03303	Asia/Kathmandu	0
+		Swadi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36092	80.99267	Asia/Kathmandu	0
+		Swada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30461	80.9652	Asia/Kathmandu	0
+		Swada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31178	80.9757	Asia/Kathmandu	0
+		Swalek		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31638	80.81691	Asia/Kathmandu	0
+		Swamrukharka		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.52877	85.02176	Asia/Kathmandu	0
+		Swanra		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.0132	84.63756	Asia/Kathmandu	0
+		Swanra		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.10912	84.72682	Asia/Kathmandu	0
+		Swanragaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.10577	84.81712	Asia/Kathmandu	0
+		Swaragaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.084	83.47274	Asia/Kathmandu	0
+		Swaharagaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.08487	83.50172	Asia/Kathmandu	0
+		Swanra		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.24857	83.49471	Asia/Kathmandu	0
+		Swar Katan (Olani)		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.86878	80.50392	Asia/Kathmandu	0
+		Swanda		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.09728	81.68047	Asia/Kathmandu	0
+		Swar Katan (Olani)		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.87411	80.50069	Asia/Kathmandu	0
+		Swar Katan		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.87898	80.50326	Asia/Kathmandu	0
+		Swanri		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18349	84.11238	Asia/Kathmandu	0
+		Swanra		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20709	84.13442	Asia/Kathmandu	0
+		Swara		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20518	83.91629	Asia/Kathmandu	0
+		Swayambhu		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.71983	85.29553	Asia/Kathmandu	0
+		Swayambhunath		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.71712	85.29182	Asia/Kathmandu	0
+		Swanro		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.61468	85.69075	Asia/Kathmandu	0
+		Swanra Deurali		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.16629	84.35664	Asia/Kathmandu	0
+		Swargabas		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.16936	84.56802	Asia/Kathmandu	0
+		Swanra		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.15575	84.30756	Asia/Kathmandu	0
+		Swargadwari Bridge		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.58678	84.1881	Asia/Kathmandu	0
+		Swat		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.43793	83.69398	Asia/Kathmandu	0
+		Swata		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.3628	83.51046	Asia/Kathmandu	0
+		Swathi		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.59482	83.64504	Asia/Kathmandu	0
+		Swathi		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.57851	83.6509	Asia/Kathmandu	0
+		Swathi		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.56594	83.65238	Asia/Kathmandu	0
+		Swanragaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.80568	85.1181	Asia/Kathmandu	0
+		Swarthok		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.83937	85.34998	Asia/Kathmandu	0
+		Swanratol		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.83449	85.33254	Asia/Kathmandu	0
+		Swanrdanda		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.23122	86.45887	Asia/Kathmandu	0
+		Swakhani		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41439	80.39303	Asia/Kathmandu	0
+		Swargeni Pipal		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45487	80.54908	Asia/Kathmandu	0
+		Swara		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.34094	83.61902	Asia/Kathmandu	0
+		Swali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52139	80.59815	Asia/Kathmandu	0
+		Swargadwari		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.12264	82.67701	Asia/Kathmandu	0
+		Swarakot		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.9605	82.78316	Asia/Kathmandu	0
+		Swanbota		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13856	82.96706	Asia/Kathmandu	0
+		Swal		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3534	80.31154	Asia/Kathmandu	0
+		Swaye		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.50949	85.85866	Asia/Kathmandu	0
+		Swnara		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	27.99734	85.20317	Asia/Kathmandu	0
+		Swandi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61967	80.64433	Asia/Kathmandu	0
+		Swara		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.67584	82.53586	Asia/Kathmandu	0
+		Swanra		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.59567	82.50183	Asia/Kathmandu	0
+		Swara		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.59582	82.49797	Asia/Kathmandu	0
+		Swilihawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.51559	83.5934	Asia/Kathmandu	0
+		Sworwali		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.69346	83.36899	Asia/Kathmandu	0
+		Swamibas		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.32891	81.79148	Asia/Kathmandu	0
+		Swanra		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.43374	82.10486	Asia/Kathmandu	0
+		Swikot		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.58587	82.15701	Asia/Kathmandu	0
+		Swachi		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.41534	87.34363	Asia/Kathmandu	0
+		Swarnapatti		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.5103	86.56507	Asia/Kathmandu	0
+		Swanra		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25616	85.83814	Asia/Kathmandu	0
+		Swanra		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17702	85.85925	Asia/Kathmandu	0
+		Swalpa Bhanjyang		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22251	86.31666	Asia/Kathmandu	0
+		Swalpakarpu		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23081	86.30572	Asia/Kathmandu	0
+		Swara		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.84044	85.56907	Asia/Kathmandu	0
+		Swanrgaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.80515	85.63895	Asia/Kathmandu	0
+		Swara		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.75062	85.83641	Asia/Kathmandu	0
+		Swanrathok		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.68934	85.72669	Asia/Kathmandu	0
+		Swara		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.7223	85.69757	Asia/Kathmandu	0
+		Swanra		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.85258	87.21196	Asia/Kathmandu	0
+		Swastikpath		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.81818	87.27934	Asia/Kathmandu	0
+		SwrunDanda		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99532	83.77853	Asia/Kathmandu	0
+		Swami Bhanjyang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.90743	83.83986	Asia/Kathmandu	0
+		Swarek Kot		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.01891	83.76348	Asia/Kathmandu	0
+		Swamidanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.86982	84.21579	Asia/Kathmandu	0
+		Swanra		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03055	84.10505	Asia/Kathmandu	0
+		Swanra		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01929	84.13241	Asia/Kathmandu	0
+		Swanra		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.09082	84.29693	Asia/Kathmandu	0
+		Swanra		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03325	84.35349	Asia/Kathmandu	0
+		Swagdi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.9801	84.30327	Asia/Kathmandu	0
+		Swanra		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.31205	87.90748	Asia/Kathmandu	0
+		Swoyambung		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.19313	87.64561	Asia/Kathmandu	0
+		Swati		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.15331	87.46599	Asia/Kathmandu	0
+		Swara		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.00938	86.68944	Asia/Kathmandu	0
+		Swatantra Nagar		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.20307	81.65902	Asia/Kathmandu	0
+		Swarbada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16165	81.26181	Asia/Kathmandu	0
+swara		Swā̃rā		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	27.99573	85.20096	Asia/Kathmandu	0
+swaragau		Swā̃rāgāũ		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.80373	85.63598	Asia/Kathmandu	0
+swaye		Swā̃ye		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.5078	85.85576	Asia/Kathmandu	0
+swara		Swā̃rā		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.83904	85.56656	Asia/Kathmandu	0
+swara		Swā̃rā		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.72206	85.69591	Asia/Kathmandu	0
+swaragau		Swā̃rāgāũ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.10496	84.81437	Asia/Kathmandu	0
+swara		Swā̃rā		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.85262	87.20805	Asia/Kathmandu	0
+swamidada		Swāmi̇̄ḍā̃ḍā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.86904	84.21228	Asia/Kathmandu	0
+sware		Swā̃re		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.41416	87.00656	Asia/Kathmandu	0
+swara		Swā̃rā		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.43285	82.10201	Asia/Kathmandu	0
+swara		Swā̃rā		NP	1			Koshi	कोशी	27.31055	87.90413	Asia/Kathmandu	0
+swyaragau		Swyā̃rāgāũ		NP	1			Koshi	कोशी	27.80264	85.11154	Asia/Kathmandu	0
+swaragau		Swā̃rāgāũ		NP	1			Koshi	कोशी	27.75814	85.0326	Asia/Kathmandu	0
+swabota		Swā̃boṭā		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13794	82.96616	Asia/Kathmandu	0
+swara		Swā̃rā		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.24722	83.4939	Asia/Kathmandu	0
+swada		Swā̃ḍā		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.09568	81.68405	Asia/Kathmandu	0
+swadi		Swā̃ḍi̇̄		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61825	80.64251	Asia/Kathmandu	0
+swari		Swā̃ri̇̄		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18372	84.11133	Asia/Kathmandu	0
+swara		Swā̃rā		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20585	84.1345	Asia/Kathmandu	0
+swara		Swā̃rā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.02901	84.10229	Asia/Kathmandu	0
+swara		Swā̃rā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.01918	84.13163	Asia/Kathmandu	0
+swara		Swā̃rā		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.16634	84.35765	Asia/Kathmandu	0
+swara		Swā̃rā		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.15451	84.30396	Asia/Kathmandu	0
+swara		Swā̃rā		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.09082	84.29416	Asia/Kathmandu	0
+swara		Swā̃rā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.1072	84.72487	Asia/Kathmandu	0
+swara		Swā̃rā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.01293	84.63507	Asia/Kathmandu	0

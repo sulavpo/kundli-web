@@ -1,0 +1,58 @@
+		Ujjain		IN	35					23.18239	75.77643	Asia/Kolkata	515215
+		Uji		JP	22					34.89044	135.80325	Asia/Tokyo	192925
+ujpest		Újpest		HU	05					47.56863	19.08456	Europe/Budapest	100694
+ujhani		Ujhāni		IN	36					28.00311	79.00821	Asia/Kolkata	56309
+ujlipotvaros		Újlipótváros		HU	05					47.51606	19.05279	Europe/Budapest	36888
+ujpalota		Újpalota		HU	16					47.53728	19.14411	Europe/Budapest	36259
+		Ujiie		JP	38					36.68333	139.96667	Asia/Tokyo	30366
+ujescisko-lostowice		Ujeścisko-Łostowice		PL	82					54.32435	18.60269	Europe/Warsaw	29845
+ujszeged		Újszeged		HU	19					46.24754	20.16571	Europe/Budapest	25300
+		Ujar		AZ	59					40.51902	47.65423	Asia/Baku	15741
+ujhegy		Újhegy		HU	05					47.46719	19.16635	Europe/Budapest	14857
+ujfeherto		Újfehértó		HU	18					47.8	21.68333	Europe/Budapest	13542
+ujpeteritelep		Újpéteritelep		HU	05					47.40677	19.19046	Europe/Budapest	10685
+ujezd nad lesy		Újezd nad Lesy		CZ	52					50.07648	14.6595	Europe/Prague	10429
+		Ujalaiwadi		IN	16					16.66536	74.27108	Asia/Kolkata	9075
+ujlak		Újlak		HU	05					47.52894	19.03803	Europe/Budapest	7041
+ujpest varoskoezpont		Újpest városközpont		HU	05					47.56053	19.08977	Europe/Budapest	6887
+ujszasz		Újszász		HU	20					47.3	20.08333	Europe/Budapest	6855
+ujkigyos		Újkígyós		HU	03					46.58333	21.03333	Europe/Budapest	5602
+		Ujalpur		BD	82					23.80562	88.62444	Asia/Dhaka	4548
+ujscie		Ujście		PL	86					53.05339	16.73201	Europe/Warsaw	3869
+ujezd u brna		Újezd u Brna		CZ	78					49.10489	16.75621	Europe/Prague	3375
+		Ujong Pasir		MY	04					2.18914	102.27262	Asia/Kuala_Lumpur	3236
+		Ujan		AM	01					40.29671	44.205	Asia/Yerevan	3107
+ujhartyan		Újhartyán		HU	16					47.21981	19.38638	Europe/Budapest	2852
+ujszilvas		Újszilvás		HU	16					47.27477	19.92477	Europe/Budapest	2722
+ujsoly		Ujsoły		PL	83					49.4829	19.13801	Europe/Warsaw	2392
+		Ujazd		PL	74					51.59781	19.92225	Europe/Warsaw	1700
+		Ujazd		PL	79					50.38938	18.34929	Europe/Warsaw	1638
+ujszentivan		Újszentiván		HU	06					46.18601	20.18454	Europe/Budapest	1578
+ujezd		Újezd		CZ	84					49.76397	17.1804	Europe/Prague	1341
+ujezd		Újezd		CZ	90					49.16809	17.9061	Europe/Prague	1202
+		Ujmisht		AL	47					41.90833	20.34694	Europe/Tirane	1136
+		Ujae		MH	390					8.93218	165.76416	Pacific/Majuro	448
+ujue		Ujué		ES	32					42.5	-1.5	Europe/Madrid	239
+		Ujados		ES	54					41.23526	-3.00482	Europe/Madrid	32
+		Ujung Gading		ID	24					0.27293	99.55762	Asia/Jakarta	0
+		Ujungbatu		ID	26					1.04239	99.93461	Asia/Jakarta	0
+		Ujungpangkah		ID	08					-6.917	112.5551	Asia/Jakarta	0
+		Ujoh Bilang		ID	14					0.55	115.25	Asia/Makassar	0
+		Ujwalnagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.59529	84.39237	Asia/Kathmandu	0
+		Uja		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.06399	82.62053	Asia/Kathmandu	0
+		Ujaligaun		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25639	80.79648	Asia/Kathmandu	0
+		Ujkalo		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27947	80.85079	Asia/Kathmandu	0
+		Ujinada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07005	80.74424	Asia/Kathmandu	0
+		Ujunggaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.13705	83.24469	Asia/Kathmandu	0
+		Ujali Semar		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.61238	80.80826	Asia/Kathmandu	0
+		Ujali Semar		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.6057	80.79833	Asia/Kathmandu	0
+		Ujelgaun		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.23899	81.59759	Asia/Kathmandu	0
+		Ujarpur		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.63516	82.75972	Asia/Kathmandu	0
+		Ujaini		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.49729	83.6776	Asia/Kathmandu	0
+		Ujanagar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.65331	80.67448	Asia/Kathmandu	0
+		Ujelpur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.67718	83.40854	Asia/Kathmandu	0
+		Ujare		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.31817	81.89116	Asia/Kathmandu	0
+		Ujjwalchok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.80413	87.27474	Asia/Kathmandu	0
+		Ujelidada		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.03508	83.76219	Asia/Kathmandu	0
+		Ujeligaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96188	84.39612	Asia/Kathmandu	0
+ujungau		Ujuṅgāũ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.13502	83.24212	Asia/Kathmandu	0

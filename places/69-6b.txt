@@ -1,0 +1,86 @@
+		Ikare		NG	48					7.52591	5.75342	Africa/Lagos	465000
+		Ikeja		NG	05					6.59651	3.34205	Africa/Lagos	313196
+		Iksan		KR	03					35.94389	126.95444	Asia/Seoul	307000
+		Ikot Ekpene		NG	21					5.18194	7.71481	Africa/Lagos	254806
+		Ikire		NG	42					7.36983	4.1863	Africa/Lagos	222160
+		Ikirun		NG	42					7.91283	4.66741	Africa/Lagos	134240
+		Ikoma		JP	28					34.68333	135.7	Asia/Tokyo	120741
+		Ikeda		JP	32					34.82208	135.4298	Asia/Tokyo	104993
+		Ikere-Ekiti		NG	54					7.49748	5.23041	Africa/Lagos	103054
+		Ikom		NG	22					5.96669	8.70632	Africa/Lagos	79103
+		Ikwiriri		TZ	02					-7.95618	38.97164	Africa/Dar_es_Salaam	45000
+		Ikongo		MG	26					-21.88333	47.43333	Indian/Antananarivo	38851
+		Ikaruga		JP	13					34.83475	134.57803	Asia/Tokyo	33477
+		Ikegami		JP	40					35.57667	139.70517	Asia/Tokyo	30959
+		Iki		JP	27					33.78286	129.7209	Asia/Tokyo	30352
+ikedacho		Ikedachō		JP	39					34.02849	133.80616	Asia/Tokyo	23605
+		Ikeno		JP	09					35.43333	136.58333	Asia/Tokyo	23360
+		Ikebukuro		JP	40					35.73681	139.70711	Asia/Tokyo	19930
+		Ikungi		TZ	16					-5.13333	34.76667	Africa/Dar_es_Salaam	19692
+		Ikalamavony		MG	21					-21.15	46.58333	Indian/Antananarivo	15601
+iksal		Iksāl		IL	03					32.68164	35.32365	Asia/Jerusalem	14784
+		Ikast		DK	18					56.13883	9.15768	Europe/Copenhagen	14692
+		Ikauna		IN	36					27.53097	81.96917	Asia/Kolkata	14217
+		Ikang		NG	22					4.78978	8.5316	Africa/Lagos	13305
+ikizce		İkizce		TR	52					41.05833	37.08028	Europe/Istanbul	10743
+		Ikryanoye		RU	07					46.09292	47.72965	Europe/Astrakhan	9880
+		Ikeda		JP	26					36.41667	137.88333	Asia/Tokyo	9793
+		Iklehra		IN	35					23.14667	76.39044	Asia/Kolkata	8969
+		Ikatagoshi		JP	05					33.50175	132.34217	Asia/Tokyo	8397
+ikskile		Ikšķile		LV	21					56.83399	24.49679	Europe/Riga	7448
+		Ikem		NG	47					6.77993	7.71484	Africa/Lagos	7282
+		Ikeda		JP	12					42.92139	143.45194	Asia/Tokyo	6933
+		Ikaalinen		FI	06					61.76951	23.0658	Europe/Helsinki	6713
+		Ikoni		KM	02					-11.74487	43.2371	Indian/Comoro	5474
+		Ikovka		RU	40					55.60889	64.9375	Asia/Yekaterinburg	5243
+		Ikegawa		JP	20					33.6	133.18333	Asia/Tokyo	4827
+		Ikuri		FI	06					61.51132	23.59417	Europe/Helsinki	4332
+		Ikon-Khalk		RU	27					44.3051	41.9142	Europe/Moscow	4220
+ikikoeprue		İkiköprü		TR	76					37.96459	41.33119	Europe/Istanbul	4065
+		Ikgomotseng		ZA	03					-28.73477	26.10788	Africa/Johannesburg	3897
+		Iki Burul		RU	24					45.82327	44.6457	Europe/Moscow	3709
+		Iksha		RU	47					56.17292	37.50297	Europe/Moscow	3707
+		Ikeda		JP	06					35.89211	136.34153	Asia/Tokyo	2628
+		Ikinu		KE	22					-1.10804	36.79161	Africa/Nairobi	2532
+		Ikutora		JP	12					43.15556	142.57056	Asia/Tokyo	2376
+		Iklad		HU	16					47.66533	19.4361	Europe/Budapest	2194
+iktabah		Iktābah		PS	WE					32.3266	35.05262	Asia/Hebron	1919
+		Ikinji Zobujug		AZ	18					39.55571	47.39849	Asia/Baku	1900
+		Ikey		RU	20					54.19194	100.08111	Asia/Irkutsk	1500
+ikizce		İkizce		TR	83					36.86262	37.77432	Europe/Istanbul	1176
+ikizce		İkizce		TR	68					39.59516	32.66097	Europe/Istanbul	0
+ikizoeren		İkizören		TR	82					40.68833	33.88333	Europe/Istanbul	0
+ikizdere		İkizdere		TR	53					40.77484	40.55227	Europe/Istanbul	0
+		Ikot Abasi		NG	21					4.56851	7.55262	Africa/Lagos	0
+		Ikoyi-Ile		NG	32					8.2444	4.17181	Africa/Lagos	0
+		Ikoyi		NG	05					6.45254	3.43584	Africa/Lagos	0
+		Ikotun		NG	05					6.54433	3.26379	Africa/Lagos	0
+		Ikot Nakanda		NG	22					4.88426	8.48379	Africa/Lagos	0
+		Ikot Ibritam		NG	21					4.81171	7.61401	Africa/Lagos	0
+		Ikorodu		NG	05					6.61526	3.5069	Africa/Lagos	0
+		Ikole-Ekiti		NG	54					7.79148	5.50865	Africa/Lagos	0
+		Ikenne		NG	16					6.86579	3.71518	Africa/Lagos	0
+		Ikara		NG	23					11.17511	8.22466	Africa/Lagos	0
+		Iksapur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.86043	86.00038	Asia/Kathmandu	0
+		Ikim		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.25629	83.57328	Asia/Kathmandu	0
+		Ikha Danda		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.11468	83.25573	Asia/Kathmandu	0
+		Ikindhara		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.21082	83.58769	Asia/Kathmandu	0
+		Ikhapokhari		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.61394	85.27067	Asia/Kathmandu	0
+		Ikarahi		NP	1	Morang	मोरङ	Koshi	कोशी	26.49593	87.26137	Asia/Kathmandu	0
+		Ikarahi		NP	1	Morang	मोरङ	Koshi	कोशी	26.49149	87.25691	Asia/Kathmandu	0
+		Ikarahi		NP	1	Morang	मोरङ	Koshi	कोशी	26.48601	87.25574	Asia/Kathmandu	0
+		Ikhrakholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.57346	82.19062	Asia/Kathmandu	0
+		Ikaraha		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.59917	86.77616	Asia/Kathmandu	0
+		Ikarai		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.76919	87.16824	Asia/Kathmandu	0
+		Ikarahi		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.71766	87.15946	Asia/Kathmandu	0
+		Ikarahi		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.70943	87.15432	Asia/Kathmandu	0
+		Ikarahi		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.70344	87.15611	Asia/Kathmandu	0
+		Ikarahi		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.70248	87.1484	Asia/Kathmandu	0
+		Ikhabu		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.49036	87.7386	Asia/Kathmandu	0
+		Ikraha		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.78321	86.78597	Asia/Kathmandu	0
+		Ikudol		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.6604	85.37439	Asia/Kathmandu	0
+ikata-cho		Ikata-chō		JP	05					33.48833	132.35417	Asia/Tokyo	0
+		Ikot Edibon		NG	21					4.77022	7.931	Africa/Lagos	0
+		Ikot Akpa Nkuk		NG	21					4.87231	7.56459	Africa/Lagos	0
+ikchun		Ikchuṅ		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.49933	85.09651	Asia/Kathmandu	0
+ikham		Īkhām		NP	1			Koshi	कोशी	27.45144	87.57364	Asia/Kathmandu	0

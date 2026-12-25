@@ -1,0 +1,22 @@
+		Kvareli		GE	67					41.95493	45.81716	Asia/Tbilisi	10177
+		Kvissleby		SE	24					62.29361	17.375	Europe/Stockholm	8785
+		Kvasyliv		UA	19					50.5623	26.25943	Europe/Kyiv	8117
+		Kvinesdal		NO	42					58.31215	6.96187	Europe/Oslo	6024
+kveda chkhorots'q'u		Kveda Chkhorots’q’u		GE	71					42.49158	42.1109	Asia/Tbilisi	4357
+		Kvarkeno		RU	55					52.08312	59.72531	Asia/Yekaterinburg	4161
+		Kvitok		RU	20					56.0724	98.4813	Asia/Irkutsk	3155
+		Kvartsytne		UA	27					51.39313	28.87106	Europe/Kyiv	2350
+		Kvasice		CZ	90					49.24223	17.46974	Europe/Prague	2282
+		Kvetoslavov		SK	07					48.05516	17.33816	Europe/Bratislava	2216
+		Kvicksund		SE	18					59.45099	16.32131	Europe/Stockholm	2179
+		Kvartaly slovatskykh panelok		UA	25					48.60287	22.2706	Europe/Kyiv	2149
+kvetnice		Květnice		CZ	88					50.05726	14.68411	Europe/Prague	2120
+		Kvidinge		SE	27					56.13386	13.04678	Europe/Stockholm	1823
+kvaerndrup		Kværndrup		DK	21					55.17752	10.52549	Europe/Copenhagen	1673
+		Kvasiny		CZ	82					50.2125	16.26323	Europe/Prague	1349
+kvaenum		Kvänum		SE	28					58.3	13.18333	Europe/Stockholm	1278
+kvistgard		Kvistgård		DK	17					55.99348	12.50446	Europe/Copenhagen	1235
+		Kvasy		UA	25					48.15747	24.28115	Europe/Kyiv	1200
+		Kvartsitnyy		RU	28					61.49321	35.02888	Europe/Moscow	1100
+		Kviteseid		NO	17					59.40223	8.49267	Europe/Oslo	640
+		Kvitneve		UA	27					49.99229	29.51681	Europe/Kyiv	609

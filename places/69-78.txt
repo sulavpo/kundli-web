@@ -1,0 +1,62 @@
+		Ixtapaluca		MX	15					19.31334	-98.88421	America/Mexico_City	322271
+		Ixelles		BE	BRU					50.83333	4.36667	Europe/Brussels	86671
+		Ixtapa-Zihuatanejo		MX	12					17.64344	-101.55212	America/Mexico_City	67408
+		Ixmiquilpan		MX	13					20.484	-99.21848	America/Mexico_City	34814
+		Ixtapa		MX	14					20.71598	-105.20508	America/Mexico_City	29036
+ixtaczoquitlan		Ixtaczoquitlán		MX	30					18.85364	-97.06229	America/Mexico_City	26187
+		Ixtepec		MX	20					16.56052	-95.10375	America/Mexico_City	25381
+ixtlan del rio		Ixtlán del Río		MX	18					21.03514	-104.3688	America/Mazatlan	23303
+		Ixtapan de la Sal		MX	15					18.84462	-99.67555	America/Mexico_City	17640
+		Ixopo		ZA	02					-30.15	30.08333	Africa/Johannesburg	14929
+ixhuatlan del sureste		Ixhuatlán del Sureste		MX	30					18.02137	-94.3886	America/Mexico_City	10149
+		Ixtapa		MX	12					17.66782	-101.64165	America/Mexico_City	8992
+ixtlahuaca de rayon		Ixtlahuaca de Rayón		MX	15					19.56889	-99.76694	America/Mexico_City	7114
+		Ixtenco		MX	29					19.25146	-97.89412	America/Mexico_City	6741
+ixhuatlan del cafe		Ixhuatlán del Café		MX	30					19.05118	-96.98391	America/Mexico_City	6649
+ixtlahuacan del rio		Ixtlahuacán del Río		MX	14					20.8639	-103.23924	America/Mexico_City	6198
+ixtlahuacan de los membrillos		Ixtlahuacán de los Membrillos		MX	14					20.34869	-103.19206	America/Mexico_City	6137
+		Ixtapa		MX	05					16.8031	-92.90534	America/Mexico_City	6086
+		Ixiamas		BO	04					-13.76766	-68.128	America/La_Paz	5625
+		Ixhuatlancillo		MX	30					18.89766	-97.14899	America/Mexico_City	4975
+ixtacomitan		Ixtacomitán		MX	05					17.43061	-93.09687	America/Mexico_City	4835
+ixtlan de los hervores		Ixtlán de los Hervores		MX	16					20.16841	-102.39418	America/Mexico_City	4573
+		Ixcatepec		MX	30					21.2371	-98.00647	America/Mexico_City	3975
+		Ixtapa		MX	21					18.71599	-97.4594	America/Mexico_City	3779
+		Ixil		MX	31					21.15382	-89.48177	America/Merida	3728
+ixtahuacan		Ixtahuacán		GT	08					15.41688	-91.76927	America/Guatemala	3708
+ixhuatan		Ixhuatán		MX	05					17.2931	-93.00813	America/Mexico_City	3621
+ixtlahuaca de cuauhtemoc		Ixtlahuaca de Cuauhtémoc		MX	15					19.88139	-98.86028	America/Mexico_City	3468
+		Ixtepec		MX	21					20.02461	-97.64612	America/Mexico_City	3276
+		Ixtlahuaca Barrio		MX	21					19.83889	-98.01444	America/Mexico_City	2835
+ixtlan de juarez		Ixtlán de Juárez		MX	20					17.33156	-96.48756	America/Mexico_City	2718
+ixtlahuacan		Ixtlahuacán		MX	08					19.001	-103.73713	America/Mexico_City	2717
+ixhuacan de los reyes		Ixhuacán de los Reyes		MX	30					19.35526	-97.11751	America/Mexico_City	2629
+ixcateopan de cuauhtemoc		Ixcateopan de Cuauhtémoc		MX	12					18.50139	-99.79139	America/Mexico_City	2502
+		Ixworth		GB	ENG					52.29893	0.8341	Europe/London	2365
+ixchiguan		Ixchiguán		GT	17					15.16375	-91.93256	America/Guatemala	2263
+		Ixcuinquitlapilco		MX	13					20.11082	-98.93935	America/Mexico_City	2210
+ixhuapan		Ixhuapán		MX	30					18.17612	-94.79886	America/Mexico_City	2203
+ixcatlan		Ixcatlán		MX	13					21.08178	-98.53435	America/Mexico_City	1873
+		Ixonia		US	WI					43.14389	-88.59732	America/Chicago	1624
+		Ixticpan		MX	21					19.81419	-97.34454	America/Mexico_City	1551
+ixtapa de la concepcion		Ixtapa de la Concepción		MX	18					21.30732	-105.15744	America/Mazatlan	1540
+		Ixpila		MX	30					19.12014	-96.96411	America/Mexico_City	1424
+		Ixcateopan		MX	12					17.61841	-98.51584	America/Mexico_City	1424
+		Ixtacapa el Chico		MX	30					18.49023	-96.74251	America/Mexico_City	1409
+		Ixcatla		MX	12					17.4225	-98.99944	America/Mexico_City	1382
+		Ixhuapan		MX	30					18.01333	-94.87667	America/Mexico_City	1356
+		Ixcamilpa		MX	21					18.02769	-98.69643	America/Mexico_City	1354
+		Ixtlilco el Chico		MX	17					18.55833	-98.84694	America/Mexico_City	1340
+		Ixcapa		MX	20					16.54548	-98.14478	America/Mexico_City	1337
+		Ixtahuiata (La Legua)		MX	21					19.84389	-97.33556	America/Mexico_City	1311
+ixhuatlan de madero		Ixhuatlán de Madero		MX	30					20.68879	-98.01177	America/Mexico_City	1275
+		Ixtapangajoya		MX	05					17.4978	-93.00203	America/Mexico_City	1272
+		Ixtlahuaco		MX	13					20.88564	-98.70373	America/Mexico_City	1222
+		Ixcatla		MX	30					19.07528	-96.91889	America/Mexico_City	1137
+		Ixtlahuaca		MX	21					19.82309	-97.33496	America/Mexico_City	1063
+		Ixtolco de Morelos		MX	21					19.90553	-97.81762	America/Mexico_City	1058
+		Ixcapantla		MX	30					19.02529	-96.97034	America/Mexico_City	1018
+		Ixtapan del Oro		MX	15					19.26225	-100.26407	America/Mexico_City	963
+		Ixcapuzalco		MX	12					18.51225	-99.88712	America/Mexico_City	711
+		Ixpantepec Nieves		MX	20					17.50617	-98.04285	America/Mexico_City	687
+ixtacamaxtitlan		Ixtacamaxtitlán		MX	21					19.62352	-97.81539	America/Mexico_City	328

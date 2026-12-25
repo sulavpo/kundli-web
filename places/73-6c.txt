@@ -1,0 +1,192 @@
+		Slough		GB	ENG					51.50949	-0.59541	Europe/London	164793
+		Slobidskyi		UA	07					49.94479	36.2813	Europe/Kyiv	146850
+slupsk		Słupsk		PL	82					54.46405	17.02872	Europe/Warsaw	98608
+		Sliven		BG	56					42.68607	26.32558	Europe/Sofia	83740
+		Slavyansk-na-Kubani		RU	38					45.25145	38.12129	Europe/Moscow	65196
+		Slatina		RO	29					44.43333	24.36667	Europe/Bucharest	63487
+		Slawi		ID	07					-6.9816	109.1407	Asia/Jakarta	61206
+		Slutsk		BY	05					53.01522	27.54159	Europe/Minsk	58995
+		Sleman		ID	10					-7.71556	110.35556	Asia/Jakarta	56215
+		Slonim		BY	03					53.08751	25.31707	Europe/Minsk	48402
+		Slavonski Brod		HR	02					45.16158	18.0163	Europe/Zagreb	45005
+		Slobozia		RO	22					44.5647	27.3633	Europe/Bucharest	41550
+		Slantsy		RU	42					59.1179	28.08826	Europe/Moscow	36209
+		Slavuta		UA	09					50.29609	26.86613	Europe/Kyiv	35068
+		Slavgorod		RU	04					52.99997	78.64733	Asia/Barnaul	34141
+		Slobodskoy		RU	33					58.73133	50.17119	Europe/Kirov	32361
+		Slagelse		DK	20					55.40276	11.35459	Europe/Copenhagen	31896
+		Slidell		US	LA					30.27519	-89.78117	America/Chicago	27942
+		Slavutych		UA	13					51.5225	30.71806	Europe/Kyiv	24464
+		Sliedrecht		NL	11					51.82083	4.77639	Europe/Amsterdam	23854
+		Sliema		MT	56					35.91247	14.50175	Europe/Malta	22591
+		Sligo		IE	C					54.26969	-8.46943	Europe/Dublin	20608
+		Slobodka		RU	48					55.86667	37.58333	Europe/Moscow	20000
+		Slovyansk		UA	05					48.84974	37.59739	Europe/Kyiv	19770
+		Slyudyanka		RU	20					51.6621	103.70996	Asia/Irkutsk	18809
+slubice		Słubice		PL	76					52.35088	14.56065	Europe/Warsaw	17567
+		Sleaford		GB	ENG					52.99826	-0.40941	Europe/London	17359
+slany		Slaný		CZ	88					50.23046	14.08693	Europe/Prague	17247
+		Slobozhanske		UA	07					49.59054	36.52172	Europe/Kyiv	15825
+		Slobozia		MD	58					46.72927	29.70446	Europe/Chisinau	15356
+slupca		Słupca		PL	86					52.28733	17.87192	Europe/Warsaw	14476
+		Slobozhanske		UA	04					48.53201	35.07147	Europe/Kyiv	13556
+slawno		Sławno		PL	87					54.36276	16.67888	Europe/Warsaw	13415
+		Slavyanka		RU	59					42.86242	131.38919	Asia/Vladivostok	10375
+		Slacks Creek		AU	04					-27.65	153.15	Australia/Brisbane	10352
+		Sleepy Hollow		US	NY					41.08565	-73.85847	America/New_York	10242
+		Sloboda		UA	01					49.37281	32.15742	Europe/Kyiv	9333
+		Slatina		CZ	78					49.17598	16.6878	Europe/Prague	9052
+		Slikkerveer		NL	11					51.88531	4.60494	Europe/Amsterdam	8750
+		Slatina		HR	17					45.70333	17.70278	Europe/Zagreb	8722
+		Slov`yanoserbsk		UA	14					48.69779	38.98133	Europe/Kyiv	8065
+		Slawharad		BY	06					53.44312	31.00025	Europe/Minsk	7647
+		Sleidinge		BE	VLG					51.13363	3.67405	Europe/Brussels	7640
+		Slivnitsa		BG	58					42.85182	23.03792	Europe/Sofia	7545
+		Slovenska Bistrica		SI	L8					46.39309	15.57347	Europe/Ljubljana	7454
+		Slavkov u Brna		CZ	78					49.15325	16.87649	Europe/Prague	7294
+		Slovenj Gradec		SI	C2					46.51088	15.08377	Europe/Ljubljana	7249
+slapanice		Šlapanice		CZ	78					49.16863	16.72731	Europe/Prague	7109
+slanic		Slănic		RO	30					45.25	25.93333	Europe/Bucharest	6967
+		Slangerup		DK	17					55.85	12.18333	Europe/Copenhagen	6953
+slawkow		Sławków		PL	83					50.29943	19.38967	Europe/Warsaw	6901
+		Slave Lake		CA	01					55.28344	-114.76896	America/Edmonton	6836
+		Slatyne		UA	07					50.21041	36.15376	Europe/Kyiv	6544
+		Slim River		MY	07					3.83333	101.4	Asia/Kuala_Lumpur	6297
+slovensky grob		Slovenský Grob		SK	02					48.2576	17.27428	Europe/Bratislava	6290
+slavicin		Slavičín		CZ	90					49.08799	17.87349	Europe/Prague	6168
+		Slaton		US	TX					33.43731	-101.64349	America/Chicago	6072
+		Sleeuwijk		NL	06					51.81583	4.95278	Europe/Amsterdam	5859
+sluknov		Šluknov		CZ	89					51.00369	14.45258	Europe/Prague	5701
+sladkovicovo		Sládkovičovo		SK	07					48.20137	17.63852	Europe/Bratislava	5415
+sloneczne		Słoneczne		PL	83					49.8153	19.02716	Europe/Warsaw	5255
+		Slavsk		RU	23					55.0425	21.67704	Europe/Kaliningrad	5248
+		Slinger		US	WI					43.33361	-88.28621	America/Chicago	5208
+		Slatina		RO	34					47.45	26.01667	Europe/Bucharest	5196
+		Slobozia Bradului		RO	40					45.5	27.05	Europe/Bucharest	5060
+		Slobozia		RO	03					44.52527	25.24263	Europe/Bucharest	5045
+slanic-moldova		Slănic-Moldova		RO	04					46.22308	26.47413	Europe/Bucharest	4955
+		Slovenske Konjice		SI	C4					46.33735	15.42329	Europe/Ljubljana	4869
+		Slavyanovo		BG	50					43.46667	24.86667	Europe/Sofia	4793
+sliac		Sliač		SK	01					48.61668	19.13715	Europe/Bratislava	4786
+slopnice		Słopnice		PL	77					49.68496	20.34325	Europe/Warsaw	4601
+sliwice		Śliwice		PL	73					53.70875	18.1737	Europe/Warsaw	4600
+slomniki		Słomniki		PL	77					50.24012	20.08224	Europe/Warsaw	4340
+		Sladna		BA	01					44.72897	18.42575	Europe/Sarajevo	4304
+		Slatington		US	PA					40.74843	-75.61185	America/New_York	4276
+		Slaughterville		US	OK					35.08729	-97.33503	America/Chicago	4217
+		Sluisoord		NL	03					52.22291	5.98145	Europe/Amsterdam	4205
+slobozia-mandra		Slobozia-Mândra		RO	35					43.91667	24.7	Europe/Bucharest	4159
+slatinany		Slatiňany		CZ	86					49.9211	15.81377	Europe/Prague	4134
+slawa		Sława		PL	76					51.87623	16.07205	Europe/Warsaw	4038
+slivilesti		Slivileşti		RO	19					44.78333	23.13333	Europe/Bucharest	3778
+		Slavgorodskoye		RU	04					53.0214	78.6435	Asia/Barnaul	3683
+		Slippery Rock		US	PA					41.06395	-80.05645	America/New_York	3613
+		Slangrivier		ZA	11					-34.13722	20.86167	Africa/Johannesburg	3607
+		Sloan		US	NY					42.89339	-78.79392	America/New_York	3601
+		Slimnic		RO	33					45.91667	24.16667	Europe/Bucharest	3592
+		Slavske		UA	15					48.84515	23.44588	Europe/Kyiv	3537
+		Sloboda		RU	86					51.1421	40.3021	Europe/Moscow	3519
+		Sladkovo		RU	78					55.52835	70.33854	Asia/Yekaterinburg	3455
+		Sleepy Eye		US	MN					44.29718	-94.72415	America/Chicago	3443
+		Slatino		MK	A5					42.06784	21.03902	Europe/Skopje	3422
+		Sleepy Hollow		US	IL					42.09419	-88.30258	America/Chicago	3346
+slovenska lupca		Slovenská Ľupča		SK	01					48.76532	19.27549	Europe/Bratislava	3260
+		Slivo Pole		BG	53					43.94248	26.20464	Europe/Sofia	3252
+		Slade Point		AU	04					-21.075	149.225	Australia/Brisbane	3202
+slesin		Ślesin		PL	86					52.37039	18.30644	Europe/Warsaw	3182
+slobozia-campineanca		Slobozia-Câmpineanca		RO	40					45.7	27.13333	Europe/Bucharest	3158
+		Slobozia		RO	28					46.84892	26.53344	Europe/Bucharest	3136
+		Sloatsburg		US	NY					41.15454	-74.19292	America/New_York	3135
+		Slobozia Conachi		RO	18					45.58333	27.78333	Europe/Bucharest	3050
+slatina-timis		Slatina-Timiş		RO	12					45.25	22.28333	Europe/Bucharest	3037
+slonsk		Słońsk		PL	76					52.56345	14.80526	Europe/Warsaw	3000
+		Sloboda		UA	21					51.19806	33.60695	Europe/Kyiv	2949
+slusovice		Slušovice		CZ	90					49.24782	17.8015	Europe/Prague	2929
+		Slobozhanske		UA	07					49.36693	35.86944	Europe/Kyiv	2800
+slawiecice		Sławięcice		PL	79					50.37207	18.32176	Europe/Warsaw	2770
+		Slavonice		CZ	79					48.99753	15.35154	Europe/Prague	2706
+slupchane		Слупчане		MK	59					42.17333	21.62778	Europe/Skopje	2658
+slawatycze		Sławatycze		PL	75					51.76338	23.5546	Europe/Warsaw	2647
+		Slobozia		RO	42					43.85	25.9	Europe/Bucharest	2626
+slatioara		Slătioara		RO	29					44.4	24.31667	Europe/Bucharest	2528
+		Slon		RO	30					45.35521	26.04189	Europe/Bucharest	2469
+		Sluiskil		NL	10					51.27833	3.83611	Europe/Amsterdam	2411
+		Sleepy Hollow		US	CA					38.01048	-122.58442	America/Los_Angeles	2384
+		Slobozia Moara		RO	16					44.6	25.71667	Europe/Bucharest	2340
+		Slobidka		UA	17					47.88372	29.344	Europe/Kyiv	2336
+		Slovyanka		UA	04					48.40061	36.71598	Europe/Kyiv	2304
+		Slootdorp		NL	07					52.8425	4.97222	Europe/Amsterdam	2255
+		Sleen		NL	01					52.77167	6.80278	Europe/Amsterdam	2200
+		Slavhorod		UA	04					48.09951	35.51722	Europe/Kyiv	2178
+		Slater-Marietta		US	SC					35.03472	-82.49265	America/New_York	2176
+		Slavkov		CZ	85					49.9218	17.83641	Europe/Prague	2131
+slubice		Słubice		PL	78					52.36942	19.93881	Europe/Warsaw	2110
+slobozia-ciorasti		Slobozia-Ciorăşti		RO	40					45.61667	27.2	Europe/Bucharest	2077
+		Slochteren		NL	04					53.22078	6.80547	Europe/Amsterdam	2055
+		Slayton		US	MN					43.98774	-95.75585	America/Chicago	2053
+slawoborze		Sławoborze		PL	87					53.88992	15.70667	Europe/Warsaw	2009
+		Slovenski Javornik		SI	H4					46.42611	14.08722	Europe/Ljubljana	2002
+slemien		Ślemień		PL	83					49.71826	19.36735	Europe/Warsaw	1977
+		Sleights		GB	ENG					54.45506	-0.66484	Europe/London	1972
+		Slocomb		US	AL					31.10823	-85.59438	America/Chicago	1972
+		Slashchevskaya		RU	84					49.8599	42.3362	Europe/Volgograd	1935
+		Sluis		NL	10					51.30833	3.38611	Europe/Amsterdam	1935
+		Slavniy		RU	76					53.54654	36.47387	Europe/Moscow	1870
+slovenska ves		Slovenská Ves		SK	05					49.22481	20.42511	Europe/Bratislava	1859
+		Sloupnice		CZ	86					49.92014	16.32163	Europe/Prague	1845
+		Slater		US	MO					39.21808	-93.06909	America/Chicago	1832
+		Slabada		BY	05					54.0087	27.8866	Europe/Minsk	1819
+		Slobozia		RO	04					46.47495	27.31111	Europe/Bucharest	1774
+		Slovechne		UA	27					51.37927	28.34946	Europe/Kyiv	1725
+sl'azany		Sl’ažany		SK	04					48.39487	18.32848	Europe/Bratislava	1706
+slaveni		Slăveni		RO	29					44.08558	24.52843	Europe/Bucharest	1620
+		Sluderno		IT	17					46.66524	10.58345	Europe/Rome	1611
+		Slatinice		CZ	84					49.56155	17.09992	Europe/Prague	1578
+		Slunj		HR	05					45.11456	15.5843	Europe/Zagreb	1576
+		Slobidka		UA	26					46.73574	36.80942	Europe/Kyiv	1568
+slava rusa		Slava Rusă		RO	37					44.85029	28.60557	Europe/Bucharest	1524
+		Slater		US	IA					41.87776	-93.67855	America/Chicago	1506
+slupno		Słupno		PL	78					52.38409	21.15572	Europe/Warsaw	1500
+slesin		Ślesin		PL	73					53.16514	17.70258	Europe/Warsaw	1500
+slupia pod kepnem		Słupia pod Kępnem		PL	86					51.23924	18.04255	Europe/Warsaw	1436
+		Sloboda		UA	03					48.27781	26.19726	Europe/Kyiv	1423
+		Slobozia		RO	23					47.05758	27.41446	Europe/Bucharest	1376
+		Slane		IE	L					53.71	-6.54333	Europe/Dublin	1369
+		Slamannan		GB	SCT					55.93729	-3.83311	Europe/London	1360
+		Slobodnica		HR	02					45.16222	17.93278	Europe/Zagreb	1314
+		Sleepy Hollow		US	WY					44.233	-105.427	America/Denver	1308
+		Slins		BE	WAL					50.72795	5.56263	Europe/Brussels	1301
+		Slobozhanske		UA	07					49.59723	35.6857	Europe/Kyiv	1266
+		Slout		UA	21					51.75848	33.79306	Europe/Kyiv	1231
+		Slavyanskoye		UA	11					45.72768	33.32165	Europe/Simferopol	1194
+		Slobozhanske		UA	07					50.1843	36.42403	Europe/Kyiv	1173
+		Slinfold		GB	ENG					51.07209	-0.40658	Europe/London	1147
+		Slobozia		RO	23					47.4772	26.88958	Europe/Bucharest	1136
+		Sloboda-Komarivtsi		UA	03					48.22842	25.62757	Europe/Kyiv	1120
+slupiec		Słupiec		PL	77					50.32787	21.19374	Europe/Warsaw	1118
+slanic		Slănic		RO	03					45.23108	24.89411	Europe/Bucharest	1114
+slotowa		Słotowa		PL	80					49.94603	21.29425	Europe/Warsaw	1087
+slovenske nove mesto		Slovenské Nové Mesto		SK	03					48.40105	21.66719	Europe/Bratislava	1074
+slavonski kobas		Slavonski Kobaš		HR	02					45.10639	17.74556	Europe/Zagreb	1034
+slepce		Slepče		MK	D3					41.23333	21.175	Europe/Skopje	1031
+		Slottsbron		SE	22					59.3227	13.10268	Europe/Stockholm	1010
+slupia		Słupia		PL	84					50.60073	19.97435	Europe/Warsaw	937
+		Slavnoye		UA	11					45.72176	33.23689	Europe/Simferopol	914
+slava cercheza		Slava Cercheză		RO	37					44.90128	28.54753	Europe/Bucharest	852
+slupia		Słupia		PL	74					51.85518	19.96997	Europe/Warsaw	812
+slupno		Słupno		PL	78					52.50588	19.83736	Europe/Warsaw	790
+slavonski samac		Slavonski Šamac		HR	02					45.06667	18.48889	Europe/Zagreb	768
+		Slaley		GB	ENG					54.91368	-2.03711	Europe/London	711
+		Slano		HR	03					42.78611	17.89194	Europe/Zagreb	577
+slawno		Sławno		PL	74					51.39273	20.14043	Europe/Warsaw	384
+slupia		Słupia		PL	84					51.0137	20.1406	Europe/Warsaw	290
+slinfah		Şlinfah		SY	02					35.59822	36.1877	Asia/Damascus	0
+		Slobidka-Kulchiievetska		UA	09					48.66187	26.66204	Europe/Kyiv	0
+sllove		Sllovë		AL	41					41.80111	20.40833	Europe/Tirane	0
+		Sluke		ID	07					-6.63252	111.49946	Asia/Jakarta	0
+		Slidre		NO	34					61.08802	8.98141	Europe/Oslo	0
+		Slmardihawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.6675	82.80874	Asia/Kathmandu	0
+		Sllinge		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.61741	84.74461	Asia/Kathmandu	0
+		Slluwa Hatiya		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.83179	83.85362	Asia/Kathmandu	0
+		Slndhu Tol		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.63141	83.34259	Asia/Kathmandu	0
+		Slik Farm		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99805	83.79003	Asia/Kathmandu	0

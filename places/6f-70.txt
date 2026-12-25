@@ -1,0 +1,113 @@
+		Opole		PL	79					50.67119	17.92604	Europe/Warsaw	127676
+		Opava		CZ	85					49.93866	17.90257	Europe/Prague	54881
+opanel		Opañel		ES	29					40.39023	-3.72178	Europe/Madrid	33883
+		Opelika		US	AL					32.64541	-85.37828	America/Chicago	29527
+		Opportunity		US	WA					47.64995	-117.23991	America/Los_Angeles	25877
+		Opit		UG	N					2.61112	32.47559	Africa/Kampala	23200
+		Opladen		DE	07					51.06863	7.00387	Europe/Berlin	23000
+		Opoczno		PL	74					51.37569	20.27827	Europe/Warsaw	22592
+		Opfikon		CH	ZH					47.43169	8.57588	Europe/Zurich	21554
+		Opelousas		US	LA					30.53353	-92.08151	America/Chicago	16591
+		Opa-locka		US	FL					25.90232	-80.25033	America/New_York	16565
+		Opochka		RU	60					56.71448	28.66287	Europe/Moscow	13548
+		Oppum		DE	07					51.32244	6.61518	Europe/Berlin	12906
+		Opwijk		BE	VLG					50.96724	4.18442	Europe/Brussels	12045
+		Opera		IT	09					45.37355	9.21084	Europe/Rome	11481
+		Opi		NG	47					6.78223	7.43319	Africa/Lagos	11237
+		Oporapa		CO	16					2.02378	-75.99588	America/Bogota	11111
+		Opopeo		MX	16					19.41222	-101.60677	America/Mexico_City	10055
+		Opglabbeek		BE	VLG					51.04258	5.58346	Europe/Brussels	9452
+		Oprysheny		UA	03					48.05334	26.02699	Europe/Kyiv	9376
+		Opuwo		NA	32					-18.06068	13.83998	Africa/Windhoek	9075
+		Opalenica		PL	86					52.30887	16.41278	Europe/Warsaw	8991
+		Opole Lubelskie		PL	75					51.14775	21.96897	Europe/Warsaw	8780
+		Opicina		IT	06					45.6878	13.78861	Europe/Rome	8009
+		Opatoro		HN	12					14.08333	-87.9	America/Tegucigalpa	7572
+opatow		Opatów		PL	84					50.80058	21.42538	Europe/Warsaw	6799
+		Oppenheim		DE	08					49.8547	8.35974	Europe/Berlin	6789
+		Opp		US	AL					31.28267	-86.25551	America/Chicago	6658
+		Opatija		HR	12					45.33658	14.30782	Europe/Zagreb	5701
+		Opheusden		NL	03					51.93167	5.63194	Europe/Amsterdam	5460
+		Opishnya		UA	18					49.95948	34.60634	Europe/Kyiv	5278
+		Opalikha		RU	47					55.82593	37.25278	Europe/Moscow	5081
+		Open Door		AR	01					-34.49113	-59.07531	America/Argentina/Buenos_Aires	5014
+		Oparino		RU	33					59.85098	48.28614	Europe/Kirov	4986
+		Oppenau		DE	01					48.47332	8.1597	Europe/Berlin	4973
+		Opotiki		NZ	E8					-38.00915	177.28706	Pacific/Auckland	4900
+		Opovo		RS	VO					45.05222	20.43028	Europe/Belgrade	4769
+opichen		Opichén		MX	31					20.55192	-89.85698	America/Merida	4751
+		Opoeteren		BE	VLG					51.06923	5.65556	Europe/Brussels	4331
+		Oppdal		NO	21					62.59431	9.6912	Europe/Oslo	4310
+		Oppenweiler		DE	01					48.9827	9.4585	Europe/Berlin	4295
+		Ophain-Bois-Seigneur-Isaac		BE	WAL					50.66646	4.34865	Europe/Brussels	4255
+opera		Opéra		FR	93					43.29401	5.3761	Europe/Paris	4117
+		Ophoven		NL	05					50.99036	5.85868	Europe/Amsterdam	4105
+opatowek		Opatówek		PL	86					51.73989	18.21653	Europe/Warsaw	3800
+		Oppido Lucano		IT	02					40.76174	15.98818	Europe/Rome	3624
+optasi		Optaşi		RO	29					44.58333	24.65	Europe/Bucharest	3581
+		Opgrimbie		BE	VLG					50.94188	5.67967	Europe/Brussels	3560
+		Oppido Mamertina		IT	03					38.29337	15.9839	Europe/Rome	3525
+		Opol		PH	10					8.52139	124.57111	Asia/Manila	3468
+		Opdorp		BE	VLG					51.02806	4.21801	Europe/Brussels	3459
+		Opaheke		NZ	E7					-37.08333	174.96667	Pacific/Auckland	3360
+opocno		Opočno		CZ	82					50.26742	16.1148	Europe/Prague	3177
+		Ophoven		BE	VLG					51.12571	5.80155	Europe/Brussels	3104
+		Oppach		DE	13					51.06667	14.5	Europe/Berlin	3060
+opalyi		Ópályi		HU	18					47.99771	22.32617	Europe/Budapest	3035
+oprisor		Oprişor		RO	26					44.28333	23.08333	Europe/Bucharest	3030
+		Opaka		BG	60					43.45	26.16667	Europe/Sofia	3002
+		Opatovice nad Labem		CZ	86					50.14541	15.79045	Europe/Prague	2968
+		Opende		NL	04					53.17333	6.19861	Europe/Amsterdam	2930
+		Oppeano		IT	20					45.30331	11.18005	Europe/Rome	2653
+		Opitter		BE	VLG					51.11705	5.64749	Europe/Brussels	2543
+		Opmeer		NL	07					52.70667	4.94444	Europe/Amsterdam	2405
+		Opuzen		HR	03					43.01528	17.56556	Europe/Zagreb	2355
+		Oplinter		BE	VLG					50.83023	4.99002	Europe/Brussels	2317
+opfingen		Öpfingen		DE	01					48.28636	9.80259	Europe/Berlin	2312
+opusztaszer		Ópusztaszer		HU	06					46.48592	20.08722	Europe/Budapest	2260
+		Opfenbach		DE	02					47.63333	9.83333	Europe/Berlin	2260
+		Opio		FR	93					43.66862	6.98212	Europe/Paris	2103
+		Oppuurs		BE	VLG					51.06629	4.24222	Europe/Brussels	2052
+		Opperdoes		NL	07					52.75915	5.07534	Europe/Amsterdam	2035
+		Opytne		UA	05					48.5562	38.01744	Europe/Kyiv	1983
+		Opechenskiy Posad		RU	52					58.2751	34.11731	Europe/Moscow	1924
+		Ophasselt		BE	VLG					50.81729	3.89293	Europe/Brussels	1882
+		Op-die-Berg		ZA	11					-33.01726	19.3107	Africa/Johannesburg	1834
+		Opeinde		NL	02					53.1341	6.05656	Europe/Amsterdam	1780
+		Opbrakel		BE	VLG					50.79201	3.74862	Europe/Brussels	1653
+		Opprebais		BE	WAL					50.67998	4.79785	Europe/Brussels	1596
+		Oppin		DE	14					51.55136	12.03274	Europe/Berlin	1563
+		Opatovce nad Nitrou		SK	06					48.76448	18.57169	Europe/Bratislava	1517
+		Opunake		NZ	F9					-39.45556	173.85833	Pacific/Auckland	1495
+		Op Buuren		NL	09					52.12769	5.05847	Europe/Amsterdam	1490
+		Ophemert		NL	03					51.845	5.3875	Europe/Amsterdam	1425
+oparany		Opařany		CZ	79					49.39678	14.48137	Europe/Prague	1365
+		Oplotnica		SI	J8					46.38733	15.44583	Europe/Ljubljana	1352
+		Opoj		SK	07					48.30207	17.6438	Europe/Bratislava	1349
+		Opawa		NZ	E9					-43.55499	172.66139	Pacific/Auckland	1330
+		Oppurg		DE	15					50.71065	11.65289	Europe/Berlin	1325
+oppede le vieux		Oppède le Vieux		FR	93					43.82844	5.16132	Europe/Paris	1314
+		Opoho		NZ	F7					-45.84838	170.5201	Pacific/Auckland	1310
+		Opua		NZ	F6					-35.31667	174.11667	Pacific/Auckland	1280
+		Oporelu		RO	29					44.6	24.41667	Europe/Bucharest	1265
+		Open Stage		MV	31					5.1053	73.07115	Indian/Maldives	1258
+opatow		Opatów		PL	83					50.95567	18.81941	Europe/Warsaw	1213
+opatow		Opatów		PL	86					51.21463	18.14615	Europe/Warsaw	1200
+		Opijnen		NL	03					51.82917	5.29861	Europe/Amsterdam	1135
+		Opvelp		BE	VLG					50.81017	4.79347	Europe/Brussels	1121
+		Opatov		CZ	86					49.825	16.50458	Europe/Prague	1103
+		Oppenhuizen		NL	02					53.01194	5.69495	Europe/Amsterdam	1065
+		Oprisavci		HR	02					45.1464	18.21576	Europe/Zagreb	715
+opinogora gorna		Opinogóra Górna		PL	78					52.90554	20.71781	Europe/Warsaw	630
+		Oppeid		NO	09					68.08522	15.60942	Europe/Oslo	551
+		Opatowiec		PL	84					50.24314	20.72348	Europe/Warsaw	410
+		Opodepe		MX	26					29.92588	-110.62939	America/Hermosillo	344
+		Opi		IT	01					41.77838	13.82932	Europe/Rome	293
+oporow		Oporów		PL	74					52.26448	19.56416	Europe/Warsaw	280
+		Oppenberg		AT	06					47.48333	14.26667	Europe/Vienna	232
+		Oprtalj		HR	04					45.38167	13.82611	Europe/Zagreb	75
+		Oporoma		NG	52					4.80604	6.08016	Africa/Lagos	0
+		Opobo		NG	50					4.51388	7.53794	Africa/Lagos	0
+		Opponitz		AT	03					47.87776	14.82283	Europe/Vienna	0
+		Opi		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.64646	85.54632	Asia/Kathmandu	0
+		Oplase		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.20988	87.78917	Asia/Kathmandu	0

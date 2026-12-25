@@ -1,0 +1,51 @@
+		Aqsu		CN	13					41.18418	80.27921	Asia/Urumqi	535657
+		Aqaba		JO	21					29.52667	35.00778	Asia/Amman	95048
+		Aquiraz		BR	06					-3.90139	-38.39111	America/Fortaleza	65116
+		Aquidauana		BR	11					-20.47111	-55.78722	America/Campo_Grande	48561
+aq qala		Āq Qalā		IR	37					37.0139	54.45504	Asia/Tehran	35116
+		Aqsay		KZ	07					51.1681	52.99782	Asia/Oral	34799
+aquidaba		Aquidabã		BR	28					-10.28139	-37.01861	America/Maceio	21681
+		Aqadyr		KZ	12					48.26014	72.85851	Asia/Almaty	9710
+		Aqqan		CN	13					36.46667	81.96667	Asia/Urumqi	8494
+aq qayeh		Āq Qāyeh		IR	37					37.27472	55.15889	Asia/Tehran	8148
+		Aquia Harbour		US	VA					38.46262	-77.38887	America/New_York	6727
+		Aquem		IN	33					15.25836	73.98567	Asia/Kolkata	6511
+		Aquitania		CO	36					5.51858	-72.88387	America/Bogota	5718
+aqabad		Āqābād		IR	37					37.29957	55.24229	Asia/Tehran	5534
+		Aquin		HT	12					18.27974	-73.39433	America/Port-au-Prince	5246
+		Aqtoghay		KZ	12510143					46.95068	79.67621	Asia/Almaty	4974
+aqshatau		Aqshataū		KZ	12					47.98917	74.0575	Asia/Almaty	4899
+aqar		Āqār		LY	78					27.53914	14.16251	Africa/Tripoli	4832
+aquiles serdan (san fernando)		Aquiles Serdán (San Fernando)		MX	27					17.80556	-92.48972	America/Mexico_City	4613
+		Aqua Marine		HK	KSS					22.33258	114.14867	Asia/Hong_Kong	4367
+aquiles serdan		Aquiles Serdán		MX	27					17.78333	-92.28333	America/Mexico_City	4277
+		Aquino		IT	07					41.49388	13.7052	Europe/Rome	3735
+		Aquileia		IT	06					45.7683	13.36779	Europe/Rome	2939
+aqkand		Āqkand		IR	33					37.25777	48.06547	Asia/Tehran	2902
+aqdash		Āqdāsh		IR	34					34.24973	49.17092	Asia/Tehran	2763
+		Aquino		PH	06					11.8221	122.1088	Asia/Manila	2607
+		Aquebogue		US	NY					40.94454	-72.62704	America/New_York	2438
+aqa baba		Āqā Bābā		IR	38					36.3392	49.76564	Asia/Tehran	2343
+aquismon		Aquismón		MX	24					21.62159	-99.01984	America/Mexico_City	2127
+		Aqda		IR	40					32.4409	53.6297	Asia/Tehran	1754
+		Aquila		MX	16					18.59925	-103.50371	America/Mexico_City	1740
+		Aquilonia		IT	04					40.98688	15.4751	Europe/Rome	1695
+aquiles serdan		Aquiles Serdán		MX	16					20.00406	-102.21587	America/Mexico_City	1498
+aquiles serdan 1ra. seccion		Aquiles Serdán 1ra. Sección		MX	27					17.82474	-92.73977	America/Mexico_City	1473
+aquiles serdan		Aquiles Serdán		MX	30					21.87116	-98.1508	America/Mexico_City	1442
+aq bolagh-e aqdagh		Āq Bolāgh-e Āqdāgh		IR	09					35.61231	48.44166	Asia/Tehran	1400
+aquiles cordova moran		Aquiles Córdova Morán		MX	16					19.70685	-100.53615	America/Mexico_City	1255
+aquiles serdan		Aquiles Serdán		MX	05					14.93989	-92.51428	America/Mexico_City	1135
+aq kahrizak		Āq Kahrīzak		IR	42					37.14697	58.5866	Asia/Tehran	1106
+aquiles serdan		Aquiles Serdán		MX	27					18.4135	-93.0134	America/Mexico_City	1046
+aquiles serdan		Aquiles Serdán		MX	18					21.38203	-104.88869	America/Mazatlan	1024
+		Aquixtla		MX	21					19.79582	-97.93553	America/Mexico_City	901
+		Aquia		PE	02					-10.0745	-77.14475	America/Lima	809
+		Aquara		IT	04					40.44391	15.25386	Europe/Rome	803
+		Aquila		MX	30					18.79565	-97.30845	America/Mexico_City	754
+		Aquila di Arroscia		IT	08					44.08593	8.00525	Europe/Rome	118
+aq kupruk		Āq Kupruk		AF	30					36.08352	66.84029	Asia/Kabul	0
+		Aqcha		AF	31					36.905	66.18341	Asia/Kabul	0
+		Aqmol		KZ	03					51.06568	70.97777	Asia/Almaty	0
+		Aqtoghay		KZ	11					53.00888	75.98495	Asia/Almaty	0
+		Aqchi		CN	13					40.9346	78.39975	Asia/Shanghai	0

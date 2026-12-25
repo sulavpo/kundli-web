@@ -1,0 +1,9 @@
+		Uusikaupunki		FI	02					60.80043	21.40841	Europe/Helsinki	14750
+		Uurainen		FI	13					62.5	25.45	Europe/Helsinki	3652
+		Uus-Lavola		FI	09					61.04258	28.102	Europe/Helsinki	2453
+		Uummannaq		GL	11839537					70.67442	-52.12545	America/Nuuk	1407
+uusikylae		Uusikylä		FI	06					61.49544	23.82888	Europe/Helsinki	1261
+uuemoisa		Uuemõisa		EE	07					58.93944	23.58944	Europe/Tallinn	1122
+		Uulu		EE	11					58.28361	24.58722	Europe/Tallinn	524
+		Uujim		MN	03					48.9	89.61667	Asia/Hovd	0
+		Uubulan		MN	01					48.60885	101.93424	Asia/Ulaanbaatar	0

@@ -1,0 +1,19 @@
+zdunska wola		Zduńska Wola		PL	74					51.59915	18.93974	Europe/Warsaw	44515
+		Zdolbuniv		UA	19					50.52205	26.24823	Europe/Kyiv	24501
+		Zdzieszowice		PL	79					50.42482	18.12349	Europe/Warsaw	13401
+		Zdvinsk		RU	53					54.70473	78.67026	Asia/Novosibirsk	5539
+		Zdovbytsia		UA	19					50.499	26.24715	Europe/Kyiv	4858
+		Zduny		PL	86					51.6458	17.37694	Europe/Warsaw	4498
+		Zdiby		CZ	88					50.16799	14.45118	Europe/Prague	4088
+		Zdice		CZ	88					49.91207	13.97747	Europe/Prague	4047
+zdirec nad doubravou		Ždírec nad Doubravou		CZ	80					49.69662	15.81283	Europe/Prague	3064
+zdanice		Ždánice		CZ	78					49.06729	17.02751	Europe/Prague	2549
+		Zdounky		CZ	90					49.22771	17.31899	Europe/Prague	2055
+zdikov		Zdíkov		CZ	79					49.08456	13.69738	Europe/Prague	1616
+zdiar		Ždiar		SK	05					49.271	20.26239	Europe/Bratislava	1368
+		Zdorivka		UA	13					50.19857	30.25303	Europe/Kyiv	1340
+zdralovi		Ždralovi		HR	01					45.88449	16.8827	Europe/Zagreb	1311
+zdrapti		Zdrapți		RO	21					46.15612	22.86954	Europe/Bucharest	1294
+zdenci brdovecki		Zdenci Brdovečki		HR	20					45.86667	15.75	Europe/Zagreb	1169
+		Zdziechowice Drugie		PL	80					50.78478	22.10999	Europe/Warsaw	1091
+		Zdenci		HR	17					45.58917	17.95028	Europe/Zagreb	737

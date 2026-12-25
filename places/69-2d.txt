@@ -1,0 +1,5 @@
+		I-n-Tillit		ML	09					15.54611	-0.46056	Africa/Bamako	22100
+		I-n-Gall		NE	01					16.78778	6.93417	Africa/Niamey	10609
+		I-n-Ouagar		NE	06					14.9259	5.9763	Africa/Niamey	4000
+		I--Gaun		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.58819	80.73207	Asia/Kathmandu	0
+i-gau		I-Gāũ		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.58622	80.72835	Asia/Kathmandu	0

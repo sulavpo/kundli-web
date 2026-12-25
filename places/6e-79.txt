@@ -1,0 +1,197 @@
+		Nyala		SD	49					12.04888	24.88069	Africa/Khartoum	565734
+		Nyingchi		CN	14					29.64885	94.35509	Asia/Shanghai	200000
+		Nyzhnodniprovsk		UA	04					48.47546	35.1167	Europe/Kyiv	160123
+nyiregyhaza		Nyíregyháza		HU	18					47.95539	21.71671	Europe/Budapest	117689
+		Nyagatare		RW	11					-1.2952	30.3226	Africa/Kigali	100000
+		Nyaunglebin		MM	16					17.95363	96.72247	Asia/Yangon	89626
+		Nyeri		KE	44					-0.42013	36.94759	Africa/Nairobi	80081
+		Nyvky		UA	12					50.46461	30.40593	Europe/Kyiv	71700
+		Nyunzu		CD	29					-5.95609	28.01649	Africa/Lubumbashi	62565
+		Nyagan		RU	32					62.14056	65.39361	Asia/Yekaterinburg	52137
+		Nyaung-U		MM	08					21.20056	94.90827	Asia/Yangon	48528
+		Nysa		PL	79					50.47379	17.33437	Europe/Warsaw	47283
+		Nyaung		MM	17					16.83458	96.08796	Asia/Yangon	43828
+		Nyaungdon		MM	03					17.04459	95.63957	Asia/Yangon	40092
+nykoeping		Nyköping		SE	18					58.753	17.00788	Europe/Stockholm	38780
+		Nyahururu		KE	29					0.03813	36.36339	Africa/Nairobi	37650
+		Nyanza		RW	15					-2.35187	29.75089	Africa/Kigali	32016
+		Nyachera		UG	W					-0.9	30.41667	Africa/Kampala	30509
+nyemo		Nyêmo		CN	14					29.43736	90.14849	Asia/Shanghai	29989
+		Nyabitekeli		RW	14					-2.3541	29.0298	Africa/Kigali	29293
+nyuzen		Nyūzen		JP	42					36.93744	137.50059	Asia/Tokyo	25007
+		Nyalikungu		TZ	31					-3.18333	33.78333	Africa/Dar_es_Salaam	24648
+		Nyamira		KE	42					-0.56333	34.93583	Africa/Nairobi	24483
+		Nyandoma		RU	06					61.6718	40.21221	Europe/Moscow	22179
+		Nyamata		RW	11					-2.20419	30.14494	Africa/Kigali	21509
+		Nytva		RU	90					57.93771	55.34136	Asia/Yekaterinburg	20525
+nykobing falster		Nykøbing Falster		DK	20					54.76906	11.87425	Europe/Copenhagen	19976
+		Nyahuka		UG	W					0.675	29.9926	Africa/Kampala	19600
+		Nyimba		ZM	03					-14.55656	30.8149	Africa/Lusaka	19252
+		Nyakabindi		TZ	31					-2.63333	33.98333	Africa/Dar_es_Salaam	18428
+		Nyborg		DK	21					55.31274	10.78964	Europe/Copenhagen	17525
+		Nyzhnya Telychka		UA	12					50.38809	30.57487	Europe/Kyiv	17000
+		Nyamunuka		UG	W					-0.83487	30.09216	Africa/Kampala	16800
+		Nyon		CH	VD					46.38318	6.23955	Europe/Zurich	16797
+		Nyamuswa		TZ	08					-1.9	34.01667	Africa/Dar_es_Salaam	16507
+		Nyangao		TZ	07					-10.33333	39.28333	Africa/Dar_es_Salaam	16343
+		Nymburk		CZ	88					50.18605	15.04167	Europe/Prague	15795
+		Nyakahanga		TZ	19					-1.60333	31.14139	Africa/Dar_es_Salaam	14611
+nynaeshamn		Nynäshamn		SE	26					58.90337	17.94793	Europe/Stockholm	14532
+		Nyzhnya Krynka		UA	05					48.11376	38.15962	Europe/Kyiv	14253
+nyirbator		Nyírbátor		HU	18					47.83333	22.13333	Europe/Budapest	13434
+		Nyambunwa		KE	25					-0.67783	34.70722	Africa/Nairobi	13405
+		Nybro		SE	09					56.74461	15.90714	Europe/Stockholm	13039
+		Nyazepetrovsk		RU	13					56.03715	59.59852	Asia/Yekaterinburg	12717
+		Nyanguge		TZ	12					-2.55	33.2	Africa/Dar_es_Salaam	10746
+nyamti		Nyāmti		IN	19					14.14869	75.57641	Asia/Kolkata	10338
+		Nyurba		RU	63					63.28431	118.34975	Asia/Yakutsk	9972
+		Nyu-York		UA	05					48.33027	37.84114	Europe/Kyiv	9735
+nykobing mors		Nykøbing Mors		DK	19					56.79334	8.85282	Europe/Copenhagen	9033
+		Nyaung Waing		MM	17					16.66722	96.32301	Asia/Yangon	7988
+nyiradony		Nyíradony		HU	10					47.69746	21.91878	Europe/Budapest	7827
+nyergesujfalu		Nyergesújfalu		HU	12					47.76027	18.55694	Europe/Budapest	7667
+		Nykarleby		FI	15					63.52277	22.53073	Europe/Helsinki	7462
+		Nyons		FR	84					44.36082	5.14052	Europe/Paris	7330
+		Nykvarn		SE	26					59.17718	17.4323	Europe/Stockholm	7327
+		Nyrob		RU	90					60.733	56.72024	Asia/Yekaterinburg	7314
+		Nyyazow		TM	00					41.83926	60.13172	Asia/Ashgabat	7291
+		Nyzhnia Apsha		UA	25					48.00365	23.83286	Europe/Kyiv	7227
+nyirtelek		Nyírtelek		HU	18					48.01667	21.63333	Europe/Budapest	7138
+		Nyack		US	NY					41.09065	-73.91791	America/New_York	7004
+nyrany		Nýřany		CZ	87					49.71145	13.21185	Europe/Prague	6994
+		Nykvarn		SE	26					59.8	18.3	Europe/Stockholm	6032
+		Nyansiongo		KE	42					-0.7596	35.0148	Africa/Nairobi	5993
+nyrsko		Nýrsko		CZ	87					49.29387	13.14353	Europe/Prague	5023
+nykobing sjaelland		Nykøbing Sjælland		DK	20					55.92491	11.67109	Europe/Copenhagen	5002
+nyekladhaza		Nyékládháza		HU	04					47.98333	20.83333	Europe/Budapest	4939
+		Nyanga		ZW	01					-18.21667	32.75	Africa/Harare	4852
+nyirmada		Nyírmada		HU	18					48.06667	22.2	Europe/Budapest	4743
+		Nyzhni Sirohozy		UA	08					46.84585	34.37489	Europe/Kyiv	4700
+		Nyuksenitsa		RU	85					60.41159	44.23309	Europe/Moscow	4322
+nyiracsad		Nyíracsád		HU	10					47.6033	21.97208	Europe/Budapest	4047
+		Nyandiwa		KE	17					-0.72265	34.0591	Africa/Nairobi	4033
+		Nyva Trudova		UA	04					47.73088	33.62161	Europe/Kyiv	4004
+nyirabrany		Nyírábrány		HU	10					47.55311	22.02401	Europe/Budapest	3940
+nyul		Nyúl		HU	09					47.59047	17.68904	Europe/Budapest	3816
+nyaregyhaza		Nyáregyháza		HU	16					47.26175	19.50146	Europe/Budapest	3770
+		Nyangusu		KE	25					-0.93263	34.84421	Africa/Nairobi	3590
+		Nyan		CI	82					6.00996	-3.72554	Africa/Abidjan	3513
+		Nyzhnya Syrovatka		UA	21					50.77463	34.82923	Europe/Kyiv	3477
+nyirbogat		Nyírbogát		HU	18					47.8034	22.06561	Europe/Budapest	3336
+nyoroninge		Nyoroningé		CI	87					9.98227	-5.22131	Africa/Abidjan	3195
+		Nyssa		US	OR					43.87683	-116.99488	America/Boise	3175
+nyirpazony		Nyírpazony		HU	18					47.98333	21.8	Europe/Budapest	3162
+		Nyzhnye Selyshche		UA	25					48.19911	23.44757	Europe/Kyiv	3044
+nyirbogdany		Nyírbogdány		HU	18					48.05723	21.88242	Europe/Budapest	3039
+nyirbeltek		Nyírbéltek		HU	18					47.7	22.13333	Europe/Budapest	3021
+		Nyzhni Petrivtsi		UA	03					48.03055	25.72521	Europe/Kyiv	3004
+nyirlugos		Nyírlugos		HU	18					47.69315	22.04476	Europe/Budapest	3004
+		Nyampleu		CI	78					7.13954	-8.13745	Africa/Abidjan	2828
+		Nyzy		UA	21					50.78281	34.78441	Europe/Kyiv	2819
+nyirmeggyes		Nyírmeggyes		HU	18					47.91667	22.26667	Europe/Budapest	2757
+		Nyzhnii Verbizh		UA	06					48.50679	25.00146	Europe/Kyiv	2751
+		Nyaung Pin Thar		MM	17					16.48693	96.12407	Asia/Yangon	2684
+nyirkarasz		Nyírkarász		HU	18					48.09477	22.10463	Europe/Budapest	2395
+nyarlorinc		Nyárlőrinc		HU	01					46.86017	19.87836	Europe/Budapest	2384
+		Nyzhnia Duvanka		UA	14					49.58558	38.17233	Europe/Kyiv	2353
+		Nyzhnye		UA	14					48.77589	38.62198	Europe/Kyiv	2346
+		Nyaung Gon		MM	17					16.5418	95.90443	Asia/Yangon	2281
+		Nyborg		NO	46					60.46839	5.3358	Europe/Oslo	2264
+nyircsaholy		Nyírcsaholy		HU	18					47.90383	22.3363	Europe/Budapest	2251
+		Nyzhni Vorota		UA	25					48.77103	23.09775	Europe/Kyiv	2240
+nyrad		Nyråd		DK	20					55.00511	11.9606	Europe/Copenhagen	2224
+		Nyngan		AU	02					-31.56375	147.19373	Australia/Sydney	2203
+nyirtass		Nyírtass		HU	18					48.11667	22.03333	Europe/Budapest	2194
+nyirmartonfalva		Nyírmártonfalva		HU	10					47.58333	21.9	Europe/Budapest	2130
+nyirgyulaj		Nyírgyulaj		HU	18					47.88622	22.09781	Europe/Budapest	2130
+		Nyazura		ZW	01					-18.70587	32.16796	Africa/Harare	2110
+		Nyamanari		GM	04					13.33333	-13.86667	Africa/Banjul	2090
+		Nyda		RU	87					66.62472	72.92278	Asia/Yekaterinburg	2078
+		Nyatibo		CI	97					8.21162	-5.73784	Africa/Abidjan	2052
+		Nyaung Pin		MM	17					16.9222	96.327	Asia/Yangon	2049
+nydek		Nýdek		CZ	85					49.65609	18.75687	Europe/Prague	2047
+		Nyalas		MY	04					2.4338	102.4714	Asia/Kuala_Lumpur	2009
+nyirmihalydi		Nyírmihálydi		HU	18					47.73976	21.96445	Europe/Budapest	1997
+		Nyzhni Stanivtsi		UA	03					48.32055	25.56948	Europe/Kyiv	1990
+nyirvasvari		Nyírvasvári		HU	18					47.81667	22.18683	Europe/Budapest	1971
+		Nyangourala		CI	97					8.13664	-5.72554	Africa/Abidjan	1892
+nyakouoboue		Nyakouoboué		CI	95					5.90844	-5.77885	Africa/Abidjan	1778
+		Nyzhankovychi		UA	15					49.6797	22.8117	Europe/Kyiv	1725
+		Nyambadao		YT	97603					-12.89346	45.20214	Indian/Mayotte	1692
+		Nyora		AU	07					-38.33364	145.67248	Australia/Melbourne	1644
+		Nyoiseau		FR	52					47.71667	-0.91667	Europe/Paris	1588
+		Nyzhnie Bolotne		UA	25					48.26533	23.0902	Europe/Kyiv	1500
+		Nyangbo		CI	90					8.80612	-5.16358	Africa/Abidjan	1482
+		Nyaung Chaung		MM	17					16.63308	96.2218	Asia/Yangon	1474
+		Nyzhnia Viznytsia		UA	25					48.51611	22.76214	Europe/Kyiv	1453
+		Nyaungshwe		MM	08					20.66084	96.93405	Asia/Yangon	1300
+		Nyaung Ngoke To		MM	17					16.72757	96.13958	Asia/Yangon	1256
+		Nysted		DK	20					54.66513	11.73426	Europe/Copenhagen	1237
+		Nyakhachava		BY	01					52.644	25.2027	Europe/Minsk	1200
+		Nyzhnii Bystryi		UA	25					48.3603	23.52934	Europe/Kyiv	1195
+		Nyaung Pin		MM	17					16.62525	96.15058	Asia/Yangon	1141
+		Nyzhnii Studenyi		UA	25					48.70116	23.36437	Europe/Kyiv	1124
+		Nyzhnii Dubovets		UA	25					48.15849	23.89995	Europe/Kyiv	1121
+		Nyhammar		SE	10					60.28333	14.96667	Europe/Stockholm	1052
+nymfes		Nýmfes		GR	ESYE22					39.75594	19.78492	Europe/Athens	1033
+		Nyrkiv		UA	22					48.81433	25.59909	Europe/Kyiv	1013
+		Nyaung Ngu		MM	17					16.46815	96.0437	Asia/Yangon	1008
+		Nyzhnoteple		UA	14					48.79802	39.35073	Europe/Kyiv	0
+nyak		Nyāk		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.44352	84.89368	Asia/Kathmandu	0
+nyamdo		Nyāmḍo		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.23796	83.95722	Asia/Kathmandu	0
+		Nyalindung		ID	30					-7.0426	106.9442	Asia/Jakarta	0
+		Nyagassola		GN	K					12.31667	-9.11667	Africa/Conakry	0
+		Nyanga		CG	07					-2.91408	11.88751	Africa/Brazzaville	0
+		Nyalek		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.30455	80.54267	Asia/Kathmandu	0
+		Nyaulad		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04387	80.42631	Asia/Kathmandu	0
+		Nyaupane Tol		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.19256	82.3493	Asia/Kathmandu	0
+		Nyaupani		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.92677	82.1431	Asia/Kathmandu	0
+		Nyunada		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.75785	80.46188	Asia/Kathmandu	0
+		Nyaute		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.73723	80.54935	Asia/Kathmandu	0
+		Nyargaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77322	84.93018	Asia/Kathmandu	0
+		Nyaupanegaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.79632	84.90002	Asia/Kathmandu	0
+		Nyuridanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.98365	83.06466	Asia/Kathmandu	0
+		Nyagal		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.6755	86.09593	Asia/Kathmandu	0
+		Nyaupanegaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.9203	84.72583	Asia/Kathmandu	0
+		Nyak		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.44472	84.89228	Asia/Kathmandu	0
+		Nyasikhola		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.76559	81.99383	Asia/Kathmandu	0
+		Nyalu Lagna		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.16394	81.70969	Asia/Kathmandu	0
+		Nyam		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.09512	81.39877	Asia/Kathmandu	0
+		Nyaupanetol		NP	1	Jhapa	झापा	Koshi	कोशी	26.60666	87.66555	Asia/Kathmandu	0
+		Nyopane		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.26102	83.28019	Asia/Kathmandu	0
+		Nyaulad		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9212	80.71385	Asia/Kathmandu	0
+		Nyaulad		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.89918	80.81068	Asia/Kathmandu	0
+		Nyalpani		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.28571	83.13507	Asia/Kathmandu	0
+		Nyaulad		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.86515	80.87677	Asia/Kathmandu	0
+		Nyaulad		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.86288	80.87389	Asia/Kathmandu	0
+		Nyas		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.23581	84.02298	Asia/Kathmandu	0
+		Nyaupane		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.54972	85.55538	Asia/Kathmandu	0
+		Nyaule		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.96769	86.80135	Asia/Kathmandu	0
+		Nyoupanegaun		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.59363	85.33671	Asia/Kathmandu	0
+		Nyaupanegaun		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.1972	84.61019	Asia/Kathmandu	0
+		Nyureni		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.40778	85.06745	Asia/Kathmandu	0
+		Nyamsedum		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.55961	84.96523	Asia/Kathmandu	0
+		Nyamdo		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.23912	83.95093	Asia/Kathmandu	0
+		Nyila		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.03433	83.85107	Asia/Kathmandu	0
+		Nyuchet		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.02001	85.13179	Asia/Kathmandu	0
+		Nyaupanegaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.79659	85.10634	Asia/Kathmandu	0
+		Nyaupani		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87447	85.38645	Asia/Kathmandu	0
+		Nyaule		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.29982	86.66106	Asia/Kathmandu	0
+		Nyaupanegaun		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.92078	83.45334	Asia/Kathmandu	0
+		Nyaule		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.27484	83.72801	Asia/Kathmandu	0
+		Nyaulekholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.50886	82.46018	Asia/Kathmandu	0
+		Nyunekhor		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41605	80.78092	Asia/Kathmandu	0
+		Nyure		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.14188	86.00729	Asia/Kathmandu	0
+		Nyaule		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.11974	86.19488	Asia/Kathmandu	0
+		Nyawar Tol		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.55573	81.86764	Asia/Kathmandu	0
+		Nyaulikholagaun		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.55701	81.74356	Asia/Kathmandu	0
+		Nyawore		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.15745	83.7823	Asia/Kathmandu	0
+		Nyarthum		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.03341	84.11655	Asia/Kathmandu	0
+		Nyaule		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.85606	87.10471	Asia/Kathmandu	0
+		Nyoupanegaun		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.70376	85.42294	Asia/Kathmandu	0
+nyabu		Nyābu		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.67861	85.46833	Asia/Kathmandu	0
+nyopanegau		Nyopānegāũ		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.70278	85.42583	Asia/Kathmandu	0
+nyopanegau		Nyopānegāũ		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.59281	85.33364	Asia/Kathmandu	0
+nyaupane		Nyaupāne		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.92485	82.14141	Asia/Kathmandu	0
+nyuridada		Nyuri̇̄ḍā̃ḍā		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.98238	83.06298	Asia/Kathmandu	0
+nyargau		Nyārgāũ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77275	84.92507	Asia/Kathmandu	0

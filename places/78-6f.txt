@@ -1,0 +1,58 @@
+		Xochimilco		MX	09					19.25465	-99.10356	America/Mexico_City	442178
+xo'jayli shahri		Xo‘jayli Shahri		UZ	09					42.40881	59.44544	Asia/Samarkand	67800
+xom cai nuoc		Xóm Cái Nước		VN	91					9.8	105.1	Asia/Ho_Chi_Minh	54397
+		Xonobod		UZ	01					40.8026	72.97499	Asia/Tashkent	44000
+xom my xuan		Xóm Mỹ Xuân		VN	79					10.61667	107.06667	Asia/Ho_Chi_Minh	32345
+		Xoxocotla		MX	17					18.6856	-99.24579	America/Mexico_City	21074
+xonacatlan		Xonacatlán		MX	15					19.40455	-99.53004	America/Mexico_City	20680
+xo'jaobod		Xo‘jaobod		UZ	01					40.66886	72.56002	Asia/Tashkent	20200
+		Xochitepec		MX	17					18.78161	-99.23091	America/Mexico_City	19164
+		Xocotla		MX	30					19.01479	-97.10071	America/Mexico_City	7168
+xom ben cui		Xóm Bến Củi		VN	80					11.26667	106.35	Asia/Ho_Chi_Minh	5150
+		Xochitlan Todos Santos		MX	21					18.70395	-97.77609	America/Mexico_City	5097
+xocotlan		Xocotlán		MX	15					19.51758	-98.84623	America/Mexico_City	5082
+xochihuehuetlan		Xochihuehuetlán		MX	12					17.90601	-98.48746	America/Mexico_City	4859
+		Xochistlahuaca		MX	12					16.79436	-98.24106	America/Mexico_City	4152
+		Xocoyucan		MX	29					19.30932	-98.37471	America/Mexico_City	3628
+		Xochipala		MX	12					17.81212	-99.63947	America/Mexico_City	3620
+		Xocchel		MX	31					20.833	-89.1826	America/Merida	3229
+		Xoloateno		MX	21					19.83111	-97.36944	America/Mexico_City	3022
+xom muoi lam		Xóm Mười Lăm		VN	40					19.2232	105.65717	Asia/Bangkok	2855
+		Xolotla		MX	21					20.25801	-98.13325	America/Mexico_City	2770
+		Xonocuautla		MX	21					19.78873	-97.51627	America/Mexico_City	2644
+xochitlan		Xochitlán		MX	17					18.884	-98.81541	America/Mexico_City	2606
+		Xochimilco		MX	21					18.84167	-97.72583	America/Mexico_City	2572
+		Xochiltepec		MX	05					15.12762	-92.43367	America/Mexico_City	2563
+		Xocen		MX	31					20.5977	-88.1643	America/Merida	2407
+xochinanacatlan		Xochinanacatlán		MX	21					20.19482	-97.89765	America/Mexico_City	2365
+		Xoxocotla		MX	30					18.64658	-97.15244	America/Mexico_City	2362
+		Xonalpu		MX	21					20.12833	-97.61056	America/Mexico_City	2100
+		Xoteapan		MX	30					18.43381	-95.26564	America/Mexico_City	2033
+		Xoxonacatla		MX	21					20.0075	-97.94056	America/Mexico_City	2007
+xochitlan		Xochitlán		MX	13					20.29565	-99.18712	America/Mexico_City	1869
+		Xopilapa		MX	30					18.50472	-97.07944	America/Mexico_City	1833
+xocotepec		Xocotepéc		MX	21					19.36758	-97.17093	America/Mexico_City	1677
+		Xocoyolzintla		MX	12					17.71278	-98.98194	America/Mexico_City	1566
+		Xochapa		MX	12					17.3826	-98.44975	America/Mexico_City	1565
+		Xonrupt-Longemer		FR	44					48.08223	6.92944	Europe/Paris	1542
+		Xochiatipan		MX	13					20.83501	-98.28576	America/Mexico_City	1532
+		Xochicuautla		MX	21					20.05377	-97.88912	America/Mexico_City	1464
+		Xochitlaxco (San Baltazar)		MX	21					19.94139	-97.86361	America/Mexico_City	1414
+		Xohuayan		MX	31					20.18805	-89.38319	America/Merida	1405
+		Xochiltepec		MX	21					18.65095	-98.3445	America/Mexico_City	1385
+		Xochicalco (Cirenio Longares)		MX	17					18.78722	-99.29944	America/Mexico_City	1361
+		Xochitepec		MX	12					17.1825	-99.22639	America/Mexico_City	1356
+		Xochitonalco		MX	20					18.09443	-96.84848	America/Mexico_City	1345
+		Xochimilco		MX	30					20.86225	-98.07026	America/Mexico_City	1334
+xochicoatlan		Xochicoatlán		MX	13					20.7772	-98.6799	America/Mexico_City	1254
+		Xoxolpa		MX	13					20.87564	-98.42381	America/Mexico_City	1197
+		Xolostitla de Morelos (Xolostitla)		MX	13					20.06639	-98.63861	America/Mexico_City	1179
+		Xochitepec		MX	21					18.22833	-98.87611	America/Mexico_City	1135
+		Xococapa		MX	30					20.80917	-98.35118	America/Mexico_City	1105
+		Xochiapulco		MX	21					19.8211	-97.65947	America/Mexico_City	1066
+		Xoconoxtle el Grande		MX	11					20.93891	-100.98101	America/Mexico_City	1014
+		Xoampolco		MX	30					19.76055	-97.22965	America/Mexico_City	1009
+		Xonqa		UZ	05					41.47783	60.78146	Asia/Samarkand	0
+		Xove		ES	58					43.68656	-7.5113	Europe/Madrid	0
+		Xochiapa		MX	30					17.66354	-95.73494	America/Mexico_City	0
+		Xoixar		CN	14					27.903	91.903	Asia/Shanghai	0

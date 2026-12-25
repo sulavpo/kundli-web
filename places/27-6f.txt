@@ -1,0 +1,5 @@
+'omer		‘Omer		IL	01					31.26489	34.84766	Asia/Jerusalem	7530
+'omman		‘Ommān		IR	09					35.33393	49.11004	Asia/Tehran	2305
+		'Ohonua		TO	EU					-21.34135	-174.95656	Pacific/Tongatapu	1466
+'olesh		‘Olesh		IL	02					32.33199	34.98558	Asia/Jerusalem	1382
+'oma'o		‘Ōma‘o		US	HI					21.92581	-159.48818	Pacific/Honolulu	1301

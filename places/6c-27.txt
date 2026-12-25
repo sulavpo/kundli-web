@@ -1,0 +1,60 @@
+		L'Hospitalet de Llobregat		ES	56					41.35967	2.10028	Europe/Madrid	257038
+		L'Amoreaux		CA	08					43.79572	-79.31408	America/Toronto	43993
+		l'Antiga Esquerra de l'Eixample		ES	56					41.38939	2.15517	Europe/Madrid	41872
+		L'Aquila		IT	01					42.35055	13.39954	Europe/Rome	33691
+l'arbaa nait irathen		L’Arbaa Naït Irathen		DZ	14					36.63112	4.19864	Africa/Algiers	30609
+l'hay-les-roses		L'Haÿ-les-Roses		FR	11					48.77935	2.33729	Europe/Paris	29703
+l'govskiy		L’govskiy		RU	41					51.63069	35.2775	Europe/Moscow	23500
+l'alfas del pi		l'Alfàs del Pi		ES	60					38.58055	-0.10321	Europe/Madrid	21011
+l'ile-bizard-sainte-genevieve		L'Île-Bizard–Sainte-Geneviève		CA	10					45.49391	-73.8956	America/Toronto	19857
+		L'Eliana		ES	60					39.56667	-0.53333	Europe/Madrid	18050
+		L'Isle-sur-la-Sorgue		FR	93					43.91971	5.05141	Europe/Paris	16968
+		L'Ancienne-Lorette		CA	10					46.79392	-71.35191	America/Toronto	16516
+		L'Assomption		CA	10					45.82318	-73.4294	America/Toronto	15906
+		L'Ariane		FR	93					43.74726	7.30024	Europe/Paris	14676
+l'etang-sale		L'Étang-Salé		RE	RE					-21.25	55.38333	Indian/Reunion	13836
+		L'Archet		FR	93					43.69415	7.2329	Europe/Paris	12212
+		L'Union		FR	76					43.66042	1.48264	Europe/Paris	12139
+		L'Isle-d'Abeau		FR	84					45.6196	5.22466	Europe/Paris	12033
+l'alcudia		L'Alcúdia		ES	60					39.19717	-0.50537	Europe/Madrid	11938
+l'vovskiy		L’vovskiy		RU	47					55.31872	37.52337	Europe/Moscow	11202
+		L'Isle-Adam		FR	11					49.10744	2.22818	Europe/Paris	11160
+		l'Alcora		ES	60					40.06667	-0.2	Europe/Madrid	10430
+		l'Escala		ES	56					42.12562	3.13261	Europe/Madrid	10417
+l'ile-perrot		L'Île-Perrot		CA	10					45.38338	-73.9492	America/Toronto	9927
+		L'Isle-Jourdain		FR	76					43.6122	1.0866	Europe/Paris	8729
+l'escalier		L’Escalier		MU	14					-20.47	57.61222	Indian/Mauritius	7899
+		L'Olleria		ES	60					38.91667	-0.55	Europe/Madrid	7648
+		L'Entregu/El Entrego		ES	34					43.28752	-5.638	Europe/Madrid	7400
+l'ametlla del valles		L'Ametlla del Vallès		ES	56					41.66667	2.26667	Europe/Madrid	7319
+l'ile-saint-denis		L'Île-Saint-Denis		FR	11					48.93666	2.33944	Europe/Paris	7061
+l'ang		L’ang		KH	21					10.74494	104.34578	Asia/Phnom_Penh	6772
+		L'Arbresle		FR	84					45.83556	4.61694	Europe/Paris	6398
+		L'Estaque		FR	93					43.36385	5.30854	Europe/Paris	6391
+l'ile-d'yeu		L'Île-d'Yeu		FR	52					46.72515	-2.34936	Europe/Paris	4850
+l'alcudia de crespins		L'Alcúdia de Crespìns		ES	60					38.96667	-0.58333	Europe/Madrid	4786
+l'etang-la-ville		L'Étang-la-Ville		FR	11					48.86954	2.05732	Europe/Paris	4641
+l'epiphanie		L'Épiphanie		CA	10					45.85008	-73.48246	America/Toronto	4606
+		L'Islet-sur-Mer		CA	10					47.12868	-70.3707	America/Toronto	3803
+		L'Ange-Gardien		CA	10					46.91976	-71.08253	America/Toronto	3634
+		l'Estartit		ES	56					42.0534	3.19767	Europe/Madrid	2962
+l'ile-rousse		L'Île-Rousse		FR	94					42.63371	8.93764	Europe/Paris	2774
+l'etrat		L'Étrat		FR	84					45.4861	4.37586	Europe/Paris	2642
+		L'Ampolla		ES	56					40.81235	0.71008	Europe/Madrid	2441
+l'escarene		L'Escarène		FR	93					43.83492	7.35542	Europe/Paris	2384
+		L'Esquirol		ES	56					42.03333	2.36667	Europe/Madrid	2165
+		L'Isle-en-Dodon		FR	76					43.38153	0.83526	Europe/Paris	2034
+		L'Anse		US	MI					46.7566	-88.45291	America/Detroit	1934
+		L'Ajoupa-Bouillon		MQ	MQ					14.82094	-61.11749	America/Martinique	1815
+l'ile-bouchard		L'Île-Bouchard		FR	24					47.11667	0.41667	Europe/Paris	1754
+l'govskoye		L’govskoye		UA	11					45.09801	34.9577	Europe/Simferopol	1605
+		L'Orignal		CA	08					45.6198	-74.6915	America/Toronto	1450
+		L'Alqueria de la Comtessa		ES	60					38.93333	-0.15	Europe/Madrid	1418
+		L'Isle-Verte		CA	10					48.01347	-69.34064	America/Toronto	1356
+l'abbayee		L’Abbayée		LC	03					13.92715	-60.97193	America/St_Lucia	1355
+		L'Escale		FR	93					44.08162	6.02379	Europe/Paris	1282
+		L'Ascension-de-Notre-Seigneur		CA	10					48.68339	-71.6658	America/Toronto	1134
+		L'Isle-aux-Coudres		CA	10					47.37082	-70.40288	America/Toronto	1116
+l'gov		L’gov		RU	41					51.68925	35.28449	Europe/Moscow	0
+		L'Abbaye		CH	VD					46.64966	6.31907	Europe/Zurich	0
+		l'Ametlla de Mar		ES	56					40.9	0.8	Europe/Madrid	0

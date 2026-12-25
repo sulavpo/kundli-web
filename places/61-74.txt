@@ -1,0 +1,494 @@
+		Athens		GR	ESYE31					37.98376	23.72784	Europe/Athens	664046
+		Atlanta		US	GA					33.749	-84.38798	America/New_York	510823
+atasehir		Ataşehir		TR	34					40.9833	29.1167	Europe/Istanbul	361615
+		Atyrau		KZ	06					47.1048	51.88427	Asia/Atyrau	290700
+		Athlone		ZA	11					-33.96722	18.50214	Africa/Johannesburg	237414
+		Atani		NG	25					6.01277	6.74768	Africa/Lagos	230000
+		Atsugi		JP	19					35.44272	139.36931	Asia/Tokyo	223960
+		Atsiaman		GH	01					5.69775	-0.32824	Africa/Accra	202932
+		Atibaia		BR	27					-23.11694	-46.55028	America/Sao_Paulo	158647
+		Attock City		PK	04					33.76671	72.35977	Asia/Karachi	141945
+		Athens		US	GA					33.96095	-83.37794	America/New_York	127315
+		Atbara		SD	53					17.70217	33.98638	Africa/Khartoum	112021
+		Atlixco		MX	21					18.90815	-98.43613	America/Mexico_City	86690
+		Atlantis		ZA	11					-33.56668	18.48335	Africa/Johannesburg	82736
+		Atambua		ID	18					-9.10611	124.8925	Asia/Makassar	82196
+		Athi River		KE	31					-1.4563	36.97826	Africa/Nairobi	81302
+atakpame		Atakpamé		TG	25					7.53333	1.13333	Africa/Lome	80683
+		Attili		IN	02					16.7	81.6	Asia/Kolkata	68196
+		Atascocita		US	TX					29.99883	-95.1766	America/Chicago	65844
+		Attur		IN	25					11.59414	78.60143	Asia/Kolkata	61793
+		At Tall		SY	08					33.61033	36.3107	Asia/Damascus	55561
+		Athani		IN	19					16.72613	75.06421	Asia/Kolkata	47842
+atrauli		Atraulī		IN	36					28.02964	78.28571	Asia/Kolkata	47512
+		Atalaia		BR	02					-9.50194	-36.02278	America/Maceio	47365
+at tall al kabir		At Tall al Kabīr		EG	14					30.54323	31.78504	Africa/Cairo	46962
+		Atarra		IN	36					25.28618	80.57155	Asia/Kolkata	46168
+at taj		At Tāj		LY	65					24.20487	23.2857	Africa/Tripoli	46050
+		Attleboro		US	MA					41.94454	-71.28561	America/New_York	44284
+		Athiyannur		IN	13					8.393	77.06371	Asia/Kolkata	40712
+		Atlantic City		US	NJ					39.36415	-74.42306	America/New_York	39260
+at tarif		Aţ Ţārif		EG	13					25.73826	32.63684	Africa/Cairo	38871
+		Attingal		IN	13					8.69609	76.81507	Asia/Kolkata	37346
+		Ataq		YE	05					14.53767	46.83187	Asia/Aden	37315
+atmakur		Atmakūr		IN	02					15.88109	78.58704	Asia/Kolkata	35137
+		Atbasar		KZ	03					51.80854	68.35823	Asia/Almaty	34797
+		Atami		JP	37					35.08834	139.05325	Asia/Tokyo	34233
+		Atebubu		GH	14					7.75537	-0.98085	Africa/Accra	32641
+		Athis-Mons		FR	11					48.70522	2.39147	Europe/Paris	31225
+		Atar		MR	07					20.51875	-13.04637	Africa/Nouakchott	31133
+atamaria		Atamaría		ES	31					37.59989	-0.80682	Europe/Madrid	30000
+		Ati		TD	01					13.2138	18.3393	Africa/Ndjamena	29867
+		Atascadero		US	CA					35.48942	-120.67073	America/Los_Angeles	29819
+		Atronie		GH	13					7.15341	-2.40496	Africa/Accra	29748
+		Atimonan		PH	40					14.0027	121.92078	Asia/Manila	29356
+		Atwater		US	CA					37.34772	-120.60908	America/Los_Angeles	29237
+atasehir		Ataşehir		TR	35					38.48855	27.06132	Europe/Istanbul	28864
+		Atholi		IN	13					11.38853	75.7597	Asia/Kolkata	28213
+		Atkarsk		RU	67					51.88056	45.00609	Europe/Saratov	27554
+atfih		Aţfīḩ		EG	08					29.4075	31.2525	Africa/Cairo	26943
+		Atotonilco el Alto		MX	14					20.55084	-102.50822	America/Mexico_City	26874
+		Ath		BE	WAL					50.62937	3.77801	Europe/Brussels	26681
+at'aye		Āt’aye		ET	46					10.35028	39.93626	Africa/Addis_Ababa	26300
+at tafilah		Aţ Ţafīlah		JO	12					30.83752	35.60442	Asia/Amman	25429
+		Athens		US	OH					39.32924	-82.10126	America/New_York	25044
+		Athens		US	AL					34.80243	-86.97219	America/Chicago	24966
+		Attendorn		DE	07					51.12645	7.90333	Europe/Berlin	24773
+		Athlone		IE	L					53.42278	-7.93722	Europe/Dublin	22869
+		Atlacomulco de Fabela		MX	15					19.79983	-99.8744	America/Mexico_City	22774
+ath thumamah sab'ah wa arba'un		Ath Thumāmah Sab‘ah wa Arba‘ūn		QA	01					25.23903	51.56333	Asia/Qatar	22284
+ath thumamah sittah wa arba'un		Ath Thumāmah Sittah wa Arba‘ūn		QA	01					25.23404	51.54053	Asia/Qatar	22284
+ath thumamah khamsun		Ath Thumāmah Khamsūn		QA	01					25.21958	51.55323	Asia/Qatar	22284
+		Attimarappatti		IN	25					8.73988	78.10534	Asia/Kolkata	22218
+		Atherton		GB	ENG					53.52371	-2.49354	Europe/London	22000
+atoyac de alvarez		Atoyac de Álvarez		MX	12					17.20667	-100.43306	America/Mexico_City	21407
+at taraf		Aţ Ţaraf		SA	06					25.36232	49.72757	Asia/Riyadh	21386
+		Attibele		IN	19					12.77809	77.77259	Asia/Kolkata	20532
+		Atima		HN	16					14.93253	-88.48965	America/Tegucigalpa	17648
+		Atuntaqui		EC	11					0.32759	-78.21908	America/Guayaquil	17456
+athagarh		Āthagarh		IN	21					20.51999	85.62965	Asia/Kolkata	17304
+		Atalaya		PE	25					-10.73067	-73.75867	America/Lima	16700
+		Atsabe		TL	ER					-8.925	125.39806	Asia/Dili	16304
+		Atalaia do Norte		BR	04					-4.36652	-70.19186	America/Eirunepe	15892
+		Atwater Village		US	CA					34.1164	-118.25646	America/Los_Angeles	15455
+		Atarfe		ES	51					37.22479	-3.68686	Europe/Madrid	15399
+athieme		Athiémé		BJ	15					6.5808	1.6696	Africa/Porto-Novo	15195
+		At-Bashi		KG	04					41.16951	75.80099	Asia/Bishkek	14655
+at turrah		Aţ Ţurrah		JO	18					32.63979	35.98943	Asia/Amman	14619
+		Attayampatti		IN	25					11.53272	78.05363	Asia/Kolkata	13852
+ataleia		Ataléia		BR	15					-18.04361	-41.11	America/Sao_Paulo	13736
+		Athens		US	TN					35.44285	-84.59299	America/New_York	13688
+		Ataco		CO	28					3.59147	-75.38178	America/Bogota	13470
+		Atlantic Beach		US	FL					30.33441	-81.3987	America/New_York	13193
+		Atakent		KZ	10					40.84782	68.50643	Asia/Almaty	12895
+		Athens		US	TX					32.20487	-95.85552	America/Chicago	12788
+		Atabey		TR	33					37.95083	30.63861	Europe/Istanbul	12658
+		Atuncolla		PE	21					-15.68865	-70.14392	America/Lima	12654
+at tayyibah		Aţ Ţayyibah		JO	18					32.54304	35.71756	Asia/Amman	12615
+		Atco		US	NJ					39.76984	-74.88739	America/New_York	12350
+		Athmallik		IN	21					20.72115	84.53514	Asia/Kolkata	12298
+atmakur		Atmākūr		IN	40					16.33802	77.80855	Asia/Kolkata	12297
+		Athner		IN	35					21.62382	77.91523	Asia/Kolkata	11915
+attur		Attūr		IN	25					8.3224	77.25575	Asia/Kolkata	11910
+		Atraulia		IN	36					26.3333	82.94727	Asia/Kolkata	11847
+		Atlit		IL	04					32.68889	34.94236	Asia/Jerusalem	11611
+		Atescatempa		GT	11					14.1755	-89.74184	America/Guatemala	11543
+		Attard		MT	01					35.88967	14.4425	Europe/Malta	11377
+		Atherstone		GB	ENG					52.57536	-1.54693	Europe/London	11259
+		Atru		IN	24					24.87686	76.66105	Asia/Kolkata	11141
+		Atrobou		CI	82					6.09021	-4.0589	Africa/Abidjan	11091
+		Attippattu		IN	25					13.26329	80.2911	Asia/Kolkata	11034
+		Atlautla		MX	15					19.02188	-98.77859	America/Mexico_City	10967
+		Atamanovka		RU	93					51.92934	113.64393	Asia/Chita	10904
+		Atencingo		MX	21					18.51347	-98.60542	America/Mexico_City	10879
+		Atchison		US	KS					39.56305	-95.12164	America/Chicago	10712
+		Attleborough		GB	ENG					52.51779	1.01572	Europe/London	10549
+		Atilio Vivacqua		BR	08					-20.91417	-41.19833	America/Sao_Paulo	10540
+		Atarrabia		ES	32					42.8323	-1.60735	Europe/Madrid	10341
+		Atmore		US	AL					31.02379	-87.49387	America/Chicago	10049
+attanur		Attanūr		IN	25					11.50061	78.13557	Asia/Kolkata	9827
+		Attleborough		GB	ENG					52.51293	-1.45487	Europe/London	9817
+		Athy		IE	L					52.99139	-6.98028	Europe/Dublin	9677
+attinguie		Attinguié		CI	82					6.06445	-4.5485	Africa/Abidjan	9587
+		Atiquizaya		SV	01					13.97694	-89.7525	America/El_Salvador	9476
+attinguie		Attinguié		CI	93					5.46739	-4.18549	Africa/Abidjan	9455
+		Atauro		TL	DI					-8.26667	125.60139	Asia/Dili	9274
+		Atoka		US	TN					35.44119	-89.77814	America/Chicago	9064
+		Athelstone		AU	05					-34.87019	138.6999	Australia/Adelaide	8992
+		Atripalda		IT	04					40.91867	14.82721	Europe/Rome	8974
+		Atzacan		MX	30					18.90724	-97.08307	America/Mexico_City	8947
+		Atwell		AU	08					-32.14346	115.86528	Australia/Perth	8926
+		Attnang-Puchheim		AT	04					48.00833	13.71667	Europe/Vienna	8908
+at tarfah		Aţ Ţarfah		QA	01					25.37335	51.48992	Asia/Qatar	8882
+attani		Attāni		IN	25					11.52205	77.51219	Asia/Kolkata	8430
+		Attippatti		IN	25					9.49389	78.12711	Asia/Kolkata	8384
+		Atouguia da Baleia		PT	13					39.33814	-9.3263	Europe/Lisbon	8313
+		Athol		US	MA					42.59592	-72.22675	America/New_York	8265
+		Atakent		TR	32					36.40067	34.0579	Europe/Istanbul	8195
+		Atotonilco de Tula		MX	13					20.00731	-99.22012	America/Mexico_City	8154
+		Athus		BE	WAL					49.56475	5.83736	Europe/Brussels	8028
+		Athhmuqam		PK	06					34.58887	73.91306	Asia/Karachi	8000
+		Atlatlahucan		MX	17					18.93599	-98.89703	America/Mexico_City	7941
+at tubi		At Tūbī		SA	06					26.55778	49.99167	Asia/Riyadh	7740
+		Aterazawa		JP	44					38.38431	140.21189	Asia/Tokyo	7646
+		Ateli Mandi		IN	10					28.1008	76.2598	Asia/Kolkata	7619
+atca		Atça		TR	09					37.88859	28.21528	Europe/Istanbul	7602
+		Atherton		AU	04					-17.26864	145.47522	Australia/Brisbane	7576
+atatuerk		Atatürk		TR	04					39.234	42.85863	Europe/Istanbul	7349
+		Atotonilco el Grande		MX	13					20.28672	-98.669	America/Mexico_City	7261
+		Atotonilquillo		MX	14					20.39199	-103.12363	America/Mexico_City	7249
+atizapan		Atizapán		MX	15					19.25	-99.55	America/Mexico_City	7243
+		Atherton		US	CA					37.46133	-122.19774	America/Los_Angeles	7167
+atvidaberg		Åtvidaberg		SE	16					58.20152	15.9977	Europe/Stockholm	7014
+		Atenas		CR	01					9.97489	-84.37886	America/Costa_Rica	7014
+		Atayurt		TR	32					36.38364	34.02232	Europe/Istanbul	6876
+		Atlantic		US	IA					41.4036	-95.01388	America/Chicago	6833
+		Atkinson		US	NH					42.83842	-71.147	America/New_York	6782
+		Atequiza		MX	14					20.39519	-103.13882	America/Mexico_City	6498
+		Atempan		MX	21					19.83945	-97.45855	America/Mexico_City	6457
+		Atulayan		PH	02					17.6648	121.6937	Asia/Manila	6374
+		Atakent		TR	35					38.46309	27.08865	Europe/Istanbul	6332
+		Atitalaquia		MX	13					20.05959	-99.22168	America/Mexico_City	6322
+		Attadale		AU	08					-32.02489	115.802	Australia/Perth	6196
+		Atoyatempan		MX	21					18.81925	-97.9139	America/Mexico_City	6154
+		Atliaca		MX	12					17.6517	-99.37478	America/Mexico_City	5997
+		Atyashevo		RU	46					54.56443	46.06905	Europe/Moscow	5935
+		Attalla		US	AL					34.02176	-86.08859	America/Chicago	5899
+		Atri		IT	01					42.57642	13.98899	Europe/Rome	5854
+		Atlanta		US	TX					33.11374	-94.16435	America/Chicago	5605
+atlantida		Atlántida		UY	02					-34.7719	-55.7584	America/Montevideo	5562
+		Atemajac de Brizuela		MX	14					20.14069	-103.72763	America/Mexico_City	5457
+atsipopoulo		Atsipópoulo		GR	ESYE43					35.35253	24.43378	Europe/Athens	5417
+athienou		Athíenou		CY	03					35.06183	33.54166	Asia/Nicosia	5202
+		Atoluca		MX	21					19.855	-97.35361	America/Mexico_City	5187
+		Atkaracalar		TR	82					40.81593	33.07556	Europe/Istanbul	5088
+		Atameken		KZ	12510144					44.21321	80.20605	Asia/Almaty	5081
+		Atoyac		MX	14					20.00943	-103.51674	America/Mexico_City	5052
+atany		Átány		HU	11					47.61559	20.36247	Europe/Budapest	5044
+		Atlasovo		RU	92					55.6065	159.64266	Asia/Kamchatka	5000
+atalanti		Atalánti		GR	ESYE24					38.65111	22.99917	Europe/Athens	4978
+		Atlatongo		MX	15					19.66641	-98.90468	America/Mexico_City	4913
+atyra		Atyrá		PY	08					-25.2794	-57.17289	America/Asuncion	4768
+attosse		Attossè		CI	96					6.8751	-5.86769	Africa/Abidjan	4701
+		Atala		FI	06					61.50283	23.90685	Europe/Helsinki	4679
+atgaon		Ātgāon		BD	87					25.77171	88.50297	Asia/Dhaka	4654
+attiegouakro		Attiégouakro		CI	98					6.77402	-5.11411	Africa/Abidjan	4537
+		Atexcatzingo		MX	29					19.46882	-98.14716	America/Mexico_City	4504
+		Attert		BE	WAL					49.75035	5.78634	Europe/Brussels	4491
+		Athenry		IE	C					53.29639	-8.74306	Europe/Dublin	4445
+		Atessa		IT	01					42.07018	14.45049	Europe/Rome	4410
+atatuerk		Atatürk		TR	04					39.54673	43.69379	Europe/Istanbul	4392
+		Atlantic Highlands		US	NJ					40.40789	-74.03431	America/New_York	4311
+		Attapeu		LA	01					14.81071	106.83184	Asia/Vientiane	4297
+		At-Taybeh		JO	19					30.25125	35.4657	Asia/Amman	4265
+		Atlacholoaya		MX	17					18.74315	-99.22628	America/Mexico_City	4131
+		Atemar		RU	46					54.18097	45.40909	Europe/Moscow	4052
+		Atalaia		BR	18					-23.15111	-52.05444	America/Sao_Paulo	3980
+		Atipuluhan		PH	06					10.51336	122.9621	Asia/Manila	3940
+		Atamanskaya		RU	38					46.1773	39.6358	Europe/Moscow	3930
+		Atan		NG	16					6.6647	3.09166	Africa/Lagos	3907
+		Atig		RU	71					56.69307	59.42271	Asia/Yekaterinburg	3842
+		Atlzayanca		MX	29					19.43111	-97.79556	America/Mexico_City	3826
+atatuerk mahallesi		Atatürk Mahallesi		TR	88					39.93443	44.04455	Europe/Istanbul	3763
+		Atengo		MX	13					20.17325	-99.32607	America/Mexico_City	3677
+atel		Aţel		RO	33					46.15	24.46667	Europe/Bucharest	3576
+		Atlashevo		RU	16					56.01235	47.55615	Europe/Moscow	3515
+		Atongo		MX	22					20.77128	-100.23868	America/Mexico_City	3513
+		Atul		IN	09					20.54364	72.94114	Asia/Kolkata	3486
+		Ateptsevo		RU	47					55.32364	36.75002	Europe/Moscow	3424
+		Atlixtac		MX	12					17.56358	-98.93389	America/Mexico_City	3352
+		Attnang		AT	04					48.01667	13.71667	Europe/Vienna	3339
+		Atzingo (La Cumbre)		MX	21					19.97972	-97.96861	America/Mexico_City	3336
+		Atlacahualoya		MX	17					18.54052	-98.72916	America/Mexico_City	3330
+		Attwood		AU	07					-37.66955	144.88675	Australia/Melbourne	3309
+		Atchegouakro		CI	81					7.35314	-4.74274	Africa/Abidjan	3301
+		Atokouadiokro		CI	92					7.37739	-3.0987	Africa/Abidjan	3293
+		Atholville		CA	04					47.9894	-66.7125	America/Moncton	3290
+atecucario de la constitucion (atecuario)		Atecucario de la Constitución (Atecuario)		MX	16					20.06444	-102.23861	America/Mexico_City	3283
+		Athens		US	PA					41.9573	-76.518	America/New_York	3255
+		Atalanta		BR	26					-27.42	-49.78111	America/Sao_Paulo	3227
+attiekoi		Attiékoi		CI	93					5.53616	-3.96866	Africa/Abidjan	3226
+		Atotonilco		MX	17					18.65039	-98.83119	America/Mexico_City	3175
+		Atzitzintla		MX	21					18.89915	-97.3244	America/Mexico_City	3170
+		Attica		US	IN					40.2942	-87.2489	America/Indiana/Indianapolis	3117
+		Athlone		CA	01					53.58889	-113.54861	America/Edmonton	3116
+		Atoka		US	OK					34.38593	-96.12833	America/Chicago	3065
+		Atkins		US	AR					35.24647	-92.93656	America/Chicago	3051
+		Athabasca		CA	01					54.71687	-113.28537	America/Edmonton	2965
+		Atella		IT	02					40.87855	15.65226	Europe/Rome	2896
+		Atawhai		NZ	F5					-41.23333	173.31667	Pacific/Auckland	2890
+		Atop-atop		PH	07					11.2322	123.7602	Asia/Manila	2844
+atenango del rio		Atenango del Río		MX	12					18.10446	-99.10792	America/Mexico_City	2842
+		Atid		RO	20					46.45	25.05	Europe/Bucharest	2797
+		Atoyac		MX	30					18.91205	-96.77865	America/Mexico_City	2755
+		Atikokan		CA	08					48.75667	-91.62409	America/Atikokan	2753
+		Atalaya		PA	10					8.04358	-80.92482	America/Panama	2686
+		Atitiasso		CI	92					7.55487	-2.99134	Africa/Abidjan	2621
+		Atalar		TR	83					37.17499	37.02169	Europe/Istanbul	2620
+		Athis-de-l'Orne		FR	28					48.81667	-0.5	Europe/Paris	2605
+		Attenkirchen		DE	02					48.50526	11.76011	Europe/Berlin	2585
+		Atasta		MX	04					18.6192	-92.10388	America/Merida	2535
+atras do cemiterio		Atrás do Cemitério		CV	11					16.87189	-24.98762	Atlantic/Cape_Verde	2513
+		Atlapexco		MX	13					21.01985	-98.34579	America/Mexico_City	2484
+		Attica		US	NY					42.86423	-78.28029	America/New_York	2470
+		Atotonilco el Bajo		MX	14					20.35151	-103.67455	America/Mexico_City	2466
+		Athboy		IE	L					53.62327	-6.91434	Europe/Dublin	2397
+		Attalens		CH	FR					46.50555	6.85039	Europe/Zurich	2380
+		Atabayan		PH	06					10.68333	122.41667	Asia/Manila	2362
+		Atapan		MX	16					19.65033	-102.42481	America/Mexico_City	2323
+		Attiches		FR	32					50.5222	3.06222	Europe/Paris	2269
+		Atzacoaloya		MX	12					17.54633	-99.13715	America/Mexico_City	2255
+atsiki		Atsikí		GR	ESYE41					39.94611	25.22445	Europe/Athens	2246
+		Atla		MX	21					20.27527	-98.12469	America/Mexico_City	2172
+		Athies-sous-Laon		FR	32					49.57369	3.68417	Europe/Paris	2160
+at taybah		Aţ Ţaybah		PS	WE					32.51494	35.18574	Asia/Hebron	2129
+		Attignat		FR	84					46.28562	5.16164	Europe/Paris	2114
+athee-sur-cher		Athée-sur-Cher		FR	24					47.32023	0.91659	Europe/Paris	2114
+		Atokro		CI	81					7.83254	-4.34769	Africa/Abidjan	2110
+		Atlantis		US	FL					26.5909	-80.10088	America/New_York	2106
+		Atok		PH	15					16.58355	120.69949	Asia/Manila	2092
+		Athol Park		AU	05					-34.85608	138.54282	Australia/Adelaide	2092
+		Atlantic Mine		US	MI					47.09715	-88.62762	America/Detroit	2082
+		Ateca		ES	52					41.33092	-1.79353	Europe/Madrid	2055
+		Atins		BR	13					-2.57017	-42.74229	America/Fortaleza	2000
+		Atapaneo		MX	16					19.73863	-101.11599	America/Mexico_City	1965
+		Attichy		FR	32					49.41121	3.04949	Europe/Paris	1954
+		Atocha		ES	29					40.40346	-3.68733	Europe/Madrid	1949
+athikia		Athíkia		GR	ESYE25					37.81675	22.92939	Europe/Athens	1942
+		Atzalan		MX	30					19.78864	-97.24195	America/Mexico_City	1940
+		Athens		US	IL					39.96088	-89.72399	America/Chicago	1938
+		Atworth		GB	ENG					51.39234	-2.19297	Europe/London	1920
+		Atlantic Beach		US	NY					40.58899	-73.72902	America/New_York	1914
+atakoey		Ataköy		TR	55					41.17514	36.66911	Europe/Istanbul	1857
+		Attainville		FR	11					49.05779	2.34497	Europe/Paris	1834
+		Atocha		BO	07					-20.93515	-66.22139	America/La_Paz	1833
+atburgazi		Atburgazı		TR	09					37.63639	27.24611	Europe/Istanbul	1827
+		Atagay		RU	20					55.1033	99.3875	Asia/Irkutsk	1805
+		Atkins		US	IA					41.99694	-91.86213	America/Chicago	1795
+at'idzt'a		At’idzt’a		GE	02					43.222	40.362	Asia/Tbilisi	1785
+		Attenhoven		BE	VLG					50.76591	5.09296	Europe/Brussels	1784
+atenas de san cristobal		Atenas de San Cristóbal		HN	01					15.68333	-87.31667	America/Tegucigalpa	1783
+		Atenxoxola		MX	12					17.48819	-99.14285	America/Mexico_City	1770
+		Atuona		PF	04					-9.80342	-139.04202	Pacific/Marquesas	1762
+		Attigliano		IT	18					42.51505	12.29455	Europe/Rome	1754
+		Atalaia		PT	16					39.45551	-7.87295	Europe/Lisbon	1747
+atli		Atlı		TR	72					37.19147	40.14358	Europe/Istanbul	1746
+		Atlamajac		MX	12					17.55528	-98.54722	America/Mexico_City	1737
+athyra		Áthyra		GR	ESYE12					40.82615	22.59279	Europe/Athens	1722
+		Atting		DE	02					48.89412	12.48776	Europe/Berlin	1716
+atkar		Atkár		HU	11					47.72079	19.89126	Europe/Budapest	1715
+		Atonalisco		MX	18					21.66526	-104.83941	America/Mazatlan	1711
+		Attenweiler		DE	01					48.13333	9.7	Europe/Berlin	1696
+atmali		Atmalı		TR	02					37.70773	37.98207	Europe/Istanbul	1692
+		Atlanta		US	IL					40.25948	-89.23342	America/Chicago	1648
+		Atalaya		ES	29					40.46427	-3.66494	Europe/Madrid	1622
+		Athens		US	NY					42.26036	-73.80957	America/New_York	1617
+		Atengo		MX	14					20.27495	-104.23812	America/Mexico_City	1616
+atintis		Aţintiş		RO	27					46.43333	24.1	Europe/Bucharest	1606
+		Atolinga		MX	32					21.80696	-103.46538	America/Mexico_City	1601
+		Atalar		TR	32					36.85	34.85	Europe/Istanbul	1599
+		Atur		FR	75					45.14086	0.74701	Europe/Paris	1588
+		Atzendorf		DE	14					51.91954	11.59906	Europe/Berlin	1586
+		Atti		IN	23					31.08724	75.8104	Asia/Kolkata	1579
+		Attobro		CI	94					7.04005	-3.38141	Africa/Abidjan	1563
+atrab		Aţrab		IR	35					36.71406	53.32283	Asia/Tehran	1558
+		Atlequizayan		MX	21					20.01214	-97.62423	America/Mexico_City	1554
+		Atenguillo		MX	14					20.41486	-104.49309	America/Mexico_City	1547
+		Attinghausen		CH	UR					46.86255	8.63036	Europe/Zurich	1515
+		Atalpan		MX	21					19.84374	-97.56008	America/Mexico_City	1510
+		Ataun		ES	59					43.00612	-2.17663	Europe/Madrid	1508
+		Atlantic Beach		US	NC					34.69905	-76.74021	America/New_York	1502
+		Attawapiskat		CA	08					52.92774	-82.41669	America/Toronto	1501
+at taybah		Aţ Ţaybah		PS	WE					31.95388	35.2998	Asia/Hebron	1433
+		Atecax		MX	21					19.6987	-97.36698	America/Mexico_City	1433
+		Attoutou		CI	82					5.22099	-4.57236	Africa/Abidjan	1428
+		Atina Inferiore		IT	07					41.62705	13.79258	Europe/Rome	1426
+		Atacheo de Regalado		MX	16					20.06225	-102.18739	America/Mexico_City	1425
+		Atglen		US	PA					39.94927	-75.97356	America/New_York	1408
+		Aticama		MX	18					21.4836	-105.1973	America/Mazatlan	1404
+		Atotonilco		MX	16					19.94111	-100.22306	America/Mexico_City	1401
+atrenou		Atrénou		CI	98					6.9913	-5.39828	Africa/Abidjan	1400
+		Attiswil		CH	BE					47.24673	7.61353	Europe/Zurich	1389
+atzalan		Atzalán		MX	21					19.82472	-97.44417	America/Mexico_City	1377
+atlihisar		Atlıhisar		TR	03					38.44944	30.58389	Europe/Istanbul	1370
+		Attenhofen		DE	02					48.65072	11.8485	Europe/Berlin	1352
+		Atzeneta d'Albaida		ES	60					38.83333	-0.5	Europe/Madrid	1344
+at tirah		Aţ Ţīrah		PS	WE					31.87022	35.12682	Asia/Hebron	1340
+at tahaluf		At Taḩāluf		YE	04					15.93786	48.78641	Asia/Aden	1281
+		Atolina		BY	05					53.7817	27.4346	Europe/Minsk	1253
+		Atkinson		US	NE					42.53139	-98.97815	America/Chicago	1241
+atlamajalcingo del rio		Atlamajalcingo del Río		MX	12					17.52667	-98.65556	America/Mexico_City	1228
+		Attigny		FR	44					49.47846	4.57803	Europe/Paris	1206
+		Atacco		MX	14					19.92674	-103.74256	America/Mexico_City	1202
+		Atzara		IT	14					39.99249	9.07616	Europe/Rome	1196
+		Atwood		US	IL					39.79948	-88.46228	America/Chicago	1191
+		Atwood		US	KS					39.80667	-101.0421	America/Chicago	1187
+		Athgarvan		IE	L					53.15229	-6.78173	Europe/Dublin	1176
+		Atkins		US	VA					36.86734	-81.42344	America/New_York	1143
+		Athena		US	OR					45.8118	-118.49053	America/Los_Angeles	1140
+		Atwater		US	MN					45.13885	-94.77806	America/Chicago	1124
+		Atzala		MX	21					18.54639	-98.55306	America/Mexico_City	1123
+		Ataeymir		TR	09					37.70461	28.77158	Europe/Istanbul	1099
+		Athens		US	WI					45.03302	-90.07402	America/Chicago	1096
+		Atakrou		CI	92					7.2162	-3.08411	Africa/Abidjan	1094
+		Atlahuilco		MX	30					18.69717	-97.0916	America/Mexico_City	1093
+		Atena Lucana		IT	04					40.45464	15.55633	Europe/Rome	1080
+		Attenrode		BE	VLG					50.87782	4.92438	Europe/Brussels	1077
+		Atoka		US	NM					32.76956	-104.38885	America/Denver	1077
+atakoey		Ataköy		TR	09					37.73987	28.69814	Europe/Istanbul	1073
+atatuerk		Atatürk		TR	93					40.964	31.45201	Europe/Istanbul	1057
+		Atenguillo		MX	15					19.56361	-98.87639	America/Mexico_City	1044
+		Attien Kouassikro		CI	81					7.09887	-4.87179	Africa/Abidjan	1020
+		Attimis		IT	06					46.19022	13.31127	Europe/Rome	1019
+		Athens		US	MI					42.08866	-85.23471	America/Detroit	1007
+		Atokoum		CI	92					7.49691	-2.94293	Africa/Abidjan	1003
+		Atrani		IT	04					40.63617	14.60933	Europe/Rome	887
+		Atina		IT	07					41.62004	13.79905	Europe/Rome	883
+		Atlanta		US	MI					45.00473	-84.14389	America/Detroit	827
+		Ataquines		ES	55					41.18247	-4.80319	Europe/Madrid	808
+		Atzenbrugg		AT	03					48.29119	15.90614	Europe/Vienna	637
+atil		Átil		MX	26					30.84427	-111.58363	America/Hermosillo	609
+		Ateleta		IT	01					41.85435	14.19806	Europe/Rome	606
+		Atafu Village		TK	A					-8.54212	-172.51591	Pacific/Fakaofo	524
+		Atlangatepec		MX	29					19.5322	-98.20888	America/Mexico_City	480
+		Atzbach		AT	04					48.08364	13.70347	Europe/Vienna	457
+		Atienza		ES	54					41.19722	-2.87129	Europe/Madrid	433
+		Attersee		AT	04					47.91646	13.53953	Europe/Vienna	401
+		Atarjea		MX	11					21.26674	-99.72019	America/Mexico_City	389
+		Attendorf		AT	06					47.00426	15.33897	Europe/Vienna	362
+		Atalaya		ES	57					38.33333	-6.46667	Europe/Madrid	338
+		Atapuerca		ES	55					42.37757	-3.5079	Europe/Madrid	201
+		Atico		PE	04					-16.20944	-73.62222	America/Lima	199
+		Atea		ES	52					41.16059	-1.55533	Europe/Madrid	171
+		Atajate		ES	51					36.64017	-5.24606	Europe/Madrid	170
+		Atiquipa		PE	04					-15.79577	-74.36359	America/Lima	137
+atalaya del canavate		Atalaya del Cañavate		ES	54					39.51864	-2.25175	Europe/Madrid	115
+		Atzesberg		AT	04					48.53959	13.86936	Europe/Vienna	57
+at tawilah		Aţ Ţawīlah		YE	10					15.49389	43.74778	Asia/Aden	0
+		At Turbah		YE	25					13.2127	44.12415	Asia/Aden	0
+at tuhayta'		At Tuḩaytā’		YE	08					14.18356	43.22637	Asia/Aden	0
+at tawahi		At Tawāhī		YE	02					12.78471	44.9802	Asia/Aden	0
+at tarmiyah		Aţ Ţārmīyah		IQ	07					33.67444	44.39583	Asia/Baghdad	0
+at tibni		At Tibnī		SY	07					35.6117	39.8181	Asia/Damascus	0
+at tawahin		Aţ Ţawāḩīn		SY	14					35.12751	36.21444	Asia/Damascus	0
+at tamani`ah		At Tamāni‘ah		SY	12					35.45846	36.74816	Asia/Damascus	0
+atyur'yevo		Atyur’yevo		RU	46					54.32056	43.33688	Europe/Moscow	0
+		Atyashevo		RU	46					54.59	46.125	Europe/Moscow	0
+atrauli		Atrauli̇̄		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.10828	85.61778	Asia/Kathmandu	0
+athpali		Aṭhpāli̇̄		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.64124	80.81985	Asia/Kathmandu	0
+athmauja		Āthmaujā		NP	1	Jhapa	झापा	Koshi	कोशी	26.45408	87.69675	Asia/Kathmandu	0
+attariya		Attariyā		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.80935	80.54998	Asia/Kathmandu	0
+		Atbasar		KZ	03					51.8	68.33333	Asia/Almaty	0
+		At Samat		TH	25					15.84308	103.87839	Asia/Bangkok	0
+		Atap		ID	42					3.85714	117.04654	Asia/Makassar	0
+		Atwick		GB	ENG					53.94012	-0.189	Europe/London	0
+atome		Atóme		AO	06					-11.74828	14.49801	Africa/Luanda	0
+		Atahualpa		EC	19					-1.21803	-78.61148	America/Guayaquil	0
+		Atacames		EC	09					0.86903	-79.84806	America/Guayaquil	0
+		Ataura		PE	12					-11.80135	-75.43969	America/Lima	0
+		Athmuqam		PK	06					34.57173	73.89724	Asia/Karachi	0
+atanzon		Atanzón		ES	54					40.66697	-2.99686	Europe/Madrid	0
+		Atarsing		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.00853	86.98727	Asia/Kathmandu	0
+		Atgaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.24099	80.65359	Asia/Kathmandu	0
+		Atarchauki		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10154	80.34145	Asia/Kathmandu	0
+		Atbhwa		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29	80.72561	Asia/Kathmandu	0
+		Atlam		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21459	80.31171	Asia/Kathmandu	0
+		Atasain		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18576	81.26972	Asia/Kathmandu	0
+		Atitada		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.7086	81.68041	Asia/Kathmandu	0
+		Aturali		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.78453	81.71584	Asia/Kathmandu	0
+		Ata		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.87529	81.823	Asia/Kathmandu	0
+		Atichaur		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94903	81.44078	Asia/Kathmandu	0
+		Atuwagaun		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.08856	82.44511	Asia/Kathmandu	0
+		Athingare		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.90826	82.30051	Asia/Kathmandu	0
+		Atthaise		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.97891	82.56826	Asia/Kathmandu	0
+		Atigaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.03179	84.90014	Asia/Kathmandu	0
+		Atharasaya		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.90344	87.47524	Asia/Kathmandu	0
+		Atmara		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.97958	87.33983	Asia/Kathmandu	0
+		Atmara		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.48875	86.11505	Asia/Kathmandu	0
+		Atmara		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.48423	86.1199	Asia/Kathmandu	0
+		Atulo		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38953	80.8652	Asia/Kathmandu	0
+		Atargada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03887	80.9109	Asia/Kathmandu	0
+		Aturali		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.25063	80.88474	Asia/Kathmandu	0
+		Athghare		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.05021	84.55108	Asia/Kathmandu	0
+		Athmure		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.25766	83.58018	Asia/Kathmandu	0
+		Atali		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.24741	84.7386	Asia/Kathmandu	0
+		Athghare		NP	1	Ilam	इलाम	Koshi	कोशी	26.87385	88.04834	Asia/Kathmandu	0
+		Ath Nambar Chautara		NP	1	Jhapa	झापा	Koshi	कोशी	26.50866	87.7689	Asia/Kathmandu	0
+		Athmauja		NP	1	Jhapa	झापा	Koshi	कोशी	26.45565	87.70032	Asia/Kathmandu	0
+		Attariya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.79969	80.54783	Asia/Kathmandu	0
+		Attariya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.81614	80.55358	Asia/Kathmandu	0
+		Attariya		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.81331	80.54622	Asia/Kathmandu	0
+		Athilya		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.16728	81.86969	Asia/Kathmandu	0
+		Athara Nambar Pillar		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.82761	80.07937	Asia/Kathmandu	0
+		Attariyapatti		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.85264	80.48084	Asia/Kathmandu	0
+		Athakuniya		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.48006	83.12307	Asia/Kathmandu	0
+		Attarpatti		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.57941	83.13063	Asia/Kathmandu	0
+		Atighar		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.27122	84.03936	Asia/Kathmandu	0
+		Ath Mail		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.7739	85.271	Asia/Kathmandu	0
+		Atarkhel		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.73549	85.38548	Asia/Kathmandu	0
+		Atakharka		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0561	81.3365	Asia/Kathmandu	0
+		Atmara		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.29584	86.70184	Asia/Kathmandu	0
+		Atalpur		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.88392	86.82933	Asia/Kathmandu	0
+		Athakhet		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.36725	84.3833	Asia/Kathmandu	0
+		Ataradh		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.66494	85.85752	Asia/Kathmandu	0
+		Atape		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	27.0306	85.88589	Asia/Kathmandu	0
+		Aterdamar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.38908	85.30315	Asia/Kathmandu	0
+		Atharah Bigha		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.30789	85.21186	Asia/Kathmandu	0
+		Athbisi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5619	80.39672	Asia/Kathmandu	0
+		Atrauli		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.84548	84.13945	Asia/Kathmandu	0
+		Aththar		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.81183	84.14268	Asia/Kathmandu	0
+		Atharahati		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.54912	83.72822	Asia/Kathmandu	0
+		Athbise		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87465	85.28171	Asia/Kathmandu	0
+		Atmara		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.92808	85.29731	Asia/Kathmandu	0
+		Atmara		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.30064	86.32668	Asia/Kathmandu	0
+		Atmara		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.33077	86.67717	Asia/Kathmandu	0
+		Atrabas		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.86476	83.9559	Asia/Kathmandu	0
+		Atmara		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.93413	87.58771	Asia/Kathmandu	0
+		Athbhaiya		NP	1	Panchthar	पाँचथर	Koshi	कोशी	26.99893	87.6887	Asia/Kathmandu	0
+		Athghare		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.26381	84.69105	Asia/Kathmandu	0
+		Athghare		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.23674	84.70864	Asia/Kathmandu	0
+		Atharaha		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.03961	84.85319	Asia/Kathmandu	0
+		Atighar		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15582	82.90283	Asia/Kathmandu	0
+		Athawatol		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.55778	83.53501	Asia/Kathmandu	0
+		Athingre Takuri		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.54353	82.23792	Asia/Kathmandu	0
+		Attargada		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.38388	82.3427	Asia/Kathmandu	0
+		Athimado		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49265	81.01807	Asia/Kathmandu	0
+		Atikharka		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.29137	81.96713	Asia/Kathmandu	0
+		Athingre		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.42785	82.01983	Asia/Kathmandu	0
+		Athingre		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.44501	82.01658	Asia/Kathmandu	0
+		Attarkanda		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.37318	82.24318	Asia/Kathmandu	0
+		Atrauli Lalbhiti		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.10605	85.63524	Asia/Kathmandu	0
+		Atmapur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.06547	85.4644	Asia/Kathmandu	0
+		Athbis		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45903	81.06583	Asia/Kathmandu	0
+		Athuwa		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25958	85.80354	Asia/Kathmandu	0
+		Attarpur		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.65192	85.88039	Asia/Kathmandu	0
+		Atako		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.4022	81.97445	Asia/Kathmandu	0
+		Atharha Pata		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.64036	81.65708	Asia/Kathmandu	0
+		Atar Katera		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.58528	81.93065	Asia/Kathmandu	0
+		Athbise		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.00525	83.96604	Asia/Kathmandu	0
+		Athghare		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.17227	83.77446	Asia/Kathmandu	0
+		Athgaire		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04702	84.41206	Asia/Kathmandu	0
+		Atraulitar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.87153	83.98368	Asia/Kathmandu	0
+		Atrauli		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00166	84.25573	Asia/Kathmandu	0
+		Atighar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98819	84.28524	Asia/Kathmandu	0
+		Atarauli		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.99988	84.2587	Asia/Kathmandu	0
+		Atmara		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	26.99213	87.4628	Asia/Kathmandu	0
+		Athade		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22327	81.28681	Asia/Kathmandu	0
+		Ataling		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.64164	85.40919	Asia/Kathmandu	0
+		Ata		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.22507	81.24452	Asia/Kathmandu	0
+at talh		Aţ Ţalḩ		YE	05					15.156	47.39903	Asia/Aden	0
+		Atan		NG	16					6.89456	4.00715	Africa/Lagos	0
+atalin		Atāliṅ		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.63917	85.40694	Asia/Kathmandu	0
+atigau		Āṭi̇̄gāũ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.03108	84.89704	Asia/Kathmandu	0
+atarsin		Atarsiṅ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.0081	86.9848	Asia/Kathmandu	0
+atikhan		Ā̃ṭikhān		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98545	81.30827	Asia/Kathmandu	0
+atipakha		Ā̃ṭi̇̄pākhā		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.53303	82.10539	Asia/Kathmandu	0
+attarkada		Attarkā̃ḍā		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.3727	82.2405	Asia/Kathmandu	0
+atghar		Āṭghar		NP	4			Gandaki Pradesh	गण्डकी	28.26969	84.03643	Asia/Kathmandu	0
+athkhet		Āṭhkhet		NP	4			Gandaki Pradesh	गण्डकी	28.36524	84.39152	Asia/Kathmandu	0
+atalahi		Aṭalāhi̇̄		NP	5			Lumbini Province	लुम्बिनी	27.44651	83.81503	Asia/Kathmandu	0
+atidada		Ā̃ṭi̇̄ḍāḍā		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.87861	83.26102	Asia/Kathmandu	0
+atitar		Āṭi̇̄ṭār		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.91707	82.83888	Asia/Kathmandu	0
+ati		Āṭi̇̄		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.21153	83.00665	Asia/Kathmandu	0
+atgau		Aṭgāũ		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23914	80.65306	Asia/Kathmandu	0
+ati		Āṭi̇̄		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.14621	80.7251	Asia/Kathmandu	0

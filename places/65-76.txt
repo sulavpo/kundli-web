@@ -1,0 +1,106 @@
+		Evaton		ZA	06					-26.53333	27.85	Africa/Johannesburg	725468
+		Evansville		US	IN					37.97476	-87.55585	America/Chicago	119943
+		Everett		US	WA					47.97898	-122.20208	America/Los_Angeles	108010
+		Evanston		US	IL					42.04114	-87.69006	America/Chicago	75527
+evosmos		Évosmos		GR	ESYE12					40.67056	22.90833	Europe/Athens	74686
+evreux		Évreux		FR	28					49.02414	1.15082	Europe/Paris	57795
+evora		Évora		PT	08					38.56587	-7.90405	Europe/Lisbon	53591
+evry		Évry		FR	11					48.6328	2.44049	Europe/Paris	51900
+		Everett		US	MA					42.40843	-71.05366	America/New_York	46050
+		Evere		BE	BRU					50.87441	4.39905	Europe/Brussels	41667
+		Evergem		BE	VLG					51.11306	3.70976	Europe/Brussels	31615
+		Evans		US	GA					33.53375	-82.13067	America/New_York	29011
+		Evesham		GB	ENG					52.09237	-1.94887	Europe/London	27684
+		Eving		DE	07					51.55177	7.48087	Europe/Berlin	22430
+		Evans		US	CO					40.37637	-104.69219	America/Denver	21383
+		Evergreen		CA	01					50.92917	-114.1	America/Edmonton	20780
+evka-uec		Evka-Üç		TR	35					38.47071	27.25094	Europe/Istanbul	20600
+		Evaz		IR	07					27.7622	54.00417	Asia/Tehran	19987
+		Evergreen Park		US	IL					41.72059	-87.70172	America/Chicago	19841
+		Evanston		CA	01					51.16398	-114.12297	America/Edmonton	18710
+		Evington		GB	ENG					52.6	-1.06667	Europe/London	17268
+		Even Yehuda		IL	02					32.27162	34.88563	Asia/Jerusalem	15370
+evka-bes		Evka-Beş		TR	35					38.517	27.053	Europe/Istanbul	12717
+		Evander		ZA	07					-26.47056	29.10973	Africa/Johannesburg	12180
+		Evanston		US	WY					41.26828	-110.96324	America/Denver	12133
+		Evergreen		CA	11					52.16686	-106.56717	America/Regina	10495
+		Everswinkel		DE	07					51.92595	7.8469	Europe/Berlin	9576
+		Evergreen		US	CO					39.63332	-105.31721	America/Denver	9038
+		Everton Park		AU	04					-27.40732	152.9884	Australia/Brisbane	8751
+		Evinayong		GQ	06					1.43677	10.55124	Africa/Malabo	8462
+evian-les-bains		Évian-les-Bains		FR	84					46.40111	6.58793	Europe/Paris	8207
+evron		Évron		FR	52					48.15587	-0.40242	Europe/Paris	7808
+		Evergreen		US	MT					48.22579	-114.27624	America/Denver	7616
+		Everman		US	TX					32.63097	-97.28918	America/Chicago	6352
+		Everton Hills		AU	04					-27.38909	152.97126	Australia/Brisbane	5833
+		Evansdale		CA	01					53.61033	-113.48113	America/Edmonton	5645
+		Evansville		US	WI					42.78028	-89.29928	America/Chicago	5228
+		Evatt		AU	01					-35.21191	149.06891	Australia/Sydney	5187
+		Evciler		TR	03					38.04139	29.88667	Europe/Istanbul	4902
+		Evansdale		US	IA					42.46915	-92.28102	America/Chicago	4812
+evin-malmaison		Évin-Malmaison		FR	32					50.43923	3.03139	Europe/Paris	4805
+		Evri		IN	24					25.03195	73.91752	Asia/Kolkata	4758
+		Evren		TR	69					40.24527	39.17535	Europe/Istanbul	4631
+		Evergreen Village		CA	05					47.53877	-52.83393	America/St_Johns	4573
+		Evanston Park		AU	05					-34.62284	138.74123	Australia/Adelaide	4184
+evka-iki		Evka-İki		TR	35					38.50127	27.08755	Europe/Istanbul	4139
+		Everberg		BE	VLG					50.87685	4.56983	Europe/Brussels	4064
+		Evergreen		US	AL					31.4335	-86.95692	America/Chicago	3774
+evropos		Evropós		GR	ESYE12					40.89703	22.55277	Europe/Athens	3757
+		Eveleth		US	MN					47.46243	-92.53991	America/Chicago	3673
+		Evergreen		US	WI					44.84247	-89.63762	America/Chicago	3669
+evrostina		Evrostína		GR	ESYE25					38.07168	22.39385	Europe/Athens	3468
+		Evans Head		AU	02					-29.11777	153.43072	Australia/Sydney	3320
+		Evansville		US	WY					42.85997	-106.26836	America/Denver	2931
+		Evendale		US	OH					39.25617	-84.418	America/New_York	2767
+		Evrenseki		TR	07					36.83868	31.35559	Europe/Istanbul	2615
+		Everson		US	WA					48.92012	-122.34266	America/Los_Angeles	2600
+		Eversley		GB	ENG					51.35387	-0.88888	Europe/London	2600
+		Evangelista		PH	41					13.3335	121.0972	Asia/Manila	2585
+		Evciler		TR	09					37.59839	28.06171	Europe/Istanbul	2468
+		Evilard		CH	BE					47.15046	7.23895	Europe/Zurich	2328
+evka-alti		Evka-Altı		TR	35					38.50332	27.08886	Europe/Istanbul	2263
+evijaervi		Evijärvi		FI	14					63.36667	23.48333	Europe/Helsinki	2262
+		Evanston		AU	05					-34.61657	138.73369	Australia/Adelaide	2245
+		Evansburg		US	PA					40.18094	-75.42907	America/New_York	2129
+		Evjen		NO	09					68.26667	13.73333	Europe/Oslo	2127
+		Everbeek		BE	VLG					50.7626	3.80852	Europe/Brussels	2124
+evxinoupolis		Evxinoúpolis		GR	ESYE14					39.18414	22.73831	Europe/Athens	2078
+evenos		Évenos		FR	93					43.16365	5.84628	Europe/Paris	2062
+		Evensk		RU	44					61.91732	159.23302	Asia/Magadan	2024
+		Evrehailles		BE	WAL					50.32037	4.91261	Europe/Brussels	1940
+		Evart		US	MI					43.90058	-85.2581	America/Detroit	1861
+		Evercreech		GB	ENG					51.14806	-2.50556	Europe/London	1845
+		Evanston Gardens		AU	05					-34.62323	138.72166	Australia/Adelaide	1832
+even shemu'el		Even Shemu’el		IL	01					31.57641	34.76342	Asia/Jerusalem	1807
+		Evans City		US	PA					40.76923	-80.06284	America/New_York	1773
+		Everett		US	PA					40.01147	-78.37335	America/New_York	1759
+		Evenwood		GB	ENG					54.62213	-1.76133	Europe/London	1608
+evaux-les-bains		Évaux-les-Bains		FR	75					46.17475	2.48546	Europe/Paris	1592
+evran		Évran		FR	53					48.38211	-1.98133	Europe/Paris	1561
+evolene		Evolène		CH	VS					46.11422	7.49407	Europe/Zurich	1557
+evodoula		Évodoula		CM	11					4.08333	11.2	Africa/Douala	1521
+		Evadale		US	TX					30.35493	-94.07268	America/Chicago	1483
+		Evergreen		CA	01					53.63156	-113.35118	America/Edmonton	1451
+		Evessen		DE	06					52.18888	10.71081	Europe/Berlin	1422
+		Evanton		GB	SCT					57.66385	-4.34004	Europe/London	1390
+evrecy		Évrecy		FR	28					49.09904	-0.50421	Europe/Paris	1365
+		Evandale		AU	05					-34.90552	138.63542	Australia/Adelaide	1351
+		Evciler		TR	17					39.77556	26.77167	Europe/Istanbul	1346
+evires		Évires		FR	84					46.03783	6.22453	Europe/Paris	1304
+		Evandale		AU	06					-41.56858	147.25271	Australia/Hobart	1303
+		Evci		TR	88					40.0303	44.1441	Europe/Istanbul	1302
+		Everdingen		NL	09					51.965	5.15556	Europe/Amsterdam	1200
+		Evregnies		BE	WAL					50.7126	3.28654	Europe/Brussels	1123
+		Everard Park		AU	05					-34.95196	138.57481	Australia/Adelaide	1060
+		Evionnaz		CH	VS					46.18096	7.02232	Europe/Zurich	1001
+		Evenskjer		NO	18					68.58283	16.57203	Europe/Oslo	601
+		Evangelisti-Rubino		IT	15					37.98412	15.17324	Europe/Rome	540
+		Everton		GB	ENG					52.14581	-0.24616	Europe/London	523
+		Eversholt		GB	ENG					51.98702	-0.55983	Europe/London	420
+		Evren		TR	68					39.02402	33.80626	Europe/Istanbul	0
+evlalo		Évlalo		GR	ESYE11					40.98333	24.8	Europe/Athens	0
+evrese		Evreşe		TR	17					40.66591	26.88362	Europe/Istanbul	0
+		Evesbatch		GB	ENG					52.13333	-2.45	Europe/London	0
+		Evje		NO	42					58.58569	7.80363	Europe/Oslo	0
+		Evale		AO	07					-16.55266	15.74021	Africa/Luanda	0

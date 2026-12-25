@@ -1,0 +1,199 @@
+		Emalahleni		ZA	07					-25.87133	29.23323	Africa/Johannesburg	373403
+		Embu das Artes		BR	27					-23.64889	-46.85222	America/Sao_Paulo	259788
+		Eminabad		PK	04					32.04237	74.25996	Asia/Karachi	150646
+		eMbalenhle		ZA	07					-26.53333	29.06667	Africa/Johannesburg	142443
+emmiganur		Emmiganūr		IN	02					15.77203	77.48345	Asia/Kolkata	95149
+		Emure-Ekiti		NG	54					7.43636	5.45925	Africa/Lagos	90645
+embu-guacu		Embu-Guaçu		BR	27					-23.83222	-46.81139	America/Sao_Paulo	66970
+		Embu		KE	15					-0.53987	37.45743	Africa/Nairobi	64979
+		Emin		CN	13					46.52582	83.63418	Asia/Urumqi	57782
+		Emmen		NL	01					52.77917	6.90694	Europe/Amsterdam	57010
+eminoenue		Eminönü		TR	34					41.01754	28.97101	Europe/Istanbul	55548
+		Emden		DE	06					53.36592	7.20846	Europe/Berlin	51526
+		Emiliano Zapata		MX	17					18.84103	-99.18373	America/Mexico_City	49193
+		Emmeloord		NL	16					52.71083	5.74861	Europe/Amsterdam	46409
+		Embajadores		ES	29					40.40924	-3.70246	Europe/Madrid	46204
+		Empalme		MX	26					27.96166	-110.81411	America/Hermosillo	42516
+		Emsdetten		DE	07					52.1734	7.52781	Europe/Berlin	35582
+		Empoli		IT	16					43.71795	10.94758	Europe/Rome	34394
+		Empangeni		ZA	02					-28.76197	31.89329	Africa/Johannesburg	33075
+		Emmerich		DE	07					51.83933	6.24792	Europe/Berlin	31829
+		Emmen		CH	LU					47.07819	8.27331	Europe/Zurich	30926
+		Emmendingen		DE	01					48.12096	7.85359	Europe/Berlin	27383
+		Emiliano Zapata		MX	15					19.34361	-98.97472	America/Mexico_City	25309
+		Emporia		US	KS					38.4039	-96.18166	America/Chicago	24649
+embarcacion		Embarcación		AR	17					-23.21003	-64.09965	America/Argentina/Salta	23961
+		Emet		TR	43					39.343	29.25847	Europe/Istanbul	23812
+		eMkhomazi		ZA	02					-30.20672	30.79641	Africa/Johannesburg	20410
+emirdag		Emirdağ		TR	03					39.01972	31.15	Europe/Istanbul	20063
+		Emiliano Zapata		MX	27					17.74058	-91.76635	America/Mexico_City	20030
+		eMuziwezinto		ZA	02					-30.31002	30.66275	Africa/Johannesburg	19415
+		Emsworth		GB	ENG					50.84779	-0.93697	Europe/London	18777
+		Embi		KZ	04					48.82981	58.15042	Asia/Aqtobe	18760
+		Emali		KE	32					-2.08033	37.47202	Africa/Nairobi	18325
+		Eman		CN	31					19.85723	109.26271	Asia/Shanghai	17317
+		Embalse		AR	05					-32.20681	-64.40064	America/Argentina/Cordoba	15900
+		Emerson Hill		US	NY					40.60872	-74.09598	America/New_York	15412
+		Empuluzu		ZA	07					-26.30497	30.77365	Africa/Johannesburg	15008
+		Emerald		AU	04					-23.52296	148.15784	Australia/Brisbane	14906
+		eManzimtoti		ZA	02					-30.05219	30.88527	Africa/Johannesburg	13813
+		Empalme Escobedo		MX	11					20.67174	-100.74892	America/Mexico_City	13384
+		Embhojeni		ZA	07					-25.71794	31.4793	Africa/Johannesburg	12589
+		Emerson Park		GB	ENG					51.57511	0.23177	Europe/London	11977
+		Emeryville		US	CA					37.83132	-122.28525	America/Los_Angeles	11694
+		Emmaus		US	PA					40.53954	-75.49685	America/New_York	11368
+		Emtfuntini		ZA	07					-25.68406	31.637	Africa/Johannesburg	11323
+		Emstek		DE	06					52.83404	8.15716	Europe/Berlin	11257
+		Emek		TR	88					39.92091	44.02574	Europe/Istanbul	10000
+emsburen		Emsbüren		DE	06					52.39354	7.30379	Europe/Berlin	9623
+		Emiliano Zapata		MX	13					19.6545	-98.54379	America/Mexico_City	8722
+		Embrun		CA	08					45.27573	-75.27266	America/Toronto	8680
+		Emirgazi		TR	71					37.90222	33.83722	Europe/Istanbul	8466
+		Emu Plains		AU	02					-33.75	150.66667	Australia/Sydney	8395
+		eManzana		ZA	07					-25.95414	30.5627	Africa/Johannesburg	8293
+		Emmer-Compascuum		NL	01					52.81167	7.04722	Europe/Amsterdam	8130
+		eMvelo		ZA	07					-26.62455	30.66234	Africa/Johannesburg	8110
+		Empuriabrava		ES	56					42.24691	3.12059	Europe/Madrid	8000
+		Emerson		US	NJ					40.97621	-74.02625	America/New_York	7697
+		Emgwenya		ZA	07					-25.63684	30.32404	Africa/Johannesburg	7410
+		Emmerhout		NL	01					52.78755	6.93881	Europe/Amsterdam	7375
+		Emiliano Zapata (Santo Domingo)		MX	15					19.57972	-99.78806	America/Mexico_City	7331
+		Embrach		CH	ZH					47.50561	8.59406	Europe/Zurich	7088
+		Embrun		FR	93					44.56387	6.49526	Europe/Paris	7069
+emerainville		Émerainville		FR	11					48.81276	2.62139	Europe/Paris	7002
+		Emlichheim		DE	06					52.61122	6.85059	Europe/Berlin	6820
+		Emmett		US	ID					43.8735	-116.4993	America/Boise	6604
+		Emskirchen		DE	02					49.55282	10.71278	Europe/Berlin	6197
+		Emiliano Zapata		MX	19					25.91028	-100.28056	America/Monterrey	6174
+		Embourg		BE	WAL					50.59043	5.6068	Europe/Brussels	6124
+		eMakhazeni B		ZA	07					-24.9512	31.37171	Africa/Johannesburg	6118
+		Emmering		DE	02					48.18333	11.28333	Europe/Berlin	6081
+		Emmermeer		NL	01					52.80071	6.89315	Europe/Amsterdam	5995
+		Emboscada		PY	08					-25.12413	-57.34807	America/Asuncion	5911
+		Emerald		AU	07					-37.93167	145.44093	Australia/Melbourne	5890
+emam shahr		Emām Shahr		IR	07					28.44684	53.15325	Asia/Tehran	5803
+emamzadeh 'abdollah		Emāmzādeh ‘Abdollāh		IR	35					36.4061	52.30892	Asia/Tehran	5768
+		Emiliano Zapata		MX	02					30.75417	-116.00306	America/Tijuana	5756
+		Emba		CY	06					34.807	32.42406	Asia/Nicosia	5505
+		Emporia		US	VA					36.68598	-77.54248	America/New_York	5496
+emod		Emőd		HU	04					47.93333	20.81667	Europe/Budapest	5382
+		Emei		TW	04					24.68917	121.02	Asia/Taipei	5312
+		eMkhuze		ZA	02					-27.62051	32.03385	Africa/Johannesburg	5288
+		Empire Park		CA	01					53.48472	-113.50139	America/Edmonton	5176
+		Emmelshausen		DE	08					50.15484	7.55185	Europe/Berlin	4889
+		Emmaboda		SE	09					56.63268	15.53648	Europe/Stockholm	4818
+		Emmingen-Liptingen		DE	01					47.93333	8.88333	Europe/Berlin	4580
+		Emerald Lake Hills		US	CA					37.46466	-122.26802	America/Los_Angeles	4278
+		Empedrado		CL	11					-35.59157	-72.2776	America/Santiago	4253
+		Empalme Olmos		UY	02					-34.69753	-55.89268	America/Montevideo	4199
+		Empire		US	CA					37.63826	-120.90215	America/Los_Angeles	4189
+		Empfingen		DE	01					48.39258	8.71036	Europe/Berlin	4123
+		Emmetsburg		US	IA					43.11274	-94.68304	America/Chicago	3811
+		Emblem		BE	VLG					51.16238	4.60485	Europe/Brussels	3796
+		Emilio Portes Gil		MX	15					19.64444	-99.91667	America/Mexico_City	3737
+		Emerald Isle		US	NC					34.67794	-76.95078	America/New_York	3720
+emporeios		Emporeiós		GR	ESYE41					38.18825	26.02877	Europe/Athens	3704
+emporeio		Emporeío		GR	ESYE42					36.35816	25.44615	Europe/Athens	3704
+		Emiliano Zapata		MX	16					19.99177	-102.61429	America/Mexico_City	3687
+		eMbangweni		ZA	07					-26.1401	30.78316	Africa/Johannesburg	3449
+		Emmaus		RU	77					56.775	36.126	Europe/Moscow	3404
+		Emiliano Zapata		MX	05					16.17222	-94.06423	America/Merida	3353
+		Emu Heights		AU	02					-33.73453	150.64874	Australia/Sydney	3253
+		Embleton		AU	08					-31.90355	115.90902	Australia/Perth	3124
+		Emajagua		PR	095					18.00052	-65.88266	America/Puerto_Rico	3099
+		Emmerin		FR	32					50.59475	3.00124	Europe/Paris	3085
+		Emmitsburg		US	MD					39.70454	-77.32693	America/New_York	3021
+emilianopolis		Emilianópolis		BR	27					-21.83306	-51.48306	America/Sao_Paulo	3014
+		Emas		BR	17					-7.10778	-37.71556	America/Fortaleza	3011
+		Emar		RU	59					43.20417	132.15643	Asia/Vladivostok	3000
+		Emiliano Zapata		MX	01					22.10562	-102.2998	America/Mexico_City	2995
+		Emilio Portes Gil		MX	21					19.30751	-97.51027	America/Mexico_City	2985
+		Embrach / Embrach (Dorfkern)		CH	ZH					47.504	8.59477	Europe/Zurich	2960
+		Emerald Lakes		US	PA					41.08842	-75.41963	America/New_York	2886
+		Emiliano Zapata		MX	29					19.55861	-97.91667	America/Mexico_City	2843
+emam qeys		Emām Qeys		IR	03					31.75	51.3047	Asia/Tehran	2758
+		Emaqeleni		ZA	02					-28.92643	31.70659	Africa/Johannesburg	2741
+emam hasan		Emām Ḩasan		IR	22					29.84263	50.26307	Asia/Tehran	2731
+		Empada		GW	00					11.55	-15.23333	Africa/Bissau	2680
+		Emigsville		US	PA					40.008	-76.733	America/New_York	2672
+		Emiliano Zapata		MX	27					17.9946	-92.96296	America/Merida	2633
+		Emona		ZA	02					-29.55376	31.09656	Africa/Johannesburg	2590
+		Emerald Mountain		US	AL					32.44793	-86.09429	America/Chicago	2561
+		Eminence		US	KY					38.37007	-85.18051	America/New_York	2535
+		Embsen		DE	06					53.17606	10.34625	Europe/Berlin	2496
+		Emsworth		US	PA					40.51007	-80.0945	America/New_York	2419
+		Empire Bay		AU	02					-33.49385	151.3629	Australia/Sydney	2380
+embauba		Embaúba		BR	27					-20.9825	-48.83556	America/Sao_Paulo	2323
+		Emerald Beach		AU	02					-30.16388	153.1819	Australia/Sydney	2275
+		Emu Park		AU	04					-23.2568	150.82679	Australia/Brisbane	2258
+		Emneth		GB	ENG					52.64244	0.20857	Europe/London	2257
+		Emerton		AU	02					-33.74411	150.80644	Australia/Sydney	2234
+emiliano zapata (san jose bata)		Emiliano Zapata (San José Bata)		MX	15					19.91111	-99.00667	America/Mexico_City	2207
+		eMdloti		ZA	02					-29.66319	31.12103	Africa/Johannesburg	2130
+		Emiliano Zapata		MX	32					23.71643	-103.19396	America/Mexico_City	2055
+		Emiliano Zapata		MX	10					24.44291	-103.88928	America/Monterrey	2050
+		Emiliano Zapata		MX	30					20.54841	-97.525	America/Mexico_City	1965
+		Emporium		US	PA					41.51145	-78.23529	America/New_York	1934
+		Emmer-Erfscheidenveen		NL	01					52.80667	6.98889	Europe/Amsterdam	1875
+		Emilio Carranza		MX	32					24.10319	-103.66714	America/Mexico_City	1849
+		Emiliano Zapata		MX	32					23.5726	-103.30137	America/Mexico_City	1832
+		Emiliano Zapata (El Ranchito)		MX	14					19.24394	-104.71863	America/Mexico_City	1831
+		Emiliano Zapata		MX	18					21.36457	-104.91369	America/Mazatlan	1697
+		Emtinghausen		DE	06					52.93333	8.96667	Europe/Berlin	1684
+		Embsay		GB	ENG					53.97664	-1.99282	Europe/London	1679
+emines		Émines		BE	WAL					50.51304	4.84411	Europe/Brussels	1650
+		Emilio Carranza (Santa Cruz)		MX	21					19.71278	-97.65278	America/Mexico_City	1554
+		Emkendorf		DE	10					54.26263	9.84738	Europe/Berlin	1548
+		Emerson		US	GA					34.12704	-84.75549	America/New_York	1535
+		Emiliano Zapata		MX	05					16.72669	-93.81033	America/Mexico_City	1507
+		Emiliano Zapata		MX	30					20.37944	-97.18429	America/Mexico_City	1501
+		Emley		GB	ENG					53.61395	-1.6313	Europe/London	1497
+		Emiliano Zapata		MX	05					16.1617	-93.26164	America/Mexico_City	1496
+emisbeleni		Emişbeleni		TR	07					36.61842	31.87628	Europe/Istanbul	1492
+		Embrach / Kellersacker		CH	ZH					47.51455	8.59146	Europe/Zurich	1467
+		Emiliano Zapata		MX	24					21.92149	-100.91358	America/Mexico_City	1460
+		Emersacker		DE	02					48.48965	10.6738	Europe/Berlin	1435
+		Emanzoukro		CI	94					6.8846	-3.26764	Africa/Abidjan	1433
+		Emmering		DE	02					47.99762	12.05642	Europe/Berlin	1427
+		Emiliano Zapata		MX	30					20.86343	-97.72138	America/Mexico_City	1411
+		Emiliano Zapata		MX	16					19.33823	-101.93549	America/Mexico_City	1367
+		Emiliano Zapata		MX	31					20.22722	-89.46738	America/Merida	1350
+		Emiliano Zapata		MX	14					19.38466	-104.96582	America/Mexico_City	1339
+		Emst		NL	03					52.31583	5.97361	Europe/Amsterdam	1310
+		Embajador Martini		AR	11					-35.38735	-64.28277	America/Argentina/Salta	1298
+emirdogan		Emirdoğan		TR	09					37.86285	27.9453	Europe/Istanbul	1294
+		Emangbo		CI	82					5.46619	-4.57811	Africa/Abidjan	1289
+		Empaque Tarriba		MX	25					23.90028	-106.93111	America/Mazatlan	1268
+		Emory		US	TX					32.87457	-95.76552	America/Chicago	1253
+		Emory		US	VA					36.77289	-81.83623	America/New_York	1251
+		Emiliano Zapata		MX	05					16.18198	-91.9678	America/Mexico_City	1234
+		Emmetten		CH	NW					46.95658	8.51467	Europe/Zurich	1232
+		Emiliano Zapata		MX	05					15.66917	-92.23861	America/Mexico_City	1232
+		Emo		CA	08					48.63323	-93.83363	America/Winnipeg	1204
+emponas		Émponas		GR	ESYE42					36.22683	27.85645	Europe/Athens	1167
+		Emtmannsberg		DE	02					49.89231	11.64466	Europe/Berlin	1146
+		Emiliano Zapata (Casahuates)		MX	17					18.93056	-98.95889	America/Mexico_City	1120
+emil racovita		Emil Racoviță		RO	38					46.87147	27.67937	Europe/Bucharest	1094
+		Emiliano Zapata		MX	05					16.28917	-90.62083	America/Mexico_City	1082
+		Emunim		IL	01					31.74391	34.6754	Asia/Jerusalem	1075
+emancipacion quetzalapa		Emancipación Quetzalapa		MX	21					19.17333	-97.39203	America/Mexico_City	1042
+emmelsbull-horsbull		Emmelsbüll-Horsbüll		DE	10					54.81667	8.7	Europe/Berlin	1038
+		Empaong		MY	11					1.41667	111.53333	Asia/Kuching	1015
+emerchicourt		Émerchicourt		FR	32					50.30786	3.24537	Europe/Paris	1015
+		Emmerschans		NL	01					52.80083	6.93889	Europe/Amsterdam	1005
+		Empingham		GB	ENG					52.66722	-0.59601	Europe/London	880
+		Emmersdorf an der Donau		AT	03					48.2414	15.33721	Europe/Vienna	720
+		Eminence		US	MO					37.1506	-91.35764	America/Chicago	587
+		Empersdorf		AT	06					46.99892	15.59959	Europe/Vienna	499
+		Embleton		GB	ENG					55.49592	-1.63619	Europe/London	412
+		Emberton		GB	ENG					52.13691	-0.70673	Europe/London	315
+		Emperador		ES	60					39.55	-0.33333	Europe/Madrid	260
+		Eminbey		TR	86					41.54755	42.78199	Europe/Istanbul	134
+		Embid de Ariza		ES	52					41.3783	-1.97373	Europe/Madrid	75
+		Embid		ES	54					40.97256	-1.71206	Europe/Madrid	59
+		Emarese		IT	19					45.72489	7.68976	Europe/Rome	39
+		Emiralem		TR	35					38.622	27.148	Europe/Istanbul	0
+		Emuoha		NG	50					4.884	6.8601	Africa/Lagos	0
+		Empedrado		AR	06					-27.95178	-58.80584	America/Argentina/Cordoba	0
+emilio maria teran		Emilio María Terán		EC	19					-1.22326	-78.51252	America/Guayaquil	0
+		Emaliyadih		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.63276	82.81016	Asia/Kathmandu	0

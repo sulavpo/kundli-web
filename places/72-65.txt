@@ -1,0 +1,986 @@
+		Recife		BR	30					-8.05389	-34.88111	America/Recife	1653461
+		Reynosa		MX	28					26.08005	-98.28456	America/Matamoros	589466
+		Reading		GB	ENG					51.45625	-0.97113	Europe/London	318014
+		Resistencia		AR	03					-27.46363	-58.98665	America/Argentina/Cordoba	290793
+		Reno		US	NV					39.52963	-119.8138	America/Los_Angeles	264165
+		Rewa		IN	35					24.53256	81.29234	Asia/Kolkata	235654
+		Rennes		FR	53					48.11109	-1.67431	Europe/Paris	227830
+		Regina		CA	11					50.45008	-104.6178	America/Regina	226404
+		Rengasdengklok		ID	30					-6.15917	107.29806	Asia/Jakarta	201463
+		Reims		FR	44					49.26526	4.02853	Europe/Paris	196565
+		Reggio Calabria		IT	03					38.11047	15.66129	Europe/Rome	182455
+		Reggio nell'Emilia		IT	05					44.69825	10.63125	Europe/Rome	171944
+rehovot		Reẖovot		IL	02					31.89415	34.8095	Asia/Jerusalem	166864
+		Regensburg		DE	02					49.01513	12.10161	Europe/Berlin	151389
+		Renca		CL	12					-33.4019	-70.70619	America/Santiago	147151
+rewari		Rewāri		IN	10					28.199	76.6183	Asia/Kolkata	143021
+		Resende		BR	21					-22.46889	-44.44667	America/Sao_Paulo	137697
+		Retiro		ES	29					40.41317	-3.68307	Europe/Madrid	126058
+		Relizane		DZ	51					35.73734	0.55599	Africa/Algiers	123255
+		Recklinghausen		DE	07					51.61379	7.19738	Europe/Berlin	122438
+reykjavik		Reykjavík		IS	39					64.13548	-21.89541	Atlantic/Reykjavik	118918
+		Remscheid		DE	07					51.17983	7.1925	Europe/Berlin	117118
+		Recanto das Emas		BR	07					-15.90864	-48.06447	America/Sao_Paulo	115550
+		Reutlingen		DE	01					48.49144	9.20427	Europe/Berlin	112627
+		Ressano Garcia		MZ	04					-25.44278	31.99528	Africa/Maputo	110000
+		Reus		ES	56					41.15612	1.10687	Europe/Madrid	103477
+		Red Deer		CA	01					52.26682	-113.802	America/Edmonton	100844
+		Renton		US	WA					47.48288	-122.21707	America/Los_Angeles	100242
+		Renala Khurd		PK	04					30.87878	73.59857	Asia/Karachi	100054
+		Renqiu		CN	10					38.70941	116.10086	Asia/Shanghai	98569
+		Redding		US	CA					40.58654	-122.39168	America/Los_Angeles	91582
+		Retalhuleu		GT	15					14.53575	-91.67848	America/Guatemala	90505
+		Reconquista		AR	21					-29.15	-59.65	America/Argentina/Cordoba	90184
+		Reading		US	PA					40.33565	-75.92687	America/New_York	87879
+		Redditch		GB	ENG					52.3065	-1.94569	Europe/London	87847
+redencao		Redenção		BR	16					-8.02861	-50.03139	America/Belem	85563
+		Redwood City		US	CA					37.48522	-122.23635	America/Los_Angeles	85288
+		Repentigny		CA	10					45.74222	-73.45008	America/Toronto	84965
+		Reinickendorf		DE	16					52.56395	13.33552	Europe/Berlin	83972
+		Reef Al Fujairah City		AE	04					25.14479	56.24764	Asia/Dubai	82310
+remedios de escalada de san martin		Remedios de Escalada de San Martín		AR	01					-34.72589	-58.39663	America/Argentina/Buenos_Aires	81465
+resita		Reşiţa		RO	12					45.30083	21.88917	Europe/Bucharest	81228
+		Reutov		RU	47					55.76273	37.86303	Europe/Moscow	78370
+		Redlands		US	CA					34.05557	-117.18254	America/Los_Angeles	71035
+		Redondo Beach		US	CA					33.84918	-118.38841	America/Los_Angeles	68166
+		Reseda		US	CA					34.20112	-118.53647	America/Los_Angeles	65000
+		Rechytsa		BY	02					52.3617	30.3916	Europe/Minsk	64733
+		Renzhao		CN	25					36.63861	120.20361	Asia/Shanghai	64569
+renukut		Renukūt		IN	36					24.21641	83.0358	Asia/Kolkata	62413
+		Revda		RU	71					56.80239	59.93774	Asia/Yekaterinburg	61785
+		Republica		BR	27					-23.54476	-46.64105	America/Sao_Paulo	60720
+		Redmond		US	WA					47.67399	-122.12151	America/Los_Angeles	60598
+		Reston		US	VA					38.96872	-77.3411	America/New_York	58404
+reyhanli		Reyhanlı		TR	31					36.26791	36.56747	Europe/Istanbul	56995
+		Registro		BR	27					-24.4875	-47.84361	America/Sao_Paulo	56393
+reghaia		Reghaïa		DZ	01					36.73587	3.34018	Africa/Algiers	54962
+		Revere		US	MA					42.40843	-71.01199	America/New_York	53422
+		Redhill		GB	ENG					51.24048	-0.17044	Europe/London	51559
+		Renfrew-Collingwood		CA	02					49.245	-123.03758	America/Vancouver	51530
+		Reservoir		AU	07					-37.71667	145.0	Australia/Melbourne	51096
+		Repalle		IN	02					16.0184	80.82958	Asia/Kolkata	50866
+		Redford		US	MI					42.38337	-83.2966	America/Detroit	49936
+rehnan		Rehnān		IR	28					32.68325	51.60158	Asia/Tehran	49143
+		Reino de Bandim		GW	11					11.85	-15.6	Africa/Bissau	44718
+		Regla		CU	02					23.12576	-82.33058	America/Havana	44431
+rejon placu swietego macieja		Rejon placu Świętego Macieja		PL	72					51.12056	17.03761	Europe/Warsaw	44090
+		Rembangan		ID	07					-6.7036	111.3416	Asia/Jakarta	44030
+		Rego Park		US	NY					40.72649	-73.85264	America/New_York	43925
+		Recodo		PH	09					6.95194	121.96361	Asia/Manila	42788
+		Redruth		GB	ENG					50.23315	-5.22434	Europe/London	42690
+		Redcliff		ZW	02					-19.03333	29.78333	Africa/Harare	41526
+		Remanso		BR	05					-9.62167	-42.08139	America/Bahia	40586
+		Reuleuet		ID	01					5.21667	96.28333	Asia/Jakarta	40393
+reze		Rezé		FR	52					47.19058	-1.56885	Europe/Paris	39248
+		Revelganj		IN	34					25.78976	84.63596	Asia/Kolkata	39039
+		Renyi		CN	33					29.50743	105.47827	Asia/Shanghai	38864
+		Retiro		AR	07					-34.58333	-58.38333	America/Argentina/Buenos_Aires	38635
+		Rengo		CL	08					-34.40639	-70.85834	America/Santiago	38100
+		Rezh		RU	71					57.37116	61.40398	Asia/Yekaterinburg	37420
+		Reynoldsburg		US	OH					39.95479	-82.81212	America/New_York	37158
+		Redcar		GB	ENG					54.61657	-1.05999	Europe/London	37073
+		Realejo Alto		ES	53					28.37645	-16.58575	Atlantic/Canary	35963
+		Reghin-Sat		RO	27					46.78333	24.71667	Europe/Bucharest	35490
+		Rehoboth		NA	30					-23.317	17.09	Africa/Windhoek	34185
+		Remedios		CU	16					22.49493	-79.54536	America/Havana	34108
+reo		Réo		BF	06					12.31963	-2.47094	Africa/Ouagadougou	33894
+		Remuna		IN	21					21.52798	86.87156	Asia/Kolkata	33378
+		Redan		US	GA					33.74538	-84.13158	America/New_York	33015
+		Reggane		DZ	34					26.71576	0.1714	Africa/Algiers	32974
+		Rethymno		GR	ESYE43					35.36555	24.48232	Europe/Athens	32468
+		Remchi		DZ	15					35.06196	-1.43362	Africa/Algiers	31837
+		Reino de Antula		GW	11					11.9	-15.58333	Africa/Bissau	30778
+		Rehli		IN	35					23.63722	79.06275	Asia/Kolkata	30329
+		Rembau		MY	05					2.5897	102.0913	Asia/Kuala_Lumpur	29595
+reddipalaiyam		Reddipālaiyam		IN	25					13.10778	80.12056	Asia/Kolkata	29511
+renwal		Renwāl		IN	24					27.15767	75.35808	Asia/Kolkata	29201
+		Redondela		ES	58					42.28337	-8.6096	Europe/Madrid	29194
+		Redmond		US	OR					44.27262	-121.17392	America/Los_Angeles	28654
+		Rendsburg		DE	10					54.30182	9.67175	Europe/Berlin	28323
+		Remuera		NZ	E7					-36.88041	174.79819	Pacific/Auckland	27810
+		Rexburg		US	ID					43.82602	-111.78969	America/Boise	27663
+redencao		Redenção		BR	06					-4.22583	-38.73056	America/Fortaleza	27214
+		Rejon placu Grunwaldzkiego		PL	72					51.11669	17.06126	Europe/Warsaw	27030
+		Reserva		BR	18					-24.65028	-50.85056	America/Sao_Paulo	26825
+		Remseck am Neckar		DE	01					48.87213	9.27334	Europe/Berlin	26549
+rezekne		Rēzekne		LV	23					56.51028	27.34	Europe/Riga	26429
+		Reforma		MX	05					17.85904	-93.15381	America/Merida	26257
+		Reengus		IN	24					27.3636	75.56838	Asia/Kolkata	26139
+		Renigunta		IN	02					13.65143	79.51256	Asia/Kolkata	26031
+		Reisterstown		US	MD					39.46976	-76.8319	America/New_York	25968
+		Retreat		ZA	11					-34.05515	18.47617	Africa/Johannesburg	25745
+		Reedley		US	CA					36.59634	-119.4504	America/Los_Angeles	25569
+repelon		Repelón		CO	04					10.4952	-75.12448	America/Bogota	25467
+		Requena		PE	16					-5.06083	-73.85028	America/Lima	25300
+		Reinbek		DE	10					53.51773	10.24861	Europe/Berlin	25261
+		Reguiba		DZ	43					33.56391	6.70326	Africa/Algiers	25210
+		Renhe		CN	29					26.41667	101.01667	Asia/Shanghai	24903
+		Reading		US	MA					42.52565	-71.09533	America/New_York	24747
+		Renfrew		GB	SCT					55.87197	-4.39253	Europe/London	24270
+		Reitz		ZA	03					-27.80138	28.42726	Africa/Johannesburg	24181
+		Reoti		IN	36					25.85091	84.3778	Asia/Kolkata	23819
+		Redhill		ZA	07					-26.26074	30.82545	Africa/Johannesburg	23153
+		Rees		DE	07					51.76263	6.39778	Europe/Berlin	22544
+		Reichenbach/Vogtland		DE	13					50.62279	12.30344	Europe/Berlin	22530
+repy		Řepy		CZ	52					50.07064	14.30051	Europe/Prague	22461
+		Retford		GB	ENG					53.32213	-0.94315	Europe/London	22023
+rembertow		Rembertów		PL	78					52.26059	21.16355	Europe/Warsaw	21893
+		Reigate		GB	ENG					51.23736	-0.20582	Europe/London	21820
+		Renxian		CN	33					30.66092	107.67895	Asia/Shanghai	21499
+		Reethapuram		IN	25					8.1843	77.24805	Asia/Kolkata	21177
+		Renens		CH	VD					46.53989	6.5881	Europe/Zurich	20927
+		Retiro		CO	02					6.05861	-75.50306	America/Bogota	20700
+		Rejon ulicy Traugutta		PL	72					51.10247	17.04827	Europe/Warsaw	20617
+		Renfrew Heights		CA	02					49.25448	-123.03159	America/Vancouver	20570
+recani		Reçani		MA	08					31.28318	-4.26565	Africa/Casablanca	20469
+		Requena		ES	60					39.48834	-1.10044	Europe/Madrid	20227
+regente feijo		Regente Feijó		BR	27					-22.22139	-51.30278	America/Sao_Paulo	20145
+		Rensha		CN	33					30.05305	107.59409	Asia/Shanghai	20054
+reykjanesbaer		Reykjanesbær		IS	43					63.99813	-22.56111	Atlantic/Reykjavik	19724
+		Resubelpara		IN	18					25.90404	90.60747	Asia/Kolkata	19595
+rezvanshahr		Reẕvānshahr		IR	08					37.54947	49.13736	Asia/Tehran	19519
+		Reinach		CH	BL					47.49702	7.59172	Europe/Zurich	19216
+		Redbank Plains		AU	04					-27.64613	152.85965	Australia/Brisbane	19094
+remire-montjoly		Rémire-Montjoly		GF	GF					4.91667	-52.26667	America/Cayenne	19029
+		Relau		MY	09					5.33096	100.28296	Asia/Kuala_Lumpur	18755
+		Reni		UA	17					45.45421	28.27731	Europe/Kyiv	18530
+		Reriutaba		BR	06					-4.14167	-40.58222	America/Fortaleza	18385
+		Reda		PL	82					54.60528	18.34717	Europe/Warsaw	18116
+regeneracao		Regeneração		BR	20					-6.23122	-42.68691	America/Fortaleza	17979
+remigio		Remígio		BR	17					-6.96596	-35.7951	America/Fortaleza	17885
+		Reinheim		DE	05					49.82923	8.83572	Europe/Berlin	17841
+		Reftinskiy		RU	71					57.09013	61.67692	Asia/Yekaterinburg	17673
+		Restrepo		CO	19					4.25833	-73.56142	America/Bogota	17610
+		Renningen		DE	01					48.76974	8.93871	Europe/Berlin	17442
+		Rejas		ES	29					40.44509	-3.57016	Europe/Madrid	17389
+		Redland		US	MD					39.14539	-77.14415	America/New_York	17242
+		Resplendor		BR	15					-19.32556	-41.25528	America/Sao_Paulo	17226
+		Realeza		BR	18					-25.76889	-53.5325	America/Sao_Paulo	16950
+		Resen		MK	86					41.08999	21.00885	Europe/Skopje	16539
+		Red Wing		US	MN					44.56247	-92.5338	America/Chicago	16445
+		Remagen		DE	08					50.57879	7.22703	Europe/Berlin	16280
+		Republic		US	MO					37.12005	-93.48019	America/Chicago	16005
+		Recoletos		ES	29					40.4246	-3.68582	Europe/Madrid	15444
+		Rekhasim		IL	04					32.74958	35.10057	Asia/Jerusalem	15086
+		Regenstauf		DE	02					49.12014	12.13027	Europe/Berlin	14999
+reboucas		Rebouças		BR	18					-25.62056	-50.69278	America/Sao_Paulo	14991
+restinga seca		Restinga Sêca		BR	23					-29.81333	-53.375	America/Sao_Paulo	14939
+		Redland Bay		AU	04					-27.6113	153.30022	Australia/Brisbane	14626
+retirolandia		Retirolândia		BR	05					-11.495	-39.42556	America/Bahia	14495
+		Recanati		IT	10					43.40381	13.55379	Europe/Rome	14337
+		Rescaldina		IT	09					45.62002	8.94878	Europe/Rome	14211
+		Recreo		AR	02					-29.28184	-65.06096	America/Argentina/Catamarca	14204
+		Red Bluff		US	CA					40.17849	-122.23583	America/Los_Angeles	14131
+		Reidsville		US	NC					36.35486	-79.66447	America/New_York	14067
+		Revesby		AU	02					-33.95	151.01667	Australia/Sydney	14056
+real del valle (el paraiso) [fraccionamiento]		Real del Valle (El Paraíso) [Fraccionamiento]		MX	14					20.54556	-103.36972	America/Mexico_City	13949
+		Rellingen		DE	10					53.651	9.829	Europe/Berlin	13707
+		Reclamation Areas		GI						36.14399	-5.35689	Europe/Gibraltar	13690
+reckovice		Řečkovice		CZ	78					49.25212	16.58146	Europe/Prague	13423
+		Red Hill		US	SC					33.99961	-79.2581	America/New_York	13223
+		Red Hill		US	SC					33.82073	-79.01892	America/New_York	13223
+		Rethabiseng		ZA	06					-25.72286	28.71689	Africa/Johannesburg	13136
+		Redfern		AU	02					-33.89279	151.20415	Australia/Sydney	13072
+		Reeuwijk		NL	11					52.04667	4.725	Europe/Amsterdam	12817
+		Recreo		AR	21					-31.49076	-60.73299	America/Argentina/Cordoba	12798
+		Reliance Complex		IN	09					22.34399	69.85899	Asia/Kolkata	12796
+		Rezzato		IT	09					45.51182	10.31731	Europe/Rome	12779
+		Rendon		US	TX					32.57625	-97.2414	America/Chicago	12552
+rerma		Rermā		IN	38					24.03716	84.08176	Asia/Kolkata	12497
+		Regen		DE	02					48.9719	13.12824	Europe/Berlin	12296
+		Red Bank		US	NJ					40.34705	-74.06431	America/New_York	12204
+		Red Oak		US	TX					32.51764	-96.80444	America/Chicago	12022
+		Rengit		MY	01					1.6807	103.1478	Asia/Kuala_Lumpur	12000
+		Ressaca do Muca		BR	03					0.00896	-51.08045	America/Belem	11980
+		Recke		DE	07					52.36885	7.72116	Europe/Berlin	11800
+		Red Bank		US	TN					35.11229	-85.29413	America/New_York	11769
+		Ressaca Pacoval		BR	03					0.05362	-51.06192	America/Belem	11704
+		Real		PT	04					41.55841	-8.4433	Europe/Lisbon	11700
+		Rehti		IN	35					22.73781	77.43399	Asia/Kolkata	11611
+		Regent's Park		GB	ENG					51.53003	-0.16193	Europe/London	11610
+		Redkino		RU	77					56.64754	36.29674	Europe/Moscow	11507
+		Rebordosa		PT	17					41.22405	-8.40669	Europe/Lisbon	11491
+		Rehoboth		US	MA					41.84038	-71.24949	America/New_York	11486
+		Rey Bouba		CM	13					8.6724	14.1786	Africa/Douala	11454
+requinoa		Requínoa		CL	08					-34.28557	-70.81683	America/Santiago	11452
+		Rejiche		TN	15					35.46665	11.03848	Africa/Tunis	11410
+		Resende Costa		BR	15					-20.92222	-44.2375	America/Sao_Paulo	11230
+		Redwoodtown		NZ	F4					-41.52828	173.95018	Pacific/Auckland	11210
+revuca		Revúca		SK	01					48.68346	20.11734	Europe/Bratislava	11033
+		Recreio		BR	15					-21.525	-42.46917	America/Sao_Paulo	11007
+		Regents Park		AU	04					-27.67664	153.04165	Australia/Brisbane	10943
+		Rehburg-Loccum		DE	06					52.46952	9.19957	Europe/Berlin	10894
+rengali		Rengāli		IN	21					21.64602	84.05311	Asia/Kolkata	10867
+		Regent Park		CA	08					43.66041	-79.3615	America/Toronto	10803
+		Reiskirchen		DE	05					50.6	8.83333	Europe/Berlin	10734
+		Rengte		IN	03					24.48115	92.75858	Asia/Kolkata	10554
+reyhanabad		Reyḩānābād		IR	01					37.5817	45.1169	Asia/Tehran	10536
+		Rexdale-Kipling		CA	08					43.72373	-79.56623	America/Toronto	10529
+		Redwood Shores		US	CA					37.53188	-122.24802	America/Los_Angeles	10500
+		Revadanda		IN	16					18.55363	72.92559	Asia/Kolkata	10416
+		Ream		KH	28					10.58512	103.64743	Asia/Phnom_Penh	10330
+		Reading		US	OH					39.22367	-84.44216	America/New_York	10324
+		Reinosa		ES	39					42.99959	-4.13801	Europe/Madrid	10307
+		Rehau		DE	02					50.24921	12.03422	Europe/Berlin	10058
+		Rebecq-Rognon		BE	WAL					50.65147	4.10683	Europe/Brussels	10049
+		Rehab		JO	15					32.32341	36.09087	Asia/Amman	10000
+		Residencia Moacir PU5BHV		BR	26					-26.90967	-49.36547	America/Sao_Paulo	10000
+		Reque		PE	14					-6.86556	-79.81778	America/Lima	9808
+		Rezina		MD	83					47.74857	28.96769	Europe/Chisinau	9806
+		Revda		RU	49					67.9371	34.56149	Europe/Moscow	9780
+		Reserve		US	LA					30.05381	-90.55175	America/Chicago	9766
+		Redentora		BR	23					-27.66444	-53.63778	America/Sao_Paulo	9738
+		Recco		IT	08					44.36227	9.14354	Europe/Rome	9680
+		Redlynch		AU	04					-16.9254	145.69559	Australia/Brisbane	9666
+		Red Bank		US	SC					33.93209	-81.23843	America/New_York	9617
+		Reedsburg		US	WI					43.53248	-90.00263	America/Chicago	9548
+		Restrepo		CO	29					3.82231	-76.52251	America/Bogota	9545
+		Redon		FR	53					47.65165	-2.08421	Europe/Paris	9472
+		Rensselaer		US	NY					42.64258	-73.7429	America/New_York	9433
+		Renkum		NL	03					51.97667	5.73333	Europe/Amsterdam	9421
+		Remiremont		FR	44					48.01754	6.5882	Europe/Paris	9339
+		Reshetylivka		UA	18					49.563	34.07896	Europe/Kyiv	9240
+		Reinhausen		DE	02					49.03092	12.11329	Europe/Berlin	9207
+		Rembaza		UA	12					50.42045	30.69581	Europe/Kyiv	9200
+		Real		PH	40					14.66397	121.60412	Asia/Manila	9163
+		Regio Parco		IT	12					45.09785	7.70884	Europe/Rome	9117
+		Redstone		CA	01					51.17048	-113.95777	America/Edmonton	9050
+		Reichelsheim		DE	05					49.71211	8.83896	Europe/Berlin	9036
+		Reinsdorf		DE	13					50.69775	12.55555	Europe/Berlin	8907
+		Rebrikha		RU	04					53.07933	82.33939	Asia/Barnaul	8858
+		Residence Bel-air		HK	HSO					22.25466	114.13289	Asia/Hong_Kong	8795
+		Revel		FR	76					43.4589	2.00437	Europe/Paris	8710
+		Redlands		US	CO					39.07887	-108.63565	America/Denver	8685
+		Rees		IN	16					18.8954	73.20004	Asia/Kolkata	8632
+recas		Recaş		RO	36					45.79889	21.50083	Europe/Bucharest	8508
+		Rethel		FR	44					49.50979	4.3674	Europe/Paris	8505
+		Redwood		NZ	E9					-43.46833	172.61013	Pacific/Auckland	8500
+redencao do gurgueia		Redenção do Gurguéia		BR	20					-9.48888	-44.58228	America/Fortaleza	8394
+		Reinfeld		DE	10					53.8311	10.49227	Europe/Berlin	8340
+		Remolino		CO	38					10.70199	-74.71602	America/Bogota	8308
+		Rebola		GQ	04					3.71667	8.83333	Africa/Malabo	8259
+religara		Religāra		IN	38					23.71285	85.36095	Asia/Kolkata	8239
+		Renfrew		CA	08					45.46681	-76.68272	America/Toronto	8223
+realico		Realicó		AR	11					-35.03821	-64.24631	America/Argentina/Salta	8172
+		Reodhar		IN	24					24.6197	72.5262	Asia/Kolkata	8117
+		Reis Magos		IN	33					15.50761	73.80972	Asia/Kolkata	8053
+		Reichenbach an der Fils		DE	01					48.71011	9.46429	Europe/Berlin	8046
+		Retie		BE	VLG					51.26652	5.08242	Europe/Brussels	8000
+revolucion mexicana		Revolución Mexicana		MX	05					16.17096	-93.0754	America/Merida	7989
+		Revin		FR	44					49.94039	4.63503	Europe/Paris	7960
+		Reduto		BR	15					-20.21889	-41.9825	America/Sao_Paulo	7848
+		Reinach		CH	AG					47.25732	8.18091	Europe/Zurich	7845
+reginopolis		Reginópolis		BR	27					-21.88806	-49.22528	America/Sao_Paulo	7662
+		Rekurti		IN	40					18.46886	79.11188	Asia/Kolkata	7626
+		Reisbach		DE	02					48.57008	12.62799	Europe/Berlin	7610
+		Recale		IT	04					41.05702	14.3027	Europe/Rome	7553
+		Revelstoke		CA	02					50.99712	-118.1953	America/Vancouver	7547
+		Red Bay Estate		KY	00					19.28724	-81.34125	America/Cayman	7534
+		Regensdorf		CH	ZH					47.4341	8.46874	Europe/Zurich	7531
+		Reyes		BO	03					-14.2952	-67.33624	America/La_Paz	7376
+		Remontnoye		RU	61					46.56081	43.64882	Europe/Moscow	7374
+		Rehambal		IN	12					32.89755	75.06831	Asia/Kolkata	7351
+		Reichertshofen		DE	02					48.65775	11.46612	Europe/Berlin	7298
+		Restelo		PT	14					38.69955	-9.21406	Europe/Lisbon	7287
+reocin		Reocín		ES	39					43.33915	-4.09403	Europe/Madrid	7230
+		Reguengos de Monsaraz		PT	08					38.42529	-7.53494	Europe/Lisbon	7217
+repatriacion		Repatriación		PY	04					-25.53515	-55.99242	America/Asuncion	7085
+		Reusel		NL	06					51.3625	5.16528	Europe/Amsterdam	7055
+		Rednitzhembach		DE	02					49.30095	11.07997	Europe/Berlin	7034
+		Reilingen		DE	01					49.29472	8.56917	Europe/Berlin	7022
+		Renon		IT	17					46.54152	11.45728	Europe/Rome	6993
+		Renchen		DE	01					48.5885	8.01321	Europe/Berlin	6969
+		Reet		BE	VLG					51.10201	4.41264	Europe/Brussels	6865
+renascenca		Renascença		BR	18					-26.15806	-52.96889	America/Sao_Paulo	6845
+		Rejon ulicy Mieleckiej		PL	72					51.09145	17.00207	Europe/Warsaw	6815
+		Reichelsheim		DE	05					50.35638	8.87446	Europe/Berlin	6814
+		Regalbuto		IT	15					37.65195	14.63915	Europe/Rome	6811
+		Reggiolo		IT	05					44.91824	10.81016	Europe/Rome	6753
+		Reshetikha		RU	51					56.21566	43.28802	Europe/Moscow	6710
+		Reutte		AT	07					47.48333	10.71667	Europe/Vienna	6704
+		Reppenstedt		DE	06					53.24829	10.3527	Europe/Berlin	6699
+		Ressaca Beirol		BR	03					0.01219	-51.06697	America/Belem	6591
+		Reedy Creek		AU	04					-28.11243	153.39638	Australia/Brisbane	6583
+		Renfrew		CA	01					51.06319	-114.03877	America/Edmonton	6580
+		Renaico		CL	04					-37.67141	-72.58412	America/Santiago	6576
+reserva do iguacu		Reserva do Iguaçu		BR	18					-25.83683	-52.02742	America/Sao_Paulo	6553
+		Rediu		RO	23					47.21667	27.5	Europe/Bucharest	6548
+redovan		Redován		ES	60					38.11619	-0.90981	Europe/Madrid	6507
+		Remedios		CO	02					7.02835	-74.69379	America/Bogota	6415
+		Restinga		BR	27					-20.60333	-47.48278	America/Sao_Paulo	6404
+rengali		Rengāli		IN	21					21.25443	85.03296	Asia/Kolkata	6345
+		Red Lion		US	PA					39.90093	-76.6058	America/New_York	6321
+		Remada		TN	34					32.31662	10.39551	Africa/Tunis	6289
+		Red Chute		US	LA					32.55598	-93.61323	America/Chicago	6261
+		Reina Mercedes		PH	02					16.98545	121.82664	Asia/Manila	6227
+		Remetea		RO	20					46.78333	25.45	Europe/Bucharest	6225
+rejon ulicy kleczkowskiej		Rejon ulicy Klęczkowskiej		PL	72					51.1297	17.03376	Europe/Warsaw	6223
+		Rembia		MY	04					2.328	102.2101	Asia/Kuala_Lumpur	6217
+		Reuver		NL	05					51.28417	6.07778	Europe/Amsterdam	6140
+		Red Lion		US	PA					40.48065	-75.61602	America/New_York	6055
+		Real del Sol		MX	19					25.93833	-100.18111	America/Monterrey	5983
+		Rensselaer		US	IN					40.9367	-87.15086	America/Chicago	5927
+		Reservoir		US	MA					42.33482	-71.14839	America/New_York	5904
+reignier-esery		Reignier-Ésery		FR	84					46.13333	6.26667	Europe/Paris	5892
+		Reddersburg		ZA	03					-29.65301	26.16773	Africa/Johannesburg	5854
+		Redondo		PT	08					38.64872	-7.54708	Europe/Lisbon	5845
+		Retiro		CL	11					-36.05172	-71.75771	America/Santiago	5670
+		Redcliff		CA	01					50.08336	-110.78495	America/Edmonton	5581
+		Refahiye		TR	24					39.89315	38.76607	Europe/Istanbul	5579
+		Rechberghausen		DE	01					48.7308	9.64419	Europe/Berlin	5557
+		Reichshoffen		FR	44					48.93287	7.66561	Europe/Paris	5539
+		Red Oak		US	IA					41.00972	-95.22555	America/Chicago	5472
+		Red Hill		AU	04					-20.31667	148.5	Australia/Brisbane	5406
+		Red Hill		AU	04					-27.45247	153.00208	Australia/Brisbane	5390
+		Recea		RO	25					47.63333	23.51667	Europe/Bucharest	5360
+		Regidor		CO	35					8.66633	-73.82221	America/Bogota	5335
+		Red Cliffs		AU	07					-34.30942	142.18971	Australia/Melbourne	5294
+		Renedo		ES	39					43.35285	-3.95025	Europe/Madrid	5283
+		Reken		DE	07					51.83042	7.04544	Europe/Berlin	5280
+		Reservoir Hill		US	MD					39.31363	-76.63316	America/New_York	5263
+		Redwood Park		AU	05					-34.81155	138.70695	Australia/Adelaide	5230
+		Reszel		PL	85					54.05042	21.14585	Europe/Warsaw	5226
+		Rechka-Vydrino		RU	11					51.487	104.848	Asia/Irkutsk	5211
+		Rediu		RO	28					46.75598	26.56254	Europe/Bucharest	5182
+		Reichenau		DE	01					47.68885	9.06355	Europe/Berlin	5144
+		Reichstett		FR	44					48.64856	7.75455	Europe/Paris	5135
+		Redbourn		GB	ENG					51.79896	-0.39594	Europe/London	5113
+rezvan		Reẕvān		IR	11					27.5738	56.0755	Asia/Tehran	5066
+		Redwood Falls		US	MN					44.5394	-95.11694	America/Chicago	5061
+		Remicourt		BE	WAL					50.68069	5.32785	Europe/Brussels	5050
+		Readville		US	MA					42.24038	-71.137	America/New_York	5041
+		Refojos de Basto		PT	04					41.51318	-7.99517	Europe/Lisbon	5037
+		Rennertshofen		DE	02					48.75943	11.04544	Europe/Berlin	5013
+		Reichertshausen		DE	02					47.89882	11.55843	Europe/Berlin	4986
+		Rebaudengo		IT	12					45.10876	7.69953	Europe/Rome	4960
+		Rekkem		BE	VLG					50.7837	3.16346	Europe/Brussels	4938
+		Regents Park		AU	02					-33.88333	151.01667	Australia/Sydney	4909
+		Redcliffe		AU	08					-31.93845	115.94645	Australia/Perth	4904
+		Recarei		PT	17					41.15356	-8.41178	Europe/Lisbon	4856
+		Reimarla		FI	01					60.2279	24.85262	Europe/Helsinki	4826
+redziny		Rędziny		PL	83					50.85922	19.2162	Europe/Warsaw	4753
+reporyje		Řeporyje		CZ	52					50.03179	14.31667	Europe/Prague	4729
+		Reana del Rojale		IT	06					46.14322	13.24653	Europe/Rome	4726
+		Repedea		RO	25					47.83333	24.4	Europe/Bucharest	4688
+		Reynella		AU	05					-35.09372	138.53082	Australia/Adelaide	4667
+		Renmark		AU	05					-34.17702	140.74697	Australia/Adelaide	4665
+rebrisoara		Rebrişoara		RO	06					47.28333	24.45	Europe/Bucharest	4637
+		Regoledo		IT	09					46.13319	9.54597	Europe/Rome	4621
+		Rehfelde		DE	11					52.53417	13.90884	Europe/Berlin	4600
+		Reaksmei Sameakki		KH	04					11.60167	104.17601	Asia/Phnom_Penh	4571
+		Retinne		BE	WAL					50.63084	5.69821	Europe/Brussels	4554
+		Ressaquinha		BR	15					-21.0625	-43.76278	America/Sao_Paulo	4548
+redencao da serra		Redenção da Serra		BR	27					-23.28224	-45.53344	America/Sao_Paulo	4494
+		Rekem		BE	VLG					50.92244	5.6938	Europe/Brussels	4493
+		Reidland		US	KY					37.01756	-88.53143	America/Chicago	4491
+		Retamar		ES	51					36.8332	-2.31597	Europe/Madrid	4487
+		Rejowiec Fabryczny		PL	75					51.11414	23.24724	Europe/Warsaw	4474
+reyhanabad		Reyḩānābād		IR	26					35.3787	51.6388	Asia/Tehran	4439
+		Reichenbach		DE	13					51.14144	14.8027	Europe/Berlin	4422
+		Rejon alei Kromera		PL	72					51.13375	17.07107	Europe/Warsaw	4421
+		Rebe		PH	10					7.9076	123.8155	Asia/Manila	4413
+		Red Lake		CA	08					51.01678	-93.82736	America/Winnipeg	4366
+		Resko		PL	87					53.77307	15.40607	Europe/Warsaw	4354
+		Redwood		US	TX					29.81022	-97.91139	America/Chicago	4338
+		Reana del Roiale		IT	06					46.13733	13.2232	Europe/Rome	4336
+		Rezveh		IR	28					32.83602	50.56967	Asia/Tehran	4332
+		Renazzo		IT	05					44.76527	11.28605	Europe/Rome	4307
+		Remetea		RO	27					46.57432	24.51359	Europe/Bucharest	4201
+		Remptendorf		DE	15					50.53333	11.65	Europe/Berlin	4187
+		Regis-Breitingen		DE	13					51.08883	12.43841	Europe/Berlin	4185
+		Reiffton		US	PA					40.31981	-75.87354	America/New_York	4178
+		Renate		IT	09					45.72438	9.27994	Europe/Rome	4177
+		Rebstein		CH	SG					47.39812	9.58503	Europe/Zurich	4163
+		Reedsport		US	OR					43.70234	-124.09678	America/Los_Angeles	4107
+		Ressaix		BE	WAL					50.42285	4.19442	Europe/Brussels	4079
+		Rettenberg		DE	02					47.57428	10.29173	Europe/Berlin	4043
+		Reyrieux		FR	84					45.93577	4.81453	Europe/Paris	4017
+		Remich		LU	RM					49.545	6.36694	Europe/Luxembourg	4015
+		Reichenberg		DE	02					49.73193	9.91478	Europe/Berlin	4004
+		Real del Padre		AR	13					-34.84013	-67.76261	America/Argentina/Mendoza	4004
+		Reminderville		US	OH					41.34589	-81.39511	America/New_York	3976
+reyes mantecon		Reyes Mantecón		MX	20					16.90717	-96.72702	America/Mexico_City	3962
+		Reiden		CH	LU					47.24719	7.97135	Europe/Zurich	3926
+real hacienda (metropolis)		Real Hacienda (Metrópolis)		MX	16					19.75056	-101.19694	America/Mexico_City	3921
+		Rennerod		DE	08					50.6082	8.06697	Europe/Berlin	3891
+		Rediu		RO	18					45.71667	27.83333	Europe/Bucharest	3855
+ressaca nova esperanca		Ressaca Nova Esperança		BR	03					0.02807	-51.08051	America/Belem	3788
+		Reggello		IT	16					43.67967	11.52976	Europe/Rome	3729
+		Revivka		UA	18					49.08854	33.38804	Europe/Kyiv	3724
+		Revigny-sur-Ornain		FR	44					48.83016	4.98558	Europe/Paris	3720
+		Red Oaks Mill		US	NY					41.65565	-73.87486	America/New_York	3613
+rezvanshahr		Reẕvānshahr		IR	40					32.02139	54.1975	Asia/Tehran	3606
+rezvanshahr		Reẕvānshahr		IR	28					32.7055	51.104	Asia/Tehran	3606
+		Rebricea		RO	38					46.86667	27.55	Europe/Bucharest	3605
+		Renage		FR	84					45.33346	5.48881	Europe/Paris	3593
+		Red Bud		US	IL					38.21172	-89.99427	America/Chicago	3586
+revnice		Řevnice		CZ	88					49.91395	14.23589	Europe/Prague	3584
+		Retiers		FR	53					47.91392	-1.37935	Europe/Paris	3536
+		Remetea Mare		RO	36					45.77944	21.37611	Europe/Bucharest	3473
+recursolandia		Recursolândia		BR	31					-8.72778	-47.24306	America/Araguaina	3471
+		Realmonte		IT	15					37.30847	13.46429	Europe/Rome	3443
+		Rechitsy		RU	47					55.59754	38.47134	Europe/Moscow	3436
+		Red Springs		US	NC					34.81516	-79.18309	America/New_York	3433
+		Red Oak		US	NC					36.03849	-77.90637	America/New_York	3424
+		Renswoude		NL	09					52.07333	5.54028	Europe/Amsterdam	3420
+		Remanzacco		IT	06					46.08535	13.32358	Europe/Rome	3399
+		Redwitz an der Rodach		DE	02					50.17323	11.20833	Europe/Berlin	3392
+		Redhead		AU	02					-33.01178	151.71142	Australia/Sydney	3390
+rebordoes		Rebordões		PT	17					41.35509	-8.42355	Europe/Lisbon	3368
+		Reamstown		US	PA					40.21148	-76.12328	America/New_York	3361
+		Reviga		RO	22					44.71667	27.1	Europe/Bucharest	3337
+rehon		Réhon		FR	44					49.49878	5.75497	Europe/Paris	3287
+		Reno		US	TX					33.66316	-95.46245	America/Chicago	3281
+		Reinsberg		DE	13					51.00823	13.36542	Europe/Berlin	3273
+		Recoaro Terme		IT	20					45.70373	11.22216	Europe/Rome	3259
+resaroe		Resarö		SE	26					59.4291	18.33386	Europe/Stockholm	3249
+		Recea		RO	03					44.53333	25.01667	Europe/Bucharest	3229
+		Revyakino		RU	76					54.36517	37.66249	Europe/Moscow	3220
+		Redea		RO	29					44.05	24.3	Europe/Bucharest	3217
+		Recea		RO	09					45.71334	24.93152	Europe/Bucharest	3213
+		Revava		IL						32.11926	35.12896	Asia/Jerusalem	3202
+		Reshetnikovo		RU	47					56.45	36.56667	Europe/Moscow	3192
+		Resende		PT	22					41.10582	-7.9665	Europe/Lisbon	3166
+		Repnoye		RU	67					51.5921	43.1861	Europe/Saratov	3131
+		Red Bay		US	AL					34.43982	-88.14087	America/Chicago	3131
+realmont		Réalmont		FR	76					43.77754	2.18885	Europe/Paris	3129
+		Replonges		FR	84					46.30098	4.88317	Europe/Paris	3128
+		Redessan		FR	76					43.83147	4.49628	Europe/Paris	3113
+		Reinhardtsgrimma		DE	13					50.8927	13.75534	Europe/Berlin	3094
+		Red Hill		AU	01					-35.32624	149.11906	Australia/Sydney	3085
+		Remetea		RO	05					46.73333	22.35	Europe/Bucharest	3084
+		Rechnitz		AT	01					47.30467	16.44095	Europe/Vienna	3054
+		Resana		IT	20					45.63535	11.95472	Europe/Rome	3031
+		Rebra		RO	06					47.31667	24.5	Europe/Bucharest	3028
+		Regola		IT	07					41.89653	12.46811	Europe/Rome	3017
+		Rendlesham		GB	ENG					52.12665	1.41536	Europe/London	3013
+		Renfengzhuang		CN	28					39.31139	117.66222	Asia/Shanghai	3006
+		Relva		PT	23					37.75271	-25.71848	Atlantic/Azores	3006
+		Remedello		IT	09					45.27838	10.37198	Europe/Rome	3006
+retsag		Rétság		HU	14					47.92816	19.1372	Europe/Budapest	3004
+remeti		Remeţi		RO	25					47.98333	23.63333	Europe/Bucharest	3001
+		Recsk		HU	11					47.93333	20.11667	Europe/Budapest	2992
+		Recz		PL	87					53.25989	15.54713	Europe/Warsaw	2992
+		Rekola		FI	01					60.33086	25.0732	Europe/Helsinki	2969
+		Remetea Chioarului		RO	25					47.53333	23.55	Europe/Bucharest	2965
+		Remeniv		UA	15					49.95241	24.20921	Europe/Kyiv	2953
+renaze		Renazé		FR	52					47.79299	-1.05709	Europe/Paris	2940
+		Reding		AT	02					46.81667	14.85	Europe/Vienna	2914
+		Rehna		DE	12					53.77994	11.05207	Europe/Berlin	2897
+		Recas		ES	54					40.05286	-3.9909	Europe/Madrid	2877
+		Reichenburg		CH	SZ					47.17097	8.97704	Europe/Zurich	2876
+		Regent Park		CA	11					50.47337	-104.64638	America/Regina	2865
+		Refugio		US	TX					28.30528	-97.27527	America/Chicago	2855
+		Redan		AU	07					-37.57649	143.83862	Australia/Melbourne	2852
+		Renaison		FR	84					46.04955	3.9244	Europe/Paris	2828
+remetekertvaros		Remetekertváros		HU	16					47.55081	18.95579	Europe/Budapest	2771
+		Reteag		RO	06					47.19582	24.01862	Europe/Bucharest	2758
+residence cogneau-larivot		Résidence Cogneau-Larivot		GF	00					4.89382	-52.34122	America/Cayenne	2730
+		Reno		US	TX					32.94429	-97.57725	America/Chicago	2720
+		Rettikhovka		RU	59					44.16995	132.77007	Asia/Vladivostok	2712
+		Reynoldsville		US	PA					41.09701	-78.88864	America/New_York	2710
+		Remington		US	MD					39.32015	-76.62283	America/New_York	2678
+		Reghiu		RO	40					45.78333	26.83333	Europe/Bucharest	2677
+		Redlynch		GB	ENG					51.09861	-2.42667	Europe/London	2674
+		Rengsdorf		DE	08					50.5	7.5	Europe/Berlin	2671
+		Reforma de Pineda		MX	20					16.40103	-94.45786	America/Mexico_City	2671
+rejon ulicy borowskiej-poludnie		Rejon ulicy Borowskiej-Południe		PL	72					51.0766	17.02582	Europe/Warsaw	2663
+		Rebun		JP	12					42.57389	140.60056	Asia/Tokyo	2651
+		Regnitzlosau		DE	02					50.3	12.05	Europe/Berlin	2648
+repcelak		Répcelak		HU	22					47.42105	17.01795	Europe/Budapest	2644
+		Remsenburg-Speonk		US	NY					40.82642	-72.69673	America/New_York	2642
+		Repton		GB	ENG					52.83983	-1.55061	Europe/London	2629
+		Redwood		US	OR					42.42206	-123.38728	America/Los_Angeles	2627
+		Reitdiep		NL	04					53.24252	6.51957	Europe/Amsterdam	2625
+		Reidsville		US	GA					32.08686	-82.1179	America/New_York	2616
+		Reed Creek		US	GA					34.44594	-82.92487	America/New_York	2604
+		Receiving		NC	02					-22.29227	166.4427	Pacific/Noumea	2604
+		Retournac		FR	84					45.2039	4.0333	Europe/Paris	2588
+		Reit im Winkl		DE	02					47.67729	12.47086	Europe/Berlin	2584
+		Reischach		DE	02					48.29073	12.7262	Europe/Berlin	2581
+		Research		AU	07					-37.7	145.18333	Australia/Melbourne	2574
+		Recquignies		FR	32					50.28396	4.03722	Europe/Paris	2560
+		Red Hill		NZ	E7					-37.0582	174.97019	Pacific/Auckland	2556
+		Renwick		NZ	F4					-41.5	173.83333	Pacific/Auckland	2550
+		Redding		GB	SCT					55.98861	-3.7323	Europe/London	2540
+reisjaervi		Reisjärvi		FI	17					63.61667	24.9	Europe/Helsinki	2534
+rechenberg-bienenmuehle		Rechenberg-Bienenmühle		DE	13					50.73777	13.53502	Europe/Berlin	2506
+		Retz		AT	03					48.75712	15.95485	Europe/Vienna	2493
+		Renton		GB	SCT					55.972	-4.58399	Europe/London	2490
+		Reiterndorf		AT	04					47.70364	13.62914	Europe/Vienna	2481
+		Repino		RU	66					60.17217	29.86908	Europe/Moscow	2478
+		Rethem		DE	06					52.78501	9.37871	Europe/Berlin	2478
+redene		Rédené		FR	53					47.85994	-3.46148	Europe/Paris	2456
+		Readfield		US	ME					44.38785	-69.96672	America/New_York	2454
+reding		Réding		FR	44					48.75177	7.10747	Europe/Paris	2432
+		Reserve Mines		CA	07					46.18033	-60.01962	America/Glace_Bay	2402
+		Redang Panjang		MY	07					5.11667	100.78333	Asia/Kuala_Lumpur	2400
+		Reed City		US	MI					43.87502	-85.51005	America/Detroit	2390
+		Red Hill		US	PA					40.37288	-75.48101	America/New_York	2383
+		Rehling		DE	02					48.48333	10.93333	Europe/Berlin	2381
+		Redfield		US	SD					44.87581	-98.51871	America/Chicago	2379
+		Renko		FI	05					60.89563	24.28785	Europe/Helsinki	2376
+		Rechlin		DE	12					53.33549	12.72543	Europe/Berlin	2357
+		Reinsfeld		DE	08					49.68333	6.88333	Europe/Berlin	2341
+		Remedello di Sopra		IT	09					45.27873	10.37109	Europe/Rome	2336
+		Reddivaripalle		IN	02					13.6031	79.0466	Asia/Kolkata	2324
+		Red Bank Village		BZ	05					16.61645	-88.55911	America/Belize	2323
+		Rendeux		BE	WAL					50.23423	5.50414	Europe/Brussels	2320
+		Reepham		GB	ENG					52.7632	1.11099	Europe/London	2319
+		Reichenschwand		DE	02					49.51384	11.37274	Europe/Berlin	2295
+		Reconvilier		CH	BE					47.23431	7.22239	Europe/Zurich	2291
+		Revigliasco		IT	12					45.01589	7.73306	Europe/Rome	2265
+		Regency Downs		AU	04					-27.53359	152.44049	Australia/Brisbane	2257
+		Real		PH	01					15.8089	120.34549	Asia/Manila	2256
+		Reforma		MX	27					18.21393	-93.34237	America/Mexico_City	2254
+		Reinbach		AT	05					47.34673	13.19072	Europe/Vienna	2253
+		Red Lodge		US	MT					45.18578	-109.24682	America/Denver	2222
+		Rena		NO	34					61.13222	11.37156	Europe/Oslo	2216
+		Redington Shores		US	FL					27.82614	-82.82899	America/New_York	2205
+		Reci		RO	15					45.85	25.93333	Europe/Bucharest	2204
+		Revello		IT	12					44.65451	7.39026	Europe/Rome	2186
+		Reith im Alpbachtal		AT	07					47.41694	11.87785	Europe/Vienna	2181
+		Reepham		GB	ENG					53.23333	-0.43333	Europe/London	2172
+		Renescure		FR	32					50.72754	2.36801	Europe/Paris	2169
+		Remoulins		FR	76					43.93965	4.56602	Europe/Paris	2164
+		Recodo		PH	05					11.94914	123.73695	Asia/Manila	2160
+		Redcliffs		NZ	E9					-43.56152	172.73654	Pacific/Auckland	2150
+		Reichersbeuern		DE	02					47.76667	11.63333	Europe/Berlin	2142
+		Revere		IT	09					45.05207	11.13059	Europe/Rome	2142
+		Rechtsupweg		DE	06					53.52596	7.32355	Europe/Berlin	2121
+		Rensvik		NO	08					63.09843	7.82026	Europe/Oslo	2121
+		Rejowiec		PL	75					51.09134	23.28192	Europe/Warsaw	2114
+		Redgranite		US	WI					44.04192	-89.09845	America/Chicago	2113
+requista		Réquista		FR	76					44.03276	2.53515	Europe/Paris	2107
+		Replot		FI	15					63.22882	21.41691	Europe/Helsinki	2100
+		Rebais		FR	11					48.84721	3.23232	Europe/Paris	2081
+		Rechka		UA	06					48.28034	24.9333	Europe/Kyiv	2075
+resetari		Rešetari		HR	02					45.26232	17.42346	Europe/Zagreb	2072
+		Resolven		GB	WLS					51.71193	-3.69745	Europe/London	2068
+		Remlingen		DE	06					52.11367	10.67408	Europe/Berlin	2065
+reserva do cabacal		Reserva do Cabaçal		BR	14					-15.12221	-58.38278	America/Cuiaba	2062
+		Reynolds Heights		US	PA					41.34506	-80.39423	America/New_York	2061
+		Real de Montroi		ES	60					39.33333	-0.6	Europe/Madrid	2031
+restauracion		Restauración		DO	04					19.31532	-71.69239	America/Santo_Domingo	2031
+residence arc-en-ciel		Résidence Arc-en-Ciel		GF	00					4.89308	-52.28659	America/Cayenne	2000
+remus		Remuș		RO	42					43.94295	25.98039	Europe/Bucharest	1996
+		Red Hook		US	NY					41.99509	-73.87541	America/New_York	1990
+		Relani		ZA	07					-24.77478	31.05966	Africa/Johannesburg	1989
+		Remy		FR	32					49.43333	2.71667	Europe/Paris	1964
+remilly		Rémilly		FR	44					49.01359	6.39219	Europe/Paris	1963
+		Reuilly		FR	24					47.08476	2.04305	Europe/Paris	1962
+		Rety		FR	32					50.8	1.76667	Europe/Paris	1957
+		Remse		DE	13					50.85	12.56667	Europe/Berlin	1956
+		Reyes Etla		MX	20					17.2022	-96.81802	America/Mexico_City	1954
+		Redstone Arsenal		US	AL					34.68387	-86.64764	America/Chicago	1946
+		Reynella East		AU	05					-35.09197	138.55742	Australia/Adelaide	1943
+		Resuttano		IT	15					37.67865	14.02946	Europe/Rome	1938
+rence		Renče		SI	P1					45.89	13.66861	Europe/Ljubljana	1937
+		Reichartshausen		DE	01					49.355	8.94528	Europe/Berlin	1926
+repiste		Řepiště		CZ	85					49.73338	18.31707	Europe/Prague	1915
+real de gandia		Real de Gandía		ES	60					38.94817	-0.19239	Europe/Madrid	1892
+		Regulice		PL	77					50.08314	19.52785	Europe/Warsaw	1882
+		Redemption		VC	02					13.16444	-61.22944	America/St_Vincent	1875
+retevoiesti		Retevoiești		RO	03					45.14016	24.83797	Europe/Bucharest	1860
+		Rettenbach		DE	02					49.06667	12.45	Europe/Berlin	1841
+		Rector		US	AR					36.26312	-90.2926	America/Chicago	1840
+		Redbank		AU	04					-27.6	152.86667	Australia/Brisbane	1815
+		Recogne		BE	WAL					49.91232	5.3537	Europe/Brussels	1810
+		Reinholds		US	PA					40.26676	-76.1155	America/New_York	1803
+renska wies		Reńska Wieś		PL	79					50.31587	18.12607	Europe/Warsaw	1800
+		Relvado		BR	23					-29.11139	-52.07167	America/Sao_Paulo	1796
+		Reut		DE	02					48.5917	13.12332	Europe/Berlin	1793
+		Rehden		DE	06					52.61024	8.48093	Europe/Berlin	1790
+		Rehetobel		CH	AR					47.42611	9.483	Europe/Zurich	1779
+reessum		Reeßum		DE	06					53.1317	9.2062	Europe/Berlin	1778
+		Rechtmehring		DE	02					48.12478	12.16063	Europe/Berlin	1772
+reguisheim		Réguisheim		FR	44					47.89563	7.35288	Europe/Paris	1770
+		Rehberg		AT	03					48.43114	15.58702	Europe/Vienna	1766
+		Reisterstown Station		US	MD					39.35311	-76.70333	America/New_York	1752
+		Red Carpet		CA	01					51.04099	-113.94001	America/Edmonton	1745
+reves		Rèves		BE	WAL					50.53809	4.41075	Europe/Brussels	1734
+		Reynoldstown		US	GA					33.75194	-84.35444	America/New_York	1733
+		Reventin-Vaugris		FR	84					45.46638	4.84244	Europe/Paris	1731
+		Red Lake		US	MN					47.87635	-95.01694	America/Chicago	1731
+		Redwood Valley		US	CA					39.26544	-123.20445	America/Los_Angeles	1729
+		Reca		SK	02					48.2311	17.45399	Europe/Bratislava	1727
+		Reiningue		FR	44					47.75215	7.23327	Europe/Paris	1705
+reguiny		Réguiny		FR	53					47.9771	-2.74583	Europe/Paris	1698
+		Reisenberg		AT	03					47.99406	16.52018	Europe/Vienna	1689
+		Recea Cristur		RO	13					47.06667	23.53333	Europe/Bucharest	1680
+		Renown Park		AU	05					-34.89174	138.57729	Australia/Adelaide	1676
+realville		Réalville		FR	76					44.11463	1.47955	Europe/Paris	1664
+reith bei kitzbuehel		Reith bei Kitzbühel		AT	07					47.46667	12.35	Europe/Vienna	1662
+		Reichling		DE	02					47.9228	10.92847	Europe/Berlin	1662
+		Reichertsheim		DE	02					48.2	12.28333	Europe/Berlin	1662
+		Revesby Heights		AU	02					-33.9671	151.01841	Australia/Sydney	1661
+regina		Régina		GF	GF					4.313	-52.13083	America/Cayenne	1657
+regny		Régny		FR	84					45.99087	4.21655	Europe/Paris	1642
+		Reinbeck		US	IA					42.3236	-92.59936	America/Chicago	1639
+		Rentweinsdorf		DE	02					50.06342	10.79922	Europe/Berlin	1637
+		Repuzhyntsi		UA	03					48.65554	25.79109	Europe/Kyiv	1636
+		Red		IN	16					16.99882	74.15151	Asia/Kolkata	1634
+		Reform		US	AL					33.37845	-88.0153	America/Chicago	1632
+		Remsen		US	IA					42.81471	-95.97335	America/Chicago	1632
+		Regina Beach		CA	11					50.79146	-104.98006	America/Regina	1629
+		Retzstadt		DE	02					49.9125	9.88194	Europe/Berlin	1622
+		Recoveco		MX	25					24.99452	-107.72768	America/Mazatlan	1618
+		Rendessytelep		HU	05					47.4528	19.16604	Europe/Budapest	1617
+reshtaqun		Reshtaqūn		IR	38					36.3328	50.1519	Asia/Tehran	1608
+		Rettenbach		DE	02					48.45881	10.35238	Europe/Berlin	1606
+rexpoede		Rexpoëde		FR	32					50.93926	2.53914	Europe/Paris	1598
+		Reano		IT	12					45.05217	7.42779	Europe/Rome	1598
+		Reuland		BE	WAL					50.19553	6.13548	Europe/Brussels	1592
+		Reid		AU	01					-35.28578	149.13905	Australia/Sydney	1590
+		Reddingmuirhead		GB	SCT					55.98026	-3.74853	Europe/London	1580
+		Ressons-sur-Matz		FR	32					49.53858	2.74416	Europe/Paris	1568
+		Relegem		BE	VLG					50.89908	4.27694	Europe/Brussels	1566
+remouille		Remouillé		FR	52					47.05589	-1.37729	Europe/Paris	1558
+restinclieres		Restinclières		FR	76					43.72322	4.03738	Europe/Paris	1555
+repusnica		Repušnica		HR	14					45.49278	16.73083	Europe/Zagreb	1552
+		Remlingen		DE	02					49.80477	9.69484	Europe/Berlin	1543
+		Redfield		US	AR					34.4451	-92.1832	America/Chicago	1541
+		Reyeh		IR	26					35.48429	51.15711	Asia/Tehran	1532
+remelfing		Rémelfing		FR	44					49.08947	7.0882	Europe/Paris	1527
+rede		Réde		HU	12					47.4298	17.91378	Europe/Budapest	1525
+		Reigoldswil		CH	BL					47.39824	7.68718	Europe/Zurich	1509
+		Rekowo Dolne		PL	82					54.63133	18.36279	Europe/Warsaw	1509
+		Red Head		CA	04					45.24936	-66.00041	America/Moncton	1500
+		Reek		NL	06					51.74583	5.68194	Europe/Amsterdam	1495
+revnicov		Řevničov		CZ	88					50.18489	13.80823	Europe/Prague	1487
+		Reugny		FR	24					47.48208	0.88468	Europe/Paris	1486
+		Reichenbach-Steegen		DE	08					49.5	7.55	Europe/Berlin	1474
+		Revne		UA	13					50.28801	30.83452	Europe/Kyiv	1471
+		Redington Beach		US	FL					27.80864	-82.81121	America/New_York	1471
+		Rehoboth Beach		US	DE					38.72095	-75.07601	America/New_York	1458
+rehlovice		Řehlovice		CZ	89					50.60712	13.95412	Europe/Prague	1456
+		Reningelst		BE	VLG					50.81514	2.77066	Europe/Brussels	1453
+		Rehobeth		US	AL					31.12296	-85.45271	America/Chicago	1449
+		Renwez		FR	44					49.83839	4.60334	Europe/Paris	1428
+		Rettifilo-Vannullo		IT	04					40.45125	15.02794	Europe/Rome	1425
+		Retorbido		IT	09					44.9498	9.0368	Europe/Rome	1419
+		Rediu		RO	23					47.24033	26.86406	Europe/Bucharest	1413
+		Red Corral		US	CA					38.41165	-120.60552	America/Los_Angeles	1413
+		Reillanne		FR	93					43.87899	5.65919	Europe/Paris	1410
+		Reese		US	MI					43.45058	-83.69635	America/Detroit	1408
+		Red Lake Falls		US	MN					47.88219	-96.27421	America/Chicago	1406
+		Rende		IT	03					39.33154	16.18041	Europe/Rome	1404
+		Retonfey		FR	44					49.13648	6.30634	Europe/Paris	1404
+rejon ulicy saperow		Rejon ulicy Saperów		PL	72					51.08614	17.0005	Europe/Warsaw	1402
+		Real de Catorce		MX	24					23.68996	-100.88676	America/Mexico_City	1392
+		Residencial las Olas		MX	30					18.11861	-94.56611	America/Mexico_City	1391
+		Reith bei Seefeld		AT	07					47.3	11.2	Europe/Vienna	1370
+reydarfjoerdur		Reyðarfjörður		IS	38					65.03164	-14.21832	Atlantic/Reykjavik	1368
+recany nad labem		Řečany nad Labem		CZ	86					50.03589	15.47735	Europe/Prague	1364
+		Remetinec		HR	16					46.18528	16.32778	Europe/Zagreb	1351
+		Reignac		FR	75					45.23415	-0.50751	Europe/Paris	1349
+		Reimlingen		DE	02					48.81667	10.51667	Europe/Berlin	1345
+		Redkey		US	IN					40.34893	-85.14997	America/Indiana/Indianapolis	1344
+		Reddendale		CA	08					44.21583	-76.56917	America/Toronto	1340
+		Reinstorf		DE	06					53.23445	10.57323	Europe/Berlin	1338
+		Redby		US	MN					47.87857	-94.91305	America/Chicago	1334
+		Reka		HR	06					46.13028	16.76694	Europe/Zagreb	1317
+residencial tajin		Residencial Tajín		MX	30					20.59806	-97.41694	America/Mexico_City	1314
+		Recht		BE	WAL					50.33801	6.04883	Europe/Brussels	1305
+		Reichardtswerben		DE	14					51.24851	11.95349	Europe/Berlin	1298
+		Reno		US	OH					39.37285	-81.39567	America/New_York	1293
+		Reftele		SE	08					57.17467	13.59498	Europe/Stockholm	1289
+		Ressegem		BE	VLG					50.89115	3.91129	Europe/Brussels	1280
+		Regolelli		IT	07					42.29315	12.35131	Europe/Rome	1279
+		Reuth		DE	02					49.99052	11.6948	Europe/Berlin	1277
+		Reichenau an der Rax		AT	03					47.69509	15.84572	Europe/Vienna	1276
+reynes		Reynès		FR	76					42.47702	2.7068	Europe/Paris	1271
+remalard		Rémalard		FR	28					48.42867	0.77185	Europe/Paris	1268
+		Revel		FR	84					45.18618	5.87208	Europe/Paris	1251
+		Red Scar		GB	ENG					53.78702	-2.64631	Europe/London	1244
+		Renmark West		AU	05					-34.16531	140.7097	Australia/Adelaide	1237
+rebrechien		Rebréchien		FR	24					47.98727	2.04432	Europe/Paris	1236
+rem		Rém		HU	01					46.24726	19.14139	Europe/Budapest	1233
+		Renovo		US	PA					41.32646	-77.75082	America/New_York	1229
+regusse		Régusse		FR	93					43.6554	6.13186	Europe/Paris	1227
+		Redway		US	CA					40.12014	-123.82336	America/Los_Angeles	1225
+		Renville		US	MN					44.78913	-95.21167	America/Chicago	1213
+		Reedham		GB	ENG					52.56054	1.57122	Europe/London	1207
+		Reinhardshausen		DE	05					51.11166	9.07514	Europe/Berlin	1201
+reville		Réville		FR	28					49.61906	-1.25868	Europe/Paris	1194
+		Remolinos		ES	52					41.83946	-1.17768	Europe/Madrid	1188
+		Retgendorf		DE	12					53.72922	11.50359	Europe/Berlin	1187
+		Reichenbach		DE	02					49.18333	12.35	Europe/Berlin	1178
+		Red Lake		CA	08					51.06676	-93.73373	America/Winnipeg	1177
+		Reedsville		US	WI					44.1536	-87.95676	America/Chicago	1175
+		Redange-sur-Attert		LU	RD					49.76437	5.88997	Europe/Luxembourg	1164
+		Revine		IT	20					45.99935	12.25561	Europe/Rome	1164
+		Remington		US	IN					40.76087	-87.15085	America/Chicago	1163
+		Reforma y Planada		MX	05					17.38694	-92.86583	America/Mexico_City	1156
+		Reitberg		AT	05					47.85269	13.1573	Europe/Vienna	1156
+		Rennerdale		US	PA					40.3984	-80.14145	America/New_York	1150
+restigne		Restigné		FR	24					47.28224	0.22788	Europe/Paris	1148
+		Reforma		MX	05					15.91914	-92.66444	America/Mexico_City	1148
+		Rezovac		HR	17					45.80527	17.41123	Europe/Zagreb	1146
+		Repynne		UA	25					48.58136	23.44389	Europe/Kyiv	1144
+		Red Boiling Springs		US	TN					36.53339	-85.84998	America/Chicago	1140
+		Rethen		DE	06					52.37707	10.47855	Europe/Berlin	1137
+revfueloep		Révfülöp		HU	23					46.82573	17.61967	Europe/Budapest	1127
+		Remerton		US	GA					30.84409	-83.31043	America/New_York	1127
+		Reil		DE	08					50.01667	7.11667	Europe/Berlin	1126
+		Rendufe		PT	04					41.62898	-8.40858	Europe/Lisbon	1124
+		Reignac-sur-Indre		FR	24					47.22662	0.91587	Europe/Paris	1124
+		Reinberg		DE	12					53.67526	13.14779	Europe/Berlin	1123
+		Reichenwalde		DE	11					52.26667	14.0	Europe/Berlin	1123
+		Regensdorf / Feldblumen-Riedthofstrasse		CH	ZH					47.43618	8.46659	Europe/Zurich	1122
+		Rediu		RO	07					48.23075	26.77841	Europe/Bucharest	1118
+revo		Revò		IT	17					46.39226	11.05808	Europe/Rome	1115
+		Reichraming		AT	04					47.88333	14.45	Europe/Vienna	1103
+		Residencial Arboledas		MX	13					20.06444	-99.30167	America/Mexico_City	1103
+		Regba		IL	03					32.97721	35.09864	Asia/Jerusalem	1096
+		Republic		US	PA					39.96258	-79.87671	America/New_York	1096
+		Renesse		NL	10					51.7325	3.775	Europe/Amsterdam	1095
+		Reitoca		HN	08					13.82583	-87.46528	America/Tegucigalpa	1094
+rebesovice		Rebešovice		CZ	78					49.10512	16.63523	Europe/Prague	1092
+		Reppel		BE	VLG					51.15405	5.5624	Europe/Brussels	1091
+		Regensdorf / Obstgarten		CH	ZH					47.42772	8.46566	Europe/Zurich	1090
+		Reshafim		IL	03					32.48126	35.4762	Asia/Jerusalem	1089
+		Reduzum		NL	02					53.11775	5.78765	Europe/Amsterdam	1085
+		Reuth		DE	13					50.61667	12.21667	Europe/Berlin	1083
+		Reinsvoll		NO	34					60.67977	10.62175	Europe/Oslo	1083
+		Republic		US	WA					48.64822	-118.73781	America/Los_Angeles	1072
+		Redwater		US	TX					33.35818	-94.25436	America/Chicago	1071
+		Revne		UA	03					48.33509	25.79605	Europe/Kyiv	1067
+		Requeil		FR	52					47.78493	0.16182	Europe/Paris	1067
+		Reninge		BE	VLG					50.94781	2.78892	Europe/Brussels	1064
+		Regesbostel		DE	06					53.38055	9.64927	Europe/Berlin	1063
+		Rediu		RO	38					46.63374	27.69439	Europe/Bucharest	1061
+		Relva		CV	13					14.9774	-24.29782	Atlantic/Cape_Verde	1061
+		Reichenfels		AT	02					47.00718	14.74425	Europe/Vienna	1060
+		Rechthalten		CH	FR					46.76766	7.24028	Europe/Zurich	1058
+		Reading		US	MI					41.83949	-84.74801	America/Detroit	1056
+		Retuerta de Bullaque		ES	54					39.46363	-4.41363	Europe/Madrid	1049
+reussen		Reußen		DE	14					51.50109	12.13044	Europe/Berlin	1049
+		Redland		US	TX					31.40435	-94.72132	America/Chicago	1047
+		Rechtenbach		DE	02					49.98306	9.50833	Europe/Berlin	1046
+		Reckange		LU	ME					49.74972	6.08306	Europe/Luxembourg	1046
+		Retschow		DE	12					54.04552	11.8778	Europe/Berlin	1043
+		Regensdorf / Hofacher-Geeren		CH	ZH					47.43525	8.4624	Europe/Zurich	1038
+		Recea		RO	26					44.31949	22.91659	Europe/Bucharest	1028
+		Reynolds		US	GA					32.55987	-84.0963	America/New_York	1026
+rez		Řež		CZ	88					50.17734	14.35733	Europe/Prague	1022
+		Redavalle		IT	09					45.03796	9.20225	Europe/Rome	1015
+		Rehe		DE	08					50.63333	8.11667	Europe/Berlin	1013
+		Retkovci		HR	18					45.23333	18.65306	Europe/Zagreb	1011
+resadiye		Reşadiye		TR	03					38.42231	30.16778	Europe/Istanbul	1006
+		Red Lick		US	TX					33.46485	-94.17103	America/Chicago	1006
+regiakademiatelep		Régiakadémiatelep		HU	05					47.48983	19.24725	Europe/Budapest	1005
+		Relleu		ES	60					38.58725	-0.31157	Europe/Madrid	987
+		Red Cloud		US	NE					40.0889	-98.5195	America/Chicago	963
+		Rewal		PL	87					54.0812	15.01471	Europe/Warsaw	959
+		Reichenthal		AT	04					48.54286	14.38471	Europe/Vienna	915
+		Refrancore		IT	12					44.93635	8.34084	Europe/Rome	873
+reichenau im muehlkreis		Reichenau im Mühlkreis		AT	04					48.45704	14.34875	Europe/Vienna	838
+		Recetto		IT	12					45.45965	8.43503	Europe/Rome	838
+		Redondesco		IT	09					45.16638	10.51228	Europe/Rome	834
+		Repki		PL	78					52.38555	22.39117	Europe/Warsaw	829
+		Remedios		PA	02					8.22541	-81.82923	America/Panama	829
+		Regau		AT	04					47.99078	13.68811	Europe/Vienna	702
+reczno		Ręczno		PL	74					51.19026	19.85375	Europe/Warsaw	690
+		Reino		IT	04					41.29219	14.82347	Europe/Rome	672
+		Reuthe		AT	08					47.37113	9.89481	Europe/Vienna	658
+		Refrontolo		IT	20					45.92305	12.20865	Europe/Rome	648
+		Rena		ES	57					39.05252	-5.80868	Europe/Madrid	646
+		Reichendorf		AT	06					47.18922	15.7616	Europe/Vienna	614
+		Rettenegg		AT	06					47.52694	15.78104	Europe/Vienna	575
+		Reckange-sur-Mess		LU	ES					49.5625	6.00889	Europe/Luxembourg	571
+		Regimin		PL	78					52.94166	20.55319	Europe/Warsaw	523
+recica ob savinji		Rečica ob Savinji		SI	O9					46.31667	14.91667	Europe/Ljubljana	516
+rettenschoess		Rettenschöss		AT	07					47.65718	12.26872	Europe/Vienna	513
+		Re		IT	12					46.13148	8.54569	Europe/Rome	502
+		Reitano		IT	15					37.97198	14.34418	Europe/Rome	501
+		Reisdorf		LU	DI					49.86861	6.26778	Europe/Luxembourg	493
+		Reinsberg		AT	03					47.98567	15.07067	Europe/Vienna	477
+		Regumiel de la Sierra		ES	55					41.95623	-2.98843	Europe/Madrid	466
+		Revigliasco d'Asti		IT	12					44.85755	8.16044	Europe/Rome	451
+		Rea		IT	09					45.11336	9.15465	Europe/Rome	424
+		Redbourne		GB	ENG					53.48728	-0.53567	Europe/London	400
+		Redlham		AT	04					48.02443	13.74738	Europe/Vienna	389
+		Retznei		AT	06					46.73333	15.56667	Europe/Vienna	365
+		Regueras de Arriba		ES	55					42.29414	-5.85958	Europe/Madrid	358
+		Rennweg am Katschberg		AT	02					47.01667	13.61667	Europe/Vienna	353
+regnow		Regnów		PL	74					51.7485	20.38711	Europe/Warsaw	340
+		Remondo		ES	55					41.341	-4.4839	Europe/Madrid	329
+regencos		Regencós		ES	56					41.95271	3.17006	Europe/Madrid	316
+		Reine		NO	09					67.93249	13.08955	Europe/Oslo	314
+		Rezzago		IT	09					45.86673	9.24863	Europe/Rome	307
+		Revellinos		ES	55					41.88982	-5.56871	Europe/Madrid	301
+		Reserve		US	NM					33.71311	-108.75784	America/Denver	272
+		Retortillo		ES	55					40.80132	-6.35951	Europe/Madrid	265
+		Renedo de la Vega		ES	55					42.45348	-4.70298	Europe/Madrid	256
+		Retortillo de Soria		ES	55					41.31092	-2.98228	Europe/Madrid	246
+		Rezzo		IT	08					44.02101	7.87199	Europe/Rome	237
+		Resiutta		IT	06					46.39371	13.21796	Europe/Rome	233
+reduena		Redueña		ES	29					40.81685	-3.59837	Europe/Madrid	227
+respenda de la pena		Respenda de la Peña		ES	55					42.76512	-4.6854	Europe/Madrid	219
+		Recetor		CO	32					5.22947	-72.76099	America/Bogota	205
+		Reingers		AT	03					48.96667	15.13333	Europe/Vienna	194
+		Reina		ES	57					38.18333	-5.95	Europe/Madrid	189
+		Revillarruz		ES	55					42.23006	-3.65246	Europe/Madrid	180
+		Revenga de Campos		ES	55					42.28401	-4.48218	Europe/Madrid	179
+		Rebolledo de la Torre		ES	55					42.68931	-4.22693	Europe/Madrid	168
+		Revilla del Campo		ES	55					42.21081	-3.54289	Europe/Madrid	149
+		Redecilla del Camino		ES	55					42.43804	-3.06547	Europe/Madrid	143
+		Reyero		ES	55					42.94882	-5.19892	Europe/Madrid	141
+		Rebollo		ES	55					41.19318	-3.85771	Europe/Madrid	130
+		Renieblas		ES	55					41.82009	-2.37236	Europe/Madrid	121
+reillo		Reíllo		ES	54					39.9	-1.86667	Europe/Madrid	118
+		Recuerda		ES	55					41.47408	-2.9946	Europe/Madrid	114
+retascon		Retascón		ES	52					41.1435	-1.38376	Europe/Madrid	104
+		Renau		ES	56					41.22448	1.31083	Europe/Madrid	103
+		Redecilla del Campo		ES	55					42.46675	-3.11531	Europe/Madrid	79
+		Revilla de Collazos		ES	55					42.6296	-4.50343	Europe/Madrid	77
+		Renera		ES	54					40.48976	-3.01367	Europe/Madrid	65
+		Rezzoaglio		IT	08					44.52625	9.38827	Europe/Rome	64
+		Reinoso de Cerrato		ES	55					41.97624	-4.38337	Europe/Madrid	63
+		Retuerta		ES	55					42.02945	-3.50679	Europe/Madrid	61
+		Reifling		AT	06					47.13333	14.66667	Europe/Vienna	60
+		Retiendas		ES	54					40.96835	-3.27229	Europe/Madrid	47
+		Reznos		ES	55					41.5909	-2.02779	Europe/Madrid	42
+		Requena de Campos		ES	55					42.30796	-4.34304	Europe/Madrid	39
+		Rello		ES	55					41.33297	-2.74925	Europe/Madrid	32
+		Rebollosa de Jadraque		ES	54					41.0904	-2.84201	Europe/Madrid	32
+		Rezmondo		ES	55					42.51565	-4.23877	Europe/Madrid	24
+		Reinoso		ES	55					42.50915	-3.38466	Europe/Madrid	21
+		Reis		TR	71					38.27139	31.57139	Europe/Istanbul	0
+rep'yevka		Rep’yëvka		RU	86					51.08278	38.64337	Europe/Moscow	0
+		Rechytsa		BY	01					51.85925	26.78448	Europe/Minsk	0
+		Reghin		RO	27					46.7742	24.70216	Europe/Bucharest	0
+resadiye		Reşadiye		TR	60					40.39194	37.3375	Europe/Istanbul	0
+		Rekovac		RS	SE					43.863	21.09345	Europe/Belgrade	0
+rekcha		Rekchā		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.87987	81.25596	Asia/Kathmandu	0
+rehara		Reharā		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.58415	83.1228	Asia/Kathmandu	0
+		Renu Nakhon		TH	73					17.05157	104.67709	Asia/Bangkok	0
+		Rengat		ID	37					-0.37546	102.5481	Asia/Jakarta	0
+		Rende		CN	29					25.55821	103.27604	Asia/Shanghai	0
+		Renhua		CN	30					25.09125	113.74446	Asia/Shanghai	0
+		Renhou		CN	10					38.74669	114.98009	Asia/Shanghai	0
+		Renhe		CN	32					26.49926	101.73861	Asia/Shanghai	0
+		Rencheng		CN	10					37.12857	114.6815	Asia/Shanghai	0
+		Reguengo		PT	16					39.29801	-7.39234	Europe/Lisbon	0
+		Reggada		MA	09					29.58016	-9.70086	Africa/Casablanca	0
+		Remenham		GB	ENG					51.55189	-0.89084	Europe/London	0
+		Redwick		GB	WLS					51.55278	-2.85	Europe/London	0
+		Requejo		ES	55					42.03044	-6.74227	Europe/Madrid	0
+		Remas		AL	44					40.88639	19.51139	Europe/Tirane	0
+remire		Rémire		GF	GF					4.88585	-52.27857	America/Cayenne	0
+		Recuay		PE	02					-9.72215	-77.4563	America/Lima	0
+		Reservoir		US	PA					40.40674	-78.38029	America/New_York	0
+		Rejanegara		ID	07					-7.68528	109.03833	Asia/Jakarta	0
+		Revetal		NO	20					59.3724	10.26308	Europe/Oslo	0
+		Rewa		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.27067	87.07783	Asia/Kathmandu	0
+		Rembuk		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.18725	86.95383	Asia/Kathmandu	0
+		Rekap		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67485	84.71	Asia/Kathmandu	0
+		Relgaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26613	80.74659	Asia/Kathmandu	0
+		Relgaun		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26598	80.75254	Asia/Kathmandu	0
+		Relgad		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26508	80.7542	Asia/Kathmandu	0
+		Rekcha		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.72141	81.77167	Asia/Kathmandu	0
+		Reg		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.67411	81.72456	Asia/Kathmandu	0
+		Rebeta		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.98986	82.41626	Asia/Kathmandu	0
+		Reu		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.91897	82.28055	Asia/Kathmandu	0
+		Rebalee		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.76258	80.44476	Asia/Kathmandu	0
+		Rewatekhali		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.70675	80.47642	Asia/Kathmandu	0
+		Regun		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62046	80.43306	Asia/Kathmandu	0
+		Regmigaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.73297	85.09473	Asia/Kathmandu	0
+		Renjegaun		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.61137	86.23184	Asia/Kathmandu	0
+		Rechi		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.11579	82.88027	Asia/Kathmandu	0
+		Rejula		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.36498	80.92233	Asia/Kathmandu	0
+		Reukan		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.98178	81.06602	Asia/Kathmandu	0
+		Regadi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10574	80.65049	Asia/Kathmandu	0
+		Rejed		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.54954	84.86924	Asia/Kathmandu	0
+		Regmigaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.12851	84.58534	Asia/Kathmandu	0
+		Rengbong		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.30149	84.90382	Asia/Kathmandu	0
+		Remdi		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12172	83.37028	Asia/Kathmandu	0
+		Resungagai Goth		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.10035	83.28379	Asia/Kathmandu	0
+		Remigaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.09957	83.4135	Asia/Kathmandu	0
+		Remigaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.09583	83.39949	Asia/Kathmandu	0
+		Relkot		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.80758	82.07408	Asia/Kathmandu	0
+		Redkraschok		NP	1	Jhapa	झापा	Koshi	कोशी	26.55741	88.09747	Asia/Kathmandu	0
+		Regmitol		NP	1	Jhapa	झापा	Koshi	कोशी	26.58548	88.08286	Asia/Kathmandu	0
+		Refugee Camp		NP	1	Jhapa	झापा	Koshi	कोशी	26.72365	87.70289	Asia/Kathmandu	0
+		Refugee Camp		NP	1	Jhapa	झापा	Koshi	कोशी	26.71303	87.69969	Asia/Kathmandu	0
+		Refugee Camp		NP	1	Jhapa	झापा	Koshi	कोशी	26.71962	87.69145	Asia/Kathmandu	0
+		Refugee Camp		NP	1	Jhapa	झापा	Koshi	कोशी	26.71204	87.96401	Asia/Kathmandu	0
+		Resna		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.87165	81.14149	Asia/Kathmandu	0
+		Rekchi		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.79438	81.22303	Asia/Kathmandu	0
+		Regil Jyula		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.17185	81.6162	Asia/Kathmandu	0
+		Resa		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.24202	83.52807	Asia/Kathmandu	0
+		Regmigaun		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.30939	86.72882	Asia/Kathmandu	0
+		Regmitar		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.09523	86.71056	Asia/Kathmandu	0
+		Remi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22734	83.24837	Asia/Kathmandu	0
+		Remi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22594	83.25108	Asia/Kathmandu	0
+		Rempang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.62938	84.74578	Asia/Kathmandu	0
+		Rembang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.62844	84.72661	Asia/Kathmandu	0
+		Rewati		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.64253	84.78366	Asia/Kathmandu	0
+		Rena		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.62101	84.87184	Asia/Kathmandu	0
+		Rentuphant		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.54104	84.32556	Asia/Kathmandu	0
+		Renchi Kanti		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.54131	82.21186	Asia/Kathmandu	0
+		Rehe		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.39625	83.34655	Asia/Kathmandu	0
+		Regmitar		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.94578	85.21075	Asia/Kathmandu	0
+		Reddi Gaun		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.77506	83.68605	Asia/Kathmandu	0
+		Regmigaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.03263	87.67652	Asia/Kathmandu	0
+		Regmithok		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.26202	83.65031	Asia/Kathmandu	0
+		Rele		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.30709	83.67671	Asia/Kathmandu	0
+		Regmithar		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.18922	83.68311	Asia/Kathmandu	0
+		Renra		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.99155	82.96053	Asia/Kathmandu	0
+		Remti		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.52072	85.8602	Asia/Kathmandu	0
+		Relapani		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49037	80.68465	Asia/Kathmandu	0
+		Resamdanda		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.28368	82.53841	Asia/Kathmandu	0
+		Reuga		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.32307	82.61552	Asia/Kathmandu	0
+		Relneta		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.50124	82.83916	Asia/Kathmandu	0
+		Rehara Janakpur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.56775	83.59479	Asia/Kathmandu	0
+		Rehara		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.61168	83.38744	Asia/Kathmandu	0
+		Rehara		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.56986	83.42899	Asia/Kathmandu	0
+		Resham Jyula		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.36285	82.20385	Asia/Kathmandu	0
+		Regam		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45509	80.92265	Asia/Kathmandu	0
+		Reulegaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.45882	82.18735	Asia/Kathmandu	0
+		Renja Pass		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.94792	86.661	Asia/Kathmandu	0
+		Regmitol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.67173	87.15671	Asia/Kathmandu	0
+		Reniganj		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.51933	86.94475	Asia/Kathmandu	0
+		Retitol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.57557	87.24928	Asia/Kathmandu	0
+		Rekcha		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.88175	81.25694	Asia/Kathmandu	0
+		Regmigaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97296	83.86409	Asia/Kathmandu	0
+		Resau		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.87967	84.18463	Asia/Kathmandu	0
+		Rest Camp		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.78676	88.11915	Asia/Kathmandu	0
+		Relti		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03911	81.33183	Asia/Kathmandu	0
+		Resampur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.26248	81.4695	Asia/Kathmandu	0
+		Renwu		CN	14					29.605	89.005	Asia/Shanghai	0
+		Rembang		ID	07					-6.707	111.3498	Asia/Jakarta	0
+		Renminlu		CN	15					36.5512	104.16952	Asia/Shanghai	0
+		Rey		IR	26					35.59354	51.43997	Asia/Tehran	0
+regmigau		Regmi̇̄gāũ		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.308	86.72331	Asia/Kathmandu	0
+		Renhuai		CN	18					27.7914	106.40104	Asia/Shanghai	0
+rempan		Rempāṅ		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.62847	84.74508	Asia/Kathmandu	0
+reuka		Reukā		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	28.9797	81.0651	Asia/Kathmandu	0
+		Rencheng		CN	25					35.41478	116.58348	Asia/Shanghai	0
+retuphat		Rẽtuphā̃ṭ		NP	4			Gandaki Pradesh	गण्डकी	28.54045	84.32448	Asia/Kathmandu	0
+renbon		Reṅboṅ		NP	4			Gandaki Pradesh	गण्डकी	28.30013	84.90144	Asia/Kathmandu	0
+renche kati		Renche Kā̃ṭi̇̄		NP	6			Karnali Pradesh	कर्णाली	29.5407	82.21156	Asia/Kathmandu	0
+rebali		Rebali̇̄		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.76185	80.44142	Asia/Kathmandu	0
+rewa		Rewā		NP	5			Lumbini Province	लुम्बिनी	27.44042	83.88283	Asia/Kathmandu	0
+regau		Regāũ		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61916	80.43175	Asia/Kathmandu	0
+		Remanso		PE	16					-2.40808	-71.17663	America/Lima	0
+remigau		Remi̇̄gāũ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.09772	83.40408	Asia/Kathmandu	0
+relgau		Relgāũ		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26492	80.74566	Asia/Kathmandu	0
+		Restoration and protection of water sources /springs -Gaghar Sub Watershed-Thunuwa dhap kamalamai 1		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.18306	85.80146	Asia/Kathmandu	0
+		Restoration and protection of water sources /springs -Dhungajor Sub Watershed-Kamalamai 1 Darbetar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24875	85.83902	Asia/Kathmandu	0
+		Restoration and protection of water sources /springs -Jalkeni Sakhauri Sub Watershed-Simal damar , Marin 2		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.31329	85.65264	Asia/Kathmandu	0
+		Restoration and protection of water sources /springs -Kyan Sub Watershed-Rangidoban Hariharpurgadi 6		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17887	85.53489	Asia/Kathmandu	0
+		Renewal of CFOP, Triveni CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.18981	85.80073	Asia/Kathmandu	0
+		Renewal of CFOP, Salghari CF, Hariharpurgadi-4		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24078	85.55845	Asia/Kathmandu	0
+		Renewal of CFOP, Chyaukot CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24166	85.92132	Asia/Kathmandu	0
+		Renewal of CFOP, Kalikadevi CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.21626	85.88351	Asia/Kathmandu	0
+		Renewal of CFOP, Gwang devi CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24469	85.93165	Asia/Kathmandu	0
+		Renewal of CFOP, Kamalamata CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.16717	85.89974	Asia/Kathmandu	0
+		Renewal of CFOP, Jaldevi CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.25146	85.93371	Asia/Kathmandu	0
+		Renewal of CFOP, Barahidevi CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28902	85.89142	Asia/Kathmandu	0
+		Renewal of CFOP, Kamala CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20566	85.91366	Asia/Kathmandu	0
+		Renewal of CFOP, Harithakur CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.21057	85.95902	Asia/Kathmandu	0
+		Renewal of CFOP, Dhara bhanjhyang CF		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.251	84.911	Asia/Kathmandu	0
+		Renewal of CFOP Marin Thakur CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2799	85.87498	Asia/Kathmandu	0
+		Renewal of CFOP Maiwale CF		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.28909	85.88099	Asia/Kathmandu	0

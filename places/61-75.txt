@@ -1,0 +1,429 @@
+		Auckland		NZ	E7					-36.84853	174.76349	Pacific/Auckland	1547200
+		Aurangabad		IN	16					19.87757	75.34226	Asia/Kolkata	1175116
+		Austin		US	TX					30.26715	-97.74306	America/Chicago	974447
+		Aurora		US	CO					39.72943	-104.83192	America/Denver	359407
+		Augsburg		DE	02					48.37154	10.89851	Europe/Berlin	301105
+		Aurora		US	IL					41.76058	-88.32007	America/Chicago	200661
+aurangabad		Aurangābād		IN	34					24.75204	84.3742	Asia/Kolkata	102244
+		Aulnay-sous-Bois		FR	11					48.93814	2.49402	Europe/Paris	80615
+		Auburn		US	WA					47.30732	-122.22845	America/Los_Angeles	77006
+		Aubervilliers		FR	11					48.91667	2.38333	Europe/Paris	70914
+		Auraiya		IN	36					26.46517	79.50918	Asia/Kolkata	70508
+		Auchi		NG	37					7.06756	6.2636	Africa/Lagos	62907
+		Auburn		US	AL					32.60986	-85.48078	America/Chicago	62059
+		Aurora		CA	08					44.00011	-79.46632	America/Toronto	55445
+augusto correa		Augusto Corrêa		BR	16					-1.02167	-46.635	America/Belem	46471
+		Auburn Gresham		US	IL					41.74179	-87.65322	America/Chicago	45842
+autlan de navarro		Autlán de Navarro		MX	14					19.77189	-104.36644	America/Mexico_City	45382
+		Aubagne		FR	93					43.29276	5.57067	Europe/Paris	44844
+		Augusta		US	GA					33.47097	-81.97484	America/New_York	43459
+		Auxerre		FR	27					47.7996	3.57033	Europe/Paris	41516
+		Aurich		DE	06					53.46963	7.48239	Europe/Berlin	40319
+		Autazes		BR	04					-3.57972	-59.13056	America/Manaus	40290
+		Auburn		AU	02					-33.85	151.03333	Australia/Sydney	37245
+		Ausa		IN	16					18.24728	76.4993	Asia/Kolkata	36118
+		Aurillac		FR	84					44.92539	2.43983	Europe/Paris	34724
+		Auderghem		BE	BRU					50.81667	4.43333	Europe/Brussels	33984
+aurora do para		Aurora do Pará		BR	16					-2.13389	-47.55889	America/Belem	31773
+		Aungban		MM	11					20.6606	96.63488	Asia/Yangon	30982
+		Augusta		IT	15					37.24065	15.22121	Europe/Rome	30723
+augustow		Augustów		PL	81					53.84321	22.97979	Europe/Warsaw	29752
+		Austintown		US	OH					41.10172	-80.76452	America/New_York	29677
+		Auburn		US	NY					42.93173	-76.56605	America/New_York	26985
+		Austin		US	MN					43.66663	-92.97464	America/Chicago	24563
+		Auch		FR	76					43.64561	0.58856	Europe/Paris	24494
+		Aurora		BR	06					-6.9425	-38.9675	America/Fortaleza	23714
+		Auburn		US	ME					44.09785	-70.23117	America/New_York	22871
+		Auburn Hills		US	MI					42.68753	-83.2341	America/Detroit	22672
+		Auerbach		DE	13					50.51155	12.40083	Europe/Berlin	21358
+		Aurora		IT	12					45.0807	7.6873	Europe/Rome	20001
+aurad		Aurād		IN	19					18.25397	77.41761	Asia/Kolkata	19849
+		Augusta		US	ME					44.31062	-69.77949	America/New_York	18899
+		Aung San		MM	17					16.92153	96.09715	Asia/Yangon	18555
+		Aue		DE	13					50.59034	12.70657	Europe/Berlin	18554
+		Autun		FR	27					46.95104	4.29869	Europe/Paris	18283
+		Auburn Bay		CA	01					50.88787	-113.95929	America/Edmonton	18090
+		Aurangabad Cantonment		IN	16					19.87609	75.29161	Asia/Kolkata	18051
+auhammadpur majri		Auhammadpur Mājri		IN	07					28.72922	77.03827	Asia/Kolkata	17462
+		Auburn		US	MA					42.19454	-71.83563	America/New_York	16724
+		Aurora		PH	40					13.3476	122.5195	Asia/Manila	16178
+		Australind		AU	08					-33.2792	115.71504	Australia/Perth	15988
+		Aurora		US	OH					41.31755	-81.34539	America/New_York	15838
+		Audincourt		FR	27					47.48327	6.85341	Europe/Paris	15577
+		Auburndale		US	FL					28.0653	-81.78869	America/New_York	15035
+		Aubange		BE	WAL					49.56652	5.80492	Europe/Brussels	14932
+		Auriflama		BR	27					-20.68556	-50.55472	America/Sao_Paulo	13873
+		Auburn		US	CA					38.89657	-121.07689	America/Los_Angeles	13776
+		Aubenas		FR	84					44.61975	4.39033	Europe/Paris	13134
+		Auburn		US	IN					41.36699	-85.05886	America/Indiana/Indianapolis	12979
+		Auray		FR	53					47.66692	-2.98421	Europe/Paris	12269
+		Aubergenville		FR	11					48.95996	1.85467	Europe/Paris	11934
+		Auchel		FR	32					50.50345	2.47346	Europe/Paris	11419
+		Aurelino Leal		BR	05					-14.31667	-39.32722	America/Bahia	11179
+aubiere		Aubière		FR	84					45.75082	3.11078	Europe/Paris	11054
+		Aulendorf		DE	01					47.95083	9.63745	Europe/Berlin	10063
+		Augustdorf		DE	07					51.90944	8.73173	Europe/Berlin	9889
+		Auriol		FR	93					43.37161	5.6341	Europe/Paris	9872
+		Augusta		US	KS					37.68668	-96.9767	America/Chicago	9299
+		Aulnoye-Aymeries		FR	32					50.20141	3.83844	Europe/Paris	9242
+		Aurora		PH	09					7.9506	123.5826	Asia/Manila	9157
+		Auerbach		DE	02					49.69201	11.63327	Europe/Berlin	9089
+		Audubon		US	NJ					39.89095	-75.07295	America/New_York	8730
+		Auna		NG	31					10.18805	4.72318	Africa/Lagos	8590
+		Auvelais		BE	WAL					50.4504	4.63228	Europe/Brussels	8456
+		Audubon		US	PA					40.12788	-75.43185	America/New_York	8433
+		August		US	CA					37.97881	-121.26217	America/Los_Angeles	8390
+		Aulnoy-lez-Valenciennes		FR	32					50.33333	3.53333	Europe/Paris	8172
+		Aurinkolahti		FI	01					60.20332	25.1532	Europe/Helsinki	8033
+		Auxonne		FR	27					47.19255	5.38726	Europe/Paris	7958
+		Aureilhan		FR	76					43.24372	0.09593	Europe/Paris	7859
+		Auby		FR	32					50.41457	3.05396	Europe/Paris	7836
+		Auburn		US	GA					34.01372	-83.82768	America/New_York	7524
+		Aurora		US	MO					36.97089	-93.71798	America/Chicago	7477
+		Auterive		FR	76					43.35079	1.47464	Europe/Paris	7369
+		Aussillon		FR	76					43.49897	2.36313	Europe/Paris	7309
+		Augusto Pestana		BR	23					-28.51486	-53.99253	America/Sao_Paulo	7149
+		Austell		US	GA					33.81261	-84.63438	America/New_York	7107
+		Auf der Horst		DE	06					52.41943	9.60248	Europe/Berlin	7050
+		Auki		SB	03					-8.76778	160.69778	Pacific/Guadalcanal	7020
+		Auvers-sur-Oise		FR	11					49.07158	2.16978	Europe/Paris	6972
+		Auburndale		US	MA					42.34732	-71.2495	America/New_York	6928
+		Aurora		BR	26					-27.315	-49.6375	America/Sao_Paulo	6780
+		Au		CH	SG					47.43093	9.63448	Europe/Zurich	6673
+		Auguste Raynaud		FR	93					43.71424	7.25869	Europe/Paris	6592
+auras		Aurās		IN	36					26.91414	80.50792	Asia/Kolkata	6591
+		Auen		AT	02					46.59963	13.84389	Europe/Vienna	6563
+		Aual		GQ	03					-1.44556	5.62722	Africa/Malabo	6335
+		Aucamville		FR	76					43.67053	1.42766	Europe/Paris	6202
+		Auchenflower		AU	04					-27.47443	152.99213	Australia/Brisbane	6196
+		Aubin Grove		AU	08					-32.16714	115.86264	Australia/Perth	6183
+aubigny-sur-nere		Aubigny-sur-Nère		FR	24					47.48819	2.43895	Europe/Paris	5984
+		Audun-le-Tiche		FR	44					49.47217	5.9555	Europe/Paris	5935
+		Auchterarder		GB	SCT					56.29612	-3.70692	Europe/London	5840
+		Augusta		US	WV					39.29538	-78.63779	America/New_York	5734
+		Audley		GB	ENG					53.05	-2.3	Europe/London	5638
+		Audenge		FR	75					44.68368	-1.01344	Europe/Paris	5522
+		Au in der Hallertau		DE	02					48.55838	11.74138	Europe/Berlin	5427
+		Aussenkehr		NA	31					-28.36274	17.41272	Africa/Windhoek	5359
+		Austevoll		NO	46					60.10952	5.16246	Europe/Oslo	5297
+		Australia		CU	03					22.49939	-81.1359	America/Havana	5250
+		Auden Park		CA	08					44.23336	-76.5849	America/Toronto	5240
+		Aurec-sur-Loire		FR	84					45.36908	4.20161	Europe/Paris	5226
+		Augustusburg		DE	13					50.81192	13.10197	Europe/Berlin	5202
+		Auburn		US	NH					43.00453	-71.3484	America/New_York	5089
+		Au Long		MY	07					4.85	100.71667	Asia/Kuala_Lumpur	5000
+		Aushiger		RU	22					43.39312	43.7367	Europe/Moscow	4955
+		Aubusson		FR	75					45.95486	2.16724	Europe/Paris	4907
+		Augustine Heights		AU	04					-27.66047	152.87896	Australia/Brisbane	4849
+		Au		CH	ZH					47.24185	8.64406	Europe/Zurich	4844
+		Auburn		US	IL					39.59172	-89.74649	America/Chicago	4793
+		Aussonne		FR	76					43.68392	1.31926	Europe/Paris	4749
+		Aubin		FR	76					44.52809	2.24439	Europe/Paris	4735
+		Audhan		IN	16					20.84807	74.76609	Asia/Kolkata	4732
+		Audruicq		FR	32					50.87795	2.07975	Europe/Paris	4680
+		Aulnat		FR	84					45.79929	3.16743	Europe/Paris	4662
+		Auberchicourt		FR	32					50.33333	3.23333	Europe/Paris	4659
+		Augusto de Lima		BR	15					-18.10917	-44.26694	America/Sao_Paulo	4538
+		Auchy-les-Mines		FR	32					50.51349	2.78283	Europe/Paris	4534
+		Aurora		PH	02					16.99065	121.63664	Asia/Manila	4500
+		Aurora		US	NE					40.86723	-98.00422	America/Chicago	4496
+		Aubignan		FR	93					44.09971	5.02526	Europe/Paris	4336
+		Aulla		IT	16					44.20632	9.97853	Europe/Rome	4321
+		Austin		US	IN					38.75839	-85.80803	America/Indiana/Indianapolis	4295
+audoin sante		Audoin Santé		CI	93					5.28995	-4.13712	Africa/Abidjan	4216
+		Auezov		KZ	12510143					49.71003	81.58018	Asia/Almaty	4209
+		Auly		UA	04					48.5547	34.45826	Europe/Kyiv	4167
+		Aubel		BE	WAL					50.70189	5.85812	Europe/Brussels	4119
+		Aur		IN	23					31.06839	76.00245	Asia/Kolkata	4063
+		Aubevoye		FR	28					49.17097	1.33537	Europe/Paris	4030
+		Aumsville		US	OR					44.84095	-122.87092	America/Los_Angeles	4013
+		Auneau		FR	24					48.46361	1.77263	Europe/Paris	4007
+		Autol		ES	27					42.21661	-2.00525	Europe/Madrid	4002
+		Aura		FI	02					60.6471	22.58755	Europe/Helsinki	3965
+		Aukrug		DE	10					54.08333	9.78333	Europe/Berlin	3846
+		Auchinleck		GB	SCT					55.47157	-4.29337	Europe/London	3760
+		Aurora		US	IN					39.057	-84.90134	America/New_York	3701
+		Augrabies		ZA	08					-28.63333	20.35	Africa/Johannesburg	3627
+		Aurora		PH	41					13.2322	121.1203	Asia/Manila	3481
+		Auburn Lake Trails		US	CA					38.91434	-120.95244	America/Los_Angeles	3426
+		Aumbay		PH	10					7.1026	125.7837	Asia/Manila	3397
+aurea		Áurea		BR	23					-27.69722	-52.04944	America/Sao_Paulo	3396
+		Aure		NO	08					63.2679	8.52913	Europe/Oslo	3384
+		Auning		DK	18					56.43079	10.37818	Europe/Copenhagen	3383
+		Austin		US	AR					34.99842	-91.98376	America/Chicago	3383
+		Au am Rhein		DE	01					48.95	8.23333	Europe/Berlin	3365
+		Aubrey		US	TX					33.30428	-96.98612	America/Chicago	3352
+		Auronzo		IT	20					46.5592	12.42456	Europe/Rome	3347
+		Austin Heights		CA	02					49.25	-122.86667	America/Vancouver	3340
+		Auburn		US	NE					40.39278	-95.83889	America/Chicago	3339
+aurilandia		Aurilândia		BR	29					-16.68167	-50.46472	America/Sao_Paulo	3284
+		Auma		DE	15					50.70044	11.89958	Europe/Berlin	3235
+		Augustenborg		DK	21					54.95201	9.87216	Europe/Copenhagen	3164
+		Aunay-sur-Odon		FR	28					49.02012	-0.63238	Europe/Paris	3038
+		Austral		AU	02					-33.92745	150.80811	Australia/Sydney	2984
+auseu		Auşeu		RO	05					47.03333	22.5	Europe/Bucharest	2978
+auxi-le-chateau		Auxi-le-Château		FR	32					50.23101	2.11593	Europe/Paris	2969
+		Auzeville-Tolosane		FR	76					43.52822	1.48321	Europe/Paris	2933
+		Auneuil		FR	32					49.37026	1.99712	Europe/Paris	2891
+auboue		Auboué		FR	44					49.21198	5.97663	Europe/Paris	2890
+		Auribeau-sur-Siagne		FR	93					43.60063	6.90992	Europe/Paris	2736
+		Aumale		FR	28					49.76985	1.75587	Europe/Paris	2705
+		Aubonne		CH	VD					46.49514	6.39155	Europe/Zurich	2703
+		Aurora		PH	13					8.59306	125.8375	Asia/Manila	2681
+		Auli		NO	01					60.0345	11.36046	Europe/Oslo	2638
+		Augny		FR	44					49.0611	6.1182	Europe/Paris	2615
+		Audierne		FR	53					48.0164	-4.53838	Europe/Paris	2601
+		Au / Mittel-Dorf		CH	ZH					47.24303	8.64591	Europe/Zurich	2562
+		Autelbas		BE	WAL					49.64813	5.86799	Europe/Brussels	2530
+		Aubigny		FR	52					46.59805	-1.45409	Europe/Paris	2508
+		Austinmer		AU	02					-34.30516	150.93335	Australia/Sydney	2454
+		Auggen		DE	01					47.78333	7.6	Europe/Berlin	2404
+		Auk Kyaung		MM	17					16.50842	95.84739	Asia/Yangon	2379
+		Auberry		US	CA					37.08078	-119.48541	America/Los_Angeles	2369
+		Auditorium		CA	08					43.4484	-80.46967	America/Toronto	2310
+		Aumetz		FR	44					49.41787	5.94418	Europe/Paris	2293
+		Aurelio Manrique		MX	24					22.2875	-98.65083	America/Mexico_City	2245
+aubigne-racan		Aubigné-Racan		FR	52					47.69096	0.26726	Europe/Paris	2211
+		Aurisina		IT	06					45.74968	13.67345	Europe/Rome	2202
+		Austins Ferry		AU	06					-42.76667	147.25	Australia/Hobart	2185
+		Auerbach		DE	02					48.80353	13.09952	Europe/Berlin	2183
+		Aursmoen		NO	01					59.92763	11.44275	Europe/Oslo	2173
+		Aurelliana		PH	06					10.8849	121.9769	Asia/Manila	2172
+		Aubais		FR	76					43.75524	4.14733	Europe/Paris	2165
+		August Pine Ridge		BZ	04					17.9725	-88.72489	America/Belize	2160
+		Auce		LV	08					56.45981	22.90169	Europe/Riga	2154
+aua		Aūa		AS	010					-14.27032	-170.66528	Pacific/Pago_Pago	2124
+		Audun-le-Roman		FR	44					49.36977	5.89545	Europe/Paris	2122
+		Auchtermuchty		GB	SCT					56.29158	-3.23428	Europe/London	2120
+		Aups		FR	93					43.62841	6.22477	Europe/Paris	2113
+		Auburn		US	MI					43.60336	-84.0697	America/Detroit	2113
+		Aubord		FR	76					43.75698	4.31301	Europe/Paris	2089
+		Augusta		US	AR					35.28231	-91.36541	America/Chicago	2051
+		Aurora Esquipulas		MX	05					17.11704	-92.47626	America/Mexico_City	2046
+		Augusta		US	NY					42.97479	-75.50129	America/New_York	2041
+		Auzat-la-Combelle		FR	84					45.45224	3.31825	Europe/Paris	2036
+		Ausleben		DE	14					52.09049	11.11192	Europe/Berlin	2023
+		Audubon		US	IA					41.71804	-94.93249	America/Chicago	2017
+		Auroville		IN	25					12.00549	79.80885	Asia/Kolkata	2000
+		Auffargis		FR	11					48.70049	1.88696	Europe/Paris	1983
+		Auersthal		AT	03					48.37373	16.63596	Europe/Vienna	1932
+		Ault		FR	32					50.10404	1.45	Europe/Paris	1914
+autan		Aután		MX	18					21.68989	-105.30671	America/Mazatlan	1890
+		Au an der Traun		AT	04					48.1802	14.11248	Europe/Vienna	1864
+		Augier		LC	10					13.76324	-60.97893	America/St_Lucia	1850
+auenou		Auénou		CI	94					7.15998	-3.2246	Africa/Abidjan	1836
+		Auffay		FR	28					49.71881	1.09911	Europe/Paris	1826
+auchy-les-hesdin		Auchy-lès-Hesdin		FR	32					50.40114	2.10145	Europe/Paris	1804
+		Aufhausen		DE	02					48.87205	12.2821	Europe/Berlin	1767
+		Auzielle		FR	76					43.54203	1.56589	Europe/Paris	1756
+		Autrans		FR	84					45.17605	5.54271	Europe/Paris	1756
+		Aujla		IN	23					31.05314	75.67921	Asia/Kolkata	1693
+		Aurora		US	MN					47.52993	-92.23712	America/Chicago	1666
+		Audlem		GB	ENG					52.98956	-2.50706	Europe/London	1658
+		Aub		DE	02					49.55267	10.0653	Europe/Berlin	1637
+		Aubers		FR	32					50.59543	2.82666	Europe/Paris	1634
+aube-sur-rile		Aube-sur-Rîle		FR	28					48.7392	0.55161	Europe/Paris	1628
+		Ault		US	CO					40.58248	-104.73191	America/Denver	1622
+		Aulnay		FR	75					46.0209	-0.34677	Europe/Paris	1620
+		Auw		CH	AG					47.21082	8.36583	Europe/Zurich	1610
+		Auletta		IT	04					40.56116	15.42313	Europe/Rome	1567
+		Auvernier		CH	NE					46.97545	6.87903	Europe/Zurich	1555
+		Ault Field		US	WA					48.33812	-122.67441	America/Los_Angeles	1541
+		Augusta		US	WI					44.68024	-91.11988	America/Chicago	1532
+		Audubon Park		US	KY					38.20396	-85.72524	America/Kentucky/Louisville	1508
+		Auas		HN	09					15.48333	-84.33333	America/Tegucigalpa	1505
+		Aubry-du-Hainaut		FR	32					50.36667	3.46667	Europe/Paris	1480
+		Auzouer-en-Touraine		FR	24					47.5423	0.92067	Europe/Paris	1459
+		Autsho		BT	11					27.44309	91.17485	Asia/Thimphu	1447
+		Auvers-le-Hamon		FR	52					47.90181	-0.35195	Europe/Paris	1445
+		Aughrim		IE	L					52.85333	-6.3275	Europe/Dublin	1442
+		Austerlitz		NL	09					52.08	5.31528	Europe/Amsterdam	1440
+		Auzances		FR	75					46.02859	2.50073	Europe/Paris	1435
+		Aureille		FR	93					43.70821	4.94728	Europe/Paris	1435
+		Auckley		GB	ENG					53.50386	-1.02174	Europe/London	1434
+		Audru		EE	11					58.40861	24.37389	Europe/Tallinn	1430
+aussernzell		Außernzell		DE	02					48.72409	13.20291	Europe/Berlin	1423
+		Aubigny-en-Artois		FR	32					50.35	2.58333	Europe/Paris	1412
+aufsess		Aufseß		DE	02					49.8837	11.22692	Europe/Berlin	1410
+		Au Sable		US	MI					44.41085	-83.33219	America/Detroit	1404
+auberives-sur-vareze		Auberives-sur-Varèze		FR	84					45.4208	4.81914	Europe/Paris	1393
+		Au Leon		LC	05					13.94583	-60.9078	America/St_Lucia	1393
+		Aunay-sous-Auneau		FR	24					48.4414	1.81094	Europe/Paris	1378
+		Augan		FR	53					47.9191	-2.27947	Europe/Paris	1374
+		Aung Myay		MM	10					25.96399	95.72346	Asia/Yangon	1366
+		Augusta		AU	08					-34.31566	115.15922	Australia/Perth	1362
+		Auburn		US	KY					36.86421	-86.71027	America/Chicago	1352
+		Au		AT	05					47.7	13.06667	Europe/Vienna	1334
+		Auhagen		DE	06					52.39828	9.29194	Europe/Berlin	1321
+		Aulnois-sous-Laon		FR	32					49.61429	3.60547	Europe/Paris	1320
+		Au		DE	01					47.95	7.83333	Europe/Berlin	1312
+		Aurora		US	TX					33.06068	-97.50336	America/Chicago	1307
+		Auttoinen		FI	07					61.29901	25.08887	Europe/Helsinki	1300
+		Aurukun		AU	04					-13.35582	141.72707	Australia/Brisbane	1282
+		Authon-du-Perche		FR	24					48.19615	0.89189	Europe/Paris	1268
+		Aus		NA	31					-26.66557	16.26109	Africa/Windhoek	1263
+		Auka		HN	09					14.94087	-83.83229	America/Tegucigalpa	1254
+		Au / Unter-Dorf		CH	ZH					47.2473	8.6327	Europe/Zurich	1249
+		Aurelia		IT	07					42.1391	11.78713	Europe/Rome	1248
+		Auzebosc		FR	28					49.59565	0.7285	Europe/Paris	1242
+		Augustinusga		NL	02					53.21785	6.1617	Europe/Amsterdam	1240
+		Auburn		US	KS					38.90611	-95.8161	America/Chicago	1218
+		Aurignac		FR	76					43.21722	0.88168	Europe/Paris	1209
+		Aulhausen		DE	05					49.99435	7.89166	Europe/Berlin	1208
+		Augustin		RO	09					46.04613	25.55333	Europe/Bucharest	1207
+		Augy		FR	27					47.7664	3.61051	Europe/Paris	1182
+autre-eglise		Autre-Église		BE	WAL					50.66921	4.90381	Europe/Brussels	1164
+		Augusta		US	KY					38.77174	-84.00576	America/New_York	1163
+		Aulnay-sur-Mauldre		FR	11					48.9295	1.84113	Europe/Paris	1160
+		Aujla Dhak		IN	23					31.13943	75.89487	Asia/Kolkata	1160
+aurolzmuenster		Aurolzmünster		AT	04					48.24834	13.45533	Europe/Vienna	1137
+		Aurora Ermita		MX	05					17.23583	-92.87389	America/Mexico_City	1136
+		Auxon-Dessous		FR	27					47.3	5.95	Europe/Paris	1131
+		Aurach		AT	07					47.41223	12.42734	Europe/Vienna	1130
+		Auvers-Saint-Georges		FR	11					48.49276	2.22045	Europe/Paris	1116
+		Auhausen		DE	02					49.0079	10.6224	Europe/Berlin	1107
+		Aumont-Aubrac		FR	76					44.72237	3.28385	Europe/Paris	1106
+autry-le-chatel		Autry-le-Châtel		FR	24					47.59886	2.602	Europe/Paris	1093
+		Auleben		DE	15					51.4264	10.92968	Europe/Berlin	1089
+		Auriac-sur-Vendinelle		FR	76					43.52379	1.82661	Europe/Paris	1082
+		Au		AT	08					47.32176	9.98067	Europe/Vienna	1070
+		Audorf		AT	04					48.2181	14.27931	Europe/Vienna	1064
+		Aura im Sinngrund		DE	02					50.17819	9.57547	Europe/Berlin	1063
+		Aulnois		BE	WAL					50.34009	3.90409	Europe/Brussels	1059
+		Auxy		FR	27					46.9494	4.4044	Europe/Paris	1059
+augusto gomez villanueva		Augusto Gómez Villanueva		MX	08					19.02067	-104.00269	America/Mexico_City	1048
+		Aubiet		FR	76					43.64607	0.78385	Europe/Paris	1046
+		Aughnacloy		GB	NIR					54.41417	-6.97551	Europe/London	1045
+		Aubie		FR	75					45.01934	-0.40642	Europe/Paris	1043
+		Aubigny-au-Bac		FR	32					50.2637	3.16448	Europe/Paris	1041
+		Authie		FR	28					49.20615	-0.43191	Europe/Paris	1034
+		Aurora		US	UT					38.92219	-111.93409	America/Denver	1029
+		Auvillar		FR	76					44.06946	0.89965	Europe/Paris	1019
+augustowka		Augustówka		PL	78					51.98598	21.49608	Europe/Warsaw	1011
+		Audubon Park		US	NJ					39.8965	-75.08767	America/New_York	1011
+		Ausserbraz		AT	08					47.14875	9.90066	Europe/Vienna	1005
+		Au am Leithaberge		AT	03					47.92296	16.55794	Europe/Vienna	934
+		Ausonia		IT	07					41.35808	13.74983	Europe/Rome	932
+		Ausejo		ES	27					42.3421	-2.1671	Europe/Madrid	877
+		Austis		IT	14					40.07122	9.08878	Europe/Rome	837
+ausservillgraten		Außervillgraten		AT	07					46.7875	12.43139	Europe/Vienna	760
+aurahua		Aurahuá		PE	09					-13.03459	-75.57025	America/Lima	492
+		Aur		MH	050					8.1499	171.16869	Pacific/Majuro	438
+		Aurach am Hongar		AT	04					47.95182	13.67291	Europe/Vienna	422
+		Auersbach		AT	06					47.01667	15.86667	Europe/Vienna	370
+		Aurigo		IT	08					43.98281	7.92342	Europe/Rome	267
+aunon		Auñón		ES	54					40.51752	-2.7925	Europe/Madrid	254
+		Autilla del Pino		ES	55					41.99207	-4.63393	Europe/Madrid	240
+		Aurogna		IT	09					46.17147	9.35536	Europe/Rome	220
+		Autillo de Campos		ES	55					42.08725	-4.83376	Europe/Madrid	196
+		Auditore		IT	10					43.82124	12.57165	Europe/Rome	181
+		Aurano		IT	12					46.00038	8.58822	Europe/Rome	89
+		Ausejo de la Sierra		ES	55					41.89462	-2.37394	Europe/Madrid	65
+aulgurta		Aulgurtā		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.91373	82.50457	Asia/Kathmandu	0
+auliekol		Äūlīeköl		KZ	13					52.3585	64.13429	Asia/Qostanay	0
+		Auyo		NG	39					12.33338	9.93891	Africa/Lagos	0
+		Augie		NG	40					12.89027	4.59965	Africa/Lagos	0
+		Aulesti		ES	59					43.3	-2.56667	Europe/Madrid	0
+		Austrheim		NO	46					60.7774	4.9323	Europe/Oslo	0
+		Aurisina Cave		IT	06					45.75398	13.65931	Europe/Rome	0
+augustinopolis		Augustinópolis		BR	31					-5.46854	-47.88863	America/Araguaina	0
+		Aurora do Tocantins		BR	31					-12.71189	-46.40642	America/Araguaina	0
+		Aucayacu		PE	10					-8.93139	-76.11315	America/Lima	0
+		Aucallama		PE	15					-11.55778	-77.18083	America/Lima	0
+		Aucara		PE	05					-14.28083	-73.97611	America/Lima	0
+		Aurlandsvangen		NO	46					60.90578	7.18706	Europe/Oslo	0
+		Aulya		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.14018	87.11952	Asia/Kathmandu	0
+		Aujibada		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.20439	81.09571	Asia/Kathmandu	0
+		Aul		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.77569	81.63183	Asia/Kathmandu	0
+		Aultoli		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.90924	81.7934	Asia/Kathmandu	0
+		Auda		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.71391	80.50411	Asia/Kathmandu	0
+		Aurahi		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.69626	86.02964	Asia/Kathmandu	0
+		Aurahithan		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.95768	85.98923	Asia/Kathmandu	0
+		Auraha		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.846	86.0022	Asia/Kathmandu	0
+		Aunse		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.66646	86.00163	Asia/Kathmandu	0
+		Aultari		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.00671	84.66128	Asia/Kathmandu	0
+		Auregaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.13934	83.36581	Asia/Kathmandu	0
+		Aure		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.14322	83.35811	Asia/Kathmandu	0
+		Aul Barai		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.79696	81.94523	Asia/Kathmandu	0
+		Aul Puma		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.78969	82.00375	Asia/Kathmandu	0
+		Aul Dhinga		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.0224	81.76011	Asia/Kathmandu	0
+		Aul Tangin		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.04056	81.81841	Asia/Kathmandu	0
+		Aula Katiya		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.76258	82.08083	Asia/Kathmandu	0
+		Aulaghar		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.66438	81.97759	Asia/Kathmandu	0
+		Aul Risina		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.7095	81.87271	Asia/Kathmandu	0
+		Aula Porkhe		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.0876	81.67894	Asia/Kathmandu	0
+		Aula Kandha		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.13816	81.73602	Asia/Kathmandu	0
+		Aurahiya		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.56971	83.03932	Asia/Kathmandu	0
+		Aurahiya		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.6356	83.1274	Asia/Kathmandu	0
+		Aurahawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.57705	82.96855	Asia/Kathmandu	0
+		Aurahawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.54256	82.92801	Asia/Kathmandu	0
+		Aurahawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.54381	82.81405	Asia/Kathmandu	0
+		Auseluchaur		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.23188	83.87528	Asia/Kathmandu	0
+		Auseluchaur		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.22908	83.87057	Asia/Kathmandu	0
+		Aunubot		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.16311	83.57655	Asia/Kathmandu	0
+		Audi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.39208	83.97595	Asia/Kathmandu	0
+		Aurahi		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.89972	85.83526	Asia/Kathmandu	0
+		Aurahi		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.89193	85.82749	Asia/Kathmandu	0
+		Aule		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.55768	84.87207	Asia/Kathmandu	0
+		Aul		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.41462	83.61968	Asia/Kathmandu	0
+		Aurun		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.39852	83.36957	Asia/Kathmandu	0
+		Aurung		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.3964	83.36462	Asia/Kathmandu	0
+		Aulakharka		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.39505	83.30522	Asia/Kathmandu	0
+		Aul		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.40771	83.34649	Asia/Kathmandu	0
+		Aultad		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.64178	80.53102	Asia/Kathmandu	0
+		Ausada		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58707	80.76266	Asia/Kathmandu	0
+		Aules		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.77819	83.60966	Asia/Kathmandu	0
+		Aurekhet		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.30375	83.70853	Asia/Kathmandu	0
+		Auseluchaur		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.20726	83.75181	Asia/Kathmandu	0
+		Auraha		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.12711	84.75885	Asia/Kathmandu	0
+		Auraihiya		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.17364	84.8913	Asia/Kathmandu	0
+		Auraha		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.19424	84.85198	Asia/Kathmandu	0
+		Auraha		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.16882	84.81833	Asia/Kathmandu	0
+		Auleni		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.912	82.83803	Asia/Kathmandu	0
+		Ausani		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34663	80.34203	Asia/Kathmandu	0
+		Auraiya		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.77059	85.21979	Asia/Kathmandu	0
+		Aurahidih		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.04357	85.28527	Asia/Kathmandu	0
+		Auligaun		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.79286	82.37527	Asia/Kathmandu	0
+		Aulabang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.62826	82.58074	Asia/Kathmandu	0
+		Auralhawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.5731	83.34571	Asia/Kathmandu	0
+		Aurahawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.50364	83.58283	Asia/Kathmandu	0
+		Auraicha		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.50692	83.26521	Asia/Kathmandu	0
+		Aulagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.46459	82.0299	Asia/Kathmandu	0
+		Aulagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.45137	82.03696	Asia/Kathmandu	0
+		Aurahi		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.49883	86.63539	Asia/Kathmandu	0
+		Aurahi		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.50235	86.63467	Asia/Kathmandu	0
+		Auraha		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.64575	86.55012	Asia/Kathmandu	0
+		Aurahi		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.8896	85.53523	Asia/Kathmandu	0
+		Ausanama		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.99474	85.59881	Asia/Kathmandu	0
+		Aul		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.06755	86.16078	Asia/Kathmandu	0
+		Aurahi		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.63466	86.3038	Asia/Kathmandu	0
+		Auraha (Shripur)		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.6531	86.24545	Asia/Kathmandu	0
+		Aurabani		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.59537	87.21574	Asia/Kathmandu	0
+		Auljhyam		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.60798	82.00486	Asia/Kathmandu	0
+		Aul Surma		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.45126	81.93189	Asia/Kathmandu	0
+		Aul Jogada		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.66246	81.82321	Asia/Kathmandu	0
+		Aul Ghwani		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.6609	81.84618	Asia/Kathmandu	0
+		Ausara		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.88278	84.22169	Asia/Kathmandu	0
+		Aul Bakshan		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59193	81.7369	Asia/Kathmandu	0
+		Aunsihat		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.32167	87.76163	Asia/Kathmandu	0
+		Aunsidanda		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.15078	87.59712	Asia/Kathmandu	0
+		Aurahawa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.08617	81.82287	Asia/Kathmandu	0
+		Aurahawa Baba		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.17101	81.68261	Asia/Kathmandu	0
+		Audhapur		NP	2	Bara	बारा	Madhesh	मधेश	27.05269	85.02053	Asia/Kathmandu	0
+		Audhapur		NP	2	Bara	बारा	Madhesh	मधेश	27.04644	85.00831	Asia/Kathmandu	0
+		Auniya		NP	2	Bara	बारा	Madhesh	मधेश	27.00017	85.09388	Asia/Kathmandu	0
+		Auniya		NP	2	Bara	बारा	Madhesh	मधेश	27.0037	85.09501	Asia/Kathmandu	0
+		Autartol		NP	2	Bara	बारा	Madhesh	मधेश	27.19181	85.18828	Asia/Kathmandu	0
+		Auraha		NP	2	Bara	बारा	Madhesh	मधेश	27.15839	84.98783	Asia/Kathmandu	0
+		Auraiya		NP	2	Bara	बारा	Madhesh	मधेश	26.92264	85.03904	Asia/Kathmandu	0
+		Auri		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.34935	81.43115	Asia/Kathmandu	0
+		Aureni		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.49419	81.32167	Asia/Kathmandu	0
+auraha		Aurahā		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.65222	86.24235	Asia/Kathmandu	0
+		Auswil		CH	BE					47.13632	7.83226	Europe/Zurich	0
+ausidada		Aũsi̇̄ḍā̃ḍā		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.15037	87.60071	Asia/Kathmandu	0
+		Aui		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.77322	81.63048	Asia/Kathmandu	0
+		Aul		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.66501	82.04864	Asia/Kathmandu	0
+aulaban		Aulābāṅ		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.62726	82.57815	Asia/Kathmandu	0
+aulagau		Aulāgāũ		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.46304	82.02755	Asia/Kathmandu	0
+ausihat		Aũsihāṭ		NP	1			Koshi	कोशी	27.31914	87.75747	Asia/Kathmandu	0
+authe goth		Auṭhe Goṭh		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.3982	83.29737	Asia/Kathmandu	0

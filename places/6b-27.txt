@@ -1,0 +1,6 @@
+k'olito		K’olīto		ET	55					7.31667	38.08333	Africa/Addis_Ababa	72200
+k'ola diba		K’ola Diba		ET	46					12.42417	37.325	Africa/Addis_Ababa	27300
+k'urdghelauri		K’urdghelauri		GE	67					41.92937	45.4881	Asia/Tbilisi	3962
+k'ardenakhi		K’ardenakhi		GE	67					41.67364	45.8893	Asia/Tbilisi	3873
+k'olkhida		K’olkhida		GE	02					43.25778	40.28766	Asia/Tbilisi	3102
+k'atskhi		K’atskhi		GE	66					42.28388	43.20872	Asia/Tbilisi	2000

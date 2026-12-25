@@ -1,0 +1,28 @@
+		Uijeongbu-si		KR	13					37.7415	127.0474	Asia/Seoul	479141
+uige		Uíge		AO	15					-7.60874	15.06131	Africa/Luanda	322531
+		Uiwang		KR	13					37.36528	126.94778	Asia/Seoul	63040
+		Uiju		KP	11					40.19944	124.53167	Asia/Pyongyang	50081
+		Uithoorn		NL	07					52.2375	4.82639	Europe/Amsterdam	28434
+uirauna		Uiraúna		BR	17					-6.51833	-38.41222	America/Fortaleza	14930
+uiramuta		Uiramutã		BR	25					4.59556	-60.16778	America/Boa_Vista	13751
+		Uitgeest		NL	07					52.52917	4.70972	Europe/Amsterdam	13489
+uibai		Uibaí		BR	05					-11.33694	-42.1325	America/Bahia	13432
+		Uitkerke		BE	VLG					51.30684	3.13712	Europe/Brussels	7863
+		Uithuizen		NL	04					53.4075	6.67083	Europe/Amsterdam	4935
+		Uivar		RO	36					45.65806	20.90583	Europe/Bucharest	4378
+		Uinskoye		RU	90					56.88085	56.58056	Asia/Yekaterinburg	4340
+		Uittamo		FI	02					60.41955	22.25687	Europe/Helsinki	3635
+		Uitikon		CH	ZH					47.36911	8.45699	Europe/Zurich	3282
+		Uirapuru		BR	29					-14.285	-49.92167	America/Sao_Paulo	2798
+		Uithuizermeeden		NL	04					53.41417	6.72361	Europe/Amsterdam	2775
+		Uitbergen		BE	VLG					51.02152	3.95505	Europe/Brussels	2018
+		Uis		NA	29					-21.2177	14.86569	Africa/Windhoek	1771
+		Uichteritz		DE	14					51.20652	11.92215	Europe/Berlin	1455
+		Uioara de Jos		RO	01					46.37087	23.83863	Europe/Bucharest	1345
+		Uintah		US	UT					41.14411	-111.92327	America/Denver	1328
+		Uikhoven		BE	VLG					50.92386	5.71921	Europe/Brussels	1197
+uileacu de beius		Uileacu de Beiuș		RO	05					46.68532	22.22148	Europe/Bucharest	789
+uijin-dong		Ŭijin-dong		KP	01					40.97518	126.49584	Asia/Pyongyang	0
+uimbi		Uimbí		EC	09					0.95798	-78.77188	America/Guayaquil	0
+		Uiya		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.28459	84.88885	Asia/Kathmandu	0
+		Uitao		ID	18					-10.1907	123.4073	Asia/Makassar	0

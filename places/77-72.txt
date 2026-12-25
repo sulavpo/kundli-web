@@ -1,0 +1,41 @@
+wroclaw		Wrocław		PL	72					51.10286	17.03006	Europe/Warsaw	672545
+		Wrexham		GB	WLS					53.04664	-2.99132	Europe/London	65692
+		Wrzeszcz		PL	82					54.37648	18.60753	Europe/Warsaw	65000
+wrzesnia		Września		PL	86					52.32512	17.56519	Europe/Warsaw	28703
+		Wright		US	FL					30.45575	-86.63829	America/Chicago	23127
+		Wrzeszcz Dolny		PL	82					54.38473	18.61273	Europe/Warsaw	21648
+wrzeszcz gorny		Wrzeszcz Górny		PL	82					54.37978	18.59539	Europe/Warsaw	20810
+		Wronki		PL	86					52.71051	16.38044	Europe/Warsaw	11462
+		Wrentham		US	MA					42.06677	-71.32811	America/New_York	11251
+		Wriezen		DE	11					52.72091	14.13425	Europe/Berlin	8213
+		Wroughton		GB	ENG					51.52411	-1.79559	Europe/London	6474
+		Wrightsboro		US	NC					34.2885	-77.9211	America/New_York	4896
+		Writtle		GB	ENG					51.72906	0.42938	Europe/London	4840
+		Wright		PH	08					11.77028	125.02194	Asia/Manila	4703
+		Wrightwood		US	CA					34.36083	-117.63339	America/Los_Angeles	4525
+		Wrightsville		US	GA					32.72933	-82.71986	America/New_York	3642
+		Wright City		US	MO					38.82755	-91.02014	America/Chicago	3445
+		Wrightstown		US	WI					44.32582	-88.16288	America/Chicago	3325
+		Wrestedt		DE	06					52.90435	10.57494	Europe/Berlin	2996
+		Wright		AU	01					-35.32239	149.03456	Australia/Sydney	2763
+wreczyca wielka		Wręczyca Wielka		PL	83					50.84589	18.92086	Europe/Warsaw	2718
+		Wriedel		DE	06					53.0313	10.29848	Europe/Berlin	2596
+		Wrightsville Beach		US	NC					34.2085	-77.79637	America/New_York	2564
+		Wrist		DE	10					53.93249	9.75301	Europe/Berlin	2507
+		Wrangell		US	AK					56.47083	-132.37667	America/Sitka	2382
+		Wray		US	CO					40.07582	-102.22325	America/Denver	2378
+		Wrightsville		US	PA					40.02565	-76.52997	America/New_York	2290
+		Wrightsville		US	AR					34.60232	-92.21681	America/Chicago	2260
+		Wrens		US	GA					33.20765	-82.39179	America/New_York	2051
+		Wremen		DE	06					53.65	8.51667	Europe/Berlin	2023
+		Wroxall		GB	ENG					52.33791	-1.66898	Europe/London	1927
+		Wrotham		GB	ENG					51.30856	0.30899	Europe/London	1921
+		Wrington		GB	ENG					51.36173	-2.76319	Europe/London	1918
+wrzasowice		Wrząsowice		PL	77					49.95862	19.94654	Europe/Warsaw	1865
+		Wright		US	WY					43.75124	-105.49201	America/Denver	1862
+		Wright-Patterson AFB		US	OH					39.81113	-84.05731	America/New_York	1821
+		Wragby		GB	ENG					53.28333	-0.3	Europe/London	1768
+		Wroxall		GB	ENG					50.61625	-1.22292	Europe/London	1753
+		Wrawby		GB	ENG					53.56672	-0.46194	Europe/London	1469
+		Wrea Green		GB	ENG					53.77651	-2.91573	Europe/London	1373
+wroblew		Wróblew		PL	74					51.61215	18.61487	Europe/Warsaw	340

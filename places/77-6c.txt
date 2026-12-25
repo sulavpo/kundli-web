@@ -1,0 +1,11 @@
+wloclawek		Włocławek		PL	73					52.64817	19.0678	Europe/Warsaw	120339
+wlochy		Włochy		PL	78					52.17941	20.94612	Europe/Warsaw	36276
+wladyslawowo		Władysławowo		PL	82					54.79086	18.4009	Europe/Warsaw	14889
+wlodawa		Włodawa		PL	75					51.55	23.55	Europe/Warsaw	13142
+wloszczowa		Włoszczowa		PL	84					50.85256	19.96593	Europe/Warsaw	10661
+wloszakowice		Włoszakowice		PL	86					51.92754	16.36456	Europe/Warsaw	3159
+wlen		Wleń		PL	72					51.01635	15.67474	Europe/Warsaw	1888
+wladyslawow		Władysławów		PL	86					52.10313	18.47626	Europe/Warsaw	1625
+wlosienica		Włosienica		PL	77					50.01822	19.31671	Europe/Warsaw	1491
+wlodowice		Włodowice		PL	83					50.5556	19.45155	Europe/Warsaw	1248
+		Wlingi		ID	08					-8.0776	112.3311	Asia/Jakarta	0

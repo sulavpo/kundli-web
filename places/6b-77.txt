@@ -1,0 +1,67 @@
+		Kwai Chung		HK	NKT					22.36828	114.13877	Asia/Hong_Kong	331600
+		KwaDukuza		ZA	02					-29.32816	31.28954	Africa/Johannesburg	161177
+		Kwekwe		ZW	02					-18.92809	29.81486	Africa/Harare	119863
+kwail-up		Kwail-ŭp		KP	06					38.44611	125.01861	Asia/Pyongyang	89895
+		Kwangyang		KR	16					34.97528	127.58917	Asia/Seoul	89281
+		Kwaggafontein		ZA	07					-25.32729	28.94224	Africa/Johannesburg	54040
+		Kwidzyn		PL	82					53.72495	18.93114	Europe/Warsaw	37601
+		Kwinana		AU	08					-32.23013	115.78128	Australia/Perth	30433
+		Kwale		NG	36					5.70773	6.43402	Africa/Lagos	20226
+		Kwun Tong		HK	KKT					22.31184	114.22176	Asia/Hong_Kong	16766
+		Kwong Yuen		HK	NST					22.38005	114.21361	Asia/Hong_Kong	11716
+		Kwaksan		KP	11					39.6875	125.08278	Asia/Pyongyang	10478
+		Kwale		KE	28					-4.17375	39.45206	Africa/Nairobi	10063
+		Kwatarkwashi		NG	57					12.14082	6.82196	Africa/Lagos	9084
+		Kwakta		IN	17					24.44824	93.73024	Asia/Kolkata	8579
+		Kwamhlanga		ZA	06					-25.43001	28.71218	Africa/Johannesburg	8535
+		Kwolla		NG	49					8.90361	9.29086	Africa/Lagos	8200
+		Kwakoa		TZ	06					-3.76667	37.71667	Africa/Dar_es_Salaam	7514
+		KwaThandeka		ZA	07					-26.65372	30.678	Africa/Johannesburg	7289
+		Kwali		NG	11					8.88346	7.01858	Africa/Lagos	6229
+		Kwun Lung Lau		HK	HCW					22.28044	114.12758	Asia/Hong_Kong	6156
+		Kwaadmechelen		BE	VLG					51.10099	5.14478	Europe/Brussels	5574
+		KwaDela		ZA	07					-26.46389	29.66585	Africa/Johannesburg	4530
+		Kwintsheul		NL	11					52.01333	4.25556	Europe/Amsterdam	3560
+		KwaMbonambi		ZA	02					-28.59827	32.0894	Africa/Johannesburg	3441
+		Kwaluseni		SZ	03					-26.47675	31.33274	Africa/Mbabane	3395
+		Kwilcz		PL	86					52.55506	16.08562	Europe/Warsaw	2746
+		Kwet Thit		MM	17					16.88695	96.09845	Asia/Yangon	2449
+		Kwa Hnee		MM	17					16.55095	96.38163	Asia/Yangon	2169
+kwaczala		Kwaczała		PL	77					50.06408	19.49215	Europe/Warsaw	1857
+		KwaGingindlovu		ZA	02					-29.02671	31.58152	Africa/Johannesburg	1328
+kwale		Kwalé		CI	97					8.28631	-5.72843	Africa/Abidjan	1247
+		KwaNgema		ZA	07					-27.01067	30.48566	Africa/Johannesburg	1006
+		Kwantisore		ID	PT					-3.2651	134.9065	Asia/Jayapura	0
+		Kwandang		ID	34					0.8348	122.915	Asia/Makassar	0
+		Kwikila		PG	01					-9.81847	147.65968	Pacific/Port_Moresby	0
+		Kwoi		NG	23					9.45745	8.00684	Africa/Lagos	0
+		Kwaya Kusar		NG	27					10.50296	11.84331	Africa/Lagos	0
+		Kware		NG	51					13.21969	5.26596	Africa/Lagos	0
+		Kwal Lekh		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07559	81.30996	Asia/Kathmandu	0
+		Kwal Lekh		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.07026	81.30955	Asia/Kathmandu	0
+		Kwadi		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.01204	82.47312	Asia/Kathmandu	0
+		Kwal		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.07092	82.26386	Asia/Kathmandu	0
+		Kwaje		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.12985	84.59977	Asia/Kathmandu	0
+		Kwak		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.53339	84.849	Asia/Kathmandu	0
+		Kwangdigaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.10381	83.42606	Asia/Kathmandu	0
+		Kwako		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.67486	85.33419	Asia/Kathmandu	0
+		Kwatartol		NP	1	Morang	मोरङ	Koshi	कोशी	26.50413	87.35644	Asia/Kathmandu	0
+		Kwanglikot		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.82558	84.17769	Asia/Kathmandu	0
+		Kwagairkhoagaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52541	80.40438	Asia/Kathmandu	0
+		kwangkwang		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85595	83.97341	Asia/Kathmandu	0
+		Kwaligaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.32471	82.70971	Asia/Kathmandu	0
+		Kwang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33161	82.77643	Asia/Kathmandu	0
+		Kwamma		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.58429	82.54245	Asia/Kathmandu	0
+		Kwatar Maleth		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.67797	86.93814	Asia/Kathmandu	0
+		Kwandre		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.14165	86.01504	Asia/Kathmandu	0
+		Kwamindanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.12935	86.14972	Asia/Kathmandu	0
+		Kwami		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.89184	83.84815	Asia/Kathmandu	0
+		Kwandi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.82379	84.32799	Asia/Kathmandu	0
+		Kwal		NG	49					9.37128	9.6192	Africa/Lagos	0
+kwankwan		Kwāṅkwāṅ		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.85514	83.97037	Asia/Kathmandu	0
+kwadi		Kwā̃di̇̄		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.82228	84.32684	Asia/Kathmandu	0
+kwan		Kwāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.32972	82.77369	Asia/Kathmandu	0
+		Kwirak		KP	17					42.49324	130.32051	Asia/Pyongyang	0
+kwagairkholagau		Kwāgairkholāgāũ		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5233	80.40118	Asia/Kathmandu	0
+kwandigau		Kwāṅdi̇̄gāũ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.10178	83.42198	Asia/Kathmandu	0
+kwai		Kwāi		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.07073	82.26329	Asia/Kathmandu	0

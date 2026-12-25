@@ -1,0 +1,4 @@
+		Gmunden		AT	04					47.91839	13.79933	Europe/Vienna	13191
+		Gmund am Tegernsee		DE	02					47.75119	11.7381	Europe/Berlin	6086
+gmuend		Gmünd		AT	03					48.7683	14.9808	Europe/Vienna	4674
+gmuend		Gmünd		AT	02					46.90722	13.52944	Europe/Vienna	2550

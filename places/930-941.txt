@@ -1,0 +1,4 @@
+	रुकुम (पश्चिम)	Rukum	रुकुम (पश्चिम)	NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62997	82.45602	Asia/Kathmandu	0
+	रुपन्देही	Rupandehi	रुपन्देही	NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.5	83.45	Asia/Kathmandu	0
+	रुकुम (पूर्व)	Rukum	रुकुम (पूर्व)	NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.62013	82.61745	Asia/Kathmandu	0
+rukumkot	रुकुमकोट	Rukumkoṭ	रुकुमकोट	NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.62013	82.61745	Asia/Kathmandu	0

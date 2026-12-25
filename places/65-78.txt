@@ -1,0 +1,44 @@
+		Exeter		GB	ENG					50.7236	-3.52751	Europe/London	130709
+		Extremoz		BR	22					-5.70556	-35.30722	America/Fortaleza	61635
+		Extrema		BR	15					-22.85472	-46.31833	America/Sao_Paulo	53482
+		Exmouth		GB	ENG					50.61723	-3.40233	Europe/London	36204
+		Exu		BR	30					-7.51194	-39.72417	America/Recife	33436
+		Excelsior Springs		US	MO					39.33917	-94.22606	America/Chicago	11486
+		Exeter		US	CA					36.29606	-119.14205	America/Los_Angeles	10548
+		Exeter		US	NH					42.98148	-70.94783	America/New_York	9242
+		Ex-Hacienda de Xalpa		MX	15					19.82161	-99.18321	America/Mexico_City	9105
+		Ex-Rancho San Dimas		MX	15					19.17389	-99.56528	America/Mexico_City	8371
+		Excelsior		ZA	03					-28.94089	27.06069	Africa/Johannesburg	7594
+		Exeter		US	RI					41.5776	-71.53756	America/New_York	6426
+		Extrema		BR	24					-9.77136	-66.35583	America/Porto_Velho	6176
+exaplatanos		Exaplátanos		GR	ESYE12					40.97643	22.12958	Europe/Athens	6105
+		Exeter		US	PA					41.32064	-75.81908	America/New_York	5596
+ex-hacienda santa ines		Ex-Hacienda Santa Inés		MX	15					19.70667	-99.0725	America/Mexico_City	5013
+		Exeter		CA	08					43.34353	-81.47933	America/Toronto	4863
+		Exton		US	PA					40.029	-75.62077	America/New_York	4842
+		Exmouth		AU	08					-21.93063	114.12091	Australia/Perth	3692
+ex-vinedos guadalupe		Ex-Viñedos Guadalupe		MX	01					21.95944	-102.27417	America/Mexico_City	3499
+		Exincourt		FR	27					47.49465	6.83169	Europe/Paris	3452
+		Exminster		GB	ENG					50.68075	-3.49706	Europe/London	3368
+		Experiment		US	GA					33.26539	-84.28159	America/New_York	2894
+examilia		Examília		GR	ESYE25					37.89736	22.92832	Europe/Athens	2670
+		Exhibition		CA	11					52.09865	-106.67561	America/Regina	2636
+		Exhall		GB	ENG					52.46464	-1.48144	Europe/London	2317
+		Excelsior		US	MN					44.9033	-93.56635	America/Chicago	2279
+		Ex-Hacienda el Hospital		MX	17					18.83111	-98.99667	America/Mexico_City	2053
+		Exning		GB	ENG					52.26642	0.37439	Europe/London	1688
+		Ex-Hacienda de Guadalupe		MX	15					19.80889	-98.9725	America/Mexico_City	1532
+		Exloo		NL	01					52.8825	6.86389	Europe/Amsterdam	1525
+		Exmore		US	VA					37.5318	-75.82299	America/New_York	1447
+		Excideuil		FR	75					45.33699	1.04938	Europe/Paris	1444
+		Ex-Hacienda del Copal		MX	11					20.74083	-101.33528	America/Mexico_City	1431
+ex-hacienda la concepcion		Ex-hacienda la Concepción		MX	30					18.84855	-96.82437	America/Mexico_City	1339
+		Exireuil		FR	75					46.433	-0.19202	Europe/Paris	1305
+		Exochi		GR	ESYE12					40.63017	23.04271	Europe/Athens	1265
+		Ex-Hacienda de Guadalupe		MX	16					19.78417	-101.21472	America/Mexico_City	1146
+		Exideuil-sur-Vienne		FR	75					45.88619	0.67385	Europe/Paris	1055
+		Excola		MX	30					19.13914	-97.12181	America/Mexico_City	1038
+		Exeter		AU	05					-34.83994	138.48902	Australia/Adelaide	1027
+		Exton		GB	ENG					52.69106	-0.63463	Europe/London	607
+		Exilles		IT	12					45.09754	6.9292	Europe/Rome	139
+		Ex Military  Tola		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.60944	80.68321	Asia/Kathmandu	0

@@ -1,0 +1,111 @@
+ryazan'		Ryazan’		RU	62					54.62696	39.70415	Europe/Moscow	538962
+		Rybinsk		RU	88					58.04562	38.83811	Europe/Moscow	216724
+		Rybnik		PL	83					50.09713	18.54179	Europe/Warsaw	142510
+		Ryazanskiy		RU	48					55.73333	37.76667	Europe/Moscow	101000
+ryugasaki		Ryūgasaki		JP	14					35.9	140.18333	Asia/Tokyo	85761
+		Rybatskoye		RU	42					59.8393	30.49873	Europe/Moscow	55076
+ryogoku		Ryōgoku		JP	04					35.71667	140.36667	Asia/Tokyo	49735
+ryuo		Ryūō		JP	46					35.65	138.5	Asia/Tokyo	43180
+		Ryde		AU	02					-33.8188	151.1062	Australia/Sydney	26385
+		Ryde		GB	ENG					50.72999	-1.1621	Europe/London	24096
+		Ryazhsk		RU	62					53.70588	40.08045	Europe/Moscow	22041
+rydultowy		Rydułtowy		PL	83					50.05857	18.41703	Europe/Warsaw	21887
+		Rybnoye		RU	62					54.72531	39.51305	Europe/Moscow	19159
+ryl'sk		Ryl’sk		RU	41					51.57141	34.68324	Europe/Moscow	17007
+		Rypin		PL	73					53.06603	19.40941	Europe/Warsaw	16589
+ryotsu-minato		Ryōtsu-minato		JP	29					38.07817	138.43939	Asia/Tokyo	16359
+		Ryton		GB	ENG					52.61667	-2.35	Europe/London	16093
+		Rye		US	NY					40.98065	-73.68374	America/New_York	16046
+		Ryhope		GB	ENG					54.87139	-1.37	Europe/London	14000
+ryonggang-up		Ryonggang-ŭp		KP	14					38.85611	125.42444	Asia/Pyongyang	13440
+ryuo		Ryūō		JP	35					35.0608	136.12453	Asia/Tokyo	11789
+rychnov nad kneznou		Rychnov nad Kněžnou		CZ	82					50.16284	16.27488	Europe/Prague	11693
+		Ryki		PL	75					51.62574	21.93274	Europe/Warsaw	9619
+		Rye Brook		US	NY					41.01926	-73.68346	America/New_York	9611
+		Rye		AU	07					-38.38528	144.81221	Australia/Melbourne	9438
+		Rye		GB	ENG					50.95114	0.7337	Europe/London	9041
+ryumaicho		Ryūmaichō		JP	10					36.28333	139.41667	Asia/Tokyo	8741
+		Ryers		US	PA					40.06372	-75.08712	America/New_York	8015
+		Rychvald		CZ	85					49.86625	18.37626	Europe/Prague	7823
+rymarov		Rýmařov		CZ	85					49.93183	17.27177	Europe/Prague	7670
+		Ryzdvyanyy		RU	70					45.2656	41.8389	Europe/Moscow	7602
+		Rybnaya Sloboda		RU	73					55.46247	50.14443	Europe/Moscow	7190
+		Ry		DK	18					56.09038	9.76505	Europe/Copenhagen	7151
+		Rydalmere		AU	02					-33.81453	151.03751	Australia/Sydney	6571
+rydebaeck		Rydebäck		SE	27					55.96667	12.76667	Europe/Stockholm	5904
+		Rye		US	NH					43.01342	-70.77089	America/New_York	5277
+		Ryazanskaya		RU	38					44.95528	39.58894	Europe/Moscow	5157
+		Ryhill		GB	ENG					53.62204	-1.41071	Europe/London	5150
+		Rybalskyi Ostriv		UA	12					50.47885	30.53294	Europe/Kyiv	4800
+		Rybie		PL	78					52.15229	20.93655	Europe/Warsaw	4100
+		Rydal		US	GA					34.33537	-84.71549	America/New_York	4087
+		Rytro		PL	77					49.48904	20.66631	Europe/Warsaw	3700
+rymanow		Rymanów		PL	80					49.57649	21.86811	Europe/Warsaw	3583
+		Rykove		UA	08					46.33067	34.74855	Europe/Kyiv	3524
+		Rybarzowice		PL	83					49.72956	19.10162	Europe/Warsaw	3448
+		Ryabovo		RU	42					59.4	31.13333	Europe/Moscow	3292
+		Rykhtychi		UA	15					49.38748	23.56344	Europe/Kyiv	3244
+		Ryn		PL	85					53.9377	21.54642	Europe/Warsaw	2992
+		Ryjewo		PL	82					53.84463	18.96077	Europe/Warsaw	2914
+		Rychnov u Jablonce nad Nisou		CZ	83					50.68263	15.15124	Europe/Prague	2865
+		Ryglice		PL	77					49.87887	21.13748	Europe/Warsaw	2802
+ryomgard		Ryomgård		DK	18					56.3843	10.50295	Europe/Copenhagen	2779
+		Rydzyna		PL	86					51.78651	16.66761	Europe/Warsaw	2696
+ryczow		Ryczów		PL	77					49.98103	19.55017	Europe/Warsaw	2605
+		Rygge		NO	13					59.37762	10.75034	Europe/Oslo	2567
+		Rybno		PL	85					53.38348	19.93229	Europe/Warsaw	2558
+		Ryggebyen		NO	13					59.375	10.75	Europe/Oslo	2416
+rychwal		Rychwał		PL	86					52.07149	18.1651	Europe/Warsaw	2370
+		Ryslinge		DK	21					55.2416	10.53675	Europe/Copenhagen	2009
+ryczywol		Ryczywół		PL	86					52.81324	16.83114	Europe/Warsaw	2000
+rymaettylae		Rymättylä		FI	02					60.37658	21.94184	Europe/Helsinki	1987
+		Rytwiany		PL	84					50.5292	21.20636	Europe/Warsaw	1821
+		Ryton on Dunsmore		GB	ENG					52.36667	-1.43333	Europe/London	1813
+		Rybnoye		RU	47					56.41349	37.6218	Europe/Moscow	1765
+		Rypefjord		NO	05					70.64126	23.67213	Europe/Oslo	1731
+		Rybakivka		UA	16					46.62333	31.36474	Europe/Kyiv	1640
+rycerka gorna		Rycerka Górna		PL	83					49.44436	19.01596	Europe/Warsaw	1602
+		Rydaholm		SE	08					56.98388	14.30849	Europe/Stockholm	1587
+rybitvi		Rybitví		CZ	86					50.06015	15.70472	Europe/Prague	1529
+		Rycerka Dolna		PL	83					49.47805	19.06162	Europe/Warsaw	1475
+		Ryd		SE	12					56.46667	14.68333	Europe/Stockholm	1474
+		Ryhall		GB	ENG					52.68585	-0.46846	Europe/London	1459
+		Ryd		SE	16					58.66667	15.08333	Europe/Stockholm	1446
+		Rybach'e		UA	11					44.77331	34.59609	Europe/Simferopol	1414
+rydsgard		Rydsgård		SE	27					55.47285	13.58829	Europe/Stockholm	1383
+		Ryydynpohja		FI	06					61.52703	23.6576	Europe/Helsinki	1370
+ryczywol		Ryczywół		PL	78					51.69118	21.42197	Europe/Warsaw	1300
+		Rychtal		PL	86					51.14533	17.85132	Europe/Warsaw	1300
+		Ryder Lake		CA	02					49.1	-121.88333	America/Vancouver	1290
+rybi		Rybí		CZ	85					49.60073	18.07592	Europe/Prague	1263
+		Rybne		UA	06					48.35275	25.28148	Europe/Kyiv	1219
+		Rynhach		UA	03					48.30953	26.24408	Europe/Kyiv	1165
+ryman		Rymań		PL	87					53.94391	15.52866	Europe/Warsaw	1110
+		Ryland Heights		US	KY					38.95756	-84.463	America/New_York	1042
+		Rybczewice		PL	75					51.02876	22.85053	Europe/Warsaw	840
+		Rybno		PL	78					52.24278	20.10301	Europe/Warsaw	607
+		Ryegate		US	MT					46.29718	-109.25879	America/Denver	236
+		Ryang Suntalabari		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.20992	87.19424	Asia/Kathmandu	0
+		Ryang Jagantar		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.21562	87.21098	Asia/Kathmandu	0
+		Ryang Tharpu		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.22242	87.18575	Asia/Kathmandu	0
+		Ryalechaur		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.75709	85.19698	Asia/Kathmandu	0
+		Ryalechaur		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7491	85.17815	Asia/Kathmandu	0
+		Ryale Phant		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.13504	83.31543	Asia/Kathmandu	0
+		Ryale		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.1742	84.08619	Asia/Kathmandu	0
+		Ryarmare		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.18149	84.1123	Asia/Kathmandu	0
+		Ryaletarphant		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20894	84.18931	Asia/Kathmandu	0
+		Ryalechaur		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.24926	84.01707	Asia/Kathmandu	0
+		Ryalechaur		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.25234	84.01291	Asia/Kathmandu	0
+		Ryale		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.77502	85.49012	Asia/Kathmandu	0
+		Ryale		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.59915	85.44237	Asia/Kathmandu	0
+		Ryale		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.57599	85.5718	Asia/Kathmandu	0
+		Ryale		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.31001	86.65027	Asia/Kathmandu	0
+		Ryaldanda		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.21966	83.76269	Asia/Kathmandu	0
+		Ryale		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.43078	82.13978	Asia/Kathmandu	0
+		Ryale		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.2935	82.23089	Asia/Kathmandu	0
+		Ryale		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.42573	82.05879	Asia/Kathmandu	0
+		Ryale		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.27154	82.37682	Asia/Kathmandu	0
+		Ryalebesi		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.36657	87.18714	Asia/Kathmandu	0
+		Ryauke		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.50661	81.82812	Asia/Kathmandu	0
+		Ryaunke		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.50113	81.82206	Asia/Kathmandu	0
+ryaldada		Ryālḍā̃ḍā		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.21773	83.7605	Asia/Kathmandu	0

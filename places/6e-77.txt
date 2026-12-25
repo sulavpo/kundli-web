@@ -1,0 +1,16 @@
+		Nwe Khway		MM	17					17.0231	96.1458	Asia/Yangon	14159
+		Nwoya		UG	N					2.63422	32.00106	Africa/Kampala	0
+		Nwadeubidi		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1533	80.53114	Asia/Kathmandu	0
+		Nwali		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05581	80.7372	Asia/Kathmandu	0
+		Nwalagaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.18601	83.23952	Asia/Kathmandu	0
+		Nwar		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22477	83.24148	Asia/Kathmandu	0
+		Nwali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62506	80.59794	Asia/Kathmandu	0
+		Nwaghar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.64881	80.67439	Asia/Kathmandu	0
+		Nwaghar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.64028	80.67995	Asia/Kathmandu	0
+		Nwalajudi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.65966	80.71888	Asia/Kathmandu	0
+		Nwala		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.6558	80.7093	Asia/Kathmandu	0
+		Nwali		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.60947	80.47554	Asia/Kathmandu	0
+		Nwari		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.63328	82.27766	Asia/Kathmandu	0
+		Nwaorieubi		NG	28					5.58182	7.01651	Africa/Lagos	0
+nwar		Nwār		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09249	83.79866	Asia/Kathmandu	0
+nwar bhanjyan		Nwār Bhañjyāṅ		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09185	83.80311	Asia/Kathmandu	0

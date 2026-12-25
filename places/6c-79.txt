@@ -1,0 +1,204 @@
+		Lyon		FR	84					45.74906	4.84789	Europe/Paris	520774
+		Lyublino		RU	48					55.67738	37.76005	Europe/Moscow	172000
+		Lyubertsy		RU	47					55.67719	37.89322	Europe/Moscow	154650
+		Lyon 03		FR	84					45.76124	4.85184	Europe/Paris	102725
+		Lysychansk		UA	14					48.91211	38.42088	Europe/Kyiv	93340
+		Lynn		US	MA					42.46676	-70.94949	America/New_York	92457
+		Lyon 08		FR	84					45.73626	4.86866	Europe/Paris	86154
+		Lyon 07		FR	84					45.74525	4.84197	Europe/Paris	82573
+		Lynchburg		US	VA					37.41375	-79.14225	America/New_York	79812
+		Lynwood		US	CA					33.93029	-118.21146	America/Los_Angeles	71989
+lys'va		Lys’va		RU	90					58.10737	57.81063	Asia/Yekaterinburg	68660
+		Lyon 06		FR	84					45.76788	4.85064	Europe/Paris	52862
+		Lyon 09		FR	84					45.77255	4.80326	Europe/Paris	51983
+		Lytkarino		RU	47					55.57653	37.91245	Europe/Moscow	50619
+		Lyon 05		FR	84					45.76106	4.82677	Europe/Paris	49664
+		Lydenburg		ZA	07					-25.09598	30.44393	Africa/Johannesburg	49605
+		Lytham St Annes		GB	ENG					53.7426	-2.997	Europe/London	42695
+		Lyudinovo		RU	25					53.86639	34.44778	Europe/Moscow	41392
+		Lyantor		RU	32					61.61945	72.15546	Asia/Yekaterinburg	38200
+		Lynnwood		US	WA					47.82093	-122.31513	America/Los_Angeles	36997
+		Lyon 04		FR	84					45.77507	4.82712	Europe/Paris	36064
+		Lyon 02		FR	84					45.75423	4.83089	Europe/Paris	31303
+		Lyon 01		FR	84					45.76758	4.8345	Europe/Paris	29641
+		Lyskovo		RU	51					56.02927	45.04233	Europe/Moscow	23570
+ly son		Lý Sơn		VN	51					15.37198	109.11891	Asia/Ho_Chi_Minh	22174
+		Lynn Haven		US	FL					30.24548	-85.64826	America/Chicago	20156
+		Lyman		UA	05					48.99012	37.80843	Europe/Kyiv	20066
+		Lyndhurst		US	NJ					40.81204	-74.12431	America/New_York	19996
+		Lynbrook		US	NY					40.65483	-73.6718	America/New_York	19558
+		Lypky		UA	12					50.44296	30.53039	Europe/Kyiv	18100
+lyepyel'		Lyepyel’		BY	07					54.8814	28.699	Europe/Minsk	17400
+		Lyantonde		UG	C					-0.40306	31.15722	Africa/Kampala	16300
+		Lyasny		BY	05					54.0072	27.6963	Europe/Minsk	15000
+		Lymington		GB	ENG					50.75916	-1.53828	Europe/London	14858
+		Lys-lez-Lannoy		FR	32					50.66667	3.21667	Europe/Paris	13803
+		Lyndhurst		US	OH					41.52005	-81.48873	America/New_York	13691
+		Lynden		US	WA					48.9465	-122.45211	America/Los_Angeles	13517
+		Lymanka		UA	17					46.38564	30.67736	Europe/Kyiv	13085
+		Lyangasovo		RU	33					58.51759	49.44718	Europe/Kirov	12626
+		Lymm		GB	ENG					53.38105	-2.47763	Europe/London	11608
+		Lynnfield		US	MA					42.53898	-71.04811	America/New_York	11596
+		Lyndon		US	KY					38.25674	-85.60163	America/Kentucky/Louisville	11372
+lyuban'		Lyuban’		BY	05					52.7985	28.0048	Europe/Minsk	11165
+		Lyss		CH	BE					47.0741	7.30655	Europe/Zurich	10937
+		Lyons		US	IL					41.81337	-87.81811	America/Chicago	10722
+		Lyakhovichi		BY	01					53.03931	26.26311	Europe/Minsk	10473
+		Lyubinskiy		RU	54					55.15821	72.6932	Asia/Omsk	10461
+		Lyuboml		UA	24					51.22536	24.03225	Europe/Kyiv	10295
+		Lysogorskaya		RU	70					44.10639	43.27556	Europe/Moscow	10219
+		Lystrup		DK	18					56.49839	10.46887	Europe/Copenhagen	10116
+		Lystrup		DK	18					56.2375	10.23778	Europe/Copenhagen	10116
+lykovrysi		Lykóvrysi		GR	ESYE31					38.06933	23.78223	Europe/Athens	9705
+		Lynwood		US	IL					41.52642	-87.53865	America/Chicago	9280
+		Lynfield		NZ	E7					-36.9282	174.72019	Pacific/Auckland	9130
+		Lyubashivka		UA	17					47.83387	30.25209	Europe/Kyiv	9055
+		Lydney		GB	ENG					51.72598	-2.52605	Europe/London	8776
+		Lyubymivka		UA	14					48.04638	39.43855	Europe/Kyiv	8599
+		Lycksele		SE	23					64.59537	18.67351	Europe/Stockholm	8545
+		Lyaskovets		BG	62					43.11111	25.72833	Europe/Sofia	8488
+		Lynbrook		AU	07					-38.05588	145.25615	Australia/Melbourne	8482
+		Lypovets		UA	23					49.22776	29.05669	Europe/Kyiv	8303
+lyambir'		Lyambir’		RU	46					54.27988	45.12225	Europe/Moscow	8274
+lysa nad labem		Lysá nad Labem		CZ	88					50.20143	14.83281	Europe/Prague	8194
+		Lyubimets		BG	43					41.84432	26.08115	Europe/Sofia	8065
+		Lysyanka		UA	01					49.25045	30.82782	Europe/Kyiv	7737
+		Lysekil		SE	28					58.27429	11.43576	Europe/Stockholm	7734
+		Lynwood		US	IL					41.68364	-88.39368	America/Chicago	7713
+		Lysyye Gory		RU	67					51.55083	44.83982	Europe/Saratov	7501
+		Lymanske		UA	17					46.67952	29.97231	Europe/Kyiv	7119
+		Lymanivka		UA	07					48.93765	36.27721	Europe/Kyiv	7038
+		Lysterfield		AU	07					-37.93333	145.3	Australia/Melbourne	6569
+		Lynchburg		US	TN					35.28314	-86.37416	America/Chicago	6132
+		Lyubim		RU	88					58.36183	40.68695	Europe/Moscow	6057
+		Lymburn		CA	01					53.50754	-113.64216	America/Edmonton	5914
+		Lyubymivka		UA	08					46.81048	33.56845	Europe/Kyiv	5611
+		Lyndon		US	VT					44.51422	-72.01093	America/New_York	5496
+		Lyneham		GB	ENG					51.51667	-1.96667	Europe/London	5437
+		Lyndhurst		CA	02					49.26544	-122.89919	America/Vancouver	5370
+		Lypova Dolyna		UA	21					50.56292	33.79154	Europe/Kyiv	5199
+		Lyubokhna		RU	10					53.50332	34.38847	Europe/Moscow	5188
+		Lyneham		AU	01					-35.2398	149.13074	Australia/Sydney	5085
+		Lyamino		RU	90					58.2839	57.725	Asia/Yekaterinburg	5000
+		Lyme Regis		GB	ENG					50.72654	-2.93477	Europe/London	4712
+		Lypyny		UA	24					50.76446	25.40756	Europe/Kyiv	4647
+		Lysa Hora		UA	16					48.17059	31.10994	Europe/Kyiv	4502
+lyuban'		Lyuban’		RU	42					59.35	31.21667	Europe/Moscow	4494
+		Lynge		DK	17					55.83941	12.27725	Europe/Copenhagen	4425
+		Lyons		US	GA					32.20435	-82.32179	America/New_York	4375
+		Lypnyazhka		UA	10					48.4458	31.08074	Europe/Kyiv	4272
+		Lyncourt		US	NY					43.08146	-76.12576	America/New_York	4250
+		Lyptsi		UA	07					50.20919	36.42086	Europe/Kyiv	4182
+		Lyman		UA	07					49.59358	36.46548	Europe/Kyiv	4008
+		Lychen		DE	11					53.21089	13.31556	Europe/Berlin	3917
+		Lydd		GB	ENG					50.95132	0.90654	Europe/London	3889
+		Lypetske		UA	17					47.73646	29.71521	Europe/Kyiv	3740
+		Lyons		US	KS					38.34501	-98.20173	America/Chicago	3725
+		Lyngdal		NO	42					58.1376	7.07002	Europe/Oslo	3671
+		Lypcha		UA	25					48.26194	23.38394	Europe/Kyiv	3640
+		Lyons		US	NY					43.06423	-76.99025	America/New_York	3619
+		Lyaskelya		RU	28					61.76322	31.00616	Europe/Moscow	3571
+		Lyubuchany		RU	47					55.25088	37.54988	Europe/Moscow	3537
+		Lysaker		NO	01					59.90994	10.63545	Europe/Oslo	3439
+		Lyman		US	SC					34.94817	-82.12733	America/New_York	3423
+		Lynchburg		US	MS					32.44014	-90.54899	America/Chicago	3416
+		Lynwood		AU	08					-32.04013	115.92888	Australia/Perth	3400
+		Lytchett Matravers		GB	ENG					50.75826	-2.07806	Europe/London	3315
+lymans'ke		Lymans’ke		UA	17					45.42951	28.41331	Europe/Kyiv	3302
+		Lynnwood		CA	01					53.51667	-113.58333	America/Edmonton	3289
+		Lyubytino		RU	52					58.81441	33.39196	Europe/Moscow	3225
+		Lyttelton		NZ	E9					-43.60314	172.71765	Pacific/Auckland	3220
+		Lysychovo		UA	25					48.49518	23.28237	Europe/Kyiv	3068
+		Lyons		AU	01					-35.3406	149.07396	Australia/Sydney	3013
+		Lypetska Poliana		UA	25					48.33121	23.35853	Europe/Kyiv	2965
+lysa pod makytou		Lysá pod Makytou		SK	06					49.19713	18.19636	Europe/Bratislava	2939
+		Lysets		UA	06					48.86912	24.60898	Europe/Kyiv	2926
+		Lytle		US	TX					29.23329	-98.79641	America/Chicago	2869
+		Lynmouth		NZ	F9					-39.06402	174.05378	Pacific/Auckland	2750
+lythrodontas		Lythrodóntas		CY	04					34.95105	33.29777	Asia/Nicosia	2736
+		Lyall Bay		NZ	G2					-41.32731	174.79448	Pacific/Auckland	2700
+		Lyford		US	TX					26.41229	-97.78972	America/Chicago	2607
+		Lynchburg		US	MS					34.96232	-90.09593	America/Chicago	2437
+lyse		Łyse		PL	78					53.36443	21.56487	Europe/Warsaw	2350
+		Lyndhurst		GB	ENG					50.87259	-1.57662	Europe/London	2347
+		Lynnmour		CA	02					49.31667	-123.03333	America/Vancouver	2265
+lympia		Lýmpia		CY	04					34.99889	33.46175	Asia/Nicosia	2262
+		Lyons		AU	03					-12.35912	130.88852	Australia/Darwin	2246
+		Lyefjell		NO	14					58.73539	5.73615	Europe/Oslo	2200
+		Lynn Canyon		CA	02					49.33998	-123.02219	America/Vancouver	2155
+		Lymany		UA	16					46.73156	31.96848	Europe/Kyiv	2154
+		Lyons		US	CO					40.22471	-105.27138	America/Denver	2147
+		Lyman		US	WY					41.32745	-110.29293	America/Denver	2074
+		Lyubokhyny		UA	24					51.47878	24.20743	Europe/Kyiv	2036
+		Lynnwood-Pricedale		US	PA					40.13071	-79.85135	America/New_York	2031
+		Lyndoch		AU	05					-34.60124	138.89094	Australia/Adelaide	1966
+		Lysice		CZ	78					49.4516	16.53716	Europe/Prague	1966
+		Lykhivka		UA	04					48.67739	33.93197	Europe/Kyiv	1960
+		Lyminge		GB	ENG					51.12951	1.08896	Europe/London	1948
+		Lydbrook		GB	ENG					51.83763	-2.57818	Europe/London	1894
+		Lynemouth		GB	ENG					55.21306	-1.5425	Europe/London	1873
+		Lyski		PL	83					50.11992	18.39146	Europe/Warsaw	1871
+		Lyme		US	NH					43.80951	-72.15592	America/New_York	1788
+		Lympstone		GB	ENG					50.64751	-3.43162	Europe/London	1763
+		Lykens		US	PA					40.56675	-76.70052	America/New_York	1759
+		Lympne		GB	ENG					51.07773	1.02808	Europe/London	1704
+		Lyndeborough		US	NH					42.90758	-71.76646	America/New_York	1688
+		Lyman		UA	17					45.67332	29.74444	Europe/Kyiv	1641
+		Lyntupy		BY	07					55.0516	26.3103	Europe/Minsk	1600
+		Lypovets		UA	25					48.28078	23.29685	Europe/Kyiv	1530
+		Lytovezh		UA	24					50.64287	24.18707	Europe/Kyiv	1507
+		Lyndhurst		US	VA					38.0293	-78.94502	America/New_York	1490
+		Lynchburg		US	OH					39.24173	-83.79131	America/New_York	1487
+lyrkeia		Lyrkeía		GR	ESYE25					37.70482	22.55158	Europe/Athens	1450
+		Lytvynenkove		UA	11					45.08678	34.31097	Europe/Simferopol	1439
+		Lysyche		UA	05					47.7315	38.59499	Europe/Kyiv	1434
+		Lyeskawka		BY	05					54.0024	27.7108	Europe/Minsk	1400
+		Lyubovsho		RU	10					52.9851	31.5422	Europe/Moscow	1379
+		Lyssach		CH	BE					47.06445	7.58228	Europe/Zurich	1375
+		Lyalichi		RU	59					44.07264	132.38701	Asia/Vladivostok	1300
+		Lyashchivka		UA	01					49.54425	32.67779	Europe/Kyiv	1281
+		Lyman		US	MS					30.49474	-89.12561	America/Chicago	1277
+		Lyndonville		US	VT					44.53367	-72.00315	America/New_York	1190
+		Lyons		US	OR					44.77457	-122.61509	America/Los_Angeles	1187
+		Lysovychi		UA	15					49.12302	23.88892	Europe/Kyiv	1170
+		Lyaud		FR	84					46.33972	6.52595	Europe/Paris	1163
+		Lynton		GB	ENG					51.22968	-3.84131	Europe/London	1157
+lyszkowice		Łyszkowice		PL	74					51.98551	19.90654	Europe/Warsaw	1100
+lysomice		Łysomice		PL	73					53.08629	18.62002	Europe/Warsaw	1100
+lykeio		Lýkeio		GR	ESYE11					41.06413	25.6857	Europe/Athens	1081
+		Lynn		US	IN					40.04977	-84.93969	America/Indiana/Indianapolis	1055
+		Lydiard Millicent		GB	ENG					51.57117	-1.86346	Europe/London	1029
+		Lyndon		US	KS					38.61001	-95.68443	America/Chicago	1023
+		Lyngseidet		NO	18					69.57629	20.21887	Europe/Oslo	821
+		Lychkove		UA	04					49.09156	35.20538	Europe/Kyiv	0
+		Lynovytsia		UA	02					50.46815	32.39038	Europe/Kyiv	0
+		Lydiard Tregoze		GB	ENG					51.55	-1.85	Europe/London	0
+		Lydham		GB	ENG					52.51476	-2.9797	Europe/London	0
+		Lyang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.3759	87.10002	Asia/Kathmandu	0
+		Lyang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.37214	87.10749	Asia/Kathmandu	0
+		Lyang		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.37883	87.09287	Asia/Kathmandu	0
+		Lyamlyam		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.93142	86.98027	Asia/Kathmandu	0
+		Lyamdar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.7849	84.5893	Asia/Kathmandu	0
+		Lyanling		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67842	84.72352	Asia/Kathmandu	0
+		Lyosi		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12107	80.94259	Asia/Kathmandu	0
+		Lyunagaira		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.24372	81.10369	Asia/Kathmandu	0
+		Lyawai		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.19699	84.72598	Asia/Kathmandu	0
+		Lyuri		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.49765	82.18283	Asia/Kathmandu	0
+		Lyachudi		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.50233	81.79152	Asia/Kathmandu	0
+		Lyanti		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.62189	80.69289	Asia/Kathmandu	0
+		Lyang		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.07978	83.58523	Asia/Kathmandu	0
+		Lyanglyang		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.32823	86.05164	Asia/Kathmandu	0
+		Lyabang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36863	82.76834	Asia/Kathmandu	0
+		Lyudemela		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.58586	80.79498	Asia/Kathmandu	0
+		Lyaring		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.25077	87.27713	Asia/Kathmandu	0
+		Lyaring		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.2553	87.27634	Asia/Kathmandu	0
+		Lyangdangtar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27763	86.0307	Asia/Kathmandu	0
+		Lyangba		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.31759	87.6884	Asia/Kathmandu	0
+		Lyakep		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.73237	87.97399	Asia/Kathmandu	0
+		Lyati Bindraseni		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.90072	81.51418	Asia/Kathmandu	0
+lyanlyan		Lyāṅlyāṅ		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.32755	86.04965	Asia/Kathmandu	0
+lyandantar		Lyāṅdāṅṭār		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.2765	86.03091	Asia/Kathmandu	0
+lyanlin		Lyāṅliṅ		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.67696	84.71945	Asia/Kathmandu	0
+lyaban		Lyābāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36733	82.76636	Asia/Kathmandu	0
+lyanba		Lyāṅbā		NP	1			Koshi	कोशी	27.31581	87.68085	Asia/Kathmandu	0
+lyan		Lyāṅ		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.07903	83.58285	Asia/Kathmandu	0

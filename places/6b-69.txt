@@ -1,0 +1,1387 @@
+		Kinshasa		CD	06					-4.32758	15.31357	Africa/Kinshasa	16000000
+		Kisangani		CD	30					0.51528	25.19099	Africa/Lubumbashi	1602144
+		Kigali		RW	12					-1.94995	30.05885	Africa/Kigali	1132686
+		Kirkuk		IQ	13					35.46806	44.39222	Asia/Baghdad	1031000
+		Kitakyushu		JP	07					33.85181	130.85034	Asia/Tokyo	940978
+		Kingston		JM	17					17.99702	-76.79358	America/Jamaica	937700
+		Kikolo		AO	20					-8.7815	13.33384	Africa/Luanda	728205
+		Kitwe		ZM	08					-12.80243	28.21323	Africa/Lusaka	665961
+		Kimhae		KR	20					35.23417	128.88111	Asia/Seoul	531966
+		Kikwit		CD	20					-5.04098	18.81619	Africa/Kinshasa	509367
+		Kirov		RU	33					58.59809	49.65783	Europe/Kirov	507155
+		Kira		UG	C					0.4	32.63333	Africa/Kampala	462900
+		Kima Kieza		AO	20					-8.83411	13.29517	Africa/Luanda	428855
+		Kisumu		KE	26					-0.10221	34.76171	Africa/Nairobi	397957
+		Kita		JP	40					35.75264	139.73348	Asia/Tokyo	332140
+		Kikuyu		KE	22					-1.24627	36.66291	Africa/Nairobi	323881
+		Kingston upon Hull		GB	ENG					53.7446	-0.33525	Europe/London	314018
+kirari sulemannagar		Kirāri Sulemānnagar		IN	07					28.69736	77.0648	Asia/Kolkata	283211
+		Kibaha		TZ	02					-6.76667	38.91667	Africa/Dar_es_Salaam	265360
+		Kitchener		CA	08					43.42537	-80.5112	America/Toronto	256885
+		Kiel		DE	10					54.32133	10.13489	Europe/Berlin	252668
+		Kilamba		AO	20					-8.84861	13.275	Africa/Luanda	237528
+		Kismayo		SO	09					-0.35817	42.54536	Africa/Mogadishu	234852
+		Kindu		CD	10					-2.94373	25.92237	Africa/Lubumbashi	234651
+		Kigoma		TZ	05					-4.87694	29.62667	Africa/Dar_es_Salaam	232388
+		Kishiwada		JP	32					34.46667	135.36667	Asia/Tokyo	205561
+		Kielce		PL	84					50.87033	20.62752	Europe/Warsaw	192468
+kirikkale		Kırıkkale		TR	79					39.84528	33.50639	Europe/Istanbul	186960
+		Kipushi		CD	14					-11.76097	27.25135	Africa/Lubumbashi	169635
+		Kitale		KE	50					1.01572	35.00622	Africa/Nairobi	162174
+		Kindia		GN	D					10.05692	-12.86576	Africa/Conakry	161024
+		Kisi		NG	32					9.08297	3.85196	Africa/Lagos	155510
+		Kishangarh		IN	24					26.59006	74.85397	Asia/Kolkata	154886
+		Kitengela		KE	19					-1.47612	36.96144	Africa/Nairobi	154436
+kirsehir		Kırşehir		TR	40					39.14583	34.16389	Europe/Istanbul	150700
+kiziltepe		Kızıltepe		TR	72					37.18836	40.57723	Europe/Istanbul	150174
+		Kiambu		KE	22					-1.17139	36.83556	Africa/Nairobi	147870
+		Kimberley		ZA	08					-28.73226	24.76232	Africa/Johannesburg	142089
+		Kisaran		ID	26					2.9845	99.6158	Asia/Jakarta	141915
+		Killeen		US	TX					31.11712	-97.7278	America/Chicago	140806
+kirdasah		Kirdāsah		EG	08					30.03103	31.11109	Africa/Cairo	137588
+		Kisarazu		JP	04					35.38329	139.93254	Asia/Tokyo	136166
+		Kislovodsk		RU	70					43.91333	42.72083	Europe/Moscow	132771
+		Kingston		CA	08					44.22976	-76.48098	America/Toronto	132485
+		Kirishima		JP	18					31.74087	130.76288	Asia/Tokyo	123205
+		Kitami		JP	12					43.80306	143.89083	Asia/Tokyo	119135
+kien an		Kiến An		VN	31					20.80528	106.62556	Asia/Bangkok	118047
+		Kissidougou		GN	F					9.1848	-10.09987	Africa/Conakry	116019
+		Kisii		KE	25					-0.68174	34.76666	Africa/Nairobi	112417
+		Kilis		TR	90					36.71611	37.115	Europe/Istanbul	111648
+kiryu		Kiryū		JP	10					36.4	139.33333	Asia/Tokyo	108991
+		Kishanganj		IN	34					26.10224	87.95534	Asia/Kolkata	105782
+kiselevsk		Kiselëvsk		RU	29					53.99	86.6621	Asia/Novokuznetsk	104000
+		Kindrativskyi		UA	05					48.30282	38.05475	Europe/Kyiv	101565
+		Kitakami		JP	16					39.28333	141.11667	Asia/Tokyo	93045
+		Kineshma		RU	21					57.43665	42.12766	Europe/Moscow	92983
+		Kilosa		TZ	10					-6.83333	36.98333	Africa/Dar_es_Salaam	91889
+		Kishorganj		BD	81					24.43944	90.78291	Asia/Dhaka	90690
+		Kirovo-Chepetsk		RU	33					58.55091	50.031	Europe/Kirov	90252
+		Kirkland		US	WA					47.68149	-122.20874	America/Los_Angeles	87281
+		Kitanagoya		JP	01					35.24702	136.87832	Asia/Tokyo	86385
+		Kisilevsk		RU	29					53.99623	86.64847	Asia/Novokuznetsk	83431
+		Kimitsu		JP	04					35.35043	139.87029	Asia/Tokyo	83058
+		Kidapawan		PH	12					7.00833	125.08944	Asia/Manila	79652
+		Kimpese		CD	08					-5.5615	14.43159	Africa/Kinshasa	79539
+		Kizugawa		JP	22					34.73668	135.83994	Asia/Tokyo	77907
+		Kiserian		KE	19					-1.4275	36.6865	Africa/Nairobi	76903
+		Kiyose		JP	40					35.77952	139.53014	Asia/Tokyo	76208
+		Kita		ML	03					13.03885	-9.48817	Africa/Bamako	75598
+		Kings Bridge		US	NY					40.87871	-73.90514	America/New_York	75132
+		Kilifi		KE	23					-3.63045	39.84992	Africa/Nairobi	74270
+		Kiryat Gat		IL	01					31.60998	34.76422	Asia/Jerusalem	72140
+kien hung		Kiến Hưng		VN	01					20.95833	105.78972	Asia/Bangkok	70833
+		Kissimmee		US	FL					28.30468	-81.41667	America/New_York	69152
+		Kiyosu		JP	01					35.21667	136.83333	Asia/Tokyo	67352
+		Kituku		CD	29					-7.58157	30.20604	Africa/Lubumbashi	66378
+		Kitamoto		JP	34					36.03322	139.53775	Asia/Tokyo	66022
+		King Faisal Military City		SA	06					28.45	45.96667	Asia/Riyadh	65000
+		Kilju		KP	17					40.96417	129.32778	Asia/Pyongyang	63652
+		Kiffa		MR	03					16.62073	-11.40208	Africa/Nouakchott	62051
+		Kispest		HU	05					47.4515	19.14017	Europe/Budapest	61453
+kirikhan		Kırıkhan		TR	31					36.49939	36.35755	Europe/Istanbul	60916
+		Kinokawa		JP	43					34.26973	135.41045	Asia/Tokyo	60592
+kiratpur		Kīratpur		IN	36					29.50671	78.20613	Asia/Kolkata	60223
+		Kitahiroshima		JP	12					42.97583	141.56722	Asia/Tokyo	58918
+kirklareli		Kırklareli		TR	39					41.73508	27.22521	Europe/Istanbul	58223
+		Kisela Voda		MK	F6					41.94889	21.50278	Europe/Skopje	58216
+		Kidderminster		GB	ENG					52.38819	-2.25	Europe/London	57400
+		Kitgum		UG	N					3.27833	32.88667	Africa/Kampala	56891
+		Kirishi		RU	42					59.47417	32.04007	Europe/Moscow	56190
+		Kimilili		KE	12					0.78775	34.71562	Africa/Nairobi	56050
+		Kintampo		GH	14					8.05627	-1.73058	Africa/Accra	53711
+		Kingsport		US	TN					36.54843	-82.56182	America/New_York	53014
+		Kimry		RU	77					56.87456	37.35957	Europe/Moscow	52070
+		Kirumba		CD	11					-1.09056	29.2925	Africa/Lubumbashi	52041
+		Kingisepp		RU	42					59.37627	28.61409	Europe/Moscow	50566
+		Kizlyar		RU	17					43.84686	46.70977	Europe/Moscow	50564
+		Kirkcaldy		GB	SCT					56.11683	-3.15999	Europe/London	50370
+		Kibaigwa		TZ	03					-6.08125	36.64657	Africa/Dar_es_Salaam	50054
+kizhake chalakudi		Kizhake Chālakudi		IN	13					10.30067	76.33763	Asia/Kolkata	49525
+		Kikuchi		JP	21					32.98333	130.81667	Asia/Tokyo	49455
+		Kikugawa		JP	37					34.70291	138.11978	Asia/Tokyo	48484
+		Kibuye		RW	14					-2.06028	29.34778	Africa/Kigali	48024
+		Kibre Mengist		ET	51					5.88333	38.98333	Africa/Addis_Ababa	47600
+kifisia		Kifisiá		GR	ESYE31					38.07438	23.81106	Europe/Athens	47332
+		Kilmarnock		GB	SCT					55.61171	-4.49581	Europe/London	46970
+		Kipamba		CD	15					-8.20591	26.42036	Africa/Lubumbashi	46430
+		Kitakata		JP	08					37.65	139.86667	Asia/Tokyo	46269
+		Kibungo		RW	11					-2.1597	30.5427	Africa/Kigali	46240
+		King's Lynn		GB	ENG					52.75172	0.39516	Europe/London	46093
+		Kirkby		GB	ENG					53.48138	-2.89215	Europe/London	45564
+kirecocagi		Kireçocağı		TR	81					37.05	35.23333	Europe/Istanbul	45476
+		Kiryat Ono		IL	05					32.06124	34.85618	Asia/Jerusalem	45049
+		Kimje		KR	03					35.80167	126.88889	Asia/Seoul	44894
+kirtipur	कीर्तिपुर नगरपालिका	Ki̇̄rtipur	कीर्तिपुर नगरपालिका	NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.67851	85.27574	Asia/Kathmandu	44632
+		Kinoi		KE	31					-1.6558	37.37454	Africa/Nairobi	44086
+		Kitsilano		CA	02					49.26667	-123.16667	America/Vancouver	43045
+		Kikinda		RS	VO					45.82972	20.46528	Europe/Belgrade	41935
+		Kirkkonummi		FI	01					60.12381	24.43853	Europe/Helsinki	41821
+		Kitaibaraki		JP	14					36.78671	140.74901	Asia/Tokyo	41801
+		Kitob		UZ	08					39.12158	66.88605	Asia/Samarkand	40800
+		Kingswood		GB	ENG					51.45278	-2.50833	Europe/London	40734
+		Kirambo		RW	14					-2.3155	29.1415	Africa/Kigali	40341
+		Kirchheim unter Teck		DE	01					48.64683	9.45378	Europe/Berlin	40206
+		Kidal		ML	10					18.44345	1.40921	Africa/Bamako	40030
+kish		Kīsh		IR	11					26.55778	54.01944	Asia/Tehran	39853
+		Kirov		RU	25					54.06889	34.29891	Europe/Moscow	39319
+		Kilakarai		IN	25					9.23183	78.78545	Asia/Kolkata	38355
+		Kidatu		TZ	10					-7.69916	36.95722	Africa/Dar_es_Salaam	37542
+		Kidodi		TZ	10					-7.60361	37.00438	Africa/Dar_es_Salaam	35953
+		Kichha		IN	39					28.91154	79.52009	Asia/Kolkata	34904
+kinel'		Kinel’		RU	65					53.22658	50.62614	Europe/Samara	34336
+		Kizilyurt		RU	17					43.20279	46.86594	Europe/Moscow	33411
+		Kirando		TZ	24					-7.41667	30.6	Africa/Dar_es_Salaam	33111
+		Kiryas Joel		US	NY					41.34204	-74.16792	America/New_York	32954
+		Kimovsk		RU	76					53.97312	38.53502	Europe/Moscow	31947
+kiskunfelegyhaza		Kiskunfélegyháza		HU	01					46.71213	19.84458	Europe/Budapest	31720
+		Kita-Akita		JP	02					40.19956	140.39388	Asia/Tokyo	31504
+kicevo		Kičevo		MK	43					41.51274	20.95867	Europe/Skopje	31123
+		Kizhuvalam-Koonthalloor		IN	13					8.66251	76.80966	Asia/Kolkata	30770
+		Kirzhach		RU	83					56.15273	38.85509	Europe/Moscow	30566
+		Kibiti		TZ	02					-7.72178	38.93749	Africa/Dar_es_Salaam	30163
+kifri		Kifrī		IQ	10					34.68963	44.96057	Asia/Baghdad	30143
+		Kisesa		TZ	12					-2.55	33.03333	Africa/Dar_es_Salaam	30000
+		Kisesa		TZ	31					-3.08333	34.15	Africa/Dar_es_Salaam	29804
+		Kimokawa		JP	13					34.87969	135.36698	Asia/Tokyo	29680
+		Kidarakulam		IN	13					8.56688	76.99129	Asia/Kolkata	29624
+		Kirovsk		RU	49					67.61475	33.67274	Europe/Moscow	29605
+		Kidsgrove		GB	ENG					53.08691	-2.23777	Europe/London	29480
+		Kiskunhalas		HU	01					46.43402	19.48479	Europe/Budapest	29354
+		Killarney		CA	02					49.22594	-123.04282	America/Vancouver	29325
+		Kitui		KE	27					-1.36696	38.01055	Africa/Nairobi	29062
+		Kilburn		GB	ENG					51.55295	-0.19157	Europe/London	29027
+		Kingman		US	AZ					35.18944	-114.05301	America/Phoenix	28912
+		Kibondo		TZ	05					-3.58639	30.72028	Africa/Dar_es_Salaam	28666
+		Kinwat		IN	16					19.62557	78.1987	Asia/Kolkata	28454
+kien an		Kiến An		VN	91					10.56667	105.36667	Asia/Ho_Chi_Minh	28333
+		Kitsuki		JP	30					33.41998	131.61837	Asia/Tokyo	27999
+		Kintinian		GN	K					11.6	-9.38333	Africa/Conakry	27969
+		Kirkwood		US	MO					38.58339	-90.40678	America/Chicago	27750
+		Kirkby in Ashfield		GB	ENG					53.09982	-1.24379	Europe/London	27539
+kinana		Kināna		SD	58					14.0361	33.1712	Africa/Khartoum	26233
+		Kingsville		US	TX					27.51587	-97.85611	America/Chicago	26225
+		Kirimbi		RW	14					-2.26469	29.19644	Africa/Kigali	25647
+		Kireyevsk		RU	76					53.9297	37.92148	Europe/Moscow	25513
+		King Khalid Military City		SA	06					27.90509	45.55326	Asia/Riyadh	25356
+		Kithor		IN	36					28.86684	77.93861	Asia/Kolkata	25262
+		Kinzan		KR	17					36.10306	127.48889	Asia/Seoul	25243
+		Kinoshita		JP	26					35.90059	137.98777	Asia/Tokyo	24989
+		Kirovsk		RU	42					59.88002	30.99549	Europe/Moscow	24678
+		Kingstown		VC	04					13.15527	-61.22742	America/St_Vincent	24518
+kim lien		Kim Liên		VN	40					18.88333	105.31667	Asia/Ho_Chi_Minh	24489
+		Kitahama		JP	35					35.16667	135.91667	Asia/Tokyo	23836
+		Kiomboi		TZ	16					-4.26667	34.36667	Africa/Dar_es_Salaam	23519
+		Kingston		US	NY					41.92704	-73.99736	America/New_York	23436
+		Kilindoni		TZ	02					-7.91446	39.66204	Africa/Dar_es_Salaam	23426
+kien hai		Kiên Hải		VN	91					9.97274	104.8475	Asia/Ho_Chi_Minh	23179
+kilkis		Kilkís		GR	ESYE12					40.99302	22.87433	Europe/Athens	22914
+		Kingori		TZ	26					-3.28333	36.98333	Africa/Dar_es_Salaam	22839
+		Kirovgrad		RU	71					57.43134	60.06172	Asia/Yekaterinburg	22685
+		Kiboga		UG	C					0.91611	31.77417	Africa/Kampala	22400
+		Kilapavoor		IN	25					8.90862	77.43112	Asia/Kolkata	22231
+		Kihancha		KE	36					-1.19347	34.61967	Africa/Nairobi	22194
+		Kigonsera		TZ	14					-10.8	35.05	Africa/Dar_es_Salaam	22155
+		Kingsville		CA	08					42.10009	-82.73312	America/Toronto	22119
+		Kizhuparamba		IN	13					11.25261	76.02437	Asia/Kolkata	22062
+		Kigumba		UG	W					1.80838	32.00502	Africa/Kampala	22000
+		Kingsview Village-The Westway		CA	08					43.69899	-79.54786	America/Toronto	22000
+kil bhuvanagiri		Kīl Bhuvanagiri		IN	25					11.44216	79.64763	Asia/Kolkata	21956
+		Kizel		RU	90					59.04709	57.64767	Asia/Yekaterinburg	21807
+kirkagac		Kırkağaç		TR	45					39.10638	27.66925	Europe/Istanbul	21789
+		Kilkenny		IE	L					52.65417	-7.25222	Europe/Dublin	21589
+		Kilwa Masoko		TZ	07					-8.9251	39.5131	Africa/Dar_es_Salaam	21519
+		Kitzingen		DE	02					49.73973	10.15072	Europe/Berlin	21387
+		Kiwira		TZ	09					-9.17307	33.54152	Africa/Dar_es_Salaam	21342
+		Kinston		US	NC					35.26266	-77.58164	America/New_York	21337
+		Kiziba		UG	C					0.51389	32.35056	Africa/Kampala	21300
+		Kirwan		AU	04					-19.30323	146.72531	Australia/Brisbane	21034
+		Kiraoli		IN	36					27.13768	77.78516	Asia/Kolkata	21024
+kihei		Kīhei		US	HI					20.76462	-156.44578	Pacific/Honolulu	20881
+		Kisai		JP	34					36.1	139.58333	Asia/Tokyo	20850
+kishtwar		Kishtwār		IN	12					33.31346	75.76726	Asia/Kolkata	20553
+		Kirkland		CA	10					45.45008	-73.86586	America/Toronto	20491
+		Kirguli		UZ	03					40.43553	71.76721	Asia/Tashkent	20459
+		Kihihi		UG	W					-0.75	29.7	Africa/Kampala	20349
+		Killannur		IN	13					10.59918	76.21801	Asia/Kolkata	20339
+		Kiratu		TZ	26					-3.33333	35.66667	Africa/Dar_es_Salaam	20000
+		Kingswinford		GB	ENG					52.49755	-2.16889	Europe/London	20000
+		King of Prussia		US	PA					40.08927	-75.39602	America/New_York	19936
+		Kivsharivka		UA	07					49.63026	37.6775	Europe/Kyiv	19738
+		Kingsessing		US	PA					39.93678	-75.22963	America/New_York	19668
+		Kirkintilloch		GB	SCT					55.93933	-4.15262	Europe/London	19630
+		Kiliya		UA	17					45.44445	29.26396	Europe/Kyiv	19540
+		Kibakwe		TZ	03					-6.71667	36.36667	Africa/Dar_es_Salaam	19526
+		Kinoni		UG	W					-0.70111	30.49389	Africa/Kampala	19400
+		Kihangara		TZ	12					-2.58333	33.35	Africa/Dar_es_Salaam	19082
+		Kirandul		IN	37					18.63649	81.25827	Asia/Kolkata	19053
+		Kimbe		PG	17					-5.55085	150.13766	Pacific/Port_Moresby	18847
+		Kirkdale		GB	ENG					53.43342	-2.97657	Europe/London	18657
+		Kim		IN	09					21.40081	72.92682	Asia/Kolkata	18638
+		Kitagata		JP	09					35.43333	136.68333	Asia/Tokyo	18410
+kinel'-cherkassy		Kinel’-Cherkassy		RU	65					53.4669	51.4941	Europe/Samara	18393
+		Kisinga		UG	W					0.07684	29.86832	Africa/Kampala	18300
+		Kinross		ZA	07					-26.41663	29.08668	Africa/Johannesburg	18266
+kisvarda		Kisvárda		HU	18					48.21667	22.08333	Europe/Budapest	18190
+		Kierspe		DE	07					51.13403	7.59075	Europe/Berlin	18188
+		Kikube		UG	W					1.35639	31.22222	Africa/Kampala	18100
+		Kirsanov		RU	72					52.6509	42.73481	Europe/Moscow	17975
+kizilcahamam		Kızılcahamam		TR	68					40.46972	32.65056	Europe/Istanbul	17975
+		Kishaba		JP	47					26.30328	127.79396	Asia/Tokyo	17969
+		Kireka		UG	C					0.3475	32.64917	Africa/Kampala	17947
+		Kiyawa		NG	39					11.78442	9.6069	Africa/Lagos	17704
+		Kisoro		UG	W					-1.28538	29.68497	Africa/Kampala	17700
+		Killarney		BS	23					25.05	-77.41667	America/Nassau	17679
+		Kirksville		US	MO					40.19475	-92.58325	America/Chicago	17520
+		Killingly Center		US	CT					41.83871	-71.86924	America/New_York	17282
+		Kings Park		US	NY					40.88621	-73.25734	America/New_York	17282
+		Kibara		TZ	08					-2.15	33.45	Africa/Dar_es_Salaam	17211
+		Kiruna		SE	14					67.85572	20.22513	Europe/Stockholm	17037
+		Kiryandongo Refugee Camp		UG	W					1.9399	32.16605	Africa/Kampala	16600
+		Kiminini		KE	50					0.89284	34.92468	Africa/Nairobi	16560
+		Kingsland		US	GA					30.79996	-81.68983	America/New_York	16487
+		Kiphire		IN	20					25.86785	94.78572	Asia/Kolkata	16487
+		Kindi		BF	06					12.4386	-2.03279	Africa/Ouagadougou	16424
+		Kirchhain		DE	05					50.8272	8.92806	Europe/Berlin	16381
+		Kishapu		TZ	15					-3.61667	33.86667	Africa/Dar_es_Salaam	16371
+		Kirchlengern		DE	07					52.2	8.63333	Europe/Berlin	16338
+		Kitama		TZ	11					-10.71667	39.73333	Africa/Dar_es_Salaam	16232
+		Kilwinning		GB	SCT					55.65333	-4.70666	Europe/London	16100
+		Kippax		GB	ENG					53.76687	-1.37099	Europe/London	15965
+		Kinarut		MY	16					5.8231	116.0466	Asia/Kuching	15716
+		Kirundo		BI	16					-2.5845	30.0959	Africa/Bujumbura	15511
+		Kingsford		AU	02					-33.92399	151.22749	Australia/Sydney	15338
+kilattingal		Kīlattingal		IN	13					8.69264	76.79332	Asia/Kolkata	15185
+kizhariyur		Kizhariyūr		IN	13					11.4982	75.68069	Asia/Kolkata	15116
+kiskoros		Kiskőrös		HU	01					46.62139	19.28528	Europe/Budapest	15091
+		Kinna		SE	28					57.50728	12.69463	Europe/Stockholm	15019
+		Kilgore		US	TX					32.38626	-94.87577	America/Chicago	14947
+		Kilquade		IE	L					53.09743	-6.08411	Europe/Dublin	14886
+		Kibiito		UG	W					0.47722	30.1925	Africa/Kampala	14700
+		Kihoku		JP	23					34.21052	136.33475	Asia/Tokyo	14604
+		Kihara		JP	14					36.01667	140.3	Asia/Tokyo	14602
+		Kinigi		RW	13					-1.4426	29.5902	Africa/Kigali	14523
+		Killarney		IE	M					52.0598	-9.50858	Europe/Dublin	14504
+		Kikuna		JP	19					35.50355	139.63499	Asia/Tokyo	14387
+		Kidbrooke		GB	ENG					51.46723	0.02708	Europe/London	14300
+		King's Cross		GB	ENG					51.53067	-0.12308	Europe/London	14082
+kirakat		Kirākat		IN	36					25.63745	82.91596	Asia/Kolkata	14034
+kiashahr		Kīāshahr		IR	08					37.42047	49.94692	Asia/Tehran	14022
+		Kiruhura		UG	W					-0.19664	30.84446	Africa/Kampala	14000
+		King City		US	CA					36.21274	-121.12603	America/Los_Angeles	13902
+		Kivertsi		UA	24					50.83516	25.45596	Europe/Kyiv	13798
+		Killai		IN	25					11.44929	79.76679	Asia/Kolkata	13608
+		Kidlington		GB	ENG					51.82166	-1.2886	Europe/London	13600
+		Kirk Sandall		GB	ENG					53.56211	-1.06876	Europe/London	13572
+		Kidira		SN	05					14.45668	-12.21659	Africa/Dakar	13551
+		Kings Park West		US	VA					38.81443	-77.29582	America/New_York	13390
+		Kirensk		RU	20					57.7756	108.11535	Asia/Irkutsk	13308
+		Kingsley		AU	08					-31.81036	115.80077	Australia/Perth	13204
+		Kirodimalnagar		IN	37					21.92685	83.33229	Asia/Kolkata	13102
+		Kingsgate		US	WA					47.72704	-122.17957	America/Los_Angeles	13065
+		Kilinochchi		LK	38					9.3961	80.3982	Asia/Colombo	13006
+		Kirchhundem		DE	07					51.08556	8.08893	Europe/Berlin	12966
+kian		Kīān		IR	03					32.28418	50.89202	Asia/Tehran	12948
+		Kingston		US	PA					41.26175	-75.89686	America/New_York	12941
+		Kingersheim		FR	44					47.791	7.32647	Europe/Paris	12690
+kisujszallas		Kisújszállás		HU	20					47.21667	20.76667	Europe/Budapest	12661
+		Kistarcsa		HU	16					47.54757	19.26247	Europe/Budapest	12645
+		Kisarawe		TZ	02					-6.9	39.06667	Africa/Dar_es_Salaam	12507
+		Kinkala		CG	11					-4.35859	14.76465	Africa/Brazzaville	12411
+		Kingsgrove		AU	02					-33.93932	151.09928	Australia/Sydney	12390
+		Kingston		US	MA					41.99455	-70.72448	America/New_York	12208
+		Kings Point		US	FL					26.44535	-80.13977	America/New_York	12201
+kirchheim bei muenchen		Kirchheim bei München		DE	02					48.17656	11.75563	Europe/Berlin	12135
+		Kirchrode		DE	06					52.35988	9.83036	Europe/Berlin	12127
+		Kiiminki		FI	17					65.13139	25.79744	Europe/Helsinki	12069
+		Kiskunmajsa		HU	01					46.49028	19.74	Europe/Budapest	11955
+		Kinrooi		BE	VLG					51.14543	5.74207	Europe/Brussels	11946
+		Kingsburg		US	CA					36.51384	-119.55402	America/Los_Angeles	11824
+		Kingswood Park		AU	02					-33.76651	150.7144	Australia/Sydney	11813
+		Kiklah		LY	80					32.08333	12.7	Africa/Tripoli	11776
+		Kiraz		TR	35					38.23056	28.20444	Europe/Istanbul	11718
+		Kilsyth		AU	07					-37.8	145.31667	Australia/Melbourne	11699
+kiranur		Kīranūr		IN	25					10.56988	78.78682	Asia/Kolkata	11667
+kichijoji-honcho		Kichijōji-honchō		JP	40					35.70558	139.57694	Asia/Tokyo	11551
+		Kiunga		PG	06					-6.12193	141.29061	Pacific/Port_Moresby	11536
+		Kirs		RU	33					59.33829	52.24402	Europe/Kirov	11385
+		Kingsteignton		GB	ENG					50.55	-3.58333	Europe/London	11360
+		Kimberley		GB	ENG					52.98333	-1.26667	Europe/London	11273
+		Kirchhellen		DE	07					51.60468	6.92323	Europe/Berlin	11270
+		Kin		JP	47					26.45222	127.91778	Asia/Tokyo	11259
+		Kimamba		TZ	10					-6.78333	37.13333	Africa/Dar_es_Salaam	11235
+		Kinna		KE	18					0.31883	38.20499	Africa/Nairobi	11175
+		Kirchlinde		DE	07					51.52647	7.36669	Europe/Berlin	11170
+		Kissing		DE	02					48.30375	10.97088	Europe/Berlin	11150
+kivistoe		Kivistö		FI	01					60.32572	24.83839	Europe/Helsinki	11125
+		Kiba		JP	40					35.6706	139.80697	Asia/Tokyo	11058
+		Kiamba		PH	12					5.98944	124.62417	Asia/Manila	10979
+		Kisanga		TZ	10					-7.43622	37.70337	Africa/Dar_es_Salaam	10978
+		Kitangari		TZ	11					-10.65	39.33333	Africa/Dar_es_Salaam	10956
+		Kilgoris		KE	41					-1.00819	34.87809	Africa/Nairobi	10845
+kizhakkumbagam		Kizhakkumbāgam		IN	13					10.13151	76.44466	Asia/Kolkata	10791
+kihoku-cho		Kihoku-chō		JP	05					33.25592	132.68343	Asia/Tokyo	10772
+		Kings Mountain		US	NC					35.24513	-81.34119	America/New_York	10760
+kinik		Kınık		TR	35					39.08722	27.38333	Europe/Istanbul	10753
+		Kirchberg		LU	LU					49.62389	6.14944	Europe/Luxembourg	10725
+		Kishimoto		JP	41					35.38333	133.41667	Asia/Tokyo	10696
+		Kiso		JP	26					35.84036	137.69028	Asia/Tokyo	10584
+		Kilo		FI	01					60.21746	24.78151	Europe/Helsinki	10554
+		Kingston		AU	04					-27.66667	153.11667	Australia/Brisbane	10518
+		Kirchlinteln		DE	06					52.94236	9.31811	Europe/Berlin	10487
+		Killara		AU	02					-33.76604	151.16213	Australia/Sydney	10451
+		Kinnelon		US	NJ					41.00176	-74.3671	America/New_York	10392
+		Kirkel		DE	09					49.28333	7.23333	Europe/Berlin	10330
+		Kishangarh		IN	24					27.81889	76.72972	Asia/Kolkata	10288
+		Kinoenishi		JP	21					32.22326	130.82155	Asia/Tokyo	10288
+		Kingaroy		AU	04					-26.53994	151.8373	Australia/Brisbane	10266
+		Kinabatangan		MY	16					5.58602	117.85083	Asia/Kuching	10256
+		Kista		SE	26					59.40316	17.94479	Europe/Stockholm	10254
+		Kirchwerder		DE	04					53.41972	10.20156	Europe/Berlin	10218
+kirippatti		Kīrippatti		IN	25					11.53573	78.48967	Asia/Kolkata	10208
+		Kingston		AU	06					-42.97638	147.30351	Australia/Hobart	10154
+		Kirkwood		ZA	05					-33.39829	25.44279	Africa/Johannesburg	10148
+		Kimana		KE	19					-2.79884	37.53708	Africa/Nairobi	10116
+		Kingston upon Thames		GB	ENG					51.41259	-0.2974	Europe/London	10001
+		Kisasa		TZ	03					-6.17526	35.79266	Africa/Dar_es_Salaam	10000
+		King Abdullah City		SA	14					22.44633	39.12455	Asia/Riyadh	10000
+		Kilsyth		GB	SCT					55.97596	-4.05916	Europe/London	9860
+		Kishni		IN	36					27.02487	79.262	Asia/Kolkata	9852
+		Kizner		RU	80					56.27489	51.508	Europe/Samara	9847
+kiato		Kiáto		GR	ESYE25					38.01321	22.74839	Europe/Athens	9812
+kikana		Kīkāna		IN	13					12.38251	75.05577	Asia/Kolkata	9735
+		Kirchzarten		DE	01					47.96667	7.95	Europe/Berlin	9730
+		Kiri Buru		IN	21					22.08333	85.35	Asia/Kolkata	9719
+		Kirby Muxloe		GB	ENG					52.63025	-1.22755	Europe/London	9712
+		Kievskiy		RU	47					55.42999	36.8666	Europe/Moscow	9700
+		Kippa-Ring		AU	04					-27.22586	153.0835	Australia/Brisbane	9680
+		Killamarsh		GB	ENG					53.32395	-1.31688	Europe/London	9625
+		Kitee		FI	12					62.1	30.15	Europe/Helsinki	9483
+		Kirovskiy		RU	59					45.09221	133.50145	Asia/Vladivostok	9467
+		Kirchberg		DE	13					50.6219	12.52449	Europe/Berlin	9400
+		Kibi		GH	05					6.16494	-0.55376	Africa/Accra	9399
+		Kirdimi		TD	23					18.15223	18.5385	Africa/Ndjamena	9345
+		Kirchen		DE	08					50.80849	7.88634	Europe/Berlin	9342
+		Kimbo		GN	B					10.4	-13.55	Africa/Conakry	9326
+		Kings Langley		AU	02					-33.75005	150.93542	Australia/Sydney	9286
+		Kingsway South		CA	08					43.65352	-79.51058	America/Toronto	9271
+		Kirchseeon		DE	02					48.07143	11.88875	Europe/Berlin	9174
+		Kirrawee		AU	02					-34.03831	151.06903	Australia/Sydney	9139
+		Kitimat		CA	02					54.05244	-128.65342	America/Vancouver	8987
+kiskunlachaza		Kiskunlacháza		HU	16					47.18839	19.0093	Europe/Budapest	8980
+kim song truong		Kim Song Trường		VN	42					18.46343	105.68731	Asia/Ho_Chi_Minh	8905
+		Kilkunda		IN	25					11.26321	76.65418	Asia/Kolkata	8886
+		Kisra - Sume'a		IL	03					32.97262	35.29877	Asia/Jerusalem	8818
+		Kirn		DE	08					49.78912	7.45765	Europe/Berlin	8762
+		Kiveton Park		GB	ENG					53.3412	-1.25498	Europe/London	8703
+		Kinattukkadavu		IN	25					10.82248	77.01962	Asia/Kolkata	8653
+		Kildare		IE	L					53.15611	-6.91444	Europe/Dublin	8634
+		Kindamba		CG	11					-3.7275	14.52111	Africa/Brazzaville	8630
+kisslegg		Kißlegg		DE	01					47.78894	9.88383	Europe/Berlin	8604
+kizilcasar		Kızılcaşar		TR	68					39.82264	32.73292	Europe/Istanbul	8581
+		Kirby		US	TX					29.46329	-98.38557	America/Chicago	8550
+		Kizlyar		RU	68					43.70379	44.5944	Europe/Moscow	8544
+		Kibiya		NG	29					11.528	8.66108	Africa/Lagos	8500
+		Kiseljak		BA	01					43.94295	18.08132	Europe/Sarajevo	8475
+		Kivenlahti		FI	01					60.15372	24.63264	Europe/Helsinki	8397
+		King City		CA	08					43.92856	-79.52694	America/Toronto	8396
+		Kihurio		TZ	06					-4.46667	38.06667	Africa/Dar_es_Salaam	8377
+		Kideksha		RU	83					56.42381	40.52146	Europe/Moscow	8301
+		Kings Grant		US	NC					34.26295	-77.8636	America/New_York	8278
+		Kilvelur		IN	25					10.76721	79.74186	Asia/Kolkata	8272
+kitzbuehel		Kitzbühel		AT	07					47.44637	12.39215	Europe/Vienna	8272
+		Kibwezi		KE	32					-2.40935	37.96631	Africa/Nairobi	8143
+		Kirchberg		CH	SG					47.41159	9.0402	Europe/Zurich	8127
+		Kings Park		AU	07					-37.73397	144.77766	Australia/Melbourne	8126
+		Kisolon		PH	10					8.33	124.97694	Asia/Manila	8105
+		Kinango		KE	28					-4.13723	39.31528	Africa/Nairobi	8070
+kia kola		Kīā Kolā		IR	35					36.68615	51.31444	Asia/Tehran	8040
+kia kola		Kīā Kolā		IR	35					36.58028	52.81253	Asia/Tehran	8040
+		Kirchheimbolanden		DE	08					49.66249	8.01513	Europe/Berlin	8006
+		Kilembe		UG	W					0.19835	30.01302	Africa/Kampala	7914
+		Kibungan		PH	15					16.695	120.6553	Asia/Manila	7912
+		Kintinku		TZ	16					-5.88333	35.23333	Africa/Dar_es_Salaam	7906
+		Kirkham		GB	ENG					53.78244	-2.87189	Europe/London	7883
+		Kingscliff		AU	02					-28.25983	153.57816	Australia/Sydney	7878
+		Kirtland		US	NM					36.73417	-108.3598	America/Denver	7875
+		Kilmore		AU	07					-37.29577	144.95252	Australia/Melbourne	7865
+		Kirovsk		BY	06					53.27003	29.47064	Europe/Minsk	7806
+		Kindirip		TR	72					37.44706	41.21976	Europe/Istanbul	7798
+		Kirkland Lake		CA	08					48.14461	-80.03767	America/Toronto	7775
+		Kirov		TJ	02					37.81908	68.85905	Asia/Dushanbe	7696
+		Kirgiz-Miyaki		RU	08					53.63123	54.80422	Asia/Yekaterinburg	7673
+		Kil		SE	22					59.50234	13.31277	Europe/Stockholm	7627
+		Kilbirnie		GB	SCT					55.75082	-4.68791	Europe/London	7520
+		Kirillov		RU	85					59.86299	38.38128	Europe/Moscow	7468
+		Kistelek		HU	06					46.4725	19.97972	Europe/Budapest	7430
+		Kimberley		CA	02					49.67071	-115.9776	America/Edmonton	7425
+		Kingsway-Beresford		CA	02					49.22482	-122.96403	America/Vancouver	7376
+		Kiuruvesi		FI	11					63.65	26.61667	Europe/Helsinki	7338
+		Kismatpur		IN	40					17.33411	78.39248	Asia/Kolkata	7288
+		Kings Langley		GB	ENG					51.71395	-0.45044	Europe/London	7230
+		Kitcharao		PH	13					9.455	125.57306	Asia/Manila	7213
+		Kirkwall		GB	SCT					58.98479	-2.95873	Europe/London	7150
+		Kisiwani		TZ	06					-4.13333	37.95	Africa/Dar_es_Salaam	7126
+		Killarney Vale		AU	02					-33.36319	151.45799	Australia/Sydney	7103
+		King		US	NC					36.28069	-80.35922	America/New_York	7059
+		Kill Devil Hills		US	NC					36.03072	-75.67601	America/New_York	7058
+		Kirkleatham		GB	ENG					54.58848	-1.08181	Europe/London	7045
+		Kincora		CA	01					51.15943	-114.1337	America/Edmonton	7030
+		Kingston		US	RI					41.48038	-71.52256	America/New_York	6974
+kipekyuezi		Kipekyüzi		CN	13					43.94973	81.38951	Asia/Urumqi	6972
+		King		CA	08					43.96514	-79.59011	America/Toronto	6970
+		Kiefersfelden		DE	02					47.61409	12.19096	Europe/Berlin	6912
+kilpuduppakkam		Kīlpuduppākkam		IN	25					12.67981	79.5452	Asia/Kolkata	6912
+		Kingswood		GB	ENG					51.29477	-0.21428	Europe/London	6891
+		Kiama		AU	02					-34.66828	150.85219	Australia/Sydney	6836
+		Kimbimbi		KE	24					-0.62233	37.36482	Africa/Nairobi	6826
+		Kirtland		US	OH					41.62894	-81.3615	America/New_York	6793
+kishkenekol'		Kishkenekol’		KZ	16					53.63589	72.34079	Asia/Almaty	6779
+		Kimberly		US	WI					44.27221	-88.339	America/Chicago	6744
+		Kinross		AU	08					-31.71868	115.73839	Australia/Perth	6736
+		Kincardine		CA	08					44.18339	-81.63307	America/Toronto	6725
+kiadgira		Kiādgira		IN	40					17.25255	77.43337	Asia/Kolkata	6711
+kittilae		Kittilä		FI	19					67.66474	24.89356	Europe/Helsinki	6658
+		Kiniski Gardens		CA	01					53.47503	-113.40121	America/Edmonton	6637
+		Kichmengskiy Gorodok		RU	85					59.98164	45.78543	Europe/Moscow	6623
+		Kialla		AU	07					-36.44729	145.41422	Australia/Melbourne	6608
+		Kibangay		PH	10					8.04972	124.89306	Asia/Manila	6539
+		Kilchberg		CH	ZH					47.32438	8.54548	Europe/Zurich	6511
+kiranur		Kīranūr		IN	25					10.59395	77.50315	Asia/Kolkata	6487
+kikusuicho		Kikusuichō		JP	12					43.55	141.88333	Asia/Tokyo	6484
+		Kizhinga		RU	11					51.84851	109.9067	Asia/Irkutsk	6459
+		Kilkeel		GB	NIR					54.06196	-6.00308	Europe/London	6447
+		Kilampadi		IN	25					11.20403	77.84269	Asia/Kolkata	6422
+		Kitasugama		JP	08					37.22037	140.45335	Asia/Tokyo	6392
+		Kinchil		MX	31					20.91354	-89.95018	America/Merida	6307
+		Kietrz		PL	79					50.08042	18.00432	Europe/Warsaw	6306
+kilometro 30		Kilómetro 30		MX	12					16.99778	-99.78	America/Mexico_City	6301
+		Kila Ambur		IN	25					8.76105	77.40095	Asia/Kolkata	6233
+		Kitsman		UA	03					48.43867	25.76111	Europe/Kyiv	6229
+		Kingston		US	NH					42.93648	-71.05339	America/New_York	6225
+		King Edward		CA	03					49.88461	-97.21331	America/Winnipeg	6190
+		Killingworth		US	CT					41.35815	-72.5637	America/New_York	6174
+		Kirriemuir		GB	SCT					56.67398	-3.00343	Europe/London	6160
+		Kitzscher		DE	13					51.16444	12.5526	Europe/Berlin	6152
+kirnapur		Kirnāpur		IN	35					21.62592	80.33142	Asia/Kolkata	6137
+		Kingsbridge		GB	ENG					50.28451	-3.77638	Europe/London	6116
+		Kishanpur		IN	36					25.64232	81.0227	Asia/Kolkata	6104
+		Kingsland		US	TX					30.65824	-98.44058	America/Chicago	6030
+		Kinmparana		ML	05					12.84217	-4.9245	Africa/Bamako	6014
+		Kilimatinde		TZ	16					-5.85	34.95	Africa/Dar_es_Salaam	5975
+kil'mez'		Kil’mez’		RU	33					56.94459	51.06363	Europe/Kirov	5954
+		Kirovskaya		RU	61					46.9748	40.0402	Europe/Moscow	5918
+		Kilbride		CA	05					47.50649	-52.75596	America/St_Johns	5901
+		Kirchbichl		AT	07					47.51743	12.09629	Europe/Vienna	5855
+kisber		Kisbér		HU	12					47.50289	18.03665	Europe/Budapest	5850
+		Kingston		US	TN					35.88091	-84.50854	America/New_York	5846
+		Kitakata		JP	08					37.18981	140.58498	Asia/Tokyo	5826
+		Kinsealy-Drinan		IE	L					53.44395	-6.20334	Europe/Dublin	5814
+		Kirchenviertel		AT	06					47.13124	15.34764	Europe/Vienna	5791
+		Kibworth Harcourt		GB	ENG					52.54439	-0.99491	Europe/London	5790
+		Kilkenny		CA	01					53.60833	-113.45278	America/Edmonton	5699
+		Kingsford Terrace		HK	KWT					22.34031	114.21125	Asia/Hong_Kong	5698
+		Kingston Estates		US	NJ					39.92372	-74.98795	America/New_York	5685
+		Kirchardt		DE	01					49.205	8.99167	Europe/Berlin	5592
+		Kilburn		GB	ENG					53.0058	-1.43869	Europe/London	5552
+		Kilcock		IE	L					53.40222	-6.67083	Europe/Dublin	5533
+		Kislyakovskaya		RU	38					46.4417	39.675	Europe/Moscow	5501
+		Kinablangan		PH	11					7.6928	126.54912	Asia/Manila	5423
+		Kigorobya		UG	W					1.6162	31.3089	Africa/Kampala	5420
+		Kirchentellinsfurt		DE	01					48.53315	9.14732	Europe/Berlin	5406
+		Kilburn		AU	05					-34.8597	138.58559	Australia/Adelaide	5384
+		Kirchdorf am Inn		DE	02					48.24755	12.98453	Europe/Berlin	5366
+		Kinshi		JP	40					35.69885	139.81418	Asia/Tokyo	5363
+		Kiyamgei		IN	17					24.74468	93.93819	Asia/Kolkata	5336
+		Kirchberg		CH	BE					47.08538	7.58288	Europe/Zurich	5335
+kilvayattanankuppam		Kīlvayattanānkuppam		IN	25					12.95549	78.98686	Asia/Kolkata	5321
+		Kitim		JO	18					32.43834	35.89677	Asia/Amman	5292
+		Kinsale		IE	M					51.7075	-8.53056	Europe/Dublin	5281
+		Kizhuppillikkara		IN	13					10.39668	76.14069	Asia/Kolkata	5275
+		Kiknur		RU	33					57.30405	47.20037	Europe/Kirov	5246
+		Kirchberg in Tirol		AT	07					47.44539	12.31602	Europe/Vienna	5245
+		Kibale		UG	W					0.8	31.06667	Africa/Kampala	5200
+		Kindberg		AT	06					47.5	15.45	Europe/Vienna	5197
+		Kirchheim am Neckar		DE	01					49.045	9.14222	Europe/Berlin	5193
+kiti		Kíti		CY	03					34.84898	33.57523	Asia/Nicosia	5136
+		Kings Point		US	NY					40.81982	-73.73513	America/New_York	5131
+		Killester		IE	L					53.37322	-6.20431	Europe/Dublin	5099
+		Kibawe		PH	10					7.56861	124.98778	Asia/Manila	5081
+kiramisse		Kiramissé		CI	92					8.22181	-3.44671	Africa/Abidjan	5081
+		Kipalbig		PH	12					6.41056	124.9264	Asia/Manila	5070
+		Kingsford		US	MI					45.79496	-88.07207	America/Menominee	5069
+kiemou		Kiémou		CI	87					9.0605	-5.54983	Africa/Abidjan	5065
+		Kiudang		BN	04					4.75	114.73333	Asia/Brunei	5063
+		Kippenheim		DE	01					48.29564	7.8251	Europe/Berlin	5040
+kianabad		Kīānābād		IR	07					29.54473	52.46473	Asia/Tehran	5039
+		Kivikko		FI	01					60.23483	25.06016	Europe/Helsinki	5035
+		Kibaya		TZ	27					-5.3	36.56667	Africa/Dar_es_Salaam	5028
+		Kingscourt		CA	08					44.24694	-76.50389	America/Toronto	5005
+		Kiskanizsa		HU	24					46.45	16.96667	Europe/Budapest	5000
+		Kinross		GB	SCT					56.20466	-3.42138	Europe/London	4910
+		Kingsland		CA	01					50.98988	-114.0786	America/Edmonton	4900
+		Kiambur		KE	29					0.40778	36.29533	Africa/Nairobi	4890
+		Kingfisher		US	OK					35.86143	-97.93172	America/Chicago	4865
+		Kilbirnie		NZ	G2					-41.31824	174.79506	Pacific/Auckland	4860
+		Kiama Downs		AU	02					-34.63341	150.85456	Australia/Sydney	4852
+		Kisante		PH	12					6.92306	125.155	Asia/Manila	4815
+kitsi		Kítsi		GR	ESYE31					37.85181	23.84068	Europe/Athens	4788
+		Kibureau		PH	10					7.6975	125.2325	Asia/Manila	4781
+		Kingswells		GB	SCT					57.15798	-2.22426	Europe/London	4750
+		Kirkliston		GB	SCT					55.95364	-3.40288	Europe/London	4740
+		Kiyevskoye		RU	38					45.03829	37.88829	Europe/Moscow	4727
+kivioli		Kiviõli		EE	03					59.35306	26.97111	Europe/Tallinn	4725
+		Kinvere		GB	ENG					52.45	-2.23333	Europe/London	4723
+		Kihei Mauka		US	HI					20.74305	-156.43995	Pacific/Honolulu	4722
+		Kingskerswell		GB	ENG					50.49915	-3.58195	Europe/London	4703
+		Kirkville		US	NY					43.07507	-75.95186	America/New_York	4685
+		Kintore		GB	SCT					57.23721	-2.3454	Europe/London	4680
+		Kijabe		KE	39					-0.948	36.598	Africa/Nairobi	4679
+		Kizhaba		AZ	08					38.53461	48.80546	Asia/Baku	4567
+		Kittery		US	ME					43.08814	-70.73616	America/New_York	4562
+		Kinangan		PH	11					6.30139	125.585	Asia/Manila	4561
+		Kirchdorf an der Krems		AT	04					47.90558	14.12228	Europe/Vienna	4502
+		Kirchberg an der Jagst		DE	01					49.20056	9.98226	Europe/Berlin	4476
+		Kiblawan		PH	11					6.61417	125.23667	Asia/Manila	4464
+		King George		US	VA					38.26818	-77.18442	America/New_York	4457
+		Kikonai		JP	12					41.68283	140.43032	Asia/Tokyo	4448
+		Killarney Heights		AU	02					-33.77451	151.22028	Australia/Sydney	4421
+		Kings Worthy		GB	ENG					51.08862	-1.2978	Europe/London	4388
+		Kimbiri		PE	05					-12.61935	-73.78814	America/Lima	4369
+		Kimende		KE	22					-0.98294	36.63091	Africa/Nairobi	4356
+kirklar mahallesi		Kırklar Mahallesi		TR	13					38.75497	42.43279	Europe/Istanbul	4351
+		Kings Park		US	VA					38.80622	-77.24332	America/New_York	4333
+		Kishpek		RU	22					43.655	43.64083	Europe/Moscow	4327
+		Kingsville		US	MD					39.44872	-76.41774	America/New_York	4318
+		Kithii		KE	31					-1.39897	37.31378	Africa/Nairobi	4304
+		Kirove		UA	05					48.08909	38.03218	Europe/Kyiv	4300
+		Kinamayan		PH	11					7.49944	125.67361	Asia/Manila	4300
+kirke hvalso		Kirke Hvalsø		DK	20					55.5917	11.86253	Europe/Copenhagen	4294
+		Kingston		AU	01					-35.31525	149.14658	Australia/Sydney	4288
+		Kirchberg		DE	02					48.90006	13.182	Europe/Berlin	4279
+		Kimongo		CG	07					-4.475	12.9425	Africa/Brazzaville	4278
+		Kindersley		CA	11					51.46681	-109.16818	America/Regina	4249
+		Kilcoole		IE	L					53.10278	-6.065	Europe/Dublin	4239
+kissamos		Kíssamos		GR	ESYE43					35.49459	23.65375	Europe/Athens	4236
+		King Edward Park		CA	01					53.51572	-113.45753	America/Edmonton	4215
+		Kiszombor		HU	06					46.18333	20.43333	Europe/Budapest	4131
+		Kipini		KE	48					-2.52565	40.5262	Africa/Nairobi	4114
+kirka		Kırka		TR	26					39.27944	30.52639	Europe/Istanbul	4097
+		Kildeer		US	IL					42.17058	-88.04785	America/Chicago	4040
+		Kirchderne		DE	07					51.55333	7.50919	Europe/Berlin	4010
+		Kiganjo		KE	44					-0.39626	37.00006	Africa/Nairobi	4009
+		Kilmacolm		GB	SCT					55.8947	-4.62643	Europe/London	4000
+		King Shan Court		HK	KWT					22.34195	114.21019	Asia/Hong_Kong	3999
+		Kirya		TZ	27					-3.91667	37.48333	Africa/Dar_es_Salaam	3998
+		Killarney		CA	01					53.58909	-113.47984	America/Edmonton	3990
+		Kieldrecht		BE	VLG					51.28914	4.17587	Europe/Brussels	3981
+		Kilimoukro		CI	94					6.67691	-4.32499	Africa/Abidjan	3975
+		Kitoy		RU	20					52.6	103.9	Asia/Irkutsk	3953
+		Kiltan		IN	14					11.48577	73.00384	Asia/Kolkata	3946
+		Kimaya		PH	10					8.56472	124.83972	Asia/Manila	3944
+		Kirchenlamitz		DE	02					50.1519	11.94831	Europe/Berlin	3939
+		Kirchheim		DE	05					50.83333	9.56667	Europe/Berlin	3913
+		Kilemary		RU	45					56.77848	46.86499	Europe/Moscow	3903
+		Kimoukro		CI	81					6.51274	-5.30009	Africa/Abidjan	3894
+		Kitaotao		PH	10					7.63972	125.00889	Asia/Manila	3893
+		Kittanning		US	PA					40.81645	-79.52199	America/New_York	3885
+		Kingsville		AU	07					-37.80819	144.87911	Australia/Melbourne	3879
+		Kiedrich		DE	05					50.03965	8.08531	Europe/Berlin	3869
+		Kirribilli		AU	02					-33.84867	151.2162	Australia/Sydney	3827
+		Kishcha		RU	17					42.17677	47.58117	Europe/Moscow	3821
+		Kirchberg		DE	08					49.94395	7.407	Europe/Berlin	3797
+		Kings Beach		US	CA					39.23768	-120.02658	America/Los_Angeles	3796
+		Kirkburton		GB	ENG					53.61047	-1.70292	Europe/London	3786
+		Kiriaini		KE	38					-0.87917	36.88736	Africa/Nairobi	3779
+		Kisa		SE	16					57.98781	15.63303	Europe/Stockholm	3776
+		Kihikihi		NZ	G1					-38.03333	175.35	Pacific/Auckland	3760
+		Kirkness		CA	01					53.61084	-113.38766	America/Edmonton	3735
+		Kingsbury		GB	ENG					52.56106	-1.67936	Europe/London	3730
+		Kijini		TZ	22					-5.85	39.31667	Africa/Dar_es_Salaam	3720
+		Kiel		US	WI					43.91249	-88.03565	America/Chicago	3719
+		Kilcullen		IE	L					53.13028	-6.74444	Europe/Dublin	3710
+kielczow		Kiełczów		PL	72					51.13999	17.17798	Europe/Warsaw	3700
+		Kirchroth		DE	02					48.95	12.55	Europe/Berlin	3699
+		King City		US	OR					45.391	-122.81578	America/Los_Angeles	3680
+		Kirchdorf		DE	01					48.07667	10.12629	Europe/Berlin	3679
+kiele		Kiélé		CI	78					7.50805	-7.6658	Africa/Abidjan	3653
+		Kirtorf		DE	05					50.76942	9.10389	Europe/Berlin	3649
+		Kizema		RU	06					61.11304	44.83017	Europe/Moscow	3644
+		Kimbila		MX	31					20.93403	-89.1247	America/Merida	3633
+		Kieta		PG	07					-6.21462	155.63251	Pacific/Bougainville	3611
+		Kimberly		US	ID					42.5338	-114.36476	America/Boise	3610
+		Kinugawa Onsen		JP	38					36.84352	139.71935	Asia/Tokyo	3602
+		Kirchberg an der Murr		DE	01					48.94297	9.34083	Europe/Berlin	3593
+		Kimanuit		PH	10					7.76039	124.72497	Asia/Manila	3590
+		Kilbarchan		GB	SCT					55.8362	-4.55356	Europe/London	3580
+		Kings Meadows		AU	06					-41.47041	147.16196	Australia/Hobart	3580
+kisas		Kısas		TR	63					37.10581	38.93152	Europe/Istanbul	3555
+		Kirton		GB	ENG					52.92774	-0.06008	Europe/London	3546
+		Kingsland		NZ	E7					-36.87267	174.72592	Pacific/Auckland	3540
+		Kirkenes		NO	05					69.72706	30.04578	Europe/Oslo	3529
+kim loc		Kim Lộc		VN	42					18.49069	105.68313	Asia/Bangkok	3519
+		Kinetspil		UA	16					48.00426	30.78659	Europe/Kyiv	3518
+		King's Clipstone		GB	ENG					53.1769	-1.10129	Europe/London	3469
+		Kingston		CA	07					44.99185	-64.94092	America/Halifax	3466
+		Kingsbury		AU	07					-37.71406	145.03509	Australia/Melbourne	3460
+		Kirchenthumbach		DE	02					49.74866	11.72542	Europe/Berlin	3448
+		Kiseljak		BA	01					44.48904	18.56982	Europe/Sarajevo	3447
+		Kitty Hawk		US	NC					36.06461	-75.70573	America/New_York	3447
+		Kisdorf		DE	10					53.80921	10.01029	Europe/Berlin	3445
+kimmeria		Kimméria		GR	ESYE11					41.14788	24.93869	Europe/Athens	3424
+		King William Estates		CA	05					47.6116	-52.69615	America/St_Johns	3400
+kizilcaboeluek		Kızılcabölük		TR	20					37.61191	29.01838	Europe/Istanbul	3392
+		Kings Park		AU	02					-33.7432	150.90761	Australia/Sydney	3391
+kiasar		Kīāsar		IR	35					36.2381	53.54101	Asia/Tehran	3384
+		Kiryao		CI	78					7.38704	-7.34171	Africa/Abidjan	3370
+		Kiukainen		FI	04					61.21667	22.08333	Europe/Helsinki	3358
+kiere		Kiéré		CI	87					9.09609	-6.06171	Africa/Abidjan	3358
+		Kirkcudbright		GB	SCT					54.8383	-4.04908	Europe/London	3350
+		Kill		IE	L					53.25139	-6.59167	Europe/Dublin	3348
+		Kidman Park		AU	05					-34.91224	138.52693	Australia/Adelaide	3313
+		Kimito		FI	02					60.16047	22.729	Europe/Helsinki	3287
+		Kikima		KE	32					-1.66208	37.4469	Africa/Nairobi	3269
+		Kiyasovo		RU	80					56.34907	53.12439	Europe/Samara	3265
+		Kings Beach		AU	04					-26.80166	153.14261	Australia/Brisbane	3265
+		Kilim		PH	08					10.7118	124.7968	Asia/Manila	3262
+kizilirmak		Kızılırmak		TR	82					40.34556	33.98639	Europe/Istanbul	3260
+		Kierling		AT	03					48.30997	16.27616	Europe/Vienna	3243
+		Kingstree		US	SC					33.66766	-79.83063	America/New_York	3183
+		Kingsclere		GB	ENG					51.32487	-1.24339	Europe/London	3164
+		Kittsee		AT	01					48.0925	17.06389	Europe/Vienna	3162
+kifil haris		Kifil Ḩāris		PS	WE					32.11827	35.15719	Asia/Hebron	3132
+kibriscik		Kıbrıscık		TR	14					40.40778	31.85194	Europe/Istanbul	3114
+		Kinski Rozdory		UA	26					47.41181	36.42267	Europe/Kyiv	3113
+kipen'		Kipen’		RU	42					59.67407	29.84977	Europe/Moscow	3098
+		Kingman		US	KS					37.64585	-98.11367	America/Chicago	3086
+		Kibangou		CG	04					-4.16667	12.06667	Africa/Brazzaville	3069
+		Kirifi		CI	94					6.80645	-3.50866	Africa/Abidjan	3064
+		Kirovskiy		RU	41					51.41667	36.66667	Europe/Moscow	3043
+kiskore		Kisköre		HU	11					47.5	20.5	Europe/Budapest	3038
+		Kien Chrey		KH	02					12.06929	105.49638	Asia/Phnom_Penh	3030
+		Kita		JP	02					40.02863	139.95951	Asia/Tokyo	3011
+kirchanschoring		Kirchanschöring		DE	02					47.95303	12.83435	Europe/Berlin	2980
+		Kiupo		PH	12					5.84167	125.31917	Asia/Manila	2976
+		Kianyaga		KE	24					-0.49546	37.35027	Africa/Nairobi	2974
+		Kingwood		US	WV					39.47176	-79.68339	America/New_York	2959
+		Kipkelion		KE	21					-0.19982	35.46735	Africa/Nairobi	2952
+		Kilmanagh		US	MI					43.75613	-83.3569	America/Detroit	2944
+		Kitovo		RU	40					56.86586	41.28246	Europe/Moscow	2934
+		Kilsyth South		AU	07					-37.82033	145.31599	Australia/Melbourne	2931
+		Kitapak		PH	14					6.95333	124.42556	Asia/Manila	2924
+		Kithimani		KE	31					-1.18483	37.44685	Africa/Nairobi	2923
+		Kimberly		US	AL					33.77344	-86.81388	America/Chicago	2892
+kilan		Kīlān		IR	26					35.5503	52.16813	Asia/Tehran	2882
+		Kirton in Lindsey		GB	ENG					53.47548	-0.59566	Europe/London	2873
+		Kinghorn		GB	SCT					56.06896	-3.17607	Europe/London	2870
+kisszallas		Kisszállás		HU	01					46.28009	19.48954	Europe/Budapest	2846
+		Kingsclear		CA	04					45.88437	-66.90853	America/Moncton	2839
+		Kieselbronn		DE	01					48.93333	8.75	Europe/Berlin	2814
+		Kincardine		GB	SCT					56.06945	-3.71964	Europe/London	2810
+kilauea		Kīlauea		US	HI					22.21208	-159.41342	Pacific/Honolulu	2803
+		Kilmaurs		GB	SCT					55.63801	-4.5273	Europe/London	2800
+		Kirchdorf in Tirol		AT	07					47.55626	12.44511	Europe/Vienna	2795
+		Kidwelly		GB	WLS					51.73639	-4.30333	Europe/London	2782
+		Kingston Springs		US	TN					36.102	-87.11501	America/Chicago	2770
+		Kibonsod		PH	10					9.00694	125.20944	Asia/Manila	2755
+		Kirkbymoorside		GB	ENG					54.27014	-0.93218	Europe/London	2751
+		Kissanmaa		FI	06					61.49976	23.81612	Europe/Helsinki	2729
+		Kiihtelysvaara		FI	12					62.49525	30.25081	Europe/Helsinki	2723
+		Kilrush		IE	M					52.64011	-9.48509	Europe/Dublin	2719
+		Kiboko		KE	32					-2.21053	37.72026	Africa/Nairobi	2708
+		Kinatakutan		PH	40					13.955	122.4678	Asia/Manila	2703
+		Kildare		CA	01					53.6029	-113.45512	America/Edmonton	2694
+kibaek		Kibæk		DK	18					56.0317	8.85697	Europe/Copenhagen	2667
+kirazli		Kirazlı		TR	16					40.09964	29.04163	Europe/Istanbul	2663
+		Kinnegad		IE	L					53.45222	-7.09972	Europe/Dublin	2662
+		Kirchdorf		DE	02					48.45942	11.65438	Europe/Berlin	2652
+kislang		Kisláng		HU	08					46.95744	18.38813	Europe/Budapest	2641
+		Kits Point		CA	02					49.27493	-123.14708	America/Vancouver	2639
+		Kings Hill		GB	ENG					51.27437	0.40237	Europe/London	2638
+		Kita-aoyama		JP	40					35.67346	139.71975	Asia/Tokyo	2633
+		Kinabhangan		PH	13					8.96917	125.3575	Asia/Manila	2626
+		Kington		GB	ENG					52.20408	-3.02553	Europe/London	2626
+		Kington		GB	ENG					52.2	-2.01667	Europe/London	2626
+		Kitango		PH	14					6.94833	124.44111	Asia/Manila	2608
+		Kirschau		DE	13					51.09317	14.4284	Europe/Berlin	2607
+		Killyleagh		GB	NIR					54.40135	-5.648	Europe/London	2591
+		Kinungi		KE	39					-0.80415	36.53133	Africa/Nairobi	2573
+		Kirchheim		DE	02					48.1749	10.47461	Europe/Berlin	2563
+		Kirchlindach		CH	BE					46.99965	7.41735	Europe/Zurich	2553
+		Kist		DE	02					49.74278	9.84389	Europe/Berlin	2547
+		Kindsbach		DE	08					49.41667	7.61667	Europe/Berlin	2521
+		Kingscourt		IE	U					53.90806	-6.80556	Europe/Dublin	2499
+		Kilifarevo		BG	62					42.98333	25.63333	Europe/Sofia	2497
+		Kin Kora		AU	04					-23.87705	151.24722	Australia/Brisbane	2494
+kilavuz		Kılavuz		TR	72					37.48413	41.779	Europe/Istanbul	2484
+		Kiloloran		PH	40					14.63571	121.60617	Asia/Manila	2484
+kirkkoyun		Kırkkoyun		TR	21					37.79851	39.93003	Europe/Istanbul	2469
+		Kirchzell		DE	02					49.618	9.17785	Europe/Berlin	2468
+		Kistokaj		HU	04					48.04038	20.83924	Europe/Budapest	2464
+		Kinder		US	LA					30.48548	-92.8507	America/Chicago	2442
+		Kirchham		DE	02					48.34638	13.26719	Europe/Berlin	2435
+		Kiwengwa		TZ	22					-5.98957	39.3768	Africa/Dar_es_Salaam	2429
+		Kimball		US	NE					41.23581	-103.663	America/Denver	2405
+kiziloeren		Kızılören		TR	03					38.25806	30.15167	Europe/Istanbul	2403
+		Kirya		RU	16					55.08102	46.86091	Europe/Moscow	2402
+		Kinalaglagan		PH	40					14.00149	121.09772	Asia/Manila	2397
+		Kirkop		MT	28					35.84233	14.48557	Europe/Malta	2397
+kitaogawara		Kitaōgawara		JP	22					34.77428	135.99786	Asia/Tokyo	2391
+		Killarney		CA	03					49.18332	-99.66364	America/Winnipeg	2362
+		Kinkinkaha		CI	87					9.48883	-5.0594	Africa/Abidjan	2359
+		Kingston Bagpuize		GB	ENG					51.6815	-1.42041	Europe/London	2349
+		Kipit		PH	09					8.04611	122.53222	Asia/Manila	2325
+		Kimberling City		US	MO					36.6334	-93.41685	America/Chicago	2313
+		Kimle		HU	09					47.81726	17.36642	Europe/Budapest	2312
+		Kirchehrenbach		DE	02					49.73333	11.15	Europe/Berlin	2304
+		Kimobetsu		JP	12					42.79028	140.935	Asia/Tokyo	2286
+		Kirchweidach		DE	02					48.08575	12.6453	Europe/Berlin	2274
+		Kiebitzreihe		DE	10					53.78196	9.61465	Europe/Berlin	2256
+kilicli		Kılıçlı		TR	81					37.07917	35.45315	Europe/Istanbul	2250
+		Kirovskiy		RU	07					45.84639	48.12472	Europe/Astrakhan	2249
+		Kilchberg / Kilchberg (Dorfkern)		CH	ZH					47.32012	8.54306	Europe/Zurich	2244
+		Kingswell		NZ	F8					-46.43842	168.36009	Pacific/Auckland	2240
+		Kirchensittenbach		DE	02					49.55601	11.42226	Europe/Berlin	2238
+		Kiln		US	MS					30.40908	-89.43505	America/Chicago	2238
+		Kisielice		PL	85					53.60855	19.2635	Europe/Warsaw	2234
+		Kirkwood		AU	04					-23.90327	151.23545	Australia/Brisbane	2218
+		Kitobo		PH	10					7.57444	125.105	Asia/Manila	2205
+		Killorglin		IE	M					52.1	-9.78333	Europe/Dublin	2199
+		Kinsey		US	AL					31.29906	-85.34438	America/Chicago	2197
+		Kirchheim		DE	02					49.65607	9.85783	Europe/Berlin	2176
+		Kirchdorf im Wald		DE	02					48.91048	13.26614	Europe/Berlin	2176
+		Kiirua		KE	35					0.12079	37.55953	Africa/Nairobi	2158
+		Kingsbury		US	NV					38.97713	-119.90685	America/Los_Angeles	2152
+		Kinalansan		PH	05					13.7036	123.5531	Asia/Manila	2137
+		Kirbyville		US	TX					30.66048	-93.89268	America/Chicago	2132
+		Kirchgellersen		DE	06					53.23113	10.29319	Europe/Berlin	2122
+		Kings Sutton		GB	ENG					52.02313	-1.27613	Europe/London	2116
+		Kirchheim am Ries		DE	01					48.87922	10.40028	Europe/Berlin	2113
+		Kirakira		SB	08					-10.45442	161.92045	Pacific/Guadalcanal	2107
+		Kingston		US	WA					47.7985	-122.49806	America/Los_Angeles	2099
+kipseli		Kipséli		GR	ESYE31					38.00288	23.73755	Europe/Athens	2096
+		Kintbury		GB	ENG					51.39958	-1.44865	Europe/London	2094
+		King George		CA	11					52.11782	-106.68577	America/Regina	2075
+		Kirkconnel		GB	SCT					55.38561	-3.99836	Europe/London	2070
+		King East		CA	08					43.44436	-80.47321	America/Toronto	2040
+		Kitzen		DE	13					51.22172	12.22349	Europe/Berlin	2036
+		Kirrweiler		DE	08					49.30124	8.16288	Europe/Berlin	2034
+		Kirchdorf		DE	06					52.59523	8.8349	Europe/Berlin	2029
+		Kilstett		FR	44					48.676	7.85471	Europe/Paris	2026
+kinali		Kınalı		TR	34					40.90713	29.05499	Europe/Istanbul	2025
+kizilcasoeguet		Kızılcasöğüt		TR	64					38.65111	29.66611	Europe/Istanbul	2024
+		Kineton		GB	ENG					52.15645	-1.51148	Europe/London	2014
+		Kilmia		YE	04					12.18576	52.23332	Asia/Aden	2013
+		Kissonerga		CY	06					34.82279	32.40131	Asia/Nicosia	2004
+		Kikerino		RU	42					59.46466	29.62729	Europe/Moscow	1995
+kismat rajapur		Kismat Rājāpur		BD	82					23.25224	89.24675	Asia/Dhaka	1993
+kindelbrueck		Kindelbrück		DE	15					51.26171	11.08999	Europe/Berlin	1985
+		Kilgetty		GB	WLS					51.73203	-4.71983	Europe/London	1968
+		Kisko		FI	02					60.23333	23.48333	Europe/Helsinki	1958
+kilickaya		Kılıçkaya		TR	21					37.79602	40.01446	Europe/Istanbul	1954
+		Kingston Beach		AU	06					-42.98021	147.31941	Australia/Hobart	1952
+		Kirknewton		GB	SCT					55.88754	-3.41898	Europe/London	1950
+kisleta		Kisléta		HU	18					47.84244	22.00393	Europe/Budapest	1944
+		Kiefer		US	OK					35.94482	-96.06528	America/Chicago	1920
+		Kingscote		AU	05					-35.6559	137.6393	Australia/Adelaide	1915
+		Kismaros		HU	16					47.83742	19.00463	Europe/Budapest	1911
+		Kirchberg an der Iller		DE	01					48.13333	10.08333	Europe/Berlin	1901
+		Kiszkowo		PL	86					52.58871	17.2663	Europe/Warsaw	1893
+		Kilcoy		AU	04					-26.943	152.56545	Australia/Brisbane	1891
+kissenbruck		Kissenbrück		DE	06					52.10956	10.58996	Europe/Berlin	1889
+		Kibouo		CI	96					6.82898	-6.51516	Africa/Abidjan	1884
+		Kivisalmi		FI	09					61.09058	28.14551	Europe/Helsinki	1866
+		Kiendi-Ba		CI	92					8.15	-2.91667	Africa/Abidjan	1862
+kizilkaya		Kızılkaya		TR	15					37.30361	30.44417	Europe/Istanbul	1860
+kimil'tey		Kimil’tey		RU	20					54.1337	101.9811	Asia/Irkutsk	1850
+		Kimbirila		CI	77					9.70649	-7.60894	Africa/Abidjan	1845
+		Kirkby Lonsdale		GB	ENG					54.20259	-2.59827	Europe/London	1843
+		Kippens		CA	05					48.55001	-58.6318	America/St_Johns	1842
+		Kirchberg		DE	13					50.76141	12.76481	Europe/Berlin	1838
+		Kisovec		SI	E7					46.13911	14.96295	Europe/Ljubljana	1838
+		Kingsthorpe		AU	04					-27.47558	151.81409	Australia/Brisbane	1824
+		Kirchberg am Wechsel		AT	03					47.60738	15.99103	Europe/Vienna	1821
+		Kinglassie		GB	SCT					56.17371	-3.24241	Europe/London	1820
+kirkoey		Kırköy		TR	49					38.83114	41.65902	Europe/Istanbul	1801
+		Kiara		AU	08					-31.88156	115.93893	Australia/Perth	1799
+		Kizomys		UA	08					46.56336	32.34783	Europe/Kyiv	1797
+		Killwangen		CH	AG					47.43223	8.35097	Europe/Zurich	1783
+		Kings Bay Base		US	GA					30.79836	-81.56589	America/New_York	1777
+		Kiikala		FI	02					60.46667	23.56667	Europe/Helsinki	1771
+		King		US	WI					44.33748	-89.14178	America/Chicago	1750
+		Kiawah Island		US	SC					32.60824	-80.08482	America/New_York	1749
+kizkalesi		Kızkalesi		TR	32					36.46192	34.14199	Europe/Istanbul	1742
+kirchheim an der weinstrasse		Kirchheim an der Weinstraße		DE	08					49.53722	8.18083	Europe/Berlin	1734
+		Kirkland		US	IL					42.09253	-88.85121	America/Chicago	1734
+		Kingstown		US	MD					39.20483	-76.05133	America/New_York	1733
+		Kiougou-Kandaga		BF	08					11.79258	0.07531	Africa/Ouagadougou	1732
+kislak		Kışlak		TR	31					35.9675	36.15749	Europe/Istanbul	1722
+kihnioe		Kihniö		FI	06					62.2	23.18333	Europe/Helsinki	1697
+		Kilmallock		IE	M					52.4	-8.57722	Europe/Dublin	1688
+kizikli		Kızıklı		TR	10					39.50219	27.03484	Europe/Istanbul	1672
+kilingi-nomme		Kilingi-Nõmme		EE	11					58.15028	24.96417	Europe/Tallinn	1671
+		Killearn		GB	SCT					56.04239	-4.3684	Europe/London	1670
+kineta		Kinéta		GR	ESYE31					37.96843	23.21351	Europe/Athens	1651
+		Kistanje		HR	13					43.98278	15.965	Europe/Zagreb	1638
+		Kingston		US	OK					33.99871	-96.71972	America/Chicago	1632
+		Kilkenny		AU	05					-34.87914	138.5529	Australia/Adelaide	1630
+		Kilrea		GB	NIR					54.95091	-6.55695	Europe/London	1616
+		Kirove		UA	13					50.3689	31.12066	Europe/Kyiv	1605
+		Kim		TJ	03					40.20798	70.46882	Asia/Dushanbe	1600
+		Kichera		RU	11					55.93874	110.10122	Asia/Irkutsk	1593
+		Kintzheim		FR	44					48.2548	7.39491	Europe/Paris	1587
+		Kiili		EE	01					59.30775	24.83776	Europe/Tallinn	1584
+		Kini		MX	31					21.13557	-89.31691	America/Merida	1581
+kilbasan		Kılbasan		TR	78					37.32488	33.18634	Europe/Istanbul	1571
+kisgyor		Kisgyőr		HU	04					48.01667	20.7	Europe/Budapest	1570
+kizilca		Kızılca		TR	20					37.48692	29.13962	Europe/Istanbul	1567
+		Kingsley		US	MI					44.58473	-85.5359	America/Detroit	1559
+		Kingsley		GB	ENG					53.26667	-2.66667	Europe/London	1557
+		Kirchschlag in der Buckligen Welt		AT	03					47.5	16.28333	Europe/Vienna	1554
+		Kiviniemi		FI	17					64.96795	25.50016	Europe/Helsinki	1550
+kisac		Kisač		RS	VO					45.35421	19.72975	Europe/Belgrade	1545
+		King Creek		AU	02					-31.49237	152.75658	Australia/Sydney	1533
+		Kirkby Stephen		GB	ENG					54.47229	-2.34865	Europe/London	1522
+kiendi		Kièndi		CI	92					8.16925	-2.77586	Africa/Abidjan	1511
+kincsesbanya		Kincsesbánya		HU	08					47.26444	18.2779	Europe/Budapest	1506
+kikol		Kikół		PL	73					52.90994	19.12016	Europe/Warsaw	1500
+		Kijkduin		NL	11					52.06765	4.22188	Europe/Amsterdam	1495
+		Kingston		US	NJ					40.37538	-74.61349	America/New_York	1493
+		Kinnula		FI	13					63.38333	24.95	Europe/Helsinki	1492
+		Kirchworbis		DE	15					51.41122	10.39625	Europe/Berlin	1491
+		Kinglake		AU	07					-37.53291	145.33964	Australia/Melbourne	1485
+		Killaloe		IE	M					52.80667	-8.44361	Europe/Dublin	1484
+kizilkas		Kızılkaş		TR	81					37.10796	35.46417	Europe/Istanbul	1483
+		Kingsey Falls		CA	10					45.85007	-72.0658	America/Toronto	1480
+		Kingussie		GB	SCT					57.07996	-4.05231	Europe/London	1470
+kizilsu		Kızılsu		TR	80					37.45402	42.19639	Europe/Istanbul	1469
+kilcak		Kılçak		TR	85					41.16903	31.37869	Europe/Istanbul	1469
+		Kimstad		SE	16					58.54967	15.96296	Europe/Stockholm	1469
+		Kirchlauter		DE	02					50.0443	10.71776	Europe/Berlin	1445
+		Kingston		AU	05					-34.23333	140.35	Australia/Adelaide	1441
+kizilagac		Kızılağaç		TR	07					36.73204	31.53255	Europe/Istanbul	1440
+		Kincaid		US	IL					39.58866	-89.41454	America/Chicago	1437
+		Kilmarnock		US	VA					37.71041	-76.37967	America/New_York	1437
+		Kimpton		GB	ENG					51.85089	-0.2998	Europe/London	1436
+		Kittitas		US	WA					46.98318	-120.41701	America/Los_Angeles	1430
+		Kinsley		US	KS					37.92307	-99.40984	America/Chicago	1422
+		Kingsford Heights		US	IN					41.4806	-86.69169	America/Chicago	1421
+		Kin Taw		MM	10					26.03124	95.82293	Asia/Yangon	1408
+		Kirchenpingarten		DE	02					49.93333	11.78333	Europe/Berlin	1405
+		Kireshi		UA	25					48.18472	23.34255	Europe/Kyiv	1404
+		Kimball		US	TN					35.04786	-85.67191	America/Chicago	1401
+		Kingsley		US	IA					42.58832	-95.96752	America/Chicago	1396
+		Kinngait		CA	14					64.23378	-76.54372	America/Iqaluit	1396
+kirra		Kírra		GR	ESYE24					38.42944	22.44443	Europe/Athens	1392
+		Kilaben Bay		AU	02					-33.02395	151.59197	Australia/Sydney	1383
+kielpin		Kiełpin		PL	78					52.35796	20.86214	Europe/Warsaw	1381
+		Killucan		IE	L					53.51439	-7.14194	Europe/Dublin	1370
+kizilli		Kızıllı		TR	07					37.1125	30.71083	Europe/Istanbul	1352
+		Kirchwalsede		DE	06					53.02073	9.39584	Europe/Berlin	1334
+		Kiantone		US	NY					42.022	-79.1981	America/New_York	1332
+		Kienberg		DE	02					48.03481	12.4633	Europe/Berlin	1320
+		Kings Mills		US	OH					39.35561	-84.24855	America/New_York	1319
+kizilay		Kızılay		TR	68					39.92128	32.85055	Europe/Istanbul	1311
+		Kingston South East		AU	05					-36.83073	139.8522	Australia/Adelaide	1306
+		Killian		US	LA					30.35881	-90.5862	America/Chicago	1304
+		Kittredge		US	CO					39.65471	-105.29971	America/Denver	1304
+		Kirchdorf		DE	02					48.17542	12.19646	Europe/Berlin	1293
+		Kilcreggan		GB	SCT					55.9846	-4.821	Europe/London	1290
+		Kilbeggan		IE	L					53.36944	-7.50333	Europe/Dublin	1288
+		Kilpedder		IE	L					53.10917	-6.10667	Europe/Dublin	1287
+kirikdag		Kırıkdağ		TR	70					37.5565	43.94783	Europe/Istanbul	1286
+		Kirchhaslach		DE	02					48.1504	10.31015	Europe/Berlin	1283
+		Kirchberg am Wagram		AT	03					48.43182	15.89692	Europe/Vienna	1277
+		Kirchberg an der Pielach		AT	03					48.0269	15.42875	Europe/Vienna	1271
+kinak		Kīnak		IR	03					31.61608	50.78603	Asia/Tehran	1262
+		Kirchseelte		DE	06					52.95	8.68333	Europe/Berlin	1257
+		Kiritsy		RU	62					54.2862	40.3572	Europe/Moscow	1255
+		Killdeer		US	ND					47.37196	-102.75408	America/Denver	1254
+kidricevo		Kidričevo		SI	45					46.40315	15.79869	Europe/Ljubljana	1253
+		Kingswood		GB	ENG					51.62583	-2.36722	Europe/London	1252
+		Kinloss		GB	SCT					57.63494	-3.57012	Europe/London	1250
+		Kiikoinen		FI	06					61.45385	22.57699	Europe/Helsinki	1248
+		Kimpinen		FI	09					61.06318	28.19997	Europe/Helsinki	1248
+		Kislingbury		GB	ENG					52.22976	-0.97914	Europe/London	1237
+		Kircubbin		GB	NIR					54.48739	-5.53385	Europe/London	1237
+		Killybegs		IE	U					54.63333	-8.45	Europe/Dublin	1236
+kirkenaer		Kirkenær		NO	34					60.4579	12.05855	Europe/Oslo	1231
+		Kilb		AT	03					48.10101	15.4085	Europe/Vienna	1229
+		Kirchheim		DE	15					50.88333	11.01667	Europe/Berlin	1219
+		Kilkee		IE	M					52.67976	-9.64344	Europe/Dublin	1214
+kirisciler		Kirişçiler		TR	07					37.04361	30.70028	Europe/Istanbul	1207
+kirca		Kırca		TR	03					38.50816	31.22743	Europe/Istanbul	1207
+		Kilafors		SE	03					61.23333	16.56667	Europe/Stockholm	1197
+		Kilsby		GB	ENG					52.33375	-1.17505	Europe/London	1196
+kirazliyayla		Kirazlıyayla		TR	20					36.97833	29.20278	Europe/Istanbul	1191
+kirke-esbonderup		Kirke-Esbønderup		DK	17					56.04975	12.34636	Europe/Copenhagen	1190
+		Kirkstone		CA	02					49.3272	-123.04443	America/Vancouver	1185
+		Kinderhook		US	NY					42.39536	-73.6979	America/New_York	1182
+		Kirwee		NZ	E9					-43.5	172.21667	Pacific/Auckland	1180
+		Kirchbrak		DE	06					51.96585	9.5751	Europe/Berlin	1176
+		Kirschweiler		DE	08					49.75	7.25	Europe/Berlin	1169
+kineyekaha		Kinéyèkaha		CI	87					9.43605	-5.14094	Africa/Abidjan	1166
+		Kingston		US	IL					42.09975	-88.75898	America/Chicago	1155
+		Kinkoua		CI	92					7.86667	-2.88333	Africa/Abidjan	1153
+		Kingfield		US	ME					44.95922	-70.15395	America/New_York	1147
+kilchberg / baechler-stocken		Kilchberg / Bächler-Stocken		CH	ZH					47.32728	8.53957	Europe/Zurich	1147
+		Kitagawa		JP	20					33.44769	134.04207	Asia/Tokyo	1146
+		Killumney		IE	M					51.87243	-8.64781	Europe/Dublin	1132
+		Kinil		MX	31					20.32389	-89.13322	America/Merida	1127
+kieti		Kiéti		CI	92					8.05	-3.48333	Africa/Abidjan	1126
+		Kinglake West		AU	07					-37.46667	145.23333	Australia/Melbourne	1122
+		Kinderbeuern		DE	08					50.00935	7.02355	Europe/Berlin	1119
+		Kiten		BG	61					43.08333	27.31667	Europe/Sofia	1115
+		Kiten		BG	39					42.23424	27.7749	Europe/Sofia	1115
+		Kippen		GB	SCT					56.12673	-4.17083	Europe/London	1110
+		Kissee Mills		US	MO					36.68367	-93.0499	America/Chicago	1109
+		Kindhausen / Kindhausen (Dorf)		CH	ZH					47.40644	8.68296	Europe/Zurich	1107
+		Kimbolton		GB	ENG					52.29704	-0.38916	Europe/London	1103
+kizilcasehir		Kızılcaşehir		TR	07					36.56604	32.09055	Europe/Istanbul	1100
+kiris		Kiriş		TR	07					36.5757	30.58115	Europe/Istanbul	1093
+kilometro noventa y nueve		Kilómetro Noventa y Nueve		MX	06					28.1272	-105.5801	America/Chihuahua	1092
+kilometro 40		Kilómetro 40		MX	12					17.04944	-99.77056	America/Mexico_City	1085
+kielanowka		Kielanówka		PL	80					50.02616	21.92905	Europe/Warsaw	1081
+		Kiltamagh		IE	C					53.85	-9.0	Europe/Dublin	1069
+kitros		Kítros		GR	ESYE12					40.37399	22.57862	Europe/Athens	1061
+		Killam		CA	01					52.78344	-111.85175	America/Edmonton	1056
+		Kilworth		IE	M					52.17639	-8.24417	Europe/Dublin	1055
+kizilca		Kızılca		TR	73					37.84024	34.35135	Europe/Istanbul	1050
+kissie malekro		Kissié Malékro		CI	81					7.43616	-4.64346	Africa/Abidjan	1050
+		Kirchwald		DE	08					50.36667	7.15	Europe/Berlin	1043
+		Kinlough		IE	C					54.45	-8.28333	Europe/Dublin	1032
+		Killem		FR	32					50.95779	2.56068	Europe/Paris	1031
+		Kindenheim		DE	08					49.61111	8.16417	Europe/Berlin	1028
+		Kilmacanoge		IE	L					53.16722	-6.13361	Europe/Dublin	1028
+		Kingston		US	OH					39.47395	-82.91073	America/New_York	1024
+kizikhamurkesen		Kızıkhamurkesen		TR	83					37.25589	37.36296	Europe/Istanbul	1020
+kizilcakoey		Kızılcaköy		TR	09					37.96414	28.10773	Europe/Istanbul	1013
+		Kittery Point		US	ME					43.08299	-70.71009	America/New_York	1012
+		Kiowa		US	KS					37.01725	-98.48535	America/Chicago	1011
+kivijaervi		Kivijärvi		FI	13					63.11984	25.07835	Europe/Helsinki	1010
+		Kingskettle		GB	SCT					56.26215	-3.11693	Europe/London	1010
+		King Cove		US	AK					55.06087	-162.31853	America/Nome	1009
+		Kirchtimke		DE	06					53.25198	9.15213	Europe/Berlin	1007
+		King City		US	MO					40.05138	-94.52412	America/Chicago	1006
+		Kirchberg an der Raab		AT	06					46.98583	15.76694	Europe/Vienna	982
+		Kilham		GB	ENG					54.06413	-0.38057	Europe/London	960
+		Kiernozia		PL	74					52.26858	19.87092	Europe/Warsaw	930
+		Kingston		NF	00					-29.05459	167.96628	Pacific/Norfolk	880
+kilic		Kılıç		TR	92					40.63306	29.39472	Europe/Istanbul	876
+		Kirchbach in Steiermark		AT	06					46.93167	15.66194	Europe/Vienna	858
+		Kishuara		PE	03					-13.69129	-73.11844	America/Lima	857
+kimolos		Kímolos		GR	ESYE42					36.79368	24.57577	Europe/Athens	837
+		Kindrashivka		UA	07					49.76569	37.58311	Europe/Kyiv	836
+		Kirovo		UA	11					45.22106	35.84227	Europe/Simferopol	807
+		Kirchstetten		AT	03					48.18333	15.81667	Europe/Vienna	769
+		Kiowa		US	CO					39.34721	-104.46441	America/Denver	748
+		Kirchschlag bei Linz		AT	04					48.41149	14.27656	Europe/Vienna	726
+		Kirkovo		BG	44					41.32715	25.36379	Europe/Sofia	700
+		Kili		MH	140					5.64387	169.12109	Pacific/Majuro	602
+		Kirnberg an der Mank		AT	03					48.07246	15.32232	Europe/Vienna	551
+		Kirchberg am Walde		AT	03					48.72477	15.08826	Europe/Vienna	520
+		Kirchbach		AT	02					46.6416	13.18454	Europe/Vienna	487
+		Kingsland		GB	ENG					52.24911	-2.81542	Europe/London	474
+		Kinsarvik		NO	46					60.37567	6.71948	Europe/Oslo	459
+		Kije		PL	84					50.60721	20.57121	Europe/Warsaw	452
+		Kingston Seymour		GB	ENG					51.39833	-2.86111	Europe/London	388
+kirobasi		Kırobası		TR	32					36.7224	33.86711	Europe/Istanbul	359
+		Kirchberg ob der Donau		AT	04					48.4444	13.93805	Europe/Vienna	351
+		Kingston		US	MO					39.64417	-94.03855	America/Chicago	338
+		Kijevo		HR	13					43.97725	16.3571	Europe/Zagreb	272
+		King William		US	VA					37.68736	-77.01358	America/New_York	252
+		Kirchschlag		AT	03					48.39345	15.22285	Europe/Vienna	240
+kirazli		Kirazlı		TR	17					40.04176	26.7009	Europe/Istanbul	122
+		King and Queen Court House		US	VA					37.66986	-76.87746	America/New_York	85
+kirec		Kireç		TR	10					39.55517	28.36506	Europe/Istanbul	72
+		Kirkja		FO	NO					62.31851	-6.31646	Atlantic/Faroe	31
+kitaf		Kitāf		YE	15					17.03165	44.10905	Asia/Aden	0
+		Kirsh		YE	24					13.36473	44.49046	Asia/Aden	0
+kinnsibba		Kinnsibbā		SY	02					35.7441	36.164	Asia/Damascus	0
+		Kiryandongo		UG	W					1.87633	32.06225	Africa/Kampala	0
+		Kibuku		UG	E					1.04333	33.7975	Africa/Kampala	0
+		Kibingo		UG	W					-0.62602	30.43594	Africa/Kampala	0
+kirmizikoeprue		Kırmızıköprü		TR	62					39.3859	39.82439	Europe/Istanbul	0
+kizilyaka		Kızılyaka		TR	15					36.98301	29.52847	Europe/Istanbul	0
+kiziloeren		Kızılören		TR	71					37.86847	32.11618	Europe/Istanbul	0
+kizilcadag		Kızılcadağ		TR	07					37.01722	29.96306	Europe/Istanbul	0
+kizilagac		Kızılağaç		TR	49					38.78019	41.31385	Europe/Istanbul	0
+kirkgecit		Kırkgeçit		TR	65					38.13558	43.49387	Europe/Istanbul	0
+kigi		Kiğı		TR	12					39.31361	40.35028	Europe/Istanbul	0
+kizilin		Kızılin		TR	02					37.54693	38.07595	Europe/Istanbul	0
+kizil'skoye		Kizil’skoye		RU	13					52.72098	58.89648	Asia/Yekaterinburg	0
+		Kinnula		FI	13					63.36667	24.96667	Europe/Helsinki	0
+		Kipti		UA	02					51.05656	31.15338	Europe/Kyiv	0
+kiyikoey		Kıyıköy		TR	39					41.63373	28.09484	Europe/Istanbul	0
+kislakoey		Kışlaköy		TR	25					40.32353	42.02233	Europe/Istanbul	0
+kircasalih		Kırcasalih		TR	22					41.39019	26.79496	Europe/Istanbul	0
+kirbasi		Kırbaşı		TR	68					40.01378	31.83197	Europe/Istanbul	0
+		Kilimli		TR	85					41.49111	31.83861	Europe/Istanbul	0
+kilickaya		Kılıçkaya		TR	08					40.70471	41.47385	Europe/Istanbul	0
+kirik		Kırık		TR	25					40.32794	40.91863	Europe/Istanbul	0
+kishk-e nakhud		Kishk-e Nakhūd		AF	23					31.62519	65.05511	Asia/Kabul	0
+		Kirtipur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.61206	80.94358	Asia/Kathmandu	0
+kiratichhap		Kirā̃ti̇̄chhāp		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.62889	86.06453	Asia/Kathmandu	0
+kichai		Kichāi̇̄		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.85933	80.47562	Asia/Kathmandu	0
+		Kitob Shahri		UZ	08					39.12251	66.8757	Asia/Samarkand	0
+kiraman		Kirāmān		AF	42					35.2973	69.68125	Asia/Kabul	0
+kim tan		Kim Tân		VN	38					20.13053	105.67454	Asia/Bangkok	0
+kim son		Kim Sơn		VN	40					19.60409	104.91903	Asia/Bangkok	0
+kien giang		Kiến Giang		VN	44					17.22328	106.79011	Asia/Bangkok	0
+kinh mon		Kinh Môn		VN	31					20.98962	106.5551	Asia/Bangkok	0
+kim bai		Kim Bài		VN	01					20.85265	105.76963	Asia/Bangkok	0
+kien luong		Kiên Lương		VN	91					10.28624	104.64616	Asia/Ho_Chi_Minh	0
+		Kiruru		ID	39					-3.9389	134.9696	Asia/Jayapura	0
+		Kimaam		ID	PS					-7.98507	138.84689	Asia/Jayapura	0
+		Kinogitan		PH	10					8.98556	124.79278	Asia/Manila	0
+		Kiangan		PH	15					16.77607	121.08584	Asia/Manila	0
+		Kiru		NG	29					11.7021	8.13481	Africa/Lagos	0
+		Kiri Kasamma		NG	39					12.69273	10.25456	Africa/Lagos	0
+		Kirfi		NG	46					10.40556	10.40451	Africa/Lagos	0
+		Kirknewton		GB	ENG					55.55	-2.13333	Europe/London	0
+		Kirk Ella		GB	ENG					53.75399	-0.4549	Europe/London	0
+		Kirby Underdale		GB	ENG					54.01715	-0.77102	Europe/London	0
+		Kinsham		GB	ENG					52.28333	-2.93333	Europe/London	0
+		Kinnersley		GB	ENG					52.13333	-2.95	Europe/London	0
+		Kingstone		GB	ENG					52.01667	-2.83333	Europe/London	0
+		Kimbolton		GB	ENG					52.25	-2.7	Europe/London	0
+		Kilpin		GB	ENG					53.7328	-0.83397	Europe/London	0
+		Kilmington		GB	ENG					51.12694	-2.32694	Europe/London	0
+		Kitzeck im Sausal		AT	06					46.78072	15.45384	Europe/Vienna	0
+		Kirkmichael		IM	9782185					54.28562	-4.58748	Europe/Isle_of_Man	0
+		Kirk Braddan		IM	9782167					54.16667	-4.51667	Europe/Isle_of_Man	0
+		Kirkebygda		NO	13					59.4921	10.87432	Europe/Oslo	0
+		Kirkebygda		NO	01					59.76452	11.14492	Europe/Oslo	0
+		Kinuwa		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.9167	87.09139	Asia/Kathmandu	0
+		Kimalung		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.31245	87.0713	Asia/Kathmandu	0
+		Kirsaura		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.83674	84.58708	Asia/Kathmandu	0
+		KIrantar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.65892	84.66916	Asia/Kathmandu	0
+		Kirtanpur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.44578	84.35438	Asia/Kathmandu	0
+		Kiranganj		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.63423	84.33657	Asia/Kathmandu	0
+		Kirtipur		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31645	80.60667	Asia/Kathmandu	0
+		Kirtipur		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.31138	80.59758	Asia/Kathmandu	0
+		Kimaula		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3246	80.45845	Asia/Kathmandu	0
+		Kilekharka		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21395	80.52804	Asia/Kathmandu	0
+		Kimad		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.2113	80.51611	Asia/Kathmandu	0
+		Kimeri		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.18934	80.50269	Asia/Kathmandu	0
+		Kimtola		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21256	81.37972	Asia/Kathmandu	0
+		Kirod		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21297	80.41803	Asia/Kathmandu	0
+		Kimite		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.85488	81.70853	Asia/Kathmandu	0
+		Kimugaun		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.84003	81.73115	Asia/Kathmandu	0
+		Kisanpur		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13783	82.1103	Asia/Kathmandu	0
+		Kimugaira		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.24078	82.28274	Asia/Kathmandu	0
+		Kim Bazar		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.77643	80.81352	Asia/Kathmandu	0
+		Kidepantal		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.7099	80.51327	Asia/Kathmandu	0
+		Kimtadi		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.82271	80.5122	Asia/Kathmandu	0
+		Killali		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.66495	80.41056	Asia/Kathmandu	0
+		Kimtad		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.67598	80.39656	Asia/Kathmandu	0
+		Kirchhap		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.77905	85.01622	Asia/Kathmandu	0
+		Kintangbesi		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.03343	84.97132	Asia/Kathmandu	0
+		Kitini		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.7479	85.20121	Asia/Kathmandu	0
+		Kimdanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.98845	83.09884	Asia/Kathmandu	0
+		Kimdanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.98796	83.0857	Asia/Kathmandu	0
+		Kigaring		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.68598	84.82325	Asia/Kathmandu	0
+		kitrang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.70869	84.85966	Asia/Kathmandu	0
+		Kichet		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.12225	84.98644	Asia/Kathmandu	0
+		Kintang		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.00968	87.37688	Asia/Kathmandu	0
+		Kingtangdanda		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.03088	87.36667	Asia/Kathmandu	0
+		Kiriuk		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.98015	83.04883	Asia/Kathmandu	0
+		Kisanpur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.87345	86.04929	Asia/Kathmandu	0
+		Kisanpur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.87816	86.04692	Asia/Kathmandu	0
+		Kispan		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.73288	86.1978	Asia/Kathmandu	0
+		Kirtipur		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.81752	83.13371	Asia/Kathmandu	0
+		Kirtpur		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.8196	83.11928	Asia/Kathmandu	0
+		Kirantichhap		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.5259	86.1196	Asia/Kathmandu	0
+		Kiranetar		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.49346	86.10745	Asia/Kathmandu	0
+		Kimisi		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.95475	82.87321	Asia/Kathmandu	0
+		Kimman		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	28.92867	82.86624	Asia/Kathmandu	0
+		Kimane		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.12348	81.38346	Asia/Kathmandu	0
+		Kirathang		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.41867	83.08402	Asia/Kathmandu	0
+		Kigaun		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.47502	83.07492	Asia/Kathmandu	0
+		Kisan		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.00599	83.20039	Asia/Kathmandu	0
+		Kiri		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.39442	83.22844	Asia/Kathmandu	0
+		Kimana		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.28655	81.0136	Asia/Kathmandu	0
+		Kilauda		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1292	80.57536	Asia/Kathmandu	0
+		Kipala		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00051	81.06205	Asia/Kathmandu	0
+		Kipala		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00186	81.06023	Asia/Kathmandu	0
+		Kimtada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.16354	80.73302	Asia/Kathmandu	0
+		Kimtado		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.17872	80.76422	Asia/Kathmandu	0
+		Kimada		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33084	80.79724	Asia/Kathmandu	0
+		Kipat Bhanjyan		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.98631	84.53147	Asia/Kathmandu	0
+		kitani		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76715	84.80366	Asia/Kathmandu	0
+		Kirunje		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.19487	84.80953	Asia/Kathmandu	0
+		Kisimkot		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.13435	83.4684	Asia/Kathmandu	0
+		Kinkhe		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.2679	83.44388	Asia/Kathmandu	0
+		Kisikot		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12518	83.36923	Asia/Kathmandu	0
+		Kimkharka		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.13184	83.13774	Asia/Kathmandu	0
+		Kimkharka		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.1294	83.13269	Asia/Kathmandu	0
+		Kitni		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.09091	83.48526	Asia/Kathmandu	0
+		Kimtola		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.10584	81.32937	Asia/Kathmandu	0
+		Kimkot		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.04072	83.40427	Asia/Kathmandu	0
+		Kidip		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.01393	83.54024	Asia/Kathmandu	0
+		Kisikot Basad		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.10247	83.38861	Asia/Kathmandu	0
+		Kinthala		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.79912	81.92186	Asia/Kathmandu	0
+		Kit		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	30.1606	81.30816	Asia/Kathmandu	0
+		Kikilumba		NP	1	Ilam	इलाम	Koshi	कोशी	26.91167	87.81845	Asia/Kathmandu	0
+		Kiteni		NP	1	Ilam	इलाम	Koshi	कोशी	26.79626	88.07021	Asia/Kathmandu	0
+		Kipate		NP	1	Ilam	इलाम	Koshi	कोशी	26.78678	87.8099	Asia/Kathmandu	0
+		Kibutar		NP	1	Ilam	इलाम	Koshi	कोशी	27.0489	87.88728	Asia/Kathmandu	0
+		Kimchaur		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.76232	82.2615	Asia/Kathmandu	0
+		Kiteni		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.79901	82.20493	Asia/Kathmandu	0
+		Kiteni		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.88265	82.19972	Asia/Kathmandu	0
+		Kiteni		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.18191	83.60096	Asia/Kathmandu	0
+		Kirantkoloni		NP	1	Jhapa	झापा	Koshi	कोशी	26.56438	88.07976	Asia/Kathmandu	0
+		Kisangau		NP	1	Jhapa	झापा	Koshi	कोशी	26.6719	88.0904	Asia/Kathmandu	0
+		Kisanbhita		NP	1	Jhapa	झापा	Koshi	कोशी	26.58385	88.03832	Asia/Kathmandu	0
+		Kistichaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.55735	87.70589	Asia/Kathmandu	0
+		Kisnighat		NP	1	Jhapa	झापा	Koshi	कोशी	26.56396	87.73144	Asia/Kathmandu	0
+		Kisnighat		NP	1	Jhapa	झापा	Koshi	कोशी	26.55844	87.7441	Asia/Kathmandu	0
+		Kisankamat		NP	1	Jhapa	झापा	Koshi	कोशी	26.60248	88.12559	Asia/Kathmandu	0
+		Kichakdagi		NP	1	Jhapa	झापा	Koshi	कोशी	26.54967	87.84159	Asia/Kathmandu	0
+		Killabasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.42493	88.07166	Asia/Kathmandu	0
+		Kichakbadh		NP	1	Jhapa	झापा	Koshi	कोशी	26.48287	88.08437	Asia/Kathmandu	0
+		Kisangaun		NP	1	Jhapa	झापा	Koshi	कोशी	26.59067	87.83135	Asia/Kathmandu	0
+		Kilahannechaur		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.29139	82.34166	Asia/Kathmandu	0
+		Kimbot		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.26727	83.52434	Asia/Kathmandu	0
+		Kimruk		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.20021	82.04648	Asia/Kathmandu	0
+		Kidekot		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.97762	80.5136	Asia/Kathmandu	0
+		Kichen		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.93636	80.79827	Asia/Kathmandu	0
+		Kimukharka		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.976	80.71014	Asia/Kathmandu	0
+		Kimtala		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01031	80.7296	Asia/Kathmandu	0
+		Kirtipur		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.61747	80.94567	Asia/Kathmandu	0
+		Kiori		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.81075	81.24062	Asia/Kathmandu	0
+		Kiteni		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.33244	83.08743	Asia/Kathmandu	0
+		Kisek		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.18518	83.63233	Asia/Kathmandu	0
+		Kistighat		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.87698	80.07733	Asia/Kathmandu	0
+		Kichai		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.86716	80.47579	Asia/Kathmandu	0
+		Kichai		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.86228	80.47492	Asia/Kathmandu	0
+		Kichai		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.85825	80.48113	Asia/Kathmandu	0
+		Kirtipurphanta		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.61775	80.50592	Asia/Kathmandu	0
+		Kimtoli		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.29649	81.21735	Asia/Kathmandu	0
+		Kicharihawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.50762	83.10191	Asia/Kathmandu	0
+		Kichardihawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.61483	83.00723	Asia/Kathmandu	0
+		Kiyarahadihawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.6112	83.01266	Asia/Kathmandu	0
+		Kilyu		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.3473	83.80272	Asia/Kathmandu	0
+		Kimche		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.35559	83.8007	Asia/Kathmandu	0
+		Kimrongkholagaun		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.40935	83.79629	Asia/Kathmandu	0
+		Kimbesi		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.14881	84.09656	Asia/Kathmandu	0
+		Kipat		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.16097	84.04709	Asia/Kathmandu	0
+		Kitukharka		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.3893	83.9885	Asia/Kathmandu	0
+		Kirakhor		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.14684	84.12538	Asia/Kathmandu	0
+		Kirakhor		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.14621	84.12193	Asia/Kathmandu	0
+		Kibro		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.36478	84.01481	Asia/Kathmandu	0
+		Kimtala		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00519	81.2621	Asia/Kathmandu	0
+		Kishigal		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.73954	85.40325	Asia/Kathmandu	0
+		Kiteni		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.14	83.54827	Asia/Kathmandu	0
+		Kisandol		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.77488	85.28384	Asia/Kathmandu	0
+		Kilagal		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.70985	85.31264	Asia/Kathmandu	0
+		Kisipindi		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.68859	85.2382	Asia/Kathmandu	0
+		Kimsi		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.70733	85.26448	Asia/Kathmandu	0
+		Kimle		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23109	83.31916	Asia/Kathmandu	0
+		Kitenidanda		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22702	83.3353	Asia/Kathmandu	0
+		Kimle		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.20018	83.33345	Asia/Kathmandu	0
+		Kiyun		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.43765	85.48754	Asia/Kathmandu	0
+		Kirdas		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.50593	85.71621	Asia/Kathmandu	0
+		Kimadol		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.58033	85.47304	Asia/Kathmandu	0
+		Kilpu Adhikaritol		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.60013	85.86194	Asia/Kathmandu	0
+		Kilpu		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.60678	85.86897	Asia/Kathmandu	0
+		Kiteni		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.57148	85.54052	Asia/Kathmandu	0
+		Kiwa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.13186	86.8769	Asia/Kathmandu	0
+		Kiwa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.12975	86.8695	Asia/Kathmandu	0
+		Kiwa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.13273	86.88796	Asia/Kathmandu	0
+		Kitachaur		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.61533	85.37786	Asia/Kathmandu	0
+		Kitini		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.60623	85.36605	Asia/Kathmandu	0
+		Kisiriban		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.24497	84.2705	Asia/Kathmandu	0
+		Kirtipur		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.16246	84.34746	Asia/Kathmandu	0
+		Kirtipur		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.24808	84.48945	Asia/Kathmandu	0
+		Kirtipur		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.1091	84.29955	Asia/Kathmandu	0
+		Kichemeche		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.39756	84.31005	Asia/Kathmandu	0
+		Kiche		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.26941	84.21843	Asia/Kathmandu	0
+		Kirinche		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.17938	84.36739	Asia/Kathmandu	0
+		Kiswan		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.49907	84.98971	Asia/Kathmandu	0
+		Kisedi		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.48005	84.99739	Asia/Kathmandu	0
+		Kitini		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.51483	85.01206	Asia/Kathmandu	0
+		Kitini		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.50941	85.02625	Asia/Kathmandu	0
+		Kisedi		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.48625	85.02721	Asia/Kathmandu	0
+		Kiteni		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.49369	85.02981	Asia/Kathmandu	0
+		Kiteni		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.6233	85.09431	Asia/Kathmandu	0
+		Kiteni		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.63024	85.09073	Asia/Kathmandu	0
+		Kitini		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.51554	85.23432	Asia/Kathmandu	0
+		Kitini		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.50696	85.23501	Asia/Kathmandu	0
+		Kicholpa		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.48194	85.22782	Asia/Kathmandu	0
+		Kit Bhanjyang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.54426	84.93784	Asia/Kathmandu	0
+		Kit Bhanjyang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.55849	85.15968	Asia/Kathmandu	0
+		Kitini		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.58179	85.16738	Asia/Kathmandu	0
+		Kit Bhanjyang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.54086	84.94332	Asia/Kathmandu	0
+		Kindrang		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.61314	84.86833	Asia/Kathmandu	0
+		Kibethumka		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.5704	85.23292	Asia/Kathmandu	0
+		Kiteni		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.4634	85.16928	Asia/Kathmandu	0
+		Kistichauri		NP	1	Morang	मोरङ	Koshi	कोशी	26.67058	87.40449	Asia/Kathmandu	0
+		Kisetar		NP	1	Morang	मोरङ	Koshi	कोशी	26.81645	87.47466	Asia/Kathmandu	0
+		Kinutol		NP	1	Morang	मोरङ	Koshi	कोशी	26.63822	87.34539	Asia/Kathmandu	0
+		Kiratichok		NP	1	Morang	मोरङ	Koshi	कोशी	26.61884	87.58164	Asia/Kathmandu	0
+		Kikidum		NP	1	Morang	मोरङ	Koshi	कोशी	26.83065	87.42836	Asia/Kathmandu	0
+		Kirtipur Bajar		NP	1	Morang	मोरङ	Koshi	कोशी	26.60623	87.57134	Asia/Kathmandu	0
+		Kimri		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.57908	82.44964	Asia/Kathmandu	0
+		Kimaling		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.22182	83.95029	Asia/Kathmandu	0
+		Kimbu		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.24955	84.02951	Asia/Kathmandu	0
+		Kimchaur		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.36839	83.42343	Asia/Kathmandu	0
+		Kiteni		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.40886	83.32212	Asia/Kathmandu	0
+		Kindu		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.44854	83.68359	Asia/Kathmandu	0
+		Kimari		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49838	80.34014	Asia/Kathmandu	0
+		Kipat		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.84773	84.11892	Asia/Kathmandu	0
+		Kirtipur		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.74072	84.18531	Asia/Kathmandu	0
+		Kirtipur		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.60078	83.66369	Asia/Kathmandu	0
+		Kiriyapani		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.83104	85.06148	Asia/Kathmandu	0
+		Kimlung		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93776	85.42027	Asia/Kathmandu	0
+		Kitinikhani		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93516	85.19853	Asia/Kathmandu	0
+		Kiphrankholagaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.98497	85.46254	Asia/Kathmandu	0
+		Kimtang Tallogaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.02044	85.03323	Asia/Kathmandu	0
+		Kindra		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.92312	81.27041	Asia/Kathmandu	0
+		Kimtoli		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.41336	80.50398	Asia/Kathmandu	0
+		Kirsepu		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.22924	86.50994	Asia/Kathmandu	0
+		Kilkhurading		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.47364	86.3824	Asia/Kathmandu	0
+		Kiyangdanda		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.74699	83.75744	Asia/Kathmandu	0
+		KiyangGaun		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.7377	83.76801	Asia/Kathmandu	0
+		Kirtpur Phant		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.82823	83.94037	Asia/Kathmandu	0
+		Kiwa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.20173	87.82251	Asia/Kathmandu	0
+		Kikrika		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.0534	83.66742	Asia/Kathmandu	0
+		Kihuniya		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.04149	84.82126	Asia/Kathmandu	0
+		Kitdhara		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.17438	82.66503	Asia/Kathmandu	0
+		Kimchaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.17965	82.69178	Asia/Kathmandu	0
+		Kitghat		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.07364	82.80485	Asia/Kathmandu	0
+		Kimichaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.19954	82.91939	Asia/Kathmandu	0
+		Kimichaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.99777	82.77208	Asia/Kathmandu	0
+		Kimchaur		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.02491	82.75454	Asia/Kathmandu	0
+		Kitghat		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.14931	82.91777	Asia/Kathmandu	0
+		Kisine		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.47905	86.10655	Asia/Kathmandu	0
+		Kitipa		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.55871	85.88127	Asia/Kathmandu	0
+		Kisine		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.48253	86.10063	Asia/Kathmandu	0
+		Kigurching		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.19619	85.59033	Asia/Kathmandu	0
+		Kijungphu		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.22955	85.68695	Asia/Kathmandu	0
+		Kimasepo		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.35932	82.88332	Asia/Kathmandu	0
+		Kipaj		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.36507	82.91694	Asia/Kathmandu	0
+		Kiwansepo		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3602	82.87303	Asia/Kathmandu	0
+		Kimchaur		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.3081	82.72099	Asia/Kathmandu	0
+		Kisanbang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.33936	82.7892	Asia/Kathmandu	0
+		KIlohane		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42231	80.66209	Asia/Kathmandu	0
+		Kichar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48298	80.64128	Asia/Kathmandu	0
+		Kichar		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48249	80.6363	Asia/Kathmandu	0
+		Kisrang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.40174	82.83316	Asia/Kathmandu	0
+		Kilachaur		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.26313	82.77181	Asia/Kathmandu	0
+		Kiloghaite		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.71136	82.39442	Asia/Kathmandu	0
+		Kirtikam		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.23042	81.18796	Asia/Kathmandu	0
+		Kimubot		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.55719	82.68686	Asia/Kathmandu	0
+		Kida		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.67348	82.65643	Asia/Kathmandu	0
+		Kida		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.67736	82.6597	Asia/Kathmandu	0
+		Kikrubang		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.59801	82.53217	Asia/Kathmandu	0
+		Kiteni		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.6094	82.56561	Asia/Kathmandu	0
+		Kishornagar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.58309	83.56097	Asia/Kathmandu	0
+		Kiyukli		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.64192	83.33123	Asia/Kathmandu	0
+		Kirtipur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.44695	83.22379	Asia/Kathmandu	0
+		Kishornagar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.56645	83.57517	Asia/Kathmandu	0
+		Kiraidi		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.5858	81.07441	Asia/Kathmandu	0
+		Kimtakura		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.56999	82.03854	Asia/Kathmandu	0
+		Kimtakura		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.56404	82.04026	Asia/Kathmandu	0
+		Kimu Takura		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.54544	82.31581	Asia/Kathmandu	0
+		Kimuchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.44647	82.06715	Asia/Kathmandu	0
+		Kimuchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.48286	82.09405	Asia/Kathmandu	0
+		Kithaure		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.48815	82.07466	Asia/Kathmandu	0
+		Kimchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.25265	82.33063	Asia/Kathmandu	0
+		Kimchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.25	82.33129	Asia/Kathmandu	0
+		Kimchaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.24023	82.33916	Asia/Kathmandu	0
+		Kimkhet		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.35536	82.08563	Asia/Kathmandu	0
+		Kimire		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.30286	82.06623	Asia/Kathmandu	0
+		Kiteni		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.34378	82.27777	Asia/Kathmandu	0
+		Kidannagaun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.61567	81.36783	Asia/Kathmandu	0
+		Kimuchaur		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59474	81.14746	Asia/Kathmandu	0
+		Kimathangka		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.85615	87.41833	Asia/Kathmandu	0
+		Kingringtol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.07466	85.46857	Asia/Kathmandu	0
+		Kisanpur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.96145	85.59147	Asia/Kathmandu	0
+		Kisanpur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.98949	85.48602	Asia/Kathmandu	0
+		Kismatpur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.07086	85.46121	Asia/Kathmandu	0
+		Kisetar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.0879	86.29147	Asia/Kathmandu	0
+		Kirate		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.1701	86.05922	Asia/Kathmandu	0
+		Kirate		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24425	86.05758	Asia/Kathmandu	0
+		Kirtetar		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.78387	85.57416	Asia/Kathmandu	0
+		Kitini		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.8126	85.72979	Asia/Kathmandu	0
+		Kiureni		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.77921	85.91473	Asia/Kathmandu	0
+		Kipche		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.86904	85.74741	Asia/Kathmandu	0
+		Kipche		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.86256	85.74696	Asia/Kathmandu	0
+		Kipiche		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.87099	85.75431	Asia/Kathmandu	0
+		Kiulpati		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.93038	85.56011	Asia/Kathmandu	0
+		Kiul		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.92664	85.56115	Asia/Kathmandu	0
+		Kindralla		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49218	81.05398	Asia/Kathmandu	0
+		Kinja		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.58566	86.41757	Asia/Kathmandu	0
+		Kilimpi		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.47153	86.71646	Asia/Kathmandu	0
+		Kisabu		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.82249	86.69603	Asia/Kathmandu	0
+		Kinada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.59983	81.25952	Asia/Kathmandu	0
+		Kishanchok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.801	87.29791	Asia/Kathmandu	0
+		Kiratchok		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.81029	87.28576	Asia/Kathmandu	0
+		Kiteni		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.4502	81.85481	Asia/Kathmandu	0
+		Kich		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.42683	81.7706	Asia/Kathmandu	0
+		Kimgaung		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.34072	81.29094	Asia/Kathmandu	0
+		Kirmile		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.83171	81.44961	Asia/Kathmandu	0
+		Kindi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.95389	83.53642	Asia/Kathmandu	0
+		Kipat		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.93757	83.45141	Asia/Kathmandu	0
+		Kichnas		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.01523	83.91609	Asia/Kathmandu	0
+		Kisangaun		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.89257	83.80783	Asia/Kathmandu	0
+		Kimkha		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.91289	83.78774	Asia/Kathmandu	0
+		Kihunkotthar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.97594	83.98594	Asia/Kathmandu	0
+		Kimuldanda		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.02265	84.07362	Asia/Kathmandu	0
+		Kiseti		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.0967	83.98769	Asia/Kathmandu	0
+		Kisti		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.11095	84.00181	Asia/Kathmandu	0
+		Kilchok		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.97808	84.17034	Asia/Kathmandu	0
+		Kityaha		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.86331	84.15547	Asia/Kathmandu	0
+		Kirpetar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.85635	84.16322	Asia/Kathmandu	0
+		Kitiya		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92373	84.10726	Asia/Kathmandu	0
+		Kimudwala		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.47688	81.62378	Asia/Kathmandu	0
+		Kichungma		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.55688	87.78911	Asia/Kathmandu	0
+		Kisongma		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.59215	87.79885	Asia/Kathmandu	0
+		Kirat Chuli (Tent Peak)		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.7901	88.19049	Asia/Kathmandu	0
+		Kimni		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33287	81.34414	Asia/Kathmandu	0
+		Kiling		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.51257	87.59795	Asia/Kathmandu	0
+		Kindu		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.1687	86.39006	Asia/Kathmandu	0
+		Kindu		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.16612	86.39543	Asia/Kathmandu	0
+		Kigariyanpurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.05775	81.672	Asia/Kathmandu	0
+		Kisunpur		NP	2	Bara	बारा	Madhesh	मधेश	26.89869	85.09411	Asia/Kathmandu	0
+		Kimire Chareti		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.33127	81.71028	Asia/Kathmandu	0
+		Kiba		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.05112	87.00723	Asia/Kathmandu	0
+		Kitamilo		UG	C					0.22215	33.20608	Africa/Kampala	0
+		Kie		ID	18					-9.8448	124.5481	Asia/Makassar	0
+		Kirchleerau		CH	AG					47.27579	8.06581	Europe/Zurich	0
+kimlun		Kimluṅ		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93822	85.41945	Asia/Kathmandu	0
+kitinikhai		Kitini̇̄khāi̇̄		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.93345	85.19406	Asia/Kathmandu	0
+kihunphu		Kihuṅphu		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.22812	85.68706	Asia/Kathmandu	0
+kimtan tallogau		Kimtāṅ Tallogāũ		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	28.01693	85.03065	Asia/Kathmandu	0
+kinrintol		Kiṅriṅṭol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.07319	85.4644	Asia/Kathmandu	0
+kintanbesi		Kintāṅbesi̇̄		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.033	84.96693	Asia/Kathmandu	0
+		Kigamani		ID	PT					-3.96139	135.94361	Asia/Jayapura	0
+		Kiri Vongs		KH	19					10.63781	104.87319	Asia/Phnom_Penh	0
+		Kiratpur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.81107	86.13689	Asia/Kathmandu	0
+		Kirluk		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.97957	83.04939	Asia/Kathmandu	0
+kimdada		Kimḍā̃ḍā		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.98428	83.0932	Asia/Kathmandu	0
+kintandada		Kiṅtāṅḍā̃ḍā		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.02932	87.36289	Asia/Kathmandu	0
+kintan		Kintāṅ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.00546	87.37393	Asia/Kathmandu	0
+kigarin		Kigari̇̄ṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.68571	84.81978	Asia/Kathmandu	0
+kitran		Kiṭrāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.70867	84.85751	Asia/Kathmandu	0
+kindran		Kindrāṅ		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.61245	84.86572	Asia/Kathmandu	0
+kimalun		Kimāluṅ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.3127	87.06812	Asia/Kathmandu	0
+kimugau		Kimugāũ		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.83728	81.73154	Asia/Kathmandu	0
+kiwasepo		Kiwā̃sepo		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.35831	82.87064	Asia/Kathmandu	0
+kidepatal		Kiḍepātal		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.70814	80.51411	Asia/Kathmandu	0
+kimronkholagau		Kimroṅkholāgāũ		NP	4			Gandaki Pradesh	गण्डकी	28.40621	83.79457	Asia/Kathmandu	0
+kilin		Kiliṅ		NP	1			Koshi	कोशी	27.50996	87.59558	Asia/Kathmandu	0
+kisonma		Kisoṅmā		NP	1			Koshi	कोशी	27.59106	87.79716	Asia/Kathmandu	0
+kichunma		Kichuṅmā		NP	1			Koshi	कोशी	27.55554	87.78785	Asia/Kathmandu	0
+kimalin		Kimaliṅ		NP	4			Gandaki Pradesh	गण्डकी	29.21887	83.9478	Asia/Kathmandu	0
+kigau		Kigāũ		NP	6			Karnali Pradesh	कर्णाली	29.4735	83.07246	Asia/Kathmandu	0
+kiyan gau		Kiyāṅ Gāū̃		NP	5			Lumbini Province	लुम्बिनी	27.73589	83.76723	Asia/Kathmandu	0
+kiyandada		Kiyāṅḍā̃ḍā		NP	5			Lumbini Province	लुम्बिनी	27.74519	83.75454	Asia/Kathmandu	0
+kiyuli		Kiyuli̇̄		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.64182	83.32837	Asia/Kathmandu	0
+kisran		Kisrāṅ		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.39967	82.83041	Asia/Kathmandu	0
+kimgau		Kimgāũ		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.3408	81.29452	Asia/Kathmandu	0
+kimbot		Kimboṭ		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23356	83.59089	Asia/Kathmandu	0
+		Kilekharka		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.26633	80.47021	Asia/Kathmandu	0
+kimni		Kimni̇̄		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33309	81.37214	Asia/Kathmandu	0
+		Kiwaba Nzoji		AO	12					-8.94592	16.50846	Africa/Luanda	0

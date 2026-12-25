@@ -1,0 +1,20 @@
+`afrin		‘Afrīn		SY	09					36.51194	36.86954	Asia/Damascus	48693
+`ara-`ar`ara		‘Ara-‘Ar‘ara		IL	04					32.49565	35.09261	Asia/Jerusalem	24904
+`anjarah		‘Anjarah		JO	20					32.30667	35.75443	Asia/Amman	17634
+`ayn janna		‘Ayn Jannā		JO	20					32.33466	35.7637	Asia/Amman	9586
+`ayy		‘Ayy		JO	09					31.13371	35.64375	Asia/Amman	7340
+`ariqah		‘Arīqah		SY	05					32.88994	36.48342	Asia/Damascus	0
+`amd		‘Amd		YE	04					15.3	47.98333	Asia/Aden	0
+`ayn `isa		‘Ayn ‘Īsá		SY	04					36.3855	38.86228	Asia/Damascus	0
+`ayn at tinah		‘Ayn at Tīnah		SY	02					35.56445	36.10098	Asia/Damascus	0
+`ayn shiqaq		‘Ayn Shiqāq		SY	02					35.39441	36.03012	Asia/Damascus	0
+`ayn ash sharqiyah		‘Ayn ash Sharqīyah		SY	02					35.33169	36.09973	Asia/Damascus	0
+`ayn al fijah		‘Ayn al Fījah		SY	08					33.61529	36.18285	Asia/Damascus	0
+`ayn al bayda		‘Ayn al Bayḑā		SY	02					35.65599	35.88871	Asia/Damascus	0
+`awaj		‘Awaj		SY	10					34.90704	36.40444	Asia/Damascus	0
+`assal al ward		‘Assāl al Ward		SY	08					33.86453	36.4139	Asia/Damascus	0
+`ayn al basha		‘Ayn al Bāshā		JO	02					32.05726	35.83109	Asia/Amman	0
+`allan		‘Allān		JO	02					32.11815	35.74351	Asia/Amman	0
+`arishah		‘Arīshah		SY	01					36.23154	40.77214	Asia/Damascus	0
+`aliabad		‘Alīābād		AF	24					36.52115	68.89985	Asia/Kabul	0
+`ayn an nasr		‘Ayn an Nasr		SY	11					34.84113	36.92837	Asia/Damascus	0

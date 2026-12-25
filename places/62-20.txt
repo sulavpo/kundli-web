@@ -1,0 +1,5 @@
+		B P Chok		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13246	82.30041	Asia/Kathmandu	0
+		B .P. Nagar		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01153	80.74508	Asia/Kathmandu	0
+		B P Chok		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.2254	83.99089	Asia/Kathmandu	0
+		B P Chok		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.06337	81.62241	Asia/Kathmandu	0
+		B P Nagar		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00938	80.74453	Asia/Kathmandu	0

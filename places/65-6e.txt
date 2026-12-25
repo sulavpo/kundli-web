@@ -1,0 +1,270 @@
+		Enugu		NG	47					6.44132	7.49883	Africa/Lagos	950000
+		Ensenada		MX	02					31.87149	-116.60071	America/Tijuana	443807
+		Enshi		CN	12					30.3	109.48333	Asia/Shanghai	279185
+		Engels		RU	67					51.48389	46.10528	Europe/Saratov	196011
+		Envigado		CO	02					6.17591	-75.59174	America/Bogota	163007
+		Enfield Town		GB	ENG					51.65147	-0.08497	Europe/London	156858
+		Enschede		NL	15					52.21833	6.89583	Europe/Amsterdam	153655
+		Encheng		CN	30					22.18659	112.30424	Asia/Shanghai	110921
+		Enterprise		US	NV					36.02525	-115.24194	America/Los_Angeles	108481
+		Entebbe		UG	C					0.05621	32.47949	Africa/Kampala	102600
+		Enchanted Hills		US	NM					35.33676	-106.59296	America/Denver	87521
+		Ende		ID	18					-8.8432	121.6623	Asia/Makassar	87269
+encarnacion		Encarnación		PY	11					-27.33176	-55.86662	America/Asuncion	74983
+		Eniwa		JP	12					42.89357	141.576	Asia/Tokyo	70331
+		Enugu-Ukwu		NG	25					6.17146	7.00525	Africa/Lagos	68785
+		Enrique B. Magalona		PH	06					10.87879	122.97707	Asia/Manila	64290
+		Ensenada		AR	01					-34.86074	-57.91238	America/Argentina/Buenos_Aires	63978
+		Encinitas		US	CA					33.03699	-117.29198	America/Los_Angeles	62930
+		Encanto		US	AZ					33.47937	-112.07823	America/Phoenix	54614
+		Enerhodar		UA	26					47.49048	34.66199	Europe/Kyiv	52887
+		Enid		US	OK					36.39559	-97.87839	America/Chicago	51776
+		En Nedjma		DZ	09					35.64785	-0.5695	Africa/Algiers	51665
+		Ena		JP	09					35.44722	137.38332	Asia/Tokyo	48777
+		Enfield		US	CT					41.97621	-72.59176	America/New_York	45212
+		Encino		US	CA					34.15917	-118.50119	America/Los_Angeles	44581
+		Entre Rios		BR	05					-11.94194	-38.08444	America/Bahia	38098
+entrevias		Entrevías		ES	29					40.37846	-3.6739	Europe/Madrid	35399
+		Englewood		US	CO					39.64777	-104.98776	America/Denver	33082
+		Ennepetal		DE	07					51.29848	7.3629	Europe/Berlin	32607
+		Englewood		US	NJ					40.89288	-73.97264	America/New_York	28539
+		Enterprise		US	AL					31.31517	-85.85522	America/Chicago	27978
+		Ennis		IE	M					52.84361	-8.98639	Europe/Dublin	27923
+		Encrucijada		CU	16					22.61775	-79.86495	America/Havana	26155
+		Encontrados		VE	23					9.05983	-72.2346	America/Caracas	26121
+		Englewood		US	IL					41.77976	-87.64588	America/Chicago	26121
+		Encruzilhada do Sul		BR	23					-30.54389	-52.52194	America/Sao_Paulo	25960
+		Enzan		JP	46					35.7	138.73333	Asia/Tokyo	25142
+encarnacion de diaz		Encarnación de Díaz		MX	14					21.52631	-102.24024	America/Mexico_City	25010
+en naqoura		En Nâqoûra		LB	06					33.11806	35.13972	Asia/Beirut	24910
+		Endeavour Hills		AU	07					-37.97695	145.25866	Australia/Melbourne	24455
+		Enna		IT	15					37.5655	14.27433	Europe/Rome	22998
+		Encantado		BR	23					-29.23611	-51.86972	America/Sao_Paulo	22962
+enkoeping		Enköping		SE	21					59.63607	17.07768	Europe/Stockholm	22553
+		Englemount-Lawrence		CA	08					43.72035	-79.43741	America/Toronto	22372
+		Engelskirchen		DE	07					50.98854	7.41391	Europe/Berlin	20786
+		Ennigerloh		DE	07					51.83843	8.03093	Europe/Berlin	20713
+		Ensley		US	FL					30.51881	-87.27275	America/Chicago	20602
+		Entroncamento		PT	18					39.46667	-8.46667	Europe/Lisbon	19887
+		Enger		DE	07					52.14063	8.55772	Europe/Berlin	19852
+		Engenheiro Coelho		BR	27					-22.49123	-47.21182	America/Sao_Paulo	19566
+		Engaru		JP	12					44.0481	143.54548	Asia/Tokyo	19241
+		Encruzilhada		BR	05					-15.53139	-40.90944	America/Bahia	19107
+		Ennis		US	TX					32.32931	-96.62527	America/Chicago	19007
+		Enugu-Ezike		NG	47					6.9827	7.45534	Africa/Lagos	18989
+		Enkhuizen		NL	07					52.70333	5.29167	Europe/Amsterdam	18738
+		Enem		RU	01					44.9264	38.90584	Europe/Moscow	17665
+		Engadine		AU	02					-34.06564	151.01266	Australia/Sydney	17141
+		Enfield Lock		GB	ENG					51.67086	-0.02748	Europe/London	16469
+		Engkilili		MY	11					1.13864	111.66665	Asia/Kuching	15031
+		Englewood		US	FL					26.96201	-82.3526	America/New_York	14863
+		Entre Rios de Minas		BR	15					-20.67083	-44.06556	America/Sao_Paulo	14746
+		Endasak		TZ	27					-4.41667	35.51667	Africa/Dar_es_Salaam	14576
+		Enniskillen		GB	NIR					54.34615	-7.64133	Europe/London	14472
+		English Bay		CA	02					49.28458	-123.14255	America/Vancouver	14225
+engenheiro beltrao		Engenheiro Beltrão		BR	18					-23.79722	-52.26917	America/Sao_Paulo	13981
+		Engenheiro Caldas		BR	15					-19.20008	-42.04726	America/Sao_Paulo	13622
+		Englewood		US	OH					39.87756	-84.30217	America/New_York	13460
+		Endicott		US	NY					42.09841	-76.04937	America/New_York	13014
+		Endenich		DE	07					50.72377	7.07278	Europe/Berlin	12650
+		Engenheiro Paulo de Frontin		BR	21					-22.54972	-43.67833	America/Sao_Paulo	12648
+		Enumclaw		US	WA					47.20427	-121.9915	America/Los_Angeles	11609
+		Endwell		US	NY					42.11285	-76.02103	America/New_York	11446
+		Enghien		BE	WAL					50.69375	4.03788	Europe/Brussels	11367
+		Encamp		AD	03					42.53474	1.58014	Europe/Andorra	11223
+		eNduli		ZA	11					-33.35637	19.34097	Africa/Johannesburg	11203
+		Enfidha		TN	23					36.13528	10.38083	Africa/Tunis	11138
+		Enghien-les-Bains		FR	11					48.96667	2.31667	Europe/Paris	10951
+		Eningen unter Achalm		DE	01					48.48686	9.25946	Europe/Berlin	10715
+ensjo		Ensjø		NO	12					59.91427	10.78746	Europe/Oslo	10000
+		Envira		BR	04					-7.4373	-70.02338	America/Eirunepe	9956
+		Enns		AT	04					48.21346	14.47612	Europe/Vienna	9812
+		Enniscorthy		IE	L					52.50083	-6.55778	Europe/Dublin	9709
+		Enrile		PH	02					17.5596	121.6974	Asia/Manila	9650
+enkakad		Enkakād		IN	13					10.65762	76.25592	Asia/Kolkata	9584
+entre-ijuis		Entre-Ijuís		BR	23					-28.35889	-54.26778	America/Sao_Paulo	9158
+		Energetik		RU	55					51.7445	58.7934	Asia/Yekaterinburg	9136
+		Endingen		DE	01					48.14221	7.70049	Europe/Berlin	9034
+entrerrios		Entrerríos		CO	02					6.5654	-75.5169	America/Bogota	8820
+enyelle		Enyellé		CG	06					2.8075	18.01167	Africa/Brazzaville	8697
+ensanche luperon		Ensanche Luperón		DO	34					18.5	-69.9	America/Santo_Domingo	8576
+		Enderby		GB	ENG					52.58778	-1.20619	Europe/London	8113
+		Enter		NL	15					52.29417	6.57778	Europe/Amsterdam	7545
+		Entraigues-sur-la-Sorgue		FR	93					44.0032	4.92657	Europe/Paris	7206
+		Enkenbach-Alsenborn		DE	08					49.48333	7.9	Europe/Berlin	7189
+		Enying		HU	08					46.93046	18.24202	Europe/Budapest	7171
+		Entre-Deux		RE	RE					-21.23333	55.46667	Indian/Reunion	7105
+		Ensisheim		FR	44					47.86584	7.35052	Europe/Paris	6940
+		Endirey		RU	17					43.16316	46.65401	Europe/Moscow	6927
+		Eno		FI	12					62.80511	30.15422	Europe/Helsinki	6891
+		Encs		HU	04					48.33067	21.11169	Europe/Budapest	6886
+		Engen		DE	01					47.85534	8.77342	Europe/Berlin	6787
+		Ensdorf		DE	09					49.3	6.78333	Europe/Berlin	6631
+		Enfield		CA	07					44.9434	-63.53613	America/Halifax	6583
+		Engenheiro Navarro		BR	15					-17.27972	-43.95	America/Sao_Paulo	6354
+		Enoch		US	UT					37.77331	-113.02439	America/Denver	6265
+		Enola		US	PA					40.29009	-76.93386	America/New_York	6111
+		Enrique Villanueva		PH	07					9.2761	123.6468	Asia/Manila	6104
+		Encanto		BR	22					-6.11056	-38.30528	America/Fortaleza	6016
+eneas marques		Enéas Marques		BR	18					-25.94222	-53.16444	America/Sao_Paulo	5999
+		Engis		BE	WAL					50.58156	5.39916	Europe/Brussels	5737
+engel'-yurt		Engel’-Yurt		RU	12					43.32633	46.36048	Europe/Moscow	5508
+		Enguera		ES	60					38.97974	-0.68683	Europe/Madrid	5484
+		Enriquillo		DO	03					17.9	-71.23333	America/Santo_Domingo	5423
+		Englewood Cliffs		US	NJ					40.88538	-73.95236	America/New_York	5403
+		Engineer		KE	43					-0.60538	36.57629	Africa/Nairobi	5324
+		Enfield		AU	05					-34.8526	138.60255	Australia/Adelaide	5289
+		Entablado		PH	03					15.28661	120.86302	Asia/Manila	5202
+		Entre Folhas		BR	15					-19.62528	-42.23056	America/Sao_Paulo	5179
+		Enoggera		AU	04					-27.42832	152.97467	Australia/Brisbane	5133
+		Enchanted Lake		US	HI					21.3807	-157.73645	Pacific/Honolulu	5089
+		Enebyberg		SE	26					59.43333	18.05	Europe/Stockholm	5000
+ensues-la-redonne		Ensuès-la-Redonne		FR	93					43.35464	5.20357	Europe/Paris	4746
+		Enthavi		MX	15					19.50496	-99.57353	America/Mexico_City	4744
+		Ensival		BE	WAL					50.58053	5.84927	Europe/Brussels	4690
+		Encounter Bay		AU	05					-35.57419	138.60055	Australia/Adelaide	4651
+		Entre Rios do Oeste		BR	18					-24.70602	-54.24508	America/Sao_Paulo	4575
+		Engelsbrand		DE	01					48.83333	8.65	Europe/Berlin	4361
+		English River		SC	26					-4.61365	55.45475	Indian/Mahe	4236
+ennetburgen		Ennetbürgen		CH	NW					46.98423	8.41003	Europe/Zurich	4226
+		Engelberg		CH	OW					46.82107	8.40133	Europe/Zurich	4181
+		Enez		TR	22					40.72472	26.0825	Europe/Istanbul	4119
+		Enmore		AU	02					-33.9005	151.17314	Australia/Sydney	3880
+		Enschot		NL	06					51.57846	5.13885	Europe/Amsterdam	3865
+		Enon		US	VA					37.3307	-77.32276	America/New_York	3466
+		Entre Rios		BR	26					-26.72361	-52.56056	America/Sao_Paulo	3402
+		Entabladero		MX	30					20.27597	-97.54931	America/Mexico_City	3316
+		Entlebuch		CH	LU					46.99559	8.06354	Europe/Zurich	3293
+		Enfield		IE	L					53.41419	-6.83229	Europe/Dublin	3239
+		Endon		GB	ENG					53.07687	-2.11297	Europe/London	3221
+		Ens		NL	16					52.63667	5.82778	Europe/Amsterdam	3174
+		Enner Glynn		NZ	F5					-41.30534	173.25414	Pacific/Auckland	3110
+		Enginalan		TR	88					39.96115	44.03146	Europe/Istanbul	3096
+		Ennsdorf		AT	03					48.21181	14.5029	Europe/Vienna	3031
+		Enderby		CA	02					50.5498	-119.15234	America/Vancouver	2964
+		Enochville		US	NC					35.52986	-80.66812	America/New_York	2925
+		Enfield		AU	02					-33.89148	151.09318	Australia/Sydney	2833
+		Engelsberg		DE	02					48.11631	12.54267	Europe/Berlin	2801
+		England		US	AR					34.54426	-91.96903	America/Chicago	2765
+		Entronque Laredo-Salinas Victoria		MX	19					25.855	-100.24722	America/Monterrey	2758
+		Endarasha		KE	44					-0.3055	36.79596	Africa/Nairobi	2743
+		Ennenda		CH	GL					47.03363	9.07888	Europe/Zurich	2699
+entre rios		Entre Ríos		BO	09					-21.52661	-64.17299	America/La_Paz	2685
+		Entre Rios do Sul		BR	23					-27.52806	-52.7325	America/Sao_Paulo	2685
+		Enon		ZA	05					-33.39608	25.54653	Africa/Johannesburg	2587
+		Enyerhyetykaw		BY	05					53.5871	27.0535	Europe/Minsk	2445
+		Encinas Reales		ES	51					37.27419	-4.48828	Europe/Madrid	2439
+		Enfield		US	NC					36.18099	-77.66664	America/New_York	2427
+		Endach		AT	07					47.56796	12.15603	Europe/Vienna	2415
+		Enon		US	OH					39.87812	-83.93688	America/New_York	2393
+		Enetai		US	WA					47.58482	-122.59875	America/Los_Angeles	2286
+		Enina		BG	59					42.66667	25.4	Europe/Sofia	2283
+		Ensdorf		DE	02					49.34062	11.93587	Europe/Berlin	2275
+		Enerhetykiv		UA	14					48.74272	39.22793	Europe/Kyiv	2268
+		Encantada-Ranchito-El Calaboz		US	TX					26.03344	-97.63307	America/Chicago	2255
+		Envermeu		FR	28					49.8956	1.26493	Europe/Paris	2218
+		Ennezat		FR	84					45.89772	3.22348	Europe/Paris	2194
+		Ennery		FR	11					49.07505	2.10599	Europe/Paris	2170
+		Encsencs		HU	18					47.73333	22.11667	Europe/Budapest	2087
+		Enrique Estrada		MX	24					22.2403	-100.88869	America/Mexico_City	2023
+		Enzersdorf an der Fischa		AT	03					48.08502	16.60832	Europe/Vienna	2018
+		Ennevelin		FR	32					50.54121	3.12972	Europe/Paris	2015
+		Entzheim		FR	44					48.53424	7.63772	Europe/Paris	1961
+		Englishtown		US	NJ					40.29733	-74.3582	America/New_York	1955
+		Entrammes		FR	52					47.9993	-0.71541	Europe/Paris	1951
+		Endingen		CH	AG					47.53742	8.29036	Europe/Zurich	1935
+		Enbacka		SE	10					60.40993	15.59575	Europe/Stockholm	1899
+		Enterprise		US	OR					45.42626	-117.27878	America/Los_Angeles	1893
+		Enniskerry		IE	L					53.1925	-6.16917	Europe/Dublin	1889
+		Ennery		FR	44					49.22619	6.21778	Europe/Paris	1804
+		Enterprise		US	UT					37.57359	-113.71913	America/Denver	1799
+enontekioe		Enontekiö		FI	19					68.38573	23.63215	Europe/Helsinki	1765
+		Entratico		IT	09					45.70778	9.87316	Europe/Rome	1734
+		Enfield		US	ME					45.24894	-68.56836	America/New_York	1680
+		Enkirch		DE	08					49.98434	7.12997	Europe/Berlin	1662
+		Entre-Deux-Guiers		FR	84					45.43061	5.75209	Europe/Paris	1612
+		Englewood		US	TN					36.36673	-89.15479	America/Chicago	1611
+		Engure		LV	29					57.16061	23.22527	Europe/Riga	1600
+		Ennetach		DE	01					48.05238	9.3201	Europe/Berlin	1600
+enokicho		Enokichō		JP	19					35.4304	139.61363	Asia/Tokyo	1570
+		Enfield		US	NH					43.64063	-72.14398	America/New_York	1540
+		Englewood		US	TN					35.42452	-84.48743	America/New_York	1529
+		Entrena		ES	27					42.38782	-2.53066	Europe/Madrid	1519
+		Ennery		HT	06					19.48342	-72.48537	America/Port-au-Prince	1511
+encrucijada 3ra. seccion (las calzadas)		Encrucijada 3ra. Sección (Las Calzadas)		MX	27					18.25491	-93.55619	America/Mexico_City	1505
+		Englehart		CA	08					47.82397	-79.87386	America/Toronto	1479
+		Entronque de Matehuala (El Huizache)		MX	24					22.925	-100.45889	America/Mexico_City	1467
+		Enval		FR	84					45.89921	3.04981	Europe/Paris	1419
+entraygues-sur-truyere		Entraygues-sur-Truyère		FR	76					44.64606	2.56745	Europe/Paris	1417
+		Endine		IT	09					45.7898	9.97561	Europe/Rome	1390
+		Englefontaine		FR	32					50.19091	3.64401	Europe/Paris	1355
+		Enramadas		MX	24					21.88316	-100.78204	America/Mexico_City	1355
+		Entrimo		ES	58					41.93297	-8.11725	Europe/Madrid	1351
+		Enosburg Falls		US	VT					44.90699	-72.80652	America/New_York	1305
+		Engenho Velho		BR	23					-27.70806	-52.91278	America/Sao_Paulo	1296
+		Enigma		US	GA					31.41297	-83.32905	America/New_York	1293
+enzkloesterle		Enzklösterle		DE	01					48.66638	8.47083	Europe/Berlin	1286
+		Enonkoski		FI	10					62.08333	28.93333	Europe/Helsinki	1285
+		Entrange		FR	44					49.413	6.10501	Europe/Paris	1263
+		Enisala		RO	37					44.87956	28.81872	Europe/Bucharest	1258
+		Enchenberg		FR	44					49.01354	7.33868	Europe/Paris	1227
+		Enego		IT	20					45.94161	11.7055	Europe/Rome	1207
+		Entiat		US	WA					47.67596	-120.20841	America/Los_Angeles	1182
+		Engeln		DE	06					52.79363	8.91815	Europe/Berlin	1170
+ennetieres-en-weppes		Ennetières-en-Weppes		FR	32					50.6353	2.94012	Europe/Paris	1154
+		Energy		US	IL					37.77394	-89.02646	America/Chicago	1145
+		Endrefalva		HU	14					48.12705	19.57715	Europe/Budapest	1134
+		Encinal Colorado		MX	20					17.00995	-95.10732	America/Mexico_City	1120
+		Engelthal		DE	02					49.47181	11.39943	Europe/Berlin	1093
+		Enhagen-Ekbacken		SE	25					59.56543	16.53045	Europe/Stockholm	1091
+		Enzersfeld		AT	03					48.36338	16.42387	Europe/Vienna	1089
+		English Corner		CA	07					44.73345	-63.78201	America/Halifax	1058
+		Entradero		PA	03					8.56674	-80.21255	America/Panama	1049
+entrepot		Entrepôt		LC	03					14.00251	-60.97616	America/St_Lucia	1048
+		Ennistimon		IE	M					52.94472	-9.29222	Europe/Dublin	1045
+		Enlow		US	PA					40.45423	-80.23311	America/New_York	1013
+		Enhaut		US	PA					40.23176	-76.82692	America/New_York	1007
+		Enemonzo-Quinis		IT	06					46.40833	12.87944	Europe/Rome	1000
+		Encinedo		ES	55					42.27049	-6.59368	Europe/Madrid	949
+		Engelhartstetten		AT	03					48.1816	16.88367	Europe/Vienna	907
+		Envie		IT	12					44.6821	7.37206	Europe/Rome	780
+		Enzenreith		AT	03					47.66839	15.95249	Europe/Vienna	760
+		Engerwitzdorf		AT	04					48.34507	14.44204	Europe/Vienna	727
+		Entracque		IT	12					44.24028	7.39847	Europe/Rome	722
+		Enciso		CO	26					6.66808	-72.69986	America/Bogota	698
+		Encinas de Abajo		ES	55					40.93493	-5.47037	Europe/Madrid	648
+		English		US	IN					38.3345	-86.46415	America/Indiana/Marengo	630
+entrin bajo		Entrín Bajo		ES	57					38.71855	-6.71349	Europe/Madrid	591
+enguidanos		Enguídanos		ES	54					39.66667	-1.6	Europe/Madrid	454
+		Encino		CO	26					6.13735	-73.09847	America/Bogota	412
+		Encinas de Esgueva		ES	55					41.75653	-4.10357	Europe/Madrid	342
+		Enix		ES	51					36.87732	-2.6018	Europe/Madrid	330
+		Endrinal		ES	55					40.59109	-5.80411	Europe/Madrid	291
+		Encinacorba		ES	52					41.28516	-1.27516	Europe/Madrid	283
+		Encinas de Arriba		ES	55					40.7712	-5.55661	Europe/Madrid	275
+		Encinasola de los Comendadores		ES	55					41.03089	-6.53261	Europe/Madrid	253
+eneriz		Enériz		ES	32					42.67095	-1.72794	Europe/Madrid	219
+		Entrala		ES	55					41.43006	-5.75556	Europe/Madrid	159
+		Enciso		ES	27					42.14946	-2.26953	Europe/Madrid	150
+		Encina de San Silvestre		ES	55					41.01442	-6.09268	Europe/Madrid	122
+		Encinillas		ES	55					41.01809	-4.15784	Europe/Madrid	88
+		Encinas		ES	55					41.37511	-3.66762	Europe/Madrid	69
+encio		Encío		ES	55					42.67115	-3.0868	Europe/Madrid	46
+		Enrekang		ID	38					-3.56508	119.77025	Asia/Makassar	0
+		Enok		ID	37					-0.5149	103.1985	Asia/Jakarta	0
+		Enemawira		ID	31					3.6565	125.5612	Asia/Makassar	0
+		Enarotali		ID	PT					-3.93032	136.37651	Asia/Jayapura	0
+		Enle		CN	29					23.96049	101.08265	Asia/Shanghai	0
+		Enjiang		CN	03					27.32177	115.42925	Asia/Shanghai	0
+		Enhtal		MN	16					49.2475	105.37361	Asia/Ulaanbaatar	0
+		Enwang		NG	21					4.65643	8.25206	Africa/Lagos	0
+		Enagi		NG	31					9.12734	5.54387	Africa/Lagos	0
+		Encinasola		ES	51					38.13413	-6.86675	Europe/Madrid	0
+		Entrambasaguas		ES	39					43.37846	-3.68072	Europe/Madrid	0
+encanada		Encañada		PE	06					-7.08498	-78.34284	America/Lima	0
+		Enewetak		MH	090					11.34735	162.33733	Pacific/Majuro	0
+		Engerdal		NO	34					61.75904	11.95937	Europe/Oslo	0
+		Engineering Campus		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.25368	83.97868	Asia/Kathmandu	0
+		Enama		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.17858	86.51923	Asia/Kathmandu	0
+		Engmeng		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.36128	83.03948	Asia/Kathmandu	0
+enmen		Eṅmeṅ		NP	5			Lumbini Province	लुम्बिनी	28.3585	83.03796	Asia/Kathmandu	0

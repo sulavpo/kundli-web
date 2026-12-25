@@ -1,0 +1,39 @@
+		Ksar El Kebir		MA	01					35.00044	-5.90378	Africa/Casablanca	138262
+		Kstovo		RU	51					56.1475	44.19865	Europe/Moscow	67242
+		Ksar el Boukhari		DZ	06					35.88889	2.74905	Africa/Algiers	59634
+		Ksar		MR	13					18.0995	-15.9574	Africa/Nouakchott	57758
+		Ksar Hellal		TN	16					35.64773	10.89046	Africa/Tunis	55415
+		Ksar Chellala		DZ	13					35.21222	2.31889	Africa/Algiers	51451
+		Ksour Essaf		TN	15					35.41808	10.99475	Africa/Tunis	37683
+		Ksibet el Mediouni		TN	16					35.68561	10.84256	Africa/Tunis	14490
+		Ksiba		TN	23					35.76972	10.62806	Africa/Tunis	11312
+		Kshenskiy		RU	41					51.84083	37.71361	Europe/Moscow	6504
+ksieze		Księże		PL	72					51.07519	17.08623	Europe/Warsaw	6379
+ksawerow		Ksawerów		PL	74					51.68288	19.4028	Europe/Warsaw	6269
+ksieze male-ksieze wielkie		Księże Małe-Księże Wielkie		PL	72					51.07293	17.08881	Europe/Warsaw	5541
+		Ksamil		AL	51					39.76889	19.99972	Europe/Tirane	2994
+ksiaz wielkopolski		Książ Wielkopolski		PL	86					52.06167	17.23952	Europe/Warsaw	2736
+ksiazenice		Książenice		PL	83					50.15524	18.59925	Europe/Warsaw	2459
+ksiezomierz		Księżomierz		PL	75					50.90855	21.98965	Europe/Warsaw	1153
+ksiezpol		Księżpol		PL	75					50.42323	22.73526	Europe/Warsaw	1145
+		Ksar Kaddour		DZ	TM					29.58875	0.37382	Africa/Algiers	1016
+ksiazki		Książki		PL	73					53.3298	19.07029	Europe/Warsaw	0
+		Ksetrapur		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.69527	84.43104	Asia/Kathmandu	0
+		Ksumara		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.98813	82.98911	Asia/Kathmandu	0
+		Ksetrapa		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.67256	86.12984	Asia/Kathmandu	0
+		Ksamawati		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.70431	86.05969	Asia/Kathmandu	0
+		Kselripakha		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.1536	84.11041	Asia/Kathmandu	0
+		Ksatikham		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.20759	86.87772	Asia/Kathmandu	0
+		Ksatikham		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.20938	86.87074	Asia/Kathmandu	0
+		Ksyauswara		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.36948	84.42159	Asia/Kathmandu	0
+		Ksetridanda		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.06886	83.70656	Asia/Kathmandu	0
+		Ksatritol		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.22567	84.71915	Asia/Kathmandu	0
+		Ksetrigaun		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.56645	86.19828	Asia/Kathmandu	0
+		Ksetrebanjh		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.28187	82.26506	Asia/Kathmandu	0
+		Ksetritol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.00495	85.43475	Asia/Kathmandu	0
+		Ksetritol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.00958	85.43059	Asia/Kathmandu	0
+		Ksumti		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.98205	85.65893	Asia/Kathmandu	0
+		Kstrigaun		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.41421	86.72551	Asia/Kathmandu	0
+		Ksatrebaj		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.54414	81.84456	Asia/Kathmandu	0
+		Ksetritol		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.2782	81.68418	Asia/Kathmandu	0
+kstrigau		Kṣtri̇̄gāũ		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.41443	86.72091	Asia/Kathmandu	0

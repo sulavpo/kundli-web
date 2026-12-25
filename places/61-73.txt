@@ -1,0 +1,789 @@
+		Astana		KZ	05					51.1801	71.44598	Asia/Almaty	1544142
+asuncion		Asunción		PY	22					-25.28646	-57.647	America/Asuncion	1482200
+		Ashgabat		TM	S					37.95	58.38333	Asia/Ashgabat	1030063
+		Asmara		ER	05					15.33805	38.93184	Africa/Asmara	563930
+		Astrakhan		RU	07					46.34968	48.04076	Europe/Astrakhan	533925
+		Assiut		EG	17					27.18096	31.18368	Africa/Cairo	528669
+asansol		Āsansol		IN	28					23.68333	86.98333	Asia/Kolkata	504271
+aswan		Aswān		EG	16					24.09082	32.89942	Africa/Cairo	379774
+		Asahikawa		JP	12					43.77063	142.36489	Asia/Tokyo	333530
+		Ashdod		IL	01					31.79213	34.64966	Asia/Jerusalem	228562
+		Ashuganj City		BD	84					24.04016	91.0117	Asia/Dhaka	210356
+		Ashaiman		GH	01					5.69951	-0.03484	Africa/Accra	190972
+ash shatrah		Ash Shaţrah		IQ	09					31.40906	46.1727	Asia/Baghdad	182175
+		Ashkelon		IL	01					31.66926	34.57149	Asia/Jerusalem	166864
+ash sharqat		Ash Sharqāt		IQ	18					35.51722	43.22806	Asia/Baghdad	160000
+		As Samawah		IQ	03					31.33198	45.2944	Asia/Baghdad	152890
+		Astoria		US	NY					40.77205	-73.93014	America/New_York	150165
+		Astanajapura		ID	30					-6.8017	108.6311	Asia/Jakarta	148047
+as salimiyah		As Sālimīyah		KW	08					29.33389	48.07611	Asia/Kuwait	147649
+		Ashikaga		JP	38					36.33333	139.45	Asia/Tokyo	144746
+		Asaka		JP	34					35.80472	139.60194	Asia/Tokyo	141083
+asela		Āsela		ET	51					7.95	39.13333	Africa/Addis_Ababa	139500
+ashmun		Ashmūn		EG	09					30.29735	30.97641	Africa/Cairo	124483
+as sinbillawayn		As Sinbillāwayn		EG	01					30.88251	31.46275	Africa/Cairo	124020
+		Ashoknagar Kalyangarh		IN	28					22.86416	88.63701	Asia/Kolkata	111475
+as salt		As Salţ		JO	02					32.03917	35.72722	Asia/Amman	107874
+		As Suwayq		OM	11					23.84944	57.43861	Asia/Muscat	107143
+		Assis		BR	27					-22.66167	-50.41222	America/Sao_Paulo	104858
+		Asan		KR	17					36.78361	127.00417	Asia/Seoul	97749
+ash-shaykh zayid		Ash-Shaykh Zāyid		EG	08					30.02	31.0	Africa/Cairo	95854
+		Asheville		US	NC					35.60095	-82.55402	America/New_York	95056
+as salamiyah		As Salamīyah		SY	10					35.01127	37.05324	Asia/Damascus	94887
+		Ashiya		JP	13					34.72807	135.30264	Asia/Tokyo	93922
+asnieres-sur-seine		Asnières-sur-Seine		FR	11					48.91667	2.28333	Europe/Paris	86742
+		Ashoknagar		IN	35					24.57578	77.73123	Asia/Kolkata	81828
+as suwayrah		Aş Şuwayrah		IQ	16					32.92556	44.77583	Asia/Baghdad	77200
+ash shuhada'		Ash Shuhadā’		EG	09					30.59683	30.89931	Africa/Cairo	76071
+		Asbest		RU	71					57.00816	61.46344	Asia/Yekaterinburg	74583
+		Asti		IT	12					44.90162	8.20751	Europe/Rome	74348
+		Asaba		NG	36					6.19824	6.73187	Africa/Lagos	73374
+ash shafa		Ash Shafā		SA	14					21.07268	40.31842	Asia/Riyadh	72190
+asosa		Āsosa		ET	47					10.06667	34.53333	Africa/Addis_Ababa	69700
+		Assen		NL	01					52.99667	6.5625	Europe/Amsterdam	68836
+		Aschaffenburg		DE	02					49.97704	9.15214	Europe/Berlin	68551
+		Asahi		JP	04					35.71667	140.65	Asia/Tokyo	64690
+as safirah		As Safīrah		SY	09					36.07696	37.37251	Asia/Damascus	63708
+		Ashford		GB	ENG					51.14648	0.87376	Europe/London	62787
+		Asaka		UZ	01					40.64153	72.23868	Asia/Tashkent	62200
+		Asakusa		JP	40					35.71691	139.79575	Asia/Tokyo	62092
+		Asker		NO	01					59.83333	10.43721	Europe/Oslo	61906
+as saff		Aş Şaff		EG	08					29.56472	31.28111	Africa/Cairo	61531
+as salihiyah al jadidah		Aş Şāliḩīyah al Jadīdah		EG	14					30.63146	31.93927	Africa/Cairo	59320
+		As-Suwayda		SY	05					32.70896	36.56951	Asia/Damascus	59052
+ash shamiyah		Ash Shāmīyah		IQ	04					31.96257	44.60075	Asia/Baghdad	57661
+as sawani		As Sawānī		LY	81					32.71667	13.06667	Africa/Tripoli	57069
+asadabad		Asadābād		IR	09					34.78241	48.12012	Asia/Tehran	55703
+		Asenovgrad		BG	51					42.01667	24.86667	Europe/Sofia	54778
+as sahil		As Sāḩil		EG	17					27.06309	31.34425	Africa/Cairo	54094
+		Assi Bou Nif		DZ	09					35.69222	-0.49944	Africa/Algiers	53700
+		Ashta		IN	35					23.01754	76.72208	Asia/Kolkata	53184
+		Aspern		AT	09					48.21806	16.48306	Europe/Vienna	50687
+		Asakura		JP	07					33.41439	130.71877	Asia/Tokyo	50273
+		Aspen Hill		US	MD					39.07955	-77.07303	America/New_York	48759
+asadabad		Asadābād		AF	34					34.87311	71.14697	Asia/Kabul	48400
+asuncion mita		Asunción Mita		GT	11					14.33365	-89.71094	America/Guatemala	48297
+		Asamankese		GH	05					5.86006	-0.6635	Africa/Accra	46061
+as santah		As Sanţah		EG	05					30.74614	31.12964	Africa/Cairo	45813
+as salahat		Aş Şalāḩāt		EG	01					31.00205	31.62626	Africa/Cairo	45557
+astaneh-ye ashrafiyeh		Āstāneh-ye Ashrafīyeh		IR	08					37.26318	49.94325	Asia/Tehran	44941
+		Ashton-under-Lyne		GB	ENG					53.48876	-2.0989	Europe/London	43675
+		Ashburn		US	VA					39.04372	-77.48749	America/New_York	43511
+asasa		Āsasa		ET	51					7.1	39.2	Africa/Addis_Ababa	42900
+		Ashburn		US	IL					41.74753	-87.71116	America/Chicago	42752
+		Ascoli Piceno		IT	10					42.85351	13.57395	Europe/Rome	41741
+as satwah		As Saţwah		AE	03					25.22192	55.27459	Asia/Dubai	40997
+asane		Åsane		NO	46					60.47444	5.325	Europe/Oslo	40146
+		Asaita		ET	45					11.56838	41.43869	Africa/Addis_Ababa	39400
+astara		Āstārā		IR	08					38.43084	48.86994	Asia/Tehran	39065
+		Assin Foso		GH	04					5.7	-1.65	Africa/Accra	37230
+		Ashta		IN	16					16.94943	74.40936	Asia/Kolkata	37105
+		As Sadd		QA	01					25.28617	51.50074	Asia/Qatar	36077
+		Assiniboine South		CA	03					49.85897	-97.26739	America/Winnipeg	35750
+		Asilah		MA	01					35.46522	-6.03415	Africa/Casablanca	34011
+as suki		As Sūkī		SD	58					13.31667	33.88333	Africa/Khartoum	33524
+		Assis Chateaubriand		BR	18					-24.42	-53.52139	America/Sao_Paulo	33340
+		Asha		RU	13					54.99982	57.25491	Asia/Yekaterinburg	33006
+		Asakuchi		JP	31					34.53484	133.60302	Asia/Tokyo	32772
+		Aston		GB	ENG					52.5	-1.88333	Europe/London	32286
+asbe teferi		Āsbe Teferī		ET	51					9.08569	40.86708	Africa/Addis_Ababa	30772
+aspropyrgos		Asprópyrgos		GR	ESYE31					38.06134	23.58971	Europe/Athens	30251
+		Ashmont		US	MA					42.28343	-71.06894	America/New_York	30000
+		As Sarw		EG	20					31.23867	31.65379	Africa/Cairo	29286
+		Asse		BE	VLG					50.91011	4.19836	Europe/Brussels	28985
+		Ashington		GB	ENG					55.17719	-1.56412	Europe/London	27670
+as sultah al jadidah		As Sulţah al Jadīdah		QA	01					25.2604	51.51403	Asia/Qatar	27432
+		Ashford		GB	ENG					51.43173	-0.45761	Europe/London	27382
+asandh		Āsandh		IN	10					29.52119	76.60552	Asia/Kolkata	27125
+		Asino		RU	75					56.99918	86.15518	Asia/Tomsk	27070
+		Aso		JP	21					32.93726	131.08008	Asia/Tokyo	27039
+		Asparuhovo		BG	61					43.18067	27.88823	Europe/Sofia	27000
+		Ash Shaykh Zuwayd		EG	27					31.2163	34.11074	Africa/Cairo	26713
+		Ashton in Makerfield		GB	ENG					53.48333	-2.65	Europe/London	26380
+		Astorga		BR	18					-23.2325	-51.66556	America/Sao_Paulo	26209
+		Asheboro		US	NC					35.70791	-79.81364	America/New_York	26103
+aserri		Aserrí		CR	08					9.86142	-84.09266	America/Costa_Rica	25874
+as sanamayn		Aş Şanamayn		SY	06					33.07186	36.18316	Asia/Damascus	25702
+		Aschersleben		DE	14					51.75742	11.46084	Europe/Berlin	25647
+		Assendelft		NL	07					52.46833	4.74306	Europe/Amsterdam	25460
+		Assemini		IT	14					39.29123	8.99879	Europe/Rome	25257
+ashkhaneh		Āshkhāneh		IR	43					37.5615	56.92125	Asia/Tehran	25104
+		Asagayakita		JP	40					35.71091	139.6372	Asia/Tokyo	24345
+		As Sulayyil		SA	10					20.46067	45.57792	Asia/Riyadh	24097
+		Ashfield		AU	02					-33.88834	151.12274	Australia/Sydney	23749
+		Asia		PH	06					9.5506	122.5164	Asia/Manila	23546
+assare		Assaré		BR	06					-6.87444	-39.875	America/Fortaleza	23478
+asifabad		Asifābād		IN	40					19.35851	79.28415	Asia/Kolkata	23059
+		Ashland		US	CA					37.69465	-122.11385	America/Los_Angeles	21925
+as siba'iyah		As Sibā‘īyah		EG	16					25.19413	32.6771	Africa/Cairo	21610
+		Ashburton		NZ	E9					-43.89834	171.73011	Pacific/Auckland	21600
+asika		Āsika		IN	21					19.61114	84.65998	Asia/Kolkata	21428
+		Assab		ER	03					13.00917	42.73944	Africa/Asmara	21300
+		Assomada		CV	15					15.1	-23.68333	Atlantic/Cape_Verde	21297
+		Ashland		US	KY					38.47841	-82.63794	America/New_York	21108
+		Ashland		US	OR					42.19458	-122.70948	America/Los_Angeles	20861
+		Ashland		US	OH					40.86867	-82.31822	America/New_York	20317
+		Aspe		ES	60					38.34511	-0.76721	Europe/Madrid	20180
+		Assebroek		BE	VLG					51.19367	3.2623	Europe/Brussels	19772
+as samu'		As Samū‘		PS	WE					31.39671	35.06611	Asia/Hebron	19355
+		Asagaya-minami		JP	40					35.70206	139.63745	Asia/Tokyo	19185
+ashkezar		Ashkez̄ar		IR	40					31.99679	54.20852	Asia/Tehran	19123
+		Ashibetsu		JP	12					43.50972	142.18556	Asia/Tokyo	19108
+ascencion de guarayos		Ascención de Guarayos		BO	08					-15.89299	-63.18855	America/La_Paz	18816
+		Asni		MA	07					31.24653	-7.9789	Africa/Casablanca	18674
+		Astrea		CO	10					9.49828	-73.97591	America/Bogota	18434
+		Ashtabula		US	OH					41.86505	-80.78981	America/New_York	18371
+		Ascot		GB	ENG					51.41082	-0.6748	Europe/London	17899
+		Ashtarak		AM	01					40.2976	44.36152	Asia/Yerevan	17600
+		Ashwaubenon		US	WI					44.48221	-88.0701	America/Chicago	17176
+asind		Āsind		IN	24					25.7342	74.33278	Asia/Kolkata	16611
+as sallum		As Sallūm		EG	22					31.55371	25.15793	Africa/Cairo	16545
+		Ashton		ZA	11					-33.83136	20.05595	Africa/Johannesburg	15964
+asara		Asāra		IN	36					29.24714	77.30886	Asia/Kolkata	15959
+		Assa		MA	10					28.60986	-9.42986	Africa/Casablanca	15910
+		Asbury Park		US	NJ					40.22039	-74.01208	America/New_York	15818
+		Ashland		US	MA					42.26121	-71.4634	America/New_York	15802
+asmar		Āsmār		AF	34					35.03333	71.35809	Asia/Kabul	15708
+askale		Aşkale		TR	25					39.92083	40.695	Europe/Istanbul	15462
+		Astraviec		BY	03					54.61378	25.95537	Europe/Minsk	15265
+		Asso		JP	43					33.7	135.41667	Asia/Tokyo	15236
+		Ascot Vale		AU	07					-37.77988	144.92276	Australia/Melbourne	15197
+		Astara		AZ	08					38.45598	48.87498	Asia/Baku	15190
+		Ascheberg		DE	07					51.78333	7.61667	Europe/Berlin	15184
+ascension		Ascensión		BO	08					-15.7	-63.08333	America/La_Paz	14429
+		Ashiya		JP	07					33.87346	130.65392	Asia/Tokyo	14182
+		Astolfo Dutra		BR	15					-21.31528	-42.86222	America/Sao_Paulo	14138
+		Ascope		PE	13					-7.71444	-79.10778	America/Lima	14015
+as suqaylibiyah		As Suqaylibīyah		SY	10					35.36674	36.39359	Asia/Damascus	13920
+assai		Assaí		BR	18					-23.37333	-50.84139	America/Sao_Paulo	13797
+asslar		Aßlar		DE	05					50.59163	8.46273	Europe/Berlin	13772
+ash shamiyah		Ash Shāmīyah		KW	02					29.34722	47.96167	Asia/Kuwait	13762
+ash shallal		Ash Shallāl		SD	42					11.8	34.4	Africa/Khartoum	13638
+		Assenede		BE	VLG					51.22598	3.75085	Europe/Brussels	13495
+		Ashtead		GB	ENG					51.30873	-0.29972	Europe/London	13494
+ascension		Ascensión		MX	06					31.09205	-107.99642	America/Ciudad_Juarez	13456
+asuncion nochixtlan		Asunción Nochixtlán		MX	20					17.4586	-97.22569	America/Mexico_City	13284
+		Asola		IN	07					28.45726	77.18413	Asia/Kolkata	13275
+		Asangaon		IN	16					19.43866	73.30594	Asia/Kolkata	13104
+		Ashti		IN	16					19.37671	76.2252	Asia/Kolkata	13084
+		Ashokapuram		IN	25					11.10173	76.95448	Asia/Kolkata	12993
+		Asperg		DE	01					48.90525	9.13502	Europe/Berlin	12870
+		Ashgrove		AU	04					-27.44552	152.992	Australia/Brisbane	12726
+as		Aš		CZ	81					50.22387	12.19499	Europe/Prague	12683
+		Ashbourne		IE	L					53.51163	-6.39821	Europe/Dublin	12679
+assuefri		Assuéfri		CI	92					7.69973	-2.97847	Africa/Abidjan	12650
+		Askim		NO	13					59.58326	11.16286	Europe/Oslo	12482
+asfarvarin		Asfarvarīn		IR	38					35.93451	49.74908	Asia/Tehran	12371
+		Ashby-de-la-Zouch		GB	ENG					52.74632	-1.4732	Europe/London	12370
+		As Sars		TN	14					36.0764	9.02117	Africa/Tunis	12137
+ashkasham		Ashkāsham		AF	01					36.68333	71.53333	Asia/Kabul	12120
+		Astorga		ES	55					42.45879	-6.05601	Europe/Madrid	12078
+		Aspley		AU	04					-27.36667	153.01667	Australia/Brisbane	12000
+ashti		Āshti		IN	16					18.80519	75.17562	Asia/Kolkata	11972
+		Ashmore		AU	04					-27.98883	153.37647	Australia/Brisbane	11902
+ascencion		Ascención		MX	06					31.1	-107.98333	America/Ciudad_Juarez	11781
+as satwah sharq		As Saţwah Sharq		AE	03					25.23796	55.28678	Asia/Dubai	11619
+		Astanababa		TM	04					37.90206	65.12503	Asia/Ashgabat	11466
+as pontes de garcia rodriguez		As Pontes de García Rodríguez		ES	58					43.45266	-7.85178	Europe/Madrid	11431
+		Asyqata		KZ	10					40.8946	68.3643	Asia/Almaty	11378
+		Ash Shajarah		JO	18					32.64391	35.94175	Asia/Amman	11243
+		Asahi		JP	23					35.03421	136.66436	Asia/Tokyo	11021
+assie koumassi		Assié koumassi		CI	94					6.76966	-4.28954	Africa/Abidjan	10856
+asalem		Asālem		IR	08					37.73312	48.95333	Asia/Tehran	10720
+		Astorga		PH	11					6.90722	125.45583	Asia/Manila	10712
+		Assinovskaya		RU	12					43.24167	45.18194	Europe/Moscow	10270
+		Asahi		JP	06					35.97259	136.12455	Asia/Tokyo	9800
+		Astoria		US	OR					46.18788	-123.83125	America/Los_Angeles	9626
+asyr kakabayew		Aşyr Kakabaýew		TM	03					42.28167	58.71935	Asia/Ashgabat	9603
+		Asten		NL	06					51.40417	5.74861	Europe/Amsterdam	9535
+		As Sanad		TN	30					34.4628	9.26404	Africa/Tunis	9533
+		Aspen Woods		CA	01					51.0428	-114.19275	America/Edmonton	9435
+		Asahi		JP	42					36.94611	137.56	Asia/Tokyo	9380
+astorp		Åstorp		SE	27					56.13566	12.9443	Europe/Stockholm	9215
+		Askarovo		RU	08					53.33332	58.51708	Asia/Yekaterinburg	9208
+		Assaie-kouassikro		CI	94					6.96509	-3.90343	Africa/Abidjan	9180
+		Ascencion		PE	09					-12.78423	-74.98058	America/Lima	9086
+		Asingan		PH	01					16.0051	120.6695	Asia/Manila	8887
+		Asseln		DE	07					51.52829	7.58914	Europe/Berlin	8850
+asagi hisar		Aşağı Hisar		TR	07					36.78238	31.44805	Europe/Istanbul	8832
+as susah		As Sūsah		SY	07					34.53366	40.95819	Asia/Damascus	8797
+ashtian		Āshtīān		IR	34					34.52298	50.00608	Asia/Tehran	8763
+		Asbury Lake		US	FL					30.04913	-81.82149	America/New_York	8700
+ash shihaniyah		Ash Shīḩānīyah		QA	14					25.37088	51.22264	Asia/Qatar	8380
+		Ashbourne		GB	ENG					53.01667	-1.73333	Europe/London	8377
+		Ascurra		BR	26					-26.95528	-49.37556	America/Sao_Paulo	8319
+		Ashland		US	NJ					39.86317	-75.006	America/New_York	8302
+		Assangbadji		CI	82					6.40782	-3.87669	Africa/Abidjan	8240
+ash shuyukh		Ash Shuyūkh		PS	WE					31.57004	35.15606	Asia/Hebron	8151
+		Aspach		DE	01					48.96667	9.4	Europe/Berlin	8131
+		Assis Brasil		BR	01					-10.94139	-69.56694	America/Rio_Branco	8100
+		Ashland		US	WI					46.59244	-90.8838	America/Chicago	8040
+asavleh		Āsāvleh		IR	16					35.29468	47.04331	Asia/Tehran	8009
+as		Ås		NO	01					59.66472	10.79465	Europe/Oslo	7961
+		Ashburton		AU	07					-37.86667	145.08333	Australia/Melbourne	7952
+		Assago		IT	09					45.40887	9.12565	Europe/Rome	7917
+		Ashaghi Guzdak		AZ	01					40.48133	49.6656	Asia/Baku	7900
+		Asikkala		FI	07					61.21667	25.5	Europe/Helsinki	7870
+		Asturias		PH	07					10.5669	123.7161	Asia/Manila	7779
+		Asakusabashi		JP	40					35.69982	139.7841	Asia/Tokyo	7672
+assaoufoue		Assaoufoué		CI	94					6.57675	-4.22405	Africa/Abidjan	7624
+		Assouba		CI	94					5.45956	-3.25653	Africa/Abidjan	7521
+		Ashland		US	VA					37.75903	-77.47998	America/New_York	7503
+assuncao do piaui		Assunção do Piauí		BR	20					-5.86294	-41.04916	America/Fortaleza	7452
+asau		Asău		RO	04					46.44301	26.40036	Europe/Bucharest	7438
+		Asudubi		IN	03					26.02316	90.66583	Asia/Kolkata	7356
+		Assinie-Mafia		CI	94					5.13384	-3.29096	Africa/Abidjan	7338
+		Aspendale		AU	07					-38.02913	145.10266	Australia/Melbourne	7285
+		Asahigaoka		JP	40					35.73458	139.67744	Asia/Tokyo	7259
+		As		BE	VLG					51.00755	5.58453	Europe/Brussels	7250
+asuncion ixtaltepec		Asunción Ixtaltepec		MX	20					16.50328	-95.06045	America/Mexico_City	7203
+astaneh		Āstāneh		IR	34					33.88346	49.35229	Asia/Tehran	7166
+		Ashwood		AU	07					-37.86659	145.10553	Australia/Melbourne	7154
+		Ashoro		JP	12					43.23722	143.54278	Asia/Tokyo	7150
+		Asbach		DE	08					50.66667	7.41667	Europe/Berlin	7060
+as saffaniyah		As Saffānīyah		SA	06					27.97083	48.73	Asia/Riyadh	7014
+		Asola		IT	09					45.22018	10.41214	Europe/Rome	6959
+		Askiz		RU	31					53.13129	90.52821	Asia/Krasnoyarsk	6928
+		Ask		NO	01					60.07131	11.0362	Europe/Oslo	6890
+		Aspen		US	CO					39.1911	-106.81754	America/Denver	6882
+asgharabad		Aşgharābād		IR	28					32.65236	51.48042	Asia/Tehran	6876
+asan khurd		Āsan Khurd		IN	10					29.40445	76.87323	Asia/Kolkata	6873
+		Askino		RU	08					56.08781	56.57818	Asia/Yekaterinburg	6866
+		Asau		WS	11					-13.51963	-172.63784	Pacific/Apia	6643
+		Ashida		JP	26					36.26983	138.31763	Asia/Tokyo	6612
+asvestochori		Asvestochóri		GR	ESYE12					40.64125	23.02528	Europe/Athens	6551
+		Aschheim		DE	02					48.17112	11.71675	Europe/Berlin	6531
+assie akpesse		Assié Akpessé		CI	94					6.46539	-4.33607	Africa/Abidjan	6514
+		Astrakhanka		KZ	03					51.53068	69.79685	Asia/Almaty	6459
+		Aspendale Gardens		AU	07					-38.02277	145.11798	Australia/Melbourne	6427
+aslan duz		Aşlān Dūz		IR	32					39.4439	47.4056	Asia/Tehran	6348
+		Asarganj		IN	34					25.15046	86.68639	Asia/Kolkata	6327
+		Asakawa		JP	08					37.08276	140.41365	Asia/Tokyo	6315
+		Ashukino		RU	47					56.16667	37.95	Europe/Moscow	6310
+asmanabad		Āsmānābād		IR	10					33.8531	46.4613	Asia/Tehran	6280
+		Assesse		BE	WAL					50.36934	5.02204	Europe/Brussels	6279
+		Assoumoukro		CI	94					6.46403	-4.3728	Africa/Abidjan	6248
+aszod		Aszód		HU	16					47.65174	19.4785	Europe/Budapest	6186
+asa		Åsa		SE	06					57.35	12.11667	Europe/Stockholm	6084
+ash shuqayri		Ash Shuqayrī		SA	17					17.13109	42.82674	Asia/Riyadh	6069
+		Assens		DK	21					55.27023	9.90081	Europe/Copenhagen	6050
+		Asentamiento Humano Nicolas de Pierola		PE	15					-11.93573	-76.70611	America/Lima	5800
+		Ascot		AU	04					-27.43154	153.058	Australia/Brisbane	5773
+astakos		Astakós		GR	ESYE23					38.53556	21.08135	Europe/Athens	5719
+		Ash Vale		GB	ENG					51.26449	-0.72347	Europe/London	5686
+		Asuka		JP	28					34.48085	135.82039	Asia/Tokyo	5681
+		Asubulak		KZ	15					49.54026	82.99471	Asia/Almaty	5644
+		Ashburnham		US	MA					42.6362	-71.90785	America/New_York	5643
+		Ashchysay		KZ	10					43.5537	68.89792	Asia/Almaty	5635
+		Ashton-Sandy Spring		US	MD					39.14976	-77.00504	America/New_York	5628
+		Askern		GB	ENG					53.61639	-1.15237	Europe/London	5570
+		Ashmuji Khalsa		IN	12					33.67129	75.07266	Asia/Kolkata	5567
+		Asola		FI	01					60.32973	25.05108	Europe/Helsinki	5522
+		Ascoli Satriano		IT	13					41.20365	15.56646	Europe/Rome	5518
+		Aschau im Chiemgau		DE	02					47.77689	12.32297	Europe/Berlin	5410
+		Assafarge		PT	07					40.15895	-8.43167	Europe/Lisbon	5302
+		Asbury		US	IA					42.51445	-90.75152	America/Chicago	5291
+		Asekeyevo		RU	55					53.57806	52.82172	Asia/Yekaterinburg	5267
+		Ascona		CH	TI					46.15451	8.77327	Europe/Zurich	5084
+asini		Asíni		GR	ESYE25					37.54431	22.86435	Europe/Athens	5077
+		Assikoun		CI	82					6.4175	-3.88306	Africa/Abidjan	5029
+		Askiz		RU	31					53.13722	90.42833	Asia/Krasnoyarsk	4977
+		Astene		BE	VLG					50.98512	3.56654	Europe/Brussels	4935
+		Asham		IN	12					34.25171	74.62594	Asia/Kolkata	4841
+		Ash Shamli		SA	13					26.8577	40.32947	Asia/Riyadh	4830
+		Asram		IR	35					36.60642	53.23925	Asia/Tehran	4712
+		Ashland City		US	TN					36.27422	-87.06417	America/Chicago	4649
+		Assanou		CI	98					6.99442	-5.15835	Africa/Abidjan	4643
+		Ashtonfield		AU	02					-32.77331	151.60583	Australia/Sydney	4630
+		Asper		BE	VLG					50.9137	3.65126	Europe/Brussels	4523
+		Asientos		MX	01					22.23806	-102.08929	America/Mexico_City	4517
+		Askola		FI	01					60.53333	25.6	Europe/Helsinki	4515
+		Assikoa		CI	82					5.99326	-3.80923	Africa/Abidjan	4489
+		Ashdown		US	AR					33.67429	-94.13131	America/Chicago	4479
+asagierhaci		Aşağıerhacı		TR	88					39.88565	44.0838	Europe/Istanbul	4392
+asbach-baumenheim		Asbach-Bäumenheim		DE	02					48.68333	10.81667	Europe/Berlin	4346
+		Astghadzor		AM	04					40.12231	45.35553	Asia/Yerevan	4311
+assling		Aßling		DE	02					47.99297	12.00643	Europe/Berlin	4288
+ash-shaqiq		Ash-Shaqīq		SA	17					17.7219	42.0255	Asia/Riyadh	4275
+ash-shubak		Ash-Shūbak		JO	19					30.51909	35.55773	Asia/Amman	4275
+		Astigarraga		ES	59					43.28174	-1.94634	Europe/Madrid	4254
+		Aston Clinton		GB	ENG					51.8002	-0.7254	Europe/London	4216
+		Ashville		US	OH					39.71562	-82.95296	America/New_York	4190
+asopos		Asopós		GR	ESYE25					36.72986	22.85455	Europe/Athens	4164
+assuncao		Assunção		BR	17					-7.07444	-36.73111	America/Fortaleza	4152
+asotthalom		Ásotthalom		HU	06					46.19875	19.78334	Europe/Budapest	4134
+		Asciano		IT	16					43.23232	11.56655	Europe/Rome	4114
+		Assonet		US	MA					41.79594	-71.06782	America/New_York	4084
+		Askersund		SE	15					58.87988	14.9023	Europe/Stockholm	3997
+		Assentoft		DK	18					56.4421	10.1517	Europe/Copenhagen	3985
+		Assoro		IT	15					37.6221	14.4181	Europe/Rome	3958
+		Ashland		US	MO					38.77448	-92.25713	America/Chicago	3865
+		Asolo		IT	20					45.78854	11.91701	Europe/Rome	3852
+		Ashburn		US	GA					31.70601	-83.65322	America/New_York	3820
+		Assindi		CI	92					7.46572	-3.33657	Africa/Abidjan	3799
+		Ashmont		AU	02					-35.12491	147.33172	Australia/Sydney	3787
+ashar		Āshār		IR	04					26.679	61.6705	Asia/Tehran	3786
+		Assisi		IT	18					43.06671	12.62109	Europe/Rome	3732
+astileu		Aştileu		RO	05					47.03333	22.38333	Europe/Bucharest	3728
+		Asiago		IT	20					45.87588	11.51223	Europe/Rome	3683
+		Ashcroft		AU	02					-33.91598	150.89985	Australia/Sydney	3621
+asseolie		Asseolié		CI	82					6.18806	-3.63671	Africa/Abidjan	3540
+		Assakra		CI	81					6.39525	-4.89361	Africa/Abidjan	3529
+asara		Āsara		IN	16					20.05901	78.01258	Asia/Kolkata	3449
+		Assam Jawa		MY	12					3.30126	101.28754	Asia/Kuala_Lumpur	3380
+assue un		Assué Un		CI	94					5.13134	-3.00332	Africa/Abidjan	3376
+		Ascain		FR	75					43.34595	-1.62118	Europe/Paris	3365
+		Asseudji		CI	82					6.32867	-3.93577	Africa/Abidjan	3353
+		Ashhurst		NZ	F3					-40.29108	175.75471	Pacific/Auckland	3350
+		Asquith		AU	02					-33.68705	151.1163	Australia/Sydney	3347
+		Asso		IT	09					45.86061	9.2673	Europe/Rome	3347
+		Ashburton		GB	ENG					50.51559	-3.75572	Europe/London	3346
+		Ashotsk		AM	07					41.0377	43.85843	Asia/Yerevan	3325
+		Asahimachi		JP	12					44.10045	142.357	Asia/Tokyo	3293
+assiros		Ássiros		GR	ESYE12					40.82106	23.03137	Europe/Athens	3290
+		Ashitkovo		RU	47					55.45173	38.59518	Europe/Moscow	3285
+		Ashbury		AU	02					-33.89785	151.1196	Australia/Sydney	3285
+		Askam in Furness		GB	ENG					54.18718	-3.20467	Europe/London	3274
+		Ascot Park		AU	05					-34.99175	138.55768	Australia/Adelaide	3246
+		Asten		AT	04					48.21941	14.41784	Europe/Vienna	3214
+		Assouakro		CI	94					6.96687	-4.00974	Africa/Abidjan	3195
+asse-assasso		Assé-Assasso		CI	94					6.74696	-4.25821	Africa/Abidjan	3195
+		Ashurst		GB	ENG					50.93236	-0.32375	Europe/London	3185
+		Ascheberg		DE	10					54.15027	10.34552	Europe/Berlin	3178
+		Asendorf		DE	06					52.77219	9.00489	Europe/Berlin	3108
+asnaes		Asnæs		DK	20					55.81229	11.50129	Europe/Copenhagen	3048
+asir		Asīr		IR	07					27.72355	52.6653	Asia/Tehran	3042
+		Ascot Park		NZ	G2					-41.11827	174.8702	Pacific/Auckland	2980
+asgardstrand		Åsgårdstrand		NO	20					59.34938	10.46948	Europe/Oslo	2959
+		Aschau am Inn		DE	02					48.19845	12.35003	Europe/Berlin	2907
+		Ashby		US	MA					42.67787	-71.82035	America/New_York	2895
+		Astheim		DE	05					49.93556	8.38167	Europe/Berlin	2850
+assie-kokore		Assié-Kokore		CI	94					6.77508	-4.31591	Africa/Abidjan	2833
+aspich		Āspīch		IR	04					27.31628	62.3974	Asia/Tehran	2819
+asannagar		Āsānnagar		BD	82					23.74437	89.03825	Asia/Dhaka	2774
+assarekro		Assarékro		CI	94					6.55759	-4.41626	Africa/Abidjan	2768
+		Ash		GB	ENG					51.27883	1.27974	Europe/London	2767
+		Aspinwall		US	PA					40.49146	-79.90477	America/New_York	2763
+		Ashland		US	PA					40.78175	-76.34578	America/New_York	2734
+		Ashley		US	PA					41.21036	-75.89659	America/New_York	2726
+		Astwood Bank		GB	ENG					52.25993	-1.93754	Europe/London	2717
+		Asturga		PH	06					11.25449	122.8018	Asia/Manila	2702
+		Askaniya-Nova		UA	08					46.45406	33.87128	Europe/Kyiv	2696
+		Ascot		AU	08					-31.93818	115.92258	Australia/Perth	2674
+		Ashburton		ZA	02					-29.66664	30.45502	Africa/Johannesburg	2659
+asnieres-sur-oise		Asnières-sur-Oise		FR	11					49.13369	2.35551	Europe/Paris	2631
+		Assengou		CI	90					7.66935	-5.52512	Africa/Abidjan	2617
+asuncion ocotlan		Asunción Ocotlán		MX	20					16.76053	-96.72116	America/Mexico_City	2580
+		Ashland		US	NE					41.03916	-96.36835	America/Chicago	2558
+aseda		Åseda		SE	12					57.1701	15.3443	Europe/Stockholm	2557
+		Ashby		AU	08					-31.73255	115.79768	Australia/Perth	2548
+astros		Ástros		GR	ESYE25					37.40395	22.72118	Europe/Athens	2474
+astromeritis		Astromerítis		CY	04					35.14096	33.03793	Asia/Nicosia	2463
+		Aspatria		GB	ENG					54.76574	-3.32783	Europe/London	2454
+		Asfordby		GB	ENG					52.76331	-0.95856	Europe/London	2446
+		Aspindza		GE	72					41.57314	43.24842	Asia/Tbilisi	2425
+asprovalta		Asproválta		GR	ESYE12					40.73049	23.7118	Europe/Athens	2405
+		Ashington		GB	ENG					50.93312	-0.39087	Europe/London	2403
+		Astrashytski Haradok		BY	05					54.0651	27.695	Europe/Minsk	2390
+		Assiniboia		CA	11					49.63336	-105.98446	America/Regina	2389
+		Aslanapa		TR	43					39.21581	29.8699	Europe/Istanbul	2388
+		Asciano		IT	16					43.75159	10.46506	Europe/Rome	2363
+		Aspen Ridge		CA	11					52.17769	-106.55203	America/Regina	2321
+		Ashville		US	AL					33.83704	-86.25442	America/Chicago	2256
+		Ashburton		US	MD					39.32823	-76.6717	America/New_York	2243
+asagiisikli		Aşağıışıklı		TR	65					39.05251	43.34683	Europe/Istanbul	2240
+as sawiyah		As Sāwiyah		PS	WE					32.08537	35.25782	Asia/Hebron	2236
+assemanou		Assémanou		CI	81					6.78906	-3.75687	Africa/Abidjan	2215
+		Aston-on-Trent		GB	ENG					52.86172	-1.38642	Europe/London	2160
+		Ashford		US	AL					31.18296	-85.23632	America/Chicago	2158
+asarcik		Asarcık		TR	55					41.03556	36.23556	Europe/Istanbul	2154
+		Asan-Maina Village		GU	AS					13.47215	144.71654	Pacific/Guam	2137
+		Ash		GB	ENG					52.95	-2.65	Europe/London	2108
+		Assamstadt		DE	01					49.42806	9.68611	Europe/Berlin	2098
+		Aspremont		FR	93					43.78342	7.24406	Europe/Paris	2074
+		Assikasso		CI	94					7.08556	-3.21694	Africa/Abidjan	2030
+		Astaffort		FR	75					44.06337	0.6512	Europe/Paris	2020
+asopas		Āsopās		IR	07					30.6427	52.3995	Asia/Tehran	2016
+asagiokcular		Aşağıokçular		TR	31					36.17802	36.14033	Europe/Istanbul	2008
+aszalo		Aszaló		HU	04					48.21667	20.96667	Europe/Budapest	2008
+asvanyraro		Ásványráró		HU	09					47.82733	17.49418	Europe/Budapest	1985
+		Ashland		US	AL					33.27373	-85.83607	America/Chicago	1983
+		Assuako		CI	92					7.41421	-2.99743	Africa/Abidjan	1974
+		Aschach an der Donau		AT	04					48.36458	14.02044	Europe/Vienna	1933
+ash shaykh sa'd		Ash Shaykh Sa‘d		PS	WE					31.73721	35.25742	Asia/Hebron	1932
+		Ascot		AU	07					-36.7	144.33333	Australia/Melbourne	1926
+		Astatula		US	FL					28.70972	-81.73285	America/New_York	1917
+assos		Ássos		GR	ESYE25					37.93955	22.82223	Europe/Athens	1916
+		Assoum		CI	92					9.19042	-3.09302	Africa/Abidjan	1908
+as surrah		Aş Şūrrah		PS	WE					31.47097	34.99897	Asia/Hebron	1896
+aspasia		Aspásia		BR	27					-20.15889	-50.72722	America/Sao_Paulo	1873
+		Ashwell		GB	ENG					52.03866	-0.15398	Europe/London	1870
+		Askisto		FI	01					60.28141	24.78361	Europe/Helsinki	1849
+		Aschau im Zillertal		AT	07					47.26613	11.89536	Europe/Vienna	1840
+aschileu dorna		Aşchileu Dorna		RO	13					46.98333	23.48333	Europe/Bucharest	1831
+		Assuikro		CI	81					7.08582	-5.38831	Africa/Abidjan	1831
+		Ashfield		US	MA					42.52647	-72.78843	America/New_York	1831
+assounvoue		Assounvouè		CI	81					6.48364	-4.97957	Africa/Abidjan	1822
+		Aspang Markt		AT	03					47.55	16.08333	Europe/Vienna	1816
+		Asson		FR	75					43.1407	-0.25562	Europe/Paris	1810
+		Asendorf		DE	06					53.29266	9.97905	Europe/Berlin	1809
+aserrio de gariche		Aserrío de Gariché		PA	02					8.48641	-82.78932	America/Panama	1804
+assueti		Assuéti		CI	81					7.17852	-3.9292	Africa/Abidjan	1782
+		Asanovo		RU	08					54.89418	55.49083	Asia/Yekaterinburg	1764
+asenjan		Asenjān		IR	33					37.9535	46.2308	Asia/Tehran	1745
+asagikuepkiran		Aşağıküpkıran		TR	04					39.70383	43.0561	Europe/Istanbul	1740
+assuetya		Assuétya		CI	92					7.6	-3.0	Africa/Abidjan	1738
+ash shuhada'		Ash Shuhadā’		PS	WE					32.42949	35.27112	Asia/Hebron	1727
+		Ashford		US	WI					43.58694	-88.37066	America/Chicago	1725
+		Aspelt		LU	ES					49.52278	6.22472	Europe/Luxembourg	1710
+asse ngatakro		Assé Ngatakro		CI	81					7.05764	-5.09494	Africa/Abidjan	1708
+asele		Åsele		SE	23					64.16026	17.34762	Europe/Stockholm	1706
+		Aschbach Markt		AT	03					48.07234	14.75395	Europe/Vienna	1703
+ashil'ta		Ashil’ta		RU	17					42.77042	46.72992	Europe/Moscow	1700
+		Asparetto		IT	20					45.21991	11.18263	Europe/Rome	1688
+		Aschach an der Steyr		AT	04					48.01312	14.33544	Europe/Vienna	1678
+		Assika-Kpolessou		CI	81					6.89379	-4.36789	Africa/Abidjan	1664
+		Assakra		CI	90					7.69433	-5.46139	Africa/Abidjan	1660
+assinze		Assinzé		CI	81					6.5348	-5.14197	Africa/Abidjan	1642
+		Askyaran		AZ	64					39.9391	46.83161	Asia/Baku	1639
+		Aspen Gardens		CA	01					53.475	-113.54444	America/Edmonton	1638
+		Aschau		AT	07					47.26667	11.9	Europe/Vienna	1634
+asco		Ascó		ES	56					41.18333	0.56667	Europe/Madrid	1625
+		Aspelare		BE	VLG					50.84189	3.95743	Europe/Brussels	1622
+		Assahara		CI	94					6.66643	-4.49775	Africa/Abidjan	1610
+aszar		Ászár		HU	12					47.51166	18.0015	Europe/Budapest	1610
+		Assat		FR	75					43.24923	-0.30018	Europe/Paris	1592
+		Asuaju de Sus		RO	25					47.56667	23.18333	Europe/Bucharest	1585
+asagi karaman		Aşağı Karaman		TR	07					36.91159	30.57285	Europe/Istanbul	1577
+as		Ås		SE	07					63.25	14.56667	Europe/Stockholm	1572
+		Aslockton		GB	ENG					52.95299	-0.897	Europe/London	1571
+		Asmundtorp		SE	27					55.88333	12.93333	Europe/Stockholm	1563
+		Ashcroft		CA	02					50.72372	-121.28207	America/Vancouver	1558
+		Astor		US	FL					29.16248	-81.52535	America/New_York	1556
+ash sha'm		Ash Sha‘m		AE	05					26.0279	56.08352	Asia/Dubai	1550
+		Assakro		CI	90					7.88501	-5.56242	Africa/Abidjan	1543
+asagi kocayatak		Aşağı Kocayatak		TR	07					36.90992	30.95883	Europe/Istanbul	1530
+		Ascha		DE	02					49.0	12.63333	Europe/Berlin	1517
+		Assent		BE	VLG					50.95187	5.01473	Europe/Brussels	1504
+		Assika-Kayabo		CI	81					6.87023	-4.4001	Africa/Abidjan	1501
+		Ashaway		US	RI					41.42343	-71.78562	America/New_York	1485
+		Askeriye		TR	15					37.75097	30.35731	Europe/Istanbul	1480
+		Assabonou		CI	81					7.26325	-5.10548	Africa/Abidjan	1471
+		Assenois		BE	WAL					49.80244	5.46371	Europe/Brussels	1471
+		Assas		FR	76					43.70278	3.9	Europe/Paris	1471
+asserac		Assérac		FR	52					47.42925	-2.39062	Europe/Paris	1466
+		Ash Grove		US	MO					37.31533	-93.5852	America/Chicago	1466
+assenze		Assenzé		CI	90					7.69169	-5.5483	Africa/Abidjan	1464
+		Ashgill		GB	SCT					55.73119	-3.93019	Europe/London	1460
+		Aseri		EE	08					59.45256	26.87163	Europe/Tallinn	1439
+		Ashford		IE	L					53.00833	-6.11139	Europe/Dublin	1425
+assuame		Assuamé		CI	94					7.16638	-3.20761	Africa/Abidjan	1424
+asagi kuembet		Aşağı Kümbet		TR	84					40.14791	43.13715	Europe/Istanbul	1424
+		Assens		DK	19					56.67604	10.06238	Europe/Copenhagen	1422
+		Ashton Keynes		GB	ENG					51.64521	-1.93232	Europe/London	1400
+asagiyakacik		Aşağıyakacık		TR	09					38.08636	28.49143	Europe/Istanbul	1397
+		Assomlan		CI	94					5.20039	-3.29555	Africa/Abidjan	1393
+asopia		Asopía		GR	ESYE24					38.29882	23.50189	Europe/Athens	1375
+		Aston		GB	ENG					51.72501	-1.50805	Europe/London	1374
+		Asteasu		ES	59					43.19436	-2.09818	Europe/Madrid	1371
+		Ashigakubo		JP	34					35.9774	139.13592	Asia/Tokyo	1362
+		Ashley		US	OH					40.40895	-82.95546	America/New_York	1361
+		Asigliano Vercellese		IT	12					45.26146	8.40853	Europe/Rome	1355
+		Assembo		CI	81					7.16903	-5.004	Africa/Abidjan	1350
+		Ashaur		IN	23					31.02614	75.86653	Asia/Kolkata	1349
+		Ashnak		AM	01					40.33069	43.91669	Asia/Yerevan	1346
+asara		Āsārā		IR	44					36.03705	51.19468	Asia/Tehran	1339
+asbro		Åsbro		SE	15					59.0	15.05	Europe/Stockholm	1321
+		Aspiran		FR	76					43.56586	3.45031	Europe/Paris	1311
+		Asvieja		BY	07					56.0147	28.11049	Europe/Minsk	1300
+asagi kuenguet		Aşağı Küngüt		AZ	47					41.06496	47.25455	Asia/Baku	1298
+		Assouakro		CI	90					7.42647	-5.09685	Africa/Abidjan	1293
+		Ashfield		AU	08					-31.91721	115.93796	Australia/Perth	1292
+		Asotin		US	WA					46.33933	-117.04821	America/Los_Angeles	1282
+ashan		Āshān		IR	33					37.5006	46.2969	Asia/Tehran	1279
+		Ashanagro Koto		PK	03					34.10773	72.24517	Asia/Karachi	1275
+		Assikro		CI	81					6.64759	-3.89266	Africa/Abidjan	1266
+asimion		Asímion		GR	ESYE43					35.04321	25.09277	Europe/Athens	1259
+		Ashland		US	IL					39.88783	-90.00789	America/Chicago	1256
+asagi		Aşağı		TR	88					40.05466	43.66165	Europe/Istanbul	1245
+asprokhoma		Asprókhoma		GR	ESYE25					37.04778	22.07484	Europe/Athens	1244
+		Ashland		US	NH					43.69535	-71.63063	America/New_York	1244
+		Assabli-Komenankro		CI	81					7.2929	-4.20776	Africa/Abidjan	1237
+		Assiasso		CI	92					7.91279	-3.2381	Africa/Abidjan	1234
+		Astrakhanka		UA	26					46.95047	35.6537	Europe/Kyiv	1223
+		Assuamakro		CI	92					7.18944	-3.03083	Africa/Abidjan	1223
+		Astapa		MX	27					17.7814	-92.84946	America/Mexico_City	1215
+assinze		Assinzé		CI	82					5.78078	-4.79612	Africa/Abidjan	1213
+		Asbestovskiy		RU	71					57.75574	61.39672	Asia/Yekaterinburg	1209
+		Ascea		IT	04					40.14082	15.18583	Europe/Rome	1199
+		Asnyezhytsy		BY	01					52.1891	26.1299	Europe/Minsk	1185
+		Astudillo		ES	55					42.1933	-4.29394	Europe/Madrid	1185
+		Aspach-le-Haut		FR	44					47.77653	7.13145	Europe/Paris	1180
+		Ashill		GB	ENG					52.60435	0.78574	Europe/London	1172
+ascheres-le-marche		Aschères-le-Marché		FR	24					48.11008	2.00725	Europe/Paris	1166
+		Assoumou-Kouassikro		CI	81					7.58642	-3.7868	Africa/Abidjan	1161
+		Assengoukpri		CI	90					7.75806	-4.88699	Africa/Abidjan	1157
+		Aspet		FR	76					43.01487	0.80088	Europe/Paris	1154
+asfestan		Asfestān		IR	33					37.9342	47.6001	Asia/Tehran	1146
+		Ashford		AU	05					-34.94859	138.57457	Australia/Adelaide	1140
+assekouamekro		Assékouamékro		CI	81					6.3894	-5.16573	Africa/Abidjan	1139
+asagi karafakili		Aşağı Karafakılı		TR	31					36.77885	36.55776	Europe/Istanbul	1138
+		Askeaton		IE	M					52.59972	-8.97556	Europe/Dublin	1137
+		Aspach-le-Bas		FR	44					47.76135	7.15104	Europe/Paris	1131
+astypalaia		Astypálaia		GR	ESYE42					36.55	26.35	Europe/Athens	1129
+asagi begdes		Aşağı Beğdeş		TR	63					36.81472	38.91917	Europe/Istanbul	1119
+		Assumption		US	IL					39.52032	-89.04897	America/Chicago	1116
+		Assimpao		KM	01					-12.23306	44.31972	Indian/Comoro	1112
+		Ashaghi Aghjakand		AZ	21					40.41792	46.56478	Asia/Baku	1100
+as		Ås		SE	24					63.36667	16.58333	Europe/Stockholm	1097
+		Astoria		US	IL					40.22754	-90.35957	America/Chicago	1086
+		Asherton		US	TX					28.44193	-99.76033	America/Chicago	1084
+		Asselfingen		DE	01					48.52959	10.19166	Europe/Berlin	1075
+ashnestan		Āshnestān		IR	38					36.2855	50.1836	Asia/Tehran	1068
+		Ash Flat		US	AR					36.22396	-91.60848	America/Chicago	1064
+		Assafou		CI	81					6.73429	-5.04775	Africa/Abidjan	1056
+asnieres-sur-nouere		Asnières-sur-Nouère		FR	75					45.71075	0.04729	Europe/Paris	1052
+		Ashton		US	ID					44.07158	-111.44829	America/Boise	1051
+		Asparn an der Zaya		AT	03					48.58333	16.5	Europe/Vienna	1048
+asagidere		Aşağıdere		TR	84					40.17644	43.1439	Europe/Istanbul	1045
+asseyokro		Asséyokro		CI	97					7.66973	-5.74023	Africa/Abidjan	1035
+		Aspach		FR	44					47.64234	7.23353	Europe/Paris	1030
+askos		Askós		GR	ESYE12					40.74946	23.38755	Europe/Athens	1014
+asmali		Asmalı		TR	81					36.75665	35.53346	Europe/Istanbul	1011
+		Askainen		FI	02					60.56667	21.86667	Europe/Helsinki	1004
+asuncion		Asunción		PE	06					-7.32349	-78.51858	America/Lima	940
+		Asia		PE	15					-12.7794	-76.55666	America/Lima	890
+		Aspermont		US	TX					33.13343	-100.22733	America/Chicago	868
+		Ashland		US	KS					37.18864	-99.76568	America/Chicago	816
+		Ashley		US	ND					46.03414	-99.3715	America/Chicago	726
+		Astacinga		MX	30					18.569	-97.10376	America/Mexico_City	723
+		Asperhofen		AT	03					48.24583	15.92606	Europe/Vienna	617
+asuncion tlacolulita		Asunción Tlacolulita		MX	20					16.30011	-95.72667	America/Mexico_City	540
+		Ashland		US	MS					34.83287	-89.1759	America/Chicago	538
+		Assolo		IT	14					39.80915	8.91932	Europe/Rome	434
+		Asigliano Veneto		IT	20					45.30469	11.4464	Europe/Rome	406
+		Asuni		IT	14					39.87101	8.94603	Europe/Rome	355
+		Asturianos		ES	55					42.05201	-6.4894	Europe/Madrid	327
+		Aspariegos		ES	55					41.67458	-5.59955	Europe/Madrid	306
+		Aspa		ES	56					41.49472	0.67277	Europe/Madrid	273
+		Asau Village		TV	VAI					-7.49026	178.68016	Pacific/Funafuti	250
+		Asquipata		PE	05					-14.055	-73.91	America/Lima	178
+asprangeloi		Asprángeloi		GR	ESYE21					39.82328	20.72862	Europe/Athens	165
+		Ascrea		IT	07					42.19763	12.99457	Europe/Rome	142
+		Ash Shawbak		JO	19					30.52134	35.57135	Asia/Amman	50
+ash shawati		Ash Shawātī		YE	15					16.78314	43.81265	Asia/Aden	25
+as surah as saghirah		Aş Şūrah aş Şaghīrah		SY	05					33.03247	36.5742	Asia/Damascus	0
+ash shihr		Ash Shiḩr		YE	04					14.76026	49.60537	Asia/Aden	0
+		Ash Shuqayrah		YE	25					13.13452	43.78636	Asia/Aden	0
+as suwayda		As Suwaydā		YE	24					13.78694	45.2304	Asia/Aden	0
+		Ash Sharyah		YE	20					14.35659	45.02244	Asia/Aden	0
+as salasil		As Salāsil		YE	04					16.47959	48.83153	Asia/Aden	0
+as suq al jadid		As Sūq al Jadīd		YE	19					15.82496	44.06204	Asia/Aden	0
+as sudah		As Sūdah		YE	19					15.95861	43.78083	Asia/Aden	0
+as sayyani		As Sayyānī		YE	23					13.84266	44.17395	Asia/Aden	0
+as sawma`ah		Aş Şawma‘ah		YE	20					14.08505	45.80101	Asia/Aden	0
+as sawadiyah		As Sawādīyah		YE	20					14.30113	45.22148	Asia/Aden	0
+as salif		Aş Şalīf		YE	08					15.30755	42.67107	Asia/Aden	0
+as sa`id		Aş Şa‘īd		YE	05					14.33011	46.87292	Asia/Aden	0
+as safaqayn		Aş Şafaqayn		YE	10					15.37922	43.42046	Asia/Aden	0
+		As Saddah		YE	23					14.1221	44.42139	Asia/Aden	0
+ash shaykh `uthman		Ash Shaykh ‘Uthmān		YE	02					12.87678	44.99309	Asia/Aden	0
+ash shatt		Ash Shaţţ		YE	24					12.89357	44.03571	Asia/Aden	0
+ash shahil		Ash Shāhil		YE	22					15.86656	43.40495	Asia/Aden	0
+ash shaghadirah		Ash Shaghādirah		YE	22					15.62	43.52056	Asia/Aden	0
+asdas		Asdās		YE	14					15.76601	45.08151	Asia/Aden	0
+ash shaykhan		Ash Shaykhān		IQ	15					36.69595	43.35202	Asia/Baghdad	0
+as salman		As Salmān		IQ	03					30.50464	44.53943	Asia/Baghdad	0
+asadiyeh		Asadīyeh		IR	41					32.9428	59.71998	Asia/Tehran	0
+as sab` biyar		As Sab‘ Biyār		SY	08					33.77974	37.68357	Asia/Damascus	0
+		As Sukhnah		SY	11					34.88533	38.8711	Asia/Damascus	0
+as sisniyah		As Sīsnīyah		SY	14					34.78108	36.14298	Asia/Damascus	0
+as sawda		As Sawdā		SY	14					34.98151	35.94414	Asia/Damascus	0
+as safsafah		Aş Şafşāfah		SY	14					34.73481	36.05318	Asia/Damascus	0
+		As Sabkhah		SY	04					35.81182	39.26268	Asia/Damascus	0
+as si`in		As Si‘in		SY	10					35.26375	37.37402	Asia/Damascus	0
+		Ash Shaykh Badr		SY	14					34.99174	36.0835	Asia/Damascus	0
+		Ash Shajarah		SY	06					32.77411	35.88202	Asia/Damascus	0
+ash shaddadah		Ash Shaddādah		SY	01					36.05756	40.73478	Asia/Damascus	0
+ash shunah al janubiyah		Ash Shūnah al Janūbīyah		JO	02					31.8915	35.6178	Asia/Amman	0
+as subayhi		Aş Şubayḩī		JO	02					32.14844	35.70535	Asia/Amman	0
+ash shunah ash shamaliyah		Ash Shūnah ash Shamālīyah		JO	18					32.62023	35.61451	Asia/Amman	0
+asagipinarbasi		Aşağıpınarbaşı		TR	71					38.03833	32.60083	Europe/Istanbul	0
+asagicigil		Aşağıçiğil		TR	71					38.0515	31.86379	Europe/Istanbul	0
+		As Sukhnah		YE	08					14.79408	43.4362	Asia/Aden	0
+as sararah		Aş Şarārah		YE	19					15.79449	43.86997	Asia/Aden	0
+		Aslam		YE	22					16.05961	43.32745	Asia/Aden	0
+		Asan Kumbang		ID	01					5.30424	96.02744	Asia/Jakarta	0
+asaina		Asainā		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.88857	80.33588	Asia/Kathmandu	0
+		Asa		KZ	17					43.03735	71.14737	Asia/Almaty	0
+		Asera		ID	22					-3.4746	122.0669	Asia/Makassar	0
+		Asembagus		ID	08					-7.7507	114.2101	Asia/Jakarta	0
+		Askira		NG	27					10.65086	12.90883	Africa/Lagos	0
+		Assoul		MA	08					31.95286	-5.20812	Africa/Casablanca	0
+		Assads		MA	09					30.23	-8.86	Africa/Casablanca	0
+		Astwood		GB	ENG					52.1	-0.6	Europe/London	0
+		Astwick		GB	ENG					52.0323	-0.23127	Europe/London	0
+		Astley		GB	ENG					52.76667	-2.7	Europe/London	0
+		Aspley Guise		GB	ENG					52.01199	-0.633	Europe/London	0
+		Askham Richard		GB	ENG					53.92491	-1.18481	Europe/London	0
+		Ashwell		GB	ENG					52.71298	-0.71969	Europe/London	0
+		Ashley		GB	ENG					53.35	-2.33333	Europe/London	0
+		Assango		AO	06					-10.98158	14.41069	Africa/Luanda	0
+asuncion		Asunción		EC	03					-1.66494	-79.03916	America/Guayaquil	0
+ascazubi		Ascázubi		EC	18					-0.08333	-78.29314	America/Guayaquil	0
+		Asillo		PE	21					-14.78661	-70.35401	America/Lima	0
+		Asgat		MN	09					49.51082	96.79944	Asia/Hovd	0
+		Askvoll		NO	46					61.34673	5.06224	Europe/Oslo	0
+		Asine		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.20689	87.09191	Asia/Kathmandu	0
+		Asladi		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04285	80.50796	Asia/Kathmandu	0
+		Asuwagada		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0064	80.50074	Asia/Kathmandu	0
+		Asauje		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.76914	81.63276	Asia/Kathmandu	0
+		Asauje		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.76215	81.86162	Asia/Kathmandu	0
+		Asare		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.92362	81.87286	Asia/Kathmandu	0
+		Asureni		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.77461	81.71503	Asia/Kathmandu	0
+		Asikanda		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.02207	81.50399	Asia/Kathmandu	0
+		Asaraghat		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.94284	81.44102	Asia/Kathmandu	0
+		Aspari		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.05824	82.3644	Asia/Kathmandu	0
+		Aspara		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.06296	82.35781	Asia/Kathmandu	0
+		Asurkot		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.0053	82.99339	Asia/Kathmandu	0
+		Asurkot		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.99641	82.99682	Asia/Kathmandu	0
+		Asurkot		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.00066	83.00166	Asia/Kathmandu	0
+		Asare		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.12819	82.0456	Asia/Kathmandu	0
+		Asani		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.89362	82.39279	Asia/Kathmandu	0
+		Asare		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.02991	82.51964	Asia/Kathmandu	0
+		Asarkot		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.19074	82.27787	Asia/Kathmandu	0
+		Aswara		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.14443	82.26032	Asia/Kathmandu	0
+		Aswara		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13816	82.2618	Asia/Kathmandu	0
+		Aswara		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13038	82.26085	Asia/Kathmandu	0
+		Asigada		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.79804	80.47161	Asia/Kathmandu	0
+		Asare		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.78518	85.08346	Asia/Kathmandu	0
+		Asare		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.78032	85.09695	Asia/Kathmandu	0
+		Asubang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.94433	84.96083	Asia/Kathmandu	0
+		Asap		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.74138	84.89424	Asia/Kathmandu	0
+		Asap		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.73619	84.89106	Asia/Kathmandu	0
+		Asaredanda		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.97107	83.03045	Asia/Kathmandu	0
+		Askot		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.90811	87.30066	Asia/Kathmandu	0
+		Asare		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.59591	86.09941	Asia/Kathmandu	0
+		Asthala		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64138	86.22502	Asia/Kathmandu	0
+		Asura		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.00872	80.84135	Asia/Kathmandu	0
+		Asturi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.29916	83.38813	Asia/Kathmandu	0
+		Asare		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.30353	83.20162	Asia/Kathmandu	0
+		Asrang		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.00638	84.72633	Asia/Kathmandu	0
+		Asare Kharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.45662	83.03742	Asia/Kathmandu	0
+		Asikot		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.93754	84.53069	Asia/Kathmandu	0
+		Ashokbari		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.02925	84.67338	Asia/Kathmandu	0
+		Ashrapani		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.02648	84.69388	Asia/Kathmandu	0
+		Aslebchaur		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.9847	83.47354	Asia/Kathmandu	0
+		Asewagaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.99768	83.48813	Asia/Kathmandu	0
+		Aslen		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.98859	83.5222	Asia/Kathmandu	0
+		Ashetar		NP	1	Ilam	इलाम	Koshi	कोशी	26.81597	87.66693	Asia/Kathmandu	0
+		Asare		NP	1	Ilam	इलाम	Koshi	कोशी	27.002	88.06869	Asia/Kathmandu	0
+		Asauje		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.32218	83.39056	Asia/Kathmandu	0
+		Asalebesi		NP	1	Ilam	इलाम	Koshi	कोशी	26.89879	88.00185	Asia/Kathmandu	0
+		Asmukhi		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.3057	83.40572	Asia/Kathmandu	0
+		Asarekharka		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.93888	81.95917	Asia/Kathmandu	0
+		Asare		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.92929	81.96961	Asia/Kathmandu	0
+		Asauji Marya		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	29.09181	82.4038	Asia/Kathmandu	0
+		Assibighe		NP	1	Jhapa	झापा	Koshi	कोशी	26.52312	88.06024	Asia/Kathmandu	0
+		Asnera		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.71446	81.00429	Asia/Kathmandu	0
+		Asneri		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.50545	81.10332	Asia/Kathmandu	0
+		Asneri		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.50258	81.09578	Asia/Kathmandu	0
+		Asneri		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.50061	81.09825	Asia/Kathmandu	0
+		Ashapur		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.88841	80.34639	Asia/Kathmandu	0
+		Ashara		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.68735	82.98096	Asia/Kathmandu	0
+		Asanhara		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.62006	82.74015	Asia/Kathmandu	0
+		Asuraina		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.49206	83.21801	Asia/Kathmandu	0
+		Astam		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.29651	83.90701	Asia/Kathmandu	0
+		Asauje		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.31235	83.49297	Asia/Kathmandu	0
+		Astha Karki Tol		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.20067	84.0107	Asia/Kathmandu	0
+		Asan		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.70824	85.31348	Asia/Kathmandu	0
+		Asanchuli		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.3876	85.49212	Asia/Kathmandu	0
+		Asawala		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.95887	86.77174	Asia/Kathmandu	0
+		Ashoktol		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.89287	85.72699	Asia/Kathmandu	0
+		Asilkharka		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.66732	84.99488	Asia/Kathmandu	0
+		Asuro		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37396	80.39412	Asia/Kathmandu	0
+		Asuro		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.37812	80.38725	Asia/Kathmandu	0
+		Ashok Nivas		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.39446	85.13319	Asia/Kathmandu	0
+		Ashantoli		NP	1	Morang	मोरङ	Koshi	कोशी	26.54238	87.54258	Asia/Kathmandu	0
+		Asintol		NP	1	Morang	मोरङ	Koshi	कोशी	26.60438	87.46855	Asia/Kathmandu	0
+		Ashokchok		NP	1	Morang	मोरङ	Koshi	कोशी	26.45026	87.29577	Asia/Kathmandu	0
+		Asibighe		NP	1	Morang	मोरङ	Koshi	कोशी	26.52496	87.46446	Asia/Kathmandu	0
+		Asametol		NP	1	Morang	मोरङ	Koshi	कोशी	26.51736	87.46387	Asia/Kathmandu	0
+		Asametol		NP	1	Morang	मोरङ	Koshi	कोशी	26.60584	87.62834	Asia/Kathmandu	0
+		Aska		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.41902	83.30805	Asia/Kathmandu	0
+		Asare		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.41532	83.31395	Asia/Kathmandu	0
+		Asanhiya		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.57739	83.68116	Asia/Kathmandu	0
+		Asandiya		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.60521	83.58562	Asia/Kathmandu	0
+		Ashok Batika		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.91909	85.17243	Asia/Kathmandu	0
+		Asurketi		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56487	80.70423	Asia/Kathmandu	0
+		Asine		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.29055	86.52037	Asia/Kathmandu	0
+		Asigau		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.60516	80.75236	Asia/Kathmandu	0
+		Asardi		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.92132	83.67592	Asia/Kathmandu	0
+		Asare		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.95007	83.36162	Asia/Kathmandu	0
+		Asine		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.12522	87.79618	Asia/Kathmandu	0
+		Asmane		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.18245	87.82076	Asia/Kathmandu	0
+		Asimure		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.06788	83.58392	Asia/Kathmandu	0
+		Aswari		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.10506	84.68571	Asia/Kathmandu	0
+		Asurbari		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.17827	83.00959	Asia/Kathmandu	0
+		Asanawatol		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.14054	85.40016	Asia/Kathmandu	0
+		Asundhara		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.29855	82.61373	Asia/Kathmandu	0
+		Ashubhi		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.71238	82.58415	Asia/Kathmandu	0
+		Asuraina		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.39486	83.32195	Asia/Kathmandu	0
+		Asuraina		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.71244	83.29043	Asia/Kathmandu	0
+		Asaban		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.63031	83.49388	Asia/Kathmandu	0
+		Asuraina		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.68456	83.33798	Asia/Kathmandu	0
+		Ashwa		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.33236	82.16933	Asia/Kathmandu	0
+		Asureni		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.3321	81.9782	Asia/Kathmandu	0
+		Asaij		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43198	80.93402	Asia/Kathmandu	0
+		Asibisena		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49556	81.23557	Asia/Kathmandu	0
+		Astani		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.27955	85.80756	Asia/Kathmandu	0
+		Asumatital		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23197	85.90385	Asia/Kathmandu	0
+		Asangkharka		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.17034	85.62876	Asia/Kathmandu	0
+		Asare		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23616	86.0636	Asia/Kathmandu	0
+		Asanpur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.76801	86.33939	Asia/Kathmandu	0
+		Asanaha		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.74263	86.48115	Asia/Kathmandu	0
+		Asawan		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.8428	86.18964	Asia/Kathmandu	0
+		Asantara		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.52808	81.91456	Asia/Kathmandu	0
+		Asoje		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.65066	81.71213	Asia/Kathmandu	0
+		Ashbada		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.44854	81.70169	Asia/Kathmandu	0
+		Asmati		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.12508	83.96877	Asia/Kathmandu	0
+		Asamati		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.1271	83.97145	Asia/Kathmandu	0
+		Ashokpati		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00279	84.05159	Asia/Kathmandu	0
+		Aspagdi		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.00351	84.00567	Asia/Kathmandu	0
+		Ashapani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.96209	84.30492	Asia/Kathmandu	0
+		Asimure		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.0863	84.32984	Asia/Kathmandu	0
+		Asahangpati		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.38369	87.69302	Asia/Kathmandu	0
+		Asare		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.30967	87.67525	Asia/Kathmandu	0
+		Asuwa		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.1748	87.55731	Asia/Kathmandu	0
+		Asine		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.24044	87.508	Asia/Kathmandu	0
+		Askande		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.0544	86.57793	Asia/Kathmandu	0
+		Asarethumka		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.84255	87.07065	Asia/Kathmandu	0
+		Asare		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.83902	87.06597	Asia/Kathmandu	0
+		Asaritar		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.00412	86.72879	Asia/Kathmandu	0
+		Asare		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.06117	86.53318	Asia/Kathmandu	0
+		Asamanpur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.02738	81.65077	Asia/Kathmandu	0
+		Asari		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.79093	86.72649	Asia/Kathmandu	0
+		Asamtol		NP	2	Bara	बारा	Madhesh	मधेश	27.07913	85.10847	Asia/Kathmandu	0
+		Ashapur Pakariya		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.19322	81.33947	Asia/Kathmandu	0
+		Asneri		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.28756	81.53962	Asia/Kathmandu	0
+		Asarahi		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.37139	81.24403	Asia/Kathmandu	0
+as salw		Aş Şalw		YE	25					13.32887	44.21708	Asia/Aden	0
+		Astambul		ID	12					-3.3696	114.9143	Asia/Makassar	0
+asumatitol		Ā̃sumati̇̄ṭol		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23084	85.90015	Asia/Kathmandu	0
+		Assling		AT	07					46.78663	12.63951	Europe/Vienna	0
+asamitol		Āsāmi̇̄ṭol		NP	1	Jhapa	झापा	Koshi	कोशी	26.65003	88.15816	Asia/Kathmandu	0
+asiram		Āsi̇̄rām		NP	1	Jhapa	झापा	Koshi	कोशी	26.57962	88.02772	Asia/Kathmandu	0
+		Asago		JP	13					35.25908	134.81392	Asia/Tokyo	0
+asardada		Asārḍā̃ḍā		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.96914	83.03066	Asia/Kathmandu	0
+aslewagau		Aslewāgāũ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	27.99709	83.48627	Asia/Kathmandu	0
+		Asuban		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.94495	84.95624	Asia/Kathmandu	0
+		Asin		ES	52					42.28314	-1.04657	Europe/Madrid	0
+asahanpati		Āsāhāṅpāṭi̇̄		NP	1			Koshi	कोशी	27.38095	87.68425	Asia/Kathmandu	0
+asidhara		Ãsi̇̄dhārā		NP	6			Karnali Pradesh	कर्णाली	29.58779	82.09437	Asia/Kathmandu	0
+asi		Ā̃si̇̄		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.52185	80.38156	Asia/Kathmandu	0
+asikada		Āsi̇̄kā̃ḍā		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	29.02112	81.5097	Asia/Kathmandu	0
+asurkeli		Asurkeli̇̄		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56117	80.70028	Asia/Kathmandu	0
+asarekharka		Asārekharka		NP	5			Lumbini Province	लुम्बिनी	28.39782	83.2772	Asia/Kathmandu	0
+asran		Asrāṅ		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.00563	84.72326	Asia/Kathmandu	0
+asurpa		Asurpā		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35698	80.63713	Asia/Kathmandu	0
+		Assess trainings needs and, accordingly, develop curricula and materials , Gyanglekh-1		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.30641	85.85161	Asia/Kathmandu	0

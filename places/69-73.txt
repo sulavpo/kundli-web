@@ -1,0 +1,355 @@
+		Istanbul		TR	34					41.01384	28.94966	Europe/Istanbul	15701602
+		Isfahan		IR	28					32.65246	51.67462	Asia/Tehran	1547164
+		Islamabad		PK	08					33.72148	73.04329	Asia/Karachi	601600
+		Iskandar Puteri		MY	01					1.39324	103.62322	Asia/Kuala_Lumpur	575977
+		Ismailia		EG	07					30.60427	32.27225	Africa/Cairo	429465
+		Iseyin		NG	32					7.97022	3.59626	Africa/Lagos	365300
+		Islington		GB	ENG					51.53622	-0.10304	Europe/London	319143
+		Isfara		TJ	03					40.12649	70.62526	Asia/Dushanbe	274000
+		Istaravshan		TJ	03					39.9142	69.00328	Asia/Dushanbe	273500
+		Isiro		CD	16					2.77391	27.61603	Africa/Lubumbashi	255409
+iskenderun		İskenderun		TR	31					36.58718	36.17347	Europe/Istanbul	251682
+		Isesaki		JP	10					36.31667	139.2	Asia/Tokyo	211850
+		Ise-Ekiti		NG	54					7.46478	5.42333	Africa/Lagos	190063
+		Isparta		TR	33					37.76444	30.55222	Europe/Istanbul	172334
+		Ishinomaki		JP	24					38.41667	141.3	Asia/Tokyo	140151
+		Isahaya		JP	27					32.84111	130.04306	Asia/Tokyo	135546
+		Isidro Casanova		AR	01					-34.7	-58.58745	America/Argentina/Buenos_Aires	131981
+		Ise		JP	23					34.48333	136.7	Asia/Tokyo	123533
+		Isehara		JP	19					35.39932	139.31019	Asia/Tokyo	103401
+		Isulan		PH	12					6.62944	124.605	Asia/Manila	101455
+		Iserlohn		DE	07					51.37547	7.70281	Europe/Berlin	91811
+		Isieke		NG	53					6.38186	8.03736	Africa/Lagos	89990
+		Ishwardi		BD	83					24.12858	89.06573	Asia/Dhaka	81995
+		Isiolo		KE	18					0.35462	37.58218	Africa/Nairobi	78650
+		Ishioka		JP	14					36.18333	140.26667	Asia/Tokyo	73061
+		Ishimbay		RU	08					53.44769	56.03873	Asia/Yekaterinburg	70421
+		Issia		CI	96					6.49224	-6.58558	Africa/Abidjan	68263
+		Ishim		RU	78					56.11254	69.48722	Asia/Yekaterinburg	67762
+		Iskitim		RU	53					54.64261	83.30353	Asia/Novosibirsk	61827
+		Issy-les-Moulineaux		FR	11					48.82104	2.27718	Europe/Paris	61447
+		Ishikari		JP	12					43.23972	141.35389	Asia/Tokyo	58755
+islampur		Islāmpur		IN	28					26.26541	88.18982	Asia/Kolkata	55691
+istgah-e rah ahan-e garmsar		Īstgāh-e Rāh Āhan-e Garmsār		IR	25					35.23455	52.30942	Asia/Tehran	49491
+		Ishigaki		JP	47					24.34478	124.15717	Asia/Tokyo	47637
+		Istres		FR	93					43.51345	4.98747	Europe/Paris	44373
+		Islington-City Centre West		CA	08					43.63347	-79.54332	America/Toronto	43965
+istalif		Istālif		AF	13					34.83268	69.07756	Asia/Kabul	41413
+		Ishaka		UG	W					-0.54306	30.13694	Africa/Kampala	41063
+		Istok		XK	10097359					42.78083	20.4875	Europe/Belgrade	40000
+		Issaquah		US	WA					47.5301	-122.03262	America/Los_Angeles	36081
+islampur		Islāmpur		IN	34					25.14075	85.20587	Asia/Kolkata	35641
+		Isumi		JP	04					35.23005	140.40492	Asia/Tokyo	35544
+		Isingiro		UG	W					-0.86864	30.83019	Africa/Kampala	34300
+		Istra		RU	47					55.91979	36.86876	Europe/Moscow	33390
+		Isoka		ZM	10					-10.16062	32.63353	Africa/Lusaka	31739
+		Ishigami		JP	34					36.25	139.15	Asia/Tokyo	30343
+		Isawa		JP	46					35.65	138.63333	Asia/Tokyo	29616
+islamnagar		Islāmnagar		IN	36					28.32896	78.72524	Asia/Kolkata	29144
+		Isakogorka		RU	06					64.446	40.6531	Europe/Moscow	28571
+		Iskandar		UZ	14					41.55389	69.70083	Asia/Tashkent	27636
+		Ismayilli		AZ	25					40.78485	48.15141	Asia/Baku	27500
+		Isla		MX	30					18.0278	-95.52946	America/Mexico_City	26287
+		Ishqoshim		TJ	01					36.72484	71.61331	Asia/Dushanbe	26000
+		Ishii		JP	39					34.06752	134.44208	Asia/Tokyo	25062
+		Isleworth		GB	ENG					51.47518	-0.34246	Europe/London	25008
+		Ishige		JP	14					36.11667	139.96667	Asia/Tokyo	24948
+		Isnos		CO	16					1.93556	-76.24056	America/Bogota	24593
+		Isa		JP	18					32.06716	130.61182	Asia/Tokyo	24453
+		Ishiki		JP	01					34.8	137.01667	Asia/Tokyo	23966
+		Isebania		KE	36					-1.22511	34.46385	Africa/Nairobi	23891
+		Isla Vista		US	CA					34.41333	-119.86097	America/Los_Angeles	23096
+		Isola		IT	09					45.49022	9.18996	Europe/Rome	22859
+		Isernhagen Farster Bauerschaft		DE	06					52.47093	9.84179	Europe/Berlin	22601
+		Ishikawa		JP	47					26.42333	127.82139	Asia/Tokyo	22412
+		Isla Cristina		ES	51					37.2	-7.31667	Europe/Madrid	21324
+		Isaka		TZ	15					-3.9	32.93333	Africa/Dar_es_Salaam	21094
+isil'kul'		Isil’kul’		RU	54					54.91214	71.27184	Asia/Omsk	20050
+iskilip		İskilip		TR	19					40.73528	34.47389	Europe/Istanbul	19829
+ishoj		Ishøj		DK	17					55.61543	12.35182	Europe/Copenhagen	19453
+		Ishikawa		JP	08					37.15	140.45	Asia/Tokyo	18817
+		Iselin		US	NJ					40.57538	-74.32237	America/New_York	18695
+		Islip		US	NY					40.72982	-73.21039	America/New_York	18689
+		Ischia		IT	04					40.73793	13.94862	Europe/Rome	18564
+		Isle of Lewis		GB	SCT					58.21901	-6.38803	Europe/London	18500
+		Ischia Porto		IT	04					40.73913	13.951	Europe/Rome	18192
+		Ishitsuka		JP	14					36.48333	140.38333	Asia/Tokyo	18097
+		Istiqlol		TJ	03					40.57017	69.64175	Asia/Dushanbe	17600
+		Isernia		IT	11					41.59603	14.23399	Europe/Rome	16945
+		Isogo		JP	19					35.4082	139.61906	Asia/Tokyo	16706
+		Islamgarh		PK	06					33.18969	73.83834	Asia/Karachi	16651
+		Ishinari		JP	33					33.36154	130.40476	Asia/Tokyo	16323
+		Issoire		FR	84					45.54422	3.24901	Europe/Paris	15984
+		Isabela		PH	06					10.2048	122.9888	Asia/Manila	15897
+istinye		İstinye		TR	34					41.11008	29.05094	Europe/Istanbul	15721
+		Isanlu-Itedoijowa		NG	41					8.27338	5.83526	Africa/Lagos	15087
+		Ismaning		DE	02					48.23333	11.68333	Europe/Berlin	14596
+		Isinya		KE	19					-1.6792	36.85056	Africa/Nairobi	14429
+		Isny		DE	01					47.6926	10.03857	Europe/Berlin	14424
+		Issoudun		FR	24					46.94848	1.99362	Europe/Paris	14385
+		Istmina		CO	11					5.15964	-76.68611	America/Bogota	13788
+ismailabad		Ismāilābād		IN	10					30.11721	76.66903	Asia/Kolkata	13726
+		Ispica		IT	15					36.78622	14.9053	Europe/Rome	13725
+		Isla de Maipo		CL	12					-33.74681	-70.8977	America/Santiago	13207
+		Ishtixon Shahri		UZ	10					39.96639	66.48611	Asia/Samarkand	13024
+ispir		İspir		TR	25					40.47981	40.99373	Europe/Istanbul	12906
+		Isla Mujeres		MX	23					21.23114	-86.73105	America/Cancun	12642
+isagarh		Isāgarh		IN	35					24.83906	77.88274	Asia/Kolkata	12583
+		Isabela		PR	071					18.50078	-67.02435	America/Puerto_Rico	12505
+		Islamkot		PK	05					24.69904	70.17982	Asia/Karachi	12426
+iscehisar		İscehisar		TR	03					38.86194	30.75028	Europe/Istanbul	11809
+istvanmezo		Istvánmező		HU	05					47.5047	19.09554	Europe/Budapest	11794
+		Isaszeg		HU	16					47.53011	19.40205	Europe/Budapest	11402
+		Isselburg		DE	07					51.83232	6.46428	Europe/Berlin	11239
+		Isola di Capo Rizzuto		IT	03					38.95844	17.09242	Europe/Rome	11045
+		Islamey		RU	22					43.67556	43.455	Europe/Moscow	10899
+		Isola del Liri		IT	07					41.68678	13.59679	Europe/Rome	10805
+islampur		Islāmpur		IN	24					28.15014	75.53987	Asia/Kolkata	10247
+		Isbergues		FR	32					50.62328	2.45902	Europe/Paris	10067
+		Isheyevka		RU	81					54.42618	48.26983	Europe/Ulyanovsk	9944
+istasyon		İstasyon		TR	84					40.60883	43.10381	Europe/Istanbul	9798
+		Isri		IN	38					23.98733	86.02925	Asia/Kolkata	9749
+		Isperih		BG	52					43.71667	26.83333	Europe/Sofia	9735
+isapur		Īsāpur		IN	16					19.8836	79.32595	Asia/Kolkata	9398
+		Isabel Segunda		PR	147					18.14913	-65.44266	America/Puerto_Rico	9301
+		Island Resort		HK	HEA					22.26665	114.2508	Asia/Hong_Kong	9025
+		Isle of Normandy		US	FL					25.85287	-80.13505	America/New_York	8841
+		Isamba		CD	18					-4.03333	21.98333	Africa/Lubumbashi	8723
+		Isabel		PH	08					10.9267	124.434	Asia/Manila	8597
+		Isola della Scala		IT	20					45.26943	11.00824	Europe/Rome	8348
+		Isnapuram		IN	40					17.54236	78.19947	Asia/Kolkata	8276
+		Isara		NG	16					6.98896	3.68244	Africa/Lagos	8205
+		Isla Soyaltepec		MX	20					18.20107	-96.48325	America/Mexico_City	8116
+		Isle		FR	75					45.80461	1.22621	Europe/Paris	8085
+		Island Lake		US	IL					42.27613	-88.19203	America/Chicago	8080
+islampur		Islāmpur		IN	28					22.57417	88.05806	Asia/Kolkata	7813
+		Issenye		TZ	08					-2.0	34.33333	Africa/Dar_es_Salaam	7778
+isaias coelho		Isaías Coelho		BR	20					-7.73778	-41.67611	America/Fortaleza	7774
+		Isale		BI	25					-3.3489	29.4839	Africa/Bujumbura	7701
+		Isyangulovo		RU	08					52.18925	56.58676	Asia/Yekaterinburg	7455
+isiklar		Işıklar		TR	03					38.67101	30.74098	Europe/Istanbul	7250
+		Isle of Bute		GB	SCT					55.83663	-5.05586	Europe/London	7228
+		Isetskoye		RU	78					56.48315	65.31603	Asia/Yekaterinburg	7170
+		Island Bay		NZ	G2					-41.33616	174.77351	Pacific/Auckland	7170
+		Islamorada		US	FL					24.9243	-80.62784	America/New_York	7131
+		Isola delle Femmine		IT	15					38.19123	13.24691	Europe/Rome	7100
+		Islyam-Terek		UA	11					45.22967	35.19987	Europe/Simferopol	7064
+ishakpasa		İshakpaşa		TR	04					39.55357	44.07115	Europe/Istanbul	7005
+		Isen		JP	18					27.67609	128.93722	Asia/Tokyo	6594
+		Iscar		ES	55					41.36117	-4.53348	Europe/Madrid	6567
+		Iskateley		RU	50					67.68026	53.15117	Europe/Moscow	6545
+		Ishpeming		US	MI					46.48855	-87.66764	America/Detroit	6483
+isenbuttel		Isenbüttel		DE	06					52.435	10.57898	Europe/Berlin	6277
+		Island Harbourview		HK	KYT					22.31842	114.15745	Asia/Hong_Kong	6236
+		Isla Aguada		MX	04					18.78678	-91.49006	America/Merida	6204
+		Islaz		RO	35					43.72006	24.76436	Europe/Bucharest	6029
+		Ispringen		DE	01					48.91667	8.66667	Europe/Berlin	6007
+		Isla del Bosque		MX	25					22.73306	-105.84556	America/Mazatlan	5820
+		Iskushuban		SO	03					10.2837	50.23	Africa/Mogadishu	5759
+		Istok		RU	71					56.79086	60.77889	Asia/Yekaterinburg	5670
+		Ispas		UA	03					48.29881	25.26941	Europe/Kyiv	5625
+		Issum		DE	07					51.53333	6.43333	Europe/Berlin	5590
+		Issa		RU	57					53.87049	44.85781	Europe/Moscow	5532
+		Isniq		XK	10096859					42.5575	20.30278	Europe/Belgrade	5500
+		Isanti		US	MN					45.49024	-93.24773	America/Chicago	5464
+		Islip Terrace		US	NY					40.74315	-73.19262	America/New_York	5389
+		Isaccea		RO	37					45.26667	28.46667	Europe/Bucharest	5375
+		Iseo		IT	09					45.65883	10.05024	Europe/Rome	5311
+		Isen		DE	02					48.21203	12.05672	Europe/Berlin	5222
+		Isle of Arran		GB	SCT					55.58145	-5.21233	Europe/London	5058
+ishem		Ishëm		AL	42					41.54528	19.6	Europe/Tirane	5001
+islam chumgar		Islām Chumgar		AF	30					37.3011	66.46181	Asia/Kabul	5000
+		Ishcherskaya		RU	12					43.71359	45.13371	Europe/Moscow	4941
+		Istebna		PL	83					49.56319	18.90567	Europe/Warsaw	4895
+iscuande		Iscuandé		CO	20					2.45065	-77.97998	America/Bogota	4875
+isikli		Işıklı		TR	09					37.83546	27.80383	Europe/Istanbul	4830
+		Islay (Matarani)		PE	04					-16.9961	-72.1011	America/Lima	4823
+		Island Park		US	NY					40.60427	-73.65541	America/New_York	4766
+		Is		RU	71					58.7909	59.7179	Asia/Yekaterinburg	4729
+isabeyli		İsabeyli		TR	09					37.90147	28.26475	Europe/Istanbul	4649
+		Ispravnaya		RU	27					44.0682	41.6102	Europe/Moscow	4606
+		Islington		ZA	07					-24.62412	31.26708	Africa/Johannesburg	4560
+		Ispra		IT	09					45.8148	8.61294	Europe/Rome	4499
+		Issou		FR	11					48.98994	1.79292	Europe/Paris	4469
+		Isineti		KE	19					-2.73555	37.50673	Africa/Nairobi	4437
+		Isakly		RU	65					54.13066	51.53674	Europe/Samara	4417
+		Isasani		IN	16					21.09793	79.00412	Asia/Kolkata	4366
+		Isola Vicentina		IT	20					45.6293	11.44608	Europe/Rome	4340
+istiaia		Istiaía		GR	ESYE24					38.9552	23.1521	Europe/Athens	4339
+		Isabella Plains		AU	01					-35.42829	149.08795	Australia/Sydney	4337
+		Iskar		BG	50					43.45963	24.25739	Europe/Sofia	4329
+isokyroe		Isokyrö		FI	14					63.01172	22.33332	Europe/Helsinki	4296
+		Isla Verde		AR	05					-33.23888	-62.40343	America/Argentina/Cordoba	4245
+		Isle of Palms		US	SC					32.78684	-79.7948	America/New_York	4133
+		Is-sur-Tille		FR	27					47.5267	5.10649	Europe/Paris	4082
+isalnita		Işalniţa		RO	17					44.4	23.73333	Europe/Bucharest	3955
+		Isugod		PH	41					9.34077	118.1196	Asia/Manila	3665
+		Istrana		IT	20					45.67691	12.10119	Europe/Rome	3665
+		Isorella		IT	09					45.30912	10.32281	Europe/Rome	3561
+		Ischitella		IT	13					41.90434	15.89945	Europe/Rome	3531
+		Isabang		PH	40					13.95694	121.57083	Asia/Manila	3497
+		Isle of Islay		GB	SCT					55.78526	-6.23886	Europe/London	3457
+		Issenheim		FR	44					47.90357	7.25235	Europe/Paris	3443
+		Istead Rise		GB	ENG					51.40556	0.35076	Europe/London	3437
+		Iswepe		ZA	07					-26.8406	30.53511	Africa/Johannesburg	3394
+		Islandia		US	NY					40.80426	-73.169	America/New_York	3382
+		Ishnya		RU	88					57.1907	39.36004	Europe/Moscow	3297
+iset'		Iset’		RU	71					56.9779	60.3718	Asia/Yekaterinburg	3191
+		Isabela de Sagua		CU	16					22.93871	-80.01214	America/Havana	3187
+		Ishley		RU	16					56.02317	47.05054	Europe/Moscow	3160
+		Isigny-sur-Mer		FR	28					49.31604	-1.10384	Europe/Paris	3137
+		Isigny-le-Buat		FR	28					48.61705	-1.16993	Europe/Paris	3136
+isaaga		İsaağa		TR	04					39.53929	43.67216	Europe/Istanbul	3100
+		Istok		RU	11					52.09528	106.2475	Asia/Irkutsk	3072
+		Ishkhoy-Yurt		RU	12					43.21278	46.38936	Europe/Moscow	3051
+		Island Walk		US	FL					26.25099	-81.71101	America/New_York	3035
+isernhagen-sued		Isernhagen-Süd		DE	06					52.43819	9.79871	Europe/Berlin	3005
+		Islington		JM	13					18.30922	-76.85482	America/Jamaica	2958
+ishun'		Ishun’		UA	11					45.92403	33.82364	Europe/Simferopol	2913
+		Isili		IT	14					39.73952	9.11114	Europe/Rome	2785
+isikli		Işıklı		TR	83					37.1453	37.19248	Europe/Istanbul	2760
+isafjoerdur		Ísafjörður		IS	44					66.07475	-23.13498	Atlantic/Reykjavik	2736
+isthmia		Isthmía		GR	ESYE25					37.91356	23.0046	Europe/Athens	2709
+		Issaguen		MA	01					34.91875	-4.56889	Africa/Casablanca	2701
+		Isle Of Mull		GB	SCT					56.44703	-5.77404	Europe/London	2667
+		Istria		RO	14					44.56667	28.71667	Europe/Bucharest	2591
+israelandia		Israelândia		BR	29					-16.31778	-50.90806	America/Sao_Paulo	2560
+		Isverna		RO	26					44.97972	22.62917	Europe/Bucharest	2476
+		Isla		PH	01					15.89507	120.30137	Asia/Manila	2447
+isshochi		Isshōchi		JP	21					32.24232	130.64497	Asia/Tokyo	2433
+		Isle of Hope		US	GA					31.98188	-81.06094	America/New_York	2402
+		Isola Rizza		IT	20					45.29228	11.199	Europe/Rome	2387
+		Isneauville		FR	28					49.49832	1.15431	Europe/Paris	2375
+isidoro noblia		Isidoro Noblía		UY	03					-31.96218	-54.12309	America/Montevideo	2331
+		Isaacs		AU	01					-35.36862	149.11555	Australia/Sydney	2265
+		Isleham		GB	ENG					52.34289	0.41212	Europe/London	2228
+		Isles of Scilly		GB	ENG					49.92515	-6.29894	Europe/London	2224
+		Ischia di Castro		IT	07					42.5442	11.75759	Europe/Rome	2217
+		Isaac Arriaga (Santa Ana Mancera)		MX	16					20.24583	-101.49361	America/Mexico_City	2182
+		Isola del Gran Sasso d'Italia		IT	01					42.50324	13.65721	Europe/Rome	2162
+istiklal		İstiklal		TR	84					40.32759	42.62364	Europe/Istanbul	2092
+		Isola d'Asti		IT	12					44.83315	8.18024	Europe/Rome	2041
+		Iscroni		RO	21					45.37794	23.34201	Europe/Bucharest	1987
+		Islas Agrarias Grupo A		MX	02					32.61141	-115.33148	America/Tijuana	1979
+isse		Issé		FR	52					47.62328	-1.45141	Europe/Paris	1937
+iso-heikkilae		Iso-Heikkilä		FI	02					60.44971	22.22025	Europe/Helsinki	1905
+		Islita		MX	26					32.38476	-114.86668	America/Hermosillo	1825
+		Isle of South Uist		GB	SCT					57.24562	-7.33337	Europe/London	1818
+		Islington		AU	02					-32.91388	151.74739	Australia/Sydney	1817
+		Isojoki		FI	14					62.11319	21.95884	Europe/Helsinki	1771
+		Island Heights		US	NJ					39.94206	-74.14986	America/New_York	1668
+istiklal		İstiklal		TR	04					39.79746	42.69041	Europe/Istanbul	1580
+		Istaro		MX	16					19.32806	-101.75361	America/Mexico_City	1567
+isla de canas		Isla de Cañas		AR	17					-22.89914	-64.6652	America/Argentina/Salta	1548
+isikli		Işıklı		TR	32					36.38509	33.36673	Europe/Istanbul	1532
+isla pucu		Isla Pucú		PY	08					-25.30853	-56.89911	America/Asuncion	1529
+isiklar		Işıklar		TR	17					40.14916	26.49663	Europe/Istanbul	1522
+		Isayeve		UA	17					47.47537	30.50152	Europe/Kyiv	1513
+		Isla Bastimentos		PA	01					9.3	-82.13333	America/Panama	1500
+		Istia D'Ombrone-Le Stiacciole		IT	16					42.78243	11.1882	Europe/Rome	1486
+		Isla Holbox		MX	23					21.52324	-87.37781	America/Cancun	1486
+istan		Istán		ES	51					36.58273	-4.94956	Europe/Madrid	1461
+		Isangel		VU	15					-19.54167	169.28167	Pacific/Efate	1437
+		Isle of Cumbrae		GB	SCT					55.76933	-4.91913	Europe/London	1434
+		Isola del Giglio		IT	16					42.35791	10.90724	Europe/Rome	1406
+		Isnello		IT	15					37.94324	14.00724	Europe/Rome	1352
+ishakli		İshaklı		TR	34					41.14062	29.30138	Europe/Istanbul	1351
+		Issogne		IT	19					45.65496	7.68571	Europe/Rome	1346
+		Isle of North Uist		GB	SCT					57.60581	-7.34024	Europe/London	1271
+		Islaz		RO	43					44.46117	26.38724	Europe/Bucharest	1265
+		Islantilla		ES	51					37.20572	-7.23742	Europe/Madrid	1261
+		Ischgl		AT	07					47.01257	10.29179	Europe/Vienna	1233
+isieres		Isières		BE	WAL					50.66317	3.81929	Europe/Brussels	1205
+		Isca Marina		IT	03					38.60341	16.55733	Europe/Rome	1204
+		Isola Dovarese		IT	09					45.17292	10.30879	Europe/Rome	1176
+isiklar		Işıklar		TR	63					36.99417	40.12639	Europe/Istanbul	1164
+		Isques		FR	32					50.67391	1.65445	Europe/Paris	1162
+		Island View Heights		CA	04					45.23366	-66.12661	America/Moncton	1148
+		Isolaccia		IT	09					46.48901	10.29405	Europe/Rome	1147
+		Issoneu		CI	78					7.23843	-7.848	Africa/Abidjan	1139
+		Iskrivka		UA	10					48.19409	33.38463	Europe/Kyiv	1137
+		Issad		RU	42					60.06743	32.34331	Europe/Moscow	1100
+		Isoverde		IT	08					44.52941	8.86049	Europe/Rome	1097
+		Issikro		CI	92					7.9217	-3.31764	Africa/Abidjan	1095
+		Isola D'Arbia		IT	16					43.25864	11.37866	Europe/Rome	1060
+		Islas Agrarias Grupo B		MX	02					32.59994	-115.27111	America/Tijuana	1054
+istasyon		İstasyon		TR	84					40.3397	42.5758	Europe/Istanbul	1054
+		Isahakyan		AM	07					40.61564	43.72643	Asia/Yerevan	1028
+isgoeren		İşgören		TR	72					37.65653	40.65806	Europe/Istanbul	1017
+		Island City		US	OR					45.34097	-118.04466	America/Los_Angeles	1005
+		Isera		IT	17					45.8876	11.00918	Europe/Rome	974
+		Isola del Cantone		IT	08					44.64783	8.95746	Europe/Rome	943
+		Iscos		PE	12					-12.09832	-75.29333	America/Lima	695
+		Isolabona		IT	08					43.88076	7.63993	Europe/Rome	502
+		Isola Sant'Antonio		IT	12					45.03019	8.84928	Europe/Rome	412
+		Isca sullo Ionio		IT	03					38.60103	16.5201	Europe/Rome	386
+		Isar		ES	55					42.3614	-3.9304	Europe/Madrid	382
+		Isolabella		IT	12					44.90645	7.90903	Europe/Rome	382
+		Isola del Piano		IT	10					43.73776	12.78406	Europe/Rome	379
+		Isole Tremiti		IT	13					42.12085	15.50424	Europe/Rome	367
+		Issiglio		IT	12					45.44626	7.75322	Europe/Rome	337
+		Isso		IT	09					45.47678	9.75866	Europe/Rome	286
+		Isola		IT	06					46.25573	13.17906	Europe/Rome	203
+ishakli		İshaklı		TR	20					38.19972	30.01333	Europe/Istanbul	189
+		Isola di Fondra		IT	09					45.97859	9.74735	Europe/Rome	184
+		Issime		IT	19					45.68546	7.85411	Europe/Rome	143
+		Ispani		IT	04					40.0873	15.55827	Europe/Rome	131
+		Isasca		IT	12					44.58763	7.38162	Europe/Rome	63
+		Isuerre		ES	52					42.48729	-1.054	Europe/Madrid	51
+islahiye		İslahiye		TR	83					37.025	36.63056	Europe/Istanbul	0
+		Iskar		BG	50					43.6708	24.45233	Europe/Sofia	0
+		Isak		ID	01					4.4599	96.8822	Asia/Jakarta	0
+ismoili somoni		Ismoili Somoní		TJ	02					37.76627	68.80126	Asia/Dushanbe	0
+ismakot		Ismākoṭ		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.19008	83.20348	Asia/Kathmandu	0
+		Isimu		ID	34					0.6446	122.8614	Asia/Makassar	0
+		Isiokpo		NG	50					5.00243	6.87262	Africa/Lagos	0
+		Isu		NG	53					6.15002	7.80131	Africa/Lagos	0
+		Issele-Uku		NG	36					6.31584	6.47599	Africa/Lagos	0
+		Isiokolo		NG	36					5.59586	6.00028	Africa/Lagos	0
+		Isua		NG	48					7.45361	5.91047	Africa/Lagos	0
+		Isanlu		NG	41					8.28823	5.81837	Africa/Lagos	0
+		Isa		NG	51					13.20066	6.40487	Africa/Lagos	0
+		Isseksi		MA	05					32.22981	-6.27661	Africa/Casablanca	0
+isovol		Isòvol		ES	56					42.37763	1.81807	Europe/Madrid	0
+isasondo		Itsasondo		ES	59					43.06909	-2.16464	Europe/Madrid	0
+isdalsto		Isdalstø		NO	46					60.55519	5.26942	Europe/Oslo	0
+		Island Harbour		AI	11205441					18.25601	-63.0102	America/Anguilla	0
+		Isla de Bejucal		EC	13					-1.6775	-79.64494	America/Guayaquil	0
+isinlivi		Isinliví		EC	07					-0.75932	-78.8698	America/Guayaquil	0
+		Isidro Ayora		EC	10					-1.88048	-80.14509	America/Guayaquil	0
+		Isnos		CO	16					1.92874	-76.21104	America/Bogota	0
+isla raton		Isla Ratón		VE	01					5.06862	-67.81295	America/Caracas	0
+		Isle of Wight		US	VA					36.90765	-76.70773	America/New_York	0
+iscozacin		Iscozacín		PE	19					-10.18612	-75.14974	America/Lima	0
+		Isalek		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.38836	80.67989	Asia/Kathmandu	0
+		Islang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.85178	84.86386	Asia/Kathmandu	0
+		Israng		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.68555	84.80877	Asia/Kathmandu	0
+		Isimgaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.1726	85.05987	Asia/Kathmandu	0
+		Islampur		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.67637	86.08144	Asia/Kathmandu	0
+		Isarachaur		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.96891	83.1304	Asia/Kathmandu	0
+		Israla		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09117	81.05158	Asia/Kathmandu	0
+		Isura		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.03886	81.01391	Asia/Kathmandu	0
+		Isidanda		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.2004	84.73278	Asia/Kathmandu	0
+		Isaklabasti		NP	1	Jhapa	झापा	Koshi	कोशी	26.44131	88.00893	Asia/Kathmandu	0
+		Islamnagar		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.59761	82.88089	Asia/Kathmandu	0
+		Islampur		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.13001	84.91702	Asia/Kathmandu	0
+		Islampur		NP	2	Rautahat	रौतहट	Madhesh	मधेश	27.05109	85.27604	Asia/Kathmandu	0
+		Ishwarkada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56448	80.87305	Asia/Kathmandu	0
+		Islampur		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.36167	83.31869	Asia/Kathmandu	0
+		Ishwaripur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.01742	85.44146	Asia/Kathmandu	0
+		Isya		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.88353	81.16642	Asia/Kathmandu	0
+		Isin		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.89544	85.57002	Asia/Kathmandu	0
+		Islampur		NP	2	Siraha	सिराहा	Madhesh	मधेश	26.64047	86.41329	Asia/Kathmandu	0
+		Isthanchaur		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.15859	83.88342	Asia/Kathmandu	0
+		Isibu		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.21282	87.59787	Asia/Kathmandu	0
+		Ishwariganj		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.37501	81.14567	Asia/Kathmandu	0
+		Ishwariganj		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.37706	81.14686	Asia/Kathmandu	0
+		Isiaka		NG	53					5.86265	7.54622	Africa/Lagos	0
+		Isinweke		NG	28					5.62048	7.34985	Africa/Lagos	0
+		Isiala Oboro		NG	45					5.40632	7.56816	Africa/Lagos	0
+		Ishwarpur		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.00777	85.62541	Asia/Kathmandu	0
+islan		Islaṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.8492	84.86225	Asia/Kathmandu	0
+isaklalbasti		Isaklālbasti̇̄		NP	1	Jhapa	झापा	Koshi	कोशी	26.43996	88.00383	Asia/Kathmandu	0
+isran		Isrāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.68477	84.80588	Asia/Kathmandu	0
+		Islandia		PE	16					-4.35345	-70.04149	America/Lima	0
+isidada		Isiḍā̃ḍā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.19995	84.73165	Asia/Kathmandu	0

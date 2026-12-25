@@ -1,0 +1,8 @@
+		O'Fallon		US	MO					38.81061	-90.69985	America/Chicago	85040
+		O'Fallon		US	IL					38.59227	-89.91121	America/Chicago	29002
+		O'Connor-Parkview		CA	08					43.7068	-79.31223	America/Toronto	18675
+		O'Connor		AU	01					-35.25645	149.11248	Australia/Sydney	5450
+		O'Leary's		CA	05					47.56237	-52.77263	America/St_Johns	4000
+		O'Neill		US	NE					42.45778	-98.64759	America/Chicago	3653
+o'halloran hill		O’Halloran Hill		AU	05					-35.06667	138.55	Australia/Adelaide	2613
+		O'Sullivan Beach		AU	05					-35.11879	138.4734	Australia/Adelaide	1816

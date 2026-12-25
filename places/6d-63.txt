@@ -1,0 +1,96 @@
+		McKinney		US	TX					33.19762	-96.61527	America/Chicago	162898
+		McAllen		US	TX					26.20341	-98.23001	America/Chicago	140269
+		McLean		US	VA					38.93428	-77.17748	America/New_York	48115
+		McMinnville		US	OR					45.21012	-123.19872	America/Los_Angeles	33892
+		Mchinji		MW	C					-13.79841	32.88019	Africa/Blantyre	31592
+		McCully - Moiliili		US	HI					21.29461	-157.83118	Pacific/Honolulu	28249
+		McHenry		US	IL					42.33335	-88.26675	America/Chicago	26657
+		McDonough		US	GA					33.44734	-84.14686	America/New_York	23417
+		McKeesport		US	PA					40.34785	-79.86422	America/New_York	19453
+		McAlester		US	OK					34.93343	-95.76971	America/Chicago	18310
+		McKenzie Towne		CA	01					50.91342	-113.96736	America/Edmonton	17505
+		McKinley Park		US	IL					41.8317	-87.67366	America/Chicago	15612
+		McKinleyville		US	CA					40.94652	-124.10062	America/Los_Angeles	15177
+		McFarland		US	CA					35.67801	-119.22927	America/Los_Angeles	13985
+		McMinnville		US	TN					35.6834	-85.76998	America/Chicago	13759
+		McKenzie Lake		CA	01					50.90833	-113.98056	America/Edmonton	13290
+		McPherson		US	KS					38.37084	-97.66421	America/Chicago	13144
+		McComb		US	MS					31.24379	-90.45315	America/Chicago	12661
+		Mcleodganj		IN	11					32.23963	76.32545	Asia/Kolkata	11000
+		McMillan		CA	02					49.04494	-122.26665	America/Vancouver	9250
+		McFarland		US	WI					43.0125	-89.28984	America/Chicago	8209
+		McCook		US	NE					40.20195	-100.62571	America/Chicago	7580
+		McGregor		US	FL					26.56091	-81.91453	America/New_York	7406
+		McDowall		AU	04					-27.38266	152.99194	Australia/Brisbane	7108
+		McKinnon		AU	07					-37.911	145.038	Australia/Melbourne	6878
+		McKees Rocks		US	PA					40.46562	-80.06561	America/New_York	6010
+		McMasterville		CA	10					45.55008	-73.26585	America/Toronto	5936
+		McCordsville		US	IN					39.9081	-85.92276	America/Indiana/Indianapolis	5773
+		McRae		US	GA					32.06795	-82.9007	America/New_York	5740
+		McKenzie		US	TN					36.13256	-88.51866	America/Chicago	5296
+		McGregor		US	TX					31.44406	-97.40918	America/Chicago	5064
+		McKee		CA	02					49.06146	-122.24154	America/Vancouver	4840
+		McMurray		US	PA					40.27785	-80.08394	America/New_York	4647
+		McLoud		US	OK					35.4359	-97.09142	America/Chicago	4615
+		McGehee		US	AR					33.629	-91.39956	America/Chicago	3919
+		McLaren Vale		AU	05					-35.21895	138.54326	Australia/Adelaide	3754
+		McGregor		ZA	11					-33.94725	19.82906	Africa/Johannesburg	3744
+		McGuire AFB		US	NJ					40.03977	-74.58174	America/New_York	3710
+		McElderry Park		US	MD					39.29686	-76.58046	America/New_York	3690
+		McLaren Park		NZ	E7					-36.8882	174.61019	Pacific/Auckland	3660
+		McCauley		CA	01					53.55601	-113.48345	America/Edmonton	3509
+		McKail		AU	08					-34.98533	117.8301	Australia/Perth	3358
+		McDonald		US	OH					41.16367	-80.72424	America/New_York	3152
+		McCall		US	ID					44.91101	-116.09874	America/Boise	3106
+		McSherrystown		US	PA					39.80732	-77.01137	America/New_York	3067
+		McKernan		CA	01					53.50833	-113.51667	America/Edmonton	2815
+		McLeansboro		US	IL					38.09338	-88.53561	America/Chicago	2792
+		McKownville		US	NY					42.68397	-73.84762	America/New_York	2756
+		McGovern		US	PA					40.22896	-80.21645	America/New_York	2742
+		McKellar		AU	01					-35.21752	149.07704	Australia/Sydney	2673
+		McCrae		AU	07					-38.34972	144.92806	Australia/Melbourne	2629
+		McCormick		US	SC					33.91346	-82.29346	America/New_York	2578
+		McQueeney		US	TX					29.59217	-98.03334	America/Chicago	2545
+		McGraths Hill		AU	02					-33.61551	150.83372	Australia/Sydney	2522
+		McChord Air Force Base		US	WA					47.13397	-122.49157	America/Los_Angeles	2507
+		McLeod		CA	01					53.60833	-113.43333	America/Edmonton	2313
+		McMahons Point		AU	02					-33.84492	151.20307	Australia/Sydney	2256
+		McKinley		PH	07					10.0844	123.2592	Asia/Manila	2213
+		McLendon-Chisholm		US	TX					32.84235	-96.38054	America/Chicago	2210
+		McAdoo		US	PA					40.90127	-75.99106	America/New_York	2205
+		McDonald		US	PA					40.3709	-80.23478	America/New_York	2095
+		McColl		US	SC					34.66877	-79.54533	America/New_York	2068
+		McCamey		US	TX					31.13598	-102.2243	America/Chicago	2062
+		McCracken		AU	05					-35.5358	138.63121	Australia/Adelaide	1903
+		McAlmont		US	AR					34.80842	-92.18181	America/Chicago	1873
+		McMechen		US	WV					39.98813	-80.73147	America/New_York	1842
+		McConnelsville		US	OH					39.64868	-81.85319	America/New_York	1789
+		McConnell AFB		US	KS					37.63007	-97.25869	America/Chicago	1777
+		McEwen		US	TN					36.10784	-87.63307	America/Chicago	1703
+		McAllister		CA	04					45.30997	-66.01974	America/Moncton	1697
+		McQueen		CA	01					53.55278	-113.575	America/Edmonton	1670
+		McArthur		US	OH					39.24646	-82.47849	America/New_York	1664
+		McComb		US	OH					41.10755	-83.79271	America/New_York	1644
+		McCleary		US	WA					47.05315	-123.26543	America/Los_Angeles	1618
+		McCrory		US	AR					35.2562	-91.20012	America/Chicago	1601
+		McMillin		US	WA					47.13982	-122.23651	America/Los_Angeles	1547
+		McGregor		CA	08					42.15008	-82.96654	America/Toronto	1536
+		McLaren Flat		AU	05					-35.21667	138.58333	Australia/Adelaide	1492
+		McIntosh		US	NM					34.86478	-106.05169	America/Denver	1484
+		McLennan		CA	02					49.16268	-123.09834	America/Vancouver	1476
+		McEwen		CA	04					46.1452	-64.78615	America/Moncton	1462
+		McCord		US	OK					36.67847	-97.04	America/Chicago	1440
+		McNab		CA	11					50.45044	-104.66111	America/Regina	1280
+		McAdam		CA	04					45.59232	-67.307	America/Moncton	1261
+		McConnellstown		US	PA					40.45257	-78.08167	America/New_York	1194
+		McGill		US	NV					39.40494	-114.77863	America/Los_Angeles	1148
+		McCloud		US	CA					41.25571	-122.13945	America/Los_Angeles	1101
+		McCaysville		US	GA					34.98619	-84.37131	America/New_York	1083
+		McKinley Heights		US	OH					41.18367	-80.7173	America/New_York	1060
+		McConnellsburg		US	PA					39.93259	-77.99889	America/New_York	1048
+		McLeansville		US	NC					36.10736	-79.65864	America/New_York	1021
+		McCullom Lake		US	IL					42.36835	-88.29259	America/Chicago	1021
+		McGraw		US	NY					42.59618	-76.09326	America/New_York	1020
+		McKee		US	KY					37.43036	-83.99798	America/New_York	789
+		McClusky		US	ND					47.48583	-100.44318	America/Chicago	375
+		McIntosh		US	SD					45.92139	-101.34958	America/Denver	175

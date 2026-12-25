@@ -1,0 +1,415 @@
+		Fuzhou		CN	07					26.06139	119.30611	Asia/Shanghai	4094491
+		Fuyang		CN	01					32.9	115.81667	Asia/Shanghai	1768947
+		Fukuoka		JP	07					33.6	130.41667	Asia/Tokyo	1612392
+		Fushun		CN	19					41.88669	123.94363	Asia/Shanghai	1400646
+		Fuzhou		CN	03					27.95999	116.33333	Asia/Shanghai	1089888
+		Fuxin		CN	19					42.01556	121.65889	Asia/Shanghai	689050
+		Fukuyama		JP	11					34.48333	133.36667	Asia/Tokyo	468812
+		Fujisawa		JP	19					35.34926	139.47666	Asia/Tokyo	439728
+		Fukushima		JP	08					37.75	140.46667	Asia/Tokyo	294237
+		Fuling		CN	33					29.70997	107.39391	Asia/Shanghai	268658
+fuchu		Fuchū		JP	40					35.67452	139.48216	Asia/Tokyo	262790
+		Fukui-shi		JP	06					36.06443	136.22257	Asia/Tokyo	262328
+		Fuji		JP	37					35.16667	138.68333	Asia/Tokyo	245392
+		Fuencarral		ES	29					40.5	-3.68333	Europe/Madrid	238765
+		Fuencarral-El Pardo		ES	29					40.4984	-3.7314	Europe/Madrid	220085
+		Fuding		CN	07					27.32734	120.21399	Asia/Shanghai	192352
+		Fuenlabrada		ES	29					40.28419	-3.79415	Europe/Madrid	190496
+fu'an		Fu’an		CN	07					27.09131	119.64446	Asia/Shanghai	154439
+		Fujieda		JP	37					34.86667	138.26667	Asia/Tokyo	145032
+fukayacho		Fukayachō		JP	34					36.2	139.28333	Asia/Tokyo	141268
+		Fullerton		US	CA					33.87029	-117.92534	America/Los_Angeles	140847
+		Fuyu		CN	05					45.18333	124.81667	Asia/Shanghai	138704
+		Funtua		NG	24					11.52351	7.31174	Africa/Lagos	136811
+		Fujinomiya		JP	37					35.21667	138.61667	Asia/Tokyo	132507
+fuerth		Fürth		DE	02					49.47593	10.98856	Europe/Berlin	132036
+		Fuji		CN	32					29.14819	105.37391	Asia/Shanghai	131927
+		Fujairah		AE	04					25.11641	56.34141	Asia/Dubai	118933
+		Funza		CO	33					4.71638	-74.21195	America/Bogota	116890
+		Fujimino		JP	34					35.90196	139.52489	Asia/Tokyo	113597
+		Funchal		PT	10					32.66568	-16.92547	Atlantic/Madeira	105795
+		Fuwwah		EG	21					31.20365	30.54908	Africa/Cairo	93392
+		Fujin		CN	08					47.24723	132.02957	Asia/Shanghai	89442
+fusagasuga		Fusagasugá		CO	33					4.33646	-74.36378	America/Bogota	88820
+fulad shahr		Fūlād Shahr		IR	28					32.48664	51.39673	Asia/Tehran	88426
+		Fukuroi		JP	37					34.75	137.91667	Asia/Tokyo	88395
+		Fulham		GB	ENG					51.48026	-0.1993	Europe/London	87161
+		Fukuchiyama		JP	22					35.3	135.11667	Asia/Tokyo	77306
+		Fuorigrotta		IT	04					40.83333	14.2	Europe/Rome	76521
+fuenfhaus		Fünfhaus		AT	09					48.19596	16.3183	Europe/Vienna	76396
+		Furukawa		JP	24					38.57167	140.95556	Asia/Tokyo	76312
+		Fuyu		CN	08					47.79494	124.45773	Asia/Shanghai	75147
+		Fuentes del Valle		MX	15					19.6325	-99.13861	America/Mexico_City	74087
+		Fuengirola		ES	51					36.53998	-4.62473	Europe/Madrid	71482
+		Fuyang		CN	02					30.05333	119.95194	Asia/Shanghai	70183
+		Fuefuki		JP	46					35.63526	138.63853	Asia/Tokyo	69463
+		Fuqing		CN	07					25.7294	119.37469	Asia/Shanghai	67397
+		Fukutsu		JP	07					33.783	130.49114	Asia/Tokyo	67033
+		Fujioka		JP	10					36.24624	139.07204	Asia/Tokyo	64539
+		Fulda		DE	05					50.55162	9.67518	Europe/Berlin	63760
+		Fujiidera		JP	32					34.5676	135.5974	Asia/Tokyo	63688
+fundacion		Fundación		CO	38					10.52066	-74.18504	America/Bogota	59175
+		Fussa		JP	40					35.73667	139.32361	Asia/Tokyo	56786
+		Futtsu		JP	04					35.3108	139.81877	Asia/Tokyo	51650
+fuchu		Fuchū		JP	11					34.38793	132.51001	Asia/Tokyo	51155
+fuchucho		Fuchūchō		JP	11					34.5735	133.23513	Asia/Tokyo	50746
+		Fungurume		CD	22					-10.61771	26.32107	Africa/Lubumbashi	50100
+		Fujiyoshida		JP	46					35.44032	138.79586	Asia/Tokyo	48782
+		Fundong		CM	07					6.28	10.283	Africa/Douala	43509
+		Furmanov		RU	21					57.25417	41.11122	Europe/Moscow	38380
+fuman		Fūman		IR	08					37.224	49.3125	Asia/Tehran	35841
+		Funaishikawa		JP	14					36.46667	140.56667	Asia/Tokyo	35318
+fuso		Fusō		JP	01					35.35782	136.90983	Asia/Tokyo	34133
+		Fuxing		CN	33					29.81905	106.55714	Asia/Shanghai	33621
+fuerstenwalde		Fürstenwalde		DE	11					52.36067	14.06185	Europe/Berlin	33539
+fuerstenfeldbruck		Fürstenfeldbruck		DE	02					48.17904	11.2547	Europe/Berlin	33533
+		Fujishiro		JP	14					35.91667	140.11667	Asia/Tokyo	33148
+		Futian		CN	33					31.22201	109.71068	Asia/Shanghai	32340
+		Fushimi		JP	37					35.11426	138.89742	Asia/Tokyo	31710
+		Fuyuan		CN	08					48.36346	134.29843	Asia/Shanghai	30000
+		Fukiage-fujimi		JP	34					36.1	139.45	Asia/Tokyo	28334
+		Funabori		JP	40					35.6821	139.86641	Asia/Tokyo	26811
+fukuecho		Fukuechō		JP	27					32.69732	128.84561	Asia/Tokyo	26636
+		Fujikawaguchiko		JP	46					35.48933	138.68832	Asia/Tokyo	26540
+		Fukagawa		JP	12					43.70806	142.03917	Asia/Tokyo	26152
+		Fuhuan		CN	33					28.83379	106.75535	Asia/Shanghai	25164
+		Fuzuli		AZ	18					39.60094	47.14529	Asia/Baku	25100
+funyan bira		Funyan Bīra		ET	51					9.4025	42.3175	Africa/Addis_Ababa	25000
+		Fuquay-Varina		US	NC					35.58432	-78.80001	America/New_York	23907
+		Fujia		CN	15					33.81889	105.95361	Asia/Shanghai	23660
+		Funehikimachi-funehiki		JP	08					37.44722	140.5771	Asia/Tokyo	23524
+		Furukawa		JP	09					36.23333	137.18333	Asia/Tokyo	22538
+		Fubang		CN	29					22.90418	99.80286	Asia/Shanghai	21828
+		Furano		JP	12					43.35	142.38333	Asia/Tokyo	21131
+		Fuente del Berro		ES	29					40.42478	-3.66379	Europe/Madrid	20929
+		Fulu		CN	33					30.65422	107.96832	Asia/Shanghai	20225
+		Fuyun		CN	13					46.9919	89.52115	Asia/Urumqi	19772
+		Fukumitsu		JP	42					36.55751	136.86945	Asia/Tokyo	19535
+		Fukura		JP	13					34.25765	134.71535	Asia/Tokyo	18721
+		Fujioka		JP	38					36.25	139.65	Asia/Tokyo	18335
+		Fulwood		GB	ENG					53.35	-1.55	Europe/London	18233
+		Futog		RS	VO					45.23874	19.71416	Europe/Belgrade	18018
+fundao		Fundão		BR	08					-19.93408	-40.40473	America/Sao_Paulo	18014
+		Fuki		JP	28					34.62996	135.69643	Asia/Tokyo	18009
+fushe-kruje		Fushë-Krujë		AL	42					41.47833	19.71778	Europe/Tirane	17877
+		Fuyong		CN	30					22.67214	113.81519	Asia/Shanghai	17291
+		Fudong		CN	29					23.12319	100.00014	Asia/Shanghai	16754
+fuenterrabia		Hondarribia		ES	59					43.36859	-1.79622	Europe/Madrid	16458
+		Fu Cheong Estate		HK	KSS					22.32891	114.15399	Asia/Hong_Kong	15655
+fuessen		Füssen		DE	02					47.57143	10.70171	Europe/Berlin	15608
+		Furzedown		GB	ENG					51.42456	-0.14656	Europe/London	15504
+		Fukawa		JP	14					35.85	140.15	Asia/Tokyo	15340
+		Fullerton		US	PA					40.63176	-75.47324	America/New_York	14925
+		Fujisaki		JP	03					40.65314	140.49961	Asia/Tokyo	14921
+		Funes		AR	21					-32.91568	-60.80995	America/Argentina/Cordoba	14750
+		Fuke		JP	32					34.31581	135.14713	Asia/Tokyo	14741
+		Fujimi		JP	26					35.90087	138.25041	Asia/Tokyo	14485
+		Fucecchio		IT	16					43.73292	10.79749	Europe/Rome	14479
+		Furukawamen		JP	27					33.24253	129.6501	Asia/Tokyo	13912
+		Futrono		CL	17					-40.1295	-72.38536	America/Santiago	13736
+		Fulu		CN	33					29.60831	106.13454	Asia/Shanghai	13586
+		Furaydis		IL	04					32.59727	34.9527	Asia/Jerusalem	13548
+		Fuk Loi		HK	NTW					22.37405	114.11352	Asia/Hong_Kong	13490
+fuhlsbuettel		Fuhlsbüttel		DE	04					53.63459	10.01608	Europe/Berlin	13348
+		Fulton		US	MO					38.84671	-91.94796	America/Chicago	12939
+		Fuldatal		DE	05					51.38333	9.56667	Europe/Berlin	12186
+		Fuguo		CN	33					29.69947	106.04721	Asia/Shanghai	12161
+		Fung Tak Estate		HK	KWT					22.34432	114.20087	Asia/Hong_Kong	12066
+		Further Ground		KY	00					19.34149	-81.19896	America/Cayman	12028
+		Futaba		JP	40					35.60463	139.72225	Asia/Tokyo	11771
+		Fulton		US	NY					43.32285	-76.41716	America/New_York	11552
+furth		Fürth		DE	05					49.65083	8.78472	Europe/Berlin	11181
+		Fulkumari		IN	26					23.52296	91.50479	Asia/Kolkata	11160
+		Fuvahmulah		MV	42					-0.29878	73.42403	Indian/Maldives	11140
+		Futian		CN	30					22.52192	114.05617	Asia/Shanghai	11020
+		Fuensalida		ES	54					40.05288	-4.20718	Europe/Madrid	10967
+		Fuente Palmera		ES	51					37.70494	-5.09965	Europe/Madrid	10788
+fuerstenau		Fürstenau		DE	06					52.51667	7.6767	Europe/Berlin	9946
+fundao		Fundão		PT	06					40.14025	-7.50135	Europe/Lisbon	9725
+		Furtwangen		DE	01					48.05156	8.20715	Europe/Berlin	9655
+		Funado		JP	40					35.79406	139.68111	Asia/Tokyo	9612
+fuente-alamo de murcia		Fuente-Álamo de Murcia		ES	31					37.72389	-1.16972	Europe/Madrid	9500
+		Furth im Wald		DE	02					49.30955	12.84156	Europe/Berlin	9480
+		Fuzeta		PT	09					37.05429	-7.74699	Europe/Lisbon	9267
+		Fullview Garden		HK	HEA					22.26251	114.25191	Asia/Hong_Kong	9175
+		Fultondale		US	AL					33.60483	-86.79388	America/Chicago	9048
+		Fuller Heights		US	FL					27.90919	-81.99814	America/New_York	8758
+		Fujita		JP	08					37.8781	140.55332	Asia/Tokyo	8639
+fuzesabony		Füzesabony		HU	11					47.75	20.41667	Europe/Budapest	8182
+		Fuyugi		JP	14					36.09644	139.74531	Asia/Tokyo	8093
+		Fushou		CN	33					29.27214	107.07415	Asia/Shanghai	8014
+		Futian Residential District		CN	30					22.52484	114.06459	Asia/Shanghai	7923
+		Fukaura		JP	03					40.64131	139.93202	Asia/Tokyo	7903
+		Fuveau		FR	93					43.45578	5.56149	Europe/Paris	7845
+		Furze Platt		GB	ENG					51.53985	-0.73696	Europe/London	7800
+furstenzell		Fürstenzell		DE	02					48.52163	13.31749	Europe/Berlin	7719
+fuentes de andalucia		Fuentes de Andalucía		ES	51					37.46409	-5.34615	Europe/Madrid	7344
+		Fuhua		CN	30					22.58783	113.89124	Asia/Shanghai	7127
+fuerstenberg		Fürstenberg		DE	11					53.18525	13.14554	Europe/Berlin	6774
+		Fuente del Maestre		ES	57					38.52656	-6.44782	Europe/Madrid	6748
+		Furnace Green		GB	ENG					51.10742	-0.16889	Europe/London	6737
+		Fubao		CN	30					22.51917	114.04818	Asia/Shanghai	6683
+		Fundulea		RO	41					44.46667	26.51667	Europe/Bucharest	6668
+fuzesgyarmat		Füzesgyarmat		HU	03					47.1	21.21667	Europe/Budapest	6426
+fuerstenfeld		Fürstenfeld		AT	06					47.05	16.08333	Europe/Vienna	6327
+		Funafuti		TV	FUN					-8.52425	179.19417	Pacific/Funafuti	6320
+		Fusignano		IT	05					44.46656	11.95636	Europe/Rome	6178
+		Fundy Albert		CA	04					45.80271	-64.65977	America/Moncton	6100
+		Fulham Gardens		AU	05					-34.91483	138.51324	Australia/Adelaide	6056
+		Fujisato		JP	23					35.05638	136.7447	Asia/Tokyo	6023
+		Fully		CH	VS					46.13851	7.11468	Europe/Zurich	5922
+		Fulshear		US	TX					29.68996	-95.89968	America/Chicago	5886
+		Fumel		FR	75					44.49898	0.96725	Europe/Paris	5816
+		Fuping		CN	33					30.77198	107.88003	Asia/Shanghai	5577
+		Fu Shan Estate		HK	KWT					22.34278	114.20865	Asia/Hong_Kong	5572
+		Fussels Corner		US	FL					28.05419	-81.86064	America/New_York	5561
+		Fuente el Saz		ES	29					40.63215	-3.51146	Europe/Madrid	5524
+		Fulchur		IN	16					21.43705	80.2045	Asia/Kolkata	5480
+		Fulnek		CZ	85					49.71238	17.90319	Europe/Prague	5472
+		Fuente Obejuna		ES	51					38.26667	-5.41667	Europe/Madrid	5451
+		Fundeni		RO	41					44.38333	26.35	Europe/Bucharest	5443
+		Fudaba		JP	20					33.45	133.2	Asia/Tokyo	5291
+		Fundy-St. Martins		CA	04					45.40777	-65.43908	America/Moncton	5225
+		Funagata		JP	44					38.68889	140.31944	Asia/Tokyo	5101
+		Fuente de Cantos		ES	57					38.25	-6.3	Europe/Madrid	4952
+funilandia		Funilândia		BR	15					-19.3675	-44.05611	America/Sao_Paulo	4686
+		Fumay		FR	44					49.99132	4.70771	Europe/Paris	4650
+fullinsdorf		Füllinsdorf		CH	BL					47.50688	7.73129	Europe/Zurich	4442
+		Fukushima		JP	12					41.48031	140.25267	Asia/Tokyo	4390
+		Furulund		SE	27					55.7738	13.09022	Europe/Stockholm	4359
+		Furiani		FR	94					42.65847	9.41446	Europe/Paris	4337
+		Fullarton		AU	05					-34.951	138.629	Australia/Adelaide	4251
+		Fursy		UA	13					49.8004	30.00065	Europe/Kyiv	4230
+		Furukuchi		JP	44					38.73583	140.13833	Asia/Tokyo	4199
+		Fuentes de Ebro		ES	52					41.5125	-0.63159	Europe/Madrid	4150
+		Fundu Moldovei		RO	34					47.53333	25.4	Europe/Bucharest	4135
+		Fulton		US	MS					34.27399	-88.40921	America/Chicago	4077
+		Fuyongzhen		CN	30					22.66813	113.81392	Asia/Shanghai	4028
+		Fuente Vaqueros		ES	51					37.22019	-3.78294	Europe/Madrid	3955
+		Fundeni		RO	18					45.54123	27.54056	Europe/Bucharest	3954
+		Furulund		SE	28					57.71667	12.13333	Europe/Stockholm	3888
+fussach		Fußach		AT	08					47.47933	9.66278	Europe/Vienna	3871
+		Fulga de Sus		RO	30					44.89769	26.44831	Europe/Bucharest	3819
+		Fulbourn		GB	ENG					52.18283	0.22046	Europe/London	3725
+		Funyula		KE	13					0.27878	34.11869	Africa/Nairobi	3645
+		Fuente de Oro		CO	19					3.46263	-73.62162	America/Bogota	3609
+		Fu Keung Court		HK	KWT					22.34034	114.18453	Asia/Hong_Kong	3557
+		Futatsuimachi		JP	02					40.20754	140.22687	Asia/Tokyo	3505
+		Fubao		CN	32					28.76905	106.07667	Asia/Shanghai	3500
+furstenstein		Fürstenstein		DE	02					48.71667	13.33333	Europe/Berlin	3459
+		Fuente el Fresno		ES	54					39.22839	-3.77487	Europe/Madrid	3454
+		Fulton		US	IL					41.86725	-90.15957	America/Chicago	3369
+		Fung Wah Estate		HK	HEA					22.26079	114.23137	Asia/Hong_Kong	3303
+		Furubira		JP	12					43.27333	140.6375	Asia/Tokyo	3265
+		Furth		DE	02					48.40616	12.38121	Europe/Berlin	3236
+		Fuensanta de Martos		ES	51					37.64756	-3.90846	Europe/Madrid	3231
+		Funabashi		JP	42					36.7053	137.311	Asia/Tokyo	3132
+		Fulpmes		AT	07					47.15202	11.34922	Europe/Vienna	3038
+		Furci Siculo		IT	15					37.96159	15.37763	Europe/Rome	2956
+		Funadhoo		MV	45					6.15091	73.29013	Indian/Maldives	2900
+		Fujikoto		JP	02					40.28079	140.26257	Asia/Tokyo	2896
+		Fuentezuelas		MX	22					20.55611	-99.9824	America/Mexico_City	2895
+		Fuenmayor		ES	27					42.46729	-2.56153	Europe/Madrid	2827
+		Funagoshi		JP	36					36.10533	133.00928	Asia/Tokyo	2788
+fuente-alamo		Fuente-Álamo		ES	54					38.69288	-1.43158	Europe/Madrid	2746
+		Fundeni		RO	43					44.45892	26.16565	Europe/Bucharest	2663
+fuentes de leon		Fuentes de León		ES	57					38.06866	-6.53884	Europe/Madrid	2652
+		Fulham		AU	05					-34.92737	138.51368	Australia/Adelaide	2635
+fuegen		Fügen		AT	07					47.347	11.84939	Europe/Vienna	2617
+		Fuerte		PH	01					17.53418	120.3695	Asia/Manila	2558
+		Fumane		IT	20					45.5416	10.88548	Europe/Rome	2557
+fustinana		Fustiñana		ES	32					42.02087	-1.48526	Europe/Madrid	2550
+fundacion		Fundación		DO	03					18.28668	-71.18147	America/Santo_Domingo	2511
+		Funes		CO	20					1.00075	-77.44918	America/Bogota	2508
+fulopszallas		Fülöpszállás		HU	01					46.82075	19.23748	Europe/Budapest	2503
+		Fudai		JP	16					40.0	141.88333	Asia/Tokyo	2487
+		Fuerte Olimpo		PY	23					-21.04153	-57.87377	America/Asuncion	2475
+		Fundeni		RO	11					45.29141	26.88028	Europe/Bucharest	2443
+fushe-arrez		Fushë-Arrëz		AL	49					42.06222	20.01667	Europe/Tirane	2438
+fussgonheim		Fußgönheim		DE	08					49.46111	8.29222	Europe/Berlin	2436
+		Funes		ES	32					42.31562	-1.80017	Europe/Madrid	2406
+		Funes - Villnoess		IT	17					46.64282	11.67828	Europe/Rome	2379
+furuya-hongo		Furuya-hongō		JP	34					35.90527	139.54034	Asia/Tokyo	2373
+		Furao		PH	02					17.03466	121.79689	Asia/Manila	2343
+		Fundy Heights		CA	04					45.25171	-66.07227	America/Moncton	2331
+		Fuglebjerg		DK	20					55.30604	11.54766	Europe/Copenhagen	2321
+futaleufu		Futaleufú		CL	14					-43.18492	-71.86722	America/Santiago	2297
+fuerstenberg		Fürstenberg		DE	01					47.68505	9.15632	Europe/Berlin	2278
+		Fulton Place		CA	01					53.54583	-113.425	America/Edmonton	2239
+		Fulton		US	KY					36.50423	-88.87423	America/Chicago	2235
+fuerstenhausen		Fürstenhausen		DE	09					49.24075	6.86817	Europe/Berlin	2200
+		Fuente de Piedra		ES	51					37.13526	-4.73	Europe/Madrid	2095
+		Fundy Shores		CA	04					45.16663	-66.39178	America/Moncton	2050
+		Fulton		US	MD					39.15094	-76.92303	America/New_York	2049
+		Fussy		FR	24					47.14372	2.42953	Europe/Paris	1977
+		Furnari		IT	15					38.10436	15.12358	Europe/Rome	1946
+		Fuentealbilla		ES	54					39.26667	-1.55	Europe/Madrid	1942
+		Fuenlabrada de los Montes		ES	57					39.13288	-4.93513	Europe/Madrid	1929
+fundu racaciuni		Fundu Răcăciuni		RO	04					46.35864	26.88987	Europe/Bucharest	1913
+		Fuencaliente de la Palma		ES	53					28.49236	-17.84529	Atlantic/Canary	1894
+fuentesauco		Fuentesaúco		ES	55					41.23043	-5.49722	Europe/Madrid	1879
+		Funama		JP	12					43.29028	140.60056	Asia/Tokyo	1831
+		Fulga de Jos		RO	30					44.88152	26.44258	Europe/Bucharest	1823
+		Fuchsstadt		DE	02					50.10825	9.9337	Europe/Berlin	1819
+		Fulacunda		GW	02					11.77665	-15.17177	Africa/Bissau	1804
+fuchsmuhl		Fuchsmühl		DE	02					49.92265	12.14582	Europe/Berlin	1774
+		Fua'amotu		TO	02					-21.26403	-175.13902	Pacific/Tongatapu	1675
+fuentiduena de tajo		Fuentidueña de Tajo		ES	29					40.11574	-3.15718	Europe/Madrid	1673
+		Furukamaya		JP	03					41.51132	140.96255	Asia/Tokyo	1636
+furth bei goettweig		Furth bei Göttweig		AT	03					48.37385	15.61408	Europe/Vienna	1604
+		Furnas		PT	23					37.77567	-25.31035	Atlantic/Azores	1599
+		Furtei		IT	14					39.56253	8.94773	Europe/Rome	1590
+fuerfeld		Fürfeld		DE	08					49.77737	7.89264	Europe/Berlin	1553
+fuglafjordur		Fuglafjørður		FO	OS					62.24398	-6.81395	Atlantic/Faroe	1542
+		Fulton		US	TX					28.0614	-97.0411	America/Chicago	1541
+fuentes de onoro		Fuentes de Oñoro		ES	55					40.59102	-6.81144	Europe/Madrid	1538
+		Fulenbach		CH	SO					47.27103	7.83136	Europe/Zurich	1526
+		Fuschl am See		AT	05					47.8	13.3	Europe/Vienna	1520
+fuernitz		Fürnitz		AT	02					46.56188	13.81732	Europe/Vienna	1520
+		Furmanivka		UA	17					45.63562	29.2349	Europe/Kyiv	1468
+		Fuzhuang		CN	28					39.26611	117.93444	Asia/Shanghai	1468
+		Furcenii Noi		RO	18					45.81118	27.33954	Europe/Bucharest	1465
+funagatoge		Funagatōge		JP	20					32.91667	132.83333	Asia/Tokyo	1437
+furculesti		Furculești		RO	35					43.87202	25.14285	Europe/Bucharest	1393
+fuenfstetten		Fünfstetten		DE	02					48.83215	10.7654	Europe/Berlin	1373
+		Fumone		IT	07					41.73461	13.27015	Europe/Rome	1342
+fuwayrit		Fuwayriţ		QA	08					26.02565	51.36971	Asia/Qatar	1333
+		Fuente de Pedro Naharro		ES	54					39.92438	-3.00916	Europe/Madrid	1280
+furthen		Fürthen		DE	08					50.78333	7.66667	Europe/Berlin	1276
+		Fullerton		US	NE					41.36335	-97.96923	America/Chicago	1266
+		Fuorni		IT	04					40.64063	14.84925	Europe/Rome	1244
+		Fulda		US	MN					43.87052	-95.60029	America/Chicago	1243
+		Fuencaliente		ES	54					39.18624	-4.02576	Europe/Madrid	1235
+		Fubine		IT	12					44.96305	8.42814	Europe/Rome	1231
+		Fuerte del Rey		ES	51					37.87492	-3.88389	Europe/Madrid	1220
+		Fuig		PR	055					17.98774	-66.91601	America/Puerto_Rico	1204
+		Furato		IT	09					45.51468	8.88063	Europe/Rome	1187
+fuensaldana		Fuensaldaña		ES	55					41.70617	-4.76547	Europe/Madrid	1177
+		Fundy Bay		CA	04					44.741	-66.76041	America/Moncton	1167
+fueloepjakab		Fülöpjakab		HU	01					46.74221	19.72132	Europe/Budapest	1162
+		Fulgencio Yegros		PY	05					-26.45565	-56.40368	America/Asuncion	1140
+		Fublaines		FR	11					48.93816	2.93655	Europe/Paris	1117
+furtunesti		Furtunești		RO	11					45.4594	26.3976	Europe/Bucharest	1109
+		Funny River		US	AK					60.50194	-150.76222	America/Anchorage	1103
+		Fuscaldo		IT	03					39.41421	16.02839	Europe/Rome	1086
+		Full Sutton		GB	ENG					53.98869	-0.86758	Europe/London	1072
+		Fundura		CV	15					15.16816	-23.69578	Atlantic/Cape_Verde	1070
+		Fulgatore-Torretta		IT	15					37.94977	12.69303	Europe/Rome	1069
+		Funzi		KE	28					-4.57887	39.43791	Africa/Nairobi	1066
+		Furdenheim		FR	44					48.61129	7.561	Europe/Paris	1061
+fursteneck		Fürsteneck		DE	02					48.71667	13.46667	Europe/Berlin	1058
+		Fundata		RO	09					45.45	25.3	Europe/Bucharest	990
+		Fuentepelayo		ES	55					41.22249	-4.1757	Europe/Madrid	979
+fuentelapena		Fuentelapeña		ES	55					41.25144	-5.38325	Europe/Madrid	920
+		Furci		IT	01					42.00746	14.58802	Europe/Rome	916
+		Funtana		HR	04					45.17472	13.605	Europe/Zagreb	911
+		Futani		IT	04					40.15156	15.32366	Europe/Rome	889
+		Fuenteguinaldo		ES	55					40.42876	-6.67528	Europe/Madrid	858
+		Furore		IT	04					40.62061	14.54904	Europe/Rome	810
+fuente-tojar		Fuente-Tójar		ES	51					37.51095	-4.14631	Europe/Madrid	807
+		Fuentes de Nava		ES	55					42.08333	-4.78333	Europe/Madrid	767
+fuendejalon		Fuendejalón		ES	52					41.7605	-1.47213	Europe/Madrid	750
+		Fuenterrobles		ES	60					39.58333	-1.35	Europe/Madrid	737
+fuegenberg		Fügenberg		AT	07					47.3521	11.84173	Europe/Vienna	717
+		Fuentespina		ES	55					41.63079	-3.68475	Europe/Madrid	667
+fuzine		Fužine		HR	12					45.30528	14.71556	Europe/Zagreb	597
+		Fusine		IT	09					46.14949	9.74975	Europe/Rome	577
+		Fuentes de Ropel		ES	55					42.00377	-5.54532	Europe/Madrid	563
+fuquene		Fúquene		CO	33					5.40425	-73.7964	America/Bogota	563
+		Fuentes Claras		ES	52					40.86375	-1.32266	Europe/Madrid	554
+		Fuentes		ES	54					39.96667	-2.01667	Europe/Madrid	503
+		Fuente la Lancha		ES	51					38.41667	-5.03333	Europe/Madrid	437
+		Fuentespalda		ES	52					40.80666	0.06517	Europe/Madrid	379
+		Fuentenovilla		ES	54					40.36248	-3.09102	Europe/Madrid	378
+		Fuentespreadas		ES	55					41.32627	-5.62798	Europe/Madrid	369
+		Fuensanta		ES	54					39.23333	-2.06667	Europe/Madrid	319
+		Fuentelespino de Haro		ES	54					39.68934	-2.66869	Europe/Madrid	312
+fuentesauco de fuentiduena		Fuentesaúco de Fuentidueña		ES	55					41.42445	-4.06215	Europe/Madrid	310
+		Fuentes de Jiloca		ES	52					41.22859	-1.53616	Europe/Madrid	300
+fuentecen		Fuentecén		ES	55					41.62852	-3.86867	Europe/Madrid	294
+fuentes de bejar		Fuentes de Béjar		ES	55					40.50815	-5.6927	Europe/Madrid	289
+		Fuentearmegil		ES	55					41.71496	-3.18362	Europe/Madrid	282
+		Fuente el Sol		ES	55					41.17603	-4.9343	Europe/Madrid	280
+		Furth an der Triesting		AT	03					47.97326	15.97326	Europe/Vienna	276
+		Fuenllana		ES	54					38.7559	-2.95814	Europe/Madrid	274
+		Fuenterroble de Salvatierra		ES	55					40.56466	-5.73379	Europe/Madrid	262
+		Fusine		IT	20					46.37589	12.12547	Europe/Rome	255
+		Fuentelencina		ES	54					40.51781	-2.88226	Europe/Madrid	237
+		Fuentes de Valdepero		ES	55					42.07532	-4.5005	Europe/Madrid	232
+fuentelcesped		Fuentelcésped		ES	55					41.59162	-3.64064	Europe/Madrid	205
+		Fuipiano Valle Imagna		IT	09					45.85428	9.52845	Europe/Rome	205
+		Fuendetodos		ES	52					41.34245	-0.95988	Europe/Madrid	175
+fuentes de ano		Fuentes de Año		ES	55					41.01769	-4.89907	Europe/Madrid	173
+		Fuentelahiguera de Albatages		ES	54					40.78312	-3.30492	Europe/Madrid	166
+		Fuentesoto		ES	55					41.45664	-3.91835	Europe/Madrid	165
+		Fuentenebro		ES	55					41.52873	-3.75449	Europe/Madrid	165
+		Fuentelespino de Moya		ES	54					39.91667	-1.46667	Europe/Madrid	163
+		Fuente de Santa Cruz		ES	55					41.20972	-4.6353	Europe/Madrid	159
+fuentiduena		Fuentidueña		ES	55					41.44226	-3.97899	Europe/Madrid	158
+		Fuentepinilla		ES	55					41.56683	-2.76288	Europe/Madrid	143
+fuentepinel		Fuentepiñel		ES	55					41.39892	-4.04295	Europe/Madrid	142
+		Fuentes Calientes		ES	52					40.7	-0.96667	Europe/Madrid	132
+		Fuentes de Rubielos		ES	52					40.16667	-0.61667	Europe/Madrid	129
+		Fuente Encalada		ES	55					42.11011	-5.99622	Europe/Madrid	128
+		Fuertescusa		ES	54					40.47552	-2.1762	Europe/Madrid	126
+fuente el olmo de fuentiduena		Fuente el Olmo de Fuentidueña		ES	55					41.37929	-4.00086	Europe/Madrid	117
+		Fuentelsaz		ES	54					41.07359	-1.83108	Europe/Madrid	116
+		Fulleda		ES	56					41.46334	1.02395	Europe/Madrid	114
+		Fuentemolinos		ES	55					41.60477	-3.85005	Europe/Madrid	113
+		Fuentelisendo		ES	55					41.62274	-3.90129	Europe/Madrid	109
+fuencemillan		Fuencemillán		ES	54					40.92063	-3.09818	Europe/Madrid	103
+fuentes de ayodar		Fuentes de Ayódar		ES	60					40.03333	-0.41667	Europe/Madrid	96
+fuentestrun		Fuentestrún		ES	55					41.87466	-2.08283	Europe/Madrid	87
+		Fuentesecas		ES	55					41.63077	-5.47252	Europe/Madrid	82
+fuentes de magana		Fuentes de Magaña		ES	55					41.93521	-2.1795	Europe/Madrid	80
+		Fuentebureba		ES	55					42.634	-3.2351	Europe/Madrid	72
+		Fuentecantos		ES	55					41.84929	-2.42846	Europe/Madrid	56
+		Fuentelviejo		ES	54					40.52637	-2.9843	Europe/Madrid	54
+fuentecambron		Fuentecambrón		ES	55					41.50579	-3.32872	Europe/Madrid	54
+		Fuentelsaz de Soria		ES	55					41.86586	-2.41525	Europe/Madrid	50
+		Fuenferrada		ES	52					40.86923	-1.01179	Europe/Madrid	46
+		Fuente la Reina		ES	60					40.06667	-0.6	Europe/Madrid	42
+		Fuembellida		ES	54					40.75589	-1.99861	Europe/Madrid	14
+fuqu`		Fuqū‘		JO	09					31.36805	35.7022	Asia/Amman	0
+fushe-muhurr		Fushë-Muhurr		AL	41					41.67972	20.33139	Europe/Tirane	0
+fushe-lure		Fushë-Lurë		AL	41					41.80611	20.23194	Europe/Tirane	0
+fushe-cidhne		Fushë-Çidhnë		AL	41					41.76056	20.34111	Europe/Tirane	0
+fushe-bulqize		Fushë-Bulqizë		AL	41					41.52194	20.28222	Europe/Tirane	0
+funare		Funarë		AL	43					41.19639	20.05972	Europe/Tirane	0
+		Funan Chengguanzhen		CN	01					32.63678	115.61494	Asia/Shanghai	0
+		Fusui		CN	16					22.63944	107.9075	Asia/Shanghai	0
+		Fuyu		CN	01					30.15	116.11667	Asia/Shanghai	0
+		Fucheng		CN	15					35.3725	103.70556	Asia/Shanghai	0
+		Fuchuan		CN	16					24.8139	111.29079	Asia/Shanghai	0
+		Furong		CN	03					26.45	114.76667	Asia/Shanghai	0
+		Fuping		CN	10					38.84999	114.19321	Asia/Shanghai	0
+		Funing		CN	10					39.88405	119.2361	Asia/Shanghai	0
+		Fuliang		CN	03					29.37639	117.24667	Asia/Shanghai	0
+		Fushi		CN	32					29.18382	105.00114	Asia/Shanghai	0
+		Fugou		CN	09					34.05963	114.39495	Asia/Shanghai	0
+		Fufeng		CN	26					34.36051	107.87348	Asia/Shanghai	0
+		Fucheng		CN	10					37.86811	116.16001	Asia/Shanghai	0
+		Fucheng		CN	24					36.14684	112.23351	Asia/Shanghai	0
+		Fulilu		CN	15					36.10168	103.61573	Asia/Shanghai	0
+		Fuyu		CN	05					44.98336	126.03386	Asia/Shanghai	0
+		Fusong		CN	05					42.32484	127.27421	Asia/Shanghai	0
+		Funda		AO	19					-8.84379	13.54805	Africa/Luanda	0
+		Fugar		NG	37					7.09076	6.49828	Africa/Lagos	0
+		Fufu		NG	30					8.44838	4.72077	Africa/Lagos	0
+		Fufore		NG	35					9.22175	12.64975	Africa/Lagos	0
+		Fuenteheridos		ES	51					37.90545	-6.66108	Europe/Madrid	0
+		Fuencaliente		ES	54					38.40602	-4.30492	Europe/Madrid	0
+		Fulford		GB	ENG					53.93333	-1.06667	Europe/London	0
+		Fuentes de Carbajal		ES	55					42.17776	-5.44606	Europe/Madrid	0
+fushekuqe		Fushëkuqe		AL	48					41.65028	19.62	Europe/Tirane	0
+fula'erji		Fula’erji		CN	08					47.20923	123.62873	Asia/Shanghai	0
+		Fuzhou		CN	07					26.07711	119.29153	Asia/Shanghai	0
+		Furudate		JP	03					40.52934	141.30553	Asia/Tokyo	0
+		Fuying		CN	02					28.8626	120.7193	Asia/Shanghai	0
+		Furong Beilu		CN	11					28.23707	112.98076	Asia/Shanghai	0
+		Fujimino		JP	34					35.86142	139.51532	Asia/Tokyo	0
+		Funabashi		JP	04					35.72045	140.01148	Asia/Tokyo	0
+		Fuji-yoshida		JP	46					35.48486	138.81123	Asia/Tokyo	0
+		Fujimi		JP	34					35.84815	139.55521	Asia/Tokyo	0
+		Fukaya		JP	34					36.1771	139.26029	Asia/Tokyo	0
+		Fuxing		CN	10					36.62913	114.45589	Asia/Shanghai	0

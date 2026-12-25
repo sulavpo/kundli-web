@@ -1,0 +1,47 @@
+oita		Ōita		JP	30					33.23333	131.6	Asia/Tokyo	477715
+oi		Ōi		JP	34					35.85091	139.51998	Asia/Tokyo	50593
+oizumi-gakuencho		Ōizumi-gakuenchō		JP	40					35.7653	139.58877	Asia/Tokyo	34557
+		Oildale		US	CA					35.41968	-119.01955	America/Los_Angeles	32684
+oiso		Ōiso		JP	19					35.31558	139.31625	Asia/Tokyo	32595
+		Oiapoque		BR	03					3.84306	-51.835	America/Belem	27482
+		Oisterwijk		NL	06					51.57917	5.18889	Europe/Amsterdam	25980
+oizumimachi		Ōizumimachi		JP	40					35.76478	139.60216	Asia/Tokyo	21916
+		Oi Man Estate		HK	KKC					22.31197	114.17853	Asia/Hong_Kong	17407
+		Oissel-sur-Seine		FR	28					49.33309	1.09413	Europe/Paris	11495
+		Oignies		FR	32					50.46331	2.99376	Europe/Paris	10609
+		Oirschot		NL	06					51.505	5.31389	Europe/Amsterdam	10393
+		Oil City		US	PA					41.43395	-79.70644	America/New_York	10137
+		Oituz		RO	04					46.2	26.61667	Europe/Bucharest	9596
+		Oi Tung Estate		HK	HEA					22.28173	114.22786	Asia/Hong_Kong	9128
+oinam		Oinām		IN	17					24.68896	93.81292	Asia/Kolkata	7161
+oia		Oiã		PT	02					40.54264	-8.53856	Europe/Lisbon	7118
+oishida		Ōishida		JP	44					38.59696	140.37404	Asia/Tokyo	6945
+oinofyta		Oinófyta		GR	ESYE24					38.31163	23.64	Europe/Athens	4314
+		Oiba		CO	26					6.26387	-73.29876	America/Bogota	3959
+		Oinacu		RO	42					43.95	26.01667	Europe/Bucharest	3892
+oitilon		Oítilon		GR	ESYE25					36.70624	22.3896	Europe/Athens	3643
+		Oirsbeek		NL	05					50.95083	5.90833	Europe/Amsterdam	3600
+oion / oyon		Oion / Oyón		ES	59					42.50571	-2.43638	Europe/Madrid	3368
+oichalia		Oichalía		GR	ESYE14					39.60827	21.97996	Europe/Athens	3271
+		Oikawa		JP	08					37.572	139.88797	Asia/Tokyo	3081
+		Oistins		BB	01					13.07067	-59.54637	America/Barbados	2285
+		Oissery		FR	11					49.07047	2.81819	Europe/Paris	2247
+		Oimbra		ES	58					41.88554	-7.47216	Europe/Madrid	1977
+		Oitti		FI	05					60.78333	25.03333	Europe/Helsinki	1963
+		Oisquercq		BE	WAL					50.67015	4.21984	Europe/Brussels	1894
+		Oisemont		FR	32					49.95587	1.76703	Europe/Paris	1328
+		Oisy-le-Verger		FR	32					50.25047	3.1233	Europe/Paris	1292
+		Oirlo		NL	05					51.51167	6.0375	Europe/Amsterdam	1230
+		Oinville-sur-Montcient		FR	11					49.02722	1.84928	Europe/Paris	1183
+		Oisseau		FR	52					48.35674	-0.67148	Europe/Paris	1094
+oia		Oía		GR	ESYE42					36.4626	25.37637	Europe/Athens	1087
+		Oilton		US	OK					36.08451	-96.58363	America/Chicago	1015
+oinousses		Oinoússes		GR	ESYE41					38.51458	26.22241	Europe/Athens	792
+oicata		Oicatá		CO	36					5.59548	-73.3082	America/Bogota	327
+		Oitz		ES	32					43.11667	-1.68333	Europe/Madrid	130
+		Oia		ES	58					42.0	-8.86667	Europe/Madrid	0
+		Oil Tank		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.13197	84.08172	Asia/Kathmandu	0
+		Oilam		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43826	82.43862	Asia/Kathmandu	0
+		Oilan		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.38472	81.74739	Asia/Kathmandu	0
+		Oila		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.38561	81.75087	Asia/Kathmandu	0
+		Oinlasi		ID	18					-9.8499	124.5744	Asia/Makassar	0

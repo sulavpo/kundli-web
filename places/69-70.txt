@@ -1,0 +1,82 @@
+		Ipoh		MY	07					4.5841	101.0829	Asia/Kuala_Lumpur	759952
+		Ipatinga		BR	15					-19.46833	-42.53667	America/Sao_Paulo	235311
+		Ipswich		GB	ENG					52.05917	1.15545	Europe/London	178835
+		Ipiranga		BR	27					-23.59957	-46.61599	America/Sao_Paulo	116271
+		Ipojuca		BR	30					-8.39889	-35.06389	America/Recife	105638
+		Ipoti		NG	54					7.87377	5.07691	Africa/Lagos	82113
+		Ipiales		CO	20					0.82501	-77.63966	America/Bogota	77729
+ipixuna do para		Ipixuna do Pará		BR	16					-2.55778	-47.495	America/Belem	65625
+ipira		Ipirá		BR	05					-12.15833	-39.73722	America/Bahia	59435
+		Ipu		BR	06					-4.32222	-40.71083	America/Fortaleza	41081
+ipiau		Ipiaú		BR	05					-14.13449	-39.73948	America/Bahia	40706
+		Ipanema		BR	21					-22.98436	-43.20285	America/Sao_Paulo	37392
+		Ipueiras		BR	06					-4.54167	-40.71889	America/Fortaleza	36798
+ipero		Iperó		BR	27					-23.35028	-47.68861	America/Sao_Paulo	36459
+ipora		Iporá		BR	29					-16.44194	-51.11778	America/Sao_Paulo	35684
+		Ipubi		BR	30					-7.65194	-40.14889	America/Recife	30720
+		Ipixuna		BR	04					-7.05056	-71.69472	America/Eirunepe	30436
+		Ipatovo		RU	70					45.71801	42.90612	Europe/Moscow	29073
+		Ippy		CF	11					6.26793	21.22468	Africa/Bangui	28319
+		Ipameri		BR	29					-17.72194	-48.15972	America/Sao_Paulo	27174
+ipis		Ipís		CR	08					9.96548	-84.0182	America/Costa_Rica	26669
+		Ipanema		BR	15					-19.80083	-41.71306	America/Sao_Paulo	19522
+		Ipil		PH	09					7.78444	122.58611	Asia/Manila	19195
+		Ipinda		TZ	09					-9.48333	33.9	Africa/Dar_es_Salaam	17775
+		Ipaba		BR	15					-19.41361	-42.41944	America/Sao_Paulo	17136
+		Ipueiras		BR	20					-7.03333	-40.45	America/Fortaleza	17111
+		Iperu		NG	16					6.91002	3.66557	Africa/Lagos	15935
+ipora		Iporã		BR	18					-24.00306	-53.70417	America/Sao_Paulo	15746
+ipua		Ipuã		BR	27					-20.43806	-48.01222	America/Sao_Paulo	14454
+		Ipiranga		BR	18					-25.02389	-50.58417	America/Sao_Paulo	14142
+ipanguacu		Ipanguaçu		BR	22					-5.50762	-36.8593	America/Fortaleza	14131
+		Ipaussu		BR	27					-23.05667	-49.62639	America/Sao_Paulo	13712
+ipecaeta		Ipecaetá		BR	05					-12.31577	-39.30745	America/Bahia	13709
+		Ipaumirim		BR	06					-6.78972	-38.71917	America/Fortaleza	12485
+		Ipaporanga		BR	06					-4.9	-40.75889	America/Fortaleza	11596
+		Ipouagui		CI	76					5.51902	-6.83564	Africa/Abidjan	10095
+		Ipupiara		BR	05					-11.82028	-42.61417	America/Bahia	9935
+ipiranga do piaui		Ipiranga do Piauí		BR	20					-6.82833	-41.74056	America/Fortaleza	9420
+ipuiuna		Ipuiúna		BR	15					-22.09889	-46.18972	America/Sao_Paulo	9135
+		Ipiranga do Norte		BR	14					-12.24074	-56.1525	America/Cuiaba	8409
+ipsala		İpsala		TR	22					40.92115	26.38273	Europe/Istanbul	8060
+		Ipumirim		BR	26					-27.07667	-52.13556	America/Sao_Paulo	7816
+ipuacu		Ipuaçu		BR	26					-26.63139	-52.455	America/Sao_Paulo	7730
+ipeuna		Ipeúna		BR	27					-22.43583	-47.71889	America/Sao_Paulo	6831
+ipigua		Ipiguá		BR	27					-20.65667	-49.38722	America/Sao_Paulo	6761
+ipe		Ipê		BR	23					-28.82	-51.27917	America/Sao_Paulo	5399
+		Ipala		GT	04					14.61987	-89.6194	America/Guatemala	5283
+		Ipnari		GE	02					43.228	40.333	Asia/Tbilisi	5166
+		Ipilan		PH	41					8.84306	117.90333	Asia/Manila	5076
+		Ipira		BR	26					-27.40361	-51.77306	America/Sao_Paulo	4578
+ipotesti		Ipoteşti		RO	34					47.61667	26.28333	Europe/Bucharest	4521
+		Iphofen		DE	02					49.70239	10.26037	Europe/Berlin	4413
+		Ipswich		US	MA					42.67926	-70.84116	America/New_York	4222
+		Iporanga		BR	27					-24.58556	-48.59306	America/Sao_Paulo	4046
+		Ipil		PH	08					10.97472	124.63639	Asia/Manila	3854
+		Ip		RO	31					47.23333	22.65	Europe/Bucharest	3833
+ipiacu		Ipiaçu		BR	15					-18.69222	-49.94278	America/Sao_Paulo	3775
+		Ipil		PH	13					9.7907	125.4386	Asia/Manila	3333
+		Ipswich		AU	04					-27.62343	152.76067	Australia/Brisbane	2958
+ipiranga de goias		Ipiranga de Goiás		BR	29					-15.17274	-49.67218	America/Sao_Paulo	2919
+		Ipil		PH	41					13.5132	121.9841	Asia/Manila	2468
+		Ipsheim		DE	02					49.5275	10.48176	Europe/Berlin	2162
+		Ipplepen		GB	ENG					50.48919	-3.639	Europe/London	2143
+		Ipatele		RO	23					46.91667	27.41667	Europe/Bucharest	2095
+		Ipueira		BR	22					-6.81417	-37.19889	America/Fortaleza	2035
+		Ipalapa		MX	20					16.63944	-98.03154	America/Mexico_City	1907
+		Ipiranga do Sul		BR	23					-27.93667	-52.42639	America/Sao_Paulo	1720
+		Ipueiras		BR	31					-11.23861	-48.46333	America/Araguaina	1627
+ipotesti		Ipotești		RO	29					44.32529	24.40089	Europe/Bucharest	1519
+		Ippesheim		DE	02					49.60214	10.22552	Europe/Berlin	1125
+		Ipswich		US	SD					45.44442	-99.02928	America/Chicago	959
+		Ipuh		ID	03					-3.0067	101.4836	Asia/Jakarta	0
+		Ipokia		NG	16					6.52499	2.84246	Africa/Lagos	0
+		Ipetumodu		NG	42					7.52152	4.44477	Africa/Lagos	0
+		Iperindo		NG	42					7.50212	4.82582	Africa/Lagos	0
+ipora do oeste		Iporã do Oeste		BR	26					-26.98802	-53.53462	America/Sao_Paulo	0
+		Iparia		PE	25					-9.30542	-74.44125	America/Lima	0
+		Ipi		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.42752	82.07989	Asia/Kathmandu	0
+		Ipkhahare		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.49413	85.15758	Asia/Kathmandu	0
+		Ipa		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.52476	85.23053	Asia/Kathmandu	0
+		Ipakholagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.48678	82.60221	Asia/Kathmandu	0
+		Iphibung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.39748	87.52797	Asia/Kathmandu	0

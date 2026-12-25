@@ -1,0 +1,1607 @@
+		New York City		US	NY					40.71427	-74.00597	America/New_York	8804190
+		New Taipei City		TW	03					25.06199	121.45703	Asia/Taipei	4004367
+		New Territories		HK	00					22.42441	114.11095	Asia/Hong_Kong	3984077
+		Neijiang		CN	32					29.58354	105.06216	Asia/Shanghai	1251095
+		New South Memphis		US	TN					35.08676	-90.05676	America/Chicago	641608
+		New Kingston		JM	08					18.00747	-76.78319	America/Jamaica	583958
+		Nellore		IN	02					14.44992	79.98697	Asia/Kolkata	547621
+		Newcastle		AU	02					-32.92953	151.7801	Australia/Sydney	508437
+		Newcastle		ZA	02					-27.75796	29.9318	Africa/Johannesburg	404838
+		New Orleans		US	LA					29.95465	-90.07507	America/Chicago	362701
+		Neiva		CO	16					2.93001	-75.27973	America/Bogota	357392
+		New Delhi		IN	07					28.62137	77.2148	Asia/Kolkata	317797
+		New Cairo		EG	11					30.03	31.47	Africa/Cairo	313139
+		Newcastle upon Tyne		GB	ENG					54.97328	-1.61396	Europe/London	300125
+		Newark		US	NJ					40.73566	-74.17237	America/New_York	281944
+		Neihu		TW	04					25.0815	121.58809	Asia/Taipei	274538
+		Neyagawa		JP	32					34.76615	135.62759	Asia/Tokyo	238549
+neuquen		Neuquén		AR	15					-38.95078	-68.0592	America/Argentina/Salta	231198
+		Netanya		IL	02					32.33294	34.85917	Asia/Jerusalem	228204
+		Neue Neustadt		DE	14					52.15	11.63333	Europe/Berlin	226851
+neyshabur		Neyshābūr		IR	42					36.21329	58.79575	Asia/Tehran	220929
+		Newport News		US	VA					36.98038	-76.42975	America/New_York	186247
+		Nepean		CA	08					45.33619	-75.7225	America/Toronto	180000
+		Neyveli		IN	25					11.60877	79.4994	Asia/Kolkata	179150
+		Nepalgunj		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.05	81.61667	Asia/Kathmandu	166258
+neukoelln		Neukölln		DE	16					52.47719	13.43126	Europe/Berlin	164636
+		Newport		GB	WLS					51.58774	-2.99835	Europe/London	161506
+		Newton		CA	02					49.13333	-122.85	America/Vancouver	159390
+nek'emte		Nek’emtē		ET	51					9.08333	36.55	Africa/Addis_Ababa	156000
+		Neuss		DE	07					51.19807	6.68504	Europe/Berlin	152457
+		Nemyshlyanskyi		UA	07					49.96437	36.33385	Europe/Kyiv	144200
+		Negombo		LK	36					7.2083	79.8358	Asia/Colombo	137223
+		Nevinnomyssk		RU	70					44.6333	41.9444	Europe/Moscow	134345
+		New Haven		US	CT					41.30815	-72.92816	America/New_York	130322
+		Newcastle under Lyme		GB	ENG					53.0	-2.23333	Europe/London	127727
+		Neftekamsk		RU	08					56.08879	54.26383	Asia/Yekaterinburg	126805
+		New Mirpur City		PK	06					33.14782	73.75187	Asia/Karachi	124352
+		Neili		TW	04					24.9725	121.26139	Asia/Taipei	112845
+		Nefteyugansk		RU	32					61.09979	72.60349	Asia/Yekaterinburg	112632
+		Nehe		CN	08					48.4793	124.87016	Asia/Shanghai	108253
+		New Bedford		US	MA					41.63526	-70.92701	America/New_York	101079
+		Negara		ID	02					-8.35694	114.61694	Asia/Makassar	100074
+		Nemby		PY	06					-25.3949	-57.53574	America/Asuncion	94641
+		Negage		AO	15					-7.75938	15.2722	Africa/Luanda	92950
+		Newmarket		CA	08					44.05011	-79.46631	America/Toronto	91034
+		New Plymouth		NZ	F9					-39.06667	174.08333	Pacific/Auckland	90100
+		Newton		US	MA					42.33704	-71.20922	America/New_York	88817
+neyyattinkara		Neyyāttinkara		IN	13					8.39854	77.08586	Asia/Kolkata	88104
+		Nenjiang		CN	08					49.17405	125.21967	Asia/Shanghai	87236
+		Newport Beach		US	CA					33.61891	-117.92895	America/Los_Angeles	87127
+		Near North Side		US	IL					41.90003	-87.6345	America/Chicago	85711
+neumuenster		Neumünster		DE	10					54.07399	9.98456	Europe/Berlin	80196
+		New Rochelle		US	NY					40.91149	-73.78235	America/New_York	79846
+		Netrakona		BD	H					24.88352	90.72898	Asia/Dhaka	79016
+		New Westminster		CA	02					49.20678	-122.91092	America/Vancouver	78916
+		Neelankarai		IN	25					12.9495	80.2592	Asia/Kolkata	76600
+nevsehir		Nevşehir		TR	50					38.625	34.71222	Europe/Istanbul	75527
+		Necochea		AR	01					-38.5545	-58.73961	America/Argentina/Buenos_Aires	73557
+negele		Negēlē		ET	51					5.31667	39.58333	Africa/Addis_Ababa	73100
+nea smyrni		Néa Smýrni		GR	ESYE31					37.94504	23.71416	Europe/Athens	73076
+		New Britain		US	CT					41.66121	-72.77954	America/New_York	72808
+		New Braunfels		US	TX					29.703	-98.12445	America/Chicago	70543
+		Neubrandenburg		DE	12					53.55735	13.26105	Europe/Berlin	68082
+nea ionia		Néa Ionía		GR	ESYE31					38.0357	23.75733	Europe/Athens	67134
+		Neuwied		DE	08					50.4336	7.47057	Europe/Berlin	66805
+		Neryungri		RU	63					56.65836	124.72499	Asia/Yakutsk	66320
+		Newtownabbey		GB	NIR					54.65983	-5.90858	Europe/London	63860
+		New Halfa		SD	52					15.33021	35.59854	Africa/Khartoum	63589
+		Neuilly-sur-Seine		FR	11					48.8846	2.26965	Europe/Paris	61300
+neka		Nekā		IR	35					36.65079	53.29905	Asia/Tehran	60991
+nedumangad		Nedumangād		IN	13					8.60267	77.00139	Asia/Kolkata	60161
+nema		Néma		MR	01					16.61702	-7.25649	Africa/Nouakchott	60000
+		Nerkunram		IN	25					13.06194	80.20944	Asia/Kolkata	59790
+		New Brunswick		US	NJ					40.48622	-74.45182	America/New_York	57035
+neu-hohenschoenhausen		Neu-Hohenschönhausen		DE	16					52.56681	13.51255	Europe/Berlin	56921
+		Netivot		IL	01					31.42305	34.58911	Asia/Jerusalem	56019
+		Nelson		NZ	F5					-41.27078	173.28404	Pacific/Auckland	54400
+neustadt an der weinstrasse		Neustadt an der Weinstraße		DE	08					49.35009	8.13886	Europe/Berlin	53984
+		Nerupperichchal		IN	25					11.16105	77.37398	Asia/Kolkata	53579
+		Neu-Ulm		DE	02					48.39279	10.01112	Europe/Berlin	51389
+neubrueck		Neubrück		DE	07					51.13434	6.63857	Europe/Berlin	51109
+		Ness Ziona		IL	02					31.92933	34.79868	Asia/Jerusalem	50351
+		Nettuno		IT	07					41.45794	12.66393	Europe/Rome	49873
+		Neunkirchen		DE	09					49.34449	7.18045	Europe/Berlin	49843
+		Newark		US	OH					40.05812	-82.40126	America/New_York	47986
+		New Brighton		ZA	05					-33.89909	25.60341	Africa/Johannesburg	47917
+		Nellikkuppam		IN	25					11.77554	79.67016	Asia/Kolkata	46678
+		Neath		GB	WLS					51.66317	-3.80443	Europe/London	46126
+neyriz		Neyrīz		IR	07					29.1988	54.3278	Asia/Tehran	45506
+		Newark		US	CA					37.52966	-122.04024	America/Los_Angeles	45336
+neustadt am ruebenberge		Neustadt am Rübenberge		DE	06					52.50462	9.45871	Europe/Berlin	44668
+nefas mewch'a		Nefas Mewch’a		ET	46					11.73333	38.46667	Africa/Addis_Ababa	44200
+		Nevers		FR	27					46.98956	3.159	Europe/Paris	43988
+		Newark on Trent		GB	ENG					53.06667	-0.81667	Europe/London	43363
+		Nettetal		DE	07					51.31667	6.28333	Europe/Berlin	42417
+		Nebbi		UG	N					2.47826	31.08893	Africa/Kampala	41400
+		Newburn		GB	ENG					54.9876	-1.74415	Europe/London	41347
+		New City		US	IL					41.80753	-87.65644	America/Chicago	40997
+		New Berlin		US	WI					42.9764	-88.10842	America/Chicago	39825
+		Neumarkt in der Oberpfalz		DE	02					49.28028	11.46278	Europe/Berlin	39557
+		Nejo		ET	51					9.5	35.5	Africa/Addis_Ababa	39400
+		New Badah		PK	05					27.34167	68.03194	Asia/Karachi	38855
+		Newala Kisimani		TZ	11					-10.95	39.28333	Africa/Dar_es_Salaam	38099
+neustadt/sued		Neustadt/Süd		DE	07					50.92509	6.94762	Europe/Berlin	37939
+neufchatel-est-lebourgneuf		Neufchâtel-Est–Lebourgneuf		CA	10					46.85436	-71.34191	America/Toronto	37540
+		Newnan		US	GA					33.38067	-84.79966	America/New_York	37291
+		Nelamangala		IN	19					13.09978	77.39364	Asia/Kolkata	37232
+		New Achimota		GH	01					5.62657	-0.25807	Africa/Accra	37116
+		New Albany		US	IN					38.28562	-85.82413	America/Kentucky/Louisville	36732
+		Netishyn		UA	09					50.32863	26.64872	Europe/Kyiv	36492
+		Newton Abbot		GB	ENG					50.52858	-3.61186	Europe/London	36474
+		Neem ka Thana		IN	24					27.73976	75.78652	Asia/Kolkata	36231
+		Neduva		IN	13					11.05669	75.86685	Asia/Kolkata	35996
+		Nesttun		NO	46					60.31821	5.35317	Europe/Oslo	35638
+		Neu-Isenburg		DE	05					50.04832	8.69406	Europe/Berlin	35293
+		New Amsterdam		GY	13					6.24924	-57.51578	America/Guyana	35039
+		Newala		TZ	11					-10.93333	39.3	Africa/Dar_es_Salaam	34862
+		Neuilly-sur-Marne		FR	11					48.85373	2.54903	Europe/Paris	34465
+		Nema Kunku		GM	05					13.25	-15.88333	Africa/Banjul	34390
+		Neefkuceliye		ET	52					6.55459	45.38992	Africa/Addis_Ababa	34000
+		Newark		US	DE					39.68372	-75.74966	America/New_York	33817
+		New City		US	NY					41.1476	-73.98931	America/New_York	33559
+neuchatel		Neuchâtel		CH	NE					46.99179	6.931	Europe/Zurich	33475
+		Newbury		GB	ENG					51.40148	-1.32471	Europe/London	33065
+nepanagar		Nepānagar		IN	35					21.4538	76.39335	Asia/Kolkata	32611
+		Neugraben-Fischbek		DE	04					53.46579	9.84344	Europe/Berlin	32054
+		Neuruppin		DE	11					52.92815	12.80311	Europe/Berlin	31901
+nea ionia		Néa Ionía		GR	ESYE14					39.37904	22.92752	Europe/Athens	31884
+		Neubau		AT	09					48.20172	16.34715	Europe/Vienna	31521
+		Nemuro		JP	12					43.32361	145.575	Asia/Tokyo	31223
+		New Iberia		US	LA					30.00354	-91.81873	America/Chicago	30754
+		Newington		US	CT					41.69788	-72.72371	America/New_York	30562
+neropolis		Nerópolis		BR	29					-16.40639	-49.21861	America/Sao_Paulo	30395
+		New Tafo		GH	02					6.71897	-1.61188	Africa/Accra	30380
+		New Bern		US	NC					35.10849	-77.04411	America/New_York	30070
+		Nedumbassery		IN	13					10.15646	76.40167	Asia/Kolkata	29706
+		Nedumpana		IN	13					8.90796	76.69298	Asia/Kolkata	29454
+		Newtownards		GB	NIR					54.59236	-5.69092	Europe/London	29363
+		Nelson		GB	ENG					53.83333	-2.2	Europe/London	29317
+		Ner		IN	16					20.48971	77.86632	Asia/Kolkata	29302
+		New Bani Sewif City		EG	18					29.03556	31.11792	Africa/Cairo	29117
+		Needham		US	MA					42.28343	-71.23283	America/New_York	28886
+		Neuburg an der Donau		DE	02					48.73218	11.18709	Europe/Berlin	28370
+		Newburgh		US	NY					41.50343	-74.01042	America/New_York	28290
+		Newton Mearns		GB	SCT					55.77334	-4.33339	Europe/London	28210
+		Neustadt/Nord		DE	07					50.949	6.9479	Europe/Berlin	28146
+		Neukirchen-Vluyn		DE	07					51.44665	6.55194	Europe/Berlin	28110
+		Newry		GB	NIR					54.17841	-6.33739	Europe/London	27757
+		Nedroma		DZ	15					35.01361	-1.74799	Africa/Algiers	27742
+		Neftekumsk		RU	70					44.75583	44.9925	Europe/Moscow	27716
+		New London		US	CT					41.35565	-72.09952	America/New_York	27179
+		Neckarsulm		DE	01					49.18912	9.22527	Europe/Berlin	26431
+		Newton Aycliffe		GB	ENG					54.61842	-1.5719	Europe/London	26415
+nev'yansk		Nev’yansk		RU	71					57.49233	60.21415	Asia/Yekaterinburg	25900
+		Neapoli		GR	ESYE12					40.6532	22.94156	Europe/Athens	25822
+		New Lenox		US	IL					41.51198	-87.96561	America/Chicago	25800
+		Neenah		US	WI					44.18582	-88.46261	America/Chicago	25792
+nea filadelfeia		Néa Filadélfeia		GR	ESYE31					38.03491	23.73811	Europe/Athens	25734
+		New Milton		GB	ENG					50.75601	-1.6658	Europe/London	25546
+		Neietsu		KR	06					37.18447	128.46821	Asia/Seoul	25413
+		Nerekhta		RU	37					57.45795	40.57169	Europe/Moscow	25352
+		Nelidovo		RU	77					56.22761	32.77474	Europe/Moscow	25349
+		Netphen		DE	07					50.91667	8.1	Europe/Berlin	25163
+		Nepomuceno		BR	15					-21.23342	-45.23488	America/Sao_Paulo	25018
+		Newport		GB	ENG					50.70146	-1.29124	Europe/London	24884
+		New Yekepa		LR	09					7.57944	-8.53778	Africa/Monrovia	24695
+		Newton-le-Willows		GB	ENG					53.45	-2.6	Europe/London	24642
+		New Smyrna Beach		US	FL					29.02582	-80.927	America/New_York	24298
+		Newport		US	RI					41.4901	-71.31283	America/New_York	24232
+nechi		Nechí		CO	02					8.09419	-74.77573	America/Bogota	24066
+		Newtonbrook West		CA	08					43.78583	-79.43142	America/Toronto	23831
+		New Malden		GB	ENG					51.40065	-0.2617	Europe/London	23818
+		New Lynn		NZ	E7					-36.90694	174.68704	Pacific/Auckland	23800
+		Neuehrenfeld		DE	07					50.95753	6.93611	Europe/Berlin	23621
+		Nebaj		GT	14					15.40614	-91.14682	America/Guatemala	23301
+		Neheim		DE	07					51.45047	7.97026	Europe/Berlin	23000
+neusaess		Neusäß		DE	02					48.39249	10.83333	Europe/Berlin	22904
+		Nesher		IL	04					32.76622	35.04425	Asia/Jerusalem	22896
+		Newberg		US	OR					45.30012	-122.97316	America/Los_Angeles	22780
+		Nefta		TN	35					33.87309	7.87765	Africa/Tunis	22745
+		New Fes		MA	03					34.05466	-5.00725	Africa/Casablanca	22451
+		Near South Side		US	IL					41.8567	-87.62477	America/Chicago	22401
+		New Castle		US	PA					41.00367	-80.34701	America/New_York	22375
+		New Brighton		US	MN					45.06552	-93.20189	America/Chicago	22351
+		Neustrelitz		DE	12					53.36024	13.07261	Europe/Berlin	22291
+		Nerja		ES	51					36.75278	-3.8744	Europe/Madrid	21811
+		New Hope		US	MN					45.03802	-93.38662	America/Chicago	21032
+		New Jeshwang		GM	01					13.44735	-16.665	Africa/Banjul	20878
+		New Springville		US	NY					40.59344	-74.1632	America/New_York	20756
+		New Corella		PH	11					7.5866	125.8237	Asia/Manila	20574
+		Nellimarla		IN	02					18.15619	83.44727	Asia/Kolkata	20498
+		Neira		CO	37					5.16648	-75.5199	America/Bogota	20495
+		Newmarket		GB	ENG					52.24467	0.40418	Europe/London	20384
+		Newquay		GB	ENG					50.41557	-5.07319	Europe/London	20189
+		Neu Wulmstorf		DE	06					53.46625	9.79206	Europe/Berlin	20150
+		New Caney		US	TX					30.15522	-95.21132	America/Chicago	20000
+		Newburg		US	KY					38.16007	-85.65968	America/Kentucky/Louisville	19967
+		New Canaan		US	CT					41.14676	-73.49484	America/New_York	19738
+		Neftegorsk		RU	65					52.80135	51.16551	Europe/Samara	19542
+		Negotino		MK	69					41.48456	22.09056	Europe/Skopje	19515
+		Newton		US	KS					38.04668	-97.34504	America/Chicago	19216
+		Nesterovskaya		RU	19					43.23861	45.05028	Europe/Moscow	19186
+		Nether Edge		GB	ENG					53.35934	-1.48759	Europe/London	18890
+		Neuilly-Plaisance		FR	11					48.86342	2.506	Europe/Paris	18725
+		Neiba		DO	02					18.4898	-71.41894	America/Santo_Domingo	18670
+		New Glasgow		CA	07					45.58344	-62.64863	America/Halifax	18665
+neftcala		Neftçala		AZ	36					39.3768	49.247	Asia/Baku	18661
+nea erythraia		Néa Erythraía		GR	ESYE31					38.0927	23.82223	Europe/Athens	18604
+		Neral		IN	16					19.02475	73.31688	Asia/Kolkata	18429
+		Nezlobnaya		RU	70					44.11806	43.40278	Europe/Moscow	18412
+nehbandan		Nehbandān		IR	41					31.54185	60.03648	Asia/Tehran	18304
+		Neufahrn bei Freising		DE	02					48.31588	11.66316	Europe/Berlin	18255
+nea makri		Néa Mákri		GR	ESYE31					38.08733	23.97642	Europe/Athens	18114
+		Newburyport		US	MA					42.81259	-70.87728	America/New_York	17982
+		New Mills		GB	ENG					53.36592	-1.99986	Europe/London	17968
+nevel'		Nevel’		RU	60					56.02	29.92824	Europe/Moscow	17832
+		New Castle		US	IN					39.92894	-85.37025	America/Indiana/Indianapolis	17621
+		Negotin		RS	SE					44.22639	22.53083	Europe/Belgrade	17612
+		Negotino		MK	B7					41.87792	20.88389	Europe/Skopje	17518
+		New Philadelphia		US	OH					40.48979	-81.44567	America/New_York	17484
+		Nehram		AZ	35					39.11597	45.46168	Asia/Baku	17200
+		Nederland		US	TX					29.97438	-93.9924	America/Chicago	17196
+		Nerviano		IT	09					45.55343	8.9792	Europe/Rome	17030
+nevel'sk		Nevel’sk		RU	64					46.67956	141.85587	Asia/Sakhalin	17000
+		New Milford		US	NJ					40.9351	-74.01903	America/New_York	16801
+		Nerang		AU	04					-27.98941	153.33633	Australia/Brisbane	16739
+neopolis		Neópolis		BR	28					-10.32	-36.57944	America/Maceio	16426
+		Neratovice		CZ	88					50.25926	14.51759	Europe/Prague	16279
+		Neelagiri		IN	25					10.75943	79.09337	Asia/Kolkata	16197
+		Neuenhagen		DE	11					52.52985	13.68914	Europe/Berlin	16170
+		Neerpelt		BE	VLG					51.22807	5.4427	Europe/Brussels	16122
+		Newtonbrook East		CA	08					43.79154	-79.40594	America/Toronto	16097
+		Neustadt in Holstein		DE	10					54.10707	10.8145	Europe/Berlin	15930
+		Nesvizh		BY	05					53.22186	26.67679	Europe/Minsk	15897
+		New Port Richey		US	FL					28.24418	-82.71927	America/New_York	15842
+		New Cross		GB	ENG					51.47534	-0.03837	Europe/London	15756
+		New Haven		US	IN					41.0706	-85.01441	America/Indiana/Indianapolis	15709
+		Neb Sarai		IN	07					28.50841	77.20063	Asia/Kolkata	15640
+		Nerchinsk		RU	93					51.97981	116.58693	Asia/Chita	15360
+		Newport		US	KY					39.09145	-84.49578	America/New_York	15354
+		Neston		GB	ENG					51.41222	-2.20056	Europe/London	15352
+		Neu-Anspach		DE	05					50.31667	8.5	Europe/Berlin	15276
+		New Territory		US	TX					29.59412	-95.68078	America/Chicago	15186
+		Newton		US	IA					41.69971	-93.04798	America/Chicago	15125
+		Newport Pagnell		GB	ENG					52.08731	-0.72218	Europe/London	15067
+		Neston		GB	ENG					53.28333	-3.05	Europe/London	15064
+		New River		US	AZ					33.91587	-112.13599	America/Phoenix	14952
+		New Bongaigaon Railway Colony		IN	03					26.47716	90.53598	Asia/Kolkata	14896
+		Neustadt bei Coburg		DE	02					50.32975	11.12058	Europe/Berlin	14824
+		Newtown		AU	02					-33.89835	151.17754	Australia/Sydney	14820
+neqab		Neqāb		IR	42					36.70792	57.42146	Asia/Tehran	14783
+		Neustadt an der Donau		DE	02					48.80705	11.76952	Europe/Berlin	14778
+		New Visayas		PH	11					7.52333	125.62333	Asia/Manila	14758
+nea alikarnassos		Néa Alikarnassós		GR	ESYE43					35.33893	25.15972	Europe/Athens	14624
+neckargemund		Neckargemünd		DE	01					49.38899	8.7959	Europe/Berlin	14335
+		New Franklin		US	OH					40.94172	-81.54151	America/New_York	14275
+		Neunkirchen		DE	07					50.8	8.0	Europe/Berlin	14225
+		New Fairfield		US	CT					41.46648	-73.48568	America/New_York	14126
+		New Cassel		US	NY					40.75899	-73.56957	America/New_York	14059
+		New Barnet		GB	ENG					51.64969	-0.17527	Europe/London	14000
+		Neuenkirchen		DE	07					52.24472	7.37183	Europe/Berlin	13953
+		Nemours		FR	11					48.27511	2.69078	Europe/Paris	13933
+		Negril		JM	16					18.26844	-78.3481	America/Jamaica	13779
+		Newport		AU	07					-37.84427	144.88483	Australia/Melbourne	13658
+		New Hamburg		CA	08					43.38339	-80.6997	America/Toronto	13595
+negresti-oas		Negreşti-Oaş		RO	32					47.86667	23.43333	Europe/Bucharest	13456
+		Nesconset		US	NY					40.85204	-73.154	America/New_York	13387
+		Nesebar		BG	39					42.65921	27.73602	Europe/Sofia	13347
+		New Ulm		US	MN					44.31246	-94.46053	America/Chicago	13327
+		Newton		US	NC					35.66986	-81.22147	America/New_York	13035
+		Newington		US	VA					38.73845	-77.18498	America/New_York	12943
+neyyur		Neyyūr		IN	25					8.19829	77.30379	Asia/Kolkata	12917
+		New Brighton		CA	01					50.92046	-113.94505	America/Edmonton	12885
+		Nelson		GB	WLS					51.65333	-3.28444	Europe/London	12857
+		Newhaven		GB	ENG					50.79693	0.05545	Europe/London	12854
+		New Carrollton		US	MD					38.96983	-76.87997	America/New_York	12786
+		Newport		GB	ENG					52.76684	-2.37734	Europe/London	12741
+		Neubiberg		DE	02					48.0771	11.65812	Europe/Berlin	12717
+		New Kensington		US	PA					40.56979	-79.76477	America/New_York	12713
+		Neustadt		DE	04					53.55196	9.98558	Europe/Berlin	12689
+		Neutraubling		DE	02					48.98737	12.201	Europe/Berlin	12620
+		Neuenrade		DE	07					51.28278	7.7825	Europe/Berlin	12602
+		Neman		RU	23					55.03111	22.02639	Europe/Kaliningrad	12507
+		New Providence		US	NJ					40.69843	-74.40154	America/New_York	12469
+		Neustadt an der Aisch		DE	02					49.57953	10.61126	Europe/Berlin	12448
+		Nedumpura		IN	13					10.73279	76.26437	Asia/Kolkata	12399
+		New Baltimore		US	MI					42.68114	-82.73686	America/Detroit	12354
+		Newman		AU	08					-23.35644	119.73553	Australia/Perth	12316
+		New Farm		AU	04					-27.46777	153.04834	Australia/Brisbane	12256
+		Neosho		US	MO					36.86896	-94.368	America/Chicago	12156
+		New Kingman-Butler		US	AZ					35.26504	-114.03226	America/Phoenix	12134
+neykkarappatti		Neykkārappatti		IN	25					11.6225	78.10579	Asia/Kolkata	12090
+		Neustadt in Sachsen		DE	13					51.02844	14.21785	Europe/Berlin	11810
+		Newport East		US	RI					41.51579	-71.28752	America/New_York	11769
+neykkarappatti		Neykkārappatti		IN	25					10.44886	77.46272	Asia/Kolkata	11753
+		Nekrasovskiy		RU	47					56.08667	37.49753	Europe/Moscow	11740
+		Neuenburg am Rhein		DE	01					47.81431	7.56005	Europe/Berlin	11682
+		Nemyriv		UA	23					48.97002	28.83781	Europe/Kyiv	11662
+		Nealtican		MX	21					19.0499	-98.4272	America/Mexico_City	11517
+		New Toronto		CA	08					43.60019	-79.50527	America/Toronto	11463
+		Neuhausen auf den Fildern		DE	01					48.68333	9.28333	Europe/Berlin	11462
+		Neunkirchen		AT	03					47.72096	16.08107	Europe/Vienna	11461
+		Neuhof		DE	05					50.45313	9.6175	Europe/Berlin	11422
+		Newcastle		US	WA					47.53899	-122.15568	America/Los_Angeles	11370
+		Newtown		GB	WLS					52.51667	-3.3	Europe/London	11362
+		Nehoiu		RO	11					45.41667	26.3	Europe/Bucharest	11350
+		Newtonville		US	MA					42.3501	-71.20367	America/New_York	11251
+		Nevele		BE	VLG					51.03531	3.54574	Europe/Brussels	11153
+		Neya		RU	37					58.29708	43.86834	Europe/Moscow	11144
+		New Grove		MU	14					-20.40861	57.61361	Indian/Mauritius	11023
+		Nedlands		AU	08					-31.98184	115.8073	Australia/Perth	10949
+		Nesoddtangen		NO	01					59.86244	10.66308	Europe/Oslo	10911
+		Newman		US	CA					37.31383	-121.02076	America/Los_Angeles	10899
+necocli		Necoclí		CO	02					8.42627	-76.78926	America/Bogota	10835
+		Nemili		IN	25					12.97833	79.61722	Asia/Kolkata	10806
+nea michaniona		Néa Michanióna		GR	ESYE12					40.46371	22.8617	Europe/Athens	10784
+		Neuenhaus		DE	06					52.49734	6.96664	Europe/Berlin	10732
+neo psychiko		Néo Psychikó		GR	ESYE31					38.00624	23.78373	Europe/Athens	10671
+		Nelson		CA	02					49.49985	-117.28553	America/Vancouver	10664
+		Nervi		IT	08					44.38333	9.03333	Europe/Rome	10484
+		Newberry		US	SC					34.27458	-81.61872	America/New_York	10331
+nea artaki		Néa Artáki		GR	ESYE24					38.52027	23.63296	Europe/Athens	10302
+		Newport		US	OR					44.63678	-124.05345	America/Los_Angeles	10268
+		Neutral Bay		AU	02					-33.83784	151.2175	Australia/Sydney	10250
+neon karlovasion		Néon Karlovásion		GR	ESYE41					37.79209	26.7049	Europe/Athens	10220
+nekede		Nékédé		CI	95					6.46392	-5.99848	Africa/Abidjan	10157
+nea kallikrateia		Néa Kallikráteia		GR	ESYE12					40.31312	23.06343	Europe/Athens	10144
+		Newtown		NZ	G2					-41.31115	174.77935	Pacific/Auckland	10130
+negresti		Negreşti		RO	38					46.83333	27.43333	Europe/Bucharest	10043
+nea moudhania		Néa Moudhaniá		GR	ESYE12					40.2439	23.28484	Europe/Athens	10042
+		New Port Richey East		US	FL					28.26027	-82.69261	America/New_York	10036
+		Neuhausen		CH	SH					47.68579	8.61474	Europe/Zurich	10019
+		New Lambton		AU	02					-32.92838	151.7085	Australia/Sydney	10016
+		Newton Highlands		US	MA					42.32093	-71.1995	America/New_York	9976
+		Nenagh		IE	M					52.86284	-8.19953	Europe/Dublin	9895
+		New Albany		US	OH					40.08117	-82.80879	America/New_York	9879
+		Newtown		AU	07					-38.15391	144.33507	Australia/Melbourne	9827
+		New Hyde Park		US	NY					40.7351	-73.68791	America/New_York	9811
+nea chalkidona		Néa Chalkidóna		GR	ESYE31					38.0271	23.73051	Europe/Athens	9760
+		Neeroeteren		BE	VLG					51.09156	5.69933	Europe/Brussels	9759
+		Neves Paulista		BR	27					-20.84611	-49.62972	America/Sao_Paulo	9699
+		New Romney		GB	ENG					50.98599	0.94122	Europe/London	9674
+		Nembro		IT	09					45.74411	9.76127	Europe/Rome	9617
+		Newtown		AU	04					-27.55602	151.93255	Australia/Brisbane	9493
+		Newcastle		US	OK					35.24729	-97.59976	America/Chicago	9438
+		Neuville-en-Ferrain		FR	32					50.74839	3.15676	Europe/Paris	9428
+		Nerkin Getashen		AM	04					40.14172	45.27087	Asia/Yerevan	9410
+		Newlands		KY	00					19.28542	-81.302	America/Cayman	9409
+		Negrete		CL	06					-37.58668	-72.52833	America/Santiago	9394
+		Needamangalam		IN	25					10.77378	79.41875	Asia/Kolkata	9336
+		Neuenstadt am Kocher		DE	01					49.23498	9.33215	Europe/Berlin	9312
+		New Mill		GB	ENG					53.57498	-1.75004	Europe/London	9197
+		Nersingen		DE	02					48.42829	10.12356	Europe/Berlin	9177
+		Nekrasovka		RU	30					48.35135	135.23898	Asia/Vladivostok	9159
+		Neustadt (Hessen)		DE	05					50.85	9.11667	Europe/Berlin	9115
+		Neu-Guntramsdorf		AT	03					48.0642	16.31573	Europe/Vienna	9071
+		Neklyudovo		RU	51					56.41421	43.97721	Europe/Moscow	9052
+		Newport		AU	02					-33.65639	151.31401	Australia/Sydney	9048
+		New Windsor		US	NY					41.47676	-74.02375	America/New_York	8922
+		New Batu Batu		PH	14					5.06667	119.88333	Asia/Manila	8881
+		Newlands		NZ	G2					-41.22444	174.82192	Pacific/Auckland	8880
+		Newark		US	NY					43.04673	-77.09525	America/New_York	8843
+		New Albany		US	MS					34.49427	-89.00784	America/Chicago	8830
+		New Richmond		US	WI					45.12302	-92.53659	America/Chicago	8821
+neuotting		Neuötting		DE	02					48.24102	12.68998	Europe/Berlin	8741
+		New Windsor		NZ	E7					-36.8982	174.70019	Pacific/Auckland	8730
+		Newbury Park		GB	ENG					51.57767	0.09335	Europe/London	8617
+		Nejdek		CZ	81					50.32242	12.72936	Europe/Prague	8565
+		Nerubayske		UA	17					46.54445	30.62921	Europe/Kyiv	8558
+		New Horizons		CA	02					49.28125	-122.77906	America/Vancouver	8495
+		Neves		ST	02					0.35671	6.54897	Africa/Sao_Tome	8391
+		Necaxa		MX	21					20.21271	-98.01188	America/Mexico_City	8375
+		New Basford		GB	ENG					52.97336	-1.16564	Europe/London	8371
+		Neresheim		DE	01					48.75511	10.33041	Europe/Berlin	8271
+		Newton		SG	01					1.30902	103.83757	Asia/Singapore	8260
+		Nevada		US	MO					37.83921	-94.35467	America/Chicago	8253
+		Neunkirchen am Brand		DE	02					49.61204	11.12967	Europe/Berlin	8243
+		Neusiedl am See		AT	01					47.94901	16.8417	Europe/Vienna	8235
+		Neunburg vorm Wald		DE	02					49.34782	12.38621	Europe/Berlin	8172
+		New Baltimore		US	VA					38.76734	-77.72833	America/New_York	8119
+		Netherley		GB	ENG					53.3908	-2.83937	Europe/London	8068
+		New Square		US	NY					41.13956	-74.02942	America/New_York	8057
+neufchateau		Neufchâteau		FR	44					48.35557	5.69602	Europe/Paris	8047
+		New Ross		IE	L					52.39667	-6.93667	Europe/Dublin	8040
+		Nekrasovka		RU	48					55.69733	37.94282	Europe/Moscow	7994
+		Newton		US	NJ					41.05815	-74.75267	America/New_York	7979
+negbatchi		Négbatchi		CI	76					4.89972	-7.46838	Africa/Abidjan	7958
+		Neuenhof		CH	AG					47.44985	8.32682	Europe/Zurich	7957
+		Nettersheim		DE	07					50.49372	6.62896	Europe/Berlin	7901
+		Nemyshlya		UA	07					49.96585	36.33852	Europe/Kyiv	7894
+		Neuendettelsau		DE	02					49.28333	10.78333	Europe/Berlin	7836
+		Neunkirchen am Main		DE	02					49.923	11.64793	Europe/Berlin	7784
+neuenburg		Neuenbürg		DE	01					48.84516	8.59574	Europe/Berlin	7780
+		Newport		US	AR					35.6048	-91.2818	America/Chicago	7767
+		Neede		NL	03					52.13417	6.61389	Europe/Amsterdam	7730
+nero		Néro		CI	76					4.50817	-7.5212	Africa/Abidjan	7724
+nerac		Nérac		FR	75					44.13597	0.33844	Europe/Paris	7688
+		Neukirchen		DE	05					50.86906	9.34655	Europe/Berlin	7620
+		New Prague		US	MN					44.5433	-93.57607	America/Chicago	7582
+		Newton Upper Falls		US	MA					42.31399	-71.2195	America/New_York	7579
+		Neukirchen		DE	13					50.77955	12.86755	Europe/Berlin	7517
+		Neuried		DE	02					48.09322	11.46561	Europe/Berlin	7469
+neuville-sur-saone		Neuville-sur-Saône		FR	84					45.87615	4.84099	Europe/Paris	7453
+		Newcastle		GB	NIR					54.21804	-5.88979	Europe/London	7444
+		New Shagunnu		NG	31					10.33957	4.4688	Africa/Lagos	7349
+		Nebraska City		US	NE					40.67667	-95.85917	America/Chicago	7335
+		Neuhofen		DE	08					49.42778	8.42472	Europe/Berlin	7326
+		Nevesinje		BA	02					43.25861	18.11333	Europe/Sarajevo	7313
+		New Cumberland		US	PA					40.23231	-76.8847	America/New_York	7295
+		Neustadt an der Orla		DE	15					50.7364	11.74619	Europe/Berlin	7282
+		Neptune Beach		US	FL					30.31191	-81.39647	America/New_York	7269
+nea peramos		Néa Péramos		GR	ESYE31					38.00647	23.42348	Europe/Athens	7260
+		New Dorp		US	NY					40.57399	-74.11598	America/New_York	7253
+neapoli		Neápoli		GR	ESYE25					36.51147	23.06033	Europe/Athens	7235
+		Nederweert		NL	05					51.28583	5.74861	Europe/Amsterdam	7205
+		New London		US	WI					44.39276	-88.73983	America/Chicago	7172
+		Neykuppai		IN	25					10.2214	78.53602	Asia/Kolkata	7165
+		Neemrana		IN	24					27.99193	76.38543	Asia/Kolkata	7143
+		New Paltz		US	NY					41.74759	-74.08681	America/New_York	7070
+		Neudorf-Weimershof		LU	LU					49.6256	6.16926	Europe/Luxembourg	7029
+		Neuves-Maisons		FR	44					48.61811	6.10544	Europe/Paris	6971
+		Neustadt-Glewe		DE	12					53.37846	11.59264	Europe/Berlin	6952
+nea penteli		Néa Pentéli		GR	ESYE31					38.06059	23.85926	Europe/Athens	6916
+		Negenmanneke		BE	VLG					50.80458	4.28506	Europe/Brussels	6915
+		Negreira		ES	58					42.90402	-8.74273	Europe/Madrid	6877
+		Newport		US	TN					35.96704	-83.18766	America/New_York	6834
+		Nevada		US	IA					42.02277	-93.45243	America/Chicago	6831
+		Nerinjippettai		IN	25					11.65433	77.75862	Asia/Kolkata	6791
+		Newtown Trim		IE	L					53.55611	-6.77	Europe/Dublin	6781
+		Neue Kolonie Westhausen		DE	07					51.55	7.36667	Europe/Berlin	6735
+		New Waterford		CA	07					46.25014	-60.08175	America/Glace_Bay	6723
+		Nenagh Bridge		IE	M					52.88167	-8.19583	Europe/Dublin	6672
+		Negrelos		PT	17					41.34946	-8.40145	Europe/Lisbon	6664
+		Newcastle West		IE	M					52.44917	-9.06111	Europe/Dublin	6619
+		Newborough		AU	07					-38.17171	146.29264	Australia/Melbourne	6601
+		New Milford		US	CT					41.57704	-73.40845	America/New_York	6523
+		Nezu		JP	40					35.71886	139.76467	Asia/Tokyo	6519
+		Newbridge		GB	WLS					51.66667	-3.13333	Europe/London	6509
+neulussheim		Neulußheim		DE	01					49.29333	8.52194	Europe/Berlin	6489
+		Neuhaus am Rennweg		DE	15					50.51006	11.13787	Europe/Berlin	6485
+		Newnham		AU	06					-41.38969	147.11397	Australia/Hobart	6481
+		Nejime-kawaminan		JP	18					31.21131	130.77849	Asia/Tokyo	6481
+		New Brighton		NZ	E9					-43.51667	172.73333	Pacific/Auckland	6480
+		Newarthill		GB	SCT					55.8151	-3.93733	Europe/London	6480
+		Negrar		IT	20					45.52918	10.93899	Europe/Rome	6464
+neufchateau		Neufchâteau		BE	WAL					49.84074	5.43535	Europe/Brussels	6416
+nepszinhaznegyed		Népszínháznegyed		HU	05					47.4963	19.0789	Europe/Budapest	6406
+		Neuffen		DE	01					48.5546	9.3755	Europe/Berlin	6365
+		Nette		DE	07					51.56079	7.38975	Europe/Berlin	6355
+		Nekrasovskoye		RU	88					57.67958	40.36504	Europe/Moscow	6353
+		Netley		GB	ENG					50.87463	-1.35476	Europe/London	6338
+		Newbiggin-by-the-Sea		GB	ENG					55.18532	-1.51469	Europe/London	6308
+		Neckartenzlingen		DE	01					48.58981	9.23478	Europe/Berlin	6308
+		Neuhofen an der Krems		AT	04					48.13866	14.22764	Europe/Vienna	6269
+nemsova		Nemšová		SK	06					48.96702	18.11892	Europe/Bratislava	6266
+		Neugersdorf		DE	13					50.97729	14.60881	Europe/Berlin	6260
+		Neuenstein		DE	01					49.2049	9.58	Europe/Berlin	6240
+		Neumarkt-Sankt Veit		DE	02					48.36051	12.50723	Europe/Berlin	6231
+		New Dorp Beach		US	NY					40.56538	-74.10292	America/New_York	6201
+		Nepi		IT	07					42.24221	12.34355	Europe/Rome	6186
+		Nemishayeve		UA	13					50.55939	30.08665	Europe/Kyiv	6178
+		Neustadt an der Waldnaab		DE	02					49.73287	12.17773	Europe/Berlin	6153
+		Nelson Bay		AU	02					-32.72043	152.14398	Australia/Sydney	6096
+		Neuhaus		DE	15					50.68333	10.93333	Europe/Berlin	6052
+		Nerva		ES	51					37.69627	-6.54967	Europe/Madrid	6009
+		New Town		AU	06					-42.85758	147.30869	Australia/Hobart	6004
+nelluvayi		Nelluvāyi		IN	13					10.68069	76.18203	Asia/Kolkata	5994
+		Neuenkirch		CH	LU					47.09989	8.20416	Europe/Zurich	5963
+		New Whiteland		US	IN					39.5581	-86.09526	America/Indiana/Indianapolis	5906
+		New Brighton		US	PA					40.73034	-80.31006	America/New_York	5891
+neoi epivates		Néoi Epivátes		GR	ESYE12					40.49863	22.91192	Europe/Athens	5882
+nea anchialos		Néa Anchiálos		GR	ESYE14					39.28015	22.81819	Europe/Athens	5881
+		Newington		AU	02					-33.83488	151.05703	Australia/Sydney	5741
+		New Washington		PH	06					11.6508	122.4322	Asia/Manila	5731
+		Newmains		GB	SCT					55.78514	-3.87465	Europe/London	5710
+		Neuenkirchen		DE	06					53.03259	9.70642	Europe/Berlin	5693
+		New Carlisle		US	OH					39.93617	-84.02549	America/New_York	5693
+negur		Negūr		IR	04					25.38882	61.13834	Asia/Tehran	5670
+		Neder Holluf		DK	21					55.36451	10.44824	Europe/Copenhagen	5612
+nerokouros		Nerokoúros		GR	ESYE43					35.47587	24.03995	Europe/Athens	5593
+negru voda		Negru Vodă		RO	14					43.81667	28.2	Europe/Bucharest	5585
+		Neukirch/Lausitz		DE	13					51.09727	14.30789	Europe/Berlin	5567
+		Newberry		US	FL					29.64635	-82.6065	America/New_York	5564
+		Nephi		US	UT					39.71023	-111.83632	America/Denver	5560
+		Neubulach		DE	01					48.66092	8.69611	Europe/Berlin	5540
+		Neersen		DE	07					51.25372	6.47747	Europe/Berlin	5530
+		Neuhausen		DE	01					48.7926	8.77649	Europe/Berlin	5475
+nemocon		Nemocón		CO	33					5.06767	-73.87769	America/Bogota	5466
+		New Stevenston		GB	SCT					55.81669	-3.97357	Europe/London	5450
+		New Alresford		GB	ENG					51.08624	-1.17011	Europe/London	5431
+		New Holland		US	PA					40.10176	-76.08523	America/New_York	5430
+neufchatel-en-bray		Neufchâtel-en-Bray		FR	28					49.73315	1.43956	Europe/Paris	5416
+		Nederhorst den Berg		NL	07					52.26333	5.04444	Europe/Amsterdam	5390
+		New Gloucester		US	ME					43.96285	-70.28255	America/New_York	5389
+		New Castle		US	DE					39.65948	-75.56359	America/New_York	5382
+		New Norfolk		AU	06					-42.78261	147.0587	Australia/Hobart	5366
+		Neuzeug		AT	04					48.05	14.33333	Europe/Vienna	5346
+		Newlands		ZA	11					-33.97846	18.4481	Africa/Johannesburg	5343
+		Neder-Hardinxveld		NL	11					51.82879	4.85489	Europe/Amsterdam	5335
+		Nedryhailiv		UA	21					50.83587	33.87848	Europe/Kyiv	5323
+		New Hempstead		US	NY					41.14982	-74.03375	America/New_York	5312
+		Neilston		GB	SCT					55.78574	-4.42637	Europe/London	5310
+		New Ferry		GB	ENG					53.36046	-2.99377	Europe/London	5300
+		Newmarket		US	NH					43.08286	-70.93506	America/New_York	5297
+		New Ipswich		US	NH					42.74814	-71.85424	America/New_York	5283
+		New Martinsville		US	WV					39.64452	-80.8576	America/New_York	5218
+		Nelsonville		US	OH					39.45868	-82.23182	America/New_York	5197
+		Neviano		IT	13					40.1065	18.11517	Europe/Rome	5182
+		New Haven		US	MI					43.09364	-84.15331	America/Detroit	5123
+neguepie		Néguépié		CI	87					10.34762	-6.51708	Africa/Abidjan	5116
+		Neverkino		RU	57					52.78541	46.74174	Europe/Moscow	5105
+		Neudenau		DE	01					49.29181	9.26975	Europe/Berlin	5102
+		Nezhinka		RU	55					51.7676	55.3694	Asia/Yekaterinburg	5100
+		Nesterov		RU	23					54.63056	22.57139	Europe/Kaliningrad	5071
+		New Burlington		US	OH					39.2595	-84.55717	America/New_York	5069
+nemencine		Nemenčinė		LT	65					54.84776	25.46992	Europe/Vilnius	5054
+		Nerul		IN	33					15.51031	73.78087	Asia/Kolkata	5042
+		Newton Corner		US	MA					42.36121	-71.19533	America/New_York	5042
+		Nesvady		SK	04					47.92819	18.12675	Europe/Bratislava	5037
+		Nevogilde		PT	17					41.16515	-8.67917	Europe/Lisbon	5018
+		Nedelino		BG	57					41.45602	25.08008	Europe/Sofia	5017
+		Nezhdaninskoe		RU	63					62.50523	139.05104	Asia/Vladivostok	5000
+		New Auckland		AU	04					-23.88359	151.23563	Australia/Brisbane	4986
+		Needles		US	CA					34.84806	-114.61413	America/Los_Angeles	4984
+		Nemchinovka		RU	47					55.72288	37.36086	Europe/Moscow	4938
+		New Boston		US	NH					42.97619	-71.69396	America/New_York	4934
+		Neuenfelde		DE	04					53.51829	9.79828	Europe/Berlin	4883
+		Newmarket		AU	04					-27.43534	153.00781	Australia/Brisbane	4817
+		Nekrasovskaya		RU	38					45.14468	39.74868	Europe/Moscow	4814
+		Neptune City		US	NJ					40.20011	-74.02792	America/New_York	4803
+		Neftegorsk		RU	38					44.3658	39.7078	Europe/Moscow	4785
+		Newport		US	NH					43.36535	-72.17342	America/New_York	4769
+		Neunkirchen am Sand		DE	02					49.52464	11.31955	Europe/Berlin	4758
+		Neustift im Stubaital		AT	07					47.11667	11.31667	Europe/Vienna	4747
+		Nezavertailovca		MD	58					46.59694	29.93763	Europe/Chisinau	4742
+		Newton		AU	05					-34.88207	138.68249	Australia/Adelaide	4734
+		New Lexington		US	OH					39.71396	-82.20848	America/New_York	4727
+		Newport		US	NC					34.78655	-76.85911	America/New_York	4723
+		Newstead		AU	06					-41.44108	147.16183	Australia/Hobart	4719
+		Nekhayevskaya		RU	84					50.40841	41.74882	Europe/Volgograd	4714
+		New Roads		US	LA					30.70157	-91.43622	America/Chicago	4697
+		New Haven		US	MI					42.72948	-82.80131	America/Detroit	4694
+		New Boston		US	TX					33.45984	-94.41548	America/Chicago	4688
+neko		Néko		CI	95					5.78899	-5.73623	Africa/Abidjan	4675
+		New Castle		US	CO					39.57276	-107.53644	America/Denver	4669
+		New Minas		CA	07					45.0691	-64.46958	America/Halifax	4662
+		Newton Falls		US	OH					41.18839	-80.97815	America/New_York	4654
+		Neepawa		CA	03					50.22892	-99.46642	America/Winnipeg	4609
+		Neftobod		TJ	03					40.21524	70.57193	Asia/Dushanbe	4603
+		New Freedom		US	PA					39.73788	-76.70136	America/New_York	4585
+		Negaunee		US	MI					46.4991	-87.6118	America/Detroit	4582
+		Neuenkirchen		DE	06					52.13778	8.38835	Europe/Berlin	4569
+neudoerfl		Neudörfl		AT	01					47.79655	16.2977	Europe/Vienna	4564
+		Netherlee		GB	SCT					55.80157	-4.27325	Europe/London	4550
+		Neuzelle		DE	11					52.09016	14.64804	Europe/Berlin	4539
+		Needham Market		GB	ENG					52.1555	1.0516	Europe/London	4528
+		Nehvizdy		CZ	88					50.13056	14.72993	Europe/Prague	4528
+		New Northwood		US	MD					39.34883	-76.59496	America/New_York	4517
+		Newton		US	NH					42.86953	-71.0345	America/New_York	4513
+		Neukirchen		DE	13					50.80188	12.38416	Europe/Berlin	4492
+		Neureichenau		DE	02					48.74861	13.74699	Europe/Berlin	4480
+		Neumarkt am Wallersee		AT	05					47.95	13.23333	Europe/Vienna	4456
+		Netzschkau		DE	13					50.61411	12.24382	Europe/Berlin	4448
+		Newport		US	VT					44.93644	-72.2051	America/New_York	4442
+		New Jade Garden		HK	HEA					22.26376	114.23685	Asia/Hong_Kong	4440
+neturhat		Neturhāt		IN	38					23.47457	84.2678	Asia/Kolkata	4424
+		Newcomb		AU	07					-38.16623	144.39429	Australia/Melbourne	4423
+		New Forest B		ZA	07					-24.72473	31.15417	Africa/Johannesburg	4386
+		Nenzing		AT	08					47.18436	9.70539	Europe/Vienna	4357
+		Nervesa della Battaglia		IT	20					45.81232	12.19837	Europe/Rome	4349
+		Neuville-de-Poitou		FR	75					46.68505	0.24474	Europe/Paris	4338
+		Newent		GB	ENG					51.93365	-2.40815	Europe/London	4322
+neapoli		Neápoli		GR	ESYE43					35.25627	25.60415	Europe/Athens	4320
+		Neuburg		DE	02					48.50654	13.44718	Europe/Berlin	4313
+		Neuville-en-Condroz		BE	WAL					50.55293	5.45076	Europe/Brussels	4275
+		Neubeuern		DE	02					47.77368	12.14002	Europe/Berlin	4234
+		New Tredegar		GB	WLS					51.72051	-3.2413	Europe/London	4208
+		Newport-on-Tay		GB	SCT					56.43911	-2.9367	Europe/London	4203
+		Nereju		RO	40					45.71667	26.71667	Europe/Bucharest	4202
+		Neum		BA	01					42.92333	17.61556	Europe/Sarajevo	4200
+		Nelas		PT	22					40.53216	-7.85152	Europe/Lisbon	4190
+		Neukloster		DE	12					53.86661	11.68779	Europe/Berlin	4176
+		Nehren		DE	01					48.43097	9.0699	Europe/Berlin	4159
+		New Maryland		CA	04					45.89662	-66.68225	America/Moncton	4153
+		Neuville-aux-Bois		FR	24					48.06813	2.05372	Europe/Paris	4140
+		Newport		US	SC					34.98986	-81.10091	America/New_York	4136
+		Neckarbischofsheim		DE	01					49.29625	8.9638	Europe/Berlin	4091
+nea magnisia		Néa Magnisía		GR	ESYE12					40.68785	22.84582	Europe/Athens	4088
+		Nerchau		DE	13					51.27094	12.78912	Europe/Berlin	4073
+		Neukirchen beim Heiligen Blut		DE	02					49.25867	12.96867	Europe/Berlin	4071
+		Neukirchen		DE	02					49.26015	12.96921	Europe/Berlin	4071
+		New Brighton North		NZ	E9					-43.49179	172.72018	Pacific/Auckland	4071
+nea raidestos		Néa Raidestós		GR	ESYE12					40.52447	23.05375	Europe/Athens	4061
+		New Beith		AU	04					-27.766	152.942	Australia/Brisbane	4029
+		Newton Stewart		GB	SCT					54.95784	-4.48315	Europe/London	4010
+		Nextipac		MX	14					20.76689	-103.52601	America/Mexico_City	4008
+		New Lebanon		US	OH					39.74533	-84.38495	America/New_York	4001
+		Nezhinskiy		RU	70					43.92833	42.68556	Europe/Moscow	3991
+		Newtown		CA	05					47.50612	-52.80372	America/St_Johns	3963
+		Nereto		IT	01					42.81548	13.81989	Europe/Rome	3951
+		Nejapa		MX	12					17.61389	-99.145	America/Mexico_City	3944
+		Neckarsteinach		DE	05					49.40735	8.84342	Europe/Berlin	3923
+		Neufahrn		DE	02					48.25587	12.44078	Europe/Berlin	3899
+		Neudrossenfeld		DE	02					50.01667	11.5	Europe/Berlin	3895
+		Neckartailfingen		DE	01					48.61172	9.26371	Europe/Berlin	3862
+nezamabad		Nez̧āmābād		IR	38					36.29245	49.85865	Asia/Tehran	3857
+nemea		Neméa		GR	ESYE25					37.82068	22.66102	Europe/Athens	3853
+nedelisce		Nedelišće		HR	09					46.37583	16.3875	Europe/Zagreb	3840
+		Neiafu		TO	03					-18.65144	-173.98354	Pacific/Tongatapu	3825
+		Newfane		US	NY					43.28672	-78.71031	America/New_York	3822
+		New Hanover		ZA	02					-29.35519	30.52801	Africa/Johannesburg	3804
+		New Baclayon		PH	11					6.58417	125.36944	Asia/Manila	3804
+		Nema		RU	33					57.50687	50.5011	Europe/Kirov	3797
+		Neutla		MX	11					20.70577	-100.84016	America/Mexico_City	3797
+		Newcomerstown		US	OH					40.27229	-81.60595	America/New_York	3794
+		New Bohol		PH	11					7.5233	125.8363	Asia/Manila	3749
+		New-Richmond		CA	10					48.16059	-65.85823	America/Toronto	3748
+		Newick		GB	ENG					50.97518	0.01579	Europe/London	3726
+negrepelisse		Nègrepelisse		FR	76					44.07516	1.52129	Europe/Paris	3714
+		Neyland		GB	WLS					51.71014	-4.95155	Europe/London	3708
+		New Iloilo		PH	12					6.54776	124.78951	Asia/Manila	3707
+		Nebug		RU	38					44.1717	39.0026	Europe/Moscow	3698
+nea manolada		Néa Manoláda		GR	ESYE23					38.05378	21.38189	Europe/Athens	3696
+neufchatel-hardelot		Neufchâtel-Hardelot		FR	32					50.62018	1.64223	Europe/Paris	3693
+neuville-saint-remy		Neuville-Saint-Rémy		FR	32					50.18618	3.22404	Europe/Paris	3667
+nea palatia		Néa Palátia		GR	ESYE31					38.31942	23.79649	Europe/Athens	3656
+nexo		Nexø		DK	17					55.06067	15.13058	Europe/Copenhagen	3645
+		Neuville		CA	10					46.69823	-71.58275	America/Toronto	3638
+		Ne Tha Mein		MM	17					17.03742	95.82138	Asia/Yangon	3628
+		Newtown Grant		US	PA					40.26011	-74.95489	America/New_York	3620
+		Neresnytsia		UA	25					48.12123	23.77439	Europe/Kyiv	3617
+		Neukieritzsch		DE	13					51.14995	12.4109	Europe/Berlin	3602
+		Neualm		AT	05					47.69336	13.08758	Europe/Vienna	3602
+		Neckarwestheim		DE	01					49.04694	9.19	Europe/Berlin	3568
+		New Edinburgh		CA	08					45.44139	-75.68778	America/Toronto	3539
+		Nepomuk		CZ	87					49.48616	13.58225	Europe/Prague	3538
+		Neuvic		FR	75					45.10073	0.46879	Europe/Paris	3535
+		Newcastle		US	WY					43.8547	-104.20494	America/Denver	3534
+nea peramos		Néa Péramos		GR	ESYE11					40.83854	24.3013	Europe/Athens	3516
+		Neufvilles		BE	WAL					50.57107	4.00041	Europe/Brussels	3514
+		Nether Poppleton		GB	ENG					53.98793	-1.15062	Europe/London	3504
+		Nesselwang		DE	02					47.62342	10.50243	Europe/Berlin	3498
+		Newport		US	MN					44.86636	-93.00049	America/Chicago	3480
+		Neuhaus-Schierschnitz		DE	15					50.31237	11.24019	Europe/Berlin	3460
+		New Hampton		US	IA					43.05914	-92.31768	America/Chicago	3452
+negishicho		Negishichō		JP	19					35.41903	139.64237	Asia/Tokyo	3438
+		Nettleham		GB	ENG					53.26603	-0.48866	Europe/London	3437
+		New Brighton		US	NY					40.64233	-74.09292	America/New_York	3421
+		Neuental		DE	05					51.0	9.21667	Europe/Berlin	3420
+		Neufeld an der Leitha		AT	01					47.86558	16.37856	Europe/Vienna	3418
+		Nelipyno		UA	25					48.55951	23.0308	Europe/Kyiv	3403
+		Neuhaus am Inn		DE	02					48.46086	13.42083	Europe/Berlin	3398
+		Newtown		US	HI					21.39972	-157.93789	Pacific/Honolulu	3384
+		New Buildings		GB	NIR					54.9603	-7.35581	Europe/London	3381
+		Newton		US	MS					32.32126	-89.16339	America/Chicago	3356
+		Nekla		PL	86					52.36496	17.41329	Europe/Warsaw	3351
+nedza		Nędza		PL	83					50.16112	18.31103	Europe/Warsaw	3344
+		Newbern		US	TN					36.11285	-89.26174	America/Chicago	3336
+		Neuhausen		DE	13					50.67647	13.4675	Europe/Berlin	3325
+		New Baden		US	IL					38.53505	-89.70065	America/Chicago	3313
+		New York Mills		US	NY					43.10535	-75.29128	America/New_York	3308
+		Nebyliv		UA	06					48.8151	24.21924	Europe/Kyiv	3282
+		Nero-Brousse		CI	76					4.80636	-6.92561	Africa/Abidjan	3282
+		Neumark		DE	13					50.6601	12.35619	Europe/Berlin	3281
+		Newburgh		US	IN					37.94449	-87.40529	America/Chicago	3277
+		New Marske		GB	ENG					54.57848	-1.04224	Europe/London	3271
+		Netcong		US	NJ					40.89899	-74.70655	America/New_York	3253
+		Nesquehoning		US	PA					40.86453	-75.81103	America/New_York	3251
+neapoli		Neápoli		GR	ESYE13					40.31274	21.38773	Europe/Athens	3246
+		Neuweiler		DE	01					48.66667	8.6	Europe/Berlin	3229
+		New Holstein		US	WI					43.94999	-88.08426	America/Chicago	3216
+		Neuburg		DE	02					47.77056	10.35563	Europe/Berlin	3209
+nea tirins		Néa Tírins		GR	ESYE25					37.60793	22.81996	Europe/Athens	3207
+		Neded		SK	04					48.02116	17.96175	Europe/Bratislava	3203
+		Neuilly-en-Thelle		FR	32					49.22445	2.28525	Europe/Paris	3194
+		New Hope		US	MS					33.46817	-88.3267	America/Chicago	3193
+neoulefla		Néouléfla		CI	96					7.3978	-6.60635	Africa/Abidjan	3188
+		Nellis Air Force Base		US	NV					36.24607	-115.05721	America/Los_Angeles	3187
+		New Lambton Heights		AU	02					-32.92466	151.69364	Australia/Sydney	3179
+neslusa		Nesluša		SK	08					49.3177	18.74154	Europe/Bratislava	3178
+		Neftenbach / Dorf Neftenbach		CH	ZH					47.52764	8.6649	Europe/Zurich	3171
+		Nentershausen		DE	05					51.01667	9.93333	Europe/Berlin	3166
+		Nevada City		US	CA					39.26173	-121.01779	America/Los_Angeles	3152
+		New Panay		PH	12					6.74237	124.55956	Asia/Manila	3151
+		Neuenmarkt		DE	02					50.09193	11.58033	Europe/Berlin	3145
+		Negri		RO	04					46.7	26.96667	Europe/Bucharest	3101
+nea triglia		Néa Tríglia		GR	ESYE12					40.30575	23.2066	Europe/Athens	3071
+		Needville		US	TX					29.39941	-95.83773	America/Chicago	3063
+		Neudietendorf		DE	15					50.9125	10.91346	Europe/Berlin	3059
+		Newtonhill		GB	SCT					57.03333	-2.15	Europe/London	3040
+neos marmaras		Néos Marmarás		GR	ESYE12					40.0961	23.78323	Europe/Athens	3038
+		Neshlaj		IR	28					33.98933	51.07356	Asia/Tehran	3024
+		New Britain		US	PA					40.299	-75.18101	America/New_York	3017
+		Neuler		DE	01					48.92803	10.06888	Europe/Berlin	3016
+nehzatabad		Nehẕatābād		IR	28					32.6664	51.197	Asia/Tehran	3016
+		Nerchinskiy Zavod		RU	93					51.30843	119.61693	Asia/Chita	3012
+		New Madrid		US	MO					36.58645	-89.52785	America/Chicago	3011
+		New Greens		GB	ENG					51.77177	-0.3398	Europe/London	3000
+		Newmilns		GB	SCT					55.60751	-4.32416	Europe/London	2980
+		Neuhaus an der Pegnitz		DE	02					49.62799	11.55066	Europe/Berlin	2974
+		Neyrang		IR	35					36.62222	51.47712	Asia/Tehran	2972
+		New Bremen		US	OH					40.43699	-84.37967	America/New_York	2964
+		Neuhardenberg		DE	11					52.59601	14.23768	Europe/Berlin	2957
+		New Tazewell		US	TN					36.44258	-83.59963	America/New_York	2957
+		Nezeheh		IR	15					31.23719	49.1256	Asia/Tehran	2947
+neauphle-le-chateau		Neauphle-le-Château		FR	11					48.81418	1.90567	Europe/Paris	2933
+		Newton		CA	01					53.57335	-113.42457	America/Edmonton	2914
+		Neu		JP	41					35.23538	133.44658	Asia/Tokyo	2907
+neraste		Nerašte		MK	A5					42.10711	21.1081	Europe/Skopje	2901
+		Netstal		CH	GL					47.06337	9.05734	Europe/Zurich	2900
+		Neyvo-Rudyanka		RU	71					57.3444	60.1343	Asia/Yekaterinburg	2895
+		New Cebu		PH	12					7.09528	125.03361	Asia/Manila	2895
+		Necoxtla		MX	30					18.77861	-97.15361	America/Mexico_City	2890
+		Newport		AU	04					-27.20731	153.10135	Australia/Brisbane	2863
+		Newbold Verdon		GB	ENG					52.62959	-1.3422	Europe/London	2850
+		Newel		DE	08					49.8124	6.58304	Europe/Berlin	2849
+neo rysi		Néo Rýsi		GR	ESYE12					40.49605	22.98794	Europe/Athens	2845
+neochorouda		Neochoroúda		GR	ESYE12					40.73817	22.87557	Europe/Athens	2844
+		New Cumnock		GB	SCT					55.39563	-4.18458	Europe/London	2840
+		Newtownhamilton		GB	NIR					54.1907	-6.57632	Europe/London	2836
+neos mylotopos		Néos Mylótopos		GR	ESYE12					40.81872	22.35489	Europe/Athens	2835
+		Newtownmountkennedy		IE	L					53.09052	-6.11149	Europe/Dublin	2835
+neochorion		Neochórion		GR	ESYE23					38.40847	21.27511	Europe/Athens	2827
+neris-les-bains		Néris-les-Bains		FR	84					46.28688	2.65869	Europe/Paris	2818
+		Newton		US	IL					38.99088	-88.16254	America/Chicago	2814
+negrasi		Negraşi		RO	03					44.6	25.11667	Europe/Bucharest	2811
+		Neu-Moresnet		BE	WAL					50.71575	6.02119	Europe/Brussels	2807
+		New Hope		US	AL					34.53712	-86.39426	America/Chicago	2800
+		Nedoboyvtsi		UA	03					48.43181	26.36724	Europe/Kyiv	2789
+		New Leyte		PH	11					7.5	125.75	Asia/Manila	2788
+nea kios		Néa Kíos		GR	ESYE25					37.59023	22.74342	Europe/Athens	2778
+		Newmarket		NZ	E7					-36.86977	174.77566	Pacific/Auckland	2750
+		Neuville-sur-Escaut		FR	32					50.3	3.35	Europe/Paris	2733
+		Neuenkirchen		DE	06					52.51037	8.06371	Europe/Berlin	2714
+		Nehrovets		UA	25					48.4541	23.64925	Europe/Kyiv	2700
+		Ney		IR	16					35.4881	46.1266	Asia/Tehran	2691
+		Nebra		DE	14					51.2881	11.57749	Europe/Berlin	2690
+		Nelson South		NZ	F5					-41.28503	173.27491	Pacific/Auckland	2690
+		Neram Satu		MY	13					4.0129	103.2766	Asia/Kuala_Lumpur	2675
+		Newtown		US	OH					39.1245	-84.36161	America/New_York	2664
+		Newcastle		IE	L					53.30111	-6.50222	Europe/Dublin	2659
+		Neschwitz		DE	13					51.27056	14.329	Europe/Berlin	2653
+		New Richmond		US	OH					38.94868	-84.27994	America/New_York	2642
+		Neang Sav		KH	05					12.55369	104.49388	Asia/Phnom_Penh	2618
+		Neukirch		DE	01					47.65738	9.70333	Europe/Berlin	2612
+		Nedelea		RO	30					44.97191	25.81647	Europe/Bucharest	2602
+		Neyvo-Shaytanskiy		RU	71					57.7286	61.24956	Asia/Yekaterinburg	2602
+ne'matabad		Ne‘matābād		IR	35					36.74688	50.92912	Asia/Tehran	2597
+		Netherton		GB	ENG					52.48333	-2.08333	Europe/London	2587
+nevez		Névez		FR	53					47.81967	-3.7923	Europe/Paris	2560
+		Neufchef		FR	44					49.31678	6.02416	Europe/Paris	2557
+		Neukirchen		AT	04					47.87502	13.71111	Europe/Vienna	2555
+		Nenita		PH	08					12.49167	124.80444	Asia/Manila	2551
+		Nesle		FR	32					49.75888	2.91133	Europe/Paris	2551
+		Neuburg		DE	08					48.98933	8.24715	Europe/Berlin	2549
+		Nekhvoroshcha		UA	18					49.15085	34.72263	Europe/Kyiv	2538
+nea zichni		Néa Zíchni		GR	ESYE12					41.03204	23.8287	Europe/Athens	2530
+nenton		Nentón		GT	08					15.80113	-91.75423	America/Guatemala	2530
+		Newa Talai		IN	24					24.35217	73.74796	Asia/Kolkata	2525
+		New Town		US	ND					47.98085	-102.49018	America/Chicago	2521
+		New Egypt		US	NJ					40.06761	-74.53071	America/New_York	2512
+		Newmacher		GB	SCT					57.26667	-2.18333	Europe/London	2510
+		New Hope		US	PA					40.36427	-74.95128	America/New_York	2510
+nemesvamos		Nemesvámos		HU	23					47.05514	17.87477	Europe/Budapest	2508
+		Netolice		CZ	79					49.0493	14.197	Europe/Prague	2494
+		Neusalza-Spremberg		DE	13					51.03945	14.5356	Europe/Berlin	2489
+neumuehle		Neumühle		DE	12					53.63171	11.37085	Europe/Berlin	2487
+		New Lisbon		US	WI					43.87914	-90.16541	America/Chicago	2486
+		Neerbeek		NL	05					50.95	5.81528	Europe/Amsterdam	2480
+		Nestervarka		UA	23					48.68756	28.86321	Europe/Kyiv	2479
+		Newmanstown		US	PA					40.34954	-76.21328	America/New_York	2478
+nezobly		Nézobly		CI	78					6.59965	-8.47264	Africa/Abidjan	2477
+		Nekoosa		US	WI					44.31246	-89.90429	America/Chicago	2474
+		Nepolokivtsi		UA	03					48.38809	25.6353	Europe/Kyiv	2471
+		New Llano		US	LA					31.11491	-93.27155	America/Chicago	2468
+		New Agutaya		PH	41					10.56139	119.30778	Asia/Manila	2464
+		Nersac		FR	75					45.62557	0.05098	Europe/Paris	2464
+		Neuvecelle		FR	84					46.39502	6.61257	Europe/Paris	2456
+neuschonau		Neuschönau		DE	02					48.88419	13.47576	Europe/Berlin	2432
+		Neckargerach		DE	01					49.4	9.06667	Europe/Berlin	2419
+neka		Néka		CI	76					5.14964	-7.38497	Africa/Abidjan	2412
+		Neillsville		US	WI					44.55996	-90.59625	America/Chicago	2409
+		Newton		US	TX					30.84853	-93.7574	America/Chicago	2403
+		Neuensalz		DE	13					50.5	12.21667	Europe/Berlin	2400
+		Nexon		FR	75					45.67988	1.18491	Europe/Paris	2400
+		Necoxtla		MX	21					18.39811	-97.35999	America/Mexico_City	2399
+		Neustadt		DE	06					52.26799	10.52001	Europe/Berlin	2386
+		New London		US	OH					41.08505	-82.39989	America/New_York	2381
+		Neringa		LT	58					55.37194	21.06472	Europe/Vilnius	2380
+		Negreiros		PT	04					41.43552	-8.61398	Europe/Lisbon	2364
+		New Durham		US	NH					43.43675	-71.17229	America/New_York	2364
+		Neveklov		CZ	88					49.75373	14.53291	Europe/Prague	2357
+		Neodesha		US	KS					37.41839	-95.68026	America/Chicago	2357
+		Neumagen-Dhron		DE	08					49.85553	6.89777	Europe/Berlin	2355
+		Newport		GB	ENG					51.98425	0.21355	Europe/London	2352
+		Negoi		RO	17					43.91396	23.37288	Europe/Bucharest	2351
+		Never		RU	05					53.98019	124.16139	Asia/Yakutsk	2344
+		New Concord		US	OH					39.99368	-81.73402	America/New_York	2343
+		Neiral		PT	17					41.15	-8.58333	Europe/Lisbon	2341
+negreadji		Négréadji		CI	76					5.44666	-6.50894	Africa/Abidjan	2339
+		New Gisborne		AU	07					-37.46065	144.5993	Australia/Melbourne	2334
+		Neuvic		FR	75					45.38134	2.27115	Europe/Paris	2325
+nepantla de sor juana ines de la cruz		Nepantla de Sor Juana Inés de la Cruz		MX	15					18.98028	-98.84083	America/Mexico_City	2324
+neyasar		Neyāsar		IR	28					33.97258	51.14869	Asia/Tehran	2319
+		New Miami		US	OH					39.43478	-84.53689	America/New_York	2316
+		Neve Daniel		PS	WE					31.67676	35.14375	Asia/Jerusalem	2315
+		Neundorf		DE	14					51.8208	11.57484	Europe/Berlin	2315
+		Neubrunn		DE	02					49.73088	9.67161	Europe/Berlin	2311
+		New Sibonga		PH	11					7.5609	125.9298	Asia/Manila	2310
+nea mesimvria		Néa Mesimvría		GR	ESYE12					40.75158	22.76904	Europe/Athens	2303
+nerl'		Nerl’		RU	21					56.66285	40.38931	Europe/Moscow	2292
+		Neunkirch		CH	SH					47.69012	8.49981	Europe/Zurich	2289
+		Neuville-sur-Sarthe		FR	52					48.076	0.19343	Europe/Paris	2286
+		Nena		PH	08					11.76583	125.41778	Asia/Manila	2276
+		Newkirk		US	OK					36.88225	-97.05337	America/Chicago	2253
+		Neuf-Brisach		FR	44					48.01783	7.52795	Europe/Paris	2249
+		Nedrow		US	NY					42.97507	-76.14131	America/New_York	2244
+nemezis		Nemėžis		LT	65					54.63629	25.35455	Europe/Vilnius	2241
+		Nebikon		CH	LU					47.19185	7.97769	Europe/Zurich	2241
+nechin		Néchin		BE	WAL					50.66702	3.26649	Europe/Brussels	2235
+		New Wilmington		US	PA					41.12228	-80.33284	America/New_York	2233
+		New Lagao		PH	12					6.70235	124.64141	Asia/Manila	2223
+		Newtown		US	PA					40.22928	-74.93683	America/New_York	2222
+		New Palestine		US	IN					39.72199	-85.88915	America/Indiana/Indianapolis	2221
+nea malgara		Néa Málgara		GR	ESYE12					40.60985	22.68196	Europe/Athens	2218
+		Newport		US	WA					47.57121	-122.18068	America/Los_Angeles	2218
+		Nelahozeves		CZ	88					50.26148	14.29881	Europe/Prague	2213
+		New Market		US	VA					38.6479	-78.67141	America/New_York	2208
+neuilly-les-dijon		Neuilly-lès-Dijon		FR	27					47.27943	5.10645	Europe/Paris	2204
+		New Pandanon		PH	06					10.55696	123.1475	Asia/Manila	2201
+		Neukalen		DE	12					53.82275	12.79015	Europe/Berlin	2199
+		Nebolchi		RU	52					59.12393	33.34537	Europe/Moscow	2198
+nea lampsakos		Néa Lámpsakos		GR	ESYE24					38.43729	23.62824	Europe/Athens	2196
+		Needingworth		GB	ENG					52.33051	-0.03116	Europe/London	2191
+		Nepopualco		MX	17					18.99934	-98.94291	America/Mexico_City	2191
+		Nechanice		CZ	82					50.23737	15.63276	Europe/Prague	2183
+		Neerheylissem		BE	WAL					50.75839	4.9883	Europe/Brussels	2175
+		New Boston		US	OH					38.7523	-82.93684	America/New_York	2174
+nesetiye		Neşetiye		TR	09					37.89115	27.54461	Europe/Istanbul	2172
+		New Glarus		US	WI					42.81445	-89.63512	America/Chicago	2172
+		Nelypivtsi		UA	03					48.4183	26.92207	Europe/Kyiv	2171
+negrilesti		Negrilești		RO	40					45.93697	26.70635	Europe/Bucharest	2166
+		Newington		GB	ENG					51.35217	0.66768	Europe/London	2164
+		Newstead		AU	04					-27.45314	153.04183	Australia/Brisbane	2163
+		Neuburg		DE	12					53.40677	11.91742	Europe/Berlin	2162
+		Newport		US	WA					48.17963	-117.04326	America/Los_Angeles	2137
+		Nesmy		FR	52					46.59102	-1.40167	Europe/Paris	2131
+		Netherby		NZ	E9					-43.89834	171.76011	Pacific/Auckland	2130
+		New Stanton		US	PA					40.21924	-79.60948	America/New_York	2129
+neu kaliss		Neu Kaliß		DE	12					53.17466	11.29446	Europe/Berlin	2128
+		New Eagle		US	PA					40.20785	-79.94699	America/New_York	2126
+		New Ellenton		US	SC					33.42153	-81.68567	America/New_York	2121
+nedozery-brezany		Nedožery-Brezany		SK	06					48.82429	18.64458	Europe/Bratislava	2112
+		Newfield		NZ	F8					-46.41842	168.38009	Pacific/Auckland	2110
+nenciulesti		Nenciulești		RO	35					44.03486	25.20061	Europe/Bucharest	2104
+		Neuilly-Saint-Front		FR	32					49.17012	3.26393	Europe/Paris	2103
+		Nelazskoye		RU	85					59.18919	37.63963	Europe/Moscow	2101
+		Nennhausen		DE	11					52.60351	12.50522	Europe/Berlin	2100
+		New Haven		US	MO					38.60838	-91.21904	America/Chicago	2096
+		Newburgh Heights		US	OH					41.45005	-81.66346	America/New_York	2096
+		Neuhof an der Zenn		DE	02					49.4569	10.64548	Europe/Berlin	2091
+		Nesbyen		NO	04					60.56809	9.10274	Europe/Oslo	2086
+neuhaeusel		Neuhäusel		DE	08					50.3836	7.7096	Europe/Berlin	2081
+		Neusorg		DE	02					49.93333	11.96667	Europe/Berlin	2061
+		Newburgh		GB	SCT					56.35079	-3.2365	Europe/London	2060
+neo souli		Néo Soúli		GR	ESYE12					41.09397	23.64376	Europe/Athens	2051
+		Nentershausen		DE	08					50.41667	7.93333	Europe/Berlin	2048
+		New-Wes-Valley		CA	05					49.14988	-53.56475	America/St_Johns	2044
+nemesnadudvar		Nemesnádudvar		HU	01					46.34051	19.05115	Europe/Budapest	2041
+		Nelspoort		ZA	11					-32.093	23.007	Africa/Johannesburg	2035
+		Neinstedt		DE	14					51.7495	11.08721	Europe/Berlin	2017
+		Neuse Forest		US	NC					34.96377	-76.94467	America/New_York	2005
+nea karvali		Néa Karváli		GR	ESYE11					40.96148	24.51132	Europe/Athens	2003
+		Nerushay		UA	17					45.6644	29.515	Europe/Kyiv	1993
+		Neusitz		DE	02					49.37185	10.22559	Europe/Berlin	1990
+		Nethen		BE	WAL					50.7832	4.67503	Europe/Brussels	1987
+		Neebing		CA	08					48.1668	-89.41683	America/Toronto	1986
+		New Chicago		US	IN					41.55837	-87.27448	America/Chicago	1975
+		Newtown		US	CT					41.41398	-73.30345	America/New_York	1967
+		Nemyriv		UA	15					50.10463	23.43609	Europe/Kyiv	1962
+		Neufra		DE	01					48.1288	9.47554	Europe/Berlin	1960
+		Newaygo		US	MI					43.41974	-85.80005	America/Detroit	1957
+		Nettleton		US	MS					34.089	-88.62227	America/Chicago	1953
+		New Athens		US	IL					38.32644	-89.87705	America/Chicago	1951
+nea kerasia		Néa Kerasiá		GR	ESYE12					40.47539	22.86891	Europe/Athens	1948
+nesles-la-vallee		Nesles-la-Vallée		FR	11					49.13202	2.17099	Europe/Paris	1947
+nea fokaia		Néa Fókaia		GR	ESYE12					40.13333	23.39754	Europe/Athens	1944
+		Neidlingen		DE	01					48.57865	9.56454	Europe/Berlin	1943
+		Nedvigovka		RU	61					47.26799	39.35314	Europe/Moscow	1942
+neos skopos		Néos Skopós		GR	ESYE12					41.0239	23.60927	Europe/Athens	1934
+		Neurisshof		AT	03					47.9267	16.30268	Europe/Vienna	1934
+neo petritsi		Néo Petrítsi		GR	ESYE12					41.27459	23.29381	Europe/Athens	1932
+		Nepos		RO	06					47.2775	24.5332	Europe/Bucharest	1919
+		Nederokkerzeel		BE	VLG					50.91943	4.56388	Europe/Brussels	1906
+nemcice nad hanou		Němčice nad Hanou		CZ	84					49.34181	17.20596	Europe/Prague	1902
+nemetker		Németkér		HU	21					46.71637	18.76311	Europe/Budapest	1901
+		Neder Vindinge		DK	20					55.03211	11.88356	Europe/Copenhagen	1900
+		New Denham		GB	ENG					51.5541	-0.48901	Europe/London	1900
+		New Johnsonville		US	TN					36.02117	-87.96698	America/Chicago	1897
+		Newcastle Emlyn		GB	WLS					52.04056	-4.4667	Europe/London	1883
+		New London		US	IA					40.92698	-91.3996	America/Chicago	1882
+		Newington		AU	07					-37.55846	143.82485	Australia/Melbourne	1876
+		New Buffalo		US	MI					41.79393	-86.74392	America/Detroit	1876
+		Nechayane		UA	16					46.94416	31.55113	Europe/Kyiv	1874
+		Nellingen		DE	01					48.54196	9.79053	Europe/Berlin	1873
+negoiesti		Negoiești		RO	30					44.87393	25.9816	Europe/Bucharest	1858
+nebo		Nébo		CI	95					5.93715	-5.40626	Africa/Abidjan	1858
+		Negreni		RO	13					46.95378	22.76347	Europe/Bucharest	1855
+		New Carlisle		US	IN					41.70032	-86.50946	America/Indiana/Indianapolis	1853
+		Neuvy		FR	84					46.56191	3.29038	Europe/Paris	1851
+		Newton Longville		GB	ENG					51.976	-0.76595	Europe/London	1846
+		New Hartford		US	NY					43.0734	-75.28767	America/New_York	1844
+		New Line		ZA	07					-24.63881	31.00509	Africa/Johannesburg	1843
+nea vrasna		Néa Vrasná		GR	ESYE12					40.70592	23.6985	Europe/Athens	1841
+neuille-pont-pierre		Neuillé-Pont-Pierre		FR	24					47.5484	0.54962	Europe/Paris	1838
+		Newbury		US	NH					43.32146	-72.03592	America/New_York	1813
+		New Southwest/Mount Clare		US	MD					39.28303	-76.64173	America/New_York	1811
+		Newport		IE	M					52.71111	-8.40972	Europe/Dublin	1806
+		Neive-Borgonovo		IT	12					44.72397	8.1178	Europe/Rome	1806
+		Neidenstein		DE	01					49.31667	8.88472	Europe/Berlin	1804
+		Neukirchen		DE	02					48.97506	12.75547	Europe/Berlin	1802
+		Necton		GB	ENG					52.64994	0.77539	Europe/London	1798
+		New Oxford		US	PA					39.86371	-77.05581	America/New_York	1796
+		Neunkirchen		DE	01					49.38694	9.01056	Europe/Berlin	1795
+		Neuland		DE	04					53.46965	10.03287	Europe/Berlin	1794
+		Neerijse		BE	VLG					50.81722	4.62361	Europe/Brussels	1789
+nehalim		Neẖalim		IL	02					32.0599	34.91339	Asia/Jerusalem	1788
+nenady-kirou		Nénady-Kirou		CI	78					7.20816	-7.41538	Africa/Abidjan	1785
+		Neukirch		DE	13					51.28333	13.98333	Europe/Berlin	1783
+		Newport		US	ME					44.83534	-69.27394	America/New_York	1776
+		Newmarket on Fergus		IE	M					52.76	-8.89556	Europe/Dublin	1773
+		Neuilly-sous-Clermont		FR	32					49.34437	2.4103	Europe/Paris	1765
+neoules		Néoules		FR	93					43.30844	6.00798	Europe/Paris	1753
+		Netley		AU	05					-34.94887	138.54983	Australia/Adelaide	1749
+		Neves		PT	03					38.0227	-7.81344	Europe/Lisbon	1747
+		Nedoharky		UA	18					49.16998	33.26424	Europe/Kyiv	1738
+		Negovan		BG	42					42.7697	23.4044	Europe/Sofia	1737
+		New Forest A		ZA	09					-24.74512	31.11911	Africa/Johannesburg	1731
+		Neerharen		BE	VLG					50.90964	5.68027	Europe/Brussels	1720
+		Newton Poppleford		GB	ENG					50.7	-3.29586	Europe/London	1715
+		Neupotz		DE	08					49.11778	8.31944	Europe/Berlin	1713
+		Newton Center		US	MA					42.33065	-71.1995	America/New_York	1701
+		Nestoita		UA	17					47.76793	29.3511	Europe/Kyiv	1698
+		Neguac		CA	04					47.24894	-65.07408	America/Moncton	1692
+		Necoxcalco		MX	21					18.46092	-97.29827	America/Mexico_City	1691
+nea vyssa		Néa Výssa		GR	ESYE11					41.58449	26.54318	Europe/Athens	1679
+		Neumarkt in Steiermark		AT	06					47.07398	14.42728	Europe/Vienna	1678
+net'inka		Net’inka		RU	10					53.34778	34.19111	Europe/Moscow	1673
+		Newton		NZ	E7					-36.85843	174.75005	Pacific/Auckland	1668
+		Neufurth		AT	03					48.07894	14.8118	Europe/Vienna	1667
+		Nelly Bay		AU	04					-19.15775	146.84977	Australia/Brisbane	1661
+		Neuzina		RS	VO					45.3446	20.71418	Europe/Belgrade	1657
+		Nerpio		ES	54					38.14751	-2.30202	Europe/Madrid	1655
+nea apollonia		Néa Apollonía		GR	ESYE12					40.62558	23.44074	Europe/Athens	1652
+neagra sarului		Neagra Șarului		RO	34					47.23907	25.32923	Europe/Bucharest	1639
+		Nether Heyford		GB	ENG					52.22123	-1.03452	Europe/London	1637
+		Nedakonice		CZ	90					49.03159	17.38141	Europe/Prague	1634
+		Nevetlenfolu		UA	25					48.01667	23.0	Europe/Kyiv	1632
+		Neckarzimmern		DE	01					49.31917	9.13278	Europe/Berlin	1629
+neuvy-saint-sepulchre		Neuvy-Saint-Sépulchre		FR	24					46.59781	1.80601	Europe/Paris	1625
+negresti		Negrești		RO	28					47.02938	26.37958	Europe/Bucharest	1624
+nerondes		Nérondes		FR	24					46.99758	2.81834	Europe/Paris	1615
+		Neoga		US	IL					39.31948	-88.45283	America/Chicago	1613
+		Nederwoud		NL	03					52.10083	5.57083	Europe/Amsterdam	1610
+		Neutrebbin		DE	11					52.66482	14.22802	Europe/Berlin	1607
+		Neues Hochschulviertel		DE	06					52.2812	10.5435	Europe/Berlin	1602
+		Neulengbach		AT	03					48.19745	15.90219	Europe/Vienna	1601
+		Neikeng		CN	07					24.78544	118.46037	Asia/Shanghai	1600
+		Neerim South		AU	07					-38.01683	145.95447	Australia/Melbourne	1599
+		New Montrose		VC	02					13.16344	-61.23144	America/St_Vincent	1598
+		New Market		US	AL					34.91003	-86.42779	America/Chicago	1597
+nemtisor		Nemțișor		RO	28					47.23962	26.27209	Europe/Bucharest	1595
+nea pella		Néa Pélla		GR	ESYE12					40.76516	22.49173	Europe/Athens	1595
+nea flogita		Néa Flogitá		GR	ESYE12					40.26108	23.22107	Europe/Athens	1595
+		Newtown		AU	04					-27.6163	152.77675	Australia/Brisbane	1590
+		Neukamperfehn		DE	06					53.33642	7.56189	Europe/Berlin	1587
+nea santa		Néa Sánta		GR	ESYE12					40.84084	22.92163	Europe/Athens	1582
+		Newport		GB	ENG					53.76333	-0.69986	Europe/London	1580
+		New Paris		US	OH					39.85699	-84.79329	America/New_York	1580
+		New Middletown		US	OH					40.96117	-80.55757	America/New_York	1576
+		Neulliac		FR	53					48.1281	-2.98243	Europe/Paris	1575
+		Neerlinter		BE	VLG					50.83971	5.02287	Europe/Brussels	1574
+		Neuenkirchen		DE	06					53.23072	8.52338	Europe/Berlin	1572
+neuborger		Neubörger		DE	06					52.95815	7.44839	Europe/Berlin	1568
+		Newport		US	PA					40.47786	-77.13054	America/New_York	1566
+necsesti		Necşeşti		RO	35					44.25	25.15	Europe/Bucharest	1562
+nea iraklitsa		Néa Iraklítsa		GR	ESYE11					40.86442	24.3165	Europe/Athens	1560
+nea potidhaia		Néa Potídhaia		GR	ESYE12					40.19428	23.32874	Europe/Athens	1559
+nenady-tebao		Nénady-Tébao		CI	78					7.30591	-7.37561	Africa/Abidjan	1556
+		Nescopeck		US	PA					41.05203	-76.22077	America/New_York	1552
+		Neuerburg		DE	08					50.00102	6.94828	Europe/Berlin	1545
+nea poteidaia		Néa Poteídaia		GR	ESYE12					40.19409	23.32832	Europe/Athens	1543
+		Nerkin Bazmaberd		AM	01					40.33893	44.01392	Asia/Yerevan	1537
+		Neu Darchau		DE	06					53.22901	10.88529	Europe/Berlin	1535
+		Newfield		US	NJ					39.54688	-75.02636	America/New_York	1534
+		New Haven		US	WV					38.98647	-81.97347	America/New_York	1532
+		Nereju Mic		RO	40					45.70618	26.69641	Europe/Bucharest	1531
+negrilesti		Negrilești		RO	18					45.95729	27.48085	Europe/Bucharest	1530
+		Neckenmarkt		AT	01					47.59964	16.5467	Europe/Vienna	1528
+		Neligh		US	NE					42.12862	-98.02979	America/Chicago	1527
+		New Market		US	MD					39.3826	-77.26943	America/New_York	1525
+		Neaua		RO	27					46.48333	24.83333	Europe/Bucharest	1521
+		New Marlborough		US	MA					42.12287	-73.22872	America/New_York	1520
+		Nederland		US	CO					39.96138	-105.51083	America/Denver	1520
+		New Hope		US	OR					42.36234	-123.36784	America/Los_Angeles	1515
+		Nejapa de Madero		MX	20					16.60573	-95.978	America/Mexico_City	1513
+		New Plymouth		US	ID					43.96989	-116.81904	America/Boise	1503
+		Nederhemert		NL	03					51.76518	5.16817	Europe/Amsterdam	1496
+		New Paris		US	IN					41.50033	-85.82805	America/Indiana/Indianapolis	1494
+		Nederhemert-Noord		NL	03					51.76322	5.17305	Europe/Amsterdam	1490
+		Nezamyslice		CZ	84					49.32543	17.17326	Europe/Prague	1490
+		Neuville-sur-Oise		FR	11					49.01667	2.06667	Europe/Paris	1489
+nehusha		Neẖusha		IL	06					31.63064	34.9531	Asia/Jerusalem	1484
+negoiesti		Negoiești		RO	17					44.53584	23.7269	Europe/Bucharest	1483
+neskaupstadur		Neskaupstaður		IS	38					65.14819	-13.68368	Atlantic/Reykjavik	1481
+neszmely		Neszmély		HU	12					47.73585	18.35966	Europe/Budapest	1480
+		Negostina		RO	34					47.92282	26.08209	Europe/Bucharest	1474
+		Newton		US	AL					31.33517	-85.60521	America/Chicago	1472
+		Newburgh		GB	SCT					57.31711	-2.00449	Europe/London	1470
+negrilesti		Negrilești		RO	06					47.27068	24.04936	Europe/Bucharest	1466
+		Newtownstewart		GB	NIR					54.71778	-7.37886	Europe/London	1465
+		Nennslingen		DE	02					49.04709	11.13052	Europe/Berlin	1465
+nezvestice		Nezvěstice		CZ	87					49.64043	13.51962	Europe/Prague	1464
+		New Sarpy		US	LA					29.97817	-90.38963	America/Chicago	1464
+		Newberry		US	MI					46.355	-85.50956	America/Detroit	1455
+		New Beaver		US	PA					40.87645	-80.37062	America/New_York	1450
+		Neuville-Saint-Vaast		FR	32					50.35756	2.76261	Europe/Paris	1444
+neapolis		Neápolis		GR	ESYE23					38.67144	21.36274	Europe/Athens	1442
+		Neerach		CH	ZH					47.51096	8.47099	Europe/Zurich	1435
+		New Union		US	TN					35.53258	-86.08082	America/Chicago	1431
+		Negrone		IT	09					45.71028	9.75811	Europe/Rome	1427
+nea karya		Néa Karyá		GR	ESYE11					40.90621	24.70726	Europe/Athens	1426
+		New London		US	NH					43.41396	-71.98508	America/New_York	1415
+		Nes Harim		IL	06					31.74547	35.0574	Asia/Jerusalem	1414
+		Nellieburg		US	MS					32.40681	-88.77727	America/Chicago	1414
+		New Castle Northwest		US	PA					41.02208	-80.35682	America/New_York	1413
+		New California		US	OH					40.15617	-83.23658	America/New_York	1411
+nezamabad		Nez̧āmābād		IR	09					35.34206	49.08576	Asia/Tehran	1408
+		Nendeln		LI	02					47.19846	9.543	Europe/Vaduz	1407
+		Ness City		US	KS					38.45279	-99.90651	America/Chicago	1407
+		Nepezzano		IT	01					42.68994	13.7565	Europe/Rome	1403
+neukirchen am grossvenediger		Neukirchen am Großvenediger		AT	05					47.25046	12.27585	Europe/Vienna	1400
+		New Windsor		US	MD					39.54205	-77.10804	America/New_York	1400
+		New Rockford		US	ND					47.68	-99.1379	America/Chicago	1390
+		Netherby		AU	05					-34.97048	138.62503	Australia/Adelaide	1389
+		Negreni		RO	29					44.56848	24.59535	Europe/Bucharest	1387
+		New Hartford Center		US	CT					41.87996	-72.9753	America/New_York	1385
+		Newfield		US	ME					43.64813	-70.84701	America/New_York	1381
+		Nedeia		RO	17					43.84992	23.77643	Europe/Bucharest	1380
+		New Pekin		US	IN					38.50506	-86.01692	America/Indiana/Indianapolis	1378
+		Neve Yamin		IL	02					32.17173	34.93954	Asia/Jerusalem	1377
+		Neumarkt im Hausruckkreis		AT	04					48.2728	13.72836	Europe/Vienna	1377
+		Newell		US	WV					40.6184	-80.60424	America/New_York	1376
+neos oropos		Néos Oropós		GR	ESYE21					39.15064	20.73636	Europe/Athens	1375
+		Nefyn		GB	WLS					52.93538	-4.5225	Europe/London	1373
+		Nether Stowey		GB	ENG					51.15101	-3.15676	Europe/London	1373
+neochori		Neochóri		GR	ESYE21					39.07025	21.01892	Europe/Athens	1372
+		Neuvy-sur-Loire		FR	27					47.52323	2.88333	Europe/Paris	1371
+		Neuville		BE	WAL					50.17327	4.51598	Europe/Brussels	1370
+nea madytos		Néa Mádytos		GR	ESYE12					40.62275	23.56102	Europe/Athens	1369
+		Neuville-sur-Ain		FR	84					46.07144	5.37491	Europe/Paris	1369
+nes'		Nes’		RU	50					66.6004	44.68094	Europe/Moscow	1368
+		New Berlinville		US	PA					40.34537	-75.63296	America/New_York	1368
+neubrueck		Neubrück		DE	06					52.37088	10.41761	Europe/Berlin	1367
+		Neuville-les-Dames		FR	84					46.1623	5.00667	Europe/Paris	1365
+		New Market		US	TN					36.10398	-83.55268	America/New_York	1365
+		Neukirchen		DE	10					54.86667	8.73333	Europe/Berlin	1363
+		New Carlisle		CA	10					48.00956	-65.33621	America/Toronto	1358
+		Neponsit		US	NY					40.57177	-73.86152	America/New_York	1355
+		New Berlin		US	IL					39.72533	-89.91066	America/Chicago	1350
+		New Sharon		US	ME					44.63895	-70.01561	America/New_York	1348
+		Nelson		US	GA					34.38204	-84.37103	America/New_York	1347
+		New Fairview		US	TX					33.09917	-97.44639	America/Chicago	1334
+nedasov		Nedašov		CZ	90					49.10778	18.07036	Europe/Prague	1332
+		Newville		US	PA					40.17314	-77.3986	America/New_York	1331
+		Nesvoya		UA	03					48.33688	26.57635	Europe/Kyiv	1330
+		Newtown St Boswells		GB	SCT					55.57887	-2.66874	Europe/London	1330
+nedvedice		Nedvědice		CZ	78					49.45702	16.33406	Europe/Prague	1330
+neuilly-le-real		Neuilly-le-Réal		FR	84					46.46413	3.43197	Europe/Paris	1329
+nea efesos		Néa Éfesos		GR	ESYE12					40.22923	22.49811	Europe/Athens	1328
+		Neufgrange		FR	44					49.07679	7.06526	Europe/Paris	1328
+		New London		US	MN					45.30108	-94.94418	America/Chicago	1328
+		Neustadt am Main		DE	02					49.93021	9.56808	Europe/Berlin	1327
+neochoropoulo		Neochorópoulo		GR	ESYE21					39.62553	20.83558	Europe/Athens	1326
+		Neerkant		NL	06					51.36833	5.86667	Europe/Amsterdam	1325
+		Netheravon		GB	ENG					51.23613	-1.79083	Europe/London	1321
+		Nedeljanec		HR	16					46.28778	16.28333	Europe/Zagreb	1320
+		Nedra		UA	13					50.36114	31.51248	Europe/Kyiv	1317
+		Nederhasselt		BE	VLG					50.84646	3.97497	Europe/Brussels	1310
+nekotiegba		Nékotiégba		CI	95					5.77758	-5.78597	Africa/Abidjan	1301
+nerkene		Nerkéné		CI	87					9.09566	-5.72041	Africa/Abidjan	1293
+		New Sharon		US	IA					41.47	-92.6513	America/Chicago	1291
+		Neuvy-Pailloux		FR	24					46.88486	1.86152	Europe/Paris	1287
+		Nereta		LV	01					56.20279	25.30752	Europe/Riga	1282
+		Neuhaus an der Oste		DE	06					53.79919	9.0321	Europe/Berlin	1281
+		Neutillmitsch		AT	06					46.81667	15.53333	Europe/Vienna	1277
+nezamabad		Nez̧āmābād		IR	07					30.70796	52.59084	Asia/Tehran	1275
+		Neustadt Vogtland		DE	13					50.461	12.33224	Europe/Berlin	1274
+		Nes		NL	02					53.44502	5.774	Europe/Amsterdam	1270
+		Newton Ferrers		GB	ENG					50.31467	-4.0392	Europe/London	1268
+		New Winthorpes		AG	03					17.14575	-61.81344	America/Antigua	1266
+		Neuwittenbek		DE	10					54.36799	10.02686	Europe/Berlin	1263
+		Neu Zauche		DE	11					51.92757	14.08812	Europe/Berlin	1257
+neuhutten		Neuhütten		DE	02					50.0	9.41667	Europe/Berlin	1252
+		Neuenkirchen		DE	12					53.59729	13.36942	Europe/Berlin	1248
+		Neudau		AT	06					47.17554	16.10184	Europe/Vienna	1246
+		Newton Lower Falls		US	MA					42.32926	-71.25367	America/New_York	1246
+nebelschuetz		Nebelschütz		DE	13					51.26227	14.15849	Europe/Berlin	1241
+		Neuf-Berquin		FR	32					50.66065	2.67213	Europe/Paris	1237
+		Newburg		US	WI					43.43167	-88.04648	America/Chicago	1233
+neochori		Neochóri		GR	ESYE12					41.05231	23.57997	Europe/Athens	1227
+nenezra		Nénézra		CI	96					7.30692	-6.22984	Africa/Abidjan	1225
+		New York Mills		US	MN					46.51802	-95.37615	America/Chicago	1225
+		Newcastle		US	CA					38.87407	-121.13328	America/Los_Angeles	1224
+		Neu-Pattern		DE	07					50.88854	6.27688	Europe/Berlin	1221
+		Neydens		FR	84					46.12162	6.10436	Europe/Paris	1220
+nea selefkeia		Néa Seléfkeia		GR	ESYE21					39.52461	20.25519	Europe/Athens	1213
+		Neuvy-sur-Barangeon		FR	24					47.31495	2.25343	Europe/Paris	1211
+		Nesna		NO	09					66.19817	13.01844	Europe/Oslo	1211
+		Neve Yaraq		IL	02					32.13275	34.92446	Asia/Jerusalem	1210
+netzahualcoyotl		Netzahualcóyotl		MX	27					17.71127	-91.44243	America/Mexico_City	1210
+		Neumarkt an der Ybbs		AT	03					48.14103	15.05758	Europe/Vienna	1207
+		Neufmanil		FR	44					49.81096	4.79673	Europe/Paris	1202
+		New Vienna		US	OH					39.32367	-83.69103	America/New_York	1202
+		New Waterford		US	OH					40.84506	-80.61452	America/New_York	1202
+nea roda		Néa Róda		GR	ESYE12					40.38119	23.92374	Europe/Athens	1192
+		Neuvy-le-Roi		FR	24					47.60386	0.59472	Europe/Paris	1190
+		New Richland		US	MN					43.89385	-93.49383	America/Chicago	1188
+		New Preston		US	CT					41.6751	-73.35179	America/New_York	1182
+		Neubau		AT	04					48.21901	14.19301	Europe/Vienna	1182
+		Nehora		IL	01					31.62276	34.70424	Asia/Jerusalem	1181
+		Ne Byaw		MM	17					17.02758	95.87416	Asia/Yangon	1181
+		Neverin		DE	12					53.61913	13.33483	Europe/Berlin	1179
+		Neu-Feffernitz		AT	02					46.68772	13.67914	Europe/Vienna	1178
+		Neulise		FR	84					45.89811	4.18134	Europe/Paris	1177
+		Newark		US	AR					35.70174	-91.44152	America/Chicago	1177
+neo agioneri		Néo Agionéri		GR	ESYE12					40.80826	22.70733	Europe/Athens	1176
+		New Dundee		CA	08					43.35101	-80.53657	America/Toronto	1174
+		Nemce		SK	01					48.76222	19.18532	Europe/Bratislava	1171
+neumarkt im muehlkreis		Neumarkt im Mühlkreis		AT	04					48.42818	14.48444	Europe/Vienna	1167
+		Neerwinden		BE	VLG					50.76756	5.04021	Europe/Brussels	1165
+		Nelson-Miramichi		CA	04					46.9786	-65.54061	America/Moncton	1164
+		Neukirchen-Balbini		DE	02					49.29101	12.43643	Europe/Berlin	1162
+nevian		Névian		FR	76					43.21225	2.90235	Europe/Paris	1160
+nebian		Nébian		FR	76					43.60635	3.43083	Europe/Paris	1160
+		Net		IN	24					25.58525	75.57088	Asia/Kolkata	1159
+		New Brockton		US	AL					31.38572	-85.92939	America/Chicago	1159
+		Neskollen		NO	01					60.12159	11.33926	Europe/Oslo	1157
+		Nemi		IT	07					41.72185	12.71809	Europe/Rome	1156
+		Neung-sur-Beuvron		FR	24					47.53486	1.80514	Europe/Paris	1152
+		New Pitsligo		GB	SCT					57.59019	-2.19535	Europe/London	1150
+		Newcastle		CA	04					47.00011	-65.56544	America/Moncton	1149
+		Neunkhausen		DE	08					50.70722	7.90278	Europe/Berlin	1148
+		Neustadt am Kulm		DE	02					49.82641	11.8391	Europe/Berlin	1145
+		Neuberend		DE	10					54.55034	9.52797	Europe/Berlin	1142
+		Neukirchen		DE	10					54.2166	10.55456	Europe/Berlin	1140
+		Neck		NL	07					52.5075	4.91389	Europe/Amsterdam	1139
+neville		Néville		FR	28					49.82472	0.70862	Europe/Paris	1137
+		New Matamoras		US	OH					39.52452	-81.06705	America/New_York	1135
+neuwiller-les-saverne		Neuwiller-lès-Saverne		FR	44					48.82506	7.40513	Europe/Paris	1134
+		Nesovice		CZ	78					49.15111	17.08095	Europe/Prague	1130
+nea plagia		Néa Plágia		GR	ESYE12					40.26537	23.20376	Europe/Athens	1127
+		Neusiedl an der Zaya		AT	03					48.5992	16.7799	Europe/Vienna	1119
+		Nexticapan		MX	21					19.82722	-97.55417	America/Mexico_City	1119
+		Nehrovo		UA	25					48.37132	22.9093	Europe/Kyiv	1116
+neos voutzas		Neos Voutzás		GR	ESYE31					38.04312	23.97749	Europe/Athens	1116
+		Nerkin Sasnashen		AM	01					40.35553	43.9917	Asia/Yerevan	1114
+		Neuenkirchen		DE	06					52.77629	8.75044	Europe/Berlin	1114
+		Neustadt am Rennsteig		DE	15					50.58216	10.93323	Europe/Berlin	1111
+		New Summerfield		US	TX					31.98072	-95.09383	America/Chicago	1111
+neochori		Neochóri		GR	ESYE23					37.90794	21.20392	Europe/Athens	1105
+		Neusiedl		AT	03					47.88769	15.96313	Europe/Vienna	1103
+		Newtonmore		GB	SCT					57.06567	-4.12097	Europe/London	1100
+		Nevoy		FR	24					47.71591	2.57791	Europe/Paris	1100
+		Newton		CA	05					47.65932	-52.71989	America/St_Johns	1099
+		Neuharlingersiel		DE	06					53.69993	7.70288	Europe/Berlin	1096
+		Neaufles-Saint-Martin		FR	28					49.2765	1.72794	Europe/Paris	1096
+		Nexpan		MX	21					19.88389	-97.42333	America/Mexico_City	1095
+		Neutal		AT	01					47.54548	16.44619	Europe/Vienna	1094
+		New Victoria		CA	07					46.25367	-60.12781	America/Glace_Bay	1093
+		Nesso		IT	09					45.91238	9.15674	Europe/Rome	1092
+		Negrileasa		RO	34					47.42348	25.81617	Europe/Bucharest	1090
+		Neufraunhofen		DE	02					48.4	12.21667	Europe/Berlin	1089
+		Nesles		FR	32					50.62588	1.65641	Europe/Paris	1089
+		Nebo		AU	04					-21.68333	148.68333	Australia/Brisbane	1085
+		Nesles-la-Montagne		FR	32					49.01964	3.42607	Europe/Paris	1085
+		Neudorf im Weinviertel		AT	03					48.72083	16.49139	Europe/Vienna	1082
+		New Franklin		US	MO					39.01725	-92.73741	America/Chicago	1082
+		New Bloomfield		US	PA					40.41981	-77.18637	America/New_York	1080
+		Neuland		BZ	03					18.0519	-88.24824	America/Belize	1080
+		Neulewin		DE	11					52.72434	14.27922	Europe/Berlin	1079
+		Nellysford		US	VA					37.89042	-78.87224	America/New_York	1076
+		New Castle		US	NH					43.07229	-70.71718	America/New_York	1076
+		Newellton		US	LA					32.07265	-91.24095	America/Chicago	1074
+		New Century		US	KS					38.82253	-94.89971	America/Chicago	1072
+		Neudorf		CH	LU					47.17699	8.20911	Europe/Zurich	1068
+		Newtown Cunningham		IE	U					54.99639	-7.51917	Europe/Dublin	1067
+		New Hope		US	TN					35.00508	-85.6583	America/Chicago	1067
+		Neuvy-Sautour		FR	27					48.0419	3.79472	Europe/Paris	1064
+		New Philadelphia		US	PA					40.71953	-76.11577	America/New_York	1064
+		New Cumberland		US	WV					40.49673	-80.60674	America/New_York	1063
+		Newark		US	TX					33.00124	-97.48447	America/Chicago	1061
+negoesti		Negoești		RO	41					44.23065	26.50151	Europe/Bucharest	1060
+netvorice		Netvořice		CZ	88					49.81569	14.51827	Europe/Prague	1060
+		Neuvic-Entier		FR	75					45.72272	1.61198	Europe/Paris	1059
+		Newport		US	DE					39.71372	-75.60937	America/New_York	1058
+nedrou		Nédrou		CI	78					6.54078	-7.59687	Africa/Abidjan	1057
+		Neuhofen an der Ybbs		AT	03					48.05795	14.85489	Europe/Vienna	1054
+		Nekhaiky		UA	01					49.99878	31.94513	Europe/Kyiv	1051
+		Neussargues		FR	84					45.12826	2.97627	Europe/Paris	1049
+nepliget		Népliget		HU	05					47.4804	19.10891	Europe/Budapest	1049
+		Negritas		MX	24					22.79361	-100.16015	America/Mexico_City	1048
+		New Shoreham		US	RI					41.17233	-71.55783	America/New_York	1047
+		Nekrasovka		UA	11					45.44085	34.98584	Europe/Simferopol	1044
+		Neudorf-Bornstein		DE	10					54.43333	9.95	Europe/Berlin	1042
+		New Waverly		US	TX					30.5377	-95.48328	America/Chicago	1040
+neuveglise		Neuvéglise		FR	84					44.92809	2.98328	Europe/Paris	1037
+		Neue Heimat		AT	04					48.24565	13.04172	Europe/Vienna	1037
+		Neufmoutiers-en-Brie		FR	11					48.76882	2.83156	Europe/Paris	1033
+		Nevytske		UA	25					48.67472	22.38813	Europe/Kyiv	1032
+negernbotel		Negernbötel		DE	10					53.98348	10.24889	Europe/Berlin	1032
+nea stira		Néa Stíra		GR	ESYE24					38.17935	24.20842	Europe/Athens	1031
+		Nercillac		FR	75					45.71536	-0.24615	Europe/Paris	1027
+		Nekrasove		UA	11					45.42531	34.28535	Europe/Simferopol	1026
+		Nenehuaca		MX	21					19.14389	-97.04222	America/Mexico_City	1026
+		Newark		US	IL					41.53697	-88.58341	America/Chicago	1025
+		Neudorf		RO	02					46.0696	21.61899	Europe/Bucharest	1020
+		Newcastle East		AU	02					-32.92771	151.7884	Australia/Sydney	1020
+nerau		Nerău		RO	36					45.96929	20.5607	Europe/Bucharest	1018
+		Nederboelare		BE	VLG					50.77596	3.87148	Europe/Brussels	1018
+		Nessa		DE	14					51.14565	12.00874	Europe/Berlin	1016
+		Nekala		FI	06					61.48417	23.79296	Europe/Helsinki	1016
+		Newbridge		GB	SCT					55.93333	-3.4	Europe/London	1013
+		New Columbia		US	PA					41.04092	-76.86691	America/New_York	1013
+		Nevada		US	TX					33.04234	-96.37387	America/Chicago	1008
+		Newport		US	OH					39.39091	-81.22678	America/New_York	1003
+nea anatoli		Néa Anatolí		GR	ESYE43					35.0092	25.6617	Europe/Athens	1002
+		Nema		FM	03					6.98922	152.57377	Pacific/Chuuk	995
+		Negoslavci		HR	18					45.27944	18.99667	Europe/Zagreb	983
+		Neuberg im Burgenland		AT	01					47.16894	16.26054	Europe/Vienna	978
+		Nebbiuno		IT	12					45.80774	8.52593	Europe/Rome	977
+		New London		US	MO					39.58532	-91.40098	America/Chicago	969
+		New Castle		US	KY					38.4334	-85.16968	America/New_York	926
+		Nerola		IT	07					42.16011	12.78529	Europe/Rome	906
+nestorio		Nestório		GR	ESYE13					40.41278	21.06222	Europe/Athens	865
+		Nestelbach bei Graz		AT	06					47.06053	15.6114	Europe/Vienna	858
+		Newport		GB	WLS					52.01667	-4.83333	Europe/London	851
+		Neustift an der Lafnitz		AT	01					47.36667	16.03333	Europe/Vienna	793
+		Nevestino		BG	45					42.25465	22.84899	Europe/Sofia	779
+		Neukirchen am Walde		AT	04					48.40584	13.78158	Europe/Vienna	754
+		Neoneli		IT	14					40.06475	8.94673	Europe/Rome	713
+		New Quay		GB	WLS					52.21515	-4.35887	Europe/London	694
+		Newland		US	NC					36.08735	-81.92734	America/New_York	686
+nerezisce		Nerežišće		HR	15					43.33111	16.57861	Europe/Zagreb	642
+		New Augusta		US	MS					31.20263	-89.03668	America/Chicago	641
+		Nemoli		IT	02					40.06765	15.79962	Europe/Rome	615
+		Newton		US	GA					31.31296	-84.33574	America/New_York	594
+		Negomir		RO	19					44.83333	23.16667	Europe/Bucharest	580
+		Nestelbach im Ilztal		AT	06					47.093	15.879	Europe/Vienna	543
+nedescina		Nedeščina		HR	04					45.14	14.11194	Europe/Zagreb	537
+		Netro		IT	12					45.54004	7.94695	Europe/Rome	511
+		Newcastle		KN	05					17.2	-62.58333	America/St_Kitts	493
+		Neuhaus am Klausenbach		AT	01					46.86667	16.03333	Europe/Vienna	489
+		Newport		US	IN					39.8842	-87.40863	America/Indiana/Indianapolis	489
+neustift bei guessing		Neustift bei Güssing		AT	01					47.02474	16.26041	Europe/Vienna	474
+		Nezperce		US	ID					46.23489	-116.2407	America/Los_Angeles	468
+		Nelson		US	NE					40.20168	-98.06782	America/Chicago	466
+nesselwaengle		Nesselwängle		AT	07					47.48333	10.61667	Europe/Vienna	381
+		Newchurch		GB	ENG					50.66744	-1.20828	Europe/London	380
+		Nerito		IT	01					42.54763	13.47759	Europe/Rome	354
+neukirchen an der voeckla		Neukirchen an der Vöckla		AT	04					48.04053	13.5376	Europe/Vienna	333
+		Nemanice		CZ	87					49.43655	12.72053	Europe/Prague	322
+		Nespolo		IT	07					42.15671	13.06938	Europe/Rome	274
+		Neila		ES	55					42.06016	-2.99691	Europe/Madrid	249
+		New Kent		US	VA					37.51765	-76.97886	America/New_York	239
+		Neukirchen bei Lambach		AT	04					48.1	13.81667	Europe/Vienna	186
+		Neviano degli Arduini		IT	05					44.58344	10.31638	Europe/Rome	163
+		Neirone		IT	08					44.45482	9.19133	Europe/Rome	154
+		New Castle		US	VA					37.50013	-80.11088	America/New_York	152
+		Nebelberg		AT	04					48.62854	13.84629	Europe/Vienna	144
+		Neidling		AT	03					48.24005	15.55591	Europe/Vienna	122
+		Negrilla de Palencia		ES	55					41.09185	-5.59165	Europe/Madrid	118
+		Newfane		US	VT					42.98564	-72.65593	America/New_York	114
+		Neviglie		IT	12					44.69194	8.11684	Europe/Rome	105
+		Neuhaus		AT	02					46.63333	14.88333	Europe/Vienna	101
+		Neila de San Miguel		ES	55					40.42372	-5.6509	Europe/Madrid	99
+		Nebreda		ES	55					41.96881	-3.6343	Europe/Madrid	92
+		Nepas		ES	55					41.52639	-2.39866	Europe/Madrid	82
+netretic		Netretić		HR	05					45.50889	15.41333	Europe/Zagreb	44
+		Negredo		ES	54					41.02737	-2.85878	Europe/Madrid	21
+		Nemovychi		UA	19					51.2631	26.62983	Europe/Kyiv	0
+		Neno		MW	S					-15.39805	34.65343	Africa/Blantyre	0
+neta		Netā		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.65371	81.69477	Asia/Kathmandu	0
+neta		Neṭā		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.24385	83.18187	Asia/Kathmandu	0
+neta		Neṭā		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.54806	81.7929	Asia/Kathmandu	0
+nepka		Nepkā		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.83499	82.12877	Asia/Kathmandu	0
+nepaltar		Nepālṭār		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.91093	86.54023	Asia/Kathmandu	0
+nepa		Nepā		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.65503	81.92341	Asia/Kathmandu	0
+		Negararatu		ID	15					-4.65603	104.73576	Asia/Jakarta	0
+		New Panamao		PH	14					5.95	121.2	Asia/Manila	0
+		Neixiang		CN	09					33.04902	111.84282	Asia/Shanghai	0
+		Neiqiu		CN	10					37.28539	114.51074	Asia/Shanghai	0
+		Neihuang		CN	09					35.95321	114.89689	Asia/Shanghai	0
+		Necuto		AO	03					-4.95	12.61667	Africa/Luanda	0
+		New Bussa		NG	31					9.88644	4.50854	Africa/Lagos	0
+		Neni		NG	25					6.09511	7.02426	Africa/Lagos	0
+		Nembe		NG	52					4.53673	6.40332	Africa/Lagos	0
+		Newborough		GB	ENG					52.6389	-0.22333	Europe/London	0
+		Newbiggin		GB	ENG					54.64171	-2.13555	Europe/London	0
+		Nevern		GB	WLS					52.02387	-4.80068	Europe/London	0
+		Nettleton		GB	ENG					51.50222	-2.2625	Europe/London	0
+neuberg an der muerz		Neuberg an der Mürz		AT	06					47.66423	15.57226	Europe/Vienna	0
+		Nestares		ES	27					42.27014	-2.61993	Europe/Madrid	0
+		New Inn		GB	WLS					51.69056	-3.00917	Europe/London	0
+		Nehone		AO	07					-16.63681	16.03045	Africa/Luanda	0
+		Negola		AO	09					-14.14025	14.49384	Africa/Luanda	0
+nepena		Nepeña		PE	02					-9.1725	-78.35889	America/Lima	0
+		Negritos		PE	20					-4.65389	-81.30472	America/Lima	0
+		Newargaun		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.27031	87.09376	Asia/Kathmandu	0
+		Nepalgaun		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.07939	86.98334	Asia/Kathmandu	0
+		Netakot		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.19938	81.42791	Asia/Kathmandu	0
+		Nebedanda		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.84729	84.58583	Asia/Kathmandu	0
+		Neuli		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.35875	80.43655	Asia/Kathmandu	0
+		Neta		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.69959	81.67192	Asia/Kathmandu	0
+		Nepanedanda		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.23947	82.20008	Asia/Kathmandu	0
+		Neptedanda		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.2339	82.17849	Asia/Kathmandu	0
+		Nepuwakhuti		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.88284	82.28202	Asia/Kathmandu	0
+		Nepuwakhuti		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.87668	82.28033	Asia/Kathmandu	0
+		Neta		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.78098	80.43881	Asia/Kathmandu	0
+		Nepalgaun		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.81671	84.86547	Asia/Kathmandu	0
+		Nepaltar		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.81169	84.8614	Asia/Kathmandu	0
+		Newor		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	28.21867	85.06624	Asia/Kathmandu	0
+		Nemirang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.69533	84.84908	Asia/Kathmandu	0
+		Newarbas		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.733	84.88313	Asia/Kathmandu	0
+		Newarpani		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.86561	84.92114	Asia/Kathmandu	0
+		Newargaun		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.1054	87.33466	Asia/Kathmandu	0
+		Newargaun		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.18245	87.3103	Asia/Kathmandu	0
+		Newartol		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.99343	87.28586	Asia/Kathmandu	0
+		Netadadhuwa		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.8839	83.23254	Asia/Kathmandu	0
+		Netakharka		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	28.06881	83.19713	Asia/Kathmandu	0
+		Newartol		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.97608	85.93425	Asia/Kathmandu	0
+		Nemuwatol		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.70305	86.10295	Asia/Kathmandu	0
+		Nepalitol		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.68695	86.182	Asia/Kathmandu	0
+		Nepantar		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.528	86.13621	Asia/Kathmandu	0
+		Nepanedanda		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.61419	86.2033	Asia/Kathmandu	0
+		Neta Kharka		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.83462	83.13251	Asia/Kathmandu	0
+		Neta Kharka		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.83032	83.13255	Asia/Kathmandu	0
+		Nengla Bhanjang		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.43649	83.00464	Asia/Kathmandu	0
+		Nella		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.0808	80.78336	Asia/Kathmandu	0
+		Netkando		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21805	80.90538	Asia/Kathmandu	0
+		Nepane		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22559	83.66922	Asia/Kathmandu	0
+		Nel		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.49544	83.01405	Asia/Kathmandu	0
+		Nepane Kharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.46899	83.05547	Asia/Kathmandu	0
+		Nepaltar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.81221	84.7292	Asia/Kathmandu	0
+		Nepane		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.14239	84.60194	Asia/Kathmandu	0
+		Neupanegaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.01738	84.56357	Asia/Kathmandu	0
+		Newargaun		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.02152	84.64269	Asia/Kathmandu	0
+		Nepgan		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.93353	84.61066	Asia/Kathmandu	0
+		Nebot Pokhari		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.11633	84.79913	Asia/Kathmandu	0
+		Neware		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.13328	83.33806	Asia/Kathmandu	0
+		Newaregaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.12983	83.33481	Asia/Kathmandu	0
+		Neta Gaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.07479	83.30541	Asia/Kathmandu	0
+		Netakharka		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.13915	83.09075	Asia/Kathmandu	0
+		Neta		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.03905	83.44755	Asia/Kathmandu	0
+		Netagaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.0596	83.43748	Asia/Kathmandu	0
+		Neta		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.24724	83.18507	Asia/Kathmandu	0
+		Neta Pokhara		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.11596	83.46486	Asia/Kathmandu	0
+		Neta Gaun		NP	5	Gulmi	गुल्मी	Lumbini Province	लुम्बिनी	28.06165	83.219	Asia/Kathmandu	0
+		Nepane		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.44796	82.95068	Asia/Kathmandu	0
+		Nechali		NP	1	Ilam	इलाम	Koshi	कोशी	26.73956	87.71286	Asia/Kathmandu	0
+		Nepti		NP	1	Ilam	इलाम	Koshi	कोशी	26.72088	87.88748	Asia/Kathmandu	0
+		Nepal Tea Development Corporation		NP	1	Ilam	इलाम	Koshi	कोशी	26.91117	87.92069	Asia/Kathmandu	0
+		Newargaun		NP	1	Ilam	इलाम	Koshi	कोशी	26.8553	87.80971	Asia/Kathmandu	0
+		Nechali		NP	1	Ilam	इलाम	Koshi	कोशी	27.00699	88.05822	Asia/Kathmandu	0
+		Neupanegaun		NP	1	Ilam	इलाम	Koshi	कोशी	27.04031	87.98515	Asia/Kathmandu	0
+		Nepane		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.31702	83.40744	Asia/Kathmandu	0
+		Nechaligaun		NP	1	Ilam	इलाम	Koshi	कोशी	27.01735	87.89384	Asia/Kathmandu	0
+		Nepaltar		NP	1	Ilam	इलाम	Koshi	कोशी	26.98779	87.88969	Asia/Kathmandu	0
+		Nehit		NP	1	Ilam	इलाम	Koshi	कोशी	26.81153	88.02145	Asia/Kathmandu	0
+		Neta		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.82635	82.36653	Asia/Kathmandu	0
+		Neta		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.72599	82.20063	Asia/Kathmandu	0
+		Neta		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.86539	81.96065	Asia/Kathmandu	0
+		Nepane		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.19507	83.54615	Asia/Kathmandu	0
+		Neta		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.71679	81.94226	Asia/Kathmandu	0
+		Nepane		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.18988	83.54198	Asia/Kathmandu	0
+		Nepan		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.65699	81.92525	Asia/Kathmandu	0
+		Nepaltol		NP	1	Jhapa	झापा	Koshi	कोशी	26.56262	88.05495	Asia/Kathmandu	0
+		Nemobari		NP	1	Jhapa	झापा	Koshi	कोशी	26.41321	87.95545	Asia/Kathmandu	0
+		Neta		NP	6	Jumla	जुम्ला	Karnali Pradesh	कर्णाली	29.41033	82.12656	Asia/Kathmandu	0
+		Netakharka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.26535	83.28843	Asia/Kathmandu	0
+		Neta Katan		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.84629	80.63859	Asia/Kathmandu	0
+		Nepane		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23309	83.43563	Asia/Kathmandu	0
+		Neta		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.34263	81.82667	Asia/Kathmandu	0
+		Nepane		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22058	83.29634	Asia/Kathmandu	0
+		Newalaganj		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.66644	82.75104	Asia/Kathmandu	0
+		Neta		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.22185	83.37674	Asia/Kathmandu	0
+		Nermaku		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.34101	83.75656	Asia/Kathmandu	0
+		Newarpani		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.27737	83.88854	Asia/Kathmandu	0
+		New Road		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.21728	83.9888	Asia/Kathmandu	0
+		Nepal Pakha		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.1123	84.2187	Asia/Kathmandu	0
+		Neware		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.15194	83.53799	Asia/Kathmandu	0
+		Nepaltar		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.74577	85.30761	Asia/Kathmandu	0
+		Nepalthok		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.80212	85.31792	Asia/Kathmandu	0
+		Nepane		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.53855	85.60578	Asia/Kathmandu	0
+		Neteswara		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.23591	83.52317	Asia/Kathmandu	0
+		Neupane		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.64375	85.79875	Asia/Kathmandu	0
+		Nepane		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.36942	86.76888	Asia/Kathmandu	0
+		Nepane		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.1208	83.58599	Asia/Kathmandu	0
+		Nerpa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.23638	86.84082	Asia/Kathmandu	0
+		Nepalgaun		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.30148	86.73815	Asia/Kathmandu	0
+		Nepane		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.33276	86.70482	Asia/Kathmandu	0
+		Nebhare		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.30045	86.8081	Asia/Kathmandu	0
+		Nerpa -5		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.24665	86.82996	Asia/Kathmandu	0
+		Nerpa -6		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.23083	86.82296	Asia/Kathmandu	0
+		Nerpa		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.25595	86.83093	Asia/Kathmandu	0
+		Nepane		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.38901	86.73859	Asia/Kathmandu	0
+		Nenabu		NP	1	Khotang	खोटाङ	Koshi	कोशी	26.97715	86.96857	Asia/Kathmandu	0
+		Nepane		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.01047	81.3507	Asia/Kathmandu	0
+		Neta		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.31363	83.26911	Asia/Kathmandu	0
+		Nejedanda		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.22627	84.40396	Asia/Kathmandu	0
+		Neta		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.16474	84.30932	Asia/Kathmandu	0
+		Neupanebesi		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.11244	84.23217	Asia/Kathmandu	0
+		Newargaun		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.18673	84.46883	Asia/Kathmandu	0
+		Newar Hatiya		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.12215	84.26661	Asia/Kathmandu	0
+		Neupanedanda		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.11148	84.46346	Asia/Kathmandu	0
+		Newarpani		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.47515	84.90323	Asia/Kathmandu	0
+		Neupanekholagaun		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.313	85.31899	Asia/Kathmandu	0
+		Neupanetar		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.45639	85.15774	Asia/Kathmandu	0
+		Nemjung Goth		NP	4	Manag	मनाङ	Gandaki Pradesh	गण्डकी	28.76129	84.40914	Asia/Kathmandu	0
+		Netachok		NP	1	Morang	मोरङ	Koshi	कोशी	26.58913	87.36648	Asia/Kathmandu	0
+		Nehrutol		NP	1	Morang	मोरङ	Koshi	कोशी	26.4837	87.39328	Asia/Kathmandu	0
+		Nemuwa		NP	1	Morang	मोरङ	Koshi	कोशी	26.55219	87.28875	Asia/Kathmandu	0
+		Nemuwa Simariya		NP	1	Morang	मोरङ	Koshi	कोशी	26.54808	87.29121	Asia/Kathmandu	0
+		Nepalitol		NP	1	Morang	मोरङ	Koshi	कोशी	26.39029	87.32523	Asia/Kathmandu	0
+		Negitol		NP	1	Morang	मोरङ	Koshi	कोशी	26.59159	87.62658	Asia/Kathmandu	0
+		Negitoli		NP	1	Morang	मोरङ	Koshi	कोशी	26.59096	87.62211	Asia/Kathmandu	0
+		Nehar		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.70596	82.02235	Asia/Kathmandu	0
+		Neta		NP	6	Mugu	मुगु	Karnali Pradesh	कर्णाली	29.50234	81.82532	Asia/Kathmandu	0
+		Nenyul		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	29.19987	83.97245	Asia/Kathmandu	0
+		Nelajhang Syalam		NP	4	Mustang	मुस्ताङ	Gandaki Pradesh	गण्डकी	28.7071	83.63795	Asia/Kathmandu	0
+		Neta		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.38298	83.44464	Asia/Kathmandu	0
+		Newaregaun		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.38537	83.48351	Asia/Kathmandu	0
+		Newabot		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.42675	83.37753	Asia/Kathmandu	0
+		Newabot		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.423	83.3728	Asia/Kathmandu	0
+		Neptechaur		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.36988	83.55672	Asia/Kathmandu	0
+		Neptechaur		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.37668	83.55454	Asia/Kathmandu	0
+		Nerbang		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.54543	83.33786	Asia/Kathmandu	0
+		Nepane		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.40673	83.53688	Asia/Kathmandu	0
+		Nepane		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.48263	83.66686	Asia/Kathmandu	0
+		Neta		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48352	80.36322	Asia/Kathmandu	0
+		Negaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.65226	80.55338	Asia/Kathmandu	0
+		Nehara		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.5776	84.07499	Asia/Kathmandu	0
+		Negaun		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.65388	80.56214	Asia/Kathmandu	0
+		Newarpani		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.78771	84.1019	Asia/Kathmandu	0
+		Newarpani		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87589	85.02225	Asia/Kathmandu	0
+		Newarpani		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87932	85.01965	Asia/Kathmandu	0
+		Negi		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.9665	85.42513	Asia/Kathmandu	0
+		Nepane		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.8259	85.28499	Asia/Kathmandu	0
+		Newartol		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.87155	85.3718	Asia/Kathmandu	0
+		Negu		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.95921	85.34413	Asia/Kathmandu	0
+		Newargaun		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.86241	85.27765	Asia/Kathmandu	0
+		Newargaun		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.22428	86.51814	Asia/Kathmandu	0
+		Nepane		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.29975	86.34666	Asia/Kathmandu	0
+		Newardanda		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.25784	86.45046	Asia/Kathmandu	0
+		Neptedanda		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.26784	86.39579	Asia/Kathmandu	0
+		Newargaun		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.30728	86.65033	Asia/Kathmandu	0
+		Neptung		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.81033	83.50966	Asia/Kathmandu	0
+		Newargaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.19309	87.80609	Asia/Kathmandu	0
+		Newargaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.05296	87.76785	Asia/Kathmandu	0
+		Nekhewa		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.27519	87.933	Asia/Kathmandu	0
+		Newargaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.27046	87.95386	Asia/Kathmandu	0
+		Newargaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.00334	87.55957	Asia/Kathmandu	0
+		Newargaun		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.00025	87.55906	Asia/Kathmandu	0
+		Nepalitar		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.14487	88.00596	Asia/Kathmandu	0
+		Nepane		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.36769	83.57288	Asia/Kathmandu	0
+		Nepane		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.10957	83.63443	Asia/Kathmandu	0
+		Neware		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.12167	83.6512	Asia/Kathmandu	0
+		Nepane		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.14181	83.69063	Asia/Kathmandu	0
+		Netawatola		NP	2	Parsa	पर्सा	Madhesh	मधेश	27.02133	84.71786	Asia/Kathmandu	0
+		Nepane		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	27.97814	82.93209	Asia/Kathmandu	0
+		Neware		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.18347	82.67248	Asia/Kathmandu	0
+		Nepane		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15557	82.79192	Asia/Kathmandu	0
+		Nepane		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.15401	82.83544	Asia/Kathmandu	0
+		Nepane		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.10698	82.8976	Asia/Kathmandu	0
+		Neta		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.26401	83.03361	Asia/Kathmandu	0
+		Neta		NP	5	Pyuthan	प्युठान	Lumbini Province	लुम्बिनी	28.13114	82.93515	Asia/Kathmandu	0
+		Newargaun		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.51728	86.1964	Asia/Kathmandu	0
+		Nesing		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.13187	85.28413	Asia/Kathmandu	0
+		Nepu		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.47277	82.49189	Asia/Kathmandu	0
+		Neulani		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.43165	80.66069	Asia/Kathmandu	0
+		Nerpa		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.31342	82.4333	Asia/Kathmandu	0
+		Netabang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.43501	82.812	Asia/Kathmandu	0
+		Netkatte		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.42548	80.56269	Asia/Kathmandu	0
+		Nepane		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.69335	82.49769	Asia/Kathmandu	0
+		Neta		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.56456	82.70736	Asia/Kathmandu	0
+		Neptiganra		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62592	82.3111	Asia/Kathmandu	0
+		Neptekanda		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62251	82.28714	Asia/Kathmandu	0
+		Neptikanda		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62835	82.30949	Asia/Kathmandu	0
+		Nete		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.68128	82.56115	Asia/Kathmandu	0
+		Neta		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.65656	82.59522	Asia/Kathmandu	0
+		Newaban Goth		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.75239	82.80848	Asia/Kathmandu	0
+		Netagaun		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.56204	81.25213	Asia/Kathmandu	0
+		Nepane		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.39333	82.1632	Asia/Kathmandu	0
+		Neta		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.5872	82.2717	Asia/Kathmandu	0
+		Neta		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.59607	82.23605	Asia/Kathmandu	0
+		Neta		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.59204	82.24117	Asia/Kathmandu	0
+		Neta Pokhara		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.34982	82.00394	Asia/Kathmandu	0
+		Nepalgaun		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.41505	87.2762	Asia/Kathmandu	0
+		Nebare		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.60804	87.41185	Asia/Kathmandu	0
+		Negada		NP	2	Saptari	सप्तरी	Madhesh	मधेश	26.60523	86.60226	Asia/Kathmandu	0
+		Newartol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.07217	85.52959	Asia/Kathmandu	0
+		Newartol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.12705	85.48681	Asia/Kathmandu	0
+		Nepale		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.12507	86.05481	Asia/Kathmandu	0
+		Nepani		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.19292	85.80585	Asia/Kathmandu	0
+		Neule		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.07263	86.31714	Asia/Kathmandu	0
+		Nepalthok		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.44466	85.81712	Asia/Kathmandu	0
+		Newarbari		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.3703	85.94937	Asia/Kathmandu	0
+		Neupanetar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.36149	85.97416	Asia/Kathmandu	0
+		Nepalthok		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.77414	85.61408	Asia/Kathmandu	0
+		Nepalthok		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.79759	85.5669	Asia/Kathmandu	0
+		Newartol		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.89802	85.59926	Asia/Kathmandu	0
+		Neta Katiya		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.45021	81.1509	Asia/Kathmandu	0
+		Nepalthok		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.77418	85.57949	Asia/Kathmandu	0
+		Newargaun		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.73952	85.74444	Asia/Kathmandu	0
+		Nepane		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.7566	85.68819	Asia/Kathmandu	0
+		Nepane		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.85487	85.54576	Asia/Kathmandu	0
+		Nemar		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.46731	86.58005	Asia/Kathmandu	0
+		Necha		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.35584	86.65169	Asia/Kathmandu	0
+		Nele Bajar		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.44068	86.64212	Asia/Kathmandu	0
+		Nemle		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.38172	86.60156	Asia/Kathmandu	0
+		Nepane		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.46524	86.80977	Asia/Kathmandu	0
+		Nersa		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.57529	86.67161	Asia/Kathmandu	0
+		Newartol		NP	1	Sunsari	सुनसरी	Koshi	कोशी	26.64591	87.05795	Asia/Kathmandu	0
+		Neware		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.60064	81.63947	Asia/Kathmandu	0
+		Neptekanda		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.49055	81.84975	Asia/Kathmandu	0
+		Netekanda		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.92722	81.12746	Asia/Kathmandu	0
+		Netekanda		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.93166	81.12111	Asia/Kathmandu	0
+		Nepte		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.6474	81.55816	Asia/Kathmandu	0
+		Neta		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.65584	81.69801	Asia/Kathmandu	0
+		Newaradada		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97966	83.59922	Asia/Kathmandu	0
+		Newabari		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.03286	83.92332	Asia/Kathmandu	0
+		Newar Bhanjyang		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.094	83.80499	Asia/Kathmandu	0
+		Nepanethar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.07717	83.80592	Asia/Kathmandu	0
+		Newar		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09338	83.79938	Asia/Kathmandu	0
+		Newarbari		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.09977	83.92472	Asia/Kathmandu	0
+		Nepane		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.19328	83.77123	Asia/Kathmandu	0
+		Neta		NP	7	Bajura	बाजुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51473	81.45784	Asia/Kathmandu	0
+		Nepapani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.92686	84.06684	Asia/Kathmandu	0
+		Newar Hatiya		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.90673	84.03568	Asia/Kathmandu	0
+		Nepaltar		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.02091	84.21873	Asia/Kathmandu	0
+		Nesum		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.34181	87.61041	Asia/Kathmandu	0
+		Newokham		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.30258	87.58877	Asia/Kathmandu	0
+		Nebeyung		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.39325	87.6078	Asia/Kathmandu	0
+		Nepal Gyap		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.75616	88.17241	Asia/Kathmandu	0
+		Nepal Peak		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.77786	88.17724	Asia/Kathmandu	0
+		Neupane		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.43829	87.49234	Asia/Kathmandu	0
+		Newargaun		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.34719	87.63883	Asia/Kathmandu	0
+		Nepu		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.46224	87.92175	Asia/Kathmandu	0
+		Newang		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.14653	87.43362	Asia/Kathmandu	0
+		Newai		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.19372	87.54216	Asia/Kathmandu	0
+		Neware		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.98917	86.6464	Asia/Kathmandu	0
+		Newarepakha		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.9749	86.57081	Asia/Kathmandu	0
+		Newajigaun		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.05657	81.59424	Asia/Kathmandu	0
+		Newartol		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.81194	87.05609	Asia/Kathmandu	0
+		Newajigaun		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	27.93589	81.78515	Asia/Kathmandu	0
+		Neulapur		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.22291	81.66753	Asia/Kathmandu	0
+		Neuledanda		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.07729	81.52416	Asia/Kathmandu	0
+		Newartol		NP	2	Bara	बारा	Madhesh	मधेश	27.23764	85.16005	Asia/Kathmandu	0
+		Newarpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.38995	81.18028	Asia/Kathmandu	0
+		Nehalpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.42194	81.12908	Asia/Kathmandu	0
+		Newada		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.26049	81.54021	Asia/Kathmandu	0
+		Neulapur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.44265	81.30069	Asia/Kathmandu	0
+		Nekosera		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.68067	85.4076	Asia/Kathmandu	0
+		Nepalgaun		NP	3	Bhaktapur	भक्तपुर	Bagmati Province	बागमती	27.68404	85.49593	Asia/Kathmandu	0
+		Neo		VN	24					21.20048	106.24739	Asia/Bangkok	0
+		Nepal		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.15	85.9	Asia/Kathmandu	0
+		Neonmat		ID	18					-9.8757	124.3317	Asia/Makassar	0
+		Negeriagung		ID	32					-3.7673	103.6516	Asia/Jakarta	0
+		Neemuch		IN	24					24.47639	74.86241	Asia/Kolkata	0
+nesin		Nesiṅ		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.12975	85.28191	Asia/Kathmandu	0
+nele bajra		Nele Bajrā		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.43853	86.63688	Asia/Kathmandu	0
+nezahualcoyotl		Nezahualcóyotl		MX	15					19.38763	-98.99264	America/Mexico_City	0
+newardada		Newārḍā̃ḍā		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.97877	83.60151	Asia/Kathmandu	0
+nebedada		Nebeḍā̃ḍā		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.84622	84.58256	Asia/Kathmandu	0
+nerpa - cha		Nerpā - Cha		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.22955	86.8216	Asia/Kathmandu	0
+nerpa - pamca		Nerpā - Pāṁca		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.24623	86.83085	Asia/Kathmandu	0
+newan		Newāṅ		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.1436	87.42354	Asia/Kathmandu	0
+nemiran		Nemirāṅ		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.6954	84.84605	Asia/Kathmandu	0
+		Nea Lava		GR	ESYE13					40.19048	22.0132	Europe/Athens	0
+nepalgau		Nepālgāũ		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.07739	86.97945	Asia/Kathmandu	0
+newargau		Newārgāũ		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.17607	87.30605	Asia/Kathmandu	0
+netekada		Neṭekā̃ḍā		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.92811	81.12414	Asia/Kathmandu	0
+neptekada		Nepṭekā̃ḍā		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.48842	81.84757	Asia/Kathmandu	0
+neuledada		Neuleḍā̃ḍā		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.07659	81.52198	Asia/Kathmandu	0
+neptikada		Nepṭi̇̄kā̃ḍā		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62568	82.30709	Asia/Kathmandu	0
+neptekada		Nepṭekā̃ḍā		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62045	82.28983	Asia/Kathmandu	0
+neptedada		Nepṭeḍā̃ḍā		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.23195	82.17736	Asia/Kathmandu	0
+negau		Negāũ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.65057	80.55163	Asia/Kathmandu	0
+nepalgau		Nepālgāũ		NP	1			Koshi	कोशी	27.41337	87.26745	Asia/Kathmandu	0
+		Nenyut		NP	4			Gandaki Pradesh	गण्डकी	29.19838	83.96791	Asia/Kathmandu	0
+nebeyun		Nebeyuṅ		NP	1			Koshi	कोशी	27.39105	87.60443	Asia/Kathmandu	0
+newargau		Newārgāũ		NP	1			Koshi	कोशी	27.34451	87.63577	Asia/Kathmandu	0
+netagau		Neṭāgāũ		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	29.55881	81.25158	Asia/Kathmandu	0
+neptun		Neptuṅ		NP	5			Lumbini Province	लुम्बिनी	27.81	83.50977	Asia/Kathmandu	0
+nerban		Nerbāṅ		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.54397	83.34323	Asia/Kathmandu	0
+		Neuhof		PL	85					54.11638	20.54409	Europe/Warsaw	0
+netkado		Netkā̃do		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21645	80.90355	Asia/Kathmandu	0

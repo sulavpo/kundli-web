@@ -1,0 +1,51 @@
+		Ugep		NG	22					5.80865	8.08098	Africa/Lagos	200276
+		Ughelli		NG	36					5.48956	6.00407	Africa/Lagos	79986
+		Uga		NG	25					5.93576	7.0793	Africa/Lagos	64179
+		Uglich		RU	88					57.52322	38.32258	Europe/Moscow	37732
+ugrakheri		Ugrākheri		IN	10					29.378	77.00934	Asia/Kolkata	24440
+		Ugie		ZA	05					-31.19809	28.23351	Africa/Johannesburg	16133
+		Ugbokpo		NG	26					7.65321	7.8841	Africa/Lagos	14218
+		Uglegorsk		RU	64					49.0799	142.06875	Asia/Sakhalin	12669
+		Uglovoye		RU	59					43.33194	132.08555	Asia/Vladivostok	12429
+ugleural'skiy		Ugleural’skiy		RU	90					58.9443	57.5937	Asia/Yekaterinburg	9451
+		Ugento		IT	13					39.92724	18.15832	Europe/Rome	8875
+		Ugine		FR	84					45.75571	6.41503	Europe/Paris	7703
+ugurludag		Uğurludağ		TR	19					40.44631	34.45259	Europe/Istanbul	7399
+		Ugu		IN	36					26.79681	80.32093	Asia/Kolkata	6518
+		Uglekamensk		RU	59					43.22052	133.23223	Asia/Vladivostok	6461
+ugur mumcu		Uğur Mumcu		TR	35					38.527	27.0446	Europe/Istanbul	6183
+		Uglovskoye		RU	04					51.36068	80.18993	Asia/Barnaul	4744
+		Ugra		RU	69					54.77775	34.32674	Europe/Moscow	4721
+		Uggi		IN	23					31.21484	75.43126	Asia/Kolkata	4117
+		Ugljevik		BA	02					44.6929	18.9944	Europe/Sarajevo	3922
+		Uggiate Trevano		IT	09					45.82338	8.95964	Europe/Rome	3668
+		Uglyanets		RU	86					51.8205	39.5955	Europe/Moscow	3647
+		Ugchelen		NL	03					52.18464	5.93177	Europe/Amsterdam	3475
+		Uglovka		RU	52					58.23917	33.51083	Europe/Moscow	3472
+		Uglovoye		UA	11					44.82146	33.60452	Europe/Simferopol	3334
+		Uggiano la Chiesa		IT	13					40.10091	18.44872	Europe/Rome	3294
+		Ugrinovci		RS	SE					44.87635	20.18763	Europe/Belgrade	3278
+		Uglerodovskiy		RU	61					48.14558	40.06352	Europe/Moscow	2986
+		Ugarchin		BG	46					43.1	24.41667	Europe/Sofia	2965
+		Ugena		ES	54					40.15572	-3.87603	Europe/Madrid	2950
+ugijar		Ugíjar		ES	51					36.96087	-3.05523	Europe/Madrid	2546
+		Uglegorskiy		RU	61					48.24274	41.2531	Europe/Moscow	2485
+		Ugac Sur		PH	02					17.61325	121.71583	Asia/Manila	2208
+		Ugad		PH	02					17.3075	121.80042	Asia/Manila	2166
+		Uggiano Montefusco		IT	13					40.38612	17.6046	Europe/Rome	1667
+		Ugod		HU	23					47.32059	17.59991	Europe/Budapest	1660
+		Uglezavodsk		RU	64					47.32415	142.6326	Asia/Sakhalin	1610
+ugale		Ugāle		LV	33					57.27464	22.03211	Europe/Riga	1500
+		Uggia-Pazzera-Bizzarrino		IT	16					43.83434	10.83154	Europe/Rome	1375
+		Ugljan		HR	19					44.13083	15.10306	Europe/Zagreb	1024
+		Uggdal		NO	46					60.00402	5.52876	Europe/Oslo	313
+		Ugba		NG	26					7.507	9.34804	Africa/Lagos	0
+		Ugwolawo		NG	41					7.23672	6.92302	Africa/Lagos	0
+		Ugratara		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.33651	80.60563	Asia/Kathmandu	0
+		Ugada		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.69338	81.78802	Asia/Kathmandu	0
+		Ugathahawa		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.86067	82.41884	Asia/Kathmandu	0
+		Ugratarabasti		NP	7	Kanchanpur	कञ्चनपुर	Sudurpashchim Pradesh	सुदूरपश्चिम	28.63707	80.4926	Asia/Kathmandu	0
+		Ugribang		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.42328	82.83591	Asia/Kathmandu	0
+		Ugribang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.51245	82.70304	Asia/Kathmandu	0
+		Ugbodo		NG	53					6.51155	8.12984	Africa/Lagos	0
+ugha		Ũghā		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.18409	82.56458	Asia/Kathmandu	0

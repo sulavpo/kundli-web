@@ -1,0 +1,1416 @@
+		Vadodara		IN	09					22.29941	73.20812	Asia/Kolkata	1822221
+		Valencia		VE	07					10.16153	-68.00044	America/Caracas	1619470
+		Varanasi		IN	36					25.31668	83.01041	Asia/Kolkata	1164404
+		Valencia		ES	60					39.47391	-0.37966	Europe/Madrid	824340
+		Valenzuela		PH	NCR					14.7	120.9667	Asia/Manila	725173
+		Vancouver		CA	02					49.24966	-123.11934	America/Vancouver	662248
+		Van		TR	65					38.49457	43.38323	Europe/Istanbul	525016
+		Valledupar		CO	10					10.46538	-73.2531	America/Bogota	490075
+		Vaughan		CA	08					43.8361	-79.49827	America/Toronto	323103
+		Varna		BG	61					43.21912	27.91024	Europe/Sofia	318737
+		Valladolid		ES	55					41.65541	-4.72353	Europe/Madrid	300618
+varzea grande		Várzea Grande		BR	14					-15.64667	-56.1325	America/Cuiaba	300078
+valparaiso		Valparaíso		CL	01					-33.036	-71.62963	America/Santiago	282448
+		Vantaa		FI	01					60.29414	25.04099	Europe/Helsinki	252724
+		Vanderbijlpark		ZA	06					-26.71171	27.83795	Africa/Johannesburg	246754
+		Valera		VE	21					9.31778	-70.60361	America/Caracas	244708
+varamin		Varāmīn		IR	26					35.3242	51.6457	Asia/Tehran	225628
+valparaiso de goias		Valparaíso de Goiás		BR	29					-16.06583	-47.97861	America/Sao_Paulo	218416
+		Vasyl'evsky Ostrov		RU	66					59.94091	30.25377	Europe/Moscow	203058
+		Vancouver		US	WA					45.63873	-122.66149	America/Los_Angeles	196442
+		Vapi		IN	09					20.37175	72.90493	Asia/Kolkata	163630
+		Valle de La Pascua		VE	12					9.21554	-66.00734	America/Caracas	153136
+		Valencia		US	CA					34.44361	-118.60953	America/Los_Angeles	148456
+valsad		Valsād		IN	09					20.61013	72.93428	Asia/Kolkata	139764
+		Varginha		BR	15					-21.55139	-45.43028	America/Sao_Paulo	136467
+		Van Nuys		US	CA					34.18667	-118.44897	America/Los_Angeles	136443
+		Valdivia		CL	17					-39.81422	-73.24589	America/Santiago	133419
+		Valinhos		BR	27					-22.97056	-46.99583	America/Sao_Paulo	132258
+vaesteras		Västerås		SE	25					59.61617	16.55276	Europe/Stockholm	127799
+		Vallejo		US	CA					38.10409	-122.25664	America/Los_Angeles	121692
+varzea paulista		Várzea Paulista		BR	27					-23.21139	-46.82833	America/Sao_Paulo	115771
+		Vacoas		MU	17					-20.29806	57.47833	Indian/Mauritius	115289
+		Vasco da Gama		IN	33					15.39585	73.81568	Asia/Kolkata	100485
+valenca		Valença		BR	05					-13.37028	-39.07306	America/Bahia	97873
+		Vacaville		US	CA					38.35658	-121.98774	America/Los_Angeles	96803
+		Vaniyambadi		IN	25					12.68162	78.62014	Asia/Kolkata	95061
+		Valparai		IN	25					10.32691	76.95116	Asia/Kolkata	90353
+		Val Dor		MY	09					5.25198	100.49046	Asia/Kuala_Lumpur	88600
+		Vavoua		CI	96					7.38194	-6.47778	Africa/Abidjan	86977
+		Varese		IT	09					45.82058	8.82511	Europe/Rome	80588
+		Valvedditturai		LK	38					9.81667	80.16667	Asia/Colombo	78205
+		Vanadzor		AM	06					40.8074	44.49704	Asia/Yerevan	78100
+valenca		Valença		BR	21					-22.24556	-43.70028	America/Sao_Paulo	76869
+		Valdemoro		ES	29					40.19081	-3.67887	Europe/Madrid	74745
+vaexjoe		Växjö		SE	12					56.87767	14.80906	Europe/Stockholm	71282
+		Vaasa		FI	15					63.096	21.61577	Europe/Helsinki	69819
+		Valdefuentes		ES	29					40.49367	-3.6359	Europe/Madrid	69176
+		Valle de Santiago		MX	11					20.39148	-101.19103	America/Mexico_City	68058
+		Valverde		ES	29					40.50024	-3.67877	Europe/Madrid	64757
+		Vacaria		BR	23					-28.51222	-50.93389	America/Sao_Paulo	64197
+		Valence		FR	84					44.9256	4.90956	Europe/Paris	63864
+		Vaslui		RO	38					46.63333	27.73333	Europe/Bucharest	63035
+		Valjevo		RS	SE					44.27513	19.89821	Europe/Belgrade	61035
+		Vavuniya		LK	38					8.7514	80.4971	Asia/Colombo	60176
+		Valley Glen		US	CA					34.18568	-118.42032	America/Los_Angeles	60000
+		Vasastaden		SE	26					59.35	18.03333	Europe/Stockholm	58458
+		Vargem Grande		BR	13					-3.54306	-43.91583	America/Fortaleza	57168
+		Valdosta		US	GA					30.83334	-83.28032	America/New_York	55724
+		Vannes		FR	53					47.65688	-2.76205	Europe/Paris	54020
+		Vallecas		ES	29					40.38333	-3.61667	Europe/Madrid	53208
+		Vazhakkala		IN	13					10.01239	76.32633	Asia/Kolkata	51242
+		Vargem Grande Paulista		BR	27					-23.60333	-47.02639	America/Sao_Paulo	50415
+		Vatutino		RU	48					55.88441	37.69055	Europe/Moscow	50000
+		Vagonoremont		RU	48					55.9	37.55	Europe/Moscow	50000
+		Valladolid		MX	31					20.68812	-88.19936	America/Merida	48973
+		Valle Hermoso		MX	28					25.67317	-97.81272	America/Monterrey	48918
+		Vagharshapat		AM	03					40.16557	44.29462	Asia/Yerevan	47989
+		Valasaravakkam		IN	25					13.04394	80.17251	Asia/Kolkata	47378
+vattiyurkavu		Vattiyūrkāvu		IN	13					8.52469	76.98886	Asia/Kolkata	47187
+		Valby		DK	17					55.66613	12.51388	Europe/Copenhagen	46161
+		Vahdat		TJ	RR					38.55632	69.01354	Asia/Dushanbe	45693
+		Vallenar		CL	05					-28.57617	-70.75938	America/Santiago	44895
+		Valenciennes		FR	32					50.35909	3.52506	Europe/Paris	44821
+		Varangaon		IN	16					21.01767	75.91042	Asia/Kolkata	44067
+		Varkala		IN	13					8.7333	76.7167	Asia/Kolkata	43276
+		Varash		UA	19					51.34038	25.85547	Europe/Kyiv	42000
+		Vasto		IT	01					42.1115	14.70649	Europe/Rome	41409
+vaijapur		Vaijāpur		IN	16					19.92672	74.7275	Asia/Kolkata	41296
+valentin alsina		Valentín Alsina		AR	01					-34.67137	-58.40904	America/Argentina/Buenos_Aires	41155
+		Vaukavysk		BY	03					53.1561	24.4513	Europe/Minsk	41020
+		Val-des-Arbres		CA	10					45.59837	-73.67542	America/Toronto	40974
+varzea alegre		Várzea Alegre		BR	06					-6.78889	-39.29583	America/Fortaleza	40903
+		Vadgaon		IN	16					20.37589	78.11258	Asia/Kolkata	40884
+		Vangaindrano		MG	25					-23.35	47.6	Indian/Antananarivo	40813
+		Vargem Grande do Sul		BR	27					-21.83222	-46.89361	America/Sao_Paulo	40133
+		Vadavalli		IN	25					11.02472	76.8973	Asia/Kolkata	39873
+		Vallette		IT	12					45.10529	7.64114	Europe/Rome	39618
+vadasinor		Vādāsinor		IN	09					22.95677	73.33505	Asia/Kolkata	39330
+		Valley Stream		US	NY					40.66427	-73.70846	America/New_York	37962
+		Vavatenina		MG	32					-17.46667	49.2	Indian/Antananarivo	37861
+vakfikebir		Vakfıkebir		TR	61					41.04583	39.27639	Europe/Istanbul	37728
+		Vaulx-en-Velin		FR	84					45.78693	4.9251	Europe/Paris	37489
+vanlose		Vanløse		DK	17					55.68361	12.48713	Europe/Copenhagen	37115
+		Vasylkiv		UA	13					50.18023	30.31189	Europe/Kyiv	37068
+		Vazhayur		IN	13					11.21729	75.89987	Asia/Kolkata	36909
+varazdin		Varaždin		HR	16					46.30444	16.33778	Europe/Zagreb	36187
+		Vassouras		BR	21					-22.40389	-43.6625	America/Sao_Paulo	35904
+		Valuyki		RU	09					50.19661	38.11674	Europe/Moscow	35887
+		Valrico		US	FL					27.93789	-82.23644	America/New_York	35545
+		Varberg		SE	06					57.10557	12.25078	Europe/Stockholm	34248
+		Vapi INA		IN	09					20.36006	72.93106	Asia/Kolkata	34162
+varzea da palma		Várzea da Palma		BR	15					-17.5976	-44.73367	America/Sao_Paulo	33744
+		Vagholi		IN	16					18.5823	73.98301	Asia/Kolkata	33479
+vac		Vác		HU	16					47.77591	19.13612	Europe/Budapest	33475
+vahidiyeh		Vaḩīdīyeh		IR	26					35.71445	51.47086	Asia/Tehran	33249
+vahidiyeh		Vaḩīdīyeh		IR	26					35.60709	51.03457	Asia/Tehran	33249
+		Valparaiso		US	IN					41.47309	-87.06114	America/Chicago	32626
+		Vallabh Vidyanagar		IN	09					22.53333	72.9	Asia/Kolkata	32581
+		Vallentuna		SE	26					59.53436	18.07758	Europe/Stockholm	31937
+vandoeuvre-les-nancy		Vandœuvre-lès-Nancy		FR	44					48.66115	6.17114	Europe/Paris	31785
+vandavasi		Vandavāsi		IN	25					12.50429	79.60556	Asia/Kolkata	31530
+valdepenas		Valdepeñas		ES	54					38.76211	-3.38483	Europe/Madrid	31147
+		Valkenswaard		NL	06					51.35083	5.45972	Europe/Amsterdam	31071
+		Vadanappally		IN	13					10.46905	76.08129	Asia/Kolkata	30657
+		Valdezarza		ES	29					40.46525	-3.7173	Europe/Madrid	30484
+vartiokylae		Vartiokylä		FI	01					60.21799	25.09569	Europe/Helsinki	30244
+vadakku valliyur		Vadakku Valliyūr		IN	25					8.38286	77.61221	Asia/Kolkata	29417
+		Vanchiglia		IT	12					45.0714	7.70421	Europe/Rome	29230
+		Valente		BR	05					-11.41222	-39.46194	America/Bahia	28800
+		Vaihingen an der Enz		DE	01					48.93563	8.96045	Europe/Berlin	28798
+vandiyur		Vandiyūr		IN	25					9.90917	78.16088	Asia/Kolkata	28646
+		Vadnagar		IN	09					23.78593	72.63893	Asia/Kolkata	27790
+		Vallauris		FR	93					43.57803	7.05451	Europe/Paris	27286
+		Vadipatti		IN	25					10.08481	77.96113	Asia/Kolkata	26830
+		Varappuzha		IN	13					10.07589	76.27152	Asia/Kolkata	26750
+		Valdeacederas		ES	29					40.46702	-3.70416	Europe/Madrid	26573
+		Vanves		FR	11					48.82345	2.29025	Europe/Paris	26068
+		Vaudreuil-Dorion		CA	10					45.40008	-74.03251	America/Toronto	25789
+		Valente Diaz		MX	30					19.16347	-96.21648	America/Mexico_City	25700
+		Valle de Bravo		MX	15					19.19488	-100.13168	America/Mexico_City	25554
+		Val-d'Or		CA	10					48.0974	-77.79737	America/Toronto	25541
+		Varel		DE	06					53.39693	8.13621	Europe/Berlin	25212
+vayalar		Vayalār		IN	13					9.71158	76.33888	Asia/Kolkata	25094
+		Valls		ES	56					41.28612	1.24993	Europe/Madrid	25092
+		Vang Vieng		LA	27					18.9235	102.44784	Asia/Vientiane	25000
+		Vale of Leven		GB	SCT					55.97132	-4.57928	Europe/London	24640
+valparaiso		Valparaíso		BR	27					-21.22778	-50.86833	America/Sao_Paulo	24241
+		Van Nest		US	NY					40.84843	-73.86375	America/New_York	23700
+		Vaikam		IN	13					9.74858	76.39637	Asia/Kolkata	23234
+vaenersborg		Vänersborg		SE	28					58.38075	12.3234	Europe/Stockholm	23119
+		Van Buren		US	AR					35.43676	-94.34827	America/Chicago	23081
+		Vadakkanandal		IN	25					11.7817	78.8354	Asia/Kolkata	23034
+		Vattalkundu		IN	25					10.16069	77.75883	Asia/Kolkata	22928
+		Valinda		US	CA					34.04529	-117.94367	America/Los_Angeles	22822
+		Valmiera		LV	31					57.54108	25.42751	Europe/Riga	22812
+		Valley Station		US	KY					38.11118	-85.87024	America/Kentucky/Louisville	22756
+valasske mezirici		Valašské Meziříčí		CZ	90					49.47181	17.97113	Europe/Prague	22568
+		Valdagno		IT	20					45.64498	11.29886	Europe/Rome	22555
+		Valadares		PT	17					41.09294	-8.63219	Europe/Lisbon	22322
+varzea alegre		Várzea Alegre		BR	06					-5.35	-40.38333	America/Fortaleza	21841
+vasudevanallur		Vāsudevanallūr		IN	25					9.24171	77.41177	Asia/Kolkata	21361
+		Valongo		PT	17					41.18883	-8.49857	Europe/Lisbon	21328
+varpalota		Várpalota		HU	23					47.19936	18.13954	Europe/Budapest	21299
+vaestervik		Västervik		SE	09					57.7584	16.63733	Europe/Stockholm	21178
+		Vaterstetten		DE	02					48.10537	11.76825	Europe/Berlin	21007
+		Vakarai		LK	37					8.13333	81.43333	Asia/Colombo	21000
+		Varennes		CA	10					45.68338	-73.43246	America/Toronto	20994
+valenca do piaui		Valença do Piauí		BR	20					-6.4075	-41.74556	America/Fortaleza	20929
+		Valkeakoski		FI	06					61.26421	24.03122	Europe/Helsinki	20859
+vadakarai kil pidagai		Vadakarai Kīl Pidāgai		IN	25					9.04008	77.27413	Asia/Kolkata	20821
+vaureal		Vauréal		FR	11					49.03333	2.03333	Europe/Paris	20699
+vadali		Vadāli		IN	09					23.94232	73.03784	Asia/Kolkata	20646
+		Vadakakarai		IN	13					10.1664	76.20179	Asia/Kolkata	20571
+		Vasind		IN	16					19.40844	73.26285	Asia/Kolkata	20561
+		Varadero		CU	03					23.15678	-81.24441	America/Havana	20000
+		Vazante		BR	15					-17.98694	-46.90778	America/Sao_Paulo	19975
+		Vallehermoso		ES	29					40.44289	-3.71124	Europe/Madrid	19853
+		Vaalwater		ZA	09					-24.2957	28.11415	Africa/Johannesburg	19723
+		Vadakku Viravanallur		IN	25					8.69786	77.51916	Asia/Kolkata	19689
+		Varkaus		FI	11					62.31533	27.873	Europe/Helsinki	19603
+		Vargem Alta		BR	08					-20.67139	-41.00694	America/Sao_Paulo	19563
+		Vaalbank		ZA	07					-25.15226	28.85563	Africa/Johannesburg	19517
+		Vakkam		IN	13					8.68447	76.76755	Asia/Kolkata	19267
+vaernamo		Värnamo		SE	08					57.18604	14.04001	Europe/Stockholm	19061
+		Valencia		EC	13					-0.95312	-79.35513	America/Guayaquil	18841
+varzelandia		Varzelândia		BR	15					-15.70139	-44.0275	America/Sao_Paulo	18840
+varnamkhvast		Varnāmkhvāst		IR	28					32.3564	51.3787	Asia/Tehran	18700
+		Varto		TR	49					39.17375	41.45402	Europe/Istanbul	18691
+valabhipur		Valabhīpur		IN	09					21.88868	71.87935	Asia/Kolkata	18663
+		Vanino		RU	30					49.09821	140.25207	Asia/Vladivostok	18618
+		Valday		RU	52					57.97729	33.25153	Europe/Moscow	18549
+vazhakulam		Vāzhakulam		IN	13					10.0938	76.4198	Asia/Kolkata	18358
+		Vanchiglietta		IT	12					45.07357	7.71758	Europe/Rome	18300
+		Varjota		BR	06					-4.19444	-40.47667	America/Fortaleza	18105
+		Vadamadurai		IN	25					10.44081	78.09784	Asia/Kolkata	18015
+vadlapudi		Vadlapūdi		IN	02					14.31119	79.8043	Asia/Kolkata	17881
+		Vazhapadi		IN	25					11.65541	78.40117	Asia/Kolkata	17559
+		Valdebernardo		ES	29					40.40072	-3.62133	Europe/Madrid	17471
+		Valley East		CA	08					46.64499	-80.9973	America/Toronto	17451
+		Valenza		IT	12					45.01242	8.64379	Europe/Rome	17305
+		Varam		IN	13					11.89959	75.41323	Asia/Kolkata	17008
+		Vanier		CA	08					45.4399	-75.66498	America/Toronto	17000
+		Valvachatottam		IN	25					8.28031	77.25612	Asia/Kolkata	16965
+vandalur		Vandalūr		IN	25					12.8924	80.08079	Asia/Kolkata	16852
+vasil'yevo		Vasil’yevo		RU	73					55.83007	48.71729	Europe/Moscow	16800
+		Vathirairuppu		IN	25					9.63528	77.63889	Asia/Kolkata	16784
+		Vatomandry		MG	31					-19.33018	48.97791	Indian/Antananarivo	16771
+		Vallam		IN	25					10.71988	79.05981	Asia/Kolkata	16758
+vada		Vāda		IN	16					19.65347	73.14811	Asia/Kolkata	16750
+		Valavanur		IN	25					11.92094	79.58239	Asia/Kolkata	16745
+vari		Vári		GR	ESYE31					37.8332	23.80311	Europe/Athens	16717
+		Vammala		FI	06					61.33333	22.9	Europe/Helsinki	16635
+vaghodia		Vāghodia		IN	09					22.30505	73.40016	Asia/Kolkata	16604
+vallensbaek		Vallensbæk		DK	17					55.62199	12.38511	Europe/Copenhagen	16515
+		Valenzano		IT	13					41.04376	16.88491	Europe/Rome	16101
+vaniyamkulam		Vāniyamkulam		IN	13					10.78303	76.33358	Asia/Kolkata	16085
+		Vatra Dornei		RO	34					47.35	25.36667	Europe/Bucharest	16054
+		Vaso		IN	09					22.66079	72.75519	Asia/Kolkata	15934
+vaestra froelunda		Västra Frölunda		SE	28					57.64667	11.92944	Europe/Stockholm	15924
+vadakkekkad		Vadakkēkkād		IN	13					10.66354	76.00326	Asia/Kolkata	15811
+vadakancheri		Vadakāncheri		IN	13					10.66039	76.24656	Asia/Kolkata	15674
+		Vallcarca		ES	56					41.41209	2.14394	Europe/Madrid	15571
+vaestaboland		Väståboland		FI	02					60.29972	22.3004	Europe/Helsinki	15498
+		Vanier		CA	08					43.42675	-80.45148	America/Toronto	15249
+		Vakhsh		TJ	02					37.71485	68.83456	Asia/Dushanbe	15215
+		Vandalia		US	OH					39.89061	-84.19883	America/New_York	15106
+		Vagator		IN	33					15.59766	73.74496	Asia/Kolkata	14986
+		Valle de Guanape		VE	02					9.90999	-65.67405	America/Caracas	14983
+		Varsity Lakes		AU	04					-28.0894	153.4122	Australia/Brisbane	14753
+		Varnsdorf		CZ	89					50.91154	14.61824	Europe/Prague	14645
+		Valle Vista		US	CA					33.7478	-116.89336	America/Los_Angeles	14578
+		Vanthli		IN	09					21.4774	70.33115	Asia/Kolkata	14554
+		Valbom		PT	17					41.12921	-8.56199	Europe/Lisbon	14443
+		Varenikovskaya		RU	38					45.12085	37.64171	Europe/Moscow	14409
+		Valayam		IN	13					11.72559	75.64921	Asia/Kolkata	14328
+		Valenza		PT	20					42.02418	-8.63474	Europe/Lisbon	14172
+		Valentim Gentil		BR	27					-20.42222	-50.0875	America/Sao_Paulo	14098
+vansada		Vānsada		IN	09					20.75817	73.36389	Asia/Kolkata	14072
+		Vallirana		ES	56					41.38676	1.93205	Europe/Madrid	14066
+		Varde		DK	21					55.62112	8.48069	Europe/Copenhagen	14039
+		Val-de-Reuil		FR	28					49.27385	1.21021	Europe/Paris	13824
+varzea da roca		Várzea da Roça		BR	05					-11.60667	-40.13722	America/Bahia	13800
+valdes		Valdés		ES	51					36.75835	-4.24235	Europe/Madrid	13529
+varzea nova		Várzea Nova		BR	05					-11.25552	-40.9469	America/Bahia	13377
+		Vadnais Heights		US	MN					45.05747	-93.07383	America/Chicago	13266
+		Vadugappatti		IN	25					10.10363	77.57313	Asia/Kolkata	13204
+vaerlose		Værløse		DK	17					55.78251	12.36856	Europe/Copenhagen	13197
+		Valmontone		IT	07					41.77323	12.91856	Europe/Rome	13001
+		Vallachira		IN	13					10.43837	76.22709	Asia/Kolkata	12970
+valfin-les-saint-claude		Valfin-lès-Saint-Claude		FR	27					46.43758	5.85513	Europe/Paris	12966
+valparaiso		Valparaíso		MX	32					22.77094	-103.57045	America/Mexico_City	12919
+		Vasyurinskaya		RU	38					45.11809	39.42399	Europe/Moscow	12830
+		Valverde del Camino		ES	51					37.57511	-6.75432	Europe/Madrid	12780
+		Varedo		IT	09					45.59761	9.16323	Europe/Rome	12750
+		Vaassen		NL	03					52.28583	5.96667	Europe/Amsterdam	12719
+		Varzaneh		IR	28					33.54218	50.50106	Asia/Tehran	12714
+		Valtierrilla		MX	11					20.53225	-101.12857	America/Mexico_City	12713
+vaghapur		Vāghāpur		IN	16					20.39544	78.11058	Asia/Kolkata	12684
+		Vardenis		AM	04					40.1827	45.73156	Asia/Yerevan	12651
+		Valbonne		FR	93					43.63292	6.99911	Europe/Paris	12633
+		Vangani		IN	16					19.09244	73.29709	Asia/Kolkata	12628
+		Vavol		IN	09					23.22523	72.62093	Asia/Kolkata	12628
+		Valentigney		FR	27					47.46388	6.83168	Europe/Paris	12608
+		Vasylivka		UA	26					47.44218	35.28213	Europe/Kyiv	12567
+		Vaires-sur-Marne		FR	11					48.87649	2.63982	Europe/Paris	12547
+		Vaddu		IN	19					15.1866	76.63112	Asia/Kolkata	12453
+		Vaskelovo		RU	42					60.39571	30.35419	Europe/Moscow	12388
+		Vasilevo		MK	A9					41.47423	22.64506	Europe/Skopje	12382
+		Vaou		CI	96					7.44358	-6.99199	Africa/Abidjan	12331
+		Varsak		TR	07					36.99009	30.71648	Europe/Istanbul	12258
+valenii de munte		Vălenii de Munte		RO	30					45.18333	26.03333	Europe/Bucharest	12044
+		Varsity		CA	01					51.09167	-114.15556	America/Edmonton	12040
+vav		Vāv		IN	09					24.36459	71.51203	Asia/Kolkata	12034
+		Vasylkivka		UA	04					48.20824	36.02214	Europe/Kyiv	12028
+		Valenton		FR	11					48.74527	2.46467	Europe/Paris	11969
+		Valga		EE	19					57.77781	26.0473	Europe/Tallinn	11792
+vaux-le-penil		Vaux-le-Pénil		FR	11					48.52803	2.69165	Europe/Paris	11758
+		Valangaiman		IN	25					10.89012	79.39322	Asia/Kolkata	11754
+vadakkumbagam		Vadakkumbāgam		IN	13					10.14181	76.41677	Asia/Kolkata	11727
+		Valmadrera-Caserta		IT	09					45.84628	9.35824	Europe/Rome	11609
+vadapadam		Vadapādam		IN	13					10.26729	76.26663	Asia/Kolkata	11573
+		Valley Falls		US	RI					41.90677	-71.39061	America/New_York	11547
+		Varazze		IT	08					44.36412	8.5963	Europe/Rome	11534
+		Valdivia		CO	02					7.29382	-75.3919	America/Bogota	11511
+		Valdez		EC	09					1.24917	-78.98306	America/Guayaquil	11441
+		Vale do Anari		BR	24					-9.85744	-62.17576	America/Porto_Velho	11377
+		Vartej		IN	09					21.73947	72.06553	Asia/Kolkata	11354
+vahdattiyeh		Vaḩdattīyeh		IR	22					29.48431	51.2306	Asia/Tehran	11222
+		Vanimo		PG	18					-2.68372	141.30195	Pacific/Port_Moresby	11204
+		Varshava		UA	05					48.84032	37.60627	Europe/Kyiv	11162
+		Valdemorillo		ES	29					40.50064	-4.0671	Europe/Madrid	11045
+		Varsoli		IN	16					18.66646	72.86923	Asia/Kolkata	11039
+		Vassala		MR	01					15.5571	-5.516	Africa/Nouakchott	10982
+		Valavilcheleri		IN	13					11.95251	75.40431	Asia/Kolkata	10848
+		Vale da Amoreira		PT	16					39.06969	-7.69849	Europe/Lisbon	10828
+		Vavaea		SB	14					-9.43611	159.95702	Pacific/Guadalcanal	10813
+		Vauvert		FR	76					43.69386	4.27587	Europe/Paris	10798
+		Van Wert		US	OH					40.86949	-84.58412	America/New_York	10798
+		Van Ness		US	DC					38.94316	-77.06299	America/New_York	10745
+		Valencia		CO	12					8.25801	-76.14928	America/Bogota	10652
+		Vashon		US	WA					47.44732	-122.45985	America/Los_Angeles	10624
+		Varre-Sai		BR	21					-20.93111	-41.86861	America/Sao_Paulo	10559
+		Vargem		BR	27					-22.88889	-46.41361	America/Sao_Paulo	10512
+		Varennes-Vauzelles		FR	27					47.01678	3.14037	Europe/Paris	10464
+		Vadakkumkara		IN	13					10.30418	76.21894	Asia/Kolkata	10407
+		Valky		UA	07					49.83701	35.61393	Europe/Kyiv	10381
+valea calugareasca		Valea Călugărească		RO	30					44.96667	26.15	Europe/Bucharest	10378
+		Vallila		FI	01					60.19453	24.95712	Europe/Helsinki	10375
+		Vakhrushi		RU	33					58.68472	50.02611	Europe/Kirov	10330
+vayilathur		Vayilathūr		IN	13					10.63921	76.01574	Asia/Kolkata	10298
+		Valea lui Mihai		RO	05					47.51667	22.15	Europe/Bucharest	10240
+valreas		Valréas		FR	93					44.3849	4.99125	Europe/Paris	10211
+		Vail		US	AZ					32.04786	-110.71203	America/Phoenix	10208
+		Vallehermoso		PH	07					10.3349	123.3259	Asia/Manila	10179
+varby		Vårby		SE	26					59.26671	17.88407	Europe/Stockholm	10115
+valaiyampattu		Valaiyāmpattu		IN	25					12.69268	78.63474	Asia/Kolkata	10076
+		vadlamuru		IN	02					17.09545	82.16565	Asia/Kolkata	10000
+		Valle del Guamuez		CO	22					0.4525	-76.91917	America/Bogota	9969
+		Valle Dorado Inn		MX	14					20.52444	-103.36194	America/Mexico_City	9966
+		Varzedo		BR	05					-12.97167	-39.39389	America/Bahia	9913
+		Varna		RU	13					53.37976	60.97306	Asia/Yekaterinburg	9906
+		Vale do Sol		BR	23					-29.60817	-52.6818	America/Sao_Paulo	9897
+		Vahrenheide		DE	06					52.41551	9.74813	Europe/Berlin	9808
+		Vargashi		RU	40					55.35556	65.84667	Asia/Yekaterinburg	9728
+		Vale Parish		GG						49.4944	-2.5179	Europe/Guernsey	9646
+		Vatakemuri		IN	13					10.4176	76.15416	Asia/Kolkata	9585
+vasilika		Vasiliká		GR	ESYE12					40.47966	23.13695	Europe/Athens	9578
+		Val-des-Monts		CA	10					45.6501	-75.66604	America/Toronto	9539
+		Vaittilingapuram		IN	25					9.47513	77.60977	Asia/Kolkata	9538
+		Vatutinki		RU	48					55.4965	37.32988	Europe/Moscow	9502
+		Valley		US	AL					32.81874	-85.17939	America/Kentucky/Louisville	9464
+		Valencia West		US	AZ					32.13238	-111.11414	America/Phoenix	9355
+vasarosnameny		Vásárosnamény		HU	18					48.12542	22.31325	Europe/Budapest	9310
+		Vanha munkkiniemi		FI	01					60.19801	24.87604	Europe/Helsinki	9280
+		Valley Center		US	CA					33.21837	-117.0342	America/Los_Angeles	9277
+		Valadares		PT	17					41.14737	-7.9812	Europe/Lisbon	9255
+		Vadakkankulam		IN	25					8.25883	77.6084	Asia/Kolkata	9220
+		Vaucluse		AU	02					-33.85549	151.27754	Australia/Sydney	9205
+valavandankottai		Vālavandānkottai		IN	25					10.76071	78.83705	Asia/Kolkata	9202
+		Valley Cottage		US	NY					41.11815	-73.95542	America/New_York	9107
+		Vavdi Bujarg		IN	09					22.77532	73.64213	Asia/Kolkata	9107
+vadu pasii		Vadu Paşii		RO	11					45.16667	26.9	Europe/Bucharest	9034
+		Vareli		IN	09					21.17731	72.95109	Asia/Kolkata	9033
+		Vallendar		DE	08					50.39586	7.62427	Europe/Berlin	8959
+vallee des colons		Vallée des Colons		NC	02					-22.27727	166.45803	Pacific/Noumea	8866
+		Varissuo		FI	02					60.44806	22.35611	Europe/Helsinki	8760
+		Valu lui Traian		RO	14					44.16667	28.46667	Europe/Bucharest	8733
+		Vaucresson		FR	11					48.84078	2.15652	Europe/Paris	8693
+		Vaafla		CI	96					7.41806	-6.64861	Africa/Abidjan	8677
+		Valeggio sul Mincio		IT	20					45.35333	10.73635	Europe/Rome	8641
+		Valsequillo de Gran Canaria		ES	53					27.98562	-15.49725	Atlantic/Canary	8635
+varjao		Varjão		BR	07					-15.70994	-47.87736	America/Sao_Paulo	8609
+		Valpoi		IN	33					15.53239	74.13671	Asia/Kolkata	8532
+		Vattuniemi		FI	01					60.15031	24.88248	Europe/Helsinki	8509
+		Vallegrande		BO	08					-18.48887	-64.10827	America/La_Paz	8422
+vanmenad		Vanmēnād		IN	13					10.5567	76.0624	Asia/Kolkata	8377
+		Vavarai		IN	25					8.2921	77.16169	Asia/Kolkata	8362
+vallalappatti		Vallālappatti		IN	25					10.05837	78.28728	Asia/Kolkata	8325
+van tung		Vân Tùng		VN	19					22.43082	105.99687	Asia/Bangkok	8260
+varadarajampettai		Varadarājampettai		IN	25					11.35527	79.4186	Asia/Kolkata	8259
+		Vaiano		IT	16					43.96792	11.12374	Europe/Rome	8243
+varzea do poco		Várzea do Poço		BR	05					-11.52917	-40.32028	America/Bahia	8101
+		Vado Ligure		IT	08					44.26913	8.43375	Europe/Rome	7991
+		Vaitele		WS	00					-13.82933	-171.80604	Pacific/Apia	7972
+		Vaprio d'Adda		IT	09					45.5764	9.52407	Europe/Rome	7901
+varena		Varėna		LT	56					54.21546	24.57538	Europe/Vilnius	7892
+		Valognes		FR	28					49.50881	-1.47047	Europe/Paris	7873
+vasilati		Vasilaţi		RO	41					44.28778	26.4475	Europe/Bucharest	7840
+vacaresti		Văcăreşti		RO	16					44.85	25.48333	Europe/Bucharest	7812
+		Vardenik		AM	04					40.13722	45.42914	Asia/Yerevan	7735
+		Varva		UA	02					50.49858	32.72274	Europe/Kyiv	7689
+vaithisvarankoil		Vaithīsvarankoil		IN	25					11.19583	79.70736	Asia/Kolkata	7676
+		Valle de Banderas		MX	18					20.8066	-105.24763	America/Bahia_Banderas	7666
+		Vale de Cambra		PT	02					40.8497	-8.39389	Europe/Lisbon	7649
+		Vanrhynsdorp		ZA	11					-31.60889	18.73968	Africa/Johannesburg	7515
+		Varshets		BG	47					43.19356	23.2868	Europe/Sofia	7512
+valantaravai		Vālāntaravai		IN	25					9.33905	78.88712	Asia/Kolkata	7498
+		Vallet		FR	52					47.16133	-1.26715	Europe/Paris	7483
+		Valguarnera Caropepe		IT	15					37.49527	14.39025	Europe/Rome	7453
+valencina de la concepcion		Valencina de la Concepción		ES	51					37.41618	-6.07422	Europe/Madrid	7343
+		Vadghar		IN	16					18.98339	73.10396	Asia/Kolkata	7341
+		Vadu Moldovei		RO	34					47.38333	26.36667	Europe/Bucharest	7325
+		Vaqueros		AR	17					-24.69618	-65.40991	America/Argentina/Salta	7324
+		Vapnyarka		UA	23					48.5311	28.747	Europe/Kyiv	7316
+vanatori-neamt		Vânători-Neamţ		RO	28					47.2	26.31667	Europe/Bucharest	7270
+		Vanzago		IT	09					45.52566	8.99097	Europe/Rome	7262
+		Valley Center		US	KS					37.83473	-97.37338	America/Chicago	7222
+vares		Vareš		BA	01					44.16444	18.32833	Europe/Sarajevo	7193
+valdemarin		Valdemarín		ES	29					40.46813	-3.77891	Europe/Madrid	7156
+		Valbo		SE	03					60.65	17.03333	Europe/Stockholm	7147
+		Vanavasi		IN	25					11.74996	77.88011	Asia/Kolkata	7130
+		Vandalia		US	IL					38.9606	-89.09368	America/Chicago	7112
+		Val-des-Sources		CA	10					45.76678	-71.9324	America/Toronto	7088
+varbilau		Vărbilău		RO	30					45.18333	25.95	Europe/Bucharest	7084
+valega		Válega		PT	02					40.83629	-8.58061	Europe/Lisbon	7005
+		Valdragone		SM	06					43.94021	12.45622	Europe/San_Marino	6983
+		Valley Park		US	MO					38.54922	-90.49262	America/Chicago	6974
+		Vaals		NL	05					50.77083	6.01806	Europe/Amsterdam	6970
+varjao de minas		Varjão de Minas		BR	15					-18.37778	-46.03167	America/Sao_Paulo	6969
+		Vallo della Lucania		IT	04					40.22786	15.26635	Europe/Rome	6899
+valdovino		Valdoviño		ES	58					43.6	-8.13333	Europe/Madrid	6838
+		Valderice		IT	15					38.04005	12.61505	Europe/Rome	6827
+		Varamballi		IN	19					13.36401	74.76262	Asia/Kolkata	6809
+		Vaihingen-Mitte		DE	01					48.7324	9.1117	Europe/Berlin	6796
+		Valletta		MT	60					35.89968	14.5148	Europe/Malta	6794
+vanju-mare		Vânju-Mare		RO	26					44.42528	22.86972	Europe/Bucharest	6740
+valeni		Văleni		RO	38					46.59488	28.06461	Europe/Bucharest	6723
+		Vad		RU	51					55.53022	44.20671	Europe/Moscow	6698
+		Valley City		US	ND					46.92331	-98.00315	America/Chicago	6669
+		Vacha		RU	51					55.80029	42.77455	Europe/Moscow	6618
+vanganur		Vanganūr		IN	25					13.18285	79.45531	Asia/Kolkata	6584
+varoska rijeka		Varoška Rijeka		BA	01					45.08936	16.01906	Europe/Sarajevo	6573
+vasilikon		Vasilikón		GR	ESYE24					38.42586	23.67189	Europe/Athens	6571
+vaux-sous-chevremont		Vaux-sous-Chèvremont		BE	WAL					50.60302	5.6335	Europe/Brussels	6503
+		Vandenberg Village		US	CA					34.70832	-120.46766	America/Los_Angeles	6497
+vale do paraiso		Vale do Paraíso		BR	24					-10.44778	-62.13417	America/Porto_Velho	6479
+varasti		Vărăşti		RO	42					44.23778	26.24861	Europe/Bucharest	6412
+		Vahdat		TJ	RR					39.21966	71.19155	Asia/Dushanbe	6400
+		Valpovo		HR	10					45.66083	18.41861	Europe/Zagreb	6332
+		Valdobbiadene		IT	20					45.89689	11.98245	Europe/Rome	6307
+		Valley Falls		US	SC					35.01595	-81.97483	America/New_York	6299
+		Vaddeswaram		IN	02					16.44734	80.61273	Asia/Kolkata	6275
+		Valea Stanciului		RO	17					43.98333	23.86667	Europe/Bucharest	6264
+		Vaison-la-Romaine		FR	93					44.23896	5.07461	Europe/Paris	6207
+vartholomio		Vartholomió		GR	ESYE23					37.86219	21.20575	Europe/Athens	6145
+		Valga		ES	58					42.69792	-8.63959	Europe/Madrid	6143
+valencia de alcantara		Valencia de Alcántara		ES	57					39.41148	-7.24435	Europe/Madrid	6129
+		Varphalia		IN	16					21.82769	74.21914	Asia/Kolkata	6093
+valparaiso		Valparaíso		CO	08					1.19403	-75.70746	America/Bogota	6082
+vahibe		Vahibé		YT	97611					-12.79024	45.17707	Indian/Mayotte	6067
+		Vale Real		BR	23					-29.39833	-51.25361	America/Sao_Paulo	6058
+varias		Variaş		RO	36					46.01667	20.95	Europe/Bucharest	6054
+		Valerik		RU	12					43.17972	45.40806	Europe/Moscow	6025
+		Vallecrosia		IT	08					43.78671	7.63902	Europe/Rome	6024
+		Vartioharju		FI	01					60.224	25.11037	Europe/Helsinki	6015
+		Valley View		AU	05					-34.83994	138.66072	Australia/Adelaide	6007
+		Vama		RO	34					47.56667	25.68333	Europe/Bucharest	5995
+valashahr		Vālāshāhr		IR	07					29.28685	51.94253	Asia/Tehran	5972
+		Vaileka		FJ	05					-17.37894	178.15329	Pacific/Fiji	5964
+		Vaitoare		PF	05					-16.67618	-151.45743	Pacific/Tahiti	5946
+		Vaujours		FR	11					48.93022	2.5711	Europe/Paris	5922
+		Vancleave		US	MS					30.54047	-88.68752	America/Chicago	5886
+		Vasyshcheve		UA	07					49.83465	36.33123	Europe/Kyiv	5862
+		Valea Moldovei		RO	34					47.46667	26.03333	Europe/Bucharest	5814
+		Vargem Alegre		BR	15					-19.60833	-42.29833	America/Sao_Paulo	5780
+		Valle de Lincoln		MX	19					25.79333	-100.47778	America/Monterrey	5759
+		Vadstena		SE	16					58.44863	14.88969	Europe/Stockholm	5674
+		Vatukoula		FJ	05					-17.50136	177.84983	Pacific/Fiji	5580
+		Vavozh		RU	80					56.77513	51.93098	Europe/Samara	5569
+		Valathoor		IN	25					12.88675	78.84647	Asia/Kolkata	5529
+vanatori		Vânători		RO	40					45.73333	27.25	Europe/Bucharest	5521
+varzea		Várzea		CV	17					14.91743	-23.51342	Atlantic/Cape_Verde	5520
+		Valle Aurina - Ahrntal		IT	17					46.99623	11.97988	Europe/Rome	5517
+		Valle Hermoso		AR	05					-31.11205	-64.48114	America/Argentina/Cordoba	5486
+		VA Boston Healthcare System, Brockton Campus		US	MA					42.36638	-71.05896	America/New_York	5474
+		Vail		US	CO					39.64026	-106.3742	America/Denver	5461
+		Vayk		AM	10					39.69026	45.46919	Asia/Yerevan	5453
+vamospercs		Vámospércs		HU	10					47.53333	21.9	Europe/Budapest	5451
+		Varsseveld		NL	03					51.94333	6.45833	Europe/Amsterdam	5450
+		Varca		IN	33					15.23237	73.94311	Asia/Kolkata	5439
+		Varallo		IT	12					45.81383	8.25814	Europe/Rome	5427
+		Valentine		AU	02					-33.01504	151.6429	Australia/Sydney	5417
+vargarda		Vårgårda		SE	28					58.03706	12.80907	Europe/Stockholm	5384
+		Valley Ridge		CA	01					51.09722	-114.25694	America/Edmonton	5365
+varazqan		Varazqān		IR	33					38.67549	46.11205	Asia/Tehran	5348
+vanapadi		Vānāpādi		IN	25					12.96217	79.3284	Asia/Kolkata	5334
+valentin gomez farias		Valentín Gómez Farías		MX	06					29.35786	-107.739	America/Chihuahua	5330
+		Vashkivtsi		UA	03					48.38386	25.51751	Europe/Kyiv	5312
+		Valoua		CI	95					5.93088	-6.10075	Africa/Abidjan	5303
+		Vanzaghello		IT	09					45.57964	8.78234	Europe/Rome	5303
+vadul lui voda		Vadul lui Vodă		MD	57					47.09009	29.0757	Europe/Chisinau	5300
+		Vazzola		IT	20					45.83511	12.40851	Europe/Rome	5283
+		Vado Centro		IT	08					44.26857	8.43225	Europe/Rome	5276
+varzea		Várzea		BR	22					-6.34806	-35.37583	America/Fortaleza	5233
+		Vallejuelo		DO	23					18.65354	-71.33431	America/Santo_Domingo	5217
+		Val-David		CA	10					46.03338	-74.21592	America/Toronto	5209
+		Valchedram		BG	47					43.69281	23.44518	Europe/Sofia	5207
+		Vaartbroek		NL	06					51.47954	5.49806	Europe/Amsterdam	5200
+		Vaduz		LI	11					47.14151	9.52154	Europe/Vaduz	5197
+		Vaggeryd		SE	08					57.49807	14.14842	Europe/Stockholm	5122
+		Vanhatulli		FI	17					65.00806	25.4693	Europe/Helsinki	5095
+		Valongo		PT	02					40.61667	-8.45	Europe/Lisbon	5085
+		Varsenare		BE	VLG					51.18981	3.13916	Europe/Brussels	5081
+		Valdahon		FR	27					47.15	6.35	Europe/Paris	5077
+		Valdoie		FR	27					47.67041	6.84203	Europe/Paris	5063
+varzea branca		Várzea Branca		BR	20					-9.23889	-42.96389	America/Fortaleza	5055
+		Valence		FR	76					44.10823	0.89101	Europe/Paris	5039
+		Vandergrift		US	PA					40.60284	-79.56477	America/New_York	5032
+vathi		Vathí		GR	ESYE24					38.4049	23.60332	Europe/Athens	5029
+		Valencia		PH	07					10.136	123.6126	Asia/Manila	5027
+		Valparaiso		US	FL					30.50853	-86.50273	America/Chicago	5023
+		Valdetorres de Jarama		ES	29					40.69366	-3.51156	Europe/Madrid	5001
+		Vardane		RU	38					43.73179	39.55428	Europe/Moscow	5000
+		Valverde		ES	53					27.80628	-17.91578	Atlantic/Canary	5000
+		Vale		GE	72					41.61608	42.88112	Asia/Tbilisi	4982
+vargon		Vargön		SE	28					58.35599	12.3906	Europe/Stockholm	4981
+vanatorii mici		Vânătorii Mici		RO	42					44.49028	25.55889	Europe/Bucharest	4965
+		Vagay		RU	78					57.93407	69.01373	Asia/Yekaterinburg	4951
+		Vamdrup		DK	21					55.42764	9.28435	Europe/Copenhagen	4943
+		Vadi		IN	25					9.47184	77.8762	Asia/Kolkata	4937
+		Vaitape		PF	02					-16.50741	-151.74913	Pacific/Tahiti	4927
+		Valverde		IT	15					37.57695	15.12419	Europe/Rome	4913
+		Vakhtan		RU	51					57.96592	46.68886	Europe/Moscow	4889
+valasske klobouky		Valašské Klobouky		CZ	90					49.14064	18.0076	Europe/Prague	4864
+		Vaxholm		SE	26					59.40225	18.35317	Europe/Stockholm	4849
+		Vauxhall		GB	ENG					53.42102	-2.98974	Europe/London	4821
+var		Vār		IR	01					38.5302	44.8077	Asia/Tehran	4808
+		Vamberk		CZ	82					50.11756	16.29067	Europe/Prague	4768
+		Valverde de la Virgen		ES	55					42.56823	-5.68461	Europe/Madrid	4732
+		Vamo		US	FL					27.222	-82.49787	America/New_York	4727
+		Vandercook Lake		US	MI					42.19337	-84.39107	America/Detroit	4721
+		Vadinsk		RU	57					53.69157	43.05744	Europe/Moscow	4708
+		Vanha-Mankkaa		FI	01					60.19112	24.77589	Europe/Helsinki	4680
+vayqan		Vāyqān		IR	33					38.1294	45.713	Asia/Tehran	4678
+		Vallvidrera, el Tibidabo i les Planes		ES	56					41.4197	2.08911	Europe/Madrid	4666
+vadso		Vadsø		NO	05					70.07348	29.74943	Europe/Oslo	4654
+vatra moldovitei		Vatra Moldoviţei		RO	34					47.65	25.56667	Europe/Bucharest	4653
+valle de angeles		Valle de Ángeles		HN	08					14.1578	-87.04263	America/Tegucigalpa	4649
+vaehaekyroe		Vähäkyrö		FI	15					63.05635	22.10584	Europe/Helsinki	4638
+		Vargem Grande do Rio Pardo		BR	15					-15.40278	-42.3075	America/Sao_Paulo	4633
+varavi		Varāvī		IR	07					27.466	53.0542	Asia/Tehran	4622
+		Valka		LV	30					57.7752	26.01013	Europe/Riga	4615
+vasvar		Vasvár		HU	22					47.04928	16.79954	Europe/Budapest	4613
+		Valaliky		SK	03					48.63575	21.29876	Europe/Bratislava	4605
+		Vaux-sur-Seine		FR	11					49.01271	1.96942	Europe/Paris	4600
+vaux-sur-sure		Vaux-sur-Sûre		BE	WAL					49.911	5.57848	Europe/Brussels	4581
+		Vargem Bonita		BR	26					-27.00667	-51.74	America/Sao_Paulo	4576
+valpacos		Valpaços		PT	21					41.60746	-7.31088	Europe/Lisbon	4573
+		Vasoldsberg		AT	06					47.01634	15.55835	Europe/Vienna	4572
+vanatori		Vânători		RO	26					44.24278	22.92889	Europe/Bucharest	4570
+		Valley Waters		CA	04					45.67299	-65.83704	America/Moncton	4549
+valerio		Valério		BR	31					-11.63333	-48.23333	America/Araguaina	4547
+		Vativellupalli		IN	40					16.24792	78.79755	Asia/Kolkata	4544
+vajargah		Vājārgāh		IR	08					37.03876	50.40571	Asia/Tehran	4537
+vagia		Vágia		GR	ESYE24					38.31748	23.17752	Europe/Athens	4535
+		Varallo Pombia		IT	12					45.66784	8.6285	Europe/Rome	4531
+		Vagos		PT	02					40.556	-8.68175	Europe/Lisbon	4529
+varzea grande		Várzea Grande		BR	20					-6.54472	-42.24639	America/Fortaleza	4515
+		Valle de Guadalupe		MX	14					21.01149	-102.61704	America/Mexico_City	4492
+van thanh		Vạn Thạnh		VN	56					12.67075	109.40382	Asia/Ho_Chi_Minh	4476
+		Valdese		US	NC					35.74069	-81.56315	America/New_York	4459
+vardanjan		Vardanjān		IR	03					32.47395	50.76828	Asia/Tehran	4456
+		Vaugneray		FR	84					45.73791	4.65645	Europe/Paris	4443
+		Valle Martella		IT	07					41.87827	12.74677	Europe/Rome	4410
+vaennaes		Vännäs		SE	23					63.90676	19.75712	Europe/Stockholm	4373
+		Vailate		IT	09					45.46231	9.60326	Europe/Rome	4357
+		Vandalia		US	MO					39.31087	-91.48849	America/Chicago	4348
+		Vanderhoof		CA	02					54.01657	-124.01982	America/Vancouver	4346
+valdepenas de jaen		Valdepeñas de Jaén		ES	51					37.58903	-3.8145	Europe/Madrid	4331
+varangeville		Varangéville		FR	44					48.63675	6.31875	Europe/Paris	4320
+		Varennes-sur-Allier		FR	84					46.31318	3.40147	Europe/Paris	4314
+vadu crisului		Vadu Crişului		RO	05					46.98333	22.51667	Europe/Bucharest	4311
+		Valderrama		PH	06					11.40591	122.08371	Asia/Manila	4276
+vallee-des-rivieres		Vallée-des-Rivières		CA	04					47.21512	-67.96074	America/Moncton	4250
+vata de jos		Vaţa de Jos		RO	21					46.18333	22.6	Europe/Bucharest	4239
+		Vassalboro		US	ME					44.45923	-69.67755	America/New_York	4208
+		Vaideeni		RO	39					45.16667	23.93333	Europe/Bucharest	4198
+		Valle de Ignacio Allende		MX	06					26.93514	-105.39392	America/Chihuahua	4185
+		Valencia de Don Juan		ES	55					42.29374	-5.5172	Europe/Madrid	4184
+vadeni		Vădeni		RO	08					45.36667	27.93333	Europe/Bucharest	4173
+		Vakhrushevo		RU	13					55.2317	61.7173	Asia/Yekaterinburg	4152
+vanatori		Vânători		RO	18					45.53333	28.01667	Europe/Bucharest	4126
+		Valleseco		ES	53					28.0433	-15.57623	Atlantic/Canary	4116
+		Valras-Plage		FR	76					43.24808	3.29032	Europe/Paris	4078
+		Vara		SE	28					58.26234	12.95413	Europe/Stockholm	4052
+valle de juarez		Valle de Juárez		MX	14					19.93232	-102.94366	America/Mexico_City	4006
+varnita		Varniţa		MD	59					46.86606	29.46636	Europe/Chisinau	4000
+		Vago		IT	20					45.41986	11.1302	Europe/Rome	4000
+		Vapaala		FI	01					60.26285	24.82515	Europe/Helsinki	3987
+		Valea Nucarilor		RO	37					45.03333	28.93333	Europe/Bucharest	3968
+		Vaghashen		AM	04					40.13611	45.33069	Asia/Yerevan	3964
+		Valea Mare		RO	29					44.46667	24.43333	Europe/Bucharest	3961
+vasaramaeki		Vasaramäki		FI	02					60.44096	22.30602	Europe/Helsinki	3949
+		Varsity View		CA	11					52.12173	-106.64034	America/Regina	3935
+		Vallda		SE	06					57.4775	12.00139	Europe/Stockholm	3929
+		Valkenburg		NL	11					52.18	4.43194	Europe/Amsterdam	3925
+		Valea Ursului		RO	28					46.81667	27.08333	Europe/Bucharest	3916
+		Vasylivka		UA	17					45.64334	28.83298	Europe/Kyiv	3902
+		Vasanello		IT	07					42.41507	12.34767	Europe/Rome	3881
+valverde de leganes		Valverde de Leganés		ES	57					38.67059	-6.98036	Europe/Madrid	3876
+		Valdez		US	AK					61.13083	-146.34833	America/Anchorage	3870
+		Vagney		FR	44					48.00629	6.7174	Europe/Paris	3860
+		Vacha		DE	15					50.8279	10.02185	Europe/Berlin	3856
+varin		Varín		SK	08					49.20229	18.87073	Europe/Bratislava	3853
+		Valley Grande		US	AL					32.50902	-86.98749	America/Chicago	3849
+		Varbitsa		BG	54					43.0	26.63333	Europe/Sofia	3803
+		Vatra		MD	57					47.0746	28.73685	Europe/Chisinau	3800
+		Valandovo		MK	E9					41.31761	22.56303	Europe/Skopje	3798
+		Vaiano Cremasco		IT	09					45.37133	9.58793	Europe/Rome	3798
+		Vals-les-Bains		FR	84					44.66561	4.36615	Europe/Paris	3777
+		Vaja		HU	18					48.00574	22.16761	Europe/Budapest	3774
+		Valencia		PH	08					11.10889	124.5725	Asia/Manila	3771
+		Valcanneto		IT	07					41.95078	12.15734	Europe/Rome	3764
+vals-pres-le-puy		Vals-près-le-Puy		FR	84					45.03155	3.87787	Europe/Paris	3758
+		Valledolmo		IT	15					37.74703	13.82811	Europe/Rome	3747
+		Valladolid		HN	13					14.15	-88.73333	America/Tegucigalpa	3747
+		Vaux-sur-Mer		FR	75					45.64464	-1.06038	Europe/Paris	3738
+varjao		Varjão		BR	29					-17.04528	-49.63111	America/Sao_Paulo	3716
+vadastrita		Vădăstriţa		RO	29					43.85	24.33333	Europe/Bucharest	3715
+		Valledoria		IT	14					40.92867	8.82321	Europe/Rome	3713
+vanatori		Vânători		RO	27					46.23333	24.93333	Europe/Bucharest	3702
+		Valchidol		BG	61					43.4	27.55	Europe/Sofia	3697
+valiabad		Valīābād		IR	26					35.5728	51.341	Asia/Tehran	3694
+varda		Várda		GR	ESYE23					38.03058	21.36506	Europe/Athens	3687
+		Vashkivtsi		UA	03					48.4094	27.13221	Europe/Kyiv	3662
+valcele		Vâlcele		RO	15					45.85	25.68333	Europe/Bucharest	3646
+vargeao		Vargeão		BR	26					-26.86361	-52.155	America/Sao_Paulo	3634
+vadastra		Vădastra		RO	29					43.86667	24.36667	Europe/Bucharest	3631
+		Val Plaisance		NC	02					-22.30048	166.45469	Pacific/Noumea	3631
+valparaiso		Valparaíso		CO	02					5.615	-75.62422	America/Bogota	3626
+vaskut		Vaskút		HU	01					46.10782	18.98514	Europe/Budapest	3613
+		Valcheta		AR	16					-40.67989	-66.16283	America/Argentina/Salta	3596
+valaska		Valaská		SK	01					48.80756	19.57096	Europe/Bratislava	3583
+		Vama		RO	32					47.83333	23.4	Europe/Bucharest	3576
+		Valtice		CZ	78					48.74069	16.75499	Europe/Prague	3568
+		Valley Springs		US	CA					38.19159	-120.8291	America/Los_Angeles	3553
+valiabad		Valīābād		IR	35					36.78284	50.93994	Asia/Tehran	3548
+		Val della Torre		IT	12					45.15515	7.44501	Europe/Rome	3529
+		Vallelunga Pratameno		IT	15					37.68205	13.83156	Europe/Rome	3508
+		Varennes-sur-Seine		FR	11					48.37304	2.92571	Europe/Paris	3494
+		Valencia		PH	07					9.77158	123.36742	Asia/Manila	3471
+		Vada		IT	16					43.35264	10.45564	Europe/Rome	3461
+		Varades		FR	52					47.385	-1.03039	Europe/Paris	3452
+		Valley Green		US	PA					40.15731	-76.79275	America/New_York	3429
+valea crisului		Valea Crişului		RO	15					45.91667	25.76667	Europe/Bucharest	3405
+		Valkenburg		NL	05					50.86523	5.83205	Europe/Amsterdam	3400
+vagnhaerad		Vagnhärad		SE	18					58.94587	17.48757	Europe/Stockholm	3397
+		Valthermond		NL	01					52.88167	6.9625	Europe/Amsterdam	3385
+		Vails Gate		US	NY					41.45426	-74.05764	America/New_York	3369
+		Van Alstyne		US	TX					33.4215	-96.57721	America/Chicago	3344
+		Vallada		ES	60					38.89575	-0.69104	Europe/Madrid	3339
+		Vandenberg Space Force Base		US	CA					34.7483	-120.51817	America/Los_Angeles	3338
+		Valyanivske		UA	14					48.07126	39.55333	Europe/Kyiv	3333
+		Vaulnaveys-le-Haut		FR	84					45.12524	5.81723	Europe/Paris	3328
+valeni		Văleni		RO	29					44.23333	24.78333	Europe/Bucharest	3317
+		Varhaug		NO	14					58.6181	5.65702	Europe/Oslo	3314
+		Valmont		FR	44					49.0843	6.69781	Europe/Paris	3312
+vaini		Vainī		TO	02					-21.19292	-175.17678	Pacific/Tongatapu	3295
+		Varnavino		RU	51					57.40169	45.08937	Europe/Moscow	3278
+		Varlamovo		RU	65					53.1897	48.4226	Europe/Samara	3264
+varfurile		Vârfurile		RO	02					46.31667	22.51667	Europe/Bucharest	3247
+		Valley of Peace		BZ	02					17.33472	-88.83472	America/Belize	3246
+valcau de jos		Valcău de Jos		RO	31					47.12732	22.74205	Europe/Bucharest	3232
+		Valdisotto		IT	09					46.43441	10.35695	Europe/Rome	3217
+		Valea Dragului		RO	42					44.21222	26.30361	Europe/Bucharest	3214
+vartoapele de jos		Vârtoapele de Jos		RO	35					44.18333	25.2	Europe/Bucharest	3201
+		Vado		US	NM					32.11176	-106.6625	America/Denver	3194
+vangazi		Vangaži		LV	B5					57.09358	24.54468	Europe/Riga	3192
+		Valea Mare		RO	39					44.66667	24.0	Europe/Bucharest	3165
+		Valhalla		US	NY					41.07482	-73.77513	America/New_York	3162
+		Vani		GE	66					42.08408	42.51189	Asia/Tbilisi	3151
+		Vale Verde		BR	23					-29.78384	-52.18433	America/Sao_Paulo	3150
+		Vasilyevichy		BY	02					52.2512	29.8288	Europe/Minsk	3143
+		Vatan		TR	04					39.54747	44.06684	Europe/Istanbul	3124
+vagiulesti		Văgiuleşti		RO	19					44.71667	23.08333	Europe/Bucharest	3114
+		Valado de Frades		PT	13					39.58432	-9.0229	Europe/Lisbon	3109
+		Vandoies - Vintl		IT	17					46.81513	11.72068	Europe/Rome	3108
+		Vartiovuori		FI	02					60.44668	22.27761	Europe/Helsinki	3104
+		Valgreghentino		IT	09					45.77928	9.41345	Europe/Rome	3103
+		Valea Mare-Podgoria		RO	03					44.88513	24.90613	Europe/Bucharest	3102
+		Vallorbe		CH	VD					46.71256	6.37894	Europe/Zurich	3098
+		Vallese		IT	20					45.32827	11.08608	Europe/Rome	3091
+		Vanavara		RU	91					60.34679	102.28434	Asia/Krasnoyarsk	3090
+		Vaarala		FI	01					60.26226	25.09303	Europe/Helsinki	3089
+		Valea Danului		RO	03					45.18333	24.65	Europe/Bucharest	3089
+		Valleggia		IT	08					44.2808	8.42967	Europe/Rome	3086
+vaelivainio		Välivainio		FI	17					65.03354	25.47815	Europe/Helsinki	3053
+valeni		Văleni		RO	38					46.74733	27.7596	Europe/Bucharest	3023
+		Valea Voievozilor		RO	16					44.93805	25.48518	Europe/Bucharest	3023
+varpaisjaervi		Varpaisjärvi		FI	11					63.35932	27.75506	Europe/Helsinki	3007
+vark'etili		Vark’etili		GE	51					41.69882	44.88183	Asia/Tbilisi	3004
+		Valdezorras		ES	51					37.42939	-5.92629	Europe/Madrid	3000
+		Vary		UA	25					48.12278	22.70878	Europe/Kyiv	2998
+vaetti		Vätti		FI	02					60.46941	22.25357	Europe/Helsinki	2990
+varjavi		Varjavī		IR	33					37.3348	46.2407	Asia/Tehran	2989
+		Vaara		FI	17					65.01063	25.48248	Europe/Helsinki	2980
+vazirabad		Vazīrābād		IR	07					29.53668	52.62175	Asia/Tehran	2977
+		Valley		DE	02					47.8931	11.77915	Europe/Berlin	2968
+		Vairano-Patenora		IT	04					41.33702	14.13112	Europe/Rome	2963
+		Vayres		FR	75					44.89693	-0.31867	Europe/Paris	2934
+		Vazhiny		RU	42					60.96444	34.02222	Europe/Moscow	2926
+vale de santarem		Vale de Santarém		PT	18					39.19052	-8.72735	Europe/Lisbon	2920
+vaniebotifla		Vaniébotifla		CI	96					7.34933	-6.02013	Africa/Abidjan	2919
+valle de vaquerias		Valle de Vaquerías		MX	19					25.6325	-100.14694	America/Monterrey	2908
+vale de sao domingos		Vale de São Domingos		BR	14					-15.29781	-59.067	America/Cuiaba	2907
+valencay		Valençay		FR	24					47.16207	1.56852	Europe/Paris	2897
+		Varilhes		FR	76					43.04572	1.62813	Europe/Paris	2892
+		Vantaanlaakso		FI	01					60.29002	24.87762	Europe/Helsinki	2888
+		Valmojado		ES	54					40.20444	-4.09146	Europe/Madrid	2887
+		Vakhrushev		RU	64					48.99399	142.85892	Asia/Sakhalin	2884
+		Vallgorguina		ES	56					41.64822	2.50996	Europe/Madrid	2854
+valberg		Vålberg		SE	22					59.39145	13.18633	Europe/Stockholm	2848
+		Valentine		US	NE					42.87278	-100.55097	America/Chicago	2836
+valea seaca		Valea Seacă		RO	04					46.24281	27.04594	Europe/Bucharest	2835
+		Vallehermosa		ES	53					28.17944	-17.26664	Atlantic/Canary	2829
+vandoeuvres		Vandœuvres		CH	GE					46.22179	6.20285	Europe/Zurich	2826
+		Valley View		US	PA					39.9501	-76.70108	America/New_York	2817
+		Valentano		IT	07					42.56377	11.82748	Europe/Rome	2809
+vatasa		Vataša		MK	D6					41.41694	22.01889	Europe/Skopje	2802
+		Valencianita		MX	11					20.74683	-101.3023	America/Mexico_City	2800
+		Vanha Ruskeasuo		FI	01					60.20247	24.90648	Europe/Helsinki	2798
+		Vadu Izei		RO	25					47.93333	23.88333	Europe/Bucharest	2794
+		Vardadzor		AM	04					40.1875	45.19389	Asia/Yerevan	2785
+valea iasului		Valea Iaşului		RO	03					45.18333	24.71667	Europe/Bucharest	2778
+		Vargas		PH	03					15.59332	120.48709	Asia/Manila	2777
+		Val-Morin		CA	10					46.00008	-74.18251	America/Toronto	2772
+		Valea Argovei		RO	41					44.35	26.78333	Europe/Bucharest	2756
+vanan		Vānān		IR	03					32.35032	50.62923	Asia/Tehran	2750
+		Vanashen		AM	02					39.90008	44.6889	Asia/Yerevan	2739
+		Vanegas		MX	24					23.88459	-100.95148	America/Mexico_City	2728
+vascau		Vaşcău		RO	05					46.46667	22.46667	Europe/Bucharest	2722
+		Valdelacalzada		ES	57					38.88943	-6.70029	Europe/Madrid	2700
+vallee du genie		Vallée du Génie		NC	02					-22.27065	166.44113	Pacific/Noumea	2699
+		Vaiusu		WS	10					-13.82678	-171.79333	Pacific/Apia	2686
+		Valdemarsvik		SE	16					58.2031	16.60225	Europe/Stockholm	2685
+		Van		US	TX					32.52486	-95.63718	America/Chicago	2685
+varch'a		Varch’a		GE	02					42.844	41.14361	Asia/Tbilisi	2677
+vanush		Vanūsh		IR	35					36.55954	51.86115	Asia/Tehran	2669
+varzea		Várzea		BR	17					-6.77194	-36.99194	America/Fortaleza	2668
+		Vanchikivtsi		UA	03					48.21571	26.44921	Europe/Kyiv	2656
+vairao		Vairão		PT	17					41.3329	-8.66657	Europe/Lisbon	2643
+		Vanj		TJ	01					38.37078	71.45474	Asia/Dushanbe	2636
+		Vandans		AT	08					47.09569	9.86525	Europe/Vienna	2636
+		Vargem		BR	26					-27.48917	-50.975	America/Sao_Paulo	2627
+		Vassar		US	MI					43.37197	-83.58329	America/Detroit	2620
+		Vaala		FI	18					64.56667	26.83333	Europe/Helsinki	2567
+		Valverde del Fresno		ES	57					40.2221	-6.87848	Europe/Madrid	2563
+		Valperga		IT	12					45.37004	7.66124	Europe/Rome	2548
+vaendra		Vändra		EE	11					58.64806	25.03611	Europe/Tallinn	2544
+		Varsity View		CA	03					49.86339	-97.25787	America/Winnipeg	2535
+		Valea Mare		RO	16					44.78333	25.23333	Europe/Bucharest	2533
+		Vallerano		IT	07					42.38331	12.26144	Europe/Rome	2530
+		Valea Caselor		RO	03					45.35	25.16667	Europe/Bucharest	2528
+valle de san jose		Valle de San José		CO	26					6.4475	-73.14361	America/Bogota	2522
+		Vargas		MX	30					19.22743	-96.32015	America/Mexico_City	2519
+		Val Thorens		FR	84					45.29777	6.58377	Europe/Paris	2500
+		Valensole		FR	93					43.83766	5.98392	Europe/Paris	2479
+varsta		Vårsta		SE	26					59.16528	17.79722	Europe/Stockholm	2470
+		Val Verde		US	CA					34.445	-118.65759	America/Los_Angeles	2468
+		Valmorea		IT	09					45.81518	8.93064	Europe/Rome	2467
+		Vaimoso		WS	10					-13.83655	-171.77713	Pacific/Apia	2465
+valko		Valkó		HU	16					47.56391	19.51267	Europe/Budapest	2461
+valea rosie		Valea Roșie		RO	41					44.17755	26.63457	Europe/Bucharest	2456
+		Valcourt		CA	10					45.50008	-72.31581	America/Toronto	2451
+		Valbrona		IT	09					45.87738	9.29884	Europe/Rome	2451
+		Vatne		NO	08					62.55826	6.61708	Europe/Oslo	2439
+valeni-dambovita		Văleni-Dâmbovița		RO	16					45.16667	25.18333	Europe/Bucharest	2435
+		Valtierra		ES	32					42.19653	-1.63459	Europe/Madrid	2435
+		Valencia		PH	07					9.6097	124.208	Asia/Manila	2429
+		Vaivre-et-Montoille		FR	27					47.63021	6.10362	Europe/Paris	2423
+		Vairao		PF	01					-17.78333	-149.28333	Pacific/Tahiti	2423
+		Valleiry		FR	84					46.11106	5.97037	Europe/Paris	2421
+		Varano Borghi		IT	09					45.77407	8.70403	Europe/Rome	2418
+		Vaulx-Milieu		FR	84					45.61329	5.18371	Europe/Paris	2401
+		Val Verde Park		US	TX					29.37495	-100.83176	America/Chicago	2384
+valla		Vallà		IT	20					45.70711	11.93271	Europe/Rome	2368
+vasil'yevskiy mokh		Vasil’yevskiy Mokh		RU	77					57.01316	35.91897	Europe/Moscow	2363
+		Valley		GB	WLS					53.2849	-4.56644	Europe/London	2361
+		Valleroy		FR	44					49.20944	5.93703	Europe/Paris	2360
+valea seaca		Valea Seacă		RO	04					46.46475	26.88054	Europe/Bucharest	2356
+		Varago		IT	20					45.73726	12.31083	Europe/Rome	2356
+		Vallecorsa		IT	07					41.44351	13.40634	Europe/Rome	2353
+val		Vál		HU	08					47.36264	18.67931	Europe/Budapest	2348
+		Valdilecha		ES	29					40.2953	-3.30233	Europe/Madrid	2347
+vacareni		Văcăreni		RO	37					45.32415	28.19512	Europe/Bucharest	2339
+		Vallon-Pont-d'Arc		FR	84					44.40685	4.39374	Europe/Paris	2337
+		Vadu Izei		RO	25					47.88821	23.93209	Europe/Bucharest	2336
+valea marului		Valea Mărului		RO	18					45.83866	27.69138	Europe/Bucharest	2335
+		Vasse		AU	08					-33.69337	115.2678	Australia/Perth	2325
+varciorog		Vârciorog		RO	05					46.96667	22.3	Europe/Bucharest	2314
+		Vanttila		FI	01					60.18653	24.62054	Europe/Helsinki	2314
+		Vaucouleurs		FR	44					48.60313	5.66659	Europe/Paris	2311
+		Varzi		IT	09					44.82297	9.19762	Europe/Rome	2306
+		Varisto		FI	01					60.26983	24.81751	Europe/Helsinki	2298
+vazquez		Vázquez		PR	123					18.0658	-66.2385	America/Puerto_Rico	2297
+		Valea Mare		RO	39					44.93783	24.23883	Europe/Bucharest	2269
+		Valea Chioarului		RO	25					47.43333	23.48333	Europe/Bucharest	2252
+varosfoeld		Városföld		HU	01					46.81674	19.75668	Europe/Budapest	2248
+vaculesti		Văculeşti		RO	07					47.88333	26.41667	Europe/Bucharest	2247
+valasska bystrice		Valašská Bystřice		CZ	90					49.41507	18.10977	Europe/Prague	2240
+		Valencia del Ventoso		ES	57					38.26667	-6.46667	Europe/Madrid	2235
+		Valencin		FR	84					45.61109	5.02935	Europe/Paris	2234
+		Vale Park		AU	05					-34.88604	138.62714	Australia/Adelaide	2233
+		Varapodio		IT	03					38.31633	15.98347	Europe/Rome	2223
+		Valle de Zaragoza		MX	06					27.45098	-105.80815	America/Chihuahua	2223
+		Valea Vinului		RO	32					47.71667	23.18333	Europe/Bucharest	2221
+		Valle San Francisco		NI	10					12.5248	-86.28872	America/Managua	2219
+		Valdeolmos		ES	29					40.63708	-3.45064	Europe/Madrid	2207
+		Valea Rece		RO	20					46.62082	25.95827	Europe/Bucharest	2205
+		Valtournenche		IT	19					45.87607	7.6243	Europe/Rome	2198
+		Valencia		US	NM					34.7995	-106.7003	America/Denver	2192
+		Vakulenchuk		UA	27					49.94489	28.29576	Europe/Kyiv	2192
+vallee du tir		Vallée du Tir		NC	02					-22.2609	166.44715	Pacific/Noumea	2190
+		Valle di Maddaloni		IT	04					41.07946	14.41788	Europe/Rome	2188
+vadu parului		Vadu Părului		RO	30					44.93132	26.2094	Europe/Bucharest	2187
+varlezi		Vârlezi		RO	18					45.9	27.85	Europe/Bucharest	2185
+		Vauhallan		FR	11					48.73354	2.20277	Europe/Paris	2175
+		Val-de-Meuse		FR	44					48.0	5.5	Europe/Paris	2168
+		Vargem Bonita		BR	15					-20.32667	-46.36611	America/Sao_Paulo	2158
+		Vacenovice		CZ	78					48.9451	17.17404	Europe/Prague	2157
+vaeike-maarja		Väike-Maarja		EE	08					59.12639	26.25	Europe/Tallinn	2155
+		Varzob		TJ	RR					38.77369	68.81776	Asia/Dushanbe	2154
+		Valerianovsk		RU	71					58.7608	59.5596	Asia/Yekaterinburg	2152
+		Valtimo		FI	12					63.66667	28.8	Europe/Helsinki	2140
+		Vailly-sur-Aisne		FR	32					49.40834	3.51631	Europe/Paris	2133
+vailhauques		Vailhauquès		FR	76					43.67204	3.71828	Europe/Paris	2130
+vaclavovice		Václavovice		CZ	85					49.75531	18.3722	Europe/Prague	2125
+		Vad		RO	13					47.2	23.75	Europe/Bucharest	2118
+		Valley		US	NE					41.31278	-96.34614	America/Chicago	2117
+		Valle Hermoso		PH	07					9.7939	124.2365	Asia/Manila	2116
+varfu campului		Vârfu Câmpului		RO	07					47.84566	26.33056	Europe/Bucharest	2115
+valea ciresului		Valea Cireșului		RO	35					44.16699	25.56437	Europe/Bucharest	2108
+vatava		Vătava		RO	27					46.96667	24.76667	Europe/Bucharest	2099
+		Valle di Casies - Gsies		IT	17					46.76833	12.17939	Europe/Rome	2098
+		Vaksince		MK	59					42.20611	21.66306	Europe/Skopje	2095
+		Van Stadensrus		ZA	03					-29.98737	27.0163	Africa/Johannesburg	2090
+varfuri		Vârfuri		RO	16					45.1	25.51667	Europe/Bucharest	2086
+vacszentlaszlo		Vácszentlászló		HU	16					47.574	19.53771	Europe/Budapest	2085
+varadia de mures		Vărădia de Mureş		RO	02					46.01667	22.15	Europe/Bucharest	2082
+		Valle Mosso		IT	12					45.63069	8.14764	Europe/Rome	2079
+		Valea Lupului		RO	23					47.1792	27.49965	Europe/Bucharest	2078
+		Valderrobres		ES	52					40.87209	0.15431	Europe/Madrid	2077
+		Valley Hill		US	NC					35.29845	-82.48318	America/New_York	2070
+		Vasylivka		UA	17					46.60835	30.30578	Europe/Kyiv	2068
+		Valle Lomellina		IT	09					45.15096	8.66957	Europe/Rome	2067
+		Varnville		US	SC					32.85044	-81.07927	America/New_York	2067
+		Varennes-le-Grand		FR	27					46.71868	4.86872	Europe/Paris	2065
+		Vansbro		SE	10					60.50893	14.22458	Europe/Stockholm	2042
+		Varois-et-Chaignot		FR	27					47.35059	5.12838	Europe/Paris	2036
+		Valderas		ES	55					42.0783	-5.44355	Europe/Madrid	2036
+		Vale		RO	20					46.9491	25.37869	Europe/Bucharest	2033
+vamosgyork		Vámosgyörk		HU	11					47.68429	19.92924	Europe/Budapest	2020
+		Varennes-Jarcy		FR	11					48.67914	2.56152	Europe/Paris	2019
+		Vanse		NO	42					58.09812	6.69184	Europe/Oslo	2016
+		Valley View		US	OH					41.38783	-81.60457	America/New_York	2012
+		Valadeces		MX	28					26.23268	-98.67595	America/Monterrey	2009
+		Vanini		BR	23					-28.47833	-51.845	America/Sao_Paulo	2004
+vathylakkos		Vathýlakkos		GR	ESYE12					40.76942	22.7088	Europe/Athens	2002
+		Vado		IT	05					44.31689	11.25851	Europe/Rome	2001
+		Vale de Figueira		PT	18					39.30569	-8.62876	Europe/Lisbon	2000
+		Valendries		NL	03					51.80658	5.73445	Europe/Amsterdam	2000
+		Vallecitos de Zaragoza		MX	12					17.92028	-101.32361	America/Mexico_City	2000
+		Valea Ciorii		RO	22					44.71667	27.56667	Europe/Bucharest	1996
+		Valea Viilor		RO	33					46.08333	24.28333	Europe/Bucharest	1991
+		Varreddes		FR	11					49.00305	2.92788	Europe/Paris	1991
+valle huejucar (fraccionamiento popular) [fraccionamiento]		Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]		MX	01					21.83111	-102.75028	America/Mexico_City	1991
+		Vallecillo		HN	08					14.51667	-87.4	America/Tegucigalpa	1986
+		Valdengo		IT	12					45.56706	8.13832	Europe/Rome	1986
+valea ramnicului		Valea Râmnicului		RO	11					45.36395	27.04197	Europe/Bucharest	1984
+		Vadum		DK	19					57.1179	9.857	Europe/Copenhagen	1978
+vargata		Vărgata		RO	27					46.56667	24.8	Europe/Bucharest	1976
+		Varetz		FR	75					45.19392	1.45063	Europe/Paris	1975
+		Vatan		FR	24					47.07447	1.8101	Europe/Paris	1970
+		Varennes-sur-Loire		FR	52					47.23851	0.05314	Europe/Paris	1954
+varybobi		Varybóbi		GR	ESYE31					38.12723	23.78729	Europe/Athens	1950
+		Valergues		FR	76					43.66819	4.06109	Europe/Paris	1941
+vallee-jonction		Vallée-Jonction		CA	10					46.37441	-70.91881	America/Toronto	1940
+		Van Buren		US	ME					47.15727	-67.9353	America/New_York	1937
+		Van Horn		US	TX					31.04029	-104.83073	America/Chicago	1928
+		Vahto		FI	02					60.6	22.3	Europe/Helsinki	1916
+		Varvarivka		UA	18					49.53797	35.20182	Europe/Kyiv	1912
+		Valdefresno		ES	55					42.59492	-5.49355	Europe/Madrid	1911
+		Valatie		US	NY					42.41342	-73.67317	America/New_York	1911
+		Valldemossa		ES	07					39.71042	2.6223	Europe/Madrid	1910
+valea mare pravat		Valea Mare Pravăț		RO	03					45.29171	25.0925	Europe/Bucharest	1905
+varzea		Várzea		PT	04					41.51512	-8.584	Europe/Lisbon	1904
+		Valenzatico		IT	16					43.8668	10.96497	Europe/Rome	1901
+valea larga		Valea Largă		RO	27					46.62257	24.07758	Europe/Bucharest	1897
+vanjulet		Vânjuleţ		RO	26					44.44111	22.7925	Europe/Bucharest	1894
+vathy		Vathý		GR	ESYE41					37.74692	26.98316	Europe/Athens	1888
+vajszlo		Vajszló		HU	02					45.85957	17.98406	Europe/Budapest	1888
+valcelele		Vâlcelele		RO	11					45.3443	27.34937	Europe/Bucharest	1887
+		Vallfogona de Balaguer		ES	56					41.75211	0.81385	Europe/Madrid	1884
+valuja		Valūjā		IR	35					36.78273	53.17994	Asia/Tehran	1882
+varghis		Vârghiş		RO	15					46.13333	25.53333	Europe/Bucharest	1876
+vardo		Vardø		NO	05					70.37048	31.11066	Europe/Oslo	1875
+		Valdeganga		ES	54					39.13514	-1.67703	Europe/Madrid	1871
+		Valya Kuzmyna		UA	03					48.18459	26.01781	Europe/Kyiv	1864
+		Valleyview		CA	01					55.06673	-117.28585	America/Edmonton	1863
+		Vao		NC	02					-22.66645	167.49627	Pacific/Noumea	1862
+valea lunga alba romania		Valea Lungă Alba Romania		RO	01					46.12592	24.04541	Europe/Bucharest	1858
+		Vallefiorita		IT	03					38.77638	16.461	Europe/Rome	1849
+		Varna		IT	17					46.73901	11.63749	Europe/Rome	1848
+		Van Vleck		US	TX					29.01775	-95.8894	America/Chicago	1844
+		Varzo		IT	12					46.20736	8.25267	Europe/Rome	1839
+		Vale		US	OR					43.98211	-117.23823	America/Boise	1833
+		Vanadjou		KM	02					-11.6075	43.27611	Indian/Comoro	1830
+vartop		Vârtop		RO	17					44.20682	23.34869	Europe/Bucharest	1818
+varteju		Vârteju		RO	43					44.35606	25.99183	Europe/Bucharest	1818
+vasian		Vasīān		IR	23					33.49083	48.04917	Asia/Tehran	1817
+valcele		Vâlcele		RO	11					45.08692	26.63353	Europe/Bucharest	1811
+		Valvasone		IT	06					45.99331	12.86659	Europe/Rome	1802
+		Vagen		DE	02					47.8741	11.88446	Europe/Berlin	1792
+		Varnell		US	GA					34.90119	-84.97383	America/New_York	1790
+valea seaca		Valea Seacă		RO	23					47.29219	26.66876	Europe/Bucharest	1782
+		Val-Meer		BE	VLG					50.78715	5.59557	Europe/Brussels	1776
+		Vamos Tamaulipas		MX	28					25.98667	-98.22167	America/Matamoros	1774
+varnavas		Varnávas		GR	ESYE31					38.22358	23.92307	Europe/Athens	1771
+		Vachendorf		DE	02					47.84256	12.60606	Europe/Berlin	1770
+		Valle Santa		IT	07					41.94532	12.31971	Europe/Rome	1763
+		Vallata		IT	04					41.04019	15.25383	Europe/Rome	1760
+		Valleymount		IE	L					53.10389	-6.55361	Europe/Dublin	1756
+valea viseului		Valea Vișeului		RO	25					47.91203	24.15842	Europe/Bucharest	1754
+		Vallon-en-Sully		FR	84					46.53629	2.60804	Europe/Paris	1754
+		Vampula		FI	04					61.01667	22.7	Europe/Helsinki	1743
+		Vale Palmarejo		CV	14					14.92185	-23.54512	Atlantic/Cape_Verde	1743
+		Vassy		FR	28					48.85381	-0.67485	Europe/Paris	1734
+		Vaas		FR	52					47.66895	0.31168	Europe/Paris	1725
+		Van Wyksvlei		ZA	08					-30.35101	21.82498	Africa/Johannesburg	1721
+varayneh		Varāyneh		IR	09					34.0786	48.40527	Asia/Tehran	1719
+		Vajont		IT	06					46.14534	12.69647	Europe/Rome	1715
+		Varin		KH	24					13.86886	103.82987	Asia/Phnom_Penh	1684
+		Valdestillas		ES	55					41.47697	-4.77116	Europe/Madrid	1683
+		Valley View		US	PA					40.64592	-76.53913	America/New_York	1683
+		Valea Teilor		RO	37					45.1115	28.48801	Europe/Bucharest	1679
+		Vare Chiquichuca		MX	15					19.35699	-100.19556	America/Mexico_City	1675
+		Valbandon		HR	04					44.91879	13.81344	Europe/Zagreb	1675
+		Valdaora di Mezzo		IT	17					46.76027	12.02951	Europe/Rome	1668
+		Vanak		IR	28					31.5274	51.32551	Asia/Tehran	1665
+		Vassilies		GR	ESYE43					35.27064	25.13783	Europe/Athens	1662
+varazdin breg		Varaždin Breg		HR	16					46.23227	16.38454	Europe/Zagreb	1661
+		Valburg		NL	03					51.91167	5.79028	Europe/Amsterdam	1660
+		Valle Vista		US	AZ					35.41088	-113.86271	America/Phoenix	1659
+		Vanambouani		KM	02					-11.61139	43.25306	Indian/Comoro	1654
+		Valea Leurzii		RO	16					45.16186	25.48533	Europe/Bucharest	1647
+		Vallinoja		FI	01					60.36554	25.07371	Europe/Helsinki	1643
+		Vars		FR	75					45.76207	0.12402	Europe/Paris	1634
+val-d'isere		Val-d'Isère		FR	84					45.45142	6.97455	Europe/Paris	1632
+varaklani		Varakļāni		LV	E1					56.60826	26.75377	Europe/Riga	1619
+		Valle Verde		MX	16					19.4725	-100.35528	America/Mexico_City	1617
+		Vasiutyntsi		UA	01					49.4504	32.46419	Europe/Kyiv	1616
+		Vasles		FR	75					46.57569	-0.02519	Europe/Paris	1615
+		Vafs		IR	34					34.84846	49.38273	Asia/Tehran	1607
+varazdinske toplice		Varaždinske Toplice		HR	16					46.20917	16.41917	Europe/Zagreb	1606
+		Vacon		FR	44					48.66865	5.60024	Europe/Paris	1594
+		Vallermosa		IT	14					39.36389	8.79556	Europe/Rome	1593
+		Valencia de Cerro Gordo		MX	11					20.6012	-101.08165	America/Mexico_City	1591
+		Vang		NO	34					61.12529	8.5729	Europe/Oslo	1587
+		Valla		SE	07					63.55	13.8	Europe/Stockholm	1584
+vaennaesby		Vännäsby		SE	23					63.91564	19.82438	Europe/Stockholm	1581
+		Valdefuentes		ES	57					39.27433	-6.12183	Europe/Madrid	1572
+		Valera Fratta		IT	09					45.25717	9.33615	Europe/Rome	1563
+		Vaudry		FR	28					48.8413	-0.85309	Europe/Paris	1559
+		Valframbert		FR	28					48.46465	0.10828	Europe/Paris	1551
+		Varna		RS	SE					44.67914	19.6515	Europe/Belgrade	1549
+vadu soresti		Vadu Sorești		RO	11					45.315	26.87748	Europe/Bucharest	1547
+vauchretien		Vauchrétien		FR	52					47.33234	-0.47678	Europe/Paris	1534
+		Valfabbrica		IT	18					43.15784	12.60202	Europe/Rome	1534
+		Vaglio Basilicata		IT	02					40.66643	15.91434	Europe/Rome	1534
+valea seaca		Valea Seacă		RO	28					47.13944	26.29956	Europe/Bucharest	1530
+vadu motilor		Vadu Moţilor		RO	01					46.4	22.96667	Europe/Bucharest	1523
+		Valyava		UA	03					48.43491	25.84069	Europe/Kyiv	1521
+valeni		Văleni		RO	25					47.78559	24.01625	Europe/Bucharest	1513
+		Vance		US	AL					33.17428	-87.23361	America/Chicago	1513
+valea macrisului		Valea Măcrișului		RO	22					44.74379	26.83015	Europe/Bucharest	1512
+		Valle Luz		MX	12					18.1292	-100.34026	America/Mexico_City	1509
+vartoapele de sus		Vârtoapele de Sus		RO	35					44.19182	25.20025	Europe/Bucharest	1507
+		Varser		AM	04					40.55548	44.90832	Asia/Yerevan	1499
+		Valfenera		IT	12					44.90175	7.96433	Europe/Rome	1499
+		Valea Grecului		RO	38					46.71985	28.10123	Europe/Bucharest	1496
+vathy		Vathý		GR	ESYE31					37.7642	23.48011	Europe/Athens	1495
+varsag		Vărşag		RO	20					46.51667	25.35	Europe/Bucharest	1493
+vagamo		Vågåmo		NO	34					61.87505	9.09671	Europe/Oslo	1487
+		Valle de San Juan		CO	28					4.19869	-75.11733	America/Bogota	1486
+		Valla		SE	18					59.01667	16.38333	Europe/Stockholm	1485
+varadia		Vărădia		RO	12					45.07833	21.54694	Europe/Bucharest	1483
+vanatorii mari		Vânătorii Mari		RO	42					44.48898	25.54548	Europe/Bucharest	1482
+		Vampolieri		IT	15					37.57417	15.16019	Europe/Rome	1481
+		Valle de los Girasoles [Fraccionamiento]		MX	14					20.42667	-103.19889	America/Mexico_City	1478
+		Valdice		CZ	82					50.45501	15.38488	Europe/Prague	1474
+		Varzy		FR	27					47.3581	3.38619	Europe/Paris	1473
+		Valle de la Serena		ES	57					38.7101	-5.79847	Europe/Madrid	1472
+		Vaadhoo		MV	35					0.22668	73.27262	Indian/Maldives	1471
+		Vana-Antsla		EE	21					57.86611	26.53222	Europe/Tallinn	1468
+		Valganna		IT	09					45.90228	8.82333	Europe/Rome	1462
+		Valdice		CZ	83					50.5835	15.41248	Europe/Prague	1459
+valea stramba		Valea Strâmbă		RO	20					46.69429	25.59956	Europe/Bucharest	1457
+		Vartykivtsi		UA	03					48.43426	26.79316	Europe/Kyiv	1457
+		Valea lui Ion		RO	04					46.7035	26.62499	Europe/Bucharest	1452
+		Varbo		CI	92					9.43787	-2.8309	Africa/Abidjan	1451
+		Valdepolo		ES	55					42.57686	-5.22513	Europe/Madrid	1451
+		Vaie		IT	12					45.10234	7.28941	Europe/Rome	1450
+		Vanceburg		US	KY					38.59924	-83.3188	America/New_York	1448
+		Vall'Alta		IT	09					45.76116	9.8264	Europe/Rome	1436
+		Vaitogi		AS	050					-14.35259	-170.73796	Pacific/Pago_Pago	1436
+valcelele		Vâlcelele		RO	41					44.38834	27.15022	Europe/Bucharest	1434
+valle del rio		Valle del Río		MX	12					16.97676	-99.93567	America/Mexico_City	1432
+valea lunga ogrea		Valea Lungă Ogrea		RO	16					45.05978	25.59024	Europe/Bucharest	1430
+varatec		Văratec		RO	34					47.63988	26.40312	Europe/Bucharest	1428
+		Vallmoll		ES	56					41.24311	1.249	Europe/Madrid	1415
+		Valladolid		MX	01					22.02111	-102.315	America/Mexico_City	1411
+		Vattholma		SE	21					60.01667	17.73333	Europe/Stockholm	1410
+		Varano De' Melegari		IT	05					44.68806	10.01148	Europe/Rome	1408
+varbila		Vărbila		RO	30					45.04654	26.19691	Europe/Bucharest	1407
+		Valle di Vado		IT	08					44.26183	8.41397	Europe/Rome	1401
+		Valsinni		IT	02					40.17098	16.44388	Europe/Rome	1400
+		Valle di Cadore		IT	20					46.41806	12.33431	Europe/Rome	1394
+		Valmadonna		IT	12					44.97444	8.61146	Europe/Rome	1394
+		Vallarsa		IT	17					45.7828	11.11788	Europe/Rome	1393
+vasiliki		Vasilikí		GR	ESYE14					39.63984	21.70448	Europe/Athens	1388
+		Valenzuela		ES	51					37.7756	-4.22038	Europe/Madrid	1387
+vallieres		Vallières		FR	84					45.90043	5.93863	Europe/Paris	1378
+		Vasylivka		UA	03					48.52652	27.47376	Europe/Kyiv	1372
+valverde de jucar		Valverde de Júcar		ES	54					39.71866	-2.22135	Europe/Madrid	1372
+		Vacov		CZ	79					49.13686	13.72911	Europe/Prague	1372
+valisoara		Vălişoara		RO	21					46.045	22.821	Europe/Bucharest	1369
+		Varrel		DE	06					52.6215	8.7331	Europe/Berlin	1368
+		Valady		FR	76					44.45633	2.42746	Europe/Paris	1361
+		Valff		FR	44					48.4214	7.52058	Europe/Paris	1354
+vaerttoe		Värttö		FI	17					65.01816	25.51738	Europe/Helsinki	1354
+		Vallbona		ES	56					41.46341	2.18417	Europe/Madrid	1348
+		Valloire		FR	84					45.16542	6.42998	Europe/Paris	1346
+		Vanhakartano		FI	01					60.25936	24.73649	Europe/Helsinki	1345
+vali'asr		Valī‘aşr		IR	07					29.25894	52.66925	Asia/Tehran	1344
+		Vaulx-lez-Tournai		BE	WAL					50.59406	3.42954	Europe/Brussels	1343
+valenii de mures		Vălenii de Mureș		RO	27					46.89274	24.79793	Europe/Bucharest	1341
+valea canepii		Valea Cânepii		RO	08					45.07504	27.80232	Europe/Bucharest	1340
+varale		Varalé		CI	92					9.6588	-3.27959	Africa/Abidjan	1337
+		Vadue		IT	03					39.2806	16.22875	Europe/Rome	1336
+		Vank		AZ	26					40.05275	46.54419	Asia/Baku	1335
+valea seaca		Valea Seacă		RO	32					48.0808	23.16489	Europe/Bucharest	1335
+		Valla Beach		AU	02					-30.59259	153.01131	Australia/Sydney	1335
+vagur		Vágur		FO	SU					61.47324	-6.81185	Atlantic/Faroe	1333
+		Vay		FR	52					47.55459	-1.70172	Europe/Paris	1333
+		Vasilyevka		UA	11					45.13938	34.72291	Europe/Simferopol	1331
+valasska polanka		Valašská Polanka		CZ	90					49.26215	17.99667	Europe/Prague	1328
+		Valea Arini		RO	28					47.12694	26.29377	Europe/Bucharest	1326
+vaestra hagen		Västra Hagen		SE	06					57.42444	11.93583	Europe/Stockholm	1319
+		Vaale		DE	10					54.0	9.38333	Europe/Berlin	1318
+vadan		Vādān		IR	26					35.59548	52.14538	Asia/Tehran	1305
+vanatori		Vânători		RO	23					47.23333	27.53333	Europe/Bucharest	1304
+		Valea Borcutului		RO	06					47.37483	24.65293	Europe/Bucharest	1304
+vallabregues		Vallabrègues		FR	76					43.85307	4.62662	Europe/Paris	1304
+vanlujeq		Vānlūjeq		IR	33					38.4506	45.5266	Asia/Tehran	1302
+		Valdetorres		ES	57					38.91542	-6.06765	Europe/Madrid	1301
+		Vallonga		IT	20					45.27248	12.0786	Europe/Rome	1298
+		Vardaman		US	MS					33.87567	-89.17729	America/Chicago	1297
+		Valence-d'Albigeois		FR	76					44.01957	2.40425	Europe/Paris	1295
+vaeggerlose		Væggerløse		DK	20					54.71242	11.92545	Europe/Copenhagen	1292
+varasti		Vărăști		RO	41					44.21244	26.97188	Europe/Bucharest	1289
+		Valmondois		FR	11					49.0973	2.18996	Europe/Paris	1289
+		Valle San Bartolomeo		IT	12					44.95017	8.6404	Europe/Rome	1288
+valcani		Vălcani		RO	36					46.00357	20.39865	Europe/Bucharest	1279
+valea parului		Valea Părului		RO	11					45.36374	26.77706	Europe/Bucharest	1276
+		Valea Arinilor		RO	04					46.49793	26.50918	Europe/Bucharest	1276
+vadu rosca		Vadu Roșca		RO	40					45.63864	27.45716	Europe/Bucharest	1276
+		Valros		FR	76					43.4201	3.36603	Europe/Paris	1276
+		Vatutine		UA	07					49.77898	35.96902	Europe/Kyiv	1273
+valcele		Vâlcele		RO	04					46.29801	26.60005	Europe/Bucharest	1272
+		Valstrona		IT	12					45.90767	8.34322	Europe/Rome	1270
+		Vayrac		FR	76					44.95312	1.70327	Europe/Paris	1269
+vari		Vári		GR	ESYE42					37.39859	24.94904	Europe/Athens	1266
+		Vanha-Nuuksio-Nupuri		FI	01					60.24084	24.59855	Europe/Helsinki	1266
+		Valmeyer		US	IL					38.30561	-90.27651	America/Chicago	1263
+valeni		Văleni		RO	28					46.90291	26.38945	Europe/Bucharest	1259
+		Valea Merilor		RO	29					44.47169	24.65611	Europe/Bucharest	1259
+		Vaulnaveys-le-Bas		FR	84					45.1002	5.82532	Europe/Paris	1258
+		Valduggia		IT	12					45.72722	8.3273	Europe/Rome	1257
+valea tarsei		Valea Târsei		RO	30					45.17711	25.63323	Europe/Bucharest	1256
+		Valdecaballeros		ES	57					39.24289	-5.19	Europe/Madrid	1251
+		Valdottavo		IT	16					43.94187	10.48115	Europe/Rome	1248
+		Vanand		AM	03					40.10307	43.81506	Asia/Yerevan	1234
+		Valea Dacilor		RO	14					44.19495	28.31776	Europe/Bucharest	1231
+		Vasyliv		UA	03					48.6058	25.84324	Europe/Kyiv	1229
+		Varengeville-sur-Mer		FR	28					49.90475	0.99479	Europe/Paris	1224
+		Vauxhall		CA	01					50.06678	-112.11853	America/Edmonton	1222
+		Vasylivka		UA	17					45.52175	29.16316	Europe/Kyiv	1220
+		Varrains		FR	52					47.22184	-0.06403	Europe/Paris	1220
+		Valliquerville		FR	28					49.61385	0.68703	Europe/Paris	1208
+		Valley Heights		AU	02					-33.7	150.58333	Australia/Sydney	1207
+		Varen		CH	VS					46.3186	7.60743	Europe/Zurich	1203
+		Valle de Santa Ana		ES	57					38.36637	-6.7886	Europe/Madrid	1200
+valeshabad		Vāleshābād		IR	37					36.86227	54.62596	Asia/Tehran	1199
+valence-sur-baise		Valence-sur-Baïse		FR	76					43.88222	0.38108	Europe/Paris	1196
+vanaton		Vanáton		GR	ESYE22					37.79446	20.85188	Europe/Athens	1191
+		Valgatara		IT	20					45.53467	10.91191	Europe/Rome	1186
+vapenna		Vápenná		CZ	84					50.28338	17.09762	Europe/Prague	1181
+vanatori		Vânători		RO	02					46.62456	21.67332	Europe/Bucharest	1180
+		Vance		BE	WAL					49.67163	5.66571	Europe/Brussels	1177
+		Valley Mills		US	TX					31.65933	-97.47224	America/Chicago	1177
+valle de risco		Valle de Riscó		PA	01					9.23118	-82.42969	America/Panama	1171
+vanatori		Vânători		RO	23					47.3598	26.76423	Europe/Bucharest	1164
+		Vatouo		CI	78					7.08063	-8.11344	Africa/Abidjan	1164
+valea sosii		Valea Șoșii		RO	04					46.4618	26.54992	Europe/Bucharest	1162
+		Valsad INA		IN	09					20.62284	72.97095	Asia/Kolkata	1162
+		Vacquiers		FR	76					43.77667	1.48127	Europe/Paris	1161
+		Vanyarc		HU	14					47.82572	19.45266	Europe/Budapest	1161
+		Valley Falls		US	KS					39.34333	-95.46025	America/Chicago	1157
+		Valea Mare		RO	15					45.76267	26.012	Europe/Bucharest	1156
+vaehaeheikkilae		Vähäheikkilä		FI	02					60.43389	22.25694	Europe/Helsinki	1153
+		Vapleu		CI	78					6.82515	-8.26864	Africa/Abidjan	1151
+		Vallio Terme		IT	09					45.60979	10.39737	Europe/Rome	1148
+		Vander		US	NC					35.03211	-78.79474	America/New_York	1146
+		Val di Cava		IT	16					43.63832	10.64896	Europe/Rome	1146
+valer		Våler		NO	34					60.67122	11.83477	Europe/Oslo	1145
+		Vailoatai		AS	050					-14.3534	-170.7808	Pacific/Pago_Pago	1144
+		Valli		IT	20					45.22342	12.1899	Europe/Rome	1143
+		Van Meter		US	IA					41.53193	-93.95412	America/Chicago	1142
+		Vaugrigneuse		FR	11					48.60263	2.12218	Europe/Paris	1141
+		Vardanashen		AM	03					40.05242	44.19014	Asia/Yerevan	1138
+valdemarpils		Valdemārpils		LV	28					57.37068	22.59188	Europe/Riga	1135
+		Vacqueyras		FR	93					44.13835	4.98332	Europe/Paris	1135
+		Vandiver		US	AL					33.47066	-86.51332	America/Chicago	1135
+vareia		Vareiá		GR	ESYE41					39.07941	26.57777	Europe/Athens	1133
+		Vaulx-Vraucourt		FR	32					50.1491	2.9083	Europe/Paris	1133
+		Valea Izvoarelor		RO	27					46.43855	24.37597	Europe/Bucharest	1130
+vadurele		Vădurele		RO	28					46.72958	26.57173	Europe/Bucharest	1127
+		Varmahang		IR	16					34.79521	46.88557	Asia/Tehran	1125
+valle de vazquez		Valle de Vázquez		MX	17					18.52983	-99.0691	America/Mexico_City	1125
+		Vasselay		FR	24					47.15686	2.38963	Europe/Paris	1124
+		Valea Popii		RO	03					45.09253	25.0224	Europe/Bucharest	1123
+valverde de merida		Valverde de Mérida		ES	57					38.91122	-6.21999	Europe/Madrid	1123
+		Valea Dulce		RO	30					45.11428	26.20787	Europe/Bucharest	1119
+		Vaiges		FR	52					48.04062	-0.47549	Europe/Paris	1119
+valle de juarez		Valle de Juárez		MX	19					25.63778	-100.15833	America/Monterrey	1119
+		Vaudelnay		FR	52					47.13744	-0.20443	Europe/Paris	1117
+		Vampolieri l		IT	15					37.56903	15.15247	Europe/Rome	1115
+varciorova		Vârciorova		RO	12					45.3271	22.35208	Europe/Bucharest	1112
+		Vazzano		IT	03					38.63288	16.248	Europe/Rome	1106
+		Vaux-en-Bugey		FR	84					45.92671	5.35141	Europe/Paris	1105
+vamvakou		Vamvakoú		GR	ESYE14					39.33708	22.41983	Europe/Athens	1104
+		Vaccheria		IT	12					44.727	8.04295	Europe/Rome	1104
+valtero		Valteró		GR	ESYE12					41.17927	23.32022	Europe/Athens	1102
+valle de angeles		Valle de Ángeles		HN	04					14.49921	-87.63989	America/Tegucigalpa	1101
+		Valderrueda		ES	55					42.81558	-4.94731	Europe/Madrid	1100
+		Vallejo (Porvenir Vallejo)		MX	25					25.88278	-109.07361	America/Mazatlan	1098
+valcele		Vâlcele		RO	29					44.28263	24.54376	Europe/Bucharest	1097
+		Valthe		NL	01					52.84583	6.89444	Europe/Amsterdam	1095
+		Valdeflores		MX	20					16.76635	-96.82403	America/Mexico_City	1094
+varnita		Varnița		RO	30					44.80679	25.9453	Europe/Bucharest	1092
+		Valleraugue		FR	76					44.08128	3.64195	Europe/Paris	1092
+		Vakulyntsi		UA	18					49.62992	34.61114	Europe/Kyiv	1090
+		Valdevimbre		ES	55					42.41959	-5.61975	Europe/Madrid	1089
+		Valeryanivka		UA	05					47.63871	37.38117	Europe/Kyiv	1088
+valia		Vālia		IN	09					21.57076	73.16019	Asia/Kolkata	1084
+		Vahagni		AM	06					40.90698	44.60873	Asia/Yerevan	1081
+		Van Lear		US	KY					37.77121	-82.75794	America/New_York	1079
+vasad		Vășad		RO	05					47.5186	22.2566	Europe/Bucharest	1078
+vaire		Vairé		FR	52					46.60315	-1.75585	Europe/Paris	1071
+valeni-podgoria		Văleni-Podgoria		RO	03					44.85755	24.9893	Europe/Bucharest	1069
+		Valje		SE	27					56.06279	14.54388	Europe/Stockholm	1067
+vaquerias		Vaquerías		MX	14					21.76831	-101.65385	America/Mexico_City	1067
+valcelele de sus		Vâlcelele de Sus		RO	29					44.28461	24.55821	Europe/Bucharest	1062
+		Vardablur		AM	06					40.97083	44.50889	Asia/Yerevan	1062
+vadurele		Vădurele		RO	28					46.93319	26.25074	Europe/Bucharest	1061
+vas'kovo		Vas’kovo		RU	06					64.4122	40.4639	Europe/Moscow	1057
+valea parului		Valea Părului		RO	35					43.91727	25.46589	Europe/Bucharest	1056
+		Valemount		CA	02					52.83329	-119.2525	America/Vancouver	1052
+		Vacchereccia		IT	16					43.56099	11.50131	Europe/Rome	1049
+vaida-camaras		Vaida-Cămăraș		RO	13					46.82823	23.94724	Europe/Bucharest	1044
+vasil'sursk		Vasil’sursk		RU	51					56.13139	46.016	Europe/Moscow	1038
+varvasaina		Varvásaina		GR	ESYE23					37.67106	21.49886	Europe/Athens	1032
+		Valea Cucului		RO	30					45.06525	26.22793	Europe/Bucharest	1030
+		Vaccarizzo Albanese		IT	03					39.5854	16.43289	Europe/Rome	1030
+		Vaux-et-Borset		BE	WAL					50.61385	5.23438	Europe/Brussels	1028
+valea bolvasnita		Valea Bolvașnița		RO	12					44.94602	22.39019	Europe/Bucharest	1018
+		Vaida		EE	01					59.28546	24.97897	Europe/Tallinn	1016
+varzeqan		Varzeqān		IR	33					37.6715	47.4023	Asia/Tehran	1015
+		Vado de San Pedro		MX	18					21.94722	-105.18	America/Mazatlan	1015
+varbo		Varbó		HU	04					48.1632	20.6218	Europe/Budapest	1013
+		Valea Mare		RO	19					45.11263	23.08004	Europe/Bucharest	1010
+		Valea Ierii		RO	13					46.65	23.35	Europe/Bucharest	1010
+		Vaumoise		FR	32					49.23525	2.98077	Europe/Paris	1008
+valenii somcutei		Vălenii Șomcutei		RO	25					47.47291	23.45138	Europe/Bucharest	1007
+		Vals Platz		CH	GR					46.61647	9.18025	Europe/Zurich	1006
+		Varennes-Saint-Sauveur		FR	27					46.48226	5.24349	Europe/Paris	1005
+		Valle Agricola		IT	04					41.42477	14.25584	Europe/Rome	971
+		Valstagna		IT	20					45.85108	11.66642	Europe/Rome	970
+		Val Masino		IT	09					46.21519	9.63804	Europe/Rome	963
+valiug		Văliug		RO	12					45.23333	22.03333	Europe/Bucharest	953
+vadu sapat		Vadu Săpat		RO	30					45.03973	26.387	Europe/Bucharest	932
+		Valli del Pasubio		IT	20					45.7403	11.26354	Europe/Rome	927
+		Vaprio D'Agogna		IT	12					45.60322	8.55402	Europe/Rome	901
+		Vauda Canavese Superiore		IT	12					45.27947	7.61945	Europe/Rome	899
+		Vaglia		IT	16					43.9107	11.27997	Europe/Rome	885
+		Vattaro		IT	17					45.99388	11.21792	Europe/Rome	868
+		Valdemanco		ES	29					40.87039	-3.65873	Europe/Madrid	840
+		Van Buren		US	MO					36.99561	-91.01457	America/Chicago	834
+		Vatican City		VA						41.90268	12.45414	Europe/Vatican	829
+		Vallelado		ES	55					41.40436	-4.42662	Europe/Madrid	826
+valeni		Văleni		RO	28					47.03104	26.68846	Europe/Bucharest	825
+		Valgioie		IT	12					45.064	7.34927	Europe/Rome	824
+vama buzaului		Vama Buzăului		RO	09					45.59668	25.99359	Europe/Bucharest	812
+		Valencia del Mombuey		ES	57					38.24243	-7.11965	Europe/Madrid	808
+		Valdeavero		ES	29					40.6298	-3.33001	Europe/Madrid	790
+		Valenzuela de Calatrava		ES	54					38.85254	-3.7721	Europe/Madrid	788
+vaestanfjaerd		Västanfjärd		FI	02					60.05	22.68333	Europe/Helsinki	783
+		Vandoies di Sotto		IT	17					46.816	11.72183	Europe/Rome	780
+		Vallebona		IT	08					43.8122	7.66535	Europe/Rome	779
+		Valdemaqueda		ES	29					40.51201	-4.29722	Europe/Madrid	775
+		Valdeobispo		ES	57					40.08297	-6.24757	Europe/Madrid	774
+		Valverde de Llerena		ES	57					38.21667	-5.81667	Europe/Madrid	770
+		Valva		IT	04					40.73871	15.26805	Europe/Rome	769
+		Vailoa		WS	08					-13.75551	-172.30698	Pacific/Apia	769
+		Varenna		IT	09					46.01078	9.28465	Europe/Rome	764
+		Vallo Torinese		IT	12					45.22355	7.49632	Europe/Rome	748
+valor		Válor		ES	51					36.99618	-3.08287	Europe/Madrid	743
+		Valdealgorfa		ES	52					40.99066	-0.03433	Europe/Madrid	731
+		Valdeverdeja		ES	54					39.79635	-5.24544	Europe/Madrid	721
+		Valmacca		IT	12					45.10101	8.58382	Europe/Rome	717
+		Vachi		RU	17					42.07381	47.21474	Europe/Moscow	714
+		Valtopina		IT	18					43.05674	12.75307	Europe/Rome	714
+		Varisella		IT	12					45.20835	7.48381	Europe/Rome	713
+		Valencia de las Torres		ES	57					38.40518	-6.00403	Europe/Madrid	711
+		Varmo		IT	06					45.8863	12.99005	Europe/Rome	709
+		Valverde de la Vera		ES	57					40.12268	-5.49541	Europe/Madrid	706
+		Valoria la Buena		ES	55					41.79966	-4.53055	Europe/Madrid	674
+		Val de San Lorenzo		ES	55					42.41819	-6.12391	Europe/Madrid	659
+		Vallesaccarda		IT	04					41.06312	15.25205	Europe/Rome	650
+		Valdaracete		ES	29					40.2077	-3.19101	Europe/Madrid	630
+		Vara de Rey		ES	54					39.42595	-2.29404	Europe/Madrid	629
+		Valverde del Majano		ES	55					40.95689	-4.23468	Europe/Madrid	586
+		Valdeaveruelo		ES	54					40.63473	-3.31367	Europe/Madrid	570
+		Valderrey		ES	55					42.39408	-6.02151	Europe/Madrid	567
+		Valfloriana		IT	17					46.24971	11.34308	Europe/Rome	567
+		Vallada Agordina		IT	20					46.36442	11.93399	Europe/Rome	556
+		Valdelosa		ES	55					41.17157	-5.7839	Europe/Madrid	547
+		Valzemola		IT	08					44.36393	8.17376	Europe/Rome	547
+valea sarii		Valea Sării		RO	40					45.87686	26.79873	Europe/Bucharest	545
+		Vals		AT	07					47.04507	11.53281	Europe/Vienna	532
+		Varese Ligure		IT	08					44.37687	9.59372	Europe/Rome	525
+		Valdelacasa de Tajo		ES	57					39.72588	-5.28296	Europe/Madrid	500
+		Valdieri		IT	12					44.27763	7.39763	Europe/Rome	500
+		Valbuena de Duero		ES	55					41.64323	-4.29271	Europe/Madrid	497
+		Varsi		IT	05					44.66274	9.84879	Europe/Rome	492
+		Vastogirardi		IT	11					41.7746	14.25844	Europe/Rome	488
+		Vas		IT	20					45.93804	11.93579	Europe/Rome	487
+		Valea Salciei		RO	11					45.49622	26.82361	Europe/Bucharest	458
+		Vallelonga		IT	03					38.64742	16.29659	Europe/Rome	455
+		Valero		ES	55					40.53533	-5.94307	Europe/Madrid	448
+		Valle de Matamoros		ES	57					38.37889	-6.80371	Europe/Madrid	446
+valdepielago		Valdepiélago		ES	55					42.86895	-5.39763	Europe/Madrid	431
+vaerska		Värska		EE	21					57.95806	27.63806	Europe/Tallinn	414
+		Valjunquera		ES	52					40.9525	0.02575	Europe/Madrid	414
+valdepielagos		Valdepiélagos		ES	29					40.75842	-3.46163	Europe/Madrid	414
+		Vadocondes		ES	55					41.63925	-3.57378	Europe/Madrid	412
+vardoe		Vårdö		AX	213					60.25	20.38333	Europe/Mariehamn	411
+		Vallemaio		IT	07					41.36628	13.80839	Europe/Rome	409
+		Valle Salimbene		IT	09					45.17196	9.23445	Europe/Rome	400
+		Valdecarros		ES	55					40.77007	-5.42219	Europe/Madrid	397
+		Valpelline		IT	19					45.82486	7.3255	Europe/Rome	385
+valdefuentes del paramo		Valdefuentes del Páramo		ES	55					42.3237	-5.83097	Europe/Madrid	377
+		Valgrana		IT	12					44.41181	7.38068	Europe/Rome	375
+		Vassena		IT	09					45.92998	9.28399	Europe/Rome	359
+		Valdina		IT	15					38.19351	15.3698	Europe/Rome	356
+		Vallerotonda		IT	07					41.55135	13.91372	Europe/Rome	354
+vadillo de la guarena		Vadillo de la Guareña		ES	55					41.28242	-5.353	Europe/Madrid	351
+valea lunga-cricov		Valea Lungă-Cricov		RO	16					45.06528	25.58793	Europe/Bucharest	348
+		Vall de Ebo		ES	60					38.80561	-0.1589	Europe/Madrid	346
+valverde de alcala		Valverde de Alcalá		ES	29					40.41667	-3.29631	Europe/Madrid	346
+		Valgoglio		IT	09					45.97489	9.91355	Europe/Rome	345
+		Valdeltormo		ES	52					40.98716	0.08342	Europe/Madrid	344
+		Valcabado		ES	55					41.54863	-5.74916	Europe/Madrid	337
+		Valseca		ES	55					40.99933	-4.17514	Europe/Madrid	327
+		Vacri		IT	01					42.29764	14.22901	Europe/Rome	327
+		Valverde de Burguillos		ES	57					38.3271	-6.53648	Europe/Madrid	325
+		Valdelacasa		ES	55					40.50631	-5.76354	Europe/Madrid	317
+		Valdastillas		ES	57					40.13293	-5.87932	Europe/Madrid	317
+		Vallepietra		IT	07					41.92552	13.23127	Europe/Rome	306
+valdefuentes de sangusin		Valdefuentes de Sangusín		ES	55					40.46578	-5.83286	Europe/Madrid	297
+valverdon		Valverdón		ES	55					41.04691	-5.76955	Europe/Madrid	294
+		Valle		NO	42					59.21259	7.53559	Europe/Oslo	289
+		Valvestino		IT	09					45.76069	10.59547	Europe/Rome	287
+		Valle dell'Angelo		IT	04					40.34381	15.36846	Europe/Rome	278
+		Valdeolivas		ES	54					40.506	-2.44532	Europe/Madrid	268
+		Valle del Rosario		MX	06					27.31929	-106.29525	America/Chihuahua	263
+		Vall de Almonacid		ES	60					39.9	-0.45	Europe/Madrid	261
+		Valle Castellana		IT	01					42.73614	13.49709	Europe/Rome	254
+		Vallanzengo		IT	12					45.60327	8.15042	Europe/Rome	250
+		Valdemaluque		ES	55					41.67377	-3.04643	Europe/Madrid	244
+		Vanzone		IT	12					45.97785	8.10826	Europe/Rome	241
+		Valdemorales		ES	57					39.20588	-6.06622	Europe/Madrid	239
+		Vallinfreda		IT	07					42.08485	12.99595	Europe/Rome	239
+		Valentino		IT	12					45.15558	8.09391	Europe/Rome	224
+		Valdeavellano de Tera		ES	55					41.94229	-2.57634	Europe/Madrid	222
+		Valbona		ES	52					40.22877	-0.81079	Europe/Madrid	220
+		Valdenebro de los Valles		ES	55					41.8569	-4.97005	Europe/Madrid	219
+		Vasia		IT	08					43.93268	7.95389	Europe/Rome	216
+		Valda		IT	17					46.20721	11.26488	Europe/Rome	214
+		Valdesamario		ES	55					42.72094	-5.95104	Europe/Madrid	211
+		Valverde-Enrique		ES	55					42.30459	-5.2999	Europe/Madrid	208
+valdehuncar		Valdehúncar		ES	57					39.83659	-5.52307	Europe/Madrid	207
+		Valnegra		IT	09					45.94909	9.68935	Europe/Rome	207
+valdecanas de tajo		Valdecañas de Tajo		ES	57					39.75919	-5.61951	Europe/Madrid	205
+		Valdunquillo		ES	55					42.04232	-5.31339	Europe/Madrid	204
+		Vallerriquito		PA	07					7.62227	-80.31656	America/Panama	196
+		Valdescorriel		ES	55					42.02233	-5.50998	Europe/Madrid	191
+		Valeggio		IT	09					45.15065	8.86132	Europe/Rome	191
+		Vallanca		ES	60					40.06667	-1.33333	Europe/Madrid	190
+		Valsalabroso		ES	55					41.10962	-6.50269	Europe/Madrid	189
+valdepenas de la sierra		Valdepeñas de la Sierra		ES	54					40.90562	-3.38414	Europe/Madrid	187
+		Valdorros		ES	55					42.17232	-3.70938	Europe/Madrid	182
+		Val Rezzo		IT	09					46.07268	9.11183	Europe/Rome	182
+		Valsavarenche		IT	19					45.59186	7.21	Europe/Rome	180
+		Valdezate		ES	55					41.60231	-3.93045	Europe/Madrid	178
+		Valle Rico		PA	07					7.62011	-80.35076	America/Panama	178
+		Valderrodrigo		ES	55					41.06524	-6.50878	Europe/Madrid	173
+		Valdemoro-Sierra		ES	54					40.1	-1.76667	Europe/Madrid	168
+		Valpalmas		ES	52					42.15821	-0.85481	Europe/Madrid	166
+		Valloriate		IT	12					44.33763	7.37393	Europe/Rome	166
+vallesa de la guarena		Vallesa de la Guareña		ES	55					41.13532	-5.32611	Europe/Madrid	161
+		Valtiendas		ES	55					41.47851	-3.91766	Europe/Madrid	157
+valganon		Valgañón		ES	27					42.31782	-3.06725	Europe/Madrid	156
+		Vaglio Serra		IT	12					44.79635	8.33894	Europe/Rome	151
+		Valdenebro		ES	55					41.57167	-2.96424	Europe/Madrid	149
+		Valdelinares		ES	52					40.39114	-0.60593	Europe/Madrid	149
+		Vallecillo		ES	55					42.35604	-5.21088	Europe/Madrid	145
+		Valle de Tabladillo		ES	55					41.36304	-3.83966	Europe/Madrid	144
+		Vadillo		ES	55					41.79111	-3.00845	Europe/Madrid	136
+		Valleve		IT	09					46.02819	9.74375	Europe/Rome	129
+		Vacone		IT	07					42.381	12.64504	Europe/Rome	128
+		Valverdejo		ES	54					39.61667	-2.01667	Europe/Madrid	124
+		Valdeande		ES	55					41.83302	-3.52792	Europe/Madrid	123
+		Valverde de Campos		ES	55					41.8351	-5.03674	Europe/Madrid	120
+		Vadillo de la Sierra		ES	55					40.60634	-5.12506	Europe/Madrid	119
+		Valtorres		ES	52					41.29855	-1.7408	Europe/Madrid	117
+		Valtorta		IT	09					45.97685	9.53478	Europe/Rome	117
+		Vallclara		ES	56					41.37958	0.98342	Europe/Madrid	114
+		Valle de Cerrato		ES	55					41.88045	-4.36243	Europe/Madrid	112
+		Valderrodilla		ES	55					41.56346	-2.80777	Europe/Madrid	111
+		Valdearcos de la Vega		ES	55					41.6426	-4.04845	Europe/Madrid	110
+		Varco Sabino		IT	07					42.24016	13.02052	Europe/Rome	110
+		Valdehijaderos		ES	55					40.41916	-5.84792	Europe/Madrid	108
+		Valdelageve		ES	55					40.36949	-5.99078	Europe/Madrid	106
+		Valdeavellano		ES	54					40.6656	-2.96977	Europe/Madrid	104
+valluercanes		Valluércanes		ES	55					42.5722	-3.12113	Europe/Madrid	103
+		Vaiatu		EE	08					59.35556	25.99528	Europe/Tallinn	102
+		Valverde de los Arroyos		ES	54					41.1293	-3.23333	Europe/Madrid	102
+		Valmadrid		ES	52					41.44351	-0.88482	Europe/Madrid	102
+		Valdunciel		ES	55					41.08544	-5.67217	Europe/Madrid	102
+		Valle San Nicolao		IT	12					45.60706	8.14102	Europe/Rome	101
+		Valles de Palenzuela		ES	55					42.12019	-4.0775	Europe/Madrid	100
+		Valdemora		ES	55					42.19541	-5.42747	Europe/Madrid	96
+		Valdemeca		ES	54					40.22367	-1.74358	Europe/Madrid	96
+valles		Vallés		ES	60					38.98518	-0.55696	Europe/Madrid	95
+valfermoso de tajuna		Valfermoso de Tajuña		ES	54					40.61902	-2.95407	Europe/Madrid	93
+		Valdefinjas		ES	55					41.45172	-5.45232	Europe/Madrid	90
+		Valdearenas		ES	54					40.80939	-2.99218	Europe/Madrid	89
+		Valdecasa		ES	55					40.65931	-5.01183	Europe/Madrid	88
+		Valfarta		ES	52					41.55726	-0.13304	Europe/Madrid	86
+		Vallibona		ES	60					40.603	0.04642	Europe/Madrid	84
+		Valdeolmillos		ES	55					42.04123	-4.40015	Europe/Madrid	84
+val de san martin		Val de San Martín		ES	52					41.05787	-1.44934	Europe/Madrid	83
+		Valdemorillo de la Sierra		ES	54					40.03333	-1.78333	Europe/Madrid	79
+		Valdelcubo		ES	54					41.22637	-2.67588	Europe/Madrid	78
+valleruela de sepulveda		Valleruela de Sepúlveda		ES	55					41.18794	-3.77277	Europe/Madrid	70
+vallejera de riofrio		Vallejera de Riofrío		ES	55					40.4091	-5.71943	Europe/Madrid	70
+		Valbuena de Pisuerga		ES	55					42.14584	-4.2401	Europe/Madrid	66
+		Valle e Castello		IT	10					43.0374	13.08742	Europe/Rome	66
+		Valsalobre		ES	54					40.61742	-2.09297	Europe/Madrid	65
+		Valleruela de Pedraza		ES	55					41.17937	-3.80717	Europe/Madrid	65
+		Valverde de Valdelacasa		ES	55					40.48155	-5.78145	Europe/Madrid	64
+		Valdeprados		ES	55					40.81766	-4.25734	Europe/Madrid	64
+		Valdegrudas		ES	54					40.71125	-3.01209	Europe/Madrid	63
+		Vallarta de Bureba		ES	55					42.58864	-3.20457	Europe/Madrid	60
+valderrabano		Valderrábano		ES	55					42.60674	-4.65584	Europe/Madrid	60
+		Valdehorna		ES	52					41.07275	-1.42376	Europe/Madrid	49
+		Valdeconcha		ES	54					40.45643	-2.87663	Europe/Madrid	49
+		Valgrisenche		IT	19					45.63036	7.064	Europe/Rome	49
+		Valdecuenca		ES	52					40.29776	-1.40829	Europe/Madrid	48
+		Valdemierque		ES	55					40.82176	-5.58225	Europe/Madrid	47
+		Valderrebollo		ES	54					40.81035	-2.72887	Europe/Madrid	46
+		Valhermoso de la Fuente		ES	54					39.56667	-2.01667	Europe/Madrid	44
+		Vadena		IT	17					46.41361	11.30498	Europe/Rome	44
+		Valhermoso		ES	54					40.7859	-1.96121	Europe/Madrid	43
+		Valprato Soana		IT	12					45.52166	7.54948	Europe/Rome	42
+		Vallecupa		IT	01					42.25366	13.57467	Europe/Rome	42
+		Valmala		ES	55					42.3059	-3.25456	Europe/Madrid	32
+		Valtajeros		ES	55					41.93808	-2.22289	Europe/Madrid	28
+		Valdevacas de Montejo		ES	55					41.52068	-3.63571	Europe/Madrid	28
+		Valdarachas		ES	54					40.5171	-3.12652	Europe/Madrid	28
+		Valacloche		ES	52					40.19092	-1.09134	Europe/Madrid	26
+		Valdesotos		ES	54					40.95546	-3.32542	Europe/Madrid	23
+		Valdeprado		ES	55					41.93768	-2.10915	Europe/Madrid	21
+valtablado del rio		Valtablado del Río		ES	54					40.7142	-2.40225	Europe/Madrid	20
+		Valdelagua del Cerro		ES	55					41.88825	-2.11538	Europe/Madrid	15
+		Valmala		IT	12					44.54423	7.34603	Europe/Rome	12
+		Valdemadera		ES	27					41.98408	-2.07403	Europe/Madrid	10
+vainode		Vaiņode		LV	DN					56.41848	21.85405	Europe/Riga	0
+		Varygino		RU	60					56.76268	28.53495	Europe/Moscow	0
+varvoru de jos		Vârvoru de Jos		RO	17					44.24415	23.6079	Europe/Bucharest	0
+vartescoiu		Vârteşcoiu		RO	40					45.73333	27.08333	Europe/Bucharest	0
+varsolt		Vârşolţ		RO	31					47.2	22.93333	Europe/Bucharest	0
+valcanesti		Vâlcăneşti		RO	30					45.11667	25.93333	Europe/Bucharest	0
+		Vasylkivtsi		UA	22					49.09188	26.07698	Europe/Kyiv	0
+		Varkovychi		UA	19					50.4761	25.97057	Europe/Kyiv	0
+		Vakulove		UA	04					47.89834	33.9333	Europe/Kyiv	0
+		Varvarin		RS	SE					43.72397	21.3624	Europe/Belgrade	0
+		Vargashi		RU	40					55.37564	65.81072	Asia/Yekaterinburg	0
+van quan		Văn Quan		VN	20					21.86516	106.53925	Asia/Bangkok	0
+van gia		Vạn Giã		VN	56					12.69203	109.22069	Asia/Ho_Chi_Minh	0
+van gjinh		Vân Đình		VN	01					20.73514	105.77236	Asia/Bangkok	0
+van gjien		Văn Điển		VN	01					20.9463	105.845	Asia/Bangkok	0
+van canh		Vân Canh		VN	52					13.61945	108.99805	Asia/Ho_Chi_Minh	0
+		Valladolid		PH	06					10.4616	122.8245	Asia/Manila	0
+		Valencia		PH	07					9.2815	123.2455	Asia/Manila	0
+		Vandeikya		NG	26					6.78481	9.06799	Africa/Lagos	0
+valle de abdalagis		Valle de Abdalagís		ES	51					36.93207	-4.68257	Europe/Madrid	0
+		Valderrubio		ES	51					37.23378	-3.82005	Europe/Madrid	0
+		Valdemanco del Esteras		ES	54					38.93858	-4.8292	Europe/Madrid	0
+		Valdelarco		ES	51					37.94877	-6.68202	Europe/Madrid	0
+valenca		Valença		PT	20					42.03104	-8.64595	Europe/Lisbon	0
+		Vallromanes		ES	56					41.53333	2.3	Europe/Madrid	0
+		Vallfogona de Riucorb		ES	56					41.5628	1.23691	Europe/Madrid	0
+		Vallcebre		ES	56					42.20347	1.81815	Europe/Madrid	0
+		Vallbona de les Monges		ES	56					41.52631	1.08872	Europe/Madrid	0
+		Vaqarr		AL	50					41.29917	19.74417	Europe/Tirane	0
+valbone		Valbonë		AL	47					42.45139	19.89167	Europe/Tirane	0
+vau i dejes		Vau i Dejës		AL	49					42.01	19.62472	Europe/Tirane	0
+		Valladolid		EC	20					-4.55137	-79.13199	America/Guayaquil	0
+		Valle de La Virgen		EC	10					-1.7405	-80.19562	America/Guayaquil	0
+		Valle Grande		AR	10					-23.47604	-64.94822	America/Argentina/Jujuy	0
+		Vall de Gallinera		ES	60					38.82313	-0.2417	Europe/Madrid	0
+valderoy		Valderøy		NO	08					62.5007	6.13472	Europe/Oslo	0
+vagaholmen		Vågaholmen		NO	09					66.71367	13.28711	Europe/Oslo	0
+		Vallenar		CL	05					-28.51576	-70.25551	America/Santiago	0
+		Varta		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.0868	81.58988	Asia/Kathmandu	0
+		Valle Hermoso		EC	26					-0.08726	-79.27944	America/Guayaquil	0
+van ha		Vạn Hà		VN	38					19.88659	105.67879	Asia/Bangkok	0
+van giang		Văn Giang		VN	33					20.94301	105.93119	Asia/Bangkok	0
+		Valle de Las Minas		PA	02					8.66405	-82.22196	America/Panama	0
+		Varin		KH	24					13.79322	103.76085	Asia/Phnom_Penh	0
+		Valeyres-sous-Montagny		CH	VD					46.79859	6.61094	Europe/Zurich	0
+		Valdivia		CO	02					7.16433	-75.43906	America/Bogota	0
+		Vacas Galindo		EC	11					0.30417	-78.56715	America/Guayaquil	0
+		Valdez		EC	09					0.98407	-78.89426	America/Guayaquil	0

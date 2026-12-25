@@ -1,0 +1,32 @@
+		Qom		IR	39					34.6401	50.8764	Asia/Tehran	900000
+		Qods		IR	26					35.7214	51.109	Asia/Tehran	309605
+qo'qon		Qo‘qon		UZ	03					40.52861	70.9425	Asia/Tashkent	259700
+		Qonce		ZA	05					-32.88076	27.39377	Africa/Johannesburg	93072
+		Qorveh		IR	16					35.1664	47.80564	Asia/Tehran	87953
+		Qoryooley		SO	14					1.78784	44.52999	Africa/Mogadishu	51720
+		Qorof		ET	52					6.58222	46.43333	Africa/Addis_Ababa	37080
+		Qorasuv		UZ	01					40.72782	72.88577	Asia/Tashkent	33000
+qo`rg`ontepa		Qo‘rg‘ontepa		UZ	01					40.73192	72.76177	Asia/Tashkent	25861
+qo'shko'pir		Qo’shko’pir		UZ	05					41.53275	60.34698	Asia/Samarkand	17800
+		Qormi		MT	43					35.87601	14.472	Europe/Malta	16801
+		Qobustan		AZ	09					40.08238	49.41205	Asia/Baku	13398
+qorqi-ye sofla		Qorqī-ye Soflá		IR	42					36.39276	59.67332	Asia/Tehran	11952
+		Qongkur		CN	13					48.12222	87.1125	Asia/Urumqi	11850
+		Qoroq		IR	35					36.59053	53.05488	Asia/Tehran	10704
+qorveh-ye dargazin		Qorveh-ye Dargazīn		IR	09					35.30954	49.10023	Asia/Tehran	9540
+		Qorovulbozor		UZ	02					39.50056	64.79361	Asia/Samarkand	9200
+qotbabad		Qoţbābād		IR	07					28.64124	53.63835	Asia/Tehran	7476
+		Qoroq		IR	37					36.88998	54.71254	Asia/Tehran	6701
+		Qogham		KZ	10					42.82774	68.28074	Asia/Almaty	2276
+qorqori		Qorqorī		IR	04					31.2675	61.715	Asia/Tehran	1329
+qoruq		Qorūq		IR	08					37.82863	48.95782	Asia/Tehran	1223
+		Qozonketkan		UZ	09					43.01907	59.36425	Asia/Samarkand	0
+		Qobda		KZ	04					50.14928	55.66889	Asia/Aqtobe	0
+qo`ng`irot shahri		Qo‘ng‘irot Shahri		UZ	09					43.05207	58.84596	Asia/Samarkand	0
+qorako`l shahri		Qorako‘l Shahri		UZ	02					39.50699	63.84884	Asia/Samarkand	0
+		Qorovulbozor Shahri		UZ	02					39.50308	64.81142	Asia/Samarkand	0
+		Qorashina		UZ	08					38.34185	66.56342	Asia/Samarkand	0
+qorao`zak		Qorao‘zak		UZ	09					43.02207	60.01701	Asia/Samarkand	0
+		Qorghalzhyn		KZ	03					50.58371	70.0189	Asia/Almaty	0
+		Qorovul		UZ	05					41.55384	60.58232	Asia/Samarkand	0
+qo'shrabod		Qo’shrabod		UZ	10					40.25363	66.68849	Asia/Samarkand	0

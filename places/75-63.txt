@@ -1,0 +1,73 @@
+		Uccle		BE	BRU					50.80225	4.33943	Europe/Brussels	82929
+		Ucu Seles		AO	06					-11.41237	14.30663	Africa/Luanda	47421
+ucua		Úcua		AO	19					-8.65157	14.15653	Africa/Luanda	41654
+uchqurghon shahri		Uchqŭrghon Shahri		UZ	06					41.11371	72.07915	Asia/Tashkent	40000
+		Uchaly		RU	08					54.35806	59.43611	Asia/Yekaterinburg	37788
+		Uchkuduk		UZ	02					41.05	62.78333	Asia/Samarkand	26800
+		Ucuma		AO	08					-12.96121	15.05958	Africa/Luanda	21809
+		Uckfield		GB	ENG					50.96948	0.09589	Europe/London	18452
+		Uchiza		PE	22					-8.45917	-76.46333	America/Lima	17742
+		UC Irvine		US	CA					33.63967	-117.84164	America/Los_Angeles	15807
+		Uchiko		JP	05					33.54993	132.6471	Asia/Tokyo	15322
+		Uchkeken		RU	27					43.94508	42.51652	Europe/Moscow	15118
+		Uch-Korgon		KG	09					40.22881	72.05924	Asia/Bishkek	14708
+		Uchoa		BR	27					-20.95278	-49.17472	America/Sao_Paulo	10394
+		Uckange		FR	44					49.30304	6.1492	Europe/Paris	7385
+		Uchkulan		RU	27					43.45705	42.09643	Europe/Moscow	5000
+		Uchte		DE	06					52.50016	8.90913	Europe/Berlin	4892
+		Ucacha		AR	05					-33.03175	-63.50667	America/Argentina/Cordoba	4747
+uchtelhausen		Üchtelhausen		DE	02					50.09184	10.26861	Europe/Berlin	4073
+		Uchaud		FR	76					43.75725	4.26948	Europe/Paris	3559
+		Uchkent		RU	17					43.11427	47.08255	Europe/Moscow	3380
+		Uckerath		DE	07					50.73015	7.36921	Europe/Berlin	3367
+ucu		Ucú		MX	31					21.03193	-89.74617	America/Merida	2601
+		Ucareo		MX	16					19.89796	-100.68572	America/Mexico_City	2284
+		Ucea de Sus		RO	09					45.75189	24.68082	Europe/Bucharest	2069
+		Ucluelet		CA	02					48.94153	-125.54635	America/Vancouver	2066
+		Uceda		ES	54					40.83944	-3.4604	Europe/Madrid	1763
+		Uchunju Zobujug		AZ	18					39.57066	47.38902	Asia/Baku	1700
+		Uchaux		FR	93					44.21667	4.8	Europe/Paris	1576
+		Ucrainca		MD	67					46.43229	29.27548	Europe/Chisinau	1559
+		Ucum		MX	23					18.50258	-88.51836	America/Cancun	1495
+		Uchtspringe		DE	14					52.5394	11.59834	Europe/Berlin	1487
+uch tappeh-ye kord		Ūch Tappeh-ye Kord		IR	01					37.03542	46.0499	Asia/Tehran	1433
+		Uci		MX	31					21.12682	-89.26827	America/Merida	1224
+		Ucon		US	ID					43.5963	-111.96386	America/Boise	1132
+		Ucgoz		TR	02					37.64029	37.96559	Europe/Istanbul	1086
+uciechow		Uciechów		PL	72					50.75487	16.68175	Europe/Warsaw	1017
+		Ucria		IT	15					38.04624	14.88087	Europe/Rome	940
+		Ucea de Jos		RO	09					45.7841	24.67097	Europe/Bucharest	889
+		Uco		PE	02					-9.18831	-76.92848	America/Lima	833
+ucles		Uclés		ES	54					39.97938	-2.86143	Europe/Madrid	276
+		Ucero		ES	55					41.71685	-3.05154	Europe/Madrid	97
+uchtepa qishlog'i		Uchtepa Qishlog’i		UZ	15					40.20447	67.90396	Asia/Samarkand	0
+uchko`prik		Uchko‘prik		UZ	03					40.54222	71.06083	Asia/Tashkent	0
+		Uchquduq Shahri		UZ	07					42.15001	63.55221	Asia/Samarkand	0
+		Ucuncha		PE	13					-7.13333	-77.88333	America/Lima	0
+		Uchumarca		PE	13					-7.04703	-77.80564	America/Lima	0
+		Uchumayo		PE	04					-16.42508	-71.67215	America/Lima	0
+		Uchaldhungi		NP	7	Dadeldhura	डडेल्धुरा	Sudurpashchim Pradesh	सुदूरपश्चिम	29.09451	80.47953	Asia/Kathmandu	0
+		Uchapatar		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.21223	81.11525	Asia/Kathmandu	0
+		Uchanimbu		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	27.88805	82.44052	Asia/Kathmandu	0
+		Uchakot		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.67055	80.49603	Asia/Kathmandu	0
+		Uchkot		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.67223	80.50164	Asia/Kathmandu	0
+		Uchakot		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.27422	80.78769	Asia/Kathmandu	0
+		Uchcha Arun		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.43426	81.05613	Asia/Kathmandu	0
+		Uchhapathar		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.86379	80.86116	Asia/Kathmandu	0
+		Uchaka		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.18842	83.3829	Asia/Kathmandu	0
+		Uchhap		NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.20434	81.50941	Asia/Kathmandu	0
+		Uchadihawa		NP	5	Kapilbastu	कपिलवस्तु	Lumbini Province	लुम्बिनी	27.59164	83.16141	Asia/Kathmandu	0
+		Uchalne		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	29.04178	81.20858	Asia/Kathmandu	0
+		Uchami		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.53025	83.44761	Asia/Kathmandu	0
+		Uchidihawa		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.69498	83.35555	Asia/Kathmandu	0
+		Uchaldhunga		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.29541	85.57031	Asia/Kathmandu	0
+		Uchawa  Japharpurwa		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.0176	81.69963	Asia/Kathmandu	0
+		Uchalnedhunga		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.84109	87.02134	Asia/Kathmandu	0
+		Uchchemasaha		NP	5	Banke	बाँके	Lumbini Province	लुम्बिनी	28.05837	81.70039	Asia/Kathmandu	0
+		Uchidih		NP	2	Bara	बारा	Madhesh	मधेश	26.96851	84.93834	Asia/Kathmandu	0
+		Uchidi		NP	2	Bara	बारा	Madhesh	मधेश	27.11201	85.05194	Asia/Kathmandu	0
+		Uchidih		NP	2	Bara	बारा	Madhesh	मधेश	26.90414	85.13986	Asia/Kathmandu	0
+uch-terek		Üch-Terek		KG	03					41.76222	73.20033	Asia/Bishkek	0
+		Ucuma		AO	08					-12.85083	15.06429	Africa/Luanda	0
+uchidih		Ūchiḍih		NP	2	Rautahat	रौतहट	Madhesh	मधेश	26.95489	85.26059	Asia/Kathmandu	0
+uchakatol		Ŭchakāṭol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	26.9962	85.45226	Asia/Kathmandu	0

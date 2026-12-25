@@ -1,0 +1,5 @@
+		Lviv		UA	15					49.83826	24.02324	Europe/Kyiv	986000
+		Lvea Leu		KH	02					12.34494	105.28478	Asia/Phnom_Penh	6688
+		Lvea		KH	24					13.48462	103.71438	Asia/Phnom_Penh	2570
+		Lvove		UA	08					46.7939	33.15471	Europe/Kyiv	2565
+		Lvea Sa		KH	07					11.45521	105.18987	Asia/Phnom_Penh	1849

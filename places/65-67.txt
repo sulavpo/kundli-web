@@ -1,0 +1,104 @@
+		Eger		HU	11					47.90265	20.37329	Europe/Budapest	53876
+		Egypt Lake-Leto		US	FL					28.01769	-82.50619	America/New_York	35282
+		Egra		IN	28					21.89947	87.53794	Asia/Kolkata	32832
+		Egham		GB	ENG					51.43158	-0.55239	Europe/London	29663
+		Eglinton East		CA	08					43.73917	-79.24576	America/Toronto	22776
+		Eggenberg		AT	06					47.07	15.39871	Europe/Vienna	20511
+egkomi		Égkomi		CY	01					35.16272	33.88322	Asia/Famagusta	20502
+		Egbe		NG	41					8.21896	5.50757	Africa/Lagos	17612
+egirdir		Eğirdir		TR	33					37.87462	30.85042	Europe/Istanbul	16891
+		Eggenstein-Leopoldshafen		DE	01					49.09006	8.39879	Europe/Berlin	15189
+		Eggertsville		US	NY					42.96339	-78.80392	America/New_York	15019
+eghezee		Éghezée		BE	WAL					50.59076	4.91175	Europe/Brussels	14352
+		Eggenfelden		DE	02					48.40509	12.75752	Europe/Berlin	12860
+		Egarkunr		IN	38					23.75098	86.76943	Asia/Kolkata	11829
+		Egota		JP	40					35.72552	139.66516	Asia/Tokyo	11547
+		Egersund		NO	14					58.45133	5.9997	Europe/Oslo	11433
+		Egelsbach		DE	05					49.96792	8.66341	Europe/Berlin	9645
+		Egg		CH	ZH					47.29976	8.69032	Europe/Zurich	8829
+		Egekent		TR	35					38.505	27.064	Europe/Istanbul	8107
+		Egestorf		DE	06					52.28568	9.51676	Europe/Berlin	7959
+eguilles		Éguilles		FR	93					43.56867	5.35575	Europe/Paris	7480
+		Eglin Village		US	FL					30.46298	-86.5394	America/Chicago	7000
+		Eggolsheim		DE	02					49.76961	11.05701	Europe/Berlin	6313
+		Egremont		GB	ENG					54.47941	-3.52756	Europe/London	6222
+		Eggesin		DE	12					53.6783	14.08533	Europe/Berlin	5598
+		Egyek		HU	10					47.63333	20.9	Europe/Budapest	5573
+egletons		Égletons		FR	75					45.40637	2.04518	Europe/Paris	5316
+egly		Égly		FR	11					48.57828	2.22417	Europe/Paris	5259
+		Egling		DE	02					47.92316	11.50517	Europe/Berlin	5061
+		Egiztobe		CN	13					47.85938	87.00466	Asia/Urumqi	4960
+egil		Eğil		TR	21					38.25748	40.07435	Europe/Istanbul	4820
+		Eggendorf		AT	03					47.85809	16.32182	Europe/Vienna	4794
+		Egg Harbor City		US	NJ					39.52873	-74.64794	America/New_York	4239
+		Egnach		CH	TG					47.54268	9.38048	Europe/Zurich	4179
+		Egeln		DE	14					51.94384	11.43265	Europe/Berlin	4119
+		Eging		DE	02					48.46328	12.18957	Europe/Berlin	3876
+		Eglinton		GB	NIR					55.01667	-7.18333	Europe/London	3818
+egindikol		Egindiköl		KZ	03					51.05227	69.47511	Asia/Almaty	3751
+		Egna		IT	17					46.31777	11.27337	Europe/Rome	3474
+		Egmond aan den Hoef		NL	07					52.62333	4.65278	Europe/Amsterdam	3360
+		Egenhofen		DE	02					48.28333	11.16667	Europe/Berlin	3252
+		Eggenburg		AT	03					48.63892	15.81903	Europe/Vienna	3096
+		Eguia		PH	01					15.9065	119.8858	Asia/Manila	3033
+		Eglise Catholique, Centrale GIKO		RW	15					-1.93653	29.8061	Africa/Kigali	3000
+		Egerkingen		CH	SO					47.31957	7.78424	Europe/Zurich	2923
+eggstatt		Eggstätt		DE	02					47.92698	12.37919	Europe/Berlin	2809
+egana		Egaña		PH	06					10.7472	122.00984	Asia/Manila	2723
+		Egmond-Binnen		NL	07					52.59583	4.65556	Europe/Amsterdam	2700
+		Eggebek		DE	10					54.61667	9.36667	Europe/Berlin	2622
+egilsstadir		Egilsstaðir		IS	38					65.26687	-14.39485	Atlantic/Reykjavik	2572
+		Eggiwil		CH	BE					46.87575	7.79567	Europe/Zurich	2559
+		Egmond aan Zee		NL	07					52.6204	4.62705	Europe/Amsterdam	2505
+		Egestorf		DE	06					53.193	10.063	Europe/Berlin	2451
+		Egglham		DE	02					48.52902	13.05402	Europe/Berlin	2439
+		Egg		AT	08					47.43154	9.89762	Europe/Vienna	2422
+		Egtved		DK	21					55.61613	9.30763	Europe/Copenhagen	2408
+		Egypt		US	PA					40.6801	-75.52991	America/New_York	2391
+		Egling		DE	02					48.18626	10.97669	Europe/Berlin	2278
+		Eglin Air Force Base		US	FL					30.45907	-86.55026	America/Chicago	2274
+		Egvekinot		RU	15					66.32321	-179.11838	Asia/Anadyr	2248
+		Eglinton		AU	02					-33.37731	149.54654	Australia/Sydney	2234
+		Eggersriet		CH	SG					47.44202	9.46901	Europe/Zurich	2209
+		Egloffstein		DE	02					49.70182	11.25749	Europe/Berlin	2105
+		Egenhausen		DE	01					48.56667	8.61667	Europe/Berlin	2025
+egreville		Égreville		FR	11					48.17606	2.87278	Europe/Paris	2020
+		Egmating		DE	02					48.00405	11.79528	Europe/Berlin	2008
+egerszalok		Egerszalók		HU	11					47.86667	20.33333	Europe/Budapest	1981
+		Eggersdorf bei Graz		AT	06					47.12338	15.60084	Europe/Vienna	1808
+eggermuhlen		Eggermühlen		DE	06					52.56931	7.81842	Europe/Berlin	1792
+		Eggingen		DE	01					47.7	8.4	Europe/Berlin	1774
+		Eglofs		DE	01					47.66251	9.93118	Europe/Berlin	1771
+		Eglinton		AU	08					-31.58677	115.68878	Australia/Perth	1614
+		Egem		BE	VLG					51.01531	3.25853	Europe/Brussels	1577
+		Eguisheim		FR	44					48.0428	7.30617	Europe/Paris	1543
+		Egahlou		DJ	04					12.12484	42.93739	Africa/Djibouti	1512
+		Eglington A		ZA	07					-24.65698	31.36365	Africa/Johannesburg	1457
+		Egipto		MX	05					17.26207	-91.9715	America/Mexico_City	1419
+		Egliswil		CH	AG					47.34922	8.18553	Europe/Zurich	1401
+eguzon-chantome		Éguzon-Chantôme		FR	24					46.45	1.58333	Europe/Paris	1362
+		Eggenthal		DE	02					47.91667	10.51667	Europe/Berlin	1299
+		Egglkofen		DE	02					48.4	12.45	Europe/Berlin	1279
+egercili		Eğercili		TR	55					41.235	36.57389	Europe/Istanbul	1254
+		Eggersdorf		DE	14					51.97621	11.70971	Europe/Berlin	1224
+		Eggendorf		AT	03					48.1313	15.6196	Europe/Vienna	1191
+		Egg		DE	02					48.08714	10.28495	Europe/Berlin	1167
+egrice		Eğrice		TR	46					37.36183	37.33152	Europe/Istanbul	1156
+		Eganville		CA	08					45.53341	-77.09945	America/Toronto	1149
+egebaek		Egebæk		DK	21					55.2823	8.72721	Europe/Copenhagen	1129
+		Egchel		NL	05					51.31417	5.97222	Europe/Amsterdam	1115
+		Eglington B		ZA	07					-24.67424	31.31677	Africa/Johannesburg	1054
+egriselles-le-bocage		Égriselles-le-Bocage		FR	27					48.12103	3.18233	Europe/Paris	1001
+egerci		Eğerci		TR	85					41.09922	31.81739	Europe/Istanbul	673
+		Eggern		AT	03					48.90829	15.14877	Europe/Vienna	477
+		Eg-Uur		MN	13					50.10944	101.57528	Asia/Ulaanbaatar	0
+		Eg		MN	11					48.68333	110.18333	Asia/Ulaanbaatar	0
+		Egbeda		NG	32					7.3772	4.04975	Africa/Lagos	0
+		Eggleston		GB	ENG					54.60916	-2.00312	Europe/London	0
+		Egito Praia		AO	01					-11.9623	13.76438	Africa/Luanda	0
+		Egarmage		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.75849	80.64328	Asia/Kathmandu	0
+		Egharkilo		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.97282	84.56868	Asia/Kathmandu	0
+		Egharasaya		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.31543	84.06444	Asia/Kathmandu	0
+		Eghara Nambartol		NP	2	Mahottari	महोत्तरी	Madhesh	मधेश	26.97318	85.75483	Asia/Kathmandu	0
+		Egharaghare		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.78256	86.93097	Asia/Kathmandu	0
+		Egbema		NG	28					5.54435	6.7609	Africa/Lagos	0

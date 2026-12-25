@@ -1,0 +1,234 @@
+jyvaeskylae		Jyväskylä		FI	13					62.24147	25.72088	Europe/Helsinki	148744
+		Jyllinge		DK	20					55.75295	12.10315	Europe/Copenhagen	10920
+		Jyderup		DK	20					55.83689	11.55333	Europe/Copenhagen	4207
+		Jyderup		DK	20					55.66399	11.42029	Europe/Copenhagen	4207
+		Jyamire		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	26.95141	87.11977	Asia/Kathmandu	0
+		Jyamire		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.61976	84.54949	Asia/Kathmandu	0
+		Jyamirechok		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.6154	84.55171	Asia/Kathmandu	0
+		Jyamire		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.62111	84.55328	Asia/Kathmandu	0
+		Jyamire		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.61819	84.55672	Asia/Kathmandu	0
+		Jyotinagar		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.61702	84.26727	Asia/Kathmandu	0
+		Jyandala		NP	3	Chitwan	चितवन	Bagmati Province	बागमती	27.75783	84.63405	Asia/Kathmandu	0
+		Jyamire		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.72741	81.67793	Asia/Kathmandu	0
+		Jyamire  Takura		NP	6	Dailekh	दैलेख	Karnali Pradesh	कर्णाली	28.7254	81.66684	Asia/Kathmandu	0
+		Jyamire		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.1255	82.45319	Asia/Kathmandu	0
+		Jyamire		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.13156	82.44556	Asia/Kathmandu	0
+		Jyamire		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.12943	82.45306	Asia/Kathmandu	0
+		Jyamire		NP	5	Dang	दाङ	Lumbini Province	लुम्बिनी	28.03813	82.57006	Asia/Kathmandu	0
+		Jyaktee		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	30.1357	80.8843	Asia/Kathmandu	0
+		Jyamir		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.78492	80.5461	Asia/Kathmandu	0
+		Jyamire		NP	5	Arghakhanchi	अर्घाखाँची	Lumbini Province	लुम्बिनी	27.87657	83.23141	Asia/Kathmandu	0
+		Jyamirechaur		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76846	84.95597	Asia/Kathmandu	0
+		Jyamidanda		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.71415	85.04688	Asia/Kathmandu	0
+		Jyamireswara		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.96556	84.77451	Asia/Kathmandu	0
+		Jyamire		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76949	85.21638	Asia/Kathmandu	0
+		Jyamire Bhanjyang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.76386	84.86606	Asia/Kathmandu	0
+		Jyamireswara		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.89382	84.81248	Asia/Kathmandu	0
+		Jyamire		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.89086	84.86815	Asia/Kathmandu	0
+		Jyamire Bhanjyang		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.93966	84.85993	Asia/Kathmandu	0
+		Jysmirewara		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.87477	84.82959	Asia/Kathmandu	0
+		Jyamire		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.94247	87.18325	Asia/Kathmandu	0
+		Jyamire		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.87788	87.36541	Asia/Kathmandu	0
+		Jyamire		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.13135	87.27217	Asia/Kathmandu	0
+		Jyamire		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	27.12453	87.27623	Asia/Kathmandu	0
+		Jyamire		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.89651	86.24829	Asia/Kathmandu	0
+		Jyantipur		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.7508	86.24149	Asia/Kathmandu	0
+		Jyamire		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.64699	86.14692	Asia/Kathmandu	0
+		Jyamire		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.72224	86.1035	Asia/Kathmandu	0
+		Jyamire		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.51787	86.08517	Asia/Kathmandu	0
+		Jyamirbot		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.60123	86.05664	Asia/Kathmandu	0
+		Jyatuli		NP	3	Dolakha	दोलखा	Bagmati Province	बागमती	27.7358	86.20828	Asia/Kathmandu	0
+		Jyamjom Bhanjyang		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.23955	83.40722	Asia/Kathmandu	0
+		Jyunebasta		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.1167	80.80212	Asia/Kathmandu	0
+		Jyamtola		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.05735	81.00762	Asia/Kathmandu	0
+		Jyadul-Simaltar		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.9724	84.72419	Asia/Kathmandu	0
+		Jyadulchhabise		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.97371	84.70895	Asia/Kathmandu	0
+		Jyamirghat		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.80363	84.7138	Asia/Kathmandu	0
+		Jyamire		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	27.91694	84.55783	Asia/Kathmandu	0
+		Jyamire		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.01045	84.60253	Asia/Kathmandu	0
+		Jyanwa		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.15527	84.68452	Asia/Kathmandu	0
+		Jyula		NP	6	Humla	हुम्ला	Karnali Pradesh	कर्णाली	29.9617	81.83927	Asia/Kathmandu	0
+		Jyula		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.63998	82.12761	Asia/Kathmandu	0
+		Jyula		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.72592	82.02597	Asia/Kathmandu	0
+		Jyatara		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.87011	82.00917	Asia/Kathmandu	0
+		Jyamire		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.74876	82.20973	Asia/Kathmandu	0
+		Jyamire		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.72449	82.24718	Asia/Kathmandu	0
+		Jyamire		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.75429	82.20937	Asia/Kathmandu	0
+		Jyamire		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.7142	82.12645	Asia/Kathmandu	0
+		Jyamire		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.71594	82.12295	Asia/Kathmandu	0
+		Jyula		NP	6	Jajarkot	जाजरकोट	Karnali Pradesh	कर्णाली	28.71812	82.01876	Asia/Kathmandu	0
+		Jyamire		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.19696	83.48594	Asia/Kathmandu	0
+		Jyamir Todke		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.18967	83.48705	Asia/Kathmandu	0
+		Jyotinagar		NP	1	Jhapa	झापा	Koshi	कोशी	26.6095	87.75881	Asia/Kathmandu	0
+		Jyotichok		NP	1	Jhapa	झापा	Koshi	कोशी	26.65183	87.75178	Asia/Kathmandu	0
+		Jyamanegada		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.92224	80.90879	Asia/Kathmandu	0
+		Jyarimpani		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.79443	81.14761	Asia/Kathmandu	0
+		Jyamire		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.69537	81.24059	Asia/Kathmandu	0
+		Jyamire		NP	7	Kailali	कैलाली	Sudurpashchim Pradesh	सुदूरपश्चिम	28.69527	81.25082	Asia/Kathmandu	0
+		Jyamire		NP	4	Baglung	बागलुङ	Gandaki Pradesh	गण्डकी	28.19637	83.39348	Asia/Kathmandu	0
+		Jyamire		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.16745	84.1105	Asia/Kathmandu	0
+		Jyaudu		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.2759	84.08705	Asia/Kathmandu	0
+		Jyatha		NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.71346	85.31469	Asia/Kathmandu	0
+		Jyamirkot		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.67633	85.59572	Asia/Kathmandu	0
+		Jyamire		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.70267	85.65589	Asia/Kathmandu	0
+		Jyamdi		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.66652	85.68	Asia/Kathmandu	0
+		Jyamire		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.55347	85.69697	Asia/Kathmandu	0
+		Jyamire		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.55324	85.8127	Asia/Kathmandu	0
+		Jyamire		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.51727	85.63767	Asia/Kathmandu	0
+		Jyamire		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.59067	85.69833	Asia/Kathmandu	0
+		Jyamdelbesi		NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.62014	85.61797	Asia/Kathmandu	0
+		Jyamire		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.32525	86.70698	Asia/Kathmandu	0
+		Jyamirbote		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.05817	86.93621	Asia/Kathmandu	0
+		Jyamire		NP	1	Khotang	खोटाङ	Koshi	कोशी	27.14264	86.82301	Asia/Kathmandu	0
+		Jyawalakhel		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.63098	85.30912	Asia/Kathmandu	0
+		Jyamirdanda		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.46398	85.42462	Asia/Kathmandu	0
+		Jyamirkot		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.62485	85.36909	Asia/Kathmandu	0
+		Jyathapakha		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.63624	85.37936	Asia/Kathmandu	0
+		Jyakata		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.63503	85.37446	Asia/Kathmandu	0
+		Jyamirkot		NP	3	Lalitpur	ललितपुर	Bagmati Province	बागमती	27.62753	85.37434	Asia/Kathmandu	0
+		Jyamire		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.14346	84.23885	Asia/Kathmandu	0
+		Jyamire		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.21166	84.35784	Asia/Kathmandu	0
+		Jyarkhang		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.21581	84.3483	Asia/Kathmandu	0
+		Jyamiretar		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.08651	84.24262	Asia/Kathmandu	0
+		Jyamirkot		NP	4	Lamjung	लमजुङ	Gandaki Pradesh	गण्डकी	28.19238	84.3077	Asia/Kathmandu	0
+		Jyamire		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.49071	84.97467	Asia/Kathmandu	0
+		Jyamire		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.53831	85.13088	Asia/Kathmandu	0
+		Jyamire		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.53534	85.11962	Asia/Kathmandu	0
+		Jyamire		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.24689	85.26905	Asia/Kathmandu	0
+		Jyamire		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.33358	85.4175	Asia/Kathmandu	0
+		jyamire		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.40871	84.88687	Asia/Kathmandu	0
+		Jyandrung		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.55598	84.93434	Asia/Kathmandu	0
+		Jyamiredanda		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.58257	84.78493	Asia/Kathmandu	0
+		Jyamire		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.51174	84.83541	Asia/Kathmandu	0
+		Jyamire Siran		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.50599	84.83195	Asia/Kathmandu	0
+		Jyamire		NP	3	Makwanpur	मकवानपुर	Bagmati Province	बागमती	27.57927	85.19578	Asia/Kathmandu	0
+		Jyamire		NP	1	Morang	मोरङ	Koshi	कोशी	26.6317	87.51814	Asia/Kathmandu	0
+		Jyamire		NP	1	Morang	मोरङ	Koshi	कोशी	26.79633	87.53746	Asia/Kathmandu	0
+		Jyamire		NP	1	Morang	मोरङ	Koshi	कोशी	26.82216	87.60895	Asia/Kathmandu	0
+		Jyamire		NP	4	Myagdi	म्याग्दी	Gandaki Pradesh	गण्डकी	28.36475	83.51598	Asia/Kathmandu	0
+		Jyamire		NP	4	Nawalparasi	नवलपरासी (पूर्व)	Gandaki Pradesh	गण्डकी	27.58071	83.87019	Asia/Kathmandu	0
+		Jyamire		NP	5	Nawalparasi	नवलपरासी (पश्चिम)	Lumbini Province	लुम्बिनी	27.64151	83.60908	Asia/Kathmandu	0
+		Jyunan		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.90904	85.40971	Asia/Kathmandu	0
+		Jyamire		NP	3	Nuwakot	नुवाकोट	Bagmati Province	बागमती	27.85413	85.42415	Asia/Kathmandu	0
+		Jyuti		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.22122	86.52338	Asia/Kathmandu	0
+		Jyamire		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.31184	86.53223	Asia/Kathmandu	0
+		Jyamire		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.31236	86.46983	Asia/Kathmandu	0
+		Jyangdalu		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.5079	86.34805	Asia/Kathmandu	0
+		Jyamirpani		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.72313	83.54785	Asia/Kathmandu	0
+		Jyamire		NP	5	Palpa	पाल्पा	Lumbini Province	लुम्बिनी	27.80848	83.6596	Asia/Kathmandu	0
+		Jyamiri		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.04019	87.76032	Asia/Kathmandu	0
+		Jyamire		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.08299	87.58585	Asia/Kathmandu	0
+		Jyamire		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.10384	83.69625	Asia/Kathmandu	0
+		Jyamiregaun		NP	4	Parbat	पर्वत	Gandaki Pradesh	गण्डकी	28.03135	83.64101	Asia/Kathmandu	0
+		Jyamire		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.45886	86.04831	Asia/Kathmandu	0
+		Jyamirebesi		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.45655	86.11488	Asia/Kathmandu	0
+		Jyamire		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.45423	86.12246	Asia/Kathmandu	0
+		Jyamire		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.44996	86.12902	Asia/Kathmandu	0
+		Jyamiretar		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.39819	86.00963	Asia/Kathmandu	0
+		Jyamirbot		NP	3	Ramechhap	रामेछाप	Bagmati Province	बागमती	27.29547	86.15563	Asia/Kathmandu	0
+		Jyanglang		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.00129	85.2301	Asia/Kathmandu	0
+		Jyanglang		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.00387	85.22781	Asia/Kathmandu	0
+		Jyriya		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.37516	82.8781	Asia/Kathmandu	0
+		Jyaphu		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48197	80.66349	Asia/Kathmandu	0
+		Jyulagaun		NP	5	Rolpa	रोल्पा	Lumbini Province	लुम्बिनी	28.31447	82.44026	Asia/Kathmandu	0
+		Jyamundhara		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.72589	82.46391	Asia/Kathmandu	0
+		Jyula		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.61477	82.22922	Asia/Kathmandu	0
+		Jyamire		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.65231	82.39683	Asia/Kathmandu	0
+		Jyamire		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.93646	82.52035	Asia/Kathmandu	0
+		Jyamirkot		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.75471	82.29905	Asia/Kathmandu	0
+		Jyamirkot		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.74435	82.31958	Asia/Kathmandu	0
+		Jyabang		NP	5	Rukum	रुकुम (पूर्व)	Lumbini Province	लुम्बिनी	28.67422	82.69719	Asia/Kathmandu	0
+		Jyamire		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.55629	82.40867	Asia/Kathmandu	0
+		Jyalang		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.56096	82.43355	Asia/Kathmandu	0
+		Jyamindanda		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.62064	82.47219	Asia/Kathmandu	0
+		Jyamirekholagaun		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.64321	82.43319	Asia/Kathmandu	0
+		Jyawan		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.51056	80.91794	Asia/Kathmandu	0
+		Jyada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.49218	80.97709	Asia/Kathmandu	0
+		Jyada		NP	7	Bajhang	बझाङ	Sudurpashchim Pradesh	सुदूरपश्चिम	29.48893	80.98333	Asia/Kathmandu	0
+		Jyamire		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.69307	83.52512	Asia/Kathmandu	0
+		Jyatinagar		NP	5	Rupandehi	रुपन्देही	Lumbini Province	लुम्बिनी	27.6327	83.49791	Asia/Kathmandu	0
+		Jyamire		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.54588	82.03418	Asia/Kathmandu	0
+		Jyamirechaur		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.55528	82.31325	Asia/Kathmandu	0
+		Jyulagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.51103	82.06103	Asia/Kathmandu	0
+		Jyamirekholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.4626	82.08546	Asia/Kathmandu	0
+		Jyamirekholagaun		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.44852	82.07313	Asia/Kathmandu	0
+		Jyamire		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.3271	81.86441	Asia/Kathmandu	0
+		Jyamire		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.30177	81.9913	Asia/Kathmandu	0
+		Jyamire		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.41655	82.07736	Asia/Kathmandu	0
+		Jyamire		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.27905	82.11326	Asia/Kathmandu	0
+		Jyula		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.45588	82.18887	Asia/Kathmandu	0
+		Jyulo		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.45732	82.26065	Asia/Kathmandu	0
+		Jyula		NP	6	Salyan	सल्यान	Karnali Pradesh	कर्णाली	28.46002	82.29663	Asia/Kathmandu	0
+		Jyamire		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.44078	87.27687	Asia/Kathmandu	0
+		Jyamire		NP	1	Sankhuwasabha	संखुवासभा	Koshi	कोशी	27.46089	87.21532	Asia/Kathmandu	0
+		Jyajortol		NP	2	Sarlahi	सर्लाही	Madhesh	मधेश	27.10375	85.5009	Asia/Kathmandu	0
+		Jyamire		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.30197	85.87341	Asia/Kathmandu	0
+		Jyamire		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.22973	86.17189	Asia/Kathmandu	0
+		Jyamire		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.10903	86.11793	Asia/Kathmandu	0
+		Jyamitar		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.06101	86.34958	Asia/Kathmandu	0
+		Jyamire		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.19892	85.76216	Asia/Kathmandu	0
+		Jyamduk		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.24036	85.98547	Asia/Kathmandu	0
+		Jyamdi		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.23299	85.98049	Asia/Kathmandu	0
+		Jyamire		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.12513	86.01331	Asia/Kathmandu	0
+		Jyamire		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.31146	85.68631	Asia/Kathmandu	0
+		Jyamire		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.42172	85.82194	Asia/Kathmandu	0
+		Jyamire		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.1927	85.62246	Asia/Kathmandu	0
+		Jyamjim		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.1263	86.18457	Asia/Kathmandu	0
+		Jyamiretol		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.21705	85.78777	Asia/Kathmandu	0
+		Jyamire		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.35452	85.73506	Asia/Kathmandu	0
+		Jyamirdanda		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.37764	85.79418	Asia/Kathmandu	0
+		Jyamling		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.87741	85.86476	Asia/Kathmandu	0
+		Jyamire		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.83547	85.59454	Asia/Kathmandu	0
+		Jyamire		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.76596	85.64291	Asia/Kathmandu	0
+		Jyamire		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.41463	86.69527	Asia/Kathmandu	0
+		Jyangding		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.49689	86.55925	Asia/Kathmandu	0
+		Jyula		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.61602	81.97103	Asia/Kathmandu	0
+		Jyamire		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.45825	81.85259	Asia/Kathmandu	0
+		Jyamire		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.55262	81.52908	Asia/Kathmandu	0
+		Jyamire		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.70189	81.46354	Asia/Kathmandu	0
+		Jyarpani		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.77081	81.48718	Asia/Kathmandu	0
+		Jyamichaur		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.53997	82.01571	Asia/Kathmandu	0
+		Jyamire		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.50283	81.71223	Asia/Kathmandu	0
+		Jyamire		NP	6	Surkhet	सुर्खेत	Karnali Pradesh	कर्णाली	28.83514	81.49245	Asia/Kathmandu	0
+		Jyamire		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.07799	83.90899	Asia/Kathmandu	0
+		Jyangladi		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02128	84.01576	Asia/Kathmandu	0
+		Jyamire		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.93545	83.8423	Asia/Kathmandu	0
+		Jyamire		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.08404	83.8183	Asia/Kathmandu	0
+		Jyamire		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.0132	83.76218	Asia/Kathmandu	0
+		Jyamire		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	27.99166	83.83538	Asia/Kathmandu	0
+		Jyamirswanra		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.89397	84.52225	Asia/Kathmandu	0
+		Jyagdikholagaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.98468	84.05116	Asia/Kathmandu	0
+		Jyamire		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.86666	84.43919	Asia/Kathmandu	0
+		Jyamire		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.81162	84.39696	Asia/Kathmandu	0
+		Jyamirebas		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.89556	84.40463	Asia/Kathmandu	0
+		Jyamirethan		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.93041	84.19498	Asia/Kathmandu	0
+		Jyamire		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	27.91961	84.18514	Asia/Kathmandu	0
+		Jyamirkholsigaun		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04658	84.23858	Asia/Kathmandu	0
+		Jyamarepani		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.08205	84.44615	Asia/Kathmandu	0
+		Jyamire		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.12179	84.39442	Asia/Kathmandu	0
+		Jyamire		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.05135	84.34272	Asia/Kathmandu	0
+		Jyamire		NP	4	Tanahun	तनहुँ	Gandaki Pradesh	गण्डकी	28.04743	84.33079	Asia/Kathmandu	0
+		Jyamire		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.1819	87.61405	Asia/Kathmandu	0
+		Jyamire		NP	1	Terathum	तेह्रथुम	Koshi	कोशी	27.02918	87.46723	Asia/Kathmandu	0
+		Jyamire		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.9541	86.70249	Asia/Kathmandu	0
+		Jyamire		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.8777	86.91287	Asia/Kathmandu	0
+		Jyamire		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.85398	86.99622	Asia/Kathmandu	0
+		Jyamire		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.01215	86.45939	Asia/Kathmandu	0
+		Jyamire		NP	1	Udayapur	उदयपुर	Koshi	कोशी	27.08236	86.59082	Asia/Kathmandu	0
+		Jyamire		NP	1	Udayapur	उदयपुर	Koshi	कोशी	26.87569	86.57636	Asia/Kathmandu	0
+		Jyamire		NP	2	Bara	बारा	Madhesh	मधेश	27.29869	85.11872	Asia/Kathmandu	0
+		Jyarimi		NP	7	Achham	अछाम	Sudurpashchim Pradesh	सुदूरपश्चिम	28.95267	81.30951	Asia/Kathmandu	0
+		Jyamaruk		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.97602	84.87362	Asia/Kathmandu	0
+jyanlan		Jyāṅlāṅ		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	27.99941	85.22673	Asia/Kathmandu	0
+jyanlan		Jyāṅlaṅ		NP	3	Rasuwa	रसुवा	Bagmati Province	बागमती	28.00242	85.2248	Asia/Kathmandu	0
+jyamlin		Jyāmliṅ		NP	3	Sindhupalchowk	सिन्धुपाल्चोक	Bagmati Province	बागमती	27.87635	85.86229	Asia/Kathmandu	0
+jyandalu		Jyāṅdalu		NP	1	Okhaldhunga	ओखलढुङ्गा	Koshi	कोशी	27.50678	86.34506	Asia/Kathmandu	0
+jyandin		Jyāṅdiṅ		NP	1	Solukhumbu	सोलुखुम्बु	Koshi	कोशी	27.49517	86.55584	Asia/Kathmandu	0
+jyamirswara		Jyāmirswā̃rā		NP	3	Dhading	धादिङ	Bagmati Province	बागमती	27.87237	84.82532	Asia/Kathmandu	0
+jyamire		Jyāmire		NP	1	Panchthar	पाँचथर	Koshi	कोशी	27.03786	87.75775	Asia/Kathmandu	0
+jyalan		Jyālāṅ		NP	6	Rukum	रुकुम (पश्चिम)	Karnali Pradesh	कर्णाली	28.55998	82.4307	Asia/Kathmandu	0
+jyakti		Jyākti̇̄		NP	7			Sudurpashchim Pradesh	सुदूरपश्चिम	30.13413	80.88252	Asia/Kathmandu	0
+jyari		Jyāri̇̄		NP	6			Karnali Pradesh	कर्णाली	29.50818	82.11211	Asia/Kathmandu	0
+jyanladi		Jyāṅlādi̇̄		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.02051	84.01239	Asia/Kathmandu	0
+jyawa		Jyā̃wā		NP	4	Gorkha	गोरखा	Gandaki Pradesh	गण्डकी	28.15405	84.68264	Asia/Kathmandu	0
+		Jyamire Badala Chisapani Water Source Protection, Marin RM-5		NP	3	Sindhuli	सिन्धुली	Bagmati Province	बागमती	27.20414	85.76301	Asia/Kathmandu	0

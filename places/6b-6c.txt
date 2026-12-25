@@ -1,0 +1,246 @@
+		Kluang		MY	01					2.03046	103.31689	Asia/Kuala_Lumpur	323762
+		Klang		MY	12					3.03667	101.44333	Asia/Kuala_Lumpur	240016
+		Klerksdorp		ZA	10					-26.85213	26.66672	Africa/Johannesburg	227039
+		Klungkung		ID	02					-8.53333	115.4	Asia/Makassar	223720
+klaipeda		Klaipėda		LT	58					55.7068	21.13912	Europe/Vilnius	172292
+		Klaten		ID	07					-7.70583	110.60639	Asia/Jakarta	126831
+klagenfurt am woerthersee		Klagenfurt am Wörthersee		AT	02					46.62472	14.30528	Europe/Vienna	100316
+		Klangenan		ID	30					-6.70944	108.44	Asia/Jakarta	88378
+		Klin		RU	47					56.33169	36.7292	Europe/Moscow	80778
+		Kladno		CZ	88					50.14734	14.10285	Europe/Prague	69728
+		Klintsy		RU	10					52.76033	32.23905	Europe/Moscow	66336
+		Klaeng		TH	47					12.78	101.64912	Asia/Bangkok	55619
+		Klimovsk		RU	47					55.36352	37.52984	Europe/Moscow	55206
+		Klinteby Frihed		DK	20					55.19705	11.59603	Europe/Copenhagen	53443
+		Kleve		DE	07					51.78826	6.13865	Europe/Berlin	49072
+		Klebang Besar		MY	04					2.2186	102.1995	Asia/Kuala_Lumpur	38643
+		Kluczbork		PL	79					50.97281	18.21816	Europe/Warsaw	25978
+klodzko		Kłodzko		PL	72					50.43488	16.66145	Europe/Warsaw	25717
+klouekanme		Klouékanmè		BJ	12					6.98028	1.84222	Africa/Porto-Novo	23763
+		Klatovy		CZ	87					49.39552	13.29505	Europe/Prague	22921
+		Klamath Falls		US	OR					42.22487	-121.78167	America/Los_Angeles	21399
+		Klotzsche		DE	13					51.11053	13.76862	Europe/Berlin	21064
+		Klaukkala		FI	01					60.38244	24.751	Europe/Helsinki	21019
+		Klov		UA	12					50.4349	30.53807	Europe/Kyiv	18000
+		Kleinmachnow		DE	11					52.40786	13.22514	Europe/Berlin	17892
+		Kladow		DE	16					52.45423	13.14445	Europe/Berlin	16368
+		Kloten		CH	ZH					47.45152	8.58491	Europe/Zurich	16289
+		Klingenstein		DE	01					48.41849	9.90812	Europe/Berlin	15643
+		Klosterneuburg		AT	03					48.30521	16.32522	Europe/Vienna	15614
+		Klimovichi		BY	06					53.60492	31.95632	Europe/Minsk	14868
+		Klimovo		RU	10					52.37877	32.1963	Europe/Moscow	14482
+klasterec nad ohri		Klášterec nad Ohří		CZ	89					50.3886	13.18342	Europe/Prague	13980
+		Kletnya		RU	10					53.38981	33.21732	Europe/Moscow	13658
+		Kleinblittersdorf		DE	09					49.1578	7.03734	Europe/Berlin	12948
+klobuck		Kłobuck		PL	83					50.90081	18.93674	Europe/Warsaw	12934
+		Kleefeld		DE	06					52.37429	9.79071	Europe/Berlin	12718
+		Klazienaveen		NL	01					52.72417	6.99028	Europe/Amsterdam	11919
+		Kletsk		BY	05					53.06379	26.63922	Europe/Minsk	11072
+		Kleinzschocher		DE	13					51.31568	12.31979	Europe/Berlin	11031
+		Klarenthal		DE	05					50.08826	8.202	Europe/Berlin	10704
+		Klahanie		US	WA					47.57097	-122.00839	America/Los_Angeles	10674
+		Kleppe		NO	14					58.77423	5.62936	Europe/Oslo	10092
+		Klyuchi		RU	92					56.32035	160.84541	Asia/Kamchatka	10000
+		Klapmuts		ZA	11					-33.8111	18.86421	Africa/Johannesburg	9229
+		Klyuchi		RU	04					52.25303	79.16868	Asia/Barnaul	9205
+		Klingenthal		DE	13					50.35963	12.46463	Europe/Berlin	9132
+		Klippan		SE	27					56.13559	13.13086	Europe/Stockholm	8411
+		Kleinostheim		DE	02					50.0	9.06667	Europe/Berlin	8409
+		Klina		XK	10097359					42.62167	20.57778	Europe/Belgrade	8050
+		Kleinmond		ZA	11					-34.3394	19.03407	Africa/Johannesburg	7948
+		Klos		AL	41					41.50694	20.08667	Europe/Tirane	7873
+		Klakah		ID	08					-7.9958	113.2534	Asia/Jakarta	7583
+		Klawer		ZA	11					-31.77593	18.62497	Africa/Johannesburg	7469
+kleczkow		Kleczków		PL	72					51.12824	17.02787	Europe/Warsaw	7418
+klicau		Kličaŭ		BY	06					53.4923	29.3356	Europe/Minsk	7249
+kljuc		Ključ		BA	01					44.53251	16.77682	Europe/Sarajevo	7245
+		Kladanj		BA	01					44.22669	18.69274	Europe/Sarajevo	6783
+klodawa		Kłodawa		PL	86					52.25447	18.91352	Europe/Warsaw	6714
+klein schwuelper		Klein Schwülper		DE	06					52.34153	10.42903	Europe/Berlin	6606
+		Klemskerke		BE	VLG					51.24222	3.02401	Europe/Brussels	6447
+		Klyavlino		RU	65					54.26491	52.02674	Europe/Samara	6318
+		Klingenberg am Main		DE	02					49.78507	9.18025	Europe/Berlin	6294
+		Klishkivtsi		UA	03					48.42342	26.25229	Europe/Kyiv	6279
+		Klipphausen		DE	13					51.06841	13.51374	Europe/Berlin	6161
+		Klausdorf		DE	10					54.30899	10.21372	Europe/Berlin	6047
+		Klemzig		AU	05					-34.87928	138.63562	Australia/Adelaide	6018
+klofta		Kløfta		NO	01					60.07407	11.13805	Europe/Oslo	5942
+		Klucze		PL	77					50.33565	19.56236	Europe/Warsaw	5926
+		Kleinschwabhausen		DE	02					48.40157	11.35729	Europe/Berlin	5911
+		Kleinwallstadt		DE	02					49.87464	9.16927	Europe/Berlin	5816
+		Klarup		DK	19					57.01194	10.05617	Europe/Copenhagen	5745
+		Klundert		NL	06					51.665	4.53472	Europe/Amsterdam	5405
+kloetze		Klötze		DE	14					52.62788	11.16745	Europe/Berlin	5398
+		Kletskaya		RU	84					49.31361	43.0628	Europe/Volgograd	5362
+klaksvik		Klaksvík		FO	NO					62.22655	-6.58901	Atlantic/Faroe	5013
+		Klarvatten		CA	01					53.63456	-113.47289	America/Edmonton	4778
+		Klavdiievo-Tarasove		UA	13					50.58416	30.01134	Europe/Kyiv	4685
+		Klesiv		UA	19					51.3146	26.89488	Europe/Kyiv	4600
+		Klimkovice		CZ	85					49.78809	18.12585	Europe/Prague	4396
+		Kleczew		PL	86					52.37057	18.17714	Europe/Warsaw	4217
+		Klosters Serneus		CH	GR					46.88918	9.83826	Europe/Zurich	4044
+		Klecany		CZ	88					50.17599	14.41148	Europe/Prague	3997
+		Klein-Gerau		DE	05					49.91988	8.52193	Europe/Berlin	3850
+		Klembivka		UA	23					48.38732	28.40998	Europe/Kyiv	3692
+		Klenje		RS	SE					44.80794	19.43508	Europe/Belgrade	3653
+		Klipplaat		ZA	05					-33.01907	24.34077	Africa/Johannesburg	3554
+klaj		Kłaj		PL	77					49.99246	20.29904	Europe/Warsaw	3500
+		Klis		HR	15					43.55944	16.51944	Europe/Zagreb	3496
+		Klaaswaal		NL	11					51.77	4.44583	Europe/Amsterdam	3490
+		Klein-Winternheim		DE	08					49.93833	8.21194	Europe/Berlin	3485
+		Kley		DE	07					51.4863	7.3617	Europe/Berlin	3445
+		Kleinheubach		DE	02					49.72109	9.21346	Europe/Berlin	3436
+		Klenak		RS	VO					44.78846	19.71004	Europe/Belgrade	3388
+		Klarenbeek		NL	10					51.50964	3.61132	Europe/Amsterdam	3350
+klostar ivanic		Kloštar Ivanić		HR	20					45.74056	16.42417	Europe/Zagreb	3263
+		Klos		AL	43					40.94611	20.00972	Europe/Tirane	3262
+kluetz		Klütz		DE	12					53.96493	11.16386	Europe/Berlin	3229
+		Klenovec		SK	01					48.59564	19.89073	Europe/Bratislava	3129
+		Klaus		AT	08					47.36333	9.87778	Europe/Vienna	3118
+		Klaus		AT	08					47.30913	9.64678	Europe/Vienna	3118
+		Klingnau		CH	AG					47.58361	8.2488	Europe/Zurich	3069
+klaster		Klášter		CZ	81					49.96762	12.87623	Europe/Prague	3034
+		Klein Nordende		DE	10					53.72219	9.65424	Europe/Berlin	3027
+		Klinan		PH	12					6.18683	125.13684	Asia/Manila	3017
+kleinhoeflein im burgenland		Kleinhöflein im Burgenland		AT	01					47.84151	16.50413	Europe/Vienna	2868
+		Klostermansfeld		DE	14					51.58333	11.5	Europe/Berlin	2824
+klomnice		Kłomnice		PL	83					50.92165	19.35679	Europe/Warsaw	2802
+		Klipheuwel		ZA	11					-33.70096	18.69886	Africa/Johannesburg	2748
+		Klapleu		CI	78					7.56861	-7.75599	Africa/Abidjan	2726
+		Klein Offenseth-Sparrieshoop		DE	10					53.79748	9.68653	Europe/Berlin	2687
+klecko		Kłecko		PL	86					52.63181	17.43075	Europe/Warsaw	2648
+		Kliucharky		UA	25					48.41864	22.64292	Europe/Kyiv	2632
+		Klein Reken		DE	07					51.7871	7.04367	Europe/Berlin	2613
+		Klokot		XK	10097357					42.37139	21.37444	Europe/Belgrade	2551
+		Klein Wanzleben		DE	14					52.07005	11.36594	Europe/Berlin	2541
+		Klichka		RU	93					50.4433	117.99611	Asia/Chita	2514
+kloten / ruetlen		Kloten / Rütlen		CH	ZH					47.44726	8.58808	Europe/Zurich	2510
+		Klobouky u Brna		CZ	78					48.99609	16.86298	Europe/Prague	2476
+klingenmunster		Klingenmünster		DE	08					49.14056	8.01861	Europe/Berlin	2432
+		Klosterlechfeld		DE	02					48.15586	10.82986	Europe/Berlin	2351
+		Klek		RS	VO					45.42254	20.48049	Europe/Belgrade	2344
+		Kloppenheim		DE	05					50.09411	8.30544	Europe/Berlin	2294
+klokocov		Klokočov		SK	03					48.81358	22.02985	Europe/Bratislava	2287
+		Klenovyi		UA	14					48.11934	39.4588	Europe/Kyiv	2259
+		Kloten / Holberg		CH	ZH					47.44642	8.57661	Europe/Zurich	2239
+		Klecza Dolna		PL	77					49.88291	19.53764	Europe/Warsaw	2188
+		Kleinrinderfeld		DE	02					49.70028	9.84472	Europe/Berlin	2094
+kleitoria		Kleitoría		GR	ESYE23					37.897	22.12208	Europe/Athens	2038
+		Klonhtoug		MM	05					15.95411	98.4325	Asia/Yangon	2001
+klimontow		Klimontów		PL	84					50.65588	21.45587	Europe/Warsaw	2000
+kleszczow		Kleszczów		PL	74					51.22355	19.30418	Europe/Warsaw	2000
+		Klepinino		UA	11					45.528	34.18315	Europe/Simferopol	1966
+		Klerken		BE	VLG					50.99643	2.90771	Europe/Brussels	1962
+		Klyuchevsk		RU	71					57.1216	60.9414	Asia/Yekaterinburg	1955
+		Klangbolabli		CI	78					7.53312	-7.23796	Africa/Abidjan	1952
+		Kloten / Geissberg		CH	ZH					47.45424	8.59066	Europe/Zurich	1941
+klagerup		Klågerup		SE	27					55.59416	13.24574	Europe/Stockholm	1940
+klemekro		Klémékro		CI	90					7.75946	-5.29641	Africa/Abidjan	1921
+		Klyachanovo		UA	25					48.475	22.5	Europe/Kyiv	1905
+		Kliachanovo		UA	25					48.46623	22.66898	Europe/Kyiv	1905
+		Kleinkahl		DE	02					50.107	9.279	Europe/Berlin	1849
+		Kleinedling		AT	02					46.81417	14.82778	Europe/Vienna	1840
+		Kluszkowce		PL	77					49.451	20.30179	Europe/Warsaw	1820
+		Kleine-Brogel		BE	VLG					51.17267	5.45059	Europe/Brussels	1812
+klinca sela		Klinča Sela		HR	20					45.69028	15.74111	Europe/Zagreb	1809
+		Klimmen		NL	05					50.87583	5.88056	Europe/Amsterdam	1780
+klodawa		Kłodawa		PL	76					52.78595	15.21452	Europe/Warsaw	1762
+		Kloplou		CI	78					7.37431	-7.27383	Africa/Abidjan	1752
+		Klivodyn		UA	03					48.477	25.75195	Europe/Kyiv	1704
+		Kleinlangheim		DE	02					49.77087	10.2843	Europe/Berlin	1691
+		Klausen-Leopoldsdorf		AT	03					48.08771	16.01686	Europe/Vienna	1681
+		Kloten / Kloten (Zentrum)		CH	ZH					47.45134	8.58683	Europe/Zurich	1681
+klirou		Klírou		CY	04					35.02004	33.17806	Asia/Nicosia	1623
+		Klyuchevskiy		RU	93					53.53333	119.45757	Asia/Chita	1621
+		Klietz		DE	14					52.66835	12.06812	Europe/Berlin	1618
+		Kloetinge		NL	10					51.49833	3.91528	Europe/Amsterdam	1595
+		Kloten / Freienberg (Chanzler-Chlini Chaseren)		CH	ZH					47.46584	8.58145	Europe/Zurich	1588
+		Kleinton		AU	04					-27.43333	151.95	Australia/Brisbane	1552
+		Kleinsendelbach		DE	02					49.59558	11.15773	Europe/Berlin	1542
+		Kleinschmalkalden		DE	15					50.79631	10.47489	Europe/Berlin	1514
+		Klitten		DE	13					51.35109	14.60526	Europe/Berlin	1510
+klein roennau		Klein Rönnau		DE	10					53.96272	10.32327	Europe/Berlin	1492
+		Klintehamn		SE	05					57.38667	18.20371	Europe/Stockholm	1490
+		Klisura		BG	51					42.69334	24.45019	Europe/Sofia	1485
+		Klein Driene		NL	15					52.26935	6.81613	Europe/Amsterdam	1470
+		Klikuszowa		PL	77					49.5193	19.9849	Europe/Warsaw	1470
+		Kluse		DE	06					52.93633	7.34093	Europe/Berlin	1466
+		Klevan		UA	19					50.74863	26.01333	Europe/Kyiv	1458
+		Kleinaitingen		DE	02					48.2185	10.86923	Europe/Berlin	1428
+		Kladruby		CZ	87					49.71498	12.98232	Europe/Prague	1419
+kleidi		Kleidí		GR	ESYE12					40.56632	22.59033	Europe/Athens	1412
+		Kleszczele		PL	81					52.57314	23.32539	Europe/Warsaw	1410
+		Klotten		DE	08					50.16667	7.2	Europe/Berlin	1401
+		Klenica		PL	76					51.99217	15.78392	Europe/Warsaw	1400
+klimontow		Klimontów		PL	77					50.22843	20.3199	Europe/Warsaw	1397
+		Kloten / Horainli		CH	ZH					47.45399	8.58306	Europe/Zurich	1391
+		Kloten / Balsberg		CH	ZH					47.44233	8.57496	Europe/Zurich	1389
+		Klasov		SK	04					48.27625	18.25937	Europe/Bratislava	1383
+		Klausen		DE	08					49.9	6.88333	Europe/Berlin	1335
+		Klettbach		DE	15					50.91667	11.15	Europe/Berlin	1334
+		Klein-Zundert		NL	06					51.48083	4.65417	Europe/Amsterdam	1320
+klitmoller		Klitmøller		DK	19					57.04072	8.49144	Europe/Copenhagen	1298
+kleinlutzel		Kleinlützel		CH	SO					47.42518	7.41607	Europe/Zurich	1296
+		Kleinmaischeid		DE	08					50.51345	7.6083	Europe/Berlin	1295
+		Klein Gusborn		DE	06					53.08331	11.19323	Europe/Berlin	1294
+klostar podravski		Kloštar Podravski		HR	06					45.98111	17.15583	Europe/Zagreb	1281
+klenci pod cerchovem		Klenčí pod Čerchovem		CZ	87					49.43484	12.81473	Europe/Prague	1270
+		Klein Rogahn		DE	12					53.60534	11.34579	Europe/Berlin	1268
+klenovets'		Klenovets’		UA	25					48.50729	22.76153	Europe/Kyiv	1243
+		Kleinfurra		DE	15					51.41556	10.76454	Europe/Berlin	1243
+klein berssen		Klein Berßen		DE	06					52.76797	7.46182	Europe/Berlin	1177
+		Klaon		CI	78					6.58526	-8.52765	Africa/Abidjan	1174
+		Klingenbach		AT	01					47.75202	16.54069	Europe/Vienna	1172
+		Kleinbettingen		LU	CA					49.64639	5.91639	Europe/Luxembourg	1163
+		Klink		DE	12					53.47758	12.62131	Europe/Berlin	1160
+		Kloten / Spitz		CH	ZH					47.44455	8.58724	Europe/Zurich	1153
+		Klana		HR	12					45.44694	14.37694	Europe/Zagreb	1147
+		Kleiner Grasbrook		DE	04					53.53111	9.99361	Europe/Berlin	1120
+klusov		Kľušov		SK	05					49.24533	21.25913	Europe/Bratislava	1119
+		Klieken		DE	14					51.88806	12.3707	Europe/Berlin	1111
+kluesserath		Klüsserath		DE	08					49.845	6.85086	Europe/Berlin	1099
+		Kleinandelfingen		CH	ZH					47.60058	8.68362	Europe/Zurich	1094
+klacno		Kľačno		SK	06					48.91582	18.659	Europe/Bratislava	1057
+		Kleinwenden		DE	15					51.41611	10.65902	Europe/Berlin	1043
+kleinsoeding		Kleinsöding		AT	06					47.0	15.28333	Europe/Vienna	1035
+		Kleine-Spouwen		BE	VLG					50.83837	5.55007	Europe/Brussels	1034
+		Klein Sankt Paul		AT	02					46.83611	14.54139	Europe/Vienna	1030
+klimankro ndenou		Klimankro Ndénou		CI	81					7.50698	-4.56729	Africa/Abidjan	1017
+		Kloten / Hostrass		CH	ZH					47.45255	8.59464	Europe/Zurich	1012
+		Klobuky		CZ	88					50.29401	13.98748	Europe/Prague	1001
+klein-poechlarn		Klein-Pöchlarn		AT	03					48.21667	15.21667	Europe/Vienna	991
+		Klonowa		PL	74					51.41928	18.41815	Europe/Warsaw	950
+		Klenovnik		HR	16					46.27028	16.07	Europe/Zagreb	925
+klembow		Klembów		PL	78					52.4065	21.33176	Europe/Warsaw	920
+		Klein-Neusiedl		AT	03					48.09379	16.60661	Europe/Vienna	907
+kloczew		Kłoczew		PL	75					51.72134	21.96493	Europe/Warsaw	886
+		Kluki		PL	74					51.34187	19.23938	Europe/Warsaw	800
+		Kleinarl		AT	05					47.27725	13.31955	Europe/Vienna	792
+		Kloulklubed		PW	15					7.04192	134.25561	Pacific/Palau	702
+		Kleinzell		AT	03					47.97993	15.7362	Europe/Vienna	624
+kloesterle		Klösterle		AT	08					47.13333	10.08333	Europe/Vienna	596
+		Kleszczewo		PL	86					52.33377	17.17163	Europe/Warsaw	580
+kleinsoelk		Kleinsölk		AT	06					47.39444	13.93944	Europe/Vienna	562
+klwow		Klwów		PL	78					51.53448	20.63644	Europe/Warsaw	528
+		Klanjec		HR	07					46.04982	15.74418	Europe/Zagreb	506
+		Klaffer am Hochficht		AT	04					48.69544	13.88131	Europe/Vienna	408
+kloech		Klöch		AT	06					46.76472	15.96556	Europe/Vienna	396
+		Kleinlobming		AT	06					47.14954	14.84875	Europe/Vienna	366
+		Klakar		HR	02					45.09861	18.13222	Europe/Zagreb	243
+kleinmuerbisch		Kleinmürbisch		AT	01					47.03299	16.32448	Europe/Vienna	226
+		Kloster		AT	06					46.88333	15.08333	Europe/Vienna	108
+klepece selo		Klepeće Selo		HR	12					45.49425	14.95017	Europe/Zagreb	1
+		Kladovo		RS	SE					44.61147	22.60955	Europe/Belgrade	0
+		Klampis		ID	08					-6.8938	112.9041	Asia/Jakarta	0
+kleppesto		Kleppestø		NO	46					60.40844	5.2276	Europe/Oslo	0
+		Klokotnica		BA	01					44.7329	18.18884	Europe/Sarajevo	0
+		Klapagada		ID	07					-7.62333	109.14861	Asia/Jakarta	0
+		Kloncing		ID	08					-8.1848	113.727	Asia/Jakarta	0
+klaebu		Klæbu		NO	21					63.29762	10.48261	Europe/Oslo	0
+		Klanggaun		NP	6	Dolpa	डोल्पा	Karnali Pradesh	कर्णाली	29.0706	83.192	Asia/Kathmandu	0
+		Klisigo		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.41836	83.78107	Asia/Kathmandu	0
+		Klubagolit		ID	18					-8.298	123.2284	Asia/Makassar	0
+		Klaffenegg		AT	06					47.51813	15.76006	Europe/Vienna	0
+		Klausner		AT	06					47.5756	14.35029	Europe/Vienna	0
+kleinboesingen		Kleinbösingen		CH	FR					46.89404	7.20531	Europe/Zurich	0
+klangau		Klāṅgāũ		NP	6			Karnali Pradesh	कर्णाली	29.06793	83.19038	Asia/Kathmandu	0

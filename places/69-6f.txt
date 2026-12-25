@@ -1,0 +1,29 @@
+		Iowa City		US	IA					41.66113	-91.53017	America/Chicago	74220
+ioannina		Ioánnina		GR	ESYE21					39.66341	20.85187	Europe/Athens	65574
+		Iona		US	FL					26.52036	-81.96398	America/New_York	15369
+		Ionview		CA	08					43.73694	-79.27333	America/Toronto	13641
+		Ionia		US	MI					42.98725	-85.07112	America/Detroit	11372
+		Ione		US	CA					38.35269	-120.93272	America/Los_Angeles	7000
+		Iowa Park		US	TX					33.95148	-98.66867	America/Chicago	6344
+		Iola		US	KS					37.92448	-95.39998	America/Chicago	5470
+		Iowa Falls		US	IA					42.52248	-93.25131	America/Chicago	5195
+ionesti		Ioneşti		RO	39					44.85	24.23333	Europe/Bucharest	4379
+ion roata		Ion Roată		RO	22					44.66667	26.76667	Europe/Bucharest	3689
+		Iowa		US	LA					30.23687	-93.01376	America/Chicago	3219
+iomere		Iomerê		BR	26					-27.00417	-51.24222	America/Sao_Paulo	2877
+ionesti		Ioneşti		RO	19					44.61667	23.43333	Europe/Bucharest	2505
+ion creanga		Ion Creangă		RO	28					46.87029	26.98023	Europe/Bucharest	2339
+		Ion Corvin		RO	14					44.11667	27.8	Europe/Bucharest	2137
+		Iona		US	ID					43.5263	-111.93302	America/Boise	2056
+ios		Íos		GR	ESYE42					36.72293	25.2817	Europe/Athens	2024
+ionesti		Ionești		RO	16					44.69374	25.2778	Europe/Bucharest	1978
+		Iota		US	LA					30.33131	-92.49569	America/Chicago	1480
+		Iogach		RU	03					51.78167	87.26306	Asia/Barnaul	1324
+		Iola		US	WI					44.50803	-89.13067	America/Chicago	1273
+		Iowa Colony		US	TX					29.48246	-95.4155	America/Chicago	1170
+ionaseni		Ionășeni		RO	07					47.73029	26.99329	Europe/Bucharest	1146
+		Iojib		RO	32					47.81617	23.15603	Europe/Bucharest	1077
+iordacheanu		Iordăcheanu		RO	30					45.04392	26.2392	Europe/Bucharest	570
+		Ion Neculce		RO	23					47.20344	27.05268	Europe/Bucharest	184
+		Iongo		AO	17					-9.20551	17.74898	Africa/Luanda	0
+		Iona		AO	13					-16.88318	12.57034	Africa/Luanda	0

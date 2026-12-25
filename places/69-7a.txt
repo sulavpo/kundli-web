@@ -1,0 +1,112 @@
+izmir		İzmir		TR	35					38.41273	27.13838	Europe/Istanbul	2938292
+		Iztapalapa		MX	09					19.35529	-99.06224	America/Mexico_City	1835486
+		Izhevsk		RU	80					56.85225	53.19862	Europe/Samara	648213
+		Iztacalco		MX	09					19.39528	-99.09778	America/Mexico_City	384326
+izmit		İzmit		TR	41					40.76499	29.92928	Europe/Istanbul	196571
+		Izumi		JP	32					34.48333	135.43333	Asia/Tokyo	184615
+		Izumo		JP	36					35.36667	132.76667	Asia/Tokyo	172775
+izeh		Īẕeh		IR	15					31.83027	49.86756	Asia/Tehran	119399
+		Izmaylovo		RU	48					55.7966	37.78242	Europe/Moscow	104000
+		Izumisano		JP	32					34.41667	135.31667	Asia/Tokyo	100131
+izumiotsu		Izumiōtsu		JP	32					34.5	135.4	Asia/Tokyo	74412
+		Izmayil		UA	17					45.35058	28.83751	Europe/Kyiv	69932
+		Izumi		JP	18					32.08333	130.36667	Asia/Tokyo	51994
+		Izunokuni		JP	37					35.03907	138.95143	Asia/Tokyo	48579
+		Izyum		UA	07					49.20697	37.27679	Europe/Kyiv	45884
+izucar de matamoros		Izúcar de Matamoros		MX	21					18.60157	-98.46152	America/Mexico_City	42936
+		Izberbash		RU	17					42.56705	47.87546	Europe/Moscow	42121
+izobil'nyy		Izobil’nyy		RU	70					45.36653	41.7091	Europe/Moscow	39022
+izki		Izkī		OM	01					22.93333	57.76667	Asia/Muscat	36203
+		Izu		JP	37					34.97159	138.94643	Asia/Tokyo	30678
+		Izegem		BE	VLG					50.91396	3.21378	Europe/Brussels	26382
+iznik		İznik		TR	16					40.42861	29.72111	Europe/Istanbul	22230
+		Izalco		SV	13					13.74472	-89.67306	America/El_Salvador	19197
+		Izazi		TZ	04					-7.2	35.73333	Africa/Dar_es_Salaam	18010
+		Izluchinsk		RU	32					60.97944	76.92421	Asia/Yekaterinburg	18000
+		Izamal		MX	31					20.93315	-89.01887	America/Merida	16195
+		Iziaslav		UA	09					50.11978	26.82475	Europe/Kyiv	16162
+izra`		Izra‘		SY	06					32.86709	36.25072	Asia/Damascus	13882
+		Izola		SI	40					45.53661	13.66015	Europe/Ljubljana	11223
+izad shahr		Īzad Shahr		IR	35					36.59894	52.12708	Asia/Tehran	7439
+		Iznalloz		ES	51					37.39258	-3.52762	Europe/Madrid	7005
+		Izvoarele		RO	16					45.03333	25.26667	Europe/Bucharest	6836
+		Izboskan		UZ	01					41.03766	72.33659	Asia/Tashkent	6800
+izkent		İzkent		TR	35					38.512	27.065	Europe/Istanbul	6295
+		Izumizaki		JP	08					37.15937	140.29692	Asia/Tokyo	6265
+izsak		Izsák		HU	01					46.80454	19.35172	Europe/Budapest	6117
+		Izhmorskiy		RU	29					56.19216	86.64162	Asia/Novokuznetsk	5950
+izad khvast		Īzad Khvāst		IR	07					31.51966	52.12799	Asia/Tehran	5910
+		Iza		UA	25					48.21525	23.32867	Europe/Kyiv	5237
+		Izbiceni		RO	29					43.82222	24.66331	Europe/Bucharest	5089
+iznajar		Iznájar		ES	51					37.25766	-4.30836	Europe/Madrid	4913
+		Izvoarele		RO	42					44.03389	25.77472	Europe/Bucharest	4753
+		Izon		FR	75					44.92051	-0.36212	Europe/Paris	4317
+		Izoplit		RU	77					56.62558	36.22198	Europe/Moscow	4299
+		Izumozaki		JP	29					37.53333	138.68333	Asia/Tokyo	4113
+izacic		Izačić		BA	01					44.87485	15.78256	Europe/Sarajevo	4089
+		Izmalkovo		RU	43					52.68819	37.96638	Europe/Moscow	4072
+		Iztapa		GT	06					13.93333	-90.7075	America/Guatemala	4020
+		Izvoarele		RO	37					45.03333	28.53333	Europe/Bucharest	3817
+		Izvoarele		RO	29					44.26667	24.51667	Europe/Bucharest	3792
+		Izhevskoye		RU	62					54.557	40.8753	Europe/Moscow	3703
+		Izhma		RU	34					65.00798	53.91126	Europe/Moscow	3599
+		Izmaylovo		RU	81					53.72114	47.24581	Europe/Ulyanovsk	3075
+izvoru barzii		Izvoru Bârzii		RO	26					44.70667	22.67417	Europe/Bucharest	3059
+		Izabelin		PL	78					52.29992	20.81729	Europe/Warsaw	3045
+		Izvoru		RO	03					44.49414	25.0647	Europe/Bucharest	2940
+izambre		Izambré		CI	95					6.26527	-6.02112	Africa/Abidjan	2906
+		Izbica Kujawska		PL	73					52.42073	18.7627	Europe/Warsaw	2771
+		Izvoru de Sus		RO	03					44.81667	24.65	Europe/Bucharest	2641
+		Izvoarele		RO	35					43.81667	25.38333	Europe/Bucharest	2578
+		Izobilne		UA	11					44.70276	34.35357	Europe/Simferopol	2333
+		Izvoarele		RO	30					45.28376	26.00119	Europe/Bucharest	2329
+		Izvoarele Sucevei		RO	34					47.75	25.18333	Europe/Bucharest	2262
+		Izvestkovyy		RU	89					48.97984	131.55547	Asia/Vladivostok	2159
+		Izvoare		RO	17					44.14773	23.29582	Europe/Bucharest	2121
+izbiste		Izbište		RS	VO					45.02253	21.18388	Europe/Belgrade	2094
+		Izvoarele		RO	01					46.17011	23.90377	Europe/Bucharest	2078
+		Izdebnik		PL	77					49.87218	19.76801	Europe/Warsaw	2054
+		Izano		IT	09					45.35552	9.75138	Europe/Rome	1972
+		Izeaux		FR	84					45.33473	5.42486	Europe/Paris	1954
+		Izbica		PL	75					50.88728	23.15248	Europe/Warsaw	1933
+		Izumrudne		UA	11					45.73704	34.41299	Europe/Simferopol	1905
+		Iznoski		RU	25					54.9878	35.30928	Europe/Moscow	1877
+		Izernore		FR	84					46.21352	5.552	Europe/Paris	1822
+		Izel		BE	WAL					49.69371	5.37382	Europe/Brussels	1818
+iza		Iža		SK	04					47.75198	18.22763	Europe/Bratislava	1802
+		Izvoru Berheciului		RO	04					46.58333	27.21667	Europe/Bucharest	1697
+izsofalva		Izsófalva		HU	04					48.3	20.66667	Europe/Budapest	1682
+		Izmaylovo		RU	47					55.56428	37.64254	Europe/Moscow	1639
+izvoru crisului		Izvoru Crişului		RO	13					46.83333	23.1	Europe/Bucharest	1638
+		Izvaryne		UA	14					48.28754	39.89573	Europe/Kyiv	1560
+		Izena		JP	47					26.91651	127.93136	Asia/Tokyo	1518
+		Izabelin C		PL	78					52.29929	20.80381	Europe/Warsaw	1500
+		Izvoarele		RO	42					44.16968	26.31374	Europe/Bucharest	1489
+		Izvoarele		RO	23					47.04241	26.9023	Europe/Bucharest	1463
+		Izvoare		RO	28					46.74699	26.80221	Europe/Bucharest	1431
+		Izvin		RO	36					45.80034	21.46066	Europe/Bucharest	1396
+		Izumrud		RU	71					57.07881	61.39932	Asia/Yekaterinburg	1307
+		Iztacapa		MX	24					21.37	-98.94167	America/Mexico_City	1272
+izimsa		Izimșa		RO	26					44.17819	22.95649	Europe/Bucharest	1267
+		Izky		UA	25					48.64992	23.36482	Europe/Kyiv	1250
+		Izotepec		MX	12					17.585	-99.95444	America/Mexico_City	1232
+		Izvoarele		RO	26					44.30958	22.66348	Europe/Bucharest	1231
+izzettin		İzzettin		TR	34					41.17655	28.50394	Europe/Istanbul	1200
+		Izlake		SI	E7					46.15	14.95	Europe/Ljubljana	1181
+		Iznatoraf		ES	51					38.15706	-3.03242	Europe/Madrid	1179
+		Izvoare		RO	28					46.91013	26.47014	Europe/Bucharest	1146
+		Izyumovka		UA	11					45.04437	35.13717	Europe/Simferopol	1128
+		Izbicko		PL	79					50.57163	18.15585	Europe/Warsaw	1100
+		Izvoru Dulce		RO	11					45.34178	26.7773	Europe/Bucharest	1093
+		Izvor		MK	59					42.20322	21.57812	Europe/Skopje	1014
+		Izborsk		RU	60					57.70757	27.86291	Europe/Moscow	1003
+		Izobilne		UA	11					45.57019	34.94469	Europe/Simferopol	991
+		Iznate		ES	51					36.78333	-4.18333	Europe/Madrid	826
+		Iza		CO	36					5.61203	-72.9793	America/Bogota	748
+		Izcuchaca		PE	09					-12.50064	-74.99718	America/Lima	580
+		Izvoru		RO	11					45.19249	26.59154	Europe/Bucharest	282
+		Izurtza		ES	59					43.15	-2.63333	Europe/Madrid	266
+		Izagre		ES	55					42.2241	-5.25727	Europe/Madrid	207
+		Izingolweni		ZA	02					-30.78409	30.12294	Africa/Johannesburg	0
+		Izamba		EC	19					-1.22704	-78.58631	America/Guayaquil	0
+		Izumisano		JP	32					34.379	135.31981	Asia/Tokyo	0

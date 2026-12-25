@@ -1,0 +1,269 @@
+		Ouagadougou		BF	03					12.36566	-1.53388	Africa/Ouagadougou	2415266
+		Oujda		MA	02					34.68139	-1.90858	Africa/Casablanca	539711
+		Oulu		FI	17					65.01236	25.46816	Europe/Helsinki	216066
+		Ouargla		DZ	50					31.94932	5.32502	Africa/Algiers	169928
+		Ouahigouya		BF	10					13.5769	-2.41786	Africa/Ouagadougou	124587
+		Ourense		ES	58					42.33669	-7.86407	Europe/Madrid	105233
+		Oued Zem		MA	05					32.8627	-6.57359	Africa/Casablanca	104029
+		Ourinhos		BR	27					-22.97889	-49.87056	America/Sao_Paulo	103970
+oulad teima		Oulad Teïma		MA	09					30.39467	-9.20897	Africa/Casablanca	97608
+		Ouislane		MA	03					33.91406	-5.48969	Africa/Casablanca	95995
+		Ouro Preto		BR	15					-20.39484	-43.50517	America/Sao_Paulo	77914
+		Ouarzazate		MA	08					30.91894	-6.89341	Africa/Casablanca	77603
+		Oudtshoorn		ZA	11					-33.60047	22.19955	Africa/Johannesburg	73694
+		Ouricuri		BR	30					-7.8825	-40.08167	America/Recife	68489
+		Oum el Bouaghi		DZ	29					35.87541	7.11353	Africa/Algiers	67201
+		Oued Lill		TN	39					36.83408	10.04057	Africa/Tunis	66100
+		Ouezzane		MA	01					34.79584	-5.57849	Africa/Casablanca	65088
+oume		Oumé		CI	95					6.38309	-5.41759	Africa/Abidjan	58606
+		Ouled Djellal		DZ	OD					34.43	5.06139	Africa/Algiers	58481
+		Oued Rhiou		DZ	51					35.96124	0.91896	Africa/Algiers	55430
+		Ouangolodougou		CI	87					9.96837	-5.14882	Africa/Abidjan	49248
+		Ouidah		BJ	09					6.36307	2.08506	Africa/Porto-Novo	47616
+		Ouenza		DZ	33					35.95333	8.12917	Africa/Algiers	47312
+		Oued Fodda		DZ	41					36.18503	1.53299	Africa/Algiers	44523
+		Ouled Moussa		DZ	40					36.68394	3.36661	Africa/Algiers	40692
+		Ouesso		CG	10					1.61361	16.05167	Africa/Brazzaville	40667
+		Ouro Branco		BR	15					-20.52334	-43.69486	America/Sao_Paulo	38724
+		Ouro Preto do Oeste		BR	24					-10.74806	-62.21583	America/Porto_Velho	35044
+ourilandia do norte		Ourilândia do Norte		BR	16					-6.75472	-51.08389	America/Belem	33335
+		Ouro Fino		BR	15					-22.28306	-46.36889	America/Sao_Paulo	32094
+		Oudenaarde		BE	VLG					50.85168	3.60891	Europe/Brussels	31866
+		Oued Sly		DZ	41					36.10124	1.19949	Africa/Algiers	30504
+		Ouled Haddaj		DZ	40					36.71461	3.3422	Africa/Algiers	29012
+ouda-yamaguchi		Ōuda-yamaguchi		JP	28					34.45923	135.95363	Asia/Tokyo	28121
+		Ouled Slama Fouaga		DZ	20					36.54828	3.11006	Africa/Algiers	27573
+		Oued Zenati		DZ	23					36.31611	7.16364	Africa/Algiers	27441
+		Ouro Sogui		SN	15					15.60588	-13.3223	Africa/Dakar	27222
+		Oulad Barhil		MA	09					30.64042	-8.46875	Africa/Casablanca	26521
+		Oulad Ayad		MA	05					32.2	-6.8	Africa/Casablanca	26008
+		Oullins		FR	84					45.71404	4.80755	Europe/Paris	25592
+		Ouled Mimoun		DZ	15					34.90472	-1.03394	Africa/Algiers	25377
+		Outremont		CA	10					45.51564	-73.60865	America/Toronto	23954
+oulunkylae		Oulunkylä		FI	01					60.22924	24.96403	Europe/Helsinki	23854
+		Oupoyo		CI	76					5.56054	-6.58997	Africa/Abidjan	23834
+		Ouerdanine		TN	16					35.69006	10.67598	Africa/Tunis	23707
+		Oupeye		BE	WAL					50.71184	5.6468	Europe/Brussels	23594
+		Oud-Beijerland		NL	11					51.82417	4.4125	Europe/Amsterdam	23569
+		Oued el Abtal		DZ	26					35.45595	0.68778	Africa/Algiers	22819
+		Oued el Alleug		DZ	20					36.55528	2.79028	Africa/Algiers	21146
+ourolandia		Ourolândia		BR	05					-10.97141	-41.0796	America/Bahia	19243
+		Oulmes		MA	04					33.42585	-6.00137	Africa/Casablanca	19014
+		Outram Park		SG	00					1.2825	103.83806	Asia/Singapore	18340
+		Ouardenine		TN	16					35.70915	10.67397	Africa/Tunis	18287
+ourem		Ourém		BR	16					-1.55194	-47.11444	America/Belem	17961
+		Outat Oulad Al Haj		MA	03					33.34499	-3.70387	Africa/Casablanca	17895
+ouake		Ouaké		BJ	13					9.66167	1.38472	Africa/Porto-Novo	17259
+		Ouinhi		BJ	18					7.08411	2.48343	Africa/Porto-Novo	17043
+ouesse		Ouessé		BJ	11					8.48639	2.42872	Africa/Porto-Novo	15658
+		Outreau		FR	32					50.70535	1.5897	Europe/Paris	15648
+		Oulad Tayeb		MA	03					33.94633	-4.99509	Africa/Casablanca	15491
+		Ou Bei Choan		KH	25					13.77363	102.73731	Asia/Phnom_Penh	15351
+		Ouragahio		CI	95					6.31058	-5.93473	Africa/Abidjan	14587
+		Oulad Frej		MA	06					32.95956	-8.2274	Africa/Casablanca	14492
+		Ouallam		NE	09					14.31641	2.08597	Africa/Niamey	14338
+		Ou Char		KH	29					13.10691	103.18723	Asia/Phnom_Penh	14182
+		Oudorp		NL	07					52.63333	4.77361	Europe/Amsterdam	13995
+		Ouargaye		BF	04					11.50202	0.05886	Africa/Ouagadougou	13431
+		Oudenbosch		NL	06					51.58833	4.53472	Europe/Amsterdam	13380
+		Ouattaradougou		CI	78					6.59172	-7.19591	Africa/Abidjan	12880
+ourem		Ourém		PT	18					39.64167	-8.5919	Europe/Lisbon	12729
+		Ou Ruessei		KH	09					12.49807	106.03831	Asia/Phnom_Penh	12709
+		Ouzera		DZ	06					36.25417	2.84722	Africa/Algiers	12650
+		Oud-Turnhout		BE	VLG					51.31978	4.9841	Europe/Brussels	12354
+ougree		Ougrée		BE	WAL					50.60149	5.5444	Europe/Brussels	11975
+		Oulad Embarek		MA	05					32.27162	-6.44967	Africa/Casablanca	11840
+		Oualata		MR	01					17.29784	-7.02346	Africa/Nouakchott	11779
+		Ouro Branco		BR	02					-9.16667	-37.35667	America/Maceio	11535
+		Oued Amlil		MA	03					34.2	-4.28	Africa/Casablanca	11362
+ouamelhoro		Ouamélhoro		CI	87					10.33226	-5.62113	Africa/Abidjan	10695
+oulad yaich		Oulad Yaïch		MA	05					32.43498	-6.3245	Africa/Casablanca	10560
+		Oued Laou		MA	01					35.4484	-5.09627	Africa/Casablanca	10553
+		Oud-Heverlee		BE	VLG					50.83522	4.66421	Europe/Brussels	10533
+		Oumache		DZ	19					34.69292	5.68092	Africa/Algiers	10424
+		Ouaouizeght		MA	05					32.15872	-6.35408	Africa/Casablanca	10318
+		Ouroeste		BR	27					-20.00056	-50.37222	America/Sao_Paulo	10294
+		Ouanaminthe		HT	10					19.54934	-71.72475	America/Port-au-Prince	10118
+		Ouani		KM	01					-12.13554	44.42493	Indian/Comoro	10073
+		Outjo		NA	32					-20.10691	16.15415	Africa/Windhoek	10009
+ounianga kebir		Ounianga Kébir		TD	28					19.05263	20.48887	Africa/Ndjamena	10000
+		Ou Smach		KH	27					14.42479	103.69571	Asia/Phnom_Penh	9854
+		Oudewater		NL	09					52.025	4.86806	Europe/Amsterdam	9836
+		Oulunsalo		FI	17					64.93456	25.41121	Europe/Helsinki	9556
+		Oulad M'Rah		MA	06					32.91284	-7.26438	Africa/Casablanca	9496
+		Ouistreham		FR	28					49.27566	-0.2591	Europe/Paris	9067
+		Ousseltia		TN	03					35.84778	9.58944	Africa/Tunis	9006
+		Ouyabli		CI	78					7.32723	-7.20838	Africa/Abidjan	8971
+		Ouaninou		CI	97					8.2379	-7.86638	Africa/Abidjan	8943
+		Ouderkerk aan de Amstel		NL	07					52.29504	4.90746	Europe/Amsterdam	8860
+		Ou Svay		KH	27					14.3265	104.31952	Asia/Phnom_Penh	8846
+		Oudenburg		BE	VLG					51.18489	3.00035	Europe/Brussels	8752
+		Oualidia		MA	06					32.73372	-9.03059	Africa/Casablanca	8484
+ouelle		Ouellé		CI	81					7.29611	-4.01364	Africa/Abidjan	8481
+		Oud Metha		AE	03					25.23685	55.31419	Asia/Dubai	8321
+		Outes		ES	58					42.85061	-8.92645	Europe/Madrid	7902
+		Ouro Verde		BR	27					-21.48944	-51.70028	America/Sao_Paulo	7779
+ouricangas		Ouriçangas		BR	05					-12.01162	-38.62827	America/Bahia	7716
+		Outabgarh		IN	07					28.80103	76.96163	Asia/Kolkata	7639
+		Outapi		NA	36					-17.50375	14.98383	Africa/Windhoek	7629
+		Oude Pekela		NL	04					53.10417	7.00972	Europe/Amsterdam	7580
+		Ou Krasar		KH	26					10.55536	104.2883	Asia/Phnom_Penh	7400
+		Ouangani		YT	97614					-12.84639	45.13611	Indian/Mayotte	7272
+		Ouvidor		BR	29					-18.23361	-47.83889	America/Sao_Paulo	7200
+		Ouzhou chengshi		CN	30					22.55591	113.96489	Asia/Shanghai	7100
+ouanderama-dioulasso		Ouandérama-Dioulasso		CI	90					8.65	-4.4	Africa/Abidjan	7042
+		Ouro		BR	26					-27.34139	-51.61806	America/Sao_Paulo	7032
+		Oulainen		FI	17					64.26667	24.8	Europe/Helsinki	6887
+		Oued el Alennda		DZ	43					33.22878	6.75724	Africa/Algiers	6830
+		Ouro Verde do Oeste		BR	18					-24.77321	-53.90438	America/Sao_Paulo	6785
+		Oulad El Rhadabne		MA	06					33.17521	-8.60592	Africa/Casablanca	6717
+		Outokumpu		FI	12					62.72685	29.01592	Europe/Helsinki	6404
+ouelle		Ouellé		CI	77					10.35602	-6.80896	Africa/Abidjan	6366
+ouchi		Ōuchi		JP	24					37.87806	140.82262	Asia/Tokyo	6110
+		Ouddorp		NL	11					51.81167	3.93472	Europe/Amsterdam	5930
+oureyo		Ouréyo		CI	76					6.01972	-6.59778	Africa/Abidjan	5768
+		Ouro Verde de Minas		BR	15					-18.07056	-41.26972	America/Sao_Paulo	5757
+		Oundle		GB	ENG					52.48093	-0.46732	Europe/London	5735
+		Ouellah		KM	02					-11.39028	43.33194	Indian/Comoro	5478
+		Ourouta		CI	96					7.14219	-6.3143	Africa/Abidjan	5469
+		Ouadda		CF	03					8.07771	22.40075	Africa/Bangui	5434
+		Oud Gastel		NL	06					51.58667	4.45972	Europe/Amsterdam	5305
+		Ouolo		CI	87					9.54831	-5.4246	Africa/Abidjan	5208
+		Ouad Naga		MR	06					17.96636	-15.51802	Africa/Nouakchott	5165
+		Oula		CN	15					34.07654	101.72183	Asia/Shanghai	5142
+ould yenje		Ould Yenjé		MR	10					15.54038	-11.71467	Africa/Nouakchott	5057
+		Outeiro de Rei		ES	58					43.10198	-7.61497	Europe/Madrid	5001
+		Oughtibridge		GB	ENG					53.43612	-1.53902	Europe/London	4939
+ouanadiekaha		Ouanadiékaha		CI	90					8.36292	-5.17237	Africa/Abidjan	4927
+		Ouro Branco		BR	22					-6.70111	-36.94556	America/Fortaleza	4913
+		Oussouye		SN	12					12.485	-16.54694	Africa/Dakar	4828
+		Outeiro		ES	58					43.14458	-7.29212	Europe/Madrid	4601
+oukaimedene		Oukaïmedene		MA	07					31.20603	-7.86089	Africa/Casablanca	4440
+		Ouango		CF	08					4.31325	22.55524	Africa/Bangui	4365
+		Oulunsuu		FI	17					65.0086	25.52759	Europe/Helsinki	4292
+		Ouatigbeu		CI	96					6.66836	-6.89825	Africa/Abidjan	4213
+ouad naga		Ouâd Nâga		MR	06					17.9525	-15.69528	Africa/Nouakchott	4179
+oureguekaha		Ouréguékaha		CI	90					8.44923	-5.1944	Africa/Abidjan	4118
+		Ou Andoung		KH	30					12.93691	102.56242	Asia/Phnom_Penh	4064
+		Oudegem		BE	VLG					51.01017	4.06195	Europe/Brussels	4061
+ouro verde de goias		Ouro Verde de Goiás		BR	29					-16.22028	-49.19333	America/Sao_Paulo	4057
+		Ouderkerk aan den IJssel		NL	11					51.93417	4.63611	Europe/Amsterdam	4025
+		Ourimbah		AU	02					-33.31424	151.33031	Australia/Sydney	3901
+ouregbabre		Ourégbabré		CI	76					5.95892	-6.55139	Africa/Abidjan	3899
+oue'a		Ouê‘a		DJ	07					11.50306	42.85528	Africa/Djibouti	3879
+		Oudkarspel		NL	07					52.71583	4.80556	Europe/Amsterdam	3845
+		Ouled Ahmed Timmi		DZ	34					27.84157	-0.28895	Africa/Algiers	3567
+		Ouassadougou		CI	81					7.70483	-4.23188	Africa/Abidjan	3462
+ouvea		Ouvéa		NC	03					-20.65284	166.53641	Pacific/Noumea	3401
+oulad said		Oulad Saïd		DZ	TM					29.42054	0.23876	Africa/Algiers	3357
+ouedallah		Ouédallah		CI	97					8.17604	-5.7883	Africa/Abidjan	3340
+		Outwell		GB	ENG					52.60946	0.23333	Europe/London	3320
+oualalde		Oualaldé		SN	14					16.50625	-14.20368	Africa/Dakar	3224
+		Outer		BE	VLG					50.84189	3.9987	Europe/Brussels	3221
+		Oussougoula		CI	97					8.02683	-6.18166	Africa/Abidjan	3208
+		Ourizona		BR	18					-23.405	-52.19889	America/Sao_Paulo	3187
+ouate		Ouaté		CI	92					7.63409	-3.37215	Africa/Abidjan	3185
+		Oula Xiuma		CN	15					34.24256	101.11973	Asia/Shanghai	3183
+		Oum Dreyga		EH						24.10094	-13.2965	Africa/El_Aaiun	3146
+		Oujeft		MR	07					19.96222	-13.05944	Africa/Nouakchott	3134
+		Oude Wetering		NL	11					52.21417	4.64444	Europe/Amsterdam	3055
+		Ou Kanthor		KH	05					12.69662	104.84151	Asia/Phnom_Penh	3039
+		Ou Svay		KH	17					13.87993	106.00218	Asia/Phnom_Penh	3036
+oufouediekro		Oufouédiékro		CI	98					6.94129	-5.12261	Africa/Abidjan	3032
+		Ou Bak Roteh		KH	08					11.1496	103.98253	Asia/Phnom_Penh	2943
+		Ouro Velho		BR	17					-7.62333	-37.14944	America/Fortaleza	2918
+		Oudon		FR	52					47.34692	-1.28659	Europe/Paris	2845
+ouanda djalle		Ouanda Djallé		CF	14					8.90025	22.80277	Africa/Bangui	2839
+		Oudomsouk		LA	15					17.71406	105.15049	Asia/Vientiane	2783
+		Ouzouer-sur-Loire		FR	24					47.76638	2.48038	Europe/Paris	2676
+		Ouazomon		CI	87					9.40777	-6.50159	Africa/Abidjan	2535
+ouayere		Ouayéré		CI	77					10.11944	-6.91722	Africa/Abidjan	2513
+ouroux-sur-saone		Ouroux-sur-Saône		FR	27					46.72147	4.95262	Europe/Paris	2510
+ouarebota		Ouarébota		CI	96					6.93295	-6.01172	Africa/Abidjan	2497
+		Ouffet		BE	WAL					50.4387	5.4657	Europe/Brussels	2477
+ouahiere		Ouahieré		CI	97					8.97139	-6.45556	Africa/Abidjan	2444
+oulad said		Oulad Saïd		MA	06					32.96789	-7.81277	Africa/Casablanca	2407
+		Oud-Vossemeer		NL	10					51.57083	4.19861	Europe/Amsterdam	2400
+oulenzoue		Oulenzoué		CI	82					6.14405	-4.26931	Africa/Abidjan	2386
+		Ouyatouo		CI	78					6.88997	-8.12535	Africa/Abidjan	2364
+		Outlook		CA	11					51.48803	-107.05644	America/Regina	2279
+		Oueproye		CI	96					7.5025	-5.84694	Africa/Abidjan	2262
+		Oulx		IT	12					45.03641	6.83372	Europe/Rome	2256
+		Ouro Verde		BR	26					-26.69444	-52.31194	America/Sao_Paulo	2181
+		Ouroutara		CI	92					7.83529	-3.52037	Africa/Abidjan	2168
+ouegoa		Ouégoa		NC	01					-20.35	164.43333	Pacific/Noumea	2127
+		Oussou		CI	96					6.96527	-5.79729	Africa/Abidjan	2107
+		Ouveillan		FR	76					43.28858	2.97029	Europe/Paris	2041
+		Oud-Loosdrecht		NL	07					52.20667	5.08056	Europe/Amsterdam	2035
+		Oulad Amrane		MA	06					32.39313	-8.51993	Africa/Casablanca	1964
+oueguie		Ouéguié		CI	82					5.82286	-4.22469	Africa/Abidjan	1948
+		Ouhozi		KM	02					-11.405	43.28222	Indian/Comoro	1930
+		Ouanani		KM	03					-12.3375	43.7975	Indian/Comoro	1917
+		Oud-Caberg		NL	05					50.86539	5.66444	Europe/Amsterdam	1890
+		Ouzini		KM	01					-12.26722	44.47972	Indian/Comoro	1886
+		Oudehaske		NL	02					52.95709	5.87095	Europe/Amsterdam	1860
+		Ouassangalasso		CI	77					10.17377	-6.62785	Africa/Abidjan	1748
+		Oudega		NL	02					53.12504	5.99888	Europe/Amsterdam	1715
+		Oussivo		KM	02					-11.585	43.26722	Indian/Comoro	1708
+		Ous		RU	71					60.90583	61.51861	Asia/Yekaterinburg	1639
+		Ouadane		MR	07					20.92767	-11.62138	Africa/Nouakchott	1638
+ouemo		Ouémo		NC	02					-22.27441	166.4766	Pacific/Noumea	1636
+ouzouer-le-marche		Ouzouer-le-Marché		FR	24					47.91055	1.52607	Europe/Paris	1634
+		Ouarhama		CI	97					7.83333	-6.7	Africa/Abidjan	1620
+ourone		Ouroné		CI	78					7.58016	-7.43025	Africa/Abidjan	1608
+		Ouwegem		BE	VLG					50.91231	3.59978	Europe/Brussels	1608
+		Ourouta		CI	96					7.21504	-6.18004	Africa/Abidjan	1564
+		Oudeschoot		NL	02					52.93343	5.95579	Europe/Amsterdam	1530
+		Outarville		FR	24					48.21393	2.02198	Europe/Paris	1521
+ouelekei		Ouélékéi		CI	92					8.08312	-2.7458	Africa/Abidjan	1521
+oueleu		Ouéleu		CI	78					7.06262	-8.08007	Africa/Abidjan	1512
+ouroveni		Ourovéni		KM	02					-11.91375	43.49804	Indian/Comoro	1419
+oureitafla		Ouréitafla		CI	96					7.51223	-5.82772	Africa/Abidjan	1415
+		Oudemirdum		NL	02					52.85019	5.53544	Europe/Amsterdam	1405
+		Oued el Himer		MA	02					34.44897	-1.9006	Africa/Casablanca	1399
+		Ouaouakro		CI	81					6.51701	-5.06745	Africa/Abidjan	1397
+		Ouges		FR	27					47.26164	5.07395	Europe/Paris	1388
+ouandegue		Ouandégué		CI	77					9.14216	-6.76933	Africa/Abidjan	1383
+		Oucques		FR	24					47.82252	1.29383	Europe/Paris	1368
+oulad aissa		Oulad Aïssa		DZ	TM					29.41836	-0.08756	Africa/Algiers	1350
+		Ounagha		MA	07					31.53203	-9.54944	Africa/Casablanca	1347
+		Ousse		FR	75					43.28317	-0.26715	Europe/Paris	1346
+oulai-taibli		Oulaï-Taibli		CI	78					6.36017	-8.12373	Africa/Abidjan	1345
+		Oundjibipa		CI	95					6.32575	-5.97034	Africa/Abidjan	1337
+		Ourol		ES	58					42.87013	-7.61447	Europe/Madrid	1328
+		Oughterard		IE	C					53.41667	-9.33333	Europe/Dublin	1318
+		Oughterard		IE	L					53.2775	-6.56389	Europe/Dublin	1318
+		Ouaouassi		CI	90					7.71318	-5.55173	Africa/Abidjan	1306
+ouzouer-sur-trezee		Ouzouer-sur-Trézée		FR	24					47.67266	2.808	Europe/Paris	1276
+		Oursbelille		FR	76					43.28688	0.03698	Europe/Paris	1251
+oulai		Oulaï		CI	78					7.21003	-7.78599	Africa/Abidjan	1236
+		Oupohio		CI	95					5.84039	-5.97627	Africa/Abidjan	1235
+ouayeri-djelisso		Ouayéri-Djélisso		CI	87					9.40828	-5.97915	Africa/Abidjan	1232
+		Oulayably		CI	78					7.28267	-7.45865	Africa/Abidjan	1215
+		Oua		CI	78					7.44692	-8.16526	Africa/Abidjan	1199
+		Oulaikpabli		CI	78					6.58499	-8.10527	Africa/Abidjan	1197
+		Ouyen		AU	07					-35.07087	142.32034	Australia/Melbourne	1185
+		Oudeschild		NL	07					53.03917	4.84722	Europe/Amsterdam	1170
+		Outrijve		BE	VLG					50.75773	3.42964	Europe/Brussels	1165
+		Ouyang		CN	18					26.4191	109.216	Asia/Shanghai	1164
+ouenefla		Ouénéfla		CI	96					7.46586	-6.25143	Africa/Abidjan	1143
+		Ouches		FR	84					46.01582	3.98828	Europe/Paris	1143
+		Ouangui		CI	92					7.37539	-3.29373	Africa/Abidjan	1140
+		Oussou		CI	82					6.26057	-4.93272	Africa/Abidjan	1104
+ouedjire		Ouédjiré		CI	76					4.56158	-7.31537	Africa/Abidjan	1085
+		Ourville-en-Caux		FR	28					49.72854	0.6046	Europe/Paris	1060
+		Oulins		FR	24					48.86451	1.47038	Europe/Paris	1034
+		Ou Reang		KH	10					12.33283	107.17018	Asia/Phnom_Penh	1012
+		Ouray		US	CO					38.02277	-107.67145	America/Denver	1008
+		Outrup		DK	21					55.71919	8.34466	Europe/Copenhagen	1003
+		Ou Chum		KH	23					13.7978	106.99378	Asia/Phnom_Penh	733
+ouda		Ōuda		JP	28					34.46667	135.93333	Asia/Tokyo	0
+		Ourique		PT	03					37.6539	-8.22569	Europe/Lisbon	0
+		Oursi		BF	12					14.67553	-0.46033	Africa/Ouagadougou	0
+ourgou-manega		Ourgou-Manéga		BF	11					12.77994	-1.5077	Africa/Ouagadougou	0
+		Ourtzagh		MA	03					34.53477	-4.96878	Africa/Casablanca	0
+		Oulad Daoud		MA	03					34.40438	-4.69342	Africa/Casablanca	0
+		Ouijjane		MA	09					29.62777	-9.53959	Africa/Casablanca	0
+		Ouaoula		MA	05					31.87	-6.75	Africa/Casablanca	0
+		Ou Chrov		KH	25					13.63885	102.58356	Asia/Phnom_Penh	0
+		Ou Ya Dav		KH	23					13.67061	107.34701	Asia/Phnom_Penh	0

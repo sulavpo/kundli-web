@@ -1,0 +1,362 @@
+		Osaka		JP	32					34.69379	135.50107	Asia/Tokyo	2753862
+		Oslo		NO	12					59.91273	10.74609	Europe/Oslo	1082575
+		Osasco		BR	27					-23.5325	-46.79167	America/Sao_Paulo	728615
+		Osogbo		NG	42					7.77104	4.55698	Africa/Lagos	645000
+		Osh		KG	08					40.52828	72.7985	Asia/Bishkek	322164
+		Ostrava		CZ	85					49.83465	18.28204	Europe/Prague	280853
+		Osan		KR	13					37.15222	127.07056	Asia/Seoul	238788
+		Osmaniye		TR	91					37.07417	36.24778	Europe/Istanbul	202837
+		Oshawa		CA	08					43.90012	-78.84957	America/Toronto	175383
+		Oshodi		NG	05					6.55504	3.34363	Africa/Lagos	170870
+osnabrueck		Osnabrück		DE	06					52.27411	8.05056	Europe/Berlin	166462
+		Osorno		CL	14					-40.57395	-73.13348	America/Santiago	135773
+osaki		Ōsaki		JP	24					38.58866	140.973	Asia/Tokyo	128763
+oshu		Ōshū		JP	16					39.13927	141.1685	Asia/Tokyo	112937
+		Osnovyanskyi		UA	07					49.93657	36.24128	Europe/Kyiv	93000
+		Oss		NL	06					51.765	5.51806	Europe/Amsterdam	76430
+		Osijek		HR	10					45.55066	18.6942	Europe/Zagreb	75535
+ostrowiec swietokrzyski		Ostrowiec Świętokrzyski		PL	84					50.92936	21.38525	Europe/Warsaw	73989
+ostrow wielkopolski		Ostrów Wielkopolski		PL	86					51.65501	17.80686	Europe/Warsaw	72898
+		Ostend		BE	VLG					51.21551	2.927	Europe/Brussels	69011
+		Oshkosh		US	WI					44.02471	-88.54261	America/Chicago	66555
+		Ostankinskiy		RU	48					55.82957	37.61604	Europe/Moscow	60000
+ostroleka		Ostrołęka		PL	78					53.08621	21.57566	Europe/Warsaw	53740
+		Ostuncalco		GT	13					14.86899	-91.62137	America/Guatemala	51828
+oshnaviyeh		Oshnavīyeh		IR	01					37.0397	45.0983	Asia/Tehran	50661
+		Osinniki		RU	29					53.60357	87.33197	Asia/Novokuznetsk	48919
+osorio		Osório		BR	23					-29.88667	-50.26972	America/Sao_Paulo	47396
+		Osu		GH	01					5.55728	-0.1864	Africa/Accra	44000
+		Oshakati		NA	37					-17.78833	15.70436	Africa/Windhoek	43309
+osmancik		Osmancık		TR	19					40.97818	34.8047	Europe/Istanbul	36443
+		Ostrogozhsk		RU	86					50.86586	39.07808	Europe/Moscow	34403
+		Osdorp		NL	07					52.35694	4.80077	Europe/Amsterdam	34290
+oswiecim		Oświęcim		PL	77					50.03437	19.21037	Europe/Warsaw	34170
+		Oswego		US	IL					41.68281	-88.35146	America/Chicago	33955
+		Ostfildern		DE	01					48.72704	9.24954	Europe/Berlin	33598
+		Ospino		VE	18					9.29572	-69.45434	America/Caracas	33547
+ostroda		Ostróda		PL	85					53.69671	19.96486	Europe/Warsaw	33524
+		Osterholz-Scharmbeck		DE	06					53.22659	8.7923	Europe/Berlin	31405
+		Osvaldo Cruz		BR	27					-21.79667	-50.87861	America/Sao_Paulo	31272
+		Osipovichi		BY	06					53.30588	28.62872	Europe/Minsk	28745
+		Osdorf		DE	04					53.57982	9.85826	Europe/Berlin	26420
+		Ossining		US	NY					41.16287	-73.86152	America/New_York	25441
+		Ostrov		RU	60					57.3438	28.35363	Europe/Moscow	24500
+osiedle powstancow slaskich		Osiedle Powstańców Śląskich		PL	72					51.09289	17.02061	Europe/Warsaw	24329
+		Ostuni		IT	13					40.72913	17.57675	Europe/Rome	24157
+		Osa		RU	90					57.2836	55.45885	Asia/Yekaterinburg	23292
+ostrow mazowiecka		Ostrów Mazowiecka		PL	78					52.80245	21.89507	Europe/Warsaw	22653
+		Ossett		GB	ENG					53.67978	-1.58006	Europe/London	21861
+		Ostashkov		RU	77					57.14695	33.10659	Europe/Moscow	19563
+osiedle kosmonautow		Osiedle Kosmonautów		PL	72					51.12753	16.96186	Europe/Warsaw	19048
+		Oschersleben		DE	14					52.03039	11.22898	Europe/Berlin	18859
+		Oswestry		GB	ENG					52.86195	-3.05497	Europe/London	18743
+		Oshima		JP	15					36.98711	136.77249	Asia/Tokyo	18630
+osku		Oskū		IR	33					37.91504	46.12258	Asia/Tehran	18459
+		Oskarshamn		SE	09					57.26455	16.44837	Europe/Stockholm	18287
+		Osuna		ES	51					37.2376	-5.10311	Europe/Madrid	17851
+		Oswego		US	NY					43.45535	-76.5105	America/New_York	17787
+		Oshmyany		BY	03					54.41815	25.93734	Europe/Minsk	16804
+		Osimo		IT	10					43.48539	13.48222	Europe/Rome	16610
+		Osny		FR	11					49.0701	2.06277	Europe/Paris	16545
+		Osowa		PL	82					54.43109	18.46727	Europe/Warsaw	16021
+		Oschatz		DE	13					51.30001	13.10984	Europe/Berlin	16000
+		Osmaneli		TR	11					40.35722	30.01417	Europe/Istanbul	15708
+		Ostrov		CZ	81					50.30592	12.93907	Europe/Prague	15615
+		Ostroh		UA	19					50.32897	26.52113	Europe/Kyiv	14894
+oshima		Ōshima		JP	45					33.93975	132.19085	Asia/Tokyo	14798
+ostrzeszow		Ostrzeszów		PL	86					51.4264	17.93355	Europe/Warsaw	14446
+		Oststadt		DE	06					52.38154	9.74883	Europe/Berlin	14011
+osaki		Ōsaki		JP	18					31.425	131.02167	Asia/Tokyo	13488
+		Ospitaletto		IT	09					45.55221	10.07562	Europe/Rome	13450
+		Osterley		GB	ENG					51.48026	-0.35401	Europe/London	13031
+ostringen		Östringen		DE	01					49.21911	8.71192	Europe/Berlin	12880
+		Osterhofen		DE	02					48.7	13.02221	Europe/Berlin	11870
+		Ostheim		DE	07					50.93117	7.04412	Europe/Berlin	11689
+		Oskaloosa		US	IA					41.29639	-92.64436	America/Chicago	11607
+		Ostwald		FR	44					48.54369	7.71099	Europe/Paris	11261
+		Osio Sotto		IT	09					45.61608	9.58905	Europe/Rome	11181
+		Oshie		CM	07					6.1273	9.8681	Africa/Douala	10822
+		Ostrhauderfehn		DE	06					53.13863	7.61938	Europe/Berlin	10699
+		Ostbevern		DE	07					52.04018	7.84229	Europe/Berlin	10644
+		Ossendorf		DE	07					50.97059	6.90628	Europe/Berlin	10596
+		Oshiage		JP	40					35.71119	139.81718	Asia/Tokyo	10513
+		Oshino		JP	46					35.45938	138.85852	Asia/Tokyo	9710
+		Ostercappeln		DE	06					52.35	8.23333	Europe/Berlin	9605
+		Osternienburger Land		DE	14					51.8	12.01667	Europe/Berlin	9115
+		Osthofen		DE	08					49.70382	8.32419	Europe/Berlin	8758
+		Osiek		PL	77					49.95067	19.26444	Europe/Warsaw	8000
+		Oststeinbek		DE	10					53.54321	10.16939	Europe/Berlin	7858
+		Osinovo		RU	73					55.8809	48.881	Europe/Moscow	7827
+		Osby		SE	27					56.38165	13.99364	Europe/Stockholm	7554
+ostseebad kuehlungsborn		Ostseebad Kühlungsborn		DE	12					54.14763	11.74318	Europe/Berlin	7453
+		Osakarovka		KZ	12					50.56315	72.57278	Asia/Almaty	7305
+		Osceola		US	AR					35.70508	-89.96953	America/Chicago	7233
+		Osterburg		DE	14					52.78698	11.75433	Europe/Berlin	7231
+oshima		Ōshima		JP	40					34.74824	139.36243	Asia/Tokyo	7102
+		Ostrach		DE	01					47.95	9.38333	Europe/Berlin	6841
+		Osmania University		IN	40					17.41286	78.52633	Asia/Kolkata	6762
+		Osterburken		DE	01					49.42997	9.42252	Europe/Berlin	6371
+		Osprey		US	FL					27.19616	-82.49037	America/New_York	6100
+		Osire		NA	39					-21.07391	17.36599	Africa/Windhoek	5941
+oscadnica		Oščadnica		SK	08					49.43572	18.8819	Europe/Bratislava	5745
+		Ostroveni		RO	17					43.8	23.9	Europe/Bucharest	5731
+		Ossi		IT	14					40.67483	8.59254	Europe/Rome	5713
+		Oshamambe		JP	12					42.50932	140.37733	Asia/Tokyo	5694
+		Ostiglia		IT	09					45.06978	11.13499	Europe/Rome	5648
+		Oster		UA	02					50.94966	30.87735	Europe/Kyiv	5564
+		Osoyoos		CA	02					49.032	-119.468	America/Vancouver	5556
+		Ostseebad Binz		DE	12					54.39995	13.61052	Europe/Berlin	5531
+		Ostricourt		FR	32					50.45145	3.03417	Europe/Paris	5522
+oshtorinan		Oshtorīnān		IR	23					34.01674	48.64307	Asia/Tehran	5520
+		Ostrov		RO	14					44.11667	27.36667	Europe/Bucharest	5516
+		Ospedaletto Euganeo		IT	20					45.21842	11.60345	Europe/Rome	5494
+ostrozac		Ostrožac		BA	01					44.90866	15.94045	Europe/Sarajevo	5456
+		Osiedle Henrykowskie		PL	72					51.08999	17.05289	Europe/Warsaw	5384
+		Osica de Sus		RO	29					44.25	24.31667	Europe/Bucharest	5351
+		Oshakan		AM	01					40.26392	44.31671	Asia/Yerevan	5237
+osterronfeld		Osterrönfeld		DE	10					54.29013	9.699	Europe/Berlin	5213
+		Ostrovskoye		RU	37					57.80552	42.24328	Europe/Moscow	5138
+		Osceola		US	IA					41.03389	-93.7655	America/Chicago	4972
+		Osio Sopra		IT	09					45.62908	9.58465	Europe/Rome	4927
+		Oslavany		CZ	78					49.12335	16.33653	Europe/Prague	4873
+osmena		Osmeña		PH	41					10.52083	119.92583	Asia/Manila	4866
+		Ostrovnoy		RU	49					68.05445	39.51213	Europe/Moscow	4746
+		Osypenko		UA	26					46.9132	36.82221	Europe/Kyiv	4667
+		Ossipee		US	NH					43.68536	-71.11673	America/New_York	4655
+		Osek		CZ	89					50.62115	13.69274	Europe/Prague	4516
+		Osnago		IT	09					45.67548	9.39192	Europe/Rome	4483
+		Osa		RU	20					53.38544	103.86948	Asia/Irkutsk	4454
+		Osage Beach		US	MO					38.12956	-92.65277	America/Chicago	4433
+		Ostrau		DE	13					51.20639	12.88421	Europe/Berlin	4390
+		Osawatomie		US	KS					38.49724	-94.95052	America/Chicago	4297
+		Ostseebad Zinnowitz		DE	12					54.07565	13.90899	Europe/Berlin	4194
+oskarstroem		Oskarström		SE	06					56.8	12.96667	Europe/Stockholm	4172
+		Oshima-shiriuchi		JP	12					41.60099	140.4227	Asia/Tokyo	4167
+		Ossona		IT	09					45.50708	8.89314	Europe/Rome	4134
+		Osteria Grande		IT	05					44.42845	11.5218	Europe/Rome	4103
+ostruznica		Ostružnica		RS	SE					44.72769	20.31845	Europe/Belgrade	4060
+osiek nad notecia		Osiek nad Notecią		PL	86					53.1203	17.29102	Europe/Warsaw	4000
+		Ostrytsya		UA	03					48.25792	26.05186	Europe/Kyiv	3986
+		Osborne Park		AU	08					-31.90066	115.81083	Australia/Perth	3984
+		Ossendrecht		NL	06					51.39417	4.32639	Europe/Amsterdam	3970
+		Osielsko		PL	73					53.18505	18.08418	Europe/Warsaw	3930
+ostra luka		Oštra Luka		BA	02					44.99724	18.58464	Europe/Sarajevo	3923
+		Osterwieck		DE	14					51.9699	10.71042	Europe/Berlin	3837
+osno lubuskie		Ośno Lubuskie		PL	76					52.4536	14.87549	Europe/Warsaw	3730
+		Ostheim		DE	02					50.45996	10.23057	Europe/Berlin	3729
+		Oslob		PH	07					9.5211	123.4315	Asia/Manila	3724
+		Ostrovtsy		RU	47					55.5875	38.00556	Europe/Moscow	3683
+		Osage		US	IA					43.28414	-92.81103	America/Chicago	3654
+		Osii		UA	25					48.35587	23.10805	Europe/Kyiv	3555
+		Osobnica		PL	80					49.70871	21.40193	Europe/Warsaw	3536
+		Ostrovu Mare		RO	26					44.37931	22.51581	Europe/Bucharest	3479
+osecina		Osečina		RS	SE					44.37306	19.60139	Europe/Belgrade	3422
+ostojicevo		Ostojićevo		RS	VO					45.88863	20.16642	Europe/Belgrade	3395
+ostrozska nova ves		Ostrožská Nová Ves		CZ	90					49.00434	17.43632	Europe/Prague	3362
+		Ossian		US	IN					40.8806	-85.16636	America/Indiana/Indianapolis	3341
+		Oschiri		IT	14					40.71977	9.10102	Europe/Rome	3327
+		Oshikuku		NA	36					-17.63584	15.48173	Africa/Windhoek	3272
+		Osias		PH	12					7.6	124.81667	Asia/Manila	3225
+		Oskil		UA	07					49.17654	37.42412	Europe/Kyiv	3217
+osorhei		Oșorhei		RO	05					47.03333	22.05	Europe/Bucharest	3179
+osesti		Oşeşti		RO	38					46.76667	27.46667	Europe/Bucharest	3146
+		Ostra		RO	34					47.4	25.76667	Europe/Bucharest	3145
+		Osinki		RU	65					52.8432	49.5132	Europe/Samara	3103
+		Osielec		PL	77					49.68079	19.78243	Europe/Warsaw	3000
+		Ostritz		DE	13					51.01451	14.93059	Europe/Berlin	2988
+ostuacan		Ostuacán		MX	05					17.40691	-93.33629	America/Mexico_City	2979
+osobowice-redzin		Osobowice-Rędzin		PL	72					51.16688	16.98263	Europe/Warsaw	2966
+		Osina		PL	87					53.60473	15.0123	Europe/Warsaw	2952
+		Ostra		IT	10					43.61611	13.15849	Europe/Rome	2947
+osmena		Osmeña		PH	05					12.7315	123.3318	Asia/Manila	2915
+		Osterville		US	MA					41.62844	-70.38697	America/New_York	2911
+osieciny		Osięciny		PL	73					52.62926	18.72208	Europe/Warsaw	2845
+		Osage City		US	KS					38.6339	-95.82582	America/Chicago	2844
+		Ossa de Montiel		ES	54					38.96398	-2.74553	Europe/Madrid	2821
+		Ostiano		IT	09					45.2226	10.2545	Europe/Rome	2808
+		Ospedaletti		IT	08					43.80221	7.7183	Europe/Rome	2760
+		Osseo		US	MN					45.11941	-93.40245	America/Chicago	2748
+		Ospina		CO	20					1.0595	-77.56554	America/Bogota	2747
+ostashevo		Ostashëvo		RU	47					55.86076	35.86401	Europe/Moscow	2743
+		Osilo		IT	14					40.74349	8.67113	Europe/Rome	2741
+		Osiao		PH	05					13.0914	123.9811	Asia/Manila	2737
+		Oshikango		NA	33					-17.40161	15.89077	Africa/Windhoek	2658
+ostbirk		Østbirk		DK	18					55.96482	9.75556	Europe/Copenhagen	2644
+ossling		Oßling		DE	13					51.35999	14.16567	Europe/Berlin	2622
+		Osgoode		CA	08					45.14887	-75.59778	America/Toronto	2578
+		Ostseebad Boltenhagen		DE	12					53.98779	11.20193	Europe/Berlin	2574
+		Osigo		IT	09					45.87532	9.29559	Europe/Rome	2561
+oshio		Ōshio		JP	08					37.66667	139.98333	Asia/Tokyo	2556
+		Ostelsheim		DE	01					48.72633	8.84816	Europe/Berlin	2541
+		Osychky		UA	17					48.13289	30.02816	Europe/Kyiv	2531
+		Osie		PL	73					53.59918	18.34373	Europe/Warsaw	2520
+		Osceola		US	WI					45.32052	-92.70493	America/Chicago	2511
+		Ospel		NL	05					51.2975	5.78472	Europe/Amsterdam	2505
+		Osoppo		IT	06					46.25536	13.08453	Europe/Rome	2493
+		Osiedle-Nowiny		PL	84					50.8177	20.54117	Europe/Warsaw	2492
+		Osceola		US	IN					41.66505	-86.07584	America/Indiana/Indianapolis	2477
+		Oscar Bressane		BR	27					-22.31833	-50.28139	America/Sao_Paulo	2470
+		Oshidomari		JP	12					45.24188	141.21078	Asia/Tokyo	2458
+		Ossora		RU	92					59.24954	163.07198	Asia/Kamchatka	2420
+		Osdorf		DE	10					54.4265	10.01629	Europe/Berlin	2407
+		Osteel		DE	06					53.54417	7.254	Europe/Berlin	2383
+		Ostrytsya		UA	03					48.28333	26.05	Europe/Kyiv	2368
+ostuh		Ostūh		IR	34					34.325	49.2431	Asia/Tehran	2363
+		Ostoros		HU	11					47.86667	20.43333	Europe/Budapest	2362
+		Osted		DK	20					55.56228	11.95786	Europe/Copenhagen	2349
+		Osteria Nuova		IT	05					44.58457	11.23739	Europe/Rome	2338
+		Osburg		DE	08					49.71667	6.78333	Europe/Berlin	2327
+		Ostravice		CZ	85					49.5351	18.39164	Europe/Prague	2324
+		Oshivelo		NA	38					-18.61972	17.16743	Africa/Windhoek	2287
+		Ossun		FR	76					43.18393	-0.02662	Europe/Paris	2267
+		Ospedaletto		IT	20					45.66194	12.07884	Europe/Rome	2261
+		Ostrov		RO	37					44.93333	28.15	Europe/Bucharest	2210
+ostrow lubelski		Ostrów Lubelski		PL	75					51.49416	22.85287	Europe/Warsaw	2206
+		Osternienburg		DE	14					51.79384	12.02616	Europe/Berlin	2179
+		Ostermiething		AT	04					48.04636	12.82937	Europe/Vienna	2154
+osi		Ősi		HU	23					47.14722	18.18833	Europe/Budapest	2146
+		Ossun		US	LA					30.27603	-92.11235	America/Chicago	2144
+		Osieczna		PL	86					51.9042	16.67862	Europe/Warsaw	2132
+		Oshykhliby		UA	03					48.42337	25.70484	Europe/Kyiv	2092
+osmonmaeki		Osmonmäki		FI	06					61.50557	23.77937	Europe/Helsinki	2086
+osebiti		Osebiți		RO	04					46.53839	26.83946	Europe/Bucharest	2048
+		Osiek		PL	84					50.51996	21.44192	Europe/Warsaw	2031
+		Osten		DE	06					53.69713	9.18885	Europe/Berlin	2030
+		Osumacinta		MX	05					16.93611	-93.09028	America/Mexico_City	2023
+		Osokorky		UA	12					50.38076	30.6015	Europe/Kyiv	2000
+osloss		Osloß		DE	06					52.46925	10.68011	Europe/Berlin	1990
+ostrorog		Ostroróg		PL	86					52.6265	16.44988	Europe/Warsaw	1984
+		Ostend		NZ	E7					-36.7982	175.04019	Pacific/Auckland	1950
+ostrowy nad oksza		Ostrowy nad Okszą		PL	83					50.97799	19.05355	Europe/Warsaw	1935
+		Ostra Vetere		IT	10					43.60336	13.0615	Europe/Rome	1898
+		Osborne		AU	05					-34.79804	138.49796	Australia/Adelaide	1898
+		Oster		RU	69					54.017	32.8019	Europe/Moscow	1894
+		Ostellato		IT	05					44.74556	11.94276	Europe/Rome	1833
+		Ospedaletto Lodigiano		IT	09					45.16877	9.57866	Europe/Rome	1808
+ostrow		Ostrów		PL	80					49.96812	22.7871	Europe/Warsaw	1800
+ostrowek		Ostrówek		PL	78					52.38938	21.36738	Europe/Warsaw	1800
+		Oswego		US	KS					37.16757	-95.10996	America/Chicago	1766
+		Ostopovice		CZ	78					49.161	16.54548	Europe/Prague	1751
+osel'ki		Osel’ki		RU	42					60.20503	30.49667	Europe/Moscow	1740
+		Ostseebad Prerow		DE	12					54.44469	12.57677	Europe/Berlin	1728
+		Osakis		US	MN					45.86691	-95.15225	America/Chicago	1719
+		Osseo		US	WI					44.57218	-91.22738	America/Chicago	1703
+ostrowek		Ostrówek		PL	78					52.5535	21.76014	Europe/Warsaw	1700
+		Ostseebad Dierhagen		DE	12					54.29243	12.35799	Europe/Berlin	1691
+osseja		Osséja		FR	76					42.41383	1.98192	Europe/Paris	1673
+		Osann-Monzel		DE	08					49.91667	6.95	Europe/Berlin	1655
+		Osoi		RO	23					47.09479	27.80091	Europe/Bucharest	1647
+		Osgood		US	IN					39.12922	-85.29163	America/Indiana/Indianapolis	1610
+		Osieczany		PL	77					49.84252	19.98207	Europe/Warsaw	1600
+		Ostryna		BY	03					53.7322	24.5305	Europe/Minsk	1529
+		Ostenfeld		DE	10					54.46285	9.23419	Europe/Berlin	1512
+		Osburn		US	ID					47.50604	-115.99933	America/Los_Angeles	1510
+ostrow		Ostrów		PL	80					50.09779	21.5932	Europe/Warsaw	1500
+ostrozska lhota		Ostrožská Lhota		CZ	90					48.97559	17.46751	Europe/Prague	1489
+		Ostheim		FR	44					48.15995	7.36976	Europe/Paris	1433
+		Osek		CZ	87					49.77594	13.5906	Europe/Prague	1433
+		Osica de Jos		RO	29					44.24439	24.27926	Europe/Bucharest	1430
+osjecenik		Osječenik		RS	SE					43.14528	19.85889	Europe/Belgrade	1430
+		Osteria del Gatto		IT	18					43.28504	12.74504	Europe/Rome	1415
+		Osiek		PL	77					50.24353	19.60047	Europe/Warsaw	1405
+		Ospedalicchio		IT	18					43.07812	12.50074	Europe/Rome	1405
+		Osborne		US	KS					39.43914	-98.69624	America/Chicago	1369
+ostromer		Ostroměř		CZ	82					50.37246	15.54949	Europe/Prague	1368
+		Osterfeld		DE	14					51.08014	11.93047	Europe/Berlin	1365
+osek nad becvou		Osek nad Bečvou		CZ	84					49.51121	17.52829	Europe/Prague	1358
+		Osterspai		DE	08					50.24453	7.61227	Europe/Berlin	1351
+ossmannstedt		Oßmannstedt		DE	15					51.01815	11.42746	Europe/Berlin	1334
+		Ostanino		UA	11					45.32731	35.91295	Europe/Simferopol	1327
+		Ostrivne		UA	17					45.76031	29.15348	Europe/Kyiv	1306
+		Ostroszowice		PL	72					50.64576	16.63965	Europe/Warsaw	1303
+		Ostrowite		PL	73					53.06917	19.29337	Europe/Warsaw	1300
+		Ospedaletto d'Alpinolo		IT	04					40.93906	14.74652	Europe/Rome	1300
+ostarije		Oštarije		HR	05					45.22472	15.27333	Europe/Zagreb	1300
+		Ossago Lodigiano		IT	09					45.2421	9.5372	Europe/Rome	1298
+		Oscano		IT	18					43.15863	12.33776	Europe/Rome	1293
+		Oskava		CZ	84					49.89523	17.13214	Europe/Prague	1283
+ostseebad goehren		Ostseebad Göhren		DE	12					54.3414	13.73823	Europe/Berlin	1280
+		Ostrowsko		PL	77					49.47616	20.10052	Europe/Warsaw	1274
+		Osinja		BA	02					44.84772	17.87443	Europe/Sarajevo	1264
+		Oslip		AT	01					47.82906	16.61957	Europe/Vienna	1243
+osjakow		Osjaków		PL	74					51.28946	18.79151	Europe/Warsaw	1221
+		Ostrov		SK	07					48.62725	17.76863	Europe/Bratislava	1217
+		Osteria Nuova		IT	07					42.03721	12.30924	Europe/Rome	1210
+		Ostrowy		PL	74					52.30444	19.16565	Europe/Warsaw	1200
+osecna		Osečná		CZ	83					50.69489	14.92138	Europe/Prague	1199
+		Osivtsi		UA	24					51.67584	24.90454	Europe/Kyiv	1196
+		Osteria		IT	10					43.5495	13.02188	Europe/Rome	1144
+		Osoblaha		CZ	85					50.27517	17.71523	Europe/Prague	1136
+		Ostrovskoye		UA	11					45.74232	34.06607	Europe/Simferopol	1123
+		Osiek		PL	72					51.36717	16.2338	Europe/Warsaw	1117
+		Osceola Mills		US	PA					40.85006	-78.27057	America/New_York	1105
+		Ostrov u Macochy		CZ	78					49.38236	16.76268	Europe/Prague	1092
+		Osterhausen		DE	14					51.45417	11.50456	Europe/Berlin	1087
+		Oskaloosa		US	KS					39.21528	-95.31275	America/Chicago	1086
+		Ostrovu		RO	30					45.20351	25.90345	Europe/Bucharest	1065
+		Osiek		PL	73					52.92629	18.80765	Europe/Warsaw	1064
+osik		Osík		CZ	86					49.84355	16.28467	Europe/Prague	1060
+ostreznica		Ostrężnica		PL	77					50.19262	19.57077	Europe/Warsaw	1054
+		Ospedaletto		IT	05					43.9838	12.57056	Europe/Rome	1043
+		Ospedaletto		IT	20					45.50462	10.84212	Europe/Rome	1043
+		Ostapie		UA	18					49.54613	33.76447	Europe/Kyiv	1029
+		Ostaszewo		PL	82					54.21256	18.95142	Europe/Warsaw	1017
+osse		Ossé		FR	53					48.05542	-1.45029	Europe/Paris	1013
+		Osiek		PL	82					53.72226	18.49051	Europe/Warsaw	1012
+		Ossuccio		IT	09					45.96958	9.17974	Europe/Rome	971
+		Osieck		PL	78					51.96653	21.41913	Europe/Warsaw	954
+		Osceola		US	MO					38.0467	-93.70438	America/Chicago	915
+		Osasio		IT	12					44.87144	7.60802	Europe/Rome	856
+		Osceola		US	NE					41.17974	-97.54755	America/Chicago	850
+		Oshkosh		US	NE					41.40498	-102.34436	America/Denver	828
+		Os de Balaguer		ES	56					41.87314	0.72017	Europe/Madrid	800
+		Osini		IT	14					39.82257	9.4964	Europe/Rome	781
+		Osmate		IT	09					45.78867	8.65523	Europe/Rome	771
+		Ospedaletto		IT	17					46.04286	11.55439	Europe/Rome	689
+		Osiek Jasielski		PL	80					49.63784	21.4884	Europe/Warsaw	680
+		Osa de la Vega		ES	54					39.65977	-2.75998	Europe/Madrid	680
+		Os		NO	34					62.49647	11.22326	Europe/Oslo	672
+		Osasco		IT	12					44.84944	7.34302	Europe/Rome	645
+osiek maly		Osiek Mały		PL	86					52.2763	18.60234	Europe/Warsaw	630
+		Ossimo Superiore		IT	09					45.94619	10.23056	Europe/Rome	595
+		Ostrowite		PL	86					52.38199	18.0447	Europe/Warsaw	582
+		Osteno		IT	09					46.00668	9.08385	Europe/Rome	554
+		Osteno-Claino		IT	09					46.00367	9.08741	Europe/Rome	500
+		Oseja de Sajambre		ES	55					43.13671	-5.03786	Europe/Madrid	327
+		Osiglia		IT	08					44.28145	8.20096	Europe/Rome	287
+ostrowek		Ostrówek		PL	75					51.5815	22.61227	Europe/Warsaw	276
+		Osidda		IT	14					40.52368	9.22053	Europe/Rome	221
+osso de sio		Ossó de Sió		ES	56					41.75485	1.159	Europe/Madrid	220
+		Ospitale di Cadore		IT	20					46.32808	12.32263	Europe/Rome	202
+		Ossana		IT	17					46.30651	10.73757	Europe/Rome	202
+		Osterwitz		AT	06					46.85943	15.08998	Europe/Vienna	135
+		Osteria dei Cacciatori-Stella		IT	08					44.43044	8.4712	Europe/Rome	122
+		Ossiach		AT	02					46.67435	13.98358	Europe/Vienna	116
+		Osilnica		SI	88					45.52914	14.69838	Europe/Ljubljana	87
+		Osornillo		ES	55					42.37047	-4.29153	Europe/Madrid	82
+		Ostana		IT	12					44.69263	7.18942	Europe/Rome	79
+		Oseja		ES	52					41.59564	-1.70026	Europe/Madrid	56
+osmanpasa		Osmanpaşa		TR	66					39.62472	34.96472	Europe/Istanbul	0
+osmancali		Osmancalı		TR	45					38.7625	27.25306	Europe/Istanbul	0
+		Ostrozhets		UA	19					50.66721	25.53775	Europe/Kyiv	0
+		Ostreni i Math		AL	41					41.43083	20.45556	Europe/Tirane	0
+		Osu		NG	42					7.58538	4.62263	Africa/Lagos	0
+		Ostermundigen		CH	BE					46.95694	7.49019	Europe/Zurich	0
+		Osterode am Harz		DE	06					51.72686	10.25089	Europe/Berlin	0
+osoyro		Osøyro		NO	46					60.18385	5.4638	Europe/Oslo	0
+ostra luka		Oštra Luka		BA	02					44.86027	16.66069	Europe/Sarajevo	0
+		Osmaci		BA	02					44.40159	18.91638	Europe/Sarajevo	0
+		Osepalung		NP	1	Bhojpur	भोजपुर	Koshi	कोशी	27.01497	87.00859	Asia/Kathmandu	0
+		Osaplek		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.70002	80.5743	Asia/Kathmandu	0
+		Osap		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.69091	80.5761	Asia/Kathmandu	0
+		Osila		NP	7	Darchula	दार्चुला	Sudurpashchim Pradesh	सुदूरपश्चिम	29.7176	80.57012	Asia/Kathmandu	0
+		Osapla		NP	1	Dhankuta	धनकुटा	Koshi	कोशी	26.90556	87.3615	Asia/Kathmandu	0
+		Osara		NP	2	Dhanusa	धनुषा	Madhesh	मधेश	26.71829	85.98628	Asia/Kathmandu	0
+		Osil		NP	7	Doti	डोटी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.02637	80.78323	Asia/Kathmandu	0
+		Osajgair		NP	7	Baitadi	बैतडी	Sudurpashchim Pradesh	सुदूरपश्चिम	29.6446	80.5187	Asia/Kathmandu	0
+		Osek		NP	4	Syangja	स्याङ्जा	Gandaki Pradesh	गण्डकी	28.03446	83.81422	Asia/Kathmandu	0
+		Ose		NP	1	Taplejung	ताप्लेजुङ	Koshi	कोशी	27.33911	87.79359	Asia/Kathmandu	0
+		Ostajpur		NP	5	Bardiya	बर्दिया	Lumbini Province	लुम्बिनी	28.41357	81.13803	Asia/Kathmandu	0
+		Osmangazi		TR	16					40.19671	29.05935	Europe/Istanbul	0
+		Osisioma		NG	45					5.15979	7.32235	Africa/Lagos	0
+osaka-sayama		Ōsaka-sayama		JP	32					34.49524	135.55069	Asia/Tokyo	0

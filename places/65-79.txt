@@ -1,0 +1,34 @@
+eyvan		Eyvān		IR	10					33.8272	46.3097	Asia/Tehran	31299
+		Eysines		FR	75					44.88442	-0.65141	Europe/Paris	21394
+		Eyl		SO	18					7.9803	49.8164	Africa/Mogadishu	18904
+		Eynesil		TR	28					41.06436	39.14274	Europe/Istanbul	13133
+		Eybens		FR	84					45.14771	5.75014	Europe/Paris	10195
+eyyal		Eyyāl		IN	13					10.65545	76.11736	Asia/Kolkata	6727
+eyguieres		Eyguières		FR	93					43.69481	5.03131	Europe/Paris	6475
+		Eynsham		GB	ENG					51.78077	-1.37454	Europe/London	4648
+		Eyragues		FR	93					43.84103	4.84231	Europe/Paris	4146
+		Eynatten		BE	WAL					50.69243	6.08351	Europe/Brussels	3817
+		Eyemouth		GB	SCT					55.8713	-2.0901	Europe/London	3580
+		Eystrup		DE	06					52.77935	9.21315	Europe/Berlin	3394
+		Eye		GB	ENG					52.608	-0.19209	Europe/London	2875
+		Eydhafushi		MV	31					5.10327	73.07078	Indian/Maldives	2808
+		Eynsford		GB	ENG					51.36765	0.21132	Europe/London	2791
+		Eymet		FR	75					44.66732	0.39905	Europe/Paris	2718
+		Eynesbury		AU	07					-37.80043	144.57458	Australia/Melbourne	2555
+		Eye		GB	ENG					52.32055	1.14618	Europe/London	2210
+		Eymoutiers		FR	75					45.73884	1.74215	Europe/Paris	2188
+		Eyzin-Pinet		FR	84					45.47377	4.99845	Europe/Paris	2087
+		Eyota		US	MN					43.9883	-92.2285	America/Chicago	2032
+		Eydelstedt		DE	06					52.69241	8.54668	Europe/Berlin	1945
+eygalieres		Eygalières		FR	93					43.76099	4.94968	Europe/Paris	1913
+		Eythorne		GB	ENG					51.1971	1.2662	Europe/London	1520
+		Eyendorf		DE	06					53.20353	10.15634	Europe/Berlin	1239
+eyvigues-et-eybenes		Eyvigues-et-Eybènes		FR	75					44.93333	1.35	Europe/Paris	1164
+		Eyvaq		IR	33					37.86588	47.13839	Asia/Tehran	1157
+		Eymirli		TR	72					37.16967	40.6859	Europe/Istanbul	1021
+		Eymir		TR	66					40.01927	35.20788	Europe/Istanbul	0
+		Eyton upon the Weald Moors		GB	ENG					52.73333	-2.51667	Europe/London	0
+		Eyton		GB	ENG					52.25	-2.75	Europe/London	0
+		Eystur		FO	OS					62.20907	-6.75247	Atlantic/Faroe	0
+		Eye Hospital		NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.19087	83.97787	Asia/Kathmandu	0
+		Eyofin		NG	21					4.7516	8.23056	Africa/Lagos	0

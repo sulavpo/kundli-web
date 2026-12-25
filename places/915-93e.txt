@@ -1,0 +1,6 @@
+	काठमाडौं	Kathmandu	काठमाडौं	NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.70169	85.3206	Asia/Kathmandu	1442271
+	काभ्रेपलाञ्चोक	Kavrepalanchok	काभ्रेपलाञ्चोक	NP	3	Kavrepalanchok	काभ्रेपलाञ्चोक	Bagmati Province	बागमती	27.6221	85.54281	Asia/Kathmandu	0
+	काठमाडौं	Kathmandu	काठमाडौं	NP	3	Kathmandu	काठमाडौं	Bagmati Province	बागमती	27.70169	85.3206	Asia/Kathmandu	0
+	कास्की	Kaski	कास्की	NP	4	Kaski	कास्की	Gandaki Pradesh	गण्डकी	28.26689	83.96851	Asia/Kathmandu	0
+	कालिकोट	Kalikot	कालिकोट	NP	6	Kalikot	कालिकोट	Karnali Pradesh	कर्णाली	29.14582	81.59655	Asia/Kathmandu	0
+	काँकडभिट्टा	Kakarbhitta	काँकडभिट्टा	NP	1	Jhapa	झापा	Koshi	कोशी	26.648	88.16005	Asia/Kathmandu	0

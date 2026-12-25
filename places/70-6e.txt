@@ -1,0 +1,5 @@
+		Pniewy		PL	86					52.50943	16.25668	Europe/Warsaw	7738
+		Pniv		UA	06					48.61487	24.52783	Europe/Kyiv	4443
+		Pniel		ZA	11					-33.89314	18.95931	Africa/Johannesburg	2366
+		Pnikut		UA	15					49.71006	23.1329	Europe/Kyiv	1101
+		Pniewy		PL	78					51.91468	20.74578	Europe/Warsaw	0
