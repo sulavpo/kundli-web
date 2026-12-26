@@ -1675,7 +1675,7 @@ case 2:x=this.f.gU4()
 break
 default:x=null}return x},
 G(d){var x=y.c
-x=B.R(new B.a_(D.ibr,new A.aZD(this,d),x),x.i("aC.E"))
+x=B.R(new B.a_(D.ibq,new A.aZD(this,d),x),x.i("aC.E"))
 return B.aQ(x,C.aV,C.j,C.k)}}
 A.ahS.prototype={
 OO(d){var x
@@ -1685,7 +1685,7 @@ case 1:x=this.f.gahW()
 break
 default:x=null}return x},
 G(d){var x=null,w=this.e.a.h(0,200),v=B.cA(12),u=y.E
-u=B.R(new B.a_(D.fhk,new A.b2c(this),u),u.i("aC.E"))
+u=B.R(new B.a_(D.fhj,new A.b2c(this),u),u.i("aC.E"))
 return B.bI(x,B.ba(u,C.p,C.j,C.k,0),C.q,x,x,new B.bZ(w,x,x,v,x,x,C.Y),x,x,x,C.vo,x,x,x)}}
 A.Ol.prototype={
 ad(){return new A.Om(A.bki())},
@@ -2057,7 +2057,7 @@ x=B.aA()
 x.a=n
 u=y.O
 u=w?B.a([o.bd(t),o.bd(t*0.4),o.bd(0)],u):B.a([o.bd(t),o.bd(0)],u)
-x.si5(new B.i6(q,p,C.bb,u,w?D.fRk:null,null).lS(r))
+x.si5(new B.i6(q,p,C.bb,u,w?D.fRj:null,null).lS(r))
 d.eM(s,x)
 l.restore()}}},
 auG(d,e,f,g){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=e.at
@@ -3887,12 +3887,12 @@ D.TN=new A.rE(2,"portraitDown")
 D.eEY=x([D.TM,D.v5,D.TN,D.v6],y.P)
 D.o4=new A.lS(0,"single")
 D.tv=new A.lS(1,"spread")
-D.fhk=x([D.o4,D.tv],B.a7("t<lS>"))
-D.fRk=x([0,0.45,1],y.n)
+D.fhj=x([D.o4,D.tv],B.a7("t<lS>"))
+D.fRj=x([0,0.45,1],y.n)
 D.kqX=new A.kM(0,"bs2082")
 D.OF=new A.kM(1,"bs2083")
 D.OG=new A.kM(2,"muhurat")
-D.ibr=x([D.kqX,D.OF,D.OG],B.a7("t<kM>"))
+D.ibq=x([D.kqX,D.OF,D.OG],B.a7("t<kM>"))
 D.k7d=new B.jF("com.chapdcha.real_page_flip/sound",C.bW,null)
 D.mE=new B.jF("com.chapdcha.real_page_flip/haptics",C.bW,null)
 D.k8r=new B.f(-2e4,-2e4)
@@ -3929,4 +3929,4 @@ D.nI=new A.Ez(1,"scale")
 D.kq6=new A.Ez(2,"rotate")
 D.OO=new A.Se(null,!0)})();(function staticFields(){$.bg0=1})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"bRm","bsz",()=>B.bxN(B.dE().a))})()};
-(a=>{a["nbp1ipx29Ip1UWhCzK0SaGxDD5c="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["/kXbcS4voCFNeP71IoxCIQoh2gk="]=a.current})($__dart_deferred_initializers__);
