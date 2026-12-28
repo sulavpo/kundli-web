@@ -44,7 +44,7 @@ _flutter.buildConfig = {"engineRevision":"a804b261645ef8c13eb3d5c44a5c2fb0340c55
 // The host lets browsers keep files for ten minutes, and the app's code comes
 // in several files that only fit together within one build. So every code file
 // carries the build's number, and a new build never meets an old file.
-const build = 'v=' + "3075409864" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
+const build = 'v=' + "1987203981" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
 for (const b of _flutter.buildConfig.builds) if (b.mainJsPath) b.mainJsPath += '?' + build;
 self.dartDeferredLibraryLoader = (uri, loaded, failed) => {
   const s = document.createElement('script');
